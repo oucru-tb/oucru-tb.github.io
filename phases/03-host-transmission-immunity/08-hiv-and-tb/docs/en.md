@@ -31,8 +31,8 @@ People with HIV are far more likely to develop TB, their TB is harder to diagnos
 ## See it in practice
 
 - Every person with TB should be offered an HIV test, and every person with HIV should be screened for TB at each visit.
-- ART is started within 2 weeks of starting TB treatment in most people with HIV, but delayed in **TB meningitis** because early ART increased harm in trials (03-11, 11-12).
-- **Rifampicin** lowers levels of many antiretrovirals (for example dolutegravir needs a higher dose, and some protease inhibitors cannot be used). Drug interactions are covered in 11-11.
+- ART is started within 2 weeks of starting TB treatment in most people with HIV, but delayed in **TB meningitis** because early ART increased harm in trials (03-11, 13-12).
+- **Rifampicin** lowers levels of many antiretrovirals (for example dolutegravir needs a higher dose, and some protease inhibitors cannot be used). Drug interactions are covered in 13-11.
 - **IRIS** (immune reconstitution inflammatory syndrome) can worsen TB symptoms after ART starts (03-11).
 
 ## Take it away

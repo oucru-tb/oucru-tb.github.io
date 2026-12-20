@@ -1,0 +1,135 @@
+{
+ "lesson": "13-15",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What did the systematic review of long-term follow-up after TB treatment find?",
+    "vi": "Systematic review (tổng quan hệ thống) về theo dõi dài hạn sau điều trị lao thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Mortality returns to normal immediately after cure",
+     "All-cause mortality stays elevated for years after treatment",
+     "Only people with HIV are affected",
+     "Lung function always recovers fully"
+    ],
+    "vi": [
+     "Tử vong trở lại bình thường ngay sau khi khỏi",
+     "Tử vong do mọi nguyên nhân vẫn cao hơn trong nhiều năm sau điều trị",
+     "Chỉ người có HIV bị ảnh hưởng",
+     "Chức năng phổi luôn hồi phục hoàn toàn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Driven by respiratory disease, cardiovascular disease and recurrent TB.",
+    "vi": "Do bệnh hô hấp, bệnh tim mạch và lao tái phát."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A patient cured two years ago has haemoptysis, a positive Xpert and two negative cultures, with a mobile mass in an old cavity. What is most likely?",
+    "vi": "Một người khỏi lao hai năm trước bị ho ra máu, Xpert dương, hai lần nuôi cấy âm, có khối di động trong hang cũ. Khả năng cao nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "Relapsed TB",
+     "Aspergilloma in a post-TB cavity",
+     "Lung cancer",
+     "Pulmonary embolism"
+    ],
+    "vi": [
+     "Lao tái phát",
+     "Aspergilloma trong hang sau lao",
+     "Ung thư phổi",
+     "Thuyên tắc phổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The positive Xpert reflects persisting DNA, not viable bacilli.",
+    "vi": "Xpert dương phản ánh DNA tồn lưu, không phải vi khuẩn sống."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which patterns of lung damage follow TB?",
+    "vi": "Những kiểu tổn thương phổi nào theo sau bệnh lao?"
+   },
+   "options": {
+    "en": [
+     "Only obstruction",
+     "Obstruction, restriction, bronchiectasis, cavitary residua and pulmonary hypertension",
+     "Only restriction",
+     "None; the lung always heals"
+    ],
+    "vi": [
+     "Chỉ tắc nghẽn",
+     "Tắc nghẽn, hạn chế, giãn phế quản, hang tồn dư và tăng áp phổi",
+     "Chỉ hạn chế",
+     "Không có; phổi luôn lành lại"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Post-TB lung disease is several conditions, not one.",
+    "vi": "Bệnh phổi sau lao gồm nhiều tình trạng, không phải một."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What should be assessed at the end of TB treatment?",
+    "vi": "Nên đánh giá gì vào cuối đợt điều trị lao?"
+   },
+   "options": {
+    "en": [
+     "Nothing; the file is closed",
+     "Symptoms, exercise tolerance, oxygen saturation and spirometry where available",
+     "Only a chest X-ray",
+     "Only sputum culture"
+    ],
+    "vi": [
+     "Không gì cả; hồ sơ đã đóng",
+     "Triệu chứng, khả năng gắng sức, độ bão hòa oxy và hô hấp ký nơi có điều kiện",
+     "Chỉ X-quang ngực",
+     "Chỉ nuôi cấy đờm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "There is no trial-proven package, but this assessment finds what is treatable.",
+    "vi": "Chưa có gói chăm sóc được thử nghiệm chứng minh, nhưng đánh giá này tìm ra những gì điều trị được."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does post-TB lung disease stay invisible in most programmes?",
+    "vi": "Vì sao bệnh phổi sau lao vẫn vô hình trong phần lớn chương trình?"
+   },
+   "options": {
+    "en": [
+     "It is rare",
+     "Treatment success is the only outcome measured",
+     "It cannot be diagnosed",
+     "It only occurs in trials"
+    ],
+    "vi": [
+     "Vì hiếm gặp",
+     "Vì chỉ đo kết quả 'điều trị thành công'",
+     "Vì không chẩn đoán được",
+     "Vì chỉ xảy ra trong thử nghiệm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "What is not measured does not appear in reports or budgets.",
+    "vi": "Cái không được đo thì không xuất hiện trong báo cáo hay ngân sách."
+   }
+  }
+ ]
+}

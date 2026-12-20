@@ -1,0 +1,135 @@
+{
+ "lesson": "13-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "When is a 9-month all-oral regimen preferred over BPaLM?",
+    "vi": "Khi nào ưu tiên phác đồ 9 tháng hoàn toàn đường uống hơn BPaLM?"
+   },
+   "options": {
+    "en": [
+     "Whenever the patient asks for it",
+     "When BPaLM cannot be used, for example in pregnancy or in children",
+     "When the strain is fluoroquinolone-resistant",
+     "When culture is negative"
+    ],
+    "vi": [
+     "Bất cứ khi nào người bệnh yêu cầu",
+     "Khi không dùng được BPaLM, ví dụ trong thai kỳ hoặc ở trẻ em",
+     "Khi chủng kháng fluoroquinolone",
+     "Khi nuôi cấy âm tính"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pretomanid data are limited in pregnancy and in young children.",
+    "vi": "Dữ liệu về pretomanid còn hạn chế ở thai kỳ và trẻ nhỏ."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did endTB-Q conclude about shortened BDLC in pre-XDR TB?",
+    "vi": "endTB-Q kết luận gì về BDLC rút ngắn ở lao pre-XDR?"
+   },
+   "options": {
+    "en": [
+     "It was non-inferior and should be used routinely",
+     "Non-inferiority was not shown; this group may need longer, reinforced regimens",
+     "It was superior to standard of care",
+     "It was stopped early for futility"
+    ],
+    "vi": [
+     "Không thua kém và nên dùng thường quy",
+     "Không chứng minh được non-inferiority; nhóm này có thể cần phác đồ dài hơn, tăng cường",
+     "Vượt trội so với standard of care",
+     "Bị dừng sớm vì vô hiệu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "87% versus 89%, adjusted risk difference 0.2% with a wide confidence interval.",
+    "vi": "87% so với 89%, chênh lệch nguy cơ hiệu chỉnh 0,2% với khoảng tin cậy rộng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What practical advantage did the endTB 9-month regimens have over BPaL?",
+    "vi": "Các phác đồ endTB 9 tháng có ưu thế thực tế nào so với BPaL?"
+   },
+   "options": {
+    "en": [
+     "They are cheaper in every country",
+     "Lower linezolid exposure, so less linezolid toxicity",
+     "They need no DST",
+     "They are injectable"
+    ],
+    "vi": [
+     "Rẻ hơn ở mọi quốc gia",
+     "Phơi nhiễm linezolid thấp hơn nên ít độc tính linezolid hơn",
+     "Không cần drug susceptibility testing (kháng sinh đồ)",
+     "Có dạng tiêm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Anaemia and peripheral neuropathy are the usual reasons linezolid is stopped.",
+    "vi": "Thiếu máu và bệnh thần kinh ngoại biên là lý do thường gặp phải ngừng linezolid."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which test result is the branch point for choosing among these regimens?",
+    "vi": "Kết quả xét nghiệm nào là điểm rẽ để chọn giữa các phác đồ này?"
+   },
+   "options": {
+    "en": [
+     "Smear grade",
+     "Fluoroquinolone DST",
+     "HIV status alone",
+     "Chest X-ray extent alone"
+    ],
+    "vi": [
+     "Mức độ AFB",
+     "Drug susceptibility testing (kháng sinh đồ) fluoroquinolone",
+     "Chỉ tình trạng HIV",
+     "Chỉ mức độ tổn thương trên X-quang"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Fluoroquinolone susceptibility decides whether a shortened regimen is defensible at all.",
+    "vi": "Tính nhạy fluoroquinolone quyết định phác đồ rút ngắn có biện minh được hay không."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Who should make the final regimen choice in a complex DR-TB case?",
+    "vi": "Ai nên quyết định phác đồ cuối cùng trong ca drug-resistant TB (lao kháng thuốc) phức tạp?"
+   },
+   "options": {
+    "en": [
+     "The laboratory",
+     "A clinical review or consilium committee",
+     "The patient alone",
+     "The pharmacy"
+    ],
+    "vi": [
+     "Phòng xét nghiệm",
+     "Hội đồng hội chẩn lâm sàng",
+     "Riêng người bệnh",
+     "Khoa dược"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "These decisions weigh DST, comorbidity, pregnancy, tolerance and drug supply together.",
+    "vi": "Các quyết định này cân nhắc đồng thời drug susceptibility testing (kháng sinh đồ), bệnh kèm, thai kỳ, dung nạp và nguồn thuốc."
+   }
+  }
+ ]
+}

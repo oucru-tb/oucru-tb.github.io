@@ -1,0 +1,109 @@
+{
+ "lesson": "09-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A person with HIV has a CD4 count of 60 and a negative sputum Xpert, but you still suspect TB. Why might a host-response signature help here?",
+    "vi": "Một người nhiễm HIV có CD4 là 60 và Xpert đờm âm tính, nhưng bạn vẫn nghi lao. Vì sao chữ ký đáp ứng ký chủ có thể giúp ích?"
+   },
+   "options": {
+    "en": [
+     "It detects bacterial DNA more sensitively than Xpert",
+     "It measures the immune reaction, which does not depend on how many bacilli are in the sample",
+     "It replaces the need for culture confirmation",
+     "It is unaffected by HIV"
+    ],
+    "vi": [
+     "Nó phát hiện DNA vi khuẩn nhạy hơn Xpert",
+     "Nó đo phản ứng miễn dịch, không phụ thuộc vào có bao nhiêu vi khuẩn trong mẫu",
+     "Nó thay thế được nhu cầu khẳng định bằng nuôi cấy",
+     "Nó không bị HIV ảnh hưởng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Host signatures are independent of bacillary load in the specimen. Note that HIV does change the signature, which is one reason signatures must be validated separately in people living with HIV.",
+    "vi": "Chữ ký ký chủ độc lập với tải lượng vi khuẩn trong bệnh phẩm. Lưu ý rằng HIV có làm thay đổi chữ ký, đó là một lý do phải thẩm định riêng chữ ký ở người nhiễm HIV."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "The 393-transcript signature reverted towards the healthy profile after treatment. What does that make it potentially useful for?",
+    "vi": "Chữ ký 393 transcript trở về gần hồ sơ người khỏe sau điều trị. Điều đó khiến nó có thể hữu ích cho việc gì?"
+   },
+   "options": {
+    "en": [
+     "Diagnosing drug resistance",
+     "Monitoring treatment response",
+     "Identifying the lineage",
+     "Screening contacts"
+    ],
+    "vi": [
+     "Chẩn đoán kháng thuốc",
+     "Theo dõi đáp ứng điều trị",
+     "Xác định lineage",
+     "Sàng lọc người tiếp xúc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A measurement that falls as disease resolves is a candidate treatment-response marker, which is why these signatures are studied as endpoints in trials.",
+    "vi": "Một phép đo giảm dần khi bệnh thuyên giảm là ứng viên làm dấu ấn đáp ứng điều trị, nên các chữ ký này được nghiên cứu làm tiêu chí đánh giá trong thử nghiệm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Some people with latent infection had signatures resembling active TB. What does this suggest?",
+    "vi": "Một số người nhiễm lao tiềm ẩn có chữ ký giống lao hoạt động. Điều đó gợi ý gì?"
+   },
+   "options": {
+    "en": [
+     "Their IGRA was falsely positive",
+     "Latent infection is a spectrum, and some of these people have subclinical disease",
+     "The signature is unreliable",
+     "They were co-infected with a virus"
+    ],
+    "vi": [
+     "IGRA của họ dương tính giả",
+     "Nhiễm lao tiềm ẩn là một phổ, và một số người trong đó đang có bệnh dưới lâm sàng",
+     "Chữ ký không đáng tin",
+     "Họ đồng nhiễm một virus"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This observation was one of the main pieces of evidence that reframed latent infection as a continuum rather than a binary state.",
+    "vi": "Quan sát này là một trong những bằng chứng chính giúp nhìn nhận lại nhiễm lao tiềm ẩn là một dải liên tục chứ không phải trạng thái nhị phân."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why is it not enough to show that a signature separates TB patients from healthy controls?",
+    "vi": "Vì sao chưa đủ nếu chỉ chứng minh một chữ ký phân biệt được người mắc lao với người khỏe?"
+   },
+   "options": {
+    "en": [
+     "Healthy controls are hard to recruit",
+     "In a real clinic the comparison group is people with other illnesses causing the same symptoms, and interferon signatures are shared with many of them",
+     "Healthy controls have no RNA",
+     "Regulators do not accept case-control designs"
+    ],
+    "vi": [
+     "Khó tuyển người khỏe làm nhóm chứng",
+     "Ở phòng khám thật, nhóm so sánh là những người mắc bệnh khác cùng triệu chứng, và chữ ký interferon dùng chung với nhiều bệnh trong số đó",
+     "Người khỏe không có RNA",
+     "Cơ quan quản lý không chấp nhận thiết kế bệnh chứng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The clinically relevant question is discrimination against the differential diagnosis, not against health. The 86-transcript subset was derived precisely to address this.",
+    "vi": "Câu hỏi có ý nghĩa lâm sàng là phân biệt với chẩn đoán phân biệt, chứ không phải với người khỏe. Tập con 86 transcript được rút ra chính là để giải quyết điều này."
+   }
+  }
+ ]
+}

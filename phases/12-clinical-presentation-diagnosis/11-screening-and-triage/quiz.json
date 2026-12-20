@@ -1,0 +1,109 @@
+{
+ "lesson": "12-11",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A positive screening result means:",
+    "vi": "Một kết quả sàng lọc dương tính có nghĩa là:"
+   },
+   "options": {
+    "en": [
+     "The person has TB",
+     "The person should be tested for TB",
+     "Treatment can start",
+     "No further action"
+    ],
+    "vi": [
+     "Người đó mắc lao",
+     "Người đó nên được xét nghiệm lao",
+     "Có thể bắt đầu điều trị",
+     "Không cần làm gì thêm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Screening decides who gets a diagnostic test. It is never itself a diagnosis.",
+    "vi": "Sàng lọc quyết định ai sẽ được làm xét nghiệm chẩn đoán. Tự nó không bao giờ là chẩn đoán."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does symptom screening alone have a ceiling?",
+    "vi": "Vì sao sàng lọc chỉ bằng triệu chứng lại có một trần không vượt qua được?"
+   },
+   "options": {
+    "en": [
+     "People lie about symptoms",
+     "A substantial share of transmission comes from people without reported symptoms",
+     "Questionnaires are too long",
+     "Symptoms are too specific"
+    ],
+    "vi": [
+     "Người bệnh nói dối về triệu chứng",
+     "Một phần đáng kể sự lây truyền đến từ người không khai báo triệu chứng",
+     "Bộ câu hỏi quá dài",
+     "Triệu chứng quá đặc hiệu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Analysis of prevalence survey data estimated a substantial contribution from subclinical disease.",
+    "vi": "Phân tích dữ liệu điều tra prevalence ước tính bệnh cận lâm sàng đóng góp một phần đáng kể."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the individual patient data meta-analysis of CAD find?",
+    "vi": "Phân tích tổng hợp dữ liệu từng người bệnh về CAD cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "CAD replaced Xpert",
+     "Several CAD products performed comparably to human readers as a triage test",
+     "CAD was useless",
+     "CAD only worked in children"
+    ],
+    "vi": [
+     "CAD thay thế được Xpert",
+     "Nhiều sản phẩm CAD hoạt động tương đương người đọc phim khi dùng phân loại",
+     "CAD vô dụng",
+     "CAD chỉ dùng được ở trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "CAD is a triage tool whose threshold you choose; it does not replace a confirmatory test.",
+    "vi": "CAD là công cụ phân loại mà bạn tự chọn ngưỡng; nó không thay thế xét nghiệm khẳng định."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does WHO name priority groups instead of recommending universal screening?",
+    "vi": "Vì sao WHO nêu các nhóm ưu tiên thay vì khuyến cáo sàng lọc toàn dân?"
+   },
+   "options": {
+    "en": [
+     "To save money only",
+     "Because predictive value collapses at low prevalence",
+     "Because screening is unethical",
+     "Because tests are unavailable"
+    ],
+    "vi": [
+     "Chỉ để tiết kiệm tiền",
+     "Vì giá trị tiên đoán sụp đổ ở prevalence thấp",
+     "Vì sàng lọc là phi đạo đức",
+     "Vì không có xét nghiệm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "At low prevalence most positive screens are false, so cost and harm outweigh benefit.",
+    "vi": "Ở prevalence thấp, phần lớn kết quả sàng lọc dương tính là sai, nên chi phí và tác hại vượt lợi ích."
+   }
+  }
+ ]
+}

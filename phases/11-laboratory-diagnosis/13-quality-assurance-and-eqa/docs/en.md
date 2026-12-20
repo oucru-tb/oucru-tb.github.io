@@ -1,0 +1,110 @@
+# Quality assurance and EQA
+
+> A wrong result looks exactly like a right one. That is why EQA exists.
+
+**Phase:** 11 Laboratory diagnosis
+**Type:** Bench
+**Prerequisites:** 11-10
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+A district laboratory reports a smear positivity rate of 2%, while comparable districts report 8%. Nobody has complained. The microscopes work, the staff are present, the registers are complete. Somewhere in that laboratory, true positives are being read as negative, and nobody will find out from the results alone.
+
+Quality assurance exists because **a laboratory cannot audit itself from its own results.** A wrong result looks exactly like a right one.
+
+## The concept
+
+Quality assurance has three parts, and programmes that confuse them tend to have all the paperwork and none of the protection.
+
+| Part | Question | Example |
+| --- | --- | --- |
+| Quality control (QC) | Is today's run valid? | Positive and negative control slides stained with each batch; a control strain run with each DST batch |
+| Quality assessment (EQA) | Does this laboratory agree with others? | Blinded rechecking of slides, proficiency panels, on-site supervision |
+| Quality improvement | What are we going to change? | Retraining after an EQA failure; replacing a reagent lot; fixing the microscope light |
+
+### EQA for smear microscopy
+
+Three methods, usually combined:
+
+1. **Blinded rechecking.** A sample of slides already read by the laboratory is re-read by a controller who does not know the original result. Slides are sampled using a statistically defined scheme (based on lot quality assurance sampling), not just "take the last twenty".
+2. **Panel testing.** The laboratory reads a set of slides of known content, prepared centrally. This checks reading, but not smear preparation or staining.
+3. **On-site supervision.** Someone watches the work: how slides are made, how long they are read, how the microscope is maintained.
+
+Each method answers a different question, and panel testing alone is the weakest, because it skips everything that happens before reading. Studies of proficiency panel testing and blinded rechecking in national networks have shown both that they detect real errors and that errors concentrate in a minority of sites.
+
+### Errors have names
+
+| Error | What happened | Usual cause |
+| --- | --- | --- |
+| High false negative | A positive read as negative | Reading too few fields, poor staining, bad light, fatigue, workload |
+| Low false negative | Scanty misread as negative | The commonest and most forgivable error; still matters |
+| High false positive | A negative read as positive | Carry-over on the oil, stain artefacts, scratched slides, wanting to find something |
+| Quantification error | Right call, wrong grade | Usually benign, but repeated errors signal technique drift |
+
+A high false positive rate is taken especially seriously. It means patients without TB may be treated.
+
+### Beyond microscopy
+
+- **Culture**: contamination rate (both directions), time to detection, and the proportion of positives correctly identified.
+- **Molecular tests**: cartridge error and invalid rates per module, external positive controls, monitoring of module failure.
+- **DST**: a reference strain (for example *M. tuberculosis* H37Rv) in each batch, participation in an international proficiency scheme.
+- **Sequencing**: a defined coverage threshold per target, and negative controls run through the whole workflow to catch index hopping and contamination.
+
+### Indicators that are worth watching
+
+A short set, reviewed monthly, catches most problems: smear positivity rate, culture contamination rate, culture positivity rate, Xpert error/invalid rate, rifampicin resistance rate, and turnaround time. Each one is a number whose *change* matters more than its absolute value.
+
+## See it in practice
+
+```match
+{"prompt": "Match each observation with the quality problem it most likely signals.", "pairs": [["Smear positivity falls from 8% to 2% in one quarter", "Reading or staining problem: high false negatives"], ["Culture contamination rate drops to 0.2%", "Over-decontamination; true positives being killed"], ["Rifampicin resistance rate doubles in a low-prevalence district", "Possible cross-contamination or cartridge/module problem: verify"], ["Xpert error rate rises on one module only", "A failing module, not a specimen problem"], ["Grades differ but positive/negative calls agree on rechecking", "Quantification error: technique drift, lower priority"]]}
+```
+
+```case
+{"title": "The quiet laboratory", "start": "s1", "steps": {
+ "s1": {"text": "A district laboratory has reported no positive smears for two months. Registers are complete and staff are present. What do you do first?", "choices": [
+  {"label": "Arrange blinded rechecking of recent slides and an on-site visit", "next": "s2"},
+  {"label": "Send a congratulatory note on the low TB burden", "feedback": "A sudden drop in positivity is a quality signal, not an epidemiological finding, until proven otherwise.", "correct": false},
+  {"label": "Replace the staff", "feedback": "You do not yet know where the failure is: preparation, staining, reading or the microscope itself.", "correct": false}]},
+ "s2": {"text": "Rechecking finds several high false negatives. The on-site visit shows the microscope lamp is dim and slides are read for about one minute each. What is the fix?", "choices": [
+  {"label": "Repair the lamp, retrain on field counts and reading time, then recheck again", "next": "s3"},
+  {"label": "Issue a written warning", "feedback": "The cause was equipment plus technique. A warning changes neither.", "correct": false}]},
+ "s3": {"text": "Three months later, positivity is 7% and rechecking is clean.", "end": "EQA found what the results could never show, and the fix was concrete."}}}
+```
+
+## Take it away
+
+- QC validates a run, EQA compares laboratories, and quality improvement changes something.
+- Blinded rechecking, panel testing and on-site supervision each answer a different question; panels alone are the weakest.
+- A high false positive rate is the most serious error, because patients without TB are treated.
+- Watch a short set of indicators monthly, and look at the direction of change.
+- A sudden change in positivity, contamination or resistance rate is a quality signal until proven otherwise.
+
+## Check yourself
+
+```reveal
+[
+ {"q": "Why is panel testing alone an incomplete form of EQA?", "a": "It tests only reading. Everything before reading, which is specimen quality, smear preparation and staining, is not assessed."},
+ {"q": "Why does a sudden rise in rifampicin resistance in a low-prevalence district need verification?", "a": "Because at low pre-test probability even a specific test yields false positives, and because cross-contamination or a module fault can produce clusters of spurious results."},
+ {"q": "A laboratory's slides are rechecked and the grades often differ by one level, with no missed positives. How serious is that?", "a": "Low priority: quantification error. It is worth correcting as technique drift, but no patient is misdiagnosed."}
+]
+```
+
+## Key terms
+
+| Term | Common misreading | What it means |
+| --- | --- | --- |
+| QC | The same as EQA | Internal checks that validate a specific run or batch |
+| EQA | An inspection | An external comparison that detects errors invisible from a laboratory's own results |
+| Blinded rechecking | Re-reading any slides | Re-reading a statistically sampled set without knowing the original result |
+| High false positive | A minor error | The most serious error category: people without TB get treated |
+
+## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
+- Dave PV et al. Proficiency panel testing: a reliable tool in external quality assessment of sputum smear microscopy services in Gujarat, India. *Indian J Tuberc* 2011. [PMID 21941950](https://pubmed.ncbi.nlm.nih.gov/21941950/)
+- Chang E et al. External quality assessment of sputum smear microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)

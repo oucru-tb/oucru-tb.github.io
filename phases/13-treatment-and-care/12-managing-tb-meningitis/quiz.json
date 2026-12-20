@@ -1,0 +1,109 @@
+{
+ "lesson": "13-12",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which first-line drugs penetrate the CSF well?",
+    "vi": "Những thuốc hàng một nào thấm tốt vào dịch não tủy?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin and ethambutol",
+     "Isoniazid and pyrazinamide",
+     "All four equally",
+     "None of them"
+    ],
+    "vi": [
+     "Rifampicin và ethambutol",
+     "Isoniazid và pyrazinamide",
+     "Cả bốn như nhau",
+     "Không thuốc nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Rifampicin and ethambutol penetrate poorly, which is why the regimen and duration differ from pulmonary TB.",
+    "vi": "Rifampicin và ethambutol thấm kém, và đó là lý do phác đồ cùng thời gian điều trị khác với lao phổi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the randomised trial of intensified therapy in TB meningitis find?",
+    "vi": "Thử nghiệm ngẫu nhiên về phác đồ tăng cường trong TB meningitis (lao màng não) cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Improved survival",
+     "No overall survival benefit",
+     "Shorter treatment was possible",
+     "It replaced steroids"
+    ],
+    "vi": [
+     "Cải thiện sống còn",
+     "Không có lợi ích sống còn nói chung",
+     "Có thể rút ngắn điều trị",
+     "Nó thay thế corticosteroid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Higher-dose rifampicin plus a fluoroquinolone did not improve survival overall, so intensification is not standard.",
+    "vi": "Rifampicin liều cao kèm một fluoroquinolone không cải thiện sống còn nói chung, nên tăng cường không phải chuẩn mực."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A patient deteriorates at day 10 of treatment. What should be considered first?",
+    "vi": "Người bệnh xấu đi ở ngày thứ 10 điều trị. Nên nghĩ đến điều gì trước?"
+   },
+   "options": {
+    "en": [
+     "Drug resistance",
+     "Complications such as hydrocephalus, stroke or hyponatraemia",
+     "Stopping all drugs",
+     "A second infection"
+    ],
+    "vi": [
+     "Kháng thuốc",
+     "Biến chứng như não úng thủy, đột quỵ hoặc hạ natri máu",
+     "Ngừng mọi thuốc",
+     "Một nhiễm trùng thứ hai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Most early deterioration in TB meningitis is a complication of the inflammatory process, not drug failure.",
+    "vi": "Phần lớn các đợt xấu đi sớm trong TB meningitis (lao màng não) là biến chứng của quá trình viêm, không phải thuốc thất bại."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "How does TB meningitis differ from other TB regarding antiretroviral therapy timing?",
+    "vi": "TB meningitis (lao màng não) khác các thể lao khác thế nào về thời điểm dùng thuốc kháng virus?"
+   },
+   "options": {
+    "en": [
+     "Start even earlier",
+     "Timing is cautious; early initiation has not shown benefit here",
+     "Antiretrovirals are contraindicated",
+     "Timing is identical"
+    ],
+    "vi": [
+     "Bắt đầu còn sớm hơn",
+     "Thời điểm phải thận trọng; bắt đầu sớm chưa cho thấy lợi ích ở đây",
+     "Chống chỉ định thuốc kháng virus",
+     "Thời điểm giống hệt nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Early antiretroviral therapy risks an inflammatory reaction inside a closed space without a demonstrated survival benefit.",
+    "vi": "Thuốc kháng virus sớm có nguy cơ gây phản ứng viêm trong một khoang kín mà chưa chứng minh được lợi ích sống còn."
+   }
+  }
+ ]
+}

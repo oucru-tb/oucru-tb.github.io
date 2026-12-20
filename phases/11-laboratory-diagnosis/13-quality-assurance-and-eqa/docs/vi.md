@@ -1,0 +1,110 @@
+# Đảm bảo chất lượng và EQA
+
+> Một kết quả sai trông y hệt một kết quả đúng. Vì vậy mới cần EQA.
+
+**Giai đoạn:** 11 Chẩn đoán xét nghiệm
+**Loại bài:** Xét nghiệm
+**Bài cần học trước:** 11-10
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
+
+## Vấn đề
+
+Một phòng xét nghiệm tuyến huyện báo tỷ lệ smear (tiêu bản nhuộm) dương tính là 2%, trong khi các huyện tương đương báo 8%. Không ai phàn nàn. Kính hiển vi vẫn chạy, nhân viên vẫn có mặt, sổ sách vẫn đầy đủ. Ở đâu đó trong phòng xét nghiệm đó, những ca dương tính thật đang bị đọc thành âm tính, và chỉ nhìn vào kết quả thì không ai phát hiện ra.
+
+Đảm bảo chất lượng tồn tại vì **một phòng xét nghiệm không thể tự kiểm toán mình bằng chính kết quả của mình.** Một kết quả sai trông y hệt một kết quả đúng.
+
+## Khái niệm
+
+Đảm bảo chất lượng có ba phần, và chương trình nào nhầm lẫn chúng thì thường có đủ giấy tờ mà không có chút bảo vệ nào.
+
+| Phần | Câu hỏi | Ví dụ |
+| --- | --- | --- |
+| Kiểm soát chất lượng (QC) | Lần chạy hôm nay có giá trị không? | Tiêu bản chứng dương và chứng âm nhuộm cùng mỗi lô; chạy chủng chứng cùng mỗi lô drug susceptibility testing (kháng sinh đồ) |
+| Đánh giá chất lượng từ bên ngoài (EQA) | Phòng xét nghiệm này có thống nhất với các nơi khác không? | Đọc lại mù các tiêu bản, bộ mẫu kiểm tra năng lực, giám sát tại chỗ |
+| Cải tiến chất lượng | Chúng ta sẽ thay đổi điều gì? | Đào tạo lại sau khi trượt EQA; thay lô hóa chất; sửa đèn kính hiển vi |
+
+### EQA cho soi smear
+
+Ba phương pháp, thường kết hợp:
+
+1. **Đọc lại mù.** Một mẫu các tiêu bản đã được phòng xét nghiệm đọc sẽ được người kiểm tra đọc lại mà không biết kết quả ban đầu. Tiêu bản được lấy theo một sơ đồ xác định về thống kê (dựa trên lấy mẫu đảm bảo chất lượng theo lô), không phải chỉ "lấy hai mươi cái gần nhất".
+2. **Kiểm tra bằng bộ mẫu.** Phòng xét nghiệm đọc một bộ tiêu bản đã biết trước nội dung, do tuyến trên chuẩn bị. Cách này kiểm tra việc đọc, nhưng không kiểm tra việc làm tiêu bản hay nhuộm.
+3. **Giám sát tại chỗ.** Có người quan sát công việc thực tế: tiêu bản được làm thế nào, đọc trong bao lâu, kính hiển vi được bảo dưỡng ra sao.
+
+Mỗi phương pháp trả lời một câu hỏi khác nhau, và chỉ dùng bộ mẫu là yếu nhất, vì nó bỏ qua toàn bộ những gì xảy ra trước khi đọc. Các nghiên cứu về kiểm tra năng lực bằng bộ mẫu và đọc lại mù trong mạng lưới quốc gia đã cho thấy cả hai đều phát hiện được sai sót thật và rằng sai sót tập trung ở một thiểu số cơ sở.
+
+### Sai sót đều có tên gọi
+
+| Sai sót | Điều đã xảy ra | Nguyên nhân thường gặp |
+| --- | --- | --- |
+| âm tính giả mức cao | Một tiêu bản dương bị đọc thành âm | Đọc quá ít vi trường, nhuộm kém, ánh sáng xấu, mệt mỏi, quá tải |
+| Âm tính giả mức thấp | Rải rác bị đọc thành âm | Sai sót thường gặp nhất và dễ thông cảm nhất; vẫn có ý nghĩa |
+| dương tính giả mức cao | Một tiêu bản âm bị đọc thành dương | Lây nhiễm qua dầu soi, giả ảnh do nhuộm, tiêu bản xước, tâm lý muốn tìm ra điều gì đó |
+| Sai mức độ | Kết luận đúng, phân độ sai | Thường lành tính, nhưng sai lặp lại là dấu hiệu kỹ thuật đang lệch dần |
+
+Tỷ lệ dương tính giả cao được xem xét đặc biệt nghiêm túc. Nó nghĩa là người không mắc lao có thể bị điều trị.
+
+### Ngoài soi kính
+
+- **Culture (nuôi cấy)**: tỷ lệ nhiễm tạp (theo cả hai chiều), thời gian phát hiện, và tỷ lệ chủng dương tính được định danh đúng.
+- **Test phân tử**: tỷ lệ lỗi và không hợp lệ theo từng mô-đun, chứng dương ngoại kiểm, theo dõi mô-đun hỏng.
+- **Drug susceptibility testing**: chạy một chủng tham chiếu (ví dụ *M. tuberculosis* H37Rv) trong mỗi lô, tham gia chương trình kiểm tra năng lực quốc tế.
+- **Sequencing (giải trình tự)**: ngưỡng độ bao phủ xác định cho từng đích, và chứng âm chạy qua toàn bộ quy trình để phát hiện nhảy chỉ mục và nhiễm bẩn.
+
+### Những chỉ số đáng theo dõi
+
+Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần lớn vấn đề: tỷ lệ smear dương tính, tỷ lệ nhiễm tạp culture, tỷ lệ culture dương tính, tỷ lệ lỗi hoặc không hợp lệ của Xpert, tỷ lệ kháng rifampicin, và thời gian trả kết quả. Mỗi chỉ số là một con số mà *sự thay đổi* của nó quan trọng hơn giá trị tuyệt đối.
+
+## Trong thực tế
+
+```match
+{"prompt": "Ghép mỗi quan sát với vấn đề chất lượng mà nó có khả năng báo hiệu nhất.", "pairs": [["Tỷ lệ smear dương giảm từ 8% xuống 2% trong một quý", "Vấn đề khi đọc hoặc nhuộm: nhiều âm tính giả"], ["Tỷ lệ nhiễm tạp culture giảm còn 0,2%", "Khử tạp quá mạnh; các ca dương thật đang bị giết"], ["Tỷ lệ kháng rifampicin tăng gấp đôi ở huyện có tỷ lệ kháng thấp", "Có thể nhiễm chéo hoặc lỗi hộp test/mô-đun: cần kiểm chứng"], ["Tỷ lệ lỗi Xpert tăng chỉ ở một mô-đun", "Một mô-đun đang hỏng, không phải vấn đề bệnh phẩm"], ["Khi đọc lại, phân độ khác nhau nhưng kết luận dương/âm thì giống", "Sai mức độ: kỹ thuật lệch dần, mức ưu tiên thấp hơn"]]}
+```
+
+```case
+{"title": "Phòng xét nghiệm im ắng", "start": "s1", "steps": {
+ "s1": {"text": "Một phòng xét nghiệm huyện không báo cáo tiêu bản dương tính nào trong hai tháng. Sổ sách đầy đủ và nhân viên vẫn có mặt. Bạn làm gì trước tiên?", "choices": [
+  {"label": "Tổ chức đọc lại mù các tiêu bản gần đây và đi giám sát tại chỗ", "next": "s2"},
+  {"label": "Gửi thư khen vì gánh nặng lao thấp", "feedback": "Tỷ lệ dương tính giảm đột ngột là một tín hiệu chất lượng, không phải một phát hiện dịch tễ, cho đến khi chứng minh được điều ngược lại.", "correct": false},
+  {"label": "Thay toàn bộ nhân viên", "feedback": "Bạn còn chưa biết khâu nào hỏng: làm tiêu bản, nhuộm, đọc hay chính cái kính hiển vi.", "correct": false}]},
+ "s2": {"text": "Đọc lại phát hiện nhiều âm tính giả mức cao. Chuyến giám sát cho thấy đèn kính hiển vi mờ và mỗi tiêu bản chỉ được đọc khoảng một phút. Giải pháp là gì?", "choices": [
+  {"label": "Sửa đèn, đào tạo lại về số vi trường và thời gian đọc, rồi đọc lại lần nữa", "next": "s3"},
+  {"label": "Ra văn bản nhắc nhở", "feedback": "Nguyên nhân là thiết bị cộng với kỹ thuật. Một văn bản nhắc nhở không thay đổi điều nào trong hai thứ đó.", "correct": false}]},
+ "s3": {"text": "Ba tháng sau, tỷ lệ dương tính là 7% và kết quả đọc lại không còn sai sót.", "end": "EQA tìm ra điều mà chính các kết quả không bao giờ cho thấy, và giải pháp thì rất cụ thể."}}}
+```
+
+## Ý chính
+
+- QC xác nhận một lần chạy, EQA so sánh giữa các phòng xét nghiệm, còn cải tiến chất lượng thì thay đổi một điều gì đó.
+- Đọc lại mù, kiểm tra bằng bộ mẫu và giám sát tại chỗ, mỗi cách trả lời một câu hỏi khác nhau; chỉ dùng bộ mẫu là yếu nhất.
+- Tỷ lệ dương tính giả cao là sai sót nghiêm trọng nhất, vì người không mắc lao bị điều trị.
+- Hãy theo dõi một bộ chỉ số ngắn hằng tháng, và nhìn vào chiều thay đổi.
+- Thay đổi đột ngột của tỷ lệ dương tính, tỷ lệ nhiễm tạp hay tỷ lệ kháng thuốc là tín hiệu chất lượng, cho đến khi chứng minh được điều ngược lại.
+
+## Tự kiểm tra
+
+```reveal
+[
+ {"q": "Vì sao chỉ kiểm tra bằng bộ mẫu là một hình thức EQA chưa đầy đủ?", "a": "Nó chỉ kiểm tra việc đọc. Mọi thứ trước khi đọc, tức là chất lượng bệnh phẩm, cách làm tiêu bản và nhuộm, đều không được đánh giá."},
+ {"q": "Vì sao tỷ lệ kháng rifampicin tăng đột ngột ở huyện có tỷ lệ kháng thấp lại cần kiểm chứng?", "a": "Vì khi xác suất tiền nghiệm thấp, ngay cả xét nghiệm đặc hiệu cũng cho dương tính giả, và vì nhiễm chéo hay lỗi mô-đun có thể tạo ra cả cụm kết quả sai."},
+ {"q": "Tiêu bản của một phòng xét nghiệm khi đọc lại thường lệch một mức phân độ, không bỏ sót ca dương nào. Mức nghiêm trọng ra sao?", "a": "Ưu tiên thấp: đó là sai mức độ. Vẫn nên chỉnh vì kỹ thuật đang lệch dần, nhưng không người bệnh nào bị chẩn đoán sai."}
+]
+```
+
+## Thuật ngữ chính
+
+| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
+| --- | --- | --- |
+| QC | Giống như EQA | Các kiểm tra nội bộ xác nhận giá trị của một lần chạy hoặc một lô |
+| EQA | Một cuộc thanh tra | Một so sánh từ bên ngoài, phát hiện sai sót mà chính kết quả của phòng xét nghiệm không thể cho thấy |
+| Đọc lại mù | Đọc lại bất kỳ tiêu bản nào | Đọc lại một bộ được lấy mẫu theo thống kê mà không biết kết quả ban đầu |
+| Dương tính giả mức cao | Một sai sót nhỏ | Nhóm sai sót nghiêm trọng nhất: người không mắc lao bị điều trị |
+
+## Đọc thêm
+
+- Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
+- Dave PV và cộng sự. Proficiency panel testing: a reliable tool in external quality assessment of sputum smear microscopy services in Gujarat, India. *Indian J Tuberc* 2011. [PMID 21941950](https://pubmed.ncbi.nlm.nih.gov/21941950/)
+- Chang E và cộng sự. External quality assessment of sputum smear microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)

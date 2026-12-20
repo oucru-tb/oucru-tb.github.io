@@ -1,0 +1,83 @@
+{
+ "lesson": "11-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does a 'trace' Xpert Ultra result mean?",
+    "vi": "Kết quả Xpert Ultra 'trace' nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin resistant",
+     "MTB detected at the lowest level",
+     "Test failure",
+     "NTM detected"
+    ],
+    "vi": [
+     "Kháng rifampicin",
+     "Phát hiện MTB ở mức thấp nhất",
+     "Xét nghiệm hỏng",
+     "Phát hiện NTM"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Only multi-copy targets were detected.",
+    "vi": "Chỉ phát hiện được các đích nhiều bản sao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which gene region does Xpert use to detect rifampicin resistance?",
+    "vi": "Xpert dùng vùng gen nào để phát hiện kháng rifampicin?"
+   },
+   "options": {
+    "en": [
+     "katG",
+     "rpoB RRDR",
+     "gyrA",
+     "embB"
+    ],
+    "vi": [
+     "katG",
+     "rpoB RRDR",
+     "gyrA",
+     "embB"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The 81-bp RRDR of rpoB.",
+    "vi": "Vùng RRDR 81 bp của rpoB."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A trace result in a child with symptoms should be…",
+    "vi": "Kết quả trace ở trẻ có triệu chứng nên được…"
+   },
+   "options": {
+    "en": [
+     "Ignored",
+     "Treated as bacteriologically confirmed TB",
+     "Repeated three times before any action",
+     "Reported as NTM"
+    ],
+    "vi": [
+     "Bỏ qua",
+     "Xử trí như lao có bằng chứng vi khuẩn học",
+     "Làm lại ba lần trước khi hành động",
+     "Báo cáo là NTM"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "WHO treats trace as positive in children.",
+    "vi": "WHO coi trace là dương tính ở trẻ em."
+   }
+  }
+ ]
+}

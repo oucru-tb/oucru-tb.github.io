@@ -67,9 +67,9 @@
     "vi": "Nghiên cứu chẩn đoán"
    },
    "lessons": [
-    "09-06",
-    "09-12",
-    "09-14",
+    "11-06",
+    "11-12",
+    "11-14",
     "07-07",
     "07-10"
    ]
@@ -80,16 +80,16 @@
     "vi": "Điều trị và thử nghiệm"
    },
    "lessons": [
-    "11-01",
-    "11-02",
-    "11-03",
-    "11-05",
-    "11-06",
-    "11-08",
-    "11-09",
-    "11-10",
-    "12-06",
-    "12-07"
+    "13-01",
+    "13-02",
+    "13-03",
+    "13-05",
+    "13-06",
+    "13-08",
+    "13-09",
+    "13-10",
+    "14-06",
+    "14-07"
    ]
   },
   {
@@ -101,7 +101,7 @@
     "08-08",
     "08-09",
     "08-10",
-    "12-08",
+    "14-08",
     "07-06",
     "07-08"
    ]
@@ -113,7 +113,7 @@
    },
    "lessons": [
     "04-12",
-    "12-11"
+    "14-11"
    ]
   },
   {
@@ -122,12 +122,12 @@
     "vi": "Dấu ấn sinh học đáp ứng ký chủ"
    },
    "lessons": [
-    "13-01",
-    "13-02",
-    "13-03",
-    "13-06",
-    "13-10",
-    "14-10"
+    "09-01",
+    "09-02",
+    "09-03",
+    "09-06",
+    "09-10",
+    "10-10"
    ]
   },
   {
@@ -171,29 +171,29 @@
   "phases/00-how-to-learn-tb/02-reading-who-guidelines-and-the-tb-knowledge-sharing-platform",
   "phases/00-how-to-learn-tb/03-finding-tb-papers",
   "phases/00-how-to-learn-tb/04-appraising-evidence-and-levels-of-evidence",
-  "phases/09-laboratory-diagnosis/06-xpert-mtb-rif-ultra",
-  "phases/09-laboratory-diagnosis/12-diagnostic-accuracy-sensitivity-specificity-predictive-value",
-  "phases/09-laboratory-diagnosis/14-the-who-diagnostic-algorithms",
+  "phases/11-laboratory-diagnosis/06-xpert-mtb-rif-ultra",
+  "phases/11-laboratory-diagnosis/12-diagnostic-accuracy-sensitivity-specificity-predictive-value",
+  "phases/11-laboratory-diagnosis/14-the-who-diagnostic-algorithms",
   "phases/07-advanced-genomics/07-computer-aided-detection-for-chest-x-rays",
   "phases/07-advanced-genomics/10-judging-a-new-tool-or-paper",
-  "phases/11-treatment-and-care/01-principles-of-tb-treatment",
-  "phases/11-treatment-and-care/02-the-6-month-regimen-for-drug-susceptible-tb",
-  "phases/11-treatment-and-care/03-the-4-month-hpmz-regimen",
-  "phases/11-treatment-and-care/05-bpalm-and-bpal",
-  "phases/11-treatment-and-care/06-bdllfxc-and-the-9-month-regimens",
-  "phases/11-treatment-and-care/08-monitoring-treatment-response",
-  "phases/11-treatment-and-care/09-adverse-events-and-their-management",
-  "phases/11-treatment-and-care/10-pharmacokinetics-and-tdm",
-  "phases/12-public-health-research/06-designing-tb-trials",
-  "phases/12-public-health-research/07-endpoints-and-non-inferiority",
+  "phases/13-treatment-and-care/01-principles-of-tb-treatment",
+  "phases/13-treatment-and-care/02-the-6-month-regimen-for-drug-susceptible-tb",
+  "phases/13-treatment-and-care/03-the-4-month-hpmz-regimen",
+  "phases/13-treatment-and-care/05-bpalm-and-bpal",
+  "phases/13-treatment-and-care/06-bdllfxc-and-the-9-month-regimens",
+  "phases/13-treatment-and-care/08-monitoring-treatment-response",
+  "phases/13-treatment-and-care/09-adverse-events-and-their-management",
+  "phases/13-treatment-and-care/10-pharmacokinetics-and-tdm",
+  "phases/14-public-health-research/06-designing-tb-trials",
+  "phases/14-public-health-research/07-endpoints-and-non-inferiority",
   "phases/08-functional-genomics-drug-discovery/08-the-tb-drug-pipeline",
   "phases/08-functional-genomics-drug-discovery/09-new-drug-classes",
   "phases/08-functional-genomics-drug-discovery/10-host-directed-therapy",
-  "phases/12-public-health-research/08-vaccines-from-bcg-to-m72",
+  "phases/14-public-health-research/08-vaccines-from-bcg-to-m72",
   "phases/07-advanced-genomics/06-host-transcriptomic-signatures",
   "phases/07-advanced-genomics/08-biomarkers-for-treatment-response",
   "phases/04-genomics-concepts/12-data-sharing-ethics-and-accession-numbers",
-  "phases/12-public-health-research/11-stigma-ethics-and-rights",
+  "phases/14-public-health-research/11-stigma-ethics-and-rights",
   "phases/13-capstones/05-diagnostic-accuracy-study",
   "phases/13-capstones/06-guideline-critique"
  ]

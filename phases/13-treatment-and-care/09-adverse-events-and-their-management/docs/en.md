@@ -1,0 +1,78 @@
+# Adverse events and their management
+
+> Side effects stop treatment, and stopping treatment is how resistance is made.
+
+**Phase:** 13 Treatment and care
+**Type:** Case
+**Prerequisites:** 13-02
+**Time:** ~60 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+TB treatment asks a person who feels better after three weeks to keep taking drugs for months, and some of those drugs will make them feel worse. Adverse events are the main reason people stop treatment, and stopping treatment is how resistance is made. Managing side effects well is therefore not a comfort issue; it is part of curing the disease.
+
+## The concept
+
+### The ones you must know by drug
+
+| Drug | Main adverse events | What to do |
+| --- | --- | --- |
+| Isoniazid | Hepatitis; peripheral neuropathy | Pyridoxine prevents the neuropathy; check liver tests if symptomatic |
+| Rifampicin | Hepatitis; orange secretions; many drug interactions | Warn about the colour; review every other medicine |
+| Pyrazinamide | Hepatitis; arthralgia; raised uric acid | Arthralgia is common and usually manageable; asymptomatic hyperuricaemia needs no treatment |
+| Ethambutol | Optic neuritis | Baseline and symptom-driven visual acuity and colour vision; stop immediately if affected |
+| Linezolid | Myelosuppression (anaemia, thrombocytopenia); peripheral and optic neuropathy | Monthly full blood count; neuropathy may not fully reverse |
+| Bedaquiline | QT prolongation | ECG at baseline and during treatment; watch combinations |
+| Delamanid, clofazimine, moxifloxacin | QT prolongation | Additive effect; count how many QT-prolonging drugs are in the regimen |
+| Clofazimine | Skin and conjunctival pigmentation | Reversible but slow; warn people in advance, it causes real distress |
+| Cycloserine / terizidone | Psychiatric effects, including depression and psychosis | Ask about mood at every visit, not just physical symptoms |
+| Amikacin | Hearing loss, renal impairment | Audiometry; largely why injectables were dropped |
+
+### Drug-induced liver injury
+
+This is the one that most often stops first-line treatment. A workable approach:
+
+- Stop the hepatotoxic drugs when ALT is above five times the upper limit of normal without symptoms, or above three times with symptoms or jaundice.
+- Exclude the other causes: viral hepatitis, alcohol, paracetamol, traditional and herbal remedies, and in a TB ward, co-trimoxazole and antiretrovirals.
+- Wait for recovery, then reintroduce drugs one at a time with monitoring.
+- While waiting, if the person is seriously ill, use a regimen of non-hepatotoxic drugs.
+
+Do not reintroduce everything at once, and do not simply restart the same regimen blindly.
+
+### QT prolongation in modern DR-TB regimens
+
+Bedaquiline, delamanid, clofazimine and the fluoroquinolones all prolong the QT interval, and modern regimens combine several of them. The practical rules: get a baseline ECG, correct potassium, magnesium and calcium, know the other QT-prolonging drugs the person takes, and use QTcF rather than an uncorrected QT. Act on a confirmed QTcF above 500 ms.
+
+### aDSM: why reporting matters
+
+Active TB drug-safety monitoring and management (aDSM) is the WHO framework for systematically detecting, managing and reporting serious adverse events in people on new TB drugs and regimens. It exists because these regimens were approved on limited safety data, and the only way the field learns their real safety profile is if programmes report. A serious adverse event you manage but do not report is a lesson nobody else receives.
+
+## See it in practice
+
+A man one month into BPaLM has haemoglobin falling from 12.5 to 8.9 g/dL and reports numb feet.
+
+Both are linezolid. Anaemia is usually reversible on dose reduction or interruption; peripheral neuropathy may not be. Check the full blood count, assess the neuropathy, discuss dose reduction or interruption with the DR-TB committee, and report it through aDSM. Do not simply continue and hope.
+
+## Take it away
+
+- Adverse events drive treatment interruption, and interruption drives resistance.
+- Know the signature toxicity of each drug: ethambutol and the eye, linezolid and the marrow and nerves, cycloserine and the mind, bedaquiline and the QT.
+- For drug-induced liver injury: stop, exclude other causes, then reintroduce one drug at a time.
+- Count the QT-prolonging drugs in a regimen; correct electrolytes; use QTcF.
+- Report serious adverse events through aDSM, so that the next programme knows.
+
+## Key terms
+
+**aDSM**, **drug-induced liver injury**, **QTcF**, **myelosuppression**, **optic neuritis**.
+
+
+## Check yourself
+
+## Further reading
+
+- WHO. Active tuberculosis drug-safety monitoring and management (aDSM): framework for implementation. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.28)
+- WHO operational handbook on tuberculosis, Module 4: treatment — drug-resistant tuberculosis treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107267)
+- Saukkonen JJ et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
+- Conradie F et al. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)

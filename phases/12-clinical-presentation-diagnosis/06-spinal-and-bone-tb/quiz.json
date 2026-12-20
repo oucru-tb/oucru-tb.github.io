@@ -1,0 +1,109 @@
+{
+ "lesson": "12-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which imaging test is preferred when spinal TB is suspected?",
+    "vi": "Phương tiện hình ảnh nào được ưu tiên khi nghi lao cột sống?"
+   },
+   "options": {
+    "en": [
+     "Plain radiograph",
+     "MRI",
+     "Ultrasound",
+     "Bone scan"
+    ],
+    "vi": [
+     "X-quang thường quy",
+     "MRI",
+     "Siêu âm",
+     "Xạ hình xương"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "MRI shows marrow oedema, collections and cord compression long before plain films change.",
+    "vi": "MRI cho thấy phù tủy xương, ổ dịch và chèn ép tủy rất lâu trước khi phim thường thay đổi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which feature favours spinal TB over pyogenic spondylodiscitis?",
+    "vi": "Dấu hiệu nào nghiêng về lao cột sống hơn là viêm đốt sống đĩa đệm sinh mủ?"
+   },
+   "options": {
+    "en": [
+     "Early disc destruction",
+     "Relative disc preservation",
+     "Onset over hours",
+     "High fever at presentation"
+    ],
+    "vi": [
+     "Phá hủy đĩa đệm sớm",
+     "Đĩa đệm tương đối còn",
+     "Khởi phát trong vài giờ",
+     "Sốt cao khi đến khám"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "TB starts in the anterior vertebral body and spreads subligamentously, sparing the disc early.",
+    "vi": "Lao khởi đầu ở phía trước thân đốt sống và lan dưới dây chằng, nên tha đĩa đệm giai đoạn sớm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A patient with suspected spinal TB develops leg weakness. What is the correct response?",
+    "vi": "Người bệnh nghi lao cột sống xuất hiện yếu chân. Xử trí đúng là gì?"
+   },
+   "options": {
+    "en": [
+     "Review in six weeks",
+     "Start physiotherapy",
+     "Same-day imaging and urgent referral",
+     "Repeat the plain film in a month"
+    ],
+    "vi": [
+     "Hẹn tái khám sau sáu tuần",
+     "Bắt đầu vật lý trị liệu",
+     "Chụp hình ngay trong ngày và chuyển tuyến khẩn",
+     "Chụp lại phim thường sau một tháng"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Neurological deficit means possible cord compression, which is an emergency.",
+    "vi": "Khiếm khuyết thần kinh nghĩa là có thể chèn ép tủy, và đó là cấp cứu."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What is the role of surgery in spinal TB?",
+    "vi": "Vai trò của phẫu thuật trong lao cột sống là gì?"
+   },
+   "options": {
+    "en": [
+     "Routine for all cases",
+     "Only for neurological deficit, instability, severe deformity, drainage or biopsy",
+     "Replaces drug treatment",
+     "Reverses established deformity with drugs alone"
+    ],
+    "vi": [
+     "Thường quy cho mọi ca",
+     "Chỉ khi có khiếm khuyết thần kinh, mất vững, biến dạng nặng, cần dẫn lưu hoặc sinh thiết",
+     "Thay thế cho điều trị thuốc",
+     "Đảo ngược biến dạng đã hình thành chỉ bằng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Drug treatment is the cornerstone; surgery has defined indications.",
+    "vi": "Thuốc là nền tảng; phẫu thuật có những chỉ định xác định."
+   }
+  }
+ ]
+}

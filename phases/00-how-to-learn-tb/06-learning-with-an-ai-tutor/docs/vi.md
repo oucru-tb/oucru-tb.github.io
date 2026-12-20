@@ -54,7 +54,7 @@ Hãy dùng mô hình như một **người dạy kèm mà bạn kiểm tra lại
 
 ### Dùng nó với khóa học này thế nào
 
-Hợp lý: nhờ nó kiểm tra bạn về một bài đã đọc; nhờ nó giải thích một hình theo cách diễn đạt của bạn; nhờ nó so sánh hai phác đồ *rồi đối chiếu so sánh đó với bài 11-06*.
+Hợp lý: nhờ nó kiểm tra bạn về một bài đã đọc; nhờ nó giải thích một hình theo cách diễn đạt của bạn; nhờ nó so sánh hai phác đồ *rồi đối chiếu so sánh đó với bài 13-06*.
 
 Không hợp lý: hỏi nó phác đồ hiện hành là gì rồi làm theo câu trả lời.
 
@@ -62,7 +62,7 @@ Không hợp lý: hỏi nó phác đồ hiện hành là gì rồi làm theo câ
 
 Bạn hỏi một mô hình về điều trị cho phụ nữ mang thai bị MDR-TB. Nó trả lời rõ ràng, nêu BPaLM.
 
-Hãy đối chiếu với bài 11-06 và hướng dẫn Mô-đun 4 hiện hành: dữ liệu về pretomanid trong thai kỳ còn hạn chế, và BPaLM không phải lựa chọn đầu tay thông thường. Câu trả lời của mô hình trôi chảy, có cấu trúc, và sai đúng ở chỗ quan trọng. Bước tiếp theo hữu ích không phải là bỏ công cụ, mà là hỏi: "Có bằng chứng gì về pretomanid trong thai kỳ, và WHO nói gì?" — rồi đi đọc xem WHO nói gì.
+Hãy đối chiếu với bài 13-06 và hướng dẫn Mô-đun 4 hiện hành: dữ liệu về pretomanid trong thai kỳ còn hạn chế, và BPaLM không phải lựa chọn đầu tay thông thường. Câu trả lời của mô hình trôi chảy, có cấu trúc, và sai đúng ở chỗ quan trọng. Bước tiếp theo hữu ích không phải là bỏ công cụ, mà là hỏi: "Có bằng chứng gì về pretomanid trong thai kỳ, và WHO nói gì?" — rồi đi đọc xem WHO nói gì.
 
 ## Ý chính
 

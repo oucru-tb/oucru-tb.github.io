@@ -1,0 +1,135 @@
+{
+ "lesson": "13-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which drug is associated with optic neuritis?",
+    "vi": "Thuốc nào liên quan tới viêm thần kinh thị?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin",
+     "Ethambutol",
+     "Pyrazinamide",
+     "Clofazimine"
+    ],
+    "vi": [
+     "Rifampicin",
+     "Ethambutol",
+     "Pyrazinamide",
+     "Clofazimine"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Check visual acuity and colour vision; stop the drug immediately if affected.",
+    "vi": "Kiểm tra thị lực và sắc giác; ngừng thuốc ngay nếu bị ảnh hưởng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A patient on BPaLM develops anaemia and numb feet at one month. Which drug is responsible?",
+    "vi": "Người bệnh dùng BPaLM sau một tháng bị thiếu máu và tê chân. Thuốc nào chịu trách nhiệm?"
+   },
+   "options": {
+    "en": [
+     "Bedaquiline",
+     "Pretomanid",
+     "Linezolid",
+     "Moxifloxacin"
+    ],
+    "vi": [
+     "Bedaquiline",
+     "Pretomanid",
+     "Linezolid",
+     "Moxifloxacin"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Myelosuppression and neuropathy are the signature linezolid toxicities.",
+    "vi": "Ức chế tủy và bệnh thần kinh là độc tính đặc trưng của linezolid."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How should drugs be reintroduced after drug-induced liver injury resolves?",
+    "vi": "Sau khi tổn thương gan do thuốc hồi phục, nên cho lại thuốc thế nào?"
+   },
+   "options": {
+    "en": [
+     "All at once, as before",
+     "One at a time, with monitoring",
+     "Only rifampicin, permanently",
+     "Never; switch to a DR-TB regimen"
+    ],
+    "vi": [
+     "Tất cả cùng lúc như trước",
+     "Từng thuốc một, có theo dõi",
+     "Chỉ rifampicin, vĩnh viễn",
+     "Không bao giờ; chuyển sang phác đồ drug-resistant TB (lao kháng thuốc)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reintroducing one at a time identifies the culprit drug.",
+    "vi": "Cho lại từng thuốc một giúp xác định thuốc gây độc."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which measurement should be used to monitor QT prolongation?",
+    "vi": "Nên dùng chỉ số nào để theo dõi kéo dài QT?"
+   },
+   "options": {
+    "en": [
+     "Uncorrected QT",
+     "QTcF",
+     "Heart rate alone",
+     "PR interval"
+    ],
+    "vi": [
+     "QT chưa hiệu chỉnh",
+     "QTcF",
+     "Chỉ tần số tim",
+     "Khoảng PR"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Also correct potassium, magnesium and calcium, and count the QT-prolonging drugs.",
+    "vi": "Đồng thời chỉnh kali, magie, canxi và đếm số thuốc kéo dài QT."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What is the purpose of aDSM?",
+    "vi": "aDSM nhằm mục đích gì?"
+   },
+   "options": {
+    "en": [
+     "To ration new drugs",
+     "To detect, manage and report serious adverse events on new TB drugs and regimens",
+     "To replace clinical judgement",
+     "To audit tuân thủ điều trị"
+    ],
+    "vi": [
+     "Để phân phối hạn chế thuốc mới",
+     "Để phát hiện, xử trí và báo cáo biến cố bất lợi nghiêm trọng với thuốc và phác đồ lao mới",
+     "Để thay thế đánh giá lâm sàng",
+     "Để kiểm tra tuân thủ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "These regimens were approved on limited safety data; reporting is how the field learns.",
+    "vi": "Các phác đồ này được duyệt trên dữ liệu an toàn hạn chế; báo cáo là cách cả ngành học được."
+   }
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "lesson": "11-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A laboratory does only direct smear microscopy and Xpert on unprocessed sputum. Which level does WHO's risk-based approach place it in?",
+    "vi": "Một phòng xét nghiệm chỉ soi smear trực tiếp và làm Xpert trên đờm chưa xử lý. Cách tiếp cận dựa trên nguy cơ của WHO xếp nó vào mức nào?"
+   },
+   "options": {
+    "en": [
+     "Low risk",
+     "Moderate risk",
+     "High risk (TB-containment)",
+     "It depends on the number of specimens per day"
+    ],
+    "vi": [
+     "Nguy cơ thấp",
+     "Nguy cơ trung bình",
+     "Nguy cơ cao (phòng lưu giữ lao)",
+     "Tùy số lượng bệnh phẩm mỗi ngày"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Neither procedure concentrates the bacteria or generates much aerosol, so this is a low-risk TB laboratory. Note that the ranking follows the procedure, not the building.",
+    "vi": "Cả hai kỹ thuật đều không cô đặc vi khuẩn và không sinh nhiều aerosol, nên đây là phòng xét nghiệm lao nguy cơ thấp. Lưu ý cách xếp hạng theo kỹ thuật, không theo tòa nhà."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is manipulating a positive liquid culture considered much more dangerous than handling raw sputum?",
+    "vi": "Vì sao thao tác trên ống culture lỏng dương tính được coi là nguy hiểm hơn nhiều so với xử lý đờm thô?"
+   },
+   "options": {
+    "en": [
+     "Cultured bacteria are more virulent",
+     "A positive culture holds far more bacilli, and the manipulations involved aerosolise them",
+     "Culture media are corrosive",
+     "Cultures are usually handled by less experienced staff"
+    ],
+    "vi": [
+     "Vi khuẩn nuôi cấy độc lực cao hơn",
+     "Ống culture dương tính chứa nhiều vi khuẩn hơn rất nhiều, và các thao tác liên quan làm chúng bay thành aerosol",
+     "Môi trường nuôi cấy có tính ăn mòn",
+     "Culture thường do nhân viên ít kinh nghiệm xử lý"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Concentration plus aerosol-generating steps is the whole story: around 10⁸ bacilli per millilitre, vortexed and pipetted.",
+    "vi": "Nồng độ cao cộng với các bước sinh aerosol là toàn bộ vấn đề: khoảng 10⁸ vi khuẩn mỗi mililit, bị vortex và hút pipette."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Where does a fit-tested N95 respirator sit in the hierarchy of controls?",
+    "vi": "Khẩu trang N95 đã kiểm tra độ khít nằm ở đâu trong thứ bậc các biện pháp kiểm soát?"
+   },
+   "options": {
+    "en": [
+     "First: it is the most reliable protection",
+     "Second, after engineering controls",
+     "Last: it protects one person and only if worn correctly",
+     "It is not part of the hierarchy"
+    ],
+    "vi": [
+     "Đầu tiên: đây là biện pháp bảo vệ đáng tin cậy nhất",
+     "Thứ hai, sau kiểm soát kỹ thuật",
+     "Cuối cùng: nó chỉ bảo vệ một người và chỉ khi đeo đúng cách",
+     "Nó không thuộc thứ bậc này"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "PPE is the last line. A laboratory that relies on respirators instead of airflow and sealed buckets has already failed the higher levels.",
+    "vi": "Phương tiện bảo hộ cá nhân là tuyến cuối. Phòng xét nghiệm dựa vào khẩu trang thay cho luồng khí và cốc ly tâm kín đã thất bại ở các tầng cao hơn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A technologist vortexes a processed specimen and immediately opens the tube inside the cabinet. What is wrong?",
+    "vi": "Một kỹ thuật viên vortex bệnh phẩm đã xử lý rồi mở ống ngay trong tủ an toàn. Sai ở đâu?"
+   },
+   "options": {
+    "en": [
+     "Nothing: the cabinet handles it",
+     "The aerosol generated has not had time to settle; wait 15 to 20 minutes",
+     "Vortexing is never allowed",
+     "The tube should have been opened outside the cabinet"
+    ],
+    "vi": [
+     "Không sai: tủ an toàn xử lý được",
+     "Aerosol vừa sinh ra chưa kịp lắng; cần chờ 15 đến 20 phút",
+     "Không bao giờ được vortex",
+     "Lẽ ra phải mở ống bên ngoài tủ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The cabinet reduces but does not instantly clear a fresh aerosol inside the tube's headspace. Waiting is part of the procedure.",
+    "vi": "Tủ an toàn làm giảm nhưng không xóa ngay aerosol vừa sinh trong khoảng trống của ống. Chờ đợi là một phần của quy trình."
+   }
+  }
+ ]
+}

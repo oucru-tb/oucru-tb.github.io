@@ -31,8 +31,8 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 ## Trong thực tế
 
 - Mọi người bệnh lao nên được đề nghị xét nghiệm HIV, và mọi người nhiễm HIV nên được sàng lọc lao ở mỗi lần khám.
-- ARV được bắt đầu trong vòng 2 tuần sau khi điều trị lao ở phần lớn người nhiễm HIV, nhưng trì hoãn trong **TB meningitis (lao màng não)** vì các thử nghiệm cho thấy ARV sớm gây hại nhiều hơn (03-11, 11-12).
-- **Rifampicin** làm giảm nồng độ nhiều thuốc ARV (ví dụ dolutegravir cần tăng liều, một số thuốc ức chế protease không dùng được). Tương tác thuốc được trình bày ở bài 11-11.
+- ARV được bắt đầu trong vòng 2 tuần sau khi điều trị lao ở phần lớn người nhiễm HIV, nhưng trì hoãn trong **TB meningitis (lao màng não)** vì các thử nghiệm cho thấy ARV sớm gây hại nhiều hơn (03-11, 13-12).
+- **Rifampicin** làm giảm nồng độ nhiều thuốc ARV (ví dụ dolutegravir cần tăng liều, một số thuốc ức chế protease không dùng được). Tương tác thuốc được trình bày ở bài 13-11.
 - **IRIS** (hội chứng viêm phục hồi miễn dịch) có thể làm triệu chứng lao nặng hơn sau khi bắt đầu ARV (03-11).
 
 ## Ý chính

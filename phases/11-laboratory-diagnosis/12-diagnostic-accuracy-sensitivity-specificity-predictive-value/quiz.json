@@ -1,0 +1,83 @@
+{
+ "lesson": "11-12",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Sensitivity is…",
+    "vi": "Sensitivity (độ nhạy) là…"
+   },
+   "options": {
+    "en": [
+     "TP/(TP+FP)",
+     "TP/(TP+FN)",
+     "TN/(TN+FP)",
+     "TN/(TN+FN)"
+    ],
+    "vi": [
+     "TP/(TP+FP)",
+     "TP/(TP+FN)",
+     "TN/(TN+FP)",
+     "TN/(TN+FN)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Proportion of people with disease who test positive.",
+    "vi": "Tỷ lệ người có bệnh cho kết quả dương tính."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "When prevalence falls, PPV…",
+    "vi": "Khi prevalence (tỷ lệ hiện mắc) giảm, PPV…"
+   },
+   "options": {
+    "en": [
+     "Rises",
+     "Falls",
+     "Stays the same",
+     "Equals sensitivity"
+    ],
+    "vi": [
+     "Tăng",
+     "Giảm",
+     "Không đổi",
+     "Bằng sensitivity (độ nhạy)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "More of the positives are false.",
+    "vi": "Nhiều kết quả dương tính hơn là giả."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A negative Xpert in a child with strong clinical signs of TB means…",
+    "vi": "Xpert âm tính ở trẻ có dấu hiệu lâm sàng lao rõ nghĩa là…"
+   },
+   "options": {
+    "en": [
+     "TB is ruled out",
+     "TB is still possible; evaluate further",
+     "The child has NTM",
+     "Repeat BCG"
+    ],
+    "vi": [
+     "Loại trừ lao",
+     "Vẫn có thể là lao; cần đánh giá thêm",
+     "Trẻ bị NTM",
+     "Tiêm lại BCG"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sensitivity is lower in paucibacillary disease.",
+    "vi": "Sensitivity (độ nhạy) thấp hơn ở bệnh ít vi khuẩn."
+   }
+  }
+ ]
+}

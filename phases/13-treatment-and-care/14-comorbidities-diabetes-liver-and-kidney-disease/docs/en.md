@@ -1,0 +1,78 @@
+# Comorbidities: diabetes, liver and kidney disease
+
+> TB is rarely the only thing wrong, and each comorbidity rewrites part of the plan.
+
+**Phase:** 13 Treatment and care
+**Type:** Case
+**Prerequisites:** 13-09
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+TB is rarely the only thing wrong. Diabetes doubles the risk of developing TB and worsens outcomes. Liver disease turns three of the four first-line drugs into a hazard. Kidney failure changes how two of them are cleared. Undernutrition is the single largest attributable risk factor for TB in several high-burden countries, including in South and Southeast Asia.
+
+Each comorbidity changes the regimen, the monitoring, or both.
+
+## The concept
+
+### Diabetes
+
+A systematic review of 33 studies found that diabetes is associated with a higher risk of treatment failure, death and relapse in people treated for TB. The mechanisms are plural: impaired neutrophil and macrophage function, altered drug pharmacokinetics with lower rifampicin exposure in some studies, slower culture conversion, and more extensive disease at presentation.
+
+Practical consequences:
+
+- Screen for diabetes in everyone diagnosed with TB, and screen for TB in people with diabetes who have symptoms.
+- Expect slower response; do not immediately read it as resistance.
+- Control glycaemia during treatment, remembering that rifampicin lowers the exposure of sulfonylureas and some other oral agents.
+- Diabetes is a reason to consider therapeutic drug monitoring.
+
+### Liver disease
+
+Isoniazid, rifampicin and pyrazinamide are all hepatotoxic; pyrazinamide most of all. In established chronic liver disease:
+
+- Establish a baseline. Treatment decisions depend on how much reserve there is, not on the diagnosis label.
+- In more advanced disease, regimens that drop pyrazinamide, and sometimes drop a second hepatotoxic drug, are used, with the duration extended to compensate.
+- Monitor liver tests frequently, not on a fixed calendar but according to how close to the margin the person is.
+- In acute hepatitis, defer treatment unless TB is life-threatening; if it is, use a non-hepatotoxic combination until the liver recovers.
+
+### Kidney disease
+
+Isoniazid and rifampicin are cleared mainly by the liver and need no adjustment. **Ethambutol and pyrazinamide** metabolites accumulate in renal impairment and are usually given three times weekly rather than daily when the glomerular filtration rate is low. Levofloxacin also needs interval adjustment. In people on haemodialysis, drugs are given after dialysis so they are not removed.
+
+### Undernutrition
+
+Low body mass index at diagnosis predicts death during treatment and relapse afterwards. Nutritional support is not an optional extra: in the RATIONS trial in India, food supplementation for household contacts reduced TB incidence. Weigh people at every visit; weight is both a monitoring tool and an outcome.
+
+### Smoking and alcohol
+
+Both worsen outcomes and both are modifiable. Alcohol also complicates hepatotoxicity assessment and adherence. Raise them, without moralising, as part of the treatment plan.
+
+## See it in practice
+
+A 58-year-old man with type 2 diabetes (HbA1c 10.2%) and a BMI of 17 is diagnosed with smear-positive pulmonary TB. At month 2 his culture is still positive.
+
+Before you suspect resistance: his diabetes is poorly controlled, his BMI is low, and both predict slower conversion. Check adherence, optimise glycaemic control, start nutritional support, consider measuring rifampicin and isoniazid concentrations, and repeat DST. Several of these can be done at once.
+
+## Take it away
+
+- Screen for diabetes in TB and for TB in diabetes; expect slower culture conversion and consider TDM.
+- In liver disease, pyrazinamide is usually the first drug to go; monitor according to reserve, not calendar.
+- In renal impairment, adjust ethambutol, pyrazinamide and levofloxacin intervals; dose after dialysis.
+- Undernutrition predicts death and relapse; nutritional support is part of treatment.
+- Slow response in someone with comorbidity is not automatically resistance.
+
+## Key terms
+
+**Bidirectional screening**, **hepatotoxicity reserve**, **interval adjustment**, **body mass index**, **nutritional support**.
+
+
+## Check yourself
+
+## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- Baker MA et al. The impact of diabetes on tuberculosis treatment outcomes: a systematic review. *BMC Med* 2011. [PMID 21722362](https://pubmed.ncbi.nlm.nih.gov/21722362/) · [DOI](https://doi.org/10.1186/1741-7015-9-81)
+- Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
+- Saukkonen JJ et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)

@@ -21,7 +21,7 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 
 **Đường tiêm quan trọng.** Ở khỉ rhesus, tiêm BCG tĩnh mạch thay vì trong da tạo ra nhiều tế bào T đặc hiệu antigen hơn hẳn trong mô phổi, và phần lớn con vật được bảo vệ cao khi bị gây nhiễm sau đó ([Darrah 2020](https://doi.org/10.1038/s41586-019-1817-8)). Đây là phát hiện nghiên cứu về cách đạt được bảo vệ, không phải khuyến cáo tiêm BCG tĩnh mạch cho người.
 
-**Vắc-xin mới.** Vắc-xin protein có adjuvant (tá chất) M72/AS01E giảm khoảng một nửa tỷ lệ tiến triển thành lao phổi ở người lớn có IGRA dương tính trong thử nghiệm pha 2b ([Tait 2019](https://doi.org/10.1056/NEJMoa1909953)). Cần thử nghiệm lớn hơn để khẳng định (bài 12-08).
+**Vắc-xin mới.** Vắc-xin protein có adjuvant (tá chất) M72/AS01E giảm khoảng một nửa tỷ lệ tiến triển thành lao phổi ở người lớn có IGRA dương tính trong thử nghiệm pha 2b ([Tait 2019](https://doi.org/10.1056/NEJMoa1909953)). Cần thử nghiệm lớn hơn để khẳng định (bài 14-08).
 
 | Loại trí nhớ | Tế bào | Đặc hiệu? | Cách lưu giữ |
 | --- | --- | --- | --- |

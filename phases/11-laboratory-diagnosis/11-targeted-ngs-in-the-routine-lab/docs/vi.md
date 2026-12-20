@@ -1,0 +1,102 @@
+# tNGS trong phòng xét nghiệm thường quy
+
+> Độ rộng ngay từ bệnh phẩm, không phải chờ nuôi cấy. Toàn bộ lời hứa nằm ở đó.
+
+**Giai đoạn:** 11 Chẩn đoán xét nghiệm
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 11-10
+**Thời gian:** ~60 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
+
+## Vấn đề
+
+Một người bệnh MDR-TB (lao đa kháng) cần phác đồ ngay hôm nay. Các hộp test bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Whole-genome sequencing (giải trình tự toàn bộ hệ gen) sẽ bao phủ tất cả, nhưng nó cần culture (nuôi cấy), nên câu trả lời đến sau nhiều tuần.
+
+Targeted next-generation sequencing (giải trình tự thế hệ mới có chủ đích, tNGS) là nỗ lực đạt được độ rộng gần như toàn hệ gen ngay từ bệnh phẩm, mà không phải chờ nuôi cấy.
+
+## Khái niệm
+
+### tNGS hoạt động thế nào
+
+1. **Khuếch đại** một bảng các gen liên quan kháng thuốc trực tiếp từ ADN trong đờm, bằng PCR hoặc bằng bắt giữ lai.
+2. **Sequencing (giải trình tự)** các sản phẩm khuếch đại ở độ sâu lớn, thường hàng trăm đến hàng nghìn lượt đọc mỗi vị trí.
+3. **Đối chiếu** từng biến thể tìm được với danh mục mutation (đột biến) của WHO và báo cáo kiểu hình dự đoán cho từng thuốc.
+
+Toàn bộ quá trình chạy từ bệnh phẩm đã khử tạp trong khoảng một đến hai ngày, tùy nền tảng và cách gộp lô.
+
+### tNGS thêm được gì so với hộp test
+
+| | Hộp test (Xpert XDR) | tNGS |
+| --- | --- | --- |
+| Số thuốc bao phủ | 4 | Thường 10 đến 15, gồm cả bedaquiline, linezolid, clofazimine |
+| Chi tiết mutation | Có hay không một kiểu hình do probe xác định | Biến thể chính xác, gọi được tên |
+| Heteroresistance | Hạn chế | Phát hiện được tới mức vài phần trăm, nhờ độ sâu lớn |
+| Thời gian trả kết quả | Khoảng 90 phút | 1 đến 2 ngày |
+| Hạ tầng | Tối thiểu | Máy sequencing, tin sinh học, nhân sự được đào tạo |
+
+Một systematic review (tổng quan hệ thống) và phân tích gộp về tNGS cho drug-resistant TB (lao kháng thuốc) cho thấy độ chính xác cao với rifampicin và isoniazid, độ chính xác tốt với fluoroquinolone, và dữ liệu ít dần với các thuốc mới hơn, phản ánh việc kháng các thuốc đó mới được lập danh mục gần đây. WHO sau đó đã ban hành khuyến cáo về việc dùng tNGS để phát hiện kháng thuốc.
+
+### Độ sâu bao phủ và heteroresistance
+
+Đây là nơi tNGS chứng minh giá trị của mình. Trong cùng một người bệnh, một quần thể thiểu số có thể đã mang mutation kháng thuốc. Xét nghiệm kiểu hình ở một critical concentration (nồng độ tới hạn) duy nhất có thể bỏ sót nó; xét nghiệm dựa trên probe thường cũng vậy. Với một nghìn lượt đọc trên một vị trí, một biến thể có mặt ở 5% quần thể là nhìn thấy được.
+
+Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không là câu hỏi riêng và chưa ngã ngũ. Hãy báo cáo nó và bàn bạc, thay vì âm thầm áp một ngưỡng.
+
+### Những giới hạn phải nêu rõ trong phiếu kết quả
+
+1. **Giới hạn bởi bảng xét.** Cơ chế kháng thuốc nằm ngoài bảng xét là vô hình, y hệt như với hộp test.
+2. **Giới hạn bởi danh mục.** Một biến thể không có trong danh mục WHO được báo là "ý nghĩa chưa rõ", điều này trung thực nhưng không giúp được gì tại giường bệnh. Phần lớn biến thể hiếm rơi vào nhóm này.
+3. **Giới hạn bởi bệnh phẩm.** Mẫu ít vi khuẩn có thể không cho đủ ADN để đạt độ sâu cần thiết trên mọi đích. Phải báo cáo độ bao phủ theo từng gen, không phải một con số trung bình duy nhất.
+4. **Nó không thay thế culture.** Khả năng sống, kiểu hình với các thuốc không có trong bảng, và việc lưu giữ chủng đều vẫn cần nuôi cấy.
+
+## Trong thực tế
+
+```match
+{"prompt": "Ghép mỗi câu hỏi với xét nghiệm phù hợp nhất để trả lời ngay hôm nay.", "pairs": [["Đây có phải lao không, ngay bây giờ, tại trạm y tế?", "Xpert Ultra hoặc Truenat"], ["Fluoroquinolone còn dùng được không, trong vòng hai giờ?", "Xpert MTB/XDR"], ["Có kháng bedaquiline không, mà không phải chờ nuôi cấy?", "tNGS từ bệnh phẩm"], ["Hai người bệnh này có liên quan lây truyền không?", "Whole-genome sequencing từ culture"], ["Còn vi khuẩn sống ở tháng thứ 5 không?", "Culture"]]}
+```
+
+```case
+{"title": "Một biến thể chưa rõ ý nghĩa", "start": "s1", "steps": {
+ "s1": {"text": "tNGS trên mẫu đờm báo một biến thể Rv0678 không có trong danh mục WHO, chiếm 100% số lượt đọc. Phác đồ dự kiến có bedaquiline. Bạn báo cáo thế nào?", "choices": [
+  {"label": "Báo cáo biến thể đó, nêu rõ ý nghĩa chưa rõ, và lưu ý rằng Rv0678 là gen liên quan kháng bedaquiline", "next": "s2"},
+  {"label": "Báo cáo kháng bedaquiline", "feedback": "Danh mục không đủ căn cứ cho kết luận đó. Báo kháng quá mức sẽ lấy mất một thuốc mà người bệnh có thể cần.", "correct": false},
+  {"label": "Bỏ qua, vì nó không có trong danh mục", "feedback": "Im lặng làm mất thông tin mà bác sĩ cần, nhất là ở một gen đã biết là trung gian kháng bedaquiline.", "correct": false}]},
+ "s2": {"text": "Nhóm lâm sàng hỏi nên làm gì. Phương án hợp lý là gì?", "choices": [
+  {"label": "Dùng bedaquiline kèm theo dõi sát, và gửi culture làm drug susceptibility testing (kháng sinh đồ) kiểu hình cho bedaquiline", "next": "s3"},
+  {"label": "Bỏ bedaquiline khỏi phác đồ", "feedback": "Bỏ một thuốc cốt lõi vì một biến thể chưa rõ có thể làm yếu phác đồ nhiều hơn là tránh được nguy cơ. Thay vào đó hãy theo dõi và khẳng định.", "correct": false}]},
+ "s3": {"text": "Drug susceptibility testing kiểu hình bốn tuần sau cho thấy nhạy cảm với bedaquiline.", "end": "Hãy báo cáo điều chưa chắc chắn đúng như nó vốn vậy. Rồi giải quyết nó bằng xét nghiệm làm được việc đó."}}}
+```
+
+## Ý chính
+
+- tNGS sequencing một bảng gen kháng thuốc trực tiếp từ bệnh phẩm, trong một đến hai ngày.
+- Nó bao phủ nhiều thuốc hơn hẳn mọi hộp test, gồm cả bedaquiline, linezolid và clofazimine.
+- Độ sâu bao phủ lớn làm hiện ra các quần thể kháng thuốc thiểu số (heteroresistance).
+- Độ chính xác cao với rifampicin và isoniazid, mỏng hơn với các thuốc mới nhất, đúng như tình trạng danh mục.
+- Hãy báo cáo độ bao phủ theo từng gen, gọi tên các biến thể chưa rõ ý nghĩa, và vẫn tiếp tục gửi culture.
+
+## Tự kiểm tra
+
+```reveal
+[
+ {"q": "tNGS cho được gì mà hộp test không cho được?", "a": "Độ rộng (10 đến 15 thuốc, kể cả thuốc mới), tên chính xác của biến thể, và khả năng phát hiện quần thể kháng thuốc thiểu số nhờ độ sâu bao phủ lớn."},
+ {"q": "Vì sao phiếu kết quả cần độ bao phủ theo từng gen thay vì một số trung bình?", "a": "Mẫu ít vi khuẩn có thể cho độ sâu lớn ở một đích và gần như không có ở đích khác. Một con số trung bình che mất chính cái gen mà kết quả không đáng tin."},
+ {"q": "tNGS có loại bỏ nhu cầu nuôi cấy không?", "a": "Không. Khả năng sống, drug susceptibility testing kiểu hình cho các thuốc ngoài bảng xét, và việc lưu chủng cho công việc sau này đều vẫn cần culture."}
+]
+```
+
+## Thuật ngữ chính
+
+| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
+| --- | --- | --- |
+| tNGS | Whole-genome sequencing | Sequencing sâu một bảng gen được chọn, làm từ bệnh phẩm |
+| Độ sâu bao phủ | Tổng số lượt đọc | Số lượt đọc tại một vị trí, quyết định quần thể nhỏ nhất phát hiện được |
+| Biến thể chưa rõ ý nghĩa | Chắc là vô hại | Biến thể chưa đủ bằng chứng để dự đoán kiểu hình theo hướng nào |
+| Heteroresistance | Đồng nhiễm nhiều chủng | Quần thể hỗn hợp gồm biến thể nhạy và kháng của cùng một chủng |
+
+## Đọc thêm
+
+- Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- WHO. Danh mục đột biến ở phức hợp Mycobacterium tuberculosis và liên quan với kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240124653)
+- Schwab TC và cộng sự. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099(24)00263-9)

@@ -40,12 +40,12 @@ Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài đư�
 | 06 | [Dịch tễ học phân tử và lây truyền](phases/06-molecular-epidemiology/README.vi.md) | 10 | Tin sinh học, Vi sinh |
 | 07 | [Hệ gen học nâng cao và công cụ dựa trên dữ liệu](phases/07-advanced-genomics/README.vi.md) | 10 | Tin sinh học |
 | 08 | [Hệ gen chức năng và phát triển thuốc](phases/08-functional-genomics-drug-discovery/README.vi.md) | 10 | Tin sinh học |
-| 09 | [Chẩn đoán xét nghiệm](phases/09-laboratory-diagnosis/README.vi.md) | 14 | Vi sinh, Lâm sàng |
-| 10 | [Lao lâm sàng: biểu hiện và chẩn đoán](phases/10-clinical-presentation-diagnosis/README.vi.md) | 12 | Lâm sàng |
-| 11 | [Điều trị và chăm sóc](phases/11-treatment-and-care/README.vi.md) | 16 | Lâm sàng |
-| 12 | [Y tế công cộng và nghiên cứu](phases/12-public-health-research/README.vi.md) | 12 | Tất cả |
-| 13 | [Đáp ứng ký chủ và omics](phases/13-host-response-and-omics/README.vi.md) | 10 | Nghiên cứu viên miễn dịch, Tin sinh học, Nghiên cứu viên lâm sàng |
-| 14 | [Tương tác ký chủ và mầm bệnh](phases/14-host-pathogen-interaction/README.vi.md) | 10 | Nghiên cứu viên miễn dịch, Tin sinh học |
+| 09 | [Đáp ứng ký chủ và omics](phases/09-host-response-and-omics/README.vi.md) | 10 | Nghiên cứu viên miễn dịch, Tin sinh học, Nghiên cứu viên lâm sàng |
+| 10 | [Tương tác ký chủ và mầm bệnh](phases/10-host-pathogen-interaction/README.vi.md) | 10 | Nghiên cứu viên miễn dịch, Tin sinh học |
+| 11 | [Chẩn đoán xét nghiệm](phases/11-laboratory-diagnosis/README.vi.md) | 14 | Vi sinh, Lâm sàng |
+| 12 | [Lao lâm sàng: biểu hiện và chẩn đoán](phases/12-clinical-presentation-diagnosis/README.vi.md) | 12 | Lâm sàng |
+| 13 | [Điều trị và chăm sóc](phases/13-treatment-and-care/README.vi.md) | 16 | Lâm sàng |
+| 14 | [Y tế công cộng và nghiên cứu](phases/14-public-health-research/README.vi.md) | 12 | Tất cả |
 | 15 | [Dự án tổng hợp](phases/15-capstones/README.vi.md) | 6 | Tất cả |
 
 ## Cấu trúc mỗi bài

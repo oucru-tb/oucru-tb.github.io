@@ -1,0 +1,111 @@
+# Managing TB meningitis
+
+> Four jobs at once, and most of the damage is not done by the bacteria.
+
+**Phase:** 13 Treatment and care
+**Type:** Case
+**Prerequisites:** 12-03
+**Time:** ~65 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+Treating TB meningitis is not treating pulmonary TB in a different organ. The drugs that work best in the lung are not the drugs that reach the brain, the treatment lasts twice as long or more, and most of the disability is caused by complications that the antibiotics do not touch.
+
+So the clinician has four separate jobs, running in parallel: kill the organism, control the inflammation, manage the complications, and get the timing right with antiretroviral therapy where HIV is present.
+
+## The concept
+
+### Job 1: the antibiotics
+
+Penetration of the cerebrospinal fluid differs sharply between first-line drugs. **Isoniazid and pyrazinamide penetrate well; rifampicin penetrates poorly; ethambutol penetrates poorly.** This is uncomfortable, because rifampicin is the backbone of pulmonary treatment.
+
+The obvious response, give more rifampicin and add a fluoroquinolone, was tested properly. A randomised trial in Vietnam of intensified therapy with higher-dose rifampicin and levofloxacin **did not improve survival overall**. That result is the reason intensification is not standard, and it is a good example of why a mechanism that looks compelling still has to be tested.
+
+**Duration is long**, commonly around twelve months, decided by the regimen used and national guidance. This lesson gives no doses; use current national or WHO guidance.
+
+### Job 2: corticosteroids
+
+Adjunctive dexamethasone improved survival in a randomised trial in adolescents and adults with TB meningitis. Steroids are therefore standard adjunctive treatment, tapered over weeks. The benefit is on survival; it is less clear that steroids reduce disability among survivors.
+
+### Job 3: the complications
+
+Much of the death and disability in TB meningitis comes from the inflammatory mass at the base of the brain and its consequences.
+
+| Complication | What to watch for | Why it matters |
+| --- | --- | --- |
+| Hydrocephalus | Falling consciousness, headache, vomiting, large ventricles on imaging | May need urgent neurosurgical diversion |
+| Stroke | New focal deficit, often in basal ganglia territory | Caused by vasculitis of perforating arteries |
+| Hyponatraemia | Confusion, seizures, falling sodium | Common; the mechanism must be worked out before treating it |
+| Raised intracranial pressure | Headache, vomiting, papilloedema, falling consciousness | Needs monitoring and specific management |
+| Tuberculoma, including paradoxical ones | New or worsening deficit during treatment | Often an inflammatory reaction, not failure |
+| Drug toxicity | Hepatitis, visual change, neuropathy | Overlaps with the disease itself |
+
+**Falling consciousness during treatment is not a reason to assume the drugs are failing.** Think hydrocephalus, stroke, sodium, seizures and paradoxical reaction before you think resistance.
+
+### Job 4: HIV and the timing of antiretroviral therapy
+
+In TB generally, early antiretroviral therapy improves survival. **TB meningitis is the exception.** In this setting early antiretroviral therapy has not shown a survival benefit and carries the risk of an inflammatory reaction inside a closed, non-expandable space. Timing is therefore handled cautiously and according to current guidance, usually later than in other forms of TB.
+
+### What this means in practice
+
+TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where HIV is present, the HIV service. The decisions that determine outcome are made in the first days, often before the laboratory can confirm anything.
+
+```vn
+{"en": "The two pillars of TB meningitis treatment were both tested in Viet Nam: the dexamethasone trial that established adjunctive steroids, and the intensified-therapy trial that found no overall survival benefit from higher-dose rifampicin plus levofloxacin.\n\nThe second result is worth dwelling on. The mechanism was sound, rifampicin does penetrate the CSF poorly, and the intervention was reasonable. It still did not improve survival. Keep that in mind the next time an intervention looks obviously right.", "vi": "Hai trụ cột của điều trị lao màng não đều được kiểm chứng tại Việt Nam: thử nghiệm dexamethasone xác lập vai trò của corticosteroid bổ trợ, và thử nghiệm phác đồ tăng cường cho thấy rifampicin liều cao kèm levofloxacin không cải thiện sống còn nói chung.\n\nKết quả thứ hai đáng để dừng lại suy nghĩ. Cơ chế thì vững, rifampicin quả thật thấm kém vào dịch não tủy, và can thiệp thì hợp lý. Vậy mà nó vẫn không cải thiện sống còn. Hãy nhớ điều đó cho lần sau, khi một can thiệp trông có vẻ hiển nhiên là đúng."}
+```
+
+## See it in practice
+
+```case
+{"title": "Worse at day 10", "start": "s1", "steps": {
+ "s1": {"text": "A man with confirmed TB meningitis, MRC grade II, started treatment with dexamethasone ten days ago. Today he is drowsier and vomiting. What do you think of first?", "choices": [
+  {"label": "A complication: hydrocephalus, stroke, hyponatraemia or seizures. Image and check the sodium.", "next": "s2"},
+  {"label": "Drug resistance: change the regimen", "feedback": "Resistance is far down the list at day 10. Most early deterioration in TB meningitis is a complication of the inflammation, not a failure of the drugs.", "correct": false},
+  {"label": "Stop the dexamethasone", "feedback": "Steroids improved survival in a randomised trial. Stopping them because the patient is worse removes a treatment that works.", "correct": false}]},
+ "s2": {"text": "CT: enlarged ventricles. Sodium 126 mmol/L. What next?", "choices": [
+  {"label": "Urgent neurosurgical opinion for hydrocephalus, and work out the mechanism of the hyponatraemia before correcting it", "next": "s3"},
+  {"label": "Rapid correction of sodium with hypertonic saline, alone", "feedback": "The sodium matters, but the ventricles are the immediate threat. Correcting sodium without a mechanism, and without addressing hydrocephalus, treats the wrong problem.", "correct": false}]},
+ "s3": {"text": "He has a diversion procedure, improves, and completes twelve months of treatment with a residual mild deficit.", "end": "The antibiotics were never the problem. Recognising the complication was what changed the outcome."}}}
+```
+
+```match
+{"prompt": "Match each first-line drug to its CSF penetration.", "pairs": [["Isoniazid", "Good"], ["Pyrazinamide", "Good"], ["Rifampicin", "Poor"], ["Ethambutol", "Poor"]]}
+```
+
+## Take it away
+
+- Isoniazid and pyrazinamide penetrate the CSF well; rifampicin and ethambutol do not.
+- Intensified therapy with higher-dose rifampicin and a fluoroquinolone did not improve survival in a randomised trial, so it is not standard.
+- Adjunctive dexamethasone improved survival and is standard, tapered over weeks.
+- Most early deterioration is a complication, hydrocephalus, stroke, sodium or a paradoxical reaction, not drug failure.
+- TB meningitis is the exception to early antiretroviral therapy in HIV; timing is cautious and guided by current guidance.
+
+## Check yourself
+
+```reveal
+[
+ {"q": "Why was intensified therapy an attractive idea, and why is it not standard?", "a": "Rifampicin penetrates the CSF poorly, so higher doses plus a fluoroquinolone looked mechanistically compelling. A randomised trial found no overall survival benefit, which is why it is not routine."},
+ {"q": "A patient deteriorates at week 2. List what you consider before resistance.", "a": "Hydrocephalus, stroke, hyponatraemia, seizures, raised intracranial pressure, a paradoxical reaction or tuberculoma, drug toxicity, and adherence."},
+ {"q": "Why is antiretroviral therapy not started early in TB meningitis?", "a": "Early initiation has not shown a survival benefit in this setting and risks an inflammatory reaction inside a closed space, where swelling cannot be accommodated."}
+]
+```
+
+## Key terms
+
+| Term | Common misreading | What it means |
+| --- | --- | --- |
+| CSF penetration | All drugs reach the brain | Varies sharply by drug, and shapes the regimen |
+| Intensified therapy | Better treatment | A tested strategy that did not improve survival overall |
+| Paradoxical tuberculoma | New infection | An inflammatory mass appearing or growing on effective treatment |
+| Hyponatraemia | Just give salt | A finding whose mechanism must be established before it is corrected |
+
+## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- Thwaites GE et al. Dexamethasone for the treatment of tuberculous meningitis in adolescents and adults. *N Engl J Med* 2004. [PMID 15496623](https://pubmed.ncbi.nlm.nih.gov/15496623/) · [DOI](https://doi.org/10.1056/NEJMoa040573)
+- Heemskerk AD et al. Intensified antituberculosis therapy in adults with tuberculous meningitis. *N Engl J Med* 2016. [PMID 26760084](https://pubmed.ncbi.nlm.nih.gov/26760084/) · [DOI](https://doi.org/10.1056/NEJMoa1507062)
+- Wilkinson RJ et al. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
+- Abdool Karim SS et al. Integration of antiretroviral therapy with tuberculosis treatment (SAPiT). *N Engl J Med* 2011. [PMID 22010915](https://pubmed.ncbi.nlm.nih.gov/22010915/) · [DOI](https://doi.org/10.1056/NEJMoa1014181)

@@ -1,0 +1,80 @@
+# Why measure the host, not the bacterium
+
+> In a paucibacillary person the bacterium whispers and the immune system shouts.
+
+**Phase:** 09 Host response and omics
+**Type:** Learn
+**Prerequisites:** 03-04
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+Every test in Phase 09 looks for the bacterium. Smear looks for it, culture grows it, Xpert amplifies its DNA. All of them fail in the same situations: the person cannot produce sputum, the bacilli are too few, the disease is outside the lung, or the person is a child. And none of them can tell you that someone who feels perfectly well will fall ill in six months.
+
+The host leaves a different trace, and it is everywhere in the blood.
+
+## The concept
+
+An infection is a conversation. The bacterium is one speaker, and in a paucibacillary person it whispers. The immune system is the other speaker, and it shouts. Measuring the host means listening to the louder speaker.
+
+### What "host response" means in practice
+
+| Layer | What is measured | Typical sample |
+| --- | --- | --- |
+| Transcriptome | mRNA abundance of thousands of genes | 2.5 mL whole blood in a stabilising tube |
+| Proteome | Circulating proteins, dozens to thousands | Serum or plasma |
+| Metabolome | Small molecules: lipids, amino acids, sugars | Serum or plasma |
+| Cellular | Which cells are present, and what they express | Whole blood, PBMC, tissue |
+| Epigenome | Chromatin marks and DNA methylation | Sorted cells |
+
+### Three questions the host response can answer that the bacterium cannot
+
+1. **Is this person going to become ill?** Bacterial tests are negative in incipient disease by definition. Host signatures are not.
+2. **Is this person's disease getting better?** Culture conversion takes weeks and is a crude binary. Host signatures move continuously.
+3. **How much disease is there?** The 393-transcript signature described by Berry and colleagues in 2010 correlated with the radiological extent of disease and reverted towards the healthy profile after treatment.
+
+### The discovery that opened the field
+
+Berry and colleagues profiled whole blood in TB patients, people with latent infection, and healthy controls. They found a 393-transcript signature for active TB, and an 86-transcript subset that separated TB from other inflammatory and infectious diseases. The dominant biology was not what most immunologists expected: a **neutrophil-driven, interferon-inducible** profile, with both type I (IFN-alpha/beta) and type II (IFN-gamma) signalling. A subset of latently infected people had signatures that looked like active disease.
+
+That last observation reframed latent infection from a binary state into a spectrum, which is what Phase 03 lesson 04 describes.
+
+```quiz
+```
+
+## See it in practice
+
+- **A host signature is not a TB test in the ordinary sense.** It does not detect *M. tuberculosis*. It detects the body reacting to something, and the specificity comes from which genes move and by how much.
+- **Interferon signatures are not specific to TB.** They appear in lupus, in viral infection, and in some cancers. Any signature meant for clinical use has to be benchmarked against the other diseases it will meet in a real clinic, not just against healthy controls.
+- **The sample is easy and the logistics are hard.** Blood in a PAXgene or Tempus tube is simple to take, but needs a cold chain and a sequencing or PCR platform. That is why most of this field lives in research, and why translating it into a device is a separate problem (lesson 09-10).
+
+```reveal
+[
+ {"q": "Why does a host-response test work in a person whose sputum is smear-negative and culture-negative?", "a": "Because it does not measure the bacterium at all. A small number of bacilli can still drive a large, measurable immune response, so the signal does not depend on bacterial load in the sample."},
+ {"q": "Berry's signature was neutrophil-driven. Why was that surprising?", "a": "TB immunology had focused on T cells and macrophages. Finding that the blood signal was dominated by interferon-inducible genes expressed largely in neutrophils showed that the circulating signal reflects a different compartment than the granuloma."}
+]
+```
+
+## Take it away
+
+- Host-response measurement listens to the immune system instead of the bacterium, which is why it works when bacterial load is low.
+- It can answer three questions bacterial tests cannot: who will progress, whether treatment is working, and how extensive disease is.
+- Berry 2010 found a 393-transcript blood signature for active TB, dominated by interferon-inducible, neutrophil-expressed genes, with an 86-transcript subset that discriminated TB from other diseases.
+- Interferon signatures are shared with other diseases, so specificity must be shown against realistic comparators.
+
+## Key terms
+
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Host response | The immune system fighting back | Any measurable change in the host's molecules or cells caused by the infection |
+| Signature | A list of genes | A defined set of measurements plus a rule for combining them into one score |
+| Transcriptome | Which genes are switched on | The abundance of RNA transcripts at one moment in one sample |
+
+## Further reading
+
+- WHO. Target product profile for a diagnostic test to predict progression to tuberculosis disease (incipient TB). 2024. [WHO](https://www.who.int/publications/i/item/9789240092013)
+- Berry MPR et al. An interferon-inducible neutrophil-driven blood transcriptional signature in human tuberculosis. *Nature* 2010. [PMID 20725040](https://pubmed.ncbi.nlm.nih.gov/20725040/) · [DOI](https://doi.org/10.1038/nature09247)
+- Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
+- Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)

@@ -21,7 +21,7 @@ BCG is given to most newborns in high-burden countries, including Viet Nam. It c
 
 **Route matters.** In rhesus macaques, giving BCG intravenously instead of into the skin produced many more antigen-specific T cells in lung tissue, and most animals were highly protected against later challenge ([Darrah 2020](https://doi.org/10.1038/s41586-019-1817-8)). This is a research finding about how protection can be achieved, not a recommendation to give BCG intravenously to people.
 
-**New vaccines.** The protein-adjuvant vaccine M72/AS01E reduced progression to pulmonary TB by about half in IGRA-positive adults in a phase 2b trial ([Tait 2019](https://doi.org/10.1056/NEJMoa1909953)). Larger trials are needed to confirm this (lesson 12-08).
+**New vaccines.** The protein-adjuvant vaccine M72/AS01E reduced progression to pulmonary TB by about half in IGRA-positive adults in a phase 2b trial ([Tait 2019](https://doi.org/10.1056/NEJMoa1909953)). Larger trials are needed to confirm this (lesson 14-08).
 
 | Kind of memory | Cells | Specific? | How it is stored |
 | --- | --- | --- | --- |

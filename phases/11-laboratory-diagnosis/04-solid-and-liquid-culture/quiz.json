@@ -1,0 +1,135 @@
+{
+ "lesson": "11-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the main trade-off in NALC-NaOH decontamination?",
+    "vi": "Đánh đổi chính trong khử tạp bằng NALC-NaOH là gì?"
+   },
+   "options": {
+    "en": [
+     "Cost against speed",
+     "Killing contaminating flora against killing mycobacteria too",
+     "Safety against sensitivity",
+     "Solid against liquid media"
+    ],
+    "vi": [
+     "Chi phí và tốc độ",
+     "Diệt vi khuẩn tạp và đồng thời giết cả mycobacteria",
+     "An toàn và sensitivity",
+     "Môi trường đặc và lỏng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Typical protocols lose 20 to 50% of viable bacilli. Harsher decontamination buys fewer contaminated tubes at the cost of sensitivity.",
+    "vi": "Các quy trình thông thường làm mất 20 đến 50% vi khuẩn sống. Khử tạp mạnh hơn đổi lấy ít ống nhiễm tạp hơn nhưng phải trả giá bằng sensitivity (độ nhạy)."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A laboratory's liquid-culture contamination rate is 0.3%. What should you suspect?",
+    "vi": "Tỷ lệ nhiễm tạp nuôi cấy lỏng của một phòng xét nghiệm là 0,3%. Bạn nên nghĩ đến điều gì?"
+   },
+   "options": {
+    "en": [
+     "Excellent technique",
+     "Over-decontamination, with loss of mycobacteria",
+     "A broken incubator",
+     "Specimens are being refrigerated"
+    ],
+    "vi": [
+     "Kỹ thuật xuất sắc",
+     "Khử tạp quá mạnh, làm mất mycobacteria",
+     "Tủ ấm hỏng",
+     "Bệnh phẩm đang được bảo quản lạnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A near-zero rate usually means the NaOH step is too harsh and true positives are being lost.",
+    "vi": "Tỷ lệ gần bằng không thường nghĩa là bước NaOH quá mạnh và các ca dương tính thật đang bị mất."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is liquid culture recommended over solid culture alone?",
+    "vi": "Vì sao nuôi cấy lỏng được khuyến cáo hơn là chỉ nuôi cấy đặc?"
+   },
+   "options": {
+    "en": [
+     "It is cheaper",
+     "It detects more isolates and detects them faster",
+     "It cannot be contaminated",
+     "It identifies species automatically"
+    ],
+    "vi": [
+     "Rẻ hơn",
+     "Phát hiện được nhiều chủng hơn và nhanh hơn",
+     "Không thể bị nhiễm tạp",
+     "Tự động định danh loài"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Meta-analysis showed higher and faster recovery with MGIT. Most reference laboratories still run a solid slope alongside it.",
+    "vi": "Phân tích gộp cho thấy MGIT phát hiện nhiều hơn và nhanh hơn. Phần lớn phòng xét nghiệm tham chiếu vẫn cấy kèm một ống thạch nghiêng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "An MGIT tube flags positive on day 6. What is the next step?",
+    "vi": "Một ống MGIT báo dương vào ngày thứ 6. Bước tiếp theo là gì?"
+   },
+   "options": {
+    "en": [
+     "Report TB",
+     "Make an acid-fast smear from the tube and identify the organism",
+     "Discard it as too fast to be TB",
+     "Start treatment immediately"
+    ],
+    "vi": [
+     "Báo cáo là lao",
+     "Làm tiêu bản kháng acid từ ống và định danh vi khuẩn",
+     "Loại bỏ vì mọc nhanh quá nên không thể là lao",
+     "Bắt đầu điều trị ngay"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Contaminants consume oxygen and flag too. Smear and identification turn a flag into a result.",
+    "vi": "Vi khuẩn tạp cũng tiêu thụ oxy và cũng làm máy báo. Nhuộm và định danh mới biến tín hiệu báo thành kết quả."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which use of culture cannot currently be replaced by a molecular test?",
+    "vi": "Ứng dụng nào của culture hiện chưa thể thay bằng test phân tử?"
+   },
+   "options": {
+    "en": [
+     "Detecting rifampicin resistance",
+     "Confirming that viable bacteria are still present at month 5",
+     "Detecting M. tuberculosis in sputum",
+     "Identifying lineage"
+    ],
+    "vi": [
+     "Phát hiện kháng rifampicin",
+     "Khẳng định còn vi khuẩn sống ở tháng thứ 5",
+     "Phát hiện M. tuberculosis trong đờm",
+     "Xác định lineage"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Molecular tests detect DNA from dead organisms too, so viability at the end of treatment still needs culture.",
+    "vi": "Test phân tử cũng phát hiện ADN của vi khuẩn đã chết, nên câu hỏi về sự sống ở cuối đợt điều trị vẫn cần culture."
+   }
+  }
+ ]
+}

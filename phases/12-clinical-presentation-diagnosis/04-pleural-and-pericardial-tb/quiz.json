@@ -1,0 +1,135 @@
+{
+ "lesson": "12-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why is pleural fluid usually negative on smear and culture in pleural TB?",
+    "vi": "Vì sao dịch màng phổi thường âm tính khi soi và nuôi cấy trong lao màng phổi?"
+   },
+   "options": {
+    "en": [
+     "The fluid kills mycobacteria",
+     "The disease is a hypersensitivity response in the membrane, with very few organisms in the fluid",
+     "The specimen is always too small",
+     "Pleural TB is caused by NTM"
+    ],
+    "vi": [
+     "Dịch giết chết mycobacteria",
+     "Bệnh là một đáp ứng quá mẫn ở màng, với rất ít vi khuẩn trong dịch",
+     "Bệnh phẩm luôn quá ít",
+     "Lao màng phổi do NTM gây ra"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why the biopsy, not the fluid, is the high-yield specimen.",
+    "vi": "Vì vậy sinh thiết, chứ không phải dịch, mới là bệnh phẩm cho tỷ lệ phát hiện cao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which specimen most increases the chance of a confirmed diagnosis in pleural TB?",
+    "vi": "Bệnh phẩm nào làm tăng nhiều nhất khả năng có chẩn đoán khẳng định trong lao màng phổi?"
+   },
+   "options": {
+    "en": [
+     "A second fluid aspirate",
+     "A pleural biopsy for histology and culture",
+     "Blood culture",
+     "Urine LF-LAM"
+    ],
+    "vi": [
+     "Lần chọc hút dịch thứ hai",
+     "Sinh thiết màng phổi để làm histology và nuôi cấy",
+     "Cấy máu",
+     "LF-LAM nước tiểu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Granulomatous pleuritis on histology plus culture of the tissue is far more informative than repeated fluid testing.",
+    "vi": "Viêm màng phổi dạng granuloma trên histology (mô bệnh học) cộng với nuôi cấy mô cho nhiều thông tin hơn hẳn việc xét nghiệm dịch nhiều lần."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "When does pleural fluid ADA become less reliable?",
+    "vi": "Khi nào ADA dịch màng phổi trở nên kém tin cậy hơn?"
+   },
+   "options": {
+    "en": [
+     "In high-TB settings",
+     "Where empyema, rheumatoid pleuritis or lymphoma are common, and where TB prevalence is low",
+     "In young patients",
+     "When the fluid is an exudate"
+    ],
+    "vi": [
+     "Ở vùng có nhiều lao",
+     "Ở nơi mủ màng phổi, viêm màng phổi do thấp hoặc lymphoma phổ biến, và nơi tỷ lệ lao thấp",
+     "Ở người bệnh trẻ tuổi",
+     "Khi dịch là dịch tiết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Those conditions also raise ADA, so specificity falls, and low prevalence lowers the predictive value of a positive result.",
+    "vi": "Các bệnh đó cũng làm tăng ADA nên specificity (độ đặc hiệu) giảm, và tỷ lệ mắc thấp làm giảm giá trị tiên đoán của kết quả dương tính."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the IMPI trial show about prednisolone in tuberculous pericarditis?",
+    "vi": "Thử nghiệm IMPI cho thấy gì về prednisolone trong lao màng ngoài tim?"
+   },
+   "options": {
+    "en": [
+     "It reduced the primary composite outcome",
+     "It did not reduce the primary outcome but reduced constrictive pericarditis and hospitalisation",
+     "It increased mortality in everyone",
+     "It replaced pericardiocentesis"
+    ],
+    "vi": [
+     "Nó làm giảm tiêu chí gộp chính",
+     "Nó không làm giảm tiêu chí chính nhưng làm giảm co thắt màng ngoài tim và giảm nhập viện",
+     "Nó làm tăng tử vong ở tất cả mọi người",
+     "Nó thay thế được chọc dịch màng ngoài tim"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This mixed result is why recommendations differ, and why the HIV-positive subgroup is discussed separately.",
+    "vi": "Kết quả hỗn hợp này là lý do các khuyến cáo khác nhau, và vì sao nhóm nhiễm HIV được bàn riêng."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A patient with a suspected tuberculous effusion has no cough. Should sputum be sent?",
+    "vi": "Người bệnh nghi tràn dịch màng phổi do lao không ho. Có nên gửi đờm không?"
+   },
+   "options": {
+    "en": [
+     "No, there is no cough",
+     "Yes: a proportion are positive even without cough",
+     "Only if the film shows cavities",
+     "Only after biopsy"
+    ],
+    "vi": [
+     "Không, vì không ho",
+     "Có: một tỷ lệ cho kết quả dương tính ngay cả khi không ho",
+     "Chỉ khi phim có hang",
+     "Chỉ sau khi sinh thiết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It is cheap, it adds cases, and a positive result gives you a susceptibility test too.",
+    "vi": "Nó rẻ, nó phát hiện thêm ca bệnh, và kết quả dương tính còn cho bạn thêm một kết quả drug susceptibility testing (kháng sinh đồ)."
+   }
+  }
+ ]
+}

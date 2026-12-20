@@ -1,0 +1,109 @@
+{
+ "lesson": "12-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A person with HIV and CD4 60 has fever and a normal chest radiograph. What does the film tell you?",
+    "vi": "Người nhiễm HIV có CD4 60, sốt, X-quang ngực bình thường. Phim đó nói lên gì?"
+   },
+   "options": {
+    "en": [
+     "TB is excluded",
+     "Very little: a normal film is common in advanced HIV with TB",
+     "The fever is viral",
+     "Only extrapulmonary TB is possible"
+    ],
+    "vi": [
+     "Loại trừ lao",
+     "Rất ít: phim bình thường là chuyện thường gặp ở HIV tiến triển có lao",
+     "Sốt là do virus",
+     "Chỉ có thể là lao ngoài phổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In advanced immunosuppression the radiograph is often atypical or normal, including in disseminated disease.",
+    "vi": "Ở giai đoạn suy giảm miễn dịch nặng, phim thường không điển hình hoặc bình thường, kể cả khi lao lan tỏa."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "When should antiretroviral therapy start in a person with TB and a very low CD4 count?",
+    "vi": "Khi nào nên bắt đầu thuốc kháng virus ở người mắc lao có CD4 rất thấp?"
+   },
+   "options": {
+    "en": [
+     "After TB treatment finishes",
+     "Early during TB treatment",
+     "Never during TB treatment",
+     "Only if symptoms worsen"
+    ],
+    "vi": [
+     "Sau khi kết thúc điều trị lao",
+     "Sớm trong lúc điều trị lao",
+     "Không bao giờ trong lúc điều trị lao",
+     "Chỉ khi triệu chứng nặng lên"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Randomised trials showed a survival benefit from early initiation, greatest at the lowest CD4 counts. TB meningitis is handled differently.",
+    "vi": "Các thử nghiệm ngẫu nhiên cho thấy lợi ích sống còn khi bắt đầu sớm, lớn nhất ở nhóm CD4 thấp nhất. TB meningitis (lao màng não) được xử lý khác."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Worsening three weeks after starting antiretrovirals, with no rifampicin resistance and good tuân thủ điều trị, is most likely:",
+    "vi": "Nặng lên ba tuần sau khi bắt đầu thuốc kháng virus, không kháng rifampicin và tuân thủ tốt, nhiều khả năng nhất là:"
+   },
+   "options": {
+    "en": [
+     "Treatment failure",
+     "Paradoxical IRIS",
+     "A new infection",
+     "Drug resistance"
+    ],
+    "vi": [
+     "Thất bại điều trị",
+     "IRIS nghịch thường",
+     "Một nhiễm trùng mới",
+     "Kháng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Paradoxical IRIS is a recognised inflammatory worsening after immune recovery, with published case definitions.",
+    "vi": "IRIS nghịch thường là tình trạng nặng lên do viêm sau khi miễn dịch hồi phục, đã có định nghĩa ca bệnh được công bố."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In whom is urine LF-LAM recommended?",
+    "vi": "LF-LAM nước tiểu được khuyến cáo cho ai?"
+   },
+   "options": {
+    "en": [
+     "Everyone with a cough",
+     "Seriously ill people with HIV and those with low CD4 counts",
+     "Children only",
+     "People with drug resistance"
+    ],
+    "vi": [
+     "Mọi người có ho",
+     "Người nhiễm HIV đang bệnh nặng và người có CD4 thấp",
+     "Chỉ trẻ em",
+     "Người kháng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Its sensitivity is concentrated in advanced HIV disease, which is where rapid treatment matters most.",
+    "vi": "Sensitivity (độ nhạy) của nó tập trung ở HIV giai đoạn tiến triển, và đó là nơi điều trị nhanh quan trọng nhất."
+   }
+  }
+ ]
+}

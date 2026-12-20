@@ -1,0 +1,115 @@
+# CSF and TB meningitis in the laboratory
+
+> Almost nothing in the tube, and two levers to work with.
+
+**Phase:** 11 Laboratory diagnosis
+**Type:** Bench
+**Prerequisites:** 11-06
+**Time:** ~60 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+Every laboratory test for TB meningitis is fighting the same enemy: there is almost nothing in the tube. A cerebrospinal fluid sample from a person with TB meningitis may contain fewer organisms per millilitre than a sputum sample contains per microlitre. Everything the laboratory does, and everything the clinician does before the sample arrives, is an attempt to work around that single fact.
+
+This lesson is about how the laboratory gets the most out of a paucibacillary sample, and about what each result can and cannot support.
+
+## The concept
+
+### The arithmetic of a low bacillary load
+
+Smear microscopy needs roughly 10,000 organisms per millilitre to be reliably positive. Culture needs far fewer, perhaps tens to hundreds. Nucleic acid amplification sits in between, and Xpert Ultra sits lower than Xpert MTB/RIF because of its larger amplicon targets and melt-curve analysis.
+
+In TB meningitis the load is often below all of these. Two levers remain:
+
+1. **Increase the volume sampled.** Six to ten millilitres of CSF, where it is safe to take, is far better than one. Yield rises steeply with volume.
+2. **Concentrate what you have.** Centrifuge at high speed for long enough, then examine and test the pellet, not the supernatant.
+
+Both are decided before the sample reaches the bench, which is why laboratory and clinical staff have to agree on them in advance.
+
+### A practical specimen pathway
+
+| Step | What matters |
+| --- | --- |
+| Collection | Largest safe volume; state clearly on the request that TB is suspected |
+| Transport | Promptly, at room temperature; do not freeze if culture is intended |
+| Division | Prioritise: pellet for Xpert Ultra and culture, then cell count, protein, glucose, and any biochemistry |
+| Concentration | High-speed centrifugation; resuspend in a small volume |
+| Smear | Examine the pellet thoroughly and for longer than a sputum smear |
+| Molecular | Xpert Ultra on the pellet |
+| Culture | Both liquid and, where available, solid media, with drug susceptibility to follow |
+
+**If the volume is small, the laboratory and clinician must choose.** Sending 0.5 mL to five different tests produces five uninformative results. Agree which two tests will actually be acted on.
+
+### What the results mean
+
+- **A positive Xpert Ultra is near-conclusive** in the right clinical setting, and gives a rifampicin result in the same run. Note that Ultra's lowest semi-quantitative category ("trace") needs interpretation against the clinical picture and local policy.
+- **A negative Xpert Ultra excludes very little.** Sensitivity on CSF is limited, so the clinician's decision rests on the whole picture.
+- **Culture remains the reference standard**, and is the only route to a full phenotypic susceptibility result, but it reports weeks after the decision had to be made. It is for confirming, for susceptibility and for the record, not for the initial choice.
+- **Biochemistry supports but does not confirm.** A lymphocyte-predominant pleocytosis with high protein and low CSF:plasma glucose is characteristic, not diagnostic.
+
+### Why TB meningitis is a research priority for laboratories
+
+The gap between what the clinician needs on day one and what the laboratory can deliver on day one is wider in TB meningitis than anywhere else in TB. That gap is why work continues on larger-volume processing, on more sensitive amplification, on sequencing directly from CSF, and on host-response markers. Any laboratory that handles CSF for TB sits at exactly this frontier.
+
+### Biosafety
+
+CSF is handled with the same care as other potentially infectious material, and any procedure that generates aerosols, including centrifugation of uncapped tubes and vortexing, belongs in a biological safety cabinet. Lesson 11-01 covers this in full.
+
+```vn
+{"en": "CSF work for TB meningitis in Viet Nam is done at scale, at Pham Ngoc Thach Hospital, the Hospital for Tropical Diseases and partner laboratories, and the clinical trials that shaped international practice relied on exactly this laboratory work.\n\nThe practical lesson from those studies is unglamorous and repeatable anywhere: the results came from large CSF volumes, careful concentration, and prolonged smear examination, not from a new instrument.", "vi": "Công việc xét nghiệm dịch não tủy cho lao màng não ở Việt Nam được làm ở quy mô lớn, tại Bệnh viện Phạm Ngọc Thạch, Bệnh viện Bệnh Nhiệt đới và các phòng xét nghiệm phối hợp, và chính những thử nghiệm lâm sàng định hình thực hành quốc tế đã dựa vào đúng công việc xét nghiệm này.\n\nBài học thực tế từ các nghiên cứu đó thì không hào nhoáng và có thể lặp lại ở bất cứ đâu: kết quả đến từ thể tích dịch não tủy lớn, cô đặc cẩn thận và soi tiêu bản kéo dài, chứ không phải từ một máy móc mới."}
+```
+
+## See it in practice
+
+```case
+{"title": "0.8 mL arrives at the bench", "start": "s1", "steps": {
+ "s1": {"text": "A CSF sample of 0.8 mL arrives, labelled 'meningitis, ?cause'. The clinician wants cell count, protein, glucose, bacterial culture, Xpert Ultra, mycobacterial culture and cryptococcal antigen. What do you do first?", "choices": [
+  {"label": "Phone the clinician, agree which two or three results will change management, and ask for a repeat larger-volume tap if TB is genuinely suspected", "next": "s2"},
+  {"label": "Split it seven ways", "feedback": "Each test then gets about 0.1 mL. Every result becomes uninterpretable, and the one that mattered is lost with the rest.", "correct": false},
+  {"label": "Run Xpert Ultra on the neat sample and discard the rest", "feedback": "Running Ultra is reasonable, but discarding the rest throws away culture, which is the only route to susceptibility.", "correct": false}]},
+ "s2": {"text": "A repeat tap yields 7 mL. How should it be processed for TB?", "choices": [
+  {"label": "High-speed centrifugation, then Xpert Ultra and culture on the pellet, with a thorough smear", "next": "s3"},
+  {"label": "Test the supernatant, which is clearer", "feedback": "The organisms are in the pellet. Testing the supernatant discards exactly what you were trying to concentrate.", "correct": false}]},
+ "s3": {"text": "Xpert Ultra on the pellet: MTB detected, trace; rifampicin indeterminate. Culture is set up and reported six weeks later as M. tuberculosis, fully susceptible.", "end": "The volume and the pellet produced the result on day one. Culture confirmed it and supplied the susceptibility, weeks after the decision was already made."}}}
+```
+
+```order
+{"prompt": "Put the CSF processing steps in the right order for a TB investigation.", "items": ["Collect the largest safe volume and state that TB is suspected", "Transport promptly at room temperature", "Centrifuge at high speed", "Resuspend the pellet in a small volume", "Test the pellet by Xpert Ultra and set up culture"], "explain": "Volume and concentration are the only levers against a paucibacillary sample, and both are decided before testing begins."}
+```
+
+## Take it away
+
+- TB meningitis is paucibacillary: volume and concentration are the laboratory's two real levers.
+- Test the pellet, not the supernatant, and examine the smear for longer than a sputum smear.
+- Xpert Ultra is the recommended initial test on CSF; a positive is near-conclusive, a negative excludes little.
+- Culture is the reference standard and the only route to full phenotypic susceptibility, but it reports long after the clinical decision.
+- With a small volume, agree in advance which results will actually change management.
+
+## Check yourself
+
+```reveal
+[
+ {"q": "Why test the pellet rather than the supernatant?", "a": "Centrifugation concentrates the organisms into the pellet. Testing the supernatant discards the concentration step you just performed."},
+ {"q": "What does a negative Xpert Ultra on CSF allow you to conclude?", "a": "Very little. Sensitivity on CSF is limited by the low bacillary load, so a negative result does not exclude TB meningitis."},
+ {"q": "If only 0.5 mL of CSF is available, what is the right response?", "a": "Speak to the clinician, agree which one or two tests will change management, and ask for a larger repeat sample where it is safe. Splitting a tiny volume across many tests yields nothing."}
+]
+```
+
+## Key terms
+
+| Term | Common misreading | What it means |
+| --- | --- | --- |
+| Paucibacillary | A mild infection | Few organisms in the sample: a measurement problem, not a severity grade |
+| Pellet | Waste at the bottom | The concentrated material where the organisms are |
+| Trace (Ultra) | A weak positive to ignore | The lowest semi-quantitative category, interpreted with the clinical picture |
+| Reference standard | The test to wait for | Culture: definitive, but far too slow to guide the first decision |
+
+## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
+- Wilkinson RJ et al. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
+- Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
+- Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)

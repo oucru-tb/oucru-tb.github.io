@@ -1,0 +1,135 @@
+{
+ "lesson": "11-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "On a line probe assay, what does a missing wild-type band mean?",
+    "vi": "Trên line probe assay, vạch hoang dại bị thiếu nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "The test failed",
+     "The sequence differs from wild type: a resistance finding",
+     "The organism is susceptible",
+     "There was not enough DNA"
+    ],
+    "vi": [
+     "Xét nghiệm hỏng",
+     "Trình tự khác với hoang dại: là một phát hiện kháng thuốc",
+     "Vi khuẩn nhạy cảm",
+     "Không đủ ADN"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The probe failed to bind because the target sequence changed. This is the most commonly misread pattern on an LPA.",
+    "vi": "Probe không gắn được vì trình tự đích đã thay đổi. Đây là kiểu hình bị đọc sai nhiều nhất trên LPA."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which drugs does a first-line LPA such as MTBDRplus cover?",
+    "vi": "LPA hàng một như MTBDRplus bao phủ những thuốc nào?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin only",
+     "Rifampicin and isoniazid",
+     "Fluoroquinolones and injectables",
+     "All first- and second-line drugs"
+    ],
+    "vi": [
+     "Chỉ rifampicin",
+     "Rifampicin và isoniazid",
+     "Fluoroquinolone và thuốc tiêm",
+     "Toàn bộ thuốc hàng một và hàng hai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "rpoB for rifampicin, katG and inhA for isoniazid. The second-line strip MTBDRsl covers fluoroquinolones and injectables.",
+    "vi": "rpoB cho rifampicin, katG và inhA cho isoniazid. Thanh hàng hai MTBDRsl bao phủ fluoroquinolone và thuốc tiêm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the main specimen limitation of LPAs compared with Xpert?",
+    "vi": "Hạn chế chính về bệnh phẩm của LPA so với Xpert là gì?"
+   },
+   "options": {
+    "en": [
+     "They need urine",
+     "They are validated on smear-positive specimens and cultures, not smear-negative specimens",
+     "They need fresh blood",
+     "They cannot use culture isolates"
+    ],
+    "vi": [
+     "Chúng cần nước tiểu",
+     "Chúng được thẩm định trên bệnh phẩm smear dương và culture, không phải bệnh phẩm smear âm",
+     "Chúng cần máu tươi",
+     "Chúng không dùng được chủng đã nuôi cấy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why Xpert displaced LPAs at the periphery: it works on smear-negative sputum too.",
+    "vi": "Vì vậy Xpert đã thay LPA ở tuyến ngoại vi: nó làm được cả trên đờm smear âm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A strip shows a MUT band while all WT bands are still present. What should you do?",
+    "vi": "Một thanh có vạch MUT trong khi vẫn đủ các vạch WT. Bạn nên làm gì?"
+   },
+   "options": {
+    "en": [
+     "Report resistance",
+     "Consider a mixed population or an artefact and repeat the test",
+     "Report susceptible",
+     "Report the test as invalid without comment"
+    ],
+    "vi": [
+     "Báo kháng thuốc",
+     "Nghĩ đến quần thể hỗn hợp hoặc nhiễu và làm lại xét nghiệm",
+     "Báo nhạy cảm",
+     "Báo xét nghiệm không hợp lệ mà không giải thích"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both patterns at once usually means heteroresistance or a technical artefact. Repeat before reporting.",
+    "vi": "Có cả hai kiểu hình cùng lúc thường nghĩa là heteroresistance hoặc nhiễu kỹ thuật. Hãy làm lại trước khi báo cáo."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does an LPA laboratory need physically separated rooms?",
+    "vi": "Vì sao phòng xét nghiệm LPA cần các phòng tách biệt về vật lý?"
+   },
+   "options": {
+    "en": [
+     "To protect staff from the bacteria",
+     "To prevent amplicon carry-over causing false positives",
+     "To keep strips at the right temperature",
+     "To separate TB from NTM work"
+    ],
+    "vi": [
+     "Để bảo vệ nhân viên khỏi vi khuẩn",
+     "Để tránh sản phẩm khuếch đại lọt sang gây dương tính giả",
+     "Để giữ thanh ở đúng nhiệt độ",
+     "Để tách công việc lao khỏi công việc NTM"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "PCR generates enormous numbers of amplicon copies. Carry-over into the extraction area is the classic cause of systematic false positives.",
+    "vi": "PCR tạo ra số bản sao sản phẩm khuếch đại khổng lồ. Lọt sang khu tách chiết là nguyên nhân kinh điển gây dương tính giả có hệ thống."
+   }
+  }
+ ]
+}

@@ -54,7 +54,7 @@ Do not put identifiable patient data into a general-purpose model. Names, dates 
 
 ### How to use it with this course
 
-Reasonable: ask it to quiz you on a lesson you have read; ask it to explain a figure in your own words; ask it to compare two regimens *and then check that comparison against lesson 11-06*.
+Reasonable: ask it to quiz you on a lesson you have read; ask it to explain a figure in your own words; ask it to compare two regimens *and then check that comparison against lesson 13-06*.
 
 Not reasonable: ask it what the current regimen is and act on the answer.
 
@@ -62,7 +62,7 @@ Not reasonable: ask it what the current regimen is and act on the answer.
 
 You ask a model about treatment for a pregnant woman with MDR-TB. It gives a clear answer naming BPaLM.
 
-Check it against lesson 11-06 and the current Module 4 guidelines: pretomanid data in pregnancy are limited, and BPaLM is not the usual first choice. The model's answer was fluent, structured and wrong in the way that matters. The useful follow-up is not to abandon the tool but to ask: "What evidence exists for pretomanid in pregnancy, and what does WHO say?" — and then go and read what WHO says.
+Check it against lesson 13-06 and the current Module 4 guidelines: pretomanid data in pregnancy are limited, and BPaLM is not the usual first choice. The model's answer was fluent, structured and wrong in the way that matters. The useful follow-up is not to abandon the tool but to ask: "What evidence exists for pretomanid in pregnancy, and what does WHO say?" — and then go and read what WHO says.
 
 ## Take it away
 
