@@ -51,3 +51,14 @@ Dùng khối mã có tên `quiz`, `reveal`, `flashcards`, `order`, `match`, `cas
 - Bài lâm sàng ghi rõ phiên bản hướng dẫn và không đưa liều thuốc nếu không có nguồn.
 - Ca bệnh là giả định hoặc từ ca đã công bố có giấy phép mở. Không dùng hồ sơ thật.
 - Chạy `python scripts/build_site.py` sau khi chỉnh sửa để cập nhật trang web.
+
+## Quy tắc thuật ngữ cho phần tiếng Việt
+
+Trong bản tiếng Việt, các thuật ngữ khoa học quan trọng luôn giữ bằng **tiếng Anh**, kèm thuật ngữ tiếng Việt trong ngoặc nếu có.
+
+- Lần đầu xuất hiện trong bài: `granuloma (u hạt)`, `alveolar macrophage (đại thực bào phế nang)`, `sensitivity (độ nhạy)`.
+- Các lần sau: chỉ dùng tiếng Anh, ví dụ `granuloma`.
+- Nếu chưa có thuật ngữ tiếng Việt được chấp nhận, chỉ viết tiếng Anh, ví dụ `phagosome`, `cytokine`.
+- Từ viết tắt giữ nguyên: IGRA, MDR-TB, WGS.
+- Từ thông dụng giữ tiếng Việt (bệnh lao, phổi, người bệnh).
+- Câu hỏi trắc nghiệm theo cùng quy tắc, để người học gặp thuật ngữ tiếng Anh ngay cả trước khi đọc bài.

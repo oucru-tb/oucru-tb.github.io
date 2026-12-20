@@ -14,16 +14,18 @@ Không cần máy chủ. Mở tệp `site/index.html` bằng bất kỳ trình d
 
 Để xuất bản trên GitHub Pages sau này, đẩy mã lên kho và bật Pages với nguồn "GitHub Actions"; `.github/workflows/pages.yml` sẽ xây dựng và triển khai thư mục `site/`. Với gói GitHub miễn phí, kho phải để công khai thì Pages mới hoạt động.
 
-## Chọn lộ trình
+## Chọn lộ trình theo vị trí công việc
 
-Tất cả học viên bắt đầu với Giai đoạn 00 đến 03, sau đó theo một lộ trình riêng và gặp lại nhau ở các dự án tổng hợp.
+Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình, và kết thúc bằng một dự án tổng hợp.
 
-| Lộ trình | Sau khóa học, bạn có thể | Lộ trình chi tiết |
-| --- | --- | --- |
-| Tin sinh học | Giải thích và đánh giá kết quả WGS, tNGS của vi khuẩn lao, và trao đổi với đồng nghiệp xét nghiệm và lâm sàng | [bioinformatician.json](learning-paths/bioinformatician.json) |
-| Vi sinh | Lựa chọn và diễn giải kháng sinh đồ kiểu hình và phân tử, hiểu đảm bảo chất lượng, và đọc báo cáo WGS một cách phản biện | [microbiologist.json](learning-paths/microbiologist.json) |
-| Lâm sàng | Chẩn đoán và điều trị lao nhạy cảm, lao kháng thuốc, lao/HIV, lao trẻ em và nhiễm lao tiềm ẩn theo hướng dẫn hiện hành của WHO | [clinician.json](learning-paths/clinician.json) |
-| Sinh học tế bào & miễn dịch | Giải thích cách vi khuẩn lao gặp miễn dịch bẩm sinh và thích ứng, vì sao phản ứng viêm cần cân bằng, và cách vắc-xin và nghiên cứu mô hoạt động | [immunologist.json](learning-paths/immunologist.json) |
+| Vị trí công việc | Dành cho ai | Số bài | Lộ trình chi tiết |
+| --- | --- | --- | --- |
+| Bác sĩ điều trị lao | Bác sĩ chẩn đoán và điều trị lao tại phòng khám lao, hô hấp, bệnh nhiệt đới, HIV hoặc nhi, từ tuyến huyện đến tuyến tỉnh. | 59 | [tb-physician.json](learning-paths/tb-physician.json) |
+| Cán bộ xét nghiệm vi sinh lao | Nhà vi sinh và kỹ thuật viên xét nghiệm làm việc tại phòng xét nghiệm nuôi cấy, sinh học phân tử hoặc phòng xét nghiệm lao tham chiếu. | 52 | [lab-scientist.json](learning-paths/lab-scientist.json) |
+| Chuyên viên tin sinh học hệ gen | Chuyên viên tin sinh học và khoa học dữ liệu phân tích dữ liệu sequencing (giải trình tự) vi khuẩn lao cho kháng thuốc, giám sát hoặc nghiên cứu. | 63 | [genomics-bioinformatician.json](learning-paths/genomics-bioinformatician.json) |
+| Nghiên cứu viên miễn dịch và sinh học tế bào | Nhà khoa học phòng thí nghiệm và nghiên cứu sinh nghiên cứu tương tác vật chủ và vi khuẩn, đáp ứng miễn dịch, biomarker (chỉ dấu sinh học) hoặc vắc-xin. | 37 | [immunology-researcher.json](learning-paths/immunology-researcher.json) |
+| Nghiên cứu viên lâm sàng và thử nghiệm | Bác sĩ nghiên cứu, điều phối viên và nhân viên thử nghiệm thiết kế, thực hiện hoặc diễn giải các nghiên cứu chẩn đoán và điều trị lao. | 40 | [clinical-researcher.json](learning-paths/clinical-researcher.json) |
+| Cán bộ chương trình chống lao và y tế công cộng | Cán bộ chương trình chống lao quốc gia và tỉnh, nhà dịch tễ học và cán bộ y tế công cộng lập kế hoạch sàng lọc, dự phòng và giám sát. | 35 | [programme-officer.json](learning-paths/programme-officer.json) |
 
 ## Nội dung
 

@@ -1,0 +1,214 @@
+{
+  "id": "tb-physician",
+  "icon": "clinician",
+  "title": {
+    "en": "TB physician",
+    "vi": "Bác sĩ điều trị lao"
+  },
+  "who": {
+    "en": "Doctors who diagnose and treat TB in TB, respiratory, infectious disease, HIV or paediatric clinics, from district to provincial level.",
+    "vi": "Bác sĩ chẩn đoán và điều trị lao tại phòng khám lao, hô hấp, bệnh nhiệt đới, HIV hoặc nhi, từ tuyến huyện đến tuyến tỉnh."
+  },
+  "summary": {
+    "en": "Diagnose TB with the right tests, choose and monitor regimens for drug-susceptible and drug-resistant TB, and manage HIV, children, pregnancy and extrapulmonary disease.",
+    "vi": "Chẩn đoán lao bằng đúng xét nghiệm, chọn và theo dõi phác đồ cho lao nhạy cảm và drug-resistant TB (lao kháng thuốc), và xử trí lao/HIV, lao trẻ em, lao khi mang thai và lao ngoài phổi."
+  },
+  "outcomes": {
+    "en": [
+      "Choose and interpret Xpert Ultra, LF-LAM, culture and DST results for one patient",
+      "Prescribe and monitor the WHO regimens for drug-susceptible and MDR/RR-TB",
+      "Manage TB in people with HIV, children, pregnancy and comorbidities",
+      "Recognise and treat TB meningitis and other extrapulmonary TB",
+      "Read a genomic resistance report well enough to act on it"
+    ],
+    "vi": [
+      "Chọn và diễn giải kết quả Xpert Ultra, LF-LAM, nuôi cấy và drug susceptibility testing (kháng sinh đồ) cho một người bệnh",
+      "Kê đơn và theo dõi các phác đồ WHO cho lao nhạy cảm và MDR-TB (lao đa kháng)/kháng rifampicin",
+      "Xử trí lao ở người nhiễm HIV, trẻ em, phụ nữ mang thai và người có bệnh kèm",
+      "Nhận biết và điều trị TB meningitis (lao màng não) và các thể lao ngoài phổi khác",
+      "Đọc báo cáo kháng thuốc từ sequencing (giải trình tự) đủ để ra quyết định"
+    ]
+  },
+  "stages": [
+    {
+      "title": {
+        "en": "Shared core",
+        "vi": "Phần lõi chung"
+      },
+      "lessons": [
+        "00-01",
+        "01-01",
+        "01-02",
+        "01-03",
+        "01-04",
+        "01-05",
+        "01-06",
+        "01-07",
+        "01-08",
+        "02-01",
+        "03-01",
+        "03-04"
+      ]
+    },
+    {
+      "title": {
+        "en": "Biology you use at the bedside",
+        "vi": "Sinh học dùng tại giường bệnh"
+      },
+      "lessons": [
+        "03-02",
+        "03-03",
+        "03-07",
+        "03-08",
+        "03-09",
+        "03-11",
+        "03-13",
+        "02-11",
+        "05-01"
+      ]
+    },
+    {
+      "title": {
+        "en": "Diagnosis",
+        "vi": "Chẩn đoán"
+      },
+      "lessons": [
+        "10-01",
+        "10-02",
+        "10-11",
+        "09-02",
+        "09-03",
+        "09-06",
+        "09-07",
+        "09-09",
+        "09-12",
+        "09-14",
+        "10-12",
+        "05-10"
+      ]
+    },
+    {
+      "title": {
+        "en": "Extrapulmonary TB and special groups",
+        "vi": "Lao ngoài phổi và nhóm đặc biệt"
+      },
+      "lessons": [
+        "10-03",
+        "10-04",
+        "10-05",
+        "10-06",
+        "10-07",
+        "10-08",
+        "10-09",
+        "10-10"
+      ]
+    },
+    {
+      "title": {
+        "en": "Treatment and follow-up",
+        "vi": "Điều trị và theo dõi"
+      },
+      "lessons": [
+        "11-01",
+        "11-02",
+        "11-03",
+        "11-04",
+        "11-05",
+        "11-06",
+        "11-07",
+        "11-08",
+        "11-09",
+        "11-10",
+        "11-11",
+        "11-12",
+        "11-13",
+        "11-14",
+        "11-15",
+        "11-16"
+      ]
+    },
+    {
+      "title": {
+        "en": "Capstone",
+        "vi": "Dự án tổng hợp"
+      },
+      "lessons": [
+        "13-03",
+        "13-04"
+      ]
+    }
+  ],
+  "order": 0,
+  "phases": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "05",
+    "09",
+    "10",
+    "11",
+    "13"
+  ],
+  "lessons": [
+    "phases/00-how-to-learn-tb/01-how-this-course-works",
+    "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
+    "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
+    "phases/01-tb-in-one-week/03-the-end-tb-strategy",
+    "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
+    "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
+    "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
+    "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
+    "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
+    "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
+    "phases/03-host-transmission-immunity/01-aerosol-transmission",
+    "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
+    "phases/03-host-transmission-immunity/02-infection-of-the-macrophage",
+    "phases/03-host-transmission-immunity/03-the-granuloma",
+    "phases/03-host-transmission-immunity/07-the-biology-behind-tst-and-igra",
+    "phases/03-host-transmission-immunity/08-hiv-and-tb",
+    "phases/03-host-transmission-immunity/09-diabetes-undernutrition-and-other-risk-factors",
+    "phases/03-host-transmission-immunity/11-immune-reconstitution-and-iris",
+    "phases/03-host-transmission-immunity/13-cytokines-and-the-balance-of-inflammation",
+    "phases/02-biology-of-mtb/11-how-resistance-emerges-in-a-patient",
+    "phases/05-drug-resistance/01-how-tb-drugs-work",
+    "phases/10-clinical-presentation-diagnosis/01-pulmonary-tb",
+    "phases/10-clinical-presentation-diagnosis/02-chest-imaging",
+    "phases/10-clinical-presentation-diagnosis/11-screening-and-triage",
+    "phases/09-laboratory-diagnosis/02-specimen-collection-and-transport",
+    "phases/09-laboratory-diagnosis/03-smear-microscopy",
+    "phases/09-laboratory-diagnosis/06-xpert-mtb-rif-ultra",
+    "phases/09-laboratory-diagnosis/07-xpert-mtb-xdr-and-other-molecular-tests",
+    "phases/09-laboratory-diagnosis/09-lf-lam-in-people-with-hiv",
+    "phases/09-laboratory-diagnosis/12-diagnostic-accuracy-sensitivity-specificity-predictive-value",
+    "phases/09-laboratory-diagnosis/14-the-who-diagnostic-algorithms",
+    "phases/10-clinical-presentation-diagnosis/12-differential-diagnosis-and-ntm-disease",
+    "phases/05-drug-resistance/10-reading-a-tb-profiler-or-mykrobe-report",
+    "phases/10-clinical-presentation-diagnosis/03-tb-meningitis",
+    "phases/10-clinical-presentation-diagnosis/04-pleural-and-pericardial-tb",
+    "phases/10-clinical-presentation-diagnosis/05-lymph-node-tb",
+    "phases/10-clinical-presentation-diagnosis/06-spinal-and-bone-tb",
+    "phases/10-clinical-presentation-diagnosis/07-abdominal-and-other-extrapulmonary-tb",
+    "phases/10-clinical-presentation-diagnosis/08-tb-in-children",
+    "phases/10-clinical-presentation-diagnosis/09-tb-in-people-with-hiv",
+    "phases/10-clinical-presentation-diagnosis/10-tb-in-pregnancy",
+    "phases/11-treatment-and-care/01-principles-of-tb-treatment",
+    "phases/11-treatment-and-care/02-the-6-month-regimen-for-drug-susceptible-tb",
+    "phases/11-treatment-and-care/03-the-4-month-hpmz-regimen",
+    "phases/11-treatment-and-care/04-shorter-treatment-for-children",
+    "phases/11-treatment-and-care/05-bpalm-and-bpal",
+    "phases/11-treatment-and-care/06-bdllfxc-and-the-9-month-regimens",
+    "phases/11-treatment-and-care/07-individualised-longer-regimens",
+    "phases/11-treatment-and-care/08-monitoring-treatment-response",
+    "phases/11-treatment-and-care/09-adverse-events-and-their-management",
+    "phases/11-treatment-and-care/10-pharmacokinetics-and-tdm",
+    "phases/11-treatment-and-care/11-tb-and-hiv-art-timing-and-interactions",
+    "phases/11-treatment-and-care/12-managing-tb-meningitis",
+    "phases/11-treatment-and-care/13-tb-preventive-treatment",
+    "phases/11-treatment-and-care/14-comorbidities-diabetes-liver-and-kidney-disease",
+    "phases/11-treatment-and-care/15-post-tb-lung-disease",
+    "phases/11-treatment-and-care/16-person-centred-care-and-adherence",
+    "phases/13-capstones/03-clinical-case-conference",
+    "phases/13-capstones/04-lab-to-bedside-report"
+  ]
+}

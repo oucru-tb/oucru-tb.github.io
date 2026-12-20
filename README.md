@@ -14,16 +14,18 @@ No server is needed. Open `site/index.html` in any browser (double-click it). Af
 
 To publish later on GitHub Pages, push to a repository and enable Pages with "GitHub Actions" as the source; `.github/workflows/pages.yml` builds and deploys the `site/` folder. On a free GitHub plan the repository must be public for Pages to work.
 
-## Choose your track
+## Choose a track for your role
 
-Everyone starts with Phases 00 to 03, then follows one track and meets again at the capstones.
+Everyone starts with the same 12-lesson core, then follows the lessons chosen for their job, and ends with a capstone.
 
-| Track | You will be able to | Path |
-| --- | --- | --- |
-| Bioinformatician | Explain and critically judge TB WGS and tNGS results, and discuss them with lab and clinical colleagues | [bioinformatician.json](learning-paths/bioinformatician.json) |
-| Microbiologist | Choose and interpret phenotypic and molecular DST, understand lab QA, and read a WGS report critically | [microbiologist.json](learning-paths/microbiologist.json) |
-| Clinician | Diagnose and manage drug-susceptible, drug-resistant, HIV-associated, paediatric and latent TB using current WHO guidance | [clinician.json](learning-paths/clinician.json) |
-| Cell biology & immunology | Explain how M. tuberculosis meets innate and adaptive immunity, why inflammation must be balanced, and how vaccines and tissue studies work | [immunologist.json](learning-paths/immunologist.json) |
+| Role | Who it is for | Lessons | Path |
+| --- | --- | --- | --- |
+| TB physician | Doctors who diagnose and treat TB in TB, respiratory, infectious disease, HIV or paediatric clinics, from district to provincial level. | 59 | [tb-physician.json](learning-paths/tb-physician.json) |
+| TB laboratory scientist | Microbiologists and laboratory technicians working in TB culture, molecular or reference laboratories. | 52 | [lab-scientist.json](learning-paths/lab-scientist.json) |
+| Genomics bioinformatician | Bioinformaticians and data scientists who analyse M. tuberculosis sequencing data for resistance, surveillance or research. | 63 | [genomics-bioinformatician.json](learning-paths/genomics-bioinformatician.json) |
+| Immunology and cell biology researcher | Laboratory scientists and PhD students studying host–pathogen interaction, immune responses, biomarkers or vaccines. | 37 | [immunology-researcher.json](learning-paths/immunology-researcher.json) |
+| Clinical research and trial staff | Research physicians, study coordinators and trial staff who design, run or interpret TB diagnostic and treatment studies. | 40 | [clinical-researcher.json](learning-paths/clinical-researcher.json) |
+| TB programme and public health officer | Staff of national and provincial TB programmes, epidemiologists and public health officers who plan screening, prevention and surveillance. | 35 | [programme-officer.json](learning-paths/programme-officer.json) |
 
 ## Contents
 

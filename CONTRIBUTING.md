@@ -14,7 +14,7 @@
 - Short sentences, plain words. Define every abbreviation the first time.
 - Lead with the point. One idea per paragraph.
 - Use tables for comparisons and diagrams for processes.
-- Vietnamese uses the terms of the National TB Programme where they exist; put the English term in brackets the first time.
+- Vietnamese text follows the terminology rule below: key scientific terms stay in English, with the Vietnamese term (using National TB Programme wording where it exists) in brackets at first mention.
 
 ## Viết bài
 
@@ -23,3 +23,14 @@
 3. Đặt `**Trạng thái:** Bản nháp` và điền `quiz.json`.
 4. Chạy `python scripts/build_site.py`, mở `site/index.html` để kiểm tra.
 5. Nhờ người duyệt trong [REVIEWERS.md](REVIEWERS.md) kiểm tra. Sau khi duyệt, đặt `**Trạng thái:** Đã duyệt`.
+
+## Terminology rule for Vietnamese text
+
+In the Vietnamese version, key scientific terms always stay in **English**, followed by the Vietnamese term in brackets when one exists.
+
+- First mention in a lesson: `granuloma (u hạt)`, `alveolar macrophage (đại thực bào phế nang)`, `sensitivity (độ nhạy)`.
+- Later mentions: the English term only, e.g. `granuloma`.
+- If there is no accepted Vietnamese term, write the English term alone, e.g. `phagosome`, `cytokine`.
+- Abbreviations stay as they are: IGRA, MDR-TB, WGS.
+- Everyday words stay in Vietnamese (bệnh lao, phổi, người bệnh).
+- Quiz questions follow the same rule, so a learner meets the English term even before reading the lesson.

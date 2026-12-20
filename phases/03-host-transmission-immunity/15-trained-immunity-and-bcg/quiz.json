@@ -15,9 +15,9 @@
      "Lymph node TB in adults"
     ],
     "vi": [
-     "Lao kê và lao màng não ở trẻ em",
+     "Miliary TB (lao kê) và TB meningitis (lao màng não) ở trẻ em",
      "Lao phổi người lớn",
-     "Lao đa kháng",
+     "MDR-TB (lao đa kháng)",
      "Lao hạch ở người lớn"
     ]
    },
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Trained immunity is stored as…",
-    "vi": "Miễn dịch huấn luyện được lưu giữ dưới dạng…"
+    "vi": "Trained immunity (miễn dịch huấn luyện) được lưu giữ dưới dạng…"
    },
    "options": {
     "en": [
@@ -41,8 +41,8 @@
      "Bacterial DNA"
     ],
     "vi": [
-     "Kháng thể",
-     "Tái lập trình biểu sinh và chuyển hóa ở tế bào bẩm sinh",
+     "Antibody (kháng thể)",
+     "Epigenetic reprogramming (tái lập trình biểu sinh) và chuyển hóa ở tế bào bẩm sinh",
      "Thụ thể tế bào T mới",
      "ADN vi khuẩn"
     ]
@@ -69,7 +69,7 @@
     "vi": [
      "Không có tác dụng",
      "Nhiều tế bào T ở phổi hơn và bảo vệ mạnh",
-     "Chỉ đáp ứng kháng thể",
+     "Chỉ đáp ứng antibody (kháng thể)",
      "Gây lao ở mọi con"
     ]
    },
@@ -94,7 +94,7 @@
     ],
     "vi": [
      "Có, luôn dương tính",
-     "Không, kháng nguyên IGRA không có trong BCG",
+     "Không, antigen (kháng nguyên) IGRA không có trong BCG",
      "Chỉ ở người lớn",
      "Chỉ sau khi tiêm nhắc"
     ]

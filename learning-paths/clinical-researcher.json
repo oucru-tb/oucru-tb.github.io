@@ -1,0 +1,186 @@
+{
+  "id": "clinical-researcher",
+  "icon": "trial",
+  "title": {
+    "en": "Clinical research and trial staff",
+    "vi": "Nghiên cứu viên lâm sàng và thử nghiệm"
+  },
+  "who": {
+    "en": "Research physicians, study coordinators and trial staff who design, run or interpret TB diagnostic and treatment studies.",
+    "vi": "Bác sĩ nghiên cứu, điều phối viên và nhân viên thử nghiệm thiết kế, thực hiện hoặc diễn giải các nghiên cứu chẩn đoán và điều trị lao."
+  },
+  "summary": {
+    "en": "Design and read TB diagnostic-accuracy studies and treatment trials, understand endpoints and non-inferiority, and follow new drugs, vaccines and biomarkers.",
+    "vi": "Thiết kế và đọc nghiên cứu độ chính xác chẩn đoán và thử nghiệm điều trị lao, hiểu tiêu chí đánh giá và thiết kế non-inferiority, và theo dõi thuốc, vắc-xin và biomarker (chỉ dấu sinh học) mới."
+  },
+  "outcomes": {
+    "en": [
+      "Appraise TB evidence and WHO guideline recommendations",
+      "Design and report a diagnostic-accuracy study",
+      "Explain trial designs, endpoints and non-inferiority margins in TB",
+      "Monitor safety, pharmacokinetics and adherence in a study",
+      "Follow the drug, vaccine and biomarker pipeline"
+    ],
+    "vi": [
+      "Đánh giá bằng chứng và khuyến cáo của WHO về lao",
+      "Thiết kế và báo cáo nghiên cứu độ chính xác chẩn đoán",
+      "Giải thích thiết kế thử nghiệm, tiêu chí đánh giá và ngưỡng non-inferiority trong lao",
+      "Theo dõi an toàn, pharmacokinetics (dược động học) và tuân thủ trong nghiên cứu",
+      "Theo dõi các thuốc, vắc-xin và biomarker đang phát triển"
+    ]
+  },
+  "stages": [
+    {
+      "title": {
+        "en": "Shared core",
+        "vi": "Phần lõi chung"
+      },
+      "lessons": [
+        "00-01",
+        "01-01",
+        "01-02",
+        "01-03",
+        "01-04",
+        "01-05",
+        "01-06",
+        "01-07",
+        "01-08",
+        "02-01",
+        "03-01",
+        "03-04"
+      ]
+    },
+    {
+      "title": {
+        "en": "Evidence skills",
+        "vi": "Kỹ năng đọc bằng chứng"
+      },
+      "lessons": [
+        "00-02",
+        "00-03",
+        "00-04"
+      ]
+    },
+    {
+      "title": {
+        "en": "Diagnostic research",
+        "vi": "Nghiên cứu chẩn đoán"
+      },
+      "lessons": [
+        "09-06",
+        "09-12",
+        "09-14",
+        "07-07",
+        "07-10"
+      ]
+    },
+    {
+      "title": {
+        "en": "Treatment and trials",
+        "vi": "Điều trị và thử nghiệm"
+      },
+      "lessons": [
+        "11-01",
+        "11-02",
+        "11-03",
+        "11-05",
+        "11-06",
+        "11-08",
+        "11-09",
+        "11-10",
+        "12-06",
+        "12-07"
+      ]
+    },
+    {
+      "title": {
+        "en": "The pipeline",
+        "vi": "Các sản phẩm đang phát triển"
+      },
+      "lessons": [
+        "08-08",
+        "08-09",
+        "08-10",
+        "12-08",
+        "07-06",
+        "07-08"
+      ]
+    },
+    {
+      "title": {
+        "en": "Ethics and data",
+        "vi": "Đạo đức và dữ liệu"
+      },
+      "lessons": [
+        "04-12",
+        "12-11"
+      ]
+    },
+    {
+      "title": {
+        "en": "Capstone",
+        "vi": "Dự án tổng hợp"
+      },
+      "lessons": [
+        "13-05",
+        "13-06"
+      ]
+    }
+  ],
+  "order": 4,
+  "phases": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "04",
+    "07",
+    "08",
+    "09",
+    "11",
+    "12",
+    "13"
+  ],
+  "lessons": [
+    "phases/00-how-to-learn-tb/01-how-this-course-works",
+    "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
+    "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
+    "phases/01-tb-in-one-week/03-the-end-tb-strategy",
+    "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
+    "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
+    "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
+    "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
+    "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
+    "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
+    "phases/03-host-transmission-immunity/01-aerosol-transmission",
+    "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
+    "phases/00-how-to-learn-tb/02-reading-who-guidelines-and-the-tb-knowledge-sharing-platform",
+    "phases/00-how-to-learn-tb/03-finding-tb-papers",
+    "phases/00-how-to-learn-tb/04-appraising-evidence-and-levels-of-evidence",
+    "phases/09-laboratory-diagnosis/06-xpert-mtb-rif-ultra",
+    "phases/09-laboratory-diagnosis/12-diagnostic-accuracy-sensitivity-specificity-predictive-value",
+    "phases/09-laboratory-diagnosis/14-the-who-diagnostic-algorithms",
+    "phases/07-advanced-genomics/07-computer-aided-detection-for-chest-x-rays",
+    "phases/07-advanced-genomics/10-judging-a-new-tool-or-paper",
+    "phases/11-treatment-and-care/01-principles-of-tb-treatment",
+    "phases/11-treatment-and-care/02-the-6-month-regimen-for-drug-susceptible-tb",
+    "phases/11-treatment-and-care/03-the-4-month-hpmz-regimen",
+    "phases/11-treatment-and-care/05-bpalm-and-bpal",
+    "phases/11-treatment-and-care/06-bdllfxc-and-the-9-month-regimens",
+    "phases/11-treatment-and-care/08-monitoring-treatment-response",
+    "phases/11-treatment-and-care/09-adverse-events-and-their-management",
+    "phases/11-treatment-and-care/10-pharmacokinetics-and-tdm",
+    "phases/12-public-health-research/06-designing-tb-trials",
+    "phases/12-public-health-research/07-endpoints-and-non-inferiority",
+    "phases/08-functional-genomics-drug-discovery/08-the-tb-drug-pipeline",
+    "phases/08-functional-genomics-drug-discovery/09-new-drug-classes",
+    "phases/08-functional-genomics-drug-discovery/10-host-directed-therapy",
+    "phases/12-public-health-research/08-vaccines-from-bcg-to-m72",
+    "phases/07-advanced-genomics/06-host-transcriptomic-signatures",
+    "phases/07-advanced-genomics/08-biomarkers-for-treatment-response",
+    "phases/04-genomics-concepts/12-data-sharing-ethics-and-accession-numbers",
+    "phases/12-public-health-research/11-stigma-ethics-and-rights",
+    "phases/13-capstones/05-diagnostic-accuracy-study",
+    "phases/13-capstones/06-guideline-critique"
+  ]
+}

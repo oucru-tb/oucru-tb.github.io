@@ -30,7 +30,7 @@ Ba ý giúp đọc các con số:
 
 1. **Tỷ suất mới mắc và số ca báo cáo.** Tỷ suất mới mắc là số người ước tính mắc bệnh. Số báo cáo là số người được chẩn đoán và báo cáo. Khoảng chênh (khoảng 2 triệu người mỗi năm) là những người "bị bỏ sót".
 2. **Tỷ suất và số tuyệt đối.** Tỷ suất trên 100.000 dân dùng để so sánh các nước có quy mô khác nhau. Số tuyệt đối cho thấy nơi có nhiều người bệnh nhất.
-3. **Ước tính có độ không chắc chắn.** WHO báo cáo khoảng giá trị, kết hợp điều tra tỷ lệ hiện mắc, dữ liệu báo cáo và mô hình.
+3. **Ước tính có độ không chắc chắn.** WHO báo cáo khoảng giá trị, kết hợp điều tra prevalence (tỷ lệ hiện mắc), dữ liệu báo cáo và mô hình.
 
 ```quiz
 [

@@ -15,7 +15,7 @@ Người nhiễm HIV giai đoạn muộn mắc lao nhiều hơn rất nhiều. T
 
 ## Khái niệm
 
-**Trục trung tâm.** Tế bào đuôi gai trình diện kháng nguyên vi khuẩn lao cho tế bào T chưa hoạt hóa ở hạch. IL-12 thúc đẩy tế bào **CD4 Th1** sản xuất **IFN-γ** và TNF. IFN-γ hoạt hóa đại thực bào để tiêu diệt hoặc kìm hãm vi khuẩn nội bào ([Cooper 2009](https://doi.org/10.1146/annurev.immunol.021908.132703)).
+**Trục trung tâm.** Dendritic cell (tế bào đuôi gai) trình diện antigen (kháng nguyên) vi khuẩn lao cho tế bào T chưa hoạt hóa ở hạch. IL-12 thúc đẩy tế bào **CD4 Th1** sản xuất **IFN-γ** và TNF. IFN-γ hoạt hóa macrophage (đại thực bào) để tiêu diệt hoặc kìm hãm vi khuẩn nội bào ([Cooper 2009](https://doi.org/10.1146/annurev.immunol.021908.132703)).
 
 Bằng chứng cho thấy trục này là cần thiết:
 
@@ -31,14 +31,14 @@ Bằng chứng cho thấy trục này là cần thiết:
 **Vì sao cần thiết nhưng chưa đủ.**
 
 - Tế bào T đến muộn (bài 03-05), khi vi khuẩn đã nhiều.
-- Trong u hạt, tế bào T có thể không tiếp cận được đại thực bào bị nhiễm, và các tín hiệu điều hòa có thể kìm hãm chúng (bài 03-13).
+- Trong granuloma (u hạt), tế bào T có thể không tiếp cận được macrophage bị nhiễm, và các tín hiệu điều hòa có thể kìm hãm chúng (bài 03-13).
 - Quá nhiều IFN-γ hay hoạt hóa tế bào T cũng có thể gây hại mô.
 - Vì vậy *lượng* IFN-γ trong máu không dự đoán tốt khả năng bảo vệ (bài 03-12).
 
-**Liên hệ với chẩn đoán.** TST và IGRA đo trí nhớ tế bào T với kháng nguyên vi khuẩn lao. IGRA dùng ESAT-6 và CFP-10, mã hóa trong vùng RD1 mà BCG không có (bài 03-07).
+**Liên hệ với chẩn đoán.** TST và IGRA đo trí nhớ tế bào T với antigen vi khuẩn lao. IGRA dùng ESAT-6 và CFP-10, mã hóa trong vùng RD1 mà BCG không có (bài 03-07).
 
 ```order
-{"prompt": "Sắp xếp các bước của đáp ứng Th1.", "items": ["Đại thực bào phế nang và tế bào đuôi gai bắt vi khuẩn", "Tế bào đuôi gai di chuyển đến hạch", "Tế bào T CD4 được hoạt hóa và IL-12 định hướng Th1", "Tế bào Th1 di chuyển đến phổi", "IFN-γ và TNF hoạt hóa đại thực bào bị nhiễm"], "explain": "Ở bệnh lao quá trình này mất hàng tuần, lâu hơn nhiều so với nhiều bệnh nhiễm cấp."}
+{"prompt": "Sắp xếp các bước của đáp ứng Th1.", "items": ["Alveolar macrophage (đại thực bào phế nang) và dendritic cell bắt vi khuẩn", "Dendritic cell di chuyển đến hạch", "Tế bào T CD4 được hoạt hóa và IL-12 định hướng Th1", "Tế bào Th1 di chuyển đến phổi", "IFN-γ và TNF hoạt hóa macrophage bị nhiễm"], "explain": "Ở bệnh lao quá trình này mất hàng tuần, lâu hơn nhiều so với nhiều bệnh nhiễm cấp."}
 ```
 
 ## Trong thực tế
@@ -69,7 +69,7 @@ Bằng chứng cho thấy trục này là cần thiết:
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa thực sự |
 | --- | --- | --- |
 | Tế bào Th1 | Tế bào T tốt | Phân nhóm tế bào T CD4 do IL-12 định hướng, sản xuất IFN-γ |
-| IFN-γ | Cytokine của bệnh lao | Cytokine hoạt hóa đại thực bào; thiết yếu nhưng không phải thước đo bảo vệ |
+| IFN-γ | Cytokine của bệnh lao | Cytokine hoạt hóa macrophage; thiết yếu nhưng không phải thước đo bảo vệ |
 | MSMD | Bệnh miễn dịch hiếm | Khiếm khuyết bẩm sinh miễn dịch IL-12/IFN-γ gây bệnh nặng do vi khuẩn lao độc lực yếu |
 
 ## Đọc thêm

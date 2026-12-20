@@ -1,0 +1,169 @@
+{
+  "id": "immunology-researcher",
+  "icon": "immunologist",
+  "title": {
+    "en": "Immunology and cell biology researcher",
+    "vi": "Nghiên cứu viên miễn dịch và sinh học tế bào"
+  },
+  "who": {
+    "en": "Laboratory scientists and PhD students studying host–pathogen interaction, immune responses, biomarkers or vaccines.",
+    "vi": "Nhà khoa học phòng thí nghiệm và nghiên cứu sinh nghiên cứu tương tác vật chủ và vi khuẩn, đáp ứng miễn dịch, biomarker (chỉ dấu sinh học) hoặc vắc-xin."
+  },
+  "summary": {
+    "en": "Follow M. tuberculosis into the macrophage and the granuloma: innate and T-cell immunity, cytokine balance, trained immunity, vaccines, models and tissue imaging.",
+    "vi": "Theo vi khuẩn lao vào macrophage (đại thực bào) và granuloma (u hạt): innate immunity (miễn dịch bẩm sinh) và tế bào T, cân bằng cytokine, trained immunity (miễn dịch huấn luyện), vắc-xin, mô hình và hình ảnh mô."
+  },
+  "outcomes": {
+    "en": [
+      "Describe how M. tuberculosis survives in macrophages",
+      "Explain the roles and limits of T cells, IFN-γ and cytokines",
+      "Explain why there is no simple correlate of protection",
+      "Choose an experimental model or tissue method for a question",
+      "Read vaccine and biomarker studies critically"
+    ],
+    "vi": [
+      "Mô tả cách vi khuẩn lao tồn tại trong macrophage",
+      "Giải thích vai trò và giới hạn của tế bào T, IFN-γ và cytokine",
+      "Giải thích vì sao chưa có correlate of protection (chỉ dấu bảo vệ) đơn giản",
+      "Chọn mô hình thực nghiệm hoặc phương pháp mô phù hợp cho câu hỏi nghiên cứu",
+      "Đọc phản biện nghiên cứu vắc-xin và biomarker"
+    ]
+  },
+  "stages": [
+    {
+      "title": {
+        "en": "Shared core",
+        "vi": "Phần lõi chung"
+      },
+      "lessons": [
+        "00-01",
+        "01-01",
+        "01-02",
+        "01-03",
+        "01-04",
+        "01-05",
+        "01-06",
+        "01-07",
+        "01-08",
+        "02-01",
+        "03-01",
+        "03-04"
+      ]
+    },
+    {
+      "title": {
+        "en": "An intracellular pathogen",
+        "vi": "Một tác nhân nội bào"
+      },
+      "lessons": [
+        "02-03",
+        "02-07",
+        "02-08",
+        "02-09"
+      ]
+    },
+    {
+      "title": {
+        "en": "The host response",
+        "vi": "Đáp ứng của vật chủ"
+      },
+      "lessons": [
+        "03-02",
+        "03-03",
+        "03-05",
+        "03-06",
+        "03-13",
+        "03-14",
+        "03-15",
+        "03-12"
+      ]
+    },
+    {
+      "title": {
+        "en": "Host factors and clinical immunology",
+        "vi": "Yếu tố vật chủ và miễn dịch lâm sàng"
+      },
+      "lessons": [
+        "03-07",
+        "03-08",
+        "03-09",
+        "03-10",
+        "03-11"
+      ]
+    },
+    {
+      "title": {
+        "en": "Methods and translation",
+        "vi": "Phương pháp và ứng dụng"
+      },
+      "lessons": [
+        "03-16",
+        "08-03",
+        "08-07",
+        "07-06",
+        "07-08",
+        "08-10",
+        "12-08"
+      ]
+    },
+    {
+      "title": {
+        "en": "Capstone",
+        "vi": "Dự án tổng hợp"
+      },
+      "lessons": [
+        "13-06"
+      ]
+    }
+  ],
+  "order": 3,
+  "phases": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "07",
+    "08",
+    "12",
+    "13"
+  ],
+  "lessons": [
+    "phases/00-how-to-learn-tb/01-how-this-course-works",
+    "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
+    "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
+    "phases/01-tb-in-one-week/03-the-end-tb-strategy",
+    "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
+    "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
+    "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
+    "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
+    "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
+    "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
+    "phases/03-host-transmission-immunity/01-aerosol-transmission",
+    "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
+    "phases/02-biology-of-mtb/03-the-mycobacterial-cell-envelope",
+    "phases/02-biology-of-mtb/07-slow-growth-and-metabolism",
+    "phases/02-biology-of-mtb/08-dormancy-and-persisters",
+    "phases/02-biology-of-mtb/09-virulence-factors-esx-1-and-pdim",
+    "phases/03-host-transmission-immunity/02-infection-of-the-macrophage",
+    "phases/03-host-transmission-immunity/03-the-granuloma",
+    "phases/03-host-transmission-immunity/05-innate-immunity",
+    "phases/03-host-transmission-immunity/06-adaptive-immunity-and-t-cells",
+    "phases/03-host-transmission-immunity/13-cytokines-and-the-balance-of-inflammation",
+    "phases/03-host-transmission-immunity/14-b-cells-and-antibodies",
+    "phases/03-host-transmission-immunity/15-trained-immunity-and-bcg",
+    "phases/03-host-transmission-immunity/12-why-there-is-no-good-correlate-of-protection",
+    "phases/03-host-transmission-immunity/07-the-biology-behind-tst-and-igra",
+    "phases/03-host-transmission-immunity/08-hiv-and-tb",
+    "phases/03-host-transmission-immunity/09-diabetes-undernutrition-and-other-risk-factors",
+    "phases/03-host-transmission-immunity/10-host-genetics",
+    "phases/03-host-transmission-immunity/11-immune-reconstitution-and-iris",
+    "phases/03-host-transmission-immunity/16-studying-immunity-in-tissue-models-and-imaging",
+    "phases/08-functional-genomics-drug-discovery/03-gene-expression-inside-the-host",
+    "phases/08-functional-genomics-drug-discovery/07-preclinical-models",
+    "phases/07-advanced-genomics/06-host-transcriptomic-signatures",
+    "phases/07-advanced-genomics/08-biomarkers-for-treatment-response",
+    "phases/08-functional-genomics-drug-discovery/10-host-directed-therapy",
+    "phases/12-public-health-research/08-vaccines-from-bcg-to-m72",
+    "phases/13-capstones/06-guideline-critique"
+  ]
+}

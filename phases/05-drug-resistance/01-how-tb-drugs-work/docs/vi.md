@@ -21,8 +21,8 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 | Rifampicin (R) | RNA polymerase (RpoB) | Diệt vi khuẩn đang phân chia và bán ngủ; thuốc tiệt khuẩn chủ chốt |
 | Pyrazinamide (Z) | Được PncA hoạt hóa thành acid pyrazinoic; tác dụng tốt nhất ở pH acid | Tiệt khuẩn ở vùng acid, viêm, chủ yếu trong 2 tháng đầu |
 | Ethambutol (E) | Tổng hợp arabinogalactan (EmbB) | Chủ yếu bảo vệ các thuốc đi kèm khỏi kháng thuốc |
-| Fluoroquinolone (Lfx, Mfx) | DNA gyrase (GyrA, GyrB) | Diệt khuẩn; chủ chốt trong lao kháng thuốc |
-| Bedaquiline (B) | ATP synthase (AtpE) | Diệt khuẩn và tiệt khuẩn; xương sống của phác đồ lao kháng thuốc |
+| Fluoroquinolone (Lfx, Mfx) | DNA gyrase (GyrA, GyrB) | Diệt khuẩn; chủ chốt trong drug-resistant TB (lao kháng thuốc) |
+| Bedaquiline (B) | ATP synthase (AtpE) | Diệt khuẩn và tiệt khuẩn; xương sống của phác đồ drug-resistant TB |
 | Linezolid (L) | Ribosome (23S rRNA, RplC) | Ức chế tổng hợp protein; mạnh nhưng độc |
 | Pretomanid, delamanid | Nitroimidazole, được Ddn hoạt hóa | Ức chế tổng hợp vách và gây độc hô hấp tế bào |
 | Clofazimine (C) | Chưa rõ; chu trình oxy hóa khử, màng | Tác dụng chậm, tiệt khuẩn; gây sạm da |
@@ -35,7 +35,7 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 
 ## Trong thực tế
 
-- **Tiền thuốc** (isoniazid, pyrazinamide, pretomanid, delamanid, ethionamide) cần vi khuẩn hoạt hóa; đột biến ở enzyme hoạt hóa (katG, pncA, ddn, ethA) gây kháng thuốc.
+- **Tiền thuốc** (isoniazid, pyrazinamide, pretomanid, delamanid, ethionamide) cần vi khuẩn hoạt hóa; mutation (đột biến) ở enzyme hoạt hóa (katG, pncA, ddn, ethA) gây kháng thuốc.
 - **Giai đoạn tấn công** (2 tháng đầu) dùng nhiều thuốc để diệt nhanh và ngăn kháng thuốc; **giai đoạn duy trì** để tiệt khuẩn.
 - **Dung nạp** thuốc (tế bào tồn lưu) không phải kháng thuốc: các vi khuẩn này vẫn bị chính thuốc đó tiêu diệt theo thời gian.
 
@@ -51,7 +51,7 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 ```reveal
 [
  {"q": "Vì sao ethambutol được gọi là thuốc 'đi kèm'?", "a": "Vai trò chính của nó trong điều trị hàng một là bảo vệ rifampicin và isoniazid khỏi kháng thuốc, nhất là khi kháng isoniazid chưa được phát hiện."},
- {"q": "Tiền thuốc là gì, và vì sao quan trọng với kháng thuốc?", "a": "Là thuốc được enzyme vi khuẩn hoạt hóa. Đột biến mất chức năng ở enzyme đó gây kháng thuốc, thường ở bất kỳ vị trí nào trong gen (ví dụ pncA)."}
+ {"q": "Tiền thuốc là gì, và vì sao quan trọng với kháng thuốc?", "a": "Là thuốc được enzyme vi khuẩn hoạt hóa. Mutation mất chức năng ở enzyme đó gây kháng thuốc, thường ở bất kỳ vị trí nào trong gen (ví dụ pncA)."}
 ]
 ```
 
@@ -61,7 +61,7 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 | --- | --- | --- |
 | Tác dụng tiệt khuẩn | Diệt vi khuẩn nhanh | Diệt các vi khuẩn chậm, tồn lưu gây tái phát |
 | Tiền thuốc | Thuốc yếu hơn | Thuốc phải được enzyme vi khuẩn hoạt hóa |
-| Tế bào tồn lưu | Chủng đột biến kháng thuốc | Vi khuẩn chậm phát triển, dung nạp thuốc, không có đột biến kháng |
+| Tế bào tồn lưu | Chủng mutation kháng thuốc | Vi khuẩn chậm phát triển, dung nạp thuốc, không có mutation kháng |
 
 ## Đọc thêm
 

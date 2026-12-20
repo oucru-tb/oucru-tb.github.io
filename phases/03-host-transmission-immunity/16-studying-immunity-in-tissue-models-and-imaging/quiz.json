@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Which model lets you watch granuloma formation live?",
-    "vi": "Mô hình nào cho phép quan sát u hạt hình thành trực tiếp?"
+    "vi": "Mô hình nào cho phép quan sát granuloma (u hạt) hình thành trực tiếp?"
    },
    "options": {
     "en": [
@@ -15,10 +15,10 @@
      "Guinea pig serum"
     ],
     "vi": [
-     "Ấu trùng cá ngựa vằn nhiễm M. marinum",
+     "Ấu trùng zebrafish (cá ngựa vằn) nhiễm M. marinum",
      "Lách chuột",
      "Máu người",
-     "Huyết thanh chuột lang"
+     "Huyết thanh guinea pig (chuột lang)"
     ]
    },
    "answer": 0,
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "What does multiplexed imaging add over standard histology?",
-    "vi": "Hình ảnh đa kênh bổ sung gì so với mô bệnh học thông thường?"
+    "vi": "Multiplexed imaging (hình ảnh đa kênh) bổ sung gì so với histology (mô bệnh học) thông thường?"
    },
    "options": {
     "en": [
@@ -69,7 +69,7 @@
     "vi": [
      "Không phải bệnh thật",
      "Thiên lệch chọn mẫu và chỉ một thời điểm",
-     "Không có u hạt",
+     "Không có granuloma (u hạt)",
      "Không nhuộm được"
     ]
    },
@@ -93,8 +93,8 @@
      "Are immune to TB"
     ],
     "vi": [
-     "Tạo u hạt hoại tử giống người",
-     "Không tạo u hạt hoại tử giống người",
+     "Tạo granuloma hoại tử giống người",
+     "Không tạo granuloma hoại tử giống người",
      "Không nhiễm được",
      "Miễn dịch với lao"
     ]
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "This is why other models are used for granuloma studies.",
-    "vi": "Vì vậy cần các mô hình khác để nghiên cứu u hạt."
+    "vi": "Vì vậy cần các mô hình khác để nghiên cứu granuloma (u hạt)."
    }
   }
  ]

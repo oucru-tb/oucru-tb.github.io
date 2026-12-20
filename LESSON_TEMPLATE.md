@@ -83,3 +83,14 @@ In a `case`, a choice with `next` moves on. A choice with only `feedback` shows 
 - Patient cases are synthetic or from openly licensed published cases. Never real records.
 - Images need a licence that allows reuse (CC BY or similar) and a credit line.
 - Run `python scripts/build_site.py` after editing to refresh the website.
+
+## Terminology rule for Vietnamese text
+
+In the Vietnamese version, key scientific terms always stay in **English**, followed by the Vietnamese term in brackets when one exists.
+
+- First mention in a lesson: `granuloma (u hạt)`, `alveolar macrophage (đại thực bào phế nang)`, `sensitivity (độ nhạy)`.
+- Later mentions: the English term only, e.g. `granuloma`.
+- If there is no accepted Vietnamese term, write the English term alone, e.g. `phagosome`, `cytokine`.
+- Abbreviations stay as they are: IGRA, MDR-TB, WGS.
+- Everyday words stay in Vietnamese (bệnh lao, phổi, người bệnh).
+- Quiz questions follow the same rule, so a learner meets the English term even before reading the lesson.

@@ -12,7 +12,7 @@
 
 ## Vấn đề
 
-Cho đến gần đây, điều trị lao đa kháng nghĩa là 18 đến 24 tháng với tới bảy thuốc, thường có thuốc tiêm hằng ngày gây điếc, và tỷ lệ thành công khoảng 50%. BPaLM thay thế bằng phác đồ uống 6 tháng. Để dùng an toàn, cần biết phác đồ dành cho ai, cần theo dõi gì và làm gì khi kết quả xét nghiệm hay tác dụng phụ làm thay đổi kế hoạch.
+Cho đến gần đây, điều trị MDR-TB (lao đa kháng) nghĩa là 18 đến 24 tháng với tới bảy thuốc, thường có thuốc tiêm hằng ngày gây điếc, và tỷ lệ thành công khoảng 50%. BPaLM thay thế bằng phác đồ uống 6 tháng. Để dùng an toàn, cần biết phác đồ dành cho ai, cần theo dõi gì và làm gì khi kết quả xét nghiệm hay tác dụng phụ làm thay đổi kế hoạch.
 
 ## Khái niệm
 
@@ -23,7 +23,7 @@ Cho đến gần đây, điều trị lao đa kháng nghĩa là 18 đến 24 th�
 | **L**inezolid | Oxazolidinone, ức chế tổng hợp protein | Thiếu máu, giảm tiểu cầu, bệnh thần kinh ngoại biên và thị giác |
 | **M**oxifloxacin | Fluoroquinolone | Kéo dài QT |
 
-- **BPaLM** là phác đồ 6 tháng WHO khuyến cáo từ 2022 cho người bệnh lao đa kháng/kháng rifampicin. Tiêu chuẩn trong hướng dẫn WHO bao gồm tuổi (ban đầu từ 14 tuổi) và chưa từng dùng đáng kể bedaquiline, pretomanid, linezolid hoặc delamanid. Kiểm tra Mô-đun 4 của WHO và quy định quốc gia hiện hành về thai kỳ và các tiêu chuẩn khác.
+- **BPaLM** là phác đồ 6 tháng WHO khuyến cáo từ 2022 cho người bệnh MDR-TB/kháng rifampicin. Tiêu chuẩn trong hướng dẫn WHO bao gồm tuổi (ban đầu từ 14 tuổi) và chưa từng dùng đáng kể bedaquiline, pretomanid, linezolid hoặc delamanid. Kiểm tra Mô-đun 4 của WHO và quy định quốc gia hiện hành về thai kỳ và các tiêu chuẩn khác.
 - **BPaL** (không có moxifloxacin) được dùng khi phát hiện **kháng fluoroquinolone**.
 - Bằng chứng: trong TB-PRACTECAL, kết cục bất lợi là 11% với BPaLM so với 48% với điều trị chuẩn (Nyang'wa và cộng sự, *NEJM* 2022). Nix-TB và ZeNix cho thấy hiệu quả của BPaL và việc giảm phơi nhiễm linezolid làm giảm độc tính.
 - Năm 2025, WHO bổ sung **BDLLfxC**, một lựa chọn 6 tháng khác (bài sau).
@@ -33,8 +33,8 @@ Cho đến gần đây, điều trị lao đa kháng nghĩa là 18 đến 24 th�
 ```case
 {"title": "Chị H, 28 tuổi, lao kháng rifampicin", "start": "s1", "steps": {
  "s1": {"text": "Chị H, 28 tuổi, ho và sụt cân 6 tuần. Xpert Ultra đờm: phát hiện MTB mức trung bình, phát hiện kháng rifampicin. HIV âm tính, không mang thai. Chưa từng điều trị lao. Làm gì trước tiên?", "choices": [
-  {"label": "Chờ 6 đến 8 tuần để có kết quả nuôi cấy và kháng sinh đồ kiểu hình", "feedback": "Điều trị nên bắt đầu dựa trên kết quả nhanh. Chờ đợi khiến bệnh tiến triển và lây lan.", "correct": false},
-  {"label": "Bắt đầu ngay phác đồ lao đa kháng và gửi xét nghiệm nhanh kháng fluoroquinolone, nuôi cấy và kháng sinh đồ", "next": "s2"}]},
+  {"label": "Chờ 6 đến 8 tuần để có kết quả nuôi cấy và drug susceptibility testing (kháng sinh đồ) kiểu hình", "feedback": "Điều trị nên bắt đầu dựa trên kết quả nhanh. Chờ đợi khiến bệnh tiến triển và lây lan.", "correct": false},
+  {"label": "Bắt đầu ngay phác đồ MDR-TB và gửi xét nghiệm nhanh kháng fluoroquinolone, nuôi cấy và drug susceptibility testing", "next": "s2"}]},
  "s2": {"text": "Đánh giá ban đầu trước BPaLM: nhóm kiểm tra nào quan trọng nhất?", "choices": [
   {"label": "Điện tâm đồ (QTcF), công thức máu, chức năng gan, thị lực và sắc giác, sàng lọc bệnh thần kinh, thử thai", "next": "s3"},
   {"label": "Chỉ chụp X-quang ngực", "feedback": "Mỗi thuốc có độc tính riêng. Điện tâm đồ và công thức máu ban đầu là bắt buộc.", "correct": false}]},
@@ -53,11 +53,11 @@ Cho đến gần đây, điều trị lao đa kháng nghĩa là 18 đến 24 th�
 
 ## Điều cần mang theo
 
-- BPaLM: bedaquiline, pretomanid, linezolid, moxifloxacin trong 6 tháng cho lao đa kháng/kháng rifampicin.
+- BPaLM: bedaquiline, pretomanid, linezolid, moxifloxacin trong 6 tháng cho MDR-TB/kháng rifampicin.
 - Bỏ moxifloxacin (BPaL) nếu phát hiện kháng fluoroquinolone.
 - Linezolid gây phần lớn độc tính: thiếu máu, bệnh thần kinh, viêm thần kinh thị giác.
 - Bedaquiline và moxifloxacin kéo dài QT: theo dõi điện tâm đồ.
-- Bắt đầu theo kết quả phân tử nhanh; điều chỉnh khi có thêm kháng sinh đồ.
+- Bắt đầu theo kết quả phân tử nhanh; điều chỉnh khi có thêm drug susceptibility testing.
 
 ## Tự kiểm tra
 

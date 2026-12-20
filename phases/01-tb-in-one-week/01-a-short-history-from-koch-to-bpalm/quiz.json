@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Để giảm chi phí",
-     "Để ngăn chọn lọc chủng đột biến kháng",
+     "Để ngăn chọn lọc chủng mutation kháng",
      "Vì mỗi thuốc đều yếu",
      "Để rút ngắn thời gian nằm viện"
     ]
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "A mutant resistant to one drug is killed by the others.",
-    "vi": "Chủng đột biến kháng một thuốc sẽ bị các thuốc khác tiêu diệt."
+    "vi": "Chủng mutation (đột biến) kháng một thuốc sẽ bị các thuốc khác tiêu diệt."
    }
   },
   {

@@ -378,3 +378,15 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .sort-list { gap: 10px; }
 .sort-list li { padding: 10px 14px; font-size: .95rem; }
 .loop p { font-size: 14px; line-height: 1.65; }
+/* role tracks */
+.track-card .who { font-size: .9rem; }
+.track-card .meta { font-size: 13px; margin-top: auto; }
+.track-intro { display: grid; grid-template-columns: 1fr 1.4fr; gap: 18px; margin: 8px 0 28px; }
+.track-intro h4 { margin: 0 0 8px; font-size: 1rem; }
+.track-intro p, .track-intro li { font-size: .93rem; line-height: 1.7; }
+.track-intro ul { margin: 0; padding-left: 20px; }
+.stage-h { margin-top: 34px; display: flex; align-items: baseline; gap: 10px; }
+.stage-n { font: 600 12px var(--font-body); color: var(--accent); background: var(--accent-tint); padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.lesson-list .n { min-width: 44px; }
+@media (max-width: 800px) { .track-intro { grid-template-columns: 1fr; } }
+.lesson-list a { grid-template-columns: 58px 1fr auto; }

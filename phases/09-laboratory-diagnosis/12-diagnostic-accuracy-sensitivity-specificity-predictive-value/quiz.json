@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Sensitivity is…",
-    "vi": "Độ nhạy là…"
+    "vi": "Sensitivity (độ nhạy) là…"
    },
    "options": {
     "en": [
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "When prevalence falls, PPV…",
-    "vi": "Khi tỷ lệ hiện mắc giảm, PPV…"
+    "vi": "Khi prevalence (tỷ lệ hiện mắc) giảm, PPV…"
    },
    "options": {
     "en": [
@@ -44,7 +44,7 @@
      "Tăng",
      "Giảm",
      "Không đổi",
-     "Bằng độ nhạy"
+     "Bằng sensitivity (độ nhạy)"
     ]
    },
    "answer": 1,
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "Sensitivity is lower in paucibacillary disease.",
-    "vi": "Độ nhạy thấp hơn ở bệnh ít vi khuẩn."
+    "vi": "Sensitivity (độ nhạy) thấp hơn ở bệnh ít vi khuẩn."
    }
   }
  ]

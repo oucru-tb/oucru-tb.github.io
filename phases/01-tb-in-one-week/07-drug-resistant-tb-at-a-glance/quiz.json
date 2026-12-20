@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "MDR-TB means resistance to at least…",
-    "vi": "Lao đa kháng nghĩa là kháng ít nhất…"
+    "vi": "MDR-TB (lao đa kháng) nghĩa là kháng ít nhất…"
    },
    "options": {
     "en": [
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Pre-XDR-TB is MDR/RR-TB plus resistance to…",
-    "vi": "Lao tiền siêu kháng là lao đa kháng/kháng rifampicin kèm kháng…"
+    "vi": "Pre-XDR-TB (lao tiền siêu kháng) là MDR-TB (lao đa kháng)/kháng rifampicin kèm kháng…"
    },
    "options": {
     "en": [
@@ -57,7 +57,7 @@
    "stage": "post",
    "q": {
     "en": "What is the main source of MDR-TB worldwide today?",
-    "vi": "Nguồn chính của lao đa kháng trên thế giới hiện nay là gì?"
+    "vi": "Nguồn chính của MDR-TB (lao đa kháng) trên thế giới hiện nay là gì?"
    },
    "options": {
     "en": [
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "Most MDR-TB is transmitted rather than acquired.",
-    "vi": "Phần lớn lao đa kháng là do lây truyền, không phải mắc phải."
+    "vi": "Phần lớn MDR-TB là do lây truyền, không phải mắc phải."
    }
   }
  ]

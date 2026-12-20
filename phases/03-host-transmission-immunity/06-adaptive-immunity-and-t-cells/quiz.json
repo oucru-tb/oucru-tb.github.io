@@ -24,7 +24,7 @@
    "answer": 0,
    "explain": {
     "en": "IL-12 from dendritic cells drives Th1.",
-    "vi": "IL-12 từ tế bào đuôi gai định hướng Th1."
+    "vi": "IL-12 từ dendritic cell (tế bào đuôi gai) định hướng Th1."
    }
   },
   {
@@ -43,7 +43,7 @@
     "vi": [
      "Kiểm soát bình thường",
      "Bệnh nhanh, tử vong",
-     "Không có u hạt nhưng sống",
+     "Không có granuloma (u hạt) nhưng sống",
      "Loại trừ nhanh hơn"
     ]
    },
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "Why is blood IFN-γ level not a correlate of protection?",
-    "vi": "Vì sao nồng độ IFN-γ trong máu không phải chỉ dấu bảo vệ?"
+    "vi": "Vì sao nồng độ IFN-γ trong máu không phải correlate of protection (chỉ dấu bảo vệ)?"
    },
    "options": {
     "en": [

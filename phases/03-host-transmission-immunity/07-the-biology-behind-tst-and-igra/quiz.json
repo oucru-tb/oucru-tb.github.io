@@ -16,8 +16,8 @@
     ],
     "vi": [
      "ADN vi khuẩn",
-     "Trí nhớ tế bào T với kháng nguyên vi khuẩn lao",
-     "Kháng thể",
+     "Trí nhớ tế bào T với antigen (kháng nguyên) vi khuẩn lao",
+     "Antibody (kháng thể)",
      "Nồng độ thuốc"
     ]
    },
@@ -42,22 +42,22 @@
     ],
     "vi": [
      "BCG đã bị bất hoạt",
-     "Kháng nguyên IGRA mã hóa ở RD1, đã mất ở BCG",
+     "Antigen (kháng nguyên) IGRA mã hóa ở RD1, đã mất ở BCG",
      "BCG hết tác dụng sau một năm",
-     "IGRA đo kháng thể"
+     "IGRA đo antibody (kháng thể)"
     ]
    },
    "answer": 1,
    "explain": {
     "en": "RD1 deletion is the basis of specificity.",
-    "vi": "Việc mất RD1 là cơ sở của độ đặc hiệu."
+    "vi": "Việc mất RD1 là cơ sở của specificity (độ đặc hiệu)."
    }
   },
   {
    "stage": "post",
    "q": {
     "en": "Which situation can cause a false-negative IGRA?",
-    "vi": "Tình huống nào có thể gây IGRA âm tính giả?"
+    "vi": "Tình huống nào có thể gây IGRA false negative (âm tính giả)?"
    },
    "options": {
     "en": [

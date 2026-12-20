@@ -1,0 +1,176 @@
+{
+  "id": "programme-officer",
+  "icon": "programme",
+  "title": {
+    "en": "TB programme and public health officer",
+    "vi": "Cán bộ chương trình chống lao và y tế công cộng"
+  },
+  "who": {
+    "en": "Staff of national and provincial TB programmes, epidemiologists and public health officers who plan screening, prevention and surveillance.",
+    "vi": "Cán bộ chương trình chống lao quốc gia và tỉnh, nhà dịch tễ học và cán bộ y tế công cộng lập kế hoạch sàng lọc, dự phòng và giám sát."
+  },
+  "summary": {
+    "en": "Plan case finding, contact investigation and prevention, read WHO and programme data, and use genomic surveillance and modelling to guide decisions.",
+    "vi": "Lập kế hoạch phát hiện ca bệnh, contact investigation (điều tra tiếp xúc) và dự phòng, đọc dữ liệu của WHO và chương trình, và dùng giám sát hệ gen và mô hình để hỗ trợ quyết định."
+  },
+  "outcomes": {
+    "en": [
+      "Describe how a national TB programme and its cascade of care work",
+      "Plan contact investigation, active case finding and preventive treatment",
+      "Read WHO TB data and country profiles",
+      "Use genomic surveillance results without over-interpreting them",
+      "Account for stigma, rights and patient costs"
+    ],
+    "vi": [
+      "Mô tả cách chương trình chống lao quốc gia và chuỗi chăm sóc vận hành",
+      "Lập kế hoạch contact investigation, active case finding (phát hiện ca bệnh chủ động) và preventive treatment (điều trị dự phòng)",
+      "Đọc dữ liệu lao và hồ sơ quốc gia của WHO",
+      "Sử dụng kết quả giám sát hệ gen mà không diễn giải quá mức",
+      "Tính đến kỳ thị, quyền và chi phí của người bệnh"
+    ]
+  },
+  "stages": [
+    {
+      "title": {
+        "en": "Shared core",
+        "vi": "Phần lõi chung"
+      },
+      "lessons": [
+        "00-01",
+        "01-01",
+        "01-02",
+        "01-03",
+        "01-04",
+        "01-05",
+        "01-06",
+        "01-07",
+        "01-08",
+        "02-01",
+        "03-01",
+        "03-04"
+      ]
+    },
+    {
+      "title": {
+        "en": "How the programme works",
+        "vi": "Chương trình vận hành thế nào"
+      },
+      "lessons": [
+        "12-01",
+        "12-02",
+        "12-10",
+        "01-08"
+      ]
+    },
+    {
+      "title": {
+        "en": "Finding and preventing TB",
+        "vi": "Phát hiện và dự phòng lao"
+      },
+      "lessons": [
+        "12-03",
+        "12-04",
+        "12-05",
+        "10-11",
+        "09-14",
+        "11-13"
+      ]
+    },
+    {
+      "title": {
+        "en": "Treatment at programme level",
+        "vi": "Điều trị ở cấp chương trình"
+      },
+      "lessons": [
+        "11-02",
+        "11-05",
+        "11-06",
+        "11-16"
+      ]
+    },
+    {
+      "title": {
+        "en": "Surveillance and modelling",
+        "vi": "Giám sát và mô hình"
+      },
+      "lessons": [
+        "06-05",
+        "06-06",
+        "06-07",
+        "06-08",
+        "06-10",
+        "12-09"
+      ]
+    },
+    {
+      "title": {
+        "en": "People and costs",
+        "vi": "Con người và chi phí"
+      },
+      "lessons": [
+        "12-11",
+        "12-12"
+      ]
+    },
+    {
+      "title": {
+        "en": "Capstone",
+        "vi": "Dự án tổng hợp"
+      },
+      "lessons": [
+        "13-01",
+        "13-06"
+      ]
+    }
+  ],
+  "order": 5,
+  "phases": [
+    "00",
+    "01",
+    "02",
+    "03",
+    "06",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13"
+  ],
+  "lessons": [
+    "phases/00-how-to-learn-tb/01-how-this-course-works",
+    "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
+    "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
+    "phases/01-tb-in-one-week/03-the-end-tb-strategy",
+    "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
+    "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
+    "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
+    "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
+    "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
+    "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
+    "phases/03-host-transmission-immunity/01-aerosol-transmission",
+    "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
+    "phases/12-public-health-research/01-how-a-national-tb-programme-works",
+    "phases/12-public-health-research/02-the-cascade-of-care",
+    "phases/12-public-health-research/10-reading-who-tb-data",
+    "phases/12-public-health-research/03-contact-investigation",
+    "phases/12-public-health-research/04-active-case-finding",
+    "phases/12-public-health-research/05-infection-prevention-and-control",
+    "phases/10-clinical-presentation-diagnosis/11-screening-and-triage",
+    "phases/09-laboratory-diagnosis/14-the-who-diagnostic-algorithms",
+    "phases/11-treatment-and-care/13-tb-preventive-treatment",
+    "phases/11-treatment-and-care/02-the-6-month-regimen-for-drug-susceptible-tb",
+    "phases/11-treatment-and-care/05-bpalm-and-bpal",
+    "phases/11-treatment-and-care/06-bdllfxc-and-the-9-month-regimens",
+    "phases/11-treatment-and-care/16-person-centred-care-and-adherence",
+    "phases/06-molecular-epidemiology/05-transmission-clusters",
+    "phases/06-molecular-epidemiology/06-what-genomics-can-and-cannot-prove",
+    "phases/06-molecular-epidemiology/07-combining-genomic-and-contact-data",
+    "phases/06-molecular-epidemiology/08-spread-of-drug-resistant-strains",
+    "phases/06-molecular-epidemiology/10-genomic-surveillance-in-national-programmes",
+    "phases/12-public-health-research/09-modelling-concepts",
+    "phases/12-public-health-research/11-stigma-ethics-and-rights",
+    "phases/12-public-health-research/12-costs-and-catastrophic-expenditure",
+    "phases/13-capstones/01-outbreak-investigation",
+    "phases/13-capstones/06-guideline-critique"
+  ]
+}

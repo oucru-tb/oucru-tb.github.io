@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-TRACK_KEYS = ["immunologist", "microbiologist", "bioinformatician", "clinician"]
+TRACK_KEYS = None  # all files in learning-paths/
 
 
 def read(p):
@@ -115,7 +115,7 @@ def main():
     paths = {}
     for f in sorted((ROOT / "learning-paths").glob("*.json")):
         d = json.loads(read(f))
-        if d.get("id") in TRACK_KEYS:
+        if TRACK_KEYS is None or d.get("id") in TRACK_KEYS:
             paths[d["id"]] = d
     pages = {}
     for key, base in {

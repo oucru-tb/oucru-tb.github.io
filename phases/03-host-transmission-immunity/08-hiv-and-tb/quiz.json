@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "Poor granuloma formation changes the picture.",
-    "vi": "U hạt hình thành kém làm thay đổi bệnh cảnh."
+    "vi": "Granuloma (u hạt) hình thành kém làm thay đổi bệnh cảnh."
    }
   },
   {
@@ -69,14 +69,14 @@
     "vi": [
      "Lao phổi",
      "Lao hạch",
-     "Lao màng não",
+     "TB meningitis",
      "Lao màng phổi"
     ]
    },
    "answer": 2,
    "explain": {
     "en": "Early ART increased harm in TB meningitis trials.",
-    "vi": "ARV sớm gây hại nhiều hơn trong các thử nghiệm lao màng não."
+    "vi": "ARV sớm gây hại nhiều hơn trong các thử nghiệm TB meningitis (lao màng não)."
    }
   }
  ]

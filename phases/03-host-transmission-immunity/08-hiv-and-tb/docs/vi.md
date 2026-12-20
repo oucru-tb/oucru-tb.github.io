@@ -15,7 +15,7 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 
 ## Khái niệm
 
-- **Mất tế bào T CD4** làm suy yếu khả năng kiểm soát của u hạt. Nguy cơ lao tăng ngay trong năm đầu nhiễm HIV, trước khi CD4 giảm nhiều, và tiếp tục tăng khi CD4 giảm.
+- **Mất tế bào T CD4** làm suy yếu khả năng kiểm soát của granuloma (u hạt). Nguy cơ lao tăng ngay trong năm đầu nhiễm HIV, trước khi CD4 giảm nhiều, và tiếp tục tăng khi CD4 giảm.
 - Người nhiễm HIV có nguy cơ tiến triển từ nhiễm lao thành bệnh lao cao hơn nhiều so với người không nhiễm; ARV làm giảm nhưng không xóa bỏ nguy cơ này.
 - **Biểu hiện thay đổi theo CD4:**
 
@@ -25,13 +25,13 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 | Thấp (ví dụ dưới 200 tế bào/µL) | X-quang không điển hình (thùy dưới, hạch, tràn dịch, thậm chí bình thường), lao ngoài phổi và lao lan tỏa, đờm thường âm tính |
 
 ```match
-{"prompt": "Ghép công cụ với vai trò của nó ở người nhiễm HIV.", "pairs": [["LF-LAM nước tiểu", "Xét nghiệm nhanh hiệu quả nhất ở HIV giai đoạn muộn và người bệnh nặng"], ["Xpert MTB/RIF Ultra", "Xét nghiệm phân tử đầu tay; trace được coi là dương tính"], ["Protein phản ứng C", "Xét nghiệm sàng lọc lao ở người nhiễm HIV"], ["Điều trị dự phòng lao", "Giảm nguy cơ lao ở người nhiễm HIV đang dùng ARV"], ["ARV sớm", "Phục hồi miễn dịch, giảm mắc lao và tử vong"]]}
+{"prompt": "Ghép công cụ với vai trò của nó ở người nhiễm HIV.", "pairs": [["LF-LAM nước tiểu", "Xét nghiệm nhanh hiệu quả nhất ở HIV giai đoạn muộn và người bệnh nặng"], ["Xpert MTB/RIF Ultra", "Xét nghiệm phân tử đầu tay; trace được coi là dương tính"], ["Protein phản ứng C", "Xét nghiệm sàng lọc lao ở người nhiễm HIV"], ["Preventive treatment (điều trị dự phòng) lao", "Giảm nguy cơ lao ở người nhiễm HIV đang dùng ARV"], ["ARV sớm", "Phục hồi miễn dịch, giảm mắc lao và tử vong"]]}
 ```
 
 ## Trong thực tế
 
 - Mọi người bệnh lao nên được đề nghị xét nghiệm HIV, và mọi người nhiễm HIV nên được sàng lọc lao ở mỗi lần khám.
-- ARV được bắt đầu trong vòng 2 tuần sau khi điều trị lao ở phần lớn người nhiễm HIV, nhưng trì hoãn trong **lao màng não** vì các thử nghiệm cho thấy ARV sớm gây hại nhiều hơn (03-11, 11-12).
+- ARV được bắt đầu trong vòng 2 tuần sau khi điều trị lao ở phần lớn người nhiễm HIV, nhưng trì hoãn trong **TB meningitis (lao màng não)** vì các thử nghiệm cho thấy ARV sớm gây hại nhiều hơn (03-11, 11-12).
 - **Rifampicin** làm giảm nồng độ nhiều thuốc ARV (ví dụ dolutegravir cần tăng liều, một số thuốc ức chế protease không dùng được). Tương tác thuốc được trình bày ở bài 11-11.
 - **IRIS** (hội chứng viêm phục hồi miễn dịch) có thể làm triệu chứng lao nặng hơn sau khi bắt đầu ARV (03-11).
 
@@ -40,14 +40,14 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 - HIV làm tăng mạnh nguy cơ lao; lao là nguyên nhân tử vong hàng đầu ở người nhiễm HIV.
 - CD4 thấp gây lao không điển hình, ngoài phổi và AFB âm tính.
 - Dùng LF-LAM và Xpert, và coi trace là dương tính.
-- Xét nghiệm HIV cho mọi người bệnh lao; sàng lọc lao cho mọi người nhiễm HIV; điều trị dự phòng và ARV.
+- Xét nghiệm HIV cho mọi người bệnh lao; sàng lọc lao cho mọi người nhiễm HIV; preventive treatment và ARV.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao X-quang ngực có thể bình thường ở người nhiễm HIV bị lao?", "a": "Khi CD4 rất thấp, u hạt và hang hình thành kém, nên bệnh có thể lan tỏa hoặc ngoài phổi mà không có tổn thương phổi điển hình."},
- {"q": "Vì sao không bắt đầu ARV ngay trong lao màng não?", "a": "Thử nghiệm cho thấy ARV sớm làm tăng biến cố nặng, có lẽ do phản ứng viêm (IRIS) trong khoang kín của não."}
+ {"q": "Vì sao X-quang ngực có thể bình thường ở người nhiễm HIV bị lao?", "a": "Khi CD4 rất thấp, granuloma và hang hình thành kém, nên bệnh có thể lan tỏa hoặc ngoài phổi mà không có tổn thương phổi điển hình."},
+ {"q": "Vì sao không bắt đầu ARV ngay trong TB meningitis?", "a": "Thử nghiệm cho thấy ARV sớm làm tăng biến cố nặng, có lẽ do phản ứng viêm (IRIS) trong khoang kín của não."}
 ]
 ```
 

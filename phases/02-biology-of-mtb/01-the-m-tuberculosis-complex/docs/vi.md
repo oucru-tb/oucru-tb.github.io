@@ -26,7 +26,7 @@ Phiếu xét nghiệm ghi "phát hiện MTBC". Bác sĩ thú y báo có *M. bovi
 
 Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các đoạn ADN bị mất ở một số thành viên. Mất đoạn chỉ tích lũy thêm, nên RD hoạt động như một cây phả hệ.
 
-**Vi khuẩn ngoài phức hợp** (vi khuẩn lao không điển hình, NTM, như phức hợp *M. avium*, *M. abscessus*, *M. kansasii*) sống trong đất và nước, phần lớn không lây từ người sang người và cần điều trị khác.
+**Vi khuẩn ngoài phức hợp** (nontuberculous mycobacteria (vi khuẩn lao không điển hình), NTM, như phức hợp *M. avium*, *M. abscessus*, *M. kansasii*) sống trong đất và nước, phần lớn không lây từ người sang người và cần điều trị khác.
 
 ```match
 {"prompt": "Ghép mỗi vi khuẩn với đặc điểm chính.", "pairs": [["M. bovis", "Kháng tự nhiên với pyrazinamide; lây từ động vật"], ["BCG", "Chủng vắc-xin sống giảm độc lực, thiếu RD1"], ["M. africanum", "Thích nghi với người, chủ yếu ở Tây Phi"], ["Phức hợp M. avium", "NTM trong môi trường, không thuộc MTBC"], ["M. tuberculosis dòng 2", "Bao gồm họ Bắc Kinh"]]}
@@ -35,7 +35,7 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 ## Trong thực tế
 
 - Các xét nghiệm phân tử như Xpert phát hiện MTBC, không riêng *M. tuberculosis*. Định danh loài (ví dụ bằng WGS hoặc PCR đặc hiệu) quan trọng khi nghi *M. bovis*, vì pyrazinamide sẽ không có tác dụng.
-- Bệnh do BCG (viêm hạch BCG hoặc BCG lan tỏa) ở trẻ nhiễm HIV hoặc suy giảm miễn dịch bẩm sinh được điều trị không có pyrazinamide.
+- Bệnh do BCG (viêm hạch BCG hoặc BCG lan tỏa) ở trẻ nhiễm HIV hoặc suy giảm innate immunity (miễn dịch bẩm sinh) được điều trị không có pyrazinamide.
 - Một sức khỏe (One Health): kiểm soát lao bò (tiệt trùng sữa, xét nghiệm đàn bò) giúp phòng lao lây từ động vật.
 
 ## Điều cần mang theo
@@ -59,7 +59,7 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | MTBC | M. tuberculosis | Phức hợp các loài và dòng gần nhau gây bệnh lao ở người và động vật |
-| Vùng khác biệt | Một đột biến | Đoạn ADN bị mất ở một số thành viên MTBC, dùng để phân loại |
+| Vùng khác biệt | Một mutation (đột biến) | Đoạn ADN bị mất ở một số thành viên MTBC, dùng để phân loại |
 | NTM | Lao nhẹ | Vi khuẩn lao trong môi trường, ngoài MTBC, có dịch tễ và điều trị khác |
 
 ## Đọc thêm

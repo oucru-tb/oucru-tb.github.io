@@ -7,7 +7,7 @@
     get: function (k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   };
-  var lang = store.get('tb-lang', (navigator.language || '').toLowerCase().indexOf('vi') === 0 ? 'vi' : 'en');
+  var lang = store.get('tb-lang-v2', 'vi');
   var done = store.get('tb-done', {});
 
   var T = {
@@ -19,7 +19,7 @@
       lessons: 'lessons', phases: 'phases', hours: 'hours', langs: 'languages',
       loopTitle: 'Every lesson runs the same loop',
       loop: [['The problem', 'A real situation where not knowing this hurts a patient, a lab or a programme.'], ['The concept', 'The mechanism, with diagrams, before any guideline.'], ['In practice', 'How the lab, the clinic and WHO guidance actually handle it.'], ['Take it away', 'A one-page summary, checklist or decision aid you keep.']],
-      tracksTitle: 'Four tracks, one shared core', tracksLead: 'Everyone takes Phases 00 to 03, then follows a track, and meets again at the capstones.',
+      tracksTitle: 'Tracks by job role', tracksLead: 'Everyone starts with the same 12-lesson core, then follows the lessons chosen for their job, and ends with a capstone.',
       curriculum: 'Curriculum', all: 'View all phases',
       written: 'written', yours: 'completed by you', phase: 'Phase', lesson: 'Lesson',
       planned: 'Planned', draft: 'Draft, awaiting review', reviewed: 'Reviewed',
@@ -32,7 +32,7 @@
       caseT: 'Interactive case', restart: 'Restart case', order: 'Put in order', checkOrder: 'Check order', match: 'Match',
       checkMatch: 'Check answers', reveal: 'Check yourself', calc: 'Calculator', choose1: 'Choose…',
       safety: 'Educational content. It does not replace national or local guidelines or clinical judgement.',
-      tracksPage: 'Learning tracks', tracksPageLead: 'Pick the track closest to your work. Each one lists its phases in order.',
+      tracksPage: 'Learning tracks', tracksPageLead: 'Pick the role closest to your work. Each track lists its lessons in the order to take them.', whoFor: 'Who it is for', youWill: 'By the end you will be able to', stage: 'Stage',
       roadmapLead: 'Status of every lesson. A lesson is complete only when both languages are written and a reviewer has signed off.',
       glossary: 'Glossary', myths: 'Common myths', cheats: 'Cheatsheets', search: 'Search lessons…',
       minutes: 'min', type: { learn: 'Learn', bench: 'Bench', genome: 'Genome', 'case': 'Case' },
@@ -48,7 +48,7 @@
       lessons: 'bài học', phases: 'giai đoạn', hours: 'giờ', langs: 'ngôn ngữ',
       loopTitle: 'Mọi bài học đều theo cùng một vòng',
       loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Mang theo', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
-      tracksTitle: 'Bốn lộ trình, một phần lõi chung', tracksLead: 'Tất cả học Giai đoạn 00 đến 03, sau đó theo một lộ trình, và gặp lại ở các dự án tổng hợp.',
+      tracksTitle: 'Lộ trình theo vị trí công việc', tracksLead: 'Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình, và kết thúc bằng một dự án tổng hợp.',
       curriculum: 'Chương trình học', all: 'Xem tất cả giai đoạn',
       written: 'đã viết', yours: 'bạn đã hoàn thành', phase: 'Giai đoạn', lesson: 'Bài',
       planned: 'Kế hoạch', draft: 'Bản nháp, chờ duyệt', reviewed: 'Đã duyệt',
@@ -61,7 +61,7 @@
       caseT: 'Ca bệnh tương tác', restart: 'Làm lại ca bệnh', order: 'Sắp xếp thứ tự', checkOrder: 'Kiểm tra thứ tự', match: 'Ghép cặp',
       checkMatch: 'Kiểm tra đáp án', reveal: 'Tự kiểm tra', calc: 'Công cụ tính', choose1: 'Chọn…',
       safety: 'Nội dung giáo dục. Không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng.',
-      tracksPage: 'Lộ trình học', tracksPageLead: 'Chọn lộ trình gần với công việc của bạn. Mỗi lộ trình liệt kê các giai đoạn theo thứ tự.',
+      tracksPage: 'Lộ trình học', tracksPageLead: 'Chọn vị trí gần với công việc của bạn. Mỗi lộ trình liệt kê các bài theo thứ tự nên học.', whoFor: 'Dành cho ai', youWill: 'Sau lộ trình, bạn có thể', stage: 'Chặng',
       roadmapLead: 'Trạng thái của từng bài. Một bài chỉ hoàn thành khi có đủ hai ngôn ngữ và đã được duyệt.',
       glossary: 'Thuật ngữ', myths: 'Những hiểu lầm thường gặp', cheats: 'Tóm tắt nhanh', search: 'Tìm bài học…',
       minutes: 'phút', type: { learn: 'Kiến thức', bench: 'Xét nghiệm', genome: 'Hệ gen', 'case': 'Ca bệnh' },
@@ -301,8 +301,8 @@
 
   var CALC = {
     accuracy: function (el) {
-      var V = lang === 'vi' ? { s: 'Độ nhạy', sp: 'Độ đặc hiệu', p: 'Tỷ lệ hiện mắc trong nhóm xét nghiệm', n: 'Số người được xét nghiệm', ppv: 'Giá trị tiên đoán dương', npv: 'Giá trị tiên đoán âm', fp: 'Dương tính giả', fn: 'Âm tính giả' } : { s: 'Sensitivity', sp: 'Specificity', p: 'Prevalence among people tested', n: 'People tested', ppv: 'Positive predictive value', npv: 'Negative predictive value', fp: 'False positives', fn: 'False negatives' };
-      el.innerHTML = box(t('calc'), lang === 'vi' ? 'Độ chính xác chẩn đoán' : 'Diagnostic accuracy');
+      var V = lang === 'vi' ? { s: 'Sensitivity (độ nhạy)', sp: 'Specificity (độ đặc hiệu)', p: 'Prevalence (tỷ lệ hiện mắc) trong nhóm xét nghiệm', n: 'Số người được xét nghiệm', ppv: 'PPV (giá trị tiên đoán dương)', npv: 'NPV (giá trị tiên đoán âm)', fp: 'False positive (dương tính giả)', fn: 'False negative (âm tính giả)' } : { s: 'Sensitivity', sp: 'Specificity', p: 'Prevalence among people tested', n: 'People tested', ppv: 'Positive predictive value', npv: 'Negative predictive value', fp: 'False positives', fn: 'False negatives' };
+      el.innerHTML = box(t('calc'), lang === 'vi' ? 'Diagnostic accuracy (độ chính xác chẩn đoán)' : 'Diagnostic accuracy');
       var b = $('.ix-body', el);
       b.innerHTML = '<div class="calc">' +
         '<label>' + V.s + ': <b class="v-s"></b></label><input type="range" min="50" max="100" step="1" value="90" class="i-s">' +
@@ -322,8 +322,8 @@
       $$('input', b).forEach(function (i) { i.oninput = upd; }); upd();
     },
     snp: function (el) {
-      var V = lang === 'vi' ? { d: 'Khoảng cách SNP giữa hai chủng', r: 'Diễn giải' } : { d: 'SNP distance between two isolates', r: 'Interpretation' };
-      el.innerHTML = box(t('calc'), lang === 'vi' ? 'Khoảng cách SNP' : 'SNP distance');
+      var V = lang === 'vi' ? { d: 'SNP distance (khoảng cách SNP) giữa hai chủng', r: 'Diễn giải' } : { d: 'SNP distance between two isolates', r: 'Interpretation' };
+      el.innerHTML = box(t('calc'), lang === 'vi' ? 'SNP distance (khoảng cách SNP)' : 'SNP distance');
       var b = $('.ix-body', el);
       b.innerHTML = '<div class="calc"><label>' + V.d + ': <b class="v-d"></b></label><input type="range" min="0" max="40" value="3" class="i-d"><div class="out"><div style="grid-column:1/-1"><span>' + V.r + '</span><p class="o-r" style="margin:6px 0 0"></p></div></div></div>';
       var txt = lang === 'vi'
@@ -366,23 +366,35 @@
       '<g fill="none" stroke="#9aacb6" stroke-width="2" stroke-dasharray="5 5"><path d="M184 80h30" marker-end="url(#ar)"/><path d="M305 144v16" marker-end="url(#ar)"/><path d="M216 225h-30" marker-end="url(#ar)"/></g></svg>';
   }
 
+  var TRACK_ICONS = {
+    bioinformatician: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3c5 4 5 14 10 18M17 3C12 7 12 17 7 21M8 7h8M8 17h8M9.5 12h5"/></svg>',
+    microbiologist: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3h4M11 3v6M8 9h6l-1 6H9zM6 21h12M12 15v6M15 12a5 5 0 0 1 4 5"/></svg>',
+    clinician: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>',
+    immunologist: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21v-7M12 14l-5-5M12 14l5-5M7 9V4M7 9H3M17 9V4M17 9h4"/></svg>',
+    trial: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h3"/></svg>',
+    programme: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="7" r="3"/><circle cx="5" cy="17" r="2.5"/><circle cx="19" cy="17" r="2.5"/><path d="M10 9.5L6.5 15M14 9.5l3.5 5.5M7.5 17h9"/></svg>'
+  };
+  function trackKeysSorted() { return Object.keys(D.paths).sort(function (a, b) { return (D.paths[a].order || 0) - (D.paths[b].order || 0); }); }
+  function trackLessons(p) {
+    var ids = [];
+    (p.stages || []).forEach(function (st) { st.lessons.forEach(function (x) { if (ids.indexOf(x) < 0) ids.push(x); }); });
+    return ids.map(function (x) { return lessonsFlat.filter(function (l) { return l.id === x; })[0]; }).filter(Boolean);
+  }
+  function trackCard(k, withProgress) {
+    var p = D.paths[k], ls = trackLessons(p);
+    var hrs = Math.round(ls.reduce(function (a, l) { return a + l.mins; }, 0) / 60), m = ls.filter(function (l) { return done[l.id]; }).length;
+    return '<a class="card track-card" href="#/track/' + k + '"><div class="icon">' + (TRACK_ICONS[p.icon] || '') + '</div><h3>' + esc(L(p.title)) + '</h3><p class="who">' + esc(L(p.who)) + '</p><p class="mono muted meta">' + ls.length + ' ' + t('lessons') + ' · ~' + hrs + ' ' + t('hours') + '</p>' +
+      (withProgress ? '<div class="bar"><i class="mine" style="width:' + (ls.length ? 100 * m / ls.length : 0) + '%"></i></div><div class="bar-label"><span>' + m + ' ' + t('yours') + '</span></div>' : '') + '</a>';
+  }
+
   function pageHome() {
     var n = lessonsFlat.length;
-    var trackKeys = ['immunologist', 'microbiologist', 'bioinformatician', 'clinician'];
-    var icons = {
-      bioinformatician: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3c5 4 5 14 10 18M17 3C12 7 12 17 7 21M8 7h8M8 17h8M9.5 12h5"/></svg>',
-      microbiologist: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3h4M11 3v6M8 9h6l-1 6H9zM6 21h12M12 15v6M15 12a5 5 0 0 1 4 5"/></svg>',
-      clinician: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3v6a4 4 0 0 0 8 0V3M10 13v3a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="12" r="2"/></svg>',
-      immunologist: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21v-7M12 14l-5-5M12 14l5-5M7 9V4M7 9H3M17 9V4M17 9h4"/></svg>' };
     var h = '<section class="hero"><div><p class="eyebrow">OUCRU · ' + (lang === 'vi' ? 'Khóa học về bệnh lao' : 'Tuberculosis course') + ' · EN / VI</p><h1>' + esc(t('heroA')) + '<br><em>' + esc(t('heroB')) + '</em></h1><p class="lead">' + esc(t('lead')) + '</p>' +
       '<div class="hero-actions"><a class="btn primary" href="#/lesson/' + (lessonsFlat.filter(anyWritten)[0] || lessonsFlat[0]).id + '">' + esc(t('start')) + ' →</a><a class="btn" href="#/tracks">' + esc(t('choose')) + '</a><a class="btn" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>' +
       '<div class="stats"><div><b>' + n + '</b><span>' + t('lessons') + '</span></div><div><b>' + D.phases.length + '</b><span>' + t('phases') + '</span></div><div><b>~' + Math.round(totalMins / 60) + '</b><span>' + t('hours') + '</span></div><div><b>2</b><span>' + t('langs') + '</span></div></div></div>' +
       '<div class="hero-art">' + heroArt() + '</div></section>';
     h += '<section class="block"><h2>' + esc(t('loopTitle')) + '</h2><div class="loop">' + t('loop').map(function (x, i) { return '<div><div class="n">0' + (i + 1) + '</div><h4>' + esc(x[0]) + '</h4><p>' + esc(x[1]) + '</p></div>'; }).join('') + '</div></section>';
-    h += '<section class="block"><h2>' + esc(t('tracksTitle')) + '</h2><p class="muted">' + esc(t('tracksLead')) + '</p><div class="grid cols-tracks">' + trackKeys.map(function (k) {
-      var p = D.paths[k]; if (!p) return '';
-      return '<a class="card track-card" href="#/track/' + k + '"><div class="icon">' + icons[k] + '</div><h3>' + esc(L(p.title)) + '</h3><p>' + esc(L(p.summary)) + '</p><div class="chips">' + p.phases.map(function (x) { return '<span class="chip">' + x + '</span>'; }).join('') + '</div></a>';
-    }).join('') + '</div></section>';
+    h += '<section class="block"><h2>' + esc(t('tracksTitle')) + '</h2><p class="muted">' + esc(t('tracksLead')) + '</p><div class="grid cols-3">' + trackKeysSorted().map(function (k) { return trackCard(k, false); }).join('') + '</div></section>';
     h += '<section class="block"><div class="section-title"><h2>' + esc(t('curriculum')) + '</h2><a href="#/phases" class="mono">' + esc(t('all')) + ' →</a></div><div class="grid cols-4">' + D.phases.map(phaseCard).join('') + '</div></section>';
     main.innerHTML = h; setTitle('');
   }
@@ -393,8 +405,8 @@
     main.innerHTML = h; setTitle(t('curriculum'));
   }
 
-  function lessonRow(l) {
-    return '<li class="' + (done[l.id] ? 'done' : '') + '"><a href="#/lesson/' + l.id + '"><span class="n">' + l.id.slice(3) + '</span><span class="t">' + esc(L(l.title)) + '</span><span class="chips"><span class="chip">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[lang]) + '</span></a></li>';
+  function lessonRow(l, full) {
+    return '<li class="' + (done[l.id] ? 'done' : '') + '"><a href="#/lesson/' + l.id + '"><span class="n">' + (full ? l.id : l.id.slice(3)) + '</span><span class="t">' + esc(L(l.title)) + '</span><span class="chips"><span class="chip">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[lang]) + '</span></a></li>';
   }
 
   function pagePhase(num) {
@@ -460,23 +472,19 @@
   }
 
   function pageTracks() {
-    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('tracksPage')) + '</div><h1>' + esc(t('tracksPage')) + '</h1><p>' + esc(t('tracksPageLead')) + '</p></div><div class="grid cols-tracks">';
-    ['immunologist', 'microbiologist', 'bioinformatician', 'clinician'].filter(function (k) { return D.paths[k]; }).forEach(function (k) {
-      var p = D.paths[k], ls = p.lessons.map(function (x) { return lessonsFlat.filter(function (l) { return l.path === x; })[0]; }).filter(Boolean);
-      var m = ls.filter(function (l) { return done[l.id]; }).length, hrs = Math.round(ls.reduce(function (a, l) { return a + l.mins; }, 0) / 60);
-      h += '<a class="card track-card" href="#/track/' + k + '"><h3>' + esc(L(p.title)) + '</h3><p>' + esc(L(p.summary)) + '</p><p class="mono muted" style="font-size:13px">' + ls.length + ' ' + t('lessons') + ' · ~' + hrs + ' ' + t('hours') + '</p><div class="bar"><i class="mine" style="width:' + (ls.length ? 100 * m / ls.length : 0) + '%"></i></div><div class="bar-label"><span>' + m + ' ' + t('yours') + '</span></div></a>';
-    });
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('tracksPage')) + '</div><h1>' + esc(t('tracksPage')) + '</h1><p>' + esc(t('tracksPageLead')) + '</p></div><div class="grid cols-3">';
+    h += trackKeysSorted().map(function (k) { return trackCard(k, true); }).join('');
     main.innerHTML = h + '</div>'; setTitle(t('tracksPage'));
   }
 
   function pageTrack(k) {
     var p = D.paths[k]; if (!p) return pageTracks();
-    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/tracks">' + esc(t('tracksPage')) + '</a> / ' + esc(L(p.title)) + '</div><h1>' + esc(L(p.title)) + '</h1><p>' + esc(L(p.summary)) + '</p></div>';
-    p.phases.forEach(function (num) {
-      var ph = D.phases.filter(function (x) { return x.num === num; })[0]; if (!ph) return;
-      var sel = (p.lessons && p.lessons.length) ? ph.lessons.filter(function (l) { return p.lessons.indexOf(l.path) >= 0; }) : ph.lessons;
-      if (!sel.length) return;
-      h += '<h3>' + num + ' · <a href="#/phase/' + num + '">' + esc(L(ph.title)) + '</a></h3><ul class="lesson-list">' + sel.map(lessonRow).join('') + '</ul>';
+    var ls = trackLessons(p), hrs = Math.round(ls.reduce(function (a, l) { return a + l.mins; }, 0) / 60);
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/tracks">' + esc(t('tracksPage')) + '</a> / ' + esc(L(p.title)) + '</div><h1>' + esc(L(p.title)) + '</h1><p>' + esc(L(p.summary)) + '</p><p class="mono muted">' + ls.length + ' ' + t('lessons') + ' · ~' + hrs + ' ' + t('hours') + '</p></div>';
+    h += '<div class="track-intro"><div class="card"><h4>' + esc(t('whoFor')) + '</h4><p>' + esc(L(p.who)) + '</p></div><div class="card"><h4>' + esc(t('youWill')) + '</h4><ul>' + ((p.outcomes && p.outcomes[lang]) || (p.outcomes && p.outcomes.en) || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></div>';
+    (p.stages || []).forEach(function (st, i) {
+      var sl = st.lessons.map(function (x) { return lessonsFlat.filter(function (l) { return l.id === x; })[0]; }).filter(Boolean);
+      h += '<h3 class="stage-h"><span class="stage-n">' + esc(t('stage')) + ' ' + (i + 1) + '</span> ' + esc(L(st.title)) + '</h3><ul class="lesson-list">' + sl.map(function (l) { return lessonRow(l, true); }).join('') + '</ul>';
     });
     main.innerHTML = h; setTitle(L(p.title));
   }
@@ -546,7 +554,7 @@
     var m = Object.keys(done).length;
     $('#footer').innerHTML = '<span>' + esc(t('footer')) + '</span><span>' + esc(t('progress')) + ': ' + m + '/' + lessonsFlat.length + '</span>';
   }
-  $$('.lang-switch button').forEach(function (b) { b.addEventListener('click', function () { lang = b.dataset.lang; store.set('tb-lang', lang); route(); }); });
+  $$('.lang-switch button').forEach(function (b) { b.addEventListener('click', function () { lang = b.dataset.lang; store.set('tb-lang-v2', lang); route(); }); });
   $('#theme-btn').addEventListener('click', function () { var d = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = d; store.set('tb-theme', d); try { localStorage.setItem('tb-theme', d); } catch (e) {} });
   $('#menu-btn').addEventListener('click', function () { $('#nav').classList.toggle('open'); });
 
