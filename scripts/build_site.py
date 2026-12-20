@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-TRACK_KEYS = {"bioinformatician", "microbiologist", "clinician"}
+TRACK_KEYS = ["immunologist", "microbiologist", "bioinformatician", "clinician"]
 
 
 def read(p):

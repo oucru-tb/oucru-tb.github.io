@@ -35,3 +35,12 @@ Sources: [WHO TB Knowledge Sharing Platform](https://tbksp.who.int/en/node/2972)
 ```match
 {"prompt": "Match each regimen to its main use.", "pairs": [["2HRZE/4HR", "Standard drug-susceptible TB"], ["2HPZM/2HPM", "DS pulmonary TB, age 12 and over, 4 months"], ["BPaLM", "MDR/RR-TB, 6 months, with moxifloxacin"], ["3HP", "Preventive treatment, weekly for 3 months"], ["6Lfx", "Preventive treatment for MDR contacts"]]}
 ```
+
+## Sources
+
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment and care. 2025. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- WHO consolidated guidelines on tuberculosis, Module 1: prevention, tuberculosis preventive treatment. 2nd ed. [WHO](https://www.who.int/publications/i/item/9789240096196)
+- Dorman SE et al. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis. *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
+- Conradie F et al. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020. [PMID 32130813](https://pubmed.ncbi.nlm.nih.gov/32130813/) · [DOI](https://doi.org/10.1056/NEJMoa1901814)
+- Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+- Sterling TR et al. Three months of rifapentine and isoniazid for latent tuberculosis infection. *N Engl J Med* 2011. [PMID 22150035](https://pubmed.ncbi.nlm.nih.gov/22150035/) · [DOI](https://doi.org/10.1056/NEJMoa1104875)

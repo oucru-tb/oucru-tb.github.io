@@ -65,4 +65,4 @@ Why does TB treatment need several drugs for months, when a urinary infection ne
 
 ## Further reading
 
-- Dartois VA, Rubin EJ. Anti-tuberculosis treatment strategies and drug development. *Nat Rev Microbiol* 2022.
+- Dartois VA, Rubin EJ. Anti-tuberculosis treatment strategies and drug development. *Nat Rev Microbiol* 2022. [PMID 35478222](https://pubmed.ncbi.nlm.nih.gov/35478222/) · [DOI](https://doi.org/10.1038/s41579-022-00731-y)

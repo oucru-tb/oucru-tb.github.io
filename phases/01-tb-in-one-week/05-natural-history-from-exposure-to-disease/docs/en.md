@@ -66,6 +66,6 @@ Risk of progression is much higher in young children, people with HIV, undernutr
 
 ## Further reading
 
-- Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection. *PLoS Med* 2016.
-- Drain PK et al. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018.
-- Tiemersma EW et al. Natural history of tuberculosis. *PLoS One* 2011.
+- Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection. *PLoS Med* 2016. [PMID 27780211](https://pubmed.ncbi.nlm.nih.gov/27780211/) · [DOI](https://doi.org/10.1371/journal.pmed.1002152)
+- Drain PK et al. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018. [PMID 30021818](https://pubmed.ncbi.nlm.nih.gov/30021818/) · [DOI](https://doi.org/10.1128/CMR.00021-18)
+- Tiemersma EW et al. Natural history of tuberculosis. *PLoS One* 2011. [PMID 21483732](https://pubmed.ncbi.nlm.nih.gov/21483732/) · [DOI](https://doi.org/10.1371/journal.pone.0017601)

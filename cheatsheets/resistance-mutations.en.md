@@ -17,3 +17,8 @@
 ```match
 {"prompt": "Match each mutation to the drug it affects.", "pairs": [["rpoB S450L", "Rifampicin"], ["katG S315T", "Isoniazid"], ["gyrA D94G", "Fluoroquinolones"], ["Rv0678 frameshift", "Bedaquiline"], ["rrs A1401G", "Amikacin"]]}
 ```
+
+## Sources
+
+- Phelan JE et al. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
+- Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)

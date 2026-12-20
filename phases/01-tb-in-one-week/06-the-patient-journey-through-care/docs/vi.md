@@ -73,5 +73,5 @@ Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn;
 
 ## Đọc thêm
 
-- WHO. Definitions and reporting framework for tuberculosis. Bản cập nhật 2021.
-- Subbaraman R và cộng sự. The tuberculosis cascade of care in India's public sector. *PLoS Med* 2016.
+- WHO. Definitions and reporting framework for tuberculosis. Bản cập nhật 2021. [WHO](https://www.who.int/publications/i/item/9789241505345)
+- Subbaraman R và cộng sự. The tuberculosis cascade of care in India's public sector. *PLoS Med* 2016. [PMID 27780217](https://pubmed.ncbi.nlm.nih.gov/27780217/) · [DOI](https://doi.org/10.1371/journal.pmed.1002149)

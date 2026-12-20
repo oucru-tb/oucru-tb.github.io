@@ -4,9 +4,9 @@
 
 A free, bilingual (English and Vietnamese) course on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
 
-> 152 lessons · 14 phases · about 160 hours · English and Vietnamese
+> 156 lessons · 14 phases · about 160 hours · English and Vietnamese
 
-**Status:** early draft. 21 lessons are written in both languages (all of Phase 01 plus pilot lessons); the rest are planned. See [ROADMAP.md](ROADMAP.md).
+**Status:** early draft. 27 lessons are written in both languages (all of Phase 01, the immunology core of Phase 03 and pilot lessons). Every written lesson cites PubMed-indexed papers or official WHO documents; the rest are planned. See [ROADMAP.md](ROADMAP.md).
 
 ## Open the website
 
@@ -23,6 +23,7 @@ Everyone starts with Phases 00 to 03, then follows one track and meets again at 
 | Bioinformatician | Explain and critically judge TB WGS and tNGS results, and discuss them with lab and clinical colleagues | [bioinformatician.json](learning-paths/bioinformatician.json) |
 | Microbiologist | Choose and interpret phenotypic and molecular DST, understand lab QA, and read a WGS report critically | [microbiologist.json](learning-paths/microbiologist.json) |
 | Clinician | Diagnose and manage drug-susceptible, drug-resistant, HIV-associated, paediatric and latent TB using current WHO guidance | [clinician.json](learning-paths/clinician.json) |
+| Cell biology & immunology | Explain how M. tuberculosis meets innate and adaptive immunity, why inflammation must be balanced, and how vaccines and tissue studies work | [immunologist.json](learning-paths/immunologist.json) |
 
 ## Contents
 
@@ -31,7 +32,7 @@ Everyone starts with Phases 00 to 03, then follows one track and meets again at 
 | 00 | [How to learn TB](phases/00-how-to-learn-tb/README.md) | 6 | All tracks |
 | 01 | [TB in one week](phases/01-tb-in-one-week/README.md) | 8 | All tracks |
 | 02 | [Biology of M. tuberculosis](phases/02-biology-of-mtb/README.md) | 12 | All tracks |
-| 03 | [Host, transmission and immunity](phases/03-host-transmission-immunity/README.md) | 12 | All tracks |
+| 03 | [Host, transmission and immunity](phases/03-host-transmission-immunity/README.md) | 16 | All tracks |
 | 04 | [Genomics concepts for TB](phases/04-genomics-concepts/README.md) | 12 | Bioinformatician, Microbiologist |
 | 05 | [Drug resistance: mechanisms to prediction](phases/05-drug-resistance/README.md) | 12 | All tracks |
 | 06 | [Molecular epidemiology and transmission](phases/06-molecular-epidemiology/README.md) | 10 | Bioinformatician, Microbiologist |

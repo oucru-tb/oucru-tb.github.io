@@ -1,0 +1,75 @@
+# Cytokine và sự cân bằng của viêm
+
+> Trong bệnh lao, hệ miễn dịch có thể thua vì làm quá ít hoặc vì làm quá nhiều.
+
+**Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 03-06
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
+
+## Vấn đề
+
+Một bệnh nhân viêm khớp dạng thấp bắt đầu dùng thuốc kháng TNF và bị lao lan tỏa sau vài tháng. Một bệnh nhân lao màng não khác tử vong dù được dùng thuốc hiệu quả, do viêm não. Cả hai câu chuyện đều liên quan đến cytokine, nhưng theo hai hướng ngược nhau.
+
+## Khái niệm
+
+**TNF: cần thiết nhưng có hại khi quá mức.** TNF giúp đại thực bào tiêu diệt vi khuẩn và giữ u hạt bền vững. Ức chế TNF bằng infliximab dẫn đến nhiều báo cáo lao, thường ngoài phổi hoặc lan tỏa, thường sớm sau khi bắt đầu điều trị ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). Ở cá ngựa vằn, cả quá ít lẫn quá nhiều TNF đều làm nhiễm nặng hơn. Cùng nghiên cứu đó cho thấy một biến thể gen *LTA4H* ở người, làm lệch cân bằng viêm, liên quan đến sống còn trong lao màng não và đến việc ai được lợi từ dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
+
+**IL-1 đối lập interferon type I.** IL-1 và chất trung gian lipid prostaglandin E2 giúp kiểm soát nhiễm, trong khi interferon type I đối kháng chúng và có lợi cho vi khuẩn. Ở chuột, tăng cường phía IL-1/PGE2 làm giảm bệnh ([Mayer-Barber 2014](https://doi.org/10.1038/nature13489)).
+
+**Điều hòa trong u hạt người.** Hình ảnh đa kênh trên u hạt phổi người được phẫu thuật cho thấy tế bào dòng tủy giàu phân tử điều hòa miễn dịch **PD-L1** và **IDO1**, và tương đối ít tế bào T hoạt hóa gần lõi ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)). Điều hòa có thể bảo vệ mô nhưng cũng có thể giúp vi khuẩn tồn tại. Gỡ bỏ điều hòa không đơn giản là tốt: đã có báo cáo lao ở bệnh nhân ung thư sau khi dùng thuốc ức chế PD-1 ([Barber 2019](https://doi.org/10.1126/scitranslmed.aat2702)).
+
+| Tín hiệu | Chủ yếu giúp kiểm soát | Chủ yếu gây tổn thương hoặc tồn tại dai dẳng |
+| --- | --- | --- |
+| TNF | Ở mức phù hợp | Quá ít (tái hoạt) hoặc quá nhiều (hoại tử) |
+| IFN-γ | Hoạt hóa đại thực bào | Quá mức có thể gây tổn thương mô |
+| IL-1β, PGE2 | Có | — |
+| Interferon type I | — | Đối kháng IL-1, liên quan kết cục xấu |
+| IL-10, PD-L1, IDO1 | Hạn chế tổn thương mô | Có thể làm giảm khả năng tiêu diệt |
+
+```match
+{"prompt": "Ghép mỗi tình huống lâm sàng với tín hiệu miễn dịch liên quan.", "pairs": [["Lao sau khi bắt đầu infliximab", "Mất TNF"], ["Corticoid trong lao màng não", "Giảm viêm quá mức"], ["Nguy cơ lao khi dùng thuốc ức chế PD-1 trong ung thư", "Gỡ bỏ cơ chế điều hòa tế bào T"], ["Bệnh nặng hơn khi có dấu ấn interferon cao", "Interferon type I"]]}
+```
+
+## Trong thực tế
+
+- **Trước thuốc sinh học.** Sàng lọc nhiễm lao (IGRA hoặc TST cùng triệu chứng và X-quang) trước khi dùng thuốc kháng TNF và các thuốc sinh học khác, và điều trị dự phòng nếu dương tính.
+- **Corticoid hỗ trợ.** Corticoid được dùng trong lao màng não và lao màng ngoài tim để hạn chế viêm gây hại. Theo hướng dẫn hiện hành của WHO và quốc gia.
+- **Điều trị hướng vật chủ.** Các thuốc cân bằng lại phản ứng viêm đang được thử nghiệm phối hợp với kháng sinh (bài 08-10).
+- **IRIS.** Khi điều trị HIV phục hồi tế bào T, phản ứng viêm có thể bùng lên chống lại ổ lao sẵn có (bài 03-11).
+
+## Điều cần mang theo
+
+- TNF thiết yếu: thuốc kháng TNF làm lao tái hoạt.
+- Viêm quá mức cũng có hại, đặc biệt ở não và màng ngoài tim.
+- IL-1 và interferon type I kéo theo hai hướng ngược nhau.
+- U hạt người chứa nhiều tín hiệu điều hòa như PD-L1 và IDO1.
+- Sàng lọc nhiễm lao trước khi dùng thuốc sinh học ức chế miễn dịch.
+
+## Tự kiểm tra
+
+```reveal
+[
+ {"q": "Vì sao cả quá ít lẫn quá nhiều TNF đều có hại?", "a": "Quá ít làm giảm khả năng tiêu diệt và duy trì u hạt; quá nhiều gây chết tế bào và hoại tử giúp vi khuẩn lan rộng."},
+ {"q": "Cần làm gì trước khi bắt đầu thuốc kháng TNF?", "a": "Sàng lọc nhiễm lao và bệnh lao, và điều trị dự phòng nếu có nhiễm và đã loại trừ bệnh."}
+]
+```
+
+## Thuật ngữ chính
+
+| Thuật ngữ | Cách hiểu thường gặp | Nghĩa thực sự |
+| --- | --- | --- |
+| TNF | Cytokine gây viêm | Cytokine thiết yếu để duy trì u hạt và giúp đại thực bào tiêu diệt vi khuẩn |
+| Interferon type I | Tín hiệu kháng virus | IFN-α/β; trong bệnh lao có thể đối kháng IL-1 và làm kết cục xấu hơn |
+| Điều trị hướng vật chủ | Thuốc tăng miễn dịch | Điều trị nhắm vào phản ứng của vật chủ, dùng cùng kháng sinh |
+
+## Đọc thêm
+
+- Keane J và cộng sự. Tuberculosis associated with infliximab, a tumor necrosis factor alpha-neutralizing agent. *N Engl J Med* 2001. [PMID 11596589](https://pubmed.ncbi.nlm.nih.gov/11596589/) · [DOI](https://doi.org/10.1056/NEJMoa011110)
+- Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Mayer-Barber KD và cộng sự. Host-directed therapy of tuberculosis based on interleukin-1 and type I interferon crosstalk. *Nature* 2014. [PMID 24990750](https://pubmed.ncbi.nlm.nih.gov/24990750/) · [DOI](https://doi.org/10.1038/nature13489)
+- McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022. [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+- Barber DL và cộng sự. Tuberculosis following PD-1 blockade for cancer immunotherapy. *Sci Transl Med* 2019. [PMID 30651320](https://pubmed.ncbi.nlm.nih.gov/30651320/) · [DOI](https://doi.org/10.1126/scitranslmed.aat2702)
+- Cadena AM, Fortune SM, Flynn JL. Heterogeneity in tuberculosis. *Nat Rev Immunol* 2017. [PMID 28736436](https://pubmed.ncbi.nlm.nih.gov/28736436/) · [DOI](https://doi.org/10.1038/nri.2017.69)

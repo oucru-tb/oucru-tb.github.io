@@ -1,0 +1,109 @@
+{
+ "lesson": "03-16",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which model lets you watch granuloma formation live?",
+    "vi": "Mô hình nào cho phép quan sát u hạt hình thành trực tiếp?"
+   },
+   "options": {
+    "en": [
+     "Zebrafish larvae with M. marinum",
+     "Mouse spleen",
+     "Human blood",
+     "Guinea pig serum"
+    ],
+    "vi": [
+     "Ấu trùng cá ngựa vằn nhiễm M. marinum",
+     "Lách chuột",
+     "Máu người",
+     "Huyết thanh chuột lang"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Larvae are transparent.",
+    "vi": "Ấu trùng trong suốt."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does multiplexed imaging add over standard histology?",
+    "vi": "Hình ảnh đa kênh bổ sung gì so với mô bệnh học thông thường?"
+   },
+   "options": {
+    "en": [
+     "Faster culture",
+     "Many markers on one section to map cell neighbourhoods",
+     "Drug levels",
+     "Bacterial genome sequence"
+    ],
+    "vi": [
+     "Nuôi cấy nhanh hơn",
+     "Nhiều dấu ấn trên một lát cắt để vẽ bản đồ khu phố tế bào",
+     "Nồng độ thuốc",
+     "Trình tự hệ gen vi khuẩn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It shows which cells sit together.",
+    "vi": "Cho thấy tế bào nào nằm cạnh nhau."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A key limit of resected human lung tissue is…",
+    "vi": "Một hạn chế chính của mô phổi người phẫu thuật là…"
+   },
+   "options": {
+    "en": [
+     "It is not real disease",
+     "Selection bias and a single time point",
+     "It has no granulomas",
+     "It cannot be stained"
+    ],
+    "vi": [
+     "Không phải bệnh thật",
+     "Thiên lệch chọn mẫu và chỉ một thời điểm",
+     "Không có u hạt",
+     "Không nhuộm được"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Surgery is done for selected patients.",
+    "vi": "Phẫu thuật chỉ thực hiện ở bệnh nhân chọn lọc."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Common laboratory mouse strains…",
+    "vi": "Các dòng chuột thí nghiệm phổ biến…"
+   },
+   "options": {
+    "en": [
+     "Form human-like necrotic granulomas",
+     "Do not form human-like necrotic granulomas",
+     "Cannot be infected",
+     "Are immune to TB"
+    ],
+    "vi": [
+     "Tạo u hạt hoại tử giống người",
+     "Không tạo u hạt hoại tử giống người",
+     "Không nhiễm được",
+     "Miễn dịch với lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why other models are used for granuloma studies.",
+    "vi": "Vì vậy cần các mô hình khác để nghiên cứu u hạt."
+   }
+  }
+ ]
+}

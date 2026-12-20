@@ -32,3 +32,10 @@
 | **WGS** | Giải trình tự toàn bộ hệ gen. |
 | **Lao siêu kháng (XDR-TB)** | Lao tiền siêu kháng kèm kháng bedaquiline hoặc linezolid. |
 | **Xpert MTB/RIF Ultra** | Xét nghiệm PCR dạng hộp phát hiện MTBC và kháng rifampicin trong khoảng 80 phút. |
+
+## Nguồn tham khảo
+
+- WHO. Definitions and reporting framework for tuberculosis. [WHO](https://www.who.int/publications/i/item/9789241505345)
+- WHO. Meeting report of the WHO expert consultation on the definition of extensively drug-resistant tuberculosis. 2021. [WHO](https://www.who.int/publications/i/item/9789240018662)
+- Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Drain PK và cộng sự. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018. [PMID 30021818](https://pubmed.ncbi.nlm.nih.gov/30021818/) · [DOI](https://doi.org/10.1128/CMR.00021-18)

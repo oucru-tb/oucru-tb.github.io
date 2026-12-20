@@ -81,5 +81,5 @@ Vi khuẩn không thụ động. Nó điều khiển chuyển hóa lipid của v
 ## Đọc thêm
 
 - [Atlas u hạt lao, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022): hình ảnh mô đa kênh để khám phá.
-- Ramakrishnan L. Revisiting the role of the granuloma in tuberculosis. *Nat Rev Immunol* 2012.
-- Cadena AM, Fortune SM, Flynn JL. Heterogeneity in tuberculosis. *Nat Rev Immunol* 2017.
+- Ramakrishnan L. Revisiting the role of the granuloma in tuberculosis. *Nat Rev Immunol* 2012. [PMID 22517424](https://pubmed.ncbi.nlm.nih.gov/22517424/) · [DOI](https://doi.org/10.1038/nri3211)
+- Cadena AM, Fortune SM, Flynn JL. Heterogeneity in tuberculosis. *Nat Rev Immunol* 2017. [PMID 28736436](https://pubmed.ncbi.nlm.nih.gov/28736436/) · [DOI](https://doi.org/10.1038/nri.2017.69)

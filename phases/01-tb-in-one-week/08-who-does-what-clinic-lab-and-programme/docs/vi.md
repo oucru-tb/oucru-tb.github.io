@@ -60,5 +60,5 @@ Bàn giao tốt có ba thói quen:
 
 ## Đọc thêm
 
-- WHO operational handbook on tuberculosis, Module 3: diagnosis. Ấn bản mới nhất.
+- WHO operational handbook on tuberculosis, Module 3: diagnosis. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
 - [Nền tảng chia sẻ kiến thức về lao của WHO](https://tbksp.who.int/en/node/2972)

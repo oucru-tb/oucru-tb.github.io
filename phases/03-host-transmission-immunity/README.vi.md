@@ -18,3 +18,7 @@
 | 10 | [Di truyền vật chủ](10-host-genetics/docs/vi.md) | ⬚ | ~60 phút |
 | 11 | [Phục hồi miễn dịch và IRIS](11-immune-reconstitution-and-iris/docs/vi.md) | ⬚ | ~60 phút |
 | 12 | [Vì sao chưa có chỉ dấu bảo vệ tốt](12-why-there-is-no-good-correlate-of-protection/docs/vi.md) | ⬚ | ~60 phút |
+| 13 | [Cytokine và sự cân bằng của viêm](13-cytokines-and-the-balance-of-inflammation/docs/vi.md) | ⬚ | ~60 phút |
+| 14 | [Tế bào B và kháng thể](14-b-cells-and-antibodies/docs/vi.md) | ⬚ | ~60 phút |
+| 15 | [Miễn dịch huấn luyện và BCG](15-trained-immunity-and-bcg/docs/vi.md) | ⬚ | ~60 phút |
+| 16 | [Nghiên cứu miễn dịch trong mô: mô hình và hình ảnh](16-studying-immunity-in-tissue-models-and-imaging/docs/vi.md) | ⬚ | ~60 phút |

@@ -1,31 +1,85 @@
 # Phổ từ nhiễm lao đến bệnh lao
 
-> [Một câu ý chính dễ nhớ]
+> Lao không phải công tắc hai vị trí. Nó giống một núm vặn có thể xoay theo cả hai chiều.
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 03-03
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Một bác sĩ thấy IGRA dương tính ở một người 30 tuổi trông khỏe mạnh và băn khoăn: người này "lao tiềm ẩn", "sắp bệnh", hay đã bệnh nhưng chưa ho? Một nhà nghiên cứu xem dữ liệu phiên mã máu và thấy vài người "tiềm ẩn" trông giống bệnh nhân. Mô hình hai ô cũ, tiềm ẩn và hoạt động, không giải thích được cả hai trường hợp.
+
 ## Khái niệm
+
+Ngày nay lao được mô tả như một **phổ** trạng thái. Một người có thể di chuyển theo cả hai chiều ([Barry 2009](https://doi.org/10.1038/nrmicro2236); [Drain 2018](https://doi.org/10.1128/CMR.00021-18)).
+
+| Trạng thái | Vi khuẩn | Xét nghiệm miễn dịch (TST/IGRA) | Triệu chứng | Cấy / Xpert | Lây? |
+| --- | --- | --- | --- | --- | --- |
+| Đã loại trừ nhiễm | Đã bị tiêu diệt | Có thể vẫn dương tính | Không | Âm tính | Không |
+| Nhiễm lao (được kiểm soát) | Ít, bị khu trú | Dương tính | Không | Âm tính | Không |
+| Lao khởi phát (incipient) | Đang tăng, gây viêm sớm | Dương tính | Không | Âm tính | Không |
+| Lao cận lâm sàng | Đủ để phát hiện | Dương tính | Không có hoặc không nhận ra | Có thể dương tính; X-quang có thể bất thường | Đôi khi |
+| Lao hoạt động (lâm sàng) | Nhiều | Thường dương tính | Có | Dương tính | Thường có |
+
+Ý chính:
+
+- **Xét nghiệm miễn dịch cho thấy trí nhớ, không phải vi khuẩn sống.** IGRA có thể vẫn dương tính sau khi vi khuẩn đã hết, nên nhiều người bị gọi là "tiềm ẩn" có thể đã loại trừ nhiễm.
+- **Phần lớn tiến triển xảy ra sớm.** Đa số bệnh xuất hiện trong khoảng hai năm sau nhiễm; thời gian ủ bệnh rất dài là không thường gặp ([Behr 2018](https://doi.org/10.1136/bmj.k2738)). Vì vậy người tiếp xúc gần đây được ưu tiên.
+- **Một người, nhiều tổn thương.** Ở khỉ macaque, các u hạt trong cùng một con đi theo những hướng khác nhau. Một số được vô khuẩn hóa trong khi số khác lớn lên, kể cả ở con có bệnh hoạt động ([Lin 2014](https://doi.org/10.1038/nm.3412)).
+- **Khoảng một phần tư dân số thế giới** có bằng chứng miễn dịch về nhiễm lao, nhưng chỉ một phần nhỏ sẽ phát bệnh ([Houben & Dodd 2016](https://doi.org/10.1371/journal.pmed.1002152)).
+
+```order
+{"prompt": "Sắp xếp các trạng thái từ ít đến nhiều hoạt động của vi khuẩn.", "items": ["Đã loại trừ nhiễm", "Nhiễm lao (được kiểm soát)", "Lao khởi phát", "Lao cận lâm sàng", "Lao hoạt động lâm sàng"], "explain": "Phổ đi từ vi khuẩn đã bị tiêu diệt đến bệnh biểu hiện rõ. Người bệnh có thể đi theo cả hai chiều."}
+```
 
 ## Trong thực tế
 
+- **Sàng lọc.** Các điều tra hiện mắc ở châu Á và châu Phi phát hiện nhiều người lao có xác nhận vi khuẩn học nhưng không khai báo triệu chứng. Họ ở phần cận lâm sàng của phổ và bị bỏ sót nếu chỉ sàng lọc bằng triệu chứng.
+- **Dự phòng.** Điều trị dự phòng nhắm đến những người có nguy cơ cao nhất bị dịch sang phải trên phổ: người mới tiếp xúc, trẻ dưới 5 tuổi, người nhiễm HIV.
+- **Chỉ dấu sinh học.** Các dấu ấn RNA trong máu (Giai đoạn 07) nhằm phát hiện lao khởi phát nhiều tháng trước khi có triệu chứng.
+
+```case
+{"title": "Người tiếp xúc có IGRA dương tính", "start": "s1", "steps": {
+ "s1": {"text": "Một phụ nữ 24 tuổi ngủ chung phòng với em trai, người được chẩn đoán lao phổi tháng trước. Cô thấy khỏe. IGRA dương tính.", "choices": [{"label": "Nói cô bị lao tiềm ẩn và không cần làm gì thêm", "feedback": "Người tiếp xúc có thể đã có bệnh cận lâm sàng. Phải loại trừ lao hoạt động trước."}, {"label": "Hỏi triệu chứng và chụp X-quang ngực trước", "next": "s2"}]},
+ "s2": {"text": "X-quang ngực có một thâm nhiễm nhỏ ở thùy trên phải. Cô vẫn không ho.", "choices": [{"label": "Bắt đầu điều trị dự phòng", "feedback": "Điều trị dự phòng cho người có thể đang bệnh có nguy cơ điều trị thiếu và gây kháng thuốc. Hãy xét nghiệm đờm trước."}, {"label": "Lấy đờm làm Xpert MTB/RIF Ultra và nuôi cấy", "next": "s3"}]},
+ "s3": {"text": "Xpert Ultra: phát hiện MTB, không phát hiện kháng rifampicin.", "end": "Cô bị lao cận lâm sàng: bệnh được xác nhận nhưng không có triệu chứng. Cô cần một liệu trình điều trị đầy đủ, không phải điều trị dự phòng. Mô hình hai ô sẽ bỏ sót trường hợp này."}
+}}
+```
+
 ## Điều cần mang theo
+
+- Lao là một phổ: đã loại trừ, được kiểm soát, khởi phát, cận lâm sàng, lâm sàng.
+- Người bệnh có thể đi theo cả hai chiều.
+- TST hay IGRA dương tính cho thấy trí nhớ miễn dịch, không chứng minh vi khuẩn còn sống.
+- Bệnh thường xuất hiện trong vòng hai năm sau nhiễm.
+- Luôn loại trừ bệnh trước khi điều trị dự phòng.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```reveal
+[
+ {"q": "Vì sao IGRA dương tính không cho biết người đó còn mang vi khuẩn sống?", "a": "IGRA đo trí nhớ tế bào T. Trí nhớ có thể còn sau khi vi khuẩn đã bị loại trừ."},
+ {"q": "Điều gì phân biệt lao cận lâm sàng với nhiễm lao?", "a": "Ở lao cận lâm sàng, vi khuẩn có thể được phát hiện (nuôi cấy, xét nghiệm phân tử hoặc thay đổi trên X-quang) dù người đó không có hoặc không nhận ra triệu chứng."},
+ {"q": "Vì sao chương trình tiếp xúc tập trung vào hai năm đầu sau phơi nhiễm?", "a": "Phần lớn người phát bệnh sẽ phát bệnh trong khoảng hai năm sau khi nhiễm."}
+]
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
+| Thuật ngữ | Cách hiểu thường gặp | Nghĩa thực sự |
 | --- | --- | --- |
+| Lao tiềm ẩn | Vi khuẩn ngủ ở mọi người có xét nghiệm dương tính | Thuật ngữ chung cho bằng chứng miễn dịch về nhiễm mà không có bệnh; một số người đã loại trừ vi khuẩn |
+| Lao khởi phát | Lao sớm | Vi khuẩn đang tăng và viêm có khả năng tiến triển, trước khi xét nghiệm dương tính |
+| Lao cận lâm sàng | Người mang mầm bệnh thầm lặng | Bệnh phát hiện được nhưng không có triệu chứng được nhận biết |
 
 ## Đọc thêm
+
+- Barry CE 3rd và cộng sự. The spectrum of latent tuberculosis: rethinking the biology and intervention strategies. *Nat Rev Microbiol* 2009. [PMID 19855401](https://pubmed.ncbi.nlm.nih.gov/19855401/) · [DOI](https://doi.org/10.1038/nrmicro2236)
+- Drain PK và cộng sự. Incipient and subclinical tuberculosis: a clinical review of early stages and progression of infection. *Clin Microbiol Rev* 2018. [PMID 30021818](https://pubmed.ncbi.nlm.nih.gov/30021818/) · [DOI](https://doi.org/10.1128/CMR.00021-18)
+- Behr MA, Edelstein PH, Ramakrishnan L. Revisiting the timetable of tuberculosis. *BMJ* 2018. [PMID 30139910](https://pubmed.ncbi.nlm.nih.gov/30139910/) · [DOI](https://doi.org/10.1136/bmj.k2738)
+- Lin PL và cộng sự. Sterilization of granulomas is common in active and latent tuberculosis despite within-host variability in bacterial killing. *Nat Med* 2014. [PMID 24336248](https://pubmed.ncbi.nlm.nih.gov/24336248/) · [DOI](https://doi.org/10.1038/nm.3412)
+- Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection: a re-estimation using mathematical modelling. *PLoS Med* 2016. [PMID 27780211](https://pubmed.ncbi.nlm.nih.gov/27780211/) · [DOI](https://doi.org/10.1371/journal.pmed.1002152)

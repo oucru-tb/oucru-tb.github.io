@@ -60,5 +60,5 @@ Good hand-offs share three habits:
 
 ## Further reading
 
-- WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition.
+- WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - [WHO TB Knowledge Sharing Platform](https://tbksp.who.int/en/node/2972)

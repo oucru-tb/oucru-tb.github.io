@@ -63,5 +63,5 @@ Chiến lược có ba trụ cột:
 
 ## Đọc thêm
 
-- WHO. The End TB Strategy. 2015.
+- WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [Báo cáo Lao toàn cầu 2026 của WHO](https://www.who.int/publications/i/item/9789240126480)

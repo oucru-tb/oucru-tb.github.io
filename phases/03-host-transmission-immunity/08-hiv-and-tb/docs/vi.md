@@ -61,5 +61,5 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 
 ## Đọc thêm
 
-- WHO consolidated guidelines on tuberculosis, Module 6: tuberculosis and comorbidities (HIV). Ấn bản mới nhất.
-- Bruchfeld J, Correia-Neves M, Källenius G. Tuberculosis and HIV coinfection. *Cold Spring Harb Perspect Med* 2015.
+- WHO consolidated guidelines on tuberculosis, Module 6: tuberculosis and comorbidities (HIV). Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/63875)
+- Bruchfeld J, Correia-Neves M, Källenius G. Tuberculosis and HIV coinfection. *Cold Spring Harb Perspect Med* 2015. [PMID 25722472](https://pubmed.ncbi.nlm.nih.gov/25722472/) · [DOI](https://doi.org/10.1101/cshperspect.a017871)

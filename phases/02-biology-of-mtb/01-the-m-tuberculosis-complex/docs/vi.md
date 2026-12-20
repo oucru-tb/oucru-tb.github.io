@@ -64,5 +64,5 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 
 ## Đọc thêm
 
-- Brites D, Gagneux S. Co-evolution of Mycobacterium tuberculosis and Homo sapiens. *Immunol Rev* 2015.
-- Brosch R và cộng sự. A new evolutionary scenario for the Mycobacterium tuberculosis complex. *PNAS* 2002.
+- Brites D, Gagneux S. Co-evolution of Mycobacterium tuberculosis and Homo sapiens. *Immunol Rev* 2015. [PMID 25703549](https://pubmed.ncbi.nlm.nih.gov/25703549/) · [DOI](https://doi.org/10.1111/imr.12264)
+- Brosch R và cộng sự. A new evolutionary scenario for the Mycobacterium tuberculosis complex. *PNAS* 2002. [PMID 11891304](https://pubmed.ncbi.nlm.nih.gov/11891304/) · [DOI](https://doi.org/10.1073/pnas.052548299)

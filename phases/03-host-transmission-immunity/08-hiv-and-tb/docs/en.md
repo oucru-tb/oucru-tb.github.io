@@ -61,5 +61,5 @@ People with HIV are far more likely to develop TB, their TB is harder to diagnos
 
 ## Further reading
 
-- WHO consolidated guidelines on tuberculosis, Module 6: tuberculosis and comorbidities (HIV). Latest edition.
-- Bruchfeld J, Correia-Neves M, Källenius G. Tuberculosis and HIV coinfection. *Cold Spring Harb Perspect Med* 2015.
+- WHO consolidated guidelines on tuberculosis, Module 6: tuberculosis and comorbidities (HIV). Latest edition. [WHO](https://www.who.int/publications/b/63875)
+- Bruchfeld J, Correia-Neves M, Källenius G. Tuberculosis and HIV coinfection. *Cold Spring Harb Perspect Med* 2015. [PMID 25722472](https://pubmed.ncbi.nlm.nih.gov/25722472/) · [DOI](https://doi.org/10.1101/cshperspect.a017871)

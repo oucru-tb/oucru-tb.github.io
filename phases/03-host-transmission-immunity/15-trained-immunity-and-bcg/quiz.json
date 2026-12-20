@@ -1,0 +1,109 @@
+{
+ "lesson": "03-15",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Against which forms of TB does infant BCG protect best?",
+    "vi": "BCG ở trẻ sơ sinh bảo vệ tốt nhất chống thể lao nào?"
+   },
+   "options": {
+    "en": [
+     "Miliary and meningeal TB in children",
+     "Adult pulmonary TB",
+     "MDR-TB",
+     "Lymph node TB in adults"
+    ],
+    "vi": [
+     "Lao kê và lao màng não ở trẻ em",
+     "Lao phổi người lớn",
+     "Lao đa kháng",
+     "Lao hạch ở người lớn"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Mangtani et al. 2014.",
+    "vi": "Mangtani và cộng sự 2014."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Trained immunity is stored as…",
+    "vi": "Miễn dịch huấn luyện được lưu giữ dưới dạng…"
+   },
+   "options": {
+    "en": [
+     "Antibodies",
+     "Epigenetic and metabolic reprogramming of innate cells",
+     "New T-cell receptors",
+     "Bacterial DNA"
+    ],
+    "vi": [
+     "Kháng thể",
+     "Tái lập trình biểu sinh và chuyển hóa ở tế bào bẩm sinh",
+     "Thụ thể tế bào T mới",
+     "ADN vi khuẩn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Netea et al. 2020.",
+    "vi": "Netea và cộng sự 2020."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did intravenous BCG in macaques show?",
+    "vi": "BCG tĩnh mạch ở khỉ cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "No effect",
+     "More lung T cells and strong protection",
+     "Only antibody responses",
+     "It caused TB in all animals"
+    ],
+    "vi": [
+     "Không có tác dụng",
+     "Nhiều tế bào T ở phổi hơn và bảo vệ mạnh",
+     "Chỉ đáp ứng kháng thể",
+     "Gây lao ở mọi con"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Darrah et al. 2020; a research finding, not a clinical recommendation.",
+    "vi": "Darrah và cộng sự 2020; phát hiện nghiên cứu, không phải khuyến cáo lâm sàng."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Does BCG affect IGRA results?",
+    "vi": "BCG có ảnh hưởng kết quả IGRA không?"
+   },
+   "options": {
+    "en": [
+     "Yes, always positive",
+     "No, IGRA antigens are absent from BCG",
+     "Only in adults",
+     "Only after a booster"
+    ],
+    "vi": [
+     "Có, luôn dương tính",
+     "Không, kháng nguyên IGRA không có trong BCG",
+     "Chỉ ở người lớn",
+     "Chỉ sau khi tiêm nhắc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "ESAT-6 and CFP-10 are in RD1, deleted from BCG.",
+    "vi": "ESAT-6 và CFP-10 nằm trong RD1, đã mất ở BCG."
+   }
+  }
+ ]
+}

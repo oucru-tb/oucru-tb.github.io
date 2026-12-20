@@ -63,5 +63,5 @@ Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ qu�
 
 ## Đọc thêm
 
-- Marks GB và cộng sự. Community-wide screening for tuberculosis in a high-prevalence setting. *N Engl J Med* 2021.
-- Nguyen HV và cộng sự. The second national tuberculosis prevalence survey in Vietnam. *PLoS One* 2020.
+- Marks GB và cộng sự. Community-wide screening for tuberculosis in a high-prevalence setting. *N Engl J Med* 2019. [PMID 31577876](https://pubmed.ncbi.nlm.nih.gov/31577876/) · [DOI](https://doi.org/10.1056/NEJMoa1902129)
+- Nguyen HV và cộng sự. The second national tuberculosis prevalence survey in Vietnam. *PLoS One* 2020. [PMID 32324806](https://pubmed.ncbi.nlm.nih.gov/32324806/) · [DOI](https://doi.org/10.1371/journal.pone.0232142)

@@ -66,6 +66,6 @@ Nguy cơ tiến triển cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, 
 
 ## Đọc thêm
 
-- Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection. *PLoS Med* 2016.
-- Drain PK và cộng sự. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018.
-- Tiemersma EW và cộng sự. Natural history of tuberculosis. *PLoS One* 2011.
+- Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection. *PLoS Med* 2016. [PMID 27780211](https://pubmed.ncbi.nlm.nih.gov/27780211/) · [DOI](https://doi.org/10.1371/journal.pmed.1002152)
+- Drain PK và cộng sự. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018. [PMID 30021818](https://pubmed.ncbi.nlm.nih.gov/30021818/) · [DOI](https://doi.org/10.1128/CMR.00021-18)
+- Tiemersma EW và cộng sự. Natural history of tuberculosis. *PLoS One* 2011. [PMID 21483732](https://pubmed.ncbi.nlm.nih.gov/21483732/) · [DOI](https://doi.org/10.1371/journal.pone.0017601)

@@ -64,5 +64,5 @@ Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạ
 
 ## Đọc thêm
 
-- WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022.
-- Wells WF, Riley RL. Các nghiên cứu kinh điển về lây truyền lao qua không khí trên chuột lang (thập niên 1950 đến 1960).
+- WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022. [WHO](https://www.who.int/publications/i/item/9789240055889)
+- Riley RL, Mills CC, Nyka W, và cộng sự. Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. *Am J Hyg* 1959; in lại trên *Am J Epidemiol* 1995. [PMID 7785671](https://pubmed.ncbi.nlm.nih.gov/7785671/) · [DOI](https://doi.org/10.1093/oxfordjournals.aje.a117542)

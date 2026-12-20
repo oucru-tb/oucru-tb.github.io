@@ -63,5 +63,5 @@ The strategy has three pillars:
 
 ## Further reading
 
-- WHO. The End TB Strategy. 2015.
+- WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [WHO Global TB Report 2026](https://www.who.int/publications/i/item/9789240126480)

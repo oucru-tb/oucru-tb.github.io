@@ -73,5 +73,5 @@ Lưu ý thực hành:
 
 ## Đọc thêm
 
-- Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất, trên [Nền tảng chia sẻ kiến thức về lao](https://tbksp.who.int/en/node/2972).
-- Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF. *Cochrane Database Syst Rev* 2021.
+- Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất, trên Nền tảng chia sẻ kiến thức về lao. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)

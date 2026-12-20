@@ -35,3 +35,12 @@ Nguồn: [Nền tảng chia sẻ kiến thức về lao của WHO](https://tbksp
 ```match
 {"prompt": "Ghép mỗi phác đồ với chỉ định chính.", "pairs": [["2HRZE/4HR", "Lao nhạy cảm, phác đồ chuẩn"], ["2HPZM/2HPM", "Lao phổi nhạy cảm, từ 12 tuổi, 4 tháng"], ["BPaLM", "Lao đa kháng, 6 tháng, có moxifloxacin"], ["3HP", "Dự phòng, hằng tuần trong 3 tháng"], ["6Lfx", "Dự phòng cho người tiếp xúc lao đa kháng"]]}
 ```
+
+## Nguồn tham khảo
+
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment and care. 2025. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- WHO consolidated guidelines on tuberculosis, Module 1: prevention, tuberculosis preventive treatment. 2nd ed. [WHO](https://www.who.int/publications/i/item/9789240096196)
+- Dorman SE và cộng sự. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis. *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
+- Conradie F và cộng sự. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020. [PMID 32130813](https://pubmed.ncbi.nlm.nih.gov/32130813/) · [DOI](https://doi.org/10.1056/NEJMoa1901814)
+- Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+- Sterling TR và cộng sự. Three months of rifapentine and isoniazid for latent tuberculosis infection. *N Engl J Med* 2011. [PMID 22150035](https://pubmed.ncbi.nlm.nih.gov/22150035/) · [DOI](https://doi.org/10.1056/NEJMoa1104875)

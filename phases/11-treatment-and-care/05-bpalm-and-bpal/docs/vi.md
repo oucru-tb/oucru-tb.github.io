@@ -78,6 +78,6 @@ Cho đến gần đây, điều trị lao đa kháng nghĩa là 18 đến 24 th�
 
 ## Đọc thêm
 
-- Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022 (TB-PRACTECAL).
-- Conradie F và cộng sự. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020 (Nix-TB).
-- Hướng dẫn hợp nhất của WHO về lao, Mô-đun 4: điều trị, trên [Nền tảng chia sẻ kiến thức về lao](https://tbksp.who.int/en/node/2972).
+- Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022 (TB-PRACTECAL). [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+- Conradie F và cộng sự. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020 (Nix-TB). [PMID 32130813](https://pubmed.ncbi.nlm.nih.gov/32130813/) · [DOI](https://doi.org/10.1056/NEJMoa1901814)
+- Hướng dẫn hợp nhất của WHO về lao, Mô-đun 4: điều trị, trên Nền tảng chia sẻ kiến thức về lao. [WHO](https://www.who.int/publications/i/item/9789240107243)

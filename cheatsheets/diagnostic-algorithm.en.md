@@ -12,3 +12,9 @@
 ```order
 {"prompt": "Put the steps for a person with cough for 3 weeks in order.", "items": ["Collect sputum for Xpert MTB/RIF Ultra", "Result: MTB detected, rifampicin resistance detected", "Start an MDR/RR-TB regimen", "Send rapid fluoroquinolone resistance testing and culture with DST", "Adjust the regimen if fluoroquinolone resistance is found"], "explain": "Treatment starts on the rapid result; further DST refines it, it does not delay it."}
 ```
+
+## Sources
+
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, rapid diagnostics for tuberculosis detection. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment and care. 2025. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)

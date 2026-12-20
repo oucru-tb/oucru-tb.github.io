@@ -1,4 +1,109 @@
 {
-  "lesson": "03-04",
-  "questions": []
+ "lesson": "03-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A positive IGRA proves…",
+    "vi": "IGRA dương tính chứng minh…"
+   },
+   "options": {
+    "en": [
+     "Live bacteria are present",
+     "T-cell memory of TB antigens",
+     "Active disease",
+     "Drug resistance"
+    ],
+    "vi": [
+     "Có vi khuẩn sống",
+     "Trí nhớ tế bào T với kháng nguyên lao",
+     "Bệnh hoạt động",
+     "Kháng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It shows immune memory only.",
+    "vi": "Nó chỉ cho thấy trí nhớ miễn dịch."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Subclinical TB means…",
+    "vi": "Lao cận lâm sàng nghĩa là…"
+   },
+   "options": {
+    "en": [
+     "Infection without bacteria",
+     "Detectable disease without recognised symptoms",
+     "Extrapulmonary TB",
+     "TB after treatment"
+    ],
+    "vi": [
+     "Nhiễm mà không có vi khuẩn",
+     "Bệnh phát hiện được nhưng không có triệu chứng được nhận biết",
+     "Lao ngoài phổi",
+     "Lao sau điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Bacteria are detectable; symptoms are absent or unnoticed.",
+    "vi": "Vi khuẩn phát hiện được; triệu chứng không có hoặc không được nhận ra."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "When does most TB disease develop after infection?",
+    "vi": "Phần lớn bệnh lao xuất hiện khi nào sau nhiễm?"
+   },
+   "options": {
+    "en": [
+     "Within about 2 years",
+     "After 20 years",
+     "Only in old age",
+     "Never in adults"
+    ],
+    "vi": [
+     "Trong khoảng 2 năm",
+     "Sau 20 năm",
+     "Chỉ khi về già",
+     "Không bao giờ ở người lớn"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Behr et al. 2018 reviewed the evidence for early progression.",
+    "vi": "Behr và cộng sự 2018 tổng hợp bằng chứng về tiến triển sớm."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In macaques with active TB, granulomas in the same animal…",
+    "vi": "Ở khỉ có lao hoạt động, các u hạt trong cùng một con…"
+   },
+   "options": {
+    "en": [
+     "All behave the same",
+     "Follow different paths; some sterilize",
+     "All contain the same bacterial load",
+     "Never sterilize"
+    ],
+    "vi": [
+     "Đều giống nhau",
+     "Đi theo những hướng khác nhau; một số được vô khuẩn hóa",
+     "Có cùng tải lượng vi khuẩn",
+     "Không bao giờ vô khuẩn hóa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Lin et al. 2014 showed within-host variability.",
+    "vi": "Lin và cộng sự 2014 cho thấy sự khác biệt trong cùng vật chủ."
+   }
+  }
+ ]
 }

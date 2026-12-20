@@ -65,4 +65,4 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 
 ## Đọc thêm
 
-- Dartois VA, Rubin EJ. Anti-tuberculosis treatment strategies and drug development. *Nat Rev Microbiol* 2022.
+- Dartois VA, Rubin EJ. Anti-tuberculosis treatment strategies and drug development. *Nat Rev Microbiol* 2022. [PMID 35478222](https://pubmed.ncbi.nlm.nih.gov/35478222/) · [DOI](https://doi.org/10.1038/s41579-022-00731-y)

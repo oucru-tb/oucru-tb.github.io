@@ -1,31 +1,80 @@
 # Adaptive immunity and T cells
 
-> [One-line idea that sticks]
+> CD4 T cells and IFN-γ are necessary for control, but they are not enough to guarantee it.
 
 **Phase:** 03 Host, transmission and immunity
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
+**Type:** Learn
+**Prerequisites:** 03-05
 **Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+People with advanced HIV get TB far more often. Children born with defects in the IL-12/IFN-γ pathway get severe disease from even BCG. So T cells clearly matter. Yet vaccines that boost T-cell IFN-γ responses have not reliably prevented TB. How can both be true?
+
 ## The concept
+
+**The core axis.** Dendritic cells present mycobacterial antigens to naïve T cells in the lymph node. IL-12 drives **CD4 Th1** cells that make **IFN-γ** and TNF. IFN-γ activates macrophages to kill or restrict intracellular bacilli ([Cooper 2009](https://doi.org/10.1146/annurev.immunol.021908.132703)).
+
+Evidence that this axis is necessary:
+
+| Evidence | What it shows |
+| --- | --- |
+| Mice lacking IFN-γ die quickly after infection ([Flynn 1993](https://doi.org/10.1084/jem.178.6.2249)) | IFN-γ is essential in mice |
+| Mendelian susceptibility to mycobacterial disease (inborn errors in IL-12/IFN-γ) ([Bustamante 2014](https://doi.org/10.1016/j.smim.2014.09.008)) | The pathway is essential in humans |
+| HIV depletes CD4 T cells and sharply raises TB risk (lesson 03-08) | CD4 T cells are essential |
+| Anti-TNF drugs reactivate TB (lesson 03-13) | TNF is essential |
+
+**Other players.** CD8 T cells, Th17 cells, regulatory T cells, MAIT cells, γδ T cells and B cells all take part. Their exact protective roles in humans are still being worked out ([O'Garra 2013](https://doi.org/10.1146/annurev-immunol-032712-095939)).
+
+**Why necessary is not sufficient.**
+
+- T cells arrive late (lesson 03-05), when bacteria are already numerous.
+- Inside the granuloma, T cells may not reach infected macrophages, and regulatory signals can dampen them (lesson 03-13).
+- Too much IFN-γ or T-cell activation can also harm tissue.
+- So the *amount* of IFN-γ in blood does not predict protection well (lesson 03-12).
+
+**The link to diagnostics.** TST and IGRA read out T-cell memory to mycobacterial antigens. IGRAs use ESAT-6 and CFP-10, encoded in the RD1 region, which BCG lacks (lesson 03-07).
+
+```order
+{"prompt": "Put the steps of the Th1 response in order.", "items": ["Alveolar macrophages and dendritic cells take up bacilli", "Dendritic cells migrate to the lymph node", "Naïve CD4 T cells are primed and IL-12 drives Th1", "Th1 cells travel to the lung", "IFN-γ and TNF activate infected macrophages"], "explain": "This takes weeks in TB, much longer than in many acute infections."}
+```
 
 ## See it in practice
 
+- **Clinic.** Ask about HIV, anti-TNF biologics, steroids and transplant drugs in anyone with possible TB, because each weakens part of this axis.
+- **Children with disseminated BCG disease** should be referred for immunological work-up for IL-12/IFN-γ pathway defects.
+- **Vaccine trials** now measure many T-cell features, not just IFN-γ, because IFN-γ alone has not predicted protection.
+
 ## Take it away
+
+- CD4 Th1 cells, IFN-γ and TNF are necessary for TB control.
+- Human genetics, HIV and anti-TNF drugs all prove this.
+- Many other cell types contribute, and their roles are still being defined.
+- More IFN-γ does not mean more protection.
+- TST and IGRA measure T-cell memory.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Give two pieces of human evidence that the IL-12/IFN-γ axis is essential.", "a": "Inborn errors of IL-12/IFN-γ immunity cause severe mycobacterial disease; HIV-related CD4 loss raises TB risk."},
+ {"q": "Why might a vaccine that raises IFN-γ responses still fail?", "a": "IFN-γ is necessary but not sufficient. Timing, location in tissue, other cell types and regulation all shape control."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Th1 cell | Good T cell | A CD4 T-cell subset driven by IL-12 that makes IFN-γ |
+| IFN-γ | The TB cytokine | A cytokine that activates macrophages; essential but not a measure of protection |
+| MSMD | Rare immune disease | Inborn errors of IL-12/IFN-γ immunity that cause severe disease from weak mycobacteria |
 
 ## Further reading
+
+- Cooper AM. Cell-mediated immune responses in tuberculosis. *Annu Rev Immunol* 2009. [PMID 19302046](https://pubmed.ncbi.nlm.nih.gov/19302046/) · [DOI](https://doi.org/10.1146/annurev.immunol.021908.132703)
+- Flynn JL et al. An essential role for interferon gamma in resistance to Mycobacterium tuberculosis infection. *J Exp Med* 1993. [PMID 7504064](https://pubmed.ncbi.nlm.nih.gov/7504064/) · [DOI](https://doi.org/10.1084/jem.178.6.2249)
+- Bustamante J et al. Mendelian susceptibility to mycobacterial disease: genetic, immunological, and clinical features of inborn errors of IFN-γ immunity. *Semin Immunol* 2014. [PMID 25453225](https://pubmed.ncbi.nlm.nih.gov/25453225/) · [DOI](https://doi.org/10.1016/j.smim.2014.09.008)
+- O'Garra A et al. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)

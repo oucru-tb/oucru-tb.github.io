@@ -68,5 +68,5 @@ Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc m�
 
 ## Đọc thêm
 
-- Pai M và cộng sự. Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. *Clin Microbiol Rev* 2014.
-- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, tests for TB infection. 2022.
+- Pai M và cộng sự. Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. *Clin Microbiol Rev* 2014. [PMID 24396134](https://pubmed.ncbi.nlm.nih.gov/24396134/) · [DOI](https://doi.org/10.1128/CMR.00034-13)
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, tests for TB infection. 2022. [WHO](https://www.who.int/publications/i/item/9789240056084)

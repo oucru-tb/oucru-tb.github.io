@@ -17,3 +17,8 @@
 ```match
 {"prompt": "Ghép mỗi đột biến với thuốc bị ảnh hưởng.", "pairs": [["rpoB S450L", "Rifampicin"], ["katG S315T", "Isoniazid"], ["gyrA D94G", "Fluoroquinolone"], ["Rv0678 lệch khung", "Bedaquiline"], ["rrs A1401G", "Amikacin"]]}
 ```
+
+## Nguồn tham khảo
+
+- Phelan JE và cộng sự. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
+- Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)

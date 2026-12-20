@@ -1,0 +1,76 @@
+# Cytokines and the balance of inflammation
+
+> In TB, the immune system can lose by doing too little or by doing too much.
+
+**Phase:** 03 Host, transmission and immunity
+**Type:** Learn
+**Prerequisites:** 03-06
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+A patient with rheumatoid arthritis starts an anti-TNF drug and develops disseminated TB within months. Another patient with TB meningitis dies despite effective drugs, from brain inflammation. Both stories are about cytokines, but they point in opposite directions.
+
+## The concept
+
+**TNF: necessary, but harmful in excess.** TNF helps macrophages kill and holds granulomas together. Blocking it with infliximab led to many reports of TB, often extrapulmonary or disseminated, usually soon after starting treatment ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). In zebrafish, both too little and too much TNF made infection worse. The same study found that a human *LTA4H* gene variant, which shifts this inflammatory balance, was linked to survival in TB meningitis and to who benefited from dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
+
+**IL-1 versus type I interferon.** IL-1 and the lipid mediator prostaglandin E2 help control infection, while type I interferons oppose them and favour bacterial growth. In mice, boosting the IL-1/PGE2 side reduced disease ([Mayer-Barber 2014](https://doi.org/10.1038/nature13489)).
+
+**Regulation inside human granulomas.** Multiplexed imaging of resected human lung granulomas found myeloid cells rich in the immune-regulatory molecules **PD-L1** and **IDO1**, and relatively few activated T cells near the core ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)). Regulation may protect tissue but can also let bacteria persist. Removing it is not simply good: TB has been reported in cancer patients after PD-1 blockade ([Barber 2019](https://doi.org/10.1126/scitranslmed.aat2702)).
+
+| Signal | Mostly helps control | Mostly drives damage or persistence |
+| --- | --- | --- |
+| TNF | At the right level | Too little (reactivation) or too much (necrosis) |
+| IFN-γ | Macrophage activation | Excess can cause tissue damage |
+| IL-1β, PGE2 | Yes | — |
+| Type I IFN | — | Opposes IL-1, linked to worse outcomes |
+| IL-10, PD-L1, IDO1 | Limits tissue damage | Can dampen killing |
+
+
+```match
+{"prompt": "Match each clinical situation to the immune signal involved.", "pairs": [["TB after starting infliximab", "Loss of TNF"], ["Steroids in TB meningitis", "Dampening excess inflammation"], ["TB risk with PD-1 blockade in cancer patients", "Release of T-cell regulation"], ["Worse disease with high interferon signature", "Type I interferon"]]}
+```
+
+## See it in practice
+
+- **Before biologics.** Screen for TB infection (IGRA or TST plus symptoms and X-ray) before anti-TNF drugs and other biologics, and offer preventive treatment if positive.
+- **Adjunctive steroids.** Corticosteroids are used in TB meningitis and pericarditis to limit damaging inflammation. Follow current WHO and national guidance.
+- **Host-directed therapy.** Drugs that rebalance inflammation are being tested as add-ons to antibiotics (lesson 08-10).
+- **IRIS.** When HIV treatment restores T cells, inflammation can flare against existing TB (lesson 03-11).
+
+## Take it away
+
+- TNF is essential: anti-TNF drugs reactivate TB.
+- Too much inflammation also harms, especially in the brain and pericardium.
+- IL-1 and type I interferon pull in opposite directions.
+- Human granulomas are full of regulatory signals such as PD-L1 and IDO1.
+- Screen for TB infection before immunosuppressive biologics.
+
+## Check yourself
+
+```reveal
+[
+ {"q": "Why can both too little and too much TNF be harmful?", "a": "Too little impairs killing and granuloma maintenance; too much drives cell death and necrosis that help bacteria spread."},
+ {"q": "What should be done before starting an anti-TNF drug?", "a": "Screen for TB infection and disease, and give preventive treatment if infection is found and disease is ruled out."}
+]
+```
+
+## Key terms
+
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| TNF | Inflammation cytokine | A cytokine essential for granuloma maintenance and macrophage killing |
+| Type I interferon | Antiviral signal | IFN-α/β; in TB it can oppose IL-1 and worsen outcomes |
+| Host-directed therapy | Immune booster | Treatment aimed at the host response, given with antibiotics |
+
+## Further reading
+
+- Keane J et al. Tuberculosis associated with infliximab, a tumor necrosis factor alpha-neutralizing agent. *N Engl J Med* 2001. [PMID 11596589](https://pubmed.ncbi.nlm.nih.gov/11596589/) · [DOI](https://doi.org/10.1056/NEJMoa011110)
+- Tobin DM et al. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Mayer-Barber KD et al. Host-directed therapy of tuberculosis based on interleukin-1 and type I interferon crosstalk. *Nature* 2014. [PMID 24990750](https://pubmed.ncbi.nlm.nih.gov/24990750/) · [DOI](https://doi.org/10.1038/nature13489)
+- McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022. [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+- Barber DL et al. Tuberculosis following PD-1 blockade for cancer immunotherapy. *Sci Transl Med* 2019. [PMID 30651320](https://pubmed.ncbi.nlm.nih.gov/30651320/) · [DOI](https://doi.org/10.1126/scitranslmed.aat2702)
+- Cadena AM, Fortune SM, Flynn JL. Heterogeneity in tuberculosis. *Nat Rev Immunol* 2017. [PMID 28736436](https://pubmed.ncbi.nlm.nih.gov/28736436/) · [DOI](https://doi.org/10.1038/nri.2017.69)

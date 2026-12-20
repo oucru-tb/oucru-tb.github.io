@@ -1,0 +1,109 @@
+{
+ "lesson": "03-13",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which drug class is best known for reactivating TB?",
+    "vi": "Nhóm thuốc nào nổi tiếng nhất về làm lao tái hoạt?"
+   },
+   "options": {
+    "en": [
+     "Anti-TNF biologics",
+     "Statins",
+     "Proton pump inhibitors",
+     "Beta-blockers"
+    ],
+    "vi": [
+     "Thuốc sinh học kháng TNF",
+     "Statin",
+     "Thuốc ức chế bơm proton",
+     "Thuốc chẹn beta"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Keane et al. 2001 described TB after infliximab.",
+    "vi": "Keane và cộng sự 2001 mô tả lao sau infliximab."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In zebrafish, what did changing TNF levels show?",
+    "vi": "Ở cá ngựa vằn, thay đổi mức TNF cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Only low TNF is harmful",
+     "Only high TNF is harmful",
+     "Both too little and too much worsen infection",
+     "TNF has no effect"
+    ],
+    "vi": [
+     "Chỉ TNF thấp có hại",
+     "Chỉ TNF cao có hại",
+     "Cả quá ít và quá nhiều đều làm nhiễm nặng hơn",
+     "TNF không ảnh hưởng"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Tobin et al. 2012.",
+    "vi": "Tobin và cộng sự 2012."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which signal opposes IL-1 and favours bacterial growth?",
+    "vi": "Tín hiệu nào đối kháng IL-1 và có lợi cho vi khuẩn?"
+   },
+   "options": {
+    "en": [
+     "Type I interferon",
+     "PGE2",
+     "IL-12",
+     "IFN-γ"
+    ],
+    "vi": [
+     "Interferon type I",
+     "PGE2",
+     "IL-12",
+     "IFN-γ"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Mayer-Barber et al. 2014.",
+    "vi": "Mayer-Barber và cộng sự 2014."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What did multiplexed imaging of human granulomas show?",
+    "vi": "Hình ảnh đa kênh u hạt người cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "No myeloid cells",
+     "Myeloid cells rich in PD-L1 and IDO1",
+     "Only B cells",
+     "No regulation"
+    ],
+    "vi": [
+     "Không có tế bào dòng tủy",
+     "Tế bào dòng tủy giàu PD-L1 và IDO1",
+     "Chỉ có tế bào B",
+     "Không có điều hòa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "McCaffrey et al. 2022.",
+    "vi": "McCaffrey và cộng sự 2022."
+   }
+  }
+ ]
+}

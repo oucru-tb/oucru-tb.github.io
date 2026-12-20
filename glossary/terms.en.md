@@ -32,3 +32,10 @@
 | **WGS** | Whole-genome sequencing. |
 | **XDR-TB** | Extensively drug-resistant TB: pre-XDR-TB plus resistance to bedaquiline or linezolid. |
 | **Xpert MTB/RIF Ultra** | Cartridge-based PCR test that detects MTBC and rifampicin resistance in about 80 minutes. |
+
+## Sources
+
+- WHO. Definitions and reporting framework for tuberculosis. [WHO](https://www.who.int/publications/i/item/9789241505345)
+- WHO. Meeting report of the WHO expert consultation on the definition of extensively drug-resistant tuberculosis. 2021. [WHO](https://www.who.int/publications/i/item/9789240018662)
+- Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Drain PK et al. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018. [PMID 30021818](https://pubmed.ncbi.nlm.nih.gov/30021818/) · [DOI](https://doi.org/10.1128/CMR.00021-18)

@@ -1,4 +1,109 @@
 {
-  "lesson": "03-06",
-  "questions": []
+ "lesson": "03-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which cytokine drives Th1 differentiation?",
+    "vi": "Cytokine nào định hướng biệt hóa Th1?"
+   },
+   "options": {
+    "en": [
+     "IL-12",
+     "IL-4",
+     "IL-5",
+     "IL-13"
+    ],
+    "vi": [
+     "IL-12",
+     "IL-4",
+     "IL-5",
+     "IL-13"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "IL-12 from dendritic cells drives Th1.",
+    "vi": "IL-12 từ tế bào đuôi gai định hướng Th1."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What do mice lacking IFN-γ show after M. tuberculosis infection?",
+    "vi": "Chuột thiếu IFN-γ thế nào sau khi nhiễm vi khuẩn lao?"
+   },
+   "options": {
+    "en": [
+     "Normal control",
+     "Rapid, fatal disease",
+     "No granulomas but survival",
+     "Faster clearance"
+    ],
+    "vi": [
+     "Kiểm soát bình thường",
+     "Bệnh nhanh, tử vong",
+     "Không có u hạt nhưng sống",
+     "Loại trừ nhanh hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Flynn et al. 1993.",
+    "vi": "Flynn và cộng sự 1993."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A child develops disseminated disease after BCG. What should you suspect?",
+    "vi": "Một trẻ bị bệnh lan tỏa sau tiêm BCG. Nên nghĩ đến điều gì?"
+   },
+   "options": {
+    "en": [
+     "Vaccine batch error only",
+     "An inborn error of IL-12/IFN-γ immunity or other immunodeficiency",
+     "Normal reaction",
+     "Isoniazid resistance"
+    ],
+    "vi": [
+     "Chỉ lỗi lô vắc-xin",
+     "Khiếm khuyết bẩm sinh miễn dịch IL-12/IFN-γ hoặc suy giảm miễn dịch khác",
+     "Phản ứng bình thường",
+     "Kháng isoniazid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "MSMD and other immunodeficiencies cause disseminated BCG disease.",
+    "vi": "MSMD và các suy giảm miễn dịch khác gây bệnh BCG lan tỏa."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why is blood IFN-γ level not a correlate of protection?",
+    "vi": "Vì sao nồng độ IFN-γ trong máu không phải chỉ dấu bảo vệ?"
+   },
+   "options": {
+    "en": [
+     "It is never produced",
+     "It is necessary but not sufficient for control",
+     "It only measures B cells",
+     "It is too expensive"
+    ],
+    "vi": [
+     "Nó không bao giờ được sản xuất",
+     "Nó cần thiết nhưng không đủ để kiểm soát",
+     "Nó chỉ đo tế bào B",
+     "Quá đắt"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "See lesson 03-12.",
+    "vi": "Xem bài 03-12."
+   }
+  }
+ ]
 }

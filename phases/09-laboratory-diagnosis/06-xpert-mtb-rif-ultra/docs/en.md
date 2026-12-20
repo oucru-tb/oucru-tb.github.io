@@ -73,5 +73,5 @@ Practical points:
 
 ## Further reading
 
-- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition, via the [TB Knowledge Sharing Platform](https://tbksp.who.int/en/node/2972).
-- Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF. *Cochrane Database Syst Rev* 2021.
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition, via the TB Knowledge Sharing Platform. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)

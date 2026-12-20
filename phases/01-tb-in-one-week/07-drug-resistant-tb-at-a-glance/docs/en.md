@@ -61,5 +61,5 @@
 
 ## Further reading
 
-- WHO. Meeting report on the definition of extensively drug-resistant TB. 2021.
-- Kendall EA et al. Burden of transmitted MDR-TB. *Lancet Respir Med* 2015.
+- WHO. Meeting report on the definition of extensively drug-resistant TB. 2021. [WHO](https://www.who.int/publications/i/item/9789240018662)
+- Kendall EA et al. Burden of transmitted MDR-TB. *Lancet Respir Med* 2015. [PMID 26597127](https://pubmed.ncbi.nlm.nih.gov/26597127/) · [DOI](https://doi.org/10.1016/S2213-2600(15)00458-0)

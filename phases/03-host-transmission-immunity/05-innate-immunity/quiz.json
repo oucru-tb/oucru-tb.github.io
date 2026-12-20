@@ -1,4 +1,109 @@
 {
-  "lesson": "03-05",
-  "questions": []
+ "lesson": "03-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which cell usually takes up inhaled bacilli first?",
+    "vi": "Tế bào nào thường bắt vi khuẩn hít vào đầu tiên?"
+   },
+   "options": {
+    "en": [
+     "Alveolar macrophage",
+     "B cell",
+     "Eosinophil",
+     "Platelet"
+    ],
+    "vi": [
+     "Đại thực bào phế nang",
+     "Tế bào B",
+     "Bạch cầu ái toan",
+     "Tiểu cầu"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Alveolar macrophages line the airspaces.",
+    "vi": "Đại thực bào phế nang nằm trong lòng phế nang."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does ESX-1 allow the bacillus to do?",
+    "vi": "ESX-1 giúp vi khuẩn làm gì?"
+   },
+   "options": {
+    "en": [
+     "Form spores",
+     "Damage the phagosome membrane and reach the cytosol",
+     "Resist isoniazid",
+     "Grow faster in culture"
+    ],
+    "vi": [
+     "Tạo bào tử",
+     "Làm tổn thương màng phagosome và vào bào tương",
+     "Kháng isoniazid",
+     "Mọc nhanh hơn trong môi trường cấy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "ESX-1 secretes ESAT-6 and damages membranes.",
+    "vi": "ESX-1 tiết ESAT-6 và làm tổn thương màng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is T-cell priming delayed in TB?",
+    "vi": "Vì sao hoạt hóa tế bào T bị chậm trong bệnh lao?"
+   },
+   "options": {
+    "en": [
+     "No antigen is made",
+     "Infected dendritic cells move slowly to the lymph node",
+     "T cells cannot see mycobacteria",
+     "BCG blocks it"
+    ],
+    "vi": [
+     "Không có kháng nguyên",
+     "Tế bào đuôi gai bị nhiễm di chuyển chậm đến hạch",
+     "Tế bào T không nhận biết vi khuẩn lao",
+     "BCG ngăn chặn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Ernst 2012 reviews this delay.",
+    "vi": "Ernst 2012 tổng hợp hiện tượng này."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which statement about inflammation in TB is best?",
+    "vi": "Nhận định nào về viêm trong bệnh lao là đúng nhất?"
+   },
+   "options": {
+    "en": [
+     "More is always better",
+     "Less is always better",
+     "Balance matters: too little or too much both harm",
+     "It plays no role"
+    ],
+    "vi": [
+     "Càng nhiều càng tốt",
+     "Càng ít càng tốt",
+     "Cân bằng là quan trọng: quá ít hay quá nhiều đều có hại",
+     "Không có vai trò"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "See lesson 03-13.",
+    "vi": "Xem bài 03-13."
+   }
+  }
+ ]
 }

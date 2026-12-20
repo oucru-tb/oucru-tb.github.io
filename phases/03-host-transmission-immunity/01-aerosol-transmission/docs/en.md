@@ -64,5 +64,5 @@ TB is **not** spread by sharing dishes, clothes, bedding or by touching surfaces
 
 ## Further reading
 
-- WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022.
-- Wells WF, Riley RL. Classic studies of airborne TB transmission in guinea pigs (1950s to 1960s).
+- WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022. [WHO](https://www.who.int/publications/i/item/9789240055889)
+- Riley RL, Mills CC, Nyka W, et al. Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. *Am J Hyg* 1959; reprinted *Am J Epidemiol* 1995. [PMID 7785671](https://pubmed.ncbi.nlm.nih.gov/7785671/) · [DOI](https://doi.org/10.1093/oxfordjournals.aje.a117542)

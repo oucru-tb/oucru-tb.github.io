@@ -18,3 +18,7 @@
 | 10 | [Host genetics](10-host-genetics/docs/en.md) | ⬚ | ~60 min |
 | 11 | [Immune reconstitution and IRIS](11-immune-reconstitution-and-iris/docs/en.md) | ⬚ | ~60 min |
 | 12 | [Why there is no good correlate of protection](12-why-there-is-no-good-correlate-of-protection/docs/en.md) | ⬚ | ~60 min |
+| 13 | [Cytokines and the balance of inflammation](13-cytokines-and-the-balance-of-inflammation/docs/en.md) | ⬚ | ~60 min |
+| 14 | [B cells and antibodies](14-b-cells-and-antibodies/docs/en.md) | ⬚ | ~60 min |
+| 15 | [Trained immunity and BCG](15-trained-immunity-and-bcg/docs/en.md) | ⬚ | ~60 min |
+| 16 | [Studying immunity in tissue: models and imaging](16-studying-immunity-in-tissue-models-and-imaging/docs/en.md) | ⬚ | ~60 min |

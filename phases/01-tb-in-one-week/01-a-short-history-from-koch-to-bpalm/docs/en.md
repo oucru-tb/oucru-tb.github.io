@@ -61,5 +61,5 @@ The **24 March 1882** lecture in which Robert Koch announced the bacillus is rem
 
 ## Further reading
 
-- Daniel TM. The history of tuberculosis. *Respir Med* 2006.
-- Medical Research Council. Streptomycin treatment of pulmonary tuberculosis. *BMJ* 1948.
+- Daniel TM. The history of tuberculosis. *Respir Med* 2006. [PMID 16949809](https://pubmed.ncbi.nlm.nih.gov/16949809/) · [DOI](https://doi.org/10.1016/j.rmed.2006.08.006)
+- Medical Research Council. Streptomycin treatment of pulmonary tuberculosis. *BMJ* 1948. [PMID 18890300](https://pubmed.ncbi.nlm.nih.gov/18890300/)

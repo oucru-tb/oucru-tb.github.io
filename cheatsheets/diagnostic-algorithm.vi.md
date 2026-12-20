@@ -12,3 +12,9 @@
 ```order
 {"prompt": "Sắp xếp các bước cho một người ho 3 tuần.", "items": ["Lấy đờm làm Xpert MTB/RIF Ultra", "Kết quả: phát hiện MTB, phát hiện kháng rifampicin", "Bắt đầu phác đồ lao đa kháng/kháng rifampicin", "Gửi xét nghiệm nhanh kháng fluoroquinolone và nuôi cấy, kháng sinh đồ", "Điều chỉnh phác đồ nếu phát hiện kháng fluoroquinolone"], "explain": "Điều trị bắt đầu dựa trên kết quả nhanh; kháng sinh đồ bổ sung giúp tinh chỉnh, không làm chậm điều trị."}
 ```
+
+## Nguồn tham khảo
+
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, rapid diagnostics for tuberculosis detection. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment and care. 2025. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)

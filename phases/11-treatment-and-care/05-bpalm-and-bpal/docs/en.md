@@ -78,6 +78,6 @@ Until recently, MDR-TB treatment meant 18 to 24 months of up to seven drugs, oft
 
 ## Further reading
 
-- Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022 (TB-PRACTECAL).
-- Conradie F et al. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020 (Nix-TB).
-- WHO consolidated guidelines on tuberculosis, Module 4: treatment, via the [TB Knowledge Sharing Platform](https://tbksp.who.int/en/node/2972).
+- Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022 (TB-PRACTECAL). [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+- Conradie F et al. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020 (Nix-TB). [PMID 32130813](https://pubmed.ncbi.nlm.nih.gov/32130813/) · [DOI](https://doi.org/10.1056/NEJMoa1901814)
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment, via the TB Knowledge Sharing Platform. [WHO](https://www.who.int/publications/i/item/9789240107243)
