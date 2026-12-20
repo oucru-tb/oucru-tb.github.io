@@ -38,7 +38,22 @@
       saved: 'Đã lưu góp ý trong trình duyệt này.', sent: 'Đã gửi. Cảm ơn bạn!',
       queued: 'Đã lưu trong trình duyệt này. Chưa gửi được lên bảng tổng hợp, góp ý vẫn còn và bạn xuất ra file được.',
       mine: 'Góp ý của tôi', export: 'Xuất ra file CSV', clear: 'Xóa hết', none: 'Chưa có góp ý nào.',
-      count: function (n) { return n + ' góp ý đã lưu trong trình duyệt này'; } },
+      count: function (n) { return n + ' góp ý đã lưu trong trình duyệt này'; },
+      rvTitle: 'Duyệt bài này',
+      rvIntro: 'Dành cho chuyên gia được phân công duyệt. Xác nhận của bạn được gửi tới ban biên tập cùng với tên và đơn vị.',
+      rvBtn: 'Duyệt bài này',
+      rvName: 'Họ và tên người duyệt',
+      rvRole: 'Chức danh và đơn vị',
+      rvEmail: 'Email',
+      rvVerdict: 'Kết luận',
+      rvVerdicts: ['Đồng ý, nội dung chính xác', 'Đồng ý sau khi sửa theo nhận xét', 'Chưa đồng ý, cần viết lại'],
+      rvMsg: 'Nhận xét (bắt buộc nếu chưa đồng ý hoàn toàn)',
+      rvMsgPh: 'Những điểm cần sửa, tài liệu tham khảo nên dùng…',
+      rvSend: 'Gửi xác nhận duyệt',
+      rvNeedName: 'Vui lòng ghi họ tên và đơn vị.',
+      rvNeedMsg: 'Vui lòng ghi nhận xét cho kết luận này.',
+      rvOk: 'Đã gửi xác nhận duyệt. Cảm ơn thầy/cô.',
+      rvDone: 'Bạn đã duyệt bài này trên trình duyệt này.' },
     en: { menu: 'Give feedback on this passage', copy: 'Copy', title: 'Feedback on the content', quote: 'Selected passage', kind: 'Type of feedback',
       kinds: ['Wrong or inaccurate', 'Hard to understand', 'Translation or terminology', 'Missing reference', 'Other suggestion'],
       msg: 'Your feedback', msgPh: 'What should change, and a source if you have one…', name: 'Name (optional)', email: 'Email for a reply (optional)',
@@ -47,7 +62,22 @@
       saved: 'Saved in this browser.', sent: 'Sent. Thank you!',
       queued: 'Saved in this browser. It could not reach the shared sheet, so it is kept here and you can export it.',
       mine: 'My feedback', export: 'Export as CSV', clear: 'Clear all', none: 'No feedback saved yet.',
-      count: function (n) { return n + ' saved in this browser'; } }
+      count: function (n) { return n + ' saved in this browser'; },
+      rvTitle: 'Review this lesson',
+      rvIntro: 'For the expert assigned to review. Your sign-off is sent to the editorial team with your name and affiliation.',
+      rvBtn: 'Review this lesson',
+      rvName: 'Reviewer name',
+      rvRole: 'Role and affiliation',
+      rvEmail: 'Email',
+      rvVerdict: 'Verdict',
+      rvVerdicts: ['Approved, content is accurate', 'Approved once my comments are addressed', 'Not approved, needs rewriting'],
+      rvMsg: 'Comments (required unless fully approved)',
+      rvMsgPh: 'What should change, references to use…',
+      rvSend: 'Send sign-off',
+      rvNeedName: 'Please give your name and affiliation.',
+      rvNeedMsg: 'Please add comments for this verdict.',
+      rvOk: 'Sign-off sent. Thank you.',
+      rvDone: 'You have reviewed this lesson in this browser.' }
   };
   function t(k) { return T[lang()][k]; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -220,6 +250,88 @@
     };
     host.appendChild(box);
   }
-  window.addEventListener('hashchange', function () { setTimeout(panel, 300); });
-  setTimeout(panel, 600);
+  /* ---------- expert review sign-off ---------- */
+  var RSTORE = 'tb-reviews';
+  function reviews() { try { return JSON.parse(localStorage.getItem(RSTORE)) || {}; } catch (e) { return {}; } }
+  function markReviewed(id) { var r = reviews(); r[id] = new Date().toISOString(); try { localStorage.setItem(RSTORE, JSON.stringify(r)); } catch (e) {} }
+
+  function lessonId() {
+    var m = location.hash.match(/#\/lesson\/(\d\d-\d\d)/);
+    return m ? m[1] : '';
+  }
+
+  function openReview() {
+    var w = where(), id = lessonId();
+    modal.innerHTML = '<div class="fb-box" role="dialog" aria-modal="true" aria-labelledby="rv-h"><h3 id="rv-h">' + esc(t('rvTitle')) + '</h3>' +
+      '<p class="fb-where">' + esc(w.title) + ' · <span class="mono">' + esc(id) + '</span></p>' +
+      '<p class="fb-note">' + esc(t('rvIntro')) + '</p>' +
+      '<div class="fb-row"><div><label for="rv-name">' + esc(t('rvName')) + '</label><input id="rv-name" type="text" autocomplete="name"></div>' +
+      '<div><label for="rv-role">' + esc(t('rvRole')) + '</label><input id="rv-role" type="text" autocomplete="organization"></div></div>' +
+      '<label for="rv-email">' + esc(t('rvEmail')) + '</label><input id="rv-email" type="email" autocomplete="email">' +
+      '<label for="rv-verdict">' + esc(t('rvVerdict')) + '</label><select id="rv-verdict">' +
+      t('rvVerdicts').map(function (v, i) { return '<option value="' + i + '">' + esc(v) + '</option>'; }).join('') + '</select>' +
+      '<label for="rv-msg">' + esc(t('rvMsg')) + '</label><textarea id="rv-msg" rows="5" placeholder="' + esc(t('rvMsgPh')) + '"></textarea>' +
+      '<p class="fb-status" aria-live="polite"></p>' +
+      '<div class="fb-actions"><button type="button" class="btn small" data-a="cancel">' + esc(t('cancel')) + '</button>' +
+      '<button type="button" class="btn small primary" data-a="send">' + esc(t('rvSend')) + '</button></div></div>';
+    modal.hidden = false;
+    var status = modal.querySelector('.fb-status'), sendBtn = modal.querySelector('[data-a="send"]');
+    modal.querySelector('#rv-name').focus();
+    function close() { modal.hidden = true; modal.innerHTML = ''; }
+    modal.onclick = function (e) { if (e.target === modal) close(); };
+    modal.onkeydown = function (e) { if (e.key === 'Escape') close(); };
+    modal.querySelector('[data-a="cancel"]').onclick = close;
+    sendBtn.onclick = function () {
+      var name = modal.querySelector('#rv-name').value.trim();
+      var role = modal.querySelector('#rv-role').value.trim();
+      var vi = Number(modal.querySelector('#rv-verdict').value) || 0;
+      var verdict = t('rvVerdicts')[vi];
+      var msg = modal.querySelector('#rv-msg').value.trim();
+      if (!name || !role) { status.textContent = t('rvNeedName'); status.className = 'fb-status bad'; return; }
+      if (vi > 0 && !msg) { status.textContent = t('rvNeedMsg'); status.className = 'fb-status bad'; return; }
+      var rec = {
+        at: new Date().toISOString(),
+        passage: 'DUYỆT BÀI · ' + role,
+        lesson: lessonId() || w.page,
+        title: w.title,
+        type: 'Duyệt bài: ' + verdict,
+        message: msg || verdict,
+        name: name,
+        email: modal.querySelector('#rv-email').value.trim(),
+        language: lang(),
+        url: location.href,
+        sent: false
+      };
+      sendBtn.disabled = true;
+      status.textContent = t('sending'); status.className = 'fb-status';
+      save(rec);
+      submit(rec).then(function (ok) {
+        rec.sent = ok;
+        update(rec);
+        if (ok) markReviewed(rec.lesson);
+        status.textContent = ok ? t('rvOk') : t('queued');
+        status.className = 'fb-status ' + (ok ? 'ok' : 'bad');
+        setTimeout(function () { close(); reviewPanel(); }, ok ? 1600 : 4000);
+      });
+    };
+  }
+
+  function reviewPanel() {
+    var host = document.querySelector('#main');
+    var old = document.querySelector('.fb-review');
+    if (old) old.remove();
+    var id = lessonId();
+    if (!host || !id) return;
+    var box = document.createElement('section');
+    box.className = 'fb-review';
+    var done = reviews()[id];
+    box.innerHTML = '<h3>' + esc(t('rvTitle')) + '</h3><p>' + esc(t('rvIntro')) + '</p>' +
+      (done ? '<p class="fb-done">' + esc(t('rvDone')) + '</p>' : '') +
+      '<p><button type="button" class="btn small primary" data-a="rv">' + esc(t('rvBtn')) + '</button></p>';
+    box.querySelector('[data-a="rv"]').onclick = openReview;
+    host.appendChild(box);
+  }
+
+  window.addEventListener('hashchange', function () { setTimeout(function () { reviewPanel(); panel(); }, 300); });
+  setTimeout(function () { reviewPanel(); panel(); }, 600);
 })();

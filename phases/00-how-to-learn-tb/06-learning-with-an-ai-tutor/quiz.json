@@ -1,4 +1,135 @@
 {
-  "lesson": "00-06",
-  "questions": []
+ "lesson": "00-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What should you never do with a reference a language model gives you?",
+    "vi": "Điều gì bạn không bao giờ nên làm với tài liệu tham khảo do mô hình ngôn ngữ đưa ra?"
+   },
+   "options": {
+    "en": [
+     "Read it",
+     "Cite it without resolving it yourself in PubMed",
+     "Search for it",
+     "Share it with a colleague after checking"
+    ],
+    "vi": [
+     "Đọc nó",
+     "Trích dẫn mà chưa tự tra lại trên PubMed",
+     "Tìm kiếm nó",
+     "Chia sẻ với đồng nghiệp sau khi đã kiểm tra"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Models produce plausible citations that do not exist, or attach a real DOI to the wrong paper.",
+    "vi": "Mô hình tạo ra trích dẫn nghe rất thật nhưng không tồn tại, hoặc gắn DOI thật vào sai bài."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why are current guidelines a weak point for language models?",
+    "vi": "Vì sao hướng dẫn hiện hành là điểm yếu của mô hình ngôn ngữ?"
+   },
+   "options": {
+    "en": [
+     "Guidelines are secret",
+     "Training data has a cutoff and TB guidance changes faster",
+     "Models cannot read tables",
+     "Guidelines are too long"
+    ],
+    "vi": [
+     "Vì hướng dẫn là tài liệu mật",
+     "Vì dữ liệu huấn luyện có mốc cắt còn hướng dẫn về lao thay đổi nhanh hơn",
+     "Vì mô hình không đọc được bảng",
+     "Vì hướng dẫn quá dài"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Regimens, doses and algorithms must come from the current module or national guideline.",
+    "vi": "Phác đồ, liều và thuật toán phải lấy từ mô-đun hiện hành hoặc hướng dẫn quốc gia."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which prompt is most useful for learning?",
+    "vi": "Câu nhắc nào hữu ích nhất khi học?"
+   },
+   "options": {
+    "en": [
+     "'Just give me the answer'",
+     "'What is the strongest argument that this conclusion is wrong?'",
+     "'Make it shorter'",
+     "'Are you sure?'"
+    ],
+    "vi": [
+     "'Cho tôi đáp án thôi'",
+     "'Lập luận mạnh nhất cho rằng kết luận này sai là gì?'",
+     "'Viết ngắn lại'",
+     "'Bạn có chắc không?'"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Models tend to accept your premise; asking for the counter-argument tests it.",
+    "vi": "Mô hình có xu hướng chấp nhận tiền đề của bạn; hỏi lập luận ngược lại sẽ kiểm chứng điều đó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What should be kept out of a general-purpose model?",
+    "vi": "Điều gì cần giữ ra ngoài một mô hình dùng chung?"
+   },
+   "options": {
+    "en": [
+     "Clinical questions",
+     "Identifiable patient data",
+     "Terminology questions",
+     "Requests for practice questions"
+    ],
+    "vi": [
+     "Câu hỏi lâm sàng",
+     "Dữ liệu định danh được của người bệnh",
+     "Câu hỏi về thuật ngữ",
+     "Yêu cầu tạo câu hỏi luyện tập"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Names, dates of birth, record numbers, images and unusual detail combinations all identify.",
+    "vi": "Tên, ngày sinh, số hồ sơ, hình ảnh và tổ hợp chi tiết bất thường đều có thể định danh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A model says BPaLM for a pregnant woman with MDR-TB. What do you do?",
+    "vi": "Mô hình nói dùng BPaLM cho phụ nữ mang thai bị MDR-TB. Bạn làm gì?"
+   },
+   "options": {
+    "en": [
+     "Follow it",
+     "Check lesson 11-06 and the current Module 4 guidance before acting",
+     "Stop using models",
+     "Ask the model again"
+    ],
+    "vi": [
+     "Làm theo",
+     "Kiểm tra bài 11-06 và hướng dẫn Mô-đun 4 hiện hành trước khi hành động",
+     "Ngừng dùng mô hình",
+     "Hỏi lại mô hình"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pretomanid data in pregnancy are limited; the fluent answer was wrong where it mattered.",
+    "vi": "Dữ liệu về pretomanid trong thai kỳ còn hạn chế; câu trả lời trôi chảy đó sai đúng ở chỗ quan trọng."
+   }
+  }
+ ]
 }

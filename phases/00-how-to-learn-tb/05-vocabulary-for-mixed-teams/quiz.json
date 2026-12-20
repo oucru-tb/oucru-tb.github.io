@@ -1,4 +1,135 @@
 {
-  "lesson": "00-05",
-  "questions": []
+ "lesson": "00-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which word should you use for an organism killed by a drug?",
+    "vi": "Nên dùng từ nào cho vi khuẩn bị thuốc diệt?"
+   },
+   "options": {
+    "en": [
+     "Sensitive",
+     "Susceptible",
+     "Positive",
+     "Responsive"
+    ],
+    "vi": [
+     "Sensitive",
+     "Susceptible",
+     "Positive",
+     "Responsive"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reserve 'sensitivity' for the performance of a test.",
+    "vi": "Hãy dành 'sensitivity' cho hiệu năng của xét nghiệm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is a genomic prediction of susceptibility weaker than one of resistance?",
+    "vi": "Vì sao dự đoán còn nhạy từ hệ gen yếu hơn dự đoán kháng thuốc?"
+   },
+   "options": {
+    "en": [
+     "Sequencing is less accurate for susceptibility",
+     "Catalogues list known resistance mutations; an unlisted variant is not proof of no resistance",
+     "Susceptibility is not in the genome",
+     "It is not weaker"
+    ],
+    "vi": [
+     "Sequencing (giải trình tự) kém chính xác hơn với tính nhạy",
+     "Danh mục liệt kê các mutation (đột biến) kháng đã biết; biến thể không có trong danh mục không chứng minh là không kháng",
+     "Tính nhạy không nằm trong bộ gen",
+     "Nó không yếu hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Absence of evidence of resistance in the regions examined is not evidence of susceptibility.",
+    "vi": "Không tìm thấy bằng chứng kháng ở các vùng đã khảo sát không phải bằng chứng còn nhạy."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does 'coverage' mean to a bioinformatician?",
+    "vi": "'Coverage' nghĩa là gì với chuyên gia tin sinh?"
+   },
+   "options": {
+    "en": [
+     "Service coverage in the population",
+     "Sequencing read depth at a position",
+     "The area of the specimen examined",
+     "Insurance cover"
+    ],
+    "vi": [
+     "Độ bao phủ dịch vụ trong quần thể",
+     "Độ sâu đọc tại một vị trí",
+     "Diện tích bệnh phẩm được khảo sát",
+     "Bảo hiểm chi trả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The same word means service coverage to a programme officer.",
+    "vi": "Cùng từ đó với cán bộ chương trình lại nghĩa là độ bao phủ dịch vụ."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the better way to report a finding across disciplines?",
+    "vi": "Cách báo cáo một phát hiện tốt hơn giữa các chuyên ngành là gì?"
+   },
+   "options": {
+    "en": [
+     "'The patient is resistant'",
+     "'A katG S315T mutation was found' plus the interpretation separately",
+     "'Resistance confirmed'",
+     "'The test was positive'"
+    ],
+    "vi": [
+     "'Người bệnh kháng thuốc'",
+     "'Phát hiện mutation (đột biến) katG S315T', rồi nêu diễn giải riêng",
+     "'Đã khẳng định kháng thuốc'",
+     "'Xét nghiệm dương tính'"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "State the evidence and the method; keep the interpretation separate.",
+    "vi": "Hãy nêu bằng chứng và phương pháp; giữ phần diễn giải tách riêng."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A sequencing report predicts rifampicin resistance from rpoB L430P, but MGIT says susceptible. What is the useful question?",
+    "vi": "Báo cáo sequencing (giải trình tự) dự đoán kháng rifampicin do rpoB L430P, nhưng MGIT nói còn nhạy. Câu hỏi hữu ích là gì?"
+   },
+   "options": {
+    "en": [
+     "Which machine is broken",
+     "What does the patient need, given a borderline mutation",
+     "Which laboratory to blame",
+     "Whether to repeat both tests indefinitely"
+    ],
+    "vi": [
+     "Máy nào hỏng",
+     "Người bệnh cần gì, khi có một mutation ranh giới",
+     "Đổ lỗi cho phòng xét nghiệm nào",
+     "Có nên lặp lại cả hai xét nghiệm mãi không"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Borderline rpoB mutations confer low-level resistance often missed at the critical concentration.",
+    "vi": "Các mutation (đột biến) rpoB ranh giới gây kháng mức thấp, thường bị bỏ sót ở critical concentration (nồng độ tới hạn)."
+   }
+  }
+ ]
 }

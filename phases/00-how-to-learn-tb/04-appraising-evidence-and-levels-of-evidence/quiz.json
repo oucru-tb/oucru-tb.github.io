@@ -1,4 +1,135 @@
 {
-  "lesson": "00-04",
-  "questions": []
+ "lesson": "00-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Two diagnostic studies of the same test report sensitivity of 89% and 61%. What is the most likely explanation?",
+    "vi": "Hai nghiên cứu chẩn đoán về cùng một xét nghiệm báo cáo sensitivity (độ nhạy) 89% và 61%. Giải thích hợp lý nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "One is fraudulent",
+     "They studied different populations with different disease spectrum",
+     "The test is useless",
+     "One used the wrong statistics"
+    ],
+    "vi": [
+     "Một bài gian lận",
+     "Hai bài nghiên cứu quần thể khác nhau với phổ bệnh khác nhau",
+     "Xét nghiệm vô dụng",
+     "Một bài dùng sai thống kê"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Spectrum bias: severity and prevalence in the study population drive the numbers.",
+    "vi": "Sai lệch phổ bệnh: mức độ nặng và prevalence (tỷ lệ hiện mắc) trong quần thể nghiên cứu chi phối các con số."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does GRADE rate?",
+    "vi": "GRADE đánh giá cái gì?"
+   },
+   "options": {
+    "en": [
+     "The quality of one paper",
+     "Certainty in the evidence for an outcome, across studies",
+     "The journal's impact factor",
+     "The authors' expertise"
+    ],
+    "vi": [
+     "Chất lượng của một bài báo",
+     "Mức chắc chắn của bằng chứng cho một kết cục, trên nhiều nghiên cứu",
+     "Chỉ số ảnh hưởng của tạp chí",
+     "Chuyên môn của tác giả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It starts high for RCTs, low for observational studies, then up- or downgrades.",
+    "vi": "Khởi điểm cao với thử nghiệm ngẫu nhiên, thấp với nghiên cứu quan sát, rồi nâng hoặc hạ bậc."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which checklist applies to a diagnostic accuracy study?",
+    "vi": "Bảng kiểm nào áp dụng cho nghiên cứu độ chính xác chẩn đoán?"
+   },
+   "options": {
+    "en": [
+     "CONSORT",
+     "STARD",
+     "STROBE",
+     "PRISMA"
+    ],
+    "vi": [
+     "CONSORT",
+     "STARD",
+     "STROBE",
+     "PRISMA"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Check whether everyone got the reference standard and whether it was read blind.",
+    "vi": "Kiểm tra xem mọi người có được làm tiêu chuẩn tham chiếu không và người đọc có bị làm mù không."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does 'non-inferior' mean in a regimen trial?",
+    "vi": "'Không thua kém' nghĩa là gì trong một thử nghiệm phác đồ?"
+   },
+   "options": {
+    "en": [
+     "Equally effective",
+     "Not worse than the comparator by more than a pre-specified margin",
+     "Superior",
+     "Safer"
+    ],
+    "vi": [
+     "Hiệu quả ngang nhau",
+     "Không kém nhóm so sánh quá một ngưỡng đã định trước",
+     "Vượt trội",
+     "An toàn hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The margin is a judgement made before the trial, and it is not the same for every regimen.",
+    "vi": "Ngưỡng là một phán đoán đưa ra trước thử nghiệm, và không giống nhau với mọi phác đồ."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A triage test with 95% sensitivity and 70% specificity was studied where 38% had TB. What happens in a community where 1% have TB?",
+    "vi": "Một xét nghiệm sàng lọc có sensitivity (độ nhạy) 95% và specificity (độ đặc hiệu) 70% được nghiên cứu ở nơi 38% mắc lao. Điều gì xảy ra trong cộng đồng nơi 1% mắc lao?"
+   },
+   "options": {
+    "en": [
+     "Sensitivity falls",
+     "Positive predictive value falls sharply; most positives are false",
+     "Specificity rises",
+     "Nothing changes"
+    ],
+    "vi": [
+     "Sensitivity giảm",
+     "Positive predictive value (giá trị tiên đoán dương) giảm mạnh; phần lớn ca dương là dương tính giả",
+     "Specificity tăng",
+     "Không có gì thay đổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Roughly 30 false positives per true positive at 1% prevalence.",
+    "vi": "Khoảng 30 ca dương tính giả trên mỗi ca dương thật khi prevalence (tỷ lệ hiện mắc) là 1%."
+   }
+  }
+ ]
 }

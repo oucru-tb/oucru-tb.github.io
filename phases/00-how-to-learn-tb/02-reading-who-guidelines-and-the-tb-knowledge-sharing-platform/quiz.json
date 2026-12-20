@@ -1,4 +1,135 @@
 {
-  "lesson": "00-02",
-  "questions": []
+ "lesson": "00-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the difference between the consolidated guidelines and the operational handbook?",
+    "vi": "Khác biệt giữa consolidated guidelines và operational handbook là gì?"
+   },
+   "options": {
+    "en": [
+     "They are the same document in two formats",
+     "The guidelines say what is recommended; the handbook says how to implement it",
+     "The handbook is for patients",
+     "The guidelines are national, the handbook is global"
+    ],
+    "vi": [
+     "Cùng một tài liệu ở hai định dạng",
+     "Hướng dẫn nói khuyến cáo gì; sổ tay nói triển khai thế nào",
+     "Sổ tay dành cho người bệnh",
+     "Hướng dẫn là của quốc gia, sổ tay là của toàn cầu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Each module has both; read the guideline for the recommendation, the handbook for the algorithm.",
+    "vi": "Mỗi mô-đun có cả hai; đọc hướng dẫn để biết khuyến cáo, đọc sổ tay để biết thuật toán."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which WHO module covers treatment?",
+    "vi": "Mô-đun nào của WHO nói về điều trị?"
+   },
+   "options": {
+    "en": [
+     "Module 1",
+     "Module 2",
+     "Module 3",
+     "Module 4"
+    ],
+    "vi": [
+     "Mô-đun 1",
+     "Mô-đun 2",
+     "Mô-đun 3",
+     "Mô-đun 4"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Module 1 is prevention, 2 is screening, 3 is diagnosis, 4 is treatment.",
+    "vi": "Mô-đun 1 là dự phòng, 2 là sàng lọc, 3 là chẩn đoán, 4 là điều trị."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does a 'conditional' recommendation mean?",
+    "vi": "Khuyến cáo 'có điều kiện' nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "The evidence is fabricated",
+     "Most informed people would choose it, but a substantial minority would not",
+     "It applies only to children",
+     "It will be withdrawn next year"
+    ],
+    "vi": [
+     "Bằng chứng là bịa đặt",
+     "Phần lớn người có đủ thông tin sẽ chọn, nhưng một thiểu số đáng kể thì không",
+     "Chỉ áp dụng cho trẻ em",
+     "Sẽ bị rút vào năm sau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Conditional recommendations are where legitimate national adaptation happens.",
+    "vi": "Khuyến cáo có điều kiện là nơi việc điều chỉnh theo quốc gia diễn ra một cách chính đáng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Can a recommendation be strong while the evidence is of low certainty?",
+    "vi": "Một khuyến cáo có thể mạnh trong khi bằng chứng chắc chắn thấp không?"
+   },
+   "options": {
+    "en": [
+     "No, never",
+     "Yes, and it is common in TB",
+     "Only for diagnostics",
+     "Only in emergencies"
+    ],
+    "vi": [
+     "Không, không bao giờ",
+     "Có, và điều đó thường gặp trong lao",
+     "Chỉ với xét nghiệm chẩn đoán",
+     "Chỉ trong tình huống khẩn cấp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Usually because the consequences of not acting are severe.",
+    "vi": "Thường vì hậu quả của việc không hành động là rất nặng."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A 2021 review says the MDR-TB regimen is 9 to 11 months. What should you do?",
+    "vi": "Một bài tổng quan năm 2021 nói phác đồ MDR-TB là 9 đến 11 tháng. Bạn nên làm gì?"
+   },
+   "options": {
+    "en": [
+     "Change your hospital's practice to match the paper",
+     "Check the current Module 4 guidelines and your national guideline",
+     "Ignore the paper entirely",
+     "Email the authors"
+    ],
+    "vi": [
+     "Đổi thực hành của bệnh viện cho khớp bài báo",
+     "Kiểm tra hướng dẫn Mô-đun 4 hiện hành và hướng dẫn quốc gia",
+     "Bỏ qua hoàn toàn bài báo",
+     "Gửi email cho tác giả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The paper described the guidance of its time; cite the guideline, not a summary of it.",
+    "vi": "Bài báo mô tả hướng dẫn ở thời điểm của nó; hãy trích chính hướng dẫn, không trích bản tóm tắt."
+   }
+  }
+ ]
 }

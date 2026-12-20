@@ -1,4 +1,135 @@
 {
-  "lesson": "00-03",
-  "questions": []
+ "lesson": "00-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "How does PubMed join the words in your search?",
+    "vi": "PubMed nối các từ trong tìm kiếm của bạn thế nào?"
+   },
+   "options": {
+    "en": [
+     "With OR",
+     "With AND, so every extra word narrows the result",
+     "Randomly",
+     "By relevance only"
+    ],
+    "vi": [
+     "Bằng OR",
+     "Bằng AND, nên mỗi từ thêm vào đều thu hẹp kết quả",
+     "Ngẫu nhiên",
+     "Chỉ theo mức liên quan"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Use three or four concepts, not a sentence.",
+    "vi": "Dùng ba hoặc bốn khái niệm, không phải một câu."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the fastest reliable way to find one specific known paper?",
+    "vi": "Cách nhanh và chắc chắn nhất để tìm một bài cụ thể đã biết là gì?"
+   },
+   "options": {
+    "en": [
+     "Type the full title",
+     "Search its DOI, or first author plus year plus journal",
+     "Browse the journal issue",
+     "Ask a colleague"
+    ],
+    "vi": [
+     "Gõ đầy đủ tiêu đề",
+     "Tìm theo DOI, hoặc tác giả đầu cộng năm cộng tạp chí",
+     "Lật từng số tạp chí",
+     "Hỏi đồng nghiệp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Titles are often mistyped or slightly different in the record.",
+    "vi": "Tiêu đề hay bị gõ sai hoặc khác một chút trong bản ghi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In what order should you read sources for a clinical question?",
+    "vi": "Nên đọc các nguồn theo thứ tự nào cho một câu hỏi lâm sàng?"
+   },
+   "options": {
+    "en": [
+     "One primary study, then stop",
+     "Guideline, then systematic review, then trials, then local studies",
+     "Preprints first",
+     "Textbook only"
+    ],
+    "vi": [
+     "Một nghiên cứu gốc, rồi dừng",
+     "Hướng dẫn, rồi systematic review (tổng quan hệ thống), rồi thử nghiệm, rồi nghiên cứu tại chỗ",
+     "Preprint trước",
+     "Chỉ sách giáo khoa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Going straight to one primary study is how unreplicated findings become beliefs.",
+    "vi": "Đi thẳng tới một nghiên cứu gốc là cách các phát hiện chưa lặp lại được biến thành niềm tin."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is a preprint?",
+    "vi": "Preprint là gì?"
+   },
+   "options": {
+    "en": [
+     "A retracted paper",
+     "A paper posted before peer review",
+     "A guideline draft",
+     "A conference abstract"
+    ],
+    "vi": [
+     "Bài đã bị rút",
+     "Bài đăng trước khi bình duyệt",
+     "Bản thảo hướng dẫn",
+     "Tóm tắt hội nghị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Treat it as a claim with data attached, and check whether it was later published.",
+    "vi": "Hãy coi là tuyên bố kèm dữ liệu, và kiểm tra sau đó nó có được xuất bản không."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which filter would you add to find only randomised trials?",
+    "vi": "Bạn thêm bộ lọc nào để chỉ tìm thử nghiệm ngẫu nhiên?"
+   },
+   "options": {
+    "en": [
+     "free full text",
+     "randomized controlled trial[Publication Type]",
+     "tuberculosis[MeSH Terms]",
+     "Lancet[Journal]"
+    ],
+    "vi": [
+     "free full text",
+     "randomized controlled trial[Publication Type]",
+     "tuberculosis[MeSH Terms]",
+     "Lancet[Journal]"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Publication type filters are the most useful ones in PubMed.",
+    "vi": "Bộ lọc loại ấn phẩm là loại hữu ích nhất trong PubMed."
+   }
+  }
+ ]
 }
