@@ -37,7 +37,7 @@ BCG is given to most newborns in high-burden countries, including Viet Nam. It c
 ## See it in practice
 
 ```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pulmonary_tuberculosis_-_Granuloma_with_suppurative_necrosis_%286560253945%29.jpg", "href": "https://commons.wikimedia.org/wiki/File:Pulmonary_tuberculosis_-_Granuloma_with_suppurative_necrosis_(6560253945).jpg", "title": "A tuberculous granuloma under the microscope", "note": "Compare the layers here with the schematic above: a necrotic centre, a macrophage layer, a lymphocyte rim.", "credit": "Yale Rosen from USA, CC BY-SA 2.0, Wikimedia Commons"}, {"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Explore a real granuloma, cell by cell", "note": "A multiplexed imaging atlas of human TB granulomas. You can pan, zoom and switch markers in the browser.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
+{"items": [{"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Explore a real granuloma, cell by cell", "note": "A multiplexed imaging atlas of human TB granulomas. You can pan, zoom and switch markers in the browser.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
 ```
 
 - **Clinic.** A BCG scar does not rule out TB. BCG can make the TST positive but does not affect IGRA (lesson 03-07).

@@ -51,10 +51,6 @@ The tube contains a fluorescent indicator quenched by dissolved oxygen. As mycob
 
 ## See it in practice
 
-```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/M-tuberculosis-on-Lowenstein-Jensen.jpg", "href": "https://commons.wikimedia.org/wiki/File:M-tuberculosis-on-Lowenstein-Jensen.jpg", "title": "Colonies on Löwenstein-Jensen medium", "note": "Dry, heaped-up, buff-coloured colonies. This morphology is one of the clues that a culture is MTBC rather than an NTM.", "credit": "Agarwal et al, CC BY 2.0, Wikimedia Commons"}]}
-```
-
 ```order
 {"prompt": "Put the steps of processing a sputum specimen for culture in order.", "items": ["Add NALC-NaOH and mix; liquefy and decontaminate for a fixed time", "Neutralise with phosphate buffer to stop the NaOH", "Centrifuge in sealed buckets to concentrate the bacilli", "Resuspend the deposit in a small volume of buffer", "Inoculate a liquid tube and a solid slope; make a concentrated smear"], "explain": "Timing the decontamination step precisely matters: an extra few minutes of NaOH exposure can be the difference between a positive and a negative culture."}
 ```

@@ -1,4 +1,135 @@
 {
-  "lesson": "10-02",
-  "questions": []
+ "lesson": "10-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the single most harmful misreading of a chest radiograph in TB?",
+    "vi": "Cách đọc nhầm gây hại nhất của X-quang ngực trong bệnh lao là gì?"
+   },
+   "options": {
+    "en": [
+     "Missing a pleural effusion",
+     "Reading old fibrotic scarring as active disease",
+     "Over-calling hilar nodes",
+     "Missing a miliary pattern"
+    ],
+    "vi": [
+     "Bỏ sót tràn dịch màng phổi",
+     "Đọc sẹo xơ cũ thành bệnh đang hoạt động",
+     "Đánh giá quá hạch rốn phổi",
+     "Bỏ sót hình ảnh kê"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Post-TB scarring is permanent. Treating it as relapse means months of unnecessary drugs and a missed real diagnosis.",
+    "vi": "Sẹo sau lao là vĩnh viễn. Coi nó là tái phát nghĩa là nhiều tháng dùng thuốc không cần thiết và bỏ sót chẩn đoán thật."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In a person with advanced HIV, how does the chest radiograph behave?",
+    "vi": "Ở người có HIV tiến triển, X-quang ngực biểu hiện thế nào?"
+   },
+   "options": {
+    "en": [
+     "It is more reliable",
+     "It is often atypical or normal despite culture-positive TB",
+     "It always shows cavities",
+     "It always shows a miliary pattern"
+    ],
+    "vi": [
+     "Nó đáng tin hơn",
+     "Nó thường không điển hình hoặc bình thường dù culture dương tính",
+     "Nó luôn có hang",
+     "Nó luôn có hình ảnh kê"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Lower zone disease, adenopathy or a normal film are all common at low CD4 counts.",
+    "vi": "Tổn thương vùng thấp, hạch to hoặc phim bình thường đều thường gặp khi CD4 thấp."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How does WHO position computer-aided detection software for chest radiographs?",
+    "vi": "WHO xếp phần mềm phát hiện có hỗ trợ máy tính cho X-quang ngực vào vị trí nào?"
+   },
+   "options": {
+    "en": [
+     "As a confirmatory diagnostic test",
+     "As a screening and triage tool in people aged 15 and over, with confirmatory testing after",
+     "As a replacement for molecular testing",
+     "As a tool for children only"
+    ],
+    "vi": [
+     "Là test chẩn đoán khẳng định",
+     "Là công cụ sàng lọc và phân loại ở người từ 15 tuổi trở lên, sau đó vẫn phải làm test khẳng định",
+     "Là thứ thay thế cho test phân tử",
+     "Là công cụ chỉ dành cho trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It can take the place of human reading for triage where readers are scarce, but everyone above threshold still needs a molecular test.",
+    "vi": "Nó có thể thay người đọc trong khâu phân loại ở nơi thiếu người đọc, nhưng mọi người trên ngưỡng vẫn cần test phân tử."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What happens if the CAD abnormality threshold is raised?",
+    "vi": "Điều gì xảy ra nếu nâng ngưỡng điểm bất thường của phần mềm lên?"
+   },
+   "options": {
+    "en": [
+     "Sensitivity rises",
+     "Fewer people are referred for confirmatory testing, and more cases are missed",
+     "Specificity falls",
+     "Nothing changes"
+    ],
+    "vi": [
+     "Sensitivity (độ nhạy) tăng",
+     "Ít người được chuyển làm test khẳng định hơn, và nhiều ca bị bỏ sót hơn",
+     "Specificity (độ đặc hiệu) giảm",
+     "Không có gì thay đổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The threshold is a programme choice balancing missed cases against the cost of confirmatory tests.",
+    "vi": "Ngưỡng là lựa chọn của chương trình, cân bằng giữa số ca bỏ sót và chi phí test khẳng định."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which pattern is most typical of primary TB in a child?",
+    "vi": "Dạng tổn thương nào điển hình nhất cho lao tiên phát ở trẻ em?"
+   },
+   "options": {
+    "en": [
+     "Upper lobe cavitation",
+     "Hilar or mediastinal lymphadenopathy",
+     "Bilateral pleural effusions",
+     "Apical fibrosis"
+    ],
+    "vi": [
+     "Hang thùy trên",
+     "Hạch rốn phổi hoặc trung thất",
+     "Tràn dịch màng phổi hai bên",
+     "Xơ hóa vùng đỉnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Children usually have node-predominant disease rather than cavities, and those nodes can be subtle on a plain film.",
+    "vi": "Trẻ em thường có bệnh chủ yếu ở hạch chứ không phải hang, và những hạch đó có thể rất kín đáo trên phim thường."
+   }
+  }
+ ]
 }

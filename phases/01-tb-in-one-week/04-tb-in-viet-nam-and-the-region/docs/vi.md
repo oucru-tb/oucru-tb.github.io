@@ -23,7 +23,7 @@ Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ qu�
 
 ## Trong thực tế
 
-**Thử nghiệm ACT3** tại tỉnh Cà Mau đánh giá sàng lọc toàn cộng đồng: mọi người lớn được đề nghị xét nghiệm đờm bằng Xpert, bất kể triệu chứng, mỗi năm trong 3 năm. Sau 4 năm, prevalence lao ở cộng đồng can thiệp thấp hơn khoảng 44% so với cộng đồng đối chứng (Marks và cộng sự, *NEJM* 2021). Thử nghiệm này đã ảnh hưởng đến hướng dẫn của WHO về sàng lọc hệ thống.
+**Thử nghiệm ACT3** tại tỉnh Cà Mau đánh giá sàng lọc toàn cộng đồng: mọi người lớn được đề nghị xét nghiệm đờm bằng Xpert, bất kể triệu chứng, mỗi năm trong 3 năm. Sau 4 năm, prevalence lao ở cộng đồng can thiệp thấp hơn khoảng 44% so với cộng đồng đối chứng (Marks và cộng sự, *NEJM* 2019). Thử nghiệm này đã ảnh hưởng đến hướng dẫn của WHO về sàng lọc hệ thống.
 
 ```case
 {"title": "Lập kế hoạch sàng lọc tại một xã", "start": "s1", "steps": {

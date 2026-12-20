@@ -31,7 +31,7 @@
       retry: 'Try again', flash: 'Flashcards', flip: 'Click the card to flip', terms: 'Practise the key terms',
       caseT: 'Interactive case', restart: 'Restart case', order: 'Put in order', checkOrder: 'Check order', match: 'Match',
       checkMatch: 'Check answers', reveal: 'Check yourself', calc: 'Calculator', choose1: 'Choose…',
-      media: 'See it for real', openSrc: 'Open the source', playVid: 'Play the video', offline: 'These items load from their original sites, so they need an internet connection.',
+      vn: 'In Viet Nam', media: 'See it for real', openSrc: 'Open the source', playVid: 'Play the video', offline: 'These items load from their original sites, so they need an internet connection.',
       safety: 'Educational content. It does not replace national or local guidelines or clinical judgement.',
       tracksPage: 'Learning tracks', tracksPageLead: 'Pick the role closest to your work. Each track lists its lessons in the order to take them.', whoFor: 'Who it is for', youWill: 'By the end you will be able to', stage: 'Stage',
       roadmapLead: 'Status of every lesson. A lesson is complete only when both languages are written and a reviewer has signed off.',
@@ -61,7 +61,7 @@
       retry: 'Làm lại', flash: 'Thẻ ghi nhớ', flip: 'Nhấn vào thẻ để lật', terms: 'Luyện thuật ngữ chính',
       caseT: 'Ca bệnh tương tác', restart: 'Làm lại ca bệnh', order: 'Sắp xếp thứ tự', checkOrder: 'Kiểm tra thứ tự', match: 'Ghép cặp',
       checkMatch: 'Kiểm tra đáp án', reveal: 'Tự kiểm tra', calc: 'Công cụ tính', choose1: 'Chọn…',
-      media: 'Xem ngoài đời thực', openSrc: 'Mở nguồn gốc', playVid: 'Phát video', offline: 'Các mục này tải từ trang gốc nên cần kết nối internet.',
+      vn: 'Ở Việt Nam', media: 'Xem ngoài đời thực', openSrc: 'Mở nguồn gốc', playVid: 'Phát video', offline: 'Các mục này tải từ trang gốc nên cần kết nối internet.',
       safety: 'Nội dung giáo dục. Không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng.',
       tracksPage: 'Lộ trình học', tracksPageLead: 'Chọn vị trí gần với công việc của bạn. Mỗi lộ trình liệt kê các bài theo thứ tự nên học.', whoFor: 'Dành cho ai', youWill: 'Sau lộ trình, bạn có thể', stage: 'Chặng',
       roadmapLead: 'Trạng thái của từng bài. Một bài chỉ hoàn thành khi có đủ hai ngôn ngữ và đã được duyệt.',
@@ -85,7 +85,7 @@
 
   /* ---------- markdown + interactive blocks ---------- */
   var widgets = [];
-  var IX = ['quiz', 'flashcards', 'case', 'order', 'match', 'reveal', 'calc', 'media'];
+  var IX = ['quiz', 'flashcards', 'case', 'order', 'match', 'reveal', 'calc', 'media', 'vn'];
   if (window.marked) {
     marked.use({
       gfm: true,
@@ -122,6 +122,7 @@
     flashcards: function (el, data) { renderFlash(el, Array.isArray(data) ? data : data.cards || []); },
     media: function (el, data) {
       var items = (Array.isArray(data) ? data : data.items || []).filter(function (it) { return it && it.href; });
+      if (!items.length) { el.remove(); return; }
       el.innerHTML = box(t('media'), L(data.title));
       var b = $('.ix-body', el);
       var grid = document.createElement('div'); grid.className = 'media-grid';
@@ -140,15 +141,25 @@
             fr.setAttribute('title', L(it.title) || 'video');
             head.replaceWith(fr);
           });
-        } else if (it.kind === 'image' && it.src && /^https:\/\//.test(it.src)) {
+        } else if (it.kind === 'image' && it.src && /^(https:\/\/|media\/[A-Za-z0-9._-]+)/.test(it.src)) {
           head = document.createElement('a');
           head.href = safeHref; head.target = '_blank'; head.rel = 'noopener noreferrer';
           head.className = 'media-img';
+          var pic = document.createElement('picture');
+          if (/^media\//.test(it.src)) {
+            var sw = document.createElement('source');
+            sw.type = 'image/webp';
+            sw.srcset = it.src.replace(/\.jpg$/, '.webp');
+            pic.appendChild(sw);
+          }
           var im = document.createElement('img');
-          im.src = it.src; im.loading = 'lazy'; im.alt = L(it.title) || '';
+          im.src = it.src; im.loading = 'lazy'; im.decoding = 'async'; im.alt = L(it.title) || '';
+          if (it.w) { im.width = it.w; }
+          if (it.h) { im.height = it.h; }
           im.setAttribute('referrerpolicy', 'no-referrer');
           im.addEventListener('error', function () { head.classList.add('media-img-failed'); });
-          head.appendChild(im);
+          pic.appendChild(im);
+          head.appendChild(pic);
         } else {
           head = document.createElement('a');
           head.href = safeHref; head.target = '_blank'; head.rel = 'noopener noreferrer';
@@ -170,8 +181,15 @@
         grid.appendChild(card);
       });
       b.appendChild(grid);
-      var f = document.createElement('p'); f.className = 'media-foot'; f.textContent = t('offline');
-      b.appendChild(f);
+      if (items.some(function (it) { return (it.kind === 'video') || /^https:\/\//.test(it.src || ''); })) {
+        var f = document.createElement('p'); f.className = 'media-foot'; f.textContent = t('offline');
+        b.appendChild(f);
+      }
+    },
+    vn: function (el, data) {
+      var body = L(data) || data.text || '';
+      el.innerHTML = '<section class="ix vn-box"><header class="ix-head"><h3><span class="vn-flag" aria-hidden="true">VN</span>' + esc(t('vn')) + '</h3></header><div class="ix-body"></div></section>';
+      $('.ix-body', el).innerHTML = md(String(body));
     },
     reveal: function (el, data) {
       el.innerHTML = box(t('reveal'));

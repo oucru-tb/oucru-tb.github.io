@@ -61,10 +61,6 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 
 ## Trong thực tế
 
-```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/M-tuberculosis-on-Lowenstein-Jensen.jpg", "href": "https://commons.wikimedia.org/wiki/File:M-tuberculosis-on-Lowenstein-Jensen.jpg", "title": "Khuẩn lạc trên môi trường Löwenstein-Jensen", "note": "Khuẩn lạc khô, nổi gồ, màu nâu nhạt. Hình thái này là một trong những dấu hiệu gợi ý culture là MTBC chứ không phải NTM.", "credit": "Agarwal et al, CC BY 2.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/MTBC_Phylogeny_Unizar.png", "href": "https://commons.wikimedia.org/wiki/File:MTBC_Phylogeny_Unizar.png", "title": "Cây phát sinh loài của M. tuberculosis complex", "note": "Vị trí của các chủng thích nghi với động vật, gồm M. bovis và BCG, so với các lineage ở người.", "credit": "MTBVAC, CC BY-SA 4.0, Wikimedia Commons"}]}
-```
-
 ```case
 {"title": "Kháng acid, nhưng không phải lao", "start": "s1", "steps": {
  "s1": {"text": "Một ống culture lỏng báo dương vào ngày thứ 4. Tiêu bản thấy acid-fast bacilli. Tốc độ mọc gợi ý điều gì?", "choices": [

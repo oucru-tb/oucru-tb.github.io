@@ -39,7 +39,7 @@ Vì sao một tác nhân chỉ được hít vào với số lượng rất nh�
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/51638435426e102731be8o.png", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Ảnh hiển vi điện tử quét M. tuberculosis", "note": "Chính những trực khuẩn bạn đếm trên tiêu bản, nhìn ở dạng ba chiều.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons"}]}
+{"items": [{"kind": "image", "src": "media/mtb-sem.jpg", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Ảnh hiển vi điện tử quét M. tuberculosis", "note": "Chính những trực khuẩn bạn đếm trên tiêu bản, nhìn ở dạng ba chiều.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons", "w": 798, "h": 988}]}
 ```
 
 - **Loại trừ sớm.** Một số người phơi nhiễm nặng vẫn có TST và IGRA âm tính. Một giả thuyết đang được nghiên cứu là innate immunity loại trừ vi khuẩn rất sớm trước khi tế bào T được hoạt hóa.

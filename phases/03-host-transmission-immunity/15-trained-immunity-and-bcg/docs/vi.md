@@ -37,7 +37,7 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pulmonary_tuberculosis_-_Granuloma_with_suppurative_necrosis_%286560253945%29.jpg", "href": "https://commons.wikimedia.org/wiki/File:Pulmonary_tuberculosis_-_Granuloma_with_suppurative_necrosis_(6560253945).jpg", "title": "Granuloma lao dưới kính hiển vi", "note": "Hãy so sánh các lớp ở đây với sơ đồ phía trên: lõi hoại tử, lớp macrophage, vành lympho bào.", "credit": "Yale Rosen from USA, CC BY-SA 2.0, Wikimedia Commons"}, {"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Khám phá một granuloma thật, từng tế bào", "note": "Bản đồ hình ảnh đa chỉ dấu của granuloma lao ở người. Bạn có thể di chuyển, phóng to và đổi chỉ dấu ngay trên trình duyệt.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
+{"items": [{"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Khám phá một granuloma thật, từng tế bào", "note": "Bản đồ hình ảnh đa chỉ dấu của granuloma lao ở người. Bạn có thể di chuyển, phóng to và đổi chỉ dấu ngay trên trình duyệt.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
 ```
 
 - **Lâm sàng.** Có sẹo BCG không loại trừ lao. BCG có thể làm TST dương tính nhưng không ảnh hưởng IGRA (bài 03-07).

@@ -1,4 +1,135 @@
 {
-  "lesson": "10-01",
-  "questions": []
+ "lesson": "10-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What do prevalence surveys show about symptoms in people with bacteriologically confirmed TB?",
+    "vi": "Các điều tra prevalence (tỷ lệ hiện mắc) cho thấy gì về triệu chứng ở người mắc lao có bằng chứng vi khuẩn học?"
+   },
+   "options": {
+    "en": [
+     "Nearly all report chronic cough",
+     "A substantial share report no symptoms when asked",
+     "All have fever",
+     "Haemoptysis is the commonest symptom"
+    ],
+    "vi": [
+     "Gần như tất cả đều kể có ho kéo dài",
+     "Một tỷ lệ đáng kể trả lời không có triệu chứng nào khi được hỏi",
+     "Tất cả đều sốt",
+     "Ho ra máu là triệu chứng hay gặp nhất"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Subclinical disease is common, and analyses suggest it contributes meaningfully to transmission.",
+    "vi": "Thể cận lâm sàng rất thường gặp, và các phân tích gợi ý nó góp phần đáng kể vào lây truyền."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A patient with suspected pulmonary TB has a completely normal chest examination. What does this tell you?",
+    "vi": "Một người nghi lao phổi có khám phổi hoàn toàn bình thường. Điều này cho bạn biết gì?"
+   },
+   "options": {
+    "en": [
+     "TB is unlikely",
+     "Very little: chest signs are often normal even with extensive disease",
+     "The disease must be early",
+     "An alternative diagnosis is confirmed"
+    ],
+    "vi": [
+     "Ít khả năng là lao",
+     "Rất ít: dấu hiệu tại phổi thường bình thường ngay cả khi tổn thương rộng",
+     "Chắc chắn bệnh còn sớm",
+     "Đã khẳng định một chẩn đoán khác"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This mismatch between signs and radiology is characteristic of pulmonary TB.",
+    "vi": "Sự không tương xứng giữa dấu hiệu khám và hình ảnh học là đặc trưng của lao phổi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why do risk factors matter when interpreting a negative rapid molecular test?",
+    "vi": "Vì sao yếu tố nguy cơ lại quan trọng khi diễn giải một test phân tử nhanh âm tính?"
+   },
+   "options": {
+    "en": [
+     "They do not",
+     "They raise pre-test probability, so a negative result excludes less",
+     "They make the test less specific",
+     "They change the cartridge used"
+    ],
+    "vi": [
+     "Chúng không quan trọng",
+     "Chúng làm tăng xác suất tiền nghiệm, nên kết quả âm tính loại trừ được ít hơn",
+     "Chúng làm test kém đặc hiệu hơn",
+     "Chúng làm đổi loại hộp test được dùng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The higher the pre-test probability, the less a negative result reassures. This is the predictive value argument applied clinically.",
+    "vi": "Xác suất tiền nghiệm càng cao thì kết quả âm tính càng ít làm yên tâm. Đây là lập luận về giá trị tiên đoán áp dụng trên lâm sàng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which symptom is most often over-weighted in clinical reasoning?",
+    "vi": "Triệu chứng nào thường bị đánh giá quá mức trong lập luận lâm sàng?"
+   },
+   "options": {
+    "en": [
+     "Weight loss",
+     "Haemoptysis",
+     "Night sweats",
+     "Fever"
+    ],
+    "vi": [
+     "Sụt cân",
+     "Ho ra máu",
+     "Đổ mồ hôi đêm",
+     "Sốt"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It is dramatic and memorable, but it is less common than cough or weight loss and often comes from an old cavity or bronchiectasis rather than active disease.",
+    "vi": "Nó gây ấn tượng và dễ nhớ, nhưng ít gặp hơn ho hay sụt cân và thường đến từ hang cũ hoặc giãn phế quản chứ không phải bệnh đang hoạt động."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What should accompany a request for a rapid molecular test in a person with presumed TB?",
+    "vi": "Cùng với chỉ định test phân tử nhanh ở người nghi lao, nên có thêm gì?"
+   },
+   "options": {
+    "en": [
+     "Nothing else",
+     "An HIV test and a look for extrapulmonary involvement",
+     "A full blood count only",
+     "A repeat visit in three months"
+    ],
+    "vi": [
+     "Không cần gì thêm",
+     "Xét nghiệm HIV và tìm tổn thương ngoài phổi",
+     "Chỉ cần công thức máu",
+     "Một lần tái khám sau ba tháng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "HIV status changes the regimen, the prognosis and the urgency; extrapulmonary disease changes duration and sometimes the drugs.",
+    "vi": "Tình trạng HIV làm thay đổi phác đồ, tiên lượng và mức khẩn cấp; lao ngoài phổi làm thay đổi thời gian điều trị và đôi khi cả thuốc."
+   }
+  }
+ ]
 }

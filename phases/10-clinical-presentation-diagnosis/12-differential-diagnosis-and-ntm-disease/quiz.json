@@ -1,4 +1,109 @@
 {
-  "lesson": "10-12",
-  "questions": []
+ "lesson": "10-12",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A smear-positive, Xpert-negative result should first raise:",
+    "vi": "Kết quả soi dương tính kèm Xpert âm tính trước hết nên gợi ra:"
+   },
+   "options": {
+    "en": [
+     "A laboratory error",
+     "Nontuberculous mycobacteria",
+     "Rifampicin resistance",
+     "Treatment failure"
+    ],
+    "vi": [
+     "Lỗi phòng xét nghiệm",
+     "Nontuberculous mycobacteria",
+     "Kháng rifampicin",
+     "Thất bại điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Smear cannot distinguish species; Xpert targets MTBC and is negative, which is the classic NTM pattern.",
+    "vi": "Soi không phân biệt được loài; Xpert nhắm vào MTBC và đang âm tính, đó là kiểu kinh điển của NTM."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A persistent cough two years after completed TB treatment is most often:",
+    "vi": "Ho dai dẳng hai năm sau khi hoàn thành điều trị lao thường gặp nhất là:"
+   },
+   "options": {
+    "en": [
+     "Relapse",
+     "Post-TB lung disease or another structural cause",
+     "Drug resistance",
+     "Reinfection"
+    ],
+    "vi": [
+     "Tái phát",
+     "Bệnh phổi sau lao hoặc một nguyên nhân cấu trúc khác",
+     "Kháng thuốc",
+     "Tái nhiễm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Permanent structural damage is common after cure; investigate rather than re-treat blindly.",
+    "vi": "Tổn thương cấu trúc vĩnh viễn là chuyện thường gặp sau khi khỏi; hãy thăm dò chứ đừng điều trị lại một cách mù quáng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How is NTM pulmonary disease diagnosed?",
+    "vi": "Bệnh phổi do NTM được chẩn đoán thế nào?"
+   },
+   "options": {
+    "en": [
+     "One positive culture",
+     "Combined clinical, radiological and microbiological criteria with repeated isolation",
+     "A positive smear",
+     "A negative Xpert alone"
+    ],
+    "vi": [
+     "Một lần cấy dương tính",
+     "Kết hợp tiêu chí lâm sàng, hình ảnh và vi sinh kèm phân lập lặp lại",
+     "Một lần soi dương tính",
+     "Chỉ cần Xpert âm tính"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "These environmental organisms contaminate samples, so guidelines require repeated isolation plus clinical and radiological criteria.",
+    "vi": "Những vi khuẩn môi trường này làm nhiễm bẩn bệnh phẩm, nên hướng dẫn đòi hỏi phân lập lặp lại kèm tiêu chí lâm sàng và hình ảnh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What makes empirical TB treatment defensible?",
+    "vi": "Điều gì làm cho việc điều trị lao theo kinh nghiệm trở nên có thể bảo vệ được?"
+   },
+   "options": {
+    "en": [
+     "Treating and hoping",
+     "A stated expected response and a date on which it will be judged",
+     "Using a longer regimen",
+     "Adding a fluoroquinolone"
+    ],
+    "vi": [
+     "Cứ điều trị rồi hy vọng",
+     "Nêu rõ đáp ứng mong đợi và ngày sẽ đánh giá",
+     "Dùng phác đồ dài hơn",
+     "Thêm một fluoroquinolone"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Without a stated endpoint, a lack of response is never acted on and the real diagnosis is missed.",
+    "vi": "Không có tiêu chí nêu trước thì việc không đáp ứng sẽ chẳng bao giờ được xử lý, và chẩn đoán thật bị bỏ sót."
+   }
+  }
+ ]
 }

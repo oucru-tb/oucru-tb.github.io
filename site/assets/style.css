@@ -481,3 +481,11 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .media-src { font-size: .8rem; font-weight: 600; margin-top: 2px; }
 .media-foot { margin: 11px 0 0; font-size: .78rem; color: var(--muted); }
 @media print { .media-card iframe, .media-play { display: none; } }
+
+/* --- "In Viet Nam" callout --- */
+.vn-box { border-color: var(--accent2, #e07a5f); background: color-mix(in srgb, var(--accent2, #e07a5f) 6%, transparent); }
+.vn-box .ix-head h3 { display: inline-flex; align-items: center; gap: 8px; margin: 0; }
+.vn-flag { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; height: 20px; border-radius: 4px; background: #da251d; color: #ffcd00; font-size: 11px; font-weight: 700; letter-spacing: .04em; }
+.vn-box .ix-body > :first-child { margin-top: 0; }
+.vn-box .ix-body > :last-child { margin-bottom: 0; }
+@media print { .vn-box { break-inside: avoid; } }

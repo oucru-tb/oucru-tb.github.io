@@ -32,11 +32,11 @@ Members are separated by **regions of difference (RDs)**: chunks of DNA deleted 
 {"prompt": "Match each organism to its key feature.", "pairs": [["M. bovis", "Naturally resistant to pyrazinamide; zoonotic"], ["BCG", "Live attenuated vaccine strain lacking RD1"], ["M. africanum", "Human-adapted, mainly in West Africa"], ["M. avium complex", "Environmental NTM, not part of the MTBC"], ["M. tuberculosis lineage 2", "Includes the Beijing family"]]}
 ```
 
-## See it in practice
-
-```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/MTBC_Phylogeny_Unizar.png", "href": "https://commons.wikimedia.org/wiki/File:MTBC_Phylogeny_Unizar.png", "title": "A phylogeny of the M. tuberculosis complex", "note": "Where the animal-adapted strains, including M. bovis and BCG, sit relative to the human lineages.", "credit": "MTBVAC, CC BY-SA 4.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/M-tuberculosis-on-Lowenstein-Jensen.jpg", "href": "https://commons.wikimedia.org/wiki/File:M-tuberculosis-on-Lowenstein-Jensen.jpg", "title": "Colonies on Löwenstein-Jensen medium", "note": "Dry, heaped-up, buff-coloured colonies. This morphology is one of the clues that a culture is MTBC rather than an NTM.", "credit": "Agarwal et al, CC BY 2.0, Wikimedia Commons"}]}
+```vn
+{"en": "Viet Nam carries two large lineage groups side by side: **Lineage 2 (East-Asian, which includes the Beijing family)** and **Lineage 1 (Indo-Oceanic)**, with Lineage 4 (Euro-American) present but less common. This is not a curiosity of classification. A study of 187 Vietnamese adults with TB meningitis and 237 with uncomplicated pulmonary TB found the Euro-American lineage significantly **less likely to cause meningitis** than other lineages in that population, and reported an interaction between host TLR-2 genotype and the East-Asian/Beijing lineage.\n\nSo in this country the question \"which lineage?\" is not only a typing exercise. It is connected to where the disease goes in the body.", "vi": "Việt Nam cùng lúc mang hai nhóm lineage (dòng) lớn: **Lineage 2 (East-Asian, bao gồm họ Beijing)** và **Lineage 1 (Indo-Oceanic)**, còn Lineage 4 (Euro-American) có mặt nhưng ít gặp hơn. Đây không phải chuyện phân loại cho vui. Một nghiên cứu trên 187 người lớn Việt Nam mắc lao màng não và 237 người mắc lao phổi không biến chứng cho thấy lineage Euro-American **ít gây lao màng não hơn** một cách có ý nghĩa so với các lineage khác trong quần thể đó, và ghi nhận có tương tác giữa kiểu gen TLR-2 của ký chủ với lineage East-Asian/Beijing.\n\nVì vậy ở nước ta, câu hỏi \"lineage nào?\" không chỉ là một bài tập định type. Nó gắn với việc bệnh sẽ đi tới đâu trong cơ thể."}
 ```
+
+## See it in practice
 
 - Molecular tests such as Xpert detect MTBC, not *M. tuberculosis* specifically. Species identification (for example by WGS or specific PCR) matters when *M. bovis* is suspected, because pyrazinamide will not work.
 - BCG disease (BCGitis or disseminated BCG) in infants with HIV or primary immunodeficiency is treated without pyrazinamide.
@@ -70,3 +70,4 @@ Members are separated by **regions of difference (RDs)**: chunks of DNA deleted 
 
 - Brites D, Gagneux S. Co-evolution of Mycobacterium tuberculosis and Homo sapiens. *Immunol Rev* 2015. [PMID 25703549](https://pubmed.ncbi.nlm.nih.gov/25703549/) · [DOI](https://doi.org/10.1111/imr.12264)
 - Brosch R et al. A new evolutionary scenario for the Mycobacterium tuberculosis complex. *PNAS* 2002. [PMID 11891304](https://pubmed.ncbi.nlm.nih.gov/11891304/) · [DOI](https://doi.org/10.1073/pnas.052548299)
+- Caws M et al. The influence of host and bacterial genotype on the development of disseminated disease with Mycobacterium tuberculosis. *PLoS Pathog* 2008. [PMID 18369480](https://pubmed.ncbi.nlm.nih.gov/18369480/) · [DOI](https://doi.org/10.1371/journal.ppat.1000034)

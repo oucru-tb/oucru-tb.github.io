@@ -61,10 +61,6 @@ NTM pulmonary disease is diagnosed on a combination of clinical, radiological an
 
 ## See it in practice
 
-```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/M-tuberculosis-on-Lowenstein-Jensen.jpg", "href": "https://commons.wikimedia.org/wiki/File:M-tuberculosis-on-Lowenstein-Jensen.jpg", "title": "Colonies on Löwenstein-Jensen medium", "note": "Dry, heaped-up, buff-coloured colonies. This morphology is one of the clues that a culture is MTBC rather than an NTM.", "credit": "Agarwal et al, CC BY 2.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/MTBC_Phylogeny_Unizar.png", "href": "https://commons.wikimedia.org/wiki/File:MTBC_Phylogeny_Unizar.png", "title": "A phylogeny of the M. tuberculosis complex", "note": "Where the animal-adapted strains, including M. bovis and BCG, sit relative to the human lineages.", "credit": "MTBVAC, CC BY-SA 4.0, Wikimedia Commons"}]}
-```
-
 ```case
 {"title": "Acid-fast, but not TB", "start": "s1", "steps": {
  "s1": {"text": "A liquid culture flags positive on day 4. The smear shows acid-fast bacilli. What does the growth rate suggest?", "choices": [

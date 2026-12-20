@@ -23,7 +23,7 @@ Key features of TB in Viet Nam (check the latest [WHO country profile](https://w
 
 ## See it in practice
 
-The **ACT3 trial** in Cà Mau province tested community-wide screening: every adult was offered sputum testing with Xpert, regardless of symptoms, every year for 3 years. After 4 years, TB prevalence was about 44% lower in intervention communities than in control communities (Marks et al., *NEJM* 2021). The trial influenced WHO guidance on systematic screening.
+The **ACT3 trial** in Cà Mau province tested community-wide screening: every adult was offered sputum testing with Xpert, regardless of symptoms, every year for 3 years. After 4 years, TB prevalence was about 44% lower in intervention communities than in control communities (Marks et al., *NEJM* 2019). The trial influenced WHO guidance on systematic screening.
 
 ```case
 {"title": "Planning screening in a commune", "start": "s1", "steps": {

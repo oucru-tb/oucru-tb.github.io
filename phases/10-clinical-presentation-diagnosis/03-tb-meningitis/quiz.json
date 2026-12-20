@@ -1,4 +1,135 @@
 {
-  "lesson": "10-03",
-  "questions": []
+ "lesson": "10-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What most strongly predicts outcome in TB meningitis?",
+    "vi": "Yếu tố nào dự báo mạnh nhất kết cục của TB meningitis (lao màng não)?"
+   },
+   "options": {
+    "en": [
+     "The CSF protein level",
+     "The disease stage when treatment starts",
+     "The patient's age",
+     "The CSF white cell count"
+    ],
+    "vi": [
+     "Nồng độ protein dịch não tủy",
+     "Giai đoạn bệnh khi bắt đầu điều trị",
+     "Tuổi người bệnh",
+     "Số lượng bạch cầu dịch não tủy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why the standard advice is to treat on suspicion rather than wait for confirmation.",
+    "vi": "Vì vậy lời khuyên chuẩn mực là điều trị khi còn nghi ngờ thay vì chờ khẳng định."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A negative Xpert Ultra on CSF in a patient with a classic lymphocytic profile means:",
+    "vi": "Xpert Ultra âm tính trên dịch não tủy ở người bệnh có bệnh cảnh tăng lympho kinh điển nghĩa là:"
+   },
+   "options": {
+    "en": [
+     "TB meningitis is excluded",
+     "TB meningitis is not excluded; continue treatment and send culture",
+     "The sample was inadequate",
+     "The patient has viral meningitis"
+    ],
+    "vi": [
+     "Đã loại trừ TB meningitis (lao màng não)",
+     "Chưa loại trừ TB meningitis (lao màng não); hãy tiếp tục điều trị và gửi nuôi cấy",
+     "Mẫu không đạt",
+     "Người bệnh bị viêm màng não do virus"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sensitivity on CSF is limited because the bacillary load is very low. The clinical picture carries weight.",
+    "vi": "Sensitivity (độ nhạy) trên dịch não tủy có giới hạn vì lượng vi khuẩn rất thấp. Bệnh cảnh lâm sàng có trọng lượng riêng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which adjunctive treatment improved survival in a randomised trial in adolescents and adults?",
+    "vi": "Điều trị bổ trợ nào đã cải thiện sống còn trong một thử nghiệm ngẫu nhiên ở trẻ vị thành niên và người lớn?"
+   },
+   "options": {
+    "en": [
+     "Aspirin",
+     "Dexamethasone",
+     "Higher-dose rifampicin",
+     "Thalidomide"
+    ],
+    "vi": [
+     "Aspirin",
+     "Dexamethasone",
+     "Rifampicin liều cao",
+     "Thalidomide"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Dexamethasone improved survival; intensified antibiotic regimens tested later did not improve survival overall.",
+    "vi": "Dexamethasone cải thiện sống còn; các phác đồ kháng sinh tăng cường thử nghiệm sau đó không cải thiện sống còn nói chung."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the most useful thing a clinician can control when sending CSF for TB tests?",
+    "vi": "Điều hữu ích nhất mà bác sĩ kiểm soát được khi gửi dịch não tủy xét nghiệm lao là gì?"
+   },
+   "options": {
+    "en": [
+     "The transport temperature",
+     "The volume sent",
+     "The tube colour",
+     "The time of day"
+    ],
+    "vi": [
+     "Nhiệt độ vận chuyển",
+     "Thể tích gửi đi",
+     "Màu của ống nghiệm",
+     "Thời điểm trong ngày"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sensitivity of smear, Xpert and culture all rise with the volume that can be centrifuged.",
+    "vi": "Sensitivity (độ nhạy) của soi, Xpert và nuôi cấy đều tăng theo thể tích có thể đem ly tâm."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which cranial nerve palsy is most characteristic of TB meningitis?",
+    "vi": "Liệt dây thần kinh sọ nào đặc trưng nhất cho TB meningitis (lao màng não)?"
+   },
+   "options": {
+    "en": [
+     "The first",
+     "The sixth",
+     "The tenth",
+     "The twelfth"
+    ],
+    "vi": [
+     "Dây thứ nhất",
+     "Dây thứ sáu",
+     "Dây thứ mười",
+     "Dây thứ mười hai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The sixth nerve has the longest intracranial course and is affected early by basal exudate and raised pressure.",
+    "vi": "Dây VI có đoạn đi trong sọ dài nhất nên bị ảnh hưởng sớm bởi dịch tiết nền sọ và tăng áp lực nội sọ."
+   }
+  }
+ ]
 }

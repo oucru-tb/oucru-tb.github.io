@@ -51,10 +51,6 @@ Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu 
 
 ## Trong thực tế
 
-```media
-{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/M-tuberculosis-on-Lowenstein-Jensen.jpg", "href": "https://commons.wikimedia.org/wiki/File:M-tuberculosis-on-Lowenstein-Jensen.jpg", "title": "Khuẩn lạc trên môi trường Löwenstein-Jensen", "note": "Khuẩn lạc khô, nổi gồ, màu nâu nhạt. Hình thái này là một trong những dấu hiệu gợi ý culture là MTBC chứ không phải NTM.", "credit": "Agarwal et al, CC BY 2.0, Wikimedia Commons"}]}
-```
-
 ```order
 {"prompt": "Sắp xếp các bước xử lý mẫu đờm để nuôi cấy theo đúng thứ tự.", "items": ["Thêm NALC-NaOH và trộn; làm loãng và khử tạp trong thời gian quy định", "Trung hòa bằng đệm phosphate để dừng tác dụng của NaOH", "Ly tâm trong cốc kín để cô đặc vi khuẩn", "Hòa lại cặn trong một thể tích nhỏ dung dịch đệm", "Cấy vào một ống lỏng và một ống thạch nghiêng; làm tiêu bản cô đặc"], "explain": "Canh đúng thời gian bước khử tạp rất quan trọng: thêm vài phút tiếp xúc NaOH có thể là ranh giới giữa culture dương tính và âm tính."}
 ```
