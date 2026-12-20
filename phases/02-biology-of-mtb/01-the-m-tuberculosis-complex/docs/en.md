@@ -1,31 +1,68 @@
 # The M. tuberculosis complex
 
-> [One-line idea that sticks]
+> The tubercle bacilli are one species in many coats: nearly identical genomes, different hosts.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A lab report says "MTBC detected". A vet reports *M. bovis* in cattle near a village. A child vaccinated with BCG develops a lymph node abscess. To act on each of these you need to know what belongs to the *M. tuberculosis* complex and how its members differ.
+
 ## The concept
+
+The **MTBC** is a group of mycobacteria whose genomes are more than 99.9% identical at the nucleotide level, yet adapted to different hosts.
+
+| Member | Main host | Notes |
+| --- | --- | --- |
+| *M. tuberculosis* (lineages 1 to 4, 7, 8, 9, 10) | Humans | Causes most human TB worldwide |
+| *M. africanum* (lineages 5 and 6) | Humans | Mainly West Africa |
+| *M. bovis* | Cattle, many mammals | Zoonotic TB through unpasteurised milk or contact; naturally resistant to pyrazinamide |
+| *M. bovis* BCG | (Vaccine strain) | Attenuated by loss of RD1; can cause local or disseminated disease in immunocompromised people |
+| *M. caprae*, *M. microti*, *M. pinnipedii*, *M. orygis*, *M. mungi* | Goats, voles, seals, antelopes, mongooses | Rare in humans |
+
+Members are separated by **regions of difference (RDs)**: chunks of DNA deleted in some members. Deletions only accumulate, so RDs work like a family tree.
+
+**Mycobacteria outside the complex** (nontuberculous mycobacteria, NTM, such as *M. avium* complex, *M. abscessus*, *M. kansasii*) live in soil and water, are not spread person to person in most cases, and need different treatment.
+
+```match
+{"prompt": "Match each organism to its key feature.", "pairs": [["M. bovis", "Naturally resistant to pyrazinamide; zoonotic"], ["BCG", "Live attenuated vaccine strain lacking RD1"], ["M. africanum", "Human-adapted, mainly in West Africa"], ["M. avium complex", "Environmental NTM, not part of the MTBC"], ["M. tuberculosis lineage 2", "Includes the Beijing family"]]}
+```
 
 ## See it in practice
 
+- Molecular tests such as Xpert detect MTBC, not *M. tuberculosis* specifically. Species identification (for example by WGS or specific PCR) matters when *M. bovis* is suspected, because pyrazinamide will not work.
+- BCG disease (BCGitis or disseminated BCG) in infants with HIV or primary immunodeficiency is treated without pyrazinamide.
+- One Health: bovine TB control (milk pasteurisation, cattle testing) prevents zoonotic TB.
+
 ## Take it away
+
+- MTBC members are nearly identical genetically but adapted to different hosts.
+- *M. tuberculosis* and *M. africanum* cause human TB; *M. bovis* is zoonotic and pyrazinamide resistant.
+- Regions of difference distinguish members; BCG lacks RD1.
+- NTM are outside the complex and are managed differently.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Why does it matter if the organism is M. bovis rather than M. tuberculosis?", "a": "M. bovis is intrinsically resistant to pyrazinamide, so the standard regimen must be adapted, and an animal or milk source should be sought."},
+ {"q": "Is 'MTBC detected' on Xpert enough to exclude NTM disease?", "a": "It shows MTBC is present. NTM can coexist rarely, but an Xpert-negative, culture-positive mycobacterium suggests NTM."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| MTBC | M. tuberculosis | The complex of closely related species and lineages that cause tuberculosis in humans and animals |
+| Region of difference | A mutation | A block of DNA deleted in some MTBC members, used for classification |
+| NTM | Weak TB | Environmental mycobacteria outside the MTBC with different epidemiology and treatment |
 
 ## Further reading
+
+- Brites D, Gagneux S. Co-evolution of Mycobacterium tuberculosis and Homo sapiens. *Immunol Rev* 2015.
+- Brosch R et al. A new evolutionary scenario for the Mycobacterium tuberculosis complex. *PNAS* 2002.

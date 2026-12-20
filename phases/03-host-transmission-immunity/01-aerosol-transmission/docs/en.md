@@ -1,31 +1,68 @@
 # Aerosol transmission
 
-> [One-line idea that sticks]
+> TB spreads through shared air, so ventilation and early treatment protect more than masks alone.
 
 **Phase:** 03 Host, transmission and immunity
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 01-05
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A nurse wonders why her colleague caught TB on a ward where everyone wore surgical masks. A family asks whether they must boil the patient's dishes. Clear knowledge of how TB moves between people prevents both real risk and needless stigma.
+
 ## The concept
+
+People with pulmonary or laryngeal TB release bacilli when they cough, talk, sing or even breathe. Larger droplets fall quickly; **droplet nuclei** of about 1 to 5 µm stay suspended in air for hours and reach the alveoli when inhaled. As few as a handful of bacilli may establish infection.
+
+Risk of transmission depends on:
+
+| Factor | Higher risk |
+| --- | --- |
+| Source | Cavities on X-ray, smear-positive sputum, frequent cough, laryngeal TB, not on effective treatment |
+| Environment | Small, crowded, poorly ventilated rooms; recirculated air; darkness (UV light kills bacilli) |
+| Exposure | Long or repeated contact, sleeping in the same room |
+| Contact | Young children, people with HIV or other immune suppression |
+
+TB is **not** spread by sharing dishes, clothes, bedding or by touching surfaces.
+
+```match
+{"prompt": "Which measure works mainly by which mechanism?", "pairs": [["Opening windows or mechanical ventilation", "Dilutes and removes droplet nuclei"], ["Starting effective treatment quickly", "Reduces bacilli released by the source"], ["N95 / FFP2 respirator on a health worker", "Filters inhaled particles"], ["Surgical mask on the coughing patient", "Catches droplets at the source"], ["Upper-room germicidal UV light", "Kills airborne bacilli"]]}
+```
 
 ## See it in practice
 
+- WHO infection prevention and control guidance combines **administrative controls** (triage, fast-tracking coughing patients, rapid diagnosis), **environmental controls** (ventilation, UV) and **respiratory protection** (respirators for staff, masks for patients).
+- Infectiousness falls fast once effective treatment begins. The bigger danger is people with undiagnosed TB or with undetected drug resistance on the wrong regimen.
+- Studies sampling exhaled air show that even people without much cough can release viable bacilli, which fits the role of subclinical TB.
+
 ## Take it away
+
+- TB spreads through airborne droplet nuclei, not through objects.
+- Cavitary, smear-positive, untreated disease in crowded, poorly ventilated rooms carries the highest risk.
+- Ventilation, rapid diagnosis and effective treatment are the strongest controls.
+- Health workers need respirators (N95/FFP2), not just surgical masks, in high-risk settings.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Should a family boil a TB patient's dishes?", "a": "No. TB is not transmitted through dishes or surfaces. Ventilation, cough hygiene and treatment matter."},
+ {"q": "Why is an undiagnosed patient in a waiting room more dangerous than a known patient on treatment?", "a": "Effective treatment rapidly reduces infectiousness, while the undiagnosed patient is releasing bacilli in a crowded space."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Droplet nuclei | Big drops from coughing | Tiny dried particles, 1 to 5 µm, that stay airborne and reach the alveoli |
+| Respirator | Same as a surgical mask | A tight-fitting filter (N95/FFP2) that protects the wearer |
+| Administrative controls | Paperwork | Triage, fast diagnosis and separation of coughing patients |
 
 ## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022.
+- Wells WF, Riley RL. Classic studies of airborne TB transmission in guinea pigs (1950s to 1960s).

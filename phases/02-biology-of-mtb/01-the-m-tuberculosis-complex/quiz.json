@@ -1,4 +1,83 @@
 {
-  "lesson": "02-01",
-  "questions": []
+ "lesson": "02-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which MTBC member is naturally resistant to pyrazinamide?",
+    "vi": "Thành viên MTBC nào kháng tự nhiên với pyrazinamide?"
+   },
+   "options": {
+    "en": [
+     "M. africanum",
+     "M. bovis",
+     "M. tuberculosis lineage 4",
+     "M. microti"
+    ],
+    "vi": [
+     "M. africanum",
+     "M. bovis",
+     "M. tuberculosis dòng 4",
+     "M. microti"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "M. bovis (and BCG) lack a functional pncA pathway.",
+    "vi": "M. bovis (và BCG) không có con đường pncA hoạt động."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What distinguishes MTBC members?",
+    "vi": "Điều gì phân biệt các thành viên MTBC?"
+   },
+   "options": {
+    "en": [
+     "Plasmids",
+     "Regions of difference (deletions)",
+     "Different numbers of chromosomes",
+     "Gram stain"
+    ],
+    "vi": [
+     "Plasmid",
+     "Vùng khác biệt (mất đoạn)",
+     "Số nhiễm sắc thể khác nhau",
+     "Nhuộm Gram"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "RD deletions accumulate along the tree.",
+    "vi": "Các mất đoạn RD tích lũy dọc theo cây phát sinh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "M. avium complex is…",
+    "vi": "Phức hợp M. avium là…"
+   },
+   "options": {
+    "en": [
+     "Part of the MTBC",
+     "An environmental NTM",
+     "The BCG strain",
+     "A lineage of M. tuberculosis"
+    ],
+    "vi": [
+     "Thuộc MTBC",
+     "NTM trong môi trường",
+     "Chủng BCG",
+     "Một dòng của M. tuberculosis"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "MAC is outside the MTBC.",
+    "vi": "MAC nằm ngoài MTBC."
+   }
+  }
+ ]
 }

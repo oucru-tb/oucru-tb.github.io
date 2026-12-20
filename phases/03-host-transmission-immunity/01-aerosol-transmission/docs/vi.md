@@ -1,31 +1,68 @@
 # Lây truyền qua giọt bắn nhỏ trong không khí
 
-> [Một câu ý chính dễ nhớ]
+> Lao lây qua không khí dùng chung, nên thông khí và điều trị sớm bảo vệ nhiều hơn chỉ đeo khẩu trang.
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 01-05
+**Thời gian:** ~45 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Một điều dưỡng thắc mắc vì sao đồng nghiệp bị lao ở khoa mà mọi người đều đeo khẩu trang y tế. Một gia đình hỏi có cần luộc bát đĩa của người bệnh không. Hiểu rõ cách lao lây giữa người với người giúp tránh cả nguy cơ thật lẫn kỳ thị không cần thiết.
+
 ## Khái niệm
+
+Người bệnh lao phổi hoặc lao thanh quản thải vi khuẩn khi ho, nói, hát, thậm chí khi thở. Giọt lớn rơi xuống nhanh; **hạt nhân giọt bắn** khoảng 1 đến 5 µm lơ lửng trong không khí hàng giờ và đến phế nang khi hít vào. Chỉ vài vi khuẩn cũng có thể gây nhiễm.
+
+Nguy cơ lây phụ thuộc vào:
+
+| Yếu tố | Nguy cơ cao hơn |
+| --- | --- |
+| Nguồn lây | Có hang trên X-quang, đờm AFB dương tính, ho nhiều, lao thanh quản, chưa được điều trị hiệu quả |
+| Môi trường | Phòng nhỏ, đông người, kém thông khí; không khí tuần hoàn kín; thiếu ánh sáng (tia UV diệt vi khuẩn) |
+| Phơi nhiễm | Tiếp xúc lâu hoặc lặp lại, ngủ chung phòng |
+| Người tiếp xúc | Trẻ nhỏ, người nhiễm HIV hoặc suy giảm miễn dịch |
+
+Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạm vào bề mặt.
+
+```match
+{"prompt": "Mỗi biện pháp tác động chủ yếu qua cơ chế nào?", "pairs": [["Mở cửa sổ hoặc thông khí cơ học", "Pha loãng và loại bỏ hạt nhân giọt bắn"], ["Bắt đầu điều trị hiệu quả sớm", "Giảm lượng vi khuẩn nguồn lây thải ra"], ["Khẩu trang N95 / FFP2 cho nhân viên y tế", "Lọc hạt khi hít vào"], ["Khẩu trang y tế cho người bệnh đang ho", "Chặn giọt bắn tại nguồn"], ["Đèn UV diệt khuẩn phía trên phòng", "Tiêu diệt vi khuẩn trong không khí"]]}
+```
 
 ## Trong thực tế
 
+- Hướng dẫn kiểm soát nhiễm khuẩn của WHO kết hợp **biện pháp hành chính** (phân loại, ưu tiên người ho, chẩn đoán nhanh), **biện pháp môi trường** (thông khí, UV) và **bảo vệ hô hấp** (khẩu trang N95 cho nhân viên, khẩu trang y tế cho người bệnh).
+- Khả năng lây giảm nhanh khi bắt đầu điều trị hiệu quả. Nguy hiểm lớn hơn là người bệnh chưa được chẩn đoán, hoặc bị kháng thuốc chưa phát hiện đang dùng sai phác đồ.
+- Nghiên cứu lấy mẫu hơi thở cho thấy cả người ít ho cũng có thể thải vi khuẩn sống, phù hợp với vai trò của lao cận lâm sàng.
+
 ## Điều cần mang theo
+
+- Lao lây qua hạt nhân giọt bắn trong không khí, không qua đồ vật.
+- Bệnh có hang, AFB dương tính, chưa điều trị, trong phòng đông và kém thông khí có nguy cơ cao nhất.
+- Thông khí, chẩn đoán nhanh và điều trị hiệu quả là các biện pháp kiểm soát mạnh nhất.
+- Nhân viên y tế ở nơi nguy cơ cao cần khẩu trang N95/FFP2, không chỉ khẩu trang y tế.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```reveal
+[
+ {"q": "Gia đình có cần luộc bát đĩa của người bệnh lao không?", "a": "Không. Lao không lây qua bát đĩa hay bề mặt. Thông khí, vệ sinh khi ho và điều trị mới quan trọng."},
+ {"q": "Vì sao người bệnh chưa được chẩn đoán trong phòng chờ nguy hiểm hơn người bệnh đã biết và đang điều trị?", "a": "Điều trị hiệu quả làm giảm nhanh khả năng lây, còn người chưa được chẩn đoán vẫn đang thải vi khuẩn trong không gian đông người."}
+]
+```
 
 ## Thuật ngữ chính
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
+| Hạt nhân giọt bắn | Giọt lớn khi ho | Hạt khô rất nhỏ, 1 đến 5 µm, lơ lửng trong không khí và đến được phế nang |
+| Khẩu trang hô hấp (N95) | Giống khẩu trang y tế | Thiết bị lọc ôm sát mặt (N95/FFP2) bảo vệ người đeo |
+| Biện pháp hành chính | Giấy tờ | Phân loại, chẩn đoán nhanh và tách riêng người bệnh đang ho |
 
 ## Đọc thêm
+
+- WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022.
+- Wells WF, Riley RL. Các nghiên cứu kinh điển về lây truyền lao qua không khí trên chuột lang (thập niên 1950 đến 1960).

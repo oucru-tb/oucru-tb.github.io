@@ -1,4 +1,83 @@
 {
-  "lesson": "03-08",
-  "questions": []
+ "lesson": "03-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "TB in people with very low CD4 counts is often…",
+    "vi": "Lao ở người có CD4 rất thấp thường…"
+   },
+   "options": {
+    "en": [
+     "Upper-lobe cavitary and smear-positive",
+     "Extrapulmonary, disseminated and smear-negative",
+     "Always asymptomatic",
+     "Easier to diagnose"
+    ],
+    "vi": [
+     "Có hang thùy trên và AFB dương tính",
+     "Ngoài phổi, lan tỏa và AFB âm tính",
+     "Luôn không triệu chứng",
+     "Dễ chẩn đoán hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Poor granuloma formation changes the picture.",
+    "vi": "U hạt hình thành kém làm thay đổi bệnh cảnh."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which urine test helps diagnose TB in advanced HIV?",
+    "vi": "Xét nghiệm nước tiểu nào giúp chẩn đoán lao ở HIV giai đoạn muộn?"
+   },
+   "options": {
+    "en": [
+     "Urine culture",
+     "LF-LAM",
+     "Urine Xpert only",
+     "Dipstick protein"
+    ],
+    "vi": [
+     "Cấy nước tiểu",
+     "LF-LAM",
+     "Chỉ Xpert nước tiểu",
+     "Que thử protein"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "LF-LAM performs best in advanced HIV.",
+    "vi": "LF-LAM hiệu quả nhất ở HIV giai đoạn muộn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In which form of TB is ART deliberately delayed?",
+    "vi": "Trong thể lao nào ARV được cố ý trì hoãn?"
+   },
+   "options": {
+    "en": [
+     "Pulmonary TB",
+     "Lymph node TB",
+     "TB meningitis",
+     "Pleural TB"
+    ],
+    "vi": [
+     "Lao phổi",
+     "Lao hạch",
+     "Lao màng não",
+     "Lao màng phổi"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Early ART increased harm in TB meningitis trials.",
+    "vi": "ARV sớm gây hại nhiều hơn trong các thử nghiệm lao màng não."
+   }
+  }
+ ]
 }

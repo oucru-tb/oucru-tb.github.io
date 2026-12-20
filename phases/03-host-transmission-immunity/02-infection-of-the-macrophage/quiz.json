@@ -1,4 +1,83 @@
 {
-  "lesson": "03-02",
-  "questions": []
+ "lesson": "03-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which cell is the main host of M. tuberculosis in the lung?",
+    "vi": "Tế bào nào là nơi trú chính của M. tuberculosis ở phổi?"
+   },
+   "options": {
+    "en": [
+     "Neutrophil",
+     "Macrophage",
+     "Red blood cell",
+     "Epithelial goblet cell"
+    ],
+    "vi": [
+     "Bạch cầu trung tính",
+     "Đại thực bào",
+     "Hồng cầu",
+     "Tế bào hình đài biểu mô"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Alveolar macrophages are the first and main host cells.",
+    "vi": "Đại thực bào phế nang là tế bào chủ đầu tiên và chính."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "ESX-1 helps the bacillus…",
+    "vi": "ESX-1 giúp vi khuẩn…"
+   },
+   "options": {
+    "en": [
+     "Resist rifampicin",
+     "Escape the phagosome and spread",
+     "Form spores",
+     "Grow faster in culture"
+    ],
+    "vi": [
+     "Kháng rifampicin",
+     "Thoát khỏi thể thực bào và lan rộng",
+     "Tạo bào tử",
+     "Mọc nhanh hơn khi nuôi cấy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "ESX-1 secretes ESAT-6 and CFP-10.",
+    "vi": "ESX-1 tiết ESAT-6 và CFP-10."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which type of macrophage death tends to favour bacterial spread?",
+    "vi": "Kiểu chết nào của đại thực bào thường có lợi cho vi khuẩn lan rộng?"
+   },
+   "options": {
+    "en": [
+     "Apoptosis",
+     "Necrosis",
+     "Autophagy",
+     "None"
+    ],
+    "vi": [
+     "Apoptosis",
+     "Hoại tử",
+     "Tự thực bào",
+     "Không kiểu nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Necrosis releases bacteria into the tissue.",
+    "vi": "Hoại tử giải phóng vi khuẩn vào mô."
+   }
+  }
+ ]
 }

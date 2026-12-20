@@ -6,7 +6,13 @@ A free, bilingual (English and Vietnamese) course on tuberculosis for bioinforma
 
 > 152 lessons · 14 phases · about 160 hours · English and Vietnamese
 
-**Status:** skeleton. Lessons are planned, not yet written. See [ROADMAP.md](ROADMAP.md).
+**Status:** early draft. 21 lessons are written in both languages (all of Phase 01 plus pilot lessons); the rest are planned. See [ROADMAP.md](ROADMAP.md).
+
+## Open the website
+
+No server is needed. Open `site/index.html` in any browser (double-click it). After editing lessons, run `python scripts/build_site.py` to refresh the site, then reload the page.
+
+To publish later on GitHub Pages, push to a repository and enable Pages with "GitHub Actions" as the source; `.github/workflows/pages.yml` builds and deploys the `site/` folder. On a free GitHub plan the repository must be public for Pages to work.
 
 ## Choose your track
 

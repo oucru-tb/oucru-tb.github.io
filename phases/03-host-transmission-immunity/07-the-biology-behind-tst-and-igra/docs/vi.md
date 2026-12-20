@@ -1,31 +1,72 @@
 # Cơ sở sinh học của TST và IGRA
 
-> [Một câu ý chính dễ nhớ]
+> Cả hai xét nghiệm đều hỏi cùng một câu: tế bào T của bạn có nhớ vi khuẩn lao không?
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 03-06
+**Thời gian:** ~45 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Một sinh viên y đã tiêm BCG có phản ứng da 12 mm. Một người đàn ông nhiễm HIV bị lao kê có IGRA âm tính. Cả hai kết quả đều hợp lý khi bạn biết xét nghiệm đo gì.
+
 ## Khái niệm
+
+Cả hai xét nghiệm đều phát hiện **trí nhớ tế bào T** với kháng nguyên vi khuẩn lao. Không xét nghiệm nào phát hiện vi khuẩn.
+
+| | Phản ứng da tuberculin (TST) | Xét nghiệm giải phóng interferon-gamma (IGRA) |
+| --- | --- | --- |
+| Kháng nguyên | PPD: hỗn hợp thô hơn 200 protein vi khuẩn lao | ESAT-6 và CFP-10 (một số xét nghiệm có thêm TB7.7), mã hóa ở vùng RD1 |
+| Thực hiện | Tiêm trong da; đọc vùng cứng sau 48 đến 72 giờ | Ủ máu với kháng nguyên trong phòng xét nghiệm; đo IFN-γ |
+| Phản ứng chéo với BCG | Có, nhất là khi tiêm BCG sau sơ sinh hoặc tiêm nhắc | Không: RD1 đã mất ở mọi chủng BCG |
+| Phản ứng chéo với phần lớn NTM | Có | Không, trừ *M. kansasii*, *M. marinum*, *M. szulgai* |
+| Số lần đến khám | Hai | Một |
+
+**RD1** (vùng khác biệt 1) có ở *M. tuberculosis* nhưng đã mất ở mọi chủng BCG trong quá trình tạo vắc-xin. Vì vậy IGRA đặc hiệu hơn ở người đã tiêm BCG.
+
+Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc mất đáp ứng: HIV giai đoạn muộn, chính bệnh lao nặng, suy dinh dưỡng, corticoid, trẻ sơ sinh.
+
+```reveal
+[
+ {"q": "Vì sao sinh viên đã tiêm BCG có thể có TST dương tính nhưng IGRA âm tính?", "a": "PPD có kháng nguyên chung với BCG, còn ESAT-6 và CFP-10 không có trong BCG. Phản ứng TST có thể do BCG, không phải do nhiễm lao."},
+ {"q": "Vì sao IGRA có thể âm tính ở người bệnh lao kê nhiễm HIV giai đoạn muộn?", "a": "Xét nghiệm cần tế bào T còn chức năng để giải phóng IFN-γ. Suy giảm miễn dịch nặng hoặc bệnh quá nặng làm giảm đáp ứng."}
+]
+```
 
 ## Trong thực tế
 
+- Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao, và không dự đoán tốt ai sẽ tiến triển. Công dụng chính là tìm người nhiễm lao có thể hưởng lợi từ điều trị dự phòng.
+- Các xét nghiệm da mới dùng kháng nguyên ESAT-6 và CFP-10 (TBST) được WHO khuyến cáo như một lựa chọn thay thế TST và IGRA.
+- Kết quả âm tính không bao giờ loại trừ lao hoạt động ở người đang ốm.
+
 ## Điều cần mang theo
+
+- TST và IGRA đo trí nhớ tế bào T, không phải vi khuẩn.
+- Kháng nguyên IGRA thuộc vùng RD1, không có trong BCG, nên IGRA tránh được phản ứng chéo với BCG.
+- Cả hai có thể âm tính khi suy giảm miễn dịch nặng và khi đang bị lao hoạt động.
+- Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+[
+ {"q": "IGRA dùng kháng nguyên nào?", "options": ["PPD", "ESAT-6 và CFP-10", "Lipoarabinomannan", "Acid mycolic"], "answer": 1, "explain": "ESAT-6 và CFP-10 được mã hóa ở vùng RD1."},
+ {"q": "IGRA âm tính ở người ho, sốt và có hang trên X-quang nghĩa là…", "options": ["Loại trừ lao", "Vẫn có khả năng cao là lao; xét nghiệm đờm", "Người bệnh bị NTM", "BCG đã có tác dụng"], "answer": 1, "explain": "IGRA không phải xét nghiệm chẩn đoán lao hoạt động."}
+]
+```
 
 ## Thuật ngữ chính
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
+| IGRA | Xét nghiệm máu chẩn đoán bệnh lao | Xét nghiệm máu đo trí nhớ tế bào T với kháng nguyên lao |
+| RD1 | Gen kháng thuốc | Vùng bộ gen có ở M. tuberculosis nhưng đã mất ở BCG |
+| Mất đáp ứng (anergy) | Mệt mỏi | Tế bào T không đáp ứng với kháng nguyên lẽ ra phải nhận diện |
 
 ## Đọc thêm
+
+- Pai M và cộng sự. Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. *Clin Microbiol Rev* 2014.
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, tests for TB infection. 2022.

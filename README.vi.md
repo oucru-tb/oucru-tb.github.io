@@ -6,7 +6,13 @@ Khóa học miễn phí, song ngữ (tiếng Anh và tiếng Việt) về bệnh
 
 > 152 bài · 14 giai đoạn · khoảng 160 giờ · tiếng Anh và tiếng Việt
 
-**Trạng thái:** khung sườn. Các bài đã được lên kế hoạch nhưng chưa viết. Xem [ROADMAP.md](ROADMAP.md).
+**Trạng thái:** bản nháp ban đầu. 21 bài đã được viết bằng cả hai ngôn ngữ (toàn bộ Giai đoạn 01 và các bài thử nghiệm); các bài còn lại đang lên kế hoạch. Xem [ROADMAP.md](ROADMAP.md).
+
+## Mở trang web
+
+Không cần máy chủ. Mở tệp `site/index.html` bằng bất kỳ trình duyệt nào (nhấp đúp). Sau khi sửa bài, chạy `python scripts/build_site.py` để cập nhật trang, rồi tải lại trang.
+
+Để xuất bản trên GitHub Pages sau này, đẩy mã lên kho và bật Pages với nguồn "GitHub Actions"; `.github/workflows/pages.yml` sẽ xây dựng và triển khai thư mục `site/`. Với gói GitHub miễn phí, kho phải để công khai thì Pages mới hoạt động.
 
 ## Chọn lộ trình
 

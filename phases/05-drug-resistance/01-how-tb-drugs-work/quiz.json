@@ -1,4 +1,83 @@
 {
-  "lesson": "05-01",
-  "questions": []
+ "lesson": "05-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the target of rifampicin?",
+    "vi": "Đích tác động của rifampicin là gì?"
+   },
+   "options": {
+    "en": [
+     "DNA gyrase",
+     "RNA polymerase",
+     "Ribosome",
+     "ATP synthase"
+    ],
+    "vi": [
+     "DNA gyrase",
+     "RNA polymerase",
+     "Ribosome",
+     "ATP synthase"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Rifampicin binds the β subunit of RNA polymerase (RpoB).",
+    "vi": "Rifampicin gắn vào tiểu đơn vị β của RNA polymerase (RpoB)."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which of these is a prodrug?",
+    "vi": "Thuốc nào sau đây là tiền thuốc?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin",
+     "Moxifloxacin",
+     "Pyrazinamide",
+     "Linezolid"
+    ],
+    "vi": [
+     "Rifampicin",
+     "Moxifloxacin",
+     "Pyrazinamide",
+     "Linezolid"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Pyrazinamide is activated by PncA.",
+    "vi": "Pyrazinamide được PncA hoạt hóa."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Drug-tolerant persisters are…",
+    "vi": "Tế bào tồn lưu dung nạp thuốc là…"
+   },
+   "options": {
+    "en": [
+     "Genetically resistant mutants",
+     "Slow-growing bacteria without resistance mutations",
+     "Dead bacteria",
+     "NTM"
+    ],
+    "vi": [
+     "Chủng đột biến kháng di truyền",
+     "Vi khuẩn chậm phát triển không có đột biến kháng",
+     "Vi khuẩn chết",
+     "NTM"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Tolerance is phenotypic, not genetic.",
+    "vi": "Dung nạp là kiểu hình, không phải di truyền."
+   }
+  }
+ ]
 }

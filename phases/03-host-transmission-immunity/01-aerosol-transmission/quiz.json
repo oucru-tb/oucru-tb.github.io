@@ -1,4 +1,83 @@
 {
-  "lesson": "03-01",
-  "questions": []
+ "lesson": "03-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What particle size reaches the alveoli and stays airborne?",
+    "vi": "Kích thước hạt nào lơ lửng trong không khí và đến được phế nang?"
+   },
+   "options": {
+    "en": [
+     "About 1 to 5 µm",
+     "About 100 µm",
+     "About 1 mm",
+     "Any size"
+    ],
+    "vi": [
+     "Khoảng 1 đến 5 µm",
+     "Khoảng 100 µm",
+     "Khoảng 1 mm",
+     "Mọi kích thước"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Droplet nuclei of 1 to 5 µm.",
+    "vi": "Hạt nhân giọt bắn 1 đến 5 µm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which is NOT a route of TB transmission?",
+    "vi": "Đâu KHÔNG phải đường lây của lao?"
+   },
+   "options": {
+    "en": [
+     "Sharing a bedroom",
+     "Sharing dishes",
+     "Talking face to face in a closed room",
+     "Sitting in a crowded waiting room"
+    ],
+    "vi": [
+     "Ngủ chung phòng",
+     "Dùng chung bát đĩa",
+     "Nói chuyện trực tiếp trong phòng kín",
+     "Ngồi trong phòng chờ đông người"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "TB is airborne, not spread by objects.",
+    "vi": "Lao lây qua không khí, không qua đồ vật."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which protects a health worker best in a high-risk room?",
+    "vi": "Biện pháp nào bảo vệ nhân viên y tế tốt nhất trong phòng nguy cơ cao?"
+   },
+   "options": {
+    "en": [
+     "Surgical mask",
+     "N95/FFP2 respirator plus ventilation",
+     "Gloves",
+     "Hand washing only"
+    ],
+    "vi": [
+     "Khẩu trang y tế",
+     "Khẩu trang N95/FFP2 cộng thông khí",
+     "Găng tay",
+     "Chỉ rửa tay"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Respirators filter inhaled particles; ventilation dilutes them.",
+    "vi": "Khẩu trang N95 lọc hạt hít vào; thông khí pha loãng chúng."
+   }
+  }
+ ]
 }
