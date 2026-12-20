@@ -349,3 +349,32 @@ th { font-weight: 600; font-size: 13px; }
 .ix-head { font-weight: 600; font-size: 13px; background: var(--tint); }
 code, pre { font-family: var(--font-mono) !important; border-radius: 6px; }
 .site-footer { border-top: 1px solid var(--rule); }
+
+/* drag-and-drop ordering */
+.sort-list li { cursor: grab; user-select: none; touch-action: none; border: 1px solid var(--rule); border-radius: 10px; background: var(--card); }
+.sort-list li:hover { border-color: var(--blueprint); }
+.sort-list li:focus-visible { outline: 2px solid var(--blueprint); outline-offset: 2px; }
+.sort-list li .grip { color: var(--ink-mute); letter-spacing: -3px; font-weight: 700; }
+.sort-list li.dragging { cursor: grabbing; position: relative; z-index: 2; box-shadow: var(--shadow-lg); border-color: var(--blueprint); }
+.ix .hint { font-size: .85em; margin: -4px 0 10px; }
+
+/* smaller, airier type */
+body { font-size: 15.5px; line-height: 1.75; }
+.prose { font-size: 16px; line-height: 1.8; }
+.prose p, .prose li { margin-bottom: .7em; }
+.prose h2 { font-size: 1.45rem; margin-top: 2.4em; margin-bottom: .7em; }
+.prose h3 { font-size: 1.15rem; margin-top: 1.8em; }
+.page-head h1, .lesson-head h1 { font-size: 2.2rem; line-height: 1.2; }
+.hero h1 { font-size: 50px; }
+.lead { font-size: 1.05rem; line-height: 1.75; }
+.card { padding: 22px; }
+.card h3 { font-size: 1.1rem; margin: 6px 0 8px; }
+.card p { font-size: .93rem; line-height: 1.65; }
+.lesson-list a { padding: 13px 18px; font-size: .95rem; }
+.side li a { font-size: .88rem; line-height: 1.5; padding-top: 5px; padding-bottom: 5px; }
+.opt { font-size: 15px; padding: 11px 14px; }
+th, td { font-size: 14px; padding: 10px 12px; }
+.ix-body { padding: 18px 20px; }
+.sort-list { gap: 10px; }
+.sort-list li { padding: 10px 14px; font-size: .95rem; }
+.loop p { font-size: 14px; line-height: 1.65; }

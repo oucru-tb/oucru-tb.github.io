@@ -132,20 +132,68 @@
       var b = $('.ix-body', el);
       var correct = data.items.slice();
       var cur = shuffle(correct.slice());
-      var draw = function (checked) {
-        b.innerHTML = (data.prompt ? '<p>' + esc(data.prompt) + '</p>' : '') + '<ol class="sort-list"></ol><p style="margin-top:14px"><button class="btn small" type="button">' + esc(t('checkOrder')) + '</button> <span class="res mono"></span></p>';
+      var hint = lang === 'vi' ? 'Kéo thả để sắp xếp (hoặc chọn một mục và dùng phím ↑ ↓).' : 'Drag and drop to reorder (or focus an item and use the ↑ ↓ keys).';
+      var moveItem = function (from, to) { var x = cur[from]; cur.splice(from, 1); cur.splice(to, 0, x); };
+      var draw = function (checked, focusIdx) {
+        b.innerHTML = (data.prompt ? '<p>' + esc(data.prompt) + '</p>' : '') + '<p class="muted hint">' + esc(hint) + '</p><ol class="sort-list"></ol><p style="margin-top:14px"><button class="btn small" type="button">' + esc(t('checkOrder')) + '</button> <span class="res mono"></span></p>';
         var ol = $('ol', b);
         cur.forEach(function (it, i) {
           var li = document.createElement('li');
+          li.tabIndex = 0;
+          li.setAttribute('data-v', it);
           if (checked) li.className = it === correct[i] ? 'right' : 'wrong';
-          li.innerHTML = '<span class="mono muted">' + (i + 1) + '</span><span>' + esc(it) + '</span><span class="mv"><button type="button" aria-label="Up">↑</button><button type="button" aria-label="Down">↓</button></span>';
-          var bs = $$('button', li);
-          bs[0].onclick = function () { if (i > 0) { var x = cur[i - 1]; cur[i - 1] = cur[i]; cur[i] = x; draw(false); } };
-          bs[1].onclick = function () { if (i < cur.length - 1) { var x = cur[i + 1]; cur[i + 1] = cur[i]; cur[i] = x; draw(false); } };
+          li.innerHTML = '<span class="grip" aria-hidden="true">⋮⋮</span><span class="num mono muted">' + (i + 1) + '</span><span class="txt">' + esc(it) + '</span>';
+          li.addEventListener('keydown', function (e) {
+            var j = cur.indexOf(it);
+            if (e.key === 'ArrowUp' && j > 0) { e.preventDefault(); moveItem(j, j - 1); draw(false, j - 1); }
+            if (e.key === 'ArrowDown' && j < cur.length - 1) { e.preventDefault(); moveItem(j, j + 1); draw(false, j + 1); }
+          });
+          li.addEventListener('pointerdown', function (e) {
+            if (e.button !== undefined && e.button !== 0) return;
+            e.preventDefault();
+            var offset = 0, lastY = e.clientY, moved = false;
+            if (li.setPointerCapture) li.setPointerCapture(e.pointerId);
+            li.classList.add('dragging');
+            var onMove = function (ev) {
+              offset += ev.clientY - lastY;
+              lastY = ev.clientY;
+              if (Math.abs(offset) > 3) moved = true;
+              var sibs = $$('li', ol).filter(function (x) { return x !== li; });
+              var target = null;
+              for (var k = 0; k < sibs.length; k++) {
+                var r = sibs[k].getBoundingClientRect();
+                if (ev.clientY < r.top + r.height / 2) { target = sibs[k]; break; }
+              }
+              var before = li.offsetTop;
+              if (target) { if (target !== li.nextSibling) ol.insertBefore(li, target); }
+              else if (li !== ol.lastChild) ol.appendChild(li);
+              offset -= (li.offsetTop - before);
+              li.style.transform = 'translateY(' + offset + 'px)';
+              $$('li', ol).forEach(function (x, n) { $('.num', x).textContent = n + 1; });
+            };
+            var onUp = function () {
+              li.removeEventListener('pointermove', onMove);
+              li.removeEventListener('pointerup', onUp);
+              li.removeEventListener('pointercancel', onUp);
+              li.style.transform = '';
+              li.classList.remove('dragging');
+              if (moved) { cur = $$('li', ol).map(function (x) { return x.getAttribute('data-v'); }); draw(false); }
+            };
+            li.addEventListener('pointermove', onMove);
+            li.addEventListener('pointerup', onUp);
+            li.addEventListener('pointercancel', onUp);
+          });
           ol.appendChild(li);
         });
-        $('.btn', b).onclick = function () { draw(true); var n = cur.filter(function (x, i) { return x === correct[i]; }).length; $('.res', b).textContent = n + ' / ' + cur.length + (n === cur.length && data.explain ? '' : ''); if (n === cur.length && data.explain) b.insertAdjacentHTML('beforeend', '<div class="explain">' + md(data.explain) + '</div>'); };
-        if (checked) { var n = cur.filter(function (x, i) { return x === correct[i]; }).length; $('.res', b).textContent = n + ' / ' + cur.length; }
+        if (focusIdx !== undefined) { var f = $$('li', ol)[focusIdx]; if (f) f.focus(); }
+        var score = function () { return cur.filter(function (x, i) { return x === correct[i]; }).length; };
+        $('.btn', b).onclick = function () {
+          draw(true);
+          var n = score();
+          $('.res', b).textContent = n + ' / ' + cur.length;
+          if (n === cur.length && data.explain) b.insertAdjacentHTML('beforeend', '<div class="explain">' + md(data.explain) + '</div>');
+        };
+        if (checked) $('.res', b).textContent = score() + ' / ' + cur.length;
       };
       draw(false);
     },
