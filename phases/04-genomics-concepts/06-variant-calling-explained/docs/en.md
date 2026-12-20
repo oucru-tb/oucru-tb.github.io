@@ -1,31 +1,100 @@
 # Variant calling explained
 
-> [One-line idea that sticks]
+> Millions of decisions under uncertainty, every one of them a trade between missing and inventing.
 
 **Phase:** 04 Genomics concepts for TB
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-05
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A variant caller looks at a column of bases and decides whether the isolate differs from the reference at that position. It is a decision under uncertainty, made millions of times, with no human looking at any individual case.
+
+Every setting in that decision is a trade between missing real mutations and inventing ones that are not there. There is no setting that avoids both.
+
 ## The concept
+
+### What the caller sees
+
+At each position the caller has: the reference base, the bases observed in each read, the base quality of each, the mapping quality of each read, and how many reads there are.
+
+```
+Position 761,155    Reference: C
+Reads:  C C C C C C C C C C C C C C C C C C C C      → no variant
+Reads:  T T T T T T T T T T T T T T T T T T T T      → fixed variant, C→T
+Reads:  C C C C C T T C C C T C C C C C T C C C      → 25% T; a judgement call
+```
+
+The first two are easy. Everything interesting is the third case.
+
+### The three numbers that decide a call
+
+| Number | What it is | Typical requirement |
+| --- | --- | --- |
+| **Depth** | reads covering the position | at least 10, often 20 |
+| **Alternate allele fraction** | proportion of reads carrying the non-reference base | ≥ 75% for a fixed call; 10 to 75% flagged as mixed |
+| **Base and mapping quality** | confidence in the letters and in the placement | base quality ≥ 20 to 30, mapping quality ≥ 30 to 40 |
+
+A caller that reports a variant at 5-fold depth is making a claim it cannot support: five reads, one of which is wrong, gives 20% alternate fraction from pure sequencing error.
+
+### Substitutions, insertions and deletions are not equally reliable
+
+- **SNPs (single nucleotide polymorphisms)** are the most reliable call from short reads.
+- **Small insertions and deletions (indels)** are harder, because the aligner has to decide where to place the gap, and two correct aligners can place the same gap differently.
+- **Large deletions** are usually detected by absence of coverage rather than by the variant caller.
+- **Structural variants** (inversions, duplications, large insertions such as a new IS*6110* copy) are largely invisible to short-read mapping.
+
+This asymmetry matters clinically. *katG* resistance often arises by frameshift or deletion, and those are exactly the variants short reads call least reliably.
+
+### Fixed, mixed, and the grey zone
+
+A **fixed** variant is present in essentially all the bacteria sequenced. A **mixed** call means some carry it and some do not: real biological heterogeneity, or contamination, or index hopping, or an alignment artefact. Lesson 04-08 deals with telling these apart.
+
+The cut-offs are conventions, not facts of nature. A laboratory that calls fixed at ≥ 90% and one that calls fixed at ≥ 75% will disagree about real samples, and both can be right about the data.
+
+### How accurate is it, really
+
+Measured against long-read data on 36 clinical isolates, short-read variant calling achieved at best **89.0% recall and at least 98.5% precision** across the parameters tested. Tuning mapping quality to ≥ 40 gave 85.8% recall at 99.1% precision.
+
+So roughly one true variant in seven to eight is missed, even in careful hands. For resistance prediction this is tolerable because resistance mutations concentrate in well-mapped genes; for an exhaustive search of a genome it is not.
+
+```calc
+snp
+```
 
 ## See it in practice
 
+- **Read the depth and the allele fraction, not just the variant.** "*rpoB* S450L detected" means something different at 60 reads and 95% than at 11 reads and 38%.
+- **Treat indels in resistance genes with extra caution,** and confirm clinically important ones by an independent method where the result changes treatment.
+- **Fix your thresholds in advance and write them down.** Choosing thresholds after seeing the result is how laboratories produce findings they cannot reproduce.
+- **A variant absent because of no coverage is not a variant absent.** The report should distinguish "wild type" from "not assessable".
+- **When two pipelines disagree, compare the pile-ups, not the variant lists.** The disagreement is almost always a threshold, not a biological difference.
+
+```case
+{"title": "Interpreting one call", "start": "s1", "steps": {"s1": {"text": "A report lists rpoB S450L. The detail page shows depth 14, alternate allele fraction 36%, mean genome depth 55-fold. The patient has not been treated before.", "choices": [{"label": "Report rifampicin resistance", "next": "s2"}, {"label": "Report a possible mixed call and request confirmation", "next": "s3"}, {"label": "Ignore it; the fraction is below 50%", "next": "s4"}]}, "s2": {"text": "Too confident. Depth 14 at a position where the genome averages 55-fold is itself a warning sign, and 36% is squarely in the grey zone where contamination and index hopping live.", "choices": [{"label": "Reconsider", "next": "s3"}]}, "s3": {"text": "Right. Check which samples shared the flow cell, check the contaminant fraction, and confirm with a phenotypic test or a targeted assay. If it is real heteroresistance, it is clinically important and must not be dismissed.", "end": true}, "s4": {"text": "Dangerous. A genuine minority resistant population is exactly how rifampicin resistance emerges, and dismissing it because it is under half the reads is how a treatable case becomes an MDR case.", "choices": [{"label": "Reconsider", "next": "s3"}]}}}
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Variant calling is a decision under uncertainty governed by depth, alternate allele fraction, and base and mapping quality.
+- SNPs are called reliably; indels less so; structural variants barely at all with short reads.
+- *katG* resistance often arises by frameshift or deletion, which are the hardest variants for short reads.
+- Short-read calling reaches at best about 89% recall with over 98.5% precision, so roughly one true variant in seven or eight is missed.
+- "No variant detected" and "position not assessable" are different statements and must be reported differently.
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+- **Variant caller** — software that decides, position by position, whether the sample differs from the reference.
+- **Alternate allele fraction** — the proportion of reads carrying the non-reference base.
+- **Fixed versus mixed** — whether a variant is present in essentially all the bacteria sequenced, or only some.
+- **Indel** — a small insertion or deletion.
 
 ## Further reading
+
+- Marin M et al. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Walker TM et al. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
+- Nimmo C et al. Dynamics of within-host Mycobacterium tuberculosis diversity and heteroresistance during treatment. *EBioMedicine* 2020 (correction *EBioMedicine* 2021;66:103295). [PMID 32361247](https://pubmed.ncbi.nlm.nih.gov/32361247/) · [DOI](https://doi.org/10.1016/j.ebiom.2020.102747)

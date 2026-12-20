@@ -1,4 +1,109 @@
 {
-  "lesson": "04-03",
-  "questions": []
+ "lesson": "04-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why can a run with 80-fold mean depth still fail to call a pncA mutation?",
+    "vi": "Vì sao một lần chạy có độ sâu trung bình 80 lần vẫn có thể không gọi được mutation (đột biến) pncA?"
+   },
+   "options": {
+    "en": [
+     "Because pncA is not in the reference genome",
+     "Because mean depth is an average and can hide a local coverage hole",
+     "Because pncA mutations are always silent",
+     "Because 80-fold is too high"
+    ],
+    "vi": [
+     "Vì pncA không có trong bộ gen tham chiếu",
+     "Vì độ sâu trung bình là số trung bình, có thể che giấu một lỗ hổng độ phủ cục bộ",
+     "Vì mutation pncA luôn im lặng",
+     "Vì 80 lần là quá cao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Averages hide holes. A GC-rich stretch or a mapping artefact can leave one gene at 4-fold while the genome averages 80-fold. Always check per-gene coverage for the genes that decide treatment.",
+    "vi": "Số trung bình che giấu lỗ hổng. Một đoạn giàu GC hoặc lỗi gióng có thể khiến một gene chỉ được phủ 4 lần trong khi cả bộ gen trung bình 80 lần. Luôn kiểm tra độ phủ từng gene với các gene quyết định điều trị."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Raw depth is 200-fold but deduplicated depth is 15-fold. What does that mean?",
+    "vi": "Độ sâu thô là 200 lần nhưng sau khi loại trùng chỉ còn 15 lần. Điều đó nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "The run is excellent",
+     "The library had few original molecules and was over-amplified",
+     "The reference genome is wrong",
+     "The sample was contaminated with human DNA"
+    ],
+    "vi": [
+     "Lần chạy rất tốt",
+     "Thư viện có ít phân tử gốc và bị khuếch đại quá mức",
+     "Bộ gen tham chiếu bị sai",
+     "Mẫu bị nhiễm DNA người"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Duplicates are copies of the same original fragment, so they add no information. Only the deduplicated depth is real, and 15-fold is marginal.",
+    "vi": "Các read trùng lặp là bản sao của cùng một đoạn gốc nên không thêm thông tin. Chỉ độ sâu sau khi loại trùng mới là thật, và 15 lần là mức tối thiểu đáng lo."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In the Illumina versus PacBio benchmark, what was the maximum recall of short-read variant calling?",
+    "vi": "Trong so sánh Illumina với PacBio, sensitivity (độ nhạy) tối đa của gọi biến thể bằng short read là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "About 60%",
+     "About 89%",
+     "About 99.9%",
+     "100%"
+    ],
+    "vi": [
+     "Khoảng 60%",
+     "Khoảng 89%",
+     "Khoảng 99,9%",
+     "100%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Maximum recall was 89.0%, with minimum precision 98.5%. Short reads are very precise but miss a real fraction of true variants, mostly in repetitive and structurally variable regions.",
+    "vi": "Sensitivity tối đa là 89,0%, specificity (độ đặc hiệu) tối thiểu là 98,5%. Short read rất chính xác nhưng bỏ sót một phần biến thể thật, chủ yếu ở vùng lặp và vùng có biến thể cấu trúc."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which metric most directly reveals contamination with another organism?",
+    "vi": "Chỉ số nào bộc lộ trực tiếp nhất tình trạng nhiễm tạp sinh vật khác?"
+   },
+   "options": {
+    "en": [
+     "Duplicate rate",
+     "The fraction of reads classified as MTBC",
+     "Read length",
+     "GC content of the reference"
+    ],
+    "vi": [
+     "Tỷ lệ trùng lặp",
+     "Tỷ lệ read được phân loại là MTBC",
+     "Chiều dài read",
+     "Hàm lượng GC của bộ gen tham chiếu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Taxonomic classification tells you what is in the sample. A high mapping rate alone does not, because contaminating reads from related organisms can still map to the reference and create false variants.",
+    "vi": "Phân loại học cho biết trong mẫu có gì. Tỷ lệ gióng cao một mình không nói lên điều đó, vì read nhiễm tạp từ sinh vật họ hàng vẫn gióng vào bộ gen tham chiếu và tạo ra biến thể giả."
+   }
+  }
+ ]
 }

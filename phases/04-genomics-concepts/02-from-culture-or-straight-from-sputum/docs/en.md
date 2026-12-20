@@ -1,31 +1,99 @@
-# From culture or straight from sputum
+# From culture, or straight from the sample
 
-> [One-line idea that sticks]
+> Six weeks and a clean genome, or two days and a 60% chance of an answer.
 
 **Phase:** 04 Genomics concepts for TB
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Sequencing from culture is reliable and slow. Sequencing straight from sputum is fast and unreliable. Neither sentence is a slogan: both describe a measurable trade-off that a laboratory has to choose between, usually for each sample rather than once for the whole service.
+
+The reason is arithmetic. A sputum sample is mostly human DNA and mouth bacteria. The *M. tuberculosis* fraction can be under 1%, sometimes under 0.1%. A culture is almost pure *M. tuberculosis*.
+
 ## The concept
+
+### What culture buys you
+
+| | **From culture** | **Direct from sample** |
+| --- | --- | --- |
+| Time to result | 2 to 6 weeks for growth, then 1 to 3 days | hours to 2 days |
+| *M. tuberculosis* DNA fraction | 95%+ | often under 1% |
+| Success rate | very high | depends on bacterial load |
+| Risk of selection | the culture may not represent the whole population | sample is what the patient produced |
+| Cost per usable genome | low | higher, because many runs fail |
+
+Culture is an amplifier. Six weeks of growth converts a few hundred bacilli into billions, which is exactly what a sequencer wants.
+
+### What culture costs you
+
+Two things, and the second is underappreciated.
+
+**Time.** Six weeks is too late to guide the first regimen.
+
+**Selection.** Growth in a bottle is a selective environment. If the patient carries a mixture of a drug-susceptible majority and a resistant minority, the bottle may favour one of them. A resistant subpopulation that is 3% in sputum may be 60% after culture, or may be lost entirely. This matters for heteroresistance (lesson 04-08) and is one reason direct sequencing is more than a convenience.
+
+### What determines success without culture
+
+The single best predictor is bacterial load, which in practice means the smear grade or the Xpert semi-quantitative category.
+
+- **Smear-positive, high load:** direct sequencing often works.
+- **Smear-negative, Xpert "very low":** usually not enough DNA.
+
+Votintseva and colleagues extracted DNA directly from 40 smear-positive respiratory samples. *M. tuberculosis* was identified in all 39 from which DNA was successfully extracted, but only 24 (62%) gave enough data for a susceptibility prediction. Every prediction that was made matched the reference laboratory phenotype, and the phylogenetic placement matched the cultured isolate.
+
+Note what that study did **not** test: smear-negative samples, extrapulmonary samples, and samples from a routine service rather than a research laboratory.
+
+### Enrichment: the middle road
+
+If you cannot increase the *M. tuberculosis* DNA, you can remove the rest or pull out what you want.
+
+- **Differential lysis** destroys human cells and washes away their DNA before breaking open the mycobacteria.
+- **Target capture** uses biotinylated probes complementary to the *M. tuberculosis* genome to physically fish out its DNA.
+- **Targeted amplification** (lesson 04-11) gives up the whole genome and amplifies only the genes that matter, which is why it works at loads where whole-genome sequencing does not. Jouet and colleagues predicted a susceptibility phenotype culture-free for 76.7% of possible drug-sample combinations in 1,494 difficult sputum samples from the Democratic Republic of the Congo.
+
+```match
+{"prompt": "Match the sample to the sensible approach", "pairs": [["Smear 3+ sputum, MDR suspected, result needed this week", "Direct targeted sequencing"], ["Smear-negative sputum, routine surveillance", "Culture, then whole-genome sequencing"], ["Positive culture bottle from a reference laboratory", "Whole-genome sequencing from culture"], ["CSF with very low bacillary load", "Neither; use Xpert Ultra and treat"]]}
+```
+
+### Contamination is the hidden cost
+
+Direct sequencing means sequencing everything in the sample. If the pipeline does not remove non-mycobacterial reads, some of them will map, badly, onto the reference genome and produce variants that do not exist. Goig and colleagues showed that even slight contamination can introduce hundreds of false positive and false negative SNPs. Lesson 04-04 covers this.
 
 ## See it in practice
 
+- **Decide per sample, not per laboratory.** The smear grade is on the report already. Use it.
+- **Expect a failure rate and plan for it.** A direct workflow that succeeds 60% of the time is useful if the fallback is culture, and dangerous if the fallback is nothing.
+- **Never report "susceptible" from a failed direct run.** No data is not evidence of susceptibility. Report "insufficient data" and wait for culture.
+- **Keep a culture in parallel for anything that will be used for surveillance or transmission analysis.** Direct runs that fail leave gaps in a phylogeny, and gaps have a pattern: low-load, often HIV-positive, often children.
+- **Count the enrichment step in the turnaround time.** Target capture adds a working day.
+
+```case
+{"title": "Which route for this sample?", "start": "s1", "steps": {"s1": {"text": "A 34-year-old man, previously treated, smear 3+ sputum, Xpert MTB/RIF Ultra positive with rifampicin resistance detected. The clinician wants a full resistance profile as fast as possible.", "choices": [{"label": "Send for culture and whole-genome sequencing only", "next": "s2"}, {"label": "Do targeted deep sequencing directly on the sputum, and set up culture in parallel", "next": "s3"}, {"label": "Treat empirically and sequence nothing", "next": "s4"}]}, "s2": {"text": "Correct eventually, but slow. You will have a full profile in four to six weeks. The patient needs a second-line regimen now, and the choice between a bedaquiline-containing short regimen and an individualised one depends on fluoroquinolone status.", "choices": [{"label": "Add a direct test", "next": "s3"}]}, "s3": {"text": "This is the better route. The high smear grade predicts enough DNA for a direct method. Targeted sequencing gives fluoroquinolone and second-line calls within days; the parallel culture provides phenotypic confirmation and a genome for surveillance.", "end": true}, "s4": {"text": "In a previously treated patient with confirmed rifampicin resistance, empirical treatment without knowing fluoroquinolone status risks giving an effective-looking regimen with only two active drugs.", "choices": [{"label": "Reconsider", "next": "s3"}]}}}
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Culture concentrates *M. tuberculosis* DNA from under 1% of a sputum sample to over 95%, which is why it still underpins most sequencing.
+- The price is six weeks and a selection step that can distort the proportions of a mixed population.
+- Direct whole-genome sequencing worked for 62% of smear-positive samples in the Oxford study and is much less likely to work when the smear is negative.
+- Enrichment by differential lysis, target capture or targeted amplification is the practical middle road; targeted amplicon sequencing predicted culture-free phenotypes for 76.7% of drug-sample combinations in difficult Congolese sputa.
+- A failed direct run means no information, never "susceptible".
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+- **Bacillary load** — how many organisms are in the sample; approximated by smear grade or Xpert category.
+- **Differential lysis** — destroying host cells first so their DNA can be washed away.
+- **Target capture** — using probes to physically enrich the DNA of interest.
+- **Enrichment** — any step that raises the proportion of the DNA you want.
 
 ## Further reading
+
+- Votintseva AA et al. Same-day diagnostic and surveillance data for tuberculosis via whole-genome sequencing of direct respiratory samples. *J Clin Microbiol* 2017. [PMID 28275074](https://pubmed.ncbi.nlm.nih.gov/28275074/) · [DOI](https://doi.org/10.1128/JCM.02483-16)
+- Jouet A et al. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
+- Goig GA et al. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
+- Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)

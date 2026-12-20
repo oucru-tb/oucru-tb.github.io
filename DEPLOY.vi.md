@@ -63,6 +63,24 @@ Mỗi lần bạn `git push` lên nhánh `main`, trang web tự động dựng l
 
 Nếu sửa nội dung bài học trên máy, hãy chạy `python scripts/build_site.py` trước khi commit để kiểm tra tại chỗ, nhưng không bắt buộc: workflow sẽ tự chạy lại trên GitHub.
 
+## Tạo repo trong organization
+
+Ở bước 1, trên https://github.com/new có ô **Owner** ngay cạnh tên repo. Bấm vào đó và chọn organization thay vì tài khoản cá nhân. Các bước còn lại giống hệt, chỉ khác địa chỉ:
+
+```bash
+git remote add origin https://github.com/<TÊN-ORG>/oucru-tb-course.git
+```
+
+Trang sẽ ở `https://<TÊN-ORG>.github.io/oucru-tb-course/`
+
+Ba điều cần biết:
+
+- Bạn phải có quyền tạo repo trong organization đó. Nếu danh sách Owner không hiện tên org, nghĩa là org giới hạn quyền này cho owner, hoặc bạn chưa phải thành viên.
+- GitHub Pages trên repo riêng tư trong organization cần gói Team hoặc Enterprise. Repo công khai thì miễn phí, kể cả với organization dùng gói miễn phí.
+- Nếu organization bật SAML single sign-on hoặc giới hạn quyền của GitHub App, bạn cần cho phép token hoặc app truy cập, nếu không lệnh push sẽ bị từ chối.
+
+Bạn cũng có thể bắt đầu ở tài khoản cá nhân rồi chuyển sang organization sau, bằng Settings > General > Transfer ownership. Chuyển xong, địa chỉ cũ tự chuyển hướng sang địa chỉ mới.
+
 ## Nếu muốn dùng tên miền riêng
 
 Trong Settings > Pages, mục **Custom domain**, nhập tên miền. Sau đó ở nhà cung cấp tên miền, trỏ bản ghi CNAME về `<TÊN-TÀI-KHOẢN>.github.io`. GitHub sẽ tự cấp chứng chỉ HTTPS sau vài phút.

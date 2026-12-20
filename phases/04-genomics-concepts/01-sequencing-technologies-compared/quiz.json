@@ -1,4 +1,109 @@
 {
-  "lesson": "04-01",
-  "questions": []
+ "lesson": "04-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which is the typical error mode of long-read sequencing?",
+    "vi": "Kiểu lỗi điển hình của sequencing (giải trình tự) long read là gì?"
+   },
+   "options": {
+    "en": [
+     "Substitutions spread evenly across the genome",
+     "Insertions and deletions, concentrated in homopolymers",
+     "Loss of the ends of the genome",
+     "Random dropout of entire genes"
+    ],
+    "vi": [
+     "Lỗi thay thế base rải đều khắp bộ gen",
+     "Lỗi thêm và mất base, tập trung ở homopolymer",
+     "Mất hai đầu bộ gen",
+     "Mất ngẫu nhiên nguyên gene"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Long reads make relatively more indel errors, especially in homopolymer runs. That matters because an indel in a coding gene reads as a frameshift, which a pipeline may report as resistance.",
+    "vi": "Long read mắc tương đối nhiều lỗi thêm/mất base, nhất là ở đoạn homopolymer. Điều này quan trọng vì một indel trong gene mã hóa được đọc thành dịch khung, và pipeline có thể báo là kháng thuốc."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Roughly what proportion of the M. tuberculosis genome is repetitive?",
+    "vi": "Khoảng bao nhiêu phần trăm bộ gen M. tuberculosis là vùng lặp?"
+   },
+   "options": {
+    "en": [
+     "Under 1%",
+     "About 10%",
+     "About 40%",
+     "Over 60%"
+    ],
+    "vi": [
+     "Dưới 1%",
+     "Khoảng 10%",
+     "Khoảng 40%",
+     "Trên 60%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "About 10%, dominated by the PE/PPE gene families and IS6110 copies. This is the main reason short-read pipelines mask regions before calling variants.",
+    "vi": "Khoảng 10%, chủ yếu là họ gene PE/PPE và các bản sao IS6110. Đây là lý do chính khiến pipeline short read phải che vùng trước khi gọi biến thể."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which single run is better for predicting drug resistance?",
+    "vi": "Lần chạy nào tốt hơn để dự đoán kháng thuốc?"
+   },
+   "options": {
+    "en": [
+     "Long reads averaging 50 kb at 12-fold depth",
+     "Short reads at 60-fold depth",
+     "Long reads averaging 100 kb at 8-fold depth",
+     "Any run that produced an assembly"
+    ],
+    "vi": [
+     "Long read trung bình 50 kb, độ sâu 12 lần",
+     "Short read, độ sâu 60 lần",
+     "Long read trung bình 100 kb, độ sâu 8 lần",
+     "Bất kỳ lần chạy nào tạo ra được bản lắp ráp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Resistance prediction depends on per-base accuracy and on enough depth to separate a real variant from noise. Sixty-fold short-read coverage beats very long reads at low depth for this purpose.",
+    "vi": "Dự đoán kháng thuốc phụ thuộc vào độ chính xác từng base và độ sâu đủ để tách biến thể thật khỏi nhiễu. Short read độ sâu 60 lần tốt hơn long read rất dài nhưng độ sâu thấp cho mục đích này."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In the Oxford direct-from-sample study, what fraction of smear-positive respiratory samples gave a full susceptibility prediction?",
+    "vi": "Trong nghiên cứu Oxford sequencing (giải trình tự) trực tiếp từ bệnh phẩm, bao nhiêu phần trăm mẫu hô hấp soi dương tính cho dự đoán kháng thuốc đầy đủ?"
+   },
+   "options": {
+    "en": [
+     "About 20%",
+     "About 62%",
+     "About 90%",
+     "All of them"
+    ],
+    "vi": [
+     "Khoảng 20%",
+     "Khoảng 62%",
+     "Khoảng 90%",
+     "Tất cả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "24 of 39 successfully extracted samples, about 62%. All predictions that were made were concordant with the reference phenotype, but more than a third of samples gave no usable answer.",
+    "vi": "24 trên 39 mẫu tách được DNA, khoảng 62%. Mọi dự đoán đưa ra đều khớp với kiểu hình tham chiếu, nhưng hơn một phần ba số mẫu không cho câu trả lời dùng được."
+   }
+  }
+ ]
 }

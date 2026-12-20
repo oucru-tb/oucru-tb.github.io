@@ -1,31 +1,104 @@
 # Reference mapping explained
 
-> [One-line idea that sticks]
+> Everything in the world is compared with one 1905 laboratory strain. That has consequences.
 
 **Phase:** 04 Genomics concepts for TB
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-03
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Sequencing produces millions of short fragments in random order, from a genome that has already been destroyed. Reconstructing a usable answer requires deciding, for each fragment, where in the genome it came from.
+
+There are two ways to do this: compare each read with a known genome (**mapping**), or piece the reads together from scratch (**assembly**). For *M. tuberculosis* almost all clinical work uses mapping, and the reasons are worth understanding, because they are also the reasons mapping fails.
+
 ## The concept
+
+### What mapping actually does
+
+The reference genome H37Rv is 4,411,532 bases of known sequence. Mapping takes each read and finds the place in that sequence where it fits best, allowing for a few mismatches and small gaps.
+
+Each alignment comes with a **mapping quality** score, which answers a different question from alignment quality. Alignment quality asks "how well does this read match here?". Mapping quality asks "how confident am I that *here* is the right place, rather than somewhere else?".
+
+A read that matches perfectly in three different places has excellent alignment quality and terrible mapping quality. This distinction does most of the work in *M. tuberculosis* analysis, because of the repetitive regions.
+
+### Why mapping and not assembly
+
+| | **Mapping** | **De novo assembly** |
+| --- | --- | --- |
+| Needs a reference | yes | no |
+| Finds novel sequence | no | yes |
+| Handles repeats | poorly with short reads | poorly with short reads, well with long |
+| Coordinates | directly comparable between samples | need extra work to compare |
+| Standard for clinical TB | yes | no |
+
+The decisive advantage is the last one. Because every isolate is mapped to the same reference, position 761,155 means the same thing in every sample, which is what makes a shared mutation catalogue and SNP-distance comparison possible at all.
+
+### The reference is not a neutral yardstick
+
+H37Rv is a laboratory strain from lineage 4, isolated in 1905 and sequenced in 1998. Every isolate in the world is compared against it.
+
+This creates **reference bias**: reads carrying a variant match the reference less well than reads carrying the reference allele, so at a variant site the variant reads are slightly more likely to be discarded. The effect is small for single substitutions and substantial for insertions and deletions.
+
+It is also why lineage 4 isolates map marginally better than lineage 1 or lineage 5 and 6 isolates, which are more divergent from H37Rv. Marin and colleagues documented how divergence from the reference reduces recall.
+
+```order
+{"prompt": "Put the mapping workflow in order", "items": ["Index the reference genome", "Align each read to its best position", "Assign a mapping quality to each alignment", "Sort alignments by genome position", "Mark duplicate reads", "Produce a pile-up of bases at each position"]}
+```
+
+### Mapping quality is the main tuning knob
+
+Marin and colleagues tested this directly. Raising the mapping-quality threshold is the single change that best trades recall against precision:
+
+- **Mapping quality ≥ 40, no extra masking:** recall 85.8%, precision 99.1%.
+- **Mapping quality ≥ 40, plus masking repetitive regions:** recall 70.2%, precision 99.6%.
+
+In other words, masking buys a little precision at a large cost in recall. That is a defensible choice for transmission analysis, where a false SNP breaks a cluster, and a questionable one for resistance, where a missed mutation means a missed resistant case.
+
+### Pile-up: what the variant caller sees
+
+After mapping, the data is reorganised from "a list of reads" into "a column of bases at every genome position". That column is the pile-up, and it is all the variant caller works with. At position 761,155 it might look like:
+
+```
+Reference: C
+Reads:     C C C C T C C C C C C C C C T ...
+```
+
+Everything in lesson 04-06 is about what to conclude from such a column.
 
 ## See it in practice
 
+- **Always ask which reference and which version.** H37Rv has several accessions with small differences in annotation. A report that does not name its reference cannot be reproduced.
+- **Record the mapping-quality threshold.** It is the single parameter that most changes the results, and it is almost never stated in clinical reports.
+- **Expect lower recall for distant lineages.** An isolate from lineage 5 or 6 will map slightly worse than a lineage 4 isolate, through no fault of the sample.
+- **Do not assemble for routine clinical use.** Assembly is the right tool for a new reference genome or an unusual structural question, not for a resistance report.
+- **Keep the aligned file, not only the variant list.** When a result is questioned, the pile-up answers the question and the variant list does not.
+
+```reveal
+{"prompt": "Two laboratories sequence the same isolate and report SNP counts that differ by 30. Both used H37Rv. What is the most likely cause, assuming both runs passed quality control?", "answer": "Different masking and mapping-quality settings. Masking repetitive regions drops recall from about 86% to about 70% in benchmark data, which on a whole genome easily amounts to tens of positions. Compare the two pipelines' masked-region lists and mapping-quality thresholds before suspecting a laboratory error."}
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Mapping places each read on a known reference; assembly rebuilds the genome without one. Clinical TB work uses mapping, because shared coordinates make shared catalogues possible.
+- Mapping quality answers "is this the right place?", which is a different question from "does this read match well here?".
+- H37Rv is a lineage 4 strain from 1905, and comparing everything to it introduces reference bias, strongest for indels and for distant lineages.
+- Raising the mapping-quality threshold to 40 gives about 85.8% recall at 99.1% precision; adding masking gives 70.2% recall at 99.6% precision.
+- The reference, the mapping-quality threshold and the masked regions should be stated with every result.
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+- **Reference genome** — the known sequence against which reads are placed; for *M. tuberculosis*, H37Rv.
+- **Mapping quality** — confidence that a read was placed at the correct position.
+- **Reference bias** — the tendency to under-call variants because variant-carrying reads align less well.
+- **Pile-up** — the column of bases observed at one genome position across all reads.
 
 ## Further reading
+
+- Marin M et al. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Walker TM et al. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)

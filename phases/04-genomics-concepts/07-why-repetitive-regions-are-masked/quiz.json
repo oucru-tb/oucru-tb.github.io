@@ -1,4 +1,109 @@
 {
-  "lesson": "04-07",
-  "questions": []
+ "lesson": "04-07",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why are PE/PPE genes usually masked?",
+    "vi": "Vì sao gene PE/PPE thường bị che?"
+   },
+   "options": {
+    "en": [
+     "They have no function",
+     "They are repetitive and GC-rich, so short reads cannot be placed uniquely",
+     "They are not present in all strains",
+     "They are too short"
+    ],
+    "vi": [
+     "Chúng không có chức năng",
+     "Chúng lặp nhiều và giàu GC, nên short read không đặt được vào một vị trí duy nhất",
+     "Chúng không có ở mọi chủng",
+     "Chúng quá ngắn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The problem is non-uniqueness, not irrelevance. PE_PGRS and PPE proteins are surface-exposed and immunologically important; they are masked because short reads cannot be mapped there with confidence.",
+    "vi": "Vấn đề là thiếu tính duy nhất, không phải chúng không quan trọng. Protein PE_PGRS và PPE lộ trên bề mặt và có vai trò miễn dịch; chúng bị che vì short read không gióng vào đó một cách chắc chắn được."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What proportion of usually excluded positions are in fact called accurately by short reads?",
+    "vi": "Bao nhiêu phần trăm vị trí thường bị loại thật ra lại được short read gọi chính xác?"
+   },
+   "options": {
+    "en": [
+     "About 5%",
+     "About 30%",
+     "About 68%",
+     "Over 95%"
+    ],
+    "vi": [
+     "Khoảng 5%",
+     "Khoảng 30%",
+     "Khoảng 68%",
+     "Trên 95%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "About 68%, including 52 of the 168 PE/PPE genes. Standard masks are drawn by gene family and are far more conservative than the data requires.",
+    "vi": "Khoảng 68%, kể cả 52 trong 168 gene PE/PPE. Các mặt nạ tiêu chuẩn được vẽ theo họ gene và thận trọng hơn nhiều so với mức dữ liệu đòi hỏi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Two laboratories report SNP distances that differ for the same pair of isolates. What should you check first?",
+    "vi": "Hai phòng xét nghiệm báo SNP distance (khoảng cách SNP) khác nhau cho cùng một cặp chủng. Bạn kiểm tra gì trước?"
+   },
+   "options": {
+    "en": [
+     "Whether the isolates were mixed up",
+     "Whether the masked-region lists and mapping-quality thresholds match",
+     "Whether the patients were related",
+     "Whether the lineages differ"
+    ],
+    "vi": [
+     "Hai chủng có bị tráo không",
+     "Danh sách vùng che và ngưỡng chất lượng gióng có khớp nhau không",
+     "Hai người bệnh có quan hệ gì không",
+     "Lineage có khác nhau không"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "SNP distance is only comparable within one pipeline configuration. Different masks easily account for tens of positions on a whole genome.",
+    "vi": "SNP distance chỉ so sánh được trong cùng một cấu hình pipeline. Mặt nạ khác nhau dễ dàng giải thích chênh lệch vài chục vị trí trên cả bộ gen."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which masking policy suits a search for a novel resistance mechanism?",
+    "vi": "Chính sách che vùng nào phù hợp với việc tìm một cơ chế kháng thuốc mới?"
+   },
+   "options": {
+    "en": [
+     "Mask as much as possible",
+     "Mask minimally",
+     "Mask only PE/PPE",
+     "Masking does not matter for discovery"
+    ],
+    "vi": [
+     "Che càng nhiều càng tốt",
+     "Che tối thiểu",
+     "Chỉ che PE/PPE",
+     "Che vùng không quan trọng với nghiên cứu khám phá"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "You cannot find what you have discarded. Discovery work needs minimal masking, with manual review of anything found in a low-confidence region, and long reads where the signal sits in a repeat.",
+    "vi": "Không thể tìm thấy thứ mình đã vứt đi. Nghiên cứu khám phá cần che tối thiểu, kèm rà soát thủ công mọi phát hiện nằm trong vùng kém tin cậy, và dùng long read khi tín hiệu nằm trong vùng lặp."
+   }
+  }
+ ]
 }

@@ -1,31 +1,91 @@
-# Vì sao che các vùng lặp
+# Vì sao các vùng lặp bị che
 
-> [Một câu ý chính dễ nhớ]
+> Mọi pipeline đều lặng lẽ vứt đi một phần bộ gen. Hai phần ba trong đó lẽ ra không cần vứt.
 
 **Giai đoạn:** 04 Khái niệm hệ gen học cho lao
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 04-05
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Mở bất kỳ pipeline phân tích *M. tuberculosis* nào, bạn sẽ thấy một file liệt kê các tọa độ bộ gen cần bỏ qua. Thường là 150 đến 300 kilobase, khoảng 3 đến 7% bộ gen, bị vứt đi trước khi phân tích bất cứ thứ gì.
+
+Không ai giải thích điều này trong báo cáo. Bác sĩ chỉ thấy hồ sơ kháng thuốc; danh sách vùng bị che nằm sâu trong một file cấu hình. Hiểu trong đó có gì, và tại sao, là một phần của việc hiểu một báo cáo hệ gen nói được và không nói được điều gì.
+
 ## Khái niệm
+
+### Cái gì bị che, và vì sao
+
+| Vùng | Vì sao có vấn đề |
+| --- | --- |
+| **Họ gene PE và PPE** | khoảng 168 gene, chiếm khoảng 10% năng lực mã hóa, rất lặp và giàu GC; read gióng vào mập mờ |
+| **IS*6110* và các trình tự chèn khác** | Có nhiều bản sao gần như giống hệt; một read từ bản này gióng tốt ngang nhau vào mọi bản |
+| **Vùng lặp và vùng nhân đôi** | Cùng vấn đề, khác nguyên nhân |
+| **Yếu tố có nguồn gốc phage và yếu tố di động** | Có hoặc không tùy chủng |
+
+Điểm chung là **thiếu tính duy nhất**. Nếu một read 150 base khớp ngang nhau ở hai chỗ, aligner hoặc phải đoán, hoặc phải cho nó chất lượng gióng thấp. Cách nào thì biến thể gọi ở vùng đó cũng không đáng tin.
+
+### Vì sao đây là một cái giá thật, không phải biện pháp đề phòng miễn phí
+
+Việc che vùng trông có vẻ thận trọng, và theo một nghĩa thì đúng vậy. Nhưng thông tin bị vứt đi là thông tin mất đi, và một phần trong đó rất quan trọng.
+
+- **Gene PE/PPE không phải rác.** Protein PE_PGRS và PPE lộ trên bề mặt, tương tác với hệ miễn dịch ký chủ, và một số là ứng viên vaccine. Che chúng nghĩa là không nghiên cứu hệ gen được trên chúng.
+- **Một số vùng liên quan kháng thuốc nằm gần vùng lặp.** Gene ribosome *rrs* và *rrl* và vùng quanh *eis* là ví dụ mà một mặt nạ cẩu thả có thể xóa mất các vị trí liên quan.
+- **Tín hiệu lây truyền yếu đi.** Ít vị trí thông tin hơn nghĩa là ít sức mạnh hơn để tách hai chủng rất gần nhau.
+
+Marin và cộng sự đã đo cái giá đó chính xác. Che vùng lặp ở chất lượng gióng ≥ 40 cho sensitivity (độ nhạy) 70,2% và độ chính xác 99,6%; **không** che, ở cùng ngưỡng, cho sensitivity 85,8% và độ chính xác 99,1%.
+
+Tức là mất khoảng 15 điểm phần trăm sensitivity để đổi lấy nửa điểm độ chính xác.
+
+### Phát hiện quan trọng: phần lớn vị trí bị che thật ra vẫn tốt
+
+Cũng nghiên cứu đó cho thấy **68% số vị trí thường bị loại khỏi phân tích *M. tuberculosis* thật ra được short read Illumina gọi chính xác**, kể cả 52 trong 168 gene PE/PPE (34,5%).
+
+Vậy nên các mặt nạ tiêu chuẩn thô hơn mức cần thiết rất nhiều. Chúng được vẽ một cách thận trọng, theo từng họ gene, chứ không phải theo từng vị trí dựa trên một bộ dữ liệu chuẩn. Marin và cộng sự đã công bố một danh sách tinh chỉnh các vùng thật sự kém tin cậy, trùng khớp với vùng biến thể cấu trúc, tính duy nhất thấp và độ phủ thấp.
+
+```match
+{"prompt": "Ghép mục tiêu với chính sách che vùng hợp lý", "pairs": [["Phân tích transmission cluster (cụm lây truyền), nơi một SNP giả làm đứt một mối liên hệ", "Che thận trọng; độ chính xác quan trọng nhất"], ["Tìm một cơ chế kháng thuốc mới", "Che tối thiểu; không thể tìm thấy thứ mình đã vứt đi"], ["Báo cáo kháng thuốc thường quy dùng danh mục cố định", "Che theo đúng định nghĩa của danh mục đó"], ["Nghiên cứu đa dạng antigen (kháng nguyên) PE/PPE", "Không che; dùng long read"]]}
+```
+
+### Che vùng là một lựa chọn phải được công bố
+
+Hai phòng xét nghiệm với cùng dữ liệu, cùng bộ gen tham chiếu và mặt nạ khác nhau sẽ cho ra số SNP khác nhau. Không bên nào sai. Nhưng một SNP distance (khoảng cách SNP) là vô nghĩa trừ khi cả hai bên dùng cùng mặt nạ, và đó là lý do WHO và các chuẩn đồng thuận yêu cầu pipeline phải công bố danh sách vùng che của mình.
+
+Nếu bạn so chủng của mình với một bộ dữ liệu công khai, bạn phải áp cùng một mặt nạ cho cả hai, nếu không thì phép so sánh không còn là phép so sánh.
 
 ## Trong thực tế
 
+- **Hãy tìm xem pipeline của bạn che những gì.** Đó là một file; hãy đọc nó. Nếu không tìm được, bạn không diễn giải được chính kết quả của mình.
+- **Không bao giờ so SNP distance giữa các pipeline mà không kiểm tra mặt nạ có khớp không.** Đây là lỗi vô hình phổ biến nhất trong phân tích lây truyền.
+- **Chọn mặt nạ hợp với câu hỏi.** Mặt nạ thận trọng cho lây truyền, mặt nạ tối thiểu cho khám phá.
+- **Đừng coi một mặt nạ vẽ theo họ gene là chung cuộc.** Hai phần ba số vị trí thường bị loại vẫn gọi được; nếu câu hỏi của bạn phụ thuộc vào chúng, hãy dùng mặt nạ theo từng vị trí.
+- **Dùng long read khi câu hỏi nằm trong vùng bị che.** Long read sinh ra để làm việc đó.
+
+```reveal
+{"prompt": "Một phản biện hỏi vì sao bài báo của bạn ghi 7 SNP giữa hai chủng trong khi một cơ sở dữ liệu công khai ghi 23 cho cùng cặp đó. Cả hai đều dùng H37Rv. Giải thích thế nào và bạn trả lời ra sao?", "answer": "Gần như chắc chắn là do danh sách vùng che khác nhau, và có thể cả ngưỡng chất lượng gióng khác nhau. Hãy chạy lại cả hai chủng qua một pipeline duy nhất với một mặt nạ được công bố, báo con số đó, và nêu rõ mặt nạ cùng ngưỡng trong phần phương pháp. SNP distance chỉ so sánh được trong cùng một cấu hình pipeline."}
+```
+
 ## Ý chính
 
-## Tự kiểm tra
-
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+- Các pipeline thường loại bỏ 3 đến 7% bộ gen, chủ yếu là họ PE/PPE, các bản sao IS*6110* và vùng lặp khác, vì read ở đó không đặt được vào một vị trí duy nhất.
+- Che vùng mua độ chính xác với cái giá lớn về sensitivity: 70,2% so với 85,8% sensitivity trong dữ liệu chuẩn, đổi lấy 99,6% so với 99,1% độ chính xác.
+- Khoảng 68% số vị trí thường bị loại, kể cả 52 trong 168 gene PE/PPE, thật ra được short read gọi chính xác.
+- SNP distance chỉ so sánh được giữa các phân tích dùng cùng mặt nạ và cùng ngưỡng chất lượng gióng.
+- Hãy chọn mặt nạ theo câu hỏi: thận trọng cho lây truyền, tối thiểu cho khám phá, dùng long read khi câu trả lời nằm trong vùng bị che.
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+- **Masking (che vùng)** — loại các tọa độ bộ gen đã định ra khỏi phân tích trước khi gọi biến thể.
+- **PE/PPE** — hai họ gene lớn, lặp nhiều, giàu GC, liên quan bề mặt, chỉ có ở mycobacteria.
+- **Sequence uniqueness (tính duy nhất của trình tự)** — một đoạn trình tự ngắn chỉ xuất hiện một lần trong bộ gen hay không.
+- **Truth set (bộ dữ liệu chuẩn)** — tập biến thể đã biết là đúng, dùng để đo độ chính xác của một phương pháp.
 
 ## Đọc thêm
+
+- Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Goig GA và cộng sự. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)

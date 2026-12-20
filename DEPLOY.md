@@ -63,6 +63,24 @@ Every `git push` to `main` rebuilds and updates the site automatically. Nothing 
 
 If you edit lessons locally, run `python scripts/build_site.py` before committing to check it locally, but this is optional: the workflow rebuilds on GitHub anyway.
 
+## Creating the repository in an organization
+
+At step 1, https://github.com/new has an **Owner** field next to the repository name. Click it and choose the organization instead of your personal account. Everything else is the same; only the address changes:
+
+```bash
+git remote add origin https://github.com/<YOUR-ORG>/oucru-tb-course.git
+```
+
+The site will be at `https://<YOUR-ORG>.github.io/oucru-tb-course/`
+
+Three things to know:
+
+- You need permission to create repositories in that organization. If the Owner list does not show it, the organization restricts repository creation to owners, or you are not a member.
+- GitHub Pages on a private repository in an organization needs Team or Enterprise. A public repository is free, including on a free organization plan.
+- If the organization enforces SAML single sign-on or restricts GitHub App access, you must authorize your token or the app, or the push is refused.
+
+You can also start in your personal account and transfer to the organization later, under Settings > General > Transfer ownership. The old address then redirects to the new one.
+
 ## Custom domain
 
 In Settings > Pages, under **Custom domain**, enter the domain. Then, at your domain provider, point a CNAME record at `<YOUR-USERNAME>.github.io`. GitHub issues an HTTPS certificate within a few minutes.

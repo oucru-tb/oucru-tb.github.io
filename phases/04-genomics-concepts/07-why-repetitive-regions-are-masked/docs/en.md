@@ -1,31 +1,91 @@
 # Why repetitive regions are masked
 
-> [One-line idea that sticks]
+> Every pipeline quietly throws away part of the genome. Two-thirds of it did not need to go.
 
 **Phase:** 04 Genomics concepts for TB
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-05
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Open any *M. tuberculosis* analysis pipeline and you will find a file listing genome coordinates to be ignored. Typically 150 to 300 kilobases, around 3 to 7% of the genome, is thrown away before anything is analysed.
+
+Nobody explains this in the report. The clinician sees a resistance profile; the masked list is buried in a configuration file. Understanding what is in it, and why, is part of understanding what a genomic report can and cannot say.
+
 ## The concept
+
+### What gets masked, and why
+
+| Region | Why it is problematic |
+| --- | --- |
+| **PE and PPE gene families** | ~168 genes, ~10% of the coding capacity, highly repetitive and GC-rich; reads map ambiguously |
+| **IS*6110* and other insertion sequences** | Present in multiple near-identical copies; a read from one maps equally well to all |
+| **Repetitive and duplicated regions** | Same problem, different cause |
+| **Phage-derived and mobile elements** | Variable presence between strains |
+
+The common thread is **non-uniqueness**. If a 150-base read matches equally well in two places, the aligner must either guess or give it a low mapping quality. Either way the variant calls in that region are unreliable.
+
+### Why this is a real cost, not a free precaution
+
+Masking looks conservative, and in one sense it is. But information discarded is information lost, and some of it matters.
+
+- **PE/PPE genes are not junk.** PE_PGRS and PPE proteins are surface-exposed, interact with the host immune system, and some are vaccine candidates. Masking them means no genomic work on them.
+- **Some resistance-associated regions sit near repeats.** The *rrs* and *rrl* ribosomal genes and the region around *eis* are examples where a careless mask can remove relevant positions.
+- **Transmission signals get weaker.** Fewer informative positions means less power to separate two closely related isolates.
+
+Marin and colleagues measured the cost precisely. Masking repetitive content at mapping quality ≥ 40 gave recall 70.2% and precision 99.6%; **not** masking, at the same mapping quality, gave recall 85.8% and precision 99.1%.
+
+That is a loss of about 15 percentage points of recall to gain half a point of precision.
+
+### The important finding: most masked positions are fine
+
+The same work showed that **68% of the positions typically excluded from *M. tuberculosis* analysis are in fact called accurately by Illumina short reads**, including 52 of the 168 PE/PPE genes (34.5%).
+
+So the standard masks are far too blunt. They were drawn conservatively, gene family by gene family, rather than position by position against a truth set. Marin and colleagues published a refined list of genuinely low-confidence regions, which overlap with structural variation, low sequence uniqueness and low coverage.
+
+```match
+{"prompt": "Match the goal to the sensible masking policy", "pairs": [["Transmission cluster analysis, where one false SNP breaks a link", "Mask conservatively; precision matters most"], ["Searching for a novel resistance mechanism", "Mask minimally; you cannot find what you discard"], ["Routine resistance report using a fixed catalogue", "Mask per the catalogue's own definition"], ["Studying PE/PPE antigen diversity", "Do not mask; use long reads"]]}
+```
+
+### Masking is a choice that must be declared
+
+Two laboratories with the same data, the same reference and different masks will produce different SNP counts. Neither is wrong. But a SNP distance is meaningless unless both sides used the same mask, which is why the WHO and consensus standards insist that pipelines publish their masked-region list.
+
+If you are comparing your isolates with a public dataset, you must apply the same mask to both, or the comparison is not a comparison.
 
 ## See it in practice
 
+- **Find out what your pipeline masks.** It is a file; read it. If you cannot find it, you cannot interpret your own results.
+- **Never compare SNP distances across pipelines without checking the masks match.** This is the most common invisible error in transmission analysis.
+- **Match the mask to the question.** A conservative mask for transmission, a minimal mask for discovery.
+- **Do not accept a mask drawn by gene family as final.** Two-thirds of the usually excluded positions are callable; if your question depends on them, use a position-level mask.
+- **Use long reads when the question is in the masked region.** That is what long reads are for.
+
+```reveal
+{"prompt": "A reviewer asks why your paper reports 7 SNPs between two isolates while a public database reports 23 for the same pair. Both used H37Rv. What is the explanation and how do you answer?", "answer": "Almost certainly different masked-region lists, and possibly different mapping-quality thresholds. Re-run both isolates through a single pipeline with one declared mask, report that number, and state the mask and threshold explicitly in the methods. A SNP distance is only comparable within one pipeline configuration."}
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Pipelines routinely discard 3 to 7% of the genome, mostly PE/PPE families, IS*6110* copies and other repeats, because reads there cannot be placed uniquely.
+- Masking buys precision at a substantial cost in recall: 70.2% versus 85.8% recall in benchmark data, for 99.6% versus 99.1% precision.
+- About 68% of the usually excluded positions, including 52 of 168 PE/PPE genes, are in fact called accurately by short reads.
+- SNP distances are only comparable between analyses that used the same mask and the same mapping-quality threshold.
+- Match the mask to the question: conservative for transmission, minimal for discovery, long reads when the answer lies inside the mask.
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+- **Masking** — excluding defined genome coordinates from analysis before calling variants.
+- **PE/PPE** — two large families of repetitive, GC-rich, surface-associated genes unique to mycobacteria.
+- **Sequence uniqueness** — whether a short stretch of sequence occurs only once in the genome.
+- **Truth set** — a set of variants known to be correct, used to measure a method's accuracy.
 
 ## Further reading
+
+- Marin M et al. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Goig GA et al. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)

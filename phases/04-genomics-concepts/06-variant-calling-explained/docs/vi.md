@@ -1,31 +1,100 @@
-# Giải thích việc xác định biến thể
+# Giải thích việc gọi biến thể
 
-> [Một câu ý chính dễ nhớ]
+> Hàng triệu quyết định trong điều kiện không chắc chắn, mỗi quyết định là một đánh đổi giữa bỏ sót và bịa ra.
 
 **Giai đoạn:** 04 Khái niệm hệ gen học cho lao
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 04-05
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Trình gọi biến thể nhìn vào một cột base và quyết định xem chủng này có khác bộ gen tham chiếu ở vị trí đó không. Đó là một quyết định trong điều kiện không chắc chắn, lặp lại hàng triệu lần, không có ai xem từng trường hợp cụ thể.
+
+Mọi thiết lập trong quyết định đó đều là đánh đổi giữa bỏ sót mutation (đột biến) thật và bịa ra mutation không có. Không có thiết lập nào tránh được cả hai.
+
 ## Khái niệm
+
+### Trình gọi biến thể nhìn thấy gì
+
+Tại mỗi vị trí, nó có: base của bộ gen tham chiếu, các base quan sát được ở từng read, chất lượng base của từng read, chất lượng gióng của từng read, và có bao nhiêu read.
+
+```
+Vị trí 761.155    Tham chiếu: C
+Read:  C C C C C C C C C C C C C C C C C C C C      → không có biến thể
+Read:  T T T T T T T T T T T T T T T T T T T T      → biến thể cố định, C→T
+Read:  C C C C C T T C C C T C C C C C T C C C      → 25% là T; phải phán đoán
+```
+
+Hai trường hợp đầu thì dễ. Mọi chuyện thú vị nằm ở trường hợp thứ ba.
+
+### Ba con số quyết định một lần gọi
+
+| Con số | Là gì | Yêu cầu điển hình |
+| --- | --- | --- |
+| **Độ sâu** | số read phủ lên vị trí đó | ít nhất 10, thường là 20 |
+| **Alternate allele fraction (tỷ lệ allele thay thế)** | tỷ lệ read mang base khác tham chiếu | ≥ 75% để gọi là cố định; 10 đến 75% thì đánh dấu là hỗn hợp |
+| **Chất lượng base và chất lượng gióng** | mức tin cậy vào chữ cái và vào vị trí | chất lượng base ≥ 20 đến 30, chất lượng gióng ≥ 30 đến 40 |
+
+Một trình gọi báo biến thể ở độ sâu 5 lần đang đưa ra khẳng định mà nó không chống đỡ nổi: năm read, một read sai, đã cho tỷ lệ allele thay thế 20% chỉ do lỗi sequencing (giải trình tự).
+
+### Thay thế, thêm và mất base không đáng tin như nhau
+
+- **SNP (đa hình đơn nucleotide)** là loại gọi đáng tin nhất từ short read.
+- **Indel nhỏ (thêm hoặc mất base)** khó hơn, vì aligner phải quyết định đặt khoảng trống ở đâu, và hai aligner đều đúng vẫn có thể đặt khác nhau.
+- **Mất đoạn lớn** thường được phát hiện qua việc mất độ phủ chứ không phải qua trình gọi biến thể.
+- **Biến thể cấu trúc** (đảo đoạn, nhân đôi, chèn lớn như một bản sao IS*6110* mới) gần như vô hình với mapping short read.
+
+Sự bất đối xứng này quan trọng về mặt lâm sàng. Kháng thuốc do *katG* thường phát sinh qua dịch khung hoặc mất đoạn, mà đó đúng là loại biến thể short read gọi kém tin cậy nhất.
+
+### Cố định, hỗn hợp, và vùng xám
+
+Biến thể **cố định (fixed)** là biến thể có ở gần như toàn bộ vi khuẩn được sequencing. Một lần gọi **hỗn hợp (mixed)** nghĩa là một phần mang, một phần không: hoặc đa dạng sinh học thật, hoặc nhiễm tạp, hoặc index hopping, hoặc lỗi gióng. Bài 04-08 bàn cách phân biệt.
+
+Các ngưỡng là quy ước, không phải sự thật tự nhiên. Một phòng xét nghiệm gọi cố định ở ≥ 90% và một phòng gọi ở ≥ 75% sẽ bất đồng về cùng một mẫu thật, và cả hai đều có thể đúng với dữ liệu.
+
+### Thật ra chính xác đến đâu
+
+Đo lại bằng dữ liệu long read trên 36 chủng lâm sàng, gọi biến thể bằng short read đạt tối đa **89,0% sensitivity (độ nhạy) và tối thiểu 98,5% độ chính xác** trên các tham số đã thử. Đặt chất lượng gióng ≥ 40 cho 85,8% sensitivity ở 99,1% độ chính xác.
+
+Nghĩa là khoảng một trên bảy đến tám biến thể thật bị bỏ sót, kể cả khi làm cẩn thận. Với dự đoán kháng thuốc thì chấp nhận được, vì mutation kháng thuốc tập trung ở những gene gióng tốt; với việc truy tìm toàn diện trên cả bộ gen thì không.
+
+```calc
+snp
+```
 
 ## Trong thực tế
 
+- **Hãy đọc độ sâu và tỷ lệ allele, không chỉ đọc tên biến thể.** "Phát hiện *rpoB* S450L" mang ý nghĩa khác nhau khi 60 read và 95% so với khi 11 read và 38%.
+- **Hãy đặc biệt thận trọng với indel trong gene kháng thuốc,** và xác nhận bằng phương pháp độc lập với những indel quan trọng làm thay đổi điều trị.
+- **Cố định ngưỡng từ trước và ghi lại.** Chọn ngưỡng sau khi đã thấy kết quả là cách phòng xét nghiệm tạo ra những phát hiện không lặp lại được.
+- **Biến thể vắng mặt vì không có độ phủ không phải là biến thể vắng mặt.** Báo cáo phải phân biệt "kiểu hoang dại" với "không đánh giá được".
+- **Khi hai pipeline bất đồng, hãy so pile-up, đừng so danh sách biến thể.** Bất đồng hầu như luôn là chuyện ngưỡng, không phải chuyện sinh học.
+
+```case
+{"title": "Diễn giải một lần gọi biến thể", "start": "s1", "steps": {"s1": {"text": "Một báo cáo ghi rpoB S450L. Trang chi tiết cho thấy độ sâu 14, tỷ lệ allele thay thế 36%, độ sâu trung bình cả bộ gen 55 lần. Người bệnh chưa từng điều trị lao.", "choices": [{"label": "Báo kháng rifampicin", "next": "s2"}, {"label": "Báo là lần gọi hỗn hợp có thể xảy ra và yêu cầu xác nhận", "next": "s3"}, {"label": "Bỏ qua; tỷ lệ dưới 50%", "next": "s4"}]}, "s2": {"text": "Quá tự tin. Độ sâu 14 ở một vị trí mà cả bộ gen trung bình 55 lần tự nó đã là dấu hiệu cảnh báo, và 36% nằm đúng giữa vùng xám nơi nhiễm tạp và index hopping trú ngụ.", "choices": [{"label": "Xem lại", "next": "s3"}]}, "s3": {"text": "Đúng. Kiểm tra xem lần chạy đó có những mẫu nào, kiểm tra tỷ lệ nhiễm tạp, và xác nhận bằng drug susceptibility testing (kháng sinh đồ) kiểu hình hoặc một xét nghiệm đích. Nếu đó là heteroresistance thật thì nó quan trọng về lâm sàng và không được bỏ qua.", "end": true}, "s4": {"text": "Nguy hiểm. Một quần thể kháng thiểu số thật chính là cách kháng rifampicin xuất hiện, và việc gạt bỏ nó vì chiếm chưa tới một nửa số read là cách biến một ca chữa được thành một ca đa kháng.", "choices": [{"label": "Xem lại", "next": "s3"}]}}}
+```
+
 ## Ý chính
 
-## Tự kiểm tra
-
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+- Gọi biến thể là một quyết định trong điều kiện không chắc chắn, chi phối bởi độ sâu, tỷ lệ allele thay thế, chất lượng base và chất lượng gióng.
+- SNP được gọi đáng tin; indel kém hơn; biến thể cấu trúc gần như không gọi được bằng short read.
+- Kháng thuốc do *katG* thường phát sinh qua dịch khung hoặc mất đoạn, vốn là loại biến thể khó nhất với short read.
+- Gọi biến thể bằng short read đạt tối đa khoảng 89% sensitivity với trên 98,5% độ chính xác, nên khoảng một trên bảy đến tám biến thể thật bị bỏ sót.
+- "Không phát hiện biến thể" và "không đánh giá được vị trí" là hai phát biểu khác nhau và phải được báo khác nhau.
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+- **Variant caller (trình gọi biến thể)** — phần mềm quyết định, theo từng vị trí, mẫu có khác bộ gen tham chiếu hay không.
+- **Alternate allele fraction (tỷ lệ allele thay thế)** — tỷ lệ read mang base khác tham chiếu.
+- **Fixed và mixed (cố định và hỗn hợp)** — biến thể có ở gần như toàn bộ vi khuẩn, hay chỉ ở một phần.
+- **Indel** — một đoạn thêm hoặc mất nhỏ.
 
 ## Đọc thêm
+
+- Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Walker TM và cộng sự. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
+- Nimmo C và cộng sự. Dynamics of within-host Mycobacterium tuberculosis diversity and heteroresistance during treatment. *EBioMedicine* 2020 (correction *EBioMedicine* 2021;66:103295). [PMID 32361247](https://pubmed.ncbi.nlm.nih.gov/32361247/) · [DOI](https://doi.org/10.1016/j.ebiom.2020.102747)

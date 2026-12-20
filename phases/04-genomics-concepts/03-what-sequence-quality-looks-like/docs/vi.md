@@ -1,31 +1,94 @@
-# Chất lượng dữ liệu giải trình tự trông như thế nào
+# Chất lượng trình tự trông như thế nào
 
-> [Một câu ý chính dễ nhớ]
+> Pipeline không bao giờ từ chối trả lời. Kiểm soát chất lượng là khâu duy nhất làm được điều đó.
 
 **Giai đoạn:** 04 Khái niệm hệ gen học cho lao
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 04-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Một lần chạy sequencing (giải trình tự) luôn cho ra file. File lúc nào trông cũng hợp lý. Pipeline lúc nào cũng chạy đến hết và lúc nào cũng in ra hồ sơ kháng thuốc và lineage. Không có khâu nào trong chuỗi đó dừng lại khi đầu vào xấu.
+
+Kiểm soát chất lượng là khâu duy nhất làm được việc đó. Nó cũng là khâu hay bị bỏ qua nhất, vì không tạo ra con số nào hấp dẫn về lâm sàng và lại mất thời gian.
+
 ## Khái niệm
+
+### Năm con số quyết định có tin lần chạy này hay không
+
+| Chỉ số | Đo cái gì | Giá trị dùng được với *M. tuberculosis* |
+| --- | --- | --- |
+| **Mean depth (độ sâu trung bình)** | trung bình số read trên mỗi base | từ 30 đến 50 lần trở lên |
+| **Breadth of coverage (độ rộng bao phủ)** | tỷ lệ bộ gen được phủ ở một ngưỡng | trên 95% bộ gen ở mức ≥10 lần |
+| **Mapping rate (tỷ lệ gióng)** | tỷ lệ read gióng được vào bộ gen tham chiếu | cao; tỷ lệ thấp nghĩa là nhiễm tạp hoặc sai loài |
+| **Tỷ lệ đúng loài** | tỷ lệ read được phân loại là MTBC | trên 90%, càng cao càng tốt |
+| **Duplicate rate (tỷ lệ trùng lặp)** | số read là bản sao của cùng một đoạn gốc | thấp; cao nghĩa là thư viện bị khuếch đại quá mức |
+
+Không chỉ số nào có ngưỡng phổ quát. Mỗi phòng xét nghiệm tự đặt ngưỡng và thẩm định, nhưng một báo cáo không có chỉ số nào thì không diễn giải được.
+
+### Vì sao độ rộng quan trọng hơn độ sâu trung bình
+
+Độ sâu trung bình là một con số trung bình, mà trung bình thì che giấu lỗ hổng. Một lần chạy có thể đạt độ sâu trung bình 80 lần nhưng *pncA* chỉ được phủ 4 lần, vì một đoạn giàu GC hoặc một lỗi gióng. Pipeline khi đó sẽ gọi yếu, hoặc không gọi, đúng ở gene quyết định pyrazinamide.
+
+Câu hỏi đúng không bao giờ chỉ là "độ sâu trung bình bao nhiêu" mà là "bao nhiêu phần của các gene kháng thuốc được phủ ở độ sâu đủ". Một báo cáo tốt trả lời theo từng gene.
+
+### Bao phủ không đều có nguyên nhân, không chỉ có hậu quả
+
+- **Hàm lượng GC.** Các bước khuếch đại sao chép vùng GC cực đoan kém hiệu quả, nên các vùng đó bị nông. Bộ gen *M. tuberculosis* có 65% GC nói chung, và có những vùng cao hơn nhiều.
+- **Vùng lặp.** Read từ vùng lặp hoặc gióng vào khắp nơi, hoặc không gióng vào đâu cả.
+- **DNA đầu vào ít.** Càng ít phân tử gốc thì việc lấy mẫu càng không đều, và tỷ lệ trùng lặp càng cao.
+
+Marin và cộng sự, dùng 36 chủng lâm sàng được sequencing bằng cả Illumina và PacBio, thấy gọi biến thể từ short read đạt tối đa 89,0% sensitivity (độ nhạy), và cho thấy các vị trí bao phủ kém trùng khớp mạnh với vùng có tính duy nhất thấp, biến thể cấu trúc và độ phủ thấp. Cũng nghiên cứu đó thấy 68% vị trí thường bị loại khỏi phân tích thật ra lại được short read gọi chính xác, kể cả 52 trong 168 gene PE/PPE.
+
+### Chất lượng ở mức read: bước trước khi gióng
+
+Trước khi gióng, read thô mang theo điểm chất lượng của riêng mình, mỗi base một điểm. Việc cắt tỉa (trimming) tiêu chuẩn loại bỏ trình tự adapter và phần đuôi chất lượng thấp. Cắt tỉa quá tay cũng là một kiểu hỏng: cắt mạnh làm read ngắn lại, khiến chúng khó gióng vào một vị trí duy nhất hơn.
+
+```order
+{"prompt": "Sắp xếp các bước kiểm soát chất lượng theo đúng thứ tự", "items": ["Kiểm tra điểm chất lượng read thô và hàm lượng adapter", "Cắt adapter và phần đuôi chất lượng kém", "Phân loại read theo phân loại học và loại bỏ read không phải MTBC", "Gióng vào bộ gen tham chiếu", "Kiểm tra độ sâu trung bình, độ rộng và độ phủ từng gene", "Gọi biến thể"]}
+```
+
+### Lần chạy trông ổn mà không ổn
+
+Có ba kiểu đáng gọi tên:
+
+- **Lần chạy mỏng.** Độ sâu trung bình 12 lần. Cái gì cũng được gọi, không cái gì chắc chắn. Biến thể thiểu số thì vô hình, còn lỗi sequencing thì đội lốt biến thể thật.
+- **Lần chạy lẫn.** Tỷ lệ gióng 94%, nhưng 20% read được phân loại là thứ khác, không phải MTBC. Những read đó vẫn gióng vào đâu đó, và tạo ra SNP không có thật.
+- **Lần chạy trùng lặp.** Độ sâu thô 200 lần, độ sâu sau khi loại trùng chỉ còn 15 lần. Thư viện có rất ít phân tử gốc và bị khuếch đại mạnh. Con số ấn tượng chỉ là ảo giác.
 
 ## Trong thực tế
 
+- **Đưa chỉ số chất lượng vào báo cáo, không để ở phụ lục.** Bác sĩ không cần chúng, nhưng người ký duyệt báo cáo thì cần.
+- **Đặt ngưỡng thất bại và tuân thủ.** Lần chạy thất bại thì làm lại hoặc chuyển sang nuôi cấy. Lần chạy thất bại mà vẫn trả kết quả còn tệ hơn không chạy.
+- **Xem độ phủ từng gene với những gene quan trọng.** *rpoB*, *katG*, *inhA*, *pncA*, *gyrA*, *rrs*, *rv0678*. Số trung bình có thể che giấu một lỗ hổng ở bất kỳ gene nào.
+- **Loại trùng lặp trước khi đánh giá độ sâu.** Nếu không, một thư viện khuếch đại nhiều sẽ trông rất sâu.
+- **Lưu chỉ số chất lượng cùng với dữ liệu.** Khi một kết quả bị chất vấn vài tháng sau, chỉ số là cách duy nhất để dựng lại xem nó có đáng tin không.
+
+```reveal
+{"prompt": "Một báo cáo ghi: độ sâu trung bình 85 lần, 99,1% bộ gen ở mức ≥10 lần, 97% read là MTBC, tỷ lệ trùng lặp 6%. Độ phủ pncA không được ghi và kết quả pyrazinamide là 'không phát hiện mutation (đột biến)'. Bạn làm gì?", "answer": "Hỏi độ phủ riêng của pncA trước khi chấp nhận 'không phát hiện mutation' là 'nhạy cảm'. Các con số tổng thể đều tốt, nhưng pncA là gene nhỏ mà kháng thuốc phát sinh qua nhiều mutation mất chức năng rải rác, nên một lỗ hổng độ phủ cục bộ sẽ cho ra đúng kết quả này. Nếu pncA được phủ tốt thì báo cáo là đáng tin."}
+```
+
 ## Ý chính
 
-## Tự kiểm tra
-
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+- Pipeline lúc nào cũng cho ra kết quả; chỉ có kiểm soát chất lượng mới quyết định kết quả đó có nghĩa hay không.
+- Độ sâu trung bình, độ rộng bao phủ, tỷ lệ gióng, tỷ lệ đúng loài và tỷ lệ trùng lặp là năm con số cần tìm.
+- Độ rộng quan trọng hơn độ sâu trung bình, vì số trung bình che giấu lỗ hổng độ phủ đúng ở những gene quyết định điều trị.
+- Gọi biến thể từ short read đạt tối đa 89,0% sensitivity trong một so sánh cẩn thận với long read, với lỗi tập trung ở vùng có tính duy nhất thấp.
+- Hãy trả chỉ số chất lượng cùng kết quả, và định nghĩa trước thế nào là một lần chạy thất bại.
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+- **Breadth of coverage (độ rộng bao phủ)** — tỷ lệ bộ gen được phủ ở hoặc trên một độ sâu đã chọn.
+- **Mapping rate (tỷ lệ gióng)** — tỷ lệ read gióng được vào bộ gen tham chiếu.
+- **Read trùng lặp** — nhiều bản sao của cùng một đoạn DNA gốc, do khuếch đại tạo ra.
+- **Trimming (cắt tỉa)** — loại bỏ trình tự adapter và base chất lượng kém ở đầu read.
 
 ## Đọc thêm
+
+- Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Goig GA và cộng sự. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
+- Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)

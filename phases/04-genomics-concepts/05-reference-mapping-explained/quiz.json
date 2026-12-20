@@ -1,4 +1,109 @@
 {
-  "lesson": "04-05",
-  "questions": []
+ "lesson": "04-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does mapping quality measure?",
+    "vi": "Mapping quality đo cái gì?"
+   },
+   "options": {
+    "en": [
+     "How well the read matches at its chosen position",
+     "Confidence that the chosen position is the right one",
+     "The read's raw sequencing quality",
+     "The depth of coverage"
+    ],
+    "vi": [
+     "Read khớp tốt đến đâu tại vị trí đã chọn",
+     "Mức tin cậy rằng vị trí đã chọn là vị trí đúng",
+     "Chất lượng sequencing (giải trình tự) thô của read",
+     "Độ sâu bao phủ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A read that matches perfectly in three places has high alignment quality and low mapping quality. In M. tuberculosis this distinction does most of the work, because of repetitive regions.",
+    "vi": "Một read khớp hoàn hảo ở ba chỗ có chất lượng khớp cao nhưng chất lượng gióng thấp. Ở M. tuberculosis, phân biệt này làm phần lớn công việc, vì các vùng lặp."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does clinical TB analysis use mapping rather than de novo assembly?",
+    "vi": "Vì sao phân tích lao lâm sàng dùng mapping thay vì lắp ráp từ đầu?"
+   },
+   "options": {
+    "en": [
+     "Assembly is impossible for bacteria",
+     "Mapping gives every sample the same coordinates, so catalogues and SNP distances work",
+     "Assembly needs long reads only",
+     "Mapping is more accurate in repeats"
+    ],
+    "vi": [
+     "Không thể lắp ráp bộ gen vi khuẩn",
+     "Mapping cho mọi mẫu cùng hệ tọa độ, nên danh mục mutation và SNP distance (khoảng cách SNP) mới dùng được",
+     "Assembly chỉ cần long read",
+     "Mapping chính xác hơn ở vùng lặp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Shared coordinates are the decisive advantage: position 761,155 means the same thing in every sample, which is what makes a shared mutation catalogue possible.",
+    "vi": "Hệ tọa độ dùng chung là ưu thế quyết định: vị trí 761.155 mang cùng ý nghĩa ở mọi mẫu, và đó là điều làm cho danh mục mutation (đột biến) dùng chung trở nên khả thi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is reference bias?",
+    "vi": "Reference bias là gì?"
+   },
+   "options": {
+    "en": [
+     "The reference genome is wrong",
+     "Variant-carrying reads align less well, so variants are slightly under-called",
+     "The reference is too long",
+     "Lineage 4 is over-represented in databases"
+    ],
+    "vi": [
+     "Bộ gen tham chiếu bị sai",
+     "Read mang biến thể gióng kém hơn, nên biến thể bị gọi thiếu một chút",
+     "Bộ gen tham chiếu quá dài",
+     "Lineage 4 chiếm quá nhiều trong cơ sở dữ liệu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reads carrying a variant match the reference less well than reads carrying the reference allele, so they are more likely to be filtered out. The effect is largest for insertions and deletions.",
+    "vi": "Read mang biến thể khớp với bộ gen tham chiếu kém hơn read mang allele tham chiếu, nên dễ bị lọc bỏ hơn. Hiệu ứng lớn nhất với thêm và mất base."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Masking repetitive regions, at mapping quality 40, changed recall and precision how?",
+    "vi": "Che các vùng lặp, ở ngưỡng chất lượng gióng 40, làm sensitivity (độ nhạy) và độ chính xác thay đổi thế nào?"
+   },
+   "options": {
+    "en": [
+     "Recall 85.8% to 70.2%, precision 99.1% to 99.6%",
+     "Recall rose and precision fell",
+     "Both rose",
+     "Neither changed"
+    ],
+    "vi": [
+     "Sensitivity từ 85,8% xuống 70,2%, độ chính xác từ 99,1% lên 99,6%",
+     "Sensitivity tăng và độ chính xác giảm",
+     "Cả hai cùng tăng",
+     "Không thay đổi gì"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Masking buys a small gain in precision at a large cost in recall. That trade is defensible for transmission analysis and questionable for resistance detection.",
+    "vi": "Che vùng mua được một chút độ chính xác với cái giá mất nhiều sensitivity. Đánh đổi đó hợp lý cho phân tích lây truyền và đáng ngờ cho phát hiện kháng thuốc."
+   }
+  }
+ ]
 }

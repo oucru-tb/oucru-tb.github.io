@@ -1,4 +1,109 @@
 {
-  "lesson": "04-04",
-  "questions": []
+ "lesson": "04-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the main danger of contaminant reads?",
+    "vi": "Nguy cơ chính của read nhiễm tạp là gì?"
+   },
+   "options": {
+    "en": [
+     "They simply fail to map and are discarded",
+     "They map imperfectly and generate false variants",
+     "They slow the pipeline down",
+     "They change the reference genome"
+    ],
+    "vi": [
+     "Chúng đơn giản là không gióng được và bị loại",
+     "Chúng gióng một cách không hoàn hảo và sinh ra biến thể giả",
+     "Chúng làm pipeline chạy chậm",
+     "Chúng làm thay đổi bộ gen tham chiếu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reads from related organisms align to the reference with mismatches, and the variant caller reports those mismatches as SNPs. Even slight contamination can produce hundreds of false SNPs.",
+    "vi": "Read từ sinh vật họ hàng gióng vào bộ gen tham chiếu kèm nhiều điểm lệch, và trình gọi biến thể báo những điểm lệch đó là SNP. Chỉ nhiễm tạp nhẹ cũng có thể sinh ra hàng trăm SNP giả."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which source of contamination is NOT removed by taxonomic filtering?",
+    "vi": "Nguồn nhiễm tạp nào KHÔNG bị bộ lọc phân loại học loại bỏ?"
+   },
+   "options": {
+    "en": [
+     "Non-tuberculous mycobacteria",
+     "Oral flora",
+     "Reagent background",
+     "Index hopping between samples on the same flow cell"
+    ],
+    "vi": [
+     "Mycobacteria không lao",
+     "Vi hệ khoang miệng",
+     "Nền hóa chất",
+     "Index hopping giữa các mẫu trên cùng flow cell"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Index hopping produces genuine M. tuberculosis reads that simply belong to a different patient. No taxonomic classifier can tell them apart; only knowing which samples shared the run can.",
+    "vi": "Index hopping tạo ra read M. tuberculosis thật nhưng thuộc về người bệnh khác. Không bộ phân loại học nào phân biệt được; chỉ có cách biết lần chạy đó gồm những mẫu nào."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "An outbreak isolate differs from the cluster by 180 SNPs. What is the most likely explanation?",
+    "vi": "Một chủng trong ổ dịch khác cụm 180 SNP. Giải thích khả dĩ nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "Extremely rapid evolution",
+     "Contamination in that sample",
+     "A new lineage",
+     "Normal within-outbreak diversity"
+    ],
+    "vi": [
+     "Tiến hóa cực nhanh",
+     "Mẫu đó bị nhiễm tạp",
+     "Một lineage mới",
+     "Đa dạng bình thường trong ổ dịch"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Genuine within-outbreak diversity is usually under about 12 SNPs. Hundreds of SNPs in one sample is the classic signature of contamination, not of biology.",
+    "vi": "Đa dạng thật trong một ổ dịch thường dưới khoảng 12 SNP. Hàng trăm SNP ở một mẫu là dấu hiệu kinh điển của nhiễm tạp, không phải của sinh học."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why should negative controls be sequenced, not just run?",
+    "vi": "Vì sao mẫu chứng âm nên được sequencing (giải trình tự), chứ không chỉ chạy?"
+   },
+   "options": {
+    "en": [
+     "To check the sequencer's calibration",
+     "To characterise the microbial DNA background of the reagents",
+     "To measure read length",
+     "It is required for billing"
+    ],
+    "vi": [
+     "Để kiểm tra hiệu chuẩn máy sequencing",
+     "Để mô tả nền DNA vi sinh vật trong hóa chất",
+     "Để đo chiều dài read",
+     "Vì quy định thanh toán yêu cầu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A blank that produces reads tells you exactly which organisms your extraction and library reagents contain, so you can recognise that background in real samples.",
+    "vi": "Mẫu trắng cho ra read sẽ cho biết chính xác hóa chất tách chiết và dựng thư viện của bạn chứa sinh vật nào, để bạn nhận ra nền đó trong mẫu thật."
+   }
+  }
+ ]
 }

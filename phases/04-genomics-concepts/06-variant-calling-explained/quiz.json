@@ -1,4 +1,109 @@
 {
-  "lesson": "04-06",
-  "questions": []
+ "lesson": "04-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which class of variant is hardest for short-read sequencing to call?",
+    "vi": "Loại biến thể nào khó gọi nhất với sequencing (giải trình tự) short read?"
+   },
+   "options": {
+    "en": [
+     "Single nucleotide substitutions",
+     "Structural variants such as a new IS6110 insertion",
+     "Synonymous changes",
+     "Changes in GC-poor regions"
+    ],
+    "vi": [
+     "Thay thế đơn nucleotide",
+     "Biến thể cấu trúc như một đoạn chèn IS6110 mới",
+     "Thay đổi đồng nghĩa",
+     "Thay đổi ở vùng nghèo GC"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Structural variants are largely invisible to short-read mapping, because a 150-base read cannot span the rearrangement. Indels are intermediate; SNPs are the most reliable.",
+    "vi": "Biến thể cấu trúc gần như vô hình với mapping short read, vì read 150 base không bắc qua được chỗ tái sắp xếp. Indel ở mức trung gian; SNP là đáng tin nhất."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A variant is reported at depth 5 with 20% alternate allele fraction. What is the problem?",
+    "vi": "Một biến thể được báo ở độ sâu 5 với tỷ lệ allele thay thế 20%. Vấn đề là gì?"
+   },
+   "options": {
+    "en": [
+     "The fraction is too high",
+     "One read in five is a single read; pure sequencing error gives the same picture",
+     "Depth 5 is excellent",
+     "Nothing, this is a normal call"
+    ],
+    "vi": [
+     "Tỷ lệ quá cao",
+     "Một phần năm của năm read là một read; lỗi sequencing (giải trình tự) thuần túy cũng cho hình ảnh y hệt",
+     "Độ sâu 5 là rất tốt",
+     "Không có gì, đây là lần gọi bình thường"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "At depth 5 the alternate fraction can only take the values 0, 20, 40, 60, 80 or 100%. One erroneous base produces 20%. The call carries no information.",
+    "vi": "Ở độ sâu 5, tỷ lệ allele chỉ có thể nhận các giá trị 0, 20, 40, 60, 80 hoặc 100%. Một base sai cho ra 20%. Lần gọi này không mang thông tin nào."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does the katG gene deserve extra caution in short-read reports?",
+    "vi": "Vì sao gene katG cần được đặc biệt thận trọng trong báo cáo short read?"
+   },
+   "options": {
+    "en": [
+     "It is not in H37Rv",
+     "Resistance often arises by frameshift or deletion, the variants short reads call least reliably",
+     "It is too short to map",
+     "It is only relevant for rifampicin"
+    ],
+    "vi": [
+     "Nó không có trong H37Rv",
+     "Kháng thuốc thường phát sinh qua dịch khung hoặc mất đoạn, loại biến thể short read gọi kém tin cậy nhất",
+     "Nó quá ngắn để gióng",
+     "Nó chỉ liên quan tới rifampicin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "katG loss of function causes isoniazid resistance, and loss of function often means an indel or a deletion, which short reads call less reliably than substitutions.",
+    "vi": "Mất chức năng katG gây kháng isoniazid, và mất chức năng thường là do indel hoặc mất đoạn, loại biến thể short read gọi kém tin cậy hơn thay thế base."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What should a report say when a resistance gene had no coverage?",
+    "vi": "Báo cáo nên ghi gì khi một gene kháng thuốc không có độ phủ?"
+   },
+   "options": {
+    "en": [
+     "Wild type",
+     "Not assessable",
+     "Susceptible",
+     "Mutation absent"
+    ],
+    "vi": [
+     "Kiểu hoang dại",
+     "Không đánh giá được",
+     "Nhạy cảm",
+     "Không có mutation (đột biến)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "No coverage means no information. Reporting it as wild type or susceptible converts a technical failure into a clinical claim that the data does not support.",
+    "vi": "Không có độ phủ nghĩa là không có thông tin. Báo là kiểu hoang dại hay nhạy cảm là biến một thất bại kỹ thuật thành một khẳng định lâm sàng mà dữ liệu không chống đỡ được."
+   }
+  }
+ ]
 }

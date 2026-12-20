@@ -1,4 +1,109 @@
 {
-  "lesson": "04-08",
-  "questions": []
+ "lesson": "04-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "How do you distinguish heteroresistance from a mixed infection in sequence data?",
+    "vi": "Phân biệt heteroresistance với nhiễm trùng hỗn hợp trong dữ liệu trình tự bằng cách nào?"
+   },
+   "options": {
+    "en": [
+     "By the allele fraction alone",
+     "By whether mixed calls are confined to resistance genes or scattered across lineage-defining positions",
+     "By the depth of coverage",
+     "They cannot be distinguished"
+    ],
+    "vi": [
+     "Chỉ dựa vào tỷ lệ allele",
+     "Dựa vào việc gọi hỗn hợp chỉ ở gene kháng thuốc hay rải rác ở các vị trí định danh lineage",
+     "Dựa vào độ sâu bao phủ",
+     "Không thể phân biệt được"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Location is the discriminator. Mixed calls across many lineage-defining positions mean two strains; mixed calls confined to a resistance locus on a clean single-lineage background mean heteroresistance.",
+    "vi": "Vị trí là yếu tố phân biệt. Gọi hỗn hợp ở nhiều vị trí định danh lineage nghĩa là hai chủng; gọi hỗn hợp chỉ ở một locus kháng thuốc trên nền một lineage sạch nghĩa là heteroresistance."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In the KwaZulu-Natal cohort, what happened to heterozygous resistance variants over time?",
+    "vi": "Trong cohort KwaZulu-Natal, biến thể kháng thuốc dị hợp diễn biến ra sao theo thời gian?"
+   },
+   "options": {
+    "en": [
+     "They disappeared in most patients",
+     "They persisted or became fixed in 85% of patients with sequential isolates",
+     "They were all artefacts",
+     "They halved in frequency each month"
+    ],
+    "vi": [
+     "Chúng biến mất ở phần lớn người bệnh",
+     "Chúng tồn tại dai dẳng hoặc trở thành cố định ở 85% người bệnh có chủng nhiều thời điểm",
+     "Tất cả đều là lỗi kỹ thuật",
+     "Tần suất của chúng giảm một nửa mỗi tháng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "17 of 20 patients. A minority resistance variant is usually not noise and usually does not go away, which is why it should be reported rather than dismissed.",
+    "vi": "17 trên 20 người bệnh. Một biến thể kháng thuốc thiểu số thường không phải nhiễu và thường không biến mất, nên cần được báo cáo thay vì bỏ qua."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why can culture hide heteroresistance?",
+    "vi": "Vì sao nuôi cấy có thể che giấu heteroresistance?"
+   },
+   "options": {
+    "en": [
+     "Culture kills resistant bacteria",
+     "Weeks of growth in a drug-free bottle is a selective step that changes the proportions",
+     "Culture adds mutations",
+     "Culture removes the resistance gene"
+    ],
+    "vi": [
+     "Nuôi cấy giết vi khuẩn kháng thuốc",
+     "Nhiều tuần mọc trong chai không có thuốc là một bước chọn lọc làm thay đổi tỷ lệ",
+     "Nuôi cấy thêm mutation (đột biến) vào",
+     "Nuôi cấy loại bỏ gene kháng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The proportions in the bottle are not the proportions in the lung. A minority with a fitness cost may vanish; one favoured by the medium may take over.",
+    "vi": "Tỷ lệ trong chai không phải tỷ lệ trong phổi. Quần thể thiểu số phải trả giá về độ khỏe có thể biến mất; quần thể được môi trường ưu ái có thể chiếm lĩnh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A 4% variant in gyrA matches a sample sequenced in the adjacent well. What is the most likely explanation?",
+    "vi": "Một biến thể chiếm 4% ở gyrA trùng với mẫu được sequencing (giải trình tự) ở giếng kế bên. Giải thích khả dĩ nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "Genuine heteroresistance",
+     "Index hopping",
+     "Mixed infection",
+     "Microevolution"
+    ],
+    "vi": [
+     "Heteroresistance thật",
+     "Index hopping",
+     "Nhiễm trùng hỗn hợp",
+     "Vi tiến hóa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Index hopping assigns reads to the wrong sample. Because the reads are genuine M. tuberculosis, no taxonomic filter removes them; only checking the run manifest reveals the cause.",
+    "vi": "Index hopping gán read cho sai mẫu. Vì các read đó là M. tuberculosis thật, không bộ lọc phân loại học nào loại được; chỉ có kiểm tra danh sách mẫu của lần chạy mới phát hiện ra nguyên nhân."
+   }
+  }
+ ]
 }

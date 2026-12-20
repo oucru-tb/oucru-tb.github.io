@@ -1,4 +1,109 @@
 {
-  "lesson": "04-02",
-  "questions": []
+ "lesson": "04-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does culture make sequencing easier?",
+    "vi": "Vì sao nuôi cấy làm việc sequencing (giải trình tự) dễ hơn?"
+   },
+   "options": {
+    "en": [
+     "It removes resistance mutations",
+     "It raises the M. tuberculosis DNA fraction from under 1% to over 95%",
+     "It shortens the genome",
+     "It kills contaminating human cells only"
+    ],
+    "vi": [
+     "Nó loại bỏ các mutation (đột biến) kháng thuốc",
+     "Nó nâng tỷ lệ DNA M. tuberculosis từ dưới 1% lên trên 95%",
+     "Nó rút ngắn bộ gen",
+     "Nó chỉ giết tế bào người gây nhiễm tạp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Culture is an amplifier: weeks of growth turn a handful of bacilli into a nearly pure, abundant DNA source.",
+    "vi": "Nuôi cấy là bộ khuếch đại: vài tuần mọc biến một nhúm trực khuẩn thành nguồn DNA dồi dào và gần như thuần."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the under-appreciated cost of culture, besides time?",
+    "vi": "Ngoài thời gian, cái giá ít được để ý của nuôi cấy là gì?"
+   },
+   "options": {
+    "en": [
+     "It destroys resistance mutations",
+     "It selectively favours some subpopulations, distorting a mixed infection",
+     "It introduces human DNA",
+     "It shortens read length"
+    ],
+    "vi": [
+     "Nó phá hủy các mutation (đột biến) kháng thuốc",
+     "Nó chọn lọc ưu ái một số quần thể, làm méo một nhiễm trùng hỗn hợp",
+     "Nó đưa thêm DNA người vào",
+     "Nó làm read ngắn lại"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Growth in a bottle is selective. A minority resistant subpopulation may be amplified out of proportion or lost altogether, which matters for heteroresistance.",
+    "vi": "Mọc trong chai là môi trường chọn lọc. Quần thể kháng thiểu số có thể bị khuếch đại quá mức hoặc mất hẳn, điều này quan trọng với heteroresistance."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A direct-from-sputum run produces too few M. tuberculosis reads to call resistance. What should the report say?",
+    "vi": "Một lần chạy trực tiếp từ đờm cho quá ít read M. tuberculosis để gọi kháng thuốc. Phiếu kết quả nên ghi gì?"
+   },
+   "options": {
+    "en": [
+     "Susceptible to all drugs tested",
+     "Insufficient data; culture pending",
+     "Resistant, pending confirmation",
+     "No report is needed"
+    ],
+    "vi": [
+     "Nhạy cảm với tất cả các thuốc đã xét",
+     "Không đủ dữ liệu; đang chờ nuôi cấy",
+     "Kháng thuốc, chờ xác nhận",
+     "Không cần trả kết quả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Absence of data is not evidence of susceptibility. Reporting 'susceptible' from a failed run is one of the most dangerous errors in genomic diagnostics.",
+    "vi": "Không có dữ liệu không phải bằng chứng của nhạy cảm. Báo 'nhạy cảm' từ một lần chạy thất bại là một trong những sai lầm nguy hiểm nhất trong chẩn đoán hệ gen."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which sample is most likely to succeed with direct whole-genome sequencing?",
+    "vi": "Mẫu nào nhiều khả năng thành công nhất với sequencing (giải trình tự) toàn bộ gen trực tiếp?"
+   },
+   "options": {
+    "en": [
+     "Smear-negative sputum from a child",
+     "Smear 3+ sputum from an adult",
+     "Cerebrospinal fluid",
+     "Pleural fluid"
+    ],
+    "vi": [
+     "Đờm soi âm tính từ một trẻ em",
+     "Đờm soi 3+ từ một người lớn",
+     "Dịch não tủy",
+     "Dịch màng phổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Bacillary load is the best predictor. Smear 3+ sputum has orders of magnitude more organisms than CSF, pleural fluid or a smear-negative paediatric sample.",
+    "vi": "Tải lượng vi khuẩn là yếu tố dự đoán tốt nhất. Đờm soi 3+ có số vi khuẩn lớn hơn nhiều bậc so với dịch não tủy, dịch màng phổi hay mẫu soi âm tính ở trẻ em."
+   }
+  }
+ ]
 }
