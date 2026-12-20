@@ -1,0 +1,85 @@
+# Lesson template
+
+[Tiếng Việt](LESSON_TEMPLATE.vi.md)
+
+Copy a lesson folder and fill it in. Every lesson ships in **English and Vietnamese together**.
+
+## Folder
+
+| Path | What it holds |
+| --- | --- |
+| `docs/en.md` | The lesson in English |
+| `docs/vi.md` | The same lesson in Vietnamese (required) |
+| `figures/` | Diagrams (SVG preferred) and annotated images with a stated licence |
+| `cases/` | Longer patient, lab or genome-report vignettes with model answers |
+| `quiz.json` | 3 to 6 questions: 1 `pre`, 1 to 4 `check`, 1 `post`, each with English and Vietnamese text |
+| `takeaways/` | One-page summary, checklist or decision aid |
+
+## Header block
+
+```markdown
+# Lesson title
+
+> One-line idea that sticks
+
+**Phase:** 02 Biology of M. tuberculosis
+**Type:** Learn | Bench | Genome | Case
+**Prerequisites:** 02-01
+**Time:** ~60 minutes
+**Guideline version:** WHO consolidated guidelines, Module 4, 2025 (clinical lessons only)
+**Status:** Planned | Draft | Reviewed
+**Reviewer:** name, once signed off
+```
+
+`Status` drives the website and roadmap: `Planned` shows a placeholder, `Draft` shows the lesson with a "awaiting review" badge, `Reviewed` shows it as final.
+
+## Sections, in order
+
+1. **The problem**: a concrete situation where not knowing this hurts a patient, a lab or a programme.
+2. **The concept**: the mechanism, with a diagram or table. No guideline yet.
+3. **See it in practice**: how the lab, the clinic or WHO guidance handles it.
+4. **Take it away**: 3 to 6 bullet points the learner keeps.
+5. **Check yourself**: a `reveal` block with questions and hidden answers.
+6. **Key terms**: table of `Term | What people often say | What it actually means`. The website turns it into flashcards automatically.
+7. **Further reading**: 2 to 5 sources, WHO documents first.
+
+## Interactive blocks
+
+Write a fenced code block with one of these names and JSON inside. The website turns it into an interactive component. Text inside is in the language of the file.
+
+| Block | What the learner does | JSON shape |
+| --- | --- | --- |
+| `quiz` | Multiple choice with explanations | `[{"q": "...", "options": ["..."], "answer": 0, "explain": "..."}]` |
+| `reveal` | Opens hidden answers | `[{"q": "...", "a": "..."}]` |
+| `flashcards` | Flips cards | `[{"front": "...", "back": "..."}]` |
+| `order` | Puts steps in the right order | `{"prompt": "...", "items": ["first", "second", "..."], "explain": "..."}` |
+| `match` | Matches pairs from a dropdown | `{"prompt": "...", "pairs": [["left", "right"]], "explain": "..."}` |
+| `case` | Branching patient case | `{"title": "...", "start": "s1", "steps": {"s1": {"text": "...", "choices": [{"label": "...", "next": "s2"}, {"label": "...", "feedback": "Why not", "correct": false}]}, "s2": {"text": "...", "end": "Outcome"}}}` |
+| `calc` | Built-in calculator by name | `accuracy` (PPV/NPV from sensitivity, specificity, prevalence) or `snp` (SNP distance interpretation) |
+
+In a `case`, a choice with `next` moves on. A choice with only `feedback` shows the feedback and lets the learner try again.
+
+## quiz.json
+
+```json
+{
+  "lesson": "02-03",
+  "questions": [
+    {
+      "stage": "pre",
+      "q": {"en": "...", "vi": "..."},
+      "options": {"en": ["...", "..."], "vi": ["...", "..."]},
+      "answer": 1,
+      "explain": {"en": "...", "vi": "..."}
+    }
+  ]
+}
+```
+
+## Rules
+
+- Knowledge course: no programming exercises.
+- Clinical lessons state the guideline version and never give doses without the source.
+- Patient cases are synthetic or from openly licensed published cases. Never real records.
+- Images need a licence that allows reuse (CC BY or similar) and a credit line.
+- Run `python scripts/build_site.py` after editing to refresh the website.

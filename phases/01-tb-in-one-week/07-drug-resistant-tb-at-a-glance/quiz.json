@@ -1,0 +1,83 @@
+{
+ "lesson": "01-07",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "MDR-TB means resistance to at least…",
+    "vi": "Lao đa kháng nghĩa là kháng ít nhất…"
+   },
+   "options": {
+    "en": [
+     "Rifampicin only",
+     "Isoniazid and rifampicin",
+     "Fluoroquinolones",
+     "All first-line drugs"
+    ],
+    "vi": [
+     "Chỉ rifampicin",
+     "Isoniazid và rifampicin",
+     "Fluoroquinolone",
+     "Tất cả thuốc hàng một"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Isoniazid and rifampicin.",
+    "vi": "Isoniazid và rifampicin."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Pre-XDR-TB is MDR/RR-TB plus resistance to…",
+    "vi": "Lao tiền siêu kháng là lao đa kháng/kháng rifampicin kèm kháng…"
+   },
+   "options": {
+    "en": [
+     "Ethambutol",
+     "Any fluoroquinolone",
+     "Pyrazinamide",
+     "Streptomycin"
+    ],
+    "vi": [
+     "Ethambutol",
+     "Bất kỳ fluoroquinolone nào",
+     "Pyrazinamide",
+     "Streptomycin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Per the 2021 WHO definitions.",
+    "vi": "Theo định nghĩa WHO 2021."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What is the main source of MDR-TB worldwide today?",
+    "vi": "Nguồn chính của lao đa kháng trên thế giới hiện nay là gì?"
+   },
+   "options": {
+    "en": [
+     "Plasmid transfer",
+     "Transmission of resistant strains",
+     "Vaccination",
+     "Laboratory contamination"
+    ],
+    "vi": [
+     "Chuyển plasmid",
+     "Lây truyền chủng kháng thuốc",
+     "Tiêm chủng",
+     "Ngoại nhiễm phòng xét nghiệm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Most MDR-TB is transmitted rather than acquired.",
+    "vi": "Phần lớn lao đa kháng là do lây truyền, không phải mắc phải."
+   }
+  }
+ ]
+}

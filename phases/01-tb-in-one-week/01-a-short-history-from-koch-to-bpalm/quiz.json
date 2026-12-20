@@ -1,0 +1,83 @@
+{
+ "lesson": "01-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Who identified the tubercle bacillus in 1882?",
+    "vi": "Ai đã xác định trực khuẩn lao năm 1882?"
+   },
+   "options": {
+    "en": [
+     "Louis Pasteur",
+     "Robert Koch",
+     "Albert Calmette",
+     "Selman Waksman"
+    ],
+    "vi": [
+     "Louis Pasteur",
+     "Robert Koch",
+     "Albert Calmette",
+     "Selman Waksman"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Koch announced it on 24 March 1882, now World TB Day.",
+    "vi": "Koch công bố ngày 24/3/1882, nay là Ngày Thế giới phòng chống lao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why are TB drugs always given in combination?",
+    "vi": "Vì sao thuốc lao luôn được dùng phối hợp?"
+   },
+   "options": {
+    "en": [
+     "To reduce cost",
+     "To prevent selection of resistant mutants",
+     "Because each drug is weak",
+     "To shorten hospital stay"
+    ],
+    "vi": [
+     "Để giảm chi phí",
+     "Để ngăn chọn lọc chủng đột biến kháng",
+     "Vì mỗi thuốc đều yếu",
+     "Để rút ngắn thời gian nằm viện"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A mutant resistant to one drug is killed by the others.",
+    "vi": "Chủng đột biến kháng một thuốc sẽ bị các thuốc khác tiêu diệt."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which drug made 6-month treatment the backbone of TB care?",
+    "vi": "Thuốc nào giúp phác đồ 6 tháng trở thành xương sống của điều trị lao?"
+   },
+   "options": {
+    "en": [
+     "Streptomycin",
+     "Ethambutol",
+     "Rifampicin",
+     "PAS"
+    ],
+    "vi": [
+     "Streptomycin",
+     "Ethambutol",
+     "Rifampicin",
+     "PAS"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Rifampicin's sterilising activity allowed short-course treatment.",
+    "vi": "Tác dụng tiệt khuẩn của rifampicin cho phép điều trị ngắn hạn."
+   }
+  }
+ ]
+}

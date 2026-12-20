@@ -1,0 +1,15 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 the OUCRU TB Course contributors
+
+The text, figures, cases and quizzes in this repository are licensed under the
+Creative Commons Attribution 4.0 International License. You may share and adapt
+the material for any purpose, including commercially, as long as you give
+appropriate credit, provide a link to the licence, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party components keep their own licences:
+- site/assets/marked.min.js: marked, MIT License, Copyright (c) 2011-2025 Christopher Jeffrey
+- Course structure and website style inspired by AI Engineering from Scratch
+  (https://github.com/rohitg00/ai-engineering-from-scratch), MIT License.

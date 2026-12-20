@@ -1,0 +1,83 @@
+{
+ "lesson": "01-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which outcome applies to a patient who interrupts treatment for 2 months or more?",
+    "vi": "Kết quả nào áp dụng cho người bệnh ngừng điều trị từ 2 tháng trở lên?"
+   },
+   "options": {
+    "en": [
+     "Treatment failed",
+     "Lost to follow-up",
+     "Cured",
+     "Not evaluated"
+    ],
+    "vi": [
+     "Thất bại",
+     "Bỏ điều trị",
+     "Khỏi",
+     "Không đánh giá"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Interruption of 2 consecutive months or more is lost to follow-up.",
+    "vi": "Ngừng liên tục từ 2 tháng trở lên là bỏ điều trị."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Treatment success equals…",
+    "vi": "Điều trị thành công bằng…"
+   },
+   "options": {
+    "en": [
+     "Cured only",
+     "Cured + treatment completed",
+     "Completed + transferred out",
+     "All patients started"
+    ],
+    "vi": [
+     "Chỉ khỏi",
+     "Khỏi + hoàn thành điều trị",
+     "Hoàn thành + chuyển đi",
+     "Tất cả người bắt đầu điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Cured plus treatment completed.",
+    "vi": "Khỏi cộng hoàn thành điều trị."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A common cause of health-system delay is…",
+    "vi": "Nguyên nhân thường gặp của chậm trễ do hệ thống y tế là…"
+   },
+   "options": {
+    "en": [
+     "Too many Xpert machines",
+     "Repeated non-TB antibiotic courses without testing",
+     "Patients refusing care",
+     "BCG vaccination"
+    ],
+    "vi": [
+     "Quá nhiều máy Xpert",
+     "Kê kháng sinh nhiều đợt mà không xét nghiệm lao",
+     "Người bệnh từ chối",
+     "Tiêm BCG"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Providers often treat for other infections first.",
+    "vi": "Cơ sở y tế thường điều trị các nhiễm khuẩn khác trước."
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "lesson": "11-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does the 'M' in BPaLM stand for?",
+    "vi": "Chữ 'M' trong BPaLM là thuốc gì?"
+   },
+   "options": {
+    "en": [
+     "Meropenem",
+     "Moxifloxacin",
+     "Metronidazole",
+     "Methionine"
+    ],
+    "vi": [
+     "Meropenem",
+     "Moxifloxacin",
+     "Metronidazole",
+     "Methionine"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Moxifloxacin, dropped if fluoroquinolone resistance is found.",
+    "vi": "Moxifloxacin, được bỏ nếu kháng fluoroquinolone."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which drug in BPaLM most often causes anaemia and neuropathy?",
+    "vi": "Thuốc nào trong BPaLM thường gây thiếu máu và bệnh thần kinh nhất?"
+   },
+   "options": {
+    "en": [
+     "Bedaquiline",
+     "Pretomanid",
+     "Linezolid",
+     "Moxifloxacin"
+    ],
+    "vi": [
+     "Bedaquiline",
+     "Pretomanid",
+     "Linezolid",
+     "Moxifloxacin"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Linezolid causes myelosuppression and neuropathy.",
+    "vi": "Linezolid gây ức chế tủy xương và bệnh thần kinh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Fluoroquinolone resistance is detected during BPaLM. What changes?",
+    "vi": "Phát hiện kháng fluoroquinolone khi đang dùng BPaLM. Thay đổi gì?"
+   },
+   "options": {
+    "en": [
+     "Stop all drugs",
+     "Continue as BPaL",
+     "Add streptomycin",
+     "Double linezolid"
+    ],
+    "vi": [
+     "Ngừng tất cả",
+     "Tiếp tục với BPaL",
+     "Thêm streptomycin",
+     "Tăng gấp đôi linezolid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Moxifloxacin is dropped.",
+    "vi": "Bỏ moxifloxacin."
+   }
+  }
+ ]
+}

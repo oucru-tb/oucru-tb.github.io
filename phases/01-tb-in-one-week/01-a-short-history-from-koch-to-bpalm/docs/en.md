@@ -1,0 +1,65 @@
+# A short history from Koch to BPaLM
+
+> Every TB tool we use was a response to a failure of the one before it.
+
+**Phase:** 01 TB in one week
+**Type:** Learn
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+New staff often see TB care as a fixed set of rules: four drugs, six months, sputum tests. Without the history it is hard to see why those rules exist, why some are changing fast, and why drug resistance follows every new drug. History is the quickest way to understand today's guidelines.
+
+## The concept
+
+```order
+{"prompt": "Put these milestones in time order.", "items": ["Koch identifies the tubercle bacillus (1882)", "First use of BCG vaccine (1921)", "Streptomycin tested in the first randomised controlled trial (1948)", "Isoniazid enters use (1952)", "Short-course rifampicin-based treatment proven in trials (1970s)", "WHO declares TB a global emergency (1993)", "Xpert MTB/RIF endorsed by WHO (2010)", "WHO recommends the 6-month BPaLM regimen for MDR/RR-TB (2022)"], "explain": "Notice the pattern: each new drug was followed by resistance when used alone, which led to combination therapy."}
+```
+
+| Era | Key change | Lesson for today |
+| --- | --- | --- |
+| Before 1940s | Sanatoria, rest, collapse therapy | Isolation and nutrition helped, but half of people with active TB died |
+| 1944 to 1952 | Streptomycin, PAS, isoniazid | Single drugs selected resistance within months; combinations prevented it |
+| 1960s to 1980s | Rifampicin and pyrazinamide allow 6-month treatment | Rifampicin is the backbone; losing it (RR-TB) changes everything |
+| 1990s | DOTS strategy, HIV epidemic, MDR-TB outbreaks | Programmes, not just drugs, decide outcomes |
+| 2010s | Xpert, bedaquiline, delamanid | Rapid molecular diagnosis and the first new TB drugs in 40 years |
+| 2020s | BPaLM, 4-month regimens, BDLLfxC (2025), genomic DST | Treatment for drug-resistant TB fell from about 2 years to 6 months |
+
+The **24 March 1882** lecture in which Robert Koch announced the bacillus is remembered each year as World TB Day.
+
+## See it in practice
+
+- The rule "never add a single drug to a failing regimen" comes straight from the streptomycin era.
+- The 1948 British Medical Research Council streptomycin trial is often cited as the first modern randomised controlled trial. TB research still shapes how trials are run.
+- Today's shortened regimens rest on decades of trials. Each new regimen is tested against the one before, usually in non-inferiority trials (Phase 12).
+
+## Take it away
+
+- Monotherapy breeds resistance. Combination therapy is the core rule of TB treatment.
+- Rifampicin made 6-month treatment possible; rifampicin resistance defines the DR-TB pathway.
+- Programmes (case finding, adherence support, supply chains) matter as much as drugs.
+- The last 15 years changed diagnosis and DR-TB treatment more than the 40 years before.
+
+## Check yourself
+
+```reveal
+[
+ {"q": "Why did early streptomycin-only treatment often fail after initial improvement?", "a": "Resistant mutants that exist by chance in a large bacterial population were selected. After a few months they replaced the susceptible bacteria."},
+ {"q": "What made 6-month treatment possible?", "a": "Adding rifampicin and pyrazinamide, which kill slowly replicating and semi-dormant bacilli, to isoniazid-based regimens."}
+]
+```
+
+## Key terms
+
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Monotherapy | Fine for a short time | Giving one effective drug, which selects resistant mutants |
+| DOTS | Watching patients swallow pills | A five-part WHO strategy (commitment, diagnosis, drugs, observed treatment, monitoring) from the 1990s |
+| Short-course treatment | Any short regimen | Rifampicin-based 6-month treatment for drug-susceptible TB, now also 4-month options |
+
+## Further reading
+
+- Daniel TM. The history of tuberculosis. *Respir Med* 2006.
+- Medical Research Council. Streptomycin treatment of pulmonary tuberculosis. *BMJ* 1948.

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuberculosis from Scratch | OUCRU TB Course</title>
+  <meta name="description" content="A free bilingual course on tuberculosis, from the biology of M. tuberculosis to the lab, the clinic and public health.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      var t = localStorage.getItem('tb-theme');
+      if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.theme = 'dark';
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#/" aria-label="Home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20c3-8 6-8 8-4s5 4 8-4" fill="none" stroke="var(--blueprint)" stroke-width="2.5" stroke-linecap="round"/><circle cx="8" cy="20" r="2" fill="currentColor"/><circle cx="24" cy="12" r="2" fill="currentColor"/></svg>
+        <span class="brand-text">TB<span class="brand-dim">/</span>from scratch</span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="header-tools">
+        <button class="tool" id="search-btn" type="button" aria-label="Search"><span aria-hidden="true">⌕</span><kbd>/</kbd></button>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en">EN</button><button type="button" data-lang="vi">VI</button>
+        </div>
+        <button class="tool" id="theme-btn" type="button" aria-label="Toggle dark mode">◐</button>
+        <button class="tool menu-btn" id="menu-btn" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap"></main>
+  <footer class="site-footer">
+    <div class="wrap footer-row" id="footer"></div>
+  </footer>
+  <div class="search-overlay" id="search" hidden>
+    <div class="search-box" role="dialog" aria-modal="true" aria-label="Search">
+      <input id="search-input" type="search" autocomplete="off">
+      <ul id="search-results"></ul>
+    </div>
+  </div>
+  <script src="assets/marked.min.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

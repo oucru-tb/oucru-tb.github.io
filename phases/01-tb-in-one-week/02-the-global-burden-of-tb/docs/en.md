@@ -1,0 +1,75 @@
+# The global burden of TB
+
+> TB is again the world's leading infectious killer, and most of the gap is people never diagnosed.
+
+**Phase:** 01 TB in one week
+**Type:** Learn
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
+
+## The problem
+
+A ward full of TB patients can make the disease feel common, but numbers on a ward do not show who is missing. Programmes plan screening, labs, drugs and budgets from national and global estimates. Reading those estimates correctly is a basic skill for everyone in TB.
+
+## The concept
+
+WHO's [Global TB Report 2026](https://www.who.int/publications/i/item/9789240126480) gives these estimates for 2025 ([information sheet](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)):
+
+| Measure | 2025 estimate |
+| --- | --- |
+| People who fell ill with TB | 10.6 million (5.7 million men, 3.7 million women, 1.2 million children and young adolescents) |
+| Deaths | 1.13 million, including 137,000 among people with HIV |
+| People with HIV among new cases | 5.6% |
+| Rifampicin-resistant TB (RR-TB) | about 370,000 people; about 140,000 deaths |
+| RR-TB patients starting treatment | about 155,000 (42%) |
+| New diagnoses first tested with a rapid test | 59% |
+| Fall in incidence since 2015 | 14% (End TB milestone was 50%) |
+
+Three ideas help read these numbers:
+
+1. **Incidence vs notification.** Incidence is the estimated number of people who fall ill. Notifications are people diagnosed and reported. The difference (about 2 million people a year) is the "missing" people: undiagnosed, or diagnosed but not reported.
+2. **Rates vs counts.** A rate per 100,000 population compares countries of different sizes. A count shows where the most people are.
+3. **Estimates have uncertainty.** WHO reports ranges. Prevalence surveys, notification data and modelling are combined.
+
+```quiz
+[
+ {"q": "Roughly how many people fell ill with TB in 2025?", "options": ["1 million", "4 million", "10.6 million", "25 million"], "answer": 2, "explain": "WHO estimated 10.6 million people fell ill in 2025."},
+ {"q": "What share of people with RR-TB started treatment in 2025?", "options": ["About 10%", "About 42%", "About 75%", "Nearly all"], "answer": 1, "explain": "About 155,000 of an estimated 370,000, so most people with RR-TB are still not treated."}
+]
+```
+
+## See it in practice
+
+- Most TB is in a small number of countries in South-East Asia, the Western Pacific and Africa. Country profiles on the WHO TB data portal show each country's estimates, notifications and treatment outcomes.
+- Men carry more of the burden than women in most settings, partly from more exposure, smoking and alcohol, and partly from seeking care later.
+- Undernutrition, HIV, diabetes, alcohol use and smoking are the main population-level risk factors WHO tracks.
+
+## Take it away
+
+- About 10.6 million people fell ill and 1.13 million died from TB in 2025.
+- Roughly one in five people with TB is never diagnosed or reported.
+- Fewer than half of people with RR-TB start treatment.
+- Progress since 2015 is far behind End TB targets.
+
+## Check yourself
+
+```reveal
+[
+ {"q": "A country notifies 80,000 cases and has an estimated incidence of 110,000. What does the gap mean?", "a": "About 30,000 people with TB were not diagnosed or not reported. The programme should look at access to diagnosis, private-sector reporting and case finding."},
+ {"q": "Why compare countries with rates rather than counts?", "a": "Large countries will have more cases even if each person's risk is lower. Rates per 100,000 show risk; counts show where most people are."}
+]
+```
+
+## Key terms
+
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Incidence | The number of cases reported | Estimated number of new people falling ill in a year, reported or not |
+| Notification | The true number of cases | People diagnosed and reported to the programme |
+| Case detection gap | Lab failure | Difference between incidence and notifications |
+
+## Further reading
+
+- [WHO Global TB Report 2026](https://www.who.int/publications/i/item/9789240126480)
+- [Global TB Report 2026 information sheet](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)

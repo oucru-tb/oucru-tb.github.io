@@ -1,0 +1,34 @@
+# Glossary
+
+| Term | Meaning |
+| --- | --- |
+| **AFB** | Acid-fast bacilli: bacteria that keep a red dye after acid-alcohol washing, as mycobacteria do. Seen on smear microscopy. |
+| **BCG** | Bacille Calmette-Guérin, a live attenuated vaccine derived from *M. bovis*. Protects young children from severe TB; weak protection against adult lung TB. |
+| **BPaLM** | 6-month regimen for MDR/RR-TB: bedaquiline, pretomanid, linezolid and moxifloxacin. |
+| **BDLLfxC** | 6-month regimen recommended by WHO in 2025 for MDR/RR-TB with or without fluoroquinolone resistance: bedaquiline, delamanid, linezolid, levofloxacin, clofazimine. |
+| **Critical concentration** | The lowest drug concentration that inhibits most wild-type strains; used to call an isolate susceptible or resistant in phenotypic DST. |
+| **DS-TB** | Drug-susceptible TB. |
+| **DST** | Drug-susceptibility testing, phenotypic (growth with drug) or genotypic (detecting resistance mutations). |
+| **EPTB** | Extrapulmonary TB: TB outside the lung parenchyma, such as lymph node, pleural or meningeal TB. |
+| **Granuloma** | Organised collection of immune cells around mycobacteria; the hallmark lesion of TB. |
+| **H37Rv** | The laboratory reference strain of *M. tuberculosis*; its genome is the reference for variant calling. |
+| **Heteroresistance** | A mix of susceptible and resistant bacteria in one sample. |
+| **IGRA** | Interferon-gamma release assay: a blood test of T-cell memory to TB antigens. Shows infection, not disease. |
+| **Lineage** | One of the major phylogenetic branches of the MTBC (human-adapted lineages L1 to L10; L5 and L6 are *M. africanum*). Lineage 2 includes the Beijing family. |
+| **LF-LAM** | Lateral flow urine lipoarabinomannan test, used for people with HIV. |
+| **LPA** | Line probe assay: strip test that detects resistance mutations by hybridisation. |
+| **MDR-TB** | Multidrug-resistant TB: resistant to at least isoniazid and rifampicin. |
+| **MGIT** | Mycobacteria Growth Indicator Tube: automated liquid culture system. |
+| **MIC** | Minimum inhibitory concentration: lowest drug concentration that stops visible growth. |
+| **MTBC** | *Mycobacterium tuberculosis* complex: *M. tuberculosis*, *M. africanum*, *M. bovis* and related animal-adapted species. |
+| **NTM** | Nontuberculous mycobacteria, such as *M. avium* complex and *M. abscessus*. |
+| **Pre-XDR-TB** | MDR/RR-TB plus resistance to any fluoroquinolone. |
+| **RR-TB** | Rifampicin-resistant TB. Managed like MDR-TB. |
+| **SNP** | Single nucleotide polymorphism: a one-base difference between genomes. |
+| **TB infection** | Immune evidence of past or present infection without disease. Older term: latent TB infection (LTBI). |
+| **TPT** | TB preventive treatment, given to people with TB infection at high risk of disease. |
+| **tNGS** | Targeted next-generation sequencing of selected resistance genes directly from a sample. |
+| **TST** | Tuberculin skin test. |
+| **WGS** | Whole-genome sequencing. |
+| **XDR-TB** | Extensively drug-resistant TB: pre-XDR-TB plus resistance to bedaquiline or linezolid. |
+| **Xpert MTB/RIF Ultra** | Cartridge-based PCR test that detects MTBC and rifampicin resistance in about 80 minutes. |

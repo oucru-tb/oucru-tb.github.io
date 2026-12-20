@@ -1,0 +1,83 @@
+{
+ "lesson": "06-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Roughly how fast does M. tuberculosis accumulate SNPs?",
+    "vi": "M. tuberculosis tích lũy SNP nhanh đến mức nào?"
+   },
+   "options": {
+    "en": [
+     "50 per year",
+     "5 per month",
+     "0.3 to 0.5 per genome per year",
+     "None at all"
+    ],
+    "vi": [
+     "50 mỗi năm",
+     "5 mỗi tháng",
+     "0,3 đến 0,5 mỗi bộ gen mỗi năm",
+     "Hoàn toàn không"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "MTB has a slow molecular clock.",
+    "vi": "MTB có đồng hồ phân tử chậm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Two isolates are 3 SNPs apart. Which statement is correct?",
+    "vi": "Hai chủng cách nhau 3 SNP. Phát biểu nào đúng?"
+   },
+   "options": {
+    "en": [
+     "The earlier case infected the later one",
+     "They may share recent transmission; epidemiology is needed",
+     "They are unrelated",
+     "One must be contaminated"
+    ],
+    "vi": [
+     "Ca trước lây cho ca sau",
+     "Có thể cùng lây gần đây; cần dữ liệu dịch tễ",
+     "Không liên quan",
+     "Một mẫu chắc chắn bị ngoại nhiễm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Distance has no direction and cannot exclude intermediaries.",
+    "vi": "Khoảng cách không có hướng và không loại trừ người trung gian."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What is a commonly used outer threshold for possible linkage?",
+    "vi": "Ngưỡng ngoài thường dùng cho khả năng có liên quan là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "1 SNP",
+     "12 SNPs",
+     "100 SNPs",
+     "1,000 SNPs"
+    ],
+    "vi": [
+     "1 SNP",
+     "12 SNP",
+     "100 SNP",
+     "1.000 SNP"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "≤12 SNPs (Walker et al. 2013).",
+    "vi": "≤12 SNP (Walker và cộng sự 2013)."
+   }
+  }
+ ]
+}

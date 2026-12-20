@@ -1,0 +1,510 @@
+(function () {
+  'use strict';
+  var D = window.TB_DATA || { phases: [], paths: {}, pages: {} };
+  var $ = function (s, el) { return (el || document).querySelector(s); };
+  var $$ = function (s, el) { return Array.prototype.slice.call((el || document).querySelectorAll(s)); };
+  var store = {
+    get: function (k, d) { try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  var lang = store.get('tb-lang', (navigator.language || '').toLowerCase().indexOf('vi') === 0 ? 'vi' : 'en');
+  var done = store.get('tb-done', {});
+
+  var T = {
+    en: {
+      nav: [['#/', 'Home'], ['#/phases', 'Curriculum'], ['#/tracks', 'Tracks'], ['#/roadmap', 'Roadmap'], ['#/glossary', 'Glossary'], ['#/cheatsheets', 'Cheatsheets']],
+      heroA: 'Tuberculosis', heroB: 'from scratch',
+      lead: 'A free, bilingual course on TB for bioinformaticians, microbiologists and clinicians. Start with the bacterium, follow it through the lab and the clinic, and finish with the population.',
+      start: 'Start learning', choose: 'Choose a track', roadmap: 'Roadmap',
+      lessons: 'lessons', phases: 'phases', hours: 'hours', langs: 'languages',
+      loopTitle: 'Every lesson runs the same loop',
+      loop: [['The problem', 'A real situation where not knowing this hurts a patient, a lab or a programme.'], ['The concept', 'The mechanism, with diagrams, before any guideline.'], ['In practice', 'How the lab, the clinic and WHO guidance actually handle it.'], ['Take it away', 'A one-page summary, checklist or decision aid you keep.']],
+      tracksTitle: 'Three tracks, one shared core', tracksLead: 'Everyone takes Phases 00 to 03, then follows a track, and meets again at the capstones.',
+      curriculum: 'Curriculum', all: 'View all phases',
+      written: 'written', yours: 'completed by you', phase: 'Phase', lesson: 'Lesson',
+      planned: 'Planned', draft: 'Draft, awaiting review', reviewed: 'Reviewed',
+      plannedTitle: 'This lesson is planned', plannedText: 'It has not been written yet. The roadmap shows what is coming next.',
+      viMissing: 'The Vietnamese version of this lesson is not written yet, so the English version is shown.',
+      enMissing: 'The English version of this lesson is not written yet, so the Vietnamese version is shown.',
+      markDone: 'Mark as complete', isDone: 'Completed', prev: 'Previous', next: 'Next',
+      quiz: 'Quiz', check: 'Check', pre: 'Before you start', checkS: 'Check', post: 'After the lesson', score: 'Score',
+      retry: 'Try again', flash: 'Flashcards', flip: 'Click the card to flip', terms: 'Practise the key terms',
+      caseT: 'Interactive case', restart: 'Restart case', order: 'Put in order', checkOrder: 'Check order', match: 'Match',
+      checkMatch: 'Check answers', reveal: 'Check yourself', calc: 'Calculator', choose1: 'Choose…',
+      safety: 'Educational content. It does not replace national or local guidelines or clinical judgement.',
+      tracksPage: 'Learning tracks', tracksPageLead: 'Pick the track closest to your work. Each one lists its phases in order.',
+      roadmapLead: 'Status of every lesson. A lesson is complete only when both languages are written and a reviewer has signed off.',
+      glossary: 'Glossary', myths: 'Common myths', cheats: 'Cheatsheets', search: 'Search lessons…',
+      minutes: 'min', type: { learn: 'Learn', bench: 'Bench', genome: 'Genome', 'case': 'Case' },
+      footer: 'OUCRU TB Course · text CC BY 4.0 · structure inspired by AI Engineering from Scratch',
+      progress: 'Your progress', reset: 'Reset my progress', resetQ: 'Clear all completed lessons on this device?',
+      empty: 'Nothing here yet.'
+    },
+    vi: {
+      nav: [['#/', 'Trang chủ'], ['#/phases', 'Chương trình'], ['#/tracks', 'Lộ trình'], ['#/roadmap', 'Tiến độ'], ['#/glossary', 'Thuật ngữ'], ['#/cheatsheets', 'Tóm tắt']],
+      heroA: 'Bệnh lao', heroB: 'từ cơ bản',
+      lead: 'Khóa học song ngữ miễn phí về bệnh lao cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Bắt đầu từ vi khuẩn, theo nó qua phòng xét nghiệm và lâm sàng, và kết thúc ở cộng đồng.',
+      start: 'Bắt đầu học', choose: 'Chọn lộ trình', roadmap: 'Tiến độ',
+      lessons: 'bài học', phases: 'giai đoạn', hours: 'giờ', langs: 'ngôn ngữ',
+      loopTitle: 'Mọi bài học đều theo cùng một vòng',
+      loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Mang theo', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
+      tracksTitle: 'Ba lộ trình, một phần lõi chung', tracksLead: 'Tất cả học Giai đoạn 00 đến 03, sau đó theo một lộ trình, và gặp lại ở các dự án tổng hợp.',
+      curriculum: 'Chương trình học', all: 'Xem tất cả giai đoạn',
+      written: 'đã viết', yours: 'bạn đã hoàn thành', phase: 'Giai đoạn', lesson: 'Bài',
+      planned: 'Kế hoạch', draft: 'Bản nháp, chờ duyệt', reviewed: 'Đã duyệt',
+      plannedTitle: 'Bài học này đang được lên kế hoạch', plannedText: 'Bài chưa được viết. Trang Tiến độ cho biết các bài sắp có.',
+      viMissing: 'Bản tiếng Việt của bài này chưa được viết, nên đang hiển thị bản tiếng Anh.',
+      enMissing: 'Bản tiếng Anh của bài này chưa được viết, nên đang hiển thị bản tiếng Việt.',
+      markDone: 'Đánh dấu hoàn thành', isDone: 'Đã hoàn thành', prev: 'Bài trước', next: 'Bài sau',
+      quiz: 'Câu hỏi', check: 'Kiểm tra', pre: 'Trước khi học', checkS: 'Kiểm tra', post: 'Sau bài học', score: 'Điểm',
+      retry: 'Làm lại', flash: 'Thẻ ghi nhớ', flip: 'Nhấn vào thẻ để lật', terms: 'Luyện thuật ngữ chính',
+      caseT: 'Ca bệnh tương tác', restart: 'Làm lại ca bệnh', order: 'Sắp xếp thứ tự', checkOrder: 'Kiểm tra thứ tự', match: 'Ghép cặp',
+      checkMatch: 'Kiểm tra đáp án', reveal: 'Tự kiểm tra', calc: 'Công cụ tính', choose1: 'Chọn…',
+      safety: 'Nội dung giáo dục. Không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng.',
+      tracksPage: 'Lộ trình học', tracksPageLead: 'Chọn lộ trình gần với công việc của bạn. Mỗi lộ trình liệt kê các giai đoạn theo thứ tự.',
+      roadmapLead: 'Trạng thái của từng bài. Một bài chỉ hoàn thành khi có đủ hai ngôn ngữ và đã được duyệt.',
+      glossary: 'Thuật ngữ', myths: 'Những hiểu lầm thường gặp', cheats: 'Tóm tắt nhanh', search: 'Tìm bài học…',
+      minutes: 'phút', type: { learn: 'Kiến thức', bench: 'Xét nghiệm', genome: 'Hệ gen', 'case': 'Ca bệnh' },
+      footer: 'Khóa học Lao OUCRU · nội dung CC BY 4.0 · cấu trúc lấy cảm hứng từ AI Engineering from Scratch',
+      progress: 'Tiến độ của bạn', reset: 'Xóa tiến độ', resetQ: 'Xóa tất cả bài đã hoàn thành trên thiết bị này?',
+      empty: 'Chưa có nội dung.'
+    }
+  };
+  var t = function (k) { return T[lang][k]; };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var L = function (o) { return o && typeof o === 'object' ? (o[lang] || o.en || o.vi || '') : (o || ''); };
+
+  var lessonsFlat = [];
+  D.phases.forEach(function (p) { p.lessons.forEach(function (l) { l.phase = p; lessonsFlat.push(l); }); });
+  var byId = {}; lessonsFlat.forEach(function (l) { byId[l.id] = l; });
+  var isWritten = function (l, lg) { return l.status[lg || lang] !== 'planned'; };
+  var anyWritten = function (l) { return l.status.en !== 'planned' || l.status.vi !== 'planned'; };
+  var totalMins = lessonsFlat.reduce(function (a, l) { return a + l.mins; }, 0);
+
+  /* ---------- markdown + interactive blocks ---------- */
+  var widgets = [];
+  var IX = ['quiz', 'flashcards', 'case', 'order', 'match', 'reveal', 'calc'];
+  if (window.marked) {
+    marked.use({
+      gfm: true,
+      renderer: {
+        code: function (tok) {
+          var lg = (tok.lang || '').trim();
+          if (IX.indexOf(lg) === -1) return false;
+          var data;
+          try { data = lg === 'calc' ? tok.text.trim() : JSON.parse(tok.text); } catch (e) { return '<div class="notice">Interactive block could not be read (' + esc(lg) + '): ' + esc(e.message) + '</div>'; }
+          widgets.push({ kind: lg, data: data });
+          return '<div class="ix-mount" data-w="' + (widgets.length - 1) + '"></div>';
+        },
+        table: function () { return false; }
+      }
+    });
+  }
+  function md(src) {
+    if (!window.marked) return '<pre>' + esc(src) + '</pre>';
+    var html = marked.parse(src || '');
+    return html.replace(/<table>/g, '<div class="table-wrap"><table>').replace(/<\/table>/g, '</table></div>');
+  }
+  function mountWidgets(root) {
+    $$('.ix-mount', root).forEach(function (m) {
+      var w = widgets[+m.dataset.w];
+      if (w && MOUNT[w.kind]) MOUNT[w.kind](m, w.data);
+    });
+  }
+  function box(tag, title, extra) {
+    return '<div class="ix"><div class="ix-head"><span><span class="tag">■</span> ' + esc(tag) + (title ? ' · ' + esc(title) : '') + '</span>' + (extra || '') + '</div><div class="ix-body"></div></div>';
+  }
+
+  var MOUNT = {
+    quiz: function (el, data) { renderQuiz(el, Array.isArray(data) ? data : data.questions || [], data.title); },
+    flashcards: function (el, data) { renderFlash(el, Array.isArray(data) ? data : data.cards || []); },
+    reveal: function (el, data) {
+      el.innerHTML = box(t('reveal'));
+      var b = $('.ix-body', el);
+      (Array.isArray(data) ? data : data.items || []).forEach(function (it) {
+        var d = document.createElement('details'); d.className = 'reveal';
+        d.innerHTML = '<summary>' + esc(it.q) + '</summary><div>' + md(it.a) + '</div>';
+        b.appendChild(d);
+      });
+    },
+    order: function (el, data) {
+      el.innerHTML = box(t('order'), data.title);
+      var b = $('.ix-body', el);
+      var correct = data.items.slice();
+      var cur = shuffle(correct.slice());
+      var draw = function (checked) {
+        b.innerHTML = (data.prompt ? '<p>' + esc(data.prompt) + '</p>' : '') + '<ol class="sort-list"></ol><p style="margin-top:14px"><button class="btn small" type="button">' + esc(t('checkOrder')) + '</button> <span class="res mono"></span></p>';
+        var ol = $('ol', b);
+        cur.forEach(function (it, i) {
+          var li = document.createElement('li');
+          if (checked) li.className = it === correct[i] ? 'right' : 'wrong';
+          li.innerHTML = '<span class="mono muted">' + (i + 1) + '</span><span>' + esc(it) + '</span><span class="mv"><button type="button" aria-label="Up">↑</button><button type="button" aria-label="Down">↓</button></span>';
+          var bs = $$('button', li);
+          bs[0].onclick = function () { if (i > 0) { var x = cur[i - 1]; cur[i - 1] = cur[i]; cur[i] = x; draw(false); } };
+          bs[1].onclick = function () { if (i < cur.length - 1) { var x = cur[i + 1]; cur[i + 1] = cur[i]; cur[i] = x; draw(false); } };
+          ol.appendChild(li);
+        });
+        $('.btn', b).onclick = function () { draw(true); var n = cur.filter(function (x, i) { return x === correct[i]; }).length; $('.res', b).textContent = n + ' / ' + cur.length + (n === cur.length && data.explain ? '' : ''); if (n === cur.length && data.explain) b.insertAdjacentHTML('beforeend', '<div class="explain">' + md(data.explain) + '</div>'); };
+        if (checked) { var n = cur.filter(function (x, i) { return x === correct[i]; }).length; $('.res', b).textContent = n + ' / ' + cur.length; }
+      };
+      draw(false);
+    },
+    match: function (el, data) {
+      el.innerHTML = box(t('match'), data.title);
+      var b = $('.ix-body', el);
+      var rights = shuffle(data.pairs.map(function (p) { return p[1]; }));
+      var h = (data.prompt ? '<p>' + esc(data.prompt) + '</p>' : '') + '<div class="match">';
+      data.pairs.forEach(function (p, i) {
+        h += '<div class="lbl" data-i="' + i + '">' + esc(p[0]) + '</div><select data-i="' + i + '"><option value="">' + esc(t('choose1')) + '</option>' + rights.map(function (r) { return '<option>' + esc(r) + '</option>'; }).join('') + '</select>';
+      });
+      h += '</div><p style="margin-top:14px"><button class="btn small" type="button">' + esc(t('checkMatch')) + '</button> <span class="res mono"></span></p>';
+      b.innerHTML = h;
+      $('.btn', b).onclick = function () {
+        var n = 0;
+        $$('select', b).forEach(function (s) { var i = +s.dataset.i, ok = s.value === data.pairs[i][1]; if (ok) n++; $('.lbl[data-i="' + i + '"]', b).className = 'lbl ' + (ok ? 'right' : 'wrong'); });
+        $('.res', b).textContent = n + ' / ' + data.pairs.length;
+        if (n === data.pairs.length && data.explain && !$('.explain', b)) b.insertAdjacentHTML('beforeend', '<div class="explain">' + md(data.explain) + '</div>');
+      };
+    },
+    'case': function (el, data) { renderCase(el, data); },
+    calc: function (el, name) { (CALC[name] || function (e) { e.innerHTML = '<div class="notice">Unknown calculator: ' + esc(name) + '</div>'; })(el); }
+  };
+
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+
+  function renderQuiz(el, qs, title) {
+    if (!qs.length) { el.innerHTML = ''; return; }
+    el.innerHTML = box(t('quiz'), title, '<span class="score-live mono"></span>');
+    var b = $('.ix-body', el), right = 0, answered = 0;
+    var stageName = { pre: t('pre'), check: t('checkS'), post: t('post') };
+    qs.forEach(function (q, qi) {
+      var d = document.createElement('div'); d.className = 'q';
+      var opts = L(q.options) || [];
+      d.innerHTML = (q.stage ? '<div class="q-stage">' + esc(stageName[q.stage] || q.stage) + '</div>' : '') + '<div class="q-text">' + (qi + 1) + '. ' + esc(L(q.q)) + '</div><div class="opts">' +
+        opts.map(function (o, i) { return '<button type="button" class="opt" data-i="' + i + '"><span class="k">' + 'ABCDEFG'[i] + '</span><span>' + esc(o) + '</span></button>'; }).join('') + '</div>';
+      $$('.opt', d).forEach(function (btn) {
+        btn.onclick = function () {
+          var i = +btn.dataset.i, ok = i === q.answer;
+          $$('.opt', d).forEach(function (x) { x.disabled = true; if (+x.dataset.i === q.answer) x.classList.add('right'); });
+          if (!ok) btn.classList.add('wrong');
+          answered++; if (ok) right++;
+          if (q.explain) d.insertAdjacentHTML('beforeend', '<div class="explain">' + md(L(q.explain)) + '</div>');
+          $('.score-live', el).textContent = t('score') + ' ' + right + '/' + qs.length;
+          if (answered === qs.length) {
+            var r = document.createElement('p'); r.innerHTML = '<span class="score">' + right + ' / ' + qs.length + '</span> <button class="btn small" type="button">' + esc(t('retry')) + '</button>';
+            $('button', r).onclick = function () { renderQuiz(el, qs, title); };
+            b.appendChild(r);
+          }
+        };
+      });
+      b.appendChild(d);
+    });
+  }
+
+  function renderFlash(el, cards) {
+    if (!cards.length) return;
+    var i = 0;
+    el.innerHTML = box(t('flash'), null, '<span class="mono muted">' + esc(t('flip')) + '</span>');
+    var b = $('.ix-body', el);
+    var draw = function () {
+      var c = cards[i];
+      b.innerHTML = '<div class="fc-stage"><div class="fc" tabindex="0" role="button"><div class="fc-face front">' + esc(c.front || c[0]) + '</div><div class="fc-face back"><div>' + md(c.back || c[1]) + '</div></div></div></div>' +
+        '<div class="fc-nav"><button class="btn small" type="button">←</button><span>' + (i + 1) + ' / ' + cards.length + '</span><button class="btn small" type="button">→</button></div>';
+      var fc = $('.fc', b);
+      fc.onclick = function () { fc.classList.toggle('flip'); };
+      fc.onkeydown = function (e) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); fc.classList.toggle('flip'); } };
+      var bs = $$('.fc-nav button', b);
+      bs[0].onclick = function () { i = (i - 1 + cards.length) % cards.length; draw(); };
+      bs[1].onclick = function () { i = (i + 1) % cards.length; draw(); };
+    };
+    draw();
+  }
+
+  function renderCase(el, data) {
+    el.innerHTML = box(t('caseT'), data.title, '<button class="btn small" type="button">' + esc(t('restart')) + '</button>');
+    var b = $('.ix-body', el), log = [];
+    $('.ix-head .btn', el).onclick = function () { log = []; go(data.start); };
+    function go(id) {
+      var s = data.steps[id];
+      if (!s) return;
+      var h = log.length ? '<div class="case-log">' + log.map(function (x) { return '<p>' + md(x.text).replace(/^<p>|<\/p>\s*$/g, '') + '</p><p class="pick">→ ' + esc(x.pick) + '</p>'; }).join('') + '</div>' : '';
+      h += '<div class="case-step">' + md(s.text);
+      if (s.end) h += '<p class="case-end">■ ' + esc(s.end === true ? 'End' : s.end) + '</p>';
+      h += '<div class="opts">' + (s.choices || []).map(function (c, i) { return '<button type="button" class="opt" data-i="' + i + '"><span class="k">' + 'ABCDEFG'[i] + '</span><span>' + esc(c.label) + '</span></button>'; }).join('') + '</div></div>';
+      b.innerHTML = h;
+      $$('.case-step .opt', b).forEach(function (btn) {
+        btn.onclick = function () {
+          var c = s.choices[+btn.dataset.i];
+          if (c.feedback && !c.next) {
+            $$('.case-step .opt', b).forEach(function (x) { x.disabled = true; });
+            btn.classList.add(c.correct === false ? 'wrong' : 'right');
+            var fb = document.createElement('div'); fb.className = 'explain'; fb.innerHTML = md(c.feedback) + '<p><button class="btn small" type="button">' + esc(t('retry')) + '</button></p>';
+            $('button', fb).onclick = function () { go(id); };
+            $('.case-step', b).appendChild(fb);
+            return;
+          }
+          log.push({ text: s.text.split('\n')[0], pick: c.label + (c.feedback ? ' — ' + c.feedback : '') });
+          go(c.next);
+        };
+      });
+    }
+    go(data.start);
+  }
+
+  var CALC = {
+    accuracy: function (el) {
+      var V = lang === 'vi' ? { s: 'Độ nhạy', sp: 'Độ đặc hiệu', p: 'Tỷ lệ hiện mắc trong nhóm xét nghiệm', n: 'Số người được xét nghiệm', ppv: 'Giá trị tiên đoán dương', npv: 'Giá trị tiên đoán âm', fp: 'Dương tính giả', fn: 'Âm tính giả' } : { s: 'Sensitivity', sp: 'Specificity', p: 'Prevalence among people tested', n: 'People tested', ppv: 'Positive predictive value', npv: 'Negative predictive value', fp: 'False positives', fn: 'False negatives' };
+      el.innerHTML = box(t('calc'), lang === 'vi' ? 'Độ chính xác chẩn đoán' : 'Diagnostic accuracy');
+      var b = $('.ix-body', el);
+      b.innerHTML = '<div class="calc">' +
+        '<label>' + V.s + ': <b class="v-s"></b></label><input type="range" min="50" max="100" step="1" value="90" class="i-s">' +
+        '<label>' + V.sp + ': <b class="v-sp"></b></label><input type="range" min="50" max="100" step="0.5" value="98" class="i-sp">' +
+        '<label>' + V.p + ': <b class="v-p"></b></label><input type="range" min="0.1" max="50" step="0.1" value="5" class="i-p">' +
+        '<label>' + V.n + ': <b class="v-n"></b></label><input type="range" min="100" max="10000" step="100" value="1000" class="i-n">' +
+        '<div class="out"><div><b class="o-ppv"></b><span>' + V.ppv + '</span></div><div><b class="o-npv"></b><span>' + V.npv + '</span></div><div><b class="o-fp"></b><span>' + V.fp + '</span></div><div><b class="o-fn"></b><span>' + V.fn + '</span></div></div></div>';
+      var upd = function () {
+        var s = +$('.i-s', b).value / 100, sp = +$('.i-sp', b).value / 100, p = +$('.i-p', b).value / 100, n = +$('.i-n', b).value;
+        var tp = s * p * n, fn = (1 - s) * p * n, tn = sp * (1 - p) * n, fp = (1 - sp) * (1 - p) * n;
+        $('.v-s', b).textContent = Math.round(s * 100) + '%'; $('.v-sp', b).textContent = (sp * 100).toFixed(1) + '%';
+        $('.v-p', b).textContent = (p * 100).toFixed(1) + '%'; $('.v-n', b).textContent = n;
+        $('.o-ppv', b).textContent = (tp + fp ? 100 * tp / (tp + fp) : 0).toFixed(1) + '%';
+        $('.o-npv', b).textContent = (tn + fn ? 100 * tn / (tn + fn) : 0).toFixed(1) + '%';
+        $('.o-fp', b).textContent = Math.round(fp); $('.o-fn', b).textContent = Math.round(fn);
+      };
+      $$('input', b).forEach(function (i) { i.oninput = upd; }); upd();
+    },
+    snp: function (el) {
+      var V = lang === 'vi' ? { d: 'Khoảng cách SNP giữa hai chủng', r: 'Diễn giải' } : { d: 'SNP distance between two isolates', r: 'Interpretation' };
+      el.innerHTML = box(t('calc'), lang === 'vi' ? 'Khoảng cách SNP' : 'SNP distance');
+      var b = $('.ix-body', el);
+      b.innerHTML = '<div class="calc"><label>' + V.d + ': <b class="v-d"></b></label><input type="range" min="0" max="40" value="3" class="i-d"><div class="out"><div style="grid-column:1/-1"><span>' + V.r + '</span><p class="o-r" style="margin:6px 0 0"></p></div></div></div>';
+      var txt = lang === 'vi'
+        ? ['Rất có thể cùng chuỗi lây truyền gần đây (thường dùng ngưỡng ≤5 SNP). Vẫn cần dữ liệu dịch tễ để xác nhận.', 'Vùng xám (6–12 SNP): có thể liên quan, có thể lây truyền xa hơn. Cần thêm dữ liệu tiếp xúc.', 'Khó có khả năng lây truyền gần đây (>12 SNP). Có thể cùng dòng nhưng không cùng ổ dịch.']
+        : ['Likely part of a recent transmission chain (a common threshold is ≤5 SNPs). Epidemiological data is still needed to confirm.', 'Grey zone (6–12 SNPs): possibly linked, perhaps through more distant transmission. Look for contact data.', 'Recent transmission unlikely (>12 SNPs). They may share a lineage but not an outbreak.'];
+      var upd = function () { var d = +$('.i-d', b).value; $('.v-d', b).textContent = d; $('.o-r', b).textContent = d <= 5 ? txt[0] : d <= 12 ? txt[1] : txt[2]; };
+      $('.i-d', b).oninput = upd; upd();
+    }
+  };
+
+  /* ---------- pages ---------- */
+  var main = $('#main');
+  function setTitle(s) { document.title = (s ? s + ' | ' : '') + (lang === 'vi' ? 'Bệnh lao từ cơ bản' : 'Tuberculosis from Scratch'); }
+  function statusChip(st) { return '<span class="chip ' + (st === 'reviewed' ? 'ok' : st === 'draft' ? 'blue' : '') + '">' + esc(t(st)) + '</span>'; }
+  function phaseStats(p) {
+    var n = p.lessons.length, w = p.lessons.filter(function (l) { return isWritten(l); }).length, m = p.lessons.filter(function (l) { return done[l.id]; }).length;
+    return { n: n, w: w, m: m };
+  }
+  function bar(p) {
+    var s = phaseStats(p);
+    return '<div class="bar"><i style="width:' + (100 * s.w / s.n) + '%"></i></div><div class="bar-label"><span>' + s.w + '/' + s.n + ' ' + t('written') + '</span><span>' + s.m + ' ' + t('yours') + '</span></div>';
+  }
+  function phaseCard(p) {
+    var first = p.lessons[0];
+    return '<a class="card phase-card" href="#/phase/' + p.num + '"><div class="num">' + p.num + '</div><h3>' + esc(L(p.title)) + '</h3><p>' + esc(p.lessons.slice(0, 3).map(function (l) { return L(l.title); }).join(' · ')) + (first ? ' …' : '') + '</p>' + bar(p) + '</a>';
+  }
+
+  var HERO_ART = '<svg viewBox="0 0 400 300" role="img" aria-label="Diagram: from bacterium to lab to patient to population"><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="currentColor" stroke-opacity=".08"/></pattern><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs><rect width="400" height="300" fill="url(#g)"/>' +
+    '<g fill="none" stroke="currentColor" stroke-width="2"><rect x="24" y="40" width="150" height="90"/><rect x="226" y="40" width="150" height="90"/><rect x="24" y="170" width="150" height="90"/><rect x="226" y="170" width="150" height="90"/></g>' +
+    '<g fill="none" stroke="var(--blueprint)" stroke-width="2.5" stroke-linecap="round"><path d="M60 92c10-22 22-22 30-6s20 16 30-6"/><rect x="62" y="74" width="52" height="22" rx="11"/><path d="M262 108h78M262 92h58M262 76h70"/><circle cx="301" cy="212" r="16"/><path d="M277 252c4-18 44-18 48 0"/><circle cx="60" cy="206" r="6"/><circle cx="98" cy="196" r="6"/><circle cx="138" cy="214" r="6"/><circle cx="84" cy="236" r="6"/><circle cx="124" cy="244" r="6"/><path d="M60 206L98 196 138 214M98 196L84 236 124 244" stroke-width="1.5"/></g>' +
+    '<g fill="currentColor" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1"><text x="32" y="58">01 · BACTERIUM</text><text x="234" y="58">02 · LAB / GENOME</text><text x="234" y="188">03 · PATIENT</text><text x="32" y="188">04 · POPULATION</text></g>' +
+    '<g stroke="currentColor" stroke-width="2" fill="none"><path d="M178 85h42" marker-end="url(#a)"/><path d="M301 133v32" marker-end="url(#a)"/><path d="M222 215h-42" marker-end="url(#a)"/></g></svg>';
+
+  function pageHome() {
+    var n = lessonsFlat.length;
+    var trackKeys = ['bioinformatician', 'microbiologist', 'clinician'];
+    var icons = { bioinformatician: '{ }', microbiologist: '◎', clinician: '✚' };
+    var h = '<section class="hero"><div><p class="eyebrow">OUCRU · TB course · EN / VI</p><h1>' + esc(t('heroA')) + '<br><em>' + esc(t('heroB')) + '</em></h1><p class="lead">' + esc(t('lead')) + '</p>' +
+      '<div class="hero-actions"><a class="btn primary" href="#/lesson/' + (lessonsFlat.filter(anyWritten)[0] || lessonsFlat[0]).id + '">' + esc(t('start')) + ' →</a><a class="btn" href="#/tracks">' + esc(t('choose')) + '</a><a class="btn" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>' +
+      '<div class="stats"><div><b>' + n + '</b><span>' + t('lessons') + '</span></div><div><b>' + D.phases.length + '</b><span>' + t('phases') + '</span></div><div><b>~' + Math.round(totalMins / 60) + '</b><span>' + t('hours') + '</span></div><div><b>2</b><span>' + t('langs') + '</span></div></div></div>' +
+      '<div class="hero-art">' + HERO_ART + '</div></section>';
+    h += '<section class="block"><h2>' + esc(t('loopTitle')) + '</h2><div class="loop">' + t('loop').map(function (x, i) { return '<div><div class="n">0' + (i + 1) + '</div><h4>' + esc(x[0]) + '</h4><p>' + esc(x[1]) + '</p></div>'; }).join('') + '</div></section>';
+    h += '<section class="block"><h2>' + esc(t('tracksTitle')) + '</h2><p class="muted">' + esc(t('tracksLead')) + '</p><div class="grid cols-3">' + trackKeys.map(function (k) {
+      var p = D.paths[k]; if (!p) return '';
+      return '<a class="card track-card" href="#/track/' + k + '"><div class="icon">' + icons[k] + '</div><h3>' + esc(L(p.title)) + '</h3><p>' + esc(L(p.summary)) + '</p><div class="chips">' + p.phases.map(function (x) { return '<span class="chip">' + x + '</span>'; }).join('') + '</div></a>';
+    }).join('') + '</div></section>';
+    h += '<section class="block"><div class="section-title"><h2>' + esc(t('curriculum')) + '</h2><a href="#/phases" class="mono">' + esc(t('all')) + ' →</a></div><div class="grid cols-4">' + D.phases.map(phaseCard).join('') + '</div></section>';
+    main.innerHTML = h; setTitle('');
+  }
+
+  function pagePhases() {
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('curriculum')) + '</div><h1>' + esc(t('curriculum')) + '</h1><p>' + lessonsFlat.length + ' ' + t('lessons') + ' · ' + D.phases.length + ' ' + t('phases') + ' · ~' + Math.round(totalMins / 60) + ' ' + t('hours') + '</p></div>';
+    h += '<div class="grid cols-4">' + D.phases.map(phaseCard).join('') + '</div>';
+    main.innerHTML = h; setTitle(t('curriculum'));
+  }
+
+  function lessonRow(l) {
+    return '<li class="' + (done[l.id] ? 'done' : '') + '"><a href="#/lesson/' + l.id + '"><span class="n">' + l.id.slice(3) + '</span><span class="t">' + esc(L(l.title)) + '</span><span class="chips"><span class="chip">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[lang]) + '</span></a></li>';
+  }
+
+  function pagePhase(num) {
+    var p = D.phases.filter(function (x) { return x.num === num; })[0];
+    if (!p) return pageHome();
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/phases">' + esc(t('curriculum')) + '</a> / ' + p.num + '</div><p class="eyebrow">' + esc(t('phase')) + ' ' + p.num + ' · ' + esc(p.tracks) + '</p><h1>' + esc(L(p.title)) + '</h1>' + (L(p.intro) ? '<div class="prose">' + md(L(p.intro)) + '</div>' : '') + '<div style="max-width:420px;margin-top:16px">' + bar(p) + '</div></div>';
+    h += '<ul class="lesson-list">' + p.lessons.map(lessonRow).join('') + '</ul>';
+    main.innerHTML = h; setTitle(L(p.title)); mountWidgets(main);
+  }
+
+  function splitMeta(src) {
+    var lines = (src || '').split('\n'), meta = {}, out = [], title = '', inHead = true;
+    lines.forEach(function (ln) {
+      if (inHead && !title && /^# /.test(ln)) { title = ln.slice(2).trim(); return; }
+      if (inHead && /^\*\*[^*]+:\*\*/.test(ln)) { var m = ln.match(/^\*\*([^*]+):\*\*\s*(.*)$/); meta[m[1].trim()] = m[2].trim(); return; }
+      if (/^## /.test(ln)) inHead = false;
+      out.push(ln);
+    });
+    return { title: title, meta: meta, body: out.join('\n') };
+  }
+
+  function termsToCards(body) {
+    var m = body.match(/## (Key terms|Thuật ngữ chính)\s*\n([\s\S]*?)(\n## |$)/);
+    if (!m) return [];
+    return m[2].split('\n').filter(function (r) { return /^\|/.test(r) && !/^\|\s*-/.test(r); }).slice(1).map(function (r) {
+      var c = r.split('|').slice(1, -1).map(function (x) { return x.trim(); });
+      return c.length >= 3 && c[0] ? { front: c[0].replace(/\*\*/g, ''), back: c[2] + (c[1] ? '\n\n*' + (lang === 'vi' ? 'Hiểu lầm: ' : 'Myth: ') + c[1] + '*' : '') } : null;
+    }).filter(Boolean);
+  }
+
+  function pageLesson(id) {
+    var l = byId[id];
+    if (!l) return pageHome();
+    var p = l.phase, use = lang, note = '';
+    if (!isWritten(l, lang) && isWritten(l, lang === 'en' ? 'vi' : 'en')) { use = lang === 'en' ? 'vi' : 'en'; note = '<div class="notice">' + esc(t(lang === 'vi' ? 'viMissing' : 'enMissing')) + '</div>'; }
+    var src = l.md[use], parts = splitMeta(src);
+    widgets = [];
+    var idx = lessonsFlat.indexOf(l), prev = lessonsFlat[idx - 1], next = lessonsFlat[idx + 1];
+    var side = '<aside class="side"><h4>' + esc(t('phase')) + ' ' + p.num + ' · ' + esc(L(p.title)) + '</h4><ol>' + p.lessons.map(function (x) {
+      return '<li><a href="#/lesson/' + x.id + '" class="' + (x.id === l.id ? 'cur ' : '') + (done[x.id] ? 'done ' : '') + (anyWritten(x) ? '' : 'planned') + '">' + x.id.slice(3) + ' · ' + esc(L(x.title)) + '</a></li>';
+    }).join('') + '</ol></aside>';
+    var h = '<div class="lesson-layout">' + side + '<article class="prose"><div class="crumbs"><a href="#/">TB</a> / <a href="#/phase/' + p.num + '">' + esc(t('phase')) + ' ' + p.num + '</a> / ' + esc(t('lesson')) + ' ' + l.id.slice(3) + '</div>';
+    h += '<h1>' + esc(parts.title || L(l.title)) + '</h1><div class="meta"><span class="chip blue">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[use]) + (parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn'] ? '<span class="chip">' + esc(parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn']) + '</span>' : '') + '</div>';
+    var pre = parts.meta['Prerequisites'] || parts.meta['Bài cần học trước'];
+    if (pre && !/^\[/.test(pre)) h += '<p class="muted mono" style="font-size:13px">' + esc(lang === 'vi' ? 'Cần học trước: ' : 'Prerequisites: ') + esc(pre) + '</p>';
+    h += note;
+    if (!anyWritten(l)) {
+      h += '<div class="planned-box"><div class="display">' + esc(t('plannedTitle')) + '</div><p>' + esc(t('plannedText')) + '</p><a class="btn small" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>';
+    } else {
+      if (p.num === '10' || p.num === '11' || l.type === 'case') h += '<div class="notice blue">' + esc(t('safety')) + '</div>';
+      h += md(parts.body);
+      var cards = termsToCards(parts.body);
+      if (cards.length) { widgets.push({ kind: 'flashcards', data: cards }); h += '<h3>' + esc(t('terms')) + '</h3><div class="ix-mount" data-w="' + (widgets.length - 1) + '"></div>'; }
+      if (l.quiz && l.quiz.length) { widgets.push({ kind: 'quiz', data: l.quiz }); h += '<h2>' + esc(t('quiz')) + '</h2><div class="ix-mount" data-w="' + (widgets.length - 1) + '"></div>'; }
+    }
+    h += '<div class="lesson-foot">' + (prev ? '<a class="btn small" href="#/lesson/' + prev.id + '">← ' + esc(t('prev')) + '</a>' : '<span></span>') +
+      (anyWritten(l) ? '<button class="btn small complete-btn' + (done[l.id] ? ' on' : '') + '" type="button">' + esc(done[l.id] ? '✓ ' + t('isDone') : t('markDone')) + '</button>' : '') +
+      (next ? '<a class="btn small" href="#/lesson/' + next.id + '">' + esc(t('next')) + ' →</a>' : '<span></span>') + '</div></article></div>';
+    main.innerHTML = h; setTitle(parts.title || L(l.title)); mountWidgets(main);
+    var cb = $('.complete-btn', main);
+    if (cb) cb.onclick = function () { if (done[l.id]) delete done[l.id]; else done[l.id] = Date.now(); store.set('tb-done', done); pageLesson(id); };
+    var cur = $('.side a.cur'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
+  }
+
+  function pageTracks() {
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('tracksPage')) + '</div><h1>' + esc(t('tracksPage')) + '</h1><p>' + esc(t('tracksPageLead')) + '</p></div><div class="grid cols-3">';
+    Object.keys(D.paths).forEach(function (k) {
+      var p = D.paths[k], ls = p.lessons.map(function (x) { return lessonsFlat.filter(function (l) { return l.path === x; })[0]; }).filter(Boolean);
+      var m = ls.filter(function (l) { return done[l.id]; }).length, hrs = Math.round(ls.reduce(function (a, l) { return a + l.mins; }, 0) / 60);
+      h += '<a class="card track-card" href="#/track/' + k + '"><h3>' + esc(L(p.title)) + '</h3><p>' + esc(L(p.summary)) + '</p><p class="mono muted" style="font-size:13px">' + ls.length + ' ' + t('lessons') + ' · ~' + hrs + ' ' + t('hours') + '</p><div class="bar"><i class="mine" style="width:' + (ls.length ? 100 * m / ls.length : 0) + '%"></i></div><div class="bar-label"><span>' + m + ' ' + t('yours') + '</span></div></a>';
+    });
+    main.innerHTML = h + '</div>'; setTitle(t('tracksPage'));
+  }
+
+  function pageTrack(k) {
+    var p = D.paths[k]; if (!p) return pageTracks();
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/tracks">' + esc(t('tracksPage')) + '</a> / ' + esc(L(p.title)) + '</div><h1>' + esc(L(p.title)) + '</h1><p>' + esc(L(p.summary)) + '</p></div>';
+    p.phases.forEach(function (num) {
+      var ph = D.phases.filter(function (x) { return x.num === num; })[0]; if (!ph) return;
+      h += '<h3>' + num + ' · <a href="#/phase/' + num + '">' + esc(L(ph.title)) + '</a></h3><ul class="lesson-list">' + ph.lessons.map(lessonRow).join('') + '</ul>';
+    });
+    main.innerHTML = h; setTitle(L(p.title));
+  }
+
+  function pageRoadmap() {
+    var counts = { planned: 0, draft: 0, reviewed: 0 };
+    lessonsFlat.forEach(function (l) { counts[l.status.en]++; });
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('roadmap')) + '</div><h1>' + esc(t('roadmap')) + '</h1><p>' + esc(t('roadmapLead')) + '</p></div>';
+    h += '<div class="legend"><span><i class="status-dot reviewed"></i>' + esc(t('reviewed')) + ' (' + counts.reviewed + ')</span><span><i class="status-dot draft"></i>' + esc(t('draft')) + ' (' + counts.draft + ')</span><span><i class="status-dot planned"></i>' + esc(t('planned')) + ' (' + counts.planned + ')</span></div>';
+    D.phases.forEach(function (p) {
+      h += '<h3>' + p.num + ' · ' + esc(L(p.title)) + '</h3><div class="table-wrap"><table><thead><tr><th>#</th><th>' + esc(t('lesson')) + '</th><th>EN</th><th>VI</th><th>' + esc(t('minutes')) + '</th></tr></thead><tbody>' +
+        p.lessons.map(function (l) { return '<tr><td class="mono">' + l.id.slice(3) + '</td><td><a href="#/lesson/' + l.id + '">' + esc(L(l.title)) + '</a></td><td><i class="status-dot ' + l.status.en + '" title="' + esc(t(l.status.en)) + '"></i></td><td><i class="status-dot ' + l.status.vi + '" title="' + esc(t(l.status.vi)) + '"></i></td><td class="mono">' + l.mins + '</td></tr>'; }).join('') + '</tbody></table></div>';
+    });
+    h += '<p style="margin-top:32px"><button class="btn small" type="button" id="reset">' + esc(t('reset')) + '</button></p>';
+    main.innerHTML = h; setTitle(t('roadmap'));
+    $('#reset').onclick = function () { if (confirm(t('resetQ'))) { done = {}; store.set('tb-done', done); pageRoadmap(); } };
+  }
+
+  function pageDoc(keys, title, crumb) {
+    widgets = [];
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(crumb || title) + '</div><h1>' + esc(title) + '</h1></div><div class="prose">';
+    keys.forEach(function (k) { var s = L(D.pages[k]); h += s ? md(s.replace(/^# .+\n/, '')) : '<p class="muted">' + esc(t('empty')) + '</p>'; });
+    main.innerHTML = h + '</div>'; setTitle(title); mountWidgets(main);
+  }
+
+  function pageCheats() {
+    var items = [['regimens', lang === 'vi' ? 'Phác đồ điều trị' : 'Treatment regimens'], ['resistance', lang === 'vi' ? 'Đột biến kháng thuốc' : 'Resistance mutations'], ['diagnostics', lang === 'vi' ? 'Thuật toán chẩn đoán' : 'Diagnostic algorithm']];
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('cheats')) + '</div><h1>' + esc(t('cheats')) + '</h1></div><div class="grid cols-3">' +
+      items.map(function (x) { return '<a class="card" href="#/cheatsheet/' + x[0] + '"><p class="eyebrow">' + esc(t('cheats')) + '</p><h3 style="margin:0">' + esc(x[1]) + '</h3></a>'; }).join('') + '</div>';
+    main.innerHTML = h; setTitle(t('cheats'));
+  }
+
+  /* ---------- search ---------- */
+  var sOv = $('#search'), sIn = $('#search-input'), sRes = $('#search-results'), sel = 0;
+  function openSearch() { sOv.hidden = false; sIn.placeholder = t('search'); sIn.value = ''; runSearch(); sIn.focus(); }
+  function closeSearch() { sOv.hidden = true; }
+  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }
+  function runSearch() {
+    var q = norm(sIn.value.trim()), res = [];
+    lessonsFlat.forEach(function (l) {
+      var hay = norm(l.title.en + ' ' + l.title.vi + ' ' + (q.length > 2 ? l.md.en + ' ' + l.md.vi : ''));
+      if (!q || hay.indexOf(q) !== -1) res.push(l);
+    });
+    sel = 0;
+    sRes.innerHTML = res.slice(0, 30).map(function (l, i) { return '<li><a href="#/lesson/' + l.id + '"' + (i === 0 ? ' class="sel"' : '') + '><small>' + l.id + ' · ' + esc(L(l.phase.title)) + '</small>' + esc(L(l.title)) + '</a></li>'; }).join('');
+  }
+  sIn.addEventListener('input', runSearch);
+  sIn.addEventListener('keydown', function (e) {
+    var as = $$('a', sRes);
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!as.length) return; as[sel].classList.remove('sel'); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + as.length) % as.length; as[sel].classList.add('sel'); as[sel].scrollIntoView({ block: 'nearest' }); }
+    if (e.key === 'Enter' && as[sel]) { location.hash = as[sel].getAttribute('href'); closeSearch(); }
+    if (e.key === 'Escape') closeSearch();
+  });
+  sRes.addEventListener('click', function (e) { if (e.target.closest('a')) closeSearch(); });
+  sOv.addEventListener('click', function (e) { if (e.target === sOv) closeSearch(); });
+  $('#search-btn').addEventListener('click', openSearch);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && sOv.hidden && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); openSearch(); }
+  });
+
+  /* ---------- chrome ---------- */
+  function chrome() {
+    document.documentElement.lang = lang;
+    var hash = location.hash || '#/';
+    $('#nav').innerHTML = t('nav').map(function (n) { var active = n[0] === '#/' ? hash === '#/' || hash === '#' : hash.indexOf(n[0]) === 0 || (n[0] === '#/phases' && /#\/(phase|lesson)\//.test(hash)) || (n[0] === '#/tracks' && hash.indexOf('#/track/') === 0) || (n[0] === '#/cheatsheets' && hash.indexOf('#/cheatsheet/') === 0); return '<a href="' + n[0] + '"' + (active ? ' class="active"' : '') + '>' + esc(n[1]) + '</a>'; }).join('');
+    $$('.lang-switch button').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === lang); });
+    var m = Object.keys(done).length;
+    $('#footer').innerHTML = '<span>' + esc(t('footer')) + '</span><span>' + esc(t('progress')) + ': ' + m + '/' + lessonsFlat.length + '</span>';
+  }
+  $$('.lang-switch button').forEach(function (b) { b.addEventListener('click', function () { lang = b.dataset.lang; store.set('tb-lang', lang); route(); }); });
+  $('#theme-btn').addEventListener('click', function () { var d = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = d; store.set('tb-theme', d); try { localStorage.setItem('tb-theme', d); } catch (e) {} });
+  $('#menu-btn').addEventListener('click', function () { $('#nav').classList.toggle('open'); });
+
+  function route() {
+    var h = (location.hash || '#/').replace(/^#/, ''), seg = h.split('/').filter(Boolean);
+    $('#nav').classList.remove('open');
+    chrome();
+    if (!seg.length) pageHome();
+    else if (seg[0] === 'phases') pagePhases();
+    else if (seg[0] === 'phase') pagePhase(seg[1]);
+    else if (seg[0] === 'lesson') pageLesson(seg[1]);
+    else if (seg[0] === 'tracks') pageTracks();
+    else if (seg[0] === 'track') pageTrack(seg[1]);
+    else if (seg[0] === 'roadmap') pageRoadmap();
+    else if (seg[0] === 'glossary') pageDoc(['glossary', 'myths'], t('glossary'));
+    else if (seg[0] === 'cheatsheets') pageCheats();
+    else if (seg[0] === 'cheatsheet') pageDoc([seg[1]], t('cheats'), t('cheats'));
+    else if (seg[0] === 'about') pageDoc(['about'], 'About');
+    else pageHome();
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();

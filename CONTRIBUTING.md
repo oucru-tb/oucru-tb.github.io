@@ -1,0 +1,25 @@
+# Contributing / Đóng góp
+
+## Writing a lesson
+
+1. Pick a lesson marked ⬚ in [ROADMAP.md](ROADMAP.md) and tell the team you are on it.
+2. Follow [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md). Write `docs/en.md` and `docs/vi.md` together.
+3. Set `**Status:** Draft` in both files and fill `quiz.json`.
+4. Run `python scripts/build_site.py`, open `site/index.html` in a browser and check the lesson, its quiz and its interactive blocks.
+5. Ask a reviewer from [REVIEWERS.md](REVIEWERS.md) to check content. After sign-off, set `**Status:** Reviewed` and add their name.
+6. Update the EN, VI and Reviewed columns in `ROADMAP.md`.
+
+## Style
+
+- Short sentences, plain words. Define every abbreviation the first time.
+- Lead with the point. One idea per paragraph.
+- Use tables for comparisons and diagrams for processes.
+- Vietnamese uses the terms of the National TB Programme where they exist; put the English term in brackets the first time.
+
+## Viết bài
+
+1. Chọn một bài đánh dấu ⬚ trong [ROADMAP.md](ROADMAP.md).
+2. Làm theo [LESSON_TEMPLATE.vi.md](LESSON_TEMPLATE.vi.md), viết đồng thời `docs/en.md` và `docs/vi.md`.
+3. Đặt `**Trạng thái:** Bản nháp` và điền `quiz.json`.
+4. Chạy `python scripts/build_site.py`, mở `site/index.html` để kiểm tra.
+5. Nhờ người duyệt trong [REVIEWERS.md](REVIEWERS.md) kiểm tra. Sau khi duyệt, đặt `**Trạng thái:** Đã duyệt`.

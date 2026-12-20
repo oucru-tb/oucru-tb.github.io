@@ -1,0 +1,83 @@
+{
+ "lesson": "01-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Who is responsible for cohort treatment outcome reporting?",
+    "vi": "Ai chịu trách nhiệm báo cáo kết quả điều trị theo nhóm?"
+   },
+   "options": {
+    "en": [
+     "The sequencing lab",
+     "The national TB programme",
+     "The patient",
+     "The drug manufacturer"
+    ],
+    "vi": [
+     "Phòng giải trình tự",
+     "Chương trình chống lao quốc gia",
+     "Người bệnh",
+     "Nhà sản xuất thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Programmes record and report outcomes.",
+    "vi": "Chương trình ghi nhận và báo cáo kết quả."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A good genomic report for clinicians should…",
+    "vi": "Một báo cáo hệ gen tốt cho bác sĩ nên…"
+   },
+   "options": {
+    "en": [
+     "List all variants",
+     "State the action and the confidence",
+     "Avoid drug names",
+     "Only show lineage"
+    ],
+    "vi": [
+     "Liệt kê mọi biến thể",
+     "Nêu hành động và độ tin cậy",
+     "Tránh tên thuốc",
+     "Chỉ ghi dòng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Clinicians need actionable, confidence-graded results.",
+    "vi": "Bác sĩ cần kết quả có thể hành động, kèm mức độ tin cậy."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why close the loop between clinic and lab?",
+    "vi": "Vì sao cần khép vòng phản hồi giữa lâm sàng và xét nghiệm?"
+   },
+   "options": {
+    "en": [
+     "For billing",
+     "To check whether tests predict outcomes",
+     "To reduce sample numbers",
+     "It is not needed"
+    ],
+    "vi": [
+     "Để thanh toán",
+     "Để kiểm tra xét nghiệm có dự đoán đúng kết quả không",
+     "Để giảm số mẫu",
+     "Không cần thiết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Outcome data reveal test errors and guide improvement.",
+    "vi": "Dữ liệu kết quả giúp phát hiện lỗi xét nghiệm và cải thiện."
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "lesson": "01-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which is larger in most countries: estimated incidence or notifications?",
+    "vi": "Ở hầu hết các nước, con số nào lớn hơn: tỷ suất mới mắc ước tính hay số ca báo cáo?"
+   },
+   "options": {
+    "en": [
+     "Notifications",
+     "Estimated incidence",
+     "They are always equal",
+     "It depends only on HIV"
+    ],
+    "vi": [
+     "Số ca báo cáo",
+     "Tỷ suất mới mắc ước tính",
+     "Luôn bằng nhau",
+     "Chỉ phụ thuộc HIV"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Incidence includes people never diagnosed or reported.",
+    "vi": "Tỷ suất mới mắc bao gồm cả người chưa được chẩn đoán hoặc báo cáo."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How many TB deaths did WHO estimate for 2025?",
+    "vi": "WHO ước tính bao nhiêu ca tử vong do lao năm 2025?"
+   },
+   "options": {
+    "en": [
+     "About 100,000",
+     "About 500,000",
+     "About 1.13 million",
+     "About 5 million"
+    ],
+    "vi": [
+     "Khoảng 100.000",
+     "Khoảng 500.000",
+     "Khoảng 1,13 triệu",
+     "Khoảng 5 triệu"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "1.13 million, including 137,000 people with HIV.",
+    "vi": "1,13 triệu, trong đó 137.000 người nhiễm HIV."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Incidence fell 14% from 2015 to 2025. The End TB milestone for 2025 was…",
+    "vi": "Tỷ suất mới mắc giảm 14% từ 2015 đến 2025. Mốc 2025 của Chiến lược chấm dứt lao là…"
+   },
+   "options": {
+    "en": [
+     "10%",
+     "20%",
+     "50%",
+     "90%"
+    ],
+    "vi": [
+     "10%",
+     "20%",
+     "50%",
+     "90%"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "A 50% fall in incidence by 2025 compared with 2015.",
+    "vi": "Giảm 50% tỷ suất mới mắc vào năm 2025 so với 2015."
+   }
+  }
+ ]
+}

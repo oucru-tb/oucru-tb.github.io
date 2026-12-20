@@ -1,0 +1,83 @@
+{
+ "lesson": "05-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What should you check first on a WGS resistance report?",
+    "vi": "Nên kiểm tra gì đầu tiên trên báo cáo kháng thuốc WGS?"
+   },
+   "options": {
+    "en": [
+     "The drug list",
+     "Quality control metrics",
+     "The lineage name",
+     "The patient's age"
+    ],
+    "vi": [
+     "Danh sách thuốc",
+     "Chỉ số chất lượng",
+     "Tên dòng",
+     "Tuổi người bệnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Without adequate QC, no call can be trusted.",
+    "vi": "Không đạt chất lượng thì không kết quả nào đáng tin."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A mutation graded 'uncertain significance' should be…",
+    "vi": "Đột biến được phân loại 'chưa rõ ý nghĩa' nên được…"
+   },
+   "options": {
+    "en": [
+     "Reported as resistant",
+     "Ignored entirely",
+     "Flagged and, if relevant, confirmed by phenotypic DST",
+     "Used to stop treatment"
+    ],
+    "vi": [
+     "Báo cáo là kháng",
+     "Bỏ qua hoàn toàn",
+     "Ghi chú và xác nhận bằng kháng sinh đồ kiểu hình nếu cần",
+     "Dùng để ngừng điều trị"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Uncertain variants need confirmation.",
+    "vi": "Biến thể chưa rõ ý nghĩa cần được xác nhận."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A grade 1 gyrA mutation at 35% frequency most likely indicates…",
+    "vi": "Đột biến gyrA mức 1 ở tần suất 35% nhiều khả năng cho thấy…"
+   },
+   "options": {
+    "en": [
+     "Susceptibility",
+     "Heteroresistance",
+     "Contamination with NTM",
+     "A new lineage"
+    ],
+    "vi": [
+     "Nhạy thuốc",
+     "Kháng dị thể",
+     "Ngoại nhiễm NTM",
+     "Dòng mới"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A mixed population that is managed as resistant.",
+    "vi": "Quần thể hỗn hợp, được xử trí như kháng."
+   }
+  }
+ ]
+}

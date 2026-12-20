@@ -1,0 +1,83 @@
+{
+ "lesson": "01-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Viet Nam is on WHO's high-burden lists for…",
+    "vi": "Việt Nam nằm trong danh sách gánh nặng cao của WHO về…"
+   },
+   "options": {
+    "en": [
+     "TB only",
+     "TB and MDR/RR-TB",
+     "HIV only",
+     "None"
+    ],
+    "vi": [
+     "Chỉ lao",
+     "Lao và lao đa kháng/kháng rifampicin",
+     "Chỉ HIV",
+     "Không danh sách nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both TB and MDR/RR-TB.",
+    "vi": "Cả lao và lao đa kháng/kháng rifampicin."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which lineage includes the Beijing family?",
+    "vi": "Dòng nào bao gồm họ Bắc Kinh?"
+   },
+   "options": {
+    "en": [
+     "Lineage 1",
+     "Lineage 2",
+     "Lineage 4",
+     "Lineage 5"
+    ],
+    "vi": [
+     "Dòng 1",
+     "Dòng 2",
+     "Dòng 4",
+     "Dòng 5"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Lineage 2 is common in East and South-East Asia.",
+    "vi": "Dòng 2 phổ biến ở Đông Á và Đông Nam Á."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What screening tool did ACT3 offer to every adult?",
+    "vi": "ACT3 đề nghị công cụ sàng lọc nào cho mọi người lớn?"
+   },
+   "options": {
+    "en": [
+     "Tuberculin skin test",
+     "Sputum Xpert",
+     "IGRA",
+     "Symptom questionnaire only"
+    ],
+    "vi": [
+     "Phản ứng da tuberculin",
+     "Xpert đờm",
+     "IGRA",
+     "Chỉ bảng hỏi triệu chứng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sputum Xpert regardless of symptoms.",
+    "vi": "Xpert đờm bất kể triệu chứng."
+   }
+  }
+ ]
+}

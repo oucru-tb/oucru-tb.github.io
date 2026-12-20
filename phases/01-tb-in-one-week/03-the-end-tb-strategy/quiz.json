@@ -1,0 +1,83 @@
+{
+ "lesson": "01-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Against which year are End TB targets measured?",
+    "vi": "Mục tiêu của Chiến lược chấm dứt lao được so với năm nào?"
+   },
+   "options": {
+    "en": [
+     "2000",
+     "2010",
+     "2015",
+     "2020"
+    ],
+    "vi": [
+     "2000",
+     "2010",
+     "2015",
+     "2020"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "All milestones and targets are relative to 2015.",
+    "vi": "Mọi mốc và mục tiêu đều so với năm 2015."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does 'catastrophic costs' mean?",
+    "vi": "'Chi phí thảm họa' nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "Any hospital admission",
+     "TB costs above 20% of household income",
+     "Costs of MDR-TB drugs",
+     "Government spending on TB"
+    ],
+    "vi": [
+     "Bất kỳ lần nhập viện nào",
+     "Chi phí do lao vượt 20% thu nhập hộ",
+     "Chi phí thuốc lao đa kháng",
+     "Chi tiêu của nhà nước cho lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Includes medical, travel and lost-income costs.",
+    "vi": "Bao gồm chi phí y tế, đi lại và mất thu nhập."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which pillar covers new vaccines?",
+    "vi": "Trụ cột nào bao gồm vắc-xin mới?"
+   },
+   "options": {
+    "en": [
+     "Pillar 1",
+     "Pillar 2",
+     "Pillar 3",
+     "None"
+    ],
+    "vi": [
+     "Trụ cột 1",
+     "Trụ cột 2",
+     "Trụ cột 3",
+     "Không trụ cột nào"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Intensified research and innovation.",
+    "vi": "Đẩy mạnh nghiên cứu và đổi mới."
+   }
+  }
+ ]
+}

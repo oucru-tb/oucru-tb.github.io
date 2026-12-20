@@ -1,0 +1,83 @@
+{
+ "lesson": "01-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A positive IGRA shows…",
+    "vi": "IGRA dương tính cho thấy…"
+   },
+   "options": {
+    "en": [
+     "Active TB disease",
+     "Immune memory of TB infection",
+     "Drug resistance",
+     "Recent BCG only"
+    ],
+    "vi": [
+     "Bệnh lao hoạt động",
+     "Trí nhớ miễn dịch của nhiễm lao",
+     "Kháng thuốc",
+     "Chỉ mới tiêm BCG"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "IGRA measures T-cell response; it does not separate infection from disease.",
+    "vi": "IGRA đo đáp ứng tế bào T; không phân biệt nhiễm lao với bệnh lao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "When does most progression to disease happen?",
+    "vi": "Phần lớn tiến triển thành bệnh xảy ra khi nào?"
+   },
+   "options": {
+    "en": [
+     "Within 2 years of infection",
+     "After 20 years",
+     "Only in old age",
+     "Only during pregnancy"
+    ],
+    "vi": [
+     "Trong 2 năm sau nhiễm",
+     "Sau 20 năm",
+     "Chỉ ở tuổi già",
+     "Chỉ khi mang thai"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Risk is highest soon after infection.",
+    "vi": "Nguy cơ cao nhất ngay sau khi nhiễm."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Subclinical TB is…",
+    "vi": "Lao cận lâm sàng là…"
+   },
+   "options": {
+    "en": [
+     "Infection without bacteria",
+     "Confirmed disease without reported symptoms",
+     "A lab error",
+     "Only seen in children"
+    ],
+    "vi": [
+     "Nhiễm lao không có vi khuẩn",
+     "Bệnh được xác nhận nhưng không báo cáo triệu chứng",
+     "Lỗi xét nghiệm",
+     "Chỉ gặp ở trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It can still transmit and is common in prevalence surveys.",
+    "vi": "Vẫn có thể lây và thường gặp trong điều tra tỷ lệ hiện mắc."
+   }
+  }
+ ]
+}

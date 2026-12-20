@@ -1,0 +1,75 @@
+# Độ chính xác chẩn đoán: độ nhạy, độ đặc hiệu, giá trị tiên đoán
+
+> Một xét nghiệm không có một độ chính xác cố định: ý nghĩa của nó thay đổi theo đối tượng được xét nghiệm.
+
+**Giai đoạn:** 09 Chẩn đoán xét nghiệm
+**Loại bài:** Xét nghiệm
+**Bài cần học trước:** 09-06
+**Thời gian:** ~60 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
+
+## Vấn đề
+
+Một huyện bắt đầu sàng lọc toàn bộ công nhân nhà máy bằng một xét nghiệm "đặc hiệu 98%". Trong vòng một tháng, hàng chục công nhân khỏe mạnh được báo là mắc lao. Xét nghiệm không có lỗi gì. Nhóm đã quên rằng giá trị tiên đoán phụ thuộc vào tỷ lệ hiện mắc.
+
+## Khái niệm
+
+So sánh xét nghiệm với tiêu chuẩn tham chiếu (thường là nuôi cấy) trong bảng 2×2:
+
+| | Tham chiếu dương tính | Tham chiếu âm tính |
+| --- | --- | --- |
+| Xét nghiệm dương tính | Dương tính thật (TP) | Dương tính giả (FP) |
+| Xét nghiệm âm tính | Âm tính giả (FN) | Âm tính thật (TN) |
+
+- **Độ nhạy** = TP / (TP + FN)
+- **Độ đặc hiệu** = TN / (TN + FP)
+
+- **PPV** = TP / (TP + FP)
+- **NPV** = TN / (TN + FN)
+
+- **Độ nhạy** và **độ đặc hiệu** mô tả xét nghiệm (trong một quần thể và loại bệnh phẩm nhất định).
+- **Giá trị tiên đoán dương và âm** (PPV, NPV) mô tả ý nghĩa của kết quả với người bệnh trước mặt bạn, và chúng thay đổi theo **tỷ lệ hiện mắc**.
+
+Thử nghiệm: đặt độ nhạy 90% và độ đặc hiệu 98%, rồi thay đổi tỷ lệ hiện mắc từ 20% (người có triệu chứng tại phòng khám chuyên khoa) xuống 0,5% (sàng lọc cộng đồng). Quan sát PPV và số dương tính giả.
+
+```calc
+accuracy
+```
+
+## Trong thực tế
+
+- Xpert MTB/RIF Ultra có độ nhạy cao ở lao AFB dương tính nhưng thấp hơn ở lao AFB âm tính, lao trẻ em và lao/HIV. Kết quả âm tính không loại trừ lao khi nghi ngờ lâm sàng cao.
+- Sàng lọc ở nơi tỷ lệ thấp (ví dụ X-quang cộng đồng) tạo ra nhiều dương tính giả, nên kết quả dương tính cần xác nhận bằng xét nghiệm thứ hai có độ đặc hiệu cao.
+- Ở nơi tỷ lệ rất thấp, kết quả kháng rifampicin có PPV thấp hơn, nên WHO đề nghị xét nghiệm xác nhận trong một số tình huống.
+- Nghiên cứu độ chính xác chẩn đoán được báo cáo theo bảng kiểm **STARD** (dự án tổng hợp Giai đoạn 13).
+
+## Điều cần mang theo
+
+- Độ nhạy và độ đặc hiệu thuộc về xét nghiệm; PPV và NPV thuộc về bối cảnh.
+- Khi tỷ lệ hiện mắc giảm, PPV giảm và dương tính giả tăng.
+- Xác nhận kết quả sàng lọc dương tính bằng xét nghiệm đặc hiệu.
+- Xét nghiệm âm tính mà nghi ngờ lâm sàng cao vẫn cần đánh giá thêm.
+
+## Tự kiểm tra
+
+```quiz
+[
+ {"q": "Xét nghiệm độ nhạy 90%, độ đặc hiệu 98% được dùng ở nơi tỷ lệ hiện mắc 1%. PPV khoảng bao nhiêu?", "options": ["Khoảng 98%", "Khoảng 90%", "Khoảng 30%", "Khoảng 1%"], "answer": 2, "explain": "Trên 10.000 người: 90 dương tính thật và khoảng 198 dương tính giả, nên PPV ≈ 90/288 ≈ 31%."},
+ {"q": "Chỉ số nào ít bị ảnh hưởng bởi tỷ lệ hiện mắc nhất?", "options": ["PPV", "NPV", "Độ đặc hiệu", "Số dương tính giả"], "answer": 2, "explain": "Độ đặc hiệu là đặc tính của xét nghiệm ở người không có bệnh."}
+]
+```
+
+## Thuật ngữ chính
+
+| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
+| --- | --- | --- |
+| Độ nhạy | Khả năng kết quả dương tính là đúng | Tỷ lệ người có bệnh cho kết quả dương tính |
+| Độ đặc hiệu | Khả năng kết quả âm tính là đúng | Tỷ lệ người không có bệnh cho kết quả âm tính |
+| PPV | Giống độ đặc hiệu | Tỷ lệ kết quả dương tính là thật; phụ thuộc tỷ lệ hiện mắc |
+| Tiêu chuẩn tham chiếu | Sự thật hoàn hảo | Xét nghiệm so sánh tốt nhất hiện có, thường là nuôi cấy, vốn cũng bỏ sót một số ca lao |
+
+## Đọc thêm
+
+- Bossuyt PM và cộng sự. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. *BMJ* 2015.
+- Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance. *Cochrane Database Syst Rev* 2021.
