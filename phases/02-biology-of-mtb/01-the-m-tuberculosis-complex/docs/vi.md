@@ -42,7 +42,7 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 - Bệnh do BCG (viêm hạch BCG hoặc BCG lan tỏa) ở trẻ nhiễm HIV hoặc suy giảm innate immunity (miễn dịch bẩm sinh) được điều trị không có pyrazinamide.
 - Một sức khỏe (One Health): kiểm soát lao bò (tiệt trùng sữa, xét nghiệm đàn bò) giúp phòng lao lây từ động vật.
 
-## Điều cần mang theo
+## Ý chính
 
 - Các thành viên MTBC gần như giống hệt nhau về di truyền nhưng thích nghi với vật chủ khác nhau.
 - *M. tuberculosis* và *M. africanum* gây lao ở người; *M. bovis* lây từ động vật và kháng pyrazinamide.

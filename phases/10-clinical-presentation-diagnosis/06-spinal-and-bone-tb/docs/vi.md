@@ -75,7 +75,7 @@ Trên thực tế, đôi khi điều trị được bắt đầu dựa trên lâ
 {"prompt": "Ghép mỗi dấu hiệu với bệnh mà nó nghiêng về.", "pairs": [["Phá hủy đĩa đệm sớm", "Viêm đốt sống đĩa đệm sinh mủ"], ["Đĩa đệm tương đối còn kèm phá hủy phía trước thân đốt", "Lao cột sống"], ["Biến dạng gù góc nhọn", "Lao cột sống"], ["Sốt và đau dữ dội trong vài giờ đến vài ngày", "Nhiễm trùng sinh mủ"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao cột sống khởi đầu ở phía trước thân đốt sống và tha đĩa đệm trong giai đoạn sớm. Chính kiểu tổn thương đó tách nó khỏi nhiễm trùng sinh mủ.
 - X-quang thường bình thường không loại trừ được; MRI là phương tiện hình ảnh được chọn.

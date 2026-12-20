@@ -45,7 +45,7 @@ Trích dẫn atlas là "CyCIF.org, RRID:SCR_016267".
 {"prompt": "Ghép câu hỏi với phương pháp phù hợp nhất.", "pairs": [["Quan sát macrophage tập trung về granuloma sớm theo thời gian thực", "Hình ảnh ấu trùng zebrafish"], ["Tế bào nào nằm cạnh tế bào T trong granuloma người", "Hình ảnh mô đa kênh"], ["Một tổn thương lớn lên trong khi tổn thương khác lành trong cùng vật chủ", "PET-CT nhiều lần ở khỉ"], ["Biểu hiện gen tại chỗ trên một tổn thương", "Spatial transcriptomics"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Máu dễ lấy nhưng không cho thấy điều xảy ra trong tổn thương.
 - Mỗi mô hình trả lời được một số câu hỏi và gây hiểu lầm ở câu hỏi khác.

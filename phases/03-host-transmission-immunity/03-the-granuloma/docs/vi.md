@@ -56,7 +56,7 @@ Vi khuẩn không thụ động. Nó điều khiển chuyển hóa lipid của v
 - **Hình ảnh.** Granuloma vôi hóa (ổ Ghon, phức hợp Ranke) trên X-quang là sẹo của nhiễm lao cũ. Hang trên X-quang báo hiệu lượng vi khuẩn cao và khả năng lây lớn.
 - **Thuốc ức chế TNF.** Trước khi dùng thuốc kháng TNF cho viêm khớp hay bệnh viêm ruột, người bệnh được sàng lọc nhiễm lao, vì TNF giữ cho granuloma ổn định.
 
-## Điều cần mang theo
+## Ý chính
 
 - Granuloma là cấu trúc có tổ chức và luôn thay đổi: trung tâm hoại tử, vòng macrophage, vành tế bào lympho.
 - Các tổn thương trong một người tiến triển độc lập; kiểm soát, tạo hang và lan tràn có thể cùng tồn tại.

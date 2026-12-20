@@ -63,7 +63,7 @@ Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **k
 {"title": "Kiểu gen nói kháng, kiểu hình nói nhạy", "start": "s1", "steps": {
  "s1": {"text": "Một người bệnh đã từng điều trị có Xpert: phát hiện kháng rifampicin. Drug susceptibility testing MGIT báo nhạy rifampicin. Sequencing cho thấy rpoB L511P. Giải thích nào hợp lý nhất?", "choices": [
   {"label": "Một mutation gây tranh cãi chỉ làm tăng MIC ở mức vừa phải, nên cho kết quả nhạy ở critical concentration", "next": "s2"},
-  {"label": "Kết quả Xpert là false positive (dương tính giả)", "feedback": "Về nguyên tắc có thể, nhưng sequencing đã khẳng định có mutation rpoB thật. Đây đúng là kiểu hình kinh điển của mutation gây tranh cãi.", "correct": false},
+  {"label": "Kết quả Xpert là dương tính giả", "feedback": "Về nguyên tắc có thể, nhưng sequencing đã khẳng định có mutation rpoB thật. Đây đúng là kiểu hình kinh điển của mutation gây tranh cãi.", "correct": false},
   {"label": "Ống MGIT bị nhiễm bẩn trong phòng xét nghiệm", "feedback": "Nhiễm bẩn sẽ không tạo ra một kết quả nhạy cảm rõ ràng, trái ngược với hai xét nghiệm phân tử theo đúng một kiểu đã được mô tả kỹ.", "correct": false}]},
  "s2": {"text": "Nên xử trí người bệnh này thế nào?", "choices": [
   {"label": "Điều trị như lao kháng rifampicin", "next": "s3"},
@@ -71,7 +71,7 @@ Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **k
  "s3": {"text": "Người bệnh bắt đầu phác đồ MDR và đáp ứng tốt.", "end": "Tiêu chuẩn tham chiếu không phải lúc nào cũng đúng. Hãy biết những mutation nào gây tranh cãi và vì sao."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Drug susceptibility testing kiểu hình là một xét nghiệm nhị phân ở một critical concentration duy nhất, không đo mức độ kháng của chủng.
 - Critical concentration được suy ra từ phân bố MIC của chủng hoang dại, không từ nồng độ thuốc trong máu.

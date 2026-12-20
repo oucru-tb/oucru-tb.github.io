@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Low false negative",
-     "High false positive",
+     "Low âm tính giả",
+     "High dương tính giả",
      "Quantification error",
      "A broken slide"
     ],
     "vi": [
-     "False negative (âm tính giả) mức thấp",
-     "False positive mức cao",
+     "âm tính giả mức thấp",
+     "Dương tính giả mức cao",
      "Sai mức độ phân độ",
      "Tiêu bản vỡ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A high false positive means a person without TB is given months of treatment.",
-    "vi": "False positive (dương tính giả) mức cao nghĩa là một người không mắc lao phải điều trị nhiều tháng."
+    "en": "A high dương tính giả means a person without TB is given months of treatment.",
+    "vi": "dương tính giả mức cao nghĩa là một người không mắc lao phải điều trị nhiều tháng."
    }
   },
   {

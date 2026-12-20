@@ -43,24 +43,24 @@ Ngày nay lao được mô tả như một **phổ** trạng thái. Một ngư�
 ```
 
 - **Sàng lọc.** Các điều tra hiện mắc ở châu Á và châu Phi phát hiện nhiều người lao có xác nhận vi khuẩn học nhưng không khai báo triệu chứng. Họ ở phần cận lâm sàng của phổ và bị bỏ sót nếu chỉ sàng lọc bằng triệu chứng.
-- **Dự phòng.** Preventive treatment (điều trị dự phòng) nhắm đến những người có nguy cơ cao nhất bị dịch sang phải trên phổ: người mới tiếp xúc, trẻ dưới 5 tuổi, người nhiễm HIV.
+- **Dự phòng.** điều trị dự phòng nhắm đến những người có nguy cơ cao nhất bị dịch sang phải trên phổ: người mới tiếp xúc, trẻ dưới 5 tuổi, người nhiễm HIV.
 - **Biomarker (chỉ dấu sinh học).** Các dấu ấn RNA trong máu (Giai đoạn 07) nhằm phát hiện incipient TB nhiều tháng trước khi có triệu chứng.
 
 ```case
 {"title": "Người tiếp xúc có IGRA dương tính", "start": "s1", "steps": {
  "s1": {"text": "Một phụ nữ 24 tuổi ngủ chung phòng với em trai, người được chẩn đoán lao phổi tháng trước. Cô thấy khỏe. IGRA dương tính.", "choices": [{"label": "Nói cô bị latent TB và không cần làm gì thêm", "feedback": "Người tiếp xúc có thể đã có bệnh cận lâm sàng. Phải loại trừ lao hoạt động trước."}, {"label": "Hỏi triệu chứng và chụp X-quang ngực trước", "next": "s2"}]},
- "s2": {"text": "X-quang ngực có một thâm nhiễm nhỏ ở thùy trên phải. Cô vẫn không ho.", "choices": [{"label": "Bắt đầu preventive treatment", "feedback": "Preventive treatment cho người có thể đang bệnh có nguy cơ điều trị thiếu và gây kháng thuốc. Hãy xét nghiệm đờm trước."}, {"label": "Lấy đờm làm Xpert MTB/RIF Ultra và nuôi cấy", "next": "s3"}]},
- "s3": {"text": "Xpert Ultra: phát hiện MTB, không phát hiện kháng rifampicin.", "end": "Cô bị subclinical TB: bệnh được xác nhận nhưng không có triệu chứng. Cô cần một liệu trình điều trị đầy đủ, không phải preventive treatment. Mô hình hai ô sẽ bỏ sót trường hợp này."}
+ "s2": {"text": "X-quang ngực có một thâm nhiễm nhỏ ở thùy trên phải. Cô vẫn không ho.", "choices": [{"label": "Bắt đầu điều trị dự phòng", "feedback": "Điều trị dự phòng cho người có thể đang bệnh có nguy cơ điều trị thiếu và gây kháng thuốc. Hãy xét nghiệm đờm trước."}, {"label": "Lấy đờm làm Xpert MTB/RIF Ultra và nuôi cấy", "next": "s3"}]},
+ "s3": {"text": "Xpert Ultra: phát hiện MTB, không phát hiện kháng rifampicin.", "end": "Cô bị subclinical TB: bệnh được xác nhận nhưng không có triệu chứng. Cô cần một liệu trình điều trị đầy đủ, không phải điều trị dự phòng. Mô hình hai ô sẽ bỏ sót trường hợp này."}
 }}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao là một phổ: đã loại trừ, được kiểm soát, khởi phát, cận lâm sàng, lâm sàng.
 - Người bệnh có thể đi theo cả hai chiều.
 - TST hay IGRA dương tính cho thấy trí nhớ miễn dịch, không chứng minh vi khuẩn còn sống.
 - Bệnh thường xuất hiện trong vòng hai năm sau nhiễm.
-- Luôn loại trừ bệnh trước khi preventive treatment.
+- Luôn loại trừ bệnh trước khi điều trị dự phòng.
 
 ## Tự kiểm tra
 

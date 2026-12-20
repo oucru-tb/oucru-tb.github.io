@@ -34,10 +34,10 @@ Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ qu�
  "s2": {"text": "X-quang ngực, đọc bằng phần mềm hỗ trợ (CAD), đánh dấu 6% số người. Bước tiếp theo là gì?", "choices": [
   {"label": "Điều trị lao cho tất cả người được đánh dấu", "feedback": "X-quang là xét nghiệm sàng lọc. Nhiều X-quang bất thường không phải do lao.", "correct": false},
   {"label": "Lấy đờm làm xét nghiệm phân tử nhanh cho người được đánh dấu", "next": "s3"}]},
- "s3": {"text": "Xpert xác nhận lao ở 1 trong 10 người được xét nghiệm. Họ được điều trị, và người tiếp xúc trong gia đình được khám và preventive treatment (điều trị dự phòng).", "end": "Sàng lọc rộng, xác nhận bằng xét nghiệm nhanh, rồi điều trị và bảo vệ người tiếp xúc."}}}
+ "s3": {"text": "Xpert xác nhận lao ở 1 trong 10 người được xét nghiệm. Họ được điều trị, và người tiếp xúc trong gia đình được khám và điều trị dự phòng.", "end": "Sàng lọc rộng, xác nhận bằng xét nghiệm nhanh, rồi điều trị và bảo vệ người tiếp xúc."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Việt Nam là nước có gánh nặng cao về lao và MDR-TB/kháng rifampicin.
 - Nhiều người bệnh lao ở đây không báo cáo triệu chứng, nên sàng lọc bằng X-quang và xét nghiệm phân tử rất quan trọng.
@@ -59,7 +59,7 @@ Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ qu�
 | --- | --- | --- |
 | Điều tra prevalence | Đếm số ca được báo cáo | Điều tra sàng lọc và xét nghiệm một mẫu ngẫu nhiên để đo số người mắc lao tại một thời điểm |
 | Subclinical TB | Không phải lao thật | Lao được xác nhận vi khuẩn học nhưng không báo cáo triệu chứng |
-| Active case finding (phát hiện ca bệnh chủ động) | Điều trị hàng loạt | Chủ động tìm người bệnh lao thay vì chờ họ đến khám |
+| phát hiện ca bệnh chủ động | Điều trị hàng loạt | Chủ động tìm người bệnh lao thay vì chờ họ đến khám |
 
 ## Đọc thêm
 

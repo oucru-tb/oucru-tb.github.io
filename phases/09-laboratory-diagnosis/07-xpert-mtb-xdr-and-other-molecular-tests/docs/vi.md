@@ -52,7 +52,7 @@ Ba thói quen ngăn được hầu hết sai lầm:
 
 1. **Phát hiện được mutation là một dự đoán, không phải một phép đo.** Mức độ tin cậy tùy theo từng mutation, và danh mục của WHO có phân hạng chúng.
 2. **Không phát hiện mutation không đồng nghĩa với nhạy cảm.** Test chỉ bao phủ những vùng mà nó nhắm tới. Kháng thuốc do gen ngoài bảng xét là vô hình.
-3. **Luôn đọc kết quả cùng với bệnh cảnh.** Kết quả kháng rifampicin ở nơi tỷ lệ kháng thấp và người bệnh không có yếu tố nguy cơ nào xứng đáng được làm test khẳng định trên mẫu thứ hai, vì ngay cả test rất đặc hiệu cũng cho false positive (dương tính giả) khi xác suất tiền nghiệm thấp.
+3. **Luôn đọc kết quả cùng với bệnh cảnh.** Kết quả kháng rifampicin ở nơi tỷ lệ kháng thấp và người bệnh không có yếu tố nguy cơ nào xứng đáng được làm test khẳng định trên mẫu thứ hai, vì ngay cả test rất đặc hiệu cũng cho dương tính giả khi xác suất tiền nghiệm thấp.
 
 ## Trong thực tế
 
@@ -71,7 +71,7 @@ Ba thói quen ngăn được hầu hết sai lầm:
  "s3": {"text": "Culture và drug susceptibility testing kiểu hình sau đó khẳng định kiểu kháng và cho thêm thông tin nhạy cảm với bedaquiline và linezolid.", "end": "Test nhanh chọn phác đồ khởi đầu; xét nghiệm dựa trên nuôi cấy khẳng định lại và bao phủ những thuốc mà hộp test không với tới."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Xpert MTB/XDR bổ sung isoniazid, fluoroquinolone, ethionamide và amikacin trong khoảng 90 phút.
 - Promoter *inhA* nối isoniazid với ethionamide; *katG* S315T thì không. Một kết quả, hai hàm ý cho phác đồ.

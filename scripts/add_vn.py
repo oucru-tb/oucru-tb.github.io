@@ -66,7 +66,7 @@ Khi bạn đọc một phiếu kết quả kháng thuốc ở đây, dòng ghi l
 }
 
 ANCHORS_EN = ['## See it in practice', '## Take it away']
-ANCHORS_VI = ['## Trong thực tế', '## Điều cần mang theo']
+ANCHORS_VI = ['## Trong thực tế', '## Ý chính']
 BLOCK_RE = re.compile(r"```vn\n.*?\n```\n\n", re.S)
 
 for lid, (en_txt, vi_txt, extra) in VN.items():

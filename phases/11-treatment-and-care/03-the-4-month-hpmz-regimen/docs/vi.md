@@ -1,31 +1,81 @@
-# Phác đồ 4 tháng HPMZ
+# Phác đồ HPMZ bốn tháng
 
-> [Một câu ý chính dễ nhớ]
+> Lần rút ngắn đầu tiên của điều trị lao hàng một sau bốn mươi năm, và lý do nó thành công.
 
 **Giai đoạn:** 11 Điều trị và chăm sóc
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Ca bệnh
+**Bài cần học trước:** 11-02
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Sáu tháng là quãng thời gian dài để uống bốn loại thuốc cho một bệnh mà sau ba tuần người bệnh đã thấy khỏe. Mỗi tháng rút ngắn được an toàn là bớt một tháng tác dụng phụ, bớt lần tái khám, bớt chi phí, và bớt người bỏ dở. Từ những năm 1980 người ta đã tìm cách rút ngắn phác đồ sáu tháng, và suốt ba mươi năm mọi nỗ lực đều thất bại: tỷ lệ tái phát tăng lên.
+
+Đến năm 2021 có một nỗ lực thành công. Hiểu vì sao nó thành công, và chỗ nào không áp dụng được, chính là nội dung bài này.
+
 ## Khái niệm
+
+### Phác đồ bốn tháng là gì
+
+Phác đồ là **HPMZ**: isoniazid, rifapentine, moxifloxacin và pyrazinamide trong hai tháng, rồi isoniazid, rifapentine và moxifloxacin thêm hai tháng nữa. Tổng cộng bốn tháng, uống hàng ngày, hoàn toàn đường uống.
+
+Hai điểm khác phác đồ chuẩn:
+
+- **Rifapentine thay cho rifampicin.** Rifapentine là một rifamycin có thời gian bán thải dài hơn nhiều và nồng độ phơi nhiễm cao hơn ở liều dùng ở đây. Thuốc uống cùng bữa ăn, nhờ đó hấp thu tăng đáng kể.
+- **Moxifloxacin thay cho ethambutol.** Fluoroquinolone là thuốc thực sự có tác dụng sterilising (diệt khuẩn tồn dư) trong lao, khác với ethambutol vốn chủ yếu để bảo vệ phác đồ khỏi tình huống kháng isoniazid chưa được phát hiện.
+
+### Thử nghiệm cho thấy gì
+
+Study 31/A5349 phân ngẫu nhiên 2.516 người lao phổi nhạy thuốc vào phác đồ chuẩn sáu tháng, bốn tháng HPMZ, hoặc bốn tháng rifapentine không có moxifloxacin. Tiêu chí chính là kết cục không thuận lợi ở thời điểm 12 tháng sau phân nhóm.
+
+- **HPMZ không thua kém (non-inferior)** phác đồ chuẩn, chênh lệch 1,0% (KTC 95% −2,6 đến 4,5) ở quần thể đủ tiêu chuẩn vi sinh, so với ngưỡng non-inferiority 6,6%.
+- **Nhánh chỉ có rifapentine thất bại.** Bỏ moxifloxacin là không đủ; fluoroquinolone có vai trò thật sự.
+- biến cố bất lợi độ 3 trở lên tương đương giữa các nhánh.
+
+Đây là lần rút ngắn đầu tiên của điều trị lao hàng một sau khoảng bốn mươi năm.
+
+### Vì sao các nỗ lực trước thất bại còn lần này thì không
+
+Ba thử nghiệm năm 2014 (REMoxTB, OFLOTUB, RIFAQUIN) đều thay bằng fluoroquinolone và cắt còn bốn tháng. Cả ba đều tái phát nhiều hơn. Điểm khác lần này là **mức phơi nhiễm rifamycin**: rifapentine liều cao uống hàng ngày cùng thức ăn, chứ không phải rifampicin. Bài học là trong lao, rifamycin là xương sống, và lượng thuốc tới được tổn thương quyết định có rút ngắn được hay không.
+
+### Dùng cho ai, và không dùng cho ai
+
+Phác đồ được khuyến cáo cho người từ 12 tuổi trở lên bị lao phổi nhạy thuốc. Trước khi dùng cần loại trừ kháng rifampicin và, vì phác đồ có moxifloxacin, loại trừ cả kháng fluoroquinolone.
+
+**Không** dùng cho:
+
+- lao ngoài phổi, đặc biệt không dùng cho lao hệ thần kinh trung ương, lao xương hoặc khớp;
+- phụ nữ mang thai, vì dữ liệu về rifapentine và moxifloxacin chưa đủ;
+- trẻ dưới 12 tuổi;
+- người bị silicosis (bệnh bụi phổi silic), hoặc kháng bất kỳ thuốc nào trong phác đồ.
+
+### Trở ngại thực tế
+
+Rào cản không phải là bằng chứng mà là nguồn cung. Rifapentine lâu nay khan hiếm và đắt ngoài một số chương trình, còn moxifloxacin phải được giữ gìn cẩn thận: dùng fluoroquinolone rộng rãi ở hàng một trong bối cảnh drug susceptibility testing (kháng sinh đồ) chưa phủ tốt sẽ làm tăng nguy cơ kháng fluoroquinolone, một tổn thất nặng cho điều trị MDR-TB.
 
 ## Trong thực tế
 
-## Điều cần mang theo
+Một người nam 29 tuổi bị lao phổi AFB dương tính, Xpert dương tính. Xpert không thấy kháng rifampicin. Anh hỏi có uống được phác đồ ngắn không vì sắp đi làm ngoài khơi.
 
-## Tự kiểm tra
+Những thứ còn cần trước khi trả lời: kết quả drug susceptibility testing fluoroquinolone (Xpert MTB/XDR hoặc line probe assay), khẳng định không có tổn thương ngoài phổi, và thực tế chương trình có rifapentine hay không. Rút ngắn điều trị vừa là quyết định lâm sàng vừa là quyết định của chương trình.
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+## Ý chính
+
+- HPMZ bốn tháng không thua kém phác đồ sáu tháng ở lao phổi nhạy thuốc, từ 12 tuổi trở lên.
+- Chính mức phơi nhiễm rifamycin, chứ không riêng fluoroquinolone, làm cho việc rút ngắn trở nên khả thi.
+- Bỏ moxifloxacin khỏi phác đồ thì phác đồ thất bại; cần cả hai thay đổi.
+- Loại trừ kháng rifampicin và fluoroquinolone trước, và không dùng cho lao thần kinh trung ương, xương khớp, thai kỳ hay trẻ dưới 12 tuổi.
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+**Rifapentine**, **sterilising activity** (hoạt tính diệt khuẩn tồn dư), **non-inferiority margin** (ngưỡng không thua kém), **microbiologically eligible population** (quần thể đủ tiêu chuẩn vi sinh).
+
+
+## Tự kiểm tra
 
 ## Đọc thêm
+
+- Hướng dẫn hợp nhất của WHO về lao, Mô-đun 4: điều trị. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- Dorman SE và cộng sự. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)

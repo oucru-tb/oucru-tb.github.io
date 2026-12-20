@@ -23,7 +23,7 @@ Trước khi có thuốc điều trị, những nghiên cứu đoàn hệ tỉ m
 - **Khoảng cửa sổ nguy hiểm thì ngắn.** Phần lớn bệnh xuất hiện trong vòng năm đầu sau nhiễm, nhiều ca ngay trong vài tháng đầu.
 - **Trẻ lớn hơn, khoảng năm đến mười tuổi, được bảo vệ tương đối**, và nguy cơ tăng trở lại ở tuổi vị thành niên, khi bệnh bắt đầu giống người lớn với hang lao và đờm dương tính.
 
-Đó là lý do contact investigation (điều tra tiếp xúc) ở trẻ nhỏ là việc khẩn chứ không phải việc thường quy, và vì sao preventive treatment (điều trị dự phòng) cho một trẻ nhũ nhi đã phơi nhiễm không phải là chuyện để tháng sau sắp xếp.
+Đó là lý do điều tra tiếp xúc ở trẻ nhỏ là việc khẩn chứ không phải việc thường quy, và vì sao điều trị dự phòng cho một trẻ nhũ nhi đã phơi nhiễm không phải là chuyện để tháng sau sắp xếp.
 
 ### Vì sao chẩn đoán khó
 
@@ -43,7 +43,7 @@ Hệ quả: **phần lớn trẻ em không thể có chẩn đoán vi sinh**, v�
 - Phác đồ chuẩn, liều theo cân nặng bằng viên phối hợp liều cố định dành cho trẻ em, chữa khỏi phần lớn trẻ mắc lao.
 - **Bốn tháng nay là một lựa chọn cho thể không nặng.** Một thử nghiệm ngẫu nhiên không thua kém ở trẻ em châu Phi và Ấn Độ cho thấy bốn tháng không thua kém sáu tháng với thể không nặng, sputum smear microscopy âm tính, và hướng dẫn của WHO đã đưa điều này vào.
 - **Các thể nặng, đặc biệt là TB meningitis và lao xương khớp, được điều trị dài hơn** với phác đồ chọn theo khả năng thấm thuốc.
-- **Preventive treatment cho trẻ nhỏ đã phơi nhiễm** là một trong những can thiệp có giá trị cao nhất trong chăm sóc lao.
+- **Điều trị dự phòng cho trẻ nhỏ đã phơi nhiễm** là một trong những can thiệp có giá trị cao nhất trong chăm sóc lao.
 
 Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc của WHO hiện hành theo cân nặng của trẻ.
 
@@ -65,7 +65,7 @@ Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc
 {"prompt": "Xếp các nhóm tuổi sau từ nguy cơ tiến triển thành bệnh sau nhiễm cao nhất đến thấp nhất.", "items": ["Trẻ dưới 1 tuổi", "Trẻ 1 đến 2 tuổi", "Trẻ vị thành niên", "Trẻ 5 đến 10 tuổi"], "explain": "Nguy cơ cao nhất ở tuổi nhũ nhi, giảm dần qua tuổi đi học, rồi tăng lại ở tuổi vị thành niên khi bệnh bắt đầu giống lao phổi người lớn."}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Nguy cơ tiến triển sau nhiễm cao nhất ở trẻ nhũ nhi và trẻ dưới hai tuổi, và khoảng cửa sổ nguy hiểm là năm đầu tiên.
 - Phần lớn trẻ không thể khẳng định bằng vi sinh; chẩn đoán lâm sàng là được chấp nhận và được trông đợi.
@@ -79,7 +79,7 @@ Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc
 [
  {"q": "Vì sao Xpert trên phân âm tính không loại trừ lao ở trẻ nhỏ?", "a": "Lao trẻ em ít vi khuẩn. Mọi xét nghiệm vi sinh đều có sensitivity (độ nhạy) hạn chế ở trẻ, nên một kết quả âm tính có rất ít giá trị trước một bệnh cảnh lâm sàng mạnh."},
  {"q": "Dấu hiệu lâm sàng hữu ích nhất ở trẻ nhỏ là gì?", "a": "Đường cân nặng được ghi chép: không lên cân hoặc sụt cân rõ theo thời gian, chứ không phải một lần đo."},
- {"q": "Vì sao contact investigation ở trẻ dưới năm tuổi là việc khẩn?", "a": "Vì tiến triển thành bệnh, kể cả miliary TB và TB meningitis, thường xảy ra trong năm đầu sau nhiễm và nhiều khi chỉ trong vài tháng."}
+ {"q": "Vì sao điều tra tiếp xúc ở trẻ dưới năm tuổi là việc khẩn?", "a": "Vì tiến triển thành bệnh, kể cả miliary TB và TB meningitis, thường xảy ra trong năm đầu sau nhiễm và nhiều khi chỉ trong vài tháng."}
 ]
 ```
 

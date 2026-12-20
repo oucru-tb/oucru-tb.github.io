@@ -1,31 +1,78 @@
-# Tác dụng không mong muốn và xử trí
+# Biến cố bất lợi và cách xử trí
 
-> [Một câu ý chính dễ nhớ]
+> Tác dụng phụ làm ngừng điều trị, và ngừng điều trị chính là cách tạo ra kháng thuốc.
 
 **Giai đoạn:** 11 Điều trị và chăm sóc
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
+**Loại bài:** Ca bệnh
+**Bài cần học trước:** 11-02
 **Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Điều trị lao yêu cầu một người đã thấy khỏe sau ba tuần phải tiếp tục uống thuốc nhiều tháng, và một số thuốc sẽ làm họ thấy mệt hơn. biến cố bất lợi là lý do chính khiến người bệnh bỏ điều trị, và bỏ điều trị chính là cách tạo ra kháng thuốc. Vì vậy xử trí tác dụng phụ tốt không phải chuyện dễ chịu hay không; nó là một phần của việc chữa khỏi bệnh.
+
 ## Khái niệm
+
+### Những điều phải nhớ theo từng thuốc
+
+| Thuốc | Biến cố bất lợi chính | Làm gì |
+| --- | --- | --- |
+| Isoniazid | Viêm gan; peripheral neuropathy (bệnh thần kinh ngoại biên) | Pyridoxine phòng bệnh thần kinh; làm xét nghiệm gan khi có triệu chứng |
+| Rifampicin | Viêm gan; dịch tiết màu cam; nhiều tương tác thuốc | Dặn trước về màu sắc; rà lại mọi thuốc khác |
+| Pyrazinamide | Viêm gan; đau khớp; tăng acid uric | Đau khớp thường gặp và thường xử trí được; tăng acid uric không triệu chứng thì không cần điều trị |
+| Ethambutol | Optic neuritis (viêm thần kinh thị) | Kiểm tra thị lực và sắc giác lúc ban đầu và khi có triệu chứng; ngừng ngay nếu bị |
+| Linezolid | Myelosuppression (ức chế tủy: thiếu máu, giảm tiểu cầu); bệnh thần kinh ngoại biên và thị giác | Công thức máu hàng tháng; bệnh thần kinh có thể không hồi phục hoàn toàn |
+| Bedaquiline | Kéo dài QT | Điện tâm đồ lúc ban đầu và trong điều trị; chú ý phối hợp thuốc |
+| Delamanid, clofazimine, moxifloxacin | Kéo dài QT | Tác dụng cộng hợp; hãy đếm xem phác đồ có mấy thuốc kéo dài QT |
+| Clofazimine | Sạm da và kết mạc | Hồi phục được nhưng chậm; phải dặn trước, vì điều này gây tổn thương tâm lý thật sự |
+| Cycloserine / terizidone | Tác dụng tâm thần, gồm trầm cảm và loạn thần | Hỏi về khí sắc ở mỗi lần khám, không chỉ hỏi triệu chứng cơ thể |
+| Amikacin | Mất thính lực, suy thận | Đo thính lực; đây là lý do chính thuốc tiêm bị loại bỏ |
+
+### Tổn thương gan do thuốc
+
+Đây là nguyên nhân hay làm phải dừng điều trị hàng một nhất. Một cách tiếp cận khả thi:
+
+- Ngừng các thuốc độc gan khi ALT trên năm lần giới hạn trên bình thường dù không triệu chứng, hoặc trên ba lần nếu có triệu chứng hay vàng da.
+- Loại trừ các nguyên nhân khác: viêm gan virus, rượu, paracetamol, thuốc nam và thuốc bắc, và trong khoa lao còn có co-trimoxazole cùng thuốc kháng virus.
+- Chờ hồi phục, rồi cho lại từng thuốc một, có theo dõi.
+- Trong lúc chờ, nếu người bệnh nặng, hãy dùng phác đồ gồm các thuốc không độc gan.
+
+Đừng cho lại tất cả cùng lúc, và đừng khởi động lại y nguyên phác đồ cũ một cách máy móc.
+
+### Kéo dài QT trong các phác đồ drug-resistant TB (lao kháng thuốc) hiện nay
+
+Bedaquiline, delamanid, clofazimine và các fluoroquinolone đều kéo dài khoảng QT, và phác đồ hiện nay phối hợp nhiều thuốc trong số đó. Quy tắc thực hành: làm điện tâm đồ nền, chỉnh kali, magie và canxi, biết người bệnh còn dùng thuốc kéo dài QT nào khác, và dùng QTcF chứ không dùng QT chưa hiệu chỉnh. Hãy hành động khi QTcF trên 500 ms được khẳng định.
+
+### aDSM: vì sao báo cáo lại quan trọng
+
+aDSM (giám sát và xử trí chủ động an toàn thuốc lao) là khung của WHO để phát hiện, xử trí và báo cáo có hệ thống các biến cố bất lợi nghiêm trọng ở người dùng thuốc và phác đồ lao mới. Khung này tồn tại vì các phác đồ đó được phê duyệt trên dữ liệu an toàn hạn chế, và cách duy nhất để cả ngành biết hồ sơ an toàn thật của chúng là các chương trình phải báo cáo. Một biến cố nghiêm trọng mà bạn xử trí nhưng không báo cáo là một bài học không ai khác nhận được.
 
 ## Trong thực tế
 
-## Điều cần mang theo
+Một người nam dùng BPaLM được một tháng có hemoglobin giảm từ 12,5 xuống 8,9 g/dL và kể bị tê bàn chân.
 
-## Tự kiểm tra
+Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm liều hoặc tạm ngừng; bệnh thần kinh ngoại biên thì có thể không. Hãy kiểm tra công thức máu, đánh giá bệnh thần kinh, bàn với hội đồng drug-resistant TB về giảm liều hoặc tạm ngừng, và báo cáo qua aDSM. Đừng chỉ tiếp tục và hy vọng.
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+## Ý chính
+
+- Biến cố bất lợi dẫn tới gián đoạn điều trị, và gián đoạn dẫn tới kháng thuốc.
+- Hãy nhớ độc tính đặc trưng của từng thuốc: ethambutol với mắt, linezolid với tủy và thần kinh, cycloserine với tâm thần, bedaquiline với QT.
+- Với tổn thương gan do thuốc: ngừng, loại trừ nguyên nhân khác, rồi cho lại từng thuốc một.
+- Hãy đếm số thuốc kéo dài QT trong phác đồ; chỉnh điện giải; dùng QTcF.
+- Báo cáo biến cố bất lợi nghiêm trọng qua aDSM, để chương trình khác biết.
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+**aDSM**, **drug-induced liver injury** (tổn thương gan do thuốc), **QTcF**, **myelosuppression** (ức chế tủy), **optic neuritis** (viêm thần kinh thị).
+
+
+## Tự kiểm tra
 
 ## Đọc thêm
+
+- WHO. Giám sát và xử trí chủ động an toàn thuốc lao (aDSM): khung triển khai. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.28)
+- Sổ tay thực hành của WHO về lao, Mô-đun 4: điều trị lao kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107267)
+- Saukkonen JJ và cộng sự. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
+- Conradie F và cộng sự. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)

@@ -25,7 +25,7 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 | Thấp (ví dụ dưới 200 tế bào/µL) | X-quang không điển hình (thùy dưới, hạch, tràn dịch, thậm chí bình thường), lao ngoài phổi và lao lan tỏa, đờm thường âm tính |
 
 ```match
-{"prompt": "Ghép công cụ với vai trò của nó ở người nhiễm HIV.", "pairs": [["LF-LAM nước tiểu", "Xét nghiệm nhanh hiệu quả nhất ở HIV giai đoạn muộn và người bệnh nặng"], ["Xpert MTB/RIF Ultra", "Xét nghiệm phân tử đầu tay; trace được coi là dương tính"], ["Protein phản ứng C", "Xét nghiệm sàng lọc lao ở người nhiễm HIV"], ["Preventive treatment (điều trị dự phòng) lao", "Giảm nguy cơ lao ở người nhiễm HIV đang dùng ARV"], ["ARV sớm", "Phục hồi miễn dịch, giảm mắc lao và tử vong"]]}
+{"prompt": "Ghép công cụ với vai trò của nó ở người nhiễm HIV.", "pairs": [["LF-LAM nước tiểu", "Xét nghiệm nhanh hiệu quả nhất ở HIV giai đoạn muộn và người bệnh nặng"], ["Xpert MTB/RIF Ultra", "Xét nghiệm phân tử đầu tay; trace được coi là dương tính"], ["Protein phản ứng C", "Xét nghiệm sàng lọc lao ở người nhiễm HIV"], ["điều trị dự phòng lao", "Giảm nguy cơ lao ở người nhiễm HIV đang dùng ARV"], ["ARV sớm", "Phục hồi miễn dịch, giảm mắc lao và tử vong"]]}
 ```
 
 ## Trong thực tế
@@ -35,12 +35,12 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 - **Rifampicin** làm giảm nồng độ nhiều thuốc ARV (ví dụ dolutegravir cần tăng liều, một số thuốc ức chế protease không dùng được). Tương tác thuốc được trình bày ở bài 11-11.
 - **IRIS** (hội chứng viêm phục hồi miễn dịch) có thể làm triệu chứng lao nặng hơn sau khi bắt đầu ARV (03-11).
 
-## Điều cần mang theo
+## Ý chính
 
 - HIV làm tăng mạnh nguy cơ lao; lao là nguyên nhân tử vong hàng đầu ở người nhiễm HIV.
 - CD4 thấp gây lao không điển hình, ngoài phổi và AFB âm tính.
 - Dùng LF-LAM và Xpert, và coi trace là dương tính.
-- Xét nghiệm HIV cho mọi người bệnh lao; sàng lọc lao cho mọi người nhiễm HIV; preventive treatment và ARV.
+- Xét nghiệm HIV cho mọi người bệnh lao; sàng lọc lao cho mọi người nhiễm HIV; điều trị dự phòng và ARV.
 
 ## Tự kiểm tra
 

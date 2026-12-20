@@ -48,7 +48,7 @@
       start: 'Bắt đầu học', choose: 'Chọn lộ trình', roadmap: 'Tiến độ',
       lessons: 'bài học', phases: 'giai đoạn', hours: 'giờ', langs: 'ngôn ngữ',
       loopTitle: 'Mọi bài học đều theo cùng một vòng',
-      loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Mang theo', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
+      loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Ý chính', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
       tracksTitle: 'Lộ trình theo vị trí công việc', tracksLead: 'Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình, và kết thúc bằng một dự án tổng hợp.',
       curriculum: 'Chương trình học', all: 'Xem tất cả giai đoạn',
       written: 'đã viết', yours: 'bạn đã hoàn thành', phase: 'Giai đoạn', lesson: 'Bài',

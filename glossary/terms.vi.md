@@ -26,7 +26,7 @@
 | **Lao kháng rifampicin (RR-TB)** | Được xử trí như MDR-TB. |
 | **SNP** | Đa hình đơn nucleotide: khác biệt một base giữa hai bộ gen. |
 | **Nhiễm lao** | Có bằng chứng miễn dịch của nhiễm lao nhưng không có bệnh. Tên cũ: latent TB infection (nhiễm lao tiềm ẩn). |
-| **Preventive treatment (điều trị dự phòng) lao (TPT)** | Điều trị cho người nhiễm lao có nguy cơ cao tiến triển thành bệnh. |
+| **điều trị dự phòng lao (TPT)** | Điều trị cho người nhiễm lao có nguy cơ cao tiến triển thành bệnh. |
 | **tNGS** | Sequencing (giải trình tự) thế hệ mới có mục tiêu các gen kháng thuốc trực tiếp từ bệnh phẩm. |
 | **TST** | Phản ứng da tuberculin. |
 | **WGS** | Whole-genome sequencing (giải trình tự toàn bộ hệ gen). |

@@ -42,9 +42,9 @@ Nguy cơ tiến triển cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, 
 
 - IGRA hoặc TST dương tính nghĩa là đã từng nhiễm. Nó không chứng minh có vi khuẩn sống hay bệnh, và không dự đoán tốt ai sẽ tiến triển.
 - Các điều tra ở châu Á phát hiện nhiều người có lao được xác nhận nhưng không báo cáo triệu chứng. Vì vậy sàng lọc bằng X-quang được sử dụng.
-- Trẻ dưới 5 tuổi bị nhiễm tiến triển nhanh và thường thành thể nặng, nên là đối tượng ưu tiên trong truy vết tiếp xúc và preventive treatment (điều trị dự phòng).
+- Trẻ dưới 5 tuổi bị nhiễm tiến triển nhanh và thường thành thể nặng, nên là đối tượng ưu tiên trong truy vết tiếp xúc và điều trị dự phòng.
 
-## Điều cần mang theo
+## Ý chính
 
 - Phơi nhiễm, nhiễm lao và bệnh lao là các trạng thái khác nhau.
 - Phần lớn người nhiễm không bị bệnh; nguy cơ cao nhất ở giai đoạn sớm và ở người suy giảm miễn dịch.
@@ -55,7 +55,7 @@ Nguy cơ tiến triển cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, 
 
 ```reveal
 [
- {"q": "Một người 30 tuổi khỏe mạnh có IGRA dương tính và X-quang ngực bình thường. Khả năng cao nhất là trạng thái nào?", "a": "Nhiễm lao không có bệnh. Có thể đề nghị preventive treatment tùy theo yếu tố nguy cơ và chính sách quốc gia."},
+ {"q": "Một người 30 tuổi khỏe mạnh có IGRA dương tính và X-quang ngực bình thường. Khả năng cao nhất là trạng thái nào?", "a": "Nhiễm lao không có bệnh. Có thể đề nghị điều trị dự phòng tùy theo yếu tố nguy cơ và chính sách quốc gia."},
  {"q": "Vì sao người mới tiếp xúc là đối tượng ưu tiên để khám?", "a": "Phần lớn trường hợp tiến triển thành bệnh xảy ra trong 2 năm sau khi nhiễm."}
 ]
 ```

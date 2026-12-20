@@ -46,7 +46,7 @@ Vì sao một tác nhân chỉ được hít vào với số lượng rất nh�
 - **Bài học từ cá ngựa vằn.** Ấu trùng cá ngựa vằn trong suốt nhiễm *M. marinum* cho phép quan sát đại thực bào huy động thêm đại thực bào và hình thành u hạt sớm theo thời gian thực ([Pagán & Ramakrishnan 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)).
 - Các ý tưởng **host-directed therapy (điều trị hướng vật chủ)**, như điều chỉnh tín hiệu IL-1 hoặc interferon type I, xuất phát từ cơ chế này (bài 08-10).
 
-## Điều cần mang theo
+## Ý chính
 
 - Alveolar macrophage vừa là hàng phòng thủ đầu tiên vừa là nơi vi khuẩn trú ngụ.
 - Nhận biết bẩm sinh dùng TLR, lectin type C và cảm biến cytosol.

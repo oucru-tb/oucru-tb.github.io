@@ -90,7 +90,7 @@ mono
 {"prompt": "Ghép mỗi phân quần thể vi khuẩn với thuốc tác động lên nó.", "pairs": [["Phát triển nhanh, ngoài tế bào", "Isoniazid"], ["Trong tế bào, môi trường acid", "Pyrazinamide"], ["Phát triển chậm, từng đợt", "Rifampicin"], ["Ngủ, không nhân lên", "Gần như không thuốc nào tác động đáng tin cậy"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Các mutation kháng thuốc có trước khi điều trị bắt đầu; phác đồ phối hợp ngăn việc chúng được chọn lọc.
 - Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại: đó là đơn trị liệu dưới một cái tên khác.

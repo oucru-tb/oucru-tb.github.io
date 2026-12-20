@@ -44,7 +44,7 @@ Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào vi�
 
 1. Mẹ có khả năng lây tại thời điểm sinh hoặc gần đó không?
 2. Trẻ có dấu hiệu nào của lao bẩm sinh hay lao chu sinh không?
-3. Nếu trẻ khỏe và mẹ đang được điều trị thì trẻ được đánh giá và cho preventive treatment (điều trị dự phòng), còn thời điểm tiêm BCG theo chính sách quốc gia.
+3. Nếu trẻ khỏe và mẹ đang được điều trị thì trẻ được đánh giá và cho điều trị dự phòng, còn thời điểm tiêm BCG theo chính sách quốc gia.
 4. Tách mẹ và con không phải là thường quy, và nên giữ mẹ con bên nhau trong lúc cả hai được điều trị.
 
 **Lao bẩm sinh** hiếm nhưng có thật, biểu hiện trong những tuần đầu với gan lách to, suy hô hấp, sốt và bú kém. Nó rất dễ bị nhầm với nhiễm khuẩn huyết sơ sinh.
@@ -64,10 +64,10 @@ Giai đoạn sau sinh là thời kỳ tăng nguy cơ tiến triển và nguy cơ
  "s2": {"text": "Xpert Ultra: phát hiện MTB, không phát hiện kháng rifampicin. Khi nào nên bắt đầu điều trị?", "choices": [
   {"label": "Ngay bây giờ, với phác đồ hàng một chuẩn kèm pyridoxine", "next": "s3"},
   {"label": "Sau sinh, để tránh phơi nhiễm cho thai", "feedback": "Điều trị hàng một vẫn được dùng trong thai kỳ. Chính bệnh không được điều trị, chứ không phải thuốc, mới gây hại cho thai kỳ.", "correct": false}]},
- "s3": {"text": "Cô sinh đủ tháng trong lúc đang điều trị. Em bé khỏe.", "end": "Em bé được đánh giá, cân nhắc preventive treatment, mẹ con được ở cùng nhau, và việc cho bú tiếp tục."}}}
+ "s3": {"text": "Cô sinh đủ tháng trong lúc đang điều trị. Em bé khỏe.", "end": "Em bé được đánh giá, cân nhắc điều trị dự phòng, mẹ con được ở cùng nhau, và việc cho bú tiếp tục."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao trong thai kỳ bị chẩn đoán sót vì các triệu chứng sớm đều bị quy cho thai kỳ.
 - Phim X-quang ngực có che chắn đủ an toàn đến mức nỗi sợ nó không bao giờ nên làm chậm chẩn đoán.
@@ -80,7 +80,7 @@ Giai đoạn sau sinh là thời kỳ tăng nguy cơ tiến triển và nguy cơ
 ```reveal
 [
  {"q": "Một đồng nghiệp nói thai phụ không nên chụp X-quang ngực. Bạn trả lời thế nào?", "a": "Một phim ngực có che chắn vùng bụng cho liều lên thai nhi thấp hơn rất nhiều so với mức cần cân nhắc nguy cơ. Từ chối chụp là làm chậm một chẩn đoán vốn tự nó đã nguy hiểm cho thai kỳ."},
- {"q": "Có nên tách mẹ và con khi mẹ mắc lao không?", "a": "Không phải thường quy. Hướng dẫn đồng thuận hiện nay giữ mẹ con bên nhau, trẻ được đánh giá và cho preventive treatment khi có chỉ định, và vẫn tiếp tục cho bú."}
+ {"q": "Có nên tách mẹ và con khi mẹ mắc lao không?", "a": "Không phải thường quy. Hướng dẫn đồng thuận hiện nay giữ mẹ con bên nhau, trẻ được đánh giá và cho điều trị dự phòng khi có chỉ định, và vẫn tiếp tục cho bú."}
 ]
 ```
 

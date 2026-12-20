@@ -79,7 +79,7 @@ Các định nghĩa ca bệnh dùng cho nơi nguồn lực hạn chế tồn t�
 {"prompt": "Ghép mỗi tình huống với cách diễn giải đúng.", "pairs": [["Phim ngực bình thường, CD4 60, sốt một tháng", "Chưa loại trừ lao; cần tìm thêm"], ["Nặng lên 3 tuần sau khi bắt đầu thuốc kháng virus, không kháng thuốc", "IRIS nghịch thường"], ["Lao chỉ được tìm ra sau khi bắt đầu thuốc kháng virus", "IRIS bộc lộ"], ["IGRA âm tính ở HIV giai đoạn tiến triển", "Có rất ít giá trị"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - X-quang ngực bình thường không loại trừ lao ở người nhiễm HIV giai đoạn tiến triển.
 - LF-LAM nước tiểu được khuyến cáo ở người nhiễm HIV đang bệnh nặng và ở người có CD4 thấp, nơi sensitivity của nó cao nhất.

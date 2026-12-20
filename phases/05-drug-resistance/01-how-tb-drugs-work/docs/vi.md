@@ -39,7 +39,7 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 - **Giai đoạn tấn công** (2 tháng đầu) dùng nhiều thuốc để diệt nhanh và ngăn kháng thuốc; **giai đoạn duy trì** để tiệt khuẩn.
 - **Dung nạp** thuốc (tế bào tồn lưu) không phải kháng thuốc: các vi khuẩn này vẫn bị chính thuốc đó tiêu diệt theo thời gian.
 
-## Điều cần mang theo
+## Ý chính
 
 - Mỗi thuốc có đích tác động riêng; tiền thuốc cần vi khuẩn hoạt hóa.
 - Rifampicin và bedaquiline là xương sống tiệt khuẩn; isoniazid diệt nhanh giai đoạn đầu.

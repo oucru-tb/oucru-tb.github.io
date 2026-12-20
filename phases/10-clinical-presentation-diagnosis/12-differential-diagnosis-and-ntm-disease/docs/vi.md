@@ -73,7 +73,7 @@ Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính
 {"prompt": "Ghép mỗi kiểu biểu hiện với chẩn đoán mà nó nên gợi ra.", "pairs": [["Soi dương tính, Xpert âm tính", "Nontuberculous mycobacteria"], ["Ho nhiều năm sau khi hoàn thành điều trị lao, không có vi sinh", "Bệnh phổi sau lao"], ["Hang có khối nấm sau lao", "Aspergillosis phổi mạn"], ["Ăn cua nước ngọt sống, tăng bạch cầu ái toan, ho ra máu", "Paragonimiasis"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Cả hai sai lầm đều đắt giá: điều trị thứ không phải lao như lao, và điều trị lao như thứ khác.
 - Hãy cố lấy vi sinh trước khi điều trị; nếu điều trị theo kinh nghiệm, hãy nêu rõ đáp ứng mong đợi và ngày sẽ đánh giá.

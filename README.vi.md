@@ -48,7 +48,7 @@ Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài đư�
 
 ## Cấu trúc mỗi bài
 
-Mỗi bài có cùng các phần: Vấn đề, Khái niệm, Trong thực tế, Điều cần mang theo, Tự kiểm tra, Thuật ngữ chính và Đọc thêm. Các loại bài gồm Kiến thức, Xét nghiệm, Hệ gen và Ca bệnh. Xem [LESSON_TEMPLATE.vi.md](LESSON_TEMPLATE.vi.md).
+Mỗi bài có cùng các phần: Vấn đề, Khái niệm, Trong thực tế, Ý chính, Tự kiểm tra, Thuật ngữ chính và Đọc thêm. Các loại bài gồm Kiến thức, Xét nghiệm, Hệ gen và Ca bệnh. Xem [LESSON_TEMPLATE.vi.md](LESSON_TEMPLATE.vi.md).
 
 ## Lưu ý quan trọng
 

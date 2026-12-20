@@ -35,7 +35,7 @@ Sao chép một thư mục bài học và điền nội dung. Mỗi bài phải 
 1. **Vấn đề**: một tình huống cụ thể, nơi thiếu kiến thức này gây hại.
 2. **Khái niệm**: cơ chế, kèm sơ đồ hoặc bảng.
 3. **Trong thực tế**: phòng xét nghiệm, lâm sàng hay hướng dẫn của WHO xử lý thế nào.
-4. **Điều cần mang theo**: 3 đến 6 ý chính.
+4. **Ý chính**: 3 đến 6 ý chính.
 5. **Tự kiểm tra**: khối `reveal` với câu hỏi và đáp án ẩn.
 6. **Thuật ngữ chính**: bảng `Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng`. Trang web tự tạo thẻ ghi nhớ.
 7. **Đọc thêm**: 2 đến 5 nguồn, ưu tiên tài liệu WHO.

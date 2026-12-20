@@ -38,7 +38,7 @@ Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạ
 - Khả năng lây giảm nhanh khi bắt đầu điều trị hiệu quả. Nguy hiểm lớn hơn là người bệnh chưa được chẩn đoán, hoặc bị kháng thuốc chưa phát hiện đang dùng sai phác đồ.
 - Nghiên cứu lấy mẫu hơi thở cho thấy cả người ít ho cũng có thể thải vi khuẩn sống, phù hợp với vai trò của subclinical TB (lao cận lâm sàng).
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao lây qua droplet nuclei trong không khí, không qua đồ vật.
 - Bệnh có hang, AFB dương tính, chưa điều trị, trong phòng đông và kém thông khí có nguy cơ cao nhất.

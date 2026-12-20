@@ -59,7 +59,7 @@ Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu 
 {"prompt": "Tỷ lệ nhiễm tạp nuôi cấy lỏng của một phòng xét nghiệm thay đổi. Ghép mỗi tỷ lệ với nguyên nhân có khả năng nhất.", "pairs": [["Nhiễm tạp 12%", "Khử tạp chưa đủ, hoặc bệnh phẩm bị chậm trong vận chuyển"], ["Nhiễm tạp 0,2%", "Khử tạp quá mạnh: mycobacteria cũng bị giết"], ["Nhiễm tạp 4%", "Nằm trong khoảng mục tiêu thường gặp"], ["Tăng đột ngột chỉ trong một tuần", "Vấn đề theo lô hoặc theo kỹ thuật: hóa chất, pH đệm, hoặc nhân viên mới"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Culture là nguồn duy nhất trong thường quy cho một chủng sống, và là nền tảng cho drug susceptibility testing (kháng sinh đồ) kiểu hình, định danh và sequencing.
 - Khử tạp là một sự đánh đổi: quá mạnh thì mất vi khuẩn, quá nhẹ thì mất ống vì nhiễm tạp.

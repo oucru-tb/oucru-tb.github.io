@@ -44,7 +44,7 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 - **Bệnh BCG lan tỏa** ở trẻ nhỏ cần xét nghiệm HIV và primary immunodeficiency (suy giảm miễn dịch nguyên phát) (bài 03-06).
 - **Nghiên cứu.** Trained immunity đang được nghiên cứu để giải thích tác dụng của BCG ngoài bệnh lao và để thiết kế vắc-xin tốt hơn.
 
-## Điều cần mang theo
+## Ý chính
 
 - BCG bảo vệ tốt trẻ sơ sinh và trẻ nhỏ chống lao nặng.
 - Mức bảo vệ chống lao phổi ở người lớn không ổn định.

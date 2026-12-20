@@ -49,7 +49,7 @@ Ba ý giúp đọc các con số:
 - Ở hầu hết nơi, nam giới chịu gánh nặng cao hơn nữ, một phần do phơi nhiễm nhiều hơn, hút thuốc, rượu bia, và một phần do đi khám muộn.
 - Suy dinh dưỡng, HIV, đái tháo đường, rượu bia và hút thuốc là các yếu tố nguy cơ ở cấp quần thể mà WHO theo dõi.
 
-## Điều cần mang theo
+## Ý chính
 
 - Khoảng 10,6 triệu người mắc và 1,13 triệu người tử vong do lao năm 2025.
 - Khoảng một trong năm người bệnh lao không được chẩn đoán hoặc báo cáo.

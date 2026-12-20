@@ -15,7 +15,7 @@
 
 ## Trong thực tế
 
-## Điều cần mang theo
+## Ý chính
 
 ## Tự kiểm tra
 

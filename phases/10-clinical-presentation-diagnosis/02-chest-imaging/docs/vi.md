@@ -66,7 +66,7 @@ CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất v
  "s3": {"text": "CT cho thấy giãn phế quản ở vùng xơ. Đờm mọc vi khuẩn tạp; nuôi cấy mycobacteria âm tính.", "end": "Giãn phế quản sau lao, không phải tái phát. Chính phim cũ là chìa khóa."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - X-quang ngực làm tăng hoặc giảm mức nghi ngờ; nó không bao giờ khẳng định được lao.
 - Tổn thương cũ đã lành là cách đọc nhầm gây hại nhất; hãy so sánh với phim cũ bất cứ khi nào có thể.

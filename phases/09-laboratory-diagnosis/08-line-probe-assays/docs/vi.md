@@ -73,7 +73,7 @@ Trong phần lớn thuật toán quốc gia, LPA đã lùi từ tuyến đầu v
  "s3": {"text": "Sequencing sau đó cho thấy một mutation katG hiếm gặp.", "end": "Vạch bị thiếu rất quan trọng. Thanh xét nghiệm đã nói đúng sự thật; lần đọc đầu tiên thì không."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - LPA đọc một kiểu hình gồm các vạch hoang dại và vạch mutation, không phải một câu trả lời đơn lẻ.
 - **Vạch hoang dại bị thiếu là một phát hiện kháng thuốc dương tính**, chỉ là chưa xác định được mutation.
@@ -86,7 +86,7 @@ Trong phần lớn thuật toán quốc gia, LPA đã lùi từ tuyến đầu v
 ```reveal
 [
  {"q": "Vì sao LPA có thể báo kháng thuốc mà không nêu tên mutation?", "a": "Vì probe hoang dại không gắn được, cho thấy trình tự đã thay đổi, trong khi không probe mutation nào khớp với thay đổi cụ thể đang có."},
- {"q": "Vì sao công việc LPA phải chia ra nhiều phòng riêng?", "a": "Để tránh nhiễm sản phẩm khuếch đại. Hàng tỷ bản sao ADN đích được tạo ra, và nếu lọt sang khu tách chiết sẽ gây false positive (dương tính giả) có hệ thống."},
+ {"q": "Vì sao công việc LPA phải chia ra nhiều phòng riêng?", "a": "Để tránh nhiễm sản phẩm khuếch đại. Hàng tỷ bản sao ADN đích được tạo ra, và nếu lọt sang khu tách chiết sẽ gây dương tính giả có hệ thống."},
  {"q": "Vì sao LPA đã lùi từ tuyến đầu về phòng xét nghiệm tham chiếu?", "a": "Xpert làm được trên bệnh phẩm smear âm, cần ít hạ tầng hơn nhiều và cho câu trả lời nhanh hơn ở tuyến ngoại vi. LPA vẫn giữ vai trò cho các đợt xét nghiệm kháng thuốc rộng chạy theo lô."}
 ]
 ```
@@ -98,7 +98,7 @@ Trong phần lớn thuật toán quốc gia, LPA đã lùi từ tuyến đầu v
 | Vạch WT bị thiếu | Không tìm thấy gì | Là phát hiện kháng thuốc dương tính: trình tự khác với hoang dại |
 | Vạch MUT | Bất kỳ mutation nào | Một mutation cụ thể mà thanh được thiết kế để phát hiện |
 | Heteroresistance | Xét nghiệm hỏng | Quần thể vi khuẩn hỗn hợp gồm cả chủng nhạy và chủng kháng |
-| Nhiễm sản phẩm khuếch đại | Bàn làm việc bẩn | Sản phẩm PCR lọt sang nơi khác gây false positive có hệ thống |
+| Nhiễm sản phẩm khuếch đại | Bàn làm việc bẩn | Sản phẩm PCR lọt sang nơi khác gây dương tính giả có hệ thống |
 
 ## Đọc thêm
 

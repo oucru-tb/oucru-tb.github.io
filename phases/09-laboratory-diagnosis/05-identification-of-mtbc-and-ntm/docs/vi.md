@@ -31,7 +31,7 @@ Phân tích gộp các test thương mại dựa trên MPT64 cho thấy sensitiv
 
 Hai lưu ý về MPT64:
 
-1. Một số chủng MTBC mang mutation (đột biến) hoặc mất đoạn ở *mpt64* và cho **false negative (âm tính giả)**. Chủng có biểu hiện lâm sàng và hình thái giống lao nhưng MPT64 âm cần được khẳng định bằng xét nghiệm phân tử.
+1. Một số chủng MTBC mang mutation (đột biến) hoặc mất đoạn ở *mpt64* và cho **âm tính giả**. Chủng có biểu hiện lâm sàng và hình thái giống lao nhưng MPT64 âm cần được khẳng định bằng xét nghiệm phân tử.
 2. *M. bovis* BCG cũng tiết MPT64, nên test dương tính ở trẻ có tổn thương tại chỗ tiêm BCG tự nó không phân biệt được bệnh do BCG với lao.
 
 ### Những dấu hiệu trước khi có kết quả định danh
@@ -76,10 +76,10 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 {"prompt": "Ghép mỗi phát hiện với việc cần làm tiếp theo.", "pairs": [["MPT64 âm, nhưng lâm sàng rất điển hình cho lao và mọc chậm", "Khẳng định bằng test phân tử MTBC trước khi bỏ chẩn đoán lao"], ["Mọc trong 3 ngày", "Nghĩ đến NTM mọc nhanh"], ["Đã khẳng định MTBC, người bệnh uống sữa chưa tiệt trùng", "Nghĩ đến M. bovis; nhớ tính kháng pyrazinamide tự nhiên"], ["Một chủng NTM đơn lẻ, không triệu chứng, CT bình thường", "Nhiều khả năng là cư trú hoặc nhiễm bẩn; không điều trị chỉ dựa vào đó"], ["Áp xe tại chỗ tiêm BCG ở trẻ nhỏ, MPT64 dương", "Có thể là bệnh do BCG; cần thăm dò chức năng miễn dịch"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Câu hỏi định danh đầu tiên là có phải MTBC hay không; MPT64 trả lời trong vài phút cho phần lớn chủng.
-- MPT64 có thể false negative (mutation ở mpt64) và dương tính với BCG.
+- MPT64 có thể âm tính giả (mutation ở mpt64) và dương tính với BCG.
 - Mọc nhanh là lý lẽ mạnh phản đối MTBC; sắc tố, tạo thừng và hình thái chỉ là dấu hiệu phân loại sơ bộ.
 - Trong MTBC, *M. bovis* quan trọng vì kháng pyrazinamide tự nhiên.
 - Bệnh do NTM cần đủ cả tiêu chuẩn lâm sàng, hình ảnh và vi sinh, không phải một lần cấy.

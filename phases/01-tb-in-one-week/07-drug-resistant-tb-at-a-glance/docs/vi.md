@@ -35,7 +35,7 @@ Dòng "Phát hiện kháng rifampicin" trên phiếu Xpert làm thay đổi phá
 - Điều trị thay đổi rất nhanh: từ 18 đến 24 tháng có thuốc tiêm sang phác đồ uống 6 tháng như **BPaLM** và **BDLLfxC** (Giai đoạn 11).
 - Sau kết quả kháng rifampicin, phòng xét nghiệm làm nhanh xét nghiệm kháng fluoroquinolone (Xpert MTB/XDR, LPA hoặc tNGS) và nuôi cấy làm drug susceptibility testing (kháng sinh đồ) với bedaquiline và linezolid.
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao kháng rifampicin được xử trí như MDR-TB; kháng thêm fluoroquinolone là "tiền siêu kháng".
 - Kháng thuốc đến từ mutation nhiễm sắc thể được chọn lọc khi điều trị không đầy đủ, sau đó lan qua lây truyền.

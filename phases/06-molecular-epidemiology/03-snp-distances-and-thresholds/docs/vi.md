@@ -53,7 +53,7 @@ Vì sao ngưỡng chỉ mang tính tham khảo:
  "s3": {"text": "Chủng của C cách A 1 SNP và cách B 2 SNP. Sàng lọc phát hiện thêm hai ca.", "end": "Hệ gen cộng dịch tễ học cùng nhau tìm ra một cụm lây quanh quán cà phê."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - MTB tích lũy khoảng 0,3 đến 0,5 SNP mỗi năm, nên các cặp lây gần đây thường cách nhau ≤5 SNP.
 - ≤12 SNP là giới hạn ngoài thường dùng cho khả năng có liên quan.

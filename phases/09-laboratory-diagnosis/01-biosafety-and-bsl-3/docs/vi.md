@@ -68,7 +68,7 @@ BSC chỉ bảo vệ người làm khi luồng khí còn nguyên vẹn: phải k
 
 Một quy tắc thực hành cho mọi kỹ thuật mới: hãy hỏi "việc này có thể đưa giọt nhỏ vào không khí không, và nếu có thì luồng khí sẽ mang nó đi đâu?" Nếu bạn chưa trả lời được vế thứ hai, bạn chưa biết luồng khí của mình có an toàn hay không.
 
-## Điều cần mang theo
+## Ý chính
 
 - WHO phân loại phòng xét nghiệm lao theo **nguy cơ của kỹ thuật**, không theo nhãn của tòa nhà.
 - Nguy cơ tăng theo lượng vi khuẩn và khả năng sinh aerosol. Làm việc với culture là bước nguy cơ cao.

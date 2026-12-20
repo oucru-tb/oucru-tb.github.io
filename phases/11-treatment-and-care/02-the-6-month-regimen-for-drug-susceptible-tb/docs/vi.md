@@ -78,7 +78,7 @@ Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lự
  "s3": {"text": "Anh hoàn thành sáu tháng và khỏi bệnh.", "end": "Cuộc trò chuyện ở tuần thứ 6 là một phần của điều trị, chứ không phải sự gián đoạn điều trị."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Phác đồ chuẩn là 2HRZE / 4HR, liều theo cân nặng.
 - Isoniazid diệt khuẩn nhanh nhất; rifampicin và pyrazinamide làm công việc tiệt khuẩn vốn quyết định thời gian điều trị.

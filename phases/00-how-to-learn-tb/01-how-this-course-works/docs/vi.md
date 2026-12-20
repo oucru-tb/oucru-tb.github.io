@@ -25,7 +25,7 @@ Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu t�
 | Hệ gen | Diễn giải báo cáo hệ gen, không cần lập trình |
 | Ca bệnh | Xử trí một người bệnh từng bước |
 
-**Mọi bài đều có cùng các phần**: Vấn đề, Khái niệm, Trong thực tế, Điều cần mang theo, Tự kiểm tra, Thuật ngữ chính và Đọc thêm. Thuật ngữ chính tự động trở thành thẻ ghi nhớ.
+**Mọi bài đều có cùng các phần**: Vấn đề, Khái niệm, Trong thực tế, Ý chính, Tự kiểm tra, Thuật ngữ chính và Đọc thêm. Thuật ngữ chính tự động trở thành thẻ ghi nhớ.
 
 **Nhãn trạng thái.** "Bản nháp, chờ duyệt" nghĩa là bài đã viết nhưng chưa được người duyệt ký duyệt. Hãy đọc bản nháp một cách thận trọng và báo lỗi nếu có.
 
@@ -38,7 +38,7 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 ```
 
 ```order
-{"prompt": "Sắp xếp các phần của một bài học.", "items": ["Vấn đề", "Khái niệm", "Trong thực tế", "Điều cần mang theo", "Tự kiểm tra"]}
+{"prompt": "Sắp xếp các phần của một bài học.", "items": ["Vấn đề", "Khái niệm", "Trong thực tế", "Ý chính", "Tự kiểm tra"]}
 ```
 
 ```match
@@ -57,7 +57,7 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 [{"front": "Thẻ ghi nhớ", "back": "Nhấn vào thẻ để lật. Dùng mũi tên để chuyển thẻ."}, {"front": "Tiến độ", "back": "Chỉ lưu trong trình duyệt của bạn, trên thiết bị này."}]
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Phần lõi chung (00 đến 03), sau đó là lộ trình, rồi dự án tổng hợp.
 - Bốn loại bài: Kiến thức, Xét nghiệm, Hệ gen, Ca bệnh.

@@ -35,7 +35,7 @@ Bài giảng ngày **24/3/1882**, khi Robert Koch công bố trực khuẩn lao,
 - Thử nghiệm streptomycin năm 1948 của Hội đồng Nghiên cứu Y khoa Anh thường được coi là randomised controlled trial hiện đại đầu tiên. Nghiên cứu lao vẫn định hình cách tiến hành thử nghiệm.
 - Các phác đồ rút ngắn ngày nay dựa trên hàng chục năm thử nghiệm, thường là thử nghiệm không kém hơn (Giai đoạn 12).
 
-## Điều cần mang theo
+## Ý chính
 
 - Đơn trị liệu gây kháng thuốc. Phối hợp thuốc là nguyên tắc cốt lõi.
 - Rifampicin giúp điều trị 6 tháng trở thành hiện thực; kháng rifampicin quyết định hướng xử trí drug-resistant TB.

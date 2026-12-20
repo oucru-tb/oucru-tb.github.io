@@ -1,31 +1,82 @@
 # Individualised longer regimens
 
-> [One-line idea that sticks]
+> When no standard regimen fits, you count active drugs and build one.
 
 **Phase:** 11 Treatment and care
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
+**Type:** Case
+**Prerequisites:** 11-06
 **Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Standard regimens are built for the common case. Some people are not the common case: resistance to a fluoroquinolone and to bedaquiline, previous failure of a shortened regimen, extensive cavitary disease, a drug that cannot be given because of pregnancy, liver disease or an interacting medicine. For them you have to **build a regimen**, not choose one.
+
+Building a regimen from a list of drugs is where most serious mistakes in DR-TB care happen, because the temptation is to add whatever is available rather than to count what is likely to be active.
+
 ## The concept
+
+### The grouping of drugs
+
+WHO groups the medicines used in longer MDR/RR-TB regimens by how much they contribute and how well they are tolerated:
+
+| Group | Drugs | Role |
+| --- | --- | --- |
+| A — include all three | levofloxacin or moxifloxacin, bedaquiline, linezolid | The core; a regimen without these is weak |
+| B — add one or both | clofazimine, cycloserine or terizidone | Reliable companions |
+| C — add to complete | delamanid, pyrazinamide, imipenem-cilastatin or meropenem, amikacin, ethionamide or prothionamide, p-aminosalicylic acid, ethambutol | Used when Group A or B drugs cannot be used |
+
+A longer regimen normally starts with **at least four likely-effective drugs**, and keeps at least three after bedaquiline (or another drug) is stopped.
+
+### What "likely effective" means
+
+A drug counts as likely effective when:
+
+- DST shows susceptibility, where a reliable test exists for that drug; **and**
+- the person has not previously failed a regimen containing it for more than a month; **and**
+- there is no known resistance in the source case.
+
+Note the gaps. For cycloserine, ethionamide and p-aminosalicylic acid, phenotypic DST is unreliable and there is no good molecular test. You are counting those drugs on probability, not on evidence.
+
+### Duration and the shape of a longer regimen
+
+Longer regimens usually run 18 to 20 months in total, often with a longer period after culture conversion rather than a fixed calendar. Bedaquiline and delamanid are given for defined periods, with extension possible under monitoring.
+
+### What the evidence base actually is
+
+There is no randomised trial of individualised longer regimens against each other. The evidence is the 2018 individual patient data meta-analysis of about 12,000 patients from 25 countries, which is observational. It found better outcomes with later-generation fluoroquinolones, linezolid, bedaquiline and clofazimine, and worse outcomes with the injectable agents kanamycin and capreomycin. That analysis is why the injectables were dropped and why Group A looks the way it does.
+
+Observational data cannot settle dose or duration. That is why these regimens are built by committee and monitored closely, and why enrolling such patients in trials matters.
+
+### The rule that never changes
+
+Never add a single drug to a failing regimen. If a regimen is failing, the resistant population has already been selected; adding one drug gives it a new target to select against. Rebuild the whole regimen with at least four likely-effective drugs, or none.
 
 ## See it in practice
 
+A 41-year-old man has been on a shortened regimen for five months. His culture was negative at month 2 but is positive again at months 4 and 5. Repeat DST on the month-4 isolate shows rifampicin, isoniazid and fluoroquinolone resistance, with bedaquiline susceptibility unknown because the laboratory does not offer it.
+
+What not to do: add linezolid to the current regimen. What to do: treat this as treatment failure, send the isolate for bedaquiline phenotypic DST and sequencing (including *Rv0678*), review adherence and absorption, and have a committee build a new longer regimen with at least four drugs likely to be active.
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Longer regimens are built, not chosen: at least four likely-effective drugs, at least three after a drug is stopped.
+- Group A (fluoroquinolone, bedaquiline, linezolid) is the core; injectables were dropped because outcomes were worse.
+- "Likely effective" needs DST where a reliable test exists, no prior failure on that drug, and no resistance in the source case.
+- The evidence base is a large observational individual patient data meta-analysis, not randomised trials.
+- Never add a single drug to a failing regimen.
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+**Group A, B and C drugs**, **likely effective drug**, **individual patient data meta-analysis**, **culture conversion**.
+
+
+## Check yourself
 
 ## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- WHO operational handbook on tuberculosis, Module 4: treatment — drug-resistant tuberculosis treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107267)
+- Ahmad N et al. Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis. *Lancet* 2018. [PMID 30215381](https://pubmed.ncbi.nlm.nih.gov/30215381/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31644-1)
+- Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)

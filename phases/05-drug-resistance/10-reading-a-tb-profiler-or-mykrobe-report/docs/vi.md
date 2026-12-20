@@ -71,7 +71,7 @@ Báo cáo ví dụ (giả định):
  "s4": {"text": "Tóm tắt cho bác sĩ: pre-XDR-TB (kháng rifampicin, isoniazid và fluoroquinolone, kháng fluoroquinolone ở dạng quần thể hỗn hợp). Có một thay đổi liên quan đến bedaquiline chưa rõ ý nghĩa; đã đề nghị drug susceptibility testing kiểu hình. Dòng 2 (Bắc Kinh).", "end": "Chất lượng → dòng → mutation có phân loại → tần suất → tóm tắt kèm độ tin cậy."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Kiểm tra chất lượng trước khi tin bất kỳ kết quả nào.
 - Dùng phân loại WHO: chỉ các mức "liên quan đến kháng thuốc" mới được báo cáo là kháng.

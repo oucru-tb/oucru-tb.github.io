@@ -94,7 +94,7 @@
     ],
     "vi": [
      "Báo cáo là NTM",
-     "Khẳng định bằng test phân tử MTBC, vì mutation mpt64 gây false negative",
+     "Khẳng định bằng test phân tử MTBC, vì mutation mpt64 gây âm tính giả",
      "Chỉ cấy lại",
      "Điều trị như NTM theo kinh nghiệm"
     ]
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "False-negative MPT64 from mpt64 mutations or deletions is a recognised pitfall.",
-    "vi": "False negative (âm tính giả) MPT64 do mutation hoặc mất đoạn mpt64 là một cạm bẫy đã được ghi nhận."
+    "vi": "âm tính giả MPT64 do mutation hoặc mất đoạn mpt64 là một cạm bẫy đã được ghi nhận."
    }
   },
   {

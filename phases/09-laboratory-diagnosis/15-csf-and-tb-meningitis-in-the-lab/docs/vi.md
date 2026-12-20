@@ -79,7 +79,7 @@ Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có kh
 {"prompt": "Sắp xếp các bước xử lý dịch não tủy cho một thăm dò lao theo đúng thứ tự.", "items": ["Lấy thể tích lớn nhất an toàn được và ghi rõ là nghi lao", "Chuyển mẫu nhanh ở nhiệt độ phòng", "Ly tâm tốc độ cao", "Hòa lại cặn trong thể tích nhỏ", "Xét nghiệm cặn bằng Xpert Ultra và cấy nuôi cấy"], "explain": "Thể tích và cô đặc là hai đòn bẩy thật sự trước một mẫu ít vi khuẩn, và cả hai được quyết định trước khi xét nghiệm bắt đầu."}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - TB meningitis là bệnh ít vi khuẩn: thể tích và cô đặc là hai đòn bẩy thật sự của phòng xét nghiệm.
 - Hãy xét nghiệm cặn chứ không phải dịch nổi, và soi tiêu bản lâu hơn một tiêu bản đờm.

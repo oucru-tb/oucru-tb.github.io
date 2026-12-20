@@ -13,7 +13,7 @@
 
 Chờ người bệnh tự đến với triệu chứng là tìm ra lao muộn. Đến lúc một người đến khám vì ho nhiều tuần, họ đã có khả năng lây trong nhiều tháng rồi.
 
-Sàng lọc là nỗ lực tìm ra bệnh trước khi người ta đi khám. Nghe thì rõ ràng là tốt, nhưng không hẳn vậy. Sàng lọc một quần thể có prevalence thấp sẽ cho ra chủ yếu là false positive (dương tính giả), tốn rất nhiều tiền, và có thể gây hại. Việc sàng lọc có ích hay không phụ thuộc hoàn toàn vào **sàng lọc ai** và **bằng gì**.
+Sàng lọc là nỗ lực tìm ra bệnh trước khi người ta đi khám. Nghe thì rõ ràng là tốt, nhưng không hẳn vậy. Sàng lọc một quần thể có prevalence thấp sẽ cho ra chủ yếu là dương tính giả, tốn rất nhiều tiền, và có thể gây hại. Việc sàng lọc có ích hay không phụ thuộc hoàn toàn vào **sàng lọc ai** và **bằng gì**.
 
 ## Khái niệm
 
@@ -76,7 +76,7 @@ Phần điều kiện kèm theo rất quan trọng: đây là bối cảnh preva
 {"prompt": "Ghép mỗi bước với câu hỏi mà nó trả lời.", "pairs": [["Sàng lọc", "Trong nhóm này, ai nên được xét nghiệm?"], ["Phân loại", "Ai được làm xét nghiệm khẳng định trước?"], ["Chẩn đoán", "Người này có mắc lao không?"], ["Điểm CAD", "Một con số, không phải một phán quyết"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Sàng lọc, phân loại và chẩn đoán trả lời những câu hỏi khác nhau; kết quả sàng lọc không bao giờ là chẩn đoán.
 - Một phần đáng kể sự lây truyền đến từ người không khai báo triệu chứng, và điều đó giới hạn những gì sàng lọc triệu chứng có thể đạt được.

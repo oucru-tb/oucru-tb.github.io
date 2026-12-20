@@ -55,7 +55,7 @@ Cho đến gần đây, điều trị MDR-TB (lao đa kháng) nghĩa là 18 đ�
 {"prompt": "Sắp xếp các bước theo dõi BPaLM theo thứ tự hợp lý.", "items": ["Điện tâm đồ, công thức máu, chức năng gan, khám mắt và thần kinh ban đầu", "Bắt đầu BPaLM và tư vấn về tác dụng phụ", "Điều chỉnh theo kết quả nhanh fluoroquinolone (BPaLM hoặc BPaL)", "Định kỳ điện tâm đồ, công thức máu và khám thần kinh trong điều trị", "Soi và nuôi cấy đờm hằng tháng", "Kết luận kết quả điều trị và lập kế hoạch theo dõi sau điều trị"]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - BPaLM: bedaquiline, pretomanid, linezolid, moxifloxacin trong 6 tháng cho MDR-TB/kháng rifampicin.
 - Bỏ moxifloxacin (BPaL) nếu phát hiện kháng fluoroquinolone.

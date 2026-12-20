@@ -67,7 +67,7 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
  "s3": {"text": "Culture mọc M. tuberculosis sau 3 tuần; drug susceptibility testing cho thấy chủng nhạy cảm hoàn toàn.", "end": "Culture tìm ra điều mà hai test phân tử đã bỏ sót. Đó đúng là lý do thuật toán vẫn giữ nó."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Test phân tử nhanh là xét nghiệm chẩn đoán đầu tiên cho mọi người nghi lao.
 - Xét nghiệm kháng thuốc nên được làm phản xạ, không phải là một chỉ định muộn sau khi đã thất bại.

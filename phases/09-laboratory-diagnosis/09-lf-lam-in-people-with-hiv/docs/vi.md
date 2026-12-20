@@ -49,7 +49,7 @@ LF-LAM được khuyến cáo cho người nhiễm HIV có:
 Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là dương tính. Hai lưu ý:
 
 1. **Vạch mờ** là nguồn bất đồng thường gặp nhất; cần hai người đọc và ánh sáng tốt.
-2. Kết quả dương tính là chỉ định **bắt đầu điều trị và tiếp tục tìm** bằng chứng vi sinh, không phải là lý do ngừng xét nghiệm. Specificity (độ đặc hiệu) khoảng 90%, nên vẫn có false positive (dương tính giả).
+2. Kết quả dương tính là chỉ định **bắt đầu điều trị và tiếp tục tìm** bằng chứng vi sinh, không phải là lý do ngừng xét nghiệm. Specificity (độ đặc hiệu) khoảng 90%, nên vẫn có dương tính giả.
 
 ## Trong thực tế
 
@@ -69,7 +69,7 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 {"prompt": "Ghép mỗi người bệnh với việc WHO có khuyến cáo dùng LF-LAM hay không.", "pairs": [["Người bệnh nội trú nhiễm HIV, CD4 80, bệnh nặng", "Có khuyến cáo"], ["Người bệnh ngoại trú nhiễm HIV, CD4 60, không triệu chứng", "Có khuyến cáo"], ["Người bệnh ngoại trú nhiễm HIV, CD4 500, không triệu chứng", "Không khuyến cáo"], ["Người lớn không nhiễm HIV, ho kéo dài", "Không khuyến cáo"], ["Người bệnh nội trú nhiễm HIV, CD4 180, có triệu chứng lao", "Có khuyến cáo"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - LF-LAM phát hiện một lipoglycan của vách tế bào mycobacteria trong nước tiểu chưa xử lý, đọc bằng mắt sau 25 phút.
 - Sensitivity khoảng 40% ở người nhiễm HIV và tăng lên khi CD4 giảm; không được khuyến cáo ở người không nhiễm HIV.

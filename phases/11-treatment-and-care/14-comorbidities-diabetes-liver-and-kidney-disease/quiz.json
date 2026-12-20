@@ -1,4 +1,135 @@
 {
-  "lesson": "11-14",
-  "questions": []
+ "lesson": "11-14",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does diabetes do to TB treatment outcomes?",
+    "vi": "Đái tháo đường ảnh hưởng thế nào tới kết quả điều trị lao?"
+   },
+   "options": {
+    "en": [
+     "No effect",
+     "Higher risk of failure, death and relapse",
+     "Lower relapse risk",
+     "Only affects children"
+    ],
+    "vi": [
+     "Không ảnh hưởng",
+     "Tăng nguy cơ thất bại, tử vong và tái phát",
+     "Giảm nguy cơ tái phát",
+     "Chỉ ảnh hưởng trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A systematic review of 33 studies; slower conversion is expected, not automatically resistance.",
+    "vi": "Systematic review (tổng quan hệ thống) 33 nghiên cứu; chuyển âm chậm là điều dự kiến, không mặc nhiên là kháng thuốc."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which first-line drug is usually dropped first in significant liver disease?",
+    "vi": "Thuốc hàng một nào thường bị bỏ đầu tiên khi có bệnh gan đáng kể?"
+   },
+   "options": {
+    "en": [
+     "Ethambutol",
+     "Pyrazinamide",
+     "Rifampicin",
+     "Isoniazid"
+    ],
+    "vi": [
+     "Ethambutol",
+     "Pyrazinamide",
+     "Rifampicin",
+     "Isoniazid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It is the most hepatotoxic of the three; duration is extended to compensate.",
+    "vi": "Đây là thuốc độc gan nhất trong ba thuốc; kéo dài thời gian để bù lại."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which drugs need interval adjustment in renal impairment?",
+    "vi": "Thuốc nào cần giãn khoảng cách liều khi suy thận?"
+   },
+   "options": {
+    "en": [
+     "Isoniazid and rifampicin",
+     "Ethambutol, pyrazinamide and levofloxacin",
+     "Only bedaquiline",
+     "None of them"
+    ],
+    "vi": [
+     "Isoniazid và rifampicin",
+     "Ethambutol, pyrazinamide và levofloxacin",
+     "Chỉ bedaquiline",
+     "Không thuốc nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Isoniazid and rifampicin are cleared hepatically and need no change.",
+    "vi": "Isoniazid và rifampicin thải qua gan nên không cần đổi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "When should TB drugs be given to a person on haemodialysis?",
+    "vi": "Nên cho thuốc lao vào lúc nào với người chạy thận nhân tạo?"
+   },
+   "options": {
+    "en": [
+     "Before dialysis",
+     "After dialysis",
+     "During dialysis",
+     "It makes no difference"
+    ],
+    "vi": [
+     "Trước buổi lọc",
+     "Sau buổi lọc",
+     "Trong lúc lọc",
+     "Không khác biệt"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Otherwise dialysis removes part of the dose.",
+    "vi": "Nếu không, buổi lọc sẽ loại bỏ một phần liều thuốc."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why is weight recorded at every visit?",
+    "vi": "Vì sao phải ghi cân nặng ở mỗi lần khám?"
+   },
+   "options": {
+    "en": [
+     "Only to calculate dose bands",
+     "It guides dosing and is also a monitoring and outcome measure",
+     "For statistics only",
+     "It is not necessary"
+    ],
+    "vi": [
+     "Chỉ để tính dải liều",
+     "Nó định hướng liều và đồng thời là chỉ số theo dõi và kết cục",
+     "Chỉ để thống kê",
+     "Không cần thiết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Low BMI predicts death during treatment and relapse afterwards.",
+    "vi": "BMI thấp dự báo tử vong trong điều trị và tái phát sau đó."
+   }
+  }
+ ]
 }

@@ -24,12 +24,12 @@
 
 Chiến lược có ba trụ cột:
 
-1. **Chăm sóc và dự phòng lồng ghép, lấy người bệnh làm trung tâm**: chẩn đoán sớm kèm drug susceptibility testing (kháng sinh đồ) cho mọi người, điều trị cho mọi người bệnh, chăm sóc bệnh đồng mắc như HIV và preventive treatment (điều trị dự phòng) cho nhóm nguy cơ cao.
+1. **Chăm sóc và dự phòng lồng ghép, lấy người bệnh làm trung tâm**: chẩn đoán sớm kèm drug susceptibility testing (kháng sinh đồ) cho mọi người, điều trị cho mọi người bệnh, chăm sóc bệnh đồng mắc như HIV và điều trị dự phòng cho nhóm nguy cơ cao.
 2. **Chính sách mạnh mẽ và hệ thống hỗ trợ**: cam kết chính trị và tài chính, sự tham gia của cộng đồng và y tế tư nhân, bao phủ y tế toàn dân và bảo trợ xã hội.
 3. **Đẩy mạnh nghiên cứu và đổi mới**: chẩn đoán, thuốc, phác đồ và vắc-xin mới.
 
 ```match
-{"prompt": "Ghép mỗi hoạt động với trụ cột tương ứng.", "pairs": [["Preventive treatment cho người tiếp xúc trong gia đình", "Trụ cột 1: chăm sóc và dự phòng"], ["Bảo trợ xã hội để người bệnh không mất thu nhập", "Trụ cột 2: chính sách và hệ thống"], ["Thử nghiệm vắc-xin giai đoạn 3", "Trụ cột 3: nghiên cứu và đổi mới"], ["Xét nghiệm kháng rifampicin cho mọi người bệnh", "Trụ cột 1: chăm sóc và dự phòng"], ["Bắt buộc phòng khám tư báo cáo ca bệnh", "Trụ cột 2: chính sách và hệ thống"]]}
+{"prompt": "Ghép mỗi hoạt động với trụ cột tương ứng.", "pairs": [["Điều trị dự phòng cho người tiếp xúc trong gia đình", "Trụ cột 1: chăm sóc và dự phòng"], ["Bảo trợ xã hội để người bệnh không mất thu nhập", "Trụ cột 2: chính sách và hệ thống"], ["Thử nghiệm vắc-xin giai đoạn 3", "Trụ cột 3: nghiên cứu và đổi mới"], ["Xét nghiệm kháng rifampicin cho mọi người bệnh", "Trụ cột 1: chăm sóc và dự phòng"], ["Bắt buộc phòng khám tư báo cáo ca bệnh", "Trụ cột 2: chính sách và hệ thống"]]}
 ```
 
 ## Trong thực tế
@@ -38,7 +38,7 @@ Chiến lược có ba trụ cột:
 - **Chi phí thảm họa** là tổng chi phí (y tế, đi lại, mất thu nhập) vượt 20% thu nhập hộ gia đình. Điều tra quốc gia ở nhiều nước cho thấy khoảng một nửa hộ có người bệnh lao vượt ngưỡng này.
 - Các Hội nghị cấp cao Liên Hợp Quốc về lao năm 2018 và 2023 đặt thêm cam kết về điều trị, dự phòng và tài chính.
 
-## Điều cần mang theo
+## Ý chính
 
 - Mục tiêu so với 2015: giảm 90% tử vong và 80% tỷ suất mới mắc vào 2030, theo SDG.
 - Không có hộ gia đình chịu chi phí thảm họa là một mục tiêu chính thức: bệnh lao làm nghèo các gia đình.

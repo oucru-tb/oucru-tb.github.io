@@ -88,7 +88,7 @@ Phần bàn chi tiết về điều trị nằm trong bài 11-12.
 {"prompt": "Sắp xếp diễn tiến thường gặp của TB meningitis không điều trị theo thứ tự.", "items": ["Đau đầu, sốt và mệt mỏi kéo dài một đến ba tuần", "Nôn và thay đổi tính tình", "Liệt dây thần kinh sọ, nhất là dây VI", "Giảm ý thức", "Hôn mê, đột quỵ hoặc não úng thủy"], "explain": "Biết diễn tiến này là để can thiệp sớm trong chuỗi đó. Kết cục đi theo giai đoạn mà điều trị được bắt đầu."}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Kết cục của TB meningitis phụ thuộc chủ yếu vào giai đoạn khi bắt đầu điều trị.
 - Hãy điều trị khi còn nghi ngờ; đừng chờ khẳng định ở người bệnh đang xấu đi.

@@ -58,7 +58,7 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
  "s1": {"text": "Nữ sinh viên 24 tuổi ho 10 ngày, không sụt cân, không sốt, không có yếu tố nguy cơ, và thấy khỏe. Có cần xét nghiệm lao không?", "choices": [
   {"label": "Đánh giá nguy cơ, điều trị nguyên nhân nhiều khả năng nhất, và xét nghiệm nếu không đỡ hoặc nếu xuất hiện yếu tố nguy cơ", "next": "s2"},
   {"label": "Không xét nghiệm: ho chưa đến hai tuần", "feedback": "Thời gian ho là tín hiệu kích hoạt, không phải quy tắc cứng. Nhưng khi không có yếu tố nguy cơ và bệnh nhẹ, ngắn ngày, chưa cần xét nghiệm ngay: điều bắt buộc là phải hẹn khám lại.", "correct": false},
-  {"label": "Xét nghiệm cho mọi người có ho", "feedback": "Xác suất tiền nghiệm rất quan trọng. Xét nghiệm cho mọi người ho 10 ngày không yếu tố nguy cơ sẽ tạo ra nhiều false positive (dương tính giả) hơn số ca tìm được.", "correct": false}]},
+  {"label": "Xét nghiệm cho mọi người có ho", "feedback": "Xác suất tiền nghiệm rất quan trọng. Xét nghiệm cho mọi người ho 10 ngày không yếu tố nguy cơ sẽ tạo ra nhiều dương tính giả hơn số ca tìm được.", "correct": false}]},
  "s2": {"text": "Nam 51 tuổi, đái tháo đường, ho 3 tuần và sụt 5 kg. Khám phổi bình thường. Làm gì tiếp?", "choices": [
   {"label": "Test phân tử nhanh trên đờm, xét nghiệm HIV, chụp X-quang ngực", "next": "s3"},
   {"label": "Trấn an: khám phổi bình thường", "feedback": "Dấu hiệu tại phổi thường bình thường trong lao phổi, ngay cả khi tổn thương trên phim rất rộng.", "correct": false}]},
@@ -70,7 +70,7 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 {"prompt": "Ghép mỗi dấu hiệu với mức độ coi trọng nó xứng đáng nhận.", "pairs": [["Ho ra máu", "Gây ấn tượng mạnh nhưng thường từ hang cũ hoặc giãn phế quản"], ["Khám phổi bình thường", "Không làm giảm xác suất mắc lao"], ["Không có triệu chứng khi hỏi kỹ", "Thường gặp trong các ca lao hiện mắc; không loại trừ bệnh đang lây"], ["Sụt cân kèm ho 3 tuần ở người đái tháo đường", "Xét nghiệm ngay"], ["Ho 10 ngày, không yếu tố nguy cơ, vẫn khỏe", "Đánh giá, điều trị nguyên nhân nhiều khả năng nhất, và hẹn khám lại"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Bệnh cảnh điển hình chỉ là một trong nhiều kiểu; một tỷ lệ đáng kể người mắc lao không kể triệu chứng nào.
 - Thể cận lâm sàng góp phần vào lây truyền, vì vậy sàng lọc tìm ra những ca mà phòng khám bỏ sót.

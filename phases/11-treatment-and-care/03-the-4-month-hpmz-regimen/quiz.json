@@ -1,4 +1,135 @@
 {
-  "lesson": "11-03",
-  "questions": []
+ "lesson": "11-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which two substitutions define the four-month regimen?",
+    "vi": "Hai thay thế nào định nghĩa phác đồ bốn tháng?"
+   },
+   "options": {
+    "en": [
+     "Rifapentine for rifampicin, and moxifloxacin for ethambutol",
+     "Rifabutin for rifampicin, and levofloxacin for pyrazinamide",
+     "Rifapentine for rifampicin, and linezolid for ethambutol",
+     "Bedaquiline for rifampicin, and moxifloxacin for isoniazid"
+    ],
+    "vi": [
+     "Rifapentine thay rifampicin, và moxifloxacin thay ethambutol",
+     "Rifabutin thay rifampicin, và levofloxacin thay pyrazinamide",
+     "Rifapentine thay rifampicin, và linezolid thay ethambutol",
+     "Bedaquiline thay rifampicin, và moxifloxacin thay isoniazid"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "HPMZ = isoniazid, rifapentine, moxifloxacin, pyrazinamide.",
+    "vi": "HPMZ = isoniazid, rifapentine, moxifloxacin, pyrazinamide."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In Study 31/A5349, what happened to the arm that used rifapentine without moxifloxacin?",
+    "vi": "Trong Study 31/A5349, nhánh dùng rifapentine mà không có moxifloxacin thì sao?"
+   },
+   "options": {
+    "en": [
+     "It was non-inferior as well",
+     "It failed to show non-inferiority",
+     "It was superior to the standard regimen",
+     "It was stopped for toxicity"
+    ],
+    "vi": [
+     "Cũng không thua kém",
+     "Không chứng minh được non-inferiority",
+     "Vượt trội so với phác đồ chuẩn",
+     "Bị dừng vì độc tính"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both substitutions were needed; moxifloxacin was contributing real sterilising activity.",
+    "vi": "Cần cả hai thay thế; moxifloxacin thực sự đóng góp hoạt tính diệt khuẩn tồn dư."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A patient has drug-susceptible TB of the spine. Can they take HPMZ?",
+    "vi": "Một người bệnh bị lao cột sống nhạy thuốc. Có dùng HPMZ được không?"
+   },
+   "options": {
+    "en": [
+     "Yes, the regimen covers all forms of TB",
+     "No, bone and joint TB is excluded",
+     "Yes, but for six months",
+     "Only if they are under 12"
+    ],
+    "vi": [
+     "Được, phác đồ dùng cho mọi thể lao",
+     "Không, lao xương khớp bị loại trừ",
+     "Được, nhưng kéo dài sáu tháng",
+     "Chỉ khi dưới 12 tuổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The regimen was studied in pulmonary TB; CNS, bone and joint TB are excluded.",
+    "vi": "Phác đồ được nghiên cứu ở lao phổi; lao thần kinh trung ương, xương và khớp bị loại trừ."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why must fluoroquinolone resistance be excluded before starting HPMZ?",
+    "vi": "Vì sao phải loại trừ kháng fluoroquinolone trước khi bắt đầu HPMZ?"
+   },
+   "options": {
+    "en": [
+     "Because moxifloxacin is one of the four drugs and carries the regimen",
+     "Because fluoroquinolones interact with rifapentine",
+     "Because it changes the dose of pyrazinamide",
+     "Because WHO requires DST for all drugs before any treatment"
+    ],
+    "vi": [
+     "Vì moxifloxacin là một trong bốn thuốc và gánh phác đồ",
+     "Vì fluoroquinolone tương tác với rifapentine",
+     "Vì nó làm đổi liều pyrazinamide",
+     "Vì WHO yêu cầu drug susceptibility testing (kháng sinh đồ) mọi thuốc trước mọi điều trị"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Starting a four-drug regimen where one drug is already inactive effectively shortens it further.",
+    "vi": "Bắt đầu phác đồ bốn thuốc mà một thuốc đã mất tác dụng tức là rút ngắn phác đồ thêm nữa."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What general principle does the failure of the 2014 four-month trials illustrate?",
+    "vi": "Thất bại của các thử nghiệm bốn tháng năm 2014 minh họa nguyên tắc chung nào?"
+   },
+   "options": {
+    "en": [
+     "Fluoroquinolones have no role in TB",
+     "Rifamycin exposure sets how short treatment can be",
+     "Shorter treatment is always safe if tuân thủ điều trị is good",
+     "Relapse is unrelated to regimen composition"
+    ],
+    "vi": [
+     "Fluoroquinolone không có vai trò trong lao",
+     "Mức phơi nhiễm rifamycin quyết định có rút ngắn được đến đâu",
+     "Điều trị ngắn luôn an toàn nếu tuân thủ tốt",
+     "Tái phát không liên quan tới thành phần phác đồ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Swapping in a fluoroquinolone without raising rifamycin exposure was not enough.",
+    "vi": "Chỉ thay bằng fluoroquinolone mà không tăng phơi nhiễm rifamycin thì không đủ."
+   }
+  }
+ ]
 }

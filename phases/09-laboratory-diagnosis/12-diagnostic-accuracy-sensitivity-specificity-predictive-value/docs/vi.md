@@ -19,8 +19,8 @@ So sánh xét nghiệm với tiêu chuẩn tham chiếu (thường là nuôi c�
 
 | | Tham chiếu dương tính | Tham chiếu âm tính |
 | --- | --- | --- |
-| Xét nghiệm dương tính | Dương tính thật (TP) | False positive (dương tính giả) (FP) |
-| Xét nghiệm âm tính | False negative (âm tính giả) (FN) | Âm tính thật (TN) |
+| Xét nghiệm dương tính | Dương tính thật (TP) | dương tính giả (FP) |
+| Xét nghiệm âm tính | âm tính giả (FN) | Âm tính thật (TN) |
 
 - **Sensitivity (độ nhạy)** = TP / (TP + FN)
 - **Specificity (độ đặc hiệu)** = TN / (TN + FP)
@@ -31,7 +31,7 @@ So sánh xét nghiệm với tiêu chuẩn tham chiếu (thường là nuôi c�
 - **Sensitivity** và **specificity** mô tả xét nghiệm (trong một quần thể và loại bệnh phẩm nhất định).
 - **Positive predictive value (giá trị tiên đoán dương) và âm** (PPV, NPV) mô tả ý nghĩa của kết quả với người bệnh trước mặt bạn, và chúng thay đổi theo **prevalence**.
 
-Thử nghiệm: đặt sensitivity 90% và specificity 98%, rồi thay đổi prevalence từ 20% (người có triệu chứng tại phòng khám chuyên khoa) xuống 0,5% (sàng lọc cộng đồng). Quan sát PPV và số false positive.
+Thử nghiệm: đặt sensitivity 90% và specificity 98%, rồi thay đổi prevalence từ 20% (người có triệu chứng tại phòng khám chuyên khoa) xuống 0,5% (sàng lọc cộng đồng). Quan sát PPV và số dương tính giả.
 
 ```calc
 accuracy
@@ -44,14 +44,14 @@ accuracy
 ```
 
 - Xpert MTB/RIF Ultra có sensitivity cao ở lao AFB dương tính nhưng thấp hơn ở lao AFB âm tính, lao trẻ em và lao/HIV. Kết quả âm tính không loại trừ lao khi nghi ngờ lâm sàng cao.
-- Sàng lọc ở nơi tỷ lệ thấp (ví dụ X-quang cộng đồng) tạo ra nhiều false positive, nên kết quả dương tính cần xác nhận bằng xét nghiệm thứ hai có specificity cao.
+- Sàng lọc ở nơi tỷ lệ thấp (ví dụ X-quang cộng đồng) tạo ra nhiều dương tính giả, nên kết quả dương tính cần xác nhận bằng xét nghiệm thứ hai có specificity cao.
 - Ở nơi tỷ lệ rất thấp, kết quả kháng rifampicin có PPV thấp hơn, nên WHO đề nghị xét nghiệm xác nhận trong một số tình huống.
 - Nghiên cứu độ chính xác chẩn đoán được báo cáo theo bảng kiểm **STARD** (dự án tổng hợp Giai đoạn 13).
 
-## Điều cần mang theo
+## Ý chính
 
 - Sensitivity và specificity thuộc về xét nghiệm; PPV và NPV thuộc về bối cảnh.
-- Khi prevalence giảm, PPV giảm và false positive tăng.
+- Khi prevalence giảm, PPV giảm và dương tính giả tăng.
 - Xác nhận kết quả sàng lọc dương tính bằng xét nghiệm đặc hiệu.
 - Xét nghiệm âm tính mà nghi ngờ lâm sàng cao vẫn cần đánh giá thêm.
 
@@ -59,8 +59,8 @@ accuracy
 
 ```quiz
 [
- {"q": "Xét nghiệm sensitivity 90%, specificity 98% được dùng ở nơi prevalence 1%. PPV khoảng bao nhiêu?", "options": ["Khoảng 98%", "Khoảng 90%", "Khoảng 30%", "Khoảng 1%"], "answer": 2, "explain": "Trên 10.000 người: 90 dương tính thật và khoảng 198 false positive, nên PPV ≈ 90/288 ≈ 31%."},
- {"q": "Chỉ số nào ít bị ảnh hưởng bởi prevalence nhất?", "options": ["PPV", "NPV", "Specificity", "Số false positive"], "answer": 2, "explain": "Specificity là đặc tính của xét nghiệm ở người không có bệnh."}
+ {"q": "Xét nghiệm sensitivity 90%, specificity 98% được dùng ở nơi prevalence 1%. PPV khoảng bao nhiêu?", "options": ["Khoảng 98%", "Khoảng 90%", "Khoảng 30%", "Khoảng 1%"], "answer": 2, "explain": "Trên 10.000 người: 90 dương tính thật và khoảng 198 dương tính giả, nên PPV ≈ 90/288 ≈ 31%."},
+ {"q": "Chỉ số nào ít bị ảnh hưởng bởi prevalence nhất?", "options": ["PPV", "NPV", "Specificity", "Số dương tính giả"], "answer": 2, "explain": "Specificity là đặc tính của xét nghiệm ở người không có bệnh."}
 ]
 ```
 

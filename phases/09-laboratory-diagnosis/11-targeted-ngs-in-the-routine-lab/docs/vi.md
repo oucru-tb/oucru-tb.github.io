@@ -68,7 +68,7 @@ Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không
  "s3": {"text": "Drug susceptibility testing kiểu hình bốn tuần sau cho thấy nhạy cảm với bedaquiline.", "end": "Hãy báo cáo điều chưa chắc chắn đúng như nó vốn vậy. Rồi giải quyết nó bằng xét nghiệm làm được việc đó."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - tNGS sequencing một bảng gen kháng thuốc trực tiếp từ bệnh phẩm, trong một đến hai ngày.
 - Nó bao phủ nhiều thuốc hơn hẳn mọi hộp test, gồm cả bedaquiline, linezolid và clofazimine.

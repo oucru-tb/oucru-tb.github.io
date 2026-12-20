@@ -47,7 +47,7 @@ Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn;
  "s3": {"text": "Đúng. Nhân viên y tế cộng đồng lẽ ra có thể cấp thuốc cho chuyến đi hoặc hỗ trợ điều trị qua video. Hỗ trợ lấy người bệnh làm trung tâm giúp giảm bỏ điều trị.", "end": "Chậm trễ và bỏ điều trị là vấn đề của hệ thống, không chỉ là lựa chọn của người bệnh."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Người bệnh bị mất trước chẩn đoán, giữa chẩn đoán và điều trị, và trong khi điều trị.
 - Dùng kháng sinh không đặc hiệu nhiều đợt là nguyên nhân chậm trễ thường gặp.

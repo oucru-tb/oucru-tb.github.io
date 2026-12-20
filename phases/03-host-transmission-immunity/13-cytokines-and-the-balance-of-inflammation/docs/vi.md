@@ -35,12 +35,12 @@ Một bệnh nhân viêm khớp dạng thấp bắt đầu dùng thuốc kháng 
 
 ## Trong thực tế
 
-- **Trước thuốc sinh học.** Sàng lọc nhiễm lao (IGRA hoặc TST cùng triệu chứng và X-quang) trước khi dùng thuốc kháng TNF và các thuốc sinh học khác, và preventive treatment (điều trị dự phòng) nếu dương tính.
+- **Trước thuốc sinh học.** Sàng lọc nhiễm lao (IGRA hoặc TST cùng triệu chứng và X-quang) trước khi dùng thuốc kháng TNF và các thuốc sinh học khác, và điều trị dự phòng nếu dương tính.
 - **Corticoid hỗ trợ.** Corticoid được dùng trong TB meningitis và lao màng ngoài tim để hạn chế viêm gây hại. Theo hướng dẫn hiện hành của WHO và quốc gia.
 - **Host-directed therapy (điều trị hướng vật chủ).** Các thuốc cân bằng lại phản ứng viêm đang được thử nghiệm phối hợp với kháng sinh (bài 08-10).
 - **IRIS.** Khi điều trị HIV phục hồi tế bào T, phản ứng viêm có thể bùng lên chống lại ổ lao sẵn có (bài 03-11).
 
-## Điều cần mang theo
+## Ý chính
 
 - TNF thiết yếu: thuốc kháng TNF làm lao tái hoạt.
 - Viêm quá mức cũng có hại, đặc biệt ở não và màng ngoài tim.
@@ -53,7 +53,7 @@ Một bệnh nhân viêm khớp dạng thấp bắt đầu dùng thuốc kháng 
 ```reveal
 [
  {"q": "Vì sao cả quá ít lẫn quá nhiều TNF đều có hại?", "a": "Quá ít làm giảm khả năng tiêu diệt và duy trì granuloma; quá nhiều gây chết tế bào và hoại tử giúp vi khuẩn lan rộng."},
- {"q": "Cần làm gì trước khi bắt đầu thuốc kháng TNF?", "a": "Sàng lọc nhiễm lao và bệnh lao, và preventive treatment nếu có nhiễm và đã loại trừ bệnh."}
+ {"q": "Cần làm gì trước khi bắt đầu thuốc kháng TNF?", "a": "Sàng lọc nhiễm lao và bệnh lao, và điều trị dự phòng nếu có nhiễm và đã loại trừ bệnh."}
 ]
 ```
 

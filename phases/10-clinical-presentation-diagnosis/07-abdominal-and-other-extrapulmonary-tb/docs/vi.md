@@ -68,7 +68,7 @@ Sáu tháng điều trị chuẩn là đủ cho phần lớn lao ổ bụng. H�
 {"prompt": "Ghép mỗi dấu hiệu với bệnh mà nó nghiêng về.", "pairs": [["Tổn thương quanh hậu môn và loét dọc", "Bệnh Crohn"], ["Báng bụng và van hồi manh tràng há rộng", "Lao ruột"], ["Tế bào ác tính trên tế bào học", "Ung thư di căn màng bụng"], ["Tiểu mủ vô khuẩn kèm tiểu máu", "Lao tiết niệu sinh dục"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao ổ bụng bắt chước ung thư và bệnh Crohn, mà cách điều trị những bệnh đó thì ngược nhau.
 - Dịch tiết ưu thế lympho kèm ADA cao ủng hộ lao màng bụng nhưng không chứng minh được.

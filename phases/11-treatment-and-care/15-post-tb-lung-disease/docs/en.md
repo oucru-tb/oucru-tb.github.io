@@ -1,31 +1,75 @@
 # Post-TB lung disease
 
-> [One-line idea that sticks]
+> Microbiological cure is not recovery, and most programmes never look.
 
 **Phase:** 11 Treatment and care
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 11-08
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Programmes count a person as "cured" and close the file. But a systematic review of long-term follow-up found that people treated for TB have substantially higher all-cause mortality for years afterwards than matched people who never had TB. Many of them are breathless, many have bronchiectasis, and some will be readmitted repeatedly.
+
+Microbiological cure is not the same as recovery. Post-TB lung disease is the part of TB care that most programmes do not yet measure.
+
 ## The concept
+
+### What post-TB lung disease is
+
+It is not one thing. The common patterns are:
+
+- **Obstruction**, resembling COPD, from airway inflammation and remodelling; present in a substantial minority of survivors.
+- **Restriction**, from fibrosis and volume loss, sometimes severe after extensive disease.
+- **Bronchiectasis**, with chronic sputum production and recurrent infections.
+- **Cavitary residua**, which can be colonised by *Aspergillus*, producing chronic pulmonary aspergillosis — a cause of haemoptysis in a "cured" patient that is often mistaken for TB relapse.
+- **Pulmonary hypertension and cor pulmonale** in the most damaged lungs.
+
+### How common and how serious
+
+The global burden of chronic respiratory disease attributable to prior TB is not small: in population studies across low and middle income countries, a history of TB is among the strongest risk factors for airflow obstruction, comparable to or exceeding smoking in some settings.
+
+The long-term mortality finding is the one to remember: elevated all-cause mortality persisting for years after treatment completion, driven by respiratory disease, cardiovascular disease and recurrent TB.
+
+### What to do about it
+
+There is no trial-proven package of post-TB care, and saying so honestly is better than pretending otherwise. What is reasonable:
+
+- **Assess at the end of treatment**: symptoms, exercise tolerance, oxygen saturation, and spirometry where available.
+- **Treat what is treatable**: bronchodilators for obstruction with reversibility, pulmonary rehabilitation where it exists, airway clearance for bronchiectasis, vaccination, smoking cessation.
+- **Investigate haemoptysis properly.** In a treated patient, think aspergilloma, bronchiectasis and recurrent TB, in that order of frequency depending on setting. Do not simply re-treat for TB on a positive molecular test: DNA persists.
+- **Tell the person what to expect.** Many people assume that once cured they should feel normal, and blame themselves when they do not.
+
+### What this means for the field
+
+If treatment success is the only outcome measured, this entire burden is invisible. Trials increasingly include lung function and quality of life endpoints; programmes mostly do not. That gap is one of the clearest places where TB care could improve without a new drug.
 
 ## See it in practice
 
+A 45-year-old woman completed treatment for extensive cavitary TB two years ago. She now has haemoptysis and chronic cough. Sputum Xpert is positive; culture is negative on two samples. Chest CT shows a cavity in the right upper lobe containing a mobile mass with surrounding air.
+
+This is very likely an aspergilloma in a post-TB cavity, with a persistently positive molecular test reflecting old DNA. Re-treating her for TB would be wrong. She needs *Aspergillus* serology, respiratory and possibly surgical referral.
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Microbiological cure is not recovery; mortality stays elevated for years.
+- Post-TB lung disease includes obstruction, restriction, bronchiectasis, aspergillosis and pulmonary hypertension.
+- Assess symptoms and lung function at the end of treatment, and treat what is treatable.
+- Haemoptysis after cure is more often aspergilloma or bronchiectasis than relapse; a positive Xpert alone does not prove relapse.
+- Programmes do not routinely measure this burden, which is why it stays invisible.
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+**Post-TB lung disease**, **bronchiectasis**, **chronic pulmonary aspergillosis**, **spirometry**, **pulmonary rehabilitation**.
+
+
+## Check yourself
 
 ## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 4: treatment — tuberculosis care and support. 2022. [WHO](https://www.who.int/publications/i/item/9789240047716)
+- Romanowski K et al. Long-term all-cause mortality in people treated for tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2019. [PMID 31324519](https://pubmed.ncbi.nlm.nih.gov/31324519/) · [DOI](https://doi.org/10.1016/S1473-3099(19)30309-3)
+- Allwood BW et al. Post-tuberculosis lung health: perspectives from the First International Symposium. *Int J Tuberc Lung Dis* 2020. [PMID 32912387](https://pubmed.ncbi.nlm.nih.gov/32912387/) · [DOI](https://doi.org/10.5588/ijtld.20.0067)
+- Burney P et al. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)

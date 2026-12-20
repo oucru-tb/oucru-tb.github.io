@@ -27,7 +27,7 @@ Cả hai xét nghiệm đều phát hiện **trí nhớ tế bào T** với anti
 
 **RD1** (vùng khác biệt 1) có ở *M. tuberculosis* nhưng đã mất ở mọi chủng BCG trong quá trình tạo vắc-xin. Vì vậy IGRA đặc hiệu hơn ở người đã tiêm BCG.
 
-Cả hai có thể **false negative (âm tính giả)** khi tế bào T bị suy giảm hoặc mất đáp ứng: HIV giai đoạn muộn, chính bệnh lao nặng, suy dinh dưỡng, corticoid, trẻ sơ sinh.
+Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc mất đáp ứng: HIV giai đoạn muộn, chính bệnh lao nặng, suy dinh dưỡng, corticoid, trẻ sơ sinh.
 
 ```reveal
 [
@@ -42,11 +42,11 @@ Cả hai có thể **false negative (âm tính giả)** khi tế bào T bị suy
 {"items": [{"kind": "image", "src": "media/mantoux.jpg", "href": "https://commons.wikimedia.org/wiki/File:Mantoux_test.jpg", "title": "Đọc kết quả test Mantoux", "note": "Đo đường kính cục cứng ngang cẳng tay, không đo quầng đỏ.", "credit": "Public domain, Wikimedia Commons", "w": 700, "h": 475}]}
 ```
 
-- Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao, và không dự đoán tốt ai sẽ tiến triển. Công dụng chính là tìm người nhiễm lao có thể hưởng lợi từ preventive treatment (điều trị dự phòng).
+- Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao, và không dự đoán tốt ai sẽ tiến triển. Công dụng chính là tìm người nhiễm lao có thể hưởng lợi từ điều trị dự phòng.
 - Các xét nghiệm da mới dùng antigen ESAT-6 và CFP-10 (TBST) được WHO khuyến cáo như một lựa chọn thay thế TST và IGRA.
 - Kết quả âm tính không bao giờ loại trừ lao hoạt động ở người đang ốm.
 
-## Điều cần mang theo
+## Ý chính
 
 - TST và IGRA đo trí nhớ tế bào T, không phải vi khuẩn.
 - Antigen IGRA thuộc vùng RD1, không có trong BCG, nên IGRA tránh được phản ứng chéo với BCG.

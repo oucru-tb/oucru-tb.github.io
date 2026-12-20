@@ -79,7 +79,7 @@ Một nguyên tắc xuyên suốt bảng trên: **gửi bệnh phẩm từ đún
  "s3": {"text": "Xpert trên mẫu thứ hai: phát hiện MTB mức trung bình, không phát hiện kháng rifampicin.", "end": "Mẫu quyết định kết quả. Luôn ghi lại chất lượng bệnh phẩm cùng với kết quả."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Hướng dẫn người bệnh và nhìn mẫu bằng mắt là hai việc rẻ nhất làm tăng sensitivity.
 - Hai mẫu là đủ trong hầu hết trường hợp; lấy trong ngày giúp giữ được người bệnh.

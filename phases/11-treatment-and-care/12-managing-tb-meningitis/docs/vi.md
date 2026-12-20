@@ -74,7 +74,7 @@ TB meningitis được quản lý phối hợp: bác sĩ lâm sàng, phòng xét
 {"prompt": "Ghép mỗi thuốc hàng một với khả năng thấm vào dịch não tủy.", "pairs": [["Isoniazid", "Tốt"], ["Pyrazinamide", "Tốt"], ["Rifampicin", "Kém"], ["Ethambutol", "Kém"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Isoniazid và pyrazinamide thấm tốt vào dịch não tủy; rifampicin và ethambutol thì không.
 - Phác đồ tăng cường với rifampicin liều cao và một fluoroquinolone đã không cải thiện sống còn trong một thử nghiệm ngẫu nhiên, nên không phải là chuẩn mực.

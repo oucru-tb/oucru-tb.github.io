@@ -67,7 +67,7 @@ Bệnh cảnh trải từ tràn dịch tình cờ phát hiện, đến chèn ép
  "s3": {"text": "Sinh thiết cho thấy viêm màng phổi dạng granuloma; nuôi cấy sau đó mọc M. tuberculosis, nhạy cảm hoàn toàn.", "end": "Sinh thiết đã biến một chẩn đoán lâm sàng thành chẩn đoán khẳng định, kèm theo cả kết quả sensitivity (độ nhạy) cảm thuốc."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao màng phổi và màng ngoài tim qua trung gian miễn dịch, nên dịch chứa rất ít vi khuẩn.
 - Hãy lấy bệnh phẩm từ màng: sinh thiết màng phổi hoặc màng ngoài tim cho tỷ lệ phát hiện cao hơn hẳn so với chỉ lấy dịch.

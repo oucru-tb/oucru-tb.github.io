@@ -1,4 +1,135 @@
 {
-  "lesson": "11-10",
-  "questions": []
+ "lesson": "11-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which pharmacokinetic index best describes rifampicin's killing?",
+    "vi": "Chỉ số pharmacokinetics (dược động học) nào mô tả tốt nhất khả năng diệt khuẩn của rifampicin?"
+   },
+   "options": {
+    "en": [
+     "Time above MIC",
+     "AUC/MIC",
+     "Trough concentration",
+     "Half-life alone"
+    ],
+    "vi": [
+     "Thời gian trên MIC",
+     "AUC/MIC",
+     "Nồng độ đáy",
+     "Chỉ thời gian bán thải"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Total exposure relative to the MIC; this is why high-dose rifampicin was studied.",
+    "vi": "Tổng phơi nhiễm so với MIC; vì vậy rifampicin liều cao mới được nghiên cứu."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why do fast NAT2 acetylators matter?",
+    "vi": "Vì sao kiểu acetyl hóa NAT2 nhanh lại quan trọng?"
+   },
+   "options": {
+    "en": [
+     "They have higher isoniazid exposure",
+     "They have lower isoniazid exposure at the same dose",
+     "They cannot take rifampicin",
+     "They always develop hepatitis"
+    ],
+    "vi": [
+     "Họ có phơi nhiễm isoniazid cao hơn",
+     "Họ có phơi nhiễm isoniazid thấp hơn ở cùng liều",
+     "Họ không dùng được rifampicin",
+     "Họ luôn bị viêm gan"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Faster clearance means lower exposure, which matters when the MIC is borderline.",
+    "vi": "Thải trừ nhanh hơn nghĩa là phơi nhiễm thấp hơn, quan trọng khi MIC sát ngưỡng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which of these is a clear indication for therapeutic drug monitoring?",
+    "vi": "Trường hợp nào dưới đây là chỉ định rõ của TDM?"
+   },
+   "options": {
+    "en": [
+     "Every patient at month 1",
+     "Slow culture conversion with good tuân thủ điều trị and a fully susceptible strain",
+     "Any patient with a cough",
+     "Patients who dislike tablets"
+    ],
+    "vi": [
+     "Mọi người bệnh ở tháng 1",
+     "Chuyển âm chậm dù tuân thủ tốt và chủng còn nhạy hoàn toàn",
+     "Bất kỳ người bệnh nào còn ho",
+     "Người bệnh không thích uống viên"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "That pattern points to exposure, not to resistance.",
+    "vi": "Kiểu hình đó chỉ về mức phơi nhiễm, không phải kháng thuốc."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does a low peak with a delayed time to peak suggest?",
+    "vi": "Đỉnh nồng độ thấp kèm thời điểm đạt đỉnh muộn gợi ý điều gì?"
+   },
+   "options": {
+    "en": [
+     "Reduced absorption, so increase the dose",
+     "Delayed absorption, which usually does not need a dose increase",
+     "Resistance",
+     "Laboratory error"
+    ],
+    "vi": [
+     "Hấp thu giảm, nên tăng liều",
+     "Hấp thu chậm, thường không cần tăng liều",
+     "Kháng thuốc",
+     "Lỗi phòng xét nghiệm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Total exposure may be adequate even if the peak arrives late.",
+    "vi": "Tổng phơi nhiễm có thể vẫn đủ dù đỉnh đến muộn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What is the main limitation of TDM targets in TB?",
+    "vi": "Hạn chế chính của các ngưỡng TDM trong lao là gì?"
+   },
+   "options": {
+    "en": [
+     "They change every year",
+     "They come from observational data and modelling, not randomised trials of dose adjustment",
+     "They apply only to children",
+     "They are only valid for linezolid"
+    ],
+    "vi": [
+     "Chúng thay đổi mỗi năm",
+     "Chúng đến từ dữ liệu quan sát và mô hình, không từ thử nghiệm ngẫu nhiên về chỉnh liều",
+     "Chỉ áp dụng cho trẻ em",
+     "Chỉ đúng với linezolid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Use TDM to find outliers rather than to fine-tune every patient.",
+    "vi": "Dùng TDM để tìm ca ngoại lai hơn là tinh chỉnh cho mọi người bệnh."
+   }
+  }
+ ]
 }

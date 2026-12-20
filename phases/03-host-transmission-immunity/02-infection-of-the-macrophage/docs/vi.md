@@ -37,7 +37,7 @@ Macrophage chống lại bằng **tự thực bào**, acid hóa, nitric oxide v�
 - Ấu trùng zebrafish (cá ngựa vằn) nhiễm *M. marinum* cho phép quan sát sự hình thành granuloma (u hạt) theo thời gian thực.
 - Liệu pháp nhắm vào vật chủ cố gắng giúp macrophage tiêu diệt vi khuẩn tốt hơn, nhưng chưa có liệu pháp nào là chuẩn (08-10).
 
-## Điều cần mang theo
+## Ý chính
 
 - *M. tuberculosis* sống và nhân lên trong macrophage bằng cách ngăn thể thực bào trưởng thành và dùng ESX-1.
 - Macrophage được hoạt hóa (qua IFN-γ từ tế bào T) tiêu diệt vi khuẩn tốt hơn.

@@ -39,12 +39,12 @@ Mỗi phương pháp trả lời một câu hỏi khác nhau, và chỉ dùng b�
 
 | Sai sót | Điều đã xảy ra | Nguyên nhân thường gặp |
 | --- | --- | --- |
-| False negative (âm tính giả) mức cao | Một tiêu bản dương bị đọc thành âm | Đọc quá ít vi trường, nhuộm kém, ánh sáng xấu, mệt mỏi, quá tải |
-| False negative mức thấp | Rải rác bị đọc thành âm | Sai sót thường gặp nhất và dễ thông cảm nhất; vẫn có ý nghĩa |
-| False positive (dương tính giả) mức cao | Một tiêu bản âm bị đọc thành dương | Lây nhiễm qua dầu soi, giả ảnh do nhuộm, tiêu bản xước, tâm lý muốn tìm ra điều gì đó |
+| âm tính giả mức cao | Một tiêu bản dương bị đọc thành âm | Đọc quá ít vi trường, nhuộm kém, ánh sáng xấu, mệt mỏi, quá tải |
+| Âm tính giả mức thấp | Rải rác bị đọc thành âm | Sai sót thường gặp nhất và dễ thông cảm nhất; vẫn có ý nghĩa |
+| dương tính giả mức cao | Một tiêu bản âm bị đọc thành dương | Lây nhiễm qua dầu soi, giả ảnh do nhuộm, tiêu bản xước, tâm lý muốn tìm ra điều gì đó |
 | Sai mức độ | Kết luận đúng, phân độ sai | Thường lành tính, nhưng sai lặp lại là dấu hiệu kỹ thuật đang lệch dần |
 
-Tỷ lệ false positive cao được xem xét đặc biệt nghiêm túc. Nó nghĩa là người không mắc lao có thể bị điều trị.
+Tỷ lệ dương tính giả cao được xem xét đặc biệt nghiêm túc. Nó nghĩa là người không mắc lao có thể bị điều trị.
 
 ### Ngoài soi kính
 
@@ -60,7 +60,7 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 ## Trong thực tế
 
 ```match
-{"prompt": "Ghép mỗi quan sát với vấn đề chất lượng mà nó có khả năng báo hiệu nhất.", "pairs": [["Tỷ lệ smear dương giảm từ 8% xuống 2% trong một quý", "Vấn đề khi đọc hoặc nhuộm: nhiều false negative"], ["Tỷ lệ nhiễm tạp culture giảm còn 0,2%", "Khử tạp quá mạnh; các ca dương thật đang bị giết"], ["Tỷ lệ kháng rifampicin tăng gấp đôi ở huyện có tỷ lệ kháng thấp", "Có thể nhiễm chéo hoặc lỗi hộp test/mô-đun: cần kiểm chứng"], ["Tỷ lệ lỗi Xpert tăng chỉ ở một mô-đun", "Một mô-đun đang hỏng, không phải vấn đề bệnh phẩm"], ["Khi đọc lại, phân độ khác nhau nhưng kết luận dương/âm thì giống", "Sai mức độ: kỹ thuật lệch dần, mức ưu tiên thấp hơn"]]}
+{"prompt": "Ghép mỗi quan sát với vấn đề chất lượng mà nó có khả năng báo hiệu nhất.", "pairs": [["Tỷ lệ smear dương giảm từ 8% xuống 2% trong một quý", "Vấn đề khi đọc hoặc nhuộm: nhiều âm tính giả"], ["Tỷ lệ nhiễm tạp culture giảm còn 0,2%", "Khử tạp quá mạnh; các ca dương thật đang bị giết"], ["Tỷ lệ kháng rifampicin tăng gấp đôi ở huyện có tỷ lệ kháng thấp", "Có thể nhiễm chéo hoặc lỗi hộp test/mô-đun: cần kiểm chứng"], ["Tỷ lệ lỗi Xpert tăng chỉ ở một mô-đun", "Một mô-đun đang hỏng, không phải vấn đề bệnh phẩm"], ["Khi đọc lại, phân độ khác nhau nhưng kết luận dương/âm thì giống", "Sai mức độ: kỹ thuật lệch dần, mức ưu tiên thấp hơn"]]}
 ```
 
 ```case
@@ -69,17 +69,17 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
   {"label": "Tổ chức đọc lại mù các tiêu bản gần đây và đi giám sát tại chỗ", "next": "s2"},
   {"label": "Gửi thư khen vì gánh nặng lao thấp", "feedback": "Tỷ lệ dương tính giảm đột ngột là một tín hiệu chất lượng, không phải một phát hiện dịch tễ, cho đến khi chứng minh được điều ngược lại.", "correct": false},
   {"label": "Thay toàn bộ nhân viên", "feedback": "Bạn còn chưa biết khâu nào hỏng: làm tiêu bản, nhuộm, đọc hay chính cái kính hiển vi.", "correct": false}]},
- "s2": {"text": "Đọc lại phát hiện nhiều false negative mức cao. Chuyến giám sát cho thấy đèn kính hiển vi mờ và mỗi tiêu bản chỉ được đọc khoảng một phút. Giải pháp là gì?", "choices": [
+ "s2": {"text": "Đọc lại phát hiện nhiều âm tính giả mức cao. Chuyến giám sát cho thấy đèn kính hiển vi mờ và mỗi tiêu bản chỉ được đọc khoảng một phút. Giải pháp là gì?", "choices": [
   {"label": "Sửa đèn, đào tạo lại về số vi trường và thời gian đọc, rồi đọc lại lần nữa", "next": "s3"},
   {"label": "Ra văn bản nhắc nhở", "feedback": "Nguyên nhân là thiết bị cộng với kỹ thuật. Một văn bản nhắc nhở không thay đổi điều nào trong hai thứ đó.", "correct": false}]},
  "s3": {"text": "Ba tháng sau, tỷ lệ dương tính là 7% và kết quả đọc lại không còn sai sót.", "end": "EQA tìm ra điều mà chính các kết quả không bao giờ cho thấy, và giải pháp thì rất cụ thể."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - QC xác nhận một lần chạy, EQA so sánh giữa các phòng xét nghiệm, còn cải tiến chất lượng thì thay đổi một điều gì đó.
 - Đọc lại mù, kiểm tra bằng bộ mẫu và giám sát tại chỗ, mỗi cách trả lời một câu hỏi khác nhau; chỉ dùng bộ mẫu là yếu nhất.
-- Tỷ lệ false positive cao là sai sót nghiêm trọng nhất, vì người không mắc lao bị điều trị.
+- Tỷ lệ dương tính giả cao là sai sót nghiêm trọng nhất, vì người không mắc lao bị điều trị.
 - Hãy theo dõi một bộ chỉ số ngắn hằng tháng, và nhìn vào chiều thay đổi.
 - Thay đổi đột ngột của tỷ lệ dương tính, tỷ lệ nhiễm tạp hay tỷ lệ kháng thuốc là tín hiệu chất lượng, cho đến khi chứng minh được điều ngược lại.
 
@@ -88,7 +88,7 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 ```reveal
 [
  {"q": "Vì sao chỉ kiểm tra bằng bộ mẫu là một hình thức EQA chưa đầy đủ?", "a": "Nó chỉ kiểm tra việc đọc. Mọi thứ trước khi đọc, tức là chất lượng bệnh phẩm, cách làm tiêu bản và nhuộm, đều không được đánh giá."},
- {"q": "Vì sao tỷ lệ kháng rifampicin tăng đột ngột ở huyện có tỷ lệ kháng thấp lại cần kiểm chứng?", "a": "Vì khi xác suất tiền nghiệm thấp, ngay cả xét nghiệm đặc hiệu cũng cho false positive, và vì nhiễm chéo hay lỗi mô-đun có thể tạo ra cả cụm kết quả sai."},
+ {"q": "Vì sao tỷ lệ kháng rifampicin tăng đột ngột ở huyện có tỷ lệ kháng thấp lại cần kiểm chứng?", "a": "Vì khi xác suất tiền nghiệm thấp, ngay cả xét nghiệm đặc hiệu cũng cho dương tính giả, và vì nhiễm chéo hay lỗi mô-đun có thể tạo ra cả cụm kết quả sai."},
  {"q": "Tiêu bản của một phòng xét nghiệm khi đọc lại thường lệch một mức phân độ, không bỏ sót ca dương nào. Mức nghiêm trọng ra sao?", "a": "Ưu tiên thấp: đó là sai mức độ. Vẫn nên chỉnh vì kỹ thuật đang lệch dần, nhưng không người bệnh nào bị chẩn đoán sai."}
 ]
 ```
@@ -100,7 +100,7 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 | QC | Giống như EQA | Các kiểm tra nội bộ xác nhận giá trị của một lần chạy hoặc một lô |
 | EQA | Một cuộc thanh tra | Một so sánh từ bên ngoài, phát hiện sai sót mà chính kết quả của phòng xét nghiệm không thể cho thấy |
 | Đọc lại mù | Đọc lại bất kỳ tiêu bản nào | Đọc lại một bộ được lấy mẫu theo thống kê mà không biết kết quả ban đầu |
-| False positive mức cao | Một sai sót nhỏ | Nhóm sai sót nghiêm trọng nhất: người không mắc lao bị điều trị |
+| Dương tính giả mức cao | Một sai sót nhỏ | Nhóm sai sót nghiêm trọng nhất: người không mắc lao bị điều trị |
 
 ## Đọc thêm
 

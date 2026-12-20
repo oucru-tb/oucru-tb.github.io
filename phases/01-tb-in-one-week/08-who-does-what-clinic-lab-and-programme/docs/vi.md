@@ -35,7 +35,7 @@ Bàn giao tốt có ba thói quen:
 2. **Nêu độ tin cậy.** Độ phủ thấp, đồng nhiễm nhiều chủng hoặc mutation chưa rõ ý nghĩa cần được ghi chú bằng lời mà bác sĩ dùng được.
 3. **Khép vòng phản hồi.** Phòng xét nghiệm cần biết kết quả điều trị để đánh giá xét nghiệm; chương trình cần dữ liệu xét nghiệm để lập kế hoạch.
 
-## Điều cần mang theo
+## Ý chính
 
 - Mỗi vai trò chỉ thấy một phần hành trình của người bệnh; kết quả phụ thuộc vào các điểm bàn giao.
 - Báo cáo cần nói phải làm gì và chắc chắn đến đâu.

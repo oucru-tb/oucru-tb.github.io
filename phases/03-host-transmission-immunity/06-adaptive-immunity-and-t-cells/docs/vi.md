@@ -51,7 +51,7 @@ Bằng chứng cho thấy trục này là cần thiết:
 - **Trẻ bị bệnh BCG lan tỏa** nên được chuyển khám miễn dịch để tìm khiếm khuyết con đường IL-12/IFN-γ.
 - **Thử nghiệm vắc-xin** hiện đo nhiều đặc điểm tế bào T chứ không chỉ IFN-γ, vì riêng IFN-γ chưa dự đoán được khả năng bảo vệ.
 
-## Điều cần mang theo
+## Ý chính
 
 - Tế bào CD4 Th1, IFN-γ và TNF là cần thiết để kiểm soát lao.
 - Di truyền người, HIV và thuốc kháng TNF đều chứng minh điều này.

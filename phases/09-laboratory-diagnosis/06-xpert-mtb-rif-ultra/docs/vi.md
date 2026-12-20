@@ -47,7 +47,7 @@ Lưu ý thực hành:
 - Một số mutation *rpoB* "tranh cãi" hoặc ranh giới được Xpert phát hiện nhưng MGIT kiểu hình bỏ sót; Xpert thường đúng.
 - Xpert không xét nghiệm isoniazid. Xpert MTB/XDR (bài sau) xét nghiệm isoniazid, fluoroquinolone, ethionamide và amikacin.
 
-## Điều cần mang theo
+## Ý chính
 
 - Hai dòng kết quả: phát hiện MTB kèm mức độ, và kháng rifampicin.
 - Trace = phát hiện MTB ở mức rất thấp; rifampicin luôn không xác định.

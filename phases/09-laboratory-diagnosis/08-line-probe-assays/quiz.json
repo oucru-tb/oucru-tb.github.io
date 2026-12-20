@@ -120,7 +120,7 @@
     ],
     "vi": [
      "Để bảo vệ nhân viên khỏi vi khuẩn",
-     "Để tránh sản phẩm khuếch đại lọt sang gây false positive",
+     "Để tránh sản phẩm khuếch đại lọt sang gây dương tính giả",
      "Để giữ thanh ở đúng nhiệt độ",
      "Để tách công việc lao khỏi công việc NTM"
     ]
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "PCR generates enormous numbers of amplicon copies. Carry-over into the extraction area is the classic cause of systematic false positives.",
-    "vi": "PCR tạo ra số bản sao sản phẩm khuếch đại khổng lồ. Lọt sang khu tách chiết là nguyên nhân kinh điển gây false positive (dương tính giả) có hệ thống."
+    "vi": "PCR tạo ra số bản sao sản phẩm khuếch đại khổng lồ. Lọt sang khu tách chiết là nguyên nhân kinh điển gây dương tính giả có hệ thống."
    }
   }
  ]

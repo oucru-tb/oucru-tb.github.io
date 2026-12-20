@@ -71,7 +71,7 @@ Cả hai điều đó là lý do vì sao đáp ứng được đánh giá trên 
 {"prompt": "Ghép mỗi nơi gửi bệnh phẩm với thứ nó cho được.", "pairs": [["Phần tươi hoặc trong nước muối, gửi vi sinh", "Xpert, nuôi cấy và drug susceptibility testing"], ["Trong formalin, gửi giải phẫu bệnh", "Granuloma và cấu trúc mô"], ["Chỉ có formalin", "Không có loài, không có drug susceptibility testing"], ["Không gửi gì", "Không có chẩn đoán"]]}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Lao hạch ngoại biên diễn tiến chậm, không đau và thường không có triệu chứng toàn thân. Việc không có các triệu chứng đó không có nghĩa là yên tâm được.
 - Luôn chia bệnh phẩm: phần tươi hoặc trong nước muối cho vi sinh, phần trong formalin cho giải phẫu bệnh.

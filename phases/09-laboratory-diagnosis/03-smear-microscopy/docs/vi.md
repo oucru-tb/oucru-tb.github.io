@@ -78,7 +78,7 @@ Vì vậy WHO khuyến cáo dùng một test phân tử nhanh làm xét nghiệm
  "s3": {"text": "Drug susceptibility testing (kháng sinh đồ) từ chủng ban đầu cho thấy chủng nhạy cảm hoàn toàn.", "end": "Smear đo lượng vi khuẩn, không đo khả năng sống. Culture mới trả lời câu hỏi về sự sống."}}}
 ```
 
-## Điều cần mang theo
+## Ý chính
 
 - Tính kháng acid đến từ vỏ mycolic acid, không phải từ đặc điểm riêng của lao.
 - Huỳnh quang LED nhạy hơn Ziehl-Neelsen khoảng 10% và đọc nhanh hơn nhiều; WHO khuyến cáo thay soi kính thường bằng phương pháp này.
