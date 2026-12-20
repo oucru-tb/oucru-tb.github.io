@@ -1,23 +1,73 @@
 # Metabolomics of the host response
 
-> [One-line idea that sticks]
+> Something is already different a year before diagnosis, and the blood chemistry shows it.
 
 **Phase:** 09 Host response and omics
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 09-03
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A person who will develop TB in a year looks healthy, has a normal chest radiograph, and has no bacilli anyone can find. Something must already be different. If the immune system has begun to respond, the metabolic cost of that response should show up in the blood long before anything else does.
+
+That is the hypothesis metabolomics tests, and it has been answered with real data.
+
 ## The concept
+
+### What a metabolome is
+
+The set of small molecules in a sample: amino acids, lipids, sugars, nucleotides, bile acids, and the products of both human and microbial metabolism. Measured by mass spectrometry, usually after chromatographic separation, giving hundreds to a few thousand named compounds plus many unidentified features.
+
+Two properties make it different from transcriptomics:
+
+- **It is closer to phenotype.** Transcripts say what the cell intends; metabolites say what actually happened, including the contribution of diet, drugs and the gut microbiota.
+- **It is more easily perturbed by irrelevant things.** Time since the last meal, time of day, and storage conditions move the metabolome, sometimes more than disease.
+
+### The GC6-74 result
+
+Weiner and colleagues analysed serum and plasma from HIV-negative, TB-exposed people across sub-Saharan Africa, comparing those who progressed to TB 3 to 24 months after exposure with those who stayed well.
+
+They derived a **trans-African metabolic biosignature** that identified future progressors in blinded test samples and in external datasets, with a performance of about **69% sensitivity at 75% specificity within 5 months of diagnosis**. Metabolic changes were detectable as early as **12 months before diagnosis**.
+
+The interpretation the authors drew matters more than the numbers: these changes are consistent with **subclinical disease developing before active TB manifests**. The metabolome was not predicting a future event out of nothing; it was detecting a process already under way.
+
+That is the same conclusion the transcriptomic meta-analysis reached by a different route, and the agreement between two independent molecular layers is what makes it convincing.
+
+### What the metabolites were
+
+Progression was associated with changes in amino acid metabolism, particularly tryptophan, in lipid and fatty acid species, and in markers consistent with inflammation and tissue breakdown. Tryptophan catabolism, through the enzyme IDO1, connects directly to the immunoregulatory microenvironment McCaffrey and colleagues mapped in human granulomas, where IDO1-positive, PD-L1-positive myeloid cells sat in an IFN-gamma-depleted zone.
+
+```order
+{"prompt": "Put these in the order they become detectable before a TB diagnosis", "items": ["Metabolic changes in serum, up to about 12 months before", "Blood transcriptomic signature rising, strongest within 3 to 6 months", "Symptoms reported by the person", "Radiographic abnormality", "Positive sputum culture"]}
+```
 
 ## See it in practice
 
+- **Standardise collection or lose the signal.** Fasting status, time of day, tube type and the interval before freezing must be fixed by protocol, not left to the clinic's routine.
+- **The gut microbiota is in your data.** Many serum metabolites are microbial products. Antibiotics, including TB treatment itself, change them.
+- **Treat unidentified features honestly.** Most mass-spectrometry features are never assigned a chemical identity. A predictive model may depend on features nobody can name, which is acceptable for prediction and useless for mechanism.
+- **Use it alongside, not instead of.** The practical value of metabolomics in TB so far is that it corroborates and extends transcriptomics, and points at tryptophan and lipid pathways that connect to known granuloma biology.
+
 ## Take it away
 
-## Check yourself
+- The metabolome is the small-molecule layer, closer to phenotype than RNA and more easily disturbed by diet, time of day and storage.
+- Weiner and colleagues derived a trans-African signature that identified future TB progressors, with about 69% sensitivity at 75% specificity within 5 months of diagnosis.
+- Metabolic changes were detectable up to 12 months before diagnosis, consistent with subclinical disease already in progress rather than prediction of a random future event.
+- Implicated pathways include tryptophan and lipid metabolism, linking to the IDO1-high immunoregulatory zone described in human granulomas.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Metabolome | The body's chemistry | The measurable small molecules in a defined sample at one moment, including diet and microbial products |
+| Feature | A metabolite | A mass-to-charge and retention time pair, which may or may not ever be identified as a known compound |
+| Subclinical disease | Latent infection | Disease that is already present and progressing, but has not yet produced symptoms or a positive routine test |
+
 ## Further reading
+
+- Weiner J et al. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
+- McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+- Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)

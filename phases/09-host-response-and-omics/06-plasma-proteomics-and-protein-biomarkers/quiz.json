@@ -1,4 +1,109 @@
 {
  "lesson": "09-06",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why is protein the eventual target for a deployable TB triage test?",
+    "vi": "Vì sao protein là đích cuối cùng cho một xét nghiệm phân loại lao có thể triển khai?"
+   },
+   "options": {
+    "en": [
+     "Protein is more abundant than RNA",
+     "Protein can be read by a lateral flow strip at the point of care, while a transcriptome cannot",
+     "Protein is more specific by nature",
+     "RNA cannot be measured in plasma"
+    ],
+    "vi": [
+     "Protein dồi dào hơn RNA",
+     "Protein đọc được bằng que thử sắc ký ngay tại chỗ, còn transcriptome thì không",
+     "Bản chất protein đặc hiệu hơn",
+     "Không đo được RNA trong huyết tương"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Deployability, not discovery performance, is why the field converges on protein.",
+    "vi": "Khả năng triển khai, chứ không phải hiệu năng khám phá, là lý do lĩnh vực này hội tụ về protein."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A mass spectrometry study reports that IP-10 was not detected in plasma. What is the safest interpretation?",
+    "vi": "Một nghiên cứu khối phổ báo cáo không phát hiện IP-10 trong huyết tương. Diễn giải an toàn nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "IP-10 is absent in these patients",
+     "IP-10 may be present below the method's detection limit, since plasma spans ten orders of magnitude",
+     "The patients did not have TB",
+     "The sample was degraded"
+    ],
+    "vi": [
+     "IP-10 không có ở những bệnh nhân này",
+     "IP-10 có thể hiện diện dưới ngưỡng phát hiện của phương pháp, vì huyết tương trải mười bậc độ lớn",
+     "Những bệnh nhân này không mắc lao",
+     "Mẫu đã bị thoái biến"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Low-abundance cytokines are routinely invisible to undepleted mass spectrometry; affinity platforms detect them easily.",
+    "vi": "Các cytokine nồng độ thấp thường vô hình với khối phổ không loại bỏ protein dồi dào; nền tảng ái lực phát hiện chúng dễ dàng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A new 8-protein panel has an AUC of 0.82 for TB among people with HIV. What should you ask before being impressed?",
+    "vi": "Một panel 8 protein mới có AUC 0,82 cho lao ở người nhiễm HIV. Bạn nên hỏi gì trước khi thấy ấn tượng?"
+   },
+   "options": {
+    "en": [
+     "Whether it used mass spectrometry",
+     "How it compares with CRP alone, which is cheap and already WHO-recommended at 5 mg/L in this group",
+     "Whether the proteins are human",
+     "Whether the samples were frozen"
+    ],
+    "vi": [
+     "Nó có dùng khối phổ không",
+     "Nó so với CRP đơn độc ra sao, vốn rẻ và đã được WHO khuyến cáo ở ngưỡng 5 mg/L trong nhóm này",
+     "Các protein đó có phải của người không",
+     "Mẫu có được đông lạnh không"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The relevant comparison is against the available alternative, not against nothing.",
+    "vi": "So sánh có ý nghĩa là so với lựa chọn sẵn có, chứ không phải so với không có gì."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why do transcript and plasma protein levels correlate only modestly?",
+    "vi": "Vì sao mức transcript và mức protein huyết tương chỉ tương quan vừa phải?"
+   },
+   "options": {
+    "en": [
+     "Sequencing errors",
+     "Translation is regulated, proteins have different half-lives, and plasma proteins may come from tissues not sampled for RNA",
+     "Plasma has no RNA",
+     "Antibodies are imperfect"
+    ],
+    "vi": [
+     "Lỗi sequencing (giải trình tự)",
+     "Dịch mã được điều hòa, protein có thời gian bán hủy khác nhau, và protein huyết tương có thể đến từ mô không được lấy mẫu RNA",
+     "Huyết tương không có RNA",
+     "Antibody (kháng thể) không hoàn hảo"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "These are biological reasons, which is why a protein test cannot simply be derived from a transcript signature.",
+    "vi": "Đây là các lý do sinh học, nên không thể chỉ suy ra xét nghiệm protein từ một chữ ký transcript."
+   }
+  }
+ ]
 }

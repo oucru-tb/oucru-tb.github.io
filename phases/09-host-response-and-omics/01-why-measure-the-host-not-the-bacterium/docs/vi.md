@@ -37,9 +37,9 @@ Nhiễm trùng là một cuộc đối thoại. Vi khuẩn là một bên nói, 
 
 ### Phát hiện mở ra cả lĩnh vực này
 
-Berry và cộng sự phân tích máu toàn phần ở người mắc lao, người nhiễm lao tiềm ẩn và người khỏe. Họ tìm ra chữ ký 393 transcript cho lao hoạt động, và một tập con 86 transcript phân biệt được lao với các bệnh viêm và nhiễm trùng khác. Sinh học nổi trội không như phần lớn nhà miễn dịch học chờ đợi: một hồ sơ **do neutrophil dẫn dắt, cảm ứng bởi interferon**, có cả tín hiệu type I (IFN-alpha/beta) lẫn type II (IFN-gamma). Một số người nhiễm lao tiềm ẩn có chữ ký trông như lao hoạt động.
+Berry và cộng sự phân tích máu toàn phần ở người mắc lao, người latent TB infection (nhiễm lao tiềm ẩn) và người khỏe. Họ tìm ra chữ ký 393 transcript cho lao hoạt động, và một tập con 86 transcript phân biệt được lao với các bệnh viêm và nhiễm trùng khác. Sinh học nổi trội không như phần lớn nhà miễn dịch học chờ đợi: một hồ sơ **do neutrophil dẫn dắt, cảm ứng bởi interferon**, có cả tín hiệu type I (IFN-alpha/beta) lẫn type II (IFN-gamma). Một số người latent TB infection có chữ ký trông như lao hoạt động.
 
-Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạng thái nhị phân thành một phổ liên tục, đúng như bài 03-04 mô tả.
+Chính quan sát cuối cùng đó đã biến latent TB (lao tiềm ẩn) từ một trạng thái nhị phân thành một phổ liên tục, đúng như bài 03-04 mô tả.
 
 ```quiz
 ```
@@ -48,7 +48,7 @@ Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạn
 
 - **Chữ ký ký chủ không phải xét nghiệm lao theo nghĩa thông thường.** Nó không phát hiện *M. tuberculosis*. Nó phát hiện cơ thể đang phản ứng với một thứ gì đó, và tính đặc hiệu đến từ việc gene nào thay đổi và thay đổi bao nhiêu.
 - **Chữ ký interferon không đặc hiệu cho lao.** Nó xuất hiện trong lupus, trong nhiễm virus, và trong một số ung thư. Bất kỳ chữ ký nào định dùng trên lâm sàng đều phải được so với các bệnh mà nó sẽ gặp ở phòng khám thật, chứ không chỉ so với người khỏe.
-- **Lấy mẫu thì dễ, hậu cần thì khó.** Máu trong ống PAXgene hay Tempus rất dễ lấy, nhưng cần dây chuyền lạnh và máy giải trình tự hoặc PCR. Vì thế phần lớn lĩnh vực này còn nằm trong nghiên cứu, và biến nó thành một thiết bị là bài toán riêng (bài 09-10).
+- **Lấy mẫu thì dễ, hậu cần thì khó.** Máu trong ống PAXgene hay Tempus rất dễ lấy, nhưng cần dây chuyền lạnh và máy sequencing (giải trình tự) hoặc PCR. Vì thế phần lớn lĩnh vực này còn nằm trong nghiên cứu, và biến nó thành một thiết bị là bài toán riêng (bài 09-10).
 
 ```reveal
 [

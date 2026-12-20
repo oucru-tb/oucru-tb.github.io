@@ -1,23 +1,73 @@
 # Metabolomics của đáp ứng ký chủ
 
-> [Một câu ý chính dễ nhớ]
+> Đã có điều gì đó khác đi từ một năm trước chẩn đoán, và hóa sinh máu cho thấy điều đó.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
-**Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 09-03
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Một người sẽ phát bệnh lao sau một năm hiện vẫn trông khỏe mạnh, X-quang ngực bình thường, và không ai tìm ra vi khuẩn. Phải có điều gì đó đã khác đi. Nếu hệ miễn dịch đã bắt đầu đáp ứng, thì cái giá chuyển hóa của đáp ứng đó phải hiện ra trong máu từ rất lâu trước khi mọi thứ khác hiện ra.
+
+Đó là giả thuyết mà metabolomics (hệ chuyển hóa) kiểm định, và nó đã được trả lời bằng dữ liệu thật.
+
 ## Khái niệm
+
+### Metabolome là gì
+
+Tập hợp các phân tử nhỏ trong một mẫu: acid amin, lipid, đường, nucleotide, acid mật, và sản phẩm chuyển hóa của cả người lẫn vi sinh vật. Đo bằng khối phổ, thường sau khi tách sắc ký, cho ra hàng trăm tới vài nghìn hợp chất có tên cộng với rất nhiều đặc trưng chưa định danh.
+
+Hai đặc tính khiến nó khác transcriptomics:
+
+- **Nó gần kiểu hình hơn.** Transcript nói tế bào định làm gì; chất chuyển hóa nói điều gì thực sự đã xảy ra, kể cả đóng góp của chế độ ăn, thuốc và hệ vi sinh đường ruột.
+- **Nó dễ bị những thứ không liên quan làm nhiễu hơn.** Thời gian từ bữa ăn cuối, thời điểm trong ngày, và điều kiện bảo quản đều làm metabolome dịch chuyển, đôi khi nhiều hơn cả bệnh.
+
+### Kết quả GC6-74
+
+Weiner và cộng sự phân tích huyết thanh và huyết tương của những người HIV âm tính, có phơi nhiễm lao, ở nhiều nước châu Phi hạ Sahara, so sánh người tiến triển thành lao sau phơi nhiễm 3 đến 24 tháng với người vẫn khỏe.
+
+Họ rút ra một **chữ ký chuyển hóa xuyên châu Phi** nhận diện được người sẽ tiến triển trên mẫu kiểm định mù và trên bộ dữ liệu ngoài, với hiệu năng khoảng **69% sensitivity (độ nhạy) ở 75% specificity (độ đặc hiệu) trong vòng 5 tháng trước chẩn đoán**. Thay đổi chuyển hóa phát hiện được sớm nhất là **12 tháng trước chẩn đoán**.
+
+Cách tác giả diễn giải còn quan trọng hơn các con số: những thay đổi này phù hợp với **bệnh dưới lâm sàng đang hình thành trước khi lao hoạt động biểu hiện ra**. Metabolome không dự báo một sự kiện tương lai từ hư không; nó phát hiện một quá trình đã đang diễn ra.
+
+Đó cũng chính là kết luận mà phân tích gộp transcriptomics đạt tới bằng con đường khác, và sự đồng thuận giữa hai lớp phân tử độc lập mới là điều khiến nó thuyết phục.
+
+### Những chất chuyển hóa nào
+
+Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc biệt là tryptophan, trong các loài lipid và acid béo, và trong các dấu ấn phù hợp với viêm và phá hủy mô. Thoái giáng tryptophan, qua enzyme IDO1, nối thẳng tới vi môi trường điều hòa miễn dịch mà McCaffrey và cộng sự lập bản đồ trong granuloma người, nơi các myeloid cell (tế bào dòng tủy) IDO1 dương, PD-L1 dương nằm trong vùng cạn kiệt IFN-gamma.
+
+```order
+{"prompt": "Sắp xếp theo thứ tự chúng trở nên phát hiện được trước khi chẩn đoán lao", "items": ["Thay đổi chuyển hóa trong huyết thanh, sớm tới khoảng 12 tháng trước", "Chữ ký transcriptomics trong máu tăng lên, mạnh nhất trong vòng 3 đến 6 tháng", "Triệu chứng do người bệnh khai", "Bất thường trên X-quang", "Nuôi cấy đờm dương tính"]}
+```
 
 ## Trong thực tế
 
+- **Chuẩn hóa khâu lấy mẫu, nếu không thì mất tín hiệu.** Tình trạng nhịn ăn, thời điểm trong ngày, loại ống và khoảng thời gian trước khi đông lạnh phải được quy định trong đề cương, không để tùy nếp phòng khám.
+- **Hệ vi sinh đường ruột nằm sẵn trong dữ liệu của bạn.** Nhiều chất chuyển hóa huyết thanh là sản phẩm của vi khuẩn. Kháng sinh, kể cả chính thuốc lao, làm chúng thay đổi.
+- **Hãy trung thực về các đặc trưng chưa định danh.** Phần lớn đặc trưng khối phổ không bao giờ được gán một danh tính hóa học. Một mô hình dự báo có thể phụ thuộc vào những đặc trưng không ai gọi được tên, điều đó chấp nhận được với dự báo và vô dụng với cơ chế.
+- **Dùng nó song song, không phải thay thế.** Giá trị thực tế của metabolomics trong lao đến nay là nó củng cố và mở rộng transcriptomics, và chỉ ra con đường tryptophan và lipid nối với sinh học granuloma đã biết.
+
 ## Ý chính
 
-## Tự kiểm tra
+- Metabolome là lớp phân tử nhỏ, gần kiểu hình hơn RNA và dễ bị chế độ ăn, thời điểm trong ngày và bảo quản làm nhiễu hơn.
+- Weiner và cộng sự rút ra chữ ký xuyên châu Phi nhận diện được người sẽ tiến triển thành lao, với khoảng 69% sensitivity ở 75% specificity trong vòng 5 tháng trước chẩn đoán.
+- Thay đổi chuyển hóa phát hiện được sớm tới 12 tháng trước chẩn đoán, phù hợp với bệnh dưới lâm sàng đã đang tiến triển chứ không phải dự báo một sự kiện ngẫu nhiên trong tương lai.
+- Các con đường liên quan gồm chuyển hóa tryptophan và lipid, nối với vùng điều hòa miễn dịch giàu IDO1 mô tả trong granuloma người.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| Metabolome (hệ chuyển hóa) | Hóa sinh của cơ thể | Các phân tử nhỏ đo được trong một mẫu xác định tại một thời điểm, gồm cả sản phẩm của chế độ ăn và vi sinh vật |
+| Feature (đặc trưng) | Một chất chuyển hóa | Một cặp tỷ số khối lượng trên điện tích và thời gian lưu, có thể không bao giờ được định danh là hợp chất đã biết |
+| Subclinical disease (bệnh dưới lâm sàng) | Latent TB infection (nhiễm lao tiềm ẩn) | Bệnh đã hiện diện và đang tiến triển, nhưng chưa gây triệu chứng hay xét nghiệm thường quy dương tính |
+
 ## Đọc thêm
+
+- Weiner J và cộng sự. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
+- McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+- Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)

@@ -1,4 +1,109 @@
 {
  "lesson": "09-05",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why can mass cytometry carry about 40 markers while flow cytometry struggles past 20?",
+    "vi": "Vì sao mass cytometry mang được khoảng 40 dấu ấn còn flow cytometry rất chật vật khi vượt quá 20?"
+   },
+   "options": {
+    "en": [
+     "Metal isotopes are detected by mass without spectral overlap, while fluorochromes emit in overlapping bands",
+     "Mass cytometry uses better antibodies",
+     "Flow cytometry cannot detect proteins",
+     "Mass cytometry runs faster"
+    ],
+    "vi": [
+     "Đồng vị kim loại được phát hiện theo khối lượng, không chồng phổ, còn chất huỳnh quang phát xạ ở các dải chồng lên nhau",
+     "Mass cytometry dùng antibody (kháng thể) tốt hơn",
+     "Flow cytometry không phát hiện được protein",
+     "Mass cytometry chạy nhanh hơn"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Spectral overlap is the fundamental constraint on fluorescence-based panels; mass has no equivalent problem.",
+    "vi": "Chồng phổ là hạn chế căn bản của panel dựa trên huỳnh quang; đo theo khối lượng không gặp vấn đề tương đương."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "You need to sort antigen-specific T cells for later culture. Which platform?",
+    "vi": "Bạn cần phân lập T cell đặc hiệu antigen (kháng nguyên) để nuôi cấy về sau. Dùng nền tảng nào?"
+   },
+   "options": {
+    "en": [
+     "Mass cytometry",
+     "Flow cytometry with sorting",
+     "Bulk RNA sequencing",
+     "Either, both recover cells"
+    ],
+    "vi": [
+     "Mass cytometry",
+     "Flow cytometry có sort",
+     "Sequencing (giải trình tự) RNA bulk",
+     "Cái nào cũng được, cả hai đều thu lại tế bào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Mass cytometry vaporises the cell, so nothing is recoverable. Sorting is only possible with fluorescence.",
+    "vi": "Mass cytometry làm bốc hơi tế bào, nên không thu lại được gì. Chỉ có huỳnh quang mới sort được."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Two laboratories report different polyfunctional T cell frequencies for the same cohort. What is the most likely cause?",
+    "vi": "Hai phòng xét nghiệm báo cáo tần suất polyfunctional T cell khác nhau trên cùng một đoàn hệ. Nguyên nhân khả dĩ nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "Real biological difference",
+     "Different stimulation conditions and gating strategies",
+     "One used mass cytometry",
+     "Different patient consent forms"
+    ],
+    "vi": [
+     "Khác biệt sinh học thật",
+     "Điều kiện kích thích và chiến lược gating khác nhau",
+     "Một bên dùng mass cytometry",
+     "Mẫu đồng thuận của bệnh nhân khác nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pre-analytical and analytical choices dominate between-laboratory variation in intracellular cytokine staining.",
+    "vi": "Các lựa chọn trước phân tích và trong phân tích chi phối phần lớn biến thiên giữa các phòng xét nghiệm trong nhuộm cytokine nội bào."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What does cytometry do that single-cell RNA sequencing does not?",
+    "vi": "Cytometry làm được gì mà sequencing (giải trình tự) RNA đơn tế bào không làm được?"
+   },
+   "options": {
+    "en": [
+     "Discover unexpected cell populations",
+     "Measure protein directly, including surface location, and recover the cells",
+     "Measure thousands of genes per cell",
+     "Avoid batch effects"
+    ],
+    "vi": [
+     "Khám phá quần thể tế bào không ngờ tới",
+     "Đo trực tiếp protein, kể cả vị trí trên bề mặt, và thu lại được tế bào",
+     "Đo hàng nghìn gene mỗi tế bào",
+     "Tránh được hiệu ứng lô"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "RNA abundance is an imperfect proxy for protein, and sorting enables functional follow-up that sequencing alone cannot.",
+    "vi": "Lượng RNA chỉ là đại diện không hoàn hảo cho protein, và việc sort cho phép làm tiếp các thí nghiệm chức năng mà chỉ sequencing thì không."
+   }
+  }
+ ]
 }

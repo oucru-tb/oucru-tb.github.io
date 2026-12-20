@@ -1,23 +1,73 @@
-# Single-cell RNA-seq trong đáp ứng miễn dịch lao
+# Giải trình tự RNA đơn tế bào trong đáp ứng miễn dịch với lao
 
-> [Một câu ý chính dễ nhớ]
+> Các granuloma trong cùng một con vật không giống nhau. Chỉ độ phân giải đơn tế bào mới thấy được.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 09-01
 **Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+RNA máu toàn phần cho bạn một giá trị trung bình trên hàng triệu tế bào. Nếu monocyte bật một gene lên trong khi T cell tắt chính gene đó đi, giá trị trung bình không thấy gì cả. Và nếu bệnh làm thay đổi tế bào nào có mặt trong máu, giá trị trung bình cũng thay đổi ngay cả khi không tế bào nào đổi cách hoạt động.
+
+Sequencing (giải trình tự) đơn tế bào (single-cell) xóa bỏ việc lấy trung bình đó.
+
 ## Khái niệm
+
+### Phương pháp làm gì
+
+Mỗi tế bào được bắt vào một giọt hoặc một giếng riêng, RNA của nó được gắn mã vạch (barcode) riêng cho giọt đó, rồi tất cả được sequencing cùng nhau. Sau đó mã vạch phân loại các read về lại từng tế bào. Một thí nghiệm điển hình cho vài nghìn tới vài chục nghìn tế bào, mỗi tế bào có phép đo thưa của vài nghìn gene.
+
+Hai hệ quả xuất hiện ngay lập tức:
+
+- **Bạn khám phá ra loại tế bào chứ không giả định trước.** Phân cụm (clustering) nhóm tế bào theo biểu hiện, rồi mới gán nhãn cụm bằng gene chỉ điểm (marker gene).
+- **Mọi phép đo đều nhiễu.** Một gene biểu hiện mức trung bình có thể phát hiện được ở tế bào này và bỏ sót ở tế bào bên cạnh. Kết luận đơn tế bào luôn là về quần thể tế bào, không bao giờ về một tế bào.
+
+### Nó đã tìm ra gì trong lao
+
+**Ở phổi, không phải ở máu.** Esaulova và cộng sự phân tích phổi khỉ mắc bệnh hoạt động và nhiễm tiềm ẩn. Bệnh hoạt động có đặc trưng là dòng plasmacytoid dendritic cell tràn vào, một quần thể macrophage đáp ứng interferon và các đáp ứng T cell hoạt hóa. Nhiễm tiềm ẩn có đặc trưng là một **phân nhóm natural killer cell CD27 dương** tích tụ trong phổi, và chính quần thể đó cũng phát hiện được trong máu người latent TB infection (nhiễm lao tiềm ẩn). Đó là một cây cầu từ phổi động vật sang xét nghiệm máu ở người.
+
+**Từng granuloma một.** Gideon và cộng sự đi xa hơn và hỏi: cái gì phân biệt một granuloma diệt được vi khuẩn với một granuloma không diệt được, trong cùng một con vật. Họ kết hợp chụp PET-CT, sequencing RNA đơn tế bào và đếm vi khuẩn cho từng granuloma riêng lẻ.
+
+| Granuloma nơi vi khuẩn tồn tại dai dẳng | Granuloma kiểm soát được vi khuẩn |
+| --- | --- |
+| Mast cell, tế bào nội mô, nguyên bào sợi, tương bào | T cell type 1 và type 17, T cell dạng gốc, T cell gây độc |
+| Miễn dịch type 2 và tín hiệu liền vết thương | Tín hiệu tiền viêm trên nhiều loại tế bào |
+| | Hình thành muộn hơn trong quá trình nhiễm và diệt Mtb hiệu quả hơn |
+
+Đây là kết quả khái niệm quan trọng nhất của lĩnh vực này trong những năm gần đây, và chỉ nhìn thấy được ở độ phân giải đơn tế bào: **các granuloma trong cùng một con vật khác nhau**, nên lấy trung bình trên các granuloma, hay trên cả lá phổi, sẽ che mất đúng thứ bạn muốn hiểu.
+
+```case
+{"title": "Đọc một kết quả đơn tế bào", "steps": [{"text": "Một đồng nghiệp đưa bạn xem UMAP của tế bào máu từ người mắc lao và nhóm chứng, có một cụm lớn hơn hẳn ở nhóm bệnh. Họ kết luận loại tế bào này được lao hoạt hóa. Bạn hỏi gì trước tiên?", "options": [{"label": "Cụm lớn hơn là do có nhiều tế bào loại đó hơn, hay do mỗi tế bào biểu hiện nhiều hơn", "next": 1, "ok": true}, {"label": "Họ có dùng mười nghìn tế bào không", "next": 2}, {"label": "UMAP có dùng đủ số chiều không", "next": 2}]}, {"text": "Đúng. Kích thước cụm trên UMAP phản ánh số lượng tế bào, không phải mức hoạt hóa. Họ kiểm tra công thức máu và thấy nhóm bệnh có số monocyte gấp đôi. Điều đó thay đổi gì?", "options": [{"label": "Phát hiện giờ là về thành phần tế bào, và muốn nói hoạt hóa trên từng tế bào thì phải chứng minh trong nội bộ cụm", "next": 3, "ok": true}, {"label": "Không thay đổi gì, kết luận vẫn đứng vững", "next": 2}]}, {"text": "Chưa phải câu hỏi đầu tiên. Số lượng tế bào và biểu hiện trên mỗi tế bào là hai tuyên bố khác nhau, và kích thước cụm UMAP nói về số lượng.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Thành phần và hoạt hóa là hai phát hiện riêng, cả hai đều thú vị, nhưng hàm ý sinh học khác nhau và dẫn tới thí nghiệm tiếp theo khác nhau.", "options": []}]}
+```
 
 ## Trong thực tế
 
+- **Hỏi mẫu số là gì.** Một loại tế bào chiếm 10% mẫu ở người bệnh và 5% ở người khỏe là đã tăng gấp đôi về tỷ lệ, điều đó có thể nghĩa là nó tăng lên hoặc thứ khác giảm đi.
+- **Coi nhãn cụm là giả thuyết.** Nhãn đến từ gene chỉ điểm do con người chọn. Một cụm được gán nhãn "macrophage" ở bài báo này có thể được gán "tế bào có nguồn gốc monocyte" ở bài khác.
+- **Dùng pseudobulk khi làm thống kê.** Muốn so sánh giữa các nhóm, hãy cộng dồn count trong từng loại tế bào cho từng người, rồi kiểm định giữa các người. Kiểm định trên hàng nghìn tế bào từ vài người sẽ thổi phồng ý nghĩa thống kê, vì các tế bào từ cùng một người không độc lập.
+- **Mẫu tươi hay mẫu đông lạnh rất quan trọng.** Quá trình phân tách mô giết chết một số loại tế bào nhiều hơn các loại khác; riêng neutrophil sống sót rất kém, điều này khá bất tiện với một bệnh mà chữ ký máu lại do neutrophil dẫn dắt.
+
 ## Ý chính
 
-## Tự kiểm tra
+- Sequencing đơn tế bào thay một giá trị trung bình quần thể bằng hàng nghìn phép đo trên từng tế bào, tách được thành phần tế bào khỏi mức hoạt hóa của mỗi tế bào.
+- Ở phổi khỉ, bệnh hoạt động có plasmacytoid dendritic cell và macrophage đáp ứng interferon; nhiễm tiềm ẩn có phân nhóm NK CD27 dương, cũng tìm thấy trong máu người.
+- Gideon và cộng sự cho thấy các granuloma trong cùng một con vật khác nhau: kiểm soát gắn với T cell type 1, type 17 và T cell gây độc, còn tồn tại dai dẳng gắn với mast cell, nguyên bào sợi và chương trình liền vết thương type 2.
+- Thống kê phải làm giữa các cá thể, không phải giữa các tế bào, và neutrophil bị thiếu hụt trong phần lớn dữ liệu đơn tế bào.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| UMAP | Bản đồ các tế bào | Một phép chiếu hai chiều để nhìn; khoảng cách giữa các cụm ở xa nhau ít mang ý nghĩa |
+| Cluster (cụm) | Một loại tế bào | Một nhóm tế bào có biểu hiện giống nhau, sau đó được con người gán nhãn |
+| Pseudobulk | Lấy trung bình làm mất ý nghĩa | Cộng dồn count theo từng loại tế bào và từng người, để đơn vị phân tích là người |
+
 ## Đọc thêm
+
+- Esaulova E và cộng sự. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
+- Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
+- McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)

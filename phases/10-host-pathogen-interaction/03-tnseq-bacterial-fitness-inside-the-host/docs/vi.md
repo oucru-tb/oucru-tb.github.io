@@ -1,23 +1,71 @@
-# TnSeq: độ khỏe của vi khuẩn bên trong ký chủ
+# TnSeq: đo độ khỏe của vi khuẩn bên trong ký chủ
 
-> [Một câu ý chính dễ nhớ]
+> "Cần cho độc lực" là vô nghĩa nếu không nêu mô hình và thời điểm.
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
-**Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 10-01
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Một gene vi khuẩn chỉ "cần cho độc lực" trong một bối cảnh cụ thể. Cần trong canh thang, cần trong macrophage, và cần trong phổi chuột là ba tuyên bố khác nhau, và tuyên bố thứ ba mới là điều có ý nghĩa với bệnh. Kiểm chứng từng gene một thì mất cả sự nghiệp.
+
+Sequencing (giải trình tự) transposon kiểm chứng tất cả cùng một lúc.
+
 ## Khái niệm
+
+### Cách làm
+
+Một transposon chèn ngẫu nhiên vào hệ gen, tạo ra thư viện mutation (đột biến) mà gộp lại thì gần như mọi gene không thiết yếu đều bị phá hỏng ở một vi khuẩn nào đó. Gây nhiễm bằng cả thư viện, chờ, thu lại vi khuẩn, rồi sequencing các vị trí chèn. Gene nào mà mutation của nó biến mất là gene cần cho sống sót trong bối cảnh đó. Gene nào mà mutation của nó tăng lên là gene gây bất lợi.
+
+Điểm tinh tế là kết quả đọc ra là **độ dồi dào tương đối**, nên mọi mutation cạnh tranh với nhau trong cùng một con vật, loại bỏ được biến thiên giữa các con vật.
+
+### Nó đã tìm ra gì
+
+Sassetti và Rubin gây mutation gần như mọi gene không thiết yếu của *M. tuberculosis* và đo ảnh hưởng của từng phá hỏng lên tăng trưởng trong quá trình nhiễm. Họ xác định **194 gene cần riêng cho tăng trưởng trong cơ thể sống**. Hành vi của các mutation đó vẽ nên bức tranh về môi trường thay đổi mà vi khuẩn gặp phải khi nhiễm trùng tiến triển, và một tỷ lệ lớn đáng ngạc nhiên trong số đó chỉ có ở mycobacteria và các loài họ hàng gần.
+
+Điểm cuối này có cạnh thực tế: những gene không có đối ứng ở vi khuẩn khác là đích thuốc hấp dẫn, vì ức chế chúng ít có khả năng làm xáo trộn hệ vi sinh.
+
+### Thư viện bão hòa và một hiệu chỉnh phương pháp
+
+DeJesus và cộng sự dựng một thư viện bão hòa hoàn toàn ở *M. tuberculosis* và khi phân tích đã phát hiện một điều mà cả lĩnh vực vẫn mặc định bỏ qua. Người ta vẫn tin transposon Himar1 chèn vào mọi dinucleotide TA với xác suất như nhau. Thực ra không: một thiên lệch trình tự chưa từng biết khiến khoảng **9% vị trí TA tiềm năng ít cho phép chèn hơn**.
+
+Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh giá được cả những đặc trưng chỉ có **2 vị trí TA**, cho ra danh mục tính thiết yếu bao gồm cả khung đọc mở nhỏ, RNA không mã hóa, vị trí methyl hóa và promoter, và xác định được những vùng thiết yếu không ứng với đặc trưng đã biết nào.
+
+Đây là ví dụ tốt cho một bài học chung: một giả định cài sẵn trong phương pháp sẽ trở nên vô hình, và hiệu chỉnh nó làm thay đổi kết luận về mọi đặc trưng nhỏ trước đây bị gọi là thiết yếu chỉ vì không có chèn.
+
+```case
+{"title": "Diễn giải một kết quả TnSeq", "steps": [{"text": "Mutation của một gene bị suy giảm mạnh trong phổi chuột ở tuần 4 nhưng không suy giảm trong canh thang. Bạn có thể kết luận gì?", "options": [{"label": "Gene này cần trong cơ thể sống nhưng không cần cho tăng trưởng in vitro", "next": 1, "ok": true}, {"label": "Gene này là thiết yếu", "next": 2}, {"label": "Gene này là một đích thuốc", "next": 2}]}, {"text": "Đúng. Giờ cũng những mutation đó bị suy giảm ở tuần 4 nhưng vẫn còn ở tuần 1. Điều đó bổ sung gì?", "options": [{"label": "Nhu cầu với gene này xuất hiện khi môi trường thay đổi, có lẽ khi adaptive immunity (miễn dịch thích ứng) khởi động", "next": 3, "ok": true}, {"label": "Các mutation đã mọc trở lại", "next": 2}]}, {"text": "Quá mạnh. 'Thiết yếu' theo quy ước nghĩa là cần cho tăng trưởng trong môi trường chuẩn, còn một đích thuốc thì cần nhiều bằng chứng hơn hẳn một khiếm khuyết về độ khỏe.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Theo dõi theo thời gian là phần giàu thông tin nhất của một thí nghiệm TnSeq, vì nó lập bản đồ thời điểm từng áp lực được đặt lên.", "options": []}]}
+```
 
 ## Trong thực tế
 
+- **Phải nói rõ điều kiện nào.** "Cần cho độc lực" mà không nêu mô hình và thời điểm thì chưa phải một kết quả.
+- **Khiếm khuyết về độ khỏe không phải là đích thuốc.** Nó là điểm khởi đầu. Giai đoạn 08 nói về những gì một đích thuốc còn cần thêm.
+- **Nút thắt cổ chai phá hủy thông tin.** Nếu chỉ vài trăm vi khuẩn thiết lập được nhiễm trùng thì thư viện bị lấy mẫu ngẫu nhiên, và suy giảm biểu kiến có thể chỉ là hiệu ứng sáng lập. Hãy báo cáo kích thước nút thắt.
+- **Dư thừa che giấu gene.** Hai gene làm cùng một việc thì khi tắt riêng từng cái đều trông như không cần. TnSeq tìm ra nhu cầu ở mức một gene, không tìm ra ở mức con đường chuyển hóa.
+
 ## Ý chính
 
-## Tự kiểm tra
+- TnSeq phá hỏng gần như mọi gene không thiết yếu cùng một lúc và đọc ra mutation nào biến mất trong một điều kiện cho trước.
+- Sassetti và Rubin tìm ra 194 gene cần riêng cho tăng trưởng của mycobacteria trong cơ thể sống, nhiều gene không có đối ứng ở vi khuẩn khác.
+- DeJesus và cộng sự cho thấy transposon Himar1 có thiên lệch trình tự khiến khoảng 9% vị trí TA ít cho phép chèn hơn, và hiệu chỉnh bằng mô hình Markov ẩn.
+- Phân tích sau hiệu chỉnh mở rộng được kết luận thiết yếu sang gene nhỏ, RNA không mã hóa, vị trí methyl hóa và promoter.
+- Kết quả gắn với điều kiện cụ thể, nhạy với nút thắt cổ chai, và mù trước sự dư thừa chức năng.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| Essential gene (gene thiết yếu) | Gene mà vi khuẩn cần | Gene cần cho tăng trưởng trong một điều kiện xác định, mặc định là môi trường chuẩn nếu không nói khác |
+| Fitness defect (khiếm khuyết độ khỏe) | Mutation bị yếu | Độ dồi dào tương đối của một mutation giảm so với phần còn lại của thư viện trong điều kiện đó |
+| Bottleneck (nút thắt cổ chai) | Ít vi khuẩn | Sự thu hẹp kích thước quần thể làm mất ngẫu nhiên các thành viên thư viện, trông giống như chọn lọc |
+
 ## Đọc thêm
+
+- Sassetti CM, Rubin EJ. Genetic requirements for mycobacterial survival during infection. *Proc Natl Acad Sci U S A* 2003. [PMID 14569030](https://pubmed.ncbi.nlm.nih.gov/14569030/) · [DOI](https://doi.org/10.1073/pnas.2134250100)
+- DeJesus MA và cộng sự. Comprehensive essentiality analysis of the Mycobacterium tuberculosis genome via saturating transposon mutagenesis. *mBio* 2017. [PMID 28096490](https://pubmed.ncbi.nlm.nih.gov/28096490/) · [DOI](https://doi.org/10.1128/mBio.02133-16)
+- Kalam H và cộng sự. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)

@@ -1,23 +1,91 @@
-# Epigenetics và cách đo miễn dịch huấn luyện
+# Ngoại di truyền và cách đo miễn dịch huấn luyện
 
-> [Một câu ý chính dễ nhớ]
+> Innate immunity (miễn dịch bẩm sinh) lẽ ra không có trí nhớ. Một vắc-xin phòng lao đã chứng minh ngược lại.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
-**Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 03-15
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Innate immunity lẽ ra không có trí nhớ. Sách giáo khoa chia rạch ròi như vậy: lympho bào thì nhớ, monocyte và macrophage thì không. Thế nhưng BCG, một vắc-xin phòng lao, hàng chục năm nay vẫn được ghi nhận gắn với giảm tử vong do mọi nguyên nhân ở trẻ nhỏ, vượt xa mức mà riêng việc phòng lao giải thích được.
+
+Hoặc dịch tễ học sai, hoặc sách giáo khoa sai.
+
 ## Khái niệm
+
+### Trained immunity (miễn dịch huấn luyện)
+
+Kleinnijenhuis và cộng sự tiêm BCG cho người lớn khỏe mạnh tình nguyện rồi kích thích tế bào của họ bằng vi khuẩn và nấm không liên quan. Kết quả:
+
+- Tăng gấp bốn đến bảy lần sản xuất IFN-gamma, đúng như đáp ứng T cell được chờ đợi.
+- **Tăng gấp đôi cytokine từ monocyte, TNF và IL-1beta, khi đáp ứng với mầm bệnh không liên quan** như *Candida* và *Staphylococcus*.
+- Chức năng monocyte tăng cường này kéo dài ít nhất **3 tháng** sau tiêm, kèm theo CD11b và TLR4 cao hơn.
+- Hiệu ứng đi qua thụ thể **NOD2** và trung gian bởi tăng **trimethyl hóa histone 3 lysine 4**, một dấu hoạt hóa trên chromatin.
+- Ở chuột SCID, loại không có lympho T lẫn B, BCG vẫn bảo vệ chống nhiễm nấm Candida lan tỏa: 100% sống sót so với 30% ở nhóm chứng.
+
+Thí nghiệm cuối cùng mới là thí nghiệm quyết định. Bảo vệ mà không cần lympho bào thì không thể là trí nhớ thích ứng kinh điển.
+
+### Đo nó bằng cách nào
+
+Epigenome (hệ ngoại di truyền) là lớp khiến điều này đo được. Các kỹ thuật liên quan:
+
+| Kỹ thuật | Đọc cái gì |
+| --- | --- |
+| ChIP-seq cho H3K4me3, H3K27ac | Dấu histone hoạt hóa nằm ở đâu trên toàn bộ hệ gen |
+| ATAC-seq | Vùng chromatin nào đang mở và do đó sẵn sàng cho yếu tố phiên mã |
+| Sequencing (giải trình tự) bisulfite, mảng methyl hóa | Methyl hóa DNA, một dấu ổn định hơn |
+| Kích thích lại theo chức năng | Lượng cytokine tạo ra sau một kích thích thứ hai không liên quan: chính là định nghĩa của trạng thái được huấn luyện |
+
+Dòng cuối không phải tùy chọn. Một dấu ngoại di truyền là một giả thuyết; trained immunity là một tuyên bố về **chức năng** nên cần phép đo chức năng.
+
+### Thí nghiệm thử thách trên người
+
+Arts và cộng sự đi xa hơn trong một nghiên cứu ngẫu nhiên có đối chứng giả dược trên người. Tiêm BCG gây tái lập trình ngoại di truyền trên toàn hệ gen của monocyte và **bảo vệ chống nhiễm thực nghiệm bằng chủng vắc-xin sốt vàng giảm độc lực**. Mức giảm virus trong máu tương quan với tăng **IL-1beta**, chứ không tương quan với đáp ứng IFN-gamma đặc hiệu.
+
+Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông qua monocyte, là minh chứng sạch sẽ nhất mà lĩnh vực này có được cho khái niệm này.
+
+### Vì sao điều này quan trọng với lao
+
+- Nó thay đổi việc ta có thể đòi hỏi gì ở một vắc-xin lao, và thử nghiệm nên đo tiêu chí nào.
+- Nó đưa ra cơ chế cho các hiệu ứng không đặc hiệu của BCG, vốn đang là câu hỏi chính sách sống động trong lịch tiêm chủng trẻ em.
+- Nó nối với bài 03-15 về BCG và với việc đi tìm chỉ dấu tương quan bảo vệ ở bài 09-01 và bài 03-12: nếu bảo vệ có thể là bẩm sinh và ngoại di truyền thì một chỉ dấu chỉ dựa vào T cell vốn dĩ không bao giờ đủ.
+
+```reveal
+[
+ {"q": "Vì sao thí nghiệm trên chuột SCID có tính quyết định?", "a": "Chuột SCID không có T cell lẫn B cell, nên mọi bảo vệ do BCG tạo ra chống Candida đều phải đến từ tế bào bẩm sinh. Điều đó loại trừ trí nhớ thích ứng kinh điển làm lời giải thích."},
+ {"q": "Vì sao một dấu chromatin chưa đủ làm bằng chứng cho trained immunity?", "a": "Vì trained immunity được định nghĩa theo chức năng, là đáp ứng tăng cường với một kích thích thứ hai không liên quan. Dấu ngoại di truyền là cơ chế đề xuất; không có dữ liệu kích thích lại thì nó chỉ là một tương quan."}
+]
+```
 
 ## Trong thực tế
 
+- **Phải nêu rõ kích thích thứ hai.** Thí nghiệm trained immunity được định nghĩa bằng một cặp: tác nhân huấn luyện và kích thích lại không liên quan. Bài báo chỉ báo cáo vế đầu là chưa đầy đủ.
+- **Chú ý mốc thời gian.** Hiệu ứng đo ở 2 tuần, 3 tháng và 1 năm là những tuyên bố khác nhau. Kleinnijenhuis cho thấy duy trì ít nhất 3 tháng.
+- **Phân biệt trained immunity với dung nạp.** Cùng bộ máy đó có thể tạo ra đáp ứng giảm đi, như trong dung nạp nội độc tố. Hướng của hiệu ứng phụ thuộc vào kích thích và liều.
+- **Vẫn là câu hỏi mở rằng điều này có lợi hay có hại trong chính bệnh lao.** Viêm mạnh hơn không tự động là bảo vệ, như các bài về granuloma và câu chuyện LTA4H ở bài 10-06 đều cho thấy.
+
 ## Ý chính
 
-## Tự kiểm tra
+- Trained immunity là thay đổi chức năng, mã hóa bằng ngoại di truyền, ở tế bào bẩm sinh, làm đổi đáp ứng với kích thích không liên quan về sau.
+- BCG làm tăng khoảng gấp đôi đáp ứng TNF và IL-1beta của monocyte với mầm bệnh không liên quan, kéo dài ít nhất 3 tháng, qua NOD2 và trimethyl hóa H3K4.
+- BCG bảo vệ chuột SCID, loại thiếu T cell và B cell, chống nhiễm Candida lan tỏa, cho thấy hiệu ứng này không phải trí nhớ thích ứng.
+- Trong nghiên cứu thử thách trên người có ngẫu nhiên hóa, BCG làm giảm virus máu của vắc-xin sốt vàng, tương quan với IL-1beta chứ không phải IFN-gamma.
+- Chuẩn bằng chứng của lĩnh vực này là thí nghiệm kích thích lại theo chức năng, không phải chỉ một dấu chromatin.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| Trained immunity (miễn dịch huấn luyện) | Trí nhớ bẩm sinh | Đáp ứng bẩm sinh tăng cường về chức năng với kích thích thứ hai không liên quan, mã hóa bằng ngoại di truyền và chuyển hóa |
+| H3K4me3 | Một công tắc ngoại di truyền | Trimethyl hóa histone 3 lysine 4, dấu gắn với promoter đang hoạt động hoặc sẵn sàng hoạt động |
+| Non-specific effects (hiệu ứng không đặc hiệu) | Tác dụng phụ của vắc-xin | Ảnh hưởng của vắc-xin lên các bệnh khác với bệnh nó nhắm tới, ở đây là có lợi |
+
 ## Đọc thêm
+
+- Kleinnijenhuis J và cộng sự. Bacille Calmette-Guerin induces NOD2-dependent nonspecific protection from reinfection via epigenetic reprogramming of monocytes. *Proc Natl Acad Sci U S A* 2012. [PMID 22988082](https://pubmed.ncbi.nlm.nih.gov/22988082/) · [DOI](https://doi.org/10.1073/pnas.1202870109)
+- Arts RJW và cộng sự. BCG vaccination protects against experimental viral infection in humans through the induction of cytokines associated with trained immunity. *Cell Host Microbe* 2018. [PMID 29324233](https://pubmed.ncbi.nlm.nih.gov/29324233/) · [DOI](https://doi.org/10.1016/j.chom.2017.12.010)
+- Nemes E và cộng sự. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)

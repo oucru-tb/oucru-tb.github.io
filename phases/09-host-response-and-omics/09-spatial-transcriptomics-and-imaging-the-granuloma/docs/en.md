@@ -1,23 +1,87 @@
 # Spatial transcriptomics and imaging the granuloma
 
-> [One-line idea that sticks]
+> A granuloma is not a bag of cells. It is a structure in which position decides fate.
 
 **Phase:** 09 Host response and omics
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 03-03
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Every method so far destroys the tissue. Blood RNA, plasma protein, dissociated single cells: all of them throw away the one thing a granuloma is actually made of, which is arrangement. A granuloma is not a bag of cells. It is a structure in which position determines fate.
+
+Spatial methods keep the map.
+
 ## The concept
+
+### Two families of method
+
+| Family | Examples | What it gives |
+| --- | --- | --- |
+| Spatial transcriptomics | Visium, GeoMx, MERFISH, Xenium | RNA for many genes, with coordinates; resolution from a 55 micrometre spot to single molecules |
+| Highly multiplexed imaging | MIBI-TOF, CyCIF, CODEX, imaging mass cytometry | 20 to 60 proteins on one tissue section, at single-cell resolution |
+
+### What imaging found in human granulomas
+
+McCaffrey and colleagues used MIBI-TOF to image **37 proteins** in tissue from patients with active TB, and built an atlas mapping **19 cell subsets across 8 spatial microenvironments**.
+
+The central finding was an **IFN-gamma-depleted microenvironment** enriched for:
+
+- TGF-beta
+- regulatory T cells
+- IDO1-positive, PD-L1-positive myeloid cells
+
+In other words, a zone that is actively immunoregulatory, sitting inside a lesion that textbooks describe as a site of IFN-gamma-driven protective immunity. The authors then showed that the same immunoregulatory trends appeared in a transcriptomic meta-analysis of peripheral blood, and that **PD-L1 expression was associated with progression to active TB and with treatment response**.
+
+That is the pattern worth noticing: a spatial finding in tissue, confirmed as a measurable signal in blood. Tissue tells you what to look for; blood is what you can sample.
+
+### Why position matters mechanistically
+
+A bacterium in the caseous centre faces low oxygen, low pH and few immune cells. The same bacterium 200 micrometres away is surrounded by activated macrophages. In lesson 02-08 those two environments produce different bacterial physiology and different drug susceptibility; in lesson 13-07 they produce different drug penetration. Position is not decoration.
+
+### Seeing it yourself
+
+The **CyCIF Tuberculosis Granulomas Atlas** publishes multiplexed images of human TB granulomas that you can pan and zoom in a browser, channel by channel. Working through one lesion, turning markers on and off, teaches more about granuloma organisation in twenty minutes than a page of description.
+
+- [CyCIF TB Granulomas Atlas (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022)
+
+**An activity.** Open the atlas, choose one granuloma, and answer three questions: where is the necrotic centre, where do T cells sit relative to it, and is there any region where macrophage markers and T cell markers overlap? Write down what you expected before you look.
+
+```reveal
+[
+ {"q": "Why can a blood test be derived from a tissue imaging study?", "a": "Because the tissue work identifies which molecules and cell states matter. McCaffrey's group found an immunoregulatory programme in granulomas and then showed the same trends, including PD-L1, were detectable in blood transcriptomes."},
+ {"q": "Why is an IFN-gamma-depleted zone surprising?", "a": "Because IFN-gamma-driven macrophage activation is the textbook protective mechanism in TB. Finding a regulated, suppressed zone inside the lesion shows the granuloma also contains the brake, not only the accelerator."}
+]
+```
 
 ## See it in practice
 
+- **Check the resolution.** A 55 micrometre spot contains many cells, so a Visium "cell type" is a deconvolution estimate, not an observation.
+- **Check the panel.** Imaging sees what you stained for, with all the limits described in lesson 09-05.
+- **Autofluorescence and tissue quality dominate.** Archived formalin-fixed blocks vary enormously, and necrotic tissue is the worst case.
+- **Sample the whole lesion.** One section through a granuloma is a two-dimensional slice of a three-dimensional structure; which plane you cut changes what you see.
+
 ## Take it away
 
-## Check yourself
+- Spatial methods preserve the one feature dissociation destroys: where each cell was.
+- MIBI-TOF imaging of 37 proteins in human TB tissue mapped 19 cell subsets across 8 microenvironments.
+- A key microenvironment was IFN-gamma-depleted and enriched for TGF-beta, regulatory T cells and IDO1-positive PD-L1-positive myeloid cells, showing active immunoregulation inside the lesion.
+- The same immunoregulatory trends were detectable in blood, and PD-L1 was associated with progression and with treatment response.
+- The CyCIF atlas lets you explore human granuloma images directly.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Spatial transcriptomics | Imaging RNA | Measuring RNA with retained coordinates, at resolution ranging from multi-cell spots to single molecules |
+| Microenvironment | A region of the lesion | A statistically defined neighbourhood with a characteristic cell composition |
+| Deconvolution | Analysis | Estimating which cell types make up a multi-cell measurement, using a reference dataset |
+
 ## Further reading
+
+- McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+- Gideon HP et al. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
+- Esaulova E et al. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)

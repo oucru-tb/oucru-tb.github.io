@@ -1,4 +1,109 @@
 {
  "lesson": "10-08",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Two 500-gene lists drawn from 20,000 genes overlap by 15. What is the correct first reaction?",
+    "vi": "Hai danh sách 500 gene rút từ 20.000 gene giao nhau 15 gene. Phản ứng đầu tiên đúng là gì?"
+   },
+   "options": {
+    "en": [
+     "This is a strong shared signal",
+     "Compute the overlap expected by chance, which is about 12, before concluding anything",
+     "Publish the 15 genes",
+     "Increase the list size"
+    ],
+    "vi": [
+     "Đây là tín hiệu chung mạnh",
+     "Tính phần giao kỳ vọng do ngẫu nhiên, khoảng 12, trước khi kết luận bất cứ điều gì",
+     "Công bố 15 gene đó",
+     "Tăng kích thước danh sách"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Without a null model, an overlap number carries no information about whether the lists share real biology.",
+    "vi": "Không có mô hình null thì con số giao nhau không nói gì về việc hai danh sách có chung sinh học thật hay không."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why can cross-layer correlation arise with no shared biology at all?",
+    "vi": "Vì sao tương quan giữa các lớp có thể xuất hiện mà không hề có sinh học chung?"
+   },
+   "options": {
+    "en": [
+     "Because omics data are random",
+     "Because batch, time of day and cell composition affect several layers simultaneously",
+     "Because the layers use the same software",
+     "Because proteins come from transcripts"
+    ],
+    "vi": [
+     "Vì dữ liệu omics là ngẫu nhiên",
+     "Vì lô, thời điểm trong ngày và thành phần tế bào ảnh hưởng tới nhiều lớp cùng lúc",
+     "Vì các lớp dùng chung phần mềm",
+     "Vì protein đến từ transcript"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A shared technical factor produces correlated variation in every layer it touches.",
+    "vi": "Một yếu tố kỹ thuật chung tạo ra biến thiên tương quan ở mọi lớp mà nó chạm tới."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What makes the LpqN and CBL work a good model of integration?",
+    "vi": "Điều gì khiến công trình LpqN và CBL là khuôn mẫu tốt cho việc tích hợp?"
+   },
+   "options": {
+    "en": [
+     "It used five omics layers",
+     "Each layer did a distinct job in a chain that could be falsified at any link",
+     "It had the largest sample size",
+     "It used machine learning"
+    ],
+    "vi": [
+     "Nó dùng năm lớp omics",
+     "Mỗi lớp làm một việc riêng trong một chuỗi có thể bị bác bỏ ở bất kỳ mắt xích nào",
+     "Nó có cỡ mẫu lớn nhất",
+     "Nó dùng học máy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Integration is strong when it puts a specific claim at risk, not when it shows that datasets resemble each other.",
+    "vi": "Tích hợp mạnh khi nó đặt một tuyên bố cụ thể vào thế rủi ro, chứ không phải khi nó cho thấy các bộ dữ liệu giống nhau."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "You plan to integrate your host RNA-seq with a published plasma proteomics dataset from another cohort. What is the main limitation?",
+    "vi": "Bạn định tích hợp RNA-seq ký chủ của mình với một bộ dữ liệu proteomics huyết tương đã công bố từ đoàn hệ khác. Hạn chế chính là gì?"
+   },
+   "options": {
+    "en": [
+     "Different file formats",
+     "The layers are not from the same specimens, so this is literature comparison rather than integration",
+     "Proteomics is less accurate",
+     "RNA-seq cannot be integrated"
+    ],
+    "vi": [
+     "Khác định dạng tệp",
+     "Hai lớp không đến từ cùng bệnh phẩm, nên đây là so sánh y văn chứ không phải tích hợp",
+     "Proteomics kém chính xác hơn",
+     "RNA-seq không tích hợp được"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Matched samples are what allow a cross-layer correlation to mean something within an individual.",
+    "vi": "Mẫu được ghép cặp mới là thứ khiến tương quan giữa các lớp có ý nghĩa trong cùng một cá thể."
+   }
+  }
+ ]
 }

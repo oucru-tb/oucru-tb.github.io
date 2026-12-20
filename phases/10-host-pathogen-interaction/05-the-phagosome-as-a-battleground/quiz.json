@@ -1,4 +1,109 @@
 {
  "lesson": "10-05",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Mtb keeps the phagosome at about pH 6.2 instead of 4.5. What is the direct consequence?",
+    "vi": "Mtb giữ phagosome ở khoảng pH 6,2 thay vì 4,5. Hệ quả trực tiếp là gì?"
+   },
+   "options": {
+    "en": [
+     "The bacterium grows faster",
+     "The compartment is far less bactericidal, and drugs whose activity depends on acidity are affected too",
+     "The macrophage dies immediately",
+     "Autophagy is activated"
+    ],
+    "vi": [
+     "Vi khuẩn mọc nhanh hơn",
+     "Khoang đó kém diệt khuẩn hơn hẳn, và các thuốc có hoạt tính phụ thuộc độ toan cũng bị ảnh hưởng",
+     "Macrophage chết ngay lập tức",
+     "Tự thực được kích hoạt"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Maturation arrest is both an immune evasion mechanism and a change in the pharmacological environment.",
+    "vi": "Ngưng trưởng thành vừa là cơ chế né tránh miễn dịch vừa là một thay đổi của môi trường dược lý."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Smulan and colleagues confirmed their cell-culture SIRT3 mechanism how?",
+    "vi": "Smulan và cộng sự khẳng định cơ chế SIRT3 từ nuôi cấy tế bào bằng cách nào?"
+   },
+   "options": {
+    "en": [
+     "By repeating it in a second cell line",
+     "With Sirt3-deficient mice and mice lacking SIRT3 only in macrophages, which had higher bacterial burden",
+     "By mass spectrometry",
+     "By a CRISPR screen"
+    ],
+    "vi": [
+     "Lặp lại trên một dòng tế bào thứ hai",
+     "Bằng chuột thiếu Sirt3 và chuột chỉ thiếu SIRT3 ở macrophage, đều có tải lượng vi khuẩn cao hơn",
+     "Bằng khối phổ",
+     "Bằng một sàng lọc CRISPR"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Whole-animal and cell-type-specific knockouts together establish both relevance in vivo and the responsible cell type.",
+    "vi": "Knockout toàn thân kết hợp knockout đặc hiệu loại tế bào vừa chứng minh ý nghĩa trong cơ thể sống vừa xác định loại tế bào chịu trách nhiệm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is ESX-1-mediated membrane damage not a pure advantage for Mtb?",
+    "vi": "Vì sao tổn thương màng do ESX-1 không phải lợi thế thuần túy cho Mtb?"
+   },
+   "options": {
+    "en": [
+     "It kills the bacterium",
+     "It exposes bacterial DNA to cytosolic sensors and triggers host responses including cell death",
+     "It prevents nutrient access",
+     "It only happens in BCG"
+    ],
+    "vi": [
+     "Nó giết chết vi khuẩn",
+     "Nó phơi bày DNA vi khuẩn cho cảm biến cytosol (bào tương) và kích hoạt đáp ứng ký chủ, trong đó có chết tế bào",
+     "Nó chặn việc tiếp cận dưỡng chất",
+     "Nó chỉ xảy ra ở BCG"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Virulence factors usually carry costs as well as benefits, which is why their effect depends on host context.",
+    "vi": "Yếu tố độc lực thường mang cả cái giá lẫn cái lợi, nên ảnh hưởng của chúng phụ thuộc vào bối cảnh ký chủ."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A compound kills Mtb in broth but not inside macrophages. Which explanations does this lesson suggest you check?",
+    "vi": "Một hợp chất giết Mtb trong canh thang nhưng không giết được bên trong macrophage. Bài này gợi ý kiểm tra những lời giải thích nào?"
+   },
+   "options": {
+    "en": [
+     "Only efflux pumps",
+     "Compartment pH, lipid content and drug penetration into the phagosome, alongside efflux",
+     "The bacterium is a different species",
+     "The broth was contaminated"
+    ],
+    "vi": [
+     "Chỉ bơm đẩy thuốc",
+     "pH của khoang, hàm lượng lipid và khả năng thuốc thấm vào phagosome, cùng với bơm đẩy thuốc",
+     "Vi khuẩn là loài khác",
+     "Canh thang bị nhiễm bẩn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The intracellular compartment is a distinct pharmacological environment, not simply broth inside a cell.",
+    "vi": "Khoang nội bào là một môi trường dược lý riêng, không đơn giản là canh thang đặt bên trong tế bào."
+   }
+  }
+ ]
 }

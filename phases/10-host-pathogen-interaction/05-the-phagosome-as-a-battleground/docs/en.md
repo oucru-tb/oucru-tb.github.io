@@ -1,23 +1,86 @@
 # The phagosome as a battleground
 
-> [One-line idea that sticks]
+> What happens in that compartment decides the infection, and decides whether your drugs work.
 
 **Phase:** 10 Host-pathogen interaction
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 03-02
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A macrophage swallows a bacterium and places it in a phagosome, which it then acidifies, loads with hydrolases and fuses with lysosomes. That sequence kills most bacteria. *M. tuberculosis* has spent millions of years learning not to be most bacteria.
+
+What happens in that compartment decides the infection, and it also decides whether your drugs work.
+
 ## The concept
+
+### What the macrophage tries to do
+
+1. **Acidify.** Vacuolar ATPase pumps protons in, dropping pH towards 4.5.
+2. **Mature and fuse.** The phagosome acquires Rab GTPases in sequence and fuses with lysosomes.
+3. **Starve.** Iron and other metals are withdrawn by transporters such as NRAMP1.
+4. **Attack.** Reactive oxygen and nitrogen species, antimicrobial peptides, hydrolases.
+5. **Autophagy.** Damaged compartments and their contents are targeted for degradation.
+
+### What Mtb does about it
+
+- **Blocks maturation.** Mtb arrests phagosome maturation, keeping pH nearer 6.2 than 4.5.
+- **Damages the membrane.** ESX-1, from lesson 02-09, permeabilises the phagosomal membrane, which allows contact with the cytosol, releases bacterial DNA to cytosolic sensors, and in some settings allows escape.
+- **Exploits lipids.** Lipid droplets in the macrophage become a carbon source, and lesson 10-04 showed that driving droplet accumulation pushes Mtb towards persistence.
+- **Rewires host metabolism.** Infected macrophages shift towards glycolysis, a Warburg-like change. Smulan and colleagues showed Mtb downregulates **SIRT3**, an NAD-dependent mitochondrial deacetylase; this perturbs tricarboxylic acid cycle, electron transport chain and glycolytic enzymes, raises reactive oxygen species, reduces antioxidant scavenging, and triggers mitochondrial stress and macrophage death. *Sirt3*-deficient mice had greater bacterial burden and immune pathology, and so did mice lacking SIRT3 only in macrophages.
+
+### Why membrane integrity is the pivot
+
+If the phagosome holds, the bacterium is contained in a hostile but sealed box. If it is damaged, the contents meet the cytosol, cytosolic sensing and cell death pathways engage, and the balance shifts.
+
+Jani and colleagues' screen in lesson 10-04 identified VPS18 as required to repair that damage, and showed pyrazinamide was less effective when repair failed. Pyrazinamide's activity depends on an acidic environment, so a host gene that governs compartment integrity governs drug action too.
+
+### The clinical thread
+
+This is the cell-biological explanation of things you already know clinically:
+
+| Cell biology | Clinical consequence |
+| --- | --- |
+| Phagosome maturation arrest | The bacterium survives in the cell that was meant to kill it |
+| ESX-1 membrane damage | Virulence; BCG lacks RD1 and is attenuated, lesson 02-09 |
+| Lipid droplets and persistence | A subpopulation that drugs kill slowly, lesson 02-08 |
+| Macrophage death | Release of bacteria, tissue damage, necrosis |
+
+```reveal
+[
+ {"q": "Why does phagosome pH matter for pyrazinamide?", "a": "Pyrazinamide's activity depends on an acidic environment. If the compartment's integrity or acidification changes, so does the drug's effect, which is why a host trafficking gene altered pyrazinamide efficacy."},
+ {"q": "Why does Mtb damaging the phagosome membrane cut both ways?", "a": "Damage gives the bacterium access to cytosolic nutrients and routes, but it also exposes bacterial DNA to cytosolic sensors and triggers host responses including cell death. Virulence here is a balance, not a one-way advantage."}
+]
+```
 
 ## See it in practice
 
+- **The compartment is a drug environment.** When a drug works in broth and not in cells, ask about pH, lipid content and penetration into the compartment, not only about efflux.
+- **Macrophage death is an outcome to measure, not a nuisance.** Which death pathway, and when, changes whether bacteria are contained or released.
+- **Mouse knockouts remain the test.** Smulan and colleagues confirmed a cell-culture mechanism with whole-animal and macrophage-specific knockouts, which is the standard to expect.
+- **Metabolic rewiring is bidirectional.** The macrophage changes its metabolism to fight; the bacterium changes the macrophage's metabolism to survive. Correlative data cannot tell you which, which is the subject of lesson 10-09.
+
 ## Take it away
 
-## Check yourself
+- The macrophage acidifies, matures, starves and attacks; Mtb arrests maturation, damages the membrane through ESX-1, and uses host lipids.
+- Mtb downregulates SIRT3, reprogramming mitochondrial metabolism, raising reactive oxygen species and promoting macrophage death; SIRT3-deficient mice have higher bacterial burden and worse pathology.
+- Phagosome membrane integrity is the pivot: VPS18 is required for repair, and losing it reduced pyrazinamide efficacy.
+- The compartment is simultaneously an immune environment and a drug environment.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Phagosome maturation | Digestion | The ordered acquisition of markers and fusion with lysosomes that makes the compartment bactericidal |
+| Warburg effect | Cancer metabolism | A shift towards glycolysis even when oxygen is available; seen in activated and infected macrophages |
+| Permeabilisation | Escape | Making the membrane leaky, which may or may not lead to full cytosolic escape |
+
 ## Further reading
+
+- Smulan LJ et al. Sirtuin 3 downregulation in Mycobacterium tuberculosis-infected macrophages reprograms mitochondrial metabolism and promotes cell death. *mBio* 2021. [PMID 33531400](https://pubmed.ncbi.nlm.nih.gov/33531400/) · [DOI](https://doi.org/10.1128/mBio.03140-20)
+- Jani C et al. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
+- Kalam H et al. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
+- Penn BH et al. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)

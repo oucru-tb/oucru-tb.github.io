@@ -1,4 +1,109 @@
 {
  "lesson": "09-09",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does a spatial method preserve that dissociated single-cell sequencing destroys?",
+    "vi": "Phương pháp không gian giữ lại được điều gì mà sequencing (giải trình tự) đơn tế bào sau khi tách rời đã phá hủy?"
+   },
+   "options": {
+    "en": [
+     "RNA quality",
+     "The position of each cell relative to the others and to the lesion structure",
+     "Protein expression",
+     "Bacterial load"
+    ],
+    "vi": [
+     "Chất lượng RNA",
+     "Vị trí của từng tế bào so với các tế bào khác và so với cấu trúc tổn thương",
+     "Biểu hiện protein",
+     "Tải lượng vi khuẩn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Dissociation gives you the cells but loses the map, and in a granuloma the map is the biology.",
+    "vi": "Tách rời cho bạn các tế bào nhưng mất tấm bản đồ, mà trong granuloma thì bản đồ chính là sinh học."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "An IFN-gamma-depleted, TGF-beta-rich, regulatory T cell-rich zone was found inside human granulomas. What does this show?",
+    "vi": "Người ta tìm thấy một vùng cạn kiệt IFN-gamma, giàu TGF-beta và giàu T cell điều hòa bên trong granuloma người. Điều đó cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Granulomas are purely protective structures",
+     "The granuloma contains active immunoregulation as well as activation, so it is not uniformly protective",
+     "IFN-gamma is irrelevant in TB",
+     "The tissue was poorly preserved"
+    ],
+    "vi": [
+     "Granuloma hoàn toàn là cấu trúc bảo vệ",
+     "Granuloma chứa cả điều hòa ức chế miễn dịch lẫn hoạt hóa, nên nó không bảo vệ một cách đồng nhất",
+     "IFN-gamma không liên quan gì tới lao",
+     "Mô được bảo quản kém"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This fits the single-cell granuloma work showing that some lesions permit bacterial survival while others control it.",
+    "vi": "Điều này khớp với nghiên cứu granuloma đơn tế bào cho thấy có tổn thương dung túng cho vi khuẩn sống sót trong khi tổn thương khác kiểm soát được."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is a 55 micrometre Visium spot's 'cell type' an estimate rather than an observation?",
+    "vi": "Vì sao 'loại tế bào' của một chấm Visium 55 micromet là ước lượng chứ không phải quan sát?"
+   },
+   "options": {
+    "en": [
+     "The RNA is degraded",
+     "The spot contains several cells, so composition must be inferred by deconvolution against a reference",
+     "Visium measures protein",
+     "The spot is too small"
+    ],
+    "vi": [
+     "RNA bị thoái biến",
+     "Chấm đó chứa vài tế bào, nên thành phần phải được suy ra bằng giải chập dựa trên bộ tham chiếu",
+     "Visium đo protein",
+     "Chấm đó quá nhỏ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Resolution determines whether you are observing cells or estimating their mixture, and this is the first thing to check in any spatial paper.",
+    "vi": "Độ phân giải quyết định bạn đang quan sát tế bào hay đang ước lượng hỗn hợp của chúng, và đó là điều đầu tiên cần kiểm tra trong mọi bài báo không gian."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "PD-L1 was associated with progression and treatment response in blood. Why is that a useful result?",
+    "vi": "PD-L1 gắn với tiến triển bệnh và đáp ứng điều trị trong máu. Vì sao đó là kết quả hữu ích?"
+   },
+   "options": {
+    "en": [
+     "PD-L1 can be targeted with existing cancer drugs",
+     "A molecule identified in tissue turned out to be measurable in an accessible sample, which is the route from mechanism to test",
+     "It replaces culture",
+     "It proves causation"
+    ],
+    "vi": [
+     "PD-L1 có thể nhắm đích bằng thuốc ung thư sẵn có",
+     "Một phân tử xác định trong mô hóa ra đo được trong bệnh phẩm dễ lấy, đó chính là con đường từ cơ chế tới xét nghiệm",
+     "Nó thay thế nuôi cấy",
+     "Nó chứng minh quan hệ nhân quả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Tissue identifies the candidate; blood makes it usable. The association alone does not establish causation or clinical utility.",
+    "vi": "Mô xác định ứng viên; máu làm cho nó dùng được. Riêng mối liên quan thì chưa chứng minh được nhân quả hay giá trị lâm sàng."
+   }
+  }
+ ]
 }

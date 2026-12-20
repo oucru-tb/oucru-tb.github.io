@@ -1,4 +1,109 @@
 {
  "lesson": "10-10",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "In the phase 2 trial, CC-11050 and everolimus improved FEV1 but not culture conversion. What is the correct interpretation?",
+    "vi": "Trong thử nghiệm pha 2, CC-11050 và everolimus cải thiện FEV1 nhưng không cải thiện chuyển âm nuôi cấy. Diễn giải đúng là gì?"
+   },
+   "options": {
+    "en": [
+     "The drugs do not work",
+     "They had a lung-protective effect without changing bacterial clearance, which is what a host-directed adjunct is meant to do",
+     "The control arm was mistreated",
+     "Culture conversion was measured wrongly"
+    ],
+    "vi": [
+     "Các thuốc này không hiệu quả",
+     "Chúng có tác dụng bảo vệ phổi mà không làm đổi việc làm sạch vi khuẩn, đúng là điều một thuốc hỗ trợ hướng ký chủ nhắm tới",
+     "Nhánh chứng bị điều trị sai",
+     "Chuyển âm nuôi cấy bị đo sai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Host-directed therapy acts on the patient, so bacteriological endpoints are often the wrong place to look for its effect.",
+    "vi": "Điều trị hướng ký chủ tác động lên người bệnh, nên tiêu chí vi sinh thường là chỗ sai để tìm tác dụng của nó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is the human metformin evidence considered weak?",
+    "vi": "Vì sao bằng chứng về metformin ở người được coi là yếu?"
+   },
+   "options": {
+    "en": [
+     "The sample size was small",
+     "It is observational and confounded by indication: the people taking metformin have diabetes, which itself alters TB outcome",
+     "Metformin is not absorbed",
+     "It was only studied in mice"
+    ],
+    "vi": [
+     "Cỡ mẫu nhỏ",
+     "Đó là dữ liệu quan sát và bị nhiễu do chỉ định: người dùng metformin đều mắc đái tháo đường, mà chính bệnh này đã làm thay đổi kết cục lao",
+     "Metformin không hấp thu được",
+     "Nó chỉ được nghiên cứu trên chuột"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Confounding by indication is the characteristic weakness of repurposing evidence drawn from routine care.",
+    "vi": "Nhiễu do chỉ định là điểm yếu đặc trưng của bằng chứng tái định hướng thuốc rút từ chăm sóc thường quy."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Two of the four agents caused serious adverse events. What does this illustrate?",
+    "vi": "Hai trong bốn thuốc gây biến cố bất lợi nghiêm trọng. Điều này minh họa cho điều gì?"
+   },
+   "options": {
+    "en": [
+     "Host-directed therapy is always unsafe",
+     "Adding an agent to a six-month regimen carries real risk, so benefit must be demonstrated, not assumed",
+     "Phase 2 trials are unreliable",
+     "The patients were too ill"
+    ],
+    "vi": [
+     "Điều trị hướng ký chủ luôn không an toàn",
+     "Thêm một thuốc vào phác đồ sáu tháng mang rủi ro thật, nên lợi ích phải được chứng minh chứ không phải giả định",
+     "Thử nghiệm pha 2 không đáng tin",
+     "Bệnh nhân quá nặng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Safety and efficacy are judged together, especially for an adjunct whose benefit is modest.",
+    "vi": "An toàn và hiệu quả được đánh giá cùng nhau, nhất là với một thuốc hỗ trợ có lợi ích khiêm tốn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Based on the LTA4H work, what might happen in a trial of an anti-inflammatory adjunct that ignores genotype?",
+    "vi": "Dựa trên công trình LTA4H, điều gì có thể xảy ra trong một thử nghiệm thuốc chống viêm hỗ trợ mà bỏ qua kiểu gene?"
+   },
+   "options": {
+    "en": [
+     "It would show a large benefit",
+     "Opposite effects in different genotype groups could cancel out, giving an average effect near zero",
+     "It would be unethical",
+     "Genotype does not affect drug response"
+    ],
+    "vi": [
+     "Nó sẽ cho thấy lợi ích lớn",
+     "Hiệu ứng ngược chiều ở các nhóm kiểu gene khác nhau có thể triệt tiêu nhau, cho hiệu ứng trung bình gần bằng không",
+     "Nó sẽ vi phạm đạo đức",
+     "Kiểu gene không ảnh hưởng tới đáp ứng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is the practical consequence of an interaction, and the reason genotype-stratified trials have been proposed.",
+    "vi": "Đây là hệ quả thực tế của một tương tác, và là lý do người ta đề xuất thử nghiệm phân tầng theo kiểu gene."
+   }
+  }
+ ]
 }

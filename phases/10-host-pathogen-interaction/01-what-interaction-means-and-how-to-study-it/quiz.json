@@ -1,4 +1,109 @@
 {
  "lesson": "10-01",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the strict statistical meaning of a host-pathogen interaction?",
+    "vi": "Nghĩa thống kê chặt chẽ của tương tác ký chủ và mầm bệnh là gì?"
+   },
+   "options": {
+    "en": [
+     "Two molecules bind",
+     "The effect of the bacterial genotype depends on the host genotype, and vice versa",
+     "The bacterium infects the host",
+     "Both change over time"
+    ],
+    "vi": [
+     "Hai phân tử gắn vào nhau",
+     "Ảnh hưởng của kiểu gene vi khuẩn phụ thuộc vào kiểu gene ký chủ, và ngược lại",
+     "Vi khuẩn gây nhiễm cho ký chủ",
+     "Cả hai cùng thay đổi theo thời gian"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This requires both genotypes measured in the same population, which is why true interaction studies are rare.",
+    "vi": "Điều này đòi hỏi đo cả hai kiểu gene trên cùng một quần thể, nên nghiên cứu tương tác thật sự rất hiếm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why was the LpqN and CBL finding considered strong evidence rather than a candidate?",
+    "vi": "Vì sao phát hiện LpqN và CBL được coi là bằng chứng mạnh chứ không chỉ là một ứng viên?"
+   },
+   "options": {
+    "en": [
+     "It appeared in a large interactome",
+     "A genetic test followed: the lpqN mutant was attenuated, and removing CBL restored its growth",
+     "It was found by mass spectrometry",
+     "It involved a secreted protein"
+    ],
+    "vi": [
+     "Nó xuất hiện trong một interactome lớn",
+     "Có kiểm chứng di truyền đi kèm: mutation lpqN bị giảm độc lực, và loại bỏ CBL thì nó mọc lại được",
+     "Nó được tìm ra bằng khối phổ",
+     "Nó liên quan tới một protein tiết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Epistasis between the bacterial mutant and the host knockout is the functional proof that the physical interaction matters.",
+    "vi": "Quan hệ át gene giữa mutation (đột biến) vi khuẩn và knockout ký chủ là bằng chứng chức năng cho thấy tương tác vật lý đó có ý nghĩa."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why can a drug efficacy result in C57BL/6 mice differ from one in C3HeB/FeJ mice?",
+    "vi": "Vì sao kết quả hiệu lực thuốc trên chuột C57BL/6 có thể khác trên chuột C3HeB/FeJ?"
+   },
+   "options": {
+    "en": [
+     "The drug is metabolised differently",
+     "C3HeB/FeJ mice carry sst1 and form necrotic, hypoxic lesions that drugs penetrate differently",
+     "C57BL/6 mice are resistant to all drugs",
+     "The bacteria are different species"
+    ],
+    "vi": [
+     "Thuốc được chuyển hóa khác nhau",
+     "Chuột C3HeB/FeJ mang sst1 và tạo tổn thương hoại tử, thiếu oxy mà thuốc thấm vào khác hẳn",
+     "Chuột C57BL/6 kháng mọi loại thuốc",
+     "Vi khuẩn là loài khác nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Lesion structure is part of the experiment, which is why mouse strain must be reported alongside the result.",
+    "vi": "Cấu trúc tổn thương là một phần của thí nghiệm, nên phải báo cáo dòng chuột cùng với kết quả."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "You want to watch granulomas form in real time. Which model?",
+    "vi": "Bạn muốn quan sát granuloma hình thành theo thời gian thực. Dùng mô hình nào?"
+   },
+   "options": {
+    "en": [
+     "Macaque",
+     "Transparent zebrafish larva infected with M. marinum",
+     "C3HeB/FeJ mouse",
+     "Primary human macrophages"
+    ],
+    "vi": [
+     "Khỉ",
+     "Ấu trùng zebrafish (cá ngựa vằn) trong suốt nhiễm M. marinum",
+     "Chuột C3HeB/FeJ",
+     "Macrophage người nguyên phát"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The larva's transparency allows continuous imaging of granuloma formation in a living animal, which no mammalian model offers.",
+    "vi": "Sự trong suốt của ấu trùng cho phép chụp hình liên tục quá trình hình thành granuloma trong cơ thể sống, điều không mô hình động vật có vú nào làm được."
+   }
+  }
+ ]
 }

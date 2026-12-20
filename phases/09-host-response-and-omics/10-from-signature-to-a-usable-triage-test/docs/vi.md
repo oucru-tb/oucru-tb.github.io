@@ -1,23 +1,84 @@
-# Từ chữ ký đến một test sàng lọc dùng được
+# Từ chữ ký đến một xét nghiệm phân loại dùng được
 
-> [Một câu ý chính dễ nhớ]
+> Hàng trăm dấu ấn ứng viên, không xét nghiệm lao dựa trên ký chủ nào ở bệnh viện tuyến huyện. Khoảng cách nằm ở đặc tả.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
-**Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 09-02
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Mười lăm năm nghiên cứu đáp ứng ký chủ đã cho ra hàng trăm dấu ấn ứng viên và không có xét nghiệm lao dựa trên ký chủ nào được dùng thường quy ở bệnh viện tuyến huyện. Khoảng cách giữa một chữ ký trong bài báo và một cartridge ở phòng khám là nơi phần lớn công việc này dừng lại.
+
+Bài này nói về khoảng cách đó, vốn là vấn đề về đặc tả chứ không phải về sinh học.
+
 ## Khái niệm
+
+### Bắt đầu từ hồ sơ sản phẩm mục tiêu, không phải từ dữ liệu
+
+WHO công bố các hồ sơ sản phẩm mục tiêu nêu rõ một xét nghiệm phải đạt gì thì mới đáng triển khai. Với **xét nghiệm phân loại (triage)**, dùng trước xét nghiệm khẳng định, ưu tiên là sensitivity (độ nhạy) cao và specificity (độ đặc hiệu) chấp nhận được ở người có triệu chứng. Với **xét nghiệm lao incipient (sắp phát bệnh)**, câu hỏi là dự báo tiến triển. Đó là hai xét nghiệm khác nhau cho hai nhóm người khác nhau, và chữ ký tối ưu cho cái này thường thất bại ở cái kia.
+
+Phân tích gộp của Gupta và Turner đo trực tiếp các chữ ký hiện có so với mốc cho lao incipient và thấy không chữ ký nào đạt mốc trong hai năm, trong khi một số tiệm cận được trong cửa sổ 3 đến 6 tháng. Đó là kết quả về đặc tả, không phải về sinh học: nó cho biết tình huống sử dụng nào là trong tầm với.
+
+### Bốn bước, và mỗi bước hỏng ở đâu
+
+| Bước | Kiểu hỏng thường gặp |
+| --- | --- |
+| 1. Khám phá | Nhóm so sánh là người khỏe mạnh, không phải chẩn đoán phân biệt |
+| 2. Rút gọn thành chữ ký nhỏ | Thu gọn danh sách gene trong khi vẫn khớp lại ngưỡng trên chính dữ liệu đó |
+| 3. Chuyển nền tảng, từ RNA-seq sang cartridge PCR | Điểm số thay đổi khi công nghệ đo thay đổi; phải xác định lại ngưỡng |
+| 4. Đánh giá tiến cứu tại thực địa | Hiệu năng tụt xuống vì tỷ lệ lưu hành, nhóm so sánh và cách xử lý mẫu đều khác |
+
+Bước 3 đáng nhấn mạnh. Một chữ ký rút ra từ dữ liệu microarray hoặc RNA-seq không chuyển nguyên vẹn sang một cartridge đo vài transcript bằng PCR định lượng. Phải thiết lập lại quan hệ giữa hai thang đo, và đặt lại ngưỡng trên nền tảng mới.
+
+### Phép số học quyết định việc triển khai
+
+Với xác suất tiền nghiệm 2% và positive predictive value (giá trị tiên đoán dương) 8%, cứ mười hai người được điều tra thì có một người thật sự mắc, hoặc sẽ mắc, lao. Chấp nhận được hay không phụ thuộc vào chi phí điều tra và hậu quả của việc bỏ sót một ca. Đó là quyết định của chương trình, không phải của phòng xét nghiệm.
+
+Hai cách cải thiện phép số học này mà không cần xét nghiệm tốt hơn:
+
+1. **Nâng xác suất tiền nghiệm.** Xét nghiệm người tiếp xúc trong hộ gia đình, người nhiễm HIV, hoặc người đến khám có triệu chứng, thay vì dân số chung.
+2. **Xét nghiệm lặp lại.** Vì chữ ký đo nguy cơ ngắn hạn, xét nghiệm mỗi sáu tháng sẽ bắt được người nằm trong cửa sổ đó.
+
+```calc
+pre-test-probability
+```
 
 ## Trong thực tế
 
+- **Nêu tình huống sử dụng trong một câu, trước mọi thứ khác.** "Xét nghiệm phân loại cho người lớn bị ho đến khám tại phòng khám tuyến huyện, dùng trước Xpert." Mọi thứ còn lại suy ra từ câu đó.
+- **Khóa mô hình, rồi mới thẩm định.** Một mô hình bị chỉnh trong lúc thẩm định thì chưa được thẩm định.
+- **Tính tới nền tảng từ sớm.** Nếu đích đến là cartridge với bốn đích đo, thì khám phá ra chữ ký 25 gene không phải là tiến bộ.
+- **Báo cáo theo STARD.** Chuẩn báo cáo ở bài 11-12 cũng áp dụng, và người phản biện sẽ đòi.
+- **So với CRP và với sàng lọc triệu chứng.** Một xét nghiệm mới phải vượt được thứ phòng khám đang có, chứ không phải thứ họ có hồi 1990.
+
+```order
+{"prompt": "Sắp xếp các bước phát triển theo thứ tự", "items": ["Viết hồ sơ sản phẩm mục tiêu và tình huống sử dụng", "Khám phá trên đúng nhóm so sánh", "Rút gọn thành chữ ký nhỏ và khóa mô hình", "Chuyển sang nền tảng triển khai được và xác định lại ngưỡng", "Đánh giá tiến cứu trên quần thể dự kiến", "Quyết định của chương trình về chi phí và hậu quả"]}
+```
+
 ## Ý chính
 
-## Tự kiểm tra
+- Khoảng cách giữa chữ ký đã công bố và xét nghiệm dùng được là vấn đề đặc tả: triage và lao incipient là hai xét nghiệm khác nhau cho hai nhóm người khác nhau.
+- Không chữ ký hiện có nào đạt mốc WHO cho lao incipient trong hai năm; một số tiệm cận được trong 3 đến 6 tháng.
+- Chuyển từ sequencing (giải trình tự) sang cartridge PCR làm đổi điểm số, nên phải xác định lại ngưỡng chứ không bê nguyên sang.
+- Với xác suất tiền nghiệm 2% và PPV 8%, khoảng mười hai người được điều tra cho mỗi ca thật, và đó là quyết định của chương trình.
+- Hai đòn bẩy cải thiện điều này mà không cần xét nghiệm tốt hơn là chọn quần thể nguy cơ cao hơn và xét nghiệm lặp lại.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| Triage test (xét nghiệm phân loại) | Xét nghiệm sàng lọc | Xét nghiệm dùng trước xét nghiệm khẳng định để quyết định ai cần làm tiếp, ưu tiên sensitivity |
+| Model lock (khóa mô hình) | Chốt phần phân tích | Cố định mọi tham số và ngưỡng trước khi nhìn thấy dữ liệu thẩm định |
+| Platform transfer (chuyển nền tảng) | Chạy trên máy mới | Thiết lập lại thang đo và ngưỡng trên công nghệ sẽ triển khai |
+
 ## Đọc thêm
+
+- WHO. Hồ sơ sản phẩm mục tiêu cho xét nghiệm dự báo tiến triển thành lao (lao sắp phát bệnh). 2024. [WHO](https://www.who.int/publications/i/item/9789240092013)
+- WHO. Hồ sơ sản phẩm mục tiêu ưu tiên cao cho các xét nghiệm chẩn đoán lao mới. 2014. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2014.18)
+- Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+- Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
+- Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)

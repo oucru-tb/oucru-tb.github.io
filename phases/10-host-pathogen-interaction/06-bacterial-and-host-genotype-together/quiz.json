@@ -1,4 +1,109 @@
 {
  "lesson": "10-06",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "In the LTA4H model, why does excess leukotriene B4 cause susceptibility rather than protection?",
+    "vi": "Trong mô hình LTA4H, vì sao thừa leukotriene B4 lại gây dễ mắc bệnh chứ không bảo vệ?"
+   },
+   "options": {
+    "en": [
+     "It blocks antibiotics",
+     "Hyperinflammation with excess TNF damages infected macrophages, releasing bacteria, so the protective window is bounded at both ends",
+     "It reduces bacterial growth too much",
+     "It only matters in fish"
+    ],
+    "vi": [
+     "Nó chặn kháng sinh",
+     "Viêm quá mức với TNF thừa làm tổn thương macrophage đã nhiễm và giải phóng vi khuẩn, nên cửa sổ bảo vệ bị chặn ở cả hai đầu",
+     "Nó làm giảm tăng trưởng vi khuẩn quá nhiều",
+     "Nó chỉ có ý nghĩa ở cá"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why anti-inflammatory therapy helps some patients and may harm others.",
+    "vi": "Đó là lý do điều trị chống viêm giúp ích cho một số bệnh nhân và có thể gây hại cho người khác."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does a study that genotypes only the patient risk finding no effect at all?",
+    "vi": "Vì sao một nghiên cứu chỉ sequencing (giải trình tự) kiểu gene người bệnh có nguy cơ không tìm ra hiệu ứng nào?"
+   },
+   "options": {
+    "en": [
+     "Host genotyping is inaccurate",
+     "Averaging across bacterial genotypes can cancel opposing effects, giving a main effect near zero",
+     "Patients are too heterogeneous to study",
+     "Bacterial genotype is always the same"
+    ],
+    "vi": [
+     "Sequencing kiểu gene ký chủ không chính xác",
+     "Lấy trung bình trên các kiểu gene vi khuẩn có thể triệt tiêu các hiệu ứng ngược chiều, cho hiệu ứng chính gần bằng không",
+     "Bệnh nhân quá không đồng nhất để nghiên cứu",
+     "Kiểu gene vi khuẩn luôn giống nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "An interaction with opposite signs in two strain groups is invisible in the average.",
+    "vi": "Một tương tác có dấu ngược nhau ở hai nhóm chủng sẽ vô hình trong giá trị trung bình."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What made the LTA4H human finding more credible than a typical subgroup result?",
+    "vi": "Điều gì khiến phát hiện LTA4H trên người đáng tin hơn một kết quả nhóm nhỏ thông thường?"
+   },
+   "options": {
+    "en": [
+     "A very small p value",
+     "It came with a mechanism established in an animal model, and a plausible molecular explanation for the promoter variant",
+     "A very large cohort",
+     "It was replicated in ten countries"
+    ],
+    "vi": [
+     "Trị số p rất nhỏ",
+     "Nó đi kèm một cơ chế đã được thiết lập trên mô hình động vật, và một lời giải thích phân tử hợp lý cho biến thể promoter",
+     "Một đoàn hệ rất lớn",
+     "Nó được lặp lại ở mười quốc gia"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Prior mechanistic probability is what separates a credible interaction from a chance subgroup.",
+    "vi": "Xác suất tiền nghiệm về cơ chế là thứ phân biệt một tương tác đáng tin với một nhóm nhỏ tình cờ."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why should a Vietnamese TB study report Beijing versus non-Beijing lineage?",
+    "vi": "Vì sao một nghiên cứu lao ở Việt Nam nên báo cáo lineage Beijing hay không Beijing?"
+   },
+   "options": {
+    "en": [
+     "It is required by journals",
+     "Beijing lineage has been linked locally to relapse, unfavourable outcomes and the spread of resistance, so it is a potential confounder or effect modifier",
+     "Beijing strains grow faster in culture",
+     "It determines the drug regimen"
+    ],
+    "vi": [
+     "Tạp chí yêu cầu",
+     "Lineage Beijing đã được nối với tái phát, kết cục không thuận lợi và lan truyền kháng thuốc tại chỗ, nên nó có thể là yếu tố gây nhiễu hoặc làm thay đổi hiệu ứng",
+     "Chủng Beijing mọc nhanh hơn trong nuôi cấy",
+     "Nó quyết định phác đồ thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A variable associated with the outcome and potentially with exposure belongs in the analysis plan.",
+    "vi": "Một biến liên quan tới kết cục và có thể liên quan tới phơi nhiễm thì phải nằm trong kế hoạch phân tích."
+   }
+  }
+ ]
 }

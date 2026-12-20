@@ -1,23 +1,82 @@
 # What interaction means and how to study it
 
-> [One-line idea that sticks]
+> Studying one side at a time is studying half a conversation.
 
 **Phase:** 10 Host-pathogen interaction
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 09-01
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Phase 09 measured the host. Phases 02 and 04 measured the bacterium. Both are incomplete, because the thing that determines outcome is neither of them alone. A bacterial gene is only virulent in a particular host cell; a host gene is only protective against a particular strain.
+
+Studying one side at a time is studying half a conversation.
+
 ## The concept
+
+### What "interaction" actually means
+
+The word is used loosely. Three distinct meanings, which need different experiments:
+
+| Meaning | Example | The experiment that tests it |
+| --- | --- | --- |
+| Physical contact | An Mtb protein binds a human protein | Affinity purification, mass spectrometry, structural work |
+| Reciprocal regulation | Mtb changes macrophage gene expression and vice versa | Dual RNA-seq, time course |
+| Statistical interaction | A bacterial genotype matters only in a particular host genotype | Both genotypes measured in the same population |
+
+The third is the strict statistical sense: the effect of one factor depends on the level of the other. It is also the rarest, because it needs both sides genotyped in enough people.
+
+### The physical map
+
+Penn and colleagues used affinity tag purification with mass spectrometry to build a map of **187 Mtb-human protein-protein interactions involving 34 secreted Mtb proteins**. One pairing proved functional: the secreted Mtb protein **LpqN** binds the human ubiquitin ligase **CBL**. An *lpqN* mutant was attenuated in macrophages, and removing CBL restored its growth. Separately, CBL-deficient macrophages were more resistant to viral infection, showing that CBL regulates a switch between antibacterial and antiviral immunity.
+
+That is a complete chain: a map, a hypothesis from the map, a genetic test of the hypothesis, and a mechanism of broader importance.
+
+### Which models allow which questions
+
+| Model | Allows | Does not allow |
+| --- | --- | --- |
+| Macrophage cell line | Scale, screens, cheap genetics | Tissue structure, adaptive immunity |
+| Primary human macrophages | Human genetic variation | Standardisation, large screens |
+| Mouse | In vivo, genetics, cost | Human-like necrotic granulomas in common strains |
+| C3HeB/FeJ mouse | Necrotic, hypoxic lesions | Still a mouse |
+| Zebrafish larva | Live imaging of granuloma formation | Lungs, adaptive immunity at larval stage |
+| Macaque | The full human spectrum, latency and disease | Cost, ethics, numbers |
+
+Scanga and Flynn's review sets out why non-human primates recapitulate the full spectrum of human outcomes, including latency, and why that makes them the reference model despite the cost. Kramnik's work identified the **sst1** locus, which is why the C3HeB/FeJ mouse forms necrotic lesions that ordinary laboratory strains do not, and which is the reason mouse drug studies are not all equivalent.
+
+```match
+{"prompt": "Match the question to the right model", "pairs": [["Does this bacterial gene matter inside a human macrophage?", "Primary human macrophages"], ["Does this drug penetrate a necrotic lesion?", "C3HeB/FeJ mouse"], ["How does a granuloma form, watched live?", "Zebrafish larva"], ["Does this vaccine prevent infection across the full disease spectrum?", "Macaque"]]}
+```
 
 ## See it in practice
 
+- **State which sense of interaction you mean.** Reviewers and readers will otherwise assume the strictest one.
+- **A binding partner is a hypothesis.** Affinity purification generates candidates, many of which are abundance artefacts. The functional genetics is the evidence.
+- **Choose the model from the question, not from the budget.** Where budget decides, say so in the limitations rather than overclaiming.
+- **Mouse strain is a variable to report.** A result in C57BL/6 and a result in C3HeB/FeJ can differ because of lesion structure, not because one experiment was wrong.
+
 ## Take it away
 
-## Check yourself
+- Interaction has three meanings: physical binding, reciprocal regulation, and statistical dependence between host and bacterial genotype.
+- Penn and colleagues mapped 187 Mtb-human protein interactions and showed LpqN binds CBL, which governs a switch between antibacterial and antiviral immunity.
+- Each model answers a different question; cell lines give scale, zebrafish give live imaging, C3HeB/FeJ mice give necrotic lesions, macaques give the full spectrum.
+- The sst1 locus explains why only some mouse strains form necrotic, human-like lesions, so strain must be reported as part of the result.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Interaction | Things affecting each other | Depending on context: physical binding, reciprocal regulation, or statistical dependence between two factors |
+| Attenuated | Weakened | A mutant that grows less well than wild type in a defined model, which is a model-specific claim |
+| Interactome | A network | A set of measured candidate binding partners, with a false-positive rate that depends on the method |
+
 ## Further reading
+
+- Penn BH et al. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
+- Scanga CA, Flynn JL. Modeling tuberculosis in nonhuman primates. *Cold Spring Harb Perspect Med* 2014. [PMID 25213189](https://pubmed.ncbi.nlm.nih.gov/25213189/) · [DOI](https://doi.org/10.1101/cshperspect.a018564)
+- Kramnik I et al. Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2000. [PMID 10890913](https://pubmed.ncbi.nlm.nih.gov/10890913/) · [DOI](https://doi.org/10.1073/pnas.150227197)
+- Tobin DM et al. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)

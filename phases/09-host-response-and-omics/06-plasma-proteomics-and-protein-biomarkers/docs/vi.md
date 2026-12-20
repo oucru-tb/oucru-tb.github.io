@@ -1,23 +1,85 @@
-# Proteomics huyết tương và dấu ấn protein
+# Proteomics huyết tương và dấu ấn sinh học protein
 
-> [Một câu ý chính dễ nhớ]
+> RNA là bản kế hoạch. Protein mới là thứ que thử đọc được.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
-**Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 09-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+RNA là bản kế hoạch. Protein mới là thứ hành động, thứ lưu hành trong máu, và thứ mà một xét nghiệm rẻ tiền có thể đo ngay tại giường bệnh. Que thử sắc ký (lateral flow) đọc protein. Chưa ai làm được que thử đọc cả một transcriptome.
+
+Nếu mục tiêu là một xét nghiệm chạy được ở bệnh viện tuyến huyện thì cuối cùng lĩnh vực này phải đi đến protein.
+
 ## Khái niệm
+
+### Hai cách đo proteome huyết tương
+
+| Hướng tiếp cận | Cách làm | Phạm vi |
+| --- | --- | --- |
+| Khối phổ (mass spectrometry) | Protein được cắt thành peptide, tách ra, định danh theo khối lượng | Khám phá không định kiến; từ hàng trăm tới vài nghìn protein |
+| Nền tảng ái lực (Olink, SomaScan) | Chất gắn, antibody (kháng thể) hoặc aptamer, đọc kết quả qua acid nucleic | Hàng nghìn protein đã chọn trước, rất nhạy |
+
+### Vấn đề dải động
+
+Nồng độ protein huyết tương trải khoảng mười bậc độ lớn. Albumin và globulin miễn dịch chiếm phần lớn khối lượng; các cytokine và protein rò rỉ từ mô mang tín hiệu bệnh thì nằm thấp hơn rất nhiều. Khối phổ có xu hướng nhìn thấy protein dồi dào và bỏ sót protein thú vị, nên các bước loại bỏ hoặc làm giàu, cùng với nền tảng ái lực, được dùng rất rộng rãi.
+
+Điều này có một hệ quả thực tế bạn nên mang theo khi đọc mọi bài proteomics: **những protein được báo cáo là những protein mà phương pháp đó nhìn thấy được**. Vắng mặt trong danh sách không phải bằng chứng là nó vắng mặt trong huyết tương.
+
+### Đã tìm thấy gì trong lao
+
+Các protein huyết tương ứng viên cho lao hoạt động và cho tiến triển lặp lại qua nhiều nghiên cứu: protein pha cấp như C-reactive protein và serum amyloid A, các thành phần bổ thể, protein cảm ứng interferon như IP-10 (CXCL10), và dấu ấn tái cấu trúc mô như matrix metalloproteinase.
+
+Hai nhận xét thẳng thắn:
+
+- **C-reactive protein rẻ, sẵn có, và đã có ích.** WHO khuyến cáo dùng CRP với ngưỡng 5 mg/L làm công cụ sàng lọc lao ở người nhiễm HIV. Nó không đặc hiệu, nhưng là một dấu ấn ký chủ dựa trên protein có thật, đã triển khai, và các ứng viên cầu kỳ hơn phải vượt được nó.
+- **Nhiều panel nhiều protein không vượt CRP đủ nhiều để bù lại chi phí.** Đó là mốc so sánh cần hỏi khi đọc một panel mới.
+
+### Protein và RNA không khớp nhau
+
+Tương quan giữa mức transcript và protein tương ứng trong huyết tương chỉ ở mức vừa phải. Lý do là sinh học chứ không phải kỹ thuật: dịch mã được điều hòa, protein có thời gian bán hủy khác nhau, và một protein huyết tương có thể do một mô tiết ra mà mô đó chưa bao giờ được lấy mẫu RNA. Vì vậy một chữ ký transcriptomics không chuyển thẳng thành xét nghiệm protein; bản protein phải được khám phá riêng.
+
+```calc
+pre-test-probability
+```
 
 ## Trong thực tế
 
+- **Lại hỏi nhóm so sánh là ai.** Protein pha cấp tăng trong mọi tình trạng viêm, nên một panel thẩm định so với người khỏe thì nói được rất ít.
+- **Hỏi nó có vượt CRP không.** Cả khi đứng riêng lẫn khi kết hợp với triệu chứng.
+- **Chú ý khâu trước phân tích.** Huyết thanh hay huyết tương, loại ống, thời gian tới khi ly tâm và số lần đông rã đều làm thay đổi nồng độ đo được, thường nhiều hơn cả ảnh hưởng của bệnh.
+- **Dấu ấn protein có thể thành que thử.** Đó là ưu thế của nó so với RNA, và là lý do lĩnh vực này vẫn đầu tư dù hiệu năng khám phá kém hơn.
+
+```reveal
+[
+ {"q": "Vì sao một chữ ký transcript mạnh không bảo đảm sẽ có xét nghiệm protein dùng được?", "a": "Vì mức transcript và mức protein chỉ tương quan vừa phải. Dịch mã, thời gian bán hủy của protein và mô nguồn gốc đều xen vào, nên ứng viên protein phải được khám phá và thẩm định độc lập."},
+ {"q": "Vì sao CRP là mốc so sánh chứ không phải chuyện xưa cũ?", "a": "Vì nó rẻ, làm được tại chỗ, và đã được WHO khuyến cáo sàng lọc lao ở người nhiễm HIV với ngưỡng 5 mg/L. Một panel mới không vượt rõ nó sẽ không được áp dụng."}
+]
+```
+
 ## Ý chính
 
-## Tự kiểm tra
+- Protein là thứ mà xét nghiệm rẻ tại giường đo được, nên công việc dấu ấn ký chủ cuối cùng vẫn nhắm tới protein.
+- Khối phổ cho khám phá không định kiến; nền tảng ái lực cho sensitivity (độ nhạy) trên đích đã chọn trước. Mỗi cách nhìn thấy một lát cắt khác của proteome.
+- Huyết tương trải mười bậc độ lớn về nồng độ, nên những gì một nghiên cứu báo cáo một phần là đặc tính của phương pháp.
+- Các ứng viên lặp lại trong lao gồm CRP, serum amyloid A, bổ thể, IP-10 và matrix metalloproteinase, và CRP ngưỡng 5 mg/L đã được WHO khuyến cáo sàng lọc ở người nhiễm HIV.
+- Transcript và protein chỉ tương quan vừa phải, nên xét nghiệm protein phải được phát triển bằng bằng chứng của riêng nó.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| Dynamic range (dải động) | Sensitivity | Tỷ số giữa nồng độ cao nhất và thấp nhất mà một phương pháp đo được trong cùng một lần chạy |
+| Acute-phase protein (protein pha cấp) | Dấu ấn lao | Protein có nồng độ thay đổi trong mọi tình trạng viêm toàn thân, không riêng gì lao |
+| Depletion (loại bỏ) | Làm sạch mẫu | Loại bỏ các protein dồi dào nhất để protein hiếm hơn trở nên phát hiện được |
+
 ## Đọc thêm
+
+- WHO. Hồ sơ sản phẩm mục tiêu ưu tiên cao cho các xét nghiệm chẩn đoán lao mới. 2014. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2014.18)
+- Weiner J và cộng sự. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
+- Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
+- Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)

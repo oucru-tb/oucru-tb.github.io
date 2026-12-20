@@ -1,4 +1,109 @@
 {
  "lesson": "10-09",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why is a shared cause especially common in infection experiments?",
+    "vi": "Vì sao nguyên nhân chung lại đặc biệt phổ biến trong thí nghiệm nhiễm trùng?"
+   },
+   "options": {
+    "en": [
+     "Bacteria are unpredictable",
+     "Almost every downstream measurement scales with how many bacteria entered the cells",
+     "Cells are fragile",
+     "Media composition varies"
+    ],
+    "vi": [
+     "Vi khuẩn khó đoán",
+     "Gần như mọi phép đo về sau đều tỷ lệ với số vi khuẩn đã vào được tế bào",
+     "Tế bào dễ hỏng",
+     "Thành phần môi trường thay đổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Multiplicity of infection is the archetypal shared cause, which is why it must be reported.",
+    "vi": "Tỷ lệ gây nhiễm là nguyên nhân chung điển hình, nên bắt buộc phải báo cáo."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which control is most often omitted when a knockout phenotype is reported?",
+    "vi": "Đối chứng nào hay bị bỏ sót nhất khi báo cáo kiểu hình của một knockout?"
+   },
+   "options": {
+    "en": [
+     "An untreated control",
+     "Rescue by restoring the gene, which excludes off-target effects",
+     "A second replicate",
+     "A dose-response curve"
+    ],
+    "vi": [
+     "Một đối chứng không can thiệp",
+     "Bổ trợ gene để khôi phục, loại trừ tác dụng ngoài đích",
+     "Một lần lặp thứ hai",
+     "Một đường cong liều đáp ứng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Without complementation, the phenotype may be due to an off-target edit or a clonal artefact.",
+    "vi": "Không có bổ trợ gene thì kiểu hình có thể do chỉnh sửa ngoài đích hoặc do giả tạo của dòng tế bào."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A plasma protein is higher in people at the time of TB diagnosis. Why can this not establish that it contributes to disease?",
+    "vi": "Một protein huyết tương cao hơn ở người tại thời điểm chẩn đoán lao. Vì sao điều này không khẳng định được nó góp phần gây bệnh?"
+   },
+   "options": {
+    "en": [
+     "Plasma proteins are unstable",
+     "It may be a consequence of established disease; only pre-diagnosis samples separate cause from consequence",
+     "The assay is imprecise",
+     "Proteins are not causal molecules"
+    ],
+    "vi": [
+     "Protein huyết tương không ổn định",
+     "Nó có thể là hậu quả của bệnh đã hình thành; chỉ mẫu trước chẩn đoán mới tách được nguyên nhân khỏi hậu quả",
+     "Xét nghiệm thiếu chính xác",
+     "Protein không phải phân tử gây tác động nhân quả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why prospective cohorts with stored pre-diagnosis samples, such as GC6-74, are so valuable.",
+    "vi": "Đó là lý do các đoàn hệ tiến cứu có lưu mẫu trước chẩn đoán, như GC6-74, có giá trị đến vậy."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A treatment kills the most heavily infected cells. The surviving cells look less infected. What is this called?",
+    "vi": "Một can thiệp giết chết những tế bào nhiễm nặng nhất. Các tế bào sống sót trông ít nhiễm hơn. Hiện tượng này gọi là gì?"
+   },
+   "options": {
+    "en": [
+     "Dose-response",
+     "Survivor bias: the cells that died are absent from the data, so the measured population is not the population you treated",
+     "Reverse causation",
+     "Batch effect"
+    ],
+    "vi": [
+     "Quan hệ liều đáp ứng",
+     "Thiên lệch người sống sót: tế bào đã chết không có trong dữ liệu, nên quần thể được đo không phải quần thể bạn đã can thiệp",
+     "Nhân quả ngược",
+     "Hiệu ứng lô"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Measuring cell death alongside the main readout is the usual defence.",
+    "vi": "Cách phòng vệ thông thường là đo mức chết tế bào song song với phép đo chính."
+   }
+  }
+ ]
 }

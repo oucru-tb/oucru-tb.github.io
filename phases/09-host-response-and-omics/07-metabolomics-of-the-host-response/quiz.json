@@ -1,4 +1,109 @@
 {
  "lesson": "09-07",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "The metabolic signature became detectable about 12 months before diagnosis. What did the authors conclude from this?",
+    "vi": "Chữ ký chuyển hóa phát hiện được khoảng 12 tháng trước chẩn đoán. Tác giả kết luận gì từ điều này?"
+   },
+   "options": {
+    "en": [
+     "The metabolome predicts random future events",
+     "Subclinical disease is already developing well before active TB manifests",
+     "Diet causes TB",
+     "The signature is a false positive"
+    ],
+    "vi": [
+     "Metabolome dự báo được các sự kiện ngẫu nhiên trong tương lai",
+     "Bệnh dưới lâm sàng đã hình thành từ rất lâu trước khi lao hoạt động biểu hiện",
+     "Chế độ ăn gây ra lao",
+     "Chữ ký đó là dương tính giả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This reframes 'prediction' as early detection of a process already under way, which fits the spectrum model of TB.",
+    "vi": "Điều này diễn giải lại 'dự báo' thành phát hiện sớm một quá trình đã đang diễn ra, phù hợp với mô hình phổ bệnh lao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why must fasting status be standardised in a TB metabolomics study?",
+    "vi": "Vì sao phải chuẩn hóa tình trạng nhịn ăn trong nghiên cứu metabolomics về lao?"
+   },
+   "options": {
+    "en": [
+     "Fasting changes the transcriptome",
+     "Recent food intake shifts many serum metabolites, potentially more than disease does",
+     "Fasting patients have more TB",
+     "It is an ethics requirement"
+    ],
+    "vi": [
+     "Nhịn ăn làm thay đổi transcriptome",
+     "Ăn gần đây làm dịch chuyển nhiều chất chuyển hóa huyết thanh, có thể nhiều hơn cả ảnh hưởng của bệnh",
+     "Người nhịn ăn mắc lao nhiều hơn",
+     "Đó là yêu cầu đạo đức"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "If fasting status differs systematically between cases and controls it becomes a confounder of exactly the kind described in lesson 09-03.",
+    "vi": "Nếu tình trạng nhịn ăn khác nhau một cách hệ thống giữa nhóm bệnh và nhóm chứng thì nó trở thành yếu tố gây nhiễu đúng kiểu đã mô tả ở bài 09-03."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Transcriptomics and metabolomics reached the same conclusion about subclinical disease by different routes. Why does that matter?",
+    "vi": "Transcriptomics và metabolomics đi tới cùng kết luận về bệnh dưới lâm sàng bằng hai con đường khác nhau. Vì sao điều đó quan trọng?"
+   },
+   "options": {
+    "en": [
+     "It proves causation",
+     "Independent molecular layers agreeing is stronger evidence than either alone",
+     "It means one of them is redundant",
+     "It allows a cheaper test"
+    ],
+    "vi": [
+     "Nó chứng minh quan hệ nhân quả",
+     "Hai lớp phân tử độc lập đồng thuận là bằng chứng mạnh hơn từng lớp riêng lẻ",
+     "Nghĩa là một trong hai thừa",
+     "Nó cho phép làm xét nghiệm rẻ hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Convergent evidence from methods with different failure modes is the usual way a finding becomes accepted.",
+    "vi": "Bằng chứng hội tụ từ các phương pháp có kiểu hỏng khác nhau là cách thông thường để một phát hiện được chấp nhận."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A predictive metabolomic model relies heavily on three unidentified mass-spectrometry features. What is the correct position?",
+    "vi": "Một mô hình dự báo metabolomics phụ thuộc nhiều vào ba đặc trưng khối phổ chưa định danh. Lập trường đúng là gì?"
+   },
+   "options": {
+    "en": [
+     "The model is invalid",
+     "The model may predict well but cannot support a mechanistic claim until the compounds are identified",
+     "The features should be deleted",
+     "Unidentified features are always artefacts"
+    ],
+    "vi": [
+     "Mô hình không hợp lệ",
+     "Mô hình có thể dự báo tốt nhưng không thể dùng để kết luận về cơ chế cho tới khi định danh được hợp chất",
+     "Nên xóa các đặc trưng đó đi",
+     "Đặc trưng chưa định danh luôn là giả tạo"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Prediction and explanation are different goals with different evidential requirements.",
+    "vi": "Dự báo và giải thích là hai mục tiêu khác nhau với yêu cầu bằng chứng khác nhau."
+   }
+  }
+ ]
 }

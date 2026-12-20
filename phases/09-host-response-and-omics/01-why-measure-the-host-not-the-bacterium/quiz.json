@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "Some people with latent infection had signatures resembling active TB. What does this suggest?",
-    "vi": "Một số người nhiễm lao tiềm ẩn có chữ ký giống lao hoạt động. Điều đó gợi ý gì?"
+    "vi": "Một số người latent TB infection (nhiễm lao tiềm ẩn) có chữ ký giống lao hoạt động. Điều đó gợi ý gì?"
    },
    "options": {
     "en": [
@@ -68,7 +68,7 @@
     ],
     "vi": [
      "IGRA của họ dương tính giả",
-     "Nhiễm lao tiềm ẩn là một phổ, và một số người trong đó đang có bệnh dưới lâm sàng",
+     "Latent TB infection là một phổ, và một số người trong đó đang có bệnh dưới lâm sàng",
      "Chữ ký không đáng tin",
      "Họ đồng nhiễm một virus"
     ]
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "This observation was one of the main pieces of evidence that reframed latent infection as a continuum rather than a binary state.",
-    "vi": "Quan sát này là một trong những bằng chứng chính giúp nhìn nhận lại nhiễm lao tiềm ẩn là một dải liên tục chứ không phải trạng thái nhị phân."
+    "vi": "Quan sát này là một trong những bằng chứng chính giúp nhìn nhận lại latent TB infection là một dải liên tục chứ không phải trạng thái nhị phân."
    }
   },
   {

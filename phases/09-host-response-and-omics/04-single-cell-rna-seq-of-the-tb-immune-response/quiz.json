@@ -1,4 +1,109 @@
 {
  "lesson": "09-04",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why can single-cell data distinguish cell composition from cell activation when whole-blood RNA cannot?",
+    "vi": "Vì sao dữ liệu đơn tế bào phân biệt được thành phần tế bào với hoạt hóa tế bào, còn RNA máu toàn phần thì không?"
+   },
+   "options": {
+    "en": [
+     "Because it sequences more deeply",
+     "Because it measures each cell separately, so the number of cells and the expression per cell are two different outputs",
+     "Because it uses protein markers",
+     "Because it removes neutrophils"
+    ],
+    "vi": [
+     "Vì nó sequencing (giải trình tự) sâu hơn",
+     "Vì nó đo từng tế bào riêng, nên số lượng tế bào và biểu hiện trên mỗi tế bào là hai đầu ra khác nhau",
+     "Vì nó dùng dấu ấn protein",
+     "Vì nó loại bỏ neutrophil"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Bulk RNA gives the product of the two; single-cell gives them separately.",
+    "vi": "RNA bulk cho tích của hai yếu tố; đơn tế bào cho từng yếu tố riêng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Gideon and colleagues found granulomas within one animal differed in their ability to kill bacteria. What does this imply for studies that homogenise a whole lung?",
+    "vi": "Gideon và cộng sự thấy các granuloma trong cùng một con vật khác nhau về khả năng diệt vi khuẩn. Điều đó hàm ý gì với các nghiên cứu nghiền đồng nhất cả lá phổi?"
+   },
+   "options": {
+    "en": [
+     "Nothing, the average is representative",
+     "The average mixes controlling and permissive granulomas, hiding the very difference that explains control",
+     "Lung homogenate is more sensitive",
+     "Only latent animals should be studied"
+    ],
+    "vi": [
+     "Không hàm ý gì, giá trị trung bình là đại diện",
+     "Giá trị trung bình trộn lẫn granuloma kiểm soát được với granuloma dung túng, che đi chính khác biệt giải thích việc kiểm soát",
+     "Dịch nghiền phổi nhạy hơn",
+     "Chỉ nên nghiên cứu động vật nhiễm tiềm ẩn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Averaging across heterogeneous units destroys the contrast that carries the biology.",
+    "vi": "Lấy trung bình trên các đơn vị không đồng nhất sẽ phá hủy chính tương phản mang nội dung sinh học."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "You have 12,000 cells from 4 patients and 4 controls. Why is a test across all 24,000 cells misleading?",
+    "vi": "Bạn có 12.000 tế bào từ 4 người bệnh và 4 người chứng. Vì sao kiểm định trên toàn bộ 24.000 tế bào lại gây hiểu nhầm?"
+   },
+   "options": {
+    "en": [
+     "The test is too slow",
+     "Cells from one person are not independent, so the effective sample size is 8, not 24,000",
+     "Twelve thousand cells is too few",
+     "UMAP cannot handle that many cells"
+    ],
+    "vi": [
+     "Kiểm định quá chậm",
+     "Các tế bào từ cùng một người không độc lập, nên cỡ mẫu hữu hiệu là 8 chứ không phải 24.000",
+     "Mười hai nghìn tế bào là quá ít",
+     "UMAP không xử lý được từng ấy tế bào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why pseudobulk, or a mixed model with individual as a random effect, is the standard approach.",
+    "vi": "Đó là lý do pseudobulk, hoặc mô hình hỗn hợp coi cá thể là hiệu ứng ngẫu nhiên, là cách làm chuẩn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A CD27-positive NK subset accumulated in latently infected macaque lungs and was also found in human blood. Why is that combination valuable?",
+    "vi": "Một phân nhóm NK CD27 dương tích tụ ở phổi khỉ nhiễm tiềm ẩn và cũng tìm thấy trong máu người. Vì sao sự kết hợp đó có giá trị?"
+   },
+   "options": {
+    "en": [
+     "It proves NK cells cause latency",
+     "A tissue finding that is visible in blood can become a measurable human marker without a lung biopsy",
+     "It means macaques and humans are identical",
+     "It replaces IGRA"
+    ],
+    "vi": [
+     "Nó chứng minh NK cell gây ra tình trạng tiềm ẩn",
+     "Một phát hiện ở mô mà nhìn thấy được trong máu có thể trở thành dấu ấn đo được ở người mà không cần sinh thiết phổi",
+     "Nghĩa là khỉ và người giống hệt nhau",
+     "Nó thay thế IGRA"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The practical value of animal tissue work is often that it tells you what to look for in an accessible human sample.",
+    "vi": "Giá trị thực tế của nghiên cứu mô ở động vật thường nằm ở chỗ nó chỉ cho ta biết cần tìm gì trong một bệnh phẩm người dễ lấy."
+   }
+  }
+ ]
 }

@@ -1,4 +1,109 @@
 {
  "lesson": "09-02",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "In the pooled meta-analysis, a 1-transcript signature performed as well as a 25-transcript one. What does that tell you?",
+    "vi": "Trong phân tích gộp, chữ ký 1 transcript cho hiệu năng ngang chữ ký 25 transcript. Điều đó nói lên gì?"
+   },
+   "options": {
+    "en": [
+     "Larger signatures are overfitted to their discovery cohort and add no information",
+     "The 25-transcript signature was wrongly computed",
+     "Transcript number does not affect cost",
+     "One gene is always enough for any disease"
+    ],
+    "vi": [
+     "Chữ ký lớn hơn bị khớp quá mức với đoàn hệ khám phá và không thêm thông tin",
+     "Chữ ký 25 transcript bị tính sai",
+     "Số transcript không ảnh hưởng tới chi phí",
+     "Một gene luôn đủ cho mọi bệnh"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "These signatures all read the same underlying interferon-driven biology, so adding transcripts mostly adds correlated measurements, not new information.",
+    "vi": "Các chữ ký này đều đọc cùng một nền sinh học do interferon dẫn dắt, nên thêm transcript chủ yếu là thêm phép đo tương quan, không phải thông tin mới."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Sensitivity was 25 to 40% over 24 months but 47 to 81% over 3 months. What is the practical implication?",
+    "vi": "Sensitivity (độ nhạy) là 25 đến 40% trong 24 tháng nhưng 47 đến 81% trong 3 tháng. Hệ quả thực tế là gì?"
+   },
+   "options": {
+    "en": [
+     "The test should be used once, early",
+     "The test should be repeated at intervals in a selected high-risk group",
+     "The test is useless",
+     "Specificity should be lowered"
+    ],
+    "vi": [
+     "Nên dùng xét nghiệm một lần, thật sớm",
+     "Nên xét nghiệm lặp lại theo chu kỳ trên nhóm nguy cơ cao đã chọn lọc",
+     "Xét nghiệm này vô dụng",
+     "Nên hạ specificity (độ đặc hiệu) xuống"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A short-horizon marker has to be sampled repeatedly to catch people inside its window, which is exactly what the authors concluded.",
+    "vi": "Một dấu ấn tầm nhìn ngắn phải được lấy mẫu lặp lại để bắt được người nằm trong cửa sổ của nó, đúng như các tác giả kết luận."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "At 2% pre-test probability a signature gives a PPV of about 8%. What does that mean for 100 positive results?",
+    "vi": "Với xác suất tiền nghiệm 2%, một chữ ký cho PPV khoảng 8%. Điều đó nghĩa là gì với 100 kết quả dương tính?"
+   },
+   "options": {
+    "en": [
+     "About 8 of them will develop TB and 92 will not",
+     "About 92 of them will develop TB",
+     "All 100 have latent infection",
+     "The test specificity is 8%"
+    ],
+    "vi": [
+     "Khoảng 8 người trong số đó sẽ phát bệnh lao và 92 người thì không",
+     "Khoảng 92 người trong số đó sẽ phát bệnh lao",
+     "Cả 100 người đều latent TB infection (nhiễm lao tiềm ẩn)",
+     "Specificity (độ đặc hiệu) của xét nghiệm là 8%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "PPV is the share of positives that are true. In a low-prevalence setting most positives are false, no matter how good the test looks on an ROC curve.",
+    "vi": "PPV là tỷ lệ dương tính thật trong số dương tính. Ở bối cảnh lưu hành thấp, phần lớn dương tính là giả, dù xét nghiệm trông đẹp thế nào trên đường ROC."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Sweeney's score was unaffected by BCG vaccination. Why does that matter in Viet Nam?",
+    "vi": "Điểm số của Sweeney không bị tiêm BCG ảnh hưởng. Vì sao điều đó quan trọng ở Việt Nam?"
+   },
+   "options": {
+    "en": [
+     "BCG is not used in Viet Nam",
+     "BCG coverage is high, and a marker confounded by BCG would be unusable, as TST partly is",
+     "BCG causes TB",
+     "It means the score can replace culture"
+    ],
+    "vi": [
+     "Việt Nam không dùng BCG",
+     "Độ bao phủ BCG cao, và một dấu ấn bị BCG gây nhiễu sẽ không dùng được, như TST phần nào gặp phải",
+     "BCG gây ra bệnh lao",
+     "Nghĩa là điểm số có thể thay thế nuôi cấy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is the same weakness that limits the tuberculin skin test in BCG-vaccinated populations, so freedom from BCG confounding is a real advantage.",
+    "vi": "Đây chính là điểm yếu làm hạn chế test Mantoux ở quần thể đã tiêm BCG, nên việc không bị BCG gây nhiễu là một ưu thế thật sự."
+   }
+  }
+ ]
 }

@@ -1,4 +1,109 @@
 {
  "lesson": "10-07",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the right question to ask about a model?",
+    "vi": "Câu hỏi đúng cần đặt ra về một mô hình là gì?"
+   },
+   "options": {
+    "en": [
+     "Is it realistic?",
+     "Is it adequate for this specific claim, and what is the known mismatch?",
+     "Is it cheap?",
+     "Has it been used before?"
+    ],
+    "vi": [
+     "Nó có thực tế không?",
+     "Nó có đủ cho tuyên bố cụ thể này không, và điểm không khớp đã biết là gì?",
+     "Nó có rẻ không?",
+     "Nó đã từng được dùng chưa?"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "No model is realistic in every respect; adequacy is always relative to the claim being tested.",
+    "vi": "Không mô hình nào thực tế trên mọi phương diện; tính đầy đủ luôn là tương đối so với tuyên bố đang được kiểm chứng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does C3HeB/FeJ matter for TB drug studies?",
+    "vi": "Vì sao C3HeB/FeJ lại quan trọng với các nghiên cứu thuốc lao?"
+   },
+   "options": {
+    "en": [
+     "The mice are larger",
+     "Carrying sst1, they form necrotic hypoxic lesions, so drug penetration into caseum can be assessed",
+     "They are resistant to all drugs",
+     "They are cheaper than C57BL/6"
+    ],
+    "vi": [
+     "Chuột này to hơn",
+     "Mang sst1 nên tạo tổn thương hoại tử thiếu oxy, cho phép đánh giá mức thấm thuốc vào chất bã đậu",
+     "Chúng kháng mọi loại thuốc",
+     "Chúng rẻ hơn C57BL/6"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Penetration into necrotic lesions cannot be studied in a model that does not form them.",
+    "vi": "Không thể nghiên cứu mức thấm vào tổn thương hoại tử trên một mô hình không tạo ra tổn thương đó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why were macaques necessary for the per-granuloma single-cell work?",
+    "vi": "Vì sao cần khỉ cho công trình đơn tế bào theo từng granuloma?"
+   },
+   "options": {
+    "en": [
+     "They are easier to image",
+     "They form the full range of granulomas including controlling and permissive ones, and individual lesions can be tracked and sampled with bacterial counts",
+     "They are genetically identical",
+     "Their blood is similar to humans"
+    ],
+    "vi": [
+     "Chúng dễ chụp hình hơn",
+     "Chúng tạo đủ dải granuloma gồm cả loại kiểm soát được lẫn loại dung túng, và từng tổn thương có thể theo dõi và lấy mẫu kèm đếm vi khuẩn",
+     "Chúng giống hệt nhau về di truyền",
+     "Máu của chúng giống người"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The whole point of that study was variation between lesions, which requires a model that generates that variation.",
+    "vi": "Toàn bộ ý nghĩa của nghiên cứu đó là sự khác biệt giữa các tổn thương, nên cần một mô hình tạo ra được sự khác biệt ấy."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A gene knockout shows no phenotype in C57BL/6 mice. What can you conclude?",
+    "vi": "Một knockout gene không cho kiểu hình gì trên chuột C57BL/6. Bạn kết luận được gì?"
+   },
+   "options": {
+    "en": [
+     "The gene does not matter in TB",
+     "No effect was detected in that model, at that dose, route and time point; necrotic-lesion settings remain untested",
+     "The experiment was wrong",
+     "The gene is essential"
+    ],
+    "vi": [
+     "Gene này không có vai trò gì trong lao",
+     "Không phát hiện được tác dụng trong mô hình đó, ở liều, đường gây nhiễm và thời điểm đó; bối cảnh tổn thương hoại tử vẫn chưa được kiểm chứng",
+     "Thí nghiệm bị sai",
+     "Gene này là thiết yếu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Negative results are bounded by the model and the conditions, and should be reported that way.",
+    "vi": "Kết quả âm tính bị giới hạn bởi mô hình và điều kiện, và nên được báo cáo đúng như vậy."
+   }
+  }
+ ]
 }

@@ -1,4 +1,109 @@
 {
  "lesson": "10-03",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does TnSeq remove between-animal variation?",
+    "vi": "Vì sao TnSeq loại bỏ được biến thiên giữa các con vật?"
+   },
+   "options": {
+    "en": [
+     "It uses only one animal",
+     "All mutants compete within the same animal, and the readout is abundance relative to the rest of the library",
+     "Animals are genetically identical",
+     "It is done in vitro"
+    ],
+    "vi": [
+     "Nó chỉ dùng một con vật",
+     "Mọi mutation (đột biến) cạnh tranh trong cùng một con vật, và kết quả đọc ra là độ dồi dào tương đối so với phần còn lại của thư viện",
+     "Các con vật giống hệt nhau về di truyền",
+     "Nó được làm in vitro"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Internal competition is what makes the design powerful, since each animal provides its own control.",
+    "vi": "Cạnh tranh nội bộ là điều làm thiết kế này mạnh, vì mỗi con vật tự cung cấp đối chứng của chính nó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "DeJesus and colleagues found the Himar1 transposon does not insert equally at all TA sites. Why did that matter?",
+    "vi": "DeJesus và cộng sự thấy transposon Himar1 không chèn đều ở mọi vị trí TA. Vì sao điều đó quan trọng?"
+   },
+   "options": {
+    "en": [
+     "It invalidated all TnSeq",
+     "Gaps in insertion had been read as biological selection, so small features could be wrongly called essential",
+     "It made libraries larger",
+     "It affected only non-coding regions"
+    ],
+    "vi": [
+     "Nó làm vô hiệu mọi nghiên cứu TnSeq",
+     "Những khoảng trống không có chèn từng bị đọc thành chọn lọc sinh học, nên các đặc trưng nhỏ có thể bị gọi nhầm là thiết yếu",
+     "Nó làm thư viện lớn hơn",
+     "Nó chỉ ảnh hưởng vùng không mã hóa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The bias produces exactly the signal essentiality analysis looks for, which is why correcting it changed calls for features with few TA sites.",
+    "vi": "Thiên lệch này tạo ra đúng loại tín hiệu mà phân tích tính thiết yếu đi tìm, nên hiệu chỉnh nó đã thay đổi kết luận với các đặc trưng có ít vị trí TA."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Two genes encode enzymes doing the same job. What will TnSeq report for each?",
+    "vi": "Hai gene mã hóa enzyme làm cùng một việc. TnSeq sẽ báo cáo gì cho từng gene?"
+   },
+   "options": {
+    "en": [
+     "Both will appear essential",
+     "Both will appear dispensable, because the other compensates when one is disrupted",
+     "Only one will appear essential",
+     "TnSeq cannot read such genes"
+    ],
+    "vi": [
+     "Cả hai sẽ trông như thiết yếu",
+     "Cả hai sẽ trông như không cần, vì khi tắt gene này thì gene kia bù vào",
+     "Chỉ một gene trông như thiết yếu",
+     "TnSeq không đọc được loại gene này"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Single-mutant screens are blind to redundancy; detecting it needs double mutants or a different approach.",
+    "vi": "Sàng lọc mutation (đột biến) đơn mù trước sự dư thừa; muốn phát hiện nó cần mutation kép hoặc cách tiếp cận khác."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why are genes unique to mycobacteria attractive as drug targets?",
+    "vi": "Vì sao những gene chỉ có ở mycobacteria lại hấp dẫn khi làm đích thuốc?"
+   },
+   "options": {
+    "en": [
+     "They are easier to clone",
+     "A drug against them is less likely to disturb other bacteria, including the microbiota",
+     "They mutate less often",
+     "They are always essential"
+    ],
+    "vi": [
+     "Chúng dễ dòng hóa hơn",
+     "Thuốc nhắm vào chúng ít có khả năng làm xáo trộn vi khuẩn khác, kể cả hệ vi sinh",
+     "Chúng ít mutation (đột biến) hơn",
+     "Chúng luôn thiết yếu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Narrow-spectrum targets are desirable for a treatment lasting months, as TB treatment does.",
+    "vi": "Đích thuốc phổ hẹp là điều mong muốn với một liệu trình kéo dài nhiều tháng như điều trị lao."
+   }
+  }
+ ]
 }

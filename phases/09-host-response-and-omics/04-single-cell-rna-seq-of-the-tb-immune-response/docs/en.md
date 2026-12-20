@@ -1,23 +1,73 @@
-# Single-cell RNA-seq of the TB immune response
+# Single-cell RNA sequencing of the TB immune response
 
-> [One-line idea that sticks]
+> Granulomas in the same animal are not the same. Only single-cell resolution shows it.
 
 **Phase:** 09 Host response and omics
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
+**Type:** Learn
+**Prerequisites:** 09-01
 **Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Whole-blood RNA gives you one average over millions of cells. If monocytes switch on a gene while T cells switch the same gene off, the average shows nothing. And if a disease changes which cells are in the blood, the average changes even when no cell changed its behaviour at all.
+
+Single-cell sequencing removes the averaging.
+
 ## The concept
+
+### What the method does
+
+Each cell is captured in its own droplet or well, its RNA is tagged with a barcode unique to that droplet, and everything is sequenced together. Afterwards the barcodes sort the reads back into cells. A typical experiment yields a few thousand to tens of thousands of cells, each with a sparse measurement of a few thousand genes.
+
+Two consequences follow immediately:
+
+- **You discover the cell types rather than assuming them.** Clustering groups cells by expression, and the clusters are labelled afterwards using marker genes.
+- **Every measurement is noisy.** A gene expressed at moderate level may be detected in one cell and missed in its neighbour. Single-cell conclusions are about populations of cells, never about one cell.
+
+### What it found in TB
+
+**The lung, not the blood.** Esaulova and colleagues profiled lungs of macaques with active disease and with latent infection. Active disease was marked by an influx of plasmacytoid dendritic cells, an interferon-responsive macrophage population and activated T cell responses. Latent infection was marked by a **CD27-positive natural killer cell subset** accumulating in the lung, and the same population was detectable in the blood of people with latent infection. That is a bridge from an animal lung to a human blood test.
+
+**Granuloma by granuloma.** Gideon and colleagues went further and asked what distinguishes a granuloma that kills its bacteria from one that does not, in the same animal. They combined PET-CT imaging, single-cell RNA sequencing and bacterial counts for individual granulomas.
+
+| Granulomas where bacteria persisted | Granulomas that controlled bacteria |
+| --- | --- |
+| Mast cells, endothelial cells, fibroblasts, plasma cells | Type 1 and type 17 T cells, stem-like T cells, cytotoxic T cells |
+| Type 2 immunity and wound-healing signalling | Pro-inflammatory signalling across many cell types |
+| | Arose later in infection and killed Mtb more effectively |
+
+This is the most important conceptual result in the field in recent years, and it is only visible at single-cell resolution: **granulomas in one animal differ from each other**, so an average over granulomas, or over a lung, hides the thing you want to understand.
+
+```case
+{"title": "Reading a single-cell result", "steps": [{"text": "A colleague shows you a UMAP of blood cells from TB patients and controls, with one cluster much larger in patients. They conclude that this cell type is activated by TB. What do you ask first?", "options": [{"label": "Whether the cluster is larger because there are more of those cells, or because each cell expresses more", "next": 1, "ok": true}, {"label": "Whether they used ten thousand cells", "next": 2}, {"label": "Whether the UMAP used enough dimensions", "next": 2}]}, {"text": "Correct. Cluster size on a UMAP reflects cell number, not activation. They check the full blood count and find patients have twice the monocytes. What does that change?", "options": [{"label": "The finding is now about cell composition, and any per-cell activation must be shown within the cluster", "next": 3, "ok": true}, {"label": "Nothing, the conclusion stands", "next": 2}]}, {"text": "Not the first question. Cell number and per-cell expression are different claims, and a UMAP cluster's size is about number.", "options": [{"label": "Go back", "next": 0}]}, {"text": "Right. Composition and activation are separate findings, and both are interesting, but they imply different biology and different follow-up experiments.", "options": []}]}
+```
 
 ## See it in practice
 
+- **Ask what the denominator is.** A cell type that is 10% of a sample in disease and 5% in health has doubled in proportion, which may mean it expanded or that something else shrank.
+- **Treat cluster labels as hypotheses.** Labels come from marker genes chosen by a human. A cluster labelled "macrophage" in one paper may be labelled "monocyte-derived cell" in another.
+- **Pseudobulk for statistics.** To compare conditions, sum counts within each cell type for each individual and test across individuals. Testing across thousands of cells from a few people inflates significance, because cells from one person are not independent.
+- **Fresh versus frozen matters.** Dissociation kills some cell types preferentially; neutrophils in particular survive poorly, which is awkward for a disease whose blood signature is neutrophil-driven.
+
 ## Take it away
 
-## Check yourself
+- Single-cell sequencing replaces one population average with thousands of per-cell measurements, separating cell composition from per-cell activation.
+- In macaque lungs, active disease showed plasmacytoid dendritic cells and interferon-responsive macrophages; latent infection showed a CD27-positive NK subset also found in human blood.
+- Gideon and colleagues showed that granulomas within one animal differ: control was associated with type 1 and type 17 and cytotoxic T cells, persistence with mast cells, fibroblasts and type 2 wound-healing programmes.
+- Statistics must be done across individuals, not across cells, and neutrophils are poorly represented in most single-cell data.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| UMAP | A map of the cells | A two-dimensional projection for viewing; distances between distant clusters carry little meaning |
+| Cluster | A cell type | A group of cells with similar expression, which a human then labels |
+| Pseudobulk | Averaging away the point | Summing counts per cell type per person so that the unit of analysis is the person |
+
 ## Further reading
+
+- Esaulova E et al. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
+- Gideon HP et al. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
+- McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)

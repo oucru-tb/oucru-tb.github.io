@@ -1,23 +1,73 @@
-# Sàng lọc CRISPR trên đại thực bào
+# Sàng lọc CRISPR trên macrophage
 
-> [Một câu ý chính dễ nhớ]
+> Sàng lọc chỉ tốt bằng phép chọn lọc của nó. Thư viện mới là phần dễ.
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
-**Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 10-03
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+TnSeq hỏi gene nào của vi khuẩn là quan trọng. Câu hỏi đối xứng là gene nào của **ký chủ** quan trọng, và cho tới gần đây vẫn chưa có công cụ tương đương. Bạn có thể knockout một gene ở chuột rồi chờ một năm, hoặc kiểm chứng từng ứng viên một trên tế bào.
+
+Sàng lọc CRISPR làm với hệ gen ký chủ đúng điều TnSeq làm với hệ gen vi khuẩn.
+
 ## Khái niệm
+
+### Một sàng lọc gộp hoạt động thế nào
+
+Một thư viện RNA dẫn đường (guide RNA), thường vài guide cho mỗi gene trên toàn hệ gen, được đưa vào macrophage có biểu hiện Cas9. Mỗi tế bào mất một gene. Cả quần thể được gây nhiễm, một phép chọn lọc được áp dụng, rồi guide trong các tế bào sống sót hoặc được sort sẽ được sequencing (giải trình tự). Guide tăng lên hoặc giảm đi chỉ ra gene ký chủ giúp hoặc cản trở vi khuẩn.
+
+Phần khó không phải thư viện. Phần khó là **phép chọn lọc**: bạn phải biến thứ sinh học bạn quan tâm thành một thứ tách được tế bào về mặt vật lý.
+
+| Phép chọn lọc | Tìm ra cái gì |
+| --- | --- |
+| Tế bào sống sót sau nhiễm | Gene ký chủ điều khiển chết tế bào do nhiễm trùng |
+| Sort theo vi khuẩn mang chỉ thị huỳnh quang | Gene ảnh hưởng tải lượng vi khuẩn trên mỗi tế bào |
+| Sort theo chỉ thị tổn thương phagosome, như tập trung galectin | Gene duy trì hoặc sửa chữa toàn vẹn màng |
+| Sort theo chỉ thị stress của vi khuẩn | Gene áp đặt một loại stress nhất định lên Mtb |
+
+### Hai kết quả đáng biết
+
+**Toàn vẹn màng phagosome.** Jani và cộng sự dùng sàng lọc CRISPR toàn hệ gen để tìm yếu tố ký chủ cần cho sửa chữa màng phagosome bị Mtb làm tổn thương. **VPS18**, một thành phần của phức hợp vận chuyển HOPS và CORVET, nằm trong nhóm kết quả hàng đầu. Nó đồng định vị với Mtb ngay sau khi nhiễm; macrophage knockout VPS18 có nhiều tổn thương phagosome hơn mà không bị suy giảm tự thực (autophagy); Mtb mọc tốt hơn trong các tế bào đó; và đáng chú ý, **pyrazinamide kém hiệu quả hơn** ở những tế bào này. Một gene ký chủ làm thay đổi mức hiệu quả của thuốc hàng một là cây cầu trực tiếp từ sinh học tế bào sang điều trị.
+
+**Một sàng lọc đọc trạng thái vi khuẩn chứ không đọc số lượng.** Kalam và cộng sự tạo ra chủng Mtb đa huỳnh quang báo hiệu trạng thái sống sót, nhân lên chủ động, và không nhân lên do stress, rồi chạy sàng lọc CRISPR toàn hệ gen tìm yếu tố ký chủ làm Mtb chuyển giữa các kiểu hình đó. Ưu tiên **MMGT1**, họ thấy macrophage thiếu MMGT1 đẩy Mtb sang trạng thái dai dẳng, tăng biểu hiện các gene chuyển hóa lipid và tích tụ **giọt lipid**. Chặn tổng hợp triacylglycerol làm giảm cả việc tạo giọt lẫn trạng thái dai dẳng, và một thụ thể bắt cặp protein G mồ côi, **GPR156**, là yếu tố thúc đẩy tích tụ giọt lipid trong tế bào knockout.
+
+Hãy để ý lựa chọn thiết kế: sàng lọc chọn theo **kiểu hình** của vi khuẩn, không theo số lượng vi khuẩn. Đó là cách tìm ra những gene làm thay đổi việc vi khuẩn đang làm gì chứ không phải có bao nhiêu vi khuẩn, và nó nối thẳng với sinh học ngủ đông và dai dẳng ở bài 02-08.
+
+```match
+{"prompt": "Ghép phép chọn lọc với câu hỏi nó trả lời", "pairs": [["Sort theo tập trung galectin", "Gene ký chủ nào duy trì toàn vẹn màng phagosome"], ["Sort theo chỉ thị nhân lên trong Mtb", "Gene ký chủ nào đẩy Mtb sang trạng thái dai dẳng"], ["Chọn tế bào sống sót", "Gene ký chủ nào điều khiển chết tế bào do nhiễm trùng"], ["Sort theo tổng huỳnh quang của vi khuẩn", "Gene ký chủ nào làm đổi tải lượng vi khuẩn mỗi tế bào"]]}
+```
 
 ## Trong thực tế
 
+- **Sàng lọc chỉ tốt bằng phép chọn lọc của nó.** Phần lớn sàng lọc thất bại là do phép chọn lọc không tách được kiểu hình một cách dứt khoát.
+- **Phải thẩm định riêng từng kết quả.** Một "hit" chỉ là sự tăng lên của guide. Bằng chứng là một knockout độc lập, lý tưởng là có bổ trợ gene (complementation).
+- **Coi chừng gene thiết yếu.** Tế bào mất gene cần cho chính sự sống của nó sẽ rụng đi bất kể nhiễm trùng, tạo ra kết quả dương tính giả.
+- **Là dòng tế bào, không phải bệnh nhân.** Sàng lọc thường làm trên macrophage bất tử hóa hoặc biệt hóa từ iPSC, hành vi khác tế bào người nguyên phát, chưa nói tới khác một tổn thương thật.
+- **Hãy hỏi liệu hit đó có làm đổi tác dụng thuốc không.** Kết quả VPS18 cho thấy đây là câu hỏi đáng đặt ra với mọi yếu tố ký chủ tìm được.
+
 ## Ý chính
 
-## Tự kiểm tra
+- Sàng lọc CRISPR làm với hệ gen ký chủ điều TnSeq làm với hệ gen vi khuẩn, kiểm chứng mọi gene trong một thí nghiệm gộp.
+- Bước chọn lọc, chứ không phải thư viện, quyết định một sàng lọc tìm được gì.
+- VPS18 được xác định là cần cho sửa chữa màng phagosome bị Mtb làm tổn thương, và mất nó khiến pyrazinamide kém hiệu quả hơn.
+- Sàng lọc theo kiểu hình vi khuẩn thay vì số lượng đã tìm ra MMGT1, mà mất nó làm tích tụ giọt lipid qua GPR156 và đẩy Mtb sang trạng thái dai dẳng.
+- Mọi hit đều cần thẩm định riêng, và gene thiết yếu của ký chủ là nguồn giả tạo thường gặp.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| Pooled screen (sàng lọc gộp) | Kiểm chứng mọi gene | Một quần thể trộn lẫn trong đó mỗi tế bào thiếu một gene khác nhau, đọc ra bằng sequencing guide |
+| Selection (chọn lọc) | Thí nghiệm | Bước tách tế bào về mặt vật lý theo kiểu hình; chính nó định nghĩa sàng lọc phát hiện được gì |
+| Hit | Một gene quan trọng | Một guide tăng hoặc giảm vượt ngưỡng thống kê, và vẫn cần được thẩm định |
+
 ## Đọc thêm
+
+- Jani C và cộng sự. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
+- Kalam H và cộng sự. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
+- Sassetti CM, Rubin EJ. Genetic requirements for mycobacterial survival during infection. *Proc Natl Acad Sci U S A* 2003. [PMID 14569030](https://pubmed.ncbi.nlm.nih.gov/14569030/) · [DOI](https://doi.org/10.1073/pnas.2134250100)

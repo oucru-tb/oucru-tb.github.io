@@ -1,4 +1,109 @@
 {
  "lesson": "09-03",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "You plan to compare blood transcriptomes of TB patients with healthy blood donors. What is the main problem?",
+    "vi": "Bạn định so sánh transcriptome máu của người mắc lao với người hiến máu khỏe mạnh. Vấn đề chính là gì?"
+   },
+   "options": {
+    "en": [
+     "Blood donors are too young",
+     "The comparison does not match the clinical question, which is distinguishing TB from other causes of the same symptoms",
+     "Donors have been screened for HIV",
+     "Donor blood is anticoagulated"
+    ],
+    "vi": [
+     "Người hiến máu quá trẻ",
+     "So sánh này không khớp câu hỏi lâm sàng, vốn là phân biệt lao với các nguyên nhân khác gây cùng triệu chứng",
+     "Người hiến máu đã được sàng lọc HIV",
+     "Máu hiến đã chống đông"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A signature that separates sick people from well people mostly measures being ill. The clinically useful comparison is against the differential diagnosis.",
+    "vi": "Một chữ ký phân biệt người ốm với người khỏe chủ yếu đo việc đang ốm. So sánh có ích trên lâm sàng là so với chẩn đoán phân biệt."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Cases were sequenced in run 1 and controls in run 2. What is the strongest statement you can make about the resulting signature?",
+    "vi": "Nhóm bệnh được sequencing (giải trình tự) ở lần chạy 1 và nhóm chứng ở lần chạy 2. Phát biểu mạnh nhất bạn có thể đưa ra về chữ ký thu được là gì?"
+   },
+   "options": {
+    "en": [
+     "It is valid after ComBat correction",
+     "Disease and batch are confounded, so the signature cannot be attributed to disease",
+     "It is valid if the batches used the same reagent lot",
+     "It only needs a larger sample size"
+    ],
+    "vi": [
+     "Nó hợp lệ sau khi hiệu chỉnh bằng ComBat",
+     "Bệnh và lô gây nhiễu cho nhau, nên không thể quy chữ ký đó cho bệnh",
+     "Nó hợp lệ nếu hai lô dùng cùng lô hóa chất",
+     "Chỉ cần tăng cỡ mẫu là đủ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Perfect confounding is not fixable after the fact, by correction or by more samples. The design has to be repeated.",
+    "vi": "Gây nhiễu hoàn toàn thì không sửa được sau khi đã xảy ra, dù bằng hiệu chỉnh hay bằng thêm mẫu. Phải làm lại thiết kế."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is a longitudinal design preferred for studying treatment response?",
+    "vi": "Vì sao thiết kế theo dõi dọc được ưu tiên khi nghiên cứu đáp ứng điều trị?"
+   },
+   "options": {
+    "en": [
+     "It is cheaper",
+     "Each person serves as their own control, removing between-person variation",
+     "It needs fewer time points",
+     "It avoids the need for ethics approval"
+    ],
+    "vi": [
+     "Rẻ hơn",
+     "Mỗi người tự làm chứng cho chính mình, loại bỏ biến thiên giữa các cá thể",
+     "Cần ít thời điểm lấy mẫu hơn",
+     "Tránh được việc phải xin phê duyệt đạo đức"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Between-person variation in immune gene expression is large, and within-person comparison removes it.",
+    "vi": "Biến thiên giữa các cá thể trong biểu hiện gene miễn dịch rất lớn, và so sánh trong cùng một người sẽ loại bỏ nó."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A model has an internal cross-validated AUC of 0.95 and an external AUC of 0.68. What is the most likely explanation?",
+    "vi": "Một mô hình có AUC thẩm định chéo nội là 0,95 và AUC ngoại là 0,68. Giải thích khả dĩ nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "The external data were mislabelled",
+     "The model learned site-specific features, including technical ones, rather than generalisable biology",
+     "The external cohort was too large",
+     "AUC is not a valid measure"
+    ],
+    "vi": [
+     "Dữ liệu ngoại bị gán nhãn sai",
+     "Mô hình đã học các đặc trưng riêng của điểm nghiên cứu, gồm cả yếu tố kỹ thuật, chứ không phải sinh học khái quát hóa được",
+     "Đoàn hệ ngoại quá lớn",
+     "AUC không phải thước đo hợp lệ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This gap is the normal signature of overfitting to one site's population and processing, which is why external validation is the only convincing evidence.",
+    "vi": "Khoảng cách này là dấu hiệu quen thuộc của việc khớp quá mức với quần thể và quy trình xử lý của một điểm nghiên cứu, nên thẩm định ngoại là bằng chứng thuyết phục duy nhất."
+   }
+  }
+ ]
 }

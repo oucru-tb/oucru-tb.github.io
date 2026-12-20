@@ -1,23 +1,85 @@
 # Plasma proteomics and protein biomarkers
 
-> [One-line idea that sticks]
+> RNA is a plan. Protein is what a strip test can read.
 
 **Phase:** 09 Host response and omics
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 09-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+RNA is a plan. Protein is the thing that acts, the thing that circulates, and the thing a cheap test can measure at the bedside. A lateral flow strip reads protein. No one has built a lateral flow strip that reads a transcriptome.
+
+If the goal is a test that works in a district hospital, protein is where the field has to end up.
+
 ## The concept
+
+### Two ways to measure the plasma proteome
+
+| Approach | How it works | Range |
+| --- | --- | --- |
+| Mass spectrometry | Proteins digested to peptides, separated, identified by mass | Unbiased discovery; hundreds to a few thousand proteins |
+| Affinity platforms (Olink, SomaScan) | Binders, antibodies or aptamers, with a nucleic-acid readout | Thousands of pre-chosen proteins, very sensitive |
+
+### The dynamic range problem
+
+Plasma protein concentrations span about ten orders of magnitude. Albumin and immunoglobulins make up most of the mass; the cytokines and tissue-leakage proteins that carry the disease signal sit far below. Mass spectrometry tends to see the abundant proteins and miss the interesting ones, which is why depletion or enrichment steps, and affinity platforms, are so widely used.
+
+This has a practical consequence you should carry into any proteomics paper: **the proteins reported are the proteins the method could see**. Absence from a list is not evidence of absence in plasma.
+
+### What has been found in TB
+
+Candidate plasma protein markers for active TB and for progression recur across studies: acute-phase proteins such as C-reactive protein and serum amyloid A, complement components, interferon-inducible proteins such as IP-10 (CXCL10), and markers of tissue remodelling such as matrix metalloproteinases.
+
+Two honest observations:
+
+- **C-reactive protein is cheap, available, and already useful.** WHO recommends CRP at a 5 mg/L threshold as a screening tool for TB in people living with HIV. It is not specific, but it is a real, deployed, protein-based host marker, and the fancier candidates have to beat it.
+- **Many multi-protein panels have not outperformed CRP by enough to justify their cost.** That is the benchmark to ask about when reading a new panel.
+
+### Protein and RNA do not agree
+
+Correlation between transcript level and the corresponding plasma protein is modest. The reasons are biological, not technical: translation is regulated, proteins have different half-lives, and a plasma protein may have been secreted by a tissue that was never sampled for RNA. A transcriptomic signature therefore does not translate directly into a protein test; the protein version has to be discovered on its own.
+
+```calc
+pre-test-probability
+```
 
 ## See it in practice
 
+- **Ask what the comparator was, again.** Acute-phase proteins rise in any inflammation, so a panel validated against healthy controls tells you little.
+- **Ask whether it beat CRP.** Alone and in combination with symptoms.
+- **Mind the pre-analytical details.** Serum versus plasma, tube type, time to centrifugation and freeze-thaw cycles all change measured concentrations, often more than disease does.
+- **A protein marker can become a strip test.** That is its advantage over RNA, and the reason the field invests in it despite worse discovery performance.
+
+```reveal
+[
+ {"q": "Why does a strong transcript signature not guarantee a usable protein test?", "a": "Because transcript and protein levels correlate only modestly. Translation, protein half-life and the tissue of origin all intervene, so protein candidates have to be discovered and validated independently."},
+ {"q": "Why is CRP the benchmark rather than a historical curiosity?", "a": "Because it is cheap, point-of-care, and already recommended by WHO for TB screening in people with HIV at a 5 mg/L threshold. A new panel that does not clearly beat it will not be adopted."}
+]
+```
+
 ## Take it away
 
-## Check yourself
+- Protein is what a cheap bedside test can measure, which is why host-marker work ultimately aims at protein.
+- Mass spectrometry gives unbiased discovery; affinity platforms give sensitivity on pre-chosen targets. Each sees a different slice of the proteome.
+- Plasma spans ten orders of magnitude in concentration, so what a study reports is partly a property of its method.
+- Recurrent TB candidates include CRP, serum amyloid A, complement, IP-10 and matrix metalloproteinases, and CRP at 5 mg/L is already WHO-recommended for screening in people with HIV.
+- Transcript and protein levels correlate only modestly, so a protein test must be developed on its own evidence.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Dynamic range | How sensitive it is | The ratio between the highest and lowest concentrations a method can measure in one run |
+| Acute-phase protein | A TB marker | A protein whose concentration changes in any systemic inflammation, not specifically in TB |
+| Depletion | Cleaning the sample | Removing the most abundant proteins so that rarer ones become detectable |
+
 ## Further reading
+
+- WHO. High-priority target product profiles for new tuberculosis diagnostics. 2014. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2014.18)
+- Weiner J et al. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
+- Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
+- Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)

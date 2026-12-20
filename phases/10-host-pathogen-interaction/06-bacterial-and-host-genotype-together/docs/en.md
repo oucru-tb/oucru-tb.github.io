@@ -1,23 +1,86 @@
 # Bacterial and host genotype together
 
-> [One-line idea that sticks]
+> Whether dexamethasone helps may depend on the patient’s genotype, and that was shown in Viet Nam.
 
 **Phase:** 10 Host-pathogen interaction
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
+**Type:** Learn
+**Prerequisites:** 10-01
 **Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Two patients receive the same regimen for the same disease. One recovers; one dies. Suppose the difference is neither the drug nor the bacterium alone, but a mismatch between the patient's immune genotype and the amount of inflammation their infection provokes.
+
+If that is true, then the right treatment is different for different patients, and you need both genotypes to know which.
+
 ## The concept
+
+### Statistical interaction, done properly
+
+Lesson 10-01 defined the strict sense: the effect of the bacterial genotype depends on the host genotype. Testing it needs three things that rarely come together.
+
+1. A cohort large enough, with a clinically important outcome.
+2. Host genotyping.
+3. Bacterial genotyping from the same patients.
+
+Where these exist, the results have been among the most consequential in TB.
+
+### The LTA4H story
+
+Tobin and colleagues worked in zebrafish infected with *M. marinum* and found that susceptibility could come from **either too little or too much** acute inflammation. The locus controlling the balance was **leukotriene A4 hydrolase (LTA4H)**, which sits at the branch point between pro-inflammatory leukotriene B4 and anti-inflammatory lipoxins.
+
+- Excess lipoxins: inadequate inflammation, too little TNF, susceptibility.
+- Excess leukotriene B4: hyperinflammation, too much TNF, susceptibility.
+
+Both extremes converge on dysregulated TNF, and each extreme responds to a different drug. The authors then found a single nucleotide polymorphism in the **LTA4H promoter** that regulates its transcriptional activity in humans.
+
+In **tuberculous meningitis**, that polymorphism was associated with inflammatory cell recruitment, with patient survival, and with **response to adjunctive anti-inflammatory therapy**. In other words, whether dexamethasone helped depended in part on the patient's genotype.
+
+```vn
+{"en": "**The human part of this work was done in Viet Nam.** The tuberculous meningitis cohort came from Pham Ngoc Thach Hospital and the Hospital for Tropical Diseases in Ho Chi Minh City, with Vietnamese investigators among the authors. It is one of the clearest examples of a laboratory mechanism, found in a fish, being tested against survival in Vietnamese patients, and it connects directly to the dexamethasone trial in lesson 12-03 and to the treatment lesson 13-12. The practical lesson for a lab here is that a TBM cohort with stored DNA, careful outcome data and the strain available is a globally scarce resource.", "vi": "**Phần nghiên cứu trên người của công trình này được thực hiện tại Việt Nam.** Đoàn hệ lao màng não đến từ Bệnh viện Phạm Ngọc Thạch và Bệnh viện Bệnh Nhiệt đới ở TP. Hồ Chí Minh, với các nhà nghiên cứu Việt Nam trong nhóm tác giả. Đây là một trong những ví dụ rõ nhất về việc một cơ chế phòng thí nghiệm, tìm ra trên cá, được kiểm chứng bằng chính tỷ lệ sống của bệnh nhân Việt Nam, và nó nối thẳng với thử nghiệm dexamethasone ở bài 12-03 và bài điều trị 13-12. Bài học thực tế cho một phòng nghiên cứu ở đây là: một đoàn hệ lao màng não có lưu DNA, có dữ liệu kết cục cẩn thận và có sẵn chủng vi khuẩn là nguồn tài nguyên khan hiếm trên toàn thế giới."}
+```
+
+### Bacterial genotype matters too, and in Viet Nam specifically
+
+Caws and colleagues showed that host and bacterial genotype together influenced whether infection became disseminated. Silcocks and colleagues showed that the evolution and transmission of antibiotic resistance in Viet Nam is driven by the Beijing lineage, and Huyen and Hang and their colleagues linked Beijing genotype and its sublineages to relapse and to unfavourable treatment outcomes.
+
+So the two sides are both doing work, and a study that genotypes only one of them is estimating a main effect while the interaction sits unmeasured.
 
 ## See it in practice
 
+- **Store the strain and the DNA together.** A cohort with outcomes but no isolate, or isolates but no host DNA, cannot test an interaction later.
+- **Interaction needs much larger samples than main effects.** Powering a study for interaction, rather than discovering one post hoc, is the difference between a finding and a hypothesis.
+- **Beware the subgroup.** Most reported gene-by-treatment interactions do not replicate. The LTA4H result is notable because it came with a mechanism and a model, not only a p value.
+- **Report lineage.** In Viet Nam that means at least distinguishing Beijing from non-Beijing, since the evidence above ties lineage to relapse and resistance.
+
+```reveal
+[
+ {"q": "Why do both too little and too much inflammation cause susceptibility in the LTA4H model?", "a": "Because the protective window is bounded on both sides. Too little TNF fails to control the bacteria; too much TNF causes mitochondrial damage and necrosis of infected macrophages, releasing bacteria into a permissive environment."},
+ {"q": "Why is it insufficient to genotype only the patient?", "a": "Because an interaction is a property of the pair. Without the bacterial genotype you estimate the average effect of the host variant across all strains, which can be near zero even when the effect is large within each strain group."}
+]
+```
+
 ## Take it away
 
-## Check yourself
+- A true host-pathogen interaction needs both genotypes measured in the same cohort, with a clinically important outcome.
+- LTA4H controls the balance between pro-inflammatory leukotriene B4 and anti-inflammatory lipoxins, and both extremes converge on dysregulated TNF.
+- A human LTA4H promoter polymorphism was associated with survival in tuberculous meningitis and with response to adjunctive anti-inflammatory therapy; that human work was done in Viet Nam.
+- In Viet Nam, Beijing lineage strains are linked to relapse, to unfavourable outcomes and to the spread of resistance, so lineage belongs in the analysis.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Gene-by-treatment interaction | Personalised medicine | The treatment effect differs by genotype, which requires a specific statistical test, not a subgroup glance |
+| Promoter polymorphism | A mutation | A sequence variant that changes how much a gene is transcribed, rather than changing the protein |
+| Main effect | The result | The average effect of one factor across all levels of the other, which can hide opposing effects |
+
 ## Further reading
+
+- Tobin DM et al. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Caws M et al. The influence of host and bacterial genotype on the development of disseminated disease with Mycobacterium tuberculosis. *PLoS Pathog* 2008. [PMID 18369480](https://pubmed.ncbi.nlm.nih.gov/18369480/) · [DOI](https://doi.org/10.1371/journal.ppat.1000034)
+- Silcocks M et al. Evolution and transmission of antibiotic resistance is driven by Beijing lineage Mycobacterium tuberculosis in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
+- Huyen MNT et al. Tuberculosis relapse in Vietnam is significantly associated with Mycobacterium tuberculosis Beijing genotype infections. *J Infect Dis* 2013. [PMID 23408848](https://pubmed.ncbi.nlm.nih.gov/23408848/) · [DOI](https://doi.org/10.1093/infdis/jit048)
+- Hang NTL et al. Sublineages of Mycobacterium tuberculosis Beijing genotype strains and unfavorable outcomes of anti-tuberculosis treatment. *Tuberculosis (Edinb)* 2015. [PMID 25732626](https://pubmed.ncbi.nlm.nih.gov/25732626/) · [DOI](https://doi.org/10.1016/j.tube.2015.02.040)

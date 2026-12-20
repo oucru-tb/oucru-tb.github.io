@@ -1,23 +1,78 @@
-# Chọn mô hình: từ đại thực bào tới khỉ
+# Chọn mô hình: từ macrophage tới khỉ
 
-> [Một câu ý chính dễ nhớ]
+> Một mô hình sai theo cách không liên quan tới câu hỏi của bạn vẫn là mô hình tốt.
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [bài trước đó]
-**Thời gian:** ~60 phút
-**Trạng thái:** Kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 10-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Mọi kết quả trong giai đoạn này đều đến từ một mô hình, và không mô hình nào là một người bệnh. Câu hỏi không bao giờ là "mô hình này có thực tế không" mà là "mô hình này có đủ cho câu hỏi này không". Một mô hình sai theo cách không liên quan tới câu hỏi của bạn vẫn là một mô hình tốt.
+
 ## Khái niệm
+
+### Cái thang, và mỗi bậc phải trả giá gì
+
+| Mô hình | Điểm mạnh | Không cho thấy được gì |
+| --- | --- | --- |
+| Dòng tế bào macrophage (THP-1, RAW) | Rẻ, mở rộng được, dễ thao tác di truyền; là nền cho sàng lọc CRISPR | Kiến trúc mô, adaptive immunity (miễn dịch thích ứng), khác biệt giữa người hiến |
+| Macrophage người nguyên phát từ monocyte | Sinh học người, biến dị di truyền giữa người hiến | Chuẩn hóa, sàng lọc quy mô lớn |
+| Macrophage biệt hóa từ iPSC | Của người, chỉnh sửa gene được, tái tạo được | Mức trưởng thành khác macrophage ở mô |
+| Nuôi cấy 3D giống granuloma | Có phần cấu trúc, dùng tế bào người | Mạch máu, toàn bộ phổ miễn dịch |
+| Ấu trùng zebrafish (cá ngựa vằn), *M. marinum* | Quan sát trực tiếp granuloma hình thành trong cơ thể sống; di truyền thuận | Không có phổi; adaptive immunity chưa trưởng thành ở giai đoạn ấu trùng |
+| Chuột, C57BL/6 và tương tự | Trong cơ thể sống, rẻ, bộ công cụ di truyền khổng lồ | Không tạo granuloma caseous necrosis (hoại tử bã đậu), thiếu oxy |
+| Chuột, C3HeB/FeJ | Tổn thương hoại tử, thiếu oxy, nên nghiên cứu được mức thấm thuốc | Vẫn là chuột; tổn thương biến thiên rất nhiều |
+| Thỏ, guinea pig (chuột lang) | Caseous necrosis, tạo hang ở thỏ | Hạn chế về hóa chất và công cụ di truyền |
+| Khỉ | Toàn bộ phổ bệnh của người: tiềm ẩn, tái hoạt, granuloma đa dạng | Chi phí, đạo đức, số lượng ít |
+
+### Hai điểm cụ thể đáng biết
+
+**Locus sst1.** Kramnik và cộng sự lập bản đồ một locus trên nhiễm sắc thể 1 của chuột điều khiển tính dễ mắc lao, khác với Nramp1 và tác động theo cách đặc hiệu cho phổi. Chuột dễ mắc có hoại tử lan rộng với vi khuẩn nhân lên ngoại bào không bị kìm hãm, còn chuột đề kháng tạo granuloma kẽ và kiểm soát được vi khuẩn. Đó là lý do **chuột C3HeB/FeJ tạo tổn thương hoại tử giống người** còn các dòng phòng thí nghiệm chuẩn thì không, và là lý do nghiên cứu thuốc trên hai dòng có thể cho kết quả trái nhau.
+
+**Khỉ.** Scanga và Flynn trình bày vì sao linh trưởng không phải người đã trở thành mô hình tham chiếu: chúng tái hiện toàn bộ phổ kết cục nhiễm trùng và bệnh lý thấy ở người, kể cả tình trạng tiềm ẩn. Công trình granuloma đơn tế bào ở bài 09-04 phụ thuộc vào điều này: khả năng đếm vi khuẩn trong từng granuloma riêng lẻ trong cùng một con vật, và chụp hình chúng theo thời gian, không mô hình nào khác có.
+
+### Cách chọn
+
+Hãy hỏi ba câu, theo thứ tự:
+
+1. **Tuyên bố là gì?** "Gene vi khuẩn này cần trong tổn thương hoại tử" là tuyên bố khác với "gene này cần trong macrophage".
+2. **Mô hình nào có thể bác bỏ nó?** Không phải mô hình nào ủng hộ nó.
+3. **Điểm không khớp đã biết là gì?** Hãy nêu trong phần hạn chế trước khi người phản biện nêu.
+
+```order
+{"prompt": "Sắp xếp các mô hình theo mức tương đồng cấu trúc tăng dần so với tổn thương lao ở người", "items": ["Dòng tế bào macrophage", "Macrophage người nguyên phát nuôi 2D", "Granuloma ở ấu trùng zebrafish", "Phổi chuột C57BL/6", "Tổn thương hoại tử ở chuột C3HeB/FeJ", "Granuloma ở khỉ"]}
+```
 
 ## Trong thực tế
 
+- **Báo cáo dòng vật, đường gây nhiễm, liều và thời điểm.** Gây nhiễm khí dung liều thấp và tiêm tĩnh mạch liều cao là hai bệnh khác nhau trên cùng một con vật.
+- **Kết quả âm tính gắn với mô hình.** "Không có tác dụng" ở C57BL/6 không chuyển sang tổn thương hoại tử được.
+- **Dùng mô hình rẻ để tạo giả thuyết và mô hình đắt để kiểm chứng.** Sàng lọc trên dòng tế bào, khẳng định trên tế bào nguyên phát, câu hỏi quyết định thì làm trên động vật.
+- **Một kết quả in vitro có kèm kiểu gene người thường mạnh hơn một kết quả in vivo trên chuột cận huyết**, nếu câu hỏi là về biến dị ở người.
+
 ## Ý chính
 
-## Tự kiểm tra
+- Câu hỏi là tính đầy đủ cho một tuyên bố cụ thể, không phải tính thực tế nói chung.
+- Locus sst1 giải thích vì sao chuột C3HeB/FeJ tạo tổn thương hoại tử, thiếu oxy, giống người còn các dòng phòng thí nghiệm phổ biến thì không.
+- Khỉ tái hiện toàn bộ phổ bệnh ở người, kể cả tiềm ẩn, nên các nghiên cứu theo từng granuloma được làm trên khỉ.
+- Hãy chọn mô hình có thể bác bỏ được tuyên bố, và tự nêu ra điểm không khớp đã biết.
+- Đường gây nhiễm, liều và thời điểm là một phần của mô hình và phải được báo cáo.
 
 ## Thuật ngữ chính
 
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
+| --- | --- | --- |
+| Model (mô hình) | Một thí nghiệm trên động vật | Một hệ thống xác định được chọn để trả lời một câu hỏi cụ thể, với các điểm không khớp đã biết và được nêu rõ |
+| Caseation (hoại tử bã đậu) | Hoại tử | Một dạng hoại tử riêng trông như phô mai, đặc trưng của lao ở người và không có ở các dòng chuột phổ biến |
+| Forward genetics (di truyền thuận) | Chỉnh sửa gene | Đi từ kiểu hình để tìm ra gene chịu trách nhiệm, như trong việc lập bản đồ sst1 |
+
 ## Đọc thêm
+
+- Scanga CA, Flynn JL. Modeling tuberculosis in nonhuman primates. *Cold Spring Harb Perspect Med* 2014. [PMID 25213189](https://pubmed.ncbi.nlm.nih.gov/25213189/) · [DOI](https://doi.org/10.1101/cshperspect.a018564)
+- Kramnik I và cộng sự. Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2000. [PMID 10890913](https://pubmed.ncbi.nlm.nih.gov/10890913/) · [DOI](https://doi.org/10.1073/pnas.150227197)
+- Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)

@@ -1,4 +1,109 @@
 {
  "lesson": "09-08",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "BCG protected SCID mice against Candida. What does this rule out?",
+    "vi": "BCG bảo vệ chuột SCID chống Candida. Điều này loại trừ khả năng nào?"
+   },
+   "options": {
+    "en": [
+     "That BCG has any effect",
+     "That the protection is due to classical T and B cell memory",
+     "That monocytes are involved",
+     "That the effect is epigenetic"
+    ],
+    "vi": [
+     "Rằng BCG có bất kỳ hiệu quả nào",
+     "Rằng bảo vệ đó là do trí nhớ T cell và B cell kinh điển",
+     "Rằng monocyte có tham gia",
+     "Rằng hiệu ứng này là ngoại di truyền"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "SCID mice lack those lymphocytes entirely, so whatever protects them is innate.",
+    "vi": "Chuột SCID hoàn toàn không có các lympho bào đó, nên thứ bảo vệ chúng phải là bẩm sinh."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A paper shows BCG increases H3K4me3 at cytokine promoters in monocytes. What else is needed to claim trained immunity?",
+    "vi": "Một bài báo cho thấy BCG làm tăng H3K4me3 tại promoter của các gene cytokine trong monocyte. Còn cần gì nữa để tuyên bố là trained immunity?"
+   },
+   "options": {
+    "en": [
+     "A larger sample size",
+     "A functional restimulation experiment showing an enhanced response to an unrelated stimulus",
+     "ATAC-seq data",
+     "A control vaccine"
+    ],
+    "vi": [
+     "Cỡ mẫu lớn hơn",
+     "Một thí nghiệm kích thích lại theo chức năng, cho thấy đáp ứng tăng cường với kích thích không liên quan",
+     "Dữ liệu ATAC-seq",
+     "Một vắc-xin đối chứng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Trained immunity is a functional definition; the chromatin mark is the proposed mechanism, not the phenotype.",
+    "vi": "Trained immunity là định nghĩa theo chức năng; dấu chromatin là cơ chế đề xuất, không phải kiểu hình."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In the human yellow fever challenge, reduced viraemia correlated with IL-1beta rather than IFN-gamma. Why is that informative?",
+    "vi": "Trong thử thách sốt vàng trên người, mức giảm virus máu tương quan với IL-1beta chứ không phải IFN-gamma. Vì sao điều đó có ý nghĩa?"
+   },
+   "options": {
+    "en": [
+     "IFN-gamma was not measured",
+     "It points to an innate, monocyte-derived mechanism rather than the classical T cell response",
+     "IL-1beta causes yellow fever",
+     "It shows BCG is a viral vaccine"
+    ],
+    "vi": [
+     "IFN-gamma không được đo",
+     "Nó chỉ về một cơ chế bẩm sinh, từ monocyte, chứ không phải đáp ứng T cell kinh điển",
+     "IL-1beta gây sốt vàng",
+     "Nó cho thấy BCG là vắc-xin chống virus"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The correlate identifies which arm of immunity did the work, and here it was the innate arm.",
+    "vi": "Chỉ dấu tương quan cho biết nhánh miễn dịch nào đã làm việc, và ở đây là nhánh bẩm sinh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does trained immunity complicate the search for a correlate of protection in TB?",
+    "vi": "Vì sao trained immunity làm phức tạp việc đi tìm chỉ dấu tương quan bảo vệ trong lao?"
+   },
+   "options": {
+    "en": [
+     "It makes IGRA unnecessary",
+     "Protection may be partly innate and epigenetic, so a T cell-centred correlate cannot capture it",
+     "It proves BCG does not work",
+     "It applies only to viruses"
+    ],
+    "vi": [
+     "Nó khiến IGRA trở nên không cần thiết",
+     "Bảo vệ có thể một phần là bẩm sinh và ngoại di truyền, nên một chỉ dấu lấy T cell làm trung tâm không nắm bắt được",
+     "Nó chứng minh BCG không hiệu quả",
+     "Nó chỉ áp dụng cho virus"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A correlate must measure the mechanism that actually protects, and that mechanism turns out to be broader than T cells.",
+    "vi": "Chỉ dấu tương quan phải đo đúng cơ chế thật sự bảo vệ, và cơ chế đó hóa ra rộng hơn T cell."
+   }
+  }
+ ]
 }

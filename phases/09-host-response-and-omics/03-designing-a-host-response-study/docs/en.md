@@ -1,23 +1,93 @@
 # Designing a host-response study
 
-> [One-line idea that sticks]
+> Sequencing cannot repair a design. Most failures happen before the first sample is run.
 
 **Phase:** 09 Host response and omics
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 09-02
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Most host-response studies that fail do so before a single sample is run. They fail in the design: the cases were collected in one clinic and the controls in another, the samples sat on a bench for different lengths of time, or the comparison group was healthy volunteers when the clinical question was about people with cough.
+
+Sequencing cannot repair a design. This lesson is about the choices made before the laboratory starts.
+
 ## The concept
+
+### Choose the comparator the clinic will actually give you
+
+| Study question | Correct comparator | Wrong comparator |
+| --- | --- | --- |
+| Can this triage people with cough? | Others with cough who do not have TB | Healthy volunteers |
+| Can this predict progression? | Exposed, infected people who did not progress | Uninfected people |
+| Does this track treatment response? | The same people over time | Different people at different stages |
+
+The third row carries a design choice: **longitudinal beats cross-sectional** for treatment response, because each person is their own control and between-person variation disappears.
+
+### Four sources of variation you must control
+
+1. **Time of day.** Immune gene expression follows a circadian rhythm. Draw cases and controls at similar times.
+2. **Time to stabilisation.** RNA in whole blood changes within minutes. The interval between venepuncture and the stabilising tube must be short and recorded.
+3. **Cell composition.** Much of a whole-blood signature reflects which cells are present, not what each cell is doing. Record a full blood count on the same sample.
+4. **Batch.** Reagent lot, extraction day, sequencing run and technician all leave fingerprints.
+
+### The batch problem
+
+Leek and colleagues showed that batch effects are widespread in high-throughput data and can be large enough to produce entirely spurious findings when batch is correlated with the outcome. The failure mode is simple: run all the cases in March and all the controls in June, and the "disease signature" is partly a March signature.
+
+The defences, in order of strength:
+
+1. **Randomise samples across batches.** Cases and controls in every batch.
+2. **Record batch for every sample** as a variable, so it can be modelled.
+3. **Include bridging samples**, the same control material in every run.
+4. Only then use computational correction (ComBat, surrogate variable analysis, or batch as a covariate).
+
+Computational correction cannot recover information that confounding destroyed. If batch and disease are perfectly correlated, no algorithm can separate them.
+
+### Sample size
+
+Power for a transcriptomic study depends on effect size and the number of tests, not on an intuition about "enough patients". For discovery, tens of samples per group may find a large interferon effect; for a prediction model that will generalise, hundreds are needed, across more than one site. Every signature that failed external validation had an internal validation that looked fine.
+
+```match
+{"prompt": "Match the design flaw to its consequence", "pairs": [["Cases and controls processed in different months", "Batch effect mistaken for disease signal"], ["Healthy volunteers as comparator", "Accuracy that collapses in a real clinic"], ["No full blood count recorded", "Cannot tell cell composition from cell activation"], ["Single-site derivation only", "Model fails on external validation"]]}
+```
 
 ## See it in practice
 
+- **Write the analysis plan before the first sample.** Which comparison, which covariates, which threshold rule. Pre-registration protects you from the temptation of the better-looking subgroup.
+- **Keep a sample log with times, not just dates.** Venepuncture time, stabilisation time, freezer time.
+- **Treat site as a variable, not a nuisance.** Multi-site is the only way to show generalisability, so plan for it rather than apologising for it later.
+- **Store aliquots.** The platform you will want in three years does not exist yet.
+- **Report STARD-style.** The reporting standards used for diagnostic accuracy in lesson 11-12 apply here too.
+
+```reveal
+[
+ {"q": "Why does a full blood count belong in a transcriptomics study?", "a": "Because whole-blood expression is a weighted average over the cells present. A rise in a neutrophil gene may mean more neutrophils rather than more active ones, and only a cell count can distinguish the two."},
+ {"q": "If you have already run cases and controls in separate batches, can ComBat fix it?", "a": "No. When batch and outcome are perfectly confounded, removing the batch effect also removes the disease effect. The data can describe the problem but cannot answer the question."}
+]
+```
+
 ## Take it away
 
-## Check yourself
+- The comparator group should be the differential diagnosis, not healthy volunteers.
+- Control time of day, time to RNA stabilisation, cell composition and batch, and record all four.
+- Randomise samples across batches first; computational correction is the last defence, not the first.
+- Longitudinal designs are stronger than cross-sectional ones for treatment response.
+- Single-site derivation with internal validation routinely fails externally.
 
 ## Key terms
 
+| Term | What people often say | What it actually means |
+| --- | --- | --- |
+| Batch effect | Noise | Systematic, non-biological difference between groups of samples processed together |
+| Confounding | A bias | A variable related to both the exposure and the outcome, which makes the two inseparable |
+| External validation | Testing it again | Testing the fixed model, unchanged, on data from a different site and population |
+
 ## Further reading
+
+- Leek JT et al. Tackling the widespread and critical impact of batch effects in high-throughput data. *Nat Rev Genet* 2010. [PMID 20838408](https://pubmed.ncbi.nlm.nih.gov/20838408/) · [DOI](https://doi.org/10.1038/nrg2825)
+- Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+- Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)

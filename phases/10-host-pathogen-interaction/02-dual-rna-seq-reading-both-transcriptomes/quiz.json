@@ -1,4 +1,109 @@
 {
  "lesson": "10-02",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A dual RNA-seq study reports 0.3% bacterial reads and finds no significant change in 60% of Mtb genes. How should you read that?",
+    "vi": "Một nghiên cứu dual RNA-seq báo cáo 0,3% read là của vi khuẩn và không thấy thay đổi có ý nghĩa ở 60% gene Mtb. Nên đọc điều đó thế nào?"
+   },
+   "options": {
+    "en": [
+     "Those genes are definitely unchanged",
+     "Power is low at that read fraction, so absence of a detected change is weak evidence of no change",
+     "The experiment failed",
+     "Mtb has few expressed genes"
+    ],
+    "vi": [
+     "Những gene đó chắc chắn không thay đổi",
+     "Với tỷ lệ read như vậy lực thống kê rất thấp, nên việc không phát hiện thay đổi là bằng chứng yếu cho việc không có thay đổi",
+     "Thí nghiệm thất bại",
+     "Mtb có ít gene được biểu hiện"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Low coverage limits detection, so negative results in the bacterial half of a dual RNA-seq must be stated as uncertain.",
+    "vi": "Độ phủ thấp giới hạn khả năng phát hiện, nên kết quả âm tính ở phía vi khuẩn của dual RNA-seq phải được nêu là chưa chắc chắn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is double rRNA depletion needed rather than a single step?",
+    "vi": "Vì sao cần loại rRNA hai lần thay vì một bước duy nhất?"
+   },
+   "options": {
+    "en": [
+     "Ribosomal RNA is twice as abundant",
+     "Human and bacterial ribosomal RNAs have different sequences and need different depletion probes",
+     "The first step always fails",
+     "It doubles the yield"
+    ],
+    "vi": [
+     "RNA ribosome dồi dào gấp đôi",
+     "RNA ribosome của người và của vi khuẩn có trình tự khác nhau và cần đầu dò loại bỏ khác nhau",
+     "Bước đầu luôn thất bại",
+     "Nó làm tăng gấp đôi sản lượng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Depletion is sequence-specific, so a kit designed for human rRNA leaves bacterial rRNA untouched and the reverse.",
+    "vi": "Việc loại bỏ dựa trên trình tự, nên bộ kit thiết kế cho rRNA người sẽ không đụng tới rRNA vi khuẩn và ngược lại."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did dual RNA-seq reveal that standard infection assays could not?",
+    "vi": "Dual RNA-seq bộc lộ điều gì mà xét nghiệm nhiễm trùng thông thường không thấy được?"
+   },
+   "options": {
+    "en": [
+     "New antibiotic targets",
+     "Molecular phenotypes of virulence-associated small non-coding RNAs",
+     "The bacterial genome sequence",
+     "Drug concentrations in tissue"
+    ],
+    "vi": [
+     "Các đích kháng sinh mới",
+     "Kiểu hình phân tử của RNA nhỏ không mã hóa liên quan độc lực",
+     "Trình tự hệ gen vi khuẩn",
+     "Nồng độ thuốc trong mô"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Mutants in these small RNAs often have no visible growth phenotype, so their effect is only seen in the transcriptomes of both partners.",
+    "vi": "Mutation (đột biến) ở các RNA nhỏ này thường không có kiểu hình tăng trưởng nhìn thấy được, nên ảnh hưởng của chúng chỉ hiện ra trong transcriptome của cả hai bên."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does sorting infected cells introduce a selection effect?",
+    "vi": "Vì sao việc sort tế bào đã nhiễm lại tạo ra hiệu ứng chọn lọc?"
+   },
+   "options": {
+    "en": [
+     "Sorting damages RNA",
+     "Heavily and lightly infected cells sort differently, and cells that died are absent from the data entirely",
+     "Sorting is too slow",
+     "Sorted cells cannot be sequenced"
+    ],
+    "vi": [
+     "Sort làm hỏng RNA",
+     "Tế bào nhiễm nặng và nhiễm nhẹ sort khác nhau, còn tế bào đã chết thì hoàn toàn không có trong dữ liệu",
+     "Sort quá chậm",
+     "Tế bào đã sort không sequencing (giải trình tự) được"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The population you analyse is the population that survived to be sorted, which is not the same as the population you infected.",
+    "vi": "Quần thể bạn phân tích là quần thể sống sót đến lúc được sort, không phải quần thể bạn đã gây nhiễm."
+   }
+  }
+ ]
 }

@@ -1,4 +1,109 @@
 {
  "lesson": "09-10",
- "questions": []
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does a signature optimised as a triage test usually fail as an incipient TB test?",
+    "vi": "Vì sao một chữ ký tối ưu cho xét nghiệm phân loại thường thất bại khi dùng làm xét nghiệm lao incipient?"
+   },
+   "options": {
+    "en": [
+     "The genes are different species",
+     "They are used in different populations for different decisions, with different comparators and thresholds",
+     "Triage tests are always better",
+     "Incipient TB does not exist"
+    ],
+    "vi": [
+     "Các gene thuộc loài khác nhau",
+     "Chúng dùng trên quần thể khác nhau cho quyết định khác nhau, với nhóm so sánh và ngưỡng khác nhau",
+     "Xét nghiệm phân loại luôn tốt hơn",
+     "Lao incipient không tồn tại"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The use case defines the comparator, the threshold and the acceptable error profile, so a test must be developed for one use case at a time.",
+    "vi": "Tình huống sử dụng quyết định nhóm so sánh, ngưỡng và kiểu sai số chấp nhận được, nên phải phát triển xét nghiệm cho từng tình huống một."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A 6-gene signature performs well on RNA-seq. The team ports it to a PCR cartridge using the same threshold. What is wrong?",
+    "vi": "Một chữ ký 6 gene chạy tốt trên RNA-seq. Nhóm nghiên cứu chuyển nó sang cartridge PCR và giữ nguyên ngưỡng. Sai ở đâu?"
+   },
+   "options": {
+    "en": [
+     "PCR cannot measure RNA",
+     "The measurement scale differs between platforms, so the threshold must be re-derived on the cartridge",
+     "Six genes is too many for a cartridge",
+     "Nothing is wrong"
+    ],
+    "vi": [
+     "PCR không đo được RNA",
+     "Thang đo khác nhau giữa hai nền tảng, nên phải xác định lại ngưỡng trên cartridge",
+     "Sáu gene là quá nhiều cho một cartridge",
+     "Không có gì sai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Platform transfer is a distinct validation step, and skipping it is a common reason field performance disappoints.",
+    "vi": "Chuyển nền tảng là một bước thẩm định riêng, và bỏ qua nó là lý do thường gặp khiến hiệu năng thực địa gây thất vọng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Without changing the test at all, how can a programme raise its positive predictive value?",
+    "vi": "Không thay đổi gì ở xét nghiệm, chương trình có thể nâng positive predictive value (giá trị tiên đoán dương) bằng cách nào?"
+   },
+   "options": {
+    "en": [
+     "Lower the threshold",
+     "Test a population with a higher pre-test probability, such as household contacts or people with HIV",
+     "Report sensitivity instead",
+     "Use a larger sample volume"
+    ],
+    "vi": [
+     "Hạ ngưỡng xuống",
+     "Xét nghiệm trên quần thể có xác suất tiền nghiệm cao hơn, như người tiếp xúc hộ gia đình hoặc người nhiễm HIV",
+     "Báo cáo sensitivity (độ nhạy) thay thế",
+     "Dùng thể tích mẫu lớn hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "PPV depends on prevalence as well as on the test, so who you test is as powerful a lever as what you test with.",
+    "vi": "PPV phụ thuộc cả vào tỷ lệ lưu hành lẫn vào xét nghiệm, nên chọn xét nghiệm cho ai cũng là đòn bẩy mạnh ngang chọn xét nghiệm gì."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A model's threshold is adjusted after seeing the validation set because results were disappointing. What has happened?",
+    "vi": "Ngưỡng của một mô hình bị chỉnh lại sau khi đã nhìn thấy bộ thẩm định vì kết quả gây thất vọng. Điều gì đã xảy ra?"
+   },
+   "options": {
+    "en": [
+     "The model has been improved",
+     "The validation set has become part of the training, so the reported performance is optimistic",
+     "Nothing, this is standard practice",
+     "The model is now externally validated"
+    ],
+    "vi": [
+     "Mô hình đã được cải thiện",
+     "Bộ thẩm định đã trở thành một phần của quá trình huấn luyện, nên hiệu năng báo cáo là lạc quan quá mức",
+     "Không sao cả, đây là cách làm chuẩn",
+     "Mô hình giờ đã được thẩm định ngoại"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Once the validation data influence the model, the estimate is no longer independent and will not hold prospectively.",
+    "vi": "Một khi dữ liệu thẩm định tác động tới mô hình thì ước lượng không còn độc lập nữa và sẽ không giữ được khi đánh giá tiến cứu."
+   }
+  }
+ ]
 }
