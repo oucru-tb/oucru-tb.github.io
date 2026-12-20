@@ -1,4 +1,135 @@
 {
-  "lesson": "02-10",
-  "questions": []
+ "lesson": "02-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why is a phylogeny of MTBC a true genealogy?",
+    "vi": "Vì sao phylogenetic tree (cây phát sinh loài) của MTBC là một gia phả thật?"
+   },
+   "options": {
+    "en": [
+     "There is no meaningful recombination, so branches never merge",
+     "Because all strains are identical",
+     "Because the genome is small",
+     "Because WHO defines it that way"
+    ],
+    "vi": [
+     "Không có tái tổ hợp đáng kể, nên các nhánh không bao giờ nhập lại",
+     "Vì mọi chủng đều giống hệt nhau",
+     "Vì bộ gen nhỏ",
+     "Vì WHO định nghĩa như vậy"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Clonality is what makes SNP distances and lineage calls interpretable.",
+    "vi": "Tính clonal là thứ làm cho SNP distance và việc gán lineage diễn giải được."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How does M. tuberculosis become multidrug resistant?",
+    "vi": "M. tuberculosis trở nên đa kháng thuốc bằng cách nào?"
+   },
+   "options": {
+    "en": [
+     "By chromosomal mutations arising and being selected in each patient",
+     "By acquiring resistance plasmids",
+     "By transduction from NTM",
+     "By conjugation with E. coli"
+    ],
+    "vi": [
+     "Bằng mutation (đột biến) trên nhiễm sắc thể xuất hiện và được chọn lọc ở từng người bệnh",
+     "Bằng cách nhận plasmid kháng thuốc",
+     "Bằng tải nạp từ NTM",
+     "Bằng tiếp hợp với E. coli"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "There is no gene to borrow; resistance must be invented each time.",
+    "vi": "Không có gene nào để vay; kháng thuốc phải được phát minh lại mỗi lần."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is a compensatory mutation?",
+    "vi": "Compensatory mutation (đột biến bù trừ) là gì?"
+   },
+   "options": {
+    "en": [
+     "A mutation restoring fitness lost to a resistance mutation",
+     "A second resistance mutation in the same gene",
+     "A silent mutation with no effect",
+     "A mutation caused by the drug itself"
+    ],
+    "vi": [
+     "Mutation khôi phục độ khỏe đã mất vì mutation kháng thuốc",
+     "Mutation kháng thuốc thứ hai trong cùng gene",
+     "Mutation câm, không có tác dụng gì",
+     "Mutation do chính thuốc gây ra"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "For example in rpoA or rpoC after an rpoB mutation; they decide whether a resistant strain spreads.",
+    "vi": "Ví dụ ở rpoA hay rpoC sau mutation (đột biến) rpoB; chúng quyết định chủng kháng thuốc có lan được không."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did Hershberg and colleagues conclude about diversity in MTBC?",
+    "vi": "Hershberg và cộng sự kết luận gì về sự đa dạng ở MTBC?"
+   },
+   "options": {
+    "en": [
+     "Reduced purifying selection and drift make much of it functionally consequential",
+     "All diversity is adaptive",
+     "There is almost no diversity",
+     "Diversity comes from plasmids"
+    ],
+    "vi": [
+     "Chọn lọc thanh lọc yếu và trôi dạt khiến phần lớn đa dạng có hệ quả chức năng",
+     "Mọi đa dạng đều là thích nghi",
+     "Gần như không có đa dạng",
+     "Đa dạng đến từ plasmid"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Weak removal of mildly deleterious mutations plus bottlenecks at transmission.",
+    "vi": "Việc loại bỏ các mutation (đột biến) hơi có hại rất yếu, cộng với nút thắt quần thể khi lây truyền."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "An isolate sits in an odd place on your phylogenetic tree. What should you suspect first?",
+    "vi": "Một chủng nằm ở vị trí lạ trên phylogenetic tree (cây phát sinh loài) của bạn. Nên nghi gì trước?"
+   },
+   "options": {
+    "en": [
+     "Contamination or mixed infection",
+     "Recombination with another strain",
+     "A new lineage",
+     "Plasmid acquisition"
+    ],
+    "vi": [
+     "Tạp nhiễm hoặc nhiễm hỗn hợp",
+     "Tái tổ hợp với chủng khác",
+     "Một lineage mới",
+     "Nhận plasmid"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Recombination is not a realistic explanation in the MTBC.",
+    "vi": "Tái tổ hợp không phải lời giải thích thực tế ở MTBC."
+   }
+  }
+ ]
 }

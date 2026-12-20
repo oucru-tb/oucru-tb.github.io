@@ -1,31 +1,85 @@
 # Lineages and their geography
 
-> [One-line idea that sticks]
+> A lineage is a permanent address on the family tree, written by human migration.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 02-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A sequencing report comes back: "Lineage 2.2.1 (Beijing)". A colleague says that means the strain is more dangerous. Another says lineage is just a label, like a surname. Who is right, and what should you do differently because of it?
+
 ## The concept
+
+The human-adapted members of the MTBC fall into **lineages**: deep branches of the family tree, each one defined by mutations and deletions that are shared by everything below it and by nothing above it. Because *M. tuberculosis* does not swap DNA with its neighbours, these branches never merge again. A lineage is therefore a permanent address, not a changing trait.
+
+| Lineage | Common name | Where it is common |
+| --- | --- | --- |
+| L1 | Indo-Oceanic | South and South-East Asia, East Africa coast |
+| L2 | East-Asian (includes the Beijing family) | East and South-East Asia, Central Asia, Russia |
+| L3 | East-African-Indian (CAS) | East Africa, India, Central Asia |
+| L4 | Euro-American | Europe, Americas, Africa; the most widely spread lineage |
+| L5, L6 | *M. africanum* West African 1 and 2 | West Africa only |
+| L7 | Ethiopian | Ethiopia and Ethiopian diaspora |
+| L8, L9, L10 | Recently described | East Africa (L8), East Africa and the Horn (L9, L10) |
+
+Lineages 1, 5, 6 and 7 are often called **ancient** or **early-branching**; lineages 2, 3 and 4 are called **modern**. "Modern" here means a position on the tree, not a recent origin.
+
+Why are lineages where they are? A whole-genome study of 259 MTBC strains dated the common ancestor to roughly 70,000 years ago and found the pathogen's spread tracking the out-of-Africa migration of modern humans, then expanding with population density in the Neolithic. The geography of lineages is largely the geography of old human movement.
+
+```order
+{"prompt": "Put these in the order they are usually placed on the MTBC tree, from the earliest branch to the most recently branching.", "items": ["M. africanum (L5, L6)", "Lineage 1 (Indo-Oceanic)", "Lineage 3 (East-African-Indian)", "Lineage 2 (East-Asian)", "Lineage 4 (Euro-American)"]}
+```
+
+### Does lineage change what the bacterium does?
+
+This is where careful reading matters. There is good evidence that lineages differ in some measurable ways, and weak or contested evidence for others.
+
+**Reasonably well supported:**
+
+- **Mutation rate.** Lineage 2 strains acquired drug resistance faster than lineage 4 strains in vitro, and this tracked a higher mutation rate; the same ordering appeared in clinical isolates sequenced from patients.
+- **Host-population match.** In a cosmopolitan city, lineages spread much more readily in patient populations they are historically associated with than in others, and cases that crossed that line were enriched for people with impaired immunity.
+- **Genetic drift, not only selection.** MTBC is under strongly reduced purifying selection, so much of the diversity between lineages is likely to have functional consequences without having been selected for.
+
+**Contested or setting-specific:** reported differences in transmissibility, in rate of progression to disease, and in severity. These findings often do not reproduce across settings, because lineage is tangled with where people live, how crowded they are, and how late they present.
 
 ## See it in practice
 
+- A lineage call on a sequencing report tells you where the strain sits on the tree. It does not by itself change the regimen. The resistance prediction in the same report does.
+- Lineage is useful for outbreak work: two isolates in different lineages cannot be part of the same recent transmission chain, whatever the epidemiology suggests.
+- In a reference laboratory, a lineage that is rare for your country is worth a second look: it may point to importation, or to a mix-up between samples.
+
 ## Take it away
+
+- Lineages are permanent branches of the MTBC tree, defined by shared mutations and deletions.
+- Their geography follows ancient human migration, not modern borders.
+- Lineage 2 has a higher mutation rate and acquires resistance faster in experiments and in patients.
+- Lineage alone does not change treatment. Use it for epidemiology, not for prescribing.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Two isolates from the same household are called lineage 2.2.1 and lineage 4.3.3. Could one have infected the other?", "a": "No. Different lineages mean different ancestral branches, so they cannot be part of one recent transmission chain. Look for two separate sources, or a laboratory mix-up."},
+ {"q": "A report says Beijing lineage. Should the regimen change?", "a": "Not on the lineage alone. Act on the drug-resistance prediction and the phenotypic result. Lineage 2 does carry a higher measured mutation rate, which is a reason to monitor treatment response closely, not a reason to change drugs."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Lineage | Strain | A deep branch of the MTBC tree defined by shared, irreversible markers |
+| Beijing | A dangerous strain | A large sublineage within lineage 2, common in East Asia |
+| Modern lineage | Recently evolved | A position on the tree (L2, L3, L4), not a date of origin |
 
 ## Further reading
+
+- Comas I et al. Out-of-Africa migration and Neolithic coexpansion of Mycobacterium tuberculosis with modern humans. *Nat Genet* 2013. [PMID 23995134](https://pubmed.ncbi.nlm.nih.gov/23995134/) · [DOI](https://doi.org/10.1038/ng.2744)
+- Gagneux S et al. Variable host-pathogen compatibility in Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2006. [PMID 16477032](https://pubmed.ncbi.nlm.nih.gov/16477032/) · [DOI](https://doi.org/10.1073/pnas.0511240103)
+- Ford CB et al. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
+- Hershberg R et al. High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography. *PLoS Biol* 2008. [PMID 19090620](https://pubmed.ncbi.nlm.nih.gov/19090620/) · [DOI](https://doi.org/10.1371/journal.pbio.0060311)

@@ -1,4 +1,135 @@
 {
-  "lesson": "02-12",
-  "questions": []
+ "lesson": "02-12",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Are NTM spread from person to person?",
+    "vi": "NTM có lây từ người sang người không?"
+   },
+   "options": {
+    "en": [
+     "Essentially no; they come from the environment",
+     "Yes, by air like TB",
+     "Yes, by direct contact",
+     "Only in children"
+    ],
+    "vi": [
+     "Về cơ bản là không; chúng đến từ môi trường",
+     "Có, qua không khí như lao",
+     "Có, qua tiếp xúc trực tiếp",
+     "Chỉ ở trẻ em"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Soil, natural water and plumbing biofilms are the reservoirs, with a disputed exception in cystic fibrosis.",
+    "vi": "Đất, nước tự nhiên và màng sinh học trong ống nước là ổ chứa, với một ngoại lệ còn tranh cãi ở bệnh xơ nang."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Is one positive NTM sputum culture enough to diagnose NTM lung disease?",
+    "vi": "Một lần cấy đờm NTM dương tính có đủ để chẩn đoán bệnh phổi do NTM không?"
+   },
+   "options": {
+    "en": [
+     "No; clinical, radiological and microbiological criteria must all be met",
+     "Yes, always",
+     "Yes, if the patient coughs",
+     "Only for M. avium"
+    ],
+    "vi": [
+     "Không; phải đủ cả tiêu chuẩn lâm sàng, hình ảnh và vi sinh",
+     "Có, luôn luôn",
+     "Có, nếu người bệnh có ho",
+     "Chỉ với M. avium"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A single isolate may be colonisation, transient presence or tap-water contamination.",
+    "vi": "Một lần phân lập có thể là định cư, có mặt thoáng qua hoặc tạp nhiễm từ nước máy."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which NTM species predominates in North America and East Asia?",
+    "vi": "Loài NTM nào chiếm ưu thế ở Bắc Mỹ và Đông Á?"
+   },
+   "options": {
+    "en": [
+     "M. avium complex",
+     "M. malmoense",
+     "M. xenopi",
+     "M. ulcerans"
+    ],
+    "vi": [
+     "Phức hợp M. avium",
+     "M. malmoense",
+     "M. xenopi",
+     "M. ulcerans"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In parts of Europe, M. kansasii, M. xenopi and M. malmoense are more common.",
+    "vi": "Ở một số vùng châu Âu, M. kansasii, M. xenopi và M. malmoense phổ biến hơn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why can IGRA be positive in M. kansasii infection?",
+    "vi": "Vì sao IGRA có thể dương tính khi nhiễm M. kansasii?"
+   },
+   "options": {
+    "en": [
+     "It carries ESAT-6 and CFP-10 homologues",
+     "IGRA detects all mycobacteria",
+     "The patient must also have TB",
+     "IGRA is not specific at all"
+    ],
+    "vi": [
+     "Nó mang gene tương đồng với ESAT-6 và CFP-10",
+     "IGRA phát hiện mọi mycobacteria",
+     "Người bệnh chắc chắn cũng mắc lao",
+     "IGRA hoàn toàn không đặc hiệu"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "M. marinum and M. szulgai share this; most other NTM do not.",
+    "vi": "M. marinum và M. szulgai cũng vậy; phần lớn NTM khác thì không."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Several patients grow the same NTM after bronchoscopy. What is the first thing to investigate?",
+    "vi": "Nhiều người bệnh cùng mọc một loài NTM sau nội soi phế quản. Điều đầu tiên cần điều tra là gì?"
+   },
+   "options": {
+    "en": [
+     "The scope washing process and the water supply",
+     "The patients' households",
+     "Whether they shared a ward",
+     "The culture incubator temperature"
+    ],
+    "vi": [
+     "Quy trình rửa ống soi và nguồn nước",
+     "Hộ gia đình của người bệnh",
+     "Họ có nằm chung khoa không",
+     "Nhiệt độ tủ ấm nuôi cấy"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Tap-water rinsing of bronchoscopes is a classic cause of NTM pseudo-outbreaks.",
+    "vi": "Rửa ống soi phế quản bằng nước máy là nguyên nhân kinh điển gây dịch giả NTM."
+   }
+  }
+ ]
 }

@@ -1,31 +1,78 @@
 # The H37Rv reference genome
 
-> [One-line idea that sticks]
+> Every mutation you read about is an address in one hundred-year-old strain.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 02-01
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Every mutation you will ever read about in TB is written against one yardstick: `katG S315T`, `rpoB S450L`, position 2155168. Those coordinates mean nothing without the reference. If you do not know what H37Rv is, and what it is not, the numbers on a report are just digits.
+
 ## The concept
+
+**H37Rv** is a laboratory strain of *M. tuberculosis*, isolated from a patient in 1905 and kept virulent (the "Rv" means virulent; its sibling H37Ra is attenuated). Its genome was published in 1998: **4,411,529 base pairs**, around 4,000 genes, high guanine and cytosine content, and a single circular chromosome with no plasmid.
+
+Three things make it the reference:
+
+1. **It came first,** so the literature of the last quarter-century is written in its coordinates.
+2. **It is a single, closed, high-quality sequence,** not a draft assembly.
+3. **Everyone agreed to keep using it,** which matters more than any property of the strain itself.
+
+Gene names follow the pattern **Rv** plus a number ordered along the chromosome: `Rv0667` is *rpoB*, `Rv1908c` is *katG*. A trailing **c** means the gene is read on the complementary strand.
+
+```calc
+snp-distance
+```
+
+### What H37Rv is not
+
+- **It is not a typical clinical strain.** It belongs to lineage 4 and has been passaged in laboratories for a century. Clinical isolates carry genes it lacks and lack genes it carries.
+- **It is not the ancestor.** The MTBC root sits elsewhere on the tree; H37Rv is one leaf that happens to be well described.
+- **It is not complete as a map of a patient's bacterium.** Reads that do not map to H37Rv are discarded by many pipelines, so strain-specific content can vanish silently.
+
+This last point matters at the bench. A deletion in a clinical strain shows up as a region with no coverage. An insertion that H37Rv does not have shows up as nothing at all, unless the pipeline assembles unmapped reads.
 
 ## See it in practice
 
+- When a report says "position 761155, C to T", that position is in H37Rv coordinates. Different reference, different number.
+- The WHO mutation catalogue is written in H37Rv coordinates and gene names. So is TB-Profiler, Mykrobe and almost every resistance caller.
+- If a laboratory switches to a newer reference or a complete clinical assembly, every stored coordinate must be translated, or old and new results stop lining up.
+
+```match
+{"prompt": "Match each identifier to what it refers to.", "pairs": [["Rv1908c", "katG, read on the complementary strand"], ["Rv0667", "rpoB, the RNA polymerase beta subunit"], ["H37Ra", "The attenuated sibling of H37Rv"], ["4,411,529 bp", "The length of the H37Rv chromosome"], ["Unmapped reads", "Content present in the clinical strain but absent from the reference"]]}
+```
+
 ## Take it away
+
+- H37Rv is a lineage 4 laboratory strain whose 1998 genome became the common yardstick.
+- All standard mutation coordinates and gene names in TB are H37Rv coordinates.
+- Rv numbers run along the chromosome; a trailing c means the complementary strand.
+- The reference hides what clinical strains have and it does not: always ask what happened to unmapped reads.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Why can two laboratories report different positions for the same mutation?", "a": "They may be using different references or different gene-level numbering (codon versus genome coordinate). Always state which reference and whether the number is a codon or a nucleotide position."},
+ {"q": "A pipeline reports 97% of reads mapped to H37Rv. Is the remaining 3% noise?", "a": "Not necessarily. It may be contamination, but it may also be genuine strain-specific sequence that the reference lacks. Assembling the unmapped reads answers the question."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| H37Rv | The TB genome | One laboratory strain of lineage 4, used as the shared coordinate system |
+| Rv number | A gene name | A positional identifier along the H37Rv chromosome |
+| Reference bias | A sequencing error | Loss of information because reads that do not match the reference are dropped |
 
 ## Further reading
+
+- WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
+- Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+- Comas I et al. Out-of-Africa migration and Neolithic coexpansion of Mycobacterium tuberculosis with modern humans. *Nat Genet* 2013. [PMID 23995134](https://pubmed.ncbi.nlm.nih.gov/23995134/) · [DOI](https://doi.org/10.1038/ng.2744)

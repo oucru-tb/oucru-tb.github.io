@@ -1,4 +1,135 @@
 {
-  "lesson": "02-07",
-  "questions": []
+ "lesson": "02-07",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which of these contributes to the slow growth of M. tuberculosis?",
+    "vi": "Điều nào sau đây góp phần làm M. tuberculosis mọc chậm?"
+   },
+   "options": {
+    "en": [
+     "A single ribosomal RNA operon and a low-permeability envelope",
+     "A very large genome",
+     "Lack of a cell wall",
+     "Obligate anaerobic metabolism"
+    ],
+    "vi": [
+     "Chỉ một operon RNA ribosome và lớp vỏ độ thấm thấp",
+     "Bộ gen rất lớn",
+     "Không có thành tế bào",
+     "Chuyển hóa kỵ khí bắt buộc"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Fast growers carry several rRNA operons; the mycolate barrier also slows nutrient uptake.",
+    "vi": "Vi khuẩn mọc nhanh có vài operon rRNA; hàng rào mycolate cũng làm chậm hấp thu dinh dưỡng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did labelled-carbon metabolomics show about carbon use?",
+    "vi": "Phân tích metabolite với carbon đánh dấu cho thấy gì về cách dùng carbon?"
+   },
+   "options": {
+    "en": [
+     "Several carbon sources are used at the same time, each to a different fate",
+     "Only glucose is used",
+     "Carbon is not used at all",
+     "Sources are used strictly one after another"
+    ],
+    "vi": [
+     "Nhiều nguồn carbon được dùng cùng lúc, mỗi nguồn tới một số phận khác nhau",
+     "Chỉ dùng glucose",
+     "Không dùng carbon",
+     "Các nguồn được dùng lần lượt, nghiêm ngặt"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Co-catabolism with compartmentalised routing, giving monophasic growth.",
+    "vi": "Đồng dị hóa với phân luồng theo ngăn, cho kiểu mọc một pha."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is mce4 needed for?",
+    "vi": "mce4 cần cho điều gì?"
+   },
+   "options": {
+    "en": [
+     "Importing host cholesterol, essential for persistence",
+     "Synthesising mycolic acids",
+     "Resistance to rifampicin",
+     "Forming spores"
+    ],
+    "vi": [
+     "Nhập cholesterol của ký chủ, thiết yếu cho sự tồn tại dai dẳng",
+     "Tổng hợp mycolic acid",
+     "Kháng rifampicin",
+     "Tạo bào tử"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Not required to establish infection, but essential in chronically infected lungs and activated macrophages.",
+    "vi": "Không cần để gây nhiễm, nhưng thiết yếu trong phổi nhiễm mạn tính và macrophage (đại thực bào) đã hoạt hóa."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How was the phagosomal environment characterised using the bacterium itself?",
+    "vi": "Người ta đặc trưng hóa môi trường phagosome bằng chính vi khuẩn như thế nào?"
+   },
+   "options": {
+    "en": [
+     "By reading which genes M. tuberculosis switched on inside macrophages",
+     "By inserting a pH electrode",
+     "By measuring the macrophage genome",
+     "By staining with carbolfuchsin"
+    ],
+    "vi": [
+     "Bằng cách đọc xem M. tuberculosis bật gene nào khi ở trong macrophage (đại thực bào)",
+     "Bằng cách cắm điện cực đo pH",
+     "Bằng cách đo bộ gen của macrophage (đại thực bào)",
+     "Bằng cách nhuộm carbolfuchsin"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The transcriptome served as a bioprobe: nitrosative, oxidative, hypoxic, carbohydrate poor.",
+    "vi": "Transcriptome đóng vai trò đầu dò sinh học: nhiều nitơ oxy hóa, oxy hóa, thiếu oxy, nghèo carbohydrate."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does time to positivity in MGIT reflect bacterial load only roughly?",
+    "vi": "Vì sao thời gian dương tính trong MGIT chỉ phản ánh tải lượng vi khuẩn một cách thô?"
+   },
+   "options": {
+    "en": [
+     "Growth rate is fixed by the organism, so load shifts the curve but other factors also do",
+     "MGIT does not measure growth",
+     "Load has no effect on time",
+     "Only smear grade matters"
+    ],
+    "vi": [
+     "Tốc độ mọc do vi khuẩn quyết định, nên tải lượng dịch chuyển đường cong nhưng các yếu tố khác cũng vậy",
+     "MGIT không đo sự tăng trưởng",
+     "Tải lượng không ảnh hưởng tới thời gian",
+     "Chỉ mức độ AFB khi soi mới quan trọng"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Doubling time is a property of the bacterium; specimen quality and prior treatment also shift it.",
+    "vi": "Thời gian nhân đôi là đặc tính của vi khuẩn; chất lượng bệnh phẩm và việc đã điều trị trước đó cũng làm thay đổi."
+   }
+  }
+ ]
 }

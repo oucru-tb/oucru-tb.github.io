@@ -1,4 +1,135 @@
 {
-  "lesson": "02-03",
-  "questions": []
+ "lesson": "02-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which layer is the main permeability barrier of the mycobacterial envelope?",
+    "vi": "Lớp nào là hàng rào thấm chính của vỏ vi khuẩn lao?"
+   },
+   "options": {
+    "en": [
+     "Peptidoglycan",
+     "The mycolic acid layer",
+     "The plasma membrane",
+     "The capsule"
+    ],
+    "vi": [
+     "Peptidoglycan",
+     "Lớp mycolic acid",
+     "Màng cytosol (bào tương)",
+     "Capsule"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Mycolic acids pack into a second membrane of very low permeability.",
+    "vi": "Mycolic acid xếp thành một lớp màng thứ hai có độ thấm rất thấp."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Ethambutol acts on which envelope component?",
+    "vi": "Ethambutol tác động lên thành phần nào của vỏ?"
+   },
+   "options": {
+    "en": [
+     "Mycolic acids",
+     "Arabinogalactan",
+     "Peptidoglycan",
+     "The capsule"
+    ],
+    "vi": [
+     "Mycolic acid",
+     "Arabinogalactan",
+     "Peptidoglycan",
+     "Capsule"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Through the arabinosyl transferases EmbA, EmbB and EmbC.",
+    "vi": "Qua các arabinosyl transferase EmbA, EmbB và EmbC."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is acid-fast staining used instead of Gram staining?",
+    "vi": "Vì sao dùng nhuộm acid-fast thay cho nhuộm Gram?"
+   },
+   "options": {
+    "en": [
+     "The mycolate layer blocks normal Gram behaviour but holds hot carbolfuchsin",
+     "Mycobacteria have no cell wall",
+     "Gram stain kills the bacteria",
+     "Acid-fast staining is faster"
+    ],
+    "vi": [
+     "Lớp mycolate ngăn phản ứng Gram bình thường nhưng giữ được carbolfuchsin nóng",
+     "Vi khuẩn lao không có thành tế bào",
+     "Nhuộm Gram làm chết vi khuẩn",
+     "Nhuộm acid-fast nhanh hơn"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Once carbolfuchsin crosses the mycolate layer it resists acid-alcohol decolourisation.",
+    "vi": "Khi carbolfuchsin đã qua được lớp mycolate thì không bị acid-alcohol tẩy ra."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What was striking about the H37Rv genome's gene content when first sequenced?",
+    "vi": "Điều gì đáng chú ý ở thành phần gene của bộ gen H37Rv khi mới sequencing (giải trình tự)?"
+   },
+   "options": {
+    "en": [
+     "A very large share of genes for lipid synthesis and breakdown",
+     "Almost no regulatory genes",
+     "A very small genome of under 2 Mb",
+     "Many plasmids"
+    ],
+    "vi": [
+     "Tỷ lệ rất lớn gene cho tổng hợp và phân giải lipid",
+     "Gần như không có gene điều hòa",
+     "Bộ gen rất nhỏ, dưới 2 Mb",
+     "Nhiều plasmid"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Cole and colleagues reported an unusually large coding capacity devoted to lipogenesis and lipolysis.",
+    "vi": "Cole và cộng sự báo cáo một phần rất lớn khả năng mã hóa dành cho tổng hợp và phân giải lipid."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why do beta-lactams work poorly against M. tuberculosis?",
+    "vi": "Vì sao beta-lactam kém hiệu quả với M. tuberculosis?"
+   },
+   "options": {
+    "en": [
+     "Poor penetration plus the chromosomal beta-lactamase BlaC",
+     "The bacterium has no peptidoglycan",
+     "They are inactivated by stomach acid",
+     "They cannot be given intravenously"
+    ],
+    "vi": [
+     "Thấm kém cộng với beta-lactamase BlaC trên nhiễm sắc thể",
+     "Vi khuẩn không có peptidoglycan",
+     "Chúng bị acid dạ dày phá hủy",
+     "Không thể dùng đường tĩnh mạch"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Two obstacles: the permeability barrier and an enzyme that destroys the drug.",
+    "vi": "Hai trở ngại: hàng rào thấm và một enzyme phá hủy thuốc."
+   }
+  }
+ ]
 }

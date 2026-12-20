@@ -1,31 +1,77 @@
 # Nontuberculous mycobacteria for comparison
 
-> [One-line idea that sticks]
+> Same family, different life: environmental, not contagious, and not treatable with TB drugs.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Bench
+**Prerequisites:** 02-01
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A culture grows acid-fast bacilli. The Xpert on the same specimen was negative. A clinician asks whether this is partially treated TB or something else entirely. Sorting this out quickly changes everything about what happens next.
+
 ## The concept
+
+**Nontuberculous mycobacteria (NTM)**, also called environmental mycobacteria, are every mycobacterium outside the MTBC and outside *M. leprae*. There are over 190 described species. They live in soil, natural water, and the plumbing of hospitals and homes.
+
+They are worth studying in a TB course for two reasons: they are the main thing TB gets confused with, and comparing them to *M. tuberculosis* shows which features of TB are really about being a mycobacterium and which are about being a pathogen.
+
+| | MTBC | NTM |
+| --- | --- | --- |
+| Reservoir | Humans (or animals for *M. bovis*) | Soil, water, plumbing biofilms |
+| Person-to-person spread | Yes, by air | Essentially no (a disputed exception in cystic fibrosis) |
+| Isolation from sputum | Almost always significant | Often colonisation; needs clinical and radiological criteria |
+| Growth rate | Slow, 18 to 24 h doubling | Slow growers and rapid growers (*M. abscessus*, *M. fortuitum*) |
+| Standard TB drugs | Work | Often do not; *M. abscessus* is resistant to most |
+| Public health notification | Yes | No |
+
+### Who gets NTM disease
+
+Population-based data show prevalence rising worldwide since 2000. *M. avium* complex predominates in North America and East Asia; in parts of Europe *M. kansasii*, *M. xenopi* and *M. malmoense* are more common. Host risk factors include thoracic skeletal abnormalities, bronchiectasis, rheumatoid arthritis and immunomodulatory drugs. Disease clusters within families, which suggests heritable susceptibility. Warm, humid environments with high atmospheric vapour pressure raise population risk.
+
+### Why "isolated" is not "diagnosed"
+
+A single positive NTM culture may mean colonisation, transient presence, or contamination from tap water. International guidance requires clinical, radiological **and** microbiological criteria together, usually including more than one positive sputum culture, before diagnosing NTM lung disease.
+
+```match
+{"prompt": "Match each finding to the most likely interpretation.", "pairs": [["AFB-positive smear, Xpert MTB positive", "TB; start treatment"], ["AFB-positive culture, Xpert negative, identified as M. avium", "Possible NTM disease; apply full criteria"], ["One NTM culture, no symptoms, normal imaging", "Likely colonisation or contamination"], ["Rapid growth in 3 days on solid media", "A rapid-growing NTM such as M. abscessus"], ["Household contact with the same NTM species", "Shared environmental source, not transmission"]]}
+```
 
 ## See it in practice
 
+- **Do not start TB treatment on an AFB smear alone** where NTM are common. Confirm MTBC with a rapid molecular test.
+- **Report the species.** "NTM isolated" is not an answer a clinician can act on. *M. avium*, *M. kansasii* and *M. abscessus* need different drugs and different durations.
+- **Beware of water.** Tap water rinsing of bronchoscopes has caused pseudo-outbreaks of NTM. If several patients grow the same NTM, think about the equipment before thinking about the patients.
+- **IGRA can be positive in *M. kansasii*, *M. marinum* and *M. szulgai*,** because these species carry ESAT-6 and CFP-10 homologues.
+
 ## Take it away
+
+- NTM are environmental mycobacteria outside the MTBC, over 190 species, not spread person to person.
+- A positive NTM culture is not a diagnosis; clinical, radiological and microbiological criteria must all be met.
+- Standard TB drugs often do not work, and *M. abscessus* in particular is resistant to most of them.
+- Species identification changes management, so always report it.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Three patients in one week grow M. gordonae from bronchoscopy samples. What should you do first?", "a": "Suspect a pseudo-outbreak from the bronchoscope washing process or tap water, and investigate the equipment and water supply before treating anyone."},
+ {"q": "A patient with bronchiectasis grows M. avium once, feels well, and imaging is unchanged. Treat?", "a": "No. One isolate without clinical and radiological criteria does not meet the diagnostic definition. Repeat sputum culture and follow up."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| NTM | Atypical TB | Environmental mycobacteria outside the MTBC, not spread person to person |
+| Rapid grower | Fast TB | An NTM forming colonies within seven days, such as *M. abscessus* |
+| Colonisation | A mild infection | Presence without disease; needs full criteria before treatment |
 
 ## Further reading
+
+- Prevots DR, Marras TK. Epidemiology of human pulmonary infection with nontuberculous mycobacteria: a review. *Clin Chest Med* 2015. [PMID 25676516](https://pubmed.ncbi.nlm.nih.gov/25676516/) · [DOI](https://doi.org/10.1016/j.ccm.2014.10.002)
+- Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)

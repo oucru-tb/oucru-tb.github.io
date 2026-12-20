@@ -1,31 +1,77 @@
 # IS6110 and mobile elements
 
-> [One-line idea that sticks]
+> The jumping sequence we turned into a ruler, before it turned out to be a mutagen too.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 02-04
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Before whole-genome sequencing, the entire field of TB molecular epidemiology rested on one piece of DNA that jumps around the chromosome. Understanding IS6110 explains both what the old studies could show and why their clusters sometimes misled.
+
 ## The concept
+
+**IS6110** is an insertion sequence: a short mobile element, about 1,355 base pairs, carrying a transposase that lets it cut itself out and paste itself elsewhere in the chromosome. It is specific to the MTBC, which is why it became the target of the first widely used DNA fingerprint.
+
+Most *M. tuberculosis* strains carry **8 to 15 copies**, but the range runs from zero to more than 25. Two strains with copies in different places are different strains; two with the same pattern are probably related.
+
+### The methods built on it
+
+| Method | What it reads | Resolution |
+| --- | --- | --- |
+| IS6110 RFLP fingerprinting | Number and position of copies, as a banding pattern | High, but poor for strains with fewer than six copies |
+| Spoligotyping | Presence or absence of 43 spacers in the CRISPR-like DR locus, which IS6110 disrupts | Low; good for lineage, weak for transmission |
+| MIRU-VNTR | Repeat counts at defined loci, not IS6110 itself | Intermediate; the 24-locus set approaches RFLP |
+| Whole-genome sequencing | Every variable site | Highest; now the standard |
+
+The 1993 standardisation of IS6110 RFLP was a turning point: for the first time, laboratories in different countries could compare patterns. The 2006 standardisation of 24-locus MIRU-VNTR did the same for a PCR-based method, and a 15-locus subset carried 96% of that resolution.
+
+```order
+{"prompt": "Put these genotyping methods in order of increasing resolution for recent transmission.", "items": ["Spoligotyping", "MIRU-VNTR, 12 loci", "MIRU-VNTR, 24 loci", "IS6110 RFLP", "Whole-genome sequencing"]}
+```
+
+### Not just a passive marker
+
+It is tempting to treat IS6110 as inert tape measure. A review of its role argued otherwise: by inserting into or near genes, it generates genotypic variation that translates into phenotypic variation, and a moderate copy number may itself be advantageous. Insertions have been found in regulatory regions where they change expression of neighbouring genes.
+
+So IS6110 is a mutagen that we also use as a ruler.
 
 ## See it in practice
 
+- **Older cluster studies.** A reported cluster from the 1990s used RFLP. Strains with few copies cluster spuriously, so transmission may have been over-called in those settings.
+- **Xpert and other PCR tests** amplify an IS6110 or other MTBC-specific target. A strain with zero copies of IS6110 would be missed by an IS6110-only assay, which is one reason modern assays use additional targets.
+- **Reading an old paper.** Ask which method was used and how many copies the strains had before trusting a transmission claim.
+
 ## Take it away
+
+- IS6110 is an MTBC-specific mobile element, usually 8 to 15 copies per strain.
+- It underpinned RFLP fingerprinting, standardised in 1993, and indirectly spoligotyping.
+- MIRU-VNTR, standardised at 24 loci in 2006, replaced it before sequencing took over.
+- IS6110 is not inert: its insertions change gene expression and may contribute to adaptation.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Why is IS6110 RFLP unreliable for low-copy strains?", "a": "With fewer than about six bands, unrelated strains can share a pattern by chance, so clusters overstate transmission."},
+ {"q": "Why did whole-genome sequencing replace all of these?", "a": "It reads every variable site at once, gives a distance in SNPs rather than a pattern match, and also returns lineage and resistance in the same run."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| IS6110 | A gene | A mobile insertion sequence of about 1,355 bp specific to the MTBC |
+| RFLP | Fingerprinting | Restriction fragment length polymorphism, read as a banding pattern |
+| Spoligotype | A strain name | A pattern of present and absent spacers in the DR locus |
 
 ## Further reading
+
+- van Embden JD et al. Strain identification of Mycobacterium tuberculosis by DNA fingerprinting: recommendations for a standardized methodology. *J Clin Microbiol* 1993. [PMID 8381814](https://pubmed.ncbi.nlm.nih.gov/8381814/) · [DOI](https://doi.org/10.1128/jcm.31.2.406-409.1993)
+- Supply P et al. Proposal for standardization of optimized mycobacterial interspersed repetitive unit-variable-number tandem repeat typing of Mycobacterium tuberculosis. *J Clin Microbiol* 2006. [PMID 17005759](https://pubmed.ncbi.nlm.nih.gov/17005759/) · [DOI](https://doi.org/10.1128/JCM.01392-06)
+- McEvoy CRE et al. The role of IS6110 in the evolution of Mycobacterium tuberculosis. *Tuberculosis (Edinb)* 2007. [PMID 17627889](https://pubmed.ncbi.nlm.nih.gov/17627889/) · [DOI](https://doi.org/10.1016/j.tube.2007.05.010)

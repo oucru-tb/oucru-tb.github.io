@@ -1,4 +1,135 @@
 {
-  "lesson": "02-08",
-  "questions": []
+ "lesson": "02-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does the Wayne model demonstrate?",
+    "vi": "Mô hình Wayne chứng minh điều gì?"
+   },
+   "options": {
+    "en": [
+     "Two distinct stages of non-replicating persistence under gradual oxygen depletion",
+     "That M. tuberculosis forms spores",
+     "That hypoxia kills the bacterium immediately",
+     "That culture media are unnecessary"
+    ],
+    "vi": [
+     "Hai giai đoạn tồn tại không nhân lên khác biệt khi oxy giảm từ từ",
+     "Rằng M. tuberculosis tạo bào tử",
+     "Rằng thiếu oxy giết vi khuẩn ngay lập tức",
+     "Rằng không cần môi trường nuôi cấy"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A microaerophilic stage and an anaerobic stage, with different drug susceptibility.",
+    "vi": "Một giai đoạn vi hiếu khí và một giai đoạn kỵ khí, với mức nhạy cảm thuốc khác nhau."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What induces the DosR regulon?",
+    "vi": "Điều gì cảm ứng regulon DosR?"
+   },
+   "options": {
+    "en": [
+     "Low oxygen together with low, non-toxic nitric oxide",
+     "High glucose",
+     "Isoniazid exposure",
+     "Acid pH alone"
+    ],
+    "vi": [
+     "Oxy thấp cùng với nitric oxide nồng độ thấp không độc",
+     "Glucose cao",
+     "Phơi nhiễm isoniazid",
+     "Chỉ riêng pH acid"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Both compete at a probable heme-containing oxidase that signals the 48-gene regulon.",
+    "vi": "Cả hai cạnh tranh tại một oxidase nhiều khả năng chứa heme, truyền tín hiệu tới regulon 48 gene."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What fraction of culturable bacilli in untreated sputum required resuscitation factors?",
+    "vi": "Bao nhiêu phần trực khuẩn mọc được trong đờm chưa điều trị cần yếu tố hồi sinh?"
+   },
+   "options": {
+    "en": [
+     "80 to 99.99% in most samples",
+     "Under 1%",
+     "Exactly half",
+     "None"
+    ],
+    "vi": [
+     "80 đến 99,99% ở phần lớn mẫu",
+     "Dưới 1%",
+     "Đúng một nửa",
+     "Không có"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In 20 of 25 pre-chemotherapy samples, most cells were detectable only with Rpf.",
+    "vi": "Ở 20 trong 25 mẫu trước hóa trị liệu, phần lớn tế bào chỉ phát hiện được khi có Rpf."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the difference between tolerance and resistance?",
+    "vi": "Dung nạp và kháng thuốc khác nhau thế nào?"
+   },
+   "options": {
+    "en": [
+     "Tolerance is a physiological state with no resistance mutation",
+     "They are the same thing",
+     "Tolerance is always inherited",
+     "Resistance disappears after treatment"
+    ],
+    "vi": [
+     "Dung nạp là một trạng thái sinh lý, không có mutation kháng thuốc",
+     "Hai thứ là một",
+     "Dung nạp luôn di truyền",
+     "Kháng thuốc biến mất sau điều trị"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Sequencing will not reveal tolerance, because there is no mutation to find.",
+    "vi": "Sequencing (giải trình tự) không phát hiện được dung nạp, vì không có mutation (đột biến) nào để tìm."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which population became prominent in mouse lungs after isoniazid treatment?",
+    "vi": "Quần thể nào trở nên nổi bật trong phổi chuột sau điều trị isoniazid?"
+   },
+   "options": {
+    "en": [
+     "Non-growing but metabolically active bacilli",
+     "Rapidly dividing bacilli",
+     "Spore-forming bacilli",
+     "Extracellular bacilli only"
+    ],
+    "vi": [
+     "Trực khuẩn không mọc nhưng còn hoạt động chuyển hóa",
+     "Trực khuẩn phân chia nhanh",
+     "Trực khuẩn tạo bào tử",
+     "Chỉ trực khuẩn ngoại bào"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Manina and colleagues linked this subpopulation to post-chemotherapy relapse.",
+    "vi": "Manina và cộng sự liên hệ quần thể con này với tái phát sau hóa trị liệu."
+   }
+  }
+ ]
 }

@@ -1,31 +1,73 @@
 # Dormancy and persisters
 
-> [One-line idea that sticks]
+> Not dead, not dividing, and not visible on your culture plate.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 02-07
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A patient finishes six months of fully supervised treatment, with negative cultures from month two. Two years later the disease returns, and sequencing shows the same strain. Nobody failed. Something survived. What was it doing all that time?
+
 ## The concept
+
+"Dormancy" is one word used for several different states, and the differences matter.
+
+| State | What it means | How you would detect it |
+| --- | --- | --- |
+| Actively replicating | Dividing, high metabolic activity | Grows on culture, killed by isoniazid |
+| Slowly replicating | Dividing occasionally | Grows on culture, needs longer drug exposure |
+| Non-replicating but metabolically active | Not dividing, still making RNA and ATP | May need resuscitation factors; tolerant to many drugs |
+| Dormant or non-culturable | Deeply quiescent | Not seen on standard culture at all |
+
+**The Wayne model** is the classic laboratory system. Gradually depleting oxygen in a gently stirred culture takes bacilli through two distinct stages of non-replicating persistence: a microaerophilic stage where turbidity rises without new colony-forming units, and an anaerobic stage below about 0.06% dissolved oxygen where even that stops. Drug susceptibility differs between the two stages, which is the point: the same organism is a different drug target depending on what it is doing.
+
+**The DosR regulon.** Low, non-toxic concentrations of nitric oxide and limited oxygen together switch on a 48-gene regulon and reversibly shut down aerobic respiration and growth. Oxygen and nitric oxide compete at what is probably a heme-containing terminal oxidase, which senses both and signals the regulon. This is a direct physiological link between the immune response and bacterial quiescence: the macrophage's own nitric oxide helps put the bacterium to sleep rather than killing it.
+
+**Heterogeneity, not a switch.** Time-lapse microscopy of single cells showed that replication and ribosomal activity vary between individual bacilli even in standard growth, and that stress amplifies this. In chronically infected mouse lungs there is a subpopulation of **non-growing but metabolically active** bacilli. That subpopulation is absent in mice lacking interferon-gamma and becomes prominent after isoniazid treatment, which points straight at post-treatment relapse.
+
+**Invisible to culture.** In sputum from untreated patients, 80 to 99.99% of the bacilli that could be grown were detectable **only** when resuscitation-promoting factors were added. These cells are invisible to a standard colony count, and their proportion rises during chemotherapy.
+
+```order
+{"prompt": "Put these in order, from the easiest to the hardest population to kill with isoniazid.", "items": ["Actively replicating bacilli", "Slowly replicating bacilli", "Non-replicating but metabolically active bacilli", "Deeply quiescent, resuscitation-dependent bacilli"]}
+```
 
 ## See it in practice
 
+- **Culture-negative does not mean bacteria-free.** A negative culture at month two is a good prognostic marker, not proof of sterilisation.
+- **Drug tolerance is not drug resistance.** A tolerant population has no resistance mutation; it survives because of its physiological state. Sequencing will not show it.
+- **Why regimens use several drugs.** Rifampicin and pyrazinamide retain activity against slowly replicating and acidic-environment populations that isoniazid does not reach.
+- **Why bedaquiline matters.** Targeting ATP synthase hits bacilli that still need energy but are not dividing.
+
+```reveal
+[
+ {"q": "A patient relapses with a genetically identical strain. Is this resistance?", "a": "Not necessarily. Relapse with a drug-susceptible identical strain usually reflects persistence of a tolerant subpopulation, not resistance. Check susceptibility, but do not assume failure of adherence."},
+ {"q": "Why might colony counts in sputum underestimate the bacterial load?", "a": "Because a large fraction of viable bacilli require resuscitation-promoting factors to grow and do not form colonies on standard media."}
+]
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Dormancy covers several states, from slow replication to non-culturable quiescence.
+- The Wayne model shows two distinct non-replicating stages with different drug susceptibility.
+- Nitric oxide and hypoxia jointly induce the DosR regulon and reversibly stop growth.
+- Much of the viable population in sputum is invisible to standard culture and grows only with resuscitation factors.
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Dormancy | Dead bacteria | A set of non-replicating states, some still metabolically active |
+| Tolerance | Resistance | Survival because of physiological state, with no resistance mutation |
+| Rpf | A growth medium | Resuscitation-promoting factor, a secreted protein that restores growth of quiescent bacilli |
 
 ## Further reading
+
+- Wayne LG, Hayes LG. An in vitro model for sequential study of shiftdown of Mycobacterium tuberculosis through two stages of nonreplicating persistence. *Infect Immun* 1996. [PMID 8675308](https://pubmed.ncbi.nlm.nih.gov/8675308/) · [DOI](https://doi.org/10.1128/iai.64.6.2062-2069.1996)
+- Voskuil MI et al. Inhibition of respiration by nitric oxide induces a Mycobacterium tuberculosis dormancy program. *J Exp Med* 2003. [PMID 12953092](https://pubmed.ncbi.nlm.nih.gov/12953092/) · [DOI](https://doi.org/10.1084/jem.20030205)
+- Manina G, Dhar N, McKinney JD. Stress and host immunity amplify Mycobacterium tuberculosis phenotypic heterogeneity and induce nongrowing metabolically active forms. *Cell Host Microbe* 2015. [PMID 25543231](https://pubmed.ncbi.nlm.nih.gov/25543231/) · [DOI](https://doi.org/10.1016/j.chom.2014.11.016)
+- Mukamolova GV et al. Resuscitation-promoting factors reveal an occult population of tubercle bacilli in sputum. *Am J Respir Crit Care Med* 2010. [PMID 19875686](https://pubmed.ncbi.nlm.nih.gov/19875686/) · [DOI](https://doi.org/10.1164/rccm.200905-0661OC)

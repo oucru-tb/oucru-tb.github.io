@@ -1,4 +1,135 @@
 {
-  "lesson": "02-09",
-  "questions": []
+ "lesson": "02-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does RD1 encode?",
+    "vi": "RD1 mã hóa cái gì?"
+   },
+   "options": {
+    "en": [
+     "Part of the ESX-1 secretion system plus ESAT-6 and CFP-10",
+     "The mycolic acid synthase",
+     "The rpoB gene",
+     "A plasmid replication origin"
+    ],
+    "vi": [
+     "Một phần hệ thống tiết ESX-1 cùng ESAT-6 và CFP-10",
+     "Enzyme tổng hợp mycolic acid",
+     "Gene rpoB",
+     "Điểm khởi đầu sao chép plasmid"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "About 9.5 kb, absent from BCG and M. microti.",
+    "vi": "Khoảng 9,5 kb, không có ở BCG và M. microti."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What happened when RD1 was knocked back into BCG?",
+    "vi": "Điều gì xảy ra khi đưa RD1 trở lại BCG?"
+   },
+   "options": {
+    "en": [
+     "Partial reversal of attenuation, with ESAT-6 and CFP-10 secreted",
+     "Nothing changed",
+     "The strain died",
+     "It became fully virulent"
+    ],
+    "vi": [
+     "Độc lực hồi phục một phần, có tiết ESAT-6 và CFP-10",
+     "Không có gì thay đổi",
+     "Chủng chết",
+     "Nó trở nên độc lực hoàn toàn"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Pym and colleagues saw changed colony morphology, growth in immunodeficient mice and partial reversal in immunocompetent mice.",
+    "vi": "Pym và cộng sự thấy hình thái khuẩn lạc thay đổi, vi khuẩn mọc ở chuột suy giảm miễn dịch và hồi phục một phần ở chuột miễn dịch bình thường."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does BCG vaccination not cause a positive IGRA?",
+    "vi": "Vì sao tiêm BCG không làm IGRA dương tính?"
+   },
+   "options": {
+    "en": [
+     "BCG lacks RD1, which encodes the IGRA antigens",
+     "IGRA measures antibodies",
+     "BCG is killed before injection",
+     "IGRA only works in adults"
+    ],
+    "vi": [
+     "BCG không có RD1, nơi mã hóa các antigen (kháng nguyên) dùng trong IGRA",
+     "IGRA đo antibody (kháng thể)",
+     "BCG bị giết trước khi tiêm",
+     "IGRA chỉ dùng được cho người lớn"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "ESAT-6 and CFP-10 are RD1 products.",
+    "vi": "ESAT-6 và CFP-10 là sản phẩm của RD1."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does PDIM contribute to?",
+    "vi": "PDIM góp phần vào điều gì?"
+   },
+   "options": {
+    "en": [
+     "Phagosomal escape and host cell exit",
+     "Resistance to isoniazid",
+     "Acid-fast staining only",
+     "Ribosome assembly"
+    ],
+    "vi": [
+     "Thoát khỏi phagosome và ra khỏi tế bào ký chủ",
+     "Kháng isoniazid",
+     "Chỉ là tính acid-fast",
+     "Lắp ráp ribosome"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "PDIM levels correlated directly with escape, necrosis and macroautophagy.",
+    "vi": "Mức PDIM tương quan trực tiếp với khả năng thoát, gây hoại tử và macroautophagy."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A virulent laboratory strain stops causing disease in mice. What should you check first?",
+    "vi": "Một chủng phòng thí nghiệm có độc lực bỗng không gây bệnh ở chuột. Nên kiểm tra gì trước?"
+   },
+   "options": {
+    "en": [
+     "Whether PDIM has been lost on passage",
+     "Whether the mice are too old",
+     "Whether the incubator is too warm",
+     "Whether the strain is rifampicin resistant"
+    ],
+    "vi": [
+     "Xem PDIM có bị mất khi cấy chuyền không",
+     "Xem chuột có quá già không",
+     "Xem tủ ấm có quá nóng không",
+     "Xem chủng có kháng rifampicin không"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "PDIM loss is a classic and easily missed cause.",
+    "vi": "Mất PDIM là nguyên nhân kinh điển và dễ bị bỏ sót."
+   }
+  }
+ ]
 }

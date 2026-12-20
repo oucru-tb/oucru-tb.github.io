@@ -1,4 +1,135 @@
 {
-  "lesson": "02-02",
-  "questions": []
+ "lesson": "02-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What defines a lineage in the MTBC?",
+    "vi": "Điều gì xác định một lineage trong MTBC?"
+   },
+   "options": {
+    "en": [
+     "A set of shared, irreversible markers such as deletions and SNPs",
+     "The country where the strain was isolated",
+     "The drug resistance profile",
+     "The colony morphology on solid media"
+    ],
+    "vi": [
+     "Một tập hợp dấu ấn dùng chung, không đảo ngược, như mất đoạn và SNP",
+     "Quốc gia nơi phân lập chủng",
+     "Kiểu hình kháng thuốc",
+     "Hình thái khuẩn lạc trên môi trường đặc"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Because the MTBC does not recombine, shared markers define branches that never merge again.",
+    "vi": "Vì MTBC không tái tổ hợp, các dấu ấn dùng chung xác định những nhánh không bao giờ nhập lại."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which lineage includes the Beijing family?",
+    "vi": "Lineage nào bao gồm họ Beijing?"
+   },
+   "options": {
+    "en": [
+     "Lineage 1",
+     "Lineage 2",
+     "Lineage 4",
+     "Lineage 6"
+    ],
+    "vi": [
+     "Lineage 1",
+     "Lineage 2",
+     "Lineage 4",
+     "Lineage 6"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Beijing is a large sublineage within lineage 2, the East-Asian lineage.",
+    "vi": "Beijing là một sublineage lớn trong lineage 2, tức lineage East-Asian."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did Ford and colleagues find when comparing lineage 2 and lineage 4?",
+    "vi": "Ford và cộng sự thấy gì khi so sánh lineage 2 và lineage 4?"
+   },
+   "options": {
+    "en": [
+     "Lineage 2 had a higher mutation rate and acquired resistance faster",
+     "Lineage 4 was more transmissible",
+     "Lineage 2 strains were always multidrug resistant",
+     "There was no measurable difference"
+    ],
+    "vi": [
+     "Lineage 2 có tốc độ mutation cao hơn và thu nhận kháng thuốc nhanh hơn",
+     "Lineage 4 dễ lây hơn",
+     "Chủng lineage 2 luôn đa kháng thuốc",
+     "Không có khác biệt đo được nào"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Higher in vitro mutation rate, matching whole-genome data from clinical isolates; a stochastic model predicted more resistance at diagnosis.",
+    "vi": "Tốc độ mutation (đột biến) cao hơn trong ống nghiệm, khớp với dữ liệu sequencing (giải trình tự) từ chủng lâm sàng; mô hình ngẫu nhiên dự đoán nhiều kháng thuốc hơn tại thời điểm chẩn đoán."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does the geography of lineages follow ancient human migration?",
+    "vi": "Vì sao phân bố lineage đi theo dòng di cư cổ của loài người?"
+   },
+   "options": {
+    "en": [
+     "Because the bacterium spread with people out of Africa and expanded with population density",
+     "Because climate selects for each lineage",
+     "Because BCG programmes differ by country",
+     "Because each lineage prefers a different altitude"
+    ],
+    "vi": [
+     "Vì vi khuẩn lan theo người ra khỏi châu Phi và bùng lên cùng mật độ dân số",
+     "Vì khí hậu chọn lọc từng lineage",
+     "Vì chương trình BCG khác nhau giữa các nước",
+     "Vì mỗi lineage ưa một độ cao khác nhau"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Comas and colleagues dated the MTBC ancestor to about 70,000 years ago and traced coexpansion with modern humans.",
+    "vi": "Comas và cộng sự xác định tổ tiên MTBC có từ khoảng 70.000 năm trước và lần ra sự bành trướng song song với người hiện đại."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A sequencing report gives a lineage. What should change in the patient's management?",
+    "vi": "Phiếu sequencing (giải trình tự) cho biết lineage. Điều gì trong xử trí người bệnh nên thay đổi?"
+   },
+   "options": {
+    "en": [
+     "Nothing on the lineage alone; act on the resistance prediction",
+     "Add a fluoroquinolone",
+     "Extend treatment to 12 months",
+     "Isolate the patient for the whole course"
+    ],
+    "vi": [
+     "Không gì chỉ vì lineage; hãy dựa vào dự đoán kháng thuốc",
+     "Thêm một fluoroquinolone",
+     "Kéo dài điều trị lên 12 tháng",
+     "Cách ly người bệnh suốt đợt điều trị"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Lineage is an epidemiological label. Treatment follows resistance, not branch position.",
+    "vi": "Lineage là nhãn dịch tễ. Điều trị đi theo kháng thuốc, không theo vị trí nhánh."
+   }
+  }
+ ]
 }

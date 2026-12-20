@@ -1,35 +1,81 @@
 # The mycobacterial cell envelope
 
-> [One-line idea that sticks]
+> One waxy barrier explains the stain, the slow culture and half the drug list.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 02-01
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Why does a Gram stain fail on this organism? Why does the culture take six weeks? Why do beta-lactams, which work on almost everything, work so poorly here? Four of the most practical facts about TB come from one structure: the cell envelope.
+
 ## The concept
 
-## See it in practice
+Mycobacteria build an envelope unlike that of Gram-positive or Gram-negative bacteria. From the inside out:
+
+1. **Plasma membrane.** An ordinary bacterial lipid bilayer.
+2. **Peptidoglycan.** The load-bearing mesh, as in other bacteria, but covalently linked to the layer above.
+3. **Arabinogalactan.** A branched sugar polymer that bridges peptidoglycan to the mycolic acids. This is the layer that **ethambutol** attacks, through the arabinosyl transferases EmbA, EmbB and EmbC.
+4. **Mycolic acids.** Very long branched fatty acids, 60 to 90 carbons, packed side by side into a second membrane of extraordinary low permeability. **Isoniazid** blocks their synthesis through InhA, after activation by the catalase-peroxidase KatG.
+5. **Free lipids and the capsule.** Trehalose dimycolate ("cord factor"), sulfolipids, PDIM, phenolic glycolipids, plus a loose outer layer of polysaccharides and proteins that touches the host cell first.
+
+This is a chemistry-heavy organism. Of the roughly 4,000 genes in the genome, an unusually large share encode enzymes for making and breaking lipids. That was one of the first conclusions drawn when the genome was sequenced.
 
 ```media
 {"items": [{"kind": "image", "src": "media/cell-envelope.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9810820/", "title": "The layers of the mycobacterial cell envelope", "note": "From the inside out: cell membrane, peptidoglycan, arabinogalactan, the mycolic acid layer, and the capsule. The long wavy chains are the mycolic acids. This is the barrier that makes the bacterium acid-fast, slow to stain and hard for many antibiotics to cross.", "credit": "Xu X et al., Front Microbiol 2022;13:1056608, Figure 1A (cropped). CC BY 4.0.", "w": 820, "h": 677}]}
 ```
 
+### What the envelope explains
+
+| Observation at work | The envelope reason |
+| --- | --- |
+| Gram stain is useless | The waxy mycolate layer blocks the crystal violet and iodine complex from behaving as in other bacteria |
+| Acid-fast staining works | Hot carbolfuchsin penetrates the mycolate layer, and once inside it resists acid-alcohol decolourisation |
+| Culture takes weeks | Nutrients cross a very low permeability barrier slowly, which contributes to slow growth |
+| Beta-lactams underperform | Poor penetration plus a chromosomal beta-lactamase, BlaC |
+| Clumping and cord formation | Trehalose dimycolate on the surface makes bacilli stick side to side |
+| Isoniazid and ethambutol work at all | Both attack envelope synthesis, a pathway with no human counterpart |
+
+```match
+{"prompt": "Match each drug or stain to the envelope component it acts on or reveals.", "pairs": [["Isoniazid", "Mycolic acid synthesis (InhA)"], ["Ethambutol", "Arabinogalactan synthesis (Emb)"], ["Ziehl-Neelsen stain", "The mycolate barrier that holds carbolfuchsin"], ["Trehalose dimycolate", "Cord formation on microscopy"], ["Pyrazinamide", "Not an envelope drug; it acts after conversion to pyrazinoic acid"]]}
+```
+
+## See it in practice
+
+- When a smear is reported as "no AFB seen" but the clinical picture is strong, remember that staining depends on an intact mycolate layer: partly treated bacilli and some NTM stain weakly.
+- Cording seen in a liquid culture is a classic clue to MTBC, but it is not proof. Confirm with an identification test.
+- New drugs increasingly target this chemistry. Bedaquiline is the exception that proves the point: it attacks ATP synthase, not the envelope, which is why it works on bacilli that are barely growing.
+
 ## Take it away
+
+- The envelope has four layers plus a capsule, and the mycolic acid layer is the key barrier.
+- It explains acid-fastness, slow growth, clumping and poor beta-lactam activity.
+- Isoniazid and ethambutol both act on envelope synthesis.
+- A large part of the genome is devoted to lipid metabolism, which is unusual for a bacterium.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "A technician asks why we do not simply Gram stain sputum to look for TB.", "a": "The mycolate layer prevents normal Gram behaviour, so bacilli appear as faint ghosts or not at all. Acid-fast staining is designed for this envelope."},
+ {"q": "Why might a very large beta-lactam dose with clavulanate still be used in some regimens?", "a": "Clavulanate inhibits BlaC, the chromosomal beta-lactamase. Combined with a carbapenem it can overcome one of the two obstacles, although penetration remains a limit."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Acid-fast | Hard to kill | Retains carbolfuchsin against acid-alcohol because of the mycolate layer |
+| Cord factor | A toxin | Trehalose dimycolate, a surface lipid that makes bacilli grow in serpentine cords |
+| Mycolic acid | Any mycobacterial fat | Very long branched fatty acids forming the outer permeability barrier |
 
 ## Further reading
+
+- Jackson M. The mycobacterial cell envelope - lipids. *Cold Spring Harb Perspect Med* 2014. [PMID 25104772](https://pubmed.ncbi.nlm.nih.gov/25104772/) · [DOI](https://doi.org/10.1101/cshperspect.a021105)
+- Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+- Koul A et al. The challenge of new drug discovery for tuberculosis. *Nature* 2011. [PMID 21270886](https://pubmed.ncbi.nlm.nih.gov/21270886/) · [DOI](https://doi.org/10.1038/nature09657)

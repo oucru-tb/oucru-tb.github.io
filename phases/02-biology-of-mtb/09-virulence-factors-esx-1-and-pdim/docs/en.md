@@ -1,31 +1,73 @@
 # Virulence factors: ESX-1 and PDIM
 
-> [One-line idea that sticks]
+> One deleted region made BCG safe, and gave us a diagnostic test as a bonus.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 02-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+BCG is *M. bovis* that someone passaged 230 times until it stopped causing disease. What exactly did it lose? The answer turned out to be one short stretch of DNA, and that answer rewrote how we think about mycobacterial virulence.
+
 ## The concept
+
+### ESX-1 and the RD1 region
+
+**RD1** is a region of difference, about 9.5 kilobases, present in virulent MTBC members and absent from BCG and from *M. microti*. It encodes part of **ESX-1**, a type VII secretion system, and two famous secreted proteins, **ESAT-6** and **CFP-10**.
+
+The decisive experiment was a knock-in rather than a knock-out: putting RD1 back into BCG and into *M. microti*. The result was a change in colony morphology towards that of virulent bacilli, localisation of three RD1-encoded proteins in the cell wall, ESAT-6 and CFP-10 in culture supernatant, more vigorous growth in immunodeficient mice with splenomegaly and granuloma formation, and partial reversal of attenuation in immunocompetent mice. Knocking in five other RD loci did nothing. One region, most of the attenuation.
+
+What ESX-1 does for the bacterium: it damages the phagosomal membrane, allowing contact with the cytosol, which drives inflammation, cell death and spread to new cells.
+
+**This also explains a diagnostic test.** IGRA uses ESAT-6 and CFP-10 as antigens. BCG lacks RD1, so BCG vaccination does not cause a positive IGRA. Most NTM lack it too, with exceptions including *M. kansasii*, *M. marinum* and *M. szulgai*.
+
+### PDIM
+
+**Phthiocerol dimycocerosate (PDIM)** is a surface lipid. The very first genetic screen in *M. tuberculosis* found genes for PDIM biosynthesis and transport among those required for survival in mice. Later work showed PDIM levels correlate directly with the ability to escape the phagosome and to induce host cell necrosis and macroautophagy, so the bacterium gets out of the cell and spreads.
+
+A practical warning: **PDIM is lost readily on laboratory passage.** A PDIM-negative subculture behaves differently in infection models. Laboratories that work with virulent strains check PDIM status, because an unexplained loss of virulence is often this.
+
+```match
+{"prompt": "Match each factor to what it does.", "pairs": [["ESX-1 / RD1", "Damages the phagosomal membrane; absent from BCG"], ["ESAT-6 and CFP-10", "Secreted antigens used in IGRA"], ["PDIM", "Surface lipid enabling phagosomal escape and host cell exit"], ["Loss of RD1", "A main reason BCG is attenuated"], ["Loss of PDIM on passage", "A common cause of unexplained loss of virulence in the laboratory"]]}
+```
 
 ## See it in practice
 
+- **Reading an IGRA result.** A positive IGRA in a BCG-vaccinated person reflects infection, not vaccination, because BCG lacks the antigens. A positive result in someone with *M. kansasii* disease may not.
+- **BCG safety.** The same deletion that makes BCG safe also limits what it can teach the immune system. That trade-off is the central problem in TB vaccine design.
+- **Laboratory work.** If a virulent strain stops behaving virulently in your model, check PDIM before blaming the model.
+- **Drug and vaccine targets.** ESX-1 and PDIM are attractive because they are required for virulence rather than for growth, so blocking them should disarm rather than kill.
+
 ## Take it away
+
+- RD1 encodes part of ESX-1 and the antigens ESAT-6 and CFP-10; its loss is the main reason BCG is attenuated.
+- Putting RD1 back into BCG partially restores virulence; putting back five other RD loci does not.
+- ESAT-6 and CFP-10 are the antigens that make IGRA independent of BCG vaccination.
+- PDIM is a surface lipid needed for phagosomal escape and host cell exit, and it is easily lost on passage.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Why does BCG vaccination not cause a positive IGRA but can cause a positive tuberculin skin test?", "a": "IGRA uses ESAT-6 and CFP-10, encoded in RD1, which BCG lacks. Tuberculin PPD is a crude mixture of shared antigens, so BCG can cross-react."},
+ {"q": "A laboratory strain loses virulence in mice after several months of passage. What is the first thing to check?", "a": "PDIM status. PDIM is readily lost in culture and its loss impairs phagosomal escape and host cell exit."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| RD1 | A gene | A region of about 9.5 kb encoding part of ESX-1, deleted in BCG |
+| ESX-1 | A toxin | A type VII secretion system that damages the phagosomal membrane |
+| PDIM | A waxy coat | Phthiocerol dimycocerosate, a surface lipid required for phagosomal escape |
 
 ## Further reading
+
+- Pym AS et al. Loss of RD1 contributed to the attenuation of the live tuberculosis vaccines Mycobacterium bovis BCG and Mycobacterium microti. *Mol Microbiol* 2002. [PMID 12410828](https://pubmed.ncbi.nlm.nih.gov/12410828/) · [DOI](https://doi.org/10.1046/j.1365-2958.2002.03237.x)
+- Quigley J et al. The cell wall lipid PDIM contributes to phagosomal escape and host cell exit of Mycobacterium tuberculosis. *mBio* 2017. [PMID 28270579](https://pubmed.ncbi.nlm.nih.gov/28270579/) · [DOI](https://doi.org/10.1128/mBio.00148-17)
+- Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)

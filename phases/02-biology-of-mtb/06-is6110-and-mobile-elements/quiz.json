@@ -1,4 +1,135 @@
 {
-  "lesson": "02-06",
-  "questions": []
+ "lesson": "02-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is IS6110?",
+    "vi": "IS6110 là gì?"
+   },
+   "options": {
+    "en": [
+     "A mobile insertion sequence specific to the MTBC",
+     "A resistance gene",
+     "A ribosomal RNA gene",
+     "A plasmid carried by M. tuberculosis"
+    ],
+    "vi": [
+     "Một trình tự chèn di động chỉ có ở MTBC",
+     "Một gene kháng thuốc",
+     "Một gene RNA ribosome",
+     "Một plasmid mà M. tuberculosis mang"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "About 1,355 bp, carrying a transposase.",
+    "vi": "Khoảng 1.355 bp, mang một transposase."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How many copies does a typical M. tuberculosis strain carry?",
+    "vi": "Một chủng M. tuberculosis điển hình mang bao nhiêu bản sao?"
+   },
+   "options": {
+    "en": [
+     "8 to 15",
+     "Exactly 1",
+     "Over 100",
+     "None"
+    ],
+    "vi": [
+     "8 đến 15",
+     "Đúng 1",
+     "Trên 100",
+     "Không bản nào"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The range runs from zero to more than 25, but 8 to 15 is typical.",
+    "vi": "Khoảng dao động từ không đến hơn 25, nhưng 8 đến 15 là điển hình."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is IS6110 RFLP unreliable for strains with few copies?",
+    "vi": "Vì sao IS6110 RFLP không đáng tin với chủng ít bản sao?"
+   },
+   "options": {
+    "en": [
+     "Unrelated strains can share a pattern by chance",
+     "The stain does not work",
+     "PCR fails below six copies",
+     "Low-copy strains are always NTM"
+    ],
+    "vi": [
+     "Các chủng không liên quan có thể trùng mẫu hình do ngẫu nhiên",
+     "Thuốc nhuộm không hoạt động",
+     "PCR hỏng khi dưới sáu bản sao",
+     "Chủng ít bản sao luôn là NTM"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Fewer bands means less information, so clusters overstate transmission.",
+    "vi": "Ít băng nghĩa là ít thông tin, nên các cụm phóng đại mức lây truyền."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the 2006 MIRU-VNTR standardisation propose?",
+    "vi": "Việc chuẩn hóa MIRU-VNTR năm 2006 đề xuất điều gì?"
+   },
+   "options": {
+    "en": [
+     "A 24-locus set, with a 15-locus subset carrying most of the resolution",
+     "Abandoning PCR-based typing",
+     "Using IS6110 alone",
+     "A 43-spacer spoligotype"
+    ],
+    "vi": [
+     "Bộ 24 locus, với bộ con 15 locus giữ phần lớn khả năng phân biệt",
+     "Từ bỏ định type dựa trên PCR",
+     "Chỉ dùng IS6110",
+     "Spoligotype 43 spacer"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Supply and colleagues reported the 15-locus subset retained 96% of the 24-locus resolution.",
+    "vi": "Supply và cộng sự báo cáo bộ con 15 locus giữ được 96% khả năng phân biệt của bộ 24 locus."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Is IS6110 biologically inert?",
+    "vi": "IS6110 có trơ về mặt sinh học không?"
+   },
+   "options": {
+    "en": [
+     "No, insertions can change expression of neighbouring genes",
+     "Yes, it never affects phenotype",
+     "Yes, it only sits in intergenic deserts",
+     "No, it codes for a toxin"
+    ],
+    "vi": [
+     "Không, các đoạn chèn có thể làm đổi biểu hiện của gene lân cận",
+     "Có, nó không bao giờ ảnh hưởng kiểu hình",
+     "Có, nó chỉ nằm ở vùng trống giữa các gene",
+     "Không, nó mã hóa một độc tố"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "McEvoy and colleagues argued it generates genotypic variation with phenotypic consequences.",
+    "vi": "McEvoy và cộng sự lập luận rằng nó tạo biến đổi kiểu gen kéo theo hệ quả kiểu hình."
+   }
+  }
+ ]
 }

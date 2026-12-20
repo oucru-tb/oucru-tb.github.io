@@ -1,31 +1,80 @@
 # How resistance emerges in a patient
 
-> [One-line idea that sticks]
+> The resistant mutants were already there. Treatment only decides which ones survive.
 
 **Phase:** 02 Biology of M. tuberculosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 02-10
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A man starts standard treatment for drug-susceptible TB. Three and a half years later he has extensively drug-resistant disease. Nobody infected him a second time. You can watch the whole thing happen in his sequence data, and what you see is not a single step but a crowd of competing clones.
+
 ## The concept
+
+### The arithmetic of resistance
+
+A cavity can hold around 10^8 to 10^9 bacilli. The chance of a spontaneous mutation conferring resistance at any one locus is roughly 10^-6 to 10^-8 per cell division, depending on the drug. Multiply those and the conclusion is uncomfortable: **in a large cavitary lesion, bacilli resistant to any single drug almost certainly already exist before the first dose.**
+
+This is the entire logic of combination therapy. The chance of one cell being resistant to two drugs with independent mechanisms is the product of the two probabilities, roughly 10^-12 to 10^-16, which exceeds the bacterial population. So:
+
+- **Effective combination therapy prevents resistance.**
+- **Adding one drug to a failing regimen creates it.** The new drug meets a population already resistant to the others, and selects for resistance to itself. This is why "never add a single drug to a failing regimen" is the oldest rule in TB treatment.
+
+```calc
+pre-test-probability
+```
+
+### Watching it happen
+
+Nine serial isolates from one patient over 3.5 years showed a dramatic turnover of competing lineages inside that person. For most drugs, resistance to the same drug **arose independently in more than one clone**, and only one of those clones ultimately prevailed and displaced the others. Almost all the mutations found were either resistance mutations or hitchhikers sitting in the genetic background of one. On top of that, the efflux-associated *iniBAC* operon was progressively up-regulated, a gradual gain in fitness under drugs that is not a mutation at all.
+
+Two lessons follow. First, within-host diversity is real: a single colony picked from a plate may not represent the population. Second, this turnover of mutations and hitchhikers complicates transmission inference whenever resistance is evolving inside a transmission chain.
+
+### Why some strains get there faster
+
+Lineage 2 strains acquired resistance faster than lineage 4 strains in vitro, through a higher mutation rate, and the same ordering appeared in patients. A stochastic model predicted that a patient infected with a drug-susceptible lineage 2 strain is substantially more likely to already harbour multidrug-resistant bacteria at diagnosis.
+
+```order
+{"prompt": "Put these events in the usual order as resistance emerges in one patient.", "items": ["A large bacterial population, containing rare pre-existing resistant mutants", "Drug exposure that is uneven, for example through poor adherence or poor penetration", "Selective survival of the resistant subpopulation", "Competing resistant clones, with one eventually prevailing", "Compensatory mutations restoring fitness, allowing onward transmission"]}
+```
 
 ## See it in practice
 
+- **Monotherapy is not only one drug in a prescription.** Functional monotherapy happens when a regimen contains only one drug the strain is still susceptible to, or when only one drug reaches the lesion.
+- **A single colony is not the patient.** For resistance questions, test a sweep or several colonies, or use a method that reads the population.
+- **Mixed signals in sequencing.** Heteroresistance, where a mutation is present in a fraction of reads, is not noise. It is the population mid-competition.
+- **Act on the result you have.** A phenotypic or genotypic result that says resistant is actionable; a result that says susceptible early in a failing course deserves a repeat.
+
 ## Take it away
+
+- Resistant mutants pre-exist in large lesions; combination therapy exists to stop them being selected.
+- Never add a single drug to a failing regimen.
+- Within one patient, resistance to the same drug can arise in several competing clones before one prevails.
+- Lineage 2 strains acquire resistance faster, through a measurably higher mutation rate.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Why does adding a single new drug to a failing four-drug regimen cause resistance to the new drug?", "a": "Because the population is already resistant to the other three. The new drug is therefore functional monotherapy, and the rare mutants resistant to it are selected."},
+ {"q": "A sequencing report shows katG S315T in 23% of reads. What does this mean?", "a": "Heteroresistance: a resistant subpopulation is present but has not yet taken over. Treat as resistant, and expect it to rise if the drug pressure continues."}
+]
+```
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Acquired resistance | The patient failed | Resistance selected during treatment from pre-existing or new mutants |
+| Functional monotherapy | One drug given | Only one drug in the regimen is still active against this strain |
+| Heteroresistance | A laboratory error | A mixture of resistant and susceptible bacilli in one patient |
 
 ## Further reading
+
+- WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
+- Eldholm V et al. Evolution of extensively drug-resistant Mycobacterium tuberculosis from a susceptible ancestor in a single patient. *Genome Biol* 2014. [PMID 25418686](https://pubmed.ncbi.nlm.nih.gov/25418686/) · [DOI](https://doi.org/10.1186/s13059-014-0490-3)
+- Ford CB et al. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)

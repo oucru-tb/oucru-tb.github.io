@@ -1,4 +1,135 @@
 {
-  "lesson": "02-11",
-  "questions": []
+ "lesson": "02-11",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does combination therapy prevent resistance?",
+    "vi": "Vì sao điều trị phối hợp ngăn được kháng thuốc?"
+   },
+   "options": {
+    "en": [
+     "The chance of one cell resisting two independent drugs is smaller than the bacterial population",
+     "Because drugs interact chemically",
+     "Because more drugs kill faster",
+     "Because it shortens treatment"
+    ],
+    "vi": [
+     "Xác suất một tế bào kháng đồng thời hai thuốc có cơ chế độc lập nhỏ hơn quy mô quần thể vi khuẩn",
+     "Vì các thuốc tương tác hóa học với nhau",
+     "Vì nhiều thuốc thì diệt nhanh hơn",
+     "Vì nó rút ngắn điều trị"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Roughly 10^-12 to 10^-16 for two drugs, below the 10^8 to 10^9 bacilli in a cavity.",
+    "vi": "Khoảng 10^-12 đến 10^-16 với hai thuốc, thấp hơn mức 10^8 đến 10^9 trực khuẩn trong một hang lao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the oldest rule in TB treatment?",
+    "vi": "Quy tắc lâu đời nhất trong điều trị lao là gì?"
+   },
+   "options": {
+    "en": [
+     "Never add a single drug to a failing regimen",
+     "Always treat for 12 months",
+     "Always use injectables first",
+     "Never treat without culture"
+    ],
+    "vi": [
+     "Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại",
+     "Luôn điều trị 12 tháng",
+     "Luôn dùng thuốc tiêm trước",
+     "Không bao giờ điều trị khi chưa có nuôi cấy"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The new drug becomes functional monotherapy against an already resistant population.",
+    "vi": "Thuốc mới trở thành đơn trị liệu chức năng trước một quần thể vốn đã kháng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did serial sequencing of one XDR patient reveal?",
+    "vi": "Sequencing (giải trình tự) liên tiếp ở một người bệnh XDR-TB (lao siêu kháng) thuốc cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Resistance to the same drug arose independently in several competing clones",
+     "A single mutation explained everything",
+     "A resistance plasmid was acquired",
+     "The strain was replaced by a new infection"
+    ],
+    "vi": [
+     "Kháng cùng một thuốc xuất hiện độc lập ở nhiều clone cạnh tranh",
+     "Một mutation (đột biến) duy nhất giải thích tất cả",
+     "Vi khuẩn nhận được một plasmid kháng thuốc",
+     "Chủng cũ bị thay bằng một lần nhiễm mới"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Eldholm and colleagues described a dramatic turnover of competing lineages over 3.5 years.",
+    "vi": "Eldholm và cộng sự mô tả sự thay thế dữ dội của các dòng cạnh tranh trong 3,5 năm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is heteroresistance?",
+    "vi": "Heteroresistance là gì?"
+   },
+   "options": {
+    "en": [
+     "A mixture of resistant and susceptible bacilli in one patient",
+     "Resistance to two drug classes",
+     "A false positive result",
+     "Resistance that disappears on culture"
+    ],
+    "vi": [
+     "Hỗn hợp trực khuẩn kháng và nhạy cảm trong cùng một người bệnh",
+     "Kháng hai nhóm thuốc",
+     "Kết quả dương tính giả",
+     "Kháng thuốc biến mất khi nuôi cấy"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "It appears as a mutation in a fraction of reads; it is the population mid-competition.",
+    "vi": "Nó hiện ra thành một mutation (đột biến) ở một phần số read; đó là quần thể đang ở giữa cuộc cạnh tranh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why can a single colony mislead a resistance investigation?",
+    "vi": "Vì sao một khuẩn lạc đơn lẻ có thể gây hiểu lầm khi điều tra kháng thuốc?"
+   },
+   "options": {
+    "en": [
+     "Within-host diversity means one colony may not represent the population",
+     "Colonies are always contaminated",
+     "Colonies lose resistance on subculture",
+     "A single colony cannot be sequenced"
+    ],
+    "vi": [
+     "Đa dạng trong cùng người bệnh nghĩa là một khuẩn lạc có thể không đại diện cho cả quần thể",
+     "Khuẩn lạc luôn bị tạp nhiễm",
+     "Khuẩn lạc mất kháng thuốc khi cấy chuyền",
+     "Không thể sequencing (giải trình tự) một khuẩn lạc đơn lẻ"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Competing clones coexist; test a sweep or several colonies.",
+    "vi": "Các clone cạnh tranh cùng tồn tại; hãy xét nghiệm một mảng quét hoặc nhiều khuẩn lạc."
+   }
+  }
+ ]
 }

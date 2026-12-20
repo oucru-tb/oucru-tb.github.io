@@ -1,4 +1,135 @@
 {
-  "lesson": "02-05",
-  "questions": []
+ "lesson": "02-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Roughly what share of the M. tuberculosis coding capacity do PE/PPE genes take?",
+    "vi": "Gene PE/PPE chiếm khoảng bao nhiêu phần khả năng mã hóa của M. tuberculosis?"
+   },
+   "options": {
+    "en": [
+     "About 10%",
+     "About 1%",
+     "About 30%",
+     "About 50%"
+    ],
+    "vi": [
+     "Khoảng 10%",
+     "Khoảng 1%",
+     "Khoảng 30%",
+     "Khoảng 50%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Roughly 170 genes, around a tenth of the coding capacity.",
+    "vi": "Khoảng 170 gene, chừng một phần mười khả năng mã hóa."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why do short-read pipelines usually mask PE/PPE regions?",
+    "vi": "Vì sao pipeline read ngắn thường che vùng PE/PPE?"
+   },
+   "options": {
+    "en": [
+     "Repeats make read mapping ambiguous and produce false variants",
+     "The genes are not transcribed",
+     "They contain no mutations",
+     "Sequencing chemistry fails there"
+    ],
+    "vi": [
+     "Vùng lặp làm việc map read mơ hồ và tạo biến thể giả",
+     "Các gene này không được phiên mã",
+     "Chúng không chứa mutation (đột biến) nào",
+     "Hóa chất sequencing (giải trình tự) hỏng ở đó"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A read from one PE_PGRS gene can map to another, creating spurious SNPs.",
+    "vi": "Read từ một gene PE_PGRS có thể map sang gene khác, tạo ra SNP giả."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Does masking PE/PPE affect a standard rifampicin resistance prediction?",
+    "vi": "Che vùng PE/PPE có ảnh hưởng đến dự đoán kháng rifampicin chuẩn không?"
+   },
+   "options": {
+    "en": [
+     "No, the resistance determinants are elsewhere",
+     "Yes, rpoB sits inside a PE gene",
+     "Yes, it removes katG",
+     "Only for Ultra assays"
+    ],
+    "vi": [
+     "Không, các yếu tố kháng thuốc nằm ở chỗ khác",
+     "Có, rpoB nằm trong một gene PE",
+     "Có, nó xóa mất katG",
+     "Chỉ với xét nghiệm Ultra"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "No first-line or second-line determinant sits in a PE/PPE gene.",
+    "vi": "Không có yếu tố kháng thuốc hàng một hay hàng hai nào nằm trong gene PE/PPE."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What happened when PE_PGRS and PPE-MPTR export was restored in recombinant BCG?",
+    "vi": "Điều gì xảy ra khi khôi phục khả năng tiết PE_PGRS và PPE-MPTR ở BCG tái tổ hợp?"
+   },
+   "options": {
+    "en": [
+     "The antigenic repertoire changed but protection did not improve",
+     "Protection improved markedly",
+     "The strain became virulent",
+     "Nothing could be measured"
+    ],
+    "vi": [
+     "Tập hợp antigen (kháng nguyên) thay đổi nhưng khả năng bảo vệ không cải thiện",
+     "Khả năng bảo vệ cải thiện rõ rệt",
+     "Chủng trở nên có độc lực",
+     "Không đo được gì"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Ates and colleagues found no improvement in two mouse vaccination-infection models.",
+    "vi": "Ates và cộng sự không thấy cải thiện trong hai mô hình tiêm chủng và gây nhiễm trên chuột."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "For which question is masking PE/PPE most damaging?",
+    "vi": "Với câu hỏi nào thì việc che PE/PPE gây hại nhất?"
+   },
+   "options": {
+    "en": [
+     "Choosing antigens for a vaccine",
+     "Reporting isoniazid resistance",
+     "Measuring culture time to positivity",
+     "Counting smear grade"
+    ],
+    "vi": [
+     "Chọn antigen cho vắc-xin",
+     "Báo cáo kháng isoniazid",
+     "Đo thời gian dương tính của nuôi cấy",
+     "Đếm mức độ AFB khi soi"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Antigen questions live precisely in the masked regions.",
+    "vi": "Câu hỏi về antigen (kháng nguyên) nằm đúng trong những vùng bị che."
+   }
+  }
+ ]
 }

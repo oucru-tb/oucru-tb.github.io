@@ -1,4 +1,135 @@
 {
-  "lesson": "02-04",
-  "questions": []
+ "lesson": "02-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is H37Rv?",
+    "vi": "H37Rv là gì?"
+   },
+   "options": {
+    "en": [
+     "A laboratory strain of lineage 4 whose genome is the standard reference",
+     "The ancestor of all MTBC strains",
+     "The most common clinical strain worldwide",
+     "A vaccine strain"
+    ],
+    "vi": [
+     "Chủng phòng thí nghiệm thuộc lineage 4, bộ gen của nó là bản tham chiếu chuẩn",
+     "Tổ tiên của mọi chủng MTBC",
+     "Chủng lâm sàng phổ biến nhất thế giới",
+     "Một chủng vắc-xin"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Isolated in 1905, sequenced in 1998, and kept as the shared coordinate system.",
+    "vi": "Phân lập năm 1905, sequencing (giải trình tự) năm 1998, và được giữ làm hệ tọa độ chung."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does the trailing c in Rv1908c mean?",
+    "vi": "Chữ c ở cuối Rv1908c nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "The gene is read on the complementary strand",
+     "The gene is in the capsule",
+     "The gene is conserved",
+     "The gene is a candidate, not confirmed"
+    ],
+    "vi": [
+     "Gene nằm trên mạch bổ sung",
+     "Gene nằm ở capsule",
+     "Gene được bảo tồn",
+     "Gene mới là ứng viên, chưa khẳng định"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Rv numbers run along the chromosome; c marks the complementary strand.",
+    "vi": "Số Rv chạy dọc nhiễm sắc thể; chữ c đánh dấu mạch bổ sung."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Roughly how large is the H37Rv genome?",
+    "vi": "Bộ gen H37Rv lớn khoảng bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "About 4.4 million base pairs",
+     "About 1.2 million base pairs",
+     "About 12 million base pairs",
+     "About 400,000 base pairs"
+    ],
+    "vi": [
+     "Khoảng 4,4 triệu cặp base",
+     "Khoảng 1,2 triệu cặp base",
+     "Khoảng 12 triệu cặp base",
+     "Khoảng 400.000 cặp base"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "4,411,529 bp with around 4,000 genes.",
+    "vi": "4.411.529 bp với khoảng 4.000 gene."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why can a clinical strain's insertion go unnoticed in a mapping pipeline?",
+    "vi": "Vì sao một đoạn chèn ở chủng lâm sàng có thể bị bỏ sót trong pipeline mapping?"
+   },
+   "options": {
+    "en": [
+     "Reads that do not match the reference are often discarded",
+     "Insertions are always silent",
+     "Mapping tools correct them automatically",
+     "Insertions do not affect resistance"
+    ],
+    "vi": [
+     "Các read không khớp bản tham chiếu thường bị loại bỏ",
+     "Đoạn chèn luôn là mutation (đột biến) câm",
+     "Công cụ mapping tự sửa chúng",
+     "Đoạn chèn không ảnh hưởng đến kháng thuốc"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A deletion appears as missing coverage; an insertion appears as nothing unless unmapped reads are assembled.",
+    "vi": "Mất đoạn hiện ra thành vùng thiếu coverage; đoạn chèn không hiện ra gì trừ khi ráp các read không map được."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does the choice of reference matter for a resistance report?",
+    "vi": "Vì sao việc chọn bản tham chiếu lại quan trọng với phiếu kết quả kháng thuốc?"
+   },
+   "options": {
+    "en": [
+     "Coordinates and gene names are defined against the reference",
+     "The reference determines the MIC",
+     "The reference changes the drug's mechanism",
+     "It does not matter"
+    ],
+    "vi": [
+     "Tọa độ và tên gene được định nghĩa theo bản tham chiếu",
+     "Bản tham chiếu quyết định MIC",
+     "Bản tham chiếu làm đổi cơ chế của thuốc",
+     "Không quan trọng"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The WHO catalogue and all common callers use H37Rv coordinates.",
+    "vi": "Danh mục của WHO và mọi công cụ phổ biến đều dùng tọa độ H37Rv."
+   }
+  }
+ ]
 }
