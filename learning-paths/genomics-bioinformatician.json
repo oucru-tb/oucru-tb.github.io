@@ -1,231 +1,263 @@
 {
-  "id": "genomics-bioinformatician",
-  "icon": "bioinformatician",
-  "title": {
-    "en": "Genomics bioinformatician",
-    "vi": "Chuyên viên tin sinh học hệ gen"
-  },
-  "who": {
-    "en": "Bioinformaticians and data scientists who analyse M. tuberculosis sequencing data for resistance, surveillance or research.",
-    "vi": "Chuyên viên tin sinh học và khoa học dữ liệu phân tích dữ liệu sequencing (giải trình tự) vi khuẩn lao cho kháng thuốc, giám sát hoặc nghiên cứu."
-  },
-  "summary": {
-    "en": "Understand TB biology and the clinic well enough to judge WGS and tNGS results, predict resistance, interpret transmission clusters and explain them to lab and clinical colleagues.",
-    "vi": "Hiểu sinh học và lâm sàng bệnh lao đủ để đánh giá kết quả WGS và tNGS, dự đoán kháng thuốc, diễn giải transmission cluster (cụm lây truyền) và giải thích cho đồng nghiệp xét nghiệm và lâm sàng."
-  },
-  "outcomes": {
-    "en": [
-      "Explain the TB genome, lineages and why some regions are masked",
-      "Judge sequence quality, contamination and mixed infection",
-      "Predict resistance with the WHO catalogue and know its limits",
-      "Interpret SNP distances and phylogenies for transmission",
-      "Explain what a genomic result means for a patient and a programme"
-    ],
-    "vi": [
-      "Giải thích hệ gen vi khuẩn lao, các dòng và vì sao một số vùng bị che",
-      "Đánh giá chất lượng trình tự, nhiễm bẩn và nhiễm hỗn hợp",
-      "Dự đoán kháng thuốc bằng danh mục WHO và biết giới hạn của nó",
-      "Diễn giải SNP distance (khoảng cách SNP) và phylogenetic tree (cây phát sinh loài) để đánh giá lây truyền",
-      "Giải thích ý nghĩa của kết quả hệ gen cho người bệnh và chương trình"
-    ]
-  },
-  "stages": [
-    {
-      "title": {
-        "en": "Shared core",
-        "vi": "Phần lõi chung"
-      },
-      "lessons": [
-        "00-01",
-        "01-01",
-        "01-02",
-        "01-03",
-        "01-04",
-        "01-05",
-        "01-06",
-        "01-07",
-        "01-08",
-        "02-01",
-        "03-01",
-        "03-04"
-      ]
-    },
-    {
-      "title": {
-        "en": "The TB genome",
-        "vi": "Hệ gen vi khuẩn lao"
-      },
-      "lessons": [
-        "02-02",
-        "02-04",
-        "02-05",
-        "02-06",
-        "02-10",
-        "02-11"
-      ]
-    },
-    {
-      "title": {
-        "en": "Sequencing data",
-        "vi": "Dữ liệu sequencing (giải trình tự)"
-      },
-      "lessons": [
-        "04-01",
-        "04-02",
-        "04-03",
-        "04-04",
-        "04-05",
-        "04-06",
-        "04-07",
-        "04-08",
-        "04-09",
-        "04-10",
-        "04-11",
-        "04-12"
-      ]
-    },
-    {
-      "title": {
-        "en": "Predicting resistance",
-        "vi": "Dự đoán kháng thuốc"
-      },
-      "lessons": [
-        "05-01",
-        "05-02",
-        "05-03",
-        "05-04",
-        "05-05",
-        "05-06",
-        "05-07",
-        "05-08",
-        "05-09",
-        "05-10",
-        "05-11",
-        "05-12",
-        "07-04",
-        "07-05"
-      ]
-    },
-    {
-      "title": {
-        "en": "Molecular epidemiology",
-        "vi": "Dịch tễ học phân tử"
-      },
-      "lessons": [
-        "06-01",
-        "06-02",
-        "06-03",
-        "06-04",
-        "06-05",
-        "06-06",
-        "06-07",
-        "06-08",
-        "06-09",
-        "06-10"
-      ]
-    },
-    {
-      "title": {
-        "en": "New methods and the lab context",
-        "vi": "Phương pháp mới và bối cảnh phòng xét nghiệm"
-      },
-      "lessons": [
-        "07-01",
-        "07-02",
-        "07-03",
-        "07-09",
-        "07-10",
-        "09-10",
-        "09-11"
-      ]
-    },
-    {
-      "title": {
-        "en": "Capstone",
-        "vi": "Dự án tổng hợp"
-      },
-      "lessons": [
-        "13-01",
-        "13-02"
-      ]
-    }
+ "id": "genomics-bioinformatician",
+ "icon": "bioinformatician",
+ "title": {
+  "en": "Genomics bioinformatician",
+  "vi": "Chuyên viên tin sinh học hệ gen"
+ },
+ "who": {
+  "en": "Bioinformaticians and data scientists who analyse M. tuberculosis sequencing data for resistance, surveillance or research.",
+  "vi": "Chuyên viên tin sinh học và khoa học dữ liệu phân tích dữ liệu sequencing (giải trình tự) vi khuẩn lao cho kháng thuốc, giám sát hoặc nghiên cứu."
+ },
+ "summary": {
+  "en": "Understand TB biology and the clinic well enough to judge WGS and tNGS results, predict resistance, interpret transmission clusters and explain them to lab and clinical colleagues.",
+  "vi": "Hiểu sinh học và lâm sàng bệnh lao đủ để đánh giá kết quả WGS và tNGS, dự đoán kháng thuốc, diễn giải transmission cluster (cụm lây truyền) và giải thích cho đồng nghiệp xét nghiệm và lâm sàng."
+ },
+ "outcomes": {
+  "en": [
+   "Explain the TB genome, lineages and why some regions are masked",
+   "Judge sequence quality, contamination and mixed infection",
+   "Predict resistance with the WHO catalogue and know its limits",
+   "Interpret SNP distances and phylogenies for transmission",
+   "Explain what a genomic result means for a patient and a programme"
   ],
-  "order": 2,
-  "phases": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "06",
-    "07",
-    "09",
-    "13"
-  ],
-  "lessons": [
-    "phases/00-how-to-learn-tb/01-how-this-course-works",
-    "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
-    "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
-    "phases/01-tb-in-one-week/03-the-end-tb-strategy",
-    "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
-    "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
-    "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
-    "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
-    "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
-    "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
-    "phases/03-host-transmission-immunity/01-aerosol-transmission",
-    "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
-    "phases/02-biology-of-mtb/02-lineages-and-their-geography",
-    "phases/02-biology-of-mtb/04-the-h37rv-reference-genome",
-    "phases/02-biology-of-mtb/05-pe-ppe-genes-and-repetitive-regions",
-    "phases/02-biology-of-mtb/06-is6110-and-mobile-elements",
-    "phases/02-biology-of-mtb/10-evolution-without-horizontal-gene-transfer",
-    "phases/02-biology-of-mtb/11-how-resistance-emerges-in-a-patient",
-    "phases/04-genomics-concepts/01-sequencing-technologies-compared",
-    "phases/04-genomics-concepts/02-from-culture-or-straight-from-sputum",
-    "phases/04-genomics-concepts/03-what-sequence-quality-looks-like",
-    "phases/04-genomics-concepts/04-contamination-and-ntm-in-sequencing-data",
-    "phases/04-genomics-concepts/05-reference-mapping-explained",
-    "phases/04-genomics-concepts/06-variant-calling-explained",
-    "phases/04-genomics-concepts/07-why-repetitive-regions-are-masked",
-    "phases/04-genomics-concepts/08-heteroresistance-and-mixed-infections",
-    "phases/04-genomics-concepts/09-reading-a-vcf-without-code",
-    "phases/04-genomics-concepts/10-reproducibility-and-validated-pipelines",
-    "phases/04-genomics-concepts/11-targeted-vs-whole-genome-sequencing",
-    "phases/04-genomics-concepts/12-data-sharing-ethics-and-accession-numbers",
-    "phases/05-drug-resistance/01-how-tb-drugs-work",
-    "phases/05-drug-resistance/02-isoniazid-katg-and-inha",
-    "phases/05-drug-resistance/03-rifampicin-rpob",
-    "phases/05-drug-resistance/04-ethambutol-and-pyrazinamide",
-    "phases/05-drug-resistance/05-fluoroquinolones-gyra-and-gyrb",
-    "phases/05-drug-resistance/06-bedaquiline-and-rv0678",
-    "phases/05-drug-resistance/07-linezolid-pretomanid-and-delamanid",
-    "phases/05-drug-resistance/08-mics-and-critical-concentrations",
-    "phases/05-drug-resistance/09-the-who-mutation-catalogue",
-    "phases/05-drug-resistance/10-reading-a-tb-profiler-or-mykrobe-report",
-    "phases/05-drug-resistance/11-when-genotype-and-phenotype-disagree",
-    "phases/05-drug-resistance/12-compensatory-mutations-and-fitness",
-    "phases/07-advanced-genomics/04-how-machine-learning-predicts-resistance",
-    "phases/07-advanced-genomics/05-lessons-from-cryptic",
-    "phases/06-molecular-epidemiology/01-from-spoligotyping-and-miru-vntr-to-wgs",
-    "phases/06-molecular-epidemiology/02-lineage-typing",
-    "phases/06-molecular-epidemiology/03-snp-distances-and-thresholds",
-    "phases/06-molecular-epidemiology/04-reading-a-phylogenetic-tree",
-    "phases/06-molecular-epidemiology/05-transmission-clusters",
-    "phases/06-molecular-epidemiology/06-what-genomics-can-and-cannot-prove",
-    "phases/06-molecular-epidemiology/07-combining-genomic-and-contact-data",
-    "phases/06-molecular-epidemiology/08-spread-of-drug-resistant-strains",
-    "phases/06-molecular-epidemiology/09-phylodynamics-in-plain-words",
-    "phases/06-molecular-epidemiology/10-genomic-surveillance-in-national-programmes",
-    "phases/07-advanced-genomics/01-targeted-ngs-assays",
-    "phases/07-advanced-genomics/02-nanopore-sequencing-for-tb",
-    "phases/07-advanced-genomics/03-long-reads-assemblies-and-pangenomes",
-    "phases/07-advanced-genomics/09-public-tb-data-resources",
-    "phases/07-advanced-genomics/10-judging-a-new-tool-or-paper",
-    "phases/09-laboratory-diagnosis/10-phenotypic-dst",
-    "phases/09-laboratory-diagnosis/11-targeted-ngs-in-the-routine-lab",
-    "phases/13-capstones/01-outbreak-investigation",
-    "phases/13-capstones/02-genotype-vs-phenotype"
+  "vi": [
+   "Giải thích hệ gen vi khuẩn lao, các dòng và vì sao một số vùng bị che",
+   "Đánh giá chất lượng trình tự, nhiễm bẩn và nhiễm hỗn hợp",
+   "Dự đoán kháng thuốc bằng danh mục WHO và biết giới hạn của nó",
+   "Diễn giải SNP distance (khoảng cách SNP) và phylogenetic tree (cây phát sinh loài) để đánh giá lây truyền",
+   "Giải thích ý nghĩa của kết quả hệ gen cho người bệnh và chương trình"
   ]
+ },
+ "stages": [
+  {
+   "title": {
+    "en": "Shared core",
+    "vi": "Phần lõi chung"
+   },
+   "lessons": [
+    "00-01",
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04",
+    "01-05",
+    "01-06",
+    "01-07",
+    "01-08",
+    "02-01",
+    "03-01",
+    "03-04"
+   ]
+  },
+  {
+   "title": {
+    "en": "The TB genome",
+    "vi": "Hệ gen vi khuẩn lao"
+   },
+   "lessons": [
+    "02-02",
+    "02-04",
+    "02-05",
+    "02-06",
+    "02-10",
+    "02-11"
+   ]
+  },
+  {
+   "title": {
+    "en": "Sequencing data",
+    "vi": "Dữ liệu sequencing (giải trình tự)"
+   },
+   "lessons": [
+    "04-01",
+    "04-02",
+    "04-03",
+    "04-04",
+    "04-05",
+    "04-06",
+    "04-07",
+    "04-08",
+    "04-09",
+    "04-10",
+    "04-11",
+    "04-12"
+   ]
+  },
+  {
+   "title": {
+    "en": "Predicting resistance",
+    "vi": "Dự đoán kháng thuốc"
+   },
+   "lessons": [
+    "05-01",
+    "05-02",
+    "05-03",
+    "05-04",
+    "05-05",
+    "05-06",
+    "05-07",
+    "05-08",
+    "05-09",
+    "05-10",
+    "05-11",
+    "05-12",
+    "07-04",
+    "07-05"
+   ]
+  },
+  {
+   "title": {
+    "en": "Molecular epidemiology",
+    "vi": "Dịch tễ học phân tử"
+   },
+   "lessons": [
+    "06-01",
+    "06-02",
+    "06-03",
+    "06-04",
+    "06-05",
+    "06-06",
+    "06-07",
+    "06-08",
+    "06-09",
+    "06-10"
+   ]
+  },
+  {
+   "title": {
+    "en": "New methods and the lab context",
+    "vi": "Phương pháp mới và bối cảnh phòng xét nghiệm"
+   },
+   "lessons": [
+    "07-01",
+    "07-02",
+    "07-03",
+    "07-09",
+    "07-10",
+    "09-10",
+    "09-11"
+   ]
+  },
+  {
+   "title": {
+    "en": "Host omics",
+    "vi": "Omics của ký chủ"
+   },
+   "lessons": [
+    "13-01",
+    "13-02",
+    "13-03",
+    "13-04",
+    "13-06",
+    "13-07",
+    "13-09",
+    "13-10"
+   ]
+  },
+  {
+   "title": {
+    "en": "Host-pathogen interaction",
+    "vi": "Tương tác ký chủ và mầm bệnh"
+   },
+   "lessons": [
+    "14-01",
+    "14-02",
+    "14-03",
+    "14-04",
+    "14-06",
+    "14-08",
+    "14-09"
+   ]
+  },
+  {
+   "title": {
+    "en": "Capstone",
+    "vi": "Dự án tổng hợp"
+   },
+   "lessons": [
+    "15-01",
+    "15-02"
+   ]
+  }
+ ],
+ "order": 2,
+ "phases": [
+  "00",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "09",
+  "13",
+  "14"
+ ],
+ "lessons": [
+  "phases/00-how-to-learn-tb/01-how-this-course-works",
+  "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
+  "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
+  "phases/01-tb-in-one-week/03-the-end-tb-strategy",
+  "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
+  "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
+  "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
+  "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
+  "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
+  "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
+  "phases/03-host-transmission-immunity/01-aerosol-transmission",
+  "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
+  "phases/02-biology-of-mtb/02-lineages-and-their-geography",
+  "phases/02-biology-of-mtb/04-the-h37rv-reference-genome",
+  "phases/02-biology-of-mtb/05-pe-ppe-genes-and-repetitive-regions",
+  "phases/02-biology-of-mtb/06-is6110-and-mobile-elements",
+  "phases/02-biology-of-mtb/10-evolution-without-horizontal-gene-transfer",
+  "phases/02-biology-of-mtb/11-how-resistance-emerges-in-a-patient",
+  "phases/04-genomics-concepts/01-sequencing-technologies-compared",
+  "phases/04-genomics-concepts/02-from-culture-or-straight-from-sputum",
+  "phases/04-genomics-concepts/03-what-sequence-quality-looks-like",
+  "phases/04-genomics-concepts/04-contamination-and-ntm-in-sequencing-data",
+  "phases/04-genomics-concepts/05-reference-mapping-explained",
+  "phases/04-genomics-concepts/06-variant-calling-explained",
+  "phases/04-genomics-concepts/07-why-repetitive-regions-are-masked",
+  "phases/04-genomics-concepts/08-heteroresistance-and-mixed-infections",
+  "phases/04-genomics-concepts/09-reading-a-vcf-without-code",
+  "phases/04-genomics-concepts/10-reproducibility-and-validated-pipelines",
+  "phases/04-genomics-concepts/11-targeted-vs-whole-genome-sequencing",
+  "phases/04-genomics-concepts/12-data-sharing-ethics-and-accession-numbers",
+  "phases/05-drug-resistance/01-how-tb-drugs-work",
+  "phases/05-drug-resistance/02-isoniazid-katg-and-inha",
+  "phases/05-drug-resistance/03-rifampicin-rpob",
+  "phases/05-drug-resistance/04-ethambutol-and-pyrazinamide",
+  "phases/05-drug-resistance/05-fluoroquinolones-gyra-and-gyrb",
+  "phases/05-drug-resistance/06-bedaquiline-and-rv0678",
+  "phases/05-drug-resistance/07-linezolid-pretomanid-and-delamanid",
+  "phases/05-drug-resistance/08-mics-and-critical-concentrations",
+  "phases/05-drug-resistance/09-the-who-mutation-catalogue",
+  "phases/05-drug-resistance/10-reading-a-tb-profiler-or-mykrobe-report",
+  "phases/05-drug-resistance/11-when-genotype-and-phenotype-disagree",
+  "phases/05-drug-resistance/12-compensatory-mutations-and-fitness",
+  "phases/07-advanced-genomics/04-how-machine-learning-predicts-resistance",
+  "phases/07-advanced-genomics/05-lessons-from-cryptic",
+  "phases/06-molecular-epidemiology/01-from-spoligotyping-and-miru-vntr-to-wgs",
+  "phases/06-molecular-epidemiology/02-lineage-typing",
+  "phases/06-molecular-epidemiology/03-snp-distances-and-thresholds",
+  "phases/06-molecular-epidemiology/04-reading-a-phylogenetic-tree",
+  "phases/06-molecular-epidemiology/05-transmission-clusters",
+  "phases/06-molecular-epidemiology/06-what-genomics-can-and-cannot-prove",
+  "phases/06-molecular-epidemiology/07-combining-genomic-and-contact-data",
+  "phases/06-molecular-epidemiology/08-spread-of-drug-resistant-strains",
+  "phases/06-molecular-epidemiology/09-phylodynamics-in-plain-words",
+  "phases/06-molecular-epidemiology/10-genomic-surveillance-in-national-programmes",
+  "phases/07-advanced-genomics/01-targeted-ngs-assays",
+  "phases/07-advanced-genomics/02-nanopore-sequencing-for-tb",
+  "phases/07-advanced-genomics/03-long-reads-assemblies-and-pangenomes",
+  "phases/07-advanced-genomics/09-public-tb-data-resources",
+  "phases/07-advanced-genomics/10-judging-a-new-tool-or-paper",
+  "phases/09-laboratory-diagnosis/10-phenotypic-dst",
+  "phases/09-laboratory-diagnosis/11-targeted-ngs-in-the-routine-lab",
+  "phases/13-capstones/01-outbreak-investigation",
+  "phases/13-capstones/02-genotype-vs-phenotype"
+ ]
 }

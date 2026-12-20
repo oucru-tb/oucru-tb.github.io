@@ -1,31 +1,81 @@
 # Diabetes, undernutrition and other risk factors
 
-> [One-line idea that sticks]
+> The most important TB trial of the decade tested food, not drugs.
 
 **Phase:** 03 Host, transmission and immunity
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 03-04
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Two people inhale the same bacilli in the same room. One clears it. One develops cavitary disease in eight months. The bacterium is identical. The difference is in the host, and much of it is measurable before anyone gets ill.
+
 ## The concept
+
+Risk factors for progressing from infection to disease are not a list to memorise. They cluster into three mechanisms, and knowing which mechanism a factor acts through tells you what to do about it.
+
+### 1. Immune suppression
+
+| Factor | Approximate effect on TB risk |
+| --- | --- |
+| HIV, untreated | 10 to 20 times higher per year; the strongest known factor |
+| TNF-alpha inhibitors | Several-fold; reactivation typically early after starting |
+| Corticosteroids, high dose | Dose-dependent increase |
+| Transplantation, dialysis, silicosis | Substantially increased |
+
+### 2. Metabolic and nutritional
+
+**Diabetes.** A systematic review of 13 observational studies, covering more than 1.7 million participants and 17,698 TB cases, found a relative risk of **3.11** (95% CI 2.27 to 4.26) in the cohort studies. Case-control studies were heterogeneous, with odds ratios from 1.16 to 7.83. This is a modest relative risk attached to a very common condition, so the population impact is large.
+
+**Undernutrition.** The relationship with body mass index is remarkably clean. Across six cohort studies in different settings, TB incidence falls **log-linearly** with BMI between 18.5 and 30 kg/m², at an average **13.8% reduction in incidence per unit of BMI** (95% CI 13.4 to 14.2). Below 18.5 and above 30 the relationship is less certain.
+
+The RATIONS trial then tested whether this is causal. In Jharkhand, India, household contacts of people with pulmonary TB were cluster-randomised to receive monthly food rations or not. Among 10,345 contacts, 218 developed TB over 21,869 person-years. The intervention reduced TB incidence by **39% for all forms** (adjusted IRR 0.61, 95% CI 0.43 to 0.85) and **48% for microbiologically confirmed pulmonary TB**. About 30 households needed supplementation to prevent one case. A correction to the paper was published in 2024.
+
+That is one of the most important TB results of the last decade, and it is about food, not drugs.
+
+### 3. Lung injury and exposure
+
+Smoking, indoor air pollution from biomass fuel, silica dust, and alcohol all raise risk, through damaged mucociliary clearance, impaired macrophage function, and in the case of alcohol also through social and adherence pathways.
+
+```calc
+pre-test-probability
+```
 
 ## See it in practice
 
+- **Screen in both directions.** People with TB should be screened for diabetes and HIV; people with diabetes in high-burden settings should be screened for TB symptoms.
+- **Weigh everybody, every visit.** BMI is a risk marker before treatment and a response marker during it. Weight gain in the first two months predicts outcome.
+- **Nutritional support is an intervention, not a kindness.** After RATIONS, food support for household contacts has an evidence base comparable to many drugs.
+- **Do not let a normal BMI reassure you** in someone who has lost 8 kg recently. The trajectory matters as much as the number.
+
+```reveal
+[
+ {"q": "A relative risk of 3 for diabetes sounds small next to 20 for HIV. Why does diabetes matter so much for programmes?", "a": "Because diabetes is far more common. Population attributable fraction depends on prevalence as well as relative risk, so a modest risk in a very common condition can produce more cases than a large risk in a rare one."},
+ {"q": "What does the log-linear BMI relationship imply for a programme?", "a": "That there is no threshold below which nutrition stops mattering within the normal range. Every unit of BMI gained is associated with about 14% lower TB incidence, which is why population nutrition is a TB intervention."}
+]
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Risk factors act through immune suppression, metabolic and nutritional pathways, or lung injury.
+- Diabetes raises TB risk about threefold; its public health weight comes from how common it is.
+- TB incidence falls log-linearly with BMI, about 14% per unit, between 18.5 and 30.
+- The RATIONS trial showed food supplementation of household contacts cut TB incidence by 39 to 48%.
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Relative risk | How dangerous it is | How many times more likely, compared with people without the factor |
+| Population attributable fraction | The same as relative risk | The share of cases that would be prevented if the factor were removed; depends on prevalence too |
+| Undernutrition | Being thin | A measurable state, here indexed by BMI, that is causally linked to TB incidence |
 
 ## Further reading
+
+- WHO and The Union. Collaborative framework for care and control of tuberculosis and diabetes. 2011. [WHO](https://www.who.int/publications/i/item/9789241502252)
+- Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
+- Lönnroth K et al. A consistent log-linear relationship between tuberculosis incidence and body mass index. *Int J Epidemiol* 2010. [PMID 19820104](https://pubmed.ncbi.nlm.nih.gov/19820104/) · [DOI](https://doi.org/10.1093/ije/dyp308)
+- Bhargava A et al. Nutritional supplementation to prevent tuberculosis incidence in household contacts of patients with pulmonary tuberculosis in India (RATIONS): a field-based, open-label, cluster-randomised, controlled trial. *Lancet* 2023. A correction was published in *Lancet* 2024;404:340. [PMID 37567200](https://pubmed.ncbi.nlm.nih.gov/37567200/) · [DOI](https://doi.org/10.1016/S0140-6736(23)01231-X)

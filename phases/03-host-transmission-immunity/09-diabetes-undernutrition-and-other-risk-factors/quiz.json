@@ -1,4 +1,135 @@
 {
-  "lesson": "03-09",
-  "questions": []
+ "lesson": "03-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What relative risk of active TB is associated with diabetes in cohort studies?",
+    "vi": "Nguy cơ tương đối mắc lao hoạt động ở người đái tháo đường trong các nghiên cứu thuần tập là bao nhiêu?"
+   },
+   "options": {
+    "en": [
+     "About 3",
+     "About 1.1",
+     "About 10",
+     "About 25"
+    ],
+    "vi": [
+     "Khoảng 3",
+     "Khoảng 1,1",
+     "Khoảng 10",
+     "Khoảng 25"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Relative risk 3.11 (95% CI 2.27 to 4.26) in the pooled cohort studies.",
+    "vi": "Nguy cơ tương đối 3,11 (KTC 95% 2,27 đến 4,26) khi gộp các nghiên cứu thuần tập."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How does TB incidence relate to body mass index?",
+    "vi": "Số ca lao mới mắc liên hệ với BMI như thế nào?"
+   },
+   "options": {
+    "en": [
+     "It falls log-linearly, about 14% per unit of BMI between 18.5 and 30",
+     "There is no relationship",
+     "It rises with BMI",
+     "It falls only below 18.5"
+    ],
+    "vi": [
+     "Giảm theo log tuyến tính, khoảng 14% mỗi đơn vị BMI trong khoảng 18,5 đến 30",
+     "Không có mối liên hệ nào",
+     "Tăng theo BMI",
+     "Chỉ giảm khi dưới 18,5"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "An average 13.8% reduction per unit (95% CI 13.4 to 14.2) across six cohorts.",
+    "vi": "Trung bình giảm 13,8% mỗi đơn vị (KTC 95% 13,4 đến 14,2) qua sáu nghiên cứu thuần tập."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the RATIONS trial show?",
+    "vi": "Thử nghiệm RATIONS cho thấy điều gì?"
+   },
+   "options": {
+    "en": [
+     "Food rations for household contacts cut TB incidence by 39 to 48%",
+     "Vitamin D prevented TB",
+     "Nutrition had no effect",
+     "Supplementation only helped patients, not contacts"
+    ],
+    "vi": [
+     "Khẩu phần ăn cho người sống cùng nhà giảm 39 đến 48% số ca lao mới",
+     "Vitamin D phòng được lao",
+     "Dinh dưỡng không có tác dụng",
+     "Hỗ trợ chỉ giúp bệnh nhân, không giúp người tiếp xúc"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Adjusted IRR 0.61 for all forms and 0.52 for microbiologically confirmed pulmonary TB.",
+    "vi": "IRR hiệu chỉnh 0,61 cho mọi thể và 0,52 cho lao phổi có khẳng định vi sinh."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which is the strongest known risk factor for progression to TB disease?",
+    "vi": "Yếu tố nguy cơ mạnh nhất được biết cho tiến triển thành bệnh lao là gì?"
+   },
+   "options": {
+    "en": [
+     "Untreated HIV infection",
+     "Smoking",
+     "Diabetes",
+     "Alcohol use"
+    ],
+    "vi": [
+     "Nhiễm HIV chưa điều trị",
+     "Hút thuốc",
+     "Đái tháo đường",
+     "Uống rượu"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Roughly 10 to 20 times higher risk per year.",
+    "vi": "Nguy cơ cao hơn khoảng 10 đến 20 lần mỗi năm."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why should weight be recorded at every TB visit?",
+    "vi": "Vì sao phải ghi cân nặng ở mọi lần khám lao?"
+   },
+   "options": {
+    "en": [
+     "It is both a risk marker before treatment and a response marker during it",
+     "To calculate the dose of ethambutol only",
+     "It is a legal requirement",
+     "It replaces sputum monitoring"
+    ],
+    "vi": [
+     "Nó vừa là chỉ dấu nguy cơ trước điều trị vừa là chỉ dấu đáp ứng trong điều trị",
+     "Chỉ để tính liều ethambutol",
+     "Đó là yêu cầu pháp lý",
+     "Nó thay thế việc theo dõi đờm"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Weight gain in the first two months predicts outcome.",
+    "vi": "Tăng cân trong hai tháng đầu dự báo kết quả điều trị."
+   }
+  }
+ ]
 }

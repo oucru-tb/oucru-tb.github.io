@@ -1,4 +1,135 @@
 {
-  "lesson": "03-10",
-  "questions": []
+ "lesson": "03-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which pathway is affected in MSMD?",
+    "vi": "MSMD ảnh hưởng tới con đường nào?"
+   },
+   "options": {
+    "en": [
+     "IL-12 and interferon-gamma signalling",
+     "Complement activation",
+     "Antibody class switching",
+     "Neutrophil chemotaxis only"
+    ],
+    "vi": [
+     "Tín hiệu IL-12 và interferon-gamma",
+     "Hoạt hóa bổ thể",
+     "Chuyển lớp antibody (kháng thể)",
+     "Chỉ hóa ứng động bạch cầu đa nhân"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Genes include IFNGR1, IFNGR2, IL12B, IL12RB1, STAT1, IRF8, ISG15, NEMO and CYBB.",
+    "vi": "Các gene gồm IFNGR1, IFNGR2, IL12B, IL12RB1, STAT1, IRF8, ISG15, NEMO và CYBB."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A child develops disseminated disease after BCG. What should be avoided?",
+    "vi": "Một trẻ mắc bệnh lan tỏa sau BCG. Cần tránh điều gì?"
+   },
+   "options": {
+    "en": [
+     "Further live vaccines, in the child and untested siblings",
+     "All antibiotics",
+     "Chest radiography",
+     "Blood tests"
+    ],
+    "vi": [
+     "Tiêm thêm vắc-xin sống, cho chính trẻ đó và anh chị em chưa được xét nghiệm",
+     "Mọi loại kháng sinh",
+     "Chụp X-quang ngực",
+     "Xét nghiệm máu"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Live vaccines are contraindicated once MSMD is suspected or confirmed.",
+    "vi": "Vắc-xin sống là chống chỉ định khi nghi ngờ hoặc khẳng định MSMD."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the South African linkage study of tuberculin reactivity find?",
+    "vi": "Nghiên cứu liên kết ở Nam Phi về đáp ứng tuberculin tìm thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Two loci: TST1 on 11p14 and TST2 on 5p15",
+     "A single gene explaining all TB",
+     "No genetic contribution",
+     "A mutation in rpoB"
+    ],
+    "vi": [
+     "Hai locus: TST1 trên 11p14 và TST2 trên 5p15",
+     "Một gene duy nhất giải thích toàn bộ bệnh lao",
+     "Không có đóng góp di truyền nào",
+     "Một mutation (đột biến) ở rpoB"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "TST1 controls whether a person responds at all; TST2 controls the size of the response.",
+    "vi": "TST1 quyết định một người có đáp ứng hay không; TST2 quyết định mức độ đáp ứng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why should host genetic testing not be routine in adult TB?",
+    "vi": "Vì sao không nên xét nghiệm di truyền ký chủ thường quy ở người lớn mắc lao?"
+   },
+   "options": {
+    "en": [
+     "It does not change management",
+     "It is forbidden by WHO",
+     "The results are always negative",
+     "It interferes with treatment"
+    ],
+    "vi": [
+     "Nó không làm thay đổi xử trí",
+     "WHO cấm",
+     "Kết quả luôn âm tính",
+     "Nó cản trở điều trị"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Common-variant effects are small and do not alter decisions.",
+    "vi": "Tác động của các biến thể phổ biến rất nhỏ và không làm đổi quyết định điều trị."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Before calling someone a resister, what must be excluded?",
+    "vi": "Trước khi gọi ai đó là người đề kháng, phải loại trừ điều gì?"
+   },
+   "options": {
+    "en": [
+     "Anergy and immunosuppression",
+     "Previous BCG vaccination",
+     "Age over 60",
+     "Smoking"
+    ],
+    "vi": [
+     "Vô ứng (anergy) và suy giảm miễn dịch",
+     "Tiền sử tiêm BCG",
+     "Tuổi trên 60",
+     "Hút thuốc"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "A negative test because of a failing immune system is not resistance.",
+    "vi": "Xét nghiệm âm tính vì hệ miễn dịch suy yếu không phải là đề kháng."
+   }
+  }
+ ]
 }

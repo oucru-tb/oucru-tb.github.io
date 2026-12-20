@@ -1,31 +1,81 @@
 # Phục hồi miễn dịch và IRIS
 
-> [Một câu ý chính dễ nhớ]
+> Điều trị đang có tác dụng. Chính vì vậy mà người bệnh trông có vẻ nặng hơn.
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Ca bệnh
+**Bài cần học trước:** 03-08
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Vấn đề
 
+Một người đàn ông nhiễm HIV và mắc lao bắt đầu điều trị kháng virus. CD4 tăng, tải lượng virus giảm, mọi thứ đang tiến triển tốt. Ba tuần sau, hạch của ông sưng to, sốt trở lại, và phim phổi xấu đi. Điều trị không thất bại. Chính hệ miễn dịch mới là thứ đang gây chuyện.
+
 ## Khái niệm
+
+**Immune reconstitution inflammatory syndrome (IRIS, hội chứng viêm phục hồi miễn dịch)** là tình trạng viêm xấu đi một cách nghịch lý khi một hệ miễn dịch đang bị ức chế hồi phục và cuối cùng phản ứng với antigen (kháng nguyên) vốn đã có sẵn ở đó. Trong bệnh lao, nó có hai thể, được định nghĩa bằng đồng thuận quốc tế để dùng ở nơi nguồn lực hạn chế:
+
+**IRIS lao thể nghịch lý.** Người bệnh đang điều trị lao và đang cải thiện. Điều trị kháng virus bắt đầu. Trong vài ngày đến vài tuần, triệu chứng và dấu hiệu lao xấu đi: sốt, hạch to lên, thâm nhiễm mới hoặc nặng hơn, tràn dịch, tổn thương thần kinh trung ương lan rộng. Nuôi cấy lấy ở thời điểm đó thường âm tính hoặc vẫn mọc chủng nhạy cảm ban đầu.
+
+**IRIS lao thể lộ diện.** Người bệnh trước đó không biết mình mắc lao. Sau khi bắt đầu điều trị kháng virus, lao xuất hiện, và xuất hiện với mức độ viêm rầm rộ bất thường.
+
+Một systematic review (tổng quan hệ thống) và phân tích gộp trên nhiều loại bệnh tìm thấy IRIS lao ở khoảng 15% số người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus, với tỷ lệ tử vong trong nhóm IRIS vài phần trăm nói chung, nhưng cao hơn nhiều khi có tổn thương thần kinh trung ương.
+
+### Ai có nguy cơ
+
+- **CD4 thấp** tại thời điểm bắt đầu điều trị kháng virus, nhất là dưới 50 tế bào/µL.
+- **Khoảng cách ngắn** giữa lúc bắt đầu điều trị lao và lúc bắt đầu điều trị kháng virus.
+- **Tải lượng vi khuẩn cao** và bệnh lan tỏa.
+
+Điều này tạo ra một tình thế khó thật sự, vì bắt đầu điều trị kháng virus sớm cứu được nhiều mạng sống hơn tính trên tổng thể, dù làm tăng IRIS. Cách giải quyết trong hướng dẫn hiện hành là vẫn bắt đầu sớm, với một ngoại lệ quan trọng: ở **TB meningitis (lao màng não)**, nơi IRIS trong một khoang kín có thể gây hậu quả thảm khốc, điều trị kháng virus được cố ý trì hoãn.
+
+```match
+{"prompt": "Ghép mỗi bệnh cảnh với lời giải thích hợp lý nhất.", "pairs": [["Đang điều trị lao và cải thiện, rồi xấu đi 3 tuần sau khi bắt đầu ART", "IRIS lao thể nghịch lý"], ["Chưa biết mắc lao; lao rầm rộ xuất hiện 4 tuần sau khi bắt đầu ART", "IRIS lao thể lộ diện"], ["Xấu đi kèm nuôi cấy mới mọc chủng kháng rifampicin", "Thất bại điều trị, không phải IRIS"], ["Ho và sốt mới, nuôi cấy mọc một vi khuẩn khác", "Một nhiễm trùng cơ hội thứ hai"], ["Hạch to lên, nuôi cấy âm tính và CD4 đang tăng", "IRIS lao thể nghịch lý"]]}
+```
+
+### Lập luận quan trọng nhất
+
+IRIS là một **chẩn đoán loại trừ**. Trước khi gọi là IRIS, phải loại trừ:
+
+1. **Thất bại điều trị lao**, kể cả kháng thuốc. Hãy gửi bệnh phẩm làm xét nghiệm phân tử nhanh và nuôi cấy.
+2. **Một nhiễm trùng cơ hội khác** hoặc bệnh ác tính.
+3. **Phản ứng thuốc**, kể cả sốt do thuốc và quá mẫn.
+4. **Tuân thủ kém** với một trong hai phác đồ.
+
+Sai theo chiều nào cũng có hại: gọi thất bại điều trị là "IRIS" làm chậm điều trị hiệu quả; gọi IRIS là "thất bại" dẫn tới đổi phác đồ không cần thiết, thường là thêm một thuốc đơn lẻ, và như vậy là tạo ra kháng thuốc.
 
 ## Trong thực tế
 
+- **Không dừng điều trị lao.** IRIS thể nghịch lý được xử trí bằng cách tiếp tục cả hai phác đồ.
+- **Corticosteroid** làm giảm mức độ nặng và nhu cầu nhập viện trong IRIS lao thể nghịch lý ở người không có tổn thương thần kinh trung ương, và prednisone cũng đã được nghiên cứu để dự phòng ở người bệnh nguy cơ cao.
+- **Báo trước cho người bệnh.** Một người đã được dặn rằng bệnh có thể nặng lên trước khi khá hơn sẽ ít bỏ thuốc hơn nhiều khi điều đó xảy ra.
+- **Theo dõi sát thần kinh trung ương.** IRIS ở thần kinh trung ương có thể làm tăng áp lực nội sọ; đây là tình huống mà việc trì hoãn điều trị kháng virus và ý kiến chuyên khoa quan trọng nhất.
+
+```reveal
+[
+ {"q": "Vì sao trì hoãn điều trị kháng virus trong TB meningitis, trong khi ở các thể khác bắt đầu sớm lại tốt hơn?", "a": "Vì viêm trong một khoang kín có thể làm tăng áp lực nội sọ và gây tổn thương không hồi phục. Các thử nghiệm ở TB meningitis không cho thấy lợi ích sống còn khi điều trị kháng virus sớm, mà lại cho thấy nhiều biến cố bất lợi nặng hơn."},
+ {"q": "Một người bệnh xấu đi 4 tuần sau khi bắt đầu ART và nuôi cấy mới mọc M. tuberculosis kháng rifampicin. Đây có phải IRIS không?", "a": "Không. Vi khuẩn kháng thuốc cho thấy đây là thất bại điều trị. Hãy đổi phác đồ dựa trên kết quả drug susceptibility testing (kháng sinh đồ)."}
+]
+```
+
 ## Ý chính
 
-## Tự kiểm tra
-
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+- IRIS là tình trạng xấu đi nghịch lý khi hệ miễn dịch bị ức chế hồi phục, gồm thể nghịch lý và thể lộ diện.
+- Khoảng 15% người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus sẽ bị IRIS lao.
+- Nguy cơ tăng khi CD4 thấp, khoảng cách tới điều trị kháng virus ngắn và tải lượng vi khuẩn cao.
+- Đây là chẩn đoán loại trừ: trước hết phải loại trừ thất bại điều trị, kháng thuốc, nhiễm trùng khác và phản ứng thuốc.
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
+| Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
+| Paradoxical IRIS (IRIS thể nghịch lý) | Thất bại điều trị | Lao đã biết xấu đi khi miễn dịch hồi phục, không có vi khuẩn kháng thuốc mới |
+| Unmasking IRIS (IRIS thể lộ diện) | Một nhiễm trùng mới | Lao vốn đã có nhưng chưa được nhận ra, bộc lộ khi viêm quay trở lại |
+| Diagnosis of exclusion (chẩn đoán loại trừ) | Một phỏng đoán | Chẩn đoán chỉ đặt ra sau khi đã chủ động loại trừ những khả năng được nêu rõ |
 
 ## Đọc thêm
+
+- Meintjes G và cộng sự. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
+- Müller M và cộng sự. Immune reconstitution inflammatory syndrome in patients starting antiretroviral therapy for HIV infection: a systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20334848](https://pubmed.ncbi.nlm.nih.gov/20334848/) · [DOI](https://doi.org/10.1016/S1473-3099(10)70026-8)

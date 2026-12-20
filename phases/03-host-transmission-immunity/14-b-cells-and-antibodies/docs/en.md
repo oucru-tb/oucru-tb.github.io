@@ -1,31 +1,77 @@
 # B cells and antibodies
 
-> [One-line idea that sticks]
+> The test that failed, and the question it was asking wrongly.
 
 **Phase:** 03 Host, transmission and immunity
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 03-06
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Every textbook says TB is a cell-mediated disease and antibodies do not matter. Serological tests for TB were so bad that WHO issued a negative recommendation against them. So why is there now a serious literature on antibodies in TB?
+
 ## The concept
+
+Both things are true at once, and the resolution is about **which antibodies**, not **how many**.
+
+### Why serology failed
+
+Commercial antibody tests for TB measured total antibody to crude mycobacterial antigens. They performed poorly: inconsistent sensitivity and specificity, high false-positive rates in people with prior exposure or NTM, and no ability to separate infection from disease. In 2011 WHO issued a negative policy recommendation against the use of these commercial serodiagnostic tests, the first time it had done so for any TB test. That recommendation still stands.
+
+The failure is instructive. Almost everyone in a high-burden setting has antibodies to mycobacterial antigens. Measuring whether they are present answers a question nobody is asking.
+
+### What the newer work asks instead
+
+Rather than measuring antibody **quantity**, newer studies measure antibody **quality**: which Fc receptors the antibody engages, which glycans sit on the Fc region, and what effector functions the antibody actually triggers.
+
+A study comparing people with latent infection and people with active disease found that the two groups' antibodies differed in these functional properties, not merely in amount. Antibodies from latently infected people showed distinct Fc glycosylation and were more effective at driving macrophage functions including inflammasome activation and killing of intracellular bacteria.
+
+This reframes the question. Antibodies may contribute to control by arming innate cells, rather than by neutralising a free-floating organism.
+
+### What is still unknown
+
+- Whether these functional differences are a **cause** of control or a **consequence** of a different bacterial burden.
+- Whether an antibody-focused vaccine could induce them deliberately.
+- Whether any of this can be turned into a test.
+
+Be honest about this gap. The functional antibody work is a genuine and interesting line of research, and it has not yet changed any clinical practice.
+
+```match
+{"prompt": "Match each statement to whether it reflects current evidence.", "pairs": [["Commercial TB serology should not be used", "Established: a WHO negative recommendation"], ["Antibody quality differs between latent infection and disease", "Reported in functional studies"], ["Antibodies can arm macrophages to kill intracellular bacteria", "Shown in vitro"], ["An antibody titre can tell you if someone is protected", "Not established"], ["Antibody-based diagnosis is ready for clinics", "Not established"]]}
+```
 
 ## See it in practice
 
+- **Do not order TB serology.** If a commercial antibody test is offered in your setting, the WHO recommendation against it is the answer.
+- **Do not dismiss B cells either.** B cells are present in granulomas, organised into follicle-like structures, and their presence correlates with better control in several models.
+- **Read "antibodies in TB" papers carefully.** Ask whether the study measured titre or function, and whether the design can separate cause from consequence.
+
+```reveal
+[
+ {"q": "Why did commercial TB serology fail so badly?", "a": "It measured the presence of antibody to crude antigens, which almost everyone in a high-burden setting has. It could not separate exposure, infection and disease, and had poor and inconsistent accuracy."},
+ {"q": "What is the key difference between the old serology work and the current antibody research?", "a": "The old work measured how much antibody was present. The new work measures what the antibody does: Fc receptor engagement, glycosylation and the innate cell functions it triggers."}
+]
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- Commercial TB serology does not work and WHO recommends against it.
+- Newer research measures antibody function and glycosylation rather than titre.
+- Antibodies from latently infected people differ functionally from those in active disease, including in driving macrophage killing.
+- None of this has yet produced a clinical test or a vaccine, and the direction of causation is unresolved.
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Serology | An antibody test for TB | Measurement of antibody; for TB, discredited as a diagnostic |
+| Fc glycosylation | A technical detail | Sugars on the antibody tail that determine which immune functions it triggers |
+| Effector function | Killing by antibody | What the antibody makes other cells do, such as phagocytosis or inflammasome activation |
 
 ## Further reading
+
+- Lu LL et al. A functional role for antibodies in tuberculosis. *Cell* 2016. [PMID 27667685](https://pubmed.ncbi.nlm.nih.gov/27667685/) · [DOI](https://doi.org/10.1016/j.cell.2016.08.072)
+- O'Garra A et al. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)

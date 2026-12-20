@@ -44,7 +44,9 @@ Everyone starts with the same 12-lesson core, then follows the lessons chosen fo
 | 10 | [Clinical TB: presentation and diagnosis](phases/10-clinical-presentation-diagnosis/README.md) | 12 | Clinician |
 | 11 | [Treatment and care](phases/11-treatment-and-care/README.md) | 16 | Clinician |
 | 12 | [Public health and research](phases/12-public-health-research/README.md) | 12 | All tracks |
-| 13 | [Capstones](phases/13-capstones/README.md) | 6 | All tracks |
+| 13 | [Host response and omics](phases/13-host-response-and-omics/README.md) | 10 | Immunology researcher, Bioinformatician, Clinical researcher |
+| 14 | [Host-pathogen interaction](phases/14-host-pathogen-interaction/README.md) | 10 | Immunology researcher, Bioinformatician |
+| 15 | [Capstones](phases/15-capstones/README.md) | 6 | All tracks |
 
 ## How each lesson works
 

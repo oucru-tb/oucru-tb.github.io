@@ -1,4 +1,135 @@
 {
-  "lesson": "03-11",
-  "questions": []
+ "lesson": "03-11",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is paradoxical TB-IRIS?",
+    "vi": "IRIS lao thể nghịch lý là gì?"
+   },
+   "options": {
+    "en": [
+     "Worsening of known TB as immunity recovers on antiretroviral therapy",
+     "A new drug-resistant infection",
+     "An allergic reaction to rifampicin",
+     "Failure of antiretroviral therapy"
+    ],
+    "vi": [
+     "Lao đã biết xấu đi khi miễn dịch hồi phục nhờ điều trị kháng virus",
+     "Một nhiễm trùng kháng thuốc mới",
+     "Phản ứng dị ứng với rifampicin",
+     "Thất bại của điều trị kháng virus"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "The patient is improving on TB treatment, then worsens after ART starts.",
+    "vi": "Người bệnh đang cải thiện nhờ điều trị lao, rồi xấu đi sau khi bắt đầu ART."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Roughly what proportion of people with HIV and TB starting ART develop TB-IRIS?",
+    "vi": "Khoảng bao nhiêu phần người nhiễm HIV mắc lao khi bắt đầu ART sẽ bị IRIS lao?"
+   },
+   "options": {
+    "en": [
+     "About 15%",
+     "About 1%",
+     "About 50%",
+     "Over 80%"
+    ],
+    "vi": [
+     "Khoảng 15%",
+     "Khoảng 1%",
+     "Khoảng 50%",
+     "Trên 80%"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "From a systematic review and meta-analysis across IRIS disease types.",
+    "vi": "Từ một systematic review (tổng quan hệ thống) và phân tích gộp trên các loại bệnh gây IRIS."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which factor most increases IRIS risk?",
+    "vi": "Yếu tố nào làm tăng nguy cơ IRIS nhiều nhất?"
+   },
+   "options": {
+    "en": [
+     "A very low CD4 count when ART starts",
+     "Older age",
+     "Female sex",
+     "Smoking"
+    ],
+    "vi": [
+     "CD4 rất thấp khi bắt đầu ART",
+     "Tuổi cao",
+     "Giới nữ",
+     "Hút thuốc"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Especially below 50 cells/µL, with a short interval to ART and high bacterial load.",
+    "vi": "Nhất là dưới 50 tế bào/µL, cùng với khoảng cách ngắn tới ART và tải lượng vi khuẩn cao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is ART deferred in TB meningitis?",
+    "vi": "Vì sao trì hoãn ART trong TB meningitis (lao màng não)?"
+   },
+   "options": {
+    "en": [
+     "Inflammation in a closed space can raise intracranial pressure and cause harm",
+     "Rifampicin interacts with all ART drugs",
+     "The patient cannot swallow",
+     "ART does not work in the CNS"
+    ],
+    "vi": [
+     "Viêm trong một khoang kín có thể làm tăng áp lực nội sọ và gây hại",
+     "Rifampicin tương tác với mọi thuốc ART",
+     "Người bệnh không nuốt được",
+     "ART không có tác dụng ở thần kinh trung ương"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Trials have not shown a survival benefit and have shown more severe adverse events.",
+    "vi": "Các thử nghiệm không cho thấy lợi ích sống còn mà lại thấy nhiều biến cố bất lợi nặng hơn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A patient worsens after ART; what must be excluded before diagnosing IRIS?",
+    "vi": "Một người bệnh xấu đi sau ART; phải loại trừ gì trước khi chẩn đoán IRIS?"
+   },
+   "options": {
+    "en": [
+     "Treatment failure with resistance, another infection and drug reactions",
+     "Nothing, IRIS is the default",
+     "Only malaria",
+     "Only poor nutrition"
+    ],
+    "vi": [
+     "Thất bại điều trị kèm kháng thuốc, nhiễm trùng khác và phản ứng thuốc",
+     "Không cần gì, IRIS là chẩn đoán mặc định",
+     "Chỉ cần loại trừ sốt rét",
+     "Chỉ cần loại trừ suy dinh dưỡng"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "IRIS is a diagnosis of exclusion; getting it wrong either way causes harm.",
+    "vi": "IRIS là chẩn đoán loại trừ; sai theo chiều nào cũng gây hại."
+   }
+  }
+ ]
 }

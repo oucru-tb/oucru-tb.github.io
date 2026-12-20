@@ -1,31 +1,78 @@
 # Why there is no good correlate of protection
 
-> [One-line idea that sticks]
+> More activated T cells meant more disease, not less. That is the whole problem in one result.
 
 **Phase:** 03 Host, transmission and immunity
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 03-15
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+For measles we can measure an antibody titre and say whether a person is protected. For TB, after a century of BCG and decades of research, we cannot. There is no blood test that says "this person is protected". Understanding why is understanding what is hard about TB vaccines.
+
 ## The concept
+
+A **correlate of protection** is a measurable immune marker that predicts protection reliably enough to be used in place of a clinical endpoint. TB has none. Here is why.
+
+### IFN-gamma is necessary but not sufficient
+
+Children with defects in the IL-12 / IFN-gamma axis get severe mycobacterial disease, so the pathway is clearly necessary. But measuring more IFN-gamma does not predict protection. In the MVA85A efficacy trial, a case-control analysis of 53 infant TB cases and 205 matched controls found that **BCG-specific IFN-gamma-secreting T cells were associated with reduced risk**, but modestly (OR 0.502, 95% CI 0.29 to 0.86, p=0.013, with a false discovery rate of 0.14).
+
+More striking was what went the other way: the frequency of **activated HLA-DR+ CD4+ T cells was associated with increased risk** of TB (OR 1.828, 95% CI 1.25 to 2.68, p=0.002), and the same association appeared independently in *M. tuberculosis*-infected adolescents (OR 1.387, 95% CI 1.068 to 1.801).
+
+Read that again. More activated T cells meant **more** disease, not less. Immune activation is a marker of what the bacterium is doing, not of how well you are fighting it.
+
+### What does predict disease
+
+A prospective cohort of South African adolescents identified a **16-gene blood RNA signature** that predicted progression from infection to disease, with reasonable performance in the 12 months before diagnosis and poorer performance further out. This is a correlate of **risk**, not of protection. It tells you who is heading towards disease; it does not tell you who is safe.
+
+### The trials that framed the problem
+
+- **BCG** protects well against disseminated disease in infants and variably against adult pulmonary disease, and we still cannot say why protection varies.
+- **MVA85A** boosted immune responses measurably and did not prevent disease.
+- **H4:IC31 and BCG revaccination** were tested for prevention of sustained *M. tuberculosis* infection in adolescents. BCG revaccination reduced sustained conversion; the vaccine did not reach significance for the primary endpoint. The trial redefined the endpoint itself, measuring infection rather than disease.
+- **M72/AS01E** showed about 50% efficacy against pulmonary TB in people already infected, which is the most encouraging modern result, and it too has no identified correlate.
+
+```order
+{"prompt": "Put these in order, from what we can measure confidently to what we cannot measure at all.", "items": ["Whether a person has been infected (IGRA, TST)", "Whether a person is at raised risk of progressing in the next year (RNA signature)", "Whether a vaccine boosted a particular immune response", "Whether a person is protected against future disease"]}
+```
 
 ## See it in practice
 
+- **Every TB vaccine trial needs a clinical endpoint.** Without a correlate, there is no shortcut: you must follow thousands of people for years and count cases.
+- **A vaccine that raises IFN-gamma has not been shown to work.** Immunogenicity is not efficacy. MVA85A is the standing proof.
+- **IGRA measures infection, not protection.** A positive IGRA in a vaccinated person says nothing about whether the vaccine worked.
+- **Correlates of risk are still useful.** A signature that flags people likely to progress could target preventive treatment, which is a different and more achievable goal.
+
+```reveal
+[
+ {"q": "Why can a vaccine raise IFN-gamma responses yet fail to protect?", "a": "Because IFN-gamma is necessary for control but its quantity does not track protection. Protection probably depends on the right cells in the right tissue at the right time, which a blood assay does not capture."},
+ {"q": "What is the practical difference between a correlate of risk and a correlate of protection?", "a": "A correlate of risk identifies people likely to develop disease, which helps target prevention. A correlate of protection would let a trial read out immunologically instead of waiting for cases. Only the first exists in TB."}
+]
+```
+
 ## Take it away
 
-## Check yourself
-
-1. [Easy]
-2. [Medium]
-3. [Hard]
+- TB has no accepted correlate of protection, which is why vaccine trials remain long and expensive.
+- IFN-gamma is necessary for control but its level does not predict protection.
+- Activated HLA-DR+ CD4+ T cells predict increased, not decreased, risk of disease.
+- A 16-gene blood RNA signature is a correlate of risk, useful for targeting prevention rather than for licensing vaccines.
 
 ## Key terms
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
+| Correlate of protection | An immune marker | A marker that predicts protection well enough to replace a clinical endpoint |
+| Correlate of risk | The same thing | A marker predicting who will progress to disease; does not identify the protected |
+| Immunogenicity | Efficacy | Whether a vaccine provokes a measurable immune response, which is not the same as whether it works |
 
 ## Further reading
+
+- Fletcher HA et al. T-cell activation is an immune correlate of risk in BCG vaccinated infants. *Nat Commun* 2016. [PMID 27068708](https://pubmed.ncbi.nlm.nih.gov/27068708/) · [DOI](https://doi.org/10.1038/ncomms11290)
+- Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+- Nemes E et al. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
+- Tait DR et al. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
+- Mangtani P et al. Protection by BCG vaccine against tuberculosis: a systematic review of randomized controlled trials. *Clin Infect Dis* 2014. [PMID 24336911](https://pubmed.ncbi.nlm.nih.gov/24336911/) · [DOI](https://doi.org/10.1093/cid/cit790)

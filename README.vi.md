@@ -44,7 +44,9 @@ Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài đư�
 | 10 | [Lao lâm sàng: biểu hiện và chẩn đoán](phases/10-clinical-presentation-diagnosis/README.vi.md) | 12 | Lâm sàng |
 | 11 | [Điều trị và chăm sóc](phases/11-treatment-and-care/README.vi.md) | 16 | Lâm sàng |
 | 12 | [Y tế công cộng và nghiên cứu](phases/12-public-health-research/README.vi.md) | 12 | Tất cả |
-| 13 | [Dự án tổng hợp](phases/13-capstones/README.vi.md) | 6 | Tất cả |
+| 13 | [Đáp ứng ký chủ và omics](phases/13-host-response-and-omics/README.vi.md) | 10 | Nghiên cứu viên miễn dịch, Tin sinh học, Nghiên cứu viên lâm sàng |
+| 14 | [Tương tác ký chủ và mầm bệnh](phases/14-host-pathogen-interaction/README.vi.md) | 10 | Nghiên cứu viên miễn dịch, Tin sinh học |
+| 15 | [Dự án tổng hợp](phases/15-capstones/README.vi.md) | 6 | Tất cả |
 
 ## Cấu trúc mỗi bài
 

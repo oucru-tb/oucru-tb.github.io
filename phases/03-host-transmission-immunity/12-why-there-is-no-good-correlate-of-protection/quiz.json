@@ -1,4 +1,135 @@
 {
-  "lesson": "03-12",
-  "questions": []
+ "lesson": "03-12",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Does TB have an accepted correlate of protection?",
+    "vi": "Bệnh lao có chỉ dấu tương quan với bảo vệ được công nhận không?"
+   },
+   "options": {
+    "en": [
+     "No, which is why vaccine trials need clinical endpoints",
+     "Yes, the IGRA result",
+     "Yes, the IFN-gamma level",
+     "Yes, the tuberculin skin test size"
+    ],
+    "vi": [
+     "Không, vì vậy thử nghiệm vắc-xin phải dùng tiêu chí lâm sàng",
+     "Có, kết quả IGRA",
+     "Có, nồng độ IFN-gamma",
+     "Có, kích thước phản ứng tuberculin"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "No marker predicts protection well enough to replace counting cases.",
+    "vi": "Không chỉ dấu nào dự báo được mức bảo vệ đủ tốt để thay cho việc đếm số ca bệnh."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In the MVA85A case-control analysis, what did activated HLA-DR+ CD4+ T cells predict?",
+    "vi": "Trong phân tích bệnh chứng của MVA85A, tế bào T CD4+ hoạt hóa mang HLA-DR dự báo điều gì?"
+   },
+   "options": {
+    "en": [
+     "Increased risk of TB disease",
+     "Decreased risk of TB disease",
+     "Nothing at all",
+     "Vaccine efficacy"
+    ],
+    "vi": [
+     "Tăng nguy cơ mắc bệnh lao",
+     "Giảm nguy cơ mắc bệnh lao",
+     "Không dự báo được gì",
+     "Hiệu lực vắc-xin"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "OR 1.828 (95% CI 1.25 to 2.68), replicated in infected adolescents.",
+    "vi": "OR 1,828 (KTC 95% 1,25 đến 2,68), lặp lại được ở nhóm thiếu niên đã nhiễm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the 16-gene blood RNA signature?",
+    "vi": "Chữ ký RNA máu 16 gene là gì?"
+   },
+   "options": {
+    "en": [
+     "A correlate of risk predicting progression to disease",
+     "A correlate of protection",
+     "A diagnostic test for drug resistance",
+     "A measure of vaccine immunogenicity"
+    ],
+    "vi": [
+     "Chỉ dấu tương quan với nguy cơ, dự báo tiến triển thành bệnh",
+     "Chỉ dấu tương quan với bảo vệ",
+     "Xét nghiệm chẩn đoán kháng thuốc",
+     "Thước đo tính sinh miễn dịch của vắc-xin"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "It performs best in the 12 months before diagnosis.",
+    "vi": "Nó hoạt động tốt nhất trong vòng 12 tháng trước chẩn đoán."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did MVA85A demonstrate?",
+    "vi": "MVA85A chứng minh điều gì?"
+   },
+   "options": {
+    "en": [
+     "Immunogenicity is not efficacy",
+     "That IFN-gamma is irrelevant to TB control",
+     "That BCG should be abandoned",
+     "That vaccines cannot work in infants"
+    ],
+    "vi": [
+     "Tính sinh miễn dịch không phải hiệu lực",
+     "Rằng IFN-gamma không liên quan gì tới kiểm soát lao",
+     "Rằng nên bỏ BCG",
+     "Rằng vắc-xin không thể có tác dụng ở trẻ nhũ nhi"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "It boosted measurable responses and did not prevent disease.",
+    "vi": "Nó làm tăng các đáp ứng đo được nhưng không ngăn được bệnh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why is a correlate of risk still valuable?",
+    "vi": "Vì sao chỉ dấu tương quan với nguy cơ vẫn có giá trị?"
+   },
+   "options": {
+    "en": [
+     "It can target preventive treatment to those likely to progress",
+     "It licenses vaccines",
+     "It proves a vaccine works",
+     "It replaces culture"
+    ],
+    "vi": [
+     "Nó giúp nhắm điều trị dự phòng vào những người nhiều khả năng tiến triển",
+     "Nó dùng để cấp phép vắc-xin",
+     "Nó chứng minh một vắc-xin có hiệu quả",
+     "Nó thay thế nuôi cấy"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Targeting prevention is a different and more achievable goal than licensing a vaccine.",
+    "vi": "Nhắm đúng đối tượng dự phòng là mục tiêu khác và khả thi hơn so với việc cấp phép vắc-xin."
+   }
+  }
+ ]
 }

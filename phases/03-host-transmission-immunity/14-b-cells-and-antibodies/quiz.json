@@ -1,1 +1,135 @@
-{"lesson": "03-14", "questions": []}
+{
+ "lesson": "03-14",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is WHO's position on commercial TB serodiagnostic tests?",
+    "vi": "Lập trường của WHO về xét nghiệm huyết thanh chẩn đoán lao thương mại là gì?"
+   },
+   "options": {
+    "en": [
+     "A negative recommendation against their use",
+     "Recommended for all adults",
+     "Recommended only in children",
+     "No position has been taken"
+    ],
+    "vi": [
+     "Khuyến cáo phản đối việc sử dụng",
+     "Khuyến cáo dùng cho mọi người lớn",
+     "Chỉ khuyến cáo dùng cho trẻ em",
+     "Chưa có lập trường nào"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Issued in 2011, the first negative recommendation WHO made for a TB test.",
+    "vi": "Ban hành năm 2011, là khuyến cáo phản đối đầu tiên WHO đưa ra cho một xét nghiệm lao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What do newer antibody studies in TB measure?",
+    "vi": "Các nghiên cứu antibody (kháng thể) mới trong bệnh lao đo cái gì?"
+   },
+   "options": {
+    "en": [
+     "Antibody function, Fc receptor engagement and glycosylation",
+     "Total antibody titre",
+     "The number of B cells",
+     "Antibody in sputum only"
+    ],
+    "vi": [
+     "Chức năng antibody, khả năng gắn thụ thể Fc và kiểu glycosyl hóa",
+     "Tổng hiệu giá antibody",
+     "Số lượng tế bào B",
+     "Chỉ đo antibody trong đờm"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Quality rather than quantity.",
+    "vi": "Chất lượng chứ không phải số lượng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did antibodies from latently infected people do better in vitro?",
+    "vi": "Antibody (kháng thể) từ người nhiễm tiềm ẩn làm tốt hơn điều gì trong ống nghiệm?"
+   },
+   "options": {
+    "en": [
+     "Drive macrophage functions including killing of intracellular bacteria",
+     "Neutralise free bacilli in blood",
+     "Cross the blood-brain barrier",
+     "Bind rifampicin"
+    ],
+    "vi": [
+     "Thúc đẩy các chức năng macrophage (đại thực bào), gồm cả diệt vi khuẩn nội bào",
+     "Trung hòa trực khuẩn tự do trong máu",
+     "Đi qua hàng rào máu não",
+     "Gắn với rifampicin"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Including inflammasome activation, with distinct Fc glycosylation.",
+    "vi": "Bao gồm hoạt hóa inflammasome, với kiểu glycosyl hóa Fc riêng biệt."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Has functional antibody work changed clinical practice in TB?",
+    "vi": "Nghiên cứu antibody (kháng thể) chức năng đã làm thay đổi thực hành lâm sàng bệnh lao chưa?"
+   },
+   "options": {
+    "en": [
+     "No, not yet",
+     "Yes, it replaced IGRA",
+     "Yes, it is now a triage test",
+     "Yes, a vaccine is licensed"
+    ],
+    "vi": [
+     "Chưa",
+     "Rồi, nó đã thay thế IGRA",
+     "Rồi, nó đang là xét nghiệm sàng lọc",
+     "Rồi, đã có vắc-xin được cấp phép"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "It is an interesting research direction with no clinical application yet.",
+    "vi": "Đó là hướng nghiên cứu thú vị nhưng chưa có ứng dụng lâm sàng nào."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why is the presence of antibody to mycobacterial antigens uninformative in a high-burden setting?",
+    "vi": "Vì sao việc có antibody (kháng thể) với antigen (kháng nguyên) mycobacteria lại vô ích ở vùng gánh nặng cao?"
+   },
+   "options": {
+    "en": [
+     "Almost everyone has it, so it cannot separate infection from disease",
+     "Antibodies disappear within days",
+     "The antigens are unstable",
+     "Laboratories cannot measure it"
+    ],
+    "vi": [
+     "Gần như ai cũng có, nên không tách được nhiễm với bệnh",
+     "Antibody biến mất trong vài ngày",
+     "Antigen không bền",
+     "Phòng xét nghiệm không đo được"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "Exposure is near-universal, so presence alone answers no useful question.",
+    "vi": "Phơi nhiễm gần như phổ quát, nên chỉ riêng sự có mặt không trả lời được câu hỏi hữu ích nào."
+   }
+  }
+ ]
+}
