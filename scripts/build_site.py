@@ -16,10 +16,13 @@ def read(p):
 FIG_RE = re.compile(r"!\[([^\]]*)\]\(\.\./figures/([A-Za-z0-9_.-]+\.svg)\)")
 
 
-def inline_figures(md, ldir):
+def inline_figures(md, ldir, lang="en"):
     """Replace ![caption](../figures/x.svg) with the SVG itself, so the site needs no extra files."""
     def rep(m):
         f = ldir / "figures" / m.group(2)
+        loc = ldir / "figures" / (m.group(2)[:-4] + f".{lang}.svg")
+        if loc.exists():
+            f = loc
         if not f.exists():
             return m.group(0)
         svg = read(f)
@@ -106,7 +109,7 @@ def main():
             if not ldir.is_dir():
                 continue
             en = inline_figures(read(ldir / "docs" / "en.md"), ldir)
-            vi = inline_figures(read(ldir / "docs" / "vi.md"), ldir)
+            vi = inline_figures(read(ldir / "docs" / "vi.md"), ldir, "vi")
             quiz = json.loads(read(ldir / "quiz.json") or "{}")
             lessons.append({
                 "id": f"{num}-{ldir.name[:2]}",

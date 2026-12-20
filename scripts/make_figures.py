@@ -7,7 +7,12 @@ def save(lesson_glob, name, svg):
     import glob
     d = glob.glob(f'{R}/{lesson_glob}')[0]
     os.makedirs(f'{d}/figures', exist_ok=True)
-    open(f'{d}/figures/{name}', 'w', encoding='utf-8').write(svg.strip().replace('\n', ' '))
+    svg = svg.strip().replace('\n', ' ')
+    open(f'{d}/figures/{name}', 'w', encoding='utf-8').write(svg)
+    import sys
+    sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
+    from figure_labels_vi import to_vi
+    open(f'{d}/figures/{name[:-4]}.vi.svg', 'w', encoding='utf-8').write(to_vi(svg))
     return d
 
 def text(x, y, s, size=13, w=500, fill=INK, anchor='middle'):
