@@ -1,4 +1,135 @@
 {
-  "lesson": "09-09",
-  "questions": []
+ "lesson": "09-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does LF-LAM detect, and in what specimen?",
+    "vi": "LF-LAM phát hiện cái gì, và trong bệnh phẩm nào?"
+   },
+   "options": {
+    "en": [
+     "Mycobacterial DNA in sputum",
+     "A mycobacterial cell-wall lipoglycan in urine",
+     "Antibodies in blood",
+     "Interferon gamma in whole blood"
+    ],
+    "vi": [
+     "ADN mycobacteria trong đờm",
+     "Một lipoglycan vách tế bào mycobacteria trong nước tiểu",
+     "Antibody (kháng thể) trong máu",
+     "Interferon gamma trong máu toàn phần"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Lipoarabinomannan is shed and filtered into urine in active TB, especially in advanced HIV disease.",
+    "vi": "Lipoarabinomannan được giải phóng và lọc vào nước tiểu trong lao hoạt động, nhất là ở HIV giai đoạn tiến triển."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Pooled sensitivity of LF-LAM in people with HIV is about:",
+    "vi": "Sensitivity (độ nhạy) gộp của LF-LAM ở người nhiễm HIV là khoảng:"
+   },
+   "options": {
+    "en": [
+     "95%",
+     "40%, rising as CD4 falls",
+     "70% regardless of CD4",
+     "Under 10%"
+    ],
+    "vi": [
+     "95%",
+     "40%, và tăng lên khi CD4 giảm",
+     "70% bất kể CD4",
+     "Dưới 10%"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Modest overall, but better in the sickest patients, which is exactly where it is used.",
+    "vi": "Nói chung ở mức vừa phải, nhưng tốt hơn ở nhóm bệnh nặng nhất, đúng nơi nó được dùng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is LF-LAM recommended despite modest accuracy?",
+    "vi": "Vì sao LF-LAM được khuyến cáo dù độ chính xác chỉ ở mức vừa phải?"
+   },
+   "options": {
+    "en": [
+     "It is cheap",
+     "Randomised trials (LAM-RCT and STAMP) showed it reduces mortality",
+     "It replaces culture",
+     "It detects drug resistance"
+    ],
+    "vi": [
+     "Nó rẻ",
+     "Các thử nghiệm ngẫu nhiên (LAM-RCT và STAMP) cho thấy nó làm giảm tử vong",
+     "Nó thay thế được culture",
+     "Nó phát hiện kháng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Very few TB diagnostics have randomised mortality evidence. This one does.",
+    "vi": "Rất ít xét nghiệm chẩn đoán lao có bằng chứng ngẫu nhiên về tử vong. Xét nghiệm này thì có."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In which patient is LF-LAM NOT recommended?",
+    "vi": "LF-LAM KHÔNG được khuyến cáo ở người bệnh nào?"
+   },
+   "options": {
+    "en": [
+     "Seriously ill inpatient with HIV",
+     "HIV-negative adult with chronic cough",
+     "HIV-positive outpatient with CD4 of 60",
+     "HIV-positive inpatient with CD4 of 150 and TB symptoms"
+    ],
+    "vi": [
+     "Người bệnh nội trú nhiễm HIV, bệnh nặng",
+     "Người lớn không nhiễm HIV, ho kéo dài",
+     "Người bệnh ngoại trú nhiễm HIV, CD4 60",
+     "Người bệnh nội trú nhiễm HIV, CD4 150, có triệu chứng lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Performance in HIV-negative people is too poor for a recommendation. Use a rapid molecular test instead.",
+    "vi": "Hiệu năng ở người không nhiễm HIV quá kém nên không được khuyến cáo. Hãy dùng test phân tử nhanh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What should follow a positive LF-LAM result?",
+    "vi": "Sau một kết quả LF-LAM dương tính thì nên làm gì?"
+   },
+   "options": {
+    "en": [
+     "Stop further testing",
+     "Start TB treatment and continue seeking microbiological confirmation and resistance data",
+     "Repeat it in a week",
+     "Treat for NTM"
+    ],
+    "vi": [
+     "Ngừng các xét nghiệm khác",
+     "Bắt đầu điều trị lao và tiếp tục tìm bằng chứng vi sinh và dữ liệu kháng thuốc",
+     "Làm lại sau một tuần",
+     "Điều trị NTM"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Specificity is around 90%, and the regimen still needs resistance information. Treatment starts, testing continues.",
+    "vi": "Specificity (độ đặc hiệu) khoảng 90%, và phác đồ vẫn cần thông tin kháng thuốc. Điều trị bắt đầu, xét nghiệm vẫn tiếp tục."
+   }
+  }
+ ]
 }

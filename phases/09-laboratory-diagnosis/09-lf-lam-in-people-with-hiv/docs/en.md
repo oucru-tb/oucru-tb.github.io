@@ -1,31 +1,105 @@
-# LF-LAM in people with HIV
+# LF-LAM: a urine test that saves lives
 
-> [One-line idea that sticks]
+> Judge a test by what happens without it, not by its sensitivity alone.
 
 **Phase:** 09 Laboratory diagnosis
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Bench
+**Prerequisites:** 03-16
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A man with advanced HIV is admitted, breathless and wasted, with a CD4 count of 40. He cannot produce sputum. Chest radiography is non-specific. He may well die within days if TB is not treated, and he may well die anyway if treatment is delayed waiting for a specimen he cannot give.
+
+This is the clinical situation LF-LAM was made for. It is not a better TB test than Xpert. It is a test that works when the patient cannot give you what Xpert needs.
+
 ## The concept
+
+### What LF-LAM detects
+
+Lipoarabinomannan is a lipoglycan of the mycobacterial cell wall. In active TB it is shed and filtered into urine. The lateral flow assay (Alere Determine TB LAM Ag) is a strip dipped into unprocessed urine, read by eye at 25 minutes against a reference card. No instrument, no electricity, no laboratory.
+
+### Its accuracy is poor, and that is not the point
+
+In people with HIV, pooled sensitivity is roughly 40% overall, rising as CD4 falls, and specificity is around 90%. In people without HIV, performance is poor enough that it is not recommended.
+
+A test with 40% sensitivity looks useless until you ask what it is competing against. For a patient who cannot expectorate, the alternative is not Xpert; it is **no microbiological test at all**. LF-LAM converts some of those patients into diagnosed, treated patients on the day of admission.
+
+### The evidence that matters is about mortality, not accuracy
+
+Two randomised trials asked the question that counts.
+
+- The **LAM-RCT** trial randomised HIV-positive hospital inpatients to LF-LAM-guided treatment or not, and found a reduction in 8-week mortality.
+- The **STAMP** trial randomised HIV-positive inpatients to urine-based screening (LF-LAM plus urine Xpert) in addition to sputum testing, and found reduced mortality, with the benefit concentrated in those with severe illness, low CD4 or anaemia.
+
+This is unusual in TB diagnostics: most tests are judged on accuracy, and this one earned its place by changing survival.
+
+### Who should be tested, per WHO
+
+LF-LAM is recommended for people living with HIV who have:
+
+- Signs or symptoms of TB (pulmonary or extrapulmonary), or
+- Advanced HIV disease, or are seriously ill, or
+- A CD4 count at or below 200 cells/mm³ if an inpatient, and at or below 100 cells/mm³ if an outpatient, regardless of symptoms.
+
+### Reading the strip
+
+Grade 1 and above on the current reference card counts as positive. Two cautions:
+
+1. **Faint bands** are the usual source of disagreement; two readers and a good light matter.
+2. A positive result is an indication to **start treatment and keep looking** for microbiological confirmation, not to stop testing. The specificity is around 90%, so false positives occur.
 
 ## See it in practice
 
+```case
+{"title": "Admitted and breathless", "start": "s1", "steps": {
+ "s1": {"text": "A man with HIV, CD4 40, is admitted severely ill and cannot produce sputum. What is your first microbiological step?", "choices": [
+  {"label": "Send urine for LF-LAM now, and continue to seek a specimen for Xpert", "next": "s2"},
+  {"label": "Wait until he can produce sputum", "feedback": "Waiting is the decision with the highest mortality. LF-LAM needs only urine and is read in 25 minutes.", "correct": false},
+  {"label": "Treat empirically without any test", "feedback": "Empirical treatment may still be needed, but a test that takes 25 minutes and needs only urine should be done first or alongside.", "correct": false}]},
+ "s2": {"text": "LF-LAM is positive at grade 2. What do you do?", "choices": [
+  {"label": "Start TB treatment today and keep looking for microbiological confirmation", "next": "s3"},
+  {"label": "Start treatment and cancel further testing", "feedback": "Specificity is around 90%, and you still need drug-resistance information. Confirmation work continues.", "correct": false}]},
+ "s3": {"text": "Induced sputum two days later is Xpert-positive, rifampicin susceptible.", "end": "LF-LAM bought two days of treatment. In advanced HIV disease, those days are the intervention."}}}
+```
+
+```match
+{"prompt": "Match each patient with whether WHO recommends LF-LAM.", "pairs": [["Inpatient with HIV, CD4 80, severely ill", "Recommended"], ["Outpatient with HIV, CD4 60, no symptoms", "Recommended"], ["Outpatient with HIV, CD4 500, no symptoms", "Not recommended"], ["HIV-negative adult with chronic cough", "Not recommended"], ["Inpatient with HIV, CD4 180, symptoms of TB", "Recommended"]]}
+```
+
 ## Take it away
+
+- LF-LAM detects a mycobacterial cell wall lipoglycan in unprocessed urine, read by eye in 25 minutes.
+- Sensitivity is around 40% in people with HIV and rises as CD4 falls; it is not recommended in HIV-negative people.
+- Two randomised trials, LAM-RCT and STAMP, showed reduced mortality, which is why it is recommended despite modest accuracy.
+- A positive result means start treatment and keep seeking confirmation, not stop testing.
+- Its value is that it needs no sputum, no instrument and no laboratory.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```reveal
+[
+ {"q": "Why does a test with 40% sensitivity earn a WHO recommendation?", "a": "Because in its target group the comparator is often no microbiological test at all, and randomised trials showed that using it reduces mortality."},
+ {"q": "Why does LF-LAM perform better as CD4 falls?", "a": "More disseminated disease, higher bacillary burden and renal involvement all increase LAM shedding into urine."},
+ {"q": "A patient with HIV, CD4 500, has a cough. Should you order LF-LAM?", "a": "No. Performance in less immunosuppressed people is poor. Use a rapid molecular test on sputum."}
+]
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
+| Term | Common misreading | What it means |
 | --- | --- | --- |
+| LAM | A TB antigen in blood | A cell-wall lipoglycan detected in urine |
+| Lateral flow assay | A laboratory test | A dipstick read by eye, needing no instrument |
+| Grade 1 | Borderline, ignore | Positive on the current reference card |
+| Low sensitivity | Useless test | Useless only if a better test can actually be performed on this patient |
 
 ## Further reading
+
+- WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
+- WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
+- Peter JG et al. Effect on mortality of point-of-care, urine-based lipoarabinomannan testing to guide tuberculosis treatment initiation in HIV-positive hospital inpatients. *Lancet* 2016. [PMID 26970721](https://pubmed.ncbi.nlm.nih.gov/26970721/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01092-2)
+- Gupta-Wright A et al. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
+- Bjerrum S et al. Lateral flow urine lipoarabinomannan assay for detecting active tuberculosis in people living with HIV. *Cochrane Database Syst Rev* 2019. [PMID 31633805](https://pubmed.ncbi.nlm.nih.gov/31633805/) · [DOI](https://doi.org/10.1002/14651858.CD011420.pub3)

@@ -129,4 +129,21 @@ nh = f"""<svg viewBox='0 0 640 260' xmlns='http://www.w3.org/2000/svg' role='img
 {text(407, 120, 'reactivation', 11, 400, MUTE)}
 </svg>"""
 save('01-tb-in-one-week/05-*', 'natural-history.svg', nh)
+# 7. Diagnostic algorithm
+def ab(x, y, w, h, fill, l1, l2=''):
+    return f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='12' fill='{fill}'/>" + text(x + w / 2, y + (h / 2 + 4 if not l2 else h / 2 - 3), l1, 12.5, 700) + (text(x + w / 2, y + h / 2 + 14, l2, 10.5, 400, MUTE) if l2 else '')
+alg = f"""<svg viewBox='0 0 700 330' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='WHO diagnostic sequence for TB'>
+<defs><marker id='aa' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0 0L10 5L0 10z' fill='{MUTE}'/></marker></defs>
+<rect width='700' height='330' rx='18' fill='#f6f8fa'/>
+{ab(24, 134, 140, 52, '#e3ecfa', 'Presumed TB', 'symptoms or risk')}
+{ab(200, 134, 160, 52, '#dff1f2', 'Rapid molecular test', 'initial test')}
+{ab(420, 56, 250, 56, '#f8cfc0', 'TB detected, rifampicin resistant', 'start MDR regimen, test fluoroquinolone')}
+{ab(420, 134, 250, 56, '#dff1f2', 'TB detected, rifampicin susceptible', 'start treatment, test isoniazid')}
+{ab(420, 212, 250, 56, '#eef2f5', 'TB not detected', 'repeat, culture, reassess')}
+{ab(200, 248, 160, 50, '#fdf1d8', 'Culture and DST', 'in parallel')}
+<g stroke='{MUTE}' stroke-width='2' fill='none'><path d='M164 160H194' marker-end='url(#aa)'/>
+<path d='M360 150L414 92' marker-end='url(#aa)'/><path d='M360 160H414' marker-end='url(#aa)'/><path d='M360 170L414 232' marker-end='url(#aa)'/>
+<path d='M280 186V242' marker-end='url(#aa)'/></g>
+</svg>"""
+save('09-laboratory-diagnosis/14-*', 'algorithm.svg', alg)
 print('figures written')

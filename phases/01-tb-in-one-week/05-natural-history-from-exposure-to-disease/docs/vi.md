@@ -38,6 +38,10 @@ Nguy cơ tiến triển cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, 
 
 ## Trong thực tế
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Chest_X-ray_of_a_Ghon%E2%80%99s_focus.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_of_a_Ghon%E2%80%99s_focus.jpg", "title": "Tổn thương Ghon", "note": "Tổn thương ngoại vi của nhiễm trùng tiên phát. Cùng với hạch dẫn lưu, nó tạo thành phức hợp Ghon.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Tuberculosis-x-ray-1.jpg", "href": "https://commons.wikimedia.org/wiki/File:Tuberculosis-x-ray-1.jpg", "title": "Lao phổi hai bên giai đoạn tiến triển", "note": "Thâm nhiễm lan rộng hai bên kèm tạo hang. Người bệnh như thế này có khả năng lây rất cao.", "credit": "Unknown author, Public domain, Wikimedia Commons"}]}
+```
+
 - IGRA hoặc TST dương tính nghĩa là đã từng nhiễm. Nó không chứng minh có vi khuẩn sống hay bệnh, và không dự đoán tốt ai sẽ tiến triển.
 - Các điều tra ở châu Á phát hiện nhiều người có lao được xác nhận nhưng không báo cáo triệu chứng. Vì vậy sàng lọc bằng X-quang được sử dụng.
 - Trẻ dưới 5 tuổi bị nhiễm tiến triển nhanh và thường thành thể nặng, nên là đối tượng ưu tiên trong truy vết tiếp xúc và preventive treatment (điều trị dự phòng).

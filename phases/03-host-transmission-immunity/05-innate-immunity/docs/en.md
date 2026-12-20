@@ -38,6 +38,10 @@ Why does a pathogen that is inhaled in tiny numbers so often survive the lung's 
 
 ## See it in practice
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/51638435426e102731be8o.png", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Scanning electron micrograph of M. tuberculosis", "note": "The rods you count on a slide, seen in three dimensions.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons"}]}
+```
+
 - **Early clearance.** Some heavily exposed people stay TST- and IGRA-negative. One explanation studied is very early innate clearance before T cells are primed. This is still an active research question.
 - **Zebrafish insights.** Transparent zebrafish larvae infected with *M. marinum* let researchers watch macrophages recruit more macrophages and form early granulomas in real time ([Pagán & Ramakrishnan 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)).
 - **Host-directed therapy** ideas, such as tuning IL-1 or type I interferon signalling, come from this biology (lesson 08-10).

@@ -41,6 +41,10 @@ Three ideas help read these numbers:
 
 ## See it in practice
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/51638435426e102731be8o.png", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Scanning electron micrograph of M. tuberculosis", "note": "The rods you count on a slide, seen in three dimensions.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/MTBC_Phylogeny_Unizar.png", "href": "https://commons.wikimedia.org/wiki/File:MTBC_Phylogeny_Unizar.png", "title": "A phylogeny of the M. tuberculosis complex", "note": "Where the animal-adapted strains, including M. bovis and BCG, sit relative to the human lineages.", "credit": "MTBVAC, CC BY-SA 4.0, Wikimedia Commons"}]}
+```
+
 - Most TB is in a small number of countries in South-East Asia, the Western Pacific and Africa. Country profiles on the WHO TB data portal show each country's estimates, notifications and treatment outcomes.
 - Men carry more of the burden than women in most settings, partly from more exposure, smoking and alcohol, and partly from seeking care later.
 - Undernutrition, HIV, diabetes, alcohol use and smoking are the main population-level risk factors WHO tracks.

@@ -2,6 +2,18 @@
 Key scientific terms stay in English, following the terminology rule; everyday words are Vietnamese.
 make_figures.py writes name.svg (English) and name.vi.svg (Vietnamese) from the same drawing."""
 VI = {
+    "Presumed TB": "Nghi lao",
+    "symptoms or risk": "triệu chứng hoặc yếu tố nguy cơ",
+    "Rapid molecular test": "Test phân tử nhanh",
+    "initial test": "xét nghiệm đầu tiên",
+    "TB detected, rifampicin resistant": "Phát hiện lao, kháng rifampicin",
+    "start MDR regimen, test fluoroquinolone": "bắt đầu phác đồ MDR, xét fluoroquinolone",
+    "TB detected, rifampicin susceptible": "Phát hiện lao, nhạy rifampicin",
+    "start treatment, test isoniazid": "bắt đầu điều trị, xét isoniazid",
+    "TB not detected": "Không phát hiện lao",
+    "repeat, culture, reassess": "làm lại, nuôi cấy, đánh giá lại",
+    "Culture and DST": "Nuôi cấy và kháng sinh đồ",
+    "in parallel": "làm song song",
  "&gt; 12 SNPs": "&gt; 12 SNP",
  "0–5 SNPs": "0–5 SNP",
  "6–12 SNPs": "6–12 SNP",

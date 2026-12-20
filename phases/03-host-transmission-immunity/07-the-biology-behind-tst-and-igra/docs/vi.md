@@ -38,6 +38,10 @@ Cả hai có thể **false negative (âm tính giả)** khi tế bào T bị suy
 
 ## Trong thực tế
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Mantoux_test.jpg", "href": "https://commons.wikimedia.org/wiki/File:Mantoux_test.jpg", "title": "Đọc kết quả test Mantoux", "note": "Đo đường kính cục cứng ngang cẳng tay, không đo quầng đỏ.", "credit": "Public domain, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/IDR%2B.jpg", "href": "https://commons.wikimedia.org/wiki/File:IDR%2B.jpg", "title": "Test tuberculin dương tính, 15 mm", "note": "Cục cứng được đọc trong khoảng 48 đến 72 giờ.", "credit": "Grook Da Oger, CC BY-SA 3.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Interferon-gamma-based-in-vitro-assays-IGRA-A-Mycobacterium-tuberculosis.png", "href": "https://commons.wikimedia.org/wiki/File:Interferon-gamma-based-in-vitro-assays-IGRA-A-Mycobacterium-tuberculosis.png", "title": "IGRA hoạt động thế nào", "note": "Sơ đồ đã công bố về nguyên lý xét nghiệm: các peptide đặc hiệu MTBC kích thích tế bào T của người bệnh, và lượng IFN-γ giải phóng được đo lại.", "credit": "Chloé Albert-Vega,Dina M. Tawfik, Sophie Trouillet-Assant, L, CC BY-SA 4.0, Wikimedia Commons"}]}
+```
+
 - Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao, và không dự đoán tốt ai sẽ tiến triển. Công dụng chính là tìm người nhiễm lao có thể hưởng lợi từ preventive treatment (điều trị dự phòng).
 - Các xét nghiệm da mới dùng antigen ESAT-6 và CFP-10 (TBST) được WHO khuyến cáo như một lựa chọn thay thế TST và IGRA.
 - Kết quả âm tính không bao giờ loại trừ lao hoạt động ở người đang ốm.

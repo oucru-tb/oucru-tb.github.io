@@ -1,4 +1,135 @@
 {
-  "lesson": "09-13",
-  "questions": []
+ "lesson": "09-13",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What distinguishes quality control from external quality assessment?",
+    "vi": "Điều gì phân biệt kiểm soát chất lượng với đánh giá chất lượng từ bên ngoài?"
+   },
+   "options": {
+    "en": [
+     "QC is done yearly, EQA monthly",
+     "QC validates a run inside the laboratory; EQA compares the laboratory with others from outside",
+     "QC is for molecular tests only",
+     "They are the same thing"
+    ],
+    "vi": [
+     "QC làm hằng năm, EQA làm hằng tháng",
+     "QC xác nhận một lần chạy bên trong phòng xét nghiệm; EQA so sánh phòng xét nghiệm đó với nơi khác từ bên ngoài",
+     "QC chỉ dành cho test phân tử",
+     "Hai thứ là một"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A laboratory cannot detect its own systematic errors from its own results. That is the whole purpose of EQA.",
+    "vi": "Một phòng xét nghiệm không thể tự phát hiện sai sót hệ thống của mình từ chính kết quả của mình. Đó là toàn bộ mục đích của EQA."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is panel testing alone a weak form of EQA for smear microscopy?",
+    "vi": "Vì sao chỉ kiểm tra bằng bộ mẫu là hình thức EQA yếu cho soi smear?"
+   },
+   "options": {
+    "en": [
+     "Panels are expensive",
+     "It assesses only reading, not specimen quality, smear preparation or staining",
+     "Panels cannot be blinded",
+     "It takes too long"
+    ],
+    "vi": [
+     "Bộ mẫu đắt tiền",
+     "Nó chỉ đánh giá việc đọc, không đánh giá chất lượng bệnh phẩm, cách làm tiêu bản hay nhuộm",
+     "Bộ mẫu không thể làm mù",
+     "Nó mất quá nhiều thời gian"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Blinded rechecking and on-site supervision cover what happens before the slide reaches the microscope.",
+    "vi": "Đọc lại mù và giám sát tại chỗ bao phủ những gì xảy ra trước khi tiêu bản lên kính hiển vi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which smear error category is considered the most serious?",
+    "vi": "Nhóm sai sót nào trong soi smear được coi là nghiêm trọng nhất?"
+   },
+   "options": {
+    "en": [
+     "Low false negative",
+     "High false positive",
+     "Quantification error",
+     "A broken slide"
+    ],
+    "vi": [
+     "False negative (âm tính giả) mức thấp",
+     "False positive mức cao",
+     "Sai mức độ phân độ",
+     "Tiêu bản vỡ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A high false positive means a person without TB is given months of treatment.",
+    "vi": "False positive (dương tính giả) mức cao nghĩa là một người không mắc lao phải điều trị nhiều tháng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A district's smear positivity falls from 8% to 2% in one quarter. What is the right first interpretation?",
+    "vi": "Tỷ lệ smear dương của một huyện giảm từ 8% xuống 2% trong một quý. Cách hiểu đầu tiên đúng là gì?"
+   },
+   "options": {
+    "en": [
+     "TB incidence has fallen",
+     "A quality signal until proven otherwise: investigate reading, staining and equipment",
+     "The population has changed",
+     "Better treatment coverage"
+    ],
+    "vi": [
+     "Tỷ lệ mắc lao đã giảm",
+     "Là tín hiệu chất lượng cho đến khi chứng minh ngược lại: điều tra việc đọc, nhuộm và thiết bị",
+     "Dân cư đã thay đổi",
+     "Độ bao phủ điều trị tốt hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Incidence does not change that fast. Investigate the laboratory first.",
+    "vi": "Tỷ lệ mắc không thay đổi nhanh như vậy. Hãy điều tra phòng xét nghiệm trước."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which control belongs in a DST batch?",
+    "vi": "Chứng nào cần có trong một lô drug susceptibility testing (kháng sinh đồ)?"
+   },
+   "options": {
+    "en": [
+     "A blank tube only",
+     "A reference strain such as M. tuberculosis H37Rv",
+     "A patient isolate from last week",
+     "No control is needed"
+    ],
+    "vi": [
+     "Chỉ cần một ống trắng",
+     "Một chủng tham chiếu như M. tuberculosis H37Rv",
+     "Một chủng người bệnh từ tuần trước",
+     "Không cần chứng nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A reference strain with known susceptibility shows whether the drug concentrations and media performed as expected.",
+    "vi": "Một chủng tham chiếu đã biết sensitivity (độ nhạy) cảm cho thấy nồng độ thuốc và môi trường có hoạt động đúng như mong đợi hay không."
+   }
+  }
+ ]
 }

@@ -38,6 +38,10 @@ Vì sao một tác nhân chỉ được hít vào với số lượng rất nh�
 
 ## Trong thực tế
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/51638435426e102731be8o.png", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Ảnh hiển vi điện tử quét M. tuberculosis", "note": "Chính những trực khuẩn bạn đếm trên tiêu bản, nhìn ở dạng ba chiều.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons"}]}
+```
+
 - **Loại trừ sớm.** Một số người phơi nhiễm nặng vẫn có TST và IGRA âm tính. Một giả thuyết đang được nghiên cứu là innate immunity loại trừ vi khuẩn rất sớm trước khi tế bào T được hoạt hóa.
 - **Bài học từ cá ngựa vằn.** Ấu trùng cá ngựa vằn trong suốt nhiễm *M. marinum* cho phép quan sát đại thực bào huy động thêm đại thực bào và hình thành u hạt sớm theo thời gian thực ([Pagán & Ramakrishnan 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)).
 - Các ý tưởng **host-directed therapy (điều trị hướng vật chủ)**, như điều chỉnh tín hiệu IL-1 hoặc interferon type I, xuất phát từ cơ chế này (bài 08-10).

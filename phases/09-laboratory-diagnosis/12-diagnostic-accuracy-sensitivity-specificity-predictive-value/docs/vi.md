@@ -39,6 +39,10 @@ accuracy
 
 ## Trong thực tế
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Chest_radiograph_of_miliary_tuberculosis_1.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_miliary_tuberculosis_1.jpg", "title": "Lao kê", "note": "Các nốt nhỏ rải đều khắp hai phổi, do lan theo đường máu.", "credit": "Benjamín Herreros, Isabel Plaza, Rebeca García, Marta Chichó, CC BY 4.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chest_X-ray_and_CT_of_tree-in-bud_sign_post-primary_pulmonary_tuberculosis.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_and_CT_of_tree-in-bud_sign_post-primary_pulmonary_tuberculosis.jpg", "title": "Dấu hiệu nụ cây trên X-quang và CT", "note": "Lan theo lòng phế quản, nhìn thấy dưới dạng các nốt phân nhánh nhỏ. CT cho thấy rõ hơn phim thường rất nhiều.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons"}]}
+```
+
 - Xpert MTB/RIF Ultra có sensitivity cao ở lao AFB dương tính nhưng thấp hơn ở lao AFB âm tính, lao trẻ em và lao/HIV. Kết quả âm tính không loại trừ lao khi nghi ngờ lâm sàng cao.
 - Sàng lọc ở nơi tỷ lệ thấp (ví dụ X-quang cộng đồng) tạo ra nhiều false positive, nên kết quả dương tính cần xác nhận bằng xét nghiệm thứ hai có specificity cao.
 - Ở nơi tỷ lệ rất thấp, kết quả kháng rifampicin có PPV thấp hơn, nên WHO đề nghị xét nghiệm xác nhận trong một số tình huống.

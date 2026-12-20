@@ -38,6 +38,10 @@ Risk of progression is much higher in young children, people with HIV, undernutr
 
 ## See it in practice
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Chest_X-ray_of_a_Ghon%E2%80%99s_focus.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_of_a_Ghon%E2%80%99s_focus.jpg", "title": "A Ghon focus", "note": "The peripheral lesion of primary infection. With the draining lymph node it forms the Ghon complex.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Tuberculosis-x-ray-1.jpg", "href": "https://commons.wikimedia.org/wiki/File:Tuberculosis-x-ray-1.jpg", "title": "Advanced bilateral pulmonary TB", "note": "Extensive bilateral infiltrates with cavitation. A patient like this is highly infectious.", "credit": "Unknown author, Public domain, Wikimedia Commons"}]}
+```
+
 - A positive IGRA or TST means infection at some time. It does not prove live bacteria or disease, and it cannot predict who will progress well.
 - Prevalence surveys in Asia found many people with confirmed TB who did not report symptoms. This is why screening with X-ray is used.
 - Children under 5 who are infected progress fast and often to severe forms, so they are a priority for contact tracing and preventive treatment.

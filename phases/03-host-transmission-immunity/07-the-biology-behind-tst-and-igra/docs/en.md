@@ -38,6 +38,10 @@ Both tests can be **falsely negative** when T cells are depleted or anergic: adv
 
 ## See it in practice
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Mantoux_test.jpg", "href": "https://commons.wikimedia.org/wiki/File:Mantoux_test.jpg", "title": "Reading a Mantoux test", "note": "Measure the induration across the forearm, not the redness.", "credit": "Public domain, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/IDR%2B.jpg", "href": "https://commons.wikimedia.org/wiki/File:IDR%2B.jpg", "title": "A positive tuberculin skin test, 15 mm", "note": "The induration is read between 48 and 72 hours.", "credit": "Grook Da Oger, CC BY-SA 3.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Interferon-gamma-based-in-vitro-assays-IGRA-A-Mycobacterium-tuberculosis.png", "href": "https://commons.wikimedia.org/wiki/File:Interferon-gamma-based-in-vitro-assays-IGRA-A-Mycobacterium-tuberculosis.png", "title": "How an IGRA works", "note": "A published diagram of the assay: peptides specific to MTBC stimulate the patient’s T cells, and released IFN-γ is measured.", "credit": "Chloé Albert-Vega,Dina M. Tawfik, Sophie Trouillet-Assant, L, CC BY-SA 4.0, Wikimedia Commons"}]}
+```
+
 - Neither test separates infection from disease, and neither predicts well who will progress. Their main use is to find people with TB infection who may benefit from preventive treatment.
 - Newer skin tests using ESAT-6 and CFP-10 antigens (TBST) are endorsed by WHO as an alternative to TST and IGRA.
 - A negative test never rules out active TB in a sick patient.

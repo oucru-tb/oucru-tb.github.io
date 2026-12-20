@@ -41,6 +41,10 @@ The bacterium is not passive. It manipulates host lipid metabolism to create foa
 
 ## See it in practice
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Pulmonary_tuberculosis_-_Granuloma_with_suppurative_necrosis_%286560253945%29.jpg", "href": "https://commons.wikimedia.org/wiki/File:Pulmonary_tuberculosis_-_Granuloma_with_suppurative_necrosis_(6560253945).jpg", "title": "A tuberculous granuloma under the microscope", "note": "Compare the layers here with the schematic above: a necrotic centre, a macrophage layer, a lymphocyte rim.", "credit": "Yale Rosen from USA, CC BY-SA 2.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/-_N%C3%A9crose_cas%C3%A9euse_mise_en_%C3%A9vidence_par_un_examen_anatomopathologique.png", "href": "https://commons.wikimedia.org/wiki/File:-_N%C3%A9crose_cas%C3%A9euse_mise_en_%C3%A9vidence_par_un_examen_anatomopathologique.png", "title": "Caseous necrosis: histology and gross specimen", "note": "Panel A is the histology, panel B the lung tissue itself. The word \"caseous\" comes from the cheese-like appearance in B.", "credit": "Wizi09, CC BY-SA 4.0, Wikimedia Commons"}, {"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Explore a real granuloma, cell by cell", "note": "A multiplexed imaging atlas of human TB granulomas. You can pan, zoom and switch markers in the browser.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
+```
+
 **Explore real granuloma images.** The [TB Granulomas Atlas (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) lets you browse highly multiplexed tissue images of TB granulomas, by feature and by stage. Look for the necrotic core, the macrophage ring and the lymphocyte cuff described above. Cite it as "CyCIF.org, RRID:SCR_016267".
 
 ```reveal

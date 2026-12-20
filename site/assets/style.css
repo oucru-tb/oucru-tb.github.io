@@ -459,3 +459,25 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .fb-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
 @media (max-width: 520px) { .fb-row { grid-template-columns: 1fr; } }
 @media print { .fb-menu, .fb-fab, .fb-overlay { display: none !important; } }
+
+/* --- media blocks: figures and videos from the literature --- */
+.media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.media-card { margin: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card); display: flex; flex-direction: column; }
+.media-card > a.media-img { display: block; background: var(--soft); line-height: 0; }
+.media-card img { width: 100%; height: 170px; object-fit: cover; display: block; }
+.media-img-failed::after { content: '🔗'; display: block; padding: 46px 0; text-align: center; font-size: 22px; }
+.media-img-failed img { display: none; }
+.media-card iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; background: #000; }
+.media-play { width: 100%; aspect-ratio: 16 / 9; border: 0; background: var(--soft); color: var(--ink); cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 9px; font: inherit; font-size: .92rem; font-weight: 600; }
+.media-play:hover { background: var(--soft-2, var(--soft)); }
+.media-play-icon { width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: #fff;
+  display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; }
+.media-link-head { display: block; padding: 20px 14px; font-weight: 650; background: var(--soft); }
+.media-card figcaption { padding: 11px 13px 13px; display: flex; flex-direction: column; gap: 5px; }
+.media-title { font-weight: 650; font-size: .9rem; line-height: 1.35; }
+.media-note { margin: 0; font-size: .83rem; color: var(--muted); line-height: 1.45; }
+.media-credit { margin: 0; font-size: .76rem; color: var(--muted); }
+.media-src { font-size: .8rem; font-weight: 600; margin-top: 2px; }
+.media-foot { margin: 11px 0 0; font-size: .78rem; color: var(--muted); }
+@media print { .media-card iframe, .media-play { display: none; } }

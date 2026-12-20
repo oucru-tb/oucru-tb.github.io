@@ -41,6 +41,10 @@ Ba ý giúp đọc các con số:
 
 ## Trong thực tế
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/51638435426e102731be8o.png", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Ảnh hiển vi điện tử quét M. tuberculosis", "note": "Chính những trực khuẩn bạn đếm trên tiêu bản, nhìn ở dạng ba chiều.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/MTBC_Phylogeny_Unizar.png", "href": "https://commons.wikimedia.org/wiki/File:MTBC_Phylogeny_Unizar.png", "title": "Cây phát sinh loài của M. tuberculosis complex", "note": "Vị trí của các chủng thích nghi với động vật, gồm M. bovis và BCG, so với các lineage ở người.", "credit": "MTBVAC, CC BY-SA 4.0, Wikimedia Commons"}]}
+```
+
 - Phần lớn bệnh lao tập trung ở một số ít quốc gia thuộc Đông Nam Á, Tây Thái Bình Dương và châu Phi. Hồ sơ quốc gia trên cổng dữ liệu lao của WHO cho thấy ước tính, số báo cáo và kết quả điều trị của từng nước.
 - Ở hầu hết nơi, nam giới chịu gánh nặng cao hơn nữ, một phần do phơi nhiễm nhiều hơn, hút thuốc, rượu bia, và một phần do đi khám muộn.
 - Suy dinh dưỡng, HIV, đái tháo đường, rượu bia và hút thuốc là các yếu tố nguy cơ ở cấp quần thể mà WHO theo dõi.

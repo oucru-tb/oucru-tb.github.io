@@ -34,6 +34,10 @@ Members are separated by **regions of difference (RDs)**: chunks of DNA deleted 
 
 ## See it in practice
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/MTBC_Phylogeny_Unizar.png", "href": "https://commons.wikimedia.org/wiki/File:MTBC_Phylogeny_Unizar.png", "title": "A phylogeny of the M. tuberculosis complex", "note": "Where the animal-adapted strains, including M. bovis and BCG, sit relative to the human lineages.", "credit": "MTBVAC, CC BY-SA 4.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/M-tuberculosis-on-Lowenstein-Jensen.jpg", "href": "https://commons.wikimedia.org/wiki/File:M-tuberculosis-on-Lowenstein-Jensen.jpg", "title": "Colonies on Löwenstein-Jensen medium", "note": "Dry, heaped-up, buff-coloured colonies. This morphology is one of the clues that a culture is MTBC rather than an NTM.", "credit": "Agarwal et al, CC BY 2.0, Wikimedia Commons"}]}
+```
+
 - Molecular tests such as Xpert detect MTBC, not *M. tuberculosis* specifically. Species identification (for example by WGS or specific PCR) matters when *M. bovis* is suspected, because pyrazinamide will not work.
 - BCG disease (BCGitis or disseminated BCG) in infants with HIV or primary immunodeficiency is treated without pyrazinamide.
 - One Health: bovine TB control (milk pasteurisation, cattle testing) prevents zoonotic TB.

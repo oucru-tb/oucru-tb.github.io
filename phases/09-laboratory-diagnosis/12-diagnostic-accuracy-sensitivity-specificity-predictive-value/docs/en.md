@@ -39,6 +39,10 @@ accuracy
 
 ## See it in practice
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Chest_radiograph_of_miliary_tuberculosis_1.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_miliary_tuberculosis_1.jpg", "title": "Miliary tuberculosis", "note": "Fine nodules scattered evenly through both lungs, from haematogenous spread.", "credit": "Benjamín Herreros, Isabel Plaza, Rebeca García, Marta Chichó, CC BY 4.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chest_X-ray_and_CT_of_tree-in-bud_sign_post-primary_pulmonary_tuberculosis.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_and_CT_of_tree-in-bud_sign_post-primary_pulmonary_tuberculosis.jpg", "title": "Tree-in-bud on chest X-ray and CT", "note": "Endobronchial spread seen as small branching nodules. CT shows it far better than plain film.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons"}]}
+```
+
 - Xpert MTB/RIF Ultra has high sensitivity in smear-positive TB but lower in smear-negative, paediatric and HIV-associated TB. A negative result does not rule TB out when clinical suspicion is high.
 - Low-prevalence screening (for example, community X-ray) produces many false positives, so positives are confirmed with a second, highly specific test.
 - In very low-prevalence settings, a rifampicin-resistance result has a lower PPV, so WHO suggests confirmatory testing in some situations.

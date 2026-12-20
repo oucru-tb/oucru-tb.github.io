@@ -34,6 +34,10 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 
 ## Trong thực tế
 
+```media
+{"items": [{"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/MTBC_Phylogeny_Unizar.png", "href": "https://commons.wikimedia.org/wiki/File:MTBC_Phylogeny_Unizar.png", "title": "Cây phát sinh loài của M. tuberculosis complex", "note": "Vị trí của các chủng thích nghi với động vật, gồm M. bovis và BCG, so với các lineage ở người.", "credit": "MTBVAC, CC BY-SA 4.0, Wikimedia Commons"}, {"kind": "image", "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/M-tuberculosis-on-Lowenstein-Jensen.jpg", "href": "https://commons.wikimedia.org/wiki/File:M-tuberculosis-on-Lowenstein-Jensen.jpg", "title": "Khuẩn lạc trên môi trường Löwenstein-Jensen", "note": "Khuẩn lạc khô, nổi gồ, màu nâu nhạt. Hình thái này là một trong những dấu hiệu gợi ý culture là MTBC chứ không phải NTM.", "credit": "Agarwal et al, CC BY 2.0, Wikimedia Commons"}]}
+```
+
 - Các xét nghiệm phân tử như Xpert phát hiện MTBC, không riêng *M. tuberculosis*. Định danh loài (ví dụ bằng WGS hoặc PCR đặc hiệu) quan trọng khi nghi *M. bovis*, vì pyrazinamide sẽ không có tác dụng.
 - Bệnh do BCG (viêm hạch BCG hoặc BCG lan tỏa) ở trẻ nhiễm HIV hoặc suy giảm innate immunity (miễn dịch bẩm sinh) được điều trị không có pyrazinamide.
 - Một sức khỏe (One Health): kiểm soát lao bò (tiệt trùng sữa, xét nghiệm đàn bò) giúp phòng lao lây từ động vật.
