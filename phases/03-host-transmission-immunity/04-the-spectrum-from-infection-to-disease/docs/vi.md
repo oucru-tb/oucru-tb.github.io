@@ -15,6 +15,8 @@ Một bác sĩ thấy IGRA dương tính ở một người 30 tuổi trông kh�
 
 ## Khái niệm
 
+![Phổ bệnh lao (theo Barry 2009 và Drain 2018).](../figures/spectrum.svg)
+
 Ngày nay lao được mô tả như một **phổ** trạng thái. Một người có thể di chuyển theo cả hai chiều ([Barry 2009](https://doi.org/10.1038/nrmicro2236); [Drain 2018](https://doi.org/10.1128/CMR.00021-18)).
 
 | Trạng thái | Vi khuẩn | Xét nghiệm miễn dịch (TST/IGRA) | Triệu chứng | Cấy / Xpert | Lây? |

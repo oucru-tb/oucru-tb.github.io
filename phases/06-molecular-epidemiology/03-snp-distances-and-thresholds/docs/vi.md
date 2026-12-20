@@ -15,6 +15,8 @@ Hai người bệnh trong cùng một khu chung cư đều mắc MDR-TB (lao đa
 
 ## Khái niệm
 
+![Cách đọc SNP distance (khoảng cách SNP) giữa hai chủng.](../figures/snp-scale.svg)
+
 **SNP distance** là số khác biệt đơn nucleotide giữa hai bộ gen, sau khi loại bỏ các vùng khó sequencing (giải trình tự) (gen lặp PE/PPE, yếu tố di động) và thường cả các vị trí liên quan kháng thuốc.
 
 *M. tuberculosis* tiến hóa chậm: khoảng **0,3 đến 0,5 SNP mỗi bộ gen mỗi năm** trong nhiều nghiên cứu. Vì vậy:

@@ -15,6 +15,8 @@ A clinician sees a positive IGRA in a healthy-looking 30-year-old and wonders: i
 
 ## The concept
 
+![The TB spectrum (after Barry 2009 and Drain 2018).](../figures/spectrum.svg)
+
 Researchers now describe TB as a **spectrum** of states. A person can move along it in either direction ([Barry 2009](https://doi.org/10.1038/nrmicro2236); [Drain 2018](https://doi.org/10.1128/CMR.00021-18)).
 
 | State | Bacteria | Immune test (TST/IGRA) | Symptoms | Culture / Xpert | Infectious? |

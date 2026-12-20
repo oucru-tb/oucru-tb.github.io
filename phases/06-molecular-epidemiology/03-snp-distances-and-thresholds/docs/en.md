@@ -15,6 +15,8 @@ Two patients in the same apartment block both have MDR-TB. Is one infecting the 
 
 ## The concept
 
+![Reading SNP distances between two isolates.](../figures/snp-scale.svg)
+
 A **SNP distance** is the number of single-nucleotide differences between two genomes, after excluding regions that are hard to sequence (repetitive PE/PPE genes, mobile elements) and usually resistance-associated positions.
 
 *M. tuberculosis* evolves slowly: roughly **0.3 to 0.5 SNPs per genome per year** in many studies. So:

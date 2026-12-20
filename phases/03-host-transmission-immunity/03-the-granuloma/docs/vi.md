@@ -15,6 +15,8 @@ Hai người cùng hít phải *M. tuberculosis* từ một người trong gia �
 
 ## Khái niệm
 
+![Cấu trúc granuloma (u hạt): lõi hoại tử, lớp macrophage và vòng lympho bào (theo Ramakrishnan 2012).](../figures/granuloma.svg)
+
 Granuloma là cụm tế bào miễn dịch có tổ chức hình thành quanh vi khuẩn lao. Đây là tổn thương đặc trưng của bệnh lao.
 
 | Vùng | Tế bào chính | Điều gì xảy ra |

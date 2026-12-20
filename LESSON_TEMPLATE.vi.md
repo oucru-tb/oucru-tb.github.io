@@ -62,3 +62,7 @@ Trong bản tiếng Việt, các thuật ngữ khoa học quan trọng luôn gi�
 - Từ viết tắt giữ nguyên: IGRA, MDR-TB, WGS.
 - Từ thông dụng giữ tiếng Việt (bệnh lao, phổi, người bệnh).
 - Câu hỏi trắc nghiệm theo cùng quy tắc, để người học gặp thuật ngữ tiếng Anh ngay cả trước khi đọc bài.
+
+## Hình minh họa
+
+Đặt sơ đồ SVG trong thư mục `figures/` của bài và chèn bằng `![Chú thích](../figures/ten.svg)` trên một dòng riêng. Khi build, trang web nhúng trực tiếp SVG nên dùng được khi offline. Nhãn khoa học trong hình dùng tiếng Anh (phù hợp với quy tắc thuật ngữ cho cả hai ngôn ngữ); chú thích viết theo ngôn ngữ của bài.

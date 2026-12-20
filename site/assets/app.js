@@ -445,16 +445,20 @@
     var src = l.md[use], parts = splitMeta(src);
     widgets = [];
     var idx = lessonsFlat.indexOf(l), prev = lessonsFlat[idx - 1], next = lessonsFlat[idx + 1];
-    var side = '<aside class="side"><h4>' + esc(t('phase')) + ' ' + p.num + ' · ' + esc(L(p.title)) + '</h4><ol>' + p.lessons.map(function (x) {
+    var side = '<aside class="side"><h4 class="side-toggle" tabindex="0" role="button">' + esc(t('phase')) + ' ' + p.num + ' · ' + esc(L(p.title)) + '</h4><ol>' + p.lessons.map(function (x) {
       return '<li><a href="#/lesson/' + x.id + '" class="' + (x.id === l.id ? 'cur ' : '') + (done[x.id] ? 'done ' : '') + (anyWritten(x) ? '' : 'planned') + '">' + x.id.slice(3) + ' · ' + esc(L(x.title)) + '</a></li>';
     }).join('') + '</ol></aside>';
     var h = '<div class="lesson-layout">' + side + '<article class="prose"><div class="crumbs"><a href="#/">TB</a> / <a href="#/phase/' + p.num + '">' + esc(t('phase')) + ' ' + p.num + '</a> / ' + esc(t('lesson')) + ' ' + l.id.slice(3) + '</div>';
-    h += '<h1>' + esc(parts.title || L(l.title)) + '</h1><div class="meta"><span class="chip blue">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[use]) + (parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn'] ? '<span class="chip">' + esc(parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn']) + '</span>' : '') + '</div>';
+    h += '<h1>' + esc(parts.title || L(l.title)) + '</h1><div class="meta"><span class="chip blue">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[use]) + ((parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn'] || '[').charAt(0) !== '[' ? '<span class="chip">' + esc(parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn']) + '</span>' : '') + '</div>';
     var pre = parts.meta['Prerequisites'] || parts.meta['Bài cần học trước'];
-    if (pre && !/^\[/.test(pre)) h += '<p class="muted mono" style="font-size:13px">' + esc(lang === 'vi' ? 'Cần học trước: ' : 'Prerequisites: ') + esc(pre) + '</p>';
+    if (pre && !/^\[/.test(pre)) h += '<p class="muted prereq" style="font-size:13px">' + esc(lang === 'vi' ? 'Cần học trước: ' : 'Prerequisites: ') + esc(pre).replace(/\b(\d\d-\d\d)\b/g, function (m) { return byId[m] ? '<a href="#/lesson/' + m + '">' + m + ' ' + esc(L(byId[m].title)) + '</a>' : m; }) + '</p>';
     h += note;
     if (!anyWritten(l)) {
+      var inTracks = Object.keys(D.paths).filter(function (k) { return trackLessons(D.paths[k]).indexOf(l) >= 0; });
+      var ready = p.lessons.filter(function (x) { return anyWritten(x); });
       h += '<div class="planned-box"><div class="display">' + esc(t('plannedTitle')) + '</div><p>' + esc(t('plannedText')) + '</p><a class="btn small" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>';
+      if (inTracks.length) h += '<h3>' + esc(lang === 'vi' ? 'Bài này thuộc các lộ trình' : 'This lesson is part of') + '</h3><p>' + inTracks.map(function (k) { return '<a class="chip" href="#/track/' + k + '">' + esc(L(D.paths[k].title)) + '</a>'; }).join(' ') + '</p>';
+      if (ready.length) h += '<h3>' + esc(lang === 'vi' ? 'Đọc trước trong giai đoạn này' : 'Read now in this phase') + '</h3><ul class="lesson-list">' + ready.map(function (x) { return lessonRow(x); }).join('') + '</ul>';
     } else {
       if (p.num === '10' || p.num === '11' || l.type === 'case') h += '<div class="notice blue">' + esc(t('safety')) + '</div>';
       h += md(parts.body);
@@ -466,6 +470,7 @@
       (anyWritten(l) ? '<button class="btn small complete-btn' + (done[l.id] ? ' on' : '') + '" type="button">' + esc(done[l.id] ? '✓ ' + t('isDone') : t('markDone')) + '</button>' : '') +
       (next ? '<a class="btn small" href="#/lesson/' + next.id + '">' + esc(t('next')) + ' →</a>' : '<span></span>') + '</div></article></div>';
     main.innerHTML = h; setTitle(parts.title || L(l.title)); mountWidgets(main);
+    var tg = $('.side-toggle', main); if (tg) { var flip = function () { tg.parentNode.classList.toggle('open'); }; tg.addEventListener('click', flip); tg.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } }); }
     var cb = $('.complete-btn', main);
     if (cb) cb.onclick = function () { if (done[l.id]) delete done[l.id]; else done[l.id] = Date.now(); store.set('tb-done', done); pageLesson(id); };
     var cur = $('.side a.cur'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });

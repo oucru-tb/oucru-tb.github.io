@@ -390,3 +390,48 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .lesson-list .n { min-width: 44px; }
 @media (max-width: 800px) { .track-intro { grid-template-columns: 1fr; } }
 .lesson-list a { grid-template-columns: 58px 1fr auto; }
+/* mobile and layout polish */
+.lesson-layout { grid-template-columns: 240px minmax(0, 1fr); }
+.prose h1 { overflow-wrap: anywhere; }
+.prereq a { white-space: normal; }
+.side-toggle { cursor: default; }
+@media (max-width: 900px) {
+  .lesson-layout { grid-template-columns: minmax(0, 1fr); }
+  .side { border: 1px solid var(--rule-soft); border-radius: 12px; background: var(--card); padding: 12px 14px; }
+  .side-toggle { cursor: pointer; margin: 0 !important; display: flex; justify-content: space-between; gap: 8px; }
+  .side-toggle::after { content: "▾"; color: var(--ink-mute); }
+  .side.open .side-toggle::after { content: "▴"; }
+  .side ol { display: none; margin-top: 10px; }
+  .side.open ol { display: block; }
+}
+@media (max-width: 600px) {
+  .brand-text { font-size: 17px; white-space: nowrap; }
+  .header-row { gap: 10px; }
+  .tool kbd { display: none; }
+  .prose h1, .page-head h1 { font-size: 1.7rem; }
+  .hero h1 { font-size: 38px; }
+  .stats { flex-wrap: wrap; }
+  .lesson-list a { grid-template-columns: 50px 1fr; }
+  .lesson-list .chips { grid-column: 2; }
+  .track-intro { grid-template-columns: 1fr; }
+}
+/* print */
+@media print {
+  .site-header, .side, .site-footer, .ix, .lesson-nav, .notice { display: none !important; }
+  body { background: #fff; font-size: 11pt; }
+  .lesson-layout { display: block; }
+  .prose a::after { content: " (" attr(href) ")"; font-size: 9pt; color: #555; }
+}
+/* figures */
+.fig { margin: 22px 0 26px; }
+.fig svg { width: 100%; height: auto; display: block; border-radius: 14px; }
+.fig figcaption { font-size: 13px; color: var(--ink-mute); margin-top: 8px; text-align: center; }
+[data-theme="dark"] .fig svg { filter: brightness(.92); }
+@media (max-width: 480px) {
+  .wrap { padding: 0 16px; }
+  .brand-text { font-size: 15px; }
+  .brand-mark { width: 24px; height: 24px; }
+  .header-tools { gap: 5px; }
+  .tool, .lang-switch button { height: 30px; min-width: 30px; padding: 0 6px; }
+  .lead { font-size: 1rem; }
+}

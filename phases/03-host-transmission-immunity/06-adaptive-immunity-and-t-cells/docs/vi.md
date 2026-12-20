@@ -15,6 +15,8 @@ Người nhiễm HIV giai đoạn muộn mắc lao nhiều hơn rất nhiều. T
 
 ## Khái niệm
 
+![Trục IL-12/IFN-γ từ phổi đến hạch và quay lại.](../figures/th1-axis.svg)
+
 **Trục trung tâm.** Dendritic cell (tế bào đuôi gai) trình diện antigen (kháng nguyên) vi khuẩn lao cho tế bào T chưa hoạt hóa ở hạch. IL-12 thúc đẩy tế bào **CD4 Th1** sản xuất **IFN-γ** và TNF. IFN-γ hoạt hóa macrophage (đại thực bào) để tiêu diệt hoặc kìm hãm vi khuẩn nội bào ([Cooper 2009](https://doi.org/10.1146/annurev.immunol.021908.132703)).
 
 Bằng chứng cho thấy trục này là cần thiết:

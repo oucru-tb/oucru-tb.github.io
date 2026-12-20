@@ -15,6 +15,8 @@ Two people inhale *M. tuberculosis* from the same household contact. One never b
 
 ## The concept
 
+![Structure of a granuloma: necrotic core, macrophage layer and lymphocyte cuff (after Ramakrishnan 2012).](../figures/granuloma.svg)
+
 A granuloma is an organised cluster of immune cells that forms around mycobacteria. It is the signature lesion of TB.
 
 | Zone | Main cells | What happens |

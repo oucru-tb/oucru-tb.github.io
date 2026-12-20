@@ -94,3 +94,7 @@ In the Vietnamese version, key scientific terms always stay in **English**, foll
 - Abbreviations stay as they are: IGRA, MDR-TB, WGS.
 - Everyday words stay in Vietnamese (bệnh lao, phổi, người bệnh).
 - Quiz questions follow the same rule, so a learner meets the English term even before reading the lesson.
+
+## Figures
+
+Put SVG diagrams in the lesson's `figures/` folder and insert them with `![Caption](../figures/name.svg)` on its own line. The site build inlines the SVG, so it works offline. Use English scientific labels (they suit both languages under the terminology rule) and write the caption in the lesson's language.

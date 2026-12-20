@@ -15,6 +15,8 @@ Một điều dưỡng hỏi: "IGRA của tôi dương tính. Tôi có bị lao 
 
 ## Khái niệm
 
+![Những gì có thể xảy ra sau khi phơi nhiễm vi khuẩn lao.](../figures/natural-history.svg)
+
 ```order
 {"prompt": "Sắp xếp diễn tiến có thể xảy ra sau phơi nhiễm.", "items": ["Phơi nhiễm: hít phải hạt nhỏ từ người bệnh lao đang lây", "Nhiễm lao: vi khuẩn định cư ở phổi và hình thành trí nhớ miễn dịch", "Phần lớn người nhiễm kiểm soát được suốt đời", "Một số tiến triển, chủ yếu trong 2 năm đầu", "Bệnh cận lâm sàng: phát hiện được vi khuẩn, ít hoặc không có triệu chứng", "Bệnh có triệu chứng: ho, sốt, sụt cân, đổ mồ hôi đêm"], "explain": "Diễn tiến không chỉ theo một chiều. Người bệnh có thể chuyển qua lại giữa cận lâm sàng và có triệu chứng, và một số người loại bỏ được vi khuẩn."}
 ```

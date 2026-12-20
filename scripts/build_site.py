@@ -13,6 +13,21 @@ def read(p):
     return p.read_text(encoding="utf-8") if p.exists() else ""
 
 
+FIG_RE = re.compile(r"!\[([^\]]*)\]\(\.\./figures/([A-Za-z0-9_.-]+\.svg)\)")
+
+
+def inline_figures(md, ldir):
+    """Replace ![caption](../figures/x.svg) with the SVG itself, so the site needs no extra files."""
+    def rep(m):
+        f = ldir / "figures" / m.group(2)
+        if not f.exists():
+            return m.group(0)
+        svg = read(f)
+        svg = svg[svg.find("<svg"):].replace("\n", " ")
+        return f'<figure class="fig">{svg}<figcaption>{m.group(1)}</figcaption></figure>'
+    return FIG_RE.sub(rep, md)
+
+
 def title_of(md, fallback):
     m = re.search(r"^# (.+)$", md, re.M)
     return m.group(1).strip() if m else fallback
@@ -90,8 +105,8 @@ def main():
         for ldir in sorted(pdir.iterdir()):
             if not ldir.is_dir():
                 continue
-            en = read(ldir / "docs" / "en.md")
-            vi = read(ldir / "docs" / "vi.md")
+            en = inline_figures(read(ldir / "docs" / "en.md"), ldir)
+            vi = inline_figures(read(ldir / "docs" / "vi.md"), ldir)
             quiz = json.loads(read(ldir / "quiz.json") or "{}")
             lessons.append({
                 "id": f"{num}-{ldir.name[:2]}",

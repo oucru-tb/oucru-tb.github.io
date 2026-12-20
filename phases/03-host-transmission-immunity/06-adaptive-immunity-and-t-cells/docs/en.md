@@ -15,6 +15,8 @@ People with advanced HIV get TB far more often. Children born with defects in th
 
 ## The concept
 
+![The IL-12/IFN-γ axis from lung to lymph node and back.](../figures/th1-axis.svg)
+
 **The core axis.** Dendritic cells present mycobacterial antigens to naïve T cells in the lymph node. IL-12 drives **CD4 Th1** cells that make **IFN-γ** and TNF. IFN-γ activates macrophages to kill or restrict intracellular bacilli ([Cooper 2009](https://doi.org/10.1146/annurev.immunol.021908.132703)).
 
 Evidence that this axis is necessary:
