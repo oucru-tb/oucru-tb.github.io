@@ -15,8 +15,6 @@ A clinician sees a positive IGRA in a healthy-looking 30-year-old and wonders: i
 
 ## The concept
 
-![The TB spectrum (after Barry 2009 and Drain 2018).](../figures/spectrum.svg)
-
 Researchers now describe TB as a **spectrum** of states. A person can move along it in either direction ([Barry 2009](https://doi.org/10.1038/nrmicro2236); [Drain 2018](https://doi.org/10.1128/CMR.00021-18)).
 
 | State | Bacteria | Immune test (TST/IGRA) | Symptoms | Culture / Xpert | Infectious? |
@@ -39,6 +37,10 @@ Key ideas:
 ```
 
 ## See it in practice
+
+```media
+{"items": [{"kind": "image", "src": "media/tb-spectrum.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9441758/", "title": "From uninfected to TB disease, and what each test shows", "note": "Five states across the top. Under each, what the clinical, radiographic, microbiological and immunological tests say. Note that IGRA and TST turn positive early and then stay positive: they cannot tell these states apart.", "credit": "Alebouyeh S et al., Front Med 2022;9:965359, Figure 2 (cropped). CC BY 4.0.", "w": 900, "h": 354}]}
+```
 
 - **Screening.** Prevalence surveys in Asia and Africa find many people with bacteriologically confirmed TB who report no symptoms. These people are on the subclinical part of the spectrum and are missed by symptom screening alone.
 - **Prevention.** Preventive treatment targets people at highest risk of moving right on the spectrum: recent contacts, children under 5, people with HIV.

@@ -15,6 +15,10 @@
 
 ## Trong thực tế
 
+```media
+{"items": [{"kind": "image", "src": "media/cell-envelope.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9810820/", "title": "Các lớp của mycobacterial cell envelope (vỏ tế bào vi khuẩn lao)", "note": "Từ trong ra ngoài: cell membrane (màng tế bào), peptidoglycan, arabinogalactan, lớp mycolic acid, và capsule (vỏ bọc). Những chuỗi lượn sóng dài chính là mycolic acid. Đây là hàng rào làm cho vi khuẩn acid-fast (kháng acid), bắt màu chậm và khó cho nhiều kháng sinh đi qua.", "credit": "Xu X et al., Front Microbiol 2022;13:1056608, Figure 1A (cropped). CC BY 4.0.", "w": 820, "h": 677}]}
+```
+
 ## Điều cần mang theo
 
 ## Tự kiểm tra

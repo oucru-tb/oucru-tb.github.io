@@ -1,22 +1,53 @@
-/* Feedback on a passage: select text in a lesson, right-click (or tap the floating button) > "Góp ý",
-   fill in the form, and it is emailed to the course team through FormSubmit (https://formsubmit.co).
-   If the request cannot be sent (offline, blocked), the learner gets a prefilled email instead. */
+/* Feedback on a passage: select text in a lesson, right-click (or tap the floating button) >
+   "Góp ý", fill in the form. Every submission is stored in this browser, and sent to the course's
+   Google Form, which collects them in a Google Sheet the course team can track.
+
+   SETTING THIS UP
+   ---------------
+   Create a Google Form with eight short-answer questions, in this order:
+     1 passage  2 lesson  3 type  4 message  5 name  6 email  7 language  8 url
+   Turn on "Link to Sheets". Then open the live form, view the page source, and read the
+   entry IDs (they look like entry.123456789). Fill them into FB_CONFIG below, in the same
+   order, and set `action` to the form's .../formResponse URL.
+
+   Until `action` is filled in, nothing is sent anywhere: submissions are kept in this browser
+   and the reviewer can export them as a CSV file from the lesson footer. */
 (function () {
   'use strict';
-  var TO = 'duy.lichsu@gmail.com';
-  var ENDPOINT = 'https://formsubmit.co/ajax/' + TO;
+  var FB_CONFIG = window.FB_CONFIG || {
+    action: 'https://docs.google.com/forms/d/e/1FAIpQLScQGH7rA5jY4jbVAcwz0cWjfXm9SWTj2iGuJY4nwGcvVYV4qg/formResponse',
+    fields: {
+      passage:  'entry.1751027334',
+      lesson:   'entry.1185224921',
+      type:     'entry.121040702',
+      message:  'entry.225704925',
+      name:     'entry.825699870',
+      email:    'entry.2089129228',
+      language: 'entry.1042886018',
+      url:      'entry.13311185'
+    }
+  };
+  var STORE = 'tb-feedback';
   function lang() { try { return JSON.parse(localStorage.getItem('tb-lang-v2')) || 'vi'; } catch (e) { return 'vi'; } }
   var T = {
     vi: { menu: 'Góp ý về đoạn này', copy: 'Sao chép', title: 'Góp ý về nội dung', quote: 'Đoạn bạn chọn', kind: 'Loại góp ý',
       kinds: ['Sai hoặc chưa chính xác', 'Khó hiểu', 'Lỗi dịch hoặc thuật ngữ', 'Thiếu tài liệu tham khảo', 'Đề xuất khác'],
       msg: 'Nội dung góp ý', msgPh: 'Điều gì cần sửa, và nếu có, nguồn tham khảo…', name: 'Tên (không bắt buộc)', email: 'Email để chúng tôi phản hồi (không bắt buộc)',
       send: 'Gửi góp ý', cancel: 'Hủy', sending: 'Đang gửi…', ok: 'Cảm ơn bạn! Góp ý đã được gửi.', fail: 'Không gửi trực tiếp được từ trang này. Bấm nút dưới để gửi bằng ứng dụng email của bạn.',
-      mail: 'Mở email để gửi', need: 'Vui lòng viết nội dung góp ý.', btn: 'Góp ý' },
+      mail: 'Mở email để gửi', need: 'Vui lòng viết nội dung góp ý.', btn: 'Góp ý',
+      saved: 'Đã lưu góp ý trong trình duyệt này.', sent: 'Đã gửi. Cảm ơn bạn!',
+      queued: 'Đã lưu trong trình duyệt này. Chưa gửi được lên bảng tổng hợp, góp ý vẫn còn và bạn xuất ra file được.',
+      mine: 'Góp ý của tôi', export: 'Xuất ra file CSV', clear: 'Xóa hết', none: 'Chưa có góp ý nào.',
+      count: function (n) { return n + ' góp ý đã lưu trong trình duyệt này'; } },
     en: { menu: 'Give feedback on this passage', copy: 'Copy', title: 'Feedback on the content', quote: 'Selected passage', kind: 'Type of feedback',
       kinds: ['Wrong or inaccurate', 'Hard to understand', 'Translation or terminology', 'Missing reference', 'Other suggestion'],
       msg: 'Your feedback', msgPh: 'What should change, and a source if you have one…', name: 'Name (optional)', email: 'Email for a reply (optional)',
       send: 'Send feedback', cancel: 'Cancel', sending: 'Sending…', ok: 'Thank you! Your feedback was sent.', fail: 'This page could not send it directly. Use the button below to send it from your email app.',
-      mail: 'Open email to send', need: 'Please write your feedback.', btn: 'Feedback' }
+      mail: 'Open email to send', need: 'Please write your feedback.', btn: 'Feedback',
+      saved: 'Saved in this browser.', sent: 'Sent. Thank you!',
+      queued: 'Saved in this browser. It could not reach the shared sheet, so it is kept here and you can export it.',
+      mine: 'My feedback', export: 'Export as CSV', clear: 'Clear all', none: 'No feedback saved yet.',
+      count: function (n) { return n + ' saved in this browser'; } }
   };
   function t(k) { return T[lang()][k]; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -100,26 +131,95 @@
     sendBtn.onclick = function () {
       var msg = modal.querySelector('#fb-msg').value.trim();
       if (!msg) { status.textContent = t('need'); status.className = 'fb-status bad'; return; }
-      var data = {
-        _subject: '[TB course] ' + modal.querySelector('#fb-kind').value + ' – ' + w.title,
-        _template: 'table', _captcha: 'false',
-        page: w.title + ' (#/' + w.page + ')', language: lang(), type: modal.querySelector('#fb-kind').value,
-        passage: quote, feedback: msg,
-        name: modal.querySelector('#fb-name').value.trim(), email: modal.querySelector('#fb-email').value.trim(),
-        url: location.href
+      var rec = {
+        at: new Date().toISOString(),
+        passage: quote,
+        lesson: w.page,
+        title: w.title,
+        type: modal.querySelector('#fb-kind').value,
+        message: msg,
+        name: modal.querySelector('#fb-name').value.trim(),
+        email: modal.querySelector('#fb-email').value.trim(),
+        language: lang(),
+        url: location.href,
+        sent: false
       };
-      if (!data.email) delete data.email;
-      sendBtn.disabled = true; status.textContent = t('sending'); status.className = 'fb-status';
-      var mailto = 'mailto:' + TO + '?subject=' + encodeURIComponent(data._subject) + '&body=' + encodeURIComponent(
-        'Page: ' + data.page + '\nType: ' + data.type + '\n\nPassage:\n"' + quote + '"\n\nFeedback:\n' + msg + (data.name ? '\n\n— ' + data.name : ''));
-      fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
-        .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || r.status); }); })
-        .then(function () { status.textContent = t('ok'); status.className = 'fb-status ok'; setTimeout(close, 1800); })
-        .catch(function () {
-          sendBtn.disabled = false;
-          status.innerHTML = esc(t('fail')) + '<br><a class="btn small" href="' + mailto + '">' + esc(t('mail')) + '</a>';
-          status.className = 'fb-status bad';
-        });
+      sendBtn.disabled = true;
+      status.textContent = t('sending'); status.className = 'fb-status';
+      save(rec);
+      submit(rec).then(function (ok) {
+        rec.sent = ok;
+        update(rec);
+        status.textContent = ok ? t('sent') : t('queued');
+        status.className = 'fb-status ' + (ok ? 'ok' : 'bad');
+        setTimeout(close, ok ? 1600 : 4000);
+      });
     };
   }
+
+  /* ---------- storage ---------- */
+  function all() { try { return JSON.parse(localStorage.getItem(STORE)) || []; } catch (e) { return []; } }
+  function write(list) { try { localStorage.setItem(STORE, JSON.stringify(list.slice(-500))); } catch (e) {} }
+  function save(rec) { var l = all(); l.push(rec); write(l); }
+  function update(rec) {
+    var l = all();
+    for (var i = l.length - 1; i >= 0; i--) { if (l[i].at === rec.at) { l[i] = rec; break; } }
+    write(l);
+  }
+
+  /* ---------- sending ---------- */
+  function submit(rec) {
+    var f = FB_CONFIG.fields || {};
+    if (!FB_CONFIG.action || !/^https:\/\/docs\.google\.com\//.test(FB_CONFIG.action) || !f.message) {
+      return Promise.resolve(false);
+    }
+    var body = new URLSearchParams();
+    var map = { passage: rec.passage, lesson: rec.lesson + ' — ' + rec.title, type: rec.type,
+                message: rec.message, name: rec.name, email: rec.email,
+                language: rec.language, url: rec.url };
+    Object.keys(map).forEach(function (k) { if (f[k]) body.append(f[k], map[k] || ''); });
+    // Google Forms does not send CORS headers, so the response is opaque: a request that
+    // leaves the browser without a network error is treated as delivered.
+    return fetch(FB_CONFIG.action, { method: 'POST', mode: 'no-cors', body: body })
+      .then(function () { return true; })
+      .catch(function () { return false; });
+  }
+
+  /* ---------- "My feedback": count, export, clear ---------- */
+  function csv(list) {
+    var cols = ['at', 'lesson', 'title', 'type', 'passage', 'message', 'name', 'email', 'language', 'url', 'sent'];
+    var q = function (v) { return '"' + String(v === undefined || v === null ? '' : v).replace(/"/g, '""') + '"'; };
+    return '\ufeff' + cols.join(',') + '\n' + list.map(function (r) {
+      return cols.map(function (c) { return q(r[c]); }).join(',');
+    }).join('\n');
+  }
+  function download(name, text, type) {
+    var b = new Blob([text], { type: type });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(b); a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+  }
+  function panel() {
+    var host = document.querySelector('#main');
+    if (!host) return;
+    var old = document.querySelector('.fb-mine');
+    if (old) old.remove();
+    var list = all();
+    if (!list.length) return;
+    var box = document.createElement('section');
+    box.className = 'fb-mine';
+    box.innerHTML = '<h3>' + esc(t('mine')) + '</h3><p class="fb-mine-count">' + esc(t('count')(list.length)) + '</p>' +
+      '<p><button type="button" class="btn small" data-a="exp">' + esc(t('export')) + '</button> ' +
+      '<button type="button" class="btn small" data-a="clr">' + esc(t('clear')) + '</button></p>';
+    box.querySelector('[data-a="exp"]').onclick = function () {
+      download('tb-course-feedback.csv', csv(all()), 'text/csv;charset=utf-8');
+    };
+    box.querySelector('[data-a="clr"]').onclick = function () {
+      if (window.confirm(t('clear') + '?')) { write([]); panel(); }
+    };
+    host.appendChild(box);
+  }
+  window.addEventListener('hashchange', function () { setTimeout(panel, 300); });
+  setTimeout(panel, 600);
 })();

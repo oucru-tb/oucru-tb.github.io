@@ -10,7 +10,6 @@ Sao chép một thư mục bài học và điền nội dung. Mỗi bài phải 
 | --- | --- |
 | `docs/en.md` | Bài học bằng tiếng Anh |
 | `docs/vi.md` | Bài học bằng tiếng Việt (bắt buộc) |
-| `figures/` | Sơ đồ (ưu tiên SVG) và hình ảnh có ghi rõ giấy phép |
 | `cases/` | Ca bệnh, ca xét nghiệm hoặc báo cáo hệ gen dài kèm đáp án mẫu |
 | `quiz.json` | 3 đến 6 câu hỏi: 1 `pre`, 1 đến 4 `check`, 1 `post`, mỗi câu có tiếng Anh và tiếng Việt |
 | `takeaways/` | Tóm tắt một trang, bảng kiểm hoặc công cụ ra quyết định |
@@ -65,4 +64,4 @@ Trong bản tiếng Việt, các thuật ngữ khoa học quan trọng luôn gi�
 
 ## Hình minh họa
 
-Đặt sơ đồ SVG trong thư mục `figures/` của bài và chèn bằng `![Chú thích](../figures/ten.svg)` trên một dòng riêng. Khi build, trang web nhúng trực tiếp SVG nên dùng được khi offline. Nhãn khoa học trong hình dùng tiếng Anh (phù hợp với quy tắc thuật ngữ cho cả hai ngôn ngữ); chú thích viết theo ngôn ngữ của bài.
+Không tự vẽ sơ đồ. Hãy dùng hình đã công bố: chỉ lấy từ bài báo truy cập mở có giấy phép CC BY hoặc CC BY-NC, lưu file vào `site/media/`, rồi hiển thị bằng khối `media` có tiêu đề hình, phần ghi chú theo ngôn ngữ của bài, dòng `credit` (tác giả, tạp chí, năm, số hình, giấy phép, và ghi "cropped" nếu có cắt) và `href` trỏ tới bài báo. Hình từ tạp chí không truy cập mở chỉ được dẫn link, tuyệt đối không sao chép vào khóa học.

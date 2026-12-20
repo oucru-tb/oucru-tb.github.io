@@ -23,8 +23,6 @@ The reason is arithmetic. Smear misses about half of pulmonary TB and all resist
 
 ### The core sequence
 
-![Diagnostic sequence](../figures/algorithm.svg)
-
 1. **Presumptive TB** → rapid molecular test (Xpert Ultra, Truenat, or another recommended test) on the best available specimen.
 2. **TB detected** → act on the rifampicin result immediately, and send for further resistance testing: Xpert MTB/XDR, LPA, tNGS or culture-based DST.
 3. **TB detected, rifampicin resistance detected** → start an appropriate regimen; confirm where pre-test probability is low; test fluoroquinolone status urgently.

@@ -15,8 +15,6 @@ People with advanced HIV get TB far more often. Children born with defects in th
 
 ## The concept
 
-![The IL-12/IFN-γ axis from lung to lymph node and back.](../figures/th1-axis.svg)
-
 **The core axis.** Dendritic cells present mycobacterial antigens to naïve T cells in the lymph node. IL-12 drives **CD4 Th1** cells that make **IFN-γ** and TNF. IFN-γ activates macrophages to kill or restrict intracellular bacilli ([Cooper 2009](https://doi.org/10.1146/annurev.immunol.021908.132703)).
 
 Evidence that this axis is necessary:
@@ -44,6 +42,10 @@ Evidence that this axis is necessary:
 ```
 
 ## See it in practice
+
+```media
+{"items": [{"kind": "image", "src": "media/tcell-balance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9797505/", "title": "T cells hold the balance in the lesion", "note": "The left shows where the cells come from: tissue-resident cells and cells arriving from the blood. The centre is the push and pull on the CD8+ T cell: Treg, MDSC and tolerogenic dendritic cells hold it back, CD4+ T cells and NK cells drive it on. Too little control and the bacteria grow; too much inflammation and the tissue is destroyed.", "credit": "Ashenafi S, Brighenti S. Front Immunol 2022;13:1059725, Figure 3. CC BY 4.0.", "w": 900, "h": 375}]}
+```
 
 - **Clinic.** Ask about HIV, anti-TNF biologics, steroids and transplant drugs in anyone with possible TB, because each weakens part of this axis.
 - **Children with disseminated BCG disease** should be referred for immunological work-up for IL-12/IFN-γ pathway defects.

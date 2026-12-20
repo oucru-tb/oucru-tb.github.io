@@ -404,6 +404,43 @@
         : ['Likely part of a recent transmission chain (a common threshold is ≤5 SNPs). Epidemiological data is still needed to confirm.', 'Grey zone (6–12 SNPs): possibly linked, perhaps through more distant transmission. Look for contact data.', 'Recent transmission unlikely (>12 SNPs). They may share a lineage but not an outbreak.'];
       var upd = function () { var d = +$('.i-d', b).value; $('.v-d', b).textContent = d; $('.o-r', b).textContent = d <= 5 ? txt[0] : d <= 12 ? txt[1] : txt[2]; };
       $('.i-d', b).oninput = upd; upd();
+    },
+    mono: function (el) {
+      var vi = lang === 'vi';
+      var V = vi
+        ? { t: 'Đột biến kháng thuốc có sẵn', load: 'Số vi khuẩn trong tổn thương (log10)', rate: 'Tần suất đột biến với một thuốc (1 trên 10^x)',
+            one: 'Số vi khuẩn dự kiến kháng 1 thuốc', two: 'Số vi khuẩn dự kiến kháng cả 2 thuốc', note: 'Diễn giải' }
+        : { t: 'Pre-existing resistant mutants', load: 'Organisms in the lesion (log10)', rate: 'Mutation frequency per drug (1 in 10^x)',
+            one: 'Expected mutants resistant to 1 drug', two: 'Expected mutants resistant to both drugs', note: 'Interpretation' };
+      el.innerHTML = box(t('calc'), V.t);
+      var b = $('.ix-body', el);
+      b.innerHTML = '<div class="calc">' +
+        '<label>' + V.load + ': <b class="v-l"></b></label><input type="range" min="3" max="10" step="1" value="8" class="i-l">' +
+        '<label>' + V.rate + ': <b class="v-r"></b></label><input type="range" min="5" max="9" step="1" value="6" class="i-r">' +
+        '<div class="out"><div><span>' + V.one + '</span><b class="o-1"></b></div>' +
+        '<div><span>' + V.two + '</span><b class="o-2"></b></div>' +
+        '<div style="grid-column:1/-1"><span>' + V.note + '</span><p class="o-n" style="margin:6px 0 0"></p></div></div></div>';
+      function fmt(e) {
+        if (e >= 1) { return e >= 1000 ? '10^' + Math.round(e * 10) / 10 : String(Math.round(Math.pow(10, e))); }
+        return '1 ' + (vi ? 'trên' : 'in') + ' 10^' + (Math.round(-e * 10) / 10);
+      }
+      var upd = function () {
+        var load = +$('.i-l', b).value, rate = +$('.i-r', b).value;
+        var e1 = load - rate, e2 = load - 2 * rate;
+        $('.v-l', b).textContent = '10^' + load;
+        $('.v-r', b).textContent = '1 ' + (vi ? 'trên' : 'in') + ' 10^' + rate;
+        $('.o-1', b).textContent = fmt(e1);
+        $('.o-2', b).textContent = fmt(e2);
+        $('.o-n', b).textContent = e1 >= 0
+          ? (e2 >= 0
+             ? (vi ? 'Ở mức này, ngay cả hai thuốc cũng không đủ: vẫn còn vi khuẩn kháng cả hai ngay từ đầu. Đây là lý do phác đồ cần nhiều hơn hai thuốc, nhất là khi tải lượng vi khuẩn cao.'
+                   : 'At this load even two drugs are not enough: organisms resistant to both are present from the start. This is why regimens use more than two drugs, especially at high bacterial load.')
+             : (vi ? 'Đột biến kháng một thuốc đã có sẵn trước liều đầu tiên, nhưng không có vi khuẩn nào kháng cả hai. Phác đồ phối hợp hiệu quả chính nhờ phép nhân này.'
+                   : 'Mutants resistant to one drug are present before the first dose, but none is resistant to both. Combination therapy works because of exactly this multiplication.'))
+          : (vi ? 'Tải lượng thấp: có thể chưa có đột biến kháng thuốc nào. Đây là tình huống của nhiễm lao tiềm ẩn, và là lý do điều trị dự phòng có thể dùng một hoặc hai thuốc.'
+                : 'Low load: there may be no resistant mutant at all. This is the situation in latent infection, and the reason preventive treatment can use one or two drugs.');
+      };
+      $('.i-l', b).oninput = upd; $('.i-r', b).oninput = upd; upd();
     }
   };
 

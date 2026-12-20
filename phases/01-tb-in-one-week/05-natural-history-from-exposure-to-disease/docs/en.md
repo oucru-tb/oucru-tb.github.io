@@ -15,8 +15,6 @@ A nurse asks: "My IGRA is positive. Do I have TB?" A father asks why his child g
 
 ## The concept
 
-![What can happen after exposure to M. tuberculosis.](../figures/natural-history.svg)
-
 ```order
 {"prompt": "Order the possible course after exposure.", "items": ["Exposure: inhaling droplet nuclei from a person with infectious TB", "Infection: bacteria establish in the lung and immune memory develops", "Most people contain the infection for life", "Some progress, mostly within the first 2 years", "Subclinical disease: bacteria detectable, few or no symptoms", "Symptomatic disease: cough, fever, weight loss, night sweats"], "explain": "Progression is not one-way. People can move back and forth between subclinical and symptomatic states, and some clear the infection."}
 ```

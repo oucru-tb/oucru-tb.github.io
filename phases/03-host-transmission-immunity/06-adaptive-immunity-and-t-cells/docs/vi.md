@@ -15,8 +15,6 @@ Người nhiễm HIV giai đoạn muộn mắc lao nhiều hơn rất nhiều. T
 
 ## Khái niệm
 
-![Trục IL-12/IFN-γ từ phổi đến hạch và quay lại.](../figures/th1-axis.svg)
-
 **Trục trung tâm.** Dendritic cell (tế bào đuôi gai) trình diện antigen (kháng nguyên) vi khuẩn lao cho tế bào T chưa hoạt hóa ở hạch. IL-12 thúc đẩy tế bào **CD4 Th1** sản xuất **IFN-γ** và TNF. IFN-γ hoạt hóa macrophage (đại thực bào) để tiêu diệt hoặc kìm hãm vi khuẩn nội bào ([Cooper 2009](https://doi.org/10.1146/annurev.immunol.021908.132703)).
 
 Bằng chứng cho thấy trục này là cần thiết:
@@ -44,6 +42,10 @@ Bằng chứng cho thấy trục này là cần thiết:
 ```
 
 ## Trong thực tế
+
+```media
+{"items": [{"kind": "image", "src": "media/tcell-balance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9797505/", "title": "T cell (tế bào T) giữ thế cân bằng trong tổn thương", "note": "Bên trái là nguồn tế bào: tissue-resident immune cell (tế bào miễn dịch thường trú ở mô) và tế bào đến từ máu. Ở giữa là các lực kéo đẩy lên CD8+ T cell: Treg, MDSC và tolerogenic dendritic cell kìm lại, còn CD4+ T cell và NK cell thúc đẩy. Kiểm soát quá ít thì vi khuẩn nhân lên; viêm quá mạnh thì mô bị phá hủy.", "credit": "Ashenafi S, Brighenti S. Front Immunol 2022;13:1059725, Figure 3. CC BY 4.0.", "w": 900, "h": 375}]}
+```
 
 - **Lâm sàng.** Hỏi về HIV, thuốc sinh học kháng TNF, corticoid và thuốc ghép tạng ở mọi người nghi lao, vì mỗi thứ làm yếu một phần của trục này.
 - **Trẻ bị bệnh BCG lan tỏa** nên được chuyển khám miễn dịch để tìm khiếm khuyết con đường IL-12/IFN-γ.

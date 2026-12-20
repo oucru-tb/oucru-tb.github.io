@@ -10,7 +10,6 @@ Copy a lesson folder and fill it in. Every lesson ships in **English and Vietnam
 | --- | --- |
 | `docs/en.md` | The lesson in English |
 | `docs/vi.md` | The same lesson in Vietnamese (required) |
-| `figures/` | Diagrams (SVG preferred) and annotated images with a stated licence |
 | `cases/` | Longer patient, lab or genome-report vignettes with model answers |
 | `quiz.json` | 3 to 6 questions: 1 `pre`, 1 to 4 `check`, 1 `post`, each with English and Vietnamese text |
 | `takeaways/` | One-page summary, checklist or decision aid |
@@ -97,4 +96,4 @@ In the Vietnamese version, key scientific terms always stay in **English**, foll
 
 ## Figures
 
-Put SVG diagrams in the lesson's `figures/` folder and insert them with `![Caption](../figures/name.svg)` on its own line. The site build inlines the SVG, so it works offline. Use English scientific labels (they suit both languages under the terminology rule) and write the caption in the lesson's language.
+Do not draw your own diagrams. Use published figures instead: take them only from open-access papers under a CC BY or CC BY-NC licence, save the file in `site/media/`, and show it with a `media` block that carries the figure's title, a note in the lesson's language, the `credit` line (authors, journal, year, figure number, licence, and "cropped" if you cropped it) and `href` pointing at the article. A figure from a journal that is not open access may only be linked, never copied in.

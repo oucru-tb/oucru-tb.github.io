@@ -1,4 +1,109 @@
 {
-  "lesson": "11-01",
-  "questions": []
+ "lesson": "11-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why must TB never be treated with a single drug?",
+    "vi": "Vì sao không bao giờ được điều trị lao bằng một thuốc duy nhất?"
+   },
+   "options": {
+    "en": [
+     "Single drugs are too toxic",
+     "Resistant mutants already exist and would be selected",
+     "One drug is too expensive",
+     "Single drugs do not penetrate tissue"
+    ],
+    "vi": [
+     "Thuốc đơn lẻ quá độc",
+     "Các mutation kháng thuốc đã có sẵn và sẽ được chọn lọc",
+     "Một thuốc thì quá đắt",
+     "Thuốc đơn lẻ không thấm vào mô"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In a large lesion, mutants resistant to any one drug are present before the first dose.",
+    "vi": "Trong một tổn thương lớn, các mutation (đột biến) kháng với bất kỳ thuốc nào cũng đã có trước liều đầu tiên."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which activity prevents relapse?",
+    "vi": "Hoạt tính nào ngăn được tái phát?"
+   },
+   "options": {
+    "en": [
+     "Bactericidal activity",
+     "Sterilising activity",
+     "Bacteriostatic activity",
+     "Anti-inflammatory activity"
+    ],
+    "vi": [
+     "Hoạt tính diệt khuẩn",
+     "Hoạt tính tiệt khuẩn",
+     "Hoạt tính kìm khuẩn",
+     "Hoạt tính kháng viêm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sterilising activity eliminates the slow and intermittently dividing organisms that cause relapse.",
+    "vi": "Hoạt tính tiệt khuẩn loại bỏ những vi khuẩn chia chậm và chia từng đợt vốn gây tái phát."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Adding one new drug to a failing regimen is:",
+    "vi": "Thêm một thuốc mới vào phác đồ đang thất bại là:"
+   },
+   "options": {
+    "en": [
+     "Good practice",
+     "Functional monotherapy",
+     "Required by guidelines",
+     "A way to shorten treatment"
+    ],
+    "vi": [
+     "Thực hành tốt",
+     "Đơn trị liệu trên thực tế",
+     "Điều mà hướng dẫn yêu cầu",
+     "Một cách rút ngắn điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "If the rest of the regimen is ineffective, the new drug stands alone and resistance to it follows.",
+    "vi": "Nếu phần còn lại của phác đồ không hiệu quả thì thuốc mới đứng một mình, và kháng với nó sẽ xuất hiện."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which drug acts mainly on organisms inside acidic intracellular environments?",
+    "vi": "Thuốc nào tác động chủ yếu lên vi khuẩn trong môi trường acid nội bào?"
+   },
+   "options": {
+    "en": [
+     "Isoniazid",
+     "Ethambutol",
+     "Pyrazinamide",
+     "Streptomycin"
+    ],
+    "vi": [
+     "Isoniazid",
+     "Ethambutol",
+     "Pyrazinamide",
+     "Streptomycin"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Pyrazinamide's activity depends on an acidic environment, which is why it contributes to sterilisation.",
+    "vi": "Hoạt tính của pyrazinamide phụ thuộc vào môi trường acid, và đó là lý do nó góp phần tiệt khuẩn."
+   }
+  }
+ ]
 }

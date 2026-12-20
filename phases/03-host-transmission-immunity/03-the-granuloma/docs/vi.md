@@ -15,8 +15,6 @@ Hai người cùng hít phải *M. tuberculosis* từ một người trong gia �
 
 ## Khái niệm
 
-![Cấu trúc granuloma (u hạt): necrotic core (lõi hoại tử), lớp macrophage và vòng lympho bào (theo Ramakrishnan 2012).](../figures/granuloma.svg)
-
 Granuloma là cụm tế bào miễn dịch có tổ chức hình thành quanh vi khuẩn lao. Đây là tổn thương đặc trưng của bệnh lao.
 
 | Vùng | Tế bào chính | Điều gì xảy ra |
@@ -42,7 +40,7 @@ Vi khuẩn không thụ động. Nó điều khiển chuyển hóa lipid của v
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "media/caseous-necrosis.jpg", "href": "https://commons.wikimedia.org/wiki/File:-_N%C3%A9crose_cas%C3%A9euse_mise_en_%C3%A9vidence_par_un_examen_anatomopathologique.png", "title": "Caseous necrosis (hoại tử bã đậu): mô học và đại thể", "note": "Hình A là mô học, hình B là chính mô phổi. Chữ \"bã đậu\" đến từ hình ảnh giống phô mai ở hình B.", "credit": "Wizi09, CC BY-SA 4.0, Wikimedia Commons", "w": 717, "h": 459}, {"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Khám phá một granuloma thật, từng tế bào", "note": "Bản đồ hình ảnh đa chỉ dấu của granuloma lao ở người. Bạn có thể di chuyển, phóng to và đổi chỉ dấu ngay trên trình duyệt.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
+{"items": [{"kind": "image", "src": "media/granuloma-microenv.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11973276/", "title": "Các vi môi trường trong granuloma (u hạt) lao", "note": "Hãy đi từ trong ra ngoài: necrotic core (lõi hoại tử) chứa vi khuẩn, rồi lớp foamy macrophage và epithelioid macrophage cùng multinucleated giant cell (tế bào khổng lồ nhiều nhân), rồi vòng T cell và B cell, ngoài cùng là lớp fibroblast (nguyên bào sợi). Các ô bên cạnh cho thấy từng lớp khác nhau thế nào về oxy, dinh dưỡng và chất trung gian. Chú giải dưới cùng gọi tên mọi loại tế bào.", "credit": "Krueger G et al., Front Immunol 2025;16:1575133, Figure 1. CC BY 4.0.", "w": 900, "h": 813}]}
 ```
 
 **Khám phá hình ảnh granuloma thật.** [Atlas granuloma lao (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) cho phép xem hình ảnh mô đa kênh của granuloma lao theo đặc điểm và theo giai đoạn. Hãy tìm necrotic core (lõi hoại tử), vòng macrophage và vành tế bào lympho đã mô tả ở trên. Trích dẫn: "CyCIF.org, RRID:SCR_016267".

@@ -489,3 +489,9 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .vn-box .ix-body > :first-child { margin-top: 0; }
 .vn-box .ix-body > :last-child { margin-bottom: 0; }
 @media print { .vn-box { break-inside: avoid; } }
+
+/* --- "My feedback" panel --- */
+.fb-mine { margin: 40px 0 0; padding: 16px 18px; border: 1px dashed var(--line, #d7dee6); border-radius: 12px; background: var(--card, #fff); }
+.fb-mine h3 { margin: 0 0 6px; font-size: 1rem; }
+.fb-mine-count { margin: 0 0 10px; color: var(--muted, #667); font-size: .88rem; }
+@media print { .fb-mine { display: none; } }

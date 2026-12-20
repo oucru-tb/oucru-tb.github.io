@@ -15,8 +15,6 @@ Two people inhale *M. tuberculosis* from the same household contact. One never b
 
 ## The concept
 
-![Structure of a granuloma: necrotic core, macrophage layer and lymphocyte cuff (after Ramakrishnan 2012).](../figures/granuloma.svg)
-
 A granuloma is an organised cluster of immune cells that forms around mycobacteria. It is the signature lesion of TB.
 
 | Zone | Main cells | What happens |
@@ -42,7 +40,7 @@ The bacterium is not passive. It manipulates host lipid metabolism to create foa
 ## See it in practice
 
 ```media
-{"items": [{"kind": "image", "src": "media/caseous-necrosis.jpg", "href": "https://commons.wikimedia.org/wiki/File:-_N%C3%A9crose_cas%C3%A9euse_mise_en_%C3%A9vidence_par_un_examen_anatomopathologique.png", "title": "Caseous necrosis: histology and gross specimen", "note": "Panel A is the histology, panel B the lung tissue itself. The word \"caseous\" comes from the cheese-like appearance in B.", "credit": "Wizi09, CC BY-SA 4.0, Wikimedia Commons", "w": 717, "h": 459}, {"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Explore a real granuloma, cell by cell", "note": "A multiplexed imaging atlas of human TB granulomas. You can pan, zoom and switch markers in the browser.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
+{"items": [{"kind": "image", "src": "media/granuloma-microenv.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11973276/", "title": "The microenvironments of a tuberculous granuloma", "note": "Work from the centre outwards: the necrotic core with bacilli, then foamy and epithelioid macrophages and multinucleated giant cells, then the cuff of T and B cells, then the fibroblast rim. The side panels show what differs between those layers: oxygen, nutrients, mediators. The legend at the bottom names every cell type.", "credit": "Krueger G et al., Front Immunol 2025;16:1575133, Figure 1. CC BY 4.0.", "w": 900, "h": 813}]}
 ```
 
 **Explore real granuloma images.** The [TB Granulomas Atlas (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) lets you browse highly multiplexed tissue images of TB granulomas, by feature and by stage. Look for the necrotic core, the macrophage ring and the lymphocyte cuff described above. Cite it as "CyCIF.org, RRID:SCR_016267".

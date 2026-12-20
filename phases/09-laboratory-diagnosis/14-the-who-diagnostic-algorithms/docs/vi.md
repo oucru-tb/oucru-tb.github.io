@@ -23,8 +23,6 @@ Lý do là phép tính số học. Soi smear bỏ sót khoảng một nửa số
 
 ### Chuỗi cốt lõi
 
-![Chuỗi chẩn đoán](../figures/algorithm.svg)
-
 1. **Nghi lao** → test phân tử nhanh (Xpert Ultra, Truenat, hoặc test được khuyến cáo khác) trên bệnh phẩm tốt nhất có được.
 2. **Phát hiện lao** → hành động ngay theo kết quả rifampicin, và gửi làm xét nghiệm kháng thuốc tiếp theo: Xpert MTB/XDR, LPA, tNGS hoặc drug susceptibility testing (kháng sinh đồ) dựa trên nuôi cấy.
 3. **Phát hiện lao, phát hiện kháng rifampicin** → bắt đầu phác đồ phù hợp; khẳng định lại ở nơi xác suất tiền nghiệm thấp; xét nghiệm tình trạng fluoroquinolone khẩn trương.

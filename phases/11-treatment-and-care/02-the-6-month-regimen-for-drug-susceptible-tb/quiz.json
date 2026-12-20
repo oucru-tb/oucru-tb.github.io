@@ -1,4 +1,109 @@
 {
-  "lesson": "11-02",
-  "questions": []
+ "lesson": "11-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does 2HRZE / 4HR describe?",
+    "vi": "2HRZE / 4HR mô tả điều gì?"
+   },
+   "options": {
+    "en": [
+     "A brand of tablet",
+     "Two months of four drugs, then four months of two",
+     "A drug-resistant regimen",
+     "A preventive regimen"
+    ],
+    "vi": [
+     "Một nhãn hiệu thuốc viên",
+     "Hai tháng bốn thuốc, rồi bốn tháng hai thuốc",
+     "Một phác đồ drug-resistant TB (lao kháng thuốc)",
+     "Một phác đồ dự phòng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Numbers are months and letters are drug initials: intensive then continuation phase.",
+    "vi": "Con số là số tháng và chữ cái là tên viết tắt của thuốc: giai đoạn tấn công rồi giai đoạn duy trì."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is ethambutol's main role in the regimen?",
+    "vi": "Vai trò chính của ethambutol trong phác đồ là gì?"
+   },
+   "options": {
+    "en": [
+     "Sterilising activity",
+     "Protecting the other drugs if isoniazid resistance is present",
+     "Reducing nausea",
+     "Shortening treatment"
+    ],
+    "vi": [
+     "Hoạt tính tiệt khuẩn",
+     "Bảo vệ các thuốc khác nếu có kháng isoniazid",
+     "Giảm buồn nôn",
+     "Rút ngắn điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Ethambutol is a companion drug guarding against undetected isoniazid resistance.",
+    "vi": "Ethambutol là thuốc đi kèm, phòng trường hợp kháng isoniazid chưa được phát hiện."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why are fixed-dose combinations used?",
+    "vi": "Vì sao người ta dùng viên phối hợp liều cố định?"
+   },
+   "options": {
+    "en": [
+     "They are cheaper to make",
+     "They prevent a patient taking some drugs but not others",
+     "They taste better",
+     "They shorten treatment"
+    ],
+    "vi": [
+     "Sản xuất rẻ hơn",
+     "Chúng ngăn người bệnh uống thuốc này mà bỏ thuốc kia",
+     "Chúng dễ uống hơn",
+     "Chúng rút ngắn điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Selective non-adherence is a route to acquired resistance, and a single tablet removes it.",
+    "vi": "Tuân thủ nửa vời là một con đường dẫn tới kháng thuốc mắc phải, và một viên duy nhất loại bỏ con đường đó."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A patient feels completely well at week 6. What does this mean?",
+    "vi": "Người bệnh thấy hoàn toàn khỏe ở tuần thứ 6. Điều đó có nghĩa gì?"
+   },
+   "options": {
+    "en": [
+     "He is cured",
+     "The fast-growing population has been killed, but sterilisation is not complete",
+     "The diagnosis was wrong",
+     "Treatment can be stopped"
+    ],
+    "vi": [
+     "Anh đã khỏi bệnh",
+     "Quần thể chia nhanh đã bị diệt, nhưng tiệt khuẩn chưa xong",
+     "Chẩn đoán đã sai",
+     "Có thể ngừng điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Symptomatic improvement reflects early killing; relapse comes from the slow-growing population that remains.",
+    "vi": "Cải thiện triệu chứng phản ánh việc diệt khuẩn sớm; tái phát đến từ quần thể chia chậm còn lại."
+   }
+  }
+ ]
 }

@@ -15,8 +15,6 @@ Why does TB treatment need several drugs for months, when a urinary infection ne
 
 ## The concept
 
-![Where the main TB drugs act. Letters are the standard drug abbreviations.](../figures/drug-targets.svg)
-
 | Drug | Target | Main action |
 | --- | --- | --- |
 | Isoniazid (H) | Mycolic acid synthesis (InhA), after activation by KatG | Rapid killing of actively dividing bacilli (early bactericidal) |

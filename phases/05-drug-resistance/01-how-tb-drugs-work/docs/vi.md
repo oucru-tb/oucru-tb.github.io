@@ -15,8 +15,6 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 
 ## Khái niệm
 
-![Vị trí tác động của các thuốc lao chính. Chữ cái là ký hiệu thuốc chuẩn.](../figures/drug-targets.svg)
-
 | Thuốc | Đích tác động | Tác dụng chính |
 | --- | --- | --- |
 | Isoniazid (H) | Tổng hợp acid mycolic (InhA), sau khi được KatG hoạt hóa | Diệt nhanh vi khuẩn đang phân chia (diệt khuẩn sớm) |

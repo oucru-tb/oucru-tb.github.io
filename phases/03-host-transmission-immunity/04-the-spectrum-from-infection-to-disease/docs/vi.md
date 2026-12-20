@@ -15,8 +15,6 @@ Một bác sĩ thấy IGRA dương tính ở một người 30 tuổi trông kh�
 
 ## Khái niệm
 
-![Phổ bệnh lao (theo Barry 2009 và Drain 2018).](../figures/spectrum.svg)
-
 Ngày nay lao được mô tả như một **phổ** trạng thái. Một người có thể di chuyển theo cả hai chiều ([Barry 2009](https://doi.org/10.1038/nrmicro2236); [Drain 2018](https://doi.org/10.1128/CMR.00021-18)).
 
 | Trạng thái | Vi khuẩn | Xét nghiệm miễn dịch (TST/IGRA) | Triệu chứng | Cấy / Xpert | Lây? |
@@ -39,6 +37,10 @@ Ngày nay lao được mô tả như một **phổ** trạng thái. Một ngư�
 ```
 
 ## Trong thực tế
+
+```media
+{"items": [{"kind": "image", "src": "media/tb-spectrum.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9441758/", "title": "Từ chưa nhiễm đến bệnh lao, và từng xét nghiệm nói gì", "note": "Hàng trên là năm trạng thái. Dưới mỗi trạng thái là kết quả lâm sàng, hình ảnh (radiographic), vi sinh (microbiologic) và miễn dịch (immunologic). Hãy để ý IGRA và TST dương tính sớm rồi giữ nguyên: chúng không phân biệt được các trạng thái này.", "credit": "Alebouyeh S et al., Front Med 2022;9:965359, Figure 2 (cropped). CC BY 4.0.", "w": 900, "h": 354}]}
+```
 
 - **Sàng lọc.** Các điều tra hiện mắc ở châu Á và châu Phi phát hiện nhiều người lao có xác nhận vi khuẩn học nhưng không khai báo triệu chứng. Họ ở phần cận lâm sàng của phổ và bị bỏ sót nếu chỉ sàng lọc bằng triệu chứng.
 - **Dự phòng.** Preventive treatment (điều trị dự phòng) nhắm đến những người có nguy cơ cao nhất bị dịch sang phải trên phổ: người mới tiếp xúc, trẻ dưới 5 tuổi, người nhiễm HIV.
