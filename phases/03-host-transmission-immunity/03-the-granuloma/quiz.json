@@ -140,21 +140,21 @@
    "options": {
     "en": [
      "Anti-TNF drugs interact with rifampicin",
-     "TNF helps keep granulomas intact",
+     "TNF helps macrophages control the bacilli; blocking it raises the risk of reactivation",
      "Anti-TNF drugs cause false-positive IGRA",
      "To check lung function"
     ],
     "vi": [
      "Thuốc kháng TNF tương tác với rifampicin",
-     "TNF giúp duy trì granuloma (u hạt)",
+     "TNF giúp macrophage (đại thực bào) kiểm soát vi khuẩn lao; ức chế TNF làm tăng nguy cơ tái hoạt",
      "Thuốc kháng TNF gây IGRA dương tính giả",
      "Để kiểm tra chức năng phổi"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Blocking TNF can let contained infection reactivate.",
-    "vi": "Ức chế TNF có thể làm nhiễm khuẩn đang bị kiểm soát tái hoạt."
+    "en": "Blocking TNF can reactivate latent infection, often extrapulmonary or disseminated (Keane 2001). In macaques, reactivation happened even though granuloma structure looked like that of controls (Lin 2010).",
+    "vi": "Ức chế TNF có thể làm nhiễm lao tiềm ẩn tái hoạt, thường ngoài phổi hoặc lan tràn (Keane 2001). Trên khỉ, tái hoạt xảy ra dù cấu trúc granuloma vẫn tương tự nhóm chứng (Lin 2010)."
    }
   }
  ]
