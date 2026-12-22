@@ -24,7 +24,7 @@
    "answer": 0,
    "explain": {
     "en": "Isolated in 1905, sequenced in 1998, and kept as the shared coordinate system.",
-    "vi": "Phân lập năm 1905, sequencing (giải trình tự) năm 1998, và được giữ làm hệ tọa độ chung."
+    "vi": "Phân lập năm 1905, giải trình tự năm 1998, và được giữ làm hệ tọa độ chung."
    }
   },
   {
@@ -94,7 +94,7 @@
     ],
     "vi": [
      "Các read không khớp bản tham chiếu thường bị loại bỏ",
-     "Đoạn chèn luôn là mutation (đột biến) câm",
+     "Đoạn chèn luôn là đột biến câm",
      "Công cụ mapping tự sửa chúng",
      "Đoạn chèn không ảnh hưởng đến kháng thuốc"
     ]

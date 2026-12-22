@@ -55,6 +55,10 @@ Until recently, MDR-TB treatment meant 18 to 24 months of up to seven drugs, oft
 {"prompt": "Put the BPaLM monitoring steps in a sensible order.", "items": ["Baseline ECG, blood count, liver tests, eye and nerve checks", "Start BPaLM and counsel on side effects", "Adapt to rapid fluoroquinolone result (BPaLM or BPaL)", "Regular ECG, blood counts and neuropathy checks during treatment", "Monthly sputum smear and culture", "Assign treatment outcome and plan post-treatment follow-up"]}
 ```
 
+```vn
+{"en": "**Viet Nam has adopted BPaLM, and has written the stopping rules into the guideline.** Decision 162/QĐ-BYT sets BPaLM at **six months, seven days a week**, and BPaL at six to nine months for rifampicin plus fluoroquinolone resistance, for patients **aged 14 and over**.\n\nThe national contraindications are worth memorising, because several are easy to miss at enrolment: **QTcF above 500 ms**, **BMI below 17 or weight below 35 kg**, pregnancy, and severe extrapulmonary TB including TB of the central nervous system, bone and joint, and pericardium.\n\nThree rules govern interruptions. **No dose adjustment** is made for bedaquiline or pretomanid. Treatment may be interrupted for at most **14 consecutive days**, and for no more than **four weeks in total**. Avoid changing the linezolid dose in the **first nine weeks** unless toxicity forces it. And if bedaquiline or pretomanid has to be stopped permanently, **the whole regimen stops** and the patient moves to a longer regimen, because what is left is no longer BPaLM.", "vi": "**Việt Nam đã áp dụng BPaLM, và đã viết các quy tắc ngừng thuốc vào hướng dẫn.** Quyết định 162/QĐ-BYT quy định BPaLM dùng **06 tháng, 07 ngày mỗi tuần**, và BPaL dùng 06 đến 09 tháng cho trường hợp kháng rifampicin kèm kháng fluoroquinolone, áp dụng cho người bệnh **từ 14 tuổi trở lên**.\n\nCác chống chỉ định theo hướng dẫn quốc gia rất đáng thuộc, vì nhiều mục dễ bị bỏ qua lúc thu nhận người bệnh: **QTcF trên 500 ms**, **BMI dưới 17 hoặc cân nặng dưới 35 kg**, phụ nữ có thai, và lao ngoài phổi thể nặng gồm lao hệ thần kinh trung ương, lao xương khớp và lao màng ngoài tim.\n\nBa quy tắc chi phối việc gián đoạn điều trị. **Không giảm liều** bedaquiline và pretomanid. Thời gian gián đoạn tối đa **14 ngày liên tiếp**, và tổng cộng không quá **04 tuần**. Hạn chế thay đổi liều linezolid trong **09 tuần đầu** trừ khi buộc phải vì độc tính. Và nếu phải ngừng hẳn bedaquiline hoặc pretomanid thì **ngừng toàn bộ phác đồ**, chuyển người bệnh sang phác đồ dài hạn, bởi phần còn lại không còn là BPaLM nữa."}
+```
+
 ## Take it away
 
 - BPaLM: bedaquiline, pretomanid, linezolid, moxifloxacin for 6 months for MDR/RR-TB.
@@ -85,3 +89,12 @@ Until recently, MDR-TB treatment meant 18 to 24 months of up to seven drugs, oft
 - Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022 (TB-PRACTECAL). [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
 - Conradie F et al. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020 (Nix-TB). [PMID 32130813](https://pubmed.ncbi.nlm.nih.gov/32130813/) · [DOI](https://doi.org/10.1056/NEJMoa1901814)
 - WHO consolidated guidelines on tuberculosis, Module 4: treatment, via the TB Knowledge Sharing Platform. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Maria N et al. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
+- Silva DR et al. Bedaquiline, pretomanid, linezolid, and moxifloxacin (BPaLM) for multidrug- or rifampin-resistant tuberculosis: a systematic review. *J Bras Pneumol* 2025. [PMID 39813501](https://pubmed.ncbi.nlm.nih.gov/39813501/) · [DOI](https://doi.org/10.36416/1806-3756/e20240295) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11665299/)
+- Sepulcri C et al. Recent advances and unmet needs in the treatment of drug-resistant tuberculosis. *Expert Rev Clin Pharmacol* 2025. [PMID 41410344](https://pubmed.ncbi.nlm.nih.gov/41410344/) · [DOI](https://doi.org/10.1080/17512433.2025.2606982)

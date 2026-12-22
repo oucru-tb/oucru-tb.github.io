@@ -78,3 +78,11 @@ Cite the atlas as "CyCIF.org, RRID:SCR_016267".
 - McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022. [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Ramakrishnan L. Revisiting the role of the granuloma in tuberculosis. *Nat Rev Immunol* 2012. [PMID 22517424](https://pubmed.ncbi.nlm.nih.gov/22517424/) · [DOI](https://doi.org/10.1038/nri3211)
 - [CyCIF TB Granulomas Atlas, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022), RRID:SCR_016267.
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Nangpal P et al. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential and impediments. *Front Cell Infect Microbiol* 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/) · [DOI](https://doi.org/10.3389/fcimb.2025.1572547) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12095297/)
+- Cooper AM, Pearl JE. The Mouse Model of Tuberculosis: Uses and Abuses. *Cold Spring Harb Perspect Med* 2026. [PMID 42045063](https://pubmed.ncbi.nlm.nih.gov/42045063/) · [DOI](https://doi.org/10.1101/cshperspect.a041820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847528/)
+- Bomanji JB et al. Imaging Modalities in Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41912289](https://pubmed.ncbi.nlm.nih.gov/41912289/) · [DOI](https://doi.org/10.1101/cshperspect.a041827) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13322062/)

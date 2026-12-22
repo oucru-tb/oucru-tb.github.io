@@ -89,3 +89,11 @@ A TB vaccine reducing a viral infection in humans, through monocytes, is as clea
 - Kleinnijenhuis J et al. Bacille Calmette-Guerin induces NOD2-dependent nonspecific protection from reinfection via epigenetic reprogramming of monocytes. *Proc Natl Acad Sci U S A* 2012. [PMID 22988082](https://pubmed.ncbi.nlm.nih.gov/22988082/) · [DOI](https://doi.org/10.1073/pnas.1202870109)
 - Arts RJW et al. BCG vaccination protects against experimental viral infection in humans through the induction of cytokines associated with trained immunity. *Cell Host Microbe* 2018. [PMID 29324233](https://pubmed.ncbi.nlm.nih.gov/29324233/) · [DOI](https://doi.org/10.1016/j.chom.2017.12.010)
 - Nemes E et al. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Sundaram K et al. Epigenetic modulation in tuberculosis - mycobacterial defense mechanism to host immune responses. *Front Immunol* 2026. [PMID 42746448](https://pubmed.ncbi.nlm.nih.gov/42746448/) · [DOI](https://doi.org/10.3389/fimmu.2026.1943755) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13576054/)
+- Ding X et al. Epigenetic reprogramming in tuberculosis: mechanisms of immune evasion and host-directed therapies. *Biochem Pharmacol* 2026. [PMID 42055141](https://pubmed.ncbi.nlm.nih.gov/42055141/) · [DOI](https://doi.org/10.1016/j.bcp.2026.118010)
+- Singh PR, Nagaraja V. Epigenetic maneuvering: an emerging strategy for mycobacterial intracellular survival. *Trends Microbiol* 2025. [PMID 39613689](https://pubmed.ncbi.nlm.nih.gov/39613689/) · [DOI](https://doi.org/10.1016/j.tim.2024.10.007)

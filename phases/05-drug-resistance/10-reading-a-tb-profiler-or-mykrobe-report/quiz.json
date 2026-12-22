@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "A mutation graded 'uncertain significance' should be…",
-    "vi": "Mutation (đột biến) được phân loại 'chưa rõ ý nghĩa' nên được…"
+    "vi": "Đột biến được phân loại 'chưa rõ ý nghĩa' nên được…"
    },
    "options": {
     "en": [
@@ -43,7 +43,7 @@
     "vi": [
      "Báo cáo là kháng",
      "Bỏ qua hoàn toàn",
-     "Ghi chú và xác nhận bằng drug susceptibility testing (kháng sinh đồ) kiểu hình nếu cần",
+     "Ghi chú và xác nhận bằng kháng sinh đồ kiểu hình nếu cần",
      "Dùng để ngừng điều trị"
     ]
    },
@@ -57,7 +57,7 @@
    "stage": "post",
    "q": {
     "en": "A grade 1 gyrA mutation at 35% frequency most likely indicates…",
-    "vi": "Mutation (đột biến) gyrA mức 1 ở tần suất 35% nhiều khả năng cho thấy…"
+    "vi": "Đột biến gyrA mức 1 ở tần suất 35% nhiều khả năng cho thấy…"
    },
    "options": {
     "en": [

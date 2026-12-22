@@ -30,19 +30,19 @@ Nguyên tắc quan trọng nhất: **lấy cho được mô hoặc dịch chọc
 
 | Cách lấy | Cho được gì | Hạn chế |
 | --- | --- | --- |
-| Chọc hút kim nhỏ (FNA) | Nhanh, rẻ, làm ngoại trú. Có bệnh phẩm cho Xpert, culture (nuôi cấy) và tế bào học | Cần đủ bệnh phẩm; vẫn có khi chọc không ra |
+| Chọc hút kim nhỏ (FNA) | Nhanh, rẻ, làm ngoại trú. Có bệnh phẩm cho Xpert, nuôi cấy (nuôi cấy) và tế bào học | Cần đủ bệnh phẩm; vẫn có khi chọc không ra |
 | Sinh thiết lõi | Có cấu trúc mô kèm nhiều bệnh phẩm | Xâm lấn hơn một chút |
 | Sinh thiết trọn hạch | Nhiều bệnh phẩm nhất; đôi khi có tính điều trị | Nguy cơ rò vết mổ nếu không nghĩ đến lao mà khâu kín |
 
 Có ba điều liên tục bị làm sai:
 
-1. **Bệnh phẩm chỉ gửi giải phẫu bệnh.** Granuloma (u hạt) không phải là một loài vi khuẩn. Không có nuôi cấy hay xét nghiệm phân tử thì bạn không phân biệt được lao với nontuberculous mycobacteria (vi khuẩn mycobacteria không lao), và cũng không có drug susceptibility testing (kháng sinh đồ).
+1. **Bệnh phẩm chỉ gửi giải phẫu bệnh.** Granuloma (u hạt) không phải là một loài vi khuẩn. Không có nuôi cấy hay xét nghiệm phân tử thì bạn không phân biệt được lao với nontuberculous mycobacteria (vi khuẩn mycobacteria không lao), và cũng không có kháng sinh đồ.
 2. **Bệnh phẩm chỉ cho vào formalin.** Formalin phá hủy bệnh phẩm, không nuôi cấy được nữa. Luôn chia bệnh phẩm: phần tươi hoặc trong nước muối cho vi sinh, phần trong formalin cho giải phẫu bệnh.
 3. **Không ai chỉ định Xpert.** WHO khuyến cáo dùng Xpert MTB/RIF hoặc Ultra làm xét nghiệm chẩn đoán ban đầu trên dịch chọc hút và mô sinh thiết hạch.
 
 ### Nhà giải phẫu bệnh nhìn thấy gì
 
-Granuloma caseous necrosis (hoại tử bã đậu) kèm tế bào khổng lồ Langhans rất gợi ý ở nơi gánh nặng lao cao, nhưng granuloma không hoại tử cũng gặp, và sarcoidosis, bệnh do NTM, nhiễm nấm, bệnh mèo cào và lymphoma đều nằm trong chẩn đoán phân biệt. Chỉ một tỷ lệ nhỏ thấy được acid-fast bacilli (trực khuẩn kháng cồn kháng toan).
+Granuloma hoại tử bã đậu kèm tế bào khổng lồ Langhans rất gợi ý ở nơi gánh nặng lao cao, nhưng granuloma không hoại tử cũng gặp, và sarcoidosis, bệnh do NTM, nhiễm nấm, bệnh mèo cào và lymphoma đều nằm trong chẩn đoán phân biệt. Chỉ một tỷ lệ nhỏ thấy được trực khuẩn kháng acid (trực khuẩn kháng cồn kháng toan).
 
 ### Điều trị và chuyện xảy ra trong lúc điều trị
 
@@ -60,15 +60,15 @@ Cả hai điều đó là lý do vì sao đáp ứng được đánh giá trên 
  "s1": {"text": "Nữ 24 tuổi có hạch cổ sau 3 cm không đau, đã hai tháng. Không sốt, không sụt cân, X-quang ngực bình thường. Bạn làm gì trước?", "choices": [
   {"label": "Chọc hút kim nhỏ, chia bệnh phẩm cho Xpert, nuôi cấy và tế bào học", "next": "s2"},
   {"label": "Cho amoxicillin hai tuần rồi hẹn tái khám", "feedback": "Một hạch không đau kéo dài hai tháng ở vùng gánh nặng lao cao không phải nhiễm khuẩn sinh mủ. Kháng sinh chỉ làm chậm chẩn đoán.", "correct": false},
-  {"label": "Sinh thiết trọn hạch, chỉ cho vào formalin", "feedback": "Formalin phá hủy bệnh phẩm nuôi cấy, nên bạn mất định danh loài và mất drug susceptibility testing.", "correct": false}]},
- "s2": {"text": "Xpert Ultra trên dịch chọc hút: phát hiện MTB, không phát hiện kháng rifampicin. Tế bào học: granuloma caseous necrosis. Bắt đầu điều trị. Tuần thứ 8, hạch to hơn và có hạch mới. Đây là gì?", "choices": [
+  {"label": "Sinh thiết trọn hạch, chỉ cho vào formalin", "feedback": "Formalin phá hủy bệnh phẩm nuôi cấy, nên bạn mất định danh loài và mất kháng sinh đồ.", "correct": false}]},
+ "s2": {"text": "Xpert Ultra trên dịch chọc hút: phát hiện MTB, không phát hiện kháng rifampicin. Tế bào học: granuloma hoại tử bã đậu. Bắt đầu điều trị. Tuần thứ 8, hạch to hơn và có hạch mới. Đây là gì?", "choices": [
   {"label": "Phản ứng nghịch thường: giữ nguyên phác đồ và đánh giá lại", "next": "s3"},
   {"label": "Thất bại điều trị: chuyển sang phác đồ hàng hai", "feedback": "Không phát hiện kháng rifampicin và người bệnh tuân thủ tốt. Hạch to lên trong lúc điều trị hiệu quả là chuyện thường gặp, không phải thất bại.", "correct": false}]},
  "s3": {"text": "Đến tháng thứ 6, các hạch đã nhỏ lại thành một khối chắc nhỏ còn sót. Người bệnh khỏe.", "end": "Một hạch tồn dư khi kết thúc điều trị không phải là thất bại. Đáp ứng được đánh giá trên lâm sàng theo thời gian."}}}
 ```
 
 ```match
-{"prompt": "Ghép mỗi nơi gửi bệnh phẩm với thứ nó cho được.", "pairs": [["Phần tươi hoặc trong nước muối, gửi vi sinh", "Xpert, nuôi cấy và drug susceptibility testing"], ["Trong formalin, gửi giải phẫu bệnh", "Granuloma và cấu trúc mô"], ["Chỉ có formalin", "Không có loài, không có drug susceptibility testing"], ["Không gửi gì", "Không có chẩn đoán"]]}
+{"prompt": "Ghép mỗi nơi gửi bệnh phẩm với thứ nó cho được.", "pairs": [["Phần tươi hoặc trong nước muối, gửi vi sinh", "Xpert, nuôi cấy và kháng sinh đồ"], ["Trong formalin, gửi giải phẫu bệnh", "Granuloma và cấu trúc mô"], ["Chỉ có formalin", "Không có loài, không có kháng sinh đồ"], ["Không gửi gì", "Không có chẩn đoán"]]}
 ```
 
 ## Ý chính
@@ -76,14 +76,14 @@ Cả hai điều đó là lý do vì sao đáp ứng được đánh giá trên 
 - Lao hạch ngoại biên diễn tiến chậm, không đau và thường không có triệu chứng toàn thân. Việc không có các triệu chứng đó không có nghĩa là yên tâm được.
 - Luôn chia bệnh phẩm: phần tươi hoặc trong nước muối cho vi sinh, phần trong formalin cho giải phẫu bệnh.
 - Xpert MTB/RIF hoặc Ultra được khuyến cáo làm xét nghiệm ban đầu trên dịch chọc hút và mô sinh thiết hạch.
-- Chỉ có granuloma thì không định danh được loài và không cho drug susceptibility testing.
+- Chỉ có granuloma thì không định danh được loài và không cho kháng sinh đồ.
 - Hạch có thể to lên trong lúc điều trị hiệu quả. Đó là phản ứng nghịch thường, không phải thất bại.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao bệnh phẩm chỉ cho vào formalin là một vấn đề?", "a": "Formalin giết vi khuẩn, nên mất nuôi cấy và thường mất cả xét nghiệm phân tử. Không có chúng thì bạn không tách được lao với bệnh do NTM, và không có kết quả drug susceptibility testing."},
+ {"q": "Vì sao bệnh phẩm chỉ cho vào formalin là một vấn đề?", "a": "Formalin giết vi khuẩn, nên mất nuôi cấy và thường mất cả xét nghiệm phân tử. Không có chúng thì bạn không tách được lao với bệnh do NTM, và không có kết quả kháng sinh đồ."},
  {"q": "Hạch to lên ở tháng thứ 2 điều trị. Bạn nghĩ đến điều gì trước tiên?", "a": "Phản ứng nghịch thường, vốn thường gặp và sẽ tự ổn. Hãy kiểm tra tuân thủ và kết quả kháng rifampicin, nhưng đừng đổi phác đồ chỉ vì kích thước hạch."},
  {"q": "X-quang ngực bình thường có bác bỏ lao hạch không?", "a": "Không. Ở người lớn chỉ có lao hạch ngoại biên đơn thuần, phim ngực thường bình thường."}
 ]
@@ -104,3 +104,10 @@ Cả hai điều đó là lý do vì sao đáp ứng được đánh giá trên 
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
 - Fontanilla JM, Barnes A, von Reyn CF. Current diagnosis and management of peripheral tuberculous lymphadenitis. *Clin Infect Dis* 2011. [PMID 21865192](https://pubmed.ncbi.nlm.nih.gov/21865192/) · [DOI](https://doi.org/10.1093/cid/cir454)
 - Daley CL và cộng sự. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Chen ZK và cộng sự. Exploring the accuracy of the Xpert MTB/RIF assay in detecting lymph node tuberculosis: A systematic review and meta-analysis. *PLoS One* 2025. [PMID 40333873](https://pubmed.ncbi.nlm.nih.gov/40333873/) · [DOI](https://doi.org/10.1371/journal.pone.0321507) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12057916/)
+- Biswas C và cộng sự. The Effect of Add-On Corticosteroids on Treatment Outcomes in Lymph Node Tuberculosis: A Systematic Review and Meta-Analysis. *Trop Med Int Health* 2026. [PMID 41387332](https://pubmed.ncbi.nlm.nih.gov/41387332/) · [DOI](https://doi.org/10.1111/tmi.70065)

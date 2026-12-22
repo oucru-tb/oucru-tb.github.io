@@ -1,6 +1,6 @@
 # Kháng sinh đồ kiểu hình: hỏi thẳng vi khuẩn
 
-> Critical concentration (nồng độ tới hạn) phân tách chủng hoang dại khỏi chủng mutation (đột biến). Nó không dự đoán điều gì xảy ra trong cơ thể người bệnh.
+> Critical concentration (nồng độ tới hạn) phân tách chủng hoang dại khỏi chủng đột biến. Nó không dự đoán điều gì xảy ra trong cơ thể người bệnh.
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
@@ -11,17 +11,17 @@
 
 ## Vấn đề
 
-Một báo cáo sequencing (giải trình tự) cho biết chủng mang *rpoB* L430P. Danh mục của WHO xếp nó là có liên quan với kháng thuốc, nhưng chỉ ở mức tin cậy thấp. Kết quả MGIT lại báo nhạy cảm. Bạn tin cái nào, và bạn cho người bệnh dùng gì?
+Một báo cáo giải trình tự cho biết chủng mang *rpoB* L430P. Danh mục của WHO xếp nó là có liên quan với kháng thuốc, nhưng chỉ ở mức tin cậy thấp. Kết quả MGIT lại báo nhạy cảm. Bạn tin cái nào, và bạn cho người bệnh dùng gì?
 
-Những câu hỏi như vậy là lý do drug susceptibility testing (kháng sinh đồ) kiểu hình vẫn tồn tại. Đó là phương pháp duy nhất hỏi trực tiếp vi khuẩn xem nó có mọc được khi có mặt thuốc hay không. Nó cũng chậm, thay đổi giữa các phòng xét nghiệm, và với vài thuốc quan trọng thì gần như chưa được chuẩn hóa.
+Những câu hỏi như vậy là lý do kháng sinh đồ kiểu hình vẫn tồn tại. Đó là phương pháp duy nhất hỏi trực tiếp vi khuẩn xem nó có mọc được khi có mặt thuốc hay không. Nó cũng chậm, thay đổi giữa các phòng xét nghiệm, và với vài thuốc quan trọng thì gần như chưa được chuẩn hóa.
 
 ## Khái niệm
 
 ### Critical concentration
 
-Drug susceptibility testing (kháng sinh đồ) kiểu hình không đo mức độ kháng của một chủng. Nó áp dụng **một nồng độ thuốc cố định**, gọi là **critical concentration (critical concentration, CC)**, rồi hỏi xem vi khuẩn có mọc hay không.
+Kháng sinh đồ kiểu hình không đo mức độ kháng của một chủng. Nó áp dụng **một nồng độ thuốc cố định**, gọi là **critical concentration (critical concentration, CC)**, rồi hỏi xem vi khuẩn có mọc hay không.
 
-Critical concentration được chọn để tách các chủng hoang dại, vốn chưa từng tiếp xúc với thuốc, khỏi các chủng mang mutation (đột biến) kháng thuốc. Nó được đặt dựa trên phân bố MIC trong quần thể hoang dại, không dựa trên nồng độ thuốc trong máu người bệnh. Vì vậy kết quả "kháng" nghĩa là "mọc được trên nồng độ phân tách nó khỏi hoang dại", chứ không phải "thuốc này sẽ thất bại".
+Critical concentration được chọn để tách các chủng hoang dại, vốn chưa từng tiếp xúc với thuốc, khỏi các chủng mang đột biến kháng thuốc. Nó được đặt dựa trên phân bố MIC trong quần thể hoang dại, không dựa trên nồng độ thuốc trong máu người bệnh. Vì vậy kết quả "kháng" nghĩa là "mọc được trên nồng độ phân tách nó khỏi hoang dại", chứ không phải "thuốc này sẽ thất bại".
 
 Báo cáo kỹ thuật của WHO về critical concentration đặt ra các giá trị này cho từng thuốc và từng môi trường, và chúng được sửa đổi khi có thêm dữ liệu. Dùng sai nồng độ, hoặc dùng đúng nồng độ nhưng sai môi trường, sẽ làm kết quả mất giá trị.
 
@@ -29,15 +29,15 @@ Báo cáo kỹ thuật của WHO về critical concentration đặt ra các giá
 
 | Phương pháp | Nguyên lý | Ghi chú |
 | --- | --- | --- |
-| Phương pháp tỷ lệ trên môi trường đặc (LJ, 7H10/7H11) | Kháng nếu ≥1% quần thể mọc được ở critical concentration | Mốc tham chiếu lịch sử; mất 3 đến 4 tuần sau khi có culture (nuôi cấy) |
-| Drug susceptibility testing lỏng MGIT 960 | So sánh mọc trong ống có thuốc với ống chứng pha loãng 1:100 | 1 đến 2 tuần; là phương pháp thường quy |
+| Phương pháp tỷ lệ trên môi trường đặc (LJ, 7H10/7H11) | Kháng nếu ≥1% quần thể mọc được ở critical concentration | Mốc tham chiếu lịch sử; mất 3 đến 4 tuần sau khi có nuôi cấy (nuôi cấy) |
+| Kháng sinh đồ lỏng MGIT 960 | So sánh mọc trong ống có thuốc với ống chứng pha loãng 1:100 | 1 đến 2 tuần; là phương pháp thường quy |
 | MIC vi pha loãng trong canh thang (phương pháp tham chiếu EUCAST) | Xác định MIC đầy đủ trong canh thang 7H9 | Cho toàn bộ phân bố MIC thay vì câu trả lời nhị phân; là phương pháp tham chiếu của EUCAST cho MTBC |
 
 Tiểu ban EUCAST đã xác lập vi pha loãng trong canh thang Middlebrook 7H9 làm phương pháp tham chiếu để xác định MIC ở MTBC, và đây là cơ sở để đặt giá trị ngưỡng dịch tễ và điểm gãy lâm sàng.
 
-### Drug susceptibility testing kiểu hình đáng tin ở đâu, và không đáng tin ở đâu
+### Kháng sinh đồ kiểu hình đáng tin ở đâu, và không đáng tin ở đâu
 
-| Thuốc | Drug susceptibility testing kiểu hình |
+| Thuốc | Kháng sinh đồ kiểu hình |
 | --- | --- |
 | Rifampicin, isoniazid | Đáng tin và lặp lại tốt |
 | Fluoroquinolone | Đáng tin |
@@ -47,45 +47,49 @@ Tiểu ban EUCAST đã xác lập vi pha loãng trong canh thang Middlebrook 7H9
 
 Pyrazinamide là ví dụ kinh điển cho một thuốc mà kết quả phân tử trên *pncA* thường đáng tin hơn kiểu hình.
 
-### Các mutation "gây tranh cãi": khi kiểu gen đúng hơn kiểu hình
+### Các đột biến "gây tranh cãi": khi kiểu gen đúng hơn kiểu hình
 
-Một số mutation *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe) chỉ làm tăng MIC ở mức vừa phải, nên chúng thường cho kết quả **nhạy cảm** ở critical concentration. Van Deun và cộng sự đã chứng minh rằng người bệnh mang những chủng này có kết cục điều trị lại dựa trên rifampicin kém không khác gì người mang mutation kinh điển. Kiểu gen đã đúng và kiểu hình đã sai.
+Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe) chỉ làm tăng MIC ở mức vừa phải, nên chúng thường cho kết quả **nhạy cảm** ở critical concentration. Van Deun và cộng sự đã chứng minh rằng người bệnh mang những chủng này có kết cục điều trị lại dựa trên rifampicin kém không khác gì người mang đột biến kinh điển. Kiểu gen đã đúng và kiểu hình đã sai.
 
-Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **kết quả không khớp nhau là một thông tin, không phải một lỗi.** Hãy đọc nó cùng với thuốc, mutation và người bệnh, và khi một thuốc cốt lõi đang bị đặt dấu hỏi, hãy chọn kết quả nghiêng về phía an toàn cho người bệnh.
+Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **kết quả không khớp nhau là một thông tin, không phải một lỗi.** Hãy đọc nó cùng với thuốc, đột biến và người bệnh, và khi một thuốc cốt lõi đang bị đặt dấu hỏi, hãy chọn kết quả nghiêng về phía an toàn cho người bệnh.
 
 ## Trong thực tế
 
 ```match
-{"prompt": "Ghép mỗi thuốc với lưu ý chính về drug susceptibility testing kiểu hình của nó.", "pairs": [["Rifampicin", "Đáng tin, nhưng các mutation rpoB gây tranh cãi có thể cho kết quả nhạy cảm"], ["Pyrazinamide", "Cần pH acid, mà pH đó lại ức chế vi khuẩn mọc; hay có kháng giả"], ["Bedaquiline", "Critical concentration sát phân bố MIC hoang dại; khả năng lặp lại thấp hơn"], ["Isoniazid", "Đáng tin và lặp lại tốt ở critical concentration"], ["Ethambutol", "Khả năng lặp lại ở mức ranh giới giữa các phòng xét nghiệm"]]}
+{"prompt": "Ghép mỗi thuốc với lưu ý chính về kháng sinh đồ kiểu hình của nó.", "pairs": [["Rifampicin", "Đáng tin, nhưng các đột biến rpoB gây tranh cãi có thể cho kết quả nhạy cảm"], ["Pyrazinamide", "Cần pH acid, mà pH đó lại ức chế vi khuẩn mọc; hay có kháng giả"], ["Bedaquiline", "Critical concentration sát phân bố MIC hoang dại; khả năng lặp lại thấp hơn"], ["Isoniazid", "Đáng tin và lặp lại tốt ở critical concentration"], ["Ethambutol", "Khả năng lặp lại ở mức ranh giới giữa các phòng xét nghiệm"]]}
 ```
 
 ```case
 {"title": "Kiểu gen nói kháng, kiểu hình nói nhạy", "start": "s1", "steps": {
- "s1": {"text": "Một người bệnh đã từng điều trị có Xpert: phát hiện kháng rifampicin. Drug susceptibility testing MGIT báo nhạy rifampicin. Sequencing cho thấy rpoB L511P. Giải thích nào hợp lý nhất?", "choices": [
-  {"label": "Một mutation gây tranh cãi chỉ làm tăng MIC ở mức vừa phải, nên cho kết quả nhạy ở critical concentration", "next": "s2"},
-  {"label": "Kết quả Xpert là dương tính giả", "feedback": "Về nguyên tắc có thể, nhưng sequencing đã khẳng định có mutation rpoB thật. Đây đúng là kiểu hình kinh điển của mutation gây tranh cãi.", "correct": false},
+ "s1": {"text": "Một người bệnh đã từng điều trị có Xpert: phát hiện kháng rifampicin. Kháng sinh đồ MGIT báo nhạy rifampicin. Giải trình tự cho thấy rpoB L511P. Giải thích nào hợp lý nhất?", "choices": [
+  {"label": "Một đột biến gây tranh cãi chỉ làm tăng MIC ở mức vừa phải, nên cho kết quả nhạy ở critical concentration", "next": "s2"},
+  {"label": "Kết quả Xpert là dương tính giả", "feedback": "Về nguyên tắc có thể, nhưng giải trình tự đã khẳng định có đột biến rpoB thật. Đây đúng là kiểu hình kinh điển của đột biến gây tranh cãi.", "correct": false},
   {"label": "Ống MGIT bị nhiễm bẩn trong phòng xét nghiệm", "feedback": "Nhiễm bẩn sẽ không tạo ra một kết quả nhạy cảm rõ ràng, trái ngược với hai xét nghiệm phân tử theo đúng một kiểu đã được mô tả kỹ.", "correct": false}]},
  "s2": {"text": "Nên xử trí người bệnh này thế nào?", "choices": [
   {"label": "Điều trị như lao kháng rifampicin", "next": "s3"},
-  {"label": "Điều trị như lao nhạy rifampicin, vì kiểu hình là tiêu chuẩn tham chiếu", "feedback": "Người bệnh mang các mutation này có kết cục điều trị lại dựa trên rifampicin kém không khác gì người mang mutation kinh điển. Ở đây kiểu hình mới là kết quả kém tin cậy hơn.", "correct": false}]},
- "s3": {"text": "Người bệnh bắt đầu phác đồ MDR và đáp ứng tốt.", "end": "Tiêu chuẩn tham chiếu không phải lúc nào cũng đúng. Hãy biết những mutation nào gây tranh cãi và vì sao."}}}
+  {"label": "Điều trị như lao nhạy rifampicin, vì kiểu hình là tiêu chuẩn tham chiếu", "feedback": "Người bệnh mang các đột biến này có kết cục điều trị lại dựa trên rifampicin kém không khác gì người mang đột biến kinh điển. Ở đây kiểu hình mới là kết quả kém tin cậy hơn.", "correct": false}]},
+ "s3": {"text": "Người bệnh bắt đầu phác đồ MDR và đáp ứng tốt.", "end": "Tiêu chuẩn tham chiếu không phải lúc nào cũng đúng. Hãy biết những đột biến nào gây tranh cãi và vì sao."}}}
+```
+
+```vn
+{"en": "**The national guideline says plainly which phenotypic results to trust.** Decision 162/QĐ-BYT recognises phenotypic DST for first-line drugs, second-line drugs, high-dose isoniazid, pyrazinamide, and the newer agents **bedaquiline, linezolid, clofazimine, delamanid and pretomanid** in liquid medium.\n\nIt is equally plain about the limits. Phenotypic testing for **ethambutol is unreliable** and its result should be interpreted with caution. Pyrazinamide testing requires acid medium and a laboratory with assured quality. And because liquid DST for the newer drugs takes weeks, the guideline expects rapid molecular testing to drive the initial regimen, with phenotypic DST confirming or correcting it later.\n\nFor a Vietnamese laboratory this sets the order of work: report the molecular result fast, then follow with phenotypic DST for the drugs where it still decides something.", "vi": "**Hướng dẫn quốc gia nói rõ kết quả kháng sinh đồ kiểu hình nào đáng tin.** Quyết định 162/QĐ-BYT công nhận kháng sinh đồ kiểu hình cho thuốc hàng một, thuốc hàng hai, isoniazid liều cao, pyrazinamid, và các thuốc mới **bedaquiline, linezolid, clofazimine, delamanid và pretomanid** trên môi trường lỏng.\n\nHướng dẫn cũng nói rõ giới hạn. Kháng sinh đồ kiểu hình với **ethambutol có độ tin cậy thấp**, cần thận trọng khi diễn giải. Xét nghiệm pyrazinamid đòi hỏi môi trường acid và phòng xét nghiệm bảo đảm chất lượng. Và vì kháng sinh đồ lỏng cho thuốc mới mất nhiều tuần, hướng dẫn kỳ vọng xét nghiệm sinh học phân tử nhanh sẽ quyết định phác đồ ban đầu, còn kháng sinh đồ kiểu hình để khẳng định hoặc hiệu chỉnh về sau.\n\nVới phòng xét nghiệm tại Việt Nam, điều này định ra thứ tự công việc: trả kết quả sinh học phân tử thật nhanh, sau đó mới đến kháng sinh đồ kiểu hình cho những thuốc mà nó còn quyết định được điều gì."}
 ```
 
 ## Ý chính
 
-- Drug susceptibility testing kiểu hình là một xét nghiệm nhị phân ở một critical concentration duy nhất, không đo mức độ kháng của chủng.
+- Kháng sinh đồ kiểu hình là một xét nghiệm nhị phân ở một critical concentration duy nhất, không đo mức độ kháng của chủng.
 - Critical concentration được suy ra từ phân bố MIC của chủng hoang dại, không từ nồng độ thuốc trong máu.
 - Nó đáng tin với rifampicin, isoniazid và fluoroquinolone; kém hơn nhiều với pyrazinamide, ethambutol và các thuốc mới.
-- Các mutation *rpoB* gây tranh cãi cho kết quả nhạy cảm nhưng trên lâm sàng là kháng.
-- Không khớp giữa kiểu gen và kiểu hình là một thông tin. Hãy quyết định với thuốc, mutation và người bệnh trong tầm nhìn.
+- Các đột biến *rpoB* gây tranh cãi cho kết quả nhạy cảm nhưng trên lâm sàng là kháng.
+- Không khớp giữa kiểu gen và kiểu hình là một thông tin. Hãy quyết định với thuốc, đột biến và người bệnh trong tầm nhìn.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "'Kháng ở critical concentration' thực sự nghĩa là gì?", "a": "Nghĩa là chủng mọc được ở một nồng độ được chọn để tách quần thể hoang dại khỏi quần thể mutation. Đó là phát biểu về phân bố MIC, không phải dự đoán về nồng độ thuốc trong máu."},
- {"q": "Vì sao drug susceptibility testing pyrazinamide lại kém tin cậy đến vậy?", "a": "Thuốc chỉ có tác dụng ở pH acid, mà chính pH acid đó lại ức chế mycobacteria mọc, nên xét nghiệm chạy sát ranh giới sống còn của vi khuẩn. Xét nghiệm phân tử pncA thường được ưu tiên hơn."},
- {"q": "Vì sao mutation rpoB gây tranh cãi lại quan trọng trên lâm sàng?", "a": "Nó chỉ làm tăng MIC ở mức vừa phải nên drug susceptibility testing kiểu hình gọi là nhạy, trong khi người bệnh thất bại với điều trị dựa trên rifampicin với tỷ lệ tương đương người mang mutation kinh điển."}
+ {"q": "'Kháng ở critical concentration' thực sự nghĩa là gì?", "a": "Nghĩa là chủng mọc được ở một nồng độ được chọn để tách quần thể hoang dại khỏi quần thể đột biến. Đó là phát biểu về phân bố MIC, không phải dự đoán về nồng độ thuốc trong máu."},
+ {"q": "Vì sao kháng sinh đồ pyrazinamide lại kém tin cậy đến vậy?", "a": "Thuốc chỉ có tác dụng ở pH acid, mà chính pH acid đó lại ức chế mycobacteria mọc, nên xét nghiệm chạy sát ranh giới sống còn của vi khuẩn. Xét nghiệm phân tử pncA thường được ưu tiên hơn."},
+ {"q": "Vì sao đột biến rpoB gây tranh cãi lại quan trọng trên lâm sàng?", "a": "Nó chỉ làm tăng MIC ở mức vừa phải nên kháng sinh đồ kiểu hình gọi là nhạy, trong khi người bệnh thất bại với điều trị dựa trên rifampicin với tỷ lệ tương đương người mang đột biến kinh điển."}
 ]
 ```
 
@@ -93,9 +97,9 @@ Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **k
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Critical concentration | Nồng độ đạt được trong máu | Nồng độ phân tách quần thể hoang dại khỏi quần thể mutation |
+| Critical concentration | Nồng độ đạt được trong máu | Nồng độ phân tách quần thể hoang dại khỏi quần thể đột biến |
 | Phương pháp tỷ lệ | Tỷ lệ phần trăm kháng thuốc | Kháng nếu ít nhất 1% quần thể mọc được ở critical concentration |
-| Mutation gây tranh cãi | Một phát hiện đáng ngờ | Một mutation kháng thuốc thật mà xét nghiệm kiểu hình thường bỏ sót |
+| Đột biến gây tranh cãi | Một phát hiện đáng ngờ | Một đột biến kháng thuốc thật mà xét nghiệm kiểu hình thường bỏ sót |
 | Không khớp kết quả | Lỗi phòng xét nghiệm | Một kết quả cần được diễn giải, thường nghiêng về phía kết quả phân tử trên lâm sàng |
 
 ## Đọc thêm
@@ -105,3 +109,11 @@ Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **k
 - WHO. Danh mục đột biến ở phức hợp Mycobacterium tuberculosis và liên quan với kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Van Deun A và cộng sự. Rifampin drug resistance tests for tuberculosis: challenging the gold standard. *J Clin Microbiol* 2013. [PMID 23761144](https://pubmed.ncbi.nlm.nih.gov/23761144/) · [DOI](https://doi.org/10.1128/JCM.00553-13)
 - Schön T và cộng sự. Antimicrobial susceptibility testing of Mycobacterium tuberculosis complex isolates: the EUCAST broth microdilution reference method for MIC determination. *Clin Microbiol Infect* 2020. [PMID 32750539](https://pubmed.ncbi.nlm.nih.gov/32750539/) · [DOI](https://doi.org/10.1016/j.cmi.2020.07.036)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- D DR và cộng sự. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13556204/)
+- Sanchini A và cộng sự. Exploring diagnostic methods for drug-resistant tuberculosis: A comprehensive overview. *Tuberculosis (Edinb)* 2024. [PMID 38850839](https://pubmed.ncbi.nlm.nih.gov/38850839/) · [DOI](https://doi.org/10.1016/j.tube.2024.102522)

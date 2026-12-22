@@ -1,6 +1,6 @@
 # Nguyên tắc điều trị lao
 
-> Mọi quy tắc đều phòng thủ trước một sự thật: các mutation (đột biến) kháng thuốc đã có sẵn ở đó.
+> Mọi quy tắc đều phòng thủ trước một sự thật: các đột biến kháng thuốc đã có sẵn ở đó.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
 **Loại bài:** Kiến thức
@@ -13,21 +13,21 @@
 
 Mọi quy tắc trong điều trị lao đều có vẻ tùy tiện cho đến khi bạn biết nó đang phòng thủ trước điều gì. Vì sao phải nhiều thuốc? Vì sao phải lâu đến thế? Vì sao không bao giờ được thêm một thuốc đơn lẻ vào một phác đồ đang thất bại? Vì sao ngừng sớm lại nghiêm trọng đến vậy?
 
-Bên dưới tất cả chỉ có một câu trả lời: **quần thể vi khuẩn không đồng nhất, và các mutation kháng thuốc đã có sẵn ở đó trước khi bạn cho liều thuốc đầu tiên.**
+Bên dưới tất cả chỉ có một câu trả lời: **quần thể vi khuẩn không đồng nhất, và các đột biến kháng thuốc đã có sẵn ở đó trước khi bạn cho liều thuốc đầu tiên.**
 
 ## Khái niệm
 
-### Mutation đã tồn tại trước khi điều trị bắt đầu
+### Đột biến đã tồn tại trước khi điều trị bắt đầu
 
-Kháng một thuốc chống lao phát sinh do mutation nhiễm sắc thể tự phát. Tần suất khoảng một trên 10⁶ đến 10⁸ lần phân chia tế bào, tùy từng thuốc. Một hang lao có thể chứa 10⁸ vi khuẩn hoặc hơn.
+Kháng một thuốc chống lao phát sinh do đột biến nhiễm sắc thể tự phát. Tần suất khoảng một trên 10⁶ đến 10⁸ lần phân chia tế bào, tùy từng thuốc. Một hang lao có thể chứa 10⁸ vi khuẩn hoặc hơn.
 
-Nhân hai con số đó với nhau thì kết luận là không thể tránh: trong một tổn thương lớn, **các mutation kháng với bất kỳ thuốc đơn lẻ nào cũng đã có mặt ngay ngày đầu tiên.** Bạn không tạo ra chúng; bạn chọn lọc chúng.
+Nhân hai con số đó với nhau thì kết luận là không thể tránh: trong một tổn thương lớn, **các đột biến kháng với bất kỳ thuốc đơn lẻ nào cũng đã có mặt ngay ngày đầu tiên.** Bạn không tạo ra chúng; bạn chọn lọc chúng.
 
 Từ đó có nguyên tắc thứ nhất.
 
 > **Không bao giờ điều trị bằng một thuốc. Không bao giờ thêm một thuốc đơn lẻ vào một phác đồ đang thất bại.**
 
-Vì mutation với các thuốc khác nhau là những sự kiện độc lập, xác suất một vi khuẩn kháng cùng lúc hai thuốc là tích của hai con số rất nhỏ, tức là nhỏ đến mức gần như không xảy ra. Phác đồ phối hợp hiệu quả nhờ phép nhân.
+Vì đột biến với các thuốc khác nhau là những sự kiện độc lập, xác suất một vi khuẩn kháng cùng lúc hai thuốc là tích của hai con số rất nhỏ, tức là nhỏ đến mức gần như không xảy ra. Phác đồ phối hợp hiệu quả nhờ phép nhân.
 
 ### Các phân quần thể vi khuẩn giải thích thời gian điều trị
 
@@ -37,7 +37,7 @@ Không phải vi khuẩn nào cũng ở cùng trạng thái chuyển hóa. Một
 | --- | --- | --- |
 | Phát triển nhanh, ngoài tế bào | Thành hang, nhiều oxy | Trước hết là isoniazid; rồi rifampicin |
 | Phát triển chậm hoặc từng đợt | Chất bã đậu, pH thay đổi | Rifampicin, nhờ khả năng đánh trúng những đợt chuyển hóa bùng lên đột ngột |
-| Trong tế bào, môi trường acid | Bên trong macrophage (đại thực bào) | Pyrazinamide |
+| Trong tế bào, môi trường acid | Bên trong đại thực bào | Pyrazinamide |
 | Ngủ, không nhân lên | Nhiều nơi | Gần như không thuốc nào tác động đáng tin cậy |
 
 Từ đó có hai nhiệm vụ riêng biệt:
@@ -61,8 +61,8 @@ Mọi quy tắc vận hành trong một chương trình chống lao, từ viên 
 
 ### Bác sĩ thực sự phải làm đúng những gì
 
-- Một phác đồ hiệu quả, chọn theo kết quả drug susceptibility testing (kháng sinh đồ) nếu có.
-- Đủ số thuốc trong phác đồ để không một mutation kháng thuốc đơn lẻ nào đánh bại được nó.
+- Một phác đồ hiệu quả, chọn theo kết quả kháng sinh đồ nếu có.
+- Đủ số thuốc trong phác đồ để không một đột biến kháng thuốc đơn lẻ nào đánh bại được nó.
 - Đủ dài để tiệt khuẩn, chứ không chỉ để hết triệu chứng.
 - Và được uống thật, vốn là một vấn đề khác với việc được kê đơn.
 
@@ -81,18 +81,22 @@ mono
   {"label": "Được: thêm thuốc nào cũng tốt", "feedback": "Nếu phác đồ hiện tại không hiệu quả thì thuốc mới thực chất đang một mình đối đầu với quần thể vi khuẩn. Bạn sẽ mất nó trong vài tuần.", "correct": false},
   {"label": "Kéo dài phác đồ hiện tại thêm ba tháng", "feedback": "Thời gian không sửa được một phác đồ mà vi khuẩn đã kháng. Thành phần phác đồ phải thay đổi.", "correct": false}]},
  "s2": {"text": "Thay vào đó nên làm gì?", "choices": [
-  {"label": "Xây một phác đồ mới gồm nhiều thuốc nhiều khả năng còn hiệu quả, dựa trên drug susceptibility testing và tiền sử điều trị", "next": "s3"},
+  {"label": "Xây một phác đồ mới gồm nhiều thuốc nhiều khả năng còn hiệu quả, dựa trên kháng sinh đồ và tiền sử điều trị", "next": "s3"},
   {"label": "Ngừng điều trị và chờ thêm kết quả", "feedback": "Anh đang có bệnh hoạt động. Ngừng trong lúc chờ sẽ để bệnh tiến triển và để anh lây cho người khác.", "correct": false}]},
- "s3": {"text": "Một phác đồ được xây trên kết quả drug susceptibility testing, và anh chuyển âm tính nuôi cấy.", "end": "Quy tắc này không phải nghi thức. Một thuốc thêm vào đơn độc là một thuốc bị mất."}}}
+ "s3": {"text": "Một phác đồ được xây trên kết quả kháng sinh đồ, và anh chuyển âm tính nuôi cấy.", "end": "Quy tắc này không phải nghi thức. Một thuốc thêm vào đơn độc là một thuốc bị mất."}}}
 ```
 
 ```match
 {"prompt": "Ghép mỗi phân quần thể vi khuẩn với thuốc tác động lên nó.", "pairs": [["Phát triển nhanh, ngoài tế bào", "Isoniazid"], ["Trong tế bào, môi trường acid", "Pyrazinamide"], ["Phát triển chậm, từng đợt", "Rifampicin"], ["Ngủ, không nhân lên", "Gần như không thuốc nào tác động đáng tin cậy"]]}
 ```
 
+```vn
+{"en": "**The national guideline states the principles in a form you can check a prescription against.** Decision 162/QĐ-BYT requires:\n\n- **Right drug, right dose, regularly, long enough**, in combination.\n- At least **three drugs** in the intensive phase and at least **two** in the continuation phase for drug-susceptible TB.\n- **Daily dosing**, under direct observation, for every patient. Second-line treatment is given six days a week.\n- Dose by **body weight**, and re-weigh the patient at each monthly visit so that the dose follows the weight.\n\nThe guideline also states the rule that costs most when it is broken: **never add a single drug to a failing regimen**. In a system where DOT is universal, an apparently failing regimen is more often the wrong regimen than a non-adherent patient, so the response is to retest for resistance, not to patch the prescription.", "vi": "**Hướng dẫn quốc gia phát biểu các nguyên tắc dưới dạng có thể dùng để đối chiếu với một đơn thuốc.** Quyết định 162/QĐ-BYT yêu cầu:\n\n- **Dùng đúng thuốc, đủ liều, đều đặn, đủ thời gian**, và phải phối hợp thuốc.\n- Ít nhất **03 loại thuốc** trong giai đoạn tấn công và ít nhất **02 loại** trong giai đoạn duy trì với lao nhạy cảm thuốc.\n- **Dùng thuốc hằng ngày**, có kiểm soát trực tiếp, với mọi người bệnh. Thuốc hàng hai dùng 06 ngày mỗi tuần.\n- Tính liều theo **cân nặng**, và cân lại người bệnh mỗi lần tái khám hằng tháng để liều thuốc đi theo cân nặng.\n\nHướng dẫn cũng nêu nguyên tắc mà vi phạm nó sẽ phải trả giá đắt nhất: **không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại**. Trong một hệ thống mà DOT áp dụng cho mọi người bệnh, một phác đồ có vẻ thất bại thường là phác đồ sai hơn là do người bệnh không tuân thủ, nên cách xử trí là làm lại xét nghiệm kháng thuốc, chứ không phải vá víu đơn thuốc."}
+```
+
 ## Ý chính
 
-- Các mutation kháng thuốc có trước khi điều trị bắt đầu; phác đồ phối hợp ngăn việc chúng được chọn lọc.
+- Các đột biến kháng thuốc có trước khi điều trị bắt đầu; phác đồ phối hợp ngăn việc chúng được chọn lọc.
 - Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại: đó là đơn trị liệu dưới một cái tên khác.
 - Diệt khuẩn làm hết triệu chứng trong vài tuần; tiệt khuẩn ngăn tái phát và mất nhiều tháng.
 - Các giai đoạn điều trị tương ứng với hai nhiệm vụ đó.
@@ -102,7 +106,7 @@ mono
 
 ```reveal
 [
- {"q": "Vì sao phác đồ phối hợp ngăn được kháng thuốc?", "a": "Mutation với các thuốc khác nhau là những sự kiện độc lập. Xác suất một vi khuẩn mang kháng cùng lúc hai thuốc là tích của hai con số rất nhỏ, nên không có mutation có sẵn nào sống sót qua phác đồ phối hợp."},
+ {"q": "Vì sao phác đồ phối hợp ngăn được kháng thuốc?", "a": "Đột biến với các thuốc khác nhau là những sự kiện độc lập. Xác suất một vi khuẩn mang kháng cùng lúc hai thuốc là tích của hai con số rất nhỏ, nên không có đột biến có sẵn nào sống sót qua phác đồ phối hợp."},
  {"q": "Vì sao điều trị kéo dài nhiều tháng trong khi người bệnh khỏe lên sau vài tuần?", "a": "Cải thiện sớm phản ánh việc diệt quần thể lớn đang chia nhanh. Tái phát đến từ những vi khuẩn chia chậm và chia từng đợt, và loại bỏ chúng chính là công việc tiệt khuẩn kéo dài nhiều tháng."},
  {"q": "Người bệnh bỏ thuốc nhiều lần. Vì sao điều đó chọn lọc kháng thuốc?", "a": "Mỗi lần gián đoạn lại đặt quần thể vi khuẩn vào nồng độ thuốc dưới ngưỡng diệt khuẩn, và đó đúng là điều kiện để vi khuẩn kháng thuốc có lợi thế."}
 ]
@@ -123,3 +127,12 @@ mono
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Dorman SE và cộng sự. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. *Cold Spring Harb Perspect Med* 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/) · [DOI](https://doi.org/10.1101/cshperspect.a041821) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224853/)
+- Centis R và cộng sự. Update on Tuberculosis Treatment and Drug Regimens. *Cold Spring Harb Perspect Med* 2026. [PMID 41912288](https://pubmed.ncbi.nlm.nih.gov/41912288/) · [DOI](https://doi.org/10.1101/cshperspect.a041826) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138320/)
+- Dartois VA và cộng sự. Strategies for shortening tuberculosis therapy. *Nat Med* 2025. [PMID 40514466](https://pubmed.ncbi.nlm.nih.gov/40514466/) · [DOI](https://doi.org/10.1038/s41591-025-03742-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12278330/)

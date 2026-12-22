@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Điều trị TB meningitis (lao màng não) không phải là điều trị lao phổi ở một cơ quan khác. Những thuốc hiệu quả nhất ở phổi lại không phải những thuốc vào được não, thời gian điều trị dài gấp đôi hoặc hơn, và phần lớn tình trạng tàn tật là do các biến chứng mà kháng sinh không chạm tới được.
+Điều trị Lao màng não không phải là điều trị lao phổi ở một cơ quan khác. Những thuốc hiệu quả nhất ở phổi lại không phải những thuốc vào được não, thời gian điều trị dài gấp đôi hoặc hơn, và phần lớn tình trạng tàn tật là do các biến chứng mà kháng sinh không chạm tới được.
 
 Vì vậy bác sĩ có bốn nhiệm vụ riêng biệt chạy song song: diệt vi khuẩn, kiểm soát viêm, xử trí biến chứng, và chọn đúng thời điểm với thuốc kháng virus khi có HIV.
 
@@ -27,11 +27,11 @@ Phản ứng hiển nhiên là tăng liều rifampicin và thêm một fluoroqui
 
 ### Nhiệm vụ 2: corticosteroid
 
-Dexamethasone bổ trợ đã cải thiện sống còn trong một thử nghiệm ngẫu nhiên ở trẻ vị thành niên và người lớn mắc TB meningitis. Vì vậy corticosteroid là điều trị bổ trợ chuẩn, giảm liều dần trong nhiều tuần. Lợi ích là trên sống còn; còn việc corticosteroid có giảm tàn tật ở những người sống sót hay không thì chưa rõ bằng.
+Dexamethasone bổ trợ đã cải thiện sống còn trong một thử nghiệm ngẫu nhiên ở trẻ vị thành niên và người lớn mắc Lao màng não. Vì vậy corticosteroid là điều trị bổ trợ chuẩn, giảm liều dần trong nhiều tuần. Lợi ích là trên sống còn; còn việc corticosteroid có giảm tàn tật ở những người sống sót hay không thì chưa rõ bằng.
 
 ### Nhiệm vụ 3: các biến chứng
 
-Phần lớn tử vong và tàn tật trong TB meningitis đến từ khối viêm ở nền sọ và các hậu quả của nó.
+Phần lớn tử vong và tàn tật trong Lao màng não đến từ khối viêm ở nền sọ và các hậu quả của nó.
 
 | Biến chứng | Cần theo dõi gì | Vì sao quan trọng |
 | --- | --- | --- |
@@ -46,23 +46,23 @@ Phần lớn tử vong và tàn tật trong TB meningitis đến từ khối vi�
 
 ### Nhiệm vụ 4: HIV và thời điểm bắt đầu thuốc kháng virus
 
-Trong bệnh lao nói chung, thuốc kháng virus sớm cải thiện sống còn. **TB meningitis là ngoại lệ.** Ở bối cảnh này, thuốc kháng virus sớm chưa cho thấy lợi ích sống còn mà lại mang nguy cơ một phản ứng viêm bên trong một khoang kín không giãn nở được. Vì vậy thời điểm được xử lý thận trọng và theo hướng dẫn hiện hành, thường muộn hơn so với các thể lao khác.
+Trong bệnh lao nói chung, thuốc kháng virus sớm cải thiện sống còn. **Lao màng não là ngoại lệ.** Ở bối cảnh này, thuốc kháng virus sớm chưa cho thấy lợi ích sống còn mà lại mang nguy cơ một phản ứng viêm bên trong một khoang kín không giãn nở được. Vì vậy thời điểm được xử lý thận trọng và theo hướng dẫn hiện hành, thường muộn hơn so với các thể lao khác.
 
 ### Điều này có nghĩa gì trên thực tế
 
-TB meningitis được quản lý phối hợp: bác sĩ lâm sàng, phòng xét nghiệm, ngoại thần kinh và, khi có HIV, đơn vị HIV. Những quyết định định đoạt kết cục được đưa ra trong những ngày đầu tiên, thường là trước khi phòng xét nghiệm kịp khẳng định bất cứ điều gì.
+Lao màng não được quản lý phối hợp: bác sĩ lâm sàng, phòng xét nghiệm, ngoại thần kinh và, khi có HIV, đơn vị HIV. Những quyết định định đoạt kết cục được đưa ra trong những ngày đầu tiên, thường là trước khi phòng xét nghiệm kịp khẳng định bất cứ điều gì.
 
 ```vn
-{"en": "The two pillars of TB meningitis treatment were both tested in Viet Nam: the dexamethasone trial that established adjunctive steroids, and the intensified-therapy trial that found no overall survival benefit from higher-dose rifampicin plus levofloxacin.\n\nThe second result is worth dwelling on. The mechanism was sound, rifampicin does penetrate the CSF poorly, and the intervention was reasonable. It still did not improve survival. Keep that in mind the next time an intervention looks obviously right.", "vi": "Hai trụ cột của điều trị TB meningitis đều được kiểm chứng tại Việt Nam: thử nghiệm dexamethasone xác lập vai trò của corticosteroid bổ trợ, và thử nghiệm phác đồ tăng cường cho thấy rifampicin liều cao kèm levofloxacin không cải thiện sống còn nói chung.\n\nKết quả thứ hai đáng để dừng lại suy nghĩ. Cơ chế thì vững, rifampicin quả thật thấm kém vào dịch não tủy, và can thiệp thì hợp lý. Vậy mà nó vẫn không cải thiện sống còn. Hãy nhớ điều đó cho lần sau, khi một can thiệp trông có vẻ hiển nhiên là đúng."}
+{"en": "The two pillars of TB meningitis treatment were both tested in Viet Nam: the dexamethasone trial that established adjunctive steroids, and the intensified-therapy trial that found no overall survival benefit from higher-dose rifampicin plus levofloxacin.\n\nThe second result is worth dwelling on. The mechanism was sound, rifampicin does penetrate the CSF poorly, and the intervention was reasonable. It still did not improve survival. Keep that in mind the next time an intervention looks obviously right.", "vi": "Hai trụ cột của điều trị Lao màng não đều được kiểm chứng tại Việt Nam: thử nghiệm dexamethasone xác lập vai trò của corticosteroid bổ trợ, và thử nghiệm phác đồ tăng cường cho thấy rifampicin liều cao kèm levofloxacin không cải thiện sống còn nói chung.\n\nKết quả thứ hai đáng để dừng lại suy nghĩ. Cơ chế thì vững, rifampicin quả thật thấm kém vào dịch não tủy, và can thiệp thì hợp lý. Vậy mà nó vẫn không cải thiện sống còn. Hãy nhớ điều đó cho lần sau, khi một can thiệp trông có vẻ hiển nhiên là đúng."}
 ```
 
 ## Trong thực tế
 
 ```case
 {"title": "Xấu đi ở ngày thứ 10", "start": "s1", "steps": {
- "s1": {"text": "Một người đàn ông đã khẳng định TB meningitis, độ II theo MRC, bắt đầu điều trị kèm dexamethasone mười ngày trước. Hôm nay anh lơ mơ hơn và nôn. Bạn nghĩ đến điều gì trước?", "choices": [
+ "s1": {"text": "Một người đàn ông đã khẳng định Lao màng não, độ II theo MRC, bắt đầu điều trị kèm dexamethasone mười ngày trước. Hôm nay anh lơ mơ hơn và nôn. Bạn nghĩ đến điều gì trước?", "choices": [
   {"label": "Một biến chứng: não úng thủy, đột quỵ, hạ natri máu hoặc co giật. Chụp hình và kiểm tra natri.", "next": "s2"},
-  {"label": "Kháng thuốc: đổi phác đồ", "feedback": "Kháng thuốc nằm rất xa trong danh sách ở ngày thứ 10. Phần lớn các đợt xấu đi sớm trong TB meningitis là biến chứng của viêm, chứ không phải thuốc thất bại.", "correct": false},
+  {"label": "Kháng thuốc: đổi phác đồ", "feedback": "Kháng thuốc nằm rất xa trong danh sách ở ngày thứ 10. Phần lớn các đợt xấu đi sớm trong Lao màng não là biến chứng của viêm, chứ không phải thuốc thất bại.", "correct": false},
   {"label": "Ngừng dexamethasone", "feedback": "Corticosteroid đã cải thiện sống còn trong một thử nghiệm ngẫu nhiên. Ngừng thuốc vì người bệnh nặng lên là bỏ đi một điều trị có hiệu quả.", "correct": false}]},
  "s2": {"text": "CT: não thất giãn. Natri 126 mmol/L. Tiếp theo làm gì?", "choices": [
   {"label": "Hội chẩn ngoại thần kinh khẩn vì não úng thủy, và tìm ra cơ chế hạ natri máu trước khi điều chỉnh", "next": "s3"},
@@ -74,13 +74,17 @@ TB meningitis được quản lý phối hợp: bác sĩ lâm sàng, phòng xét
 {"prompt": "Ghép mỗi thuốc hàng một với khả năng thấm vào dịch não tủy.", "pairs": [["Isoniazid", "Tốt"], ["Pyrazinamide", "Tốt"], ["Rifampicin", "Kém"], ["Ethambutol", "Kém"]]}
 ```
 
+```vn
+{"en": "**Decision 162/QĐ-BYT sets the regimen, the steroid and the duration for you.** For central nervous system TB the national regimens are **B1: 2HRZE/10RHE** for adults and **B2: 2HRZE/10RH** for children, both twelve months, plus **B2a: 6HRZEto**, a six-month ethionamide-containing regimen for patients aged 0 to 19 that is **not** used in people living with HIV. Regimens A1 and A2 are explicitly excluded.\n\nCorticosteroid is required, not optional: dexamethasone or prednisolone, **tapered over six to eight weeks**. In severe disease streptomycin may be added.\n\nTwo things follow for practice here. First, the choice between B1, B2 and B2a is made on **age and HIV status**, so both must be established before the first prescription. Second, because B2a contains ethionamide, which penetrates the cerebrospinal fluid well but is poorly tolerated, the support and monitoring you set up on day one largely decide whether the patient finishes it.", "vi": "**Quyết định 162/QĐ-BYT đã quy định sẵn phác đồ, loại corticosteroid và thời gian điều trị.** Với lao hệ thần kinh trung ương, phác đồ quốc gia là **B1: 2HRZE/10RHE** cho người lớn và **B2: 2HRZE/10RH** cho trẻ em, đều 12 tháng, cùng với **B2a: 6HRZEto**, phác đồ 06 tháng có ethionamid dành cho người bệnh từ 0 đến 19 tuổi và **không** dùng cho người nhiễm HIV. Phác đồ A1 và A2 bị loại trừ rõ ràng.\n\nCorticosteroid là bắt buộc chứ không tùy chọn: dexamethasone hoặc prednisolone, **giảm liều dần trong 06 đến 08 tuần**. Với thể nặng có thể phối hợp thêm streptomycin.\n\nHai điều rút ra cho thực hành. Thứ nhất, lựa chọn giữa B1, B2 và B2a dựa trên **tuổi và tình trạng HIV**, nên cả hai thông tin phải được xác định trước khi kê đơn lần đầu. Thứ hai, vì B2a chứa ethionamid, thuốc thấm tốt vào dịch não tủy nhưng dung nạp kém, nên việc hỗ trợ và theo dõi mà bạn thiết lập ngay ngày đầu phần lớn quyết định người bệnh có hoàn thành được phác đồ hay không."}
+```
+
 ## Ý chính
 
 - Isoniazid và pyrazinamide thấm tốt vào dịch não tủy; rifampicin và ethambutol thì không.
 - Phác đồ tăng cường với rifampicin liều cao và một fluoroquinolone đã không cải thiện sống còn trong một thử nghiệm ngẫu nhiên, nên không phải là chuẩn mực.
 - Dexamethasone bổ trợ đã cải thiện sống còn và là chuẩn mực, giảm liều dần trong nhiều tuần.
 - Phần lớn các đợt xấu đi sớm là biến chứng: não úng thủy, đột quỵ, natri hoặc phản ứng nghịch thường, chứ không phải thuốc thất bại.
-- TB meningitis là ngoại lệ với việc dùng thuốc kháng virus sớm ở người nhiễm HIV; thời điểm phải thận trọng và theo hướng dẫn hiện hành.
+- Lao màng não là ngoại lệ với việc dùng thuốc kháng virus sớm ở người nhiễm HIV; thời điểm phải thận trọng và theo hướng dẫn hiện hành.
 
 ## Tự kiểm tra
 
@@ -88,7 +92,7 @@ TB meningitis được quản lý phối hợp: bác sĩ lâm sàng, phòng xét
 [
  {"q": "Vì sao phác đồ tăng cường là một ý tưởng hấp dẫn, và vì sao nó không thành chuẩn mực?", "a": "Rifampicin thấm kém vào dịch não tủy, nên tăng liều kèm một fluoroquinolone nghe rất thuyết phục về mặt cơ chế. Một thử nghiệm ngẫu nhiên không tìm thấy lợi ích sống còn nói chung, nên nó không trở thành thường quy."},
  {"q": "Người bệnh xấu đi ở tuần thứ 2. Hãy kể những thứ bạn nghĩ đến trước khi nghĩ tới kháng thuốc.", "a": "Não úng thủy, đột quỵ, hạ natri máu, co giật, tăng áp lực nội sọ, phản ứng nghịch thường hoặc tuberculoma, độc tính thuốc, và tuân thủ."},
- {"q": "Vì sao không bắt đầu thuốc kháng virus sớm trong TB meningitis?", "a": "Bắt đầu sớm chưa cho thấy lợi ích sống còn ở bối cảnh này và có nguy cơ gây phản ứng viêm bên trong một khoang kín, nơi phù nề không có chỗ để giãn ra."}
+ {"q": "Vì sao không bắt đầu thuốc kháng virus sớm trong Lao màng não?", "a": "Bắt đầu sớm chưa cho thấy lợi ích sống còn ở bối cảnh này và có nguy cơ gây phản ứng viêm bên trong một khoang kín, nơi phù nề không có chỗ để giãn ra."}
 ]
 ```
 
@@ -109,3 +113,12 @@ TB meningitis được quản lý phối hợp: bác sĩ lâm sàng, phòng xét
 - Heemskerk AD và cộng sự. Intensified antituberculosis therapy in adults with tuberculous meningitis. *N Engl J Med* 2016. [PMID 26760084](https://pubmed.ncbi.nlm.nih.gov/26760084/) · [DOI](https://doi.org/10.1056/NEJMoa1507062)
 - Wilkinson RJ và cộng sự. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Abdool Karim SS và cộng sự. Integration of antiretroviral therapy with tuberculosis treatment (SAPiT). *N Engl J Med* 2011. [PMID 22010915](https://pubmed.ncbi.nlm.nih.gov/22010915/) · [DOI](https://doi.org/10.1056/NEJMoa1014181)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Donovan J và cộng sự. A clinical practice guideline for tuberculous meningitis. *Lancet Infect Dis* 2026 (đính chính: Lancet Infect Dis. 2025 Dec;25(12):e684). [PMID 40840485](https://pubmed.ncbi.nlm.nih.gov/40840485/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900364-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12419961/)
+- Gray RM và cộng sự. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
+- Nasiri MJ và cộng sự. A systematic review and meta-analysis of steroid use for treatment of TB meningitis. *Int J Tuberc Lung Dis* 2026. [PMID 42374702](https://pubmed.ncbi.nlm.nih.gov/42374702/) · [DOI](https://doi.org/10.5588/ijtld.25.0588)

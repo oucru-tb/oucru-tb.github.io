@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "What does a positive MPT64 immunochromatographic test on a culture tell you?",
-    "vi": "Test sắc ký miễn dịch MPT64 dương tính trên một culture cho bạn biết gì?"
+    "vi": "Test sắc ký miễn dịch MPT64 dương tính trên một nuôi cấy cho bạn biết gì?"
    },
    "options": {
     "en": [
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "A culture grows visible colonies in 4 days. What does this suggest?",
-    "vi": "Một culture mọc khuẩn lạc nhìn thấy được trong 4 ngày. Điều này gợi ý gì?"
+    "vi": "Một nuôi cấy mọc khuẩn lạc nhìn thấy được trong 4 ngày. Điều này gợi ý gì?"
    },
    "options": {
     "en": [
@@ -94,7 +94,7 @@
     ],
     "vi": [
      "Báo cáo là NTM",
-     "Khẳng định bằng test phân tử MTBC, vì mutation mpt64 gây âm tính giả",
+     "Khẳng định bằng test phân tử MTBC, vì đột biến mpt64 gây âm tính giả",
      "Chỉ cấy lại",
      "Điều trị như NTM theo kinh nghiệm"
     ]
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "False-negative MPT64 from mpt64 mutations or deletions is a recognised pitfall.",
-    "vi": "âm tính giả MPT64 do mutation hoặc mất đoạn mpt64 là một cạm bẫy đã được ghi nhận."
+    "vi": "âm tính giả MPT64 do đột biến hoặc mất đoạn mpt64 là một cạm bẫy đã được ghi nhận."
    }
   },
   {

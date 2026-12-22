@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Một lần chạy sequencing (giải trình tự) chứa mọi thứ có trong ống: sinh vật bạn cần, bất cứ thứ gì khác trong bệnh phẩm, bất cứ thứ gì trong hóa chất, và bất cứ thứ gì trôi sang từ giếng bên cạnh trên flow cell. Pipeline không biết phân biệt. Nó gióng những gì được đưa cho.
+Một lần chạy giải trình tự chứa mọi thứ có trong ống: sinh vật bạn cần, bất cứ thứ gì khác trong bệnh phẩm, bất cứ thứ gì trong hóa chất, và bất cứ thứ gì trôi sang từ giếng bên cạnh trên flow cell. Pipeline không biết phân biệt. Nó gióng những gì được đưa cho.
 
 Read từ sinh vật khác không đơn giản là không gióng được. Một số sẽ gióng, một cách không hoàn hảo, vào phần nào đó của bộ gen tham chiếu *M. tuberculosis* mà chúng giống nhất, và trình gọi biến thể trung thực báo những chỗ lệch đó là SNP.
 
@@ -54,7 +54,7 @@ Chuyện này thường gặp trên lâm sàng. Một người bệnh giãn ph�
 2. **Chỉ giữ read được gán cho MTBC** (hoặc cả read chưa phân loại, tùy chính sách, và chính sách đó phải được nêu rõ).
 3. **Ghi lại tỷ lệ bị loại.** Mẫu bị loại 40% read là một loại mẫu khác hẳn so với mẫu chỉ bị loại 2%.
 4. **Đánh trượt mẫu** nếu còn lại quá ít, thay vì phân tích phần sót lại.
-5. **Chạy mẫu chứng âm trên mọi lô** và sequencing chúng. Mẫu trắng mà cho ra read sẽ cho bạn biết hóa chất của mình chứa gì.
+5. **Chạy mẫu chứng âm trên mọi lô** và giải trình tự chúng. Mẫu trắng mà cho ra read sẽ cho bạn biết hóa chất của mình chứa gì.
 
 Goig và cộng sự cho thấy việc loại read nhiễm tạp bằng công cụ phân loại học giúp gọi biến thể chính xác hơn, trên cả dữ liệu thật lẫn mô phỏng. Đây nay là thực hành chuẩn, và một pipeline không có bước này nên được coi là chưa thẩm định.
 
@@ -64,7 +64,7 @@ mono
 
 ## Trong thực tế
 
-- **Hãy sequencing cả mẫu trắng.** Nó chỉ tốn một phần nhỏ flow cell và là cách duy nhất để mô tả nền nhiễm tạp hóa chất của chính bạn.
+- **Hãy giải trình tự cả mẫu trắng.** Nó chỉ tốn một phần nhỏ flow cell và là cách duy nhất để mô tả nền nhiễm tạp hóa chất của chính bạn.
 - **Báo tỷ lệ nhiễm tạp cùng mọi kết quả.** Nó thuộc về cùng chỗ với chỉ số độ sâu và độ rộng.
 - **Coi tín hiệu NTM bất ngờ là một phát hiện lâm sàng, không chỉ là vấn đề kỹ thuật.** Nó có thể chính là chẩn đoán.
 - **Hãy nghi ngờ biến thể tần suất thấp khớp với mẫu bên cạnh trên flow cell.** Trước khi gọi heteroresistance, hãy xem lần chạy đó còn những mẫu nào.
@@ -80,7 +80,7 @@ mono
 - Chỉ nhiễm tạp nhẹ cũng có thể đưa vào hàng trăm SNP dương tính giả và âm tính giả.
 - Bốn nguồn là NTM, vi hệ khoang miệng, nền hóa chất và index hopping; chỉ ba nguồn đầu bị bộ lọc phân loại học loại bỏ.
 - Index hopping tạo ra read *M. tuberculosis* thật từ một mẫu khác và giả dạng heteroresistance.
-- Pipeline không có bước lọc phân loại học, không ghi tỷ lệ nhiễm tạp và không sequencing mẫu chứng âm nên được coi là chưa thẩm định.
+- Pipeline không có bước lọc phân loại học, không ghi tỷ lệ nhiễm tạp và không giải trình tự mẫu chứng âm nên được coi là chưa thẩm định.
 
 ## Thuật ngữ chính
 
@@ -95,3 +95,10 @@ mono
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Thwe PM và cộng sự. Current Trends in Identification and Susceptibility Testing of Mycobacteria. *Clin Lab Med* 2025. [PMID 39892940](https://pubmed.ncbi.nlm.nih.gov/39892940/) · [DOI](https://doi.org/10.1016/j.cll.2024.10.002)
+- Saminathan G và cộng sự. Revolutionizing non-tuberculous mycobacteria research: Advances in molecular diagnostics, phylogenetics, and clinical management. *J Microbiol Methods* 2025. [PMID 40812685](https://pubmed.ncbi.nlm.nih.gov/40812685/) · [DOI](https://doi.org/10.1016/j.mimet.2025.107226)

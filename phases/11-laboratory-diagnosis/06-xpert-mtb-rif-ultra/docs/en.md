@@ -47,6 +47,10 @@ Practical points:
 - Some "disputed" or borderline *rpoB* mutations are detected by Xpert but missed by MGIT phenotypic DST; Xpert is usually right.
 - Xpert does not test isoniazid. Xpert MTB/XDR (next lesson) tests isoniazid, fluoroquinolones, ethionamide and amikacin.
 
+```vn
+{"en": "**In Viet Nam, Xpert is not a follow-on test. It is the first test.** Decision 162/QĐ-BYT puts rapid molecular testing (Xpert MTB/RIF, Xpert Ultra, Truenat, moderate-complexity NAAT) ahead of smear as the initial test for anyone being investigated for TB, and sets out national algorithms (Sơ đồ 1 to 8) built around that choice.\n\nThe guideline also settles the question that Ultra's extra sensitivity created. A **\"trace\"** result counts as bacteriological confirmation of TB in **children, people living with HIV, and extrapulmonary specimens**. In other adults a trace result is interpreted in context and repeated on a fresh specimen. That is the rule to apply when a clinician telephones the laboratory asking what trace means for their patient.\n\nOne more national rule worth knowing: TB-LAMP and TRC Ready are recognised, but they detect *M. tuberculosis* only and give **no information about rifampicin resistance**, so they cannot replace Xpert where resistance matters.", "vi": "**Tại Việt Nam, Xpert không phải xét nghiệm bổ sung. Đó là xét nghiệm đầu tay.** Quyết định 162/QĐ-BYT đặt xét nghiệm sinh học phân tử nhanh (Xpert MTB/RIF, Xpert Ultra, Truenat, NAAT độ phức tạp vừa) lên trước nhuộm soi, làm xét nghiệm ban đầu cho mọi người được khám phát hiện lao, và xây dựng các sơ đồ chẩn đoán quốc gia (Sơ đồ 1 đến 8) quanh lựa chọn đó.\n\nHướng dẫn cũng giải quyết vấn đề nảy sinh từ độ nhạy cao hơn của Ultra. Kết quả **\"trace\"** (vết) được tính là bằng chứng vi khuẩn khẳng định lao ở **trẻ em, người nhiễm HIV và bệnh phẩm ngoài phổi**. Ở người lớn khác, kết quả trace được diễn giải theo bối cảnh lâm sàng và làm lại trên mẫu bệnh phẩm mới. Đó là quy tắc cần áp dụng khi bác sĩ gọi điện xuống phòng xét nghiệm hỏi trace nghĩa là gì với người bệnh của họ.\n\nMột quy định quốc gia nữa cần nhớ: TB-LAMP và TRC Ready được công nhận, nhưng chỉ phát hiện *M. tuberculosis* và **không cho thông tin về kháng rifampicin**, nên không thay thế được Xpert khi cần biết tình trạng kháng thuốc."}
+```
+
 ## Take it away
 
 - Two result lines: MTB detection with load, and rifampicin resistance.
@@ -75,3 +79,12 @@ Practical points:
 
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition, via the TB Knowledge Sharing Platform. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Horne DJ et al. Xpert MTB/RIF Ultra assay for pulmonary tuberculosis and rifampicin resistance in adults and adolescents. *Cochrane Database Syst Rev* 2025. [PMID 40728034](https://pubmed.ncbi.nlm.nih.gov/40728034/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12305759/)
+- Kay AW et al. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12548016/)
+- Kohli M et al. Low-complexity automated nucleic acid amplification tests for extrapulmonary tuberculosis and rifampicin resistance in adults and adolescents. *Cochrane Database Syst Rev* 2025. [PMID 40757508](https://pubmed.ncbi.nlm.nih.gov/40757508/) · [DOI](https://doi.org/10.1002/14651858.CD012768.pub4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12320217/)

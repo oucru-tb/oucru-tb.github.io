@@ -82,3 +82,11 @@ Evidence that this axis is necessary:
 - Flynn JL et al. An essential role for interferon gamma in resistance to Mycobacterium tuberculosis infection. *J Exp Med* 1993. [PMID 7504064](https://pubmed.ncbi.nlm.nih.gov/7504064/) · [DOI](https://doi.org/10.1084/jem.178.6.2249)
 - Bustamante J et al. Mendelian susceptibility to mycobacterial disease: genetic, immunological, and clinical features of inborn errors of IFN-γ immunity. *Semin Immunol* 2014. [PMID 25453225](https://pubmed.ncbi.nlm.nih.gov/25453225/) · [DOI](https://doi.org/10.1016/j.smim.2014.09.008)
 - O'Garra A et al. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Panda S et al. Effector Functions of Conventional and Unconventional Mycobacterium tuberculosis (Mtb)-Specific T Cells. *Cold Spring Harb Perspect Med* 2026. [PMID 41184129](https://pubmed.ncbi.nlm.nih.gov/41184129/) · [DOI](https://doi.org/10.1101/cshperspect.a041829) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12863182/)
+- Lefrançais E et al. Finding and filling the knowledge gaps in mechanisms of T cell-mediated TB immunity to inform vaccine design. *Nat Rev Immunol* 2025. [PMID 40514544](https://pubmed.ncbi.nlm.nih.gov/40514544/) · [DOI](https://doi.org/10.1038/s41577-025-01192-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12720485/)
+- Lewinsohn DA et al. Immunodominant Tuberculosis Antigens Recognized by Human CD4+ and CD8+ T Cells. *Cold Spring Harb Perspect Med* 2026. [PMID 41997731](https://pubmed.ncbi.nlm.nih.gov/41997731/) · [DOI](https://doi.org/10.1101/cshperspect.a041816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13552263/)

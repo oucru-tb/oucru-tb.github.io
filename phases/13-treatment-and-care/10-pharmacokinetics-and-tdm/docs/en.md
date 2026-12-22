@@ -78,3 +78,11 @@ This is exactly the TDM indication. Measuring rifampicin and isoniazid at 2 and 
 - Alsultan A, Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis: an update. *Drugs* 2014. [PMID 24846578](https://pubmed.ncbi.nlm.nih.gov/24846578/) · [DOI](https://doi.org/10.1007/s40265-014-0222-8)
 - Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis. *Drugs* 2002. [PMID 12381217](https://pubmed.ncbi.nlm.nih.gov/12381217/) · [DOI](https://doi.org/10.2165/00003495-200262150-00001)
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Noeriman AR et al. Therapeutic Drug Monitoring for Improving Tuberculosis Treatment Outcomes: A Scoping Review of Clinical Studies. *Clin Pharmacokinet* 2026. [PMID 41566098](https://pubmed.ncbi.nlm.nih.gov/41566098/) · [DOI](https://doi.org/10.1007/s40262-025-01609-x)
+- Metarfi Y et al. Therapeutic drug monitoring in anti-tuberculosis treatment: a systematic review. *J Antimicrob Chemother* 2025. [PMID 40256853](https://pubmed.ncbi.nlm.nih.gov/40256853/) · [DOI](https://doi.org/10.1093/jac/dkaf126)
+- Cevik M et al. A systematic review on the effect of diabetes mellitus on the pharmacokinetics of TB drugs. *Int J Tuberc Lung Dis* 2024. [PMID 39188008](https://pubmed.ncbi.nlm.nih.gov/39188008/) · [DOI](https://doi.org/10.5588/ijtld.23.0507)

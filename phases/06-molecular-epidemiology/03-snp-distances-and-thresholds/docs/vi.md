@@ -15,7 +15,7 @@ Hai người bệnh trong cùng một khu chung cư đều mắc MDR-TB (lao đa
 
 ## Khái niệm
 
-**SNP distance** là số khác biệt đơn nucleotide giữa hai bộ gen, sau khi loại bỏ các vùng khó sequencing (giải trình tự) (gen lặp PE/PPE, yếu tố di động) và thường cả các vị trí liên quan kháng thuốc.
+**SNP distance** là số khác biệt đơn nucleotide giữa hai bộ gen, sau khi loại bỏ các vùng khó giải trình tự (gen lặp PE/PPE, yếu tố di động) và thường cả các vị trí liên quan kháng thuốc.
 
 *M. tuberculosis* tiến hóa chậm: khoảng **0,3 đến 0,5 SNP mỗi bộ gen mỗi năm** trong nhiều nghiên cứu. Vì vậy:
 
@@ -34,10 +34,10 @@ Vì sao ngưỡng chỉ mang tính tham khảo:
 1. Đồng hồ không cố định: giai đoạn tiềm ẩn có thể làm tiến hóa chậm lại, bệnh hoạt động có thể làm nhanh hơn.
 2. Đa dạng trong vật chủ: một người bệnh có thể mang nhiều biến thể gần nhau, một khuẩn lạc không đại diện cho cả quần thể.
 3. Quy trình phân tích khác nhau: cách che vùng, ngưỡng độ phủ và bộ gen tham chiếu có thể làm khoảng cách thay đổi vài SNP.
-4. Ca bệnh không được lấy mẫu: hai chủng cách nhau 2 SNP có thể cùng bị lây từ một người thứ ba chưa được sequencing.
+4. Ca bệnh không được lấy mẫu: hai chủng cách nhau 2 SNP có thể cùng bị lây từ một người thứ ba chưa được giải trình tự.
 
 ```vn
-{"en": "Vietnamese isolates have been used to show that **the pathway to resistance is not the same in every lineage.** A genomic study of a diverse Vietnamese collection found lineage-specific differences in how often resistance was acquired and how readily resistant strains were transmitted, with different lineages taking characteristic mutational routes.\n\nTwo practical consequences for anyone reading genomes here. First, a resistance prediction tool trained mostly on one lineage may behave differently on local isolates. Second, when you interpret a cluster, the lineage is part of the story, not a label to be dropped once the SNP distance is calculated.", "vi": "Các chủng phân lập ở Việt Nam đã được dùng để cho thấy **con đường dẫn tới kháng thuốc không giống nhau ở mọi lineage.** Một nghiên cứu hệ gen trên một bộ sưu tập đa dạng của Việt Nam đã tìm thấy khác biệt theo lineage về tần suất xuất hiện kháng thuốc và mức độ dễ lây lan của các chủng kháng thuốc, với mỗi lineage đi theo những lối mutation (đột biến) đặc trưng riêng.\n\nCó hai hệ quả thực tế cho người đọc hệ gen ở đây. Thứ nhất, một công cụ dự đoán kháng thuốc được huấn luyện chủ yếu trên một lineage có thể hành xử khác đi trên các chủng tại chỗ. Thứ hai, khi bạn diễn giải một transmission cluster (cụm lây truyền), lineage là một phần của câu chuyện chứ không phải cái nhãn để bỏ đi sau khi đã tính xong SNP distance (khoảng cách SNP)."}
+{"en": "Vietnamese isolates have been used to show that **the pathway to resistance is not the same in every lineage.** A genomic study of a diverse Vietnamese collection found lineage-specific differences in how often resistance was acquired and how readily resistant strains were transmitted, with different lineages taking characteristic mutational routes.\n\nTwo practical consequences for anyone reading genomes here. First, a resistance prediction tool trained mostly on one lineage may behave differently on local isolates. Second, when you interpret a cluster, the lineage is part of the story, not a label to be dropped once the SNP distance is calculated.", "vi": "Các chủng phân lập ở Việt Nam đã được dùng để cho thấy **con đường dẫn tới kháng thuốc không giống nhau ở mọi lineage.** Một nghiên cứu hệ gen trên một bộ sưu tập đa dạng của Việt Nam đã tìm thấy khác biệt theo lineage về tần suất xuất hiện kháng thuốc và mức độ dễ lây lan của các chủng kháng thuốc, với mỗi lineage đi theo những lối đột biến đặc trưng riêng.\n\nCó hai hệ quả thực tế cho người đọc hệ gen ở đây. Thứ nhất, một công cụ dự đoán kháng thuốc được huấn luyện chủ yếu trên một lineage có thể hành xử khác đi trên các chủng tại chỗ. Thứ hai, khi bạn diễn giải một cụm lây truyền, lineage là một phần của câu chuyện chứ không phải cái nhãn để bỏ đi sau khi đã tính xong SNP distance (khoảng cách SNP)."}
 ```
 
 ## Trong thực tế
@@ -47,9 +47,9 @@ Vì sao ngưỡng chỉ mang tính tham khảo:
  "s1": {"text": "Người bệnh A (chẩn đoán tháng 3) và B (chẩn đoán tháng 9) sống cùng khu. WGS cho thấy cả hai thuộc Dòng 2, MDR-TB, cách nhau 2 SNP. Bạn có thể kết luận gì?", "choices": [
   {"label": "A lây cho B", "feedback": "SNP distance không có hướng, và một người thứ ba có thể đã lây cho cả hai.", "correct": false},
   {"label": "Họ có thể thuộc cùng một mạng lưới lây truyền gần đây", "next": "s2"}]},
- "s2": {"text": "Phỏng vấn cho thấy cả hai đến cùng một quán cà phê mỗi tối. Người bệnh C, nhân viên quán, đã điều trị lao năm ngoái nhưng chưa được sequencing. Bước tiếp theo?", "choices": [
+ "s2": {"text": "Phỏng vấn cho thấy cả hai đến cùng một quán cà phê mỗi tối. Người bệnh C, nhân viên quán, đã điều trị lao năm ngoái nhưng chưa được giải trình tự. Bước tiếp theo?", "choices": [
   {"label": "Dừng lại: hệ gen đã trả lời xong", "feedback": "Hệ gen gợi ý mối liên quan; dịch tễ học tìm ra con đường lây và các ca khác.", "correct": false},
-  {"label": "Lấy chủng lưu trữ của C để sequencing và sàng lọc nhân viên, khách quen của quán", "next": "s3"}]},
+  {"label": "Lấy chủng lưu trữ của C để giải trình tự và sàng lọc nhân viên, khách quen của quán", "next": "s3"}]},
  "s3": {"text": "Chủng của C cách A 1 SNP và cách B 2 SNP. Sàng lọc phát hiện thêm hai ca.", "end": "Hệ gen cộng dịch tễ học cùng nhau tìm ra một cụm lây quanh quán cà phê."}}}
 ```
 
@@ -82,3 +82,10 @@ Vì sao ngưỡng chỉ mang tính tham khảo:
 - Walker TM và cộng sự. Whole-genome sequencing to delineate Mycobacterium tuberculosis outbreaks. *Lancet Infect Dis* 2013. [PMID 23158499](https://pubmed.ncbi.nlm.nih.gov/23158499/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70277-3)
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Silcocks M và cộng sự. Evolution and transmission of antibiotic resistance is driven by Beijing lineage Mycobacterium tuberculosis in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Wang JL và cộng sự. Clinical Mycobacterium tuberculosis isolates exhibit a molecular clock rate below 1 SNP per genome per year. *Front Microbiol* 2025. [PMID 40584032](https://pubmed.ncbi.nlm.nih.gov/40584032/) · [DOI](https://doi.org/10.3389/fmicb.2025.1591792) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12202658/)
+- Lan Y và cộng sự. Integrating genomic and spatial analyses to describe tuberculosis transmission: a scoping review. *Lancet Microbe* 2025. [PMID 40228509](https://pubmed.ncbi.nlm.nih.gov/40228509/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101094) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371702/)

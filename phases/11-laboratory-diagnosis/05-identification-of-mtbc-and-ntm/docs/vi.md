@@ -11,15 +11,15 @@
 
 ## Vấn đề
 
-Một phụ nữ 62 tuổi bị giãn phế quản có ba mẫu đờm mọc acid-fast bacilli (trực khuẩn kháng acid). Bà được bắt đầu điều trị lao chuẩn. Sáu tuần sau bà không đỡ, và phòng xét nghiệm tham chiếu báo *Mycobacterium avium* complex. Bà đã uống bốn thuốc lao cho một bệnh mà chúng không điều trị, còn phác đồ bà thực sự cần thì khác, dài hơn và khó hơn.
+Một phụ nữ 62 tuổi bị giãn phế quản có ba mẫu đờm mọc trực khuẩn kháng acid. Bà được bắt đầu điều trị lao chuẩn. Sáu tuần sau bà không đỡ, và phòng xét nghiệm tham chiếu báo *Mycobacterium avium* complex. Bà đã uống bốn thuốc lao cho một bệnh mà chúng không điều trị, còn phác đồ bà thực sự cần thì khác, dài hơn và khó hơn.
 
-Chuyện này không hiếm. Ở nhiều nơi, một tỷ lệ đáng kể chủng kháng acid hoàn toàn không phải *M. tuberculosis* complex. Định danh chính là ranh giới giữa một culture (nuôi cấy) dương tính và một chẩn đoán sai.
+Chuyện này không hiếm. Ở nhiều nơi, một tỷ lệ đáng kể chủng kháng acid hoàn toàn không phải *M. tuberculosis* complex. Định danh chính là ranh giới giữa một nuôi cấy (nuôi cấy) dương tính và một chẩn đoán sai.
 
 ## Khái niệm
 
 ### MTBC hay NTM: ngã rẽ đầu tiên
 
-Khi culture mọc, câu hỏi đầu tiên không phải "loài nào" mà là "đây có phải *M. tuberculosis* complex (MTBC) hay không?" Có ba kiểu trả lời được dùng trong thường quy:
+Khi nuôi cấy mọc, câu hỏi đầu tiên không phải "loài nào" mà là "đây có phải *M. tuberculosis* complex (MTBC) hay không?" Có ba kiểu trả lời được dùng trong thường quy:
 
 | Phương pháp | Dựa vào | Thời gian | Ghi chú |
 | --- | --- | --- | --- |
@@ -27,11 +27,11 @@ Khi culture mọc, câu hỏi đầu tiên không phải "loài nào" mà là "�
 | Probe phân tử hoặc PCR (kể cả line probe assay) | Các đích ADN đặc hiệu MTBC | Vài giờ | Cũng cho biết một số loài NTM |
 | Đặc điểm mọc và sinh hóa | Tốc độ, sắc tố, tạo thừng, nitrate, niacin | Vài tuần | Phần lớn mang tính lịch sử; quá chậm và dễ sai |
 
-Phân tích gộp các test thương mại dựa trên MPT64 cho thấy sensitivity (độ nhạy) và specificity (độ đặc hiệu) cao khi định danh MTBC từ culture, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.
+Phân tích gộp các test thương mại dựa trên MPT64 cho thấy độ nhạy và độ đặc hiệu cao khi định danh MTBC từ nuôi cấy, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.
 
 Hai lưu ý về MPT64:
 
-1. Một số chủng MTBC mang mutation (đột biến) hoặc mất đoạn ở *mpt64* và cho **âm tính giả**. Chủng có biểu hiện lâm sàng và hình thái giống lao nhưng MPT64 âm cần được khẳng định bằng xét nghiệm phân tử.
+1. Một số chủng MTBC mang đột biến hoặc mất đoạn ở *mpt64* và cho **âm tính giả**. Chủng có biểu hiện lâm sàng và hình thái giống lao nhưng MPT64 âm cần được khẳng định bằng xét nghiệm phân tử.
 2. *M. bovis* BCG cũng tiết MPT64, nên test dương tính ở trẻ có tổn thương tại chỗ tiêm BCG tự nó không phân biệt được bệnh do BCG với lao.
 
 ### Những dấu hiệu trước khi có kết quả định danh
@@ -39,7 +39,7 @@ Hai lưu ý về MPT64:
 Trong lúc chờ, vài đặc điểm có ích:
 
 - **Tốc độ mọc.** MTBC mọc chậm (trên 7 ngày). Các loài mọc nhanh như *M. abscessus* và *M. fortuitum* xuất hiện trong chưa đầy một tuần, đây là dấu hiệu mạnh phản đối chẩn đoán lao.
-- **Tạo thừng.** Hình ảnh thừng ngoằn ngoèo trên tiêu bản từ culture lỏng gợi ý MTBC, nhưng NTM cũng có thể tạo thừng.
+- **Tạo thừng.** Hình ảnh thừng ngoằn ngoèo trên tiêu bản từ nuôi cấy lỏng gợi ý MTBC, nhưng NTM cũng có thể tạo thừng.
 - **Sắc tố.** MTBC không có sắc tố (màu nâu nhạt). Các loài sinh sắc tố khi có ánh sáng hoặc trong tối đều là NTM.
 - **Hình thái khuẩn lạc** trên môi trường đặc: MTBC thường sần, khô và màu nâu nhạt.
 
@@ -53,17 +53,17 @@ Phức hợp này gồm *M. tuberculosis*, *M. africanum* (lineage 5 và 6), *M.
 - *M. bovis* đặt ra câu hỏi về nguồn lây từ động vật: sữa chưa tiệt trùng, tiếp xúc với gia súc, phơi nhiễm nghề nghiệp.
 - Bệnh do BCG ở trẻ nhỏ gợi ý một khiếm khuyết miễn dịch và làm thay đổi hướng thăm dò.
 
-Phân tích vùng khác biệt (region of difference), spoligotyping hoặc whole-genome sequencing (giải trình tự toàn bộ hệ gen) phân biệt được các thành viên trong phức hợp. Whole-genome sequencing cho kết quả này như một sản phẩm phụ.
+Phân tích vùng khác biệt (region of difference), spoligotyping hoặc giải trình tự toàn bộ hệ gen phân biệt được các thành viên trong phức hợp. Giải trình tự toàn bộ hệ gen cho kết quả này như một sản phẩm phụ.
 
 ### Vì sao định danh NTM có ý nghĩa lâm sàng
 
-Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩn lâm sàng, hình ảnh và vi sinh, không dựa trên một culture dương tính đơn lẻ. Một chủng phân lập ở người không có bệnh cảnh phù hợp thường là vi khuẩn cư trú hoặc nhiễm bẩn. Điều trị khác nhau theo loài, thường nhiều thuốc và kéo dài, và với một số loài kết quả kém. Vì vậy, gửi mọi chủng NTM tới nơi định danh được loài là việc đáng làm.
+Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩn lâm sàng, hình ảnh và vi sinh, không dựa trên một nuôi cấy dương tính đơn lẻ. Một chủng phân lập ở người không có bệnh cảnh phù hợp thường là vi khuẩn cư trú hoặc nhiễm bẩn. Điều trị khác nhau theo loài, thường nhiều thuốc và kéo dài, và với một số loài kết quả kém. Vì vậy, gửi mọi chủng NTM tới nơi định danh được loài là việc đáng làm.
 
 ## Trong thực tế
 
 ```case
 {"title": "Kháng acid, nhưng không phải lao", "start": "s1", "steps": {
- "s1": {"text": "Một ống culture lỏng báo dương vào ngày thứ 4. Tiêu bản thấy acid-fast bacilli. Tốc độ mọc gợi ý điều gì?", "choices": [
+ "s1": {"text": "Một ống nuôi cấy lỏng báo dương vào ngày thứ 4. Tiêu bản thấy trực khuẩn kháng acid. Tốc độ mọc gợi ý điều gì?", "choices": [
   {"label": "Loài mọc nhanh: ít khả năng là MTBC", "next": "s2"},
   {"label": "Không gợi ý gì; tốc độ thay đổi tùy trường hợp", "feedback": "MTBC mọc chậm, cần hơn một tuần. Mọc trong 4 ngày hướng mạnh đến một NTM mọc nhanh.", "correct": false}]},
  "s2": {"text": "Test MPT64 âm tính. Bạn kết luận gì?", "choices": [
@@ -79,7 +79,7 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 ## Ý chính
 
 - Câu hỏi định danh đầu tiên là có phải MTBC hay không; MPT64 trả lời trong vài phút cho phần lớn chủng.
-- MPT64 có thể âm tính giả (mutation ở mpt64) và dương tính với BCG.
+- MPT64 có thể âm tính giả (đột biến ở mpt64) và dương tính với BCG.
 - Mọc nhanh là lý lẽ mạnh phản đối MTBC; sắc tố, tạo thừng và hình thái chỉ là dấu hiệu phân loại sơ bộ.
 - Trong MTBC, *M. bovis* quan trọng vì kháng pyrazinamide tự nhiên.
 - Bệnh do NTM cần đủ cả tiêu chuẩn lâm sàng, hình ảnh và vi sinh, không phải một lần cấy.
@@ -89,7 +89,7 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 ```reveal
 [
  {"q": "Vì sao việc định danh M. bovis làm thay đổi điều trị?", "a": "Nó kháng pyrazinamide tự nhiên, nên phác đồ bốn thuốc chuẩn thực chất chỉ còn ba thuốc và logic phác đồ ngắn không còn đúng."},
- {"q": "Một chủng rất giống lao nhưng MPT64 âm tính. Làm gì tiếp?", "a": "Đừng bỏ chẩn đoán lao. Một số chủng MTBC có mutation hoặc mất đoạn mpt64; hãy khẳng định bằng đích phân tử MTBC hoặc sequencing (giải trình tự)."},
+ {"q": "Một chủng rất giống lao nhưng MPT64 âm tính. Làm gì tiếp?", "a": "Đừng bỏ chẩn đoán lao. Một số chủng MTBC có đột biến hoặc mất đoạn mpt64; hãy khẳng định bằng đích phân tử MTBC hoặc giải trình tự."},
  {"q": "Vì sao một lần cấy NTM dương tính không nên dẫn đến điều trị?", "a": "NTM có trong môi trường và có thể cư trú hoặc gây nhiễm bẩn. Chẩn đoán cần triệu chứng, hình ảnh phù hợp và chủng phân lập lặp lại."}
 ]
 ```
@@ -99,7 +99,7 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | MTBC | Chỉ có M. tuberculosis | Một phức hợp gồm cả M. bovis, M. africanum, BCG và các loài khác |
-| MPT64 | Xét nghiệm tìm lao ở người bệnh | Test antigen (kháng nguyên) trên chủng đã nuôi cấy, phân biệt MTBC với NTM |
+| MPT64 | Xét nghiệm tìm lao ở người bệnh | Test kháng nguyên trên chủng đã nuôi cấy, phân biệt MTBC với NTM |
 | Loài mọc nhanh | Vi khuẩn hung hãn hơn | Mycobacterium mọc thấy được trong dưới 7 ngày; là một nhóm NTM theo định nghĩa |
 | Phân lập được NTM | Bệnh do NTM | Phân lập được không có nghĩa là mắc bệnh; phải đủ tiêu chuẩn |
 
@@ -108,3 +108,11 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Yin X và cộng sự. Commercial MPT64-based tests for rapid identification of Mycobacterium tuberculosis complex: a meta-analysis. *J Infect* 2013. [PMID 23796870](https://pubmed.ncbi.nlm.nih.gov/23796870/) · [DOI](https://doi.org/10.1016/j.jinf.2013.06.009)
 - Daley CL và cộng sự. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Severova L và cộng sự. Detection, Isolation, and Identification of Mycobacteria That Cause Nontuberculous Mycobacterial Disease and Tuberculosis. *Pathogens* 2025. [PMID 41471257](https://pubmed.ncbi.nlm.nih.gov/41471257/) · [DOI](https://doi.org/10.3390/pathogens14121302) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12735535/)
+- Wang X và cộng sự. Diagnostic performance of MALDI-TOF MS for non-tuberculous mycobacteria: A systematic review and meta-analysis. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 41171362](https://pubmed.ncbi.nlm.nih.gov/41171362/) · [DOI](https://doi.org/10.1007/s10096-025-05308-0)
+- Thwe PM và cộng sự. Current Trends in Identification and Susceptibility Testing of Mycobacteria. *Clin Lab Med* 2025. [PMID 39892940](https://pubmed.ncbi.nlm.nih.gov/39892940/) · [DOI](https://doi.org/10.1016/j.cll.2024.10.002)

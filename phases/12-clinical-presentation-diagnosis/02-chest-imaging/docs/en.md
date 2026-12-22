@@ -66,6 +66,10 @@ CT is more sensitive for tree-in-bud change, small cavities, mediastinal nodes a
  "s3": {"text": "CT shows bronchiectasis in the fibrotic areas. Sputum grows mixed flora; culture for mycobacteria is negative.", "end": "Post-TB bronchiectasis, not relapse. The old films were the key."}}}
 ```
 
+```vn
+{"en": "**Decision 162/QĐ-BYT makes the film an entry point in its own right, and allows software to help read it.** In the national guideline an abnormal chest X-ray suggestive of TB puts a person into the diagnostic pathway even with no symptoms at all, which is what makes X-ray screening of contacts and high-risk groups worth doing.\n\nThe guideline tabulates the patterns to look for: infiltrates and nodules, especially in the upper lobes and the apical segment of the lower lobe; cavitation; miliary shadowing; pleural effusion; hilar and mediastinal lymphadenopathy; fibrosis, calcification and volume loss in old disease. It notes that in people living with HIV and in young children the film is often atypical or normal, so a normal film does not close the question.\n\nIt also states that **software using artificial intelligence may be used to support chest X-ray reading**. In Viet Nam, computer-aided detection is not an experimental extra; it is named in the standard.", "vi": "**Quyết định 162/QĐ-BYT xem phim Xquang là một cửa vào độc lập, và cho phép dùng phần mềm hỗ trợ đọc phim.** Trong hướng dẫn quốc gia, hình ảnh Xquang ngực bất thường nghi lao đủ để đưa một người vào quy trình chẩn đoán ngay cả khi hoàn toàn không có triệu chứng, và đó chính là lý do sàng lọc bằng Xquang cho người tiếp xúc và nhóm nguy cơ cao là việc đáng làm.\n\nHướng dẫn lập bảng các hình thái cần tìm: thâm nhiễm và nốt, nhất là ở thùy trên và phân thùy đỉnh của thùy dưới; hang; hình ảnh lao kê; tràn dịch màng phổi; hạch rốn phổi và trung thất; xơ, vôi hóa và co kéo trong tổn thương cũ. Hướng dẫn lưu ý ở người nhiễm HIV và trẻ nhỏ, phim thường không điển hình hoặc bình thường, nên phim bình thường không loại trừ được bệnh.\n\nHướng dẫn cũng nêu **có thể sử dụng phần mềm trí tuệ nhân tạo hỗ trợ đọc phim Xquang ngực**. Tại Việt Nam, phần mềm hỗ trợ chẩn đoán không phải thứ thử nghiệm thêm vào; nó được nêu tên trong chuẩn quốc gia."}
+```
+
 ## Take it away
 
 - The chest radiograph raises or lowers suspicion; it never confirms TB.
@@ -99,3 +103,12 @@ CT is more sensitive for tree-in-bud change, small cavities, mediastinal nodes a
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Tavaziva G et al. Chest X-ray analysis with deep learning-based software as a triage test for pulmonary tuberculosis: an individual patient data meta-analysis of diagnostic accuracy. *Clin Infect Dis* 2022. [PMID 34286831](https://pubmed.ncbi.nlm.nih.gov/34286831/) · [DOI](https://doi.org/10.1093/cid/ciab639)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Bomanji JB et al. Imaging Modalities in Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41912289](https://pubmed.ncbi.nlm.nih.gov/41912289/) · [DOI](https://doi.org/10.1101/cshperspect.a041827) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13322062/)
+- Pattamapaspong N et al. Imaging of thoracic tuberculosis: pulmonary and extrapulmonary. *BJR Open* 2024. [PMID 39363908](https://pubmed.ncbi.nlm.nih.gov/39363908/) · [DOI](https://doi.org/10.1093/bjro/tzae031) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/)
+- Lawal IO et al. Updates on tuberculosis imaging. *Semin Nucl Med* 2026. [PMID 42025532](https://pubmed.ncbi.nlm.nih.gov/42025532/) · [DOI](https://doi.org/10.1053/j.semnuclmed.2026.04.005)

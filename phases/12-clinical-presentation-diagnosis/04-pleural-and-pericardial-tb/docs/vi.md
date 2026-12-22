@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Một người trẻ có tràn dịch màng phổi một bên, sốt và sụt cân. Ở nơi tỷ lệ mắc cao, đây là lao cho đến khi chứng minh được điều ngược lại, vậy mà dịch màng phổi lại âm tính với culture (nuôi cấy) trong đa số trường hợp, và Xpert riêng trên dịch bỏ sót phần lớn ca bệnh. Người bệnh được điều trị dựa trên lâm sàng, và một số trong đó thực ra bị lymphoma hoặc mủ màng phổi.
+Một người trẻ có tràn dịch màng phổi một bên, sốt và sụt cân. Ở nơi tỷ lệ mắc cao, đây là lao cho đến khi chứng minh được điều ngược lại, vậy mà dịch màng phổi lại âm tính với nuôi cấy (nuôi cấy) trong đa số trường hợp, và Xpert riêng trên dịch bỏ sót phần lớn ca bệnh. Người bệnh được điều trị dựa trên lâm sàng, và một số trong đó thực ra bị lymphoma hoặc mủ màng phổi.
 
 Lao màng ngoài tim có cùng vấn đề nhưng gay gắt hơn: dịch cũng ít giá trị như vậy, mà người bệnh có thể tử vong vì chèn ép tim hoặc tàn tật vì co thắt màng ngoài tim.
 
@@ -30,11 +30,11 @@ Chỉ một sự thật đó đã giải thích mọi điều tiếp theo: **hã
 | Soi dịch màng phổi | Rất thấp |
 | Nuôi cấy dịch màng phổi | Thấp |
 | Xpert Ultra trên dịch màng phổi | Thấp; kết quả âm tính không mang nhiều thông tin |
-| Histology (mô bệnh học) **sinh thiết** màng phổi kèm nuôi cấy | Cao hơn nhiều; granuloma có hoặc không kèm AFB |
+| Mô bệnh học **sinh thiết** màng phổi kèm nuôi cấy | Cao hơn nhiều; granuloma có hoặc không kèm AFB |
 | Adenosine deaminase (ADA) trong dịch | Công cụ hỗ trợ khẳng định hoặc loại trừ hữu ích với dịch tiết ưu thế lympho ở vùng tỷ lệ mắc cao |
 | Đờm (kể cả khi không ho) | Vẫn nên gửi; một tỷ lệ cho kết quả dương tính |
 
-Dịch điển hình: **dịch tiết ưu thế lympho**, protein cao, glucose thay đổi, và ADA tăng. ADA đã được nghiên cứu trong nhiều phân tích gộp, với sensitivity (độ nhạy) và specificity (độ đặc hiệu) tốt ở những quần thể mà lao là nguyên nhân chính của dịch tiết tăng lympho; hiệu năng của nó giảm ở nơi mủ màng phổi, bệnh thấp khớp hay lymphoma phổ biến, vì các bệnh này cũng làm tăng ADA.
+Dịch điển hình: **dịch tiết ưu thế lympho**, protein cao, glucose thay đổi, và ADA tăng. ADA đã được nghiên cứu trong nhiều phân tích gộp, với độ nhạy và độ đặc hiệu tốt ở những quần thể mà lao là nguyên nhân chính của dịch tiết tăng lympho; hiệu năng của nó giảm ở nơi mủ màng phổi, bệnh thấp khớp hay lymphoma phổ biến, vì các bệnh này cũng làm tăng ADA.
 
 Một trình tự thực hành: lấy dịch để đếm tế bào, định lượng protein, ADA, Xpert và nuôi cấy; **sinh thiết màng phổi ngay trong cùng lần thủ thuật** ở nơi làm được; gửi đờm ngay cả khi người bệnh không ho.
 
@@ -62,9 +62,9 @@ Bệnh cảnh trải từ tràn dịch tình cờ phát hiện, đến chèn ép
   {"label": "Điều trị lao, sau khi đã cân nhắc và xử lý các chẩn đoán khác", "next": "s2"},
   {"label": "Loại trừ lao vì Xpert âm tính", "feedback": "Dịch màng phổi là bệnh phẩm ít vi khuẩn. Xpert âm trên dịch có trọng lượng rất nhỏ khi đối diện một bệnh cảnh phù hợp.", "correct": false}]},
  "s2": {"text": "Nhóm điều trị hỏi còn nên làm gì trước khi bắt đầu. Bổ sung mạnh nhất là gì?", "choices": [
-  {"label": "Sinh thiết màng phổi để làm histology và nuôi cấy", "next": "s3"},
+  {"label": "Sinh thiết màng phổi để làm mô bệnh học và nuôi cấy", "next": "s3"},
   {"label": "Làm lại Xpert dịch trên lần chọc hút thứ hai", "feedback": "Lặp lại một xét nghiệm có tỷ lệ phát hiện thấp trên cùng một khoang thì thêm rất ít. Bệnh nằm ở màng.", "correct": false}]},
- "s3": {"text": "Sinh thiết cho thấy viêm màng phổi dạng granuloma; nuôi cấy sau đó mọc M. tuberculosis, nhạy cảm hoàn toàn.", "end": "Sinh thiết đã biến một chẩn đoán lâm sàng thành chẩn đoán khẳng định, kèm theo cả kết quả sensitivity (độ nhạy) cảm thuốc."}}}
+ "s3": {"text": "Sinh thiết cho thấy viêm màng phổi dạng granuloma; nuôi cấy sau đó mọc M. tuberculosis, nhạy cảm hoàn toàn.", "end": "Sinh thiết đã biến một chẩn đoán lâm sàng thành chẩn đoán khẳng định, kèm theo cả kết quả độ nhạy cảm thuốc."}}}
 ```
 
 ## Ý chính
@@ -99,3 +99,11 @@ Bệnh cảnh trải từ tràn dịch tình cờ phát hiện, đến chèn ép
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Palma RM và cộng sự. Diagnostic accuracy of pleural fluid adenosine deaminase for diagnosing tuberculosis: meta-analysis of Spanish studies. *Arch Bronconeumol* 2019. [PMID 30612601](https://pubmed.ncbi.nlm.nih.gov/30612601/) · [DOI](https://doi.org/10.1016/j.arbres.2018.05.007)
 - Mayosi BM và cộng sự. Prednisolone and Mycobacterium indicus pranii in tuberculous pericarditis. *N Engl J Med* 2014. [PMID 25178809](https://pubmed.ncbi.nlm.nih.gov/25178809/) · [DOI](https://doi.org/10.1056/NEJMoa1407380)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Chan KKP và cộng sự. State of the art: practical evaluation and management of tuberculous pleural effusion. *Curr Opin Pulm Med* 2027. [PMID 42750391](https://pubmed.ncbi.nlm.nih.gov/42750391/) · [DOI](https://doi.org/10.1097/MCP.0000000000001317)
+- Kamal YA, Elkhayat H. Pleural Tuberculosis. *Thorac Surg Clin* 2026. [PMID 42336509](https://pubmed.ncbi.nlm.nih.gov/42336509/) · [DOI](https://doi.org/10.1016/j.thorsurg.2026.02.008)
+- Sang J và cộng sự. The Use of Corticosteroids in Patients With Pleural and Pericardial Tuberculosis. *J Community Hosp Intern Med Perspect* 2025. [PMID 40309295](https://pubmed.ncbi.nlm.nih.gov/40309295/) · [DOI](https://doi.org/10.55729/2000-9666.1453) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12039331/)

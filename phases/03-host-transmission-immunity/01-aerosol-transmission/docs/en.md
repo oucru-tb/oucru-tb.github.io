@@ -66,3 +66,11 @@ TB is **not** spread by sharing dishes, clothes, bedding or by touching surfaces
 
 - WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022. [WHO](https://www.who.int/publications/i/item/9789240055889)
 - Riley RL, Mills CC, Nyka W, et al. Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. *Am J Hyg* 1959; reprinted *Am J Epidemiol* 1995. [PMID 7785671](https://pubmed.ncbi.nlm.nih.gov/7785671/) · [DOI](https://doi.org/10.1093/oxfordjournals.aje.a117542)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Patterson B et al. Aerobiology and Transmission of Mycobacterium tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 42527302](https://pubmed.ncbi.nlm.nih.gov/42527302/) · [DOI](https://doi.org/10.1101/cshperspect.a041890) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13637634/)
+- Brown TS et al. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
+- Nathavitharana RR et al. Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. *J Infect Dis* 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/) · [DOI](https://doi.org/10.1093/infdis/jiae482) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054730/)

@@ -16,7 +16,7 @@
     ],
     "vi": [
      "Nó chặn kháng sinh",
-     "Viêm quá mức với TNF thừa làm tổn thương macrophage đã nhiễm và giải phóng vi khuẩn, nên cửa sổ bảo vệ bị chặn ở cả hai đầu",
+     "Viêm quá mức với TNF thừa làm tổn thương đại thực bào đã nhiễm và giải phóng vi khuẩn, nên cửa sổ bảo vệ bị chặn ở cả hai đầu",
      "Nó làm giảm tăng trưởng vi khuẩn quá nhiều",
      "Nó chỉ có ý nghĩa ở cá"
     ]
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Why does a study that genotypes only the patient risk finding no effect at all?",
-    "vi": "Vì sao một nghiên cứu chỉ sequencing (giải trình tự) kiểu gene người bệnh có nguy cơ không tìm ra hiệu ứng nào?"
+    "vi": "Vì sao một nghiên cứu chỉ giải trình tự kiểu gene người bệnh có nguy cơ không tìm ra hiệu ứng nào?"
    },
    "options": {
     "en": [
@@ -41,7 +41,7 @@
      "Bacterial genotype is always the same"
     ],
     "vi": [
-     "Sequencing kiểu gene ký chủ không chính xác",
+     "Giải trình tự kiểu gene ký chủ không chính xác",
      "Lấy trung bình trên các kiểu gene vi khuẩn có thể triệt tiêu các hiệu ứng ngược chiều, cho hiệu ứng chính gần bằng không",
      "Bệnh nhân quá không đồng nhất để nghiên cứu",
      "Kiểu gene vi khuẩn luôn giống nhau"

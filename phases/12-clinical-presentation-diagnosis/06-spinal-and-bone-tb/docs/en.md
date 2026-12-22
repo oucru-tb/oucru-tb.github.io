@@ -108,3 +108,11 @@ In practice, treatment is sometimes started on strong clinical and MRI grounds w
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Khanna K, Sabharwal S. Spinal tuberculosis: a comprehensive review for the modern spine surgeon. *Spine J* 2019. [PMID 31102727](https://pubmed.ncbi.nlm.nih.gov/31102727/) · [DOI](https://doi.org/10.1016/j.spinee.2019.05.002)
 - Dunn RN, Ben Husien M. Spinal tuberculosis: review of current management. *Bone Joint J* 2018. [PMID 29629596](https://pubmed.ncbi.nlm.nih.gov/29629596/) · [DOI](https://doi.org/10.1302/0301-620X.100B4.BJJ-2017-1040.R1)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Subramanian R et al. Musculoskeletal manifestations in Tuberculosis. *Best Pract Res Clin Rheumatol* 2025. [PMID 40089429](https://pubmed.ncbi.nlm.nih.gov/40089429/) · [DOI](https://doi.org/10.1016/j.berh.2025.102057)
+- Gan J et al. Surgical treatment of spinal tuberculosis: an updated review. *Eur J Med Res* 2024. [PMID 39695719](https://pubmed.ncbi.nlm.nih.gov/39695719/) · [DOI](https://doi.org/10.1186/s40001-024-02198-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11658241/)
+- Abid W et al. Imaging of musculoskeletal tuberculosis. *Skeletal Radiol* 2024. [PMID 38231262](https://pubmed.ncbi.nlm.nih.gov/38231262/) · [DOI](https://doi.org/10.1007/s00256-023-04556-5)

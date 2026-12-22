@@ -33,13 +33,13 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 ```
 
 ```vn
-{"en": "Viet Nam carries two large lineage groups side by side: **Lineage 2 (East-Asian, which includes the Beijing family)** and **Lineage 1 (Indo-Oceanic)**, with Lineage 4 (Euro-American) present but less common. This is not a curiosity of classification. A study of 187 Vietnamese adults with TB meningitis and 237 with uncomplicated pulmonary TB found the Euro-American lineage significantly **less likely to cause meningitis** than other lineages in that population, and reported an interaction between host TLR-2 genotype and the East-Asian/Beijing lineage.\n\nSo in this country the question \"which lineage?\" is not only a typing exercise. It is connected to where the disease goes in the body.", "vi": "Việt Nam cùng lúc mang hai nhóm lineage (dòng) lớn: **Lineage 2 (East-Asian, bao gồm họ Beijing)** và **Lineage 1 (Indo-Oceanic)**, còn Lineage 4 (Euro-American) có mặt nhưng ít gặp hơn. Đây không phải chuyện phân loại cho vui. Một nghiên cứu trên 187 người lớn Việt Nam mắc TB meningitis (lao màng não) và 237 người mắc lao phổi không biến chứng cho thấy lineage Euro-American **ít gây TB meningitis hơn** một cách có ý nghĩa so với các lineage khác trong quần thể đó, và ghi nhận có tương tác giữa kiểu gen TLR-2 của ký chủ với lineage East-Asian/Beijing.\n\nVì vậy ở nước ta, câu hỏi \"lineage nào?\" không chỉ là một bài tập định type. Nó gắn với việc bệnh sẽ đi tới đâu trong cơ thể."}
+{"en": "Viet Nam carries two large lineage groups side by side: **Lineage 2 (East-Asian, which includes the Beijing family)** and **Lineage 1 (Indo-Oceanic)**, with Lineage 4 (Euro-American) present but less common. This is not a curiosity of classification. A study of 187 Vietnamese adults with TB meningitis and 237 with uncomplicated pulmonary TB found the Euro-American lineage significantly **less likely to cause meningitis** than other lineages in that population, and reported an interaction between host TLR-2 genotype and the East-Asian/Beijing lineage.\n\nSo in this country the question \"which lineage?\" is not only a typing exercise. It is connected to where the disease goes in the body.", "vi": "Việt Nam cùng lúc mang hai nhóm lineage (dòng) lớn: **Lineage 2 (East-Asian, bao gồm họ Beijing)** và **Lineage 1 (Indo-Oceanic)**, còn Lineage 4 (Euro-American) có mặt nhưng ít gặp hơn. Đây không phải chuyện phân loại cho vui. Một nghiên cứu trên 187 người lớn Việt Nam mắc Lao màng não và 237 người mắc lao phổi không biến chứng cho thấy lineage Euro-American **ít gây Lao màng não hơn** một cách có ý nghĩa so với các lineage khác trong quần thể đó, và ghi nhận có tương tác giữa kiểu gen TLR-2 của ký chủ với lineage East-Asian/Beijing.\n\nVì vậy ở nước ta, câu hỏi \"lineage nào?\" không chỉ là một bài tập định type. Nó gắn với việc bệnh sẽ đi tới đâu trong cơ thể."}
 ```
 
 ## Trong thực tế
 
 - Các xét nghiệm phân tử như Xpert phát hiện MTBC, không riêng *M. tuberculosis*. Định danh loài (ví dụ bằng WGS hoặc PCR đặc hiệu) quan trọng khi nghi *M. bovis*, vì pyrazinamide sẽ không có tác dụng.
-- Bệnh do BCG (viêm hạch BCG hoặc BCG lan tỏa) ở trẻ nhiễm HIV hoặc suy giảm innate immunity (miễn dịch bẩm sinh) được điều trị không có pyrazinamide.
+- Bệnh do BCG (viêm hạch BCG hoặc BCG lan tỏa) ở trẻ nhiễm HIV hoặc suy giảm miễn dịch bẩm sinh được điều trị không có pyrazinamide.
 - Một sức khỏe (One Health): kiểm soát lao bò (tiệt trùng sữa, xét nghiệm đàn bò) giúp phòng lao lây từ động vật.
 
 ## Ý chính
@@ -63,7 +63,7 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | MTBC | M. tuberculosis | Phức hợp các loài và dòng gần nhau gây bệnh lao ở người và động vật |
-| Vùng khác biệt | Một mutation (đột biến) | Đoạn ADN bị mất ở một số thành viên MTBC, dùng để phân loại |
+| Vùng khác biệt | Một đột biến | Đoạn ADN bị mất ở một số thành viên MTBC, dùng để phân loại |
 | NTM | Lao nhẹ | Vi khuẩn lao trong môi trường, ngoài MTBC, có dịch tễ và điều trị khác |
 
 ## Đọc thêm
@@ -71,3 +71,10 @@ Các thành viên được phân biệt bằng **vùng khác biệt (RD)**: các
 - Brites D, Gagneux S. Co-evolution of Mycobacterium tuberculosis and Homo sapiens. *Immunol Rev* 2015. [PMID 25703549](https://pubmed.ncbi.nlm.nih.gov/25703549/) · [DOI](https://doi.org/10.1111/imr.12264)
 - Brosch R và cộng sự. A new evolutionary scenario for the Mycobacterium tuberculosis complex. *PNAS* 2002. [PMID 11891304](https://pubmed.ncbi.nlm.nih.gov/11891304/) · [DOI](https://doi.org/10.1073/pnas.052548299)
 - Caws M và cộng sự. The influence of host and bacterial genotype on the development of disseminated disease with Mycobacterium tuberculosis. *PLoS Pathog* 2008. [PMID 18369480](https://pubmed.ncbi.nlm.nih.gov/18369480/) · [DOI](https://doi.org/10.1371/journal.ppat.1000034)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Goig GA và cộng sự. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
+- Shah T và cộng sự. Cross-species infection of the Mycobacterium tuberculosis complex at the human-animal interface: a systematic review and meta-analysis. *Infect Dis Poverty* 2026. [PMID 43143552](https://pubmed.ncbi.nlm.nih.gov/43143552/) · [DOI](https://doi.org/10.1186/s40249-026-01518-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13839816/)

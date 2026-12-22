@@ -19,7 +19,7 @@ Bài này nói về khoảng cách đó, vốn là vấn đề về đặc tả 
 
 ### Bắt đầu từ hồ sơ sản phẩm mục tiêu, không phải từ dữ liệu
 
-WHO công bố các hồ sơ sản phẩm mục tiêu nêu rõ một xét nghiệm phải đạt gì thì mới đáng triển khai. Với **xét nghiệm phân loại (triage)**, dùng trước xét nghiệm khẳng định, ưu tiên là sensitivity (độ nhạy) cao và specificity (độ đặc hiệu) chấp nhận được ở người có triệu chứng. Với **xét nghiệm lao incipient (sắp phát bệnh)**, câu hỏi là dự báo tiến triển. Đó là hai xét nghiệm khác nhau cho hai nhóm người khác nhau, và chữ ký tối ưu cho cái này thường thất bại ở cái kia.
+WHO công bố các hồ sơ sản phẩm mục tiêu nêu rõ một xét nghiệm phải đạt gì thì mới đáng triển khai. Với **xét nghiệm phân loại (triage)**, dùng trước xét nghiệm khẳng định, ưu tiên là độ nhạy cao và độ đặc hiệu chấp nhận được ở người có triệu chứng. Với **xét nghiệm lao incipient (sắp phát bệnh)**, câu hỏi là dự báo tiến triển. Đó là hai xét nghiệm khác nhau cho hai nhóm người khác nhau, và chữ ký tối ưu cho cái này thường thất bại ở cái kia.
 
 Phân tích gộp của Gupta và Turner đo trực tiếp các chữ ký hiện có so với mốc cho lao incipient và thấy không chữ ký nào đạt mốc trong hai năm, trong khi một số tiệm cận được trong cửa sổ 3 đến 6 tháng. Đó là kết quả về đặc tả, không phải về sinh học: nó cho biết tình huống sử dụng nào là trong tầm với.
 
@@ -36,7 +36,7 @@ Bước 3 đáng nhấn mạnh. Một chữ ký rút ra từ dữ liệu microar
 
 ### Phép số học quyết định việc triển khai
 
-Với xác suất tiền nghiệm 2% và positive predictive value (giá trị tiên đoán dương) 8%, cứ mười hai người được điều tra thì có một người thật sự mắc, hoặc sẽ mắc, lao. Chấp nhận được hay không phụ thuộc vào chi phí điều tra và hậu quả của việc bỏ sót một ca. Đó là quyết định của chương trình, không phải của phòng xét nghiệm.
+Với xác suất tiền nghiệm 2% và giá trị tiên đoán dương 8%, cứ mười hai người được điều tra thì có một người thật sự mắc, hoặc sẽ mắc, lao. Chấp nhận được hay không phụ thuộc vào chi phí điều tra và hậu quả của việc bỏ sót một ca. Đó là quyết định của chương trình, không phải của phòng xét nghiệm.
 
 Hai cách cải thiện phép số học này mà không cần xét nghiệm tốt hơn:
 
@@ -63,7 +63,7 @@ pre-test-probability
 
 - Khoảng cách giữa chữ ký đã công bố và xét nghiệm dùng được là vấn đề đặc tả: triage và lao incipient là hai xét nghiệm khác nhau cho hai nhóm người khác nhau.
 - Không chữ ký hiện có nào đạt mốc WHO cho lao incipient trong hai năm; một số tiệm cận được trong 3 đến 6 tháng.
-- Chuyển từ sequencing (giải trình tự) sang cartridge PCR làm đổi điểm số, nên phải xác định lại ngưỡng chứ không bê nguyên sang.
+- Chuyển từ giải trình tự sang cartridge PCR làm đổi điểm số, nên phải xác định lại ngưỡng chứ không bê nguyên sang.
 - Với xác suất tiền nghiệm 2% và PPV 8%, khoảng mười hai người được điều tra cho mỗi ca thật, và đó là quyết định của chương trình.
 - Hai đòn bẩy cải thiện điều này mà không cần xét nghiệm tốt hơn là chọn quần thể nguy cơ cao hơn và xét nghiệm lặp lại.
 
@@ -71,14 +71,22 @@ pre-test-probability
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Triage test (xét nghiệm phân loại) | Xét nghiệm sàng lọc | Xét nghiệm dùng trước xét nghiệm khẳng định để quyết định ai cần làm tiếp, ưu tiên sensitivity |
+| Triage test (xét nghiệm phân loại) | Xét nghiệm sàng lọc | Xét nghiệm dùng trước xét nghiệm khẳng định để quyết định ai cần làm tiếp, ưu tiên độ nhạy |
 | Model lock (khóa mô hình) | Chốt phần phân tích | Cố định mọi tham số và ngưỡng trước khi nhìn thấy dữ liệu thẩm định |
 | Platform transfer (chuyển nền tảng) | Chạy trên máy mới | Thiết lập lại thang đo và ngưỡng trên công nghệ sẽ triển khai |
 
 ## Đọc thêm
 
-- WHO. Hồ sơ sản phẩm mục tiêu cho xét nghiệm dự báo tiến triển thành lao (lao sắp phát bệnh). 2024. [WHO](https://www.who.int/publications/i/item/9789240092013)
+- WHO. Hồ sơ sản phẩm mục tiêu cho xét nghiệm dự báo tiến triển thành lao (incipient TB). 2024. [WHO](https://www.who.int/publications/i/item/9789240092013)
 - WHO. Hồ sơ sản phẩm mục tiêu ưu tiên cao cho các xét nghiệm chẩn đoán lao mới. 2014. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2014.18)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Gillespie SH và cộng sự. Developing biomarker assays to accelerate tuberculosis drug development: defining target product profiles. *Lancet Microbe* 2024. [PMID 38735303](https://pubmed.ncbi.nlm.nih.gov/38735303/) · [DOI](https://doi.org/10.1016/S2666-5247%2824%2900085-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482786/)
+- Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Quispe-Vicuña C và cộng sự. Diagnostic Accuracy of the Three-Gene Host-Response Test in Blood for Tuberculosis: A Systematic Review. *Int J Microbiol* 2026. [PMID 42999489](https://pubmed.ncbi.nlm.nih.gov/42999489/) · [DOI](https://doi.org/10.1155/ijm/3402245) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743860/)

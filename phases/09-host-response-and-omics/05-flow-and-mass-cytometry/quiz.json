@@ -16,7 +16,7 @@
     ],
     "vi": [
      "Đồng vị kim loại được phát hiện theo khối lượng, không chồng phổ, còn chất huỳnh quang phát xạ ở các dải chồng lên nhau",
-     "Mass cytometry dùng antibody (kháng thể) tốt hơn",
+     "Mass cytometry dùng kháng thể tốt hơn",
      "Flow cytometry không phát hiện được protein",
      "Mass cytometry chạy nhanh hơn"
     ]
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "You need to sort antigen-specific T cells for later culture. Which platform?",
-    "vi": "Bạn cần phân lập T cell đặc hiệu antigen (kháng nguyên) để nuôi cấy về sau. Dùng nền tảng nào?"
+    "vi": "Bạn cần phân lập T cell đặc hiệu kháng nguyên để nuôi cấy về sau. Dùng nền tảng nào?"
    },
    "options": {
     "en": [
@@ -43,7 +43,7 @@
     "vi": [
      "Mass cytometry",
      "Flow cytometry có sort",
-     "Sequencing (giải trình tự) RNA bulk",
+     "Giải trình tự RNA bulk",
      "Cái nào cũng được, cả hai đều thu lại tế bào"
     ]
    },
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "What does cytometry do that single-cell RNA sequencing does not?",
-    "vi": "Cytometry làm được gì mà sequencing (giải trình tự) RNA đơn tế bào không làm được?"
+    "vi": "Cytometry làm được gì mà giải trình tự RNA đơn tế bào không làm được?"
    },
    "options": {
     "en": [
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "RNA abundance is an imperfect proxy for protein, and sorting enables functional follow-up that sequencing alone cannot.",
-    "vi": "Lượng RNA chỉ là đại diện không hoàn hảo cho protein, và việc sort cho phép làm tiếp các thí nghiệm chức năng mà chỉ sequencing thì không."
+    "vi": "Lượng RNA chỉ là đại diện không hoàn hảo cho protein, và việc sort cho phép làm tiếp các thí nghiệm chức năng mà chỉ giải trình tự thì không."
    }
   }
  ]

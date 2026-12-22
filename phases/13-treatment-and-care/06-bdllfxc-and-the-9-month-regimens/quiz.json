@@ -69,7 +69,7 @@
     "vi": [
      "Rẻ hơn ở mọi quốc gia",
      "Phơi nhiễm linezolid thấp hơn nên ít độc tính linezolid hơn",
-     "Không cần drug susceptibility testing (kháng sinh đồ)",
+     "Không cần kháng sinh đồ",
      "Có dạng tiêm"
     ]
    },
@@ -94,7 +94,7 @@
     ],
     "vi": [
      "Mức độ AFB",
-     "Drug susceptibility testing (kháng sinh đồ) fluoroquinolone",
+     "Kháng sinh đồ fluoroquinolone",
      "Chỉ tình trạng HIV",
      "Chỉ mức độ tổn thương trên X-quang"
     ]
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "Who should make the final regimen choice in a complex DR-TB case?",
-    "vi": "Ai nên quyết định phác đồ cuối cùng trong ca drug-resistant TB (lao kháng thuốc) phức tạp?"
+    "vi": "Ai nên quyết định phác đồ cuối cùng trong ca lao kháng thuốc phức tạp?"
    },
    "options": {
     "en": [
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "These decisions weigh DST, comorbidity, pregnancy, tolerance and drug supply together.",
-    "vi": "Các quyết định này cân nhắc đồng thời drug susceptibility testing (kháng sinh đồ), bệnh kèm, thai kỳ, dung nạp và nguồn thuốc."
+    "vi": "Các quyết định này cân nhắc đồng thời kháng sinh đồ, bệnh kèm, thai kỳ, dung nạp và nguồn thuốc."
    }
   }
  ]

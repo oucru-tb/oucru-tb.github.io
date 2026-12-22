@@ -108,3 +108,11 @@ NTM pulmonary disease is diagnosed on a combination of clinical, radiological an
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Yin X et al. Commercial MPT64-based tests for rapid identification of Mycobacterium tuberculosis complex: a meta-analysis. *J Infect* 2013. [PMID 23796870](https://pubmed.ncbi.nlm.nih.gov/23796870/) · [DOI](https://doi.org/10.1016/j.jinf.2013.06.009)
 - Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Severova L et al. Detection, Isolation, and Identification of Mycobacteria That Cause Nontuberculous Mycobacterial Disease and Tuberculosis. *Pathogens* 2025. [PMID 41471257](https://pubmed.ncbi.nlm.nih.gov/41471257/) · [DOI](https://doi.org/10.3390/pathogens14121302) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12735535/)
+- Wang X et al. Diagnostic performance of MALDI-TOF MS for non-tuberculous mycobacteria: A systematic review and meta-analysis. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 41171362](https://pubmed.ncbi.nlm.nih.gov/41171362/) · [DOI](https://doi.org/10.1007/s10096-025-05308-0)
+- Thwe PM et al. Current Trends in Identification and Susceptibility Testing of Mycobacteria. *Clin Lab Med* 2025. [PMID 39892940](https://pubmed.ncbi.nlm.nih.gov/39892940/) · [DOI](https://doi.org/10.1016/j.cll.2024.10.002)

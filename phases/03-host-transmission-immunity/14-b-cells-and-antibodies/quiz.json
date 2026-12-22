@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "What do newer antibody studies in TB measure?",
-    "vi": "Các nghiên cứu antibody (kháng thể) mới trong bệnh lao đo cái gì?"
+    "vi": "Các nghiên cứu kháng thể mới trong bệnh lao đo cái gì?"
    },
    "options": {
     "en": [
@@ -41,10 +41,10 @@
      "Antibody in sputum only"
     ],
     "vi": [
-     "Chức năng antibody, khả năng gắn thụ thể Fc và kiểu glycosyl hóa",
-     "Tổng hiệu giá antibody",
+     "Chức năng kháng thể, khả năng gắn thụ thể Fc và kiểu glycosyl hóa",
+     "Tổng hiệu giá kháng thể",
      "Số lượng tế bào B",
-     "Chỉ đo antibody trong đờm"
+     "Chỉ đo kháng thể trong đờm"
     ]
    },
    "answer": 0,
@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "What did antibodies from latently infected people do better in vitro?",
-    "vi": "Antibody (kháng thể) từ người nhiễm tiềm ẩn làm tốt hơn điều gì trong ống nghiệm?"
+    "vi": "Kháng thể từ người nhiễm tiềm ẩn làm tốt hơn điều gì trong ống nghiệm?"
    },
    "options": {
     "en": [
@@ -67,7 +67,7 @@
      "Bind rifampicin"
     ],
     "vi": [
-     "Thúc đẩy các chức năng macrophage (đại thực bào), gồm cả diệt vi khuẩn nội bào",
+     "Thúc đẩy các chức năng đại thực bào, gồm cả diệt vi khuẩn nội bào",
      "Trung hòa trực khuẩn tự do trong máu",
      "Đi qua hàng rào máu não",
      "Gắn với rifampicin"
@@ -83,7 +83,7 @@
    "stage": "check",
    "q": {
     "en": "Has functional antibody work changed clinical practice in TB?",
-    "vi": "Nghiên cứu antibody (kháng thể) chức năng đã làm thay đổi thực hành lâm sàng bệnh lao chưa?"
+    "vi": "Nghiên cứu kháng thể chức năng đã làm thay đổi thực hành lâm sàng bệnh lao chưa?"
    },
    "options": {
     "en": [
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "Why is the presence of antibody to mycobacterial antigens uninformative in a high-burden setting?",
-    "vi": "Vì sao việc có antibody (kháng thể) với antigen (kháng nguyên) mycobacteria lại vô ích ở vùng gánh nặng cao?"
+    "vi": "Vì sao việc có kháng thể với kháng nguyên mycobacteria lại vô ích ở vùng gánh nặng cao?"
    },
    "options": {
     "en": [
@@ -120,8 +120,8 @@
     ],
     "vi": [
      "Gần như ai cũng có, nên không tách được nhiễm với bệnh",
-     "Antibody biến mất trong vài ngày",
-     "Antigen không bền",
+     "Kháng thể biến mất trong vài ngày",
+     "Kháng nguyên không bền",
      "Phòng xét nghiệm không đo được"
     ]
    },

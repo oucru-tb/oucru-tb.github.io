@@ -46,6 +46,10 @@ Both tests can be **falsely negative** when T cells are depleted or anergic: adv
 - Newer skin tests using ESAT-6 and CFP-10 antigens (TBST) are endorsed by WHO as an alternative to TST and IGRA.
 - A negative test never rules out active TB in a sick patient.
 
+```vn
+{"en": "**Viet Nam uses a single tuberculin cut-off, and it is lower than the one most textbooks teach.** Decision 162/QĐ-BYT defines a Mantoux test as **positive when the transverse diameter of the induration is 5 mm or more**, and negative below 5 mm, for everyone. There are no 10 mm or 15 mm tiers.\n\nThe guideline is equally specific about technique, which is where most false results are made:\n\n- 0.1 ml of PPD, intradermally, into the upper third of the **left** volar forearm, with a 27-gauge needle on a single-use 1 ml syringe.\n- Inject within **20 minutes** of drawing up.\n- Read at 48 to 72 hours, and **preferably at 65 to 72 hours**, which is a narrower window than the usual advice.\n- Discard an opened vial after **one month**, or earlier if it changes colour.\n\nThe guideline also recognises the newer antigen-based skin tests (Diaskintest, C-Tb, C-TST) and IGRAs (QuantiFERON, T-SPOT), but notes that the National TB Programme currently works with TST and IGRA, and will issue detailed instructions for the others once approved.", "vi": "**Việt Nam dùng một ngưỡng tuberculin duy nhất, và ngưỡng đó thấp hơn mức mà phần lớn sách giáo khoa dạy.** Quyết định 162/QĐ-BYT quy định phản ứng Mantoux **dương tính khi đường kính ngang của cục sẩn từ 5 mm trở lên**, âm tính khi dưới 5 mm, áp dụng cho mọi đối tượng. Không có các mốc 10 mm hay 15 mm.\n\nHướng dẫn cũng rất cụ thể về kỹ thuật, vốn là nơi phát sinh phần lớn kết quả sai:\n\n- Tiêm trong da 0,1 ml Tuberculin PPD vào 1/3 trên mặt trước cẳng tay **trái**, dùng kim cỡ 27 gauge trên bơm tiêm nhựa 1 ml dùng một lần.\n- Tiêm trong vòng **20 phút** sau khi lấy thuốc vào bơm tiêm.\n- Đọc kết quả sau 48 đến 72 giờ, và **nên đọc ở thời điểm 65 đến 72 giờ**, tức là khoảng hẹp hơn khuyến cáo thường gặp.\n- Hủy lọ đã mở nắp sau **01 tháng**, hoặc sớm hơn nếu sinh phẩm đổi màu.\n\nHướng dẫn cũng công nhận các test da thế hệ mới dùng kháng nguyên đặc hiệu (Diaskintest, Cy-Tb, C-TST) và IGRA (QuantiFERON, T-SPOT), nhưng nêu rõ Chương trình Chống lao hiện làm việc với TST và IGRA, và sẽ có hướng dẫn chi tiết cho các kỹ thuật còn lại sau khi được Bộ Y tế phê duyệt."}
+```
+
 ## Take it away
 
 - TST and IGRA measure T-cell memory, not bacteria.
@@ -74,3 +78,12 @@ Both tests can be **falsely negative** when T cells are depleted or anergic: adv
 
 - Pai M et al. Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. *Clin Microbiol Rev* 2014. [PMID 24396134](https://pubmed.ncbi.nlm.nih.gov/24396134/) · [DOI](https://doi.org/10.1128/CMR.00034-13)
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, tests for TB infection. 2022. [WHO](https://www.who.int/publications/i/item/9789240056084)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Goletti D et al. Diagnosing Tuberculosis Infection: From the Host to the Pathogen. *Cold Spring Harb Perspect Med* 2026. [PMID 41558830](https://pubmed.ncbi.nlm.nih.gov/41558830/) · [DOI](https://doi.org/10.1101/cshperspect.a041955) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224861/)
+- Apriani L et al. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays for Mycobacterium tuberculosis Infection: An Updated Systematic Review and Meta-analysis. *Clin Infect Dis* 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/) · [DOI](https://doi.org/10.1093/cid/ciag102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13341243/)
+- Wang MS et al. Conversion or Reversion of Interferon γ Release Assays for Mycobacterium tuberculosis Infection: A Systematic Review and Meta-analysis. *Clin Infect Dis* 2025. [PMID 38954503](https://pubmed.ncbi.nlm.nih.gov/38954503/) · [DOI](https://doi.org/10.1093/cid/ciae357)

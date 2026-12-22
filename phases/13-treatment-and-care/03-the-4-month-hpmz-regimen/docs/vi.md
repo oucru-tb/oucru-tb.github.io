@@ -53,13 +53,17 @@ Phác đồ được khuyến cáo cho người từ 12 tuổi trở lên bị l
 
 ### Trở ngại thực tế
 
-Rào cản không phải là bằng chứng mà là nguồn cung. Rifapentine lâu nay khan hiếm và đắt ngoài một số chương trình, còn moxifloxacin phải được giữ gìn cẩn thận: dùng fluoroquinolone rộng rãi ở hàng một trong bối cảnh drug susceptibility testing (kháng sinh đồ) chưa phủ tốt sẽ làm tăng nguy cơ kháng fluoroquinolone, một tổn thất nặng cho điều trị MDR-TB.
+Rào cản không phải là bằng chứng mà là nguồn cung. Rifapentine lâu nay khan hiếm và đắt ngoài một số chương trình, còn moxifloxacin phải được giữ gìn cẩn thận: dùng fluoroquinolone rộng rãi ở hàng một trong bối cảnh kháng sinh đồ chưa phủ tốt sẽ làm tăng nguy cơ kháng fluoroquinolone, một tổn thất nặng cho điều trị MDR-TB.
 
 ## Trong thực tế
 
 Một người nam 29 tuổi bị lao phổi AFB dương tính, Xpert dương tính. Xpert không thấy kháng rifampicin. Anh hỏi có uống được phác đồ ngắn không vì sắp đi làm ngoài khơi.
 
-Những thứ còn cần trước khi trả lời: kết quả drug susceptibility testing fluoroquinolone (Xpert MTB/XDR hoặc line probe assay), khẳng định không có tổn thương ngoài phổi, và thực tế chương trình có rifapentine hay không. Rút ngắn điều trị vừa là quyết định lâm sàng vừa là quyết định của chương trình.
+Những thứ còn cần trước khi trả lời: kết quả kháng sinh đồ fluoroquinolone (Xpert MTB/XDR hoặc line probe assay), khẳng định không có tổn thương ngoài phổi, và thực tế chương trình có rifapentine hay không. Rút ngắn điều trị vừa là quyết định lâm sàng vừa là quyết định của chương trình.
+
+```vn
+{"en": "**The four-month regimen is in the national guideline, with Vietnamese eligibility rules.** Decision 162/QĐ-BYT calls it **regimen A1a: 2HPMZ/2HPM** — isoniazid, rifapentine, moxifloxacin and pyrazinamide for two months, then isoniazid, rifapentine and moxifloxacin for two more.\n\nThe national criteria are tighter than \"12 years and over\". A patient must be **at least 12 years old and weigh at least 40 kg**, with **pulmonary** TB only. The guideline excludes extrapulmonary TB, people living with HIV with a **CD4 count below 100 cells/mm³**, and pregnancy or breastfeeding.\n\nOne administration detail is easy to get wrong and is written into the guideline: **rifapentine is taken with food low in fat**, because fat changes its absorption. A patient told simply to \"take it with food\" may be given a regimen that underperforms.", "vi": "**Phác đồ 4 tháng đã có trong hướng dẫn quốc gia, kèm tiêu chuẩn riêng của Việt Nam.** Quyết định 162/QĐ-BYT gọi đây là **phác đồ A1a: 2HPMZ/2HPM** — isoniazid, rifapentine, moxifloxacin và pyrazinamid trong 02 tháng, sau đó isoniazid, rifapentine và moxifloxacin thêm 02 tháng.\n\nTiêu chuẩn quốc gia chặt hơn mức \"từ 12 tuổi trở lên\". Người bệnh phải **từ 12 tuổi trở lên và cân nặng từ 40 kg trở lên**, chỉ mắc lao **phổi**. Hướng dẫn loại trừ lao ngoài phổi, người nhiễm HIV có **số lượng CD4 dưới 100 tế bào/mm³**, và phụ nữ có thai hoặc đang cho con bú.\n\nMột chi tiết về cách uống rất dễ sai và đã được ghi thẳng vào hướng dẫn: **rifapentine uống cùng thức ăn ít chất béo**, vì chất béo làm thay đổi hấp thu thuốc. Người bệnh chỉ được dặn \"uống cùng bữa ăn\" có thể đang dùng một phác đồ kém hiệu lực hơn mức đáng có."}
+```
 
 ## Ý chính
 
@@ -79,3 +83,12 @@ Những thứ còn cần trước khi trả lời: kết quả drug susceptibili
 
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 4: điều trị. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107243)
 - Dorman SE và cộng sự. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Tang F và cộng sự. Treatment shortening and relapse control in drug-susceptible pulmonary tuberculosis: a network meta-analysis of randomized trials. *Front Cell Infect Microbiol* 2026. [PMID 42755735](https://pubmed.ncbi.nlm.nih.gov/42755735/) · [DOI](https://doi.org/10.3389/fcimb.2026.1869454) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13581796/)
+- Gilks CF và cộng sự. Evaluating the outcomes of shortened treatment regimens for drug-susceptible pulmonary TB in adults: a systematic review. *Int J Tuberc Lung Dis* 2026. [PMID 43114015](https://pubmed.ncbi.nlm.nih.gov/43114015/) · [DOI](https://doi.org/10.5588/ijtld.26.0415)
+- Dartois VA và cộng sự. Strategies for shortening tuberculosis therapy. *Nat Med* 2025. [PMID 40514466](https://pubmed.ncbi.nlm.nih.gov/40514466/) · [DOI](https://doi.org/10.1038/s41591-025-03742-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12278330/)

@@ -24,7 +24,7 @@
 
 Chiến lược có ba trụ cột:
 
-1. **Chăm sóc và dự phòng lồng ghép, lấy người bệnh làm trung tâm**: chẩn đoán sớm kèm drug susceptibility testing (kháng sinh đồ) cho mọi người, điều trị cho mọi người bệnh, chăm sóc bệnh đồng mắc như HIV và điều trị dự phòng cho nhóm nguy cơ cao.
+1. **Chăm sóc và dự phòng lồng ghép, lấy người bệnh làm trung tâm**: chẩn đoán sớm kèm kháng sinh đồ cho mọi người, điều trị cho mọi người bệnh, chăm sóc bệnh đồng mắc như HIV và điều trị dự phòng cho nhóm nguy cơ cao.
 2. **Chính sách mạnh mẽ và hệ thống hỗ trợ**: cam kết chính trị và tài chính, sự tham gia của cộng đồng và y tế tư nhân, bao phủ y tế toàn dân và bảo trợ xã hội.
 3. **Đẩy mạnh nghiên cứu và đổi mới**: chẩn đoán, thuốc, phác đồ và vắc-xin mới.
 
@@ -59,9 +59,16 @@ Chiến lược có ba trụ cột:
 | --- | --- | --- |
 | Chiến lược chấm dứt bệnh lao | Một khẩu hiệu | Chiến lược của WHO (2016 đến 2035) với mục tiêu đo lường được và ba trụ cột |
 | Chi phí thảm họa | Hóa đơn viện phí | Chi phí liên quan đến lao vượt 20% thu nhập hằng năm của hộ |
-| Drug susceptibility testing toàn dân | Chỉ làm cho người nghi MDR-TB (lao đa kháng) | Xét nghiệm tính nhạy cảm thuốc cho mọi người được chẩn đoán lao |
+| Kháng sinh đồ toàn dân | Chỉ làm cho người nghi MDR-TB (lao đa kháng) | Xét nghiệm tính nhạy cảm thuốc cho mọi người được chẩn đoán lao |
 
 ## Đọc thêm
 
 - WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [Báo cáo Lao toàn cầu 2026 của WHO](https://www.who.int/publications/i/item/9789240126480)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Zenner D và cộng sự. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
+- Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

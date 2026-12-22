@@ -15,7 +15,7 @@ Một điều dưỡng thắc mắc vì sao đồng nghiệp bị lao ở khoa m
 
 ## Khái niệm
 
-Người bệnh lao phổi hoặc lao thanh quản thải vi khuẩn khi ho, nói, hát, thậm chí khi thở. Giọt lớn rơi xuống nhanh; **droplet nuclei (hạt nhân giọt bắn)** khoảng 1 đến 5 µm lơ lửng trong không khí hàng giờ và đến alveoli (phế nang) khi hít vào. Chỉ vài vi khuẩn cũng có thể gây nhiễm.
+Người bệnh lao phổi hoặc lao thanh quản thải vi khuẩn khi ho, nói, hát, thậm chí khi thở. Giọt lớn rơi xuống nhanh; **hạt nhân giọt bắn** khoảng 1 đến 5 µm lơ lửng trong không khí hàng giờ và đến phế nang khi hít vào. Chỉ vài vi khuẩn cũng có thể gây nhiễm.
 
 Nguy cơ lây phụ thuộc vào:
 
@@ -29,18 +29,18 @@ Nguy cơ lây phụ thuộc vào:
 Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạm vào bề mặt.
 
 ```match
-{"prompt": "Mỗi biện pháp tác động chủ yếu qua cơ chế nào?", "pairs": [["Mở cửa sổ hoặc thông khí cơ học", "Pha loãng và loại bỏ droplet nuclei"], ["Bắt đầu điều trị hiệu quả sớm", "Giảm lượng vi khuẩn nguồn lây thải ra"], ["Khẩu trang N95 / FFP2 cho nhân viên y tế", "Lọc hạt khi hít vào"], ["Khẩu trang y tế cho người bệnh đang ho", "Chặn giọt bắn tại nguồn"], ["Đèn UV diệt khuẩn phía trên phòng", "Tiêu diệt vi khuẩn trong không khí"]]}
+{"prompt": "Mỗi biện pháp tác động chủ yếu qua cơ chế nào?", "pairs": [["Mở cửa sổ hoặc thông khí cơ học", "Pha loãng và loại bỏ hạt nhân giọt bắn"], ["Bắt đầu điều trị hiệu quả sớm", "Giảm lượng vi khuẩn nguồn lây thải ra"], ["Khẩu trang N95 / FFP2 cho nhân viên y tế", "Lọc hạt khi hít vào"], ["Khẩu trang y tế cho người bệnh đang ho", "Chặn giọt bắn tại nguồn"], ["Đèn UV diệt khuẩn phía trên phòng", "Tiêu diệt vi khuẩn trong không khí"]]}
 ```
 
 ## Trong thực tế
 
-- Hướng dẫn infection control (kiểm soát nhiễm khuẩn) của WHO kết hợp **biện pháp hành chính** (phân loại, ưu tiên người ho, chẩn đoán nhanh), **biện pháp môi trường** (thông khí, UV) và **bảo vệ hô hấp** (khẩu trang N95 cho nhân viên, khẩu trang y tế cho người bệnh).
+- Hướng dẫn kiểm soát nhiễm khuẩn của WHO kết hợp **biện pháp hành chính** (phân loại, ưu tiên người ho, chẩn đoán nhanh), **biện pháp môi trường** (thông khí, UV) và **bảo vệ hô hấp** (khẩu trang N95 cho nhân viên, khẩu trang y tế cho người bệnh).
 - Khả năng lây giảm nhanh khi bắt đầu điều trị hiệu quả. Nguy hiểm lớn hơn là người bệnh chưa được chẩn đoán, hoặc bị kháng thuốc chưa phát hiện đang dùng sai phác đồ.
 - Nghiên cứu lấy mẫu hơi thở cho thấy cả người ít ho cũng có thể thải vi khuẩn sống, phù hợp với vai trò của subclinical TB (lao cận lâm sàng).
 
 ## Ý chính
 
-- Lao lây qua droplet nuclei trong không khí, không qua đồ vật.
+- Lao lây qua hạt nhân giọt bắn trong không khí, không qua đồ vật.
 - Bệnh có hang, AFB dương tính, chưa điều trị, trong phòng đông và kém thông khí có nguy cơ cao nhất.
 - Thông khí, chẩn đoán nhanh và điều trị hiệu quả là các biện pháp kiểm soát mạnh nhất.
 - Nhân viên y tế ở nơi nguy cơ cao cần khẩu trang N95/FFP2, không chỉ khẩu trang y tế.
@@ -58,7 +58,7 @@ Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạ
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Droplet nuclei | Giọt lớn khi ho | Hạt khô rất nhỏ, 1 đến 5 µm, lơ lửng trong không khí và đến được alveoli |
+| Hạt nhân giọt bắn | Giọt lớn khi ho | Hạt khô rất nhỏ, 1 đến 5 µm, lơ lửng trong không khí và đến được phế nang |
 | Khẩu trang hô hấp (N95) | Giống khẩu trang y tế | Thiết bị lọc ôm sát mặt (N95/FFP2) bảo vệ người đeo |
 | Biện pháp hành chính | Giấy tờ | Phân loại, chẩn đoán nhanh và tách riêng người bệnh đang ho |
 
@@ -66,3 +66,11 @@ Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạ
 
 - WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022. [WHO](https://www.who.int/publications/i/item/9789240055889)
 - Riley RL, Mills CC, Nyka W, và cộng sự. Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. *Am J Hyg* 1959; in lại trên *Am J Epidemiol* 1995. [PMID 7785671](https://pubmed.ncbi.nlm.nih.gov/7785671/) · [DOI](https://doi.org/10.1093/oxfordjournals.aje.a117542)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Patterson B và cộng sự. Aerobiology and Transmission of Mycobacterium tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 42527302](https://pubmed.ncbi.nlm.nih.gov/42527302/) · [DOI](https://doi.org/10.1101/cshperspect.a041890) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13637634/)
+- Brown TS và cộng sự. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
+- Nathavitharana RR và cộng sự. Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. *J Infect Dis* 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/) · [DOI](https://doi.org/10.1093/infdis/jiae482) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054730/)

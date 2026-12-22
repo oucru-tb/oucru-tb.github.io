@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Trong một buổi họp về lao, chuyên gia tin sinh nói "chúng tôi tìm thấy kháng thuốc", nhà vi sinh nói "chủng này kháng thuốc", còn bác sĩ nói "người bệnh bị drug-resistant TB (lao kháng thuốc)". Đó là ba tuyên bố khác nhau, và khoảng cách giữa chúng chính là chỗ người bệnh bị điều trị sai.
+Trong một buổi họp về lao, chuyên gia tin sinh nói "chúng tôi tìm thấy kháng thuốc", nhà vi sinh nói "chủng này kháng thuốc", còn bác sĩ nói "người bệnh bị lao kháng thuốc". Đó là ba tuyên bố khác nhau, và khoảng cách giữa chúng chính là chỗ người bệnh bị điều trị sai.
 
 Cùng một từ nhưng mang nghĩa khác nhau ở ba chuyên ngành. Bài này là một bảng đối chiếu.
 
@@ -22,14 +22,14 @@ Cùng một từ nhưng mang nghĩa khác nhau ở ba chuyên ngành. Bài này 
 | Từ | Với chuyên gia tin sinh | Với nhà vi sinh | Với bác sĩ lâm sàng |
 | --- | --- | --- | --- |
 | **Resistance** (kháng thuốc) | Một biến thể trong gen có liên quan kháng thuốc theo danh mục | Mọc trên critical concentration (nồng độ tới hạn) trong một xét nghiệm đã thẩm định | Người bệnh mà phác đồ sẽ thất bại nếu không đổi |
-| **Sensitivity** | Của bộ gọi biến thể: tỷ lệ biến thể thật được tìm thấy | Của xét nghiệm: tỷ lệ ca bệnh thật được phát hiện | Của người bệnh: vi khuẩn còn nhạy, cũng hay bị gọi là "sensitive" |
+| **Độ nhạy** | Của bộ gọi biến thể: tỷ lệ biến thể thật được tìm thấy | Của xét nghiệm: tỷ lệ ca bệnh thật được phát hiện | Của người bệnh: vi khuẩn còn nhạy, cũng hay bị gọi là "sensitive" |
 | **Coverage** | Độ sâu đọc tại một vị trí | Phương pháp khảo sát được bao nhiêu phần bệnh phẩm | Tỷ lệ quần thể đủ tiêu chuẩn được nhận dịch vụ |
 | **Positive** (dương tính) | Một biến thể được gọi và qua bộ lọc | Mọc, hoặc có tín hiệu được phát hiện | Một chẩn đoán, kèm hệ quả cho một con người |
-| **Sample** | Một bộ dữ liệu đã sequencing (giải trình tự) | Một bệnh phẩm từ người bệnh | Một đợt bệnh của người bệnh |
+| **Sample** | Một bộ dữ liệu đã giải trình tự | Một bệnh phẩm từ người bệnh | Một đợt bệnh của người bệnh |
 | **Strain** (chủng) | Một bộ gen hoặc một assembly | Một chủng phân lập từ nuôi cấy | Thường là toàn bộ tình trạng nhiễm |
 | **Clone** | Các trình tự giống hệt nhau | Khuẩn lạc từ một cá thể vi khuẩn | Hiếm khi dùng |
 
-"Sensitive" là từ gây hiểu lầm nhất. Trong phòng xét nghiệm và lâm sàng, nó nghĩa là vi khuẩn bị thuốc diệt. Trong chẩn đoán, nó nghĩa là xét nghiệm phát hiện được bệnh. Hai nghĩa này không liên quan gì nhau. Khi phân vân, hãy nói **susceptible** (còn nhạy) cho vi khuẩn và **sensitivity of the test** (độ nhạy của xét nghiệm) cho xét nghiệm.
+"Sensitive" là từ gây hiểu lầm nhất. Trong phòng xét nghiệm và lâm sàng, nó nghĩa là vi khuẩn bị thuốc diệt. Trong chẩn đoán, nó nghĩa là xét nghiệm phát hiện được bệnh. Hai nghĩa này không liên quan gì nhau. Khi phân vân, hãy nói **susceptible** (còn nhạy) cho vi khuẩn và **độ nhạy of the test** (độ nhạy của xét nghiệm) cho xét nghiệm.
 
 ### Những từ trông có vẻ kỹ thuật nhưng chưa được chuẩn hóa
 
@@ -41,24 +41,24 @@ Cùng một từ nhưng mang nghĩa khác nhau ở ba chuyên ngành. Bài này 
 
 Ba thói quen giúp tránh phần lớn sự nhầm lẫn:
 
-1. **Nêu bằng chứng, đừng nêu kết luận.** "Phát hiện mutation (đột biến) *katG* S315T" thay vì "kháng isoniazid". Vế sau là một diễn giải; hãy nói riêng, kèm cơ sở của nó.
+1. **Nêu bằng chứng, đừng nêu kết luận.** "Phát hiện đột biến *katG* S315T" thay vì "kháng isoniazid". Vế sau là một diễn giải; hãy nói riêng, kèm cơ sở của nó.
 2. **Nêu phương pháp kèm kết quả.** "Kháng theo MGIT ở critical concentration" và "dự đoán kháng theo danh mục WHO, phiên bản 2" là hai tuyên bố khác nhau với tỷ lệ sai khác nhau.
 3. **Nói ra bạn sẽ làm gì, và để người khác sửa.** "Vậy tôi sẽ coi đây là kháng rifampicin và bắt đầu phác đồ ngắn" sẽ mời nhà vi sinh lên tiếng rằng kết quả cần được khẳng định lại.
 
 ### Sự bất đối xứng đáng nhớ
 
-Dự đoán **kháng thuốc** từ hệ gen thường đáng tin hơn dự đoán **còn nhạy** từ hệ gen, vì danh mục được xây từ các mutation kháng đã biết, và một biến thể không có trong danh mục không đồng nghĩa với không kháng. Bác sĩ hay đọc chữ "susceptible" trong báo cáo như một bảo đảm. Thực ra đó là việc không tìm thấy bằng chứng kháng thuốc ở những vùng gen đã khảo sát.
+Dự đoán **kháng thuốc** từ hệ gen thường đáng tin hơn dự đoán **còn nhạy** từ hệ gen, vì danh mục được xây từ các đột biến kháng đã biết, và một biến thể không có trong danh mục không đồng nghĩa với không kháng. Bác sĩ hay đọc chữ "susceptible" trong báo cáo như một bảo đảm. Thực ra đó là việc không tìm thấy bằng chứng kháng thuốc ở những vùng gen đã khảo sát.
 
 ## Trong thực tế
 
-Một báo cáo sequencing ghi: phát hiện *rpoB* L430P; dự đoán kháng rifampicin. Kết quả kiểu hình MGIT ghi rifampicin còn nhạy.
+Một báo cáo giải trình tự ghi: phát hiện *rpoB* L430P; dự đoán kháng rifampicin. Kết quả kiểu hình MGIT ghi rifampicin còn nhạy.
 
-Cả hai đều đúng, và không bên nào là lỗi phòng xét nghiệm. L430P là một trong những mutation *rpoB* ranh giới, gây kháng mức thấp, thường bị bỏ sót ở critical concentration. Cuộc trao đổi hữu ích không phải là "xét nghiệm nào sai" mà là "người bệnh cần gì", và câu trả lời thường là điều trị như kháng rifampicin. Bài 05-11 bàn sâu về tình huống này.
+Cả hai đều đúng, và không bên nào là lỗi phòng xét nghiệm. L430P là một trong những đột biến *rpoB* ranh giới, gây kháng mức thấp, thường bị bỏ sót ở critical concentration. Cuộc trao đổi hữu ích không phải là "xét nghiệm nào sai" mà là "người bệnh cần gì", và câu trả lời thường là điều trị như kháng rifampicin. Bài 05-11 bàn sâu về tình huống này.
 
 ## Ý chính
 
 - Cùng một từ mang nghĩa khác nhau trong tin sinh học, vi sinh và lâm sàng.
-- Hãy nói **susceptible** cho vi khuẩn; dành **sensitivity** cho xét nghiệm.
+- Hãy nói **susceptible** cho vi khuẩn; dành **độ nhạy** cho xét nghiệm.
 - Hãy nêu bằng chứng và phương pháp kèm theo mọi kết quả, không chỉ nêu kết luận.
 - Dự đoán kháng thuốc từ hệ gen mạnh hơn dự đoán còn nhạy từ hệ gen.
 - Khi kiểu gen và kiểu hình không khớp, câu hỏi là người bệnh cần gì, không phải máy nào đúng.

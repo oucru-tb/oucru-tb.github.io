@@ -88,6 +88,10 @@ A detailed treatment discussion is in lesson 13-12.
 {"prompt": "Put the usual sequence of untreated TB meningitis in order.", "items": ["Headache, fever and malaise for one to three weeks", "Vomiting and personality change", "Cranial nerve palsies, especially the sixth", "Reduced consciousness", "Coma, stroke or hydrocephalus"], "explain": "The point of knowing the sequence is to intervene early in it. Outcome tracks the stage at which treatment begins."}
 ```
 
+```vn
+{"en": "**The national guideline treats TB meningitis as a separate regimen class, not a longer version of the usual one.** Decision 162/QĐ-BYT excludes regimens A1 and A2 from central nervous system TB and assigns:\n\n- **B1: 2HRZE/10RHE** — twelve months, for adults.\n- **B2: 2HRZE/10RH** — twelve months, for children.\n- **B2a: 6HRZEto** — a six-month regimen with ethionamide for patients **aged 0 to 19**, **not** for people living with HIV.\n\nCorticosteroids are part of the regimen, not an optional extra: dexamethasone or prednisolone, **tapered over six to eight weeks**. In severe disease the guideline allows streptomycin to be added.\n\nThe existence of B2a in a national guideline is worth noticing. It is a short, ethionamide-containing regimen for young patients, and it reflects evidence that ethionamide penetrates the cerebrospinal fluid well. Few national guidelines carry it.", "vi": "**Hướng dẫn quốc gia xếp lao màng não thành một nhóm phác đồ riêng, không phải phiên bản kéo dài của phác đồ thường.** Quyết định 162/QĐ-BYT loại phác đồ A1 và A2 khỏi lao hệ thần kinh trung ương và quy định:\n\n- **B1: 2HRZE/10RHE** — 12 tháng, cho người lớn.\n- **B2: 2HRZE/10RH** — 12 tháng, cho trẻ em.\n- **B2a: 6HRZEto** — phác đồ 06 tháng có ethionamid, cho người bệnh **từ 0 đến 19 tuổi**, **không** dùng cho người nhiễm HIV.\n\nCorticosteroid là một phần của phác đồ chứ không phải thuốc dùng thêm tùy ý: dexamethasone hoặc prednisolone, **giảm liều dần trong 06 đến 08 tuần**. Với thể nặng, hướng dẫn cho phép phối hợp thêm streptomycin.\n\nViệc một hướng dẫn quốc gia có phác đồ B2a là điều đáng chú ý. Đây là phác đồ ngắn, chứa ethionamid, dành cho người bệnh trẻ tuổi, phản ánh bằng chứng rằng ethionamid thấm tốt vào dịch não tủy. Rất ít hướng dẫn quốc gia đưa phác đồ này vào."}
+```
+
 ## Take it away
 
 - Outcome in TB meningitis depends mostly on the stage at which treatment starts.
@@ -122,3 +126,12 @@ A detailed treatment discussion is in lesson 13-12.
 - Wilkinson RJ et al. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Thwaites GE et al. Dexamethasone for the treatment of tuberculous meningitis in adolescents and adults. *N Engl J Med* 2004. [PMID 15496623](https://pubmed.ncbi.nlm.nih.gov/15496623/) · [DOI](https://doi.org/10.1056/NEJMoa040573)
 - Heemskerk AD et al. Intensified antituberculosis therapy in adults with tuberculous meningitis. *N Engl J Med* 2016. [PMID 26760084](https://pubmed.ncbi.nlm.nih.gov/26760084/) · [DOI](https://doi.org/10.1056/NEJMoa1507062)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Donovan J et al. A clinical practice guideline for tuberculous meningitis. *Lancet Infect Dis* 2026 (correction: Lancet Infect Dis. 2025 Dec;25(12):e684). [PMID 40840485](https://pubmed.ncbi.nlm.nih.gov/40840485/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900364-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12419961/)
+- Lourens R et al. Tuberculous Meningitis Across the Lifespan. *J Infect Dis* 2025. [PMID 40197992](https://pubmed.ncbi.nlm.nih.gov/40197992/) · [DOI](https://doi.org/10.1093/infdis/jiaf181) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12128070/)
+- Davis A. Neurologic Tuberculosis. *Continuum (Minneap Minn)* 2026. [PMID 43122815](https://pubmed.ncbi.nlm.nih.gov/43122815/) · [DOI](https://doi.org/10.1212/cont.0000000000001784)

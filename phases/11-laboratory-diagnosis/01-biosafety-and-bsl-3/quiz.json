@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "A laboratory does only direct smear microscopy and Xpert on unprocessed sputum. Which level does WHO's risk-based approach place it in?",
-    "vi": "Một phòng xét nghiệm chỉ soi smear trực tiếp và làm Xpert trên đờm chưa xử lý. Cách tiếp cận dựa trên nguy cơ của WHO xếp nó vào mức nào?"
+    "vi": "Một phòng xét nghiệm chỉ nhuộm soi trực tiếp và làm Xpert trên đờm chưa xử lý. Cách tiếp cận dựa trên nguy cơ của WHO xếp nó vào mức nào?"
    },
    "options": {
     "en": [
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Why is manipulating a positive liquid culture considered much more dangerous than handling raw sputum?",
-    "vi": "Vì sao thao tác trên ống culture lỏng dương tính được coi là nguy hiểm hơn nhiều so với xử lý đờm thô?"
+    "vi": "Vì sao thao tác trên ống nuôi cấy lỏng dương tính được coi là nguy hiểm hơn nhiều so với xử lý đờm thô?"
    },
    "options": {
     "en": [
@@ -42,9 +42,9 @@
     ],
     "vi": [
      "Vi khuẩn nuôi cấy độc lực cao hơn",
-     "Ống culture dương tính chứa nhiều vi khuẩn hơn rất nhiều, và các thao tác liên quan làm chúng bay thành aerosol",
+     "Ống nuôi cấy dương tính chứa nhiều vi khuẩn hơn rất nhiều, và các thao tác liên quan làm chúng bay thành aerosol",
      "Môi trường nuôi cấy có tính ăn mòn",
-     "Culture thường do nhân viên ít kinh nghiệm xử lý"
+     "Nuôi cấy thường do nhân viên ít kinh nghiệm xử lý"
     ]
    },
    "answer": 1,

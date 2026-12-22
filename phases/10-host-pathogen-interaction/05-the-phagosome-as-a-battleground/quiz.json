@@ -17,7 +17,7 @@
     "vi": [
      "Vi khuẩn mọc nhanh hơn",
      "Khoang đó kém diệt khuẩn hơn hẳn, và các thuốc có hoạt tính phụ thuộc độ toan cũng bị ảnh hưởng",
-     "Macrophage chết ngay lập tức",
+     "Đại thực bào chết ngay lập tức",
      "Tự thực được kích hoạt"
     ]
    },
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Lặp lại trên một dòng tế bào thứ hai",
-     "Bằng chuột thiếu Sirt3 và chuột chỉ thiếu SIRT3 ở macrophage, đều có tải lượng vi khuẩn cao hơn",
+     "Bằng chuột thiếu Sirt3 và chuột chỉ thiếu SIRT3 ở đại thực bào, đều có tải lượng vi khuẩn cao hơn",
      "Bằng khối phổ",
      "Bằng một sàng lọc CRISPR"
     ]
@@ -68,7 +68,7 @@
     ],
     "vi": [
      "Nó giết chết vi khuẩn",
-     "Nó phơi bày DNA vi khuẩn cho cảm biến cytosol (bào tương) và kích hoạt đáp ứng ký chủ, trong đó có chết tế bào",
+     "Nó phơi bày DNA vi khuẩn cho cảm biến bào tương và kích hoạt đáp ứng ký chủ, trong đó có chết tế bào",
      "Nó chặn việc tiếp cận dưỡng chất",
      "Nó chỉ xảy ra ở BCG"
     ]
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "A compound kills Mtb in broth but not inside macrophages. Which explanations does this lesson suggest you check?",
-    "vi": "Một hợp chất giết Mtb trong canh thang nhưng không giết được bên trong macrophage. Bài này gợi ý kiểm tra những lời giải thích nào?"
+    "vi": "Một hợp chất giết Mtb trong canh thang nhưng không giết được bên trong đại thực bào. Bài này gợi ý kiểm tra những lời giải thích nào?"
    },
    "options": {
     "en": [

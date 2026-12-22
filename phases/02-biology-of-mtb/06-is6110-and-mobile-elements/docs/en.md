@@ -75,3 +75,9 @@ So IS6110 is a mutagen that we also use as a ruler.
 - van Embden JD et al. Strain identification of Mycobacterium tuberculosis by DNA fingerprinting: recommendations for a standardized methodology. *J Clin Microbiol* 1993. [PMID 8381814](https://pubmed.ncbi.nlm.nih.gov/8381814/) · [DOI](https://doi.org/10.1128/jcm.31.2.406-409.1993)
 - Supply P et al. Proposal for standardization of optimized mycobacterial interspersed repetitive unit-variable-number tandem repeat typing of Mycobacterium tuberculosis. *J Clin Microbiol* 2006. [PMID 17005759](https://pubmed.ncbi.nlm.nih.gov/17005759/) · [DOI](https://doi.org/10.1128/JCM.01392-06)
 - McEvoy CRE et al. The role of IS6110 in the evolution of Mycobacterium tuberculosis. *Tuberculosis (Edinb)* 2007. [PMID 17627889](https://pubmed.ncbi.nlm.nih.gov/17627889/) · [DOI](https://doi.org/10.1016/j.tube.2007.05.010)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Couvin D et al. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12065434/)

@@ -65,3 +65,10 @@ The strategy has three pillars:
 
 - WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [WHO Global TB Report 2026](https://www.who.int/publications/i/item/9789240126480)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
+- Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

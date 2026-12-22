@@ -24,14 +24,14 @@ Từ này được dùng rất lỏng lẻo. Có ba nghĩa riêng biệt, cần 
 | Nghĩa | Ví dụ | Thí nghiệm kiểm chứng |
 | --- | --- | --- |
 | Tiếp xúc vật lý | Một protein Mtb gắn vào một protein người | Tinh sạch ái lực, khối phổ, nghiên cứu cấu trúc |
-| Điều hòa qua lại | Mtb làm đổi biểu hiện gene của macrophage và ngược lại | Dual RNA-seq, theo dõi theo thời gian |
+| Điều hòa qua lại | Mtb làm đổi biểu hiện gene của đại thực bào và ngược lại | Dual RNA-seq, theo dõi theo thời gian |
 | Tương tác thống kê | Kiểu gene vi khuẩn chỉ có ý nghĩa trong một kiểu gene ký chủ nhất định | Đo cả hai kiểu gene trên cùng một quần thể |
 
-Nghĩa thứ ba là nghĩa thống kê chặt chẽ: ảnh hưởng của yếu tố này phụ thuộc vào mức của yếu tố kia. Nó cũng hiếm nhất, vì cần sequencing (giải trình tự) cả hai bên trên đủ nhiều người.
+Nghĩa thứ ba là nghĩa thống kê chặt chẽ: ảnh hưởng của yếu tố này phụ thuộc vào mức của yếu tố kia. Nó cũng hiếm nhất, vì cần giải trình tự cả hai bên trên đủ nhiều người.
 
 ### Bản đồ vật lý
 
-Penn và cộng sự dùng tinh sạch bằng thẻ ái lực kết hợp khối phổ để dựng bản đồ **187 tương tác protein Mtb với protein người, liên quan 34 protein tiết của Mtb**. Một cặp tỏ ra có chức năng: protein tiết **LpqN** của Mtb gắn vào ubiquitin ligase **CBL** của người. Mutation (đột biến) *lpqN* bị giảm độc lực trong macrophage, và loại bỏ CBL thì nó mọc lại được. Riêng rẽ, macrophage thiếu CBL lại đề kháng tốt hơn với nhiễm virus, cho thấy CBL điều khiển một công tắc giữa miễn dịch kháng khuẩn và kháng virus.
+Penn và cộng sự dùng tinh sạch bằng thẻ ái lực kết hợp khối phổ để dựng bản đồ **187 tương tác protein Mtb với protein người, liên quan 34 protein tiết của Mtb**. Một cặp tỏ ra có chức năng: protein tiết **LpqN** của Mtb gắn vào ubiquitin ligase **CBL** của người. Đột biến *lpqN* bị giảm độc lực trong đại thực bào, và loại bỏ CBL thì nó mọc lại được. Riêng rẽ, đại thực bào thiếu CBL lại đề kháng tốt hơn với nhiễm virus, cho thấy CBL điều khiển một công tắc giữa miễn dịch kháng khuẩn và kháng virus.
 
 Đó là một chuỗi hoàn chỉnh: một bản đồ, một giả thuyết từ bản đồ, một kiểm chứng bằng di truyền, và một cơ chế có ý nghĩa rộng hơn.
 
@@ -39,17 +39,17 @@ Penn và cộng sự dùng tinh sạch bằng thẻ ái lực kết hợp khối
 
 | Mô hình | Cho phép | Không cho phép |
 | --- | --- | --- |
-| Dòng tế bào macrophage | Quy mô lớn, sàng lọc, di truyền rẻ | Cấu trúc mô, adaptive immunity (miễn dịch thích ứng) |
-| Macrophage người nguyên phát | Biến dị di truyền ở người | Chuẩn hóa, sàng lọc quy mô lớn |
+| Dòng tế bào đại thực bào | Quy mô lớn, sàng lọc, di truyền rẻ | Cấu trúc mô, miễn dịch thích ứng |
+| Đại thực bào người nguyên phát | Biến dị di truyền ở người | Chuẩn hóa, sàng lọc quy mô lớn |
 | Chuột | Trong cơ thể sống, di truyền, chi phí | Granuloma hoại tử giống người ở các dòng chuột thông thường |
 | Chuột C3HeB/FeJ | Tổn thương hoại tử, thiếu oxy | Vẫn là chuột |
-| Ấu trùng zebrafish (cá ngựa vằn) | Quan sát trực tiếp quá trình hình thành granuloma | Phổi, adaptive immunity ở giai đoạn ấu trùng |
+| Ấu trùng cá ngựa vằn | Quan sát trực tiếp quá trình hình thành granuloma | Phổi, miễn dịch thích ứng ở giai đoạn ấu trùng |
 | Khỉ | Toàn bộ phổ bệnh ở người, cả tiềm ẩn lẫn bệnh | Chi phí, đạo đức, số lượng |
 
 Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng không phải người tái hiện được toàn bộ phổ kết cục ở người, kể cả tình trạng tiềm ẩn, và vì sao đó là mô hình tham chiếu dù tốn kém. Công trình của Kramnik xác định locus **sst1**, lý do khiến chuột C3HeB/FeJ tạo ra tổn thương hoại tử mà các dòng chuột phòng thí nghiệm thông thường không tạo ra, và cũng là lý do các nghiên cứu thuốc trên chuột không phải cái nào cũng tương đương nhau.
 
 ```match
-{"prompt": "Ghép câu hỏi với mô hình phù hợp", "pairs": [["Gene vi khuẩn này có vai trò gì trong macrophage người không?", "Macrophage người nguyên phát"], ["Thuốc này có thấm vào tổn thương hoại tử không?", "Chuột C3HeB/FeJ"], ["Granuloma hình thành thế nào, quan sát trực tiếp?", "Ấu trùng zebrafish"], ["Vắc-xin này có phòng được nhiễm trên toàn phổ bệnh không?", "Khỉ"]]}
+{"prompt": "Ghép câu hỏi với mô hình phù hợp", "pairs": [["Gene vi khuẩn này có vai trò gì trong đại thực bào người không?", "Đại thực bào người nguyên phát"], ["Thuốc này có thấm vào tổn thương hoại tử không?", "Chuột C3HeB/FeJ"], ["Granuloma hình thành thế nào, quan sát trực tiếp?", "Ấu trùng cá ngựa vằn"], ["Vắc-xin này có phòng được nhiễm trên toàn phổ bệnh không?", "Khỉ"]]}
 ```
 
 ## Trong thực tế
@@ -63,7 +63,7 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 
 - Tương tác có ba nghĩa: gắn kết vật lý, điều hòa qua lại, và phụ thuộc thống kê giữa kiểu gene ký chủ và kiểu gene vi khuẩn.
 - Penn và cộng sự lập bản đồ 187 tương tác protein Mtb với người và cho thấy LpqN gắn CBL, vốn điều khiển công tắc giữa miễn dịch kháng khuẩn và kháng virus.
-- Mỗi mô hình trả lời một câu hỏi khác nhau; dòng tế bào cho quy mô, zebrafish cho quan sát trực tiếp, chuột C3HeB/FeJ cho tổn thương hoại tử, khỉ cho toàn bộ phổ bệnh.
+- Mỗi mô hình trả lời một câu hỏi khác nhau; dòng tế bào cho quy mô, cá ngựa vằn cho quan sát trực tiếp, chuột C3HeB/FeJ cho tổn thương hoại tử, khỉ cho toàn bộ phổ bệnh.
 - Locus sst1 giải thích vì sao chỉ một số dòng chuột tạo tổn thương hoại tử giống người, nên phải báo cáo dòng chuột như một phần của kết quả.
 
 ## Thuật ngữ chính
@@ -71,7 +71,7 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
 | Interaction (tương tác) | Các thứ ảnh hưởng lẫn nhau | Tùy ngữ cảnh: gắn kết vật lý, điều hòa qua lại, hoặc phụ thuộc thống kê giữa hai yếu tố |
-| Attenuated (giảm độc lực) | Yếu đi | Một mutation mọc kém hơn chủng hoang dại trong một mô hình xác định, nên là tuyên bố gắn với mô hình đó |
+| Attenuated (giảm độc lực) | Yếu đi | Một đột biến mọc kém hơn chủng hoang dại trong một mô hình xác định, nên là tuyên bố gắn với mô hình đó |
 | Interactome | Một mạng lưới | Tập các bạn gắn kết ứng viên đã đo được, với tỷ lệ dương tính giả phụ thuộc vào phương pháp |
 
 ## Đọc thêm
@@ -80,3 +80,11 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 - Scanga CA, Flynn JL. Modeling tuberculosis in nonhuman primates. *Cold Spring Harb Perspect Med* 2014. [PMID 25213189](https://pubmed.ncbi.nlm.nih.gov/25213189/) · [DOI](https://doi.org/10.1101/cshperspect.a018564)
 - Kramnik I và cộng sự. Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2000. [PMID 10890913](https://pubmed.ncbi.nlm.nih.gov/10890913/) · [DOI](https://doi.org/10.1073/pnas.150227197)
 - Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. *Nat Rev Microbiol* 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/) · [DOI](https://doi.org/10.1038/s41579-025-01201-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/)
+- Chai Q và cộng sự. Host-pathogen interactions in tuberculosis: from immunological mechanisms to translational applications. *Cell Insight* 2026. [PMID 42598086](https://pubmed.ncbi.nlm.nih.gov/42598086/) · [DOI](https://doi.org/10.1016/j.cellin.2026.100352) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13471215/)
+- Reichmann MT và cộng sự. A co-evolutionary perspective on humans and Mycobacterium tuberculosis in the era of systems biology. *Elife* 2026. [PMID 41499279](https://pubmed.ncbi.nlm.nih.gov/41499279/) · [DOI](https://doi.org/10.7554/eLife.108175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12779266/)

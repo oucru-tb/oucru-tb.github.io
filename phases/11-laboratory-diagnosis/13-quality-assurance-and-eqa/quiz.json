@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Why is panel testing alone a weak form of EQA for smear microscopy?",
-    "vi": "Vì sao chỉ kiểm tra bằng bộ mẫu là hình thức EQA yếu cho soi smear?"
+    "vi": "Vì sao chỉ kiểm tra bằng bộ mẫu là hình thức EQA yếu cho nhuộm soi?"
    },
    "options": {
     "en": [
@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "Which smear error category is considered the most serious?",
-    "vi": "Nhóm sai sót nào trong soi smear được coi là nghiêm trọng nhất?"
+    "vi": "Nhóm sai sót nào trong nhuộm soi được coi là nghiêm trọng nhất?"
    },
    "options": {
     "en": [
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "Which control belongs in a DST batch?",
-    "vi": "Chứng nào cần có trong một lô drug susceptibility testing (kháng sinh đồ)?"
+    "vi": "Chứng nào cần có trong một lô kháng sinh đồ?"
    },
    "options": {
     "en": [
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "A reference strain with known susceptibility shows whether the drug concentrations and media performed as expected.",
-    "vi": "Một chủng tham chiếu đã biết sensitivity (độ nhạy) cảm cho thấy nồng độ thuốc và môi trường có hoạt động đúng như mong đợi hay không."
+    "vi": "Một chủng tham chiếu đã biết độ nhạy cảm cho thấy nồng độ thuốc và môi trường có hoạt động đúng như mong đợi hay không."
    }
   }
  ]

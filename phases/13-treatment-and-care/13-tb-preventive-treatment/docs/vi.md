@@ -67,13 +67,17 @@ Một bé trai 3 tuổi sống cùng bà, người đang bị lao phổi AFB dư
 
 Lao hoạt động đã được loại trừ trên lâm sàng. Bé nên được cho điều trị dự phòng mà không cần chờ TST hay IGRA. Một phác đồ ngắn có rifamycin phù hợp lứa tuổi là hợp lý, và cả hộ gia đình nên được sàng lọc, không chỉ riêng bé.
 
+```vn
+{"en": "**Viet Nam's preventive treatment rules differ from the ones you have just read, in one number above all.** Decision 162/QĐ-BYT defines a positive tuberculin skin test as an induration of **5 mm or more**, for everyone. There are no 10 mm or 15 mm tiers.\n\nThe national regimens are **6H** — isoniazid daily for six months, 5 mg/kg up to 300 mg in adults and adolescents, 10 mg/kg in children under 10 — and **3HP**, twelve weekly doses of isoniazid plus rifapentine for people aged two and over.\n\nTwo practical points come straight from the guideline. First, where tuberculin is in short supply, preventive treatment may be started **without a test**, on the decision of the National TB Programme, for groups at high enough risk. Second, active TB must be excluded first; the guideline is emphatic, because giving one drug to someone with undiagnosed disease is how isoniazid resistance is made.\n\nRecall the VQUIN finding from this lesson's Vietnamese trial: 1.5% of household contacts screened turned out to have active TB nobody had diagnosed. Excluding disease is not a formality here.", "vi": "**Quy định về điều trị lao tiềm ẩn của Việt Nam khác với những gì bạn vừa đọc, trước hết ở một con số.** Quyết định 162/QĐ-BYT quy định phản ứng Mantoux dương tính khi cục sẩn có đường kính **từ 5 mm trở lên**, áp dụng cho mọi đối tượng. Không có các mốc 10 mm hay 15 mm.\n\nPhác đồ quốc gia gồm **6H** — isoniazid hằng ngày trong 06 tháng, liều 5 mg/kg tối đa 300 mg ở người lớn và vị thành niên, 10 mg/kg ở trẻ dưới 10 tuổi — và **3HP**, 12 liều hằng tuần isoniazid phối hợp rifapentine, cho người từ 02 tuổi trở lên.\n\nHai điểm thực hành lấy thẳng từ hướng dẫn. Thứ nhất, ở nơi thiếu sinh phẩm tuberculin, có thể bắt đầu điều trị lao tiềm ẩn **không cần xét nghiệm**, theo quyết định của Chương trình Chống lao quốc gia, với những nhóm đủ nguy cơ cao. Thứ hai, phải loại trừ lao hoạt động trước; hướng dẫn nhấn mạnh điểm này, vì cho một thuốc đơn lẻ ở người đang mắc lao chưa được chẩn đoán chính là cách tạo ra chủng kháng isoniazid.\n\nNhớ lại kết quả VQUIN đã nêu trong bài này: 1,5% số người tiếp xúc hộ gia đình được sàng lọc hóa ra đang mắc lao hoạt động mà chưa ai chẩn đoán. Loại trừ lao hoạt động ở đây không phải thủ tục hình thức."}
+```
+
 ## Ý chính
 
 - Mời dùng TPT cho người có HIV, người tiếp xúc hộ gia đình (nhất là dưới 5 tuổi), và các nhóm suy giảm miễn dịch cụ thể.
 - Loại trừ lao hoạt động trước; dự phòng cho người đang có bệnh hoạt động chính là đơn trị liệu.
 - Các phác đồ ngắn nền rifamycin (1HP, 3HP, 4R) được ưu tiên chủ yếu vì người bệnh uống hết được.
 - Đừng đòi TST hay IGRA dương tính ở nơi nguy cơ cao mà xét nghiệm lại hoạt động kém.
-- Người tiếp xúc với MDR/RR-TB cần cách tiếp cận khác: levofloxacin, theo drug susceptibility testing (kháng sinh đồ) của nguồn lây.
+- Người tiếp xúc với MDR/RR-TB cần cách tiếp cận khác: levofloxacin, theo kháng sinh đồ của nguồn lây.
 - TPT không ngăn được tái nhiễm.
 
 ## Thuật ngữ chính
@@ -90,3 +94,12 @@ Lao hoạt động đã được loại trừ trên lâm sàng. Bé nên đượ
 - Swindells S và cộng sự. One month of rifapentine plus isoniazid to prevent HIV-related tuberculosis (BRIEF-TB). *N Engl J Med* 2019. [PMID 30865794](https://pubmed.ncbi.nlm.nih.gov/30865794/) · [DOI](https://doi.org/10.1056/NEJMoa1806808)
 - Menzies D và cộng sự. Four months of rifampin or nine months of isoniazid for latent tuberculosis in adults. *N Engl J Med* 2018. [PMID 30067931](https://pubmed.ncbi.nlm.nih.gov/30067931/) · [DOI](https://doi.org/10.1056/NEJMoa1714283)
 - Fox GJ et al. Levofloxacin for the prevention of multidrug-resistant tuberculosis in Vietnam (VQUIN). *N Engl J Med* 2024. [PMID 39693541](https://pubmed.ncbi.nlm.nih.gov/39693541/) · [DOI](https://doi.org/10.1056/NEJMoa2314325)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Linde LR và cộng sự. Duration of effectiveness of tuberculosis preventive treatment across various tuberculosis burden settings: a systematic review and individual-participant meta-analysis. *Lancet Respir Med* 2026. [PMID 42759526](https://pubmed.ncbi.nlm.nih.gov/42759526/) · [DOI](https://doi.org/10.1016/S2213-2600%2826%2900219-5)
+- Chihota V và cộng sự. Tuberculosis Preventive Treatment in High TB-Burden Settings: A State-of-the-Art Review. *Drugs* 2025. [PMID 39733063](https://pubmed.ncbi.nlm.nih.gov/39733063/) · [DOI](https://doi.org/10.1007/s40265-024-02131-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11802714/)
+- da Costa C và cộng sự. Advances in development of tuberculosis vaccines and preventive drug therapies: current pipeline, evidence, and access. *Lancet Microbe* 2026. [PMID 42526489](https://pubmed.ncbi.nlm.nih.gov/42526489/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101443)

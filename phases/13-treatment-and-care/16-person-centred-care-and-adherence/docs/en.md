@@ -54,6 +54,10 @@ A 26-year-old construction worker misses two weeks of treatment in month 3. The 
 
 Ask instead. He moved to a site 40 km away for work, could not attend his daily observation, and did not know he could transfer. The fixable problems are transfer of care, a video-observed or family-supported model, and a supply of medication that does not require a daily journey. None of those is a pharmacological decision.
 
+```vn
+{"en": "**One sentence in the national guideline shapes care for every Vietnamese TB patient: treatment is directly observed, daily, for everyone.** Decision 162/QĐ-BYT does not restrict DOT to selected patients or to the intensive phase. Second-line treatment is given six days a week, first-line daily.\n\nThat rule is the backbone of person-centred care here, and also its hardest edge: a patient who works away from home, or who is ashamed to be seen at the commune health station, meets the system's requirement head on. The guideline's answer is support rather than enforcement — nutritional, psychological and social support, palliative care, and particular attention to people on long MDR regimens, who face months of daily contact with the health service.\n\nWhen you design a support package in Viet Nam, start from this: the patient has already agreed to be seen every day for months. What you add should reduce the cost of that, not add a second obligation on top of it.", "vi": "**Một câu trong hướng dẫn quốc gia định hình toàn bộ việc chăm sóc người bệnh lao tại Việt Nam: điều trị có kiểm soát trực tiếp, hằng ngày, với mọi người bệnh.** Quyết định 162/QĐ-BYT không giới hạn DOT cho một nhóm người bệnh chọn lọc hay chỉ cho giai đoạn tấn công. Thuốc hàng hai dùng 06 ngày mỗi tuần, thuốc hàng một dùng hằng ngày.\n\nQuy định đó là xương sống của chăm sóc lấy người bệnh làm trung tâm ở đây, đồng thời cũng là cạnh sắc nhất của nó: người bệnh đi làm xa nhà, hoặc ngại bị nhìn thấy ở trạm y tế xã, sẽ va thẳng vào yêu cầu này của hệ thống. Câu trả lời của hướng dẫn là hỗ trợ chứ không phải ép buộc — hỗ trợ dinh dưỡng, tâm lý và xã hội, chăm sóc giảm nhẹ, và quan tâm đặc biệt đến người bệnh lao kháng thuốc dùng phác đồ dài, những người phải tiếp xúc với cơ sở y tế hằng ngày suốt nhiều tháng.\n\nKhi thiết kế một gói hỗ trợ tại Việt Nam, hãy xuất phát từ điều này: người bệnh đã chấp nhận đến gặp nhân viên y tế mỗi ngày trong nhiều tháng. Những gì bạn thêm vào nên làm giảm cái giá của việc đó, chứ không chồng thêm một nghĩa vụ mới."}
+```
+
 ## Take it away
 
 - Adherence is a property of the system around the person, not a character trait.
@@ -74,3 +78,12 @@ Ask instead. He moved to a site 40 km away for work, could not attend his daily 
 - WHO consolidated guidelines on tuberculosis, Module 4: treatment — tuberculosis care and support. 2022. [WHO](https://www.who.int/publications/i/item/9789240047716)
 - Alipanah N et al. Adherence interventions and outcomes of tuberculosis treatment: a systematic review and meta-analysis of trials and observational studies. *PLoS Med* 2018. [PMID 29969463](https://pubmed.ncbi.nlm.nih.gov/29969463/) · [DOI](https://doi.org/10.1371/journal.pmed.1002595)
 - Story A et al. Smartphone-enabled video-observed versus directly observed treatment for tuberculosis: a randomised controlled superiority trial. *Lancet* 2019. [PMID 30799062](https://pubmed.ncbi.nlm.nih.gov/30799062/) · [DOI](https://doi.org/10.1016/S0140-6736(18)32993-3)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Ramos JP et al. Comparing adherence strategies and facility DOT in TB care: a systematic review with meta-analysis. *Int J Tuberc Lung Dis* 2026. [PMID 42538630](https://pubmed.ncbi.nlm.nih.gov/42538630/) · [DOI](https://doi.org/10.5588/ijtld.25.0604)
+- Chilala CI et al. Implementation outcomes of tuberculosis digital adherence technologies: a scoping review using the RE-AIM framework. *BMJ Glob Health* 2025. [PMID 39947715](https://pubmed.ncbi.nlm.nih.gov/39947715/) · [DOI](https://doi.org/10.1136/bmjgh-2024-016535) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11831268/)
+- Bin Qamar RA et al. Psychosocial Interventions for Improving Treatment Adherence in Tuberculosis Patients: A Scoping Review of Evidence-Based Approaches. *Adv Respir Med* 2026. [PMID 42201235](https://pubmed.ncbi.nlm.nih.gov/42201235/) · [DOI](https://doi.org/10.3390/arm94030032) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13214482/)

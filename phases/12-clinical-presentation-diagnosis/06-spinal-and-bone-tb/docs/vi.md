@@ -47,7 +47,7 @@ Từ giải phẫu đó có hai hệ quả:
 
 ### Lấy chẩn đoán vi sinh
 
-Hình ảnh gợi ý; mô bệnh phẩm quyết định. Sinh thiết dưới hướng dẫn hình ảnh vào đốt sống tổn thương hoặc vào ổ dịch cạnh cột sống nên được thực hiện **trước khi điều trị, ở những nơi làm được an toàn**, rồi gửi làm Xpert, nuôi cấy kèm drug susceptibility testing (kháng sinh đồ), và giải phẫu bệnh. Lý do vẫn như mọi chỗ khác trong lao: định danh loài, và một kết quả drug susceptibility testing sẽ còn quan trọng suốt chín đến mười hai tháng tới.
+Hình ảnh gợi ý; mô bệnh phẩm quyết định. Sinh thiết dưới hướng dẫn hình ảnh vào đốt sống tổn thương hoặc vào ổ dịch cạnh cột sống nên được thực hiện **trước khi điều trị, ở những nơi làm được an toàn**, rồi gửi làm Xpert, nuôi cấy kèm kháng sinh đồ, và giải phẫu bệnh. Lý do vẫn như mọi chỗ khác trong lao: định danh loài, và một kết quả kháng sinh đồ sẽ còn quan trọng suốt chín đến mười hai tháng tới.
 
 Trên thực tế, đôi khi điều trị được bắt đầu dựa trên lâm sàng và MRI rất thuyết phục trong lúc còn chờ mô bệnh phẩm, nhất là khi có chèn ép tủy. Đó là một quyết định có thể bảo vệ được; còn việc bỏ luôn nỗ lực lấy mô thì không.
 
@@ -67,8 +67,8 @@ Trên thực tế, đôi khi điều trị được bắt đầu dựa trên lâ
   {"label": "Cho tập vật lý trị liệu và hẹn sáu tuần", "feedback": "Một khiếm khuyết thần kinh mới làm thay đổi hoàn toàn nhịp độ xử trí. Chờ sáu tuần có thể đánh đổi bằng khả năng đi lại.", "correct": false}]},
  "s2": {"text": "MRI: phá hủy phía trước thân T8 và T9, đĩa đệm tương đối còn, có ổ dịch cạnh cột sống lan vào khoang ngoài màng cứng gây chèn ép tủy. Bước tiếp theo là gì?", "choices": [
   {"label": "Sinh thiết dưới hướng dẫn hình ảnh làm Xpert, nuôi cấy và giải phẫu bệnh, đồng thời hội chẩn ngoại khoa khẩn", "next": "s3"},
-  {"label": "Bắt đầu điều trị lao và hẹn tái khám sau một tháng", "feedback": "Chèn ép tủy cần ý kiến ngoại khoa ngay bây giờ. Và không có mô thì bạn sẽ không có drug susceptibility testing cho một đợt điều trị kéo dài tới một năm.", "correct": false}]},
- "s3": {"text": "Xpert trên mô sinh thiết: phát hiện MTB, không phát hiện kháng rifampicin. Bắt đầu điều trị; khiếm khuyết thần kinh cải thiện dần trong vài tuần mà không cần mổ.", "end": "Hình ảnh MRI gợi ý lao; sinh thiết chứng minh và lấy được drug susceptibility testing. Cả hai đều quan trọng."}}}
+  {"label": "Bắt đầu điều trị lao và hẹn tái khám sau một tháng", "feedback": "Chèn ép tủy cần ý kiến ngoại khoa ngay bây giờ. Và không có mô thì bạn sẽ không có kháng sinh đồ cho một đợt điều trị kéo dài tới một năm.", "correct": false}]},
+ "s3": {"text": "Xpert trên mô sinh thiết: phát hiện MTB, không phát hiện kháng rifampicin. Bắt đầu điều trị; khiếm khuyết thần kinh cải thiện dần trong vài tuần mà không cần mổ.", "end": "Hình ảnh MRI gợi ý lao; sinh thiết chứng minh và lấy được kháng sinh đồ. Cả hai đều quan trọng."}}}
 ```
 
 ```match
@@ -80,7 +80,7 @@ Trên thực tế, đôi khi điều trị được bắt đầu dựa trên lâ
 - Lao cột sống khởi đầu ở phía trước thân đốt sống và tha đĩa đệm trong giai đoạn sớm. Chính kiểu tổn thương đó tách nó khỏi nhiễm trùng sinh mủ.
 - X-quang thường bình thường không loại trừ được; MRI là phương tiện hình ảnh được chọn.
 - Bất kỳ dấu thần kinh nào cũng là cấp cứu, cần chụp hình và chuyển tuyến ngay trong ngày.
-- Hãy lấy mô dưới hướng dẫn hình ảnh trước điều trị ở mọi nơi làm được an toàn: loài và drug susceptibility testing có ý nghĩa suốt chín đến mười hai tháng.
+- Hãy lấy mô dưới hướng dẫn hình ảnh trước điều trị ở mọi nơi làm được an toàn: loài và kháng sinh đồ có ý nghĩa suốt chín đến mười hai tháng.
 - Thuốc chữa khỏi nhiễm trùng, nhưng biến dạng đã hình thành thì không đảo ngược. Đó là lý lẽ cho chẩn đoán sớm.
 
 ## Tự kiểm tra
@@ -108,3 +108,11 @@ Trên thực tế, đôi khi điều trị được bắt đầu dựa trên lâ
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
 - Khanna K, Sabharwal S. Spinal tuberculosis: a comprehensive review for the modern spine surgeon. *Spine J* 2019. [PMID 31102727](https://pubmed.ncbi.nlm.nih.gov/31102727/) · [DOI](https://doi.org/10.1016/j.spinee.2019.05.002)
 - Dunn RN, Ben Husien M. Spinal tuberculosis: review of current management. *Bone Joint J* 2018. [PMID 29629596](https://pubmed.ncbi.nlm.nih.gov/29629596/) · [DOI](https://doi.org/10.1302/0301-620X.100B4.BJJ-2017-1040.R1)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Subramanian R và cộng sự. Musculoskeletal manifestations in Tuberculosis. *Best Pract Res Clin Rheumatol* 2025. [PMID 40089429](https://pubmed.ncbi.nlm.nih.gov/40089429/) · [DOI](https://doi.org/10.1016/j.berh.2025.102057)
+- Gan J và cộng sự. Surgical treatment of spinal tuberculosis: an updated review. *Eur J Med Res* 2024. [PMID 39695719](https://pubmed.ncbi.nlm.nih.gov/39695719/) · [DOI](https://doi.org/10.1186/s40001-024-02198-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11658241/)
+- Abid W và cộng sự. Imaging of musculoskeletal tuberculosis. *Skeletal Radiol* 2024. [PMID 38231262](https://pubmed.ncbi.nlm.nih.gov/38231262/) · [DOI](https://doi.org/10.1007/s00256-023-04556-5)

@@ -17,7 +17,7 @@
     "vi": [
      "Read khớp tốt đến đâu tại vị trí đã chọn",
      "Mức tin cậy rằng vị trí đã chọn là vị trí đúng",
-     "Chất lượng sequencing (giải trình tự) thô của read",
+     "Chất lượng giải trình tự thô của read",
      "Độ sâu bao phủ"
     ]
    },
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Không thể lắp ráp bộ gen vi khuẩn",
-     "Mapping cho mọi mẫu cùng hệ tọa độ, nên danh mục mutation và SNP distance (khoảng cách SNP) mới dùng được",
+     "Mapping cho mọi mẫu cùng hệ tọa độ, nên danh mục đột biến và SNP distance (khoảng cách SNP) mới dùng được",
      "Assembly chỉ cần long read",
      "Mapping chính xác hơn ở vùng lặp"
     ]
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "Shared coordinates are the decisive advantage: position 761,155 means the same thing in every sample, which is what makes a shared mutation catalogue possible.",
-    "vi": "Hệ tọa độ dùng chung là ưu thế quyết định: vị trí 761.155 mang cùng ý nghĩa ở mọi mẫu, và đó là điều làm cho danh mục mutation (đột biến) dùng chung trở nên khả thi."
+    "vi": "Hệ tọa độ dùng chung là ưu thế quyết định: vị trí 761.155 mang cùng ý nghĩa ở mọi mẫu, và đó là điều làm cho danh mục đột biến dùng chung trở nên khả thi."
    }
   },
   {
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "Masking repetitive regions, at mapping quality 40, changed recall and precision how?",
-    "vi": "Che các vùng lặp, ở ngưỡng chất lượng gióng 40, làm sensitivity (độ nhạy) và độ chính xác thay đổi thế nào?"
+    "vi": "Che các vùng lặp, ở ngưỡng chất lượng gióng 40, làm độ nhạy và độ chính xác thay đổi thế nào?"
    },
    "options": {
     "en": [
@@ -93,8 +93,8 @@
      "Neither changed"
     ],
     "vi": [
-     "Sensitivity từ 85,8% xuống 70,2%, độ chính xác từ 99,1% lên 99,6%",
-     "Sensitivity tăng và độ chính xác giảm",
+     "Độ nhạy từ 85,8% xuống 70,2%, độ chính xác từ 99,1% lên 99,6%",
+     "Độ nhạy tăng và độ chính xác giảm",
      "Cả hai cùng tăng",
      "Không thay đổi gì"
     ]
@@ -102,7 +102,7 @@
    "answer": 0,
    "explain": {
     "en": "Masking buys a small gain in precision at a large cost in recall. That trade is defensible for transmission analysis and questionable for resistance detection.",
-    "vi": "Che vùng mua được một chút độ chính xác với cái giá mất nhiều sensitivity. Đánh đổi đó hợp lý cho phân tích lây truyền và đáng ngờ cho phát hiện kháng thuốc."
+    "vi": "Che vùng mua được một chút độ chính xác với cái giá mất nhiều độ nhạy. Đánh đổi đó hợp lý cho phân tích lây truyền và đáng ngờ cho phát hiện kháng thuốc."
    }
   }
  ]

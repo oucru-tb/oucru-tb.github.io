@@ -67,6 +67,10 @@ An algorithm encodes the pre-test probability of each step. The same Xpert resul
  "s3": {"text": "Culture grows M. tuberculosis at 3 weeks; DST shows a fully susceptible strain.", "end": "Culture found what two molecular tests missed. That is exactly why the algorithm keeps it."}}}
 ```
 
+```vn
+{"en": "**Viet Nam has its own numbered algorithms, and two national twists worth knowing.** Decision 162/QĐ-BYT contains eight diagnostic algorithms (Sơ đồ 1 to 8) covering adults, children, people living with HIV, extrapulmonary disease and drug-resistant TB. They follow the WHO logic you have just learned, with the molecular test first.\n\nTwo details are specific to the national guideline. First, **software using artificial intelligence may be used to assist chest X-ray reading**, which the guideline states explicitly rather than leaving to local practice. Second, the three entry doors to investigation are written into the suspect definition: clinical symptoms, a risk condition, **or** an abnormal chest X-ray alone. A person with no symptoms at all enters the pathway on the film.\n\nWhen you apply an algorithm in Viet Nam, check it against the numbered sơ đồ rather than the WHO figure, because the two differ in the detail that decides the next test.", "vi": "**Việt Nam có hệ thống sơ đồ đánh số riêng, kèm hai điểm đặc thù đáng nhớ.** Quyết định 162/QĐ-BYT gồm tám sơ đồ chẩn đoán (Sơ đồ 1 đến 8) bao phủ người lớn, trẻ em, người nhiễm HIV, lao ngoài phổi và lao kháng thuốc. Các sơ đồ này theo đúng logic của WHO mà bạn vừa học, với xét nghiệm sinh học phân tử đứng đầu.\n\nHai chi tiết mang tính đặc thù quốc gia. Thứ nhất, **có thể sử dụng phần mềm trí tuệ nhân tạo hỗ trợ đọc phim Xquang ngực**, điều mà hướng dẫn nêu rõ chứ không để tuyến dưới tự quyết. Thứ hai, ba cửa vào quy trình chẩn đoán được viết thẳng vào định nghĩa người nghi mắc lao: triệu chứng lâm sàng, tình trạng bệnh lý hoặc yếu tố nguy cơ, **hoặc** chỉ riêng hình ảnh bất thường nghi lao trên Xquang ngực. Một người hoàn toàn không có triệu chứng vẫn vào quy trình nhờ phim chụp.\n\nKhi áp dụng một sơ đồ tại Việt Nam, hãy đối chiếu với sơ đồ đánh số trong hướng dẫn quốc gia thay vì hình trong tài liệu WHO, vì hai bên khác nhau đúng ở chi tiết quyết định xét nghiệm kế tiếp."}
+```
+
 ## Take it away
 
 - A rapid molecular test is the initial diagnostic test for everyone with presumed TB.
@@ -101,3 +105,12 @@ An algorithm encodes the pre-test probability of each step. The same Xpert resul
 - Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Kay AW et al. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Léveillé N et al. A review of tuberculosis diagnostic guidelines: identification of areas of consensus and divergence to support diagnostic access decision-making. *J Clin Microbiol* 2026. [PMID 43012554](https://pubmed.ncbi.nlm.nih.gov/43012554/) · [DOI](https://doi.org/10.1128/jcm.01206-25)
+- Kendall EA et al. Whom tuberculosis tests detect and why it matters: implications for diagnostic algorithms. *Lancet Microbe* 2025. [PMID 41115442](https://pubmed.ncbi.nlm.nih.gov/41115442/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101237) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/)
+- Olbrich L et al. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)

@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "It is set to separate wild type from mutants. This is why 'resistant' is a microbiological statement, not a pharmacological one.",
-    "vi": "Nó được đặt để tách chủng hoang dại khỏi chủng mutation (đột biến). Vì vậy 'kháng' là một phát biểu vi sinh, không phải dược lý."
+    "vi": "Nó được đặt để tách chủng hoang dại khỏi chủng đột biến. Vì vậy 'kháng' là một phát biểu vi sinh, không phải dược lý."
    }
   },
   {
@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "Why is phenotypic DST for pyrazinamide unreliable?",
-    "vi": "Vì sao drug susceptibility testing (kháng sinh đồ) kiểu hình cho pyrazinamide không đáng tin?"
+    "vi": "Vì sao kháng sinh đồ kiểu hình cho pyrazinamide không đáng tin?"
    },
    "options": {
     "en": [
@@ -83,7 +83,7 @@
    "stage": "check",
    "q": {
     "en": "A disputed rpoB mutation typically produces which result pattern?",
-    "vi": "Một mutation rpoB gây tranh cãi thường cho kiểu kết quả nào?"
+    "vi": "Một đột biến rpoB gây tranh cãi thường cho kiểu kết quả nào?"
    },
    "options": {
     "en": [

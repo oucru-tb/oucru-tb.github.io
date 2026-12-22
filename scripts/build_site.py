@@ -142,6 +142,7 @@ def main():
         "regimens": "cheatsheets/regimens",
         "resistance": "cheatsheets/resistance-mutations",
         "diagnostics": "cheatsheets/diagnostic-algorithm",
+        "vietnam": "cheatsheets/vietnam-guideline",
         "about": "docs/about",
     }.items():
         pages[key] = {"en": read(ROOT / f"{base}.en.md"), "vi": read(ROOT / f"{base}.vi.md")}

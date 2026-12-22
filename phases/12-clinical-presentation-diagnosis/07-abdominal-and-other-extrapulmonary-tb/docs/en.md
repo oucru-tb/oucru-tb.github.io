@@ -101,3 +101,11 @@ Six months of standard treatment suffices for most abdominal TB. Strictures may 
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Jha DK, Pathiyil MM, Sharma V. Evidence-based approach to diagnosis and management of abdominal tuberculosis. *Indian J Gastroenterol* 2023. [PMID 36899289](https://pubmed.ncbi.nlm.nih.gov/36899289/) · [DOI](https://doi.org/10.1007/s12664-023-01343-x)
 - Palma RM et al. Diagnostic accuracy of pleural fluid adenosine deaminase for diagnosing tuberculosis: meta-analysis of Spanish studies. *Arch Bronconeumol* 2019. [PMID 30612601](https://pubmed.ncbi.nlm.nih.gov/30612601/) · [DOI](https://doi.org/10.1016/j.arbres.2018.05.007)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Tulu B et al. Host- and pathogen-related determinants of pulmonary versus extrapulmonary tuberculosis. *Eur Respir Rev* 2026. [PMID 41605541](https://pubmed.ncbi.nlm.nih.gov/41605541/) · [DOI](https://doi.org/10.1183/16000617.0174-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12873656/)
+- Chatterjee A et al. Mistakes to avoid in the management of abdominal tuberculosis. *Expert Rev Anti Infect Ther* 2025. [PMID 39953910](https://pubmed.ncbi.nlm.nih.gov/39953910/) · [DOI](https://doi.org/10.1080/14787210.2025.2468331)
+- Figueiredo AA et al. Current insights into urogenital tuberculosis in clinical settings. *Expert Rev Anti Infect Ther* 2025. [PMID 41213826](https://pubmed.ncbi.nlm.nih.gov/41213826/) · [DOI](https://doi.org/10.1080/14787210.2025.2588598)

@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Which is the typical error mode of long-read sequencing?",
-    "vi": "Kiểu lỗi điển hình của sequencing (giải trình tự) long read là gì?"
+    "vi": "Kiểu lỗi điển hình của giải trình tự long read là gì?"
    },
    "options": {
     "en": [
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "In the Oxford direct-from-sample study, what fraction of smear-positive respiratory samples gave a full susceptibility prediction?",
-    "vi": "Trong nghiên cứu Oxford sequencing (giải trình tự) trực tiếp từ bệnh phẩm, bao nhiêu phần trăm mẫu hô hấp soi dương tính cho dự đoán kháng thuốc đầy đủ?"
+    "vi": "Trong nghiên cứu Oxford giải trình tự trực tiếp từ bệnh phẩm, bao nhiêu phần trăm mẫu hô hấp soi dương tính cho dự đoán kháng thuốc đầy đủ?"
    },
    "options": {
     "en": [

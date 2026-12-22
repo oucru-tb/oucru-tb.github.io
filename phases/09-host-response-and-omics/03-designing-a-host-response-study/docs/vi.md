@@ -1,6 +1,6 @@
 # Thiết kế một nghiên cứu đáp ứng ký chủ
 
-> Sequencing (giải trình tự) không sửa được thiết kế. Phần lớn thất bại xảy ra trước khi chạy mẫu đầu tiên.
+> Giải trình tự không sửa được thiết kế. Phần lớn thất bại xảy ra trước khi chạy mẫu đầu tiên.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức
@@ -13,7 +13,7 @@
 
 Phần lớn nghiên cứu đáp ứng ký chủ thất bại là thất bại từ trước khi chạy mẫu đầu tiên. Chúng hỏng ở khâu thiết kế: nhóm bệnh lấy ở một phòng khám còn nhóm chứng lấy ở nơi khác, mẫu để trên bàn những khoảng thời gian khác nhau, hoặc nhóm so sánh là người tình nguyện khỏe mạnh trong khi câu hỏi lâm sàng là về người đang ho.
 
-Sequencing không sửa được thiết kế. Bài này nói về những lựa chọn trước khi phòng xét nghiệm bắt đầu.
+Giải trình tự không sửa được thiết kế. Bài này nói về những lựa chọn trước khi phòng xét nghiệm bắt đầu.
 
 ## Khái niệm
 
@@ -32,7 +32,7 @@ Dòng thứ ba hàm chứa một lựa chọn thiết kế: với đáp ứng đ
 1. **Thời điểm trong ngày.** Biểu hiện gene miễn dịch theo nhịp sinh học ngày đêm. Lấy máu nhóm bệnh và nhóm chứng vào giờ tương đương nhau.
 2. **Thời gian tới khi ổn định mẫu.** RNA trong máu toàn phần thay đổi trong vài phút. Khoảng cách từ lúc chọc tĩnh mạch tới lúc vào ống ổn định phải ngắn và phải ghi lại.
 3. **Thành phần tế bào.** Phần lớn chữ ký máu toàn phần phản ánh có những tế bào nào, chứ không phải mỗi tế bào đang làm gì. Hãy làm công thức máu trên cùng mẫu đó.
-4. **Lô (batch).** Lô hóa chất, ngày tách chiết, lần chạy sequencing và cả kỹ thuật viên đều để lại dấu vân tay.
+4. **Lô (batch).** Lô hóa chất, ngày tách chiết, lần chạy giải trình tự và cả kỹ thuật viên đều để lại dấu vân tay.
 
 ### Vấn đề lô
 
@@ -65,7 +65,7 @@ Lực thống kê cho nghiên cứu transcriptomics phụ thuộc vào cỡ hi�
 
 ```reveal
 [
- {"q": "Vì sao công thức máu lại thuộc về một nghiên cứu transcriptomics?", "a": "Vì biểu hiện ở máu toàn phần là trung bình có trọng số trên các tế bào đang có mặt. Một gene của neutrophil tăng lên có thể nghĩa là có nhiều neutrophil hơn chứ không phải chúng hoạt động mạnh hơn, và chỉ đếm tế bào mới phân biệt được hai khả năng đó."},
+ {"q": "Vì sao công thức máu lại thuộc về một nghiên cứu transcriptomics?", "a": "Vì biểu hiện ở máu toàn phần là trung bình có trọng số trên các tế bào đang có mặt. Một gene của bạch cầu trung tính tăng lên có thể nghĩa là có nhiều bạch cầu trung tính hơn chứ không phải chúng hoạt động mạnh hơn, và chỉ đếm tế bào mới phân biệt được hai khả năng đó."},
  {"q": "Nếu đã trót chạy nhóm bệnh và nhóm chứng ở các lô riêng, ComBat có cứu được không?", "a": "Không. Khi lô và kết cục gây nhiễu hoàn toàn cho nhau, loại bỏ hiệu ứng lô cũng loại bỏ luôn hiệu ứng bệnh. Dữ liệu có thể mô tả vấn đề nhưng không trả lời được câu hỏi."}
 ]
 ```
@@ -91,3 +91,11 @@ Lực thống kê cho nghiên cứu transcriptomics phụ thuộc vào cỡ hi�
 - Leek JT và cộng sự. Tackling the widespread and critical impact of batch effects in high-throughput data. *Nat Rev Genet* 2010. [PMID 20838408](https://pubmed.ncbi.nlm.nih.gov/20838408/) · [DOI](https://doi.org/10.1038/nrg2825)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
+- Gillespie SH và cộng sự. Developing biomarker assays to accelerate tuberculosis drug development: defining target product profiles. *Lancet Microbe* 2024. [PMID 38735303](https://pubmed.ncbi.nlm.nih.gov/38735303/) · [DOI](https://doi.org/10.1016/S2666-5247%2824%2900085-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482786/)
+- Yu Y và cộng sự. Assessing and mitigating batch effects in large-scale omics studies. *Genome Biol* 2024. [PMID 39363244](https://pubmed.ncbi.nlm.nih.gov/39363244/) · [DOI](https://doi.org/10.1186/s13059-024-03401-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11447944/)

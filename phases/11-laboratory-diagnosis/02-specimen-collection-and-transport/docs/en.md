@@ -113,3 +113,11 @@ A principle runs through the table: **send the specimen from the diseased compar
 - Davis JL et al. Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2013. [PMID 23099183](https://pubmed.ncbi.nlm.nih.gov/23099183/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70232-3)
 - Zar HJ et al. Induced sputum versus gastric lavage for microbiological confirmation of pulmonary tuberculosis in infants and young children: a prospective study. *Lancet* 2005. [PMID 15639294](https://pubmed.ncbi.nlm.nih.gov/15639294/) · [DOI](https://doi.org/10.1016/S0140-6736(05)17702-2)
 - Kay AW et al. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Church EC et al. Oral swabs with a rapid molecular diagnostic test for pulmonary tuberculosis in adults and children: a systematic review. *Lancet Glob Health* 2024. [PMID 38097297](https://pubmed.ncbi.nlm.nih.gov/38097297/) · [DOI](https://doi.org/10.1016/S2214-109X%2823%2900469-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10733129/)
+- Carratalà-Castro L et al. Performance of stool-based molecular tests and processing methods for paediatric tuberculosis diagnosis: a systematic review and meta-analysis. *Lancet Microbe* 2025. [PMID 39547244](https://pubmed.ncbi.nlm.nih.gov/39547244/) · [DOI](https://doi.org/10.1016/j.lanmic.2024.100963) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12062341/)
+- Savage HR et al. Accuracy of upper respiratory tract samples to diagnose Mycobacterium tuberculosis: a systematic review and meta-analysis. *Lancet Microbe* 2023. [PMID 37714173](https://pubmed.ncbi.nlm.nih.gov/37714173/) · [DOI](https://doi.org/10.1016/S2666-5247%2823%2900190-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547599/)

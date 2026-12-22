@@ -81,3 +81,11 @@ Start TB treatment now. Start ART within two weeks, with a dolutegravir-based re
 - Blanc FX et al. Earlier versus later start of antiretroviral therapy in HIV-infected adults with tuberculosis (CAMELIA). *N Engl J Med* 2011. [PMID 22010913](https://pubmed.ncbi.nlm.nih.gov/22010913/) · [DOI](https://doi.org/10.1056/NEJMoa1013911)
 - Havlir DV et al. Timing of antiretroviral therapy for HIV-1 infection and tuberculosis. *N Engl J Med* 2011. [PMID 22010914](https://pubmed.ncbi.nlm.nih.gov/22010914/) · [DOI](https://doi.org/10.1056/NEJMoa1013607)
 - Meintjes G et al. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Mave V et al. Tuberculosis disease among people with HIV: therapeutic advances. *Lancet HIV* 2025. [PMID 40147460](https://pubmed.ncbi.nlm.nih.gov/40147460/) · [DOI](https://doi.org/10.1016/S2352-3018%2825%2900040-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316657/)
+- Bruchfeld J et al. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Abadie M, Kay A. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/COH.0000000000001003)

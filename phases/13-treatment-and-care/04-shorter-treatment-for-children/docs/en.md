@@ -54,6 +54,10 @@ A 4-year-old has a cough for three weeks, a positive contact history with her fa
 
 This is non-severe intrathoracic TB. She is eligible for four months of treatment. You still want her father's DST result: if he has rifampicin-resistant TB, everything changes, and she needs an entirely different assessment.
 
+```vn
+{"en": "**Viet Nam has adopted the four-month paediatric regimen, with three conditions that must all hold.** Decision 162/QĐ-BYT calls it **regimen A2a: 2HRZE/2RH**, for children from **three months to 16 years** with non-severe TB.\n\nAll three criteria must be met:\n\n1. Chest X-ray showing **limited disease**, without cavitation or miliary pattern.\n2. Bacteriology that is **Xpert negative, trace, very low or low**, or AFB smear negative.\n3. **Mild clinical features** with no danger signs and no severe malnutrition.\n\nIf any one fails, the child takes the six-month regimen A2. The guideline's point is that these criteria are a package, not a menu: a child with mild symptoms but a cavity on the film is not eligible. In a busy district hospital that is the mistake to guard against.", "vi": "**Việt Nam đã áp dụng phác đồ 4 tháng cho trẻ em, với ba điều kiện phải đồng thời thỏa mãn.** Quyết định 162/QĐ-BYT gọi đây là **phác đồ A2a: 2HRZE/2RH**, dùng cho trẻ từ **03 tháng đến 16 tuổi** mắc lao thể không nặng.\n\nCả ba tiêu chuẩn đều phải đạt:\n\n1. Xquang ngực cho thấy **tổn thương khu trú**, không có hang, không có hình ảnh lao kê.\n2. Kết quả vi sinh **Xpert âm tính, trace, rất thấp hoặc thấp**, hoặc nhuộm soi AFB âm tính.\n3. **Triệu chứng lâm sàng nhẹ**, không có dấu hiệu nguy hiểm, không suy dinh dưỡng nặng.\n\nThiếu một tiêu chuẩn thì trẻ dùng phác đồ 6 tháng A2. Ý của hướng dẫn là ba tiêu chuẩn này đi thành bộ, không phải để chọn lựa: một trẻ triệu chứng nhẹ nhưng có hang trên phim thì không đủ điều kiện. Ở một bệnh viện tuyến huyện đông bệnh nhân, đó chính là sai sót cần đề phòng."}
+```
+
 ## Take it away
 
 - Children with non-severe, drug-susceptible TB can be treated for four months rather than six (SHINE).
@@ -74,3 +78,12 @@ This is non-severe intrathoracic TB. She is eligible for four months of treatmen
 - WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents. 2022. [WHO](https://www.who.int/publications/b/63875)
 - Turkova A et al. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 - Marais BJ et al. The natural history of childhood intra-thoracic tuberculosis: a critical review of literature from the pre-chemotherapy era. *Int J Tuberc Lung Dis* 2004. [PMID 15141729](https://pubmed.ncbi.nlm.nih.gov/15141729/)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Marais BJ, Schaaf HS. Pediatric Tuberculosis: Epidemiology, Disease Spectrum, Diagnosis, and Management. *Cold Spring Harb Perspect Med* 2026. [PMID 41184127](https://pubmed.ncbi.nlm.nih.gov/41184127/) · [DOI](https://doi.org/10.1101/cshperspect.a041805) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138322/)
+- Owusu SK. Childhood Tuberculosis-Advances in Treatment and Prevention. *Pediatr Pulmonol* 2025. [PMID 39777908](https://pubmed.ncbi.nlm.nih.gov/39777908/) · [DOI](https://doi.org/10.1002/ppul.27375)
+- Prodanuk M et al. Adverse Events of First-Line Therapy for Pediatric Tuberculosis: A Systematic Review and Meta-Analysis. *Clin Infect Dis* 2026. [PMID 40127187](https://pubmed.ncbi.nlm.nih.gov/40127187/) · [DOI](https://doi.org/10.1093/cid/ciaf152)

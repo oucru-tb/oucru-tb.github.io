@@ -70,3 +70,10 @@ What is better established:
 - Fishbein S et al. Phylogeny to function: PE/PPE protein evolution and impact on Mycobacterium tuberculosis pathogenicity. *Mol Microbiol* 2015. [PMID 25727695](https://pubmed.ncbi.nlm.nih.gov/25727695/) · [DOI](https://doi.org/10.1111/mmi.12981)
 - Ates LS et al. RD5-mediated lack of PE_PGRS and PPE-MPTR export in BCG vaccine strains results in strong reduction of antigenic repertoire but little impact on protection. *PLoS Pathog* 2018. [PMID 29912964](https://pubmed.ncbi.nlm.nih.gov/29912964/) · [DOI](https://doi.org/10.1371/journal.ppat.1007139)
 - Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Zhang Z et al. The PE/PPE family proteins of Mycobacterium tuberculosis: evolution, function, and prospects for tuberculosis control. *Front Immunol* 2025. [PMID 40599786](https://pubmed.ncbi.nlm.nih.gov/40599786/) · [DOI](https://doi.org/10.3389/fimmu.2025.1606311) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12209268/)
+- Chen B et al. Evolution of the PE_PGRS Proteins of Mycobacteria: Are All Equal or Are Some More Equal than Others? *Biology (Basel)* 2025. [PMID 40136504](https://pubmed.ncbi.nlm.nih.gov/40136504/) · [DOI](https://doi.org/10.3390/biology14030247) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11939664/)

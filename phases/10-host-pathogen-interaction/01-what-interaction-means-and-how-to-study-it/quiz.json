@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Nó xuất hiện trong một interactome lớn",
-     "Có kiểm chứng di truyền đi kèm: mutation lpqN bị giảm độc lực, và loại bỏ CBL thì nó mọc lại được",
+     "Có kiểm chứng di truyền đi kèm: đột biến lpqN bị giảm độc lực, và loại bỏ CBL thì nó mọc lại được",
      "Nó được tìm ra bằng khối phổ",
      "Nó liên quan tới một protein tiết"
     ]
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "Epistasis between the bacterial mutant and the host knockout is the functional proof that the physical interaction matters.",
-    "vi": "Quan hệ át gene giữa mutation (đột biến) vi khuẩn và knockout ký chủ là bằng chứng chức năng cho thấy tương tác vật lý đó có ý nghĩa."
+    "vi": "Quan hệ át gene giữa đột biến vi khuẩn và knockout ký chủ là bằng chứng chức năng cho thấy tương tác vật lý đó có ý nghĩa."
    }
   },
   {
@@ -94,9 +94,9 @@
     ],
     "vi": [
      "Khỉ",
-     "Ấu trùng zebrafish (cá ngựa vằn) trong suốt nhiễm M. marinum",
+     "Ấu trùng cá ngựa vằn trong suốt nhiễm M. marinum",
      "Chuột C3HeB/FeJ",
-     "Macrophage người nguyên phát"
+     "Đại thực bào người nguyên phát"
     ]
    },
    "answer": 1,

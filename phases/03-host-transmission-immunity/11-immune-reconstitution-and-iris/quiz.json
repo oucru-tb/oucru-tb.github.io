@@ -50,7 +50,7 @@
    "answer": 0,
    "explain": {
     "en": "From a systematic review and meta-analysis across IRIS disease types.",
-    "vi": "Từ một systematic review (tổng quan hệ thống) và phân tích gộp trên các loại bệnh gây IRIS."
+    "vi": "Từ một tổng quan hệ thống và phân tích gộp trên các loại bệnh gây IRIS."
    }
   },
   {
@@ -83,7 +83,7 @@
    "stage": "check",
    "q": {
     "en": "Why is ART deferred in TB meningitis?",
-    "vi": "Vì sao trì hoãn ART trong TB meningitis (lao màng não)?"
+    "vi": "Vì sao trì hoãn ART trong Lao màng não?"
    },
    "options": {
     "en": [

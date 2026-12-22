@@ -70,7 +70,7 @@
      "Vì quá đắt",
      "Vì phân tích gộp dữ liệu từng người bệnh thấy kết quả xấu hơn khi dùng chúng",
      "Vì không uống được",
-     "Vì không làm được drug susceptibility testing (kháng sinh đồ)"
+     "Vì không làm được kháng sinh đồ"
     ]
    },
    "answer": 1,
@@ -93,7 +93,7 @@
      "Refer to a review committee"
     ],
     "vi": [
-     "Làm lại drug susceptibility testing (kháng sinh đồ)",
+     "Làm lại kháng sinh đồ",
      "Thêm một thuốc mới vào phác đồ hiện tại",
      "Rà lại tuân thủ",
      "Chuyển hội đồng hội chẩn"
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "For which drugs is phenotypic DST unreliable, so that 'likely effective' rests on probability?",
-    "vi": "Với những thuốc nào drug susceptibility testing (kháng sinh đồ) kiểu hình không đáng tin, khiến 'nhiều khả năng còn tác dụng' chỉ dựa trên xác suất?"
+    "vi": "Với những thuốc nào kháng sinh đồ kiểu hình không đáng tin, khiến 'nhiều khả năng còn tác dụng' chỉ dựa trên xác suất?"
    },
    "options": {
     "en": [

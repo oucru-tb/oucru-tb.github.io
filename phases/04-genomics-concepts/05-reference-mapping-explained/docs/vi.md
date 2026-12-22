@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Sequencing (giải trình tự) tạo ra hàng triệu mảnh ngắn theo thứ tự ngẫu nhiên, từ một bộ gen đã bị phá vỡ. Muốn dựng lại một câu trả lời dùng được thì phải quyết định, với từng mảnh, nó đến từ chỗ nào trong bộ gen.
+Giải trình tự tạo ra hàng triệu mảnh ngắn theo thứ tự ngẫu nhiên, từ một bộ gen đã bị phá vỡ. Muốn dựng lại một câu trả lời dùng được thì phải quyết định, với từng mảnh, nó đến từ chỗ nào trong bộ gen.
 
 Có hai cách: so từng read với một bộ gen đã biết (**mapping**, gióng), hoặc ghép các read lại từ đầu (**assembly**, lắp ráp). Với *M. tuberculosis*, gần như mọi công việc lâm sàng đều dùng mapping, và lý do rất đáng hiểu, vì đó cũng chính là lý do mapping thất bại.
 
@@ -35,15 +35,15 @@ Một read khớp hoàn hảo ở ba chỗ khác nhau có chất lượng khớp
 | Tọa độ | so sánh trực tiếp được giữa các mẫu | phải thêm bước mới so sánh được |
 | Chuẩn cho lao lâm sàng | có | không |
 
-Ưu thế quyết định nằm ở dòng cuối. Vì mọi chủng đều được gióng vào cùng một bộ gen tham chiếu, vị trí 761.155 mang cùng một ý nghĩa ở mọi mẫu, và đó là điều làm cho một danh mục mutation (đột biến) dùng chung và việc so SNP distance (khoảng cách SNP) trở nên khả thi.
+Ưu thế quyết định nằm ở dòng cuối. Vì mọi chủng đều được gióng vào cùng một bộ gen tham chiếu, vị trí 761.155 mang cùng một ý nghĩa ở mọi mẫu, và đó là điều làm cho một danh mục đột biến dùng chung và việc so SNP distance (khoảng cách SNP) trở nên khả thi.
 
 ### Bộ gen tham chiếu không phải một cái thước trung lập
 
-H37Rv là chủng phòng thí nghiệm thuộc lineage 4, phân lập năm 1905 và được sequencing năm 1998. Mọi chủng trên thế giới đều được so với nó.
+H37Rv là chủng phòng thí nghiệm thuộc lineage 4, phân lập năm 1905 và được giải trình tự năm 1998. Mọi chủng trên thế giới đều được so với nó.
 
 Điều này tạo ra **reference bias (thiên lệch tham chiếu)**: read mang biến thể khớp với bộ gen tham chiếu kém hơn read mang allele tham chiếu, nên tại một vị trí biến thể, read mang biến thể dễ bị loại hơn một chút. Hiệu ứng này nhỏ với thay thế đơn base và đáng kể với thêm/mất base.
 
-Đó cũng là lý do chủng lineage 4 gióng tốt hơn một chút so với lineage 1 hay lineage 5 và 6, vốn xa H37Rv hơn. Marin và cộng sự đã ghi nhận việc xa bộ gen tham chiếu làm giảm sensitivity (độ nhạy) như thế nào.
+Đó cũng là lý do chủng lineage 4 gióng tốt hơn một chút so với lineage 1 hay lineage 5 và 6, vốn xa H37Rv hơn. Marin và cộng sự đã ghi nhận việc xa bộ gen tham chiếu làm giảm độ nhạy như thế nào.
 
 ```order
 {"prompt": "Sắp xếp quy trình mapping theo đúng thứ tự", "items": ["Lập chỉ mục cho bộ gen tham chiếu", "Gióng từng read vào vị trí khớp nhất", "Gán chất lượng gióng cho mỗi lần gióng", "Sắp xếp các lần gióng theo vị trí trên bộ gen", "Đánh dấu read trùng lặp", "Tạo cột base tại mỗi vị trí (pile-up)"]}
@@ -51,12 +51,12 @@ H37Rv là chủng phòng thí nghiệm thuộc lineage 4, phân lập năm 1905 
 
 ### Chất lượng gióng là núm vặn chính
 
-Marin và cộng sự đã thử trực tiếp. Nâng ngưỡng chất lượng gióng là thay đổi đánh đổi sensitivity lấy độ chính xác tốt nhất:
+Marin và cộng sự đã thử trực tiếp. Nâng ngưỡng chất lượng gióng là thay đổi đánh đổi độ nhạy lấy độ chính xác tốt nhất:
 
-- **Chất lượng gióng ≥ 40, không che thêm vùng nào:** sensitivity 85,8%, độ chính xác 99,1%.
-- **Chất lượng gióng ≥ 40, kèm che các vùng lặp:** sensitivity 70,2%, độ chính xác 99,6%.
+- **Chất lượng gióng ≥ 40, không che thêm vùng nào:** độ nhạy 85,8%, độ chính xác 99,1%.
+- **Chất lượng gióng ≥ 40, kèm che các vùng lặp:** độ nhạy 70,2%, độ chính xác 99,6%.
 
-Nói cách khác, việc che vùng mua được một chút độ chính xác với cái giá là mất nhiều sensitivity. Đó là lựa chọn có thể bảo vệ được cho phân tích lây truyền, nơi một SNP giả làm vỡ cả một cụm, nhưng là lựa chọn đáng ngờ cho kháng thuốc, nơi bỏ sót một mutation nghĩa là bỏ sót một ca kháng thuốc.
+Nói cách khác, việc che vùng mua được một chút độ chính xác với cái giá là mất nhiều độ nhạy. Đó là lựa chọn có thể bảo vệ được cho phân tích lây truyền, nơi một SNP giả làm vỡ cả một cụm, nhưng là lựa chọn đáng ngờ cho kháng thuốc, nơi bỏ sót một đột biến nghĩa là bỏ sót một ca kháng thuốc.
 
 ### Pile-up: thứ mà trình gọi biến thể nhìn thấy
 
@@ -73,12 +73,12 @@ Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột nh
 
 - **Luôn hỏi bộ gen tham chiếu nào và phiên bản nào.** H37Rv có nhiều mã truy cập với khác biệt nhỏ về chú giải. Báo cáo không nêu tên bộ gen tham chiếu thì không lặp lại được.
 - **Ghi lại ngưỡng chất lượng gióng.** Đây là tham số làm thay đổi kết quả nhiều nhất, mà hầu như không bao giờ được ghi trong báo cáo lâm sàng.
-- **Hãy lường trước sensitivity thấp hơn với các lineage xa.** Một chủng lineage 5 hay 6 sẽ gióng kém hơn chủng lineage 4 một chút, không phải lỗi của mẫu.
+- **Hãy lường trước độ nhạy thấp hơn với các lineage xa.** Một chủng lineage 5 hay 6 sẽ gióng kém hơn chủng lineage 4 một chút, không phải lỗi của mẫu.
 - **Đừng lắp ráp cho mục đích lâm sàng thường quy.** Assembly là công cụ đúng cho một bộ gen tham chiếu mới hoặc một câu hỏi cấu trúc bất thường, không phải cho báo cáo kháng thuốc.
 - **Giữ cả file đã gióng, không chỉ giữ danh sách biến thể.** Khi một kết quả bị chất vấn, pile-up trả lời được câu hỏi, còn danh sách biến thể thì không.
 
 ```reveal
-{"prompt": "Hai phòng xét nghiệm sequencing cùng một chủng và báo số SNP chênh nhau 30. Cả hai đều dùng H37Rv. Nguyên nhân khả dĩ nhất là gì, giả sử cả hai lần chạy đều đạt kiểm soát chất lượng?", "answer": "Khác nhau về vùng che và ngưỡng chất lượng gióng. Che vùng lặp làm sensitivity giảm từ khoảng 86% xuống khoảng 70% trong dữ liệu chuẩn, trên cả bộ gen thì dễ dàng lên tới vài chục vị trí. Hãy so danh sách vùng che và ngưỡng chất lượng gióng của hai pipeline trước khi nghi ngờ phòng xét nghiệm làm sai."}
+{"prompt": "Hai phòng xét nghiệm giải trình tự cùng một chủng và báo số SNP chênh nhau 30. Cả hai đều dùng H37Rv. Nguyên nhân khả dĩ nhất là gì, giả sử cả hai lần chạy đều đạt kiểm soát chất lượng?", "answer": "Khác nhau về vùng che và ngưỡng chất lượng gióng. Che vùng lặp làm độ nhạy giảm từ khoảng 86% xuống khoảng 70% trong dữ liệu chuẩn, trên cả bộ gen thì dễ dàng lên tới vài chục vị trí. Hãy so danh sách vùng che và ngưỡng chất lượng gióng của hai pipeline trước khi nghi ngờ phòng xét nghiệm làm sai."}
 ```
 
 ## Ý chính
@@ -86,12 +86,12 @@ Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột nh
 - Mapping đặt từng read lên một bộ gen tham chiếu đã biết; assembly dựng lại bộ gen mà không cần nó. Công việc lao lâm sàng dùng mapping, vì tọa độ dùng chung làm cho danh mục dùng chung trở nên khả thi.
 - Chất lượng gióng trả lời "đây có phải chỗ đúng không?", một câu hỏi khác với "read này khớp ở đây tốt không?".
 - H37Rv là chủng lineage 4 từ năm 1905, và việc so mọi thứ với nó tạo ra thiên lệch tham chiếu, mạnh nhất với indel và với các lineage xa.
-- Nâng ngưỡng chất lượng gióng lên 40 cho sensitivity khoảng 85,8% ở độ chính xác 99,1%; che thêm vùng lặp cho sensitivity 70,2% ở độ chính xác 99,6%.
+- Nâng ngưỡng chất lượng gióng lên 40 cho độ nhạy khoảng 85,8% ở độ chính xác 99,1%; che thêm vùng lặp cho độ nhạy 70,2% ở độ chính xác 99,6%.
 - Bộ gen tham chiếu, ngưỡng chất lượng gióng và các vùng bị che nên được nêu cùng mọi kết quả.
 
 ## Thuật ngữ chính
 
-- **Reference genome (bộ gen tham chiếu)** — trình tự đã biết để đặt read lên; với *M. tuberculosis* là H37Rv.
+- **Hệ gen tham chiếu (bộ gen tham chiếu)** — trình tự đã biết để đặt read lên; với *M. tuberculosis* là H37Rv.
 - **Mapping quality (chất lượng gióng)** — mức tin cậy rằng read được đặt đúng vị trí.
 - **Reference bias (thiên lệch tham chiếu)** — xu hướng gọi thiếu biến thể vì read mang biến thể gióng kém hơn.
 - **Pile-up** — cột base quan sát được tại một vị trí bộ gen trên tất cả các read.
@@ -102,3 +102,10 @@ Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột nh
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
 - Walker TM và cộng sự. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/)
+- Deb S và cộng sự. An overview of next generation sequencing strategies and genomics tools used for tuberculosis research. *J Appl Microbiol* 2024. [PMID 39003248](https://pubmed.ncbi.nlm.nih.gov/39003248/) · [DOI](https://doi.org/10.1093/jambio/lxae174)

@@ -78,3 +78,11 @@ Lineage 2 strains acquired resistance faster than lineage 4 strains in vitro, th
 - WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Eldholm V et al. Evolution of extensively drug-resistant Mycobacterium tuberculosis from a susceptible ancestor in a single patient. *Genome Biol* 2014. [PMID 25418686](https://pubmed.ncbi.nlm.nih.gov/25418686/) · [DOI](https://doi.org/10.1186/s13059-014-0490-3)
 - Ford CB et al. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Gopalaswamy R, Subbian S. The power of resistance: mechanisms of antimicrobial resistance in Mycobacterium tuberculosis and its impact on tuberculosis management. *Clin Microbiol Rev* 2026 (correction: Clin Microbiol Rev. 2026 Jun 11;39(2):e0009326). [PMID 41498549](https://pubmed.ncbi.nlm.nih.gov/41498549/) · [DOI](https://doi.org/10.1128/cmr.00194-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12981108/)
+- Zhang H et al. In Host Mutational Adaptation of Mycobacterium Tuberculosis Complex Strains During Tuberculosis Infection. *J Infect Dis* 2026. [PMID 42047497](https://pubmed.ncbi.nlm.nih.gov/42047497/) · [DOI](https://doi.org/10.1093/infdis/jiag209) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600426/)
+- Liu S et al. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms and advanced detection to clinical implications. *Front Cell Infect Microbiol* 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/) · [DOI](https://doi.org/10.3389/fcimb.2026.1894646) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13437350/)

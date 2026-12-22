@@ -75,3 +75,11 @@ A single positive NTM culture may mean colonisation, transient presence, or cont
 
 - Prevots DR, Marras TK. Epidemiology of human pulmonary infection with nontuberculous mycobacteria: a review. *Clin Chest Med* 2015. [PMID 25676516](https://pubmed.ncbi.nlm.nih.gov/25676516/) · [DOI](https://doi.org/10.1016/j.ccm.2014.10.002)
 - Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Mohapatra PR, Mishra B. Nontuberculous Mycobacteria: An update. *Indian J Tuberc* 2026. [PMID 42457303](https://pubmed.ncbi.nlm.nih.gov/42457303/) · [DOI](https://doi.org/10.1016/j.ijtb.2025.12.001)
+- Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: A multidisciplinary review of ecology, pathogenesis, diagnosis, and treatment. *Infect Med (Beijing)* 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/) · [DOI](https://doi.org/10.1016/j.imj.2025.100203) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12464587/)
+- Nguyen MH et al. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)

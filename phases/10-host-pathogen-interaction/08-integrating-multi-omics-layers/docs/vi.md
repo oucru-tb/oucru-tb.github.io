@@ -38,7 +38,7 @@ Mục thứ tư là cách dùng trung thực hằng ngày: một gene xuất hi�
 
 ### Tích hợp tốt trông thế nào
 
-Kết quả LpqN ở bài 10-01 là một khuôn mẫu: interactome cho ra một cặp ứng viên, một mutation (đột biến) vi khuẩn cho ra kiểu hình, một knockout ký chủ đảo ngược kiểu hình đó, và một nguyên lý rộng hơn được rút ra. Mỗi lớp làm một việc khác nhau, và chuỗi đó có thể bị phá vỡ ở bất kỳ mắt xích nào bằng một thí nghiệm mới.
+Kết quả LpqN ở bài 10-01 là một khuôn mẫu: interactome cho ra một cặp ứng viên, một đột biến vi khuẩn cho ra kiểu hình, một knockout ký chủ đảo ngược kiểu hình đó, và một nguyên lý rộng hơn được rút ra. Mỗi lớp làm một việc khác nhau, và chuỗi đó có thể bị phá vỡ ở bất kỳ mắt xích nào bằng một thí nghiệm mới.
 
 So sánh với một hình cho thấy 37 gene được chia sẻ giữa danh sách proteomics và danh sách transcriptomics. Hình thứ hai gần như không nói gì, vì chẳng có gì bị đặt vào thế rủi ro.
 
@@ -79,3 +79,10 @@ Trước khi tích hợp, hãy viết ra câu kết luận bạn mong muốn. N�
 - Westermann AJ, Barquist L, Vogel J. Resolving host-pathogen interactions by dual RNA-seq. *PLoS Pathog* 2017. [PMID 28207848](https://pubmed.ncbi.nlm.nih.gov/28207848/) · [DOI](https://doi.org/10.1371/journal.ppat.1006033)
 - Leek JT và cộng sự. Tackling the widespread and critical impact of batch effects in high-throughput data. *Nat Rev Genet* 2010. [PMID 20838408](https://pubmed.ncbi.nlm.nih.gov/20838408/) · [DOI](https://doi.org/10.1038/nrg2825)
 - Kalam H và cộng sự. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Zhang L và cộng sự. Multi-omics integration for precision tuberculosis medicine: from molecular atlases to clinical translation. *Front Microbiol* 2026. [PMID 43060891](https://pubmed.ncbi.nlm.nih.gov/43060891/) · [DOI](https://doi.org/10.3389/fmicb.2026.1963558) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13783125/)
+- Reichmann MT và cộng sự. A co-evolutionary perspective on humans and Mycobacterium tuberculosis in the era of systems biology. *Elife* 2026. [PMID 41499279](https://pubmed.ncbi.nlm.nih.gov/41499279/) · [DOI](https://doi.org/10.7554/eLife.108175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12779266/)

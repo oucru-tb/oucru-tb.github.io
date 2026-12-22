@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-"Ho trên hai tuần" là câu mà hầu hết chúng ta đã học. Đó là một câu hỏi sàng lọc hữu ích nhưng là một mô tả bệnh rất kém. Người mắc lao phổi đến khám sau ba ngày ho hoặc sau ba năm ho; có người ho ra máu, có người không ho chút nào; có người gầy và sốt, có người vẫn đi làm bình thường và thấy khỏe. Trong các điều tra prevalence (tỷ lệ hiện mắc), một tỷ lệ lớn người được phát hiện lao có bằng chứng vi khuẩn học lại trả lời là không có triệu chứng nào khi được hỏi.
+"Ho trên hai tuần" là câu mà hầu hết chúng ta đã học. Đó là một câu hỏi sàng lọc hữu ích nhưng là một mô tả bệnh rất kém. Người mắc lao phổi đến khám sau ba ngày ho hoặc sau ba năm ho; có người ho ra máu, có người không ho chút nào; có người gầy và sốt, có người vẫn đi làm bình thường và thấy khỏe. Trong các điều tra tỷ lệ hiện mắc, một tỷ lệ lớn người được phát hiện lao có bằng chứng vi khuẩn học lại trả lời là không có triệu chứng nào khi được hỏi.
 
 Vậy nên kỹ năng lâm sàng không phải là nhận ra ca điển hình. Đó là biết biểu hiện có thể rộng đến đâu, và giữ ngưỡng chỉ định xét nghiệm thật thấp.
 
@@ -29,7 +29,7 @@ Vậy nên kỹ năng lâm sàng không phải là nhận ra ca điển hình. �
 | Đau ngực, khó thở | Thay đổi | Gợi ý tổn thương màng phổi hoặc bệnh lan rộng |
 | Hoàn toàn không triệu chứng | Một tỷ lệ đáng kể các ca hiện mắc | Lý do vì sao sàng lọc tìm ra những người mà phòng khám không tìm ra |
 
-Các phân tích từ điều tra prevalence gợi ý rằng người mắc bệnh ở thể cận lâm sàng, tức là sẽ không kể triệu chứng gì khi đến phòng khám, đóng góp đáng kể vào lây truyền. Điều này có hai hệ quả. Thứ nhất, chỉ sàng lọc bằng triệu chứng sẽ bỏ sót người bệnh. Thứ hai, một người nói mình vẫn khỏe vẫn có thể đang lây bệnh.
+Các phân tích từ điều tra tỷ lệ hiện mắc gợi ý rằng người mắc bệnh ở thể cận lâm sàng, tức là sẽ không kể triệu chứng gì khi đến phòng khám, đóng góp đáng kể vào lây truyền. Điều này có hai hệ quả. Thứ nhất, chỉ sàng lọc bằng triệu chứng sẽ bỏ sót người bệnh. Thứ hai, một người nói mình vẫn khỏe vẫn có thể đang lây bệnh.
 
 ### Ai có nguy cơ cao hơn, và vì sao điều đó quan trọng tại giường bệnh
 
@@ -70,6 +70,10 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 {"prompt": "Ghép mỗi dấu hiệu với mức độ coi trọng nó xứng đáng nhận.", "pairs": [["Ho ra máu", "Gây ấn tượng mạnh nhưng thường từ hang cũ hoặc giãn phế quản"], ["Khám phổi bình thường", "Không làm giảm xác suất mắc lao"], ["Không có triệu chứng khi hỏi kỹ", "Thường gặp trong các ca lao hiện mắc; không loại trừ bệnh đang lây"], ["Sụt cân kèm ho 3 tuần ở người đái tháo đường", "Xét nghiệm ngay"], ["Ho 10 ngày, không yếu tố nguy cơ, vẫn khỏe", "Đánh giá, điều trị nguyên nhân nhiều khả năng nhất, và hẹn khám lại"]]}
 ```
 
+```vn
+{"en": "**Viet Nam's suspect definition is wider than \"cough for two weeks\".** Decision 162/QĐ-BYT opens the diagnostic pathway through any one of three doors: clinical symptoms, a risk condition, or an abnormal chest X-ray.\n\nFor adults the symptom door is **cough lasting more than two weeks**, with or without weight loss, fever or night sweats, poor appetite, fatigue, chest pain, breathlessness or haemoptysis. For children it is at least two weeks of cough or wheeze, weight loss or failure to gain weight, fever, fatigue, poor appetite or night sweats, **or pneumonia that has not responded to two weeks of appropriate antibiotics**.\n\nThe risk-condition door lists household and close contacts, previous TB, HIV and other immunosuppression, diabetes, chronic kidney disease, malnourished or unvaccinated children, people in prisons, people who use drugs, alcohol or tobacco, and health workers. Note that the guideline names **older people and men** as high-risk in their own right, on the strength of the 2017 national prevalence survey.", "vi": "**Định nghĩa người nghi mắc lao của Việt Nam rộng hơn \"ho trên hai tuần\".** Quyết định 162/QĐ-BYT mở quy trình chẩn đoán qua một trong ba cửa: triệu chứng lâm sàng, tình trạng bệnh lý hoặc yếu tố nguy cơ, và hình ảnh Xquang ngực bất thường.\n\nỞ người lớn, cửa triệu chứng là **ho kéo dài trên 02 tuần**, kèm hoặc không kèm sụt cân, sốt, ra mồ hôi đêm, chán ăn, mệt mỏi, đau ngực, khó thở hoặc ho ra máu. Ở trẻ em là ho hoặc khò khè từ 02 tuần trở lên, sụt cân hoặc không tăng cân, sốt, mệt mỏi, chán ăn hoặc ra mồ hôi trộm, **hoặc viêm phổi không đáp ứng sau 02 tuần dùng kháng sinh phù hợp**.\n\nCửa yếu tố nguy cơ gồm người tiếp xúc hộ gia đình và tiếp xúc gần, tiền sử mắc lao, nhiễm HIV và các tình trạng suy giảm miễn dịch khác, đái tháo đường, bệnh thận mạn, trẻ suy dinh dưỡng hoặc chưa tiêm BCG, người ở trại giam, người sử dụng ma túy, rượu bia, thuốc lá, và nhân viên y tế. Đáng chú ý, hướng dẫn xếp **người cao tuổi và nam giới** thành nhóm nguy cơ cao riêng, dựa trên kết quả điều tra dịch tễ lao toàn quốc năm 2017."}
+```
+
 ## Ý chính
 
 - Bệnh cảnh điển hình chỉ là một trong nhiều kiểu; một tỷ lệ đáng kể người mắc lao không kể triệu chứng nào.
@@ -82,8 +86,8 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 
 ```reveal
 [
- {"q": "Vì sao quy tắc 'ho hai tuần' nay yếu hơn trước?", "a": "Vì các điều tra prevalence cho thấy nhiều người mắc lao có bằng chứng vi khuẩn học lại ho rất ít hoặc không ho, và vì test phân tử nhanh làm cho việc hạ ngưỡng xét nghiệm trở nên khả thi về chi phí."},
- {"q": "Người bệnh thấy hoàn toàn khỏe nhưng Xpert trên đờm dương tính. Họ có thể lây không?", "a": "Có. Thể cận lâm sàng là một trạng thái đã được công nhận, có vi khuẩn phát hiện được, và các phân tích dữ liệu điều tra prevalence gợi ý nó góp phần đáng kể vào lây truyền."},
+ {"q": "Vì sao quy tắc 'ho hai tuần' nay yếu hơn trước?", "a": "Vì các điều tra tỷ lệ hiện mắc cho thấy nhiều người mắc lao có bằng chứng vi khuẩn học lại ho rất ít hoặc không ho, và vì test phân tử nhanh làm cho việc hạ ngưỡng xét nghiệm trở nên khả thi về chi phí."},
+ {"q": "Người bệnh thấy hoàn toàn khỏe nhưng Xpert trên đờm dương tính. Họ có thể lây không?", "a": "Có. Thể cận lâm sàng là một trạng thái đã được công nhận, có vi khuẩn phát hiện được, và các phân tích dữ liệu điều tra tỷ lệ hiện mắc gợi ý nó góp phần đáng kể vào lây truyền."},
  {"q": "Vì sao phải ghi cân nặng và BMI thay vì chỉ ghi 'trông gầy'?", "a": "Cân nặng là mốc khách quan quyết định liều thuốc, hỗ trợ dinh dưỡng và theo dõi đáp ứng, và tăng cân là một trong những dấu hiệu đáp ứng sớm nhất."}
 ]
 ```
@@ -93,7 +97,7 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | Ho kéo dài | Định nghĩa của bệnh lao | Một trong nhiều tín hiệu để chỉ định xét nghiệm |
-| Subclinical TB (lao cận lâm sàng) | Latent TB infection (nhiễm lao tiềm ẩn) | Bệnh có vi khuẩn phát hiện được nhưng người bệnh không kể triệu chứng |
+| Subclinical TB (lao cận lâm sàng) | Nhiễm lao tiềm ẩn | Bệnh có vi khuẩn phát hiện được nhưng người bệnh không kể triệu chứng |
 | Yếu tố nguy cơ | Một ô trong hồ sơ | Một thay đổi xác suất tiền nghiệm, làm đổi cách bạn đọc kết quả |
 | Khám bình thường | Đã loại trừ lao | Một phát hiện thường gặp trong lao phổi đã khẳng định |
 
@@ -103,3 +107,11 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Emery JC và cộng sự. Estimating the contribution of subclinical tuberculosis disease to transmission: an individual patient data analysis from prevalence surveys. *eLife* 2023. [PMID 38109277](https://pubmed.ncbi.nlm.nih.gov/38109277/) · [DOI](https://doi.org/10.7554/eLife.82469)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Pillay T và cộng sự. Tuberculosis. *Ann Intern Med* 2026. [PMID 42704895](https://pubmed.ncbi.nlm.nih.gov/42704895/) · [DOI](https://doi.org/10.7326/ANNALS-26-03002)
+- Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

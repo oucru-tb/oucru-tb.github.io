@@ -71,3 +71,11 @@ A practical warning: **PDIM is lost readily on laboratory passage.** A PDIM-nega
 - Pym AS et al. Loss of RD1 contributed to the attenuation of the live tuberculosis vaccines Mycobacterium bovis BCG and Mycobacterium microti. *Mol Microbiol* 2002. [PMID 12410828](https://pubmed.ncbi.nlm.nih.gov/12410828/) · [DOI](https://doi.org/10.1046/j.1365-2958.2002.03237.x)
 - Quigley J et al. The cell wall lipid PDIM contributes to phagosomal escape and host cell exit of Mycobacterium tuberculosis. *mBio* 2017. [PMID 28270579](https://pubmed.ncbi.nlm.nih.gov/28270579/) · [DOI](https://doi.org/10.1128/mBio.00148-17)
 - Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Shariq M et al. Phagosomal escape and sabotage: The role of ESX-1 and PDIMs in Mycobacterium tuberculosis pathogenesis. *Int Rev Immunol* 2025. [PMID 40679498](https://pubmed.ncbi.nlm.nih.gov/40679498/) · [DOI](https://doi.org/10.1080/08830185.2025.2531828)
+- Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. *Nat Rev Microbiol* 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/) · [DOI](https://doi.org/10.1038/s41579-025-01201-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/)
+- Malik AA et al. Mechanisms of immune evasion by Mycobacterium tuberculosis: the impact of T7SS and cell wall lipids on host defenses. *Crit Rev Biochem Mol Biol* 2024. [PMID 39378051](https://pubmed.ncbi.nlm.nih.gov/39378051/) · [DOI](https://doi.org/10.1080/10409238.2024.2411264)

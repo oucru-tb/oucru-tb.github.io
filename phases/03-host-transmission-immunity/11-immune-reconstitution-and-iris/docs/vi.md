@@ -15,13 +15,13 @@ Một người đàn ông nhiễm HIV và mắc lao bắt đầu điều trị k
 
 ## Khái niệm
 
-**Immune reconstitution inflammatory syndrome (IRIS, hội chứng viêm phục hồi miễn dịch)** là tình trạng viêm xấu đi một cách nghịch lý khi một hệ miễn dịch đang bị ức chế hồi phục và cuối cùng phản ứng với antigen (kháng nguyên) vốn đã có sẵn ở đó. Trong bệnh lao, nó có hai thể, được định nghĩa bằng đồng thuận quốc tế để dùng ở nơi nguồn lực hạn chế:
+**Immune reconstitution inflammatory syndrome (IRIS, hội chứng viêm phục hồi miễn dịch)** là tình trạng viêm xấu đi một cách nghịch lý khi một hệ miễn dịch đang bị ức chế hồi phục và cuối cùng phản ứng với kháng nguyên vốn đã có sẵn ở đó. Trong bệnh lao, nó có hai thể, được định nghĩa bằng đồng thuận quốc tế để dùng ở nơi nguồn lực hạn chế:
 
 **IRIS lao thể nghịch lý.** Người bệnh đang điều trị lao và đang cải thiện. Điều trị kháng virus bắt đầu. Trong vài ngày đến vài tuần, triệu chứng và dấu hiệu lao xấu đi: sốt, hạch to lên, thâm nhiễm mới hoặc nặng hơn, tràn dịch, tổn thương thần kinh trung ương lan rộng. Nuôi cấy lấy ở thời điểm đó thường âm tính hoặc vẫn mọc chủng nhạy cảm ban đầu.
 
 **IRIS lao thể lộ diện.** Người bệnh trước đó không biết mình mắc lao. Sau khi bắt đầu điều trị kháng virus, lao xuất hiện, và xuất hiện với mức độ viêm rầm rộ bất thường.
 
-Một systematic review (tổng quan hệ thống) và phân tích gộp trên nhiều loại bệnh tìm thấy IRIS lao ở khoảng 15% số người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus, với tỷ lệ tử vong trong nhóm IRIS vài phần trăm nói chung, nhưng cao hơn nhiều khi có tổn thương thần kinh trung ương.
+Một tổng quan hệ thống và phân tích gộp trên nhiều loại bệnh tìm thấy IRIS lao ở khoảng 15% số người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus, với tỷ lệ tử vong trong nhóm IRIS vài phần trăm nói chung, nhưng cao hơn nhiều khi có tổn thương thần kinh trung ương.
 
 ### Ai có nguy cơ
 
@@ -29,7 +29,7 @@ Một systematic review (tổng quan hệ thống) và phân tích gộp trên n
 - **Khoảng cách ngắn** giữa lúc bắt đầu điều trị lao và lúc bắt đầu điều trị kháng virus.
 - **Tải lượng vi khuẩn cao** và bệnh lan tỏa.
 
-Điều này tạo ra một tình thế khó thật sự, vì bắt đầu điều trị kháng virus sớm cứu được nhiều mạng sống hơn tính trên tổng thể, dù làm tăng IRIS. Cách giải quyết trong hướng dẫn hiện hành là vẫn bắt đầu sớm, với một ngoại lệ quan trọng: ở **TB meningitis (lao màng não)**, nơi IRIS trong một khoang kín có thể gây hậu quả thảm khốc, điều trị kháng virus được cố ý trì hoãn.
+Điều này tạo ra một tình thế khó thật sự, vì bắt đầu điều trị kháng virus sớm cứu được nhiều mạng sống hơn tính trên tổng thể, dù làm tăng IRIS. Cách giải quyết trong hướng dẫn hiện hành là vẫn bắt đầu sớm, với một ngoại lệ quan trọng: ở **Lao màng não**, nơi IRIS trong một khoang kín có thể gây hậu quả thảm khốc, điều trị kháng virus được cố ý trì hoãn.
 
 ```match
 {"prompt": "Ghép mỗi bệnh cảnh với lời giải thích hợp lý nhất.", "pairs": [["Đang điều trị lao và cải thiện, rồi xấu đi 3 tuần sau khi bắt đầu ART", "IRIS lao thể nghịch lý"], ["Chưa biết mắc lao; lao rầm rộ xuất hiện 4 tuần sau khi bắt đầu ART", "IRIS lao thể lộ diện"], ["Xấu đi kèm nuôi cấy mới mọc chủng kháng rifampicin", "Thất bại điều trị, không phải IRIS"], ["Ho và sốt mới, nuôi cấy mọc một vi khuẩn khác", "Một nhiễm trùng cơ hội thứ hai"], ["Hạch to lên, nuôi cấy âm tính và CD4 đang tăng", "IRIS lao thể nghịch lý"]]}
@@ -55,8 +55,8 @@ Sai theo chiều nào cũng có hại: gọi thất bại điều trị là "IRI
 
 ```reveal
 [
- {"q": "Vì sao trì hoãn điều trị kháng virus trong TB meningitis, trong khi ở các thể khác bắt đầu sớm lại tốt hơn?", "a": "Vì viêm trong một khoang kín có thể làm tăng áp lực nội sọ và gây tổn thương không hồi phục. Các thử nghiệm ở TB meningitis không cho thấy lợi ích sống còn khi điều trị kháng virus sớm, mà lại cho thấy nhiều biến cố bất lợi nặng hơn."},
- {"q": "Một người bệnh xấu đi 4 tuần sau khi bắt đầu ART và nuôi cấy mới mọc M. tuberculosis kháng rifampicin. Đây có phải IRIS không?", "a": "Không. Vi khuẩn kháng thuốc cho thấy đây là thất bại điều trị. Hãy đổi phác đồ dựa trên kết quả drug susceptibility testing (kháng sinh đồ)."}
+ {"q": "Vì sao trì hoãn điều trị kháng virus trong Lao màng não, trong khi ở các thể khác bắt đầu sớm lại tốt hơn?", "a": "Vì viêm trong một khoang kín có thể làm tăng áp lực nội sọ và gây tổn thương không hồi phục. Các thử nghiệm ở Lao màng não không cho thấy lợi ích sống còn khi điều trị kháng virus sớm, mà lại cho thấy nhiều biến cố bất lợi nặng hơn."},
+ {"q": "Một người bệnh xấu đi 4 tuần sau khi bắt đầu ART và nuôi cấy mới mọc M. tuberculosis kháng rifampicin. Đây có phải IRIS không?", "a": "Không. Vi khuẩn kháng thuốc cho thấy đây là thất bại điều trị. Hãy đổi phác đồ dựa trên kết quả kháng sinh đồ."}
 ]
 ```
 
@@ -79,3 +79,11 @@ Sai theo chiều nào cũng có hại: gọi thất bại điều trị là "IRI
 
 - Meintjes G và cộng sự. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
 - Müller M và cộng sự. Immune reconstitution inflammatory syndrome in patients starting antiretroviral therapy for HIV infection: a systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20334848](https://pubmed.ncbi.nlm.nih.gov/20334848/) · [DOI](https://doi.org/10.1016/S1473-3099(10)70026-8)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Bruchfeld J và cộng sự. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Sasi S và cộng sự. Adjunctive infliximab for paradoxical reactions and immune reconstitution inflammatory syndrome in central nervous system tuberculosis: a scoping review. *Expert Rev Anti Infect Ther* 2026. [PMID 42961299](https://pubmed.ncbi.nlm.nih.gov/42961299/) · [DOI](https://doi.org/10.1080/14787210.2026.2758349)
+- Hermans SM và cộng sự. Post-tuberculosis treatment paradoxical reactions. *Infection* 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/) · [DOI](https://doi.org/10.1007/s15010-024-02310-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499416/)

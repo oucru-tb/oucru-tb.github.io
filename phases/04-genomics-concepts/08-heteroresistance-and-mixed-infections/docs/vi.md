@@ -23,16 +23,16 @@ Quyết định xem điều đó có nghĩa gì là một trong số ít chỗ m
 
 | | **Heteroresistance (kháng thuốc dị hợp)** | **Nhiễm trùng hỗn hợp** | **Vi tiến hóa trong ký chủ** |
 | --- | --- | --- | --- |
-| Là gì | một chủng, một phần vi khuẩn mang mutation (đột biến) kháng | hai chủng khác biệt trở lên trong một người | một chủng đa dạng hóa trong ký chủ |
+| Là gì | một chủng, một phần vi khuẩn mang đột biến kháng | hai chủng khác biệt trở lên trong một người | một chủng đa dạng hóa trong ký chủ |
 | Dấu hiệu hệ gen | gọi hỗn hợp chỉ ở vị trí kháng thuốc | gọi hỗn hợp ở nhiều vị trí định danh lineage khắp bộ gen | vài lần gọi hỗn hợp, thường thoáng qua |
-| Nguyên nhân thường gặp | mutation dưới áp lực thuốc, hoặc lây truyền một hỗn hợp | tái nhiễm, hoặc phơi nhiễm ở nơi gánh nặng cao | đa dạng trong ký chủ bình thường |
+| Nguyên nhân thường gặp | đột biến dưới áp lực thuốc, hoặc lây truyền một hỗn hợp | tái nhiễm, hoặc phơi nhiễm ở nơi gánh nặng cao | đa dạng trong ký chủ bình thường |
 | Ý nghĩa lâm sàng | điều trị có thể thất bại nếu quần thể thiểu số bùng lên | chủng kháng có thể chiếm ưu thế về sau | thường không có |
 
 Yếu tố phân biệt là **vị trí** của các lần gọi hỗn hợp. Gọi hỗn hợp rải rác ở các vị trí định danh lineage nghĩa là hai chủng. Gọi hỗn hợp chỉ giới hạn trong một gene kháng thuốc, trên nền một lineage duy nhất sạch sẽ, nghĩa là heteroresistance.
 
 ### Dữ liệu thật sự cho thấy gì
 
-Nimmo và cộng sự theo dõi đa dạng trong ký chủ suốt quá trình điều trị ở các cohort tại KwaZulu-Natal, phần lớn kháng rifampicin ngay từ đầu, sequencing (giải trình tự) các chủng nuôi cấy theo từng mốc đến tháng thứ sáu. Kết quả đáng nêu chính xác:
+Nimmo và cộng sự theo dõi đa dạng trong ký chủ suốt quá trình điều trị ở các cohort tại KwaZulu-Natal, phần lớn kháng rifampicin ngay từ đầu, giải trình tự các chủng nuôi cấy theo từng mốc đến tháng thứ sáu. Kết quả đáng nêu chính xác:
 
 - **Heteroresistance ban đầu phổ biến nhất với bedaquiline**, gặp ở 6 trên 10 chủng mang biến thể liên quan kháng bedaquiline (60%), và với fluoroquinolone, 9 trên 62 (13%).
 - **Biến thể kháng thuốc dị hợp thường tồn tại dai dẳng hoặc trở thành cố định:** 17 trên 20 người bệnh (85%) có chủng lấy nhiều thời điểm.
@@ -46,7 +46,7 @@ Cách đọc thực tế: một biến thể kháng thuốc thiểu số thườ
 
 Một chủng nuôi cấy dương tính là sản phẩm của nhiều tuần chọn lọc trong một chai không có thuốc. Nếu quần thể kháng thiểu số phải trả giá về độ khỏe, nó có thể bị lấn át và biến mất. Nếu môi trường tình cờ ưu ái nó, nó có thể chiếm lĩnh. Cách nào thì tỷ lệ trong chai cũng không phải tỷ lệ trong phổi.
 
-Đây là một trong những lập luận mạnh nhất ủng hộ sequencing trực tiếp từ bệnh phẩm ở những người bệnh mà heteroresistance có ý nghĩa.
+Đây là một trong những lập luận mạnh nhất ủng hộ giải trình tự trực tiếp từ bệnh phẩm ở những người bệnh mà heteroresistance có ý nghĩa.
 
 ### Những thứ giả dạng về mặt kỹ thuật
 
@@ -71,7 +71,7 @@ snp-distance
 - **Cân nhắc xét nghiệm trực tiếp từ bệnh phẩm khi câu trả lời làm thay đổi phác đồ,** vì nuôi cấy có thể đã làm méo tỷ lệ.
 
 ```case
-{"title": "Một lần gọi hỗn hợp ở rv0678", "start": "s1", "steps": {"s1": {"text": "Một người bệnh đang dùng phác đồ có bedaquiline có chủng tái khám. Sequencing cho thấy rv0678 dịch khung ở 38% của 74 read. Các vị trí định danh lineage đều sạch và cố định. Tỷ lệ nhiễm tạp 1,2%. Không mẫu nào khác trong lần chạy mang biến thể này.", "choices": [{"label": "Bỏ qua; dưới 50% thì không phải kháng thuốc", "next": "s2"}, {"label": "Báo là nhiều khả năng heteroresistance với bedaquiline và báo động nhóm lâm sàng", "next": "s3"}, {"label": "Gọi đây là nhiễm trùng hỗn hợp", "next": "s4"}]}, "s2": {"text": "Đây chính là sai lầm mà dữ liệu phản bác. Trong cohort KwaZulu-Natal, 85% người bệnh có biến thể kháng thuốc dị hợp cho thấy biến thể tồn tại dai dẳng hoặc trở thành cố định ở các chủng sau. Biến thể rv0678 ở mức 38% trên người đang dùng bedaquiline là một cảnh báo, không phải nhiễu.", "choices": [{"label": "Xem lại", "next": "s3"}]}, "s3": {"text": "Đúng. Nền lineage sạch loại trừ nhiễm trùng hỗn hợp, tỷ lệ nhiễm tạp thấp và không có mẫu bên cạnh trùng khớp loại trừ các lỗi kỹ thuật chính, còn áp lực thuốc giải thích được sinh học. Tiếp theo nên lấy mẫu lại và làm MIC kiểu hình.", "end": true}, "s4": {"text": "Nhiễm trùng hỗn hợp sẽ cho gọi hỗn hợp ở nhiều vị trí định danh lineage khắp bộ gen, chứ không phải ở một locus kháng thuốc trên nền một lineage duy nhất sạch sẽ.", "choices": [{"label": "Xem lại", "next": "s3"}]}}}
+{"title": "Một lần gọi hỗn hợp ở rv0678", "start": "s1", "steps": {"s1": {"text": "Một người bệnh đang dùng phác đồ có bedaquiline có chủng tái khám. Giải trình tự cho thấy rv0678 dịch khung ở 38% của 74 read. Các vị trí định danh lineage đều sạch và cố định. Tỷ lệ nhiễm tạp 1,2%. Không mẫu nào khác trong lần chạy mang biến thể này.", "choices": [{"label": "Bỏ qua; dưới 50% thì không phải kháng thuốc", "next": "s2"}, {"label": "Báo là nhiều khả năng heteroresistance với bedaquiline và báo động nhóm lâm sàng", "next": "s3"}, {"label": "Gọi đây là nhiễm trùng hỗn hợp", "next": "s4"}]}, "s2": {"text": "Đây chính là sai lầm mà dữ liệu phản bác. Trong cohort KwaZulu-Natal, 85% người bệnh có biến thể kháng thuốc dị hợp cho thấy biến thể tồn tại dai dẳng hoặc trở thành cố định ở các chủng sau. Biến thể rv0678 ở mức 38% trên người đang dùng bedaquiline là một cảnh báo, không phải nhiễu.", "choices": [{"label": "Xem lại", "next": "s3"}]}, "s3": {"text": "Đúng. Nền lineage sạch loại trừ nhiễm trùng hỗn hợp, tỷ lệ nhiễm tạp thấp và không có mẫu bên cạnh trùng khớp loại trừ các lỗi kỹ thuật chính, còn áp lực thuốc giải thích được sinh học. Tiếp theo nên lấy mẫu lại và làm MIC kiểu hình.", "end": true}, "s4": {"text": "Nhiễm trùng hỗn hợp sẽ cho gọi hỗn hợp ở nhiều vị trí định danh lineage khắp bộ gen, chứ không phải ở một locus kháng thuốc trên nền một lineage duy nhất sạch sẽ.", "choices": [{"label": "Xem lại", "next": "s3"}]}}}
 ```
 
 ## Ý chính
@@ -96,3 +96,11 @@ snp-distance
 - Phelan JE và cộng sự. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
 - Jouet A và cộng sự. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Liu S và cộng sự. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms and advanced detection to clinical implications. *Front Cell Infect Microbiol* 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/) · [DOI](https://doi.org/10.3389/fcimb.2026.1894646) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13437350/)
+- Zhang G và cộng sự. Heteroresistance of tuberculosis: Mechanism, detection, and clinical treatment. *Int J Antimicrob Agents* 2026. [PMID 42309267](https://pubmed.ncbi.nlm.nih.gov/42309267/) · [DOI](https://doi.org/10.1016/j.ijantimicag.2026.107889)
+- Du X và cộng sự. Screening for heterogeneous drug resistance in tuberculosis and its impact on clinical prognosis: A comprehensive review. *iScience* 2026. [PMID 41797898](https://pubmed.ncbi.nlm.nih.gov/41797898/) · [DOI](https://doi.org/10.1016/j.isci.2026.115049) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12962120/)

@@ -30,7 +30,7 @@ Hai đặc tính khiến nó khác transcriptomics:
 
 Weiner và cộng sự phân tích huyết thanh và huyết tương của những người HIV âm tính, có phơi nhiễm lao, ở nhiều nước châu Phi hạ Sahara, so sánh người tiến triển thành lao sau phơi nhiễm 3 đến 24 tháng với người vẫn khỏe.
 
-Họ rút ra một **chữ ký chuyển hóa xuyên châu Phi** nhận diện được người sẽ tiến triển trên mẫu kiểm định mù và trên bộ dữ liệu ngoài, với hiệu năng khoảng **69% sensitivity (độ nhạy) ở 75% specificity (độ đặc hiệu) trong vòng 5 tháng trước chẩn đoán**. Thay đổi chuyển hóa phát hiện được sớm nhất là **12 tháng trước chẩn đoán**.
+Họ rút ra một **chữ ký chuyển hóa xuyên châu Phi** nhận diện được người sẽ tiến triển trên mẫu kiểm định mù và trên bộ dữ liệu ngoài, với hiệu năng khoảng **69% độ nhạy ở 75% độ đặc hiệu trong vòng 5 tháng trước chẩn đoán**. Thay đổi chuyển hóa phát hiện được sớm nhất là **12 tháng trước chẩn đoán**.
 
 Cách tác giả diễn giải còn quan trọng hơn các con số: những thay đổi này phù hợp với **bệnh dưới lâm sàng đang hình thành trước khi lao hoạt động biểu hiện ra**. Metabolome không dự báo một sự kiện tương lai từ hư không; nó phát hiện một quá trình đã đang diễn ra.
 
@@ -38,7 +38,7 @@ Cách tác giả diễn giải còn quan trọng hơn các con số: những tha
 
 ### Những chất chuyển hóa nào
 
-Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc biệt là tryptophan, trong các loài lipid và acid béo, và trong các dấu ấn phù hợp với viêm và phá hủy mô. Thoái giáng tryptophan, qua enzyme IDO1, nối thẳng tới vi môi trường điều hòa miễn dịch mà McCaffrey và cộng sự lập bản đồ trong granuloma người, nơi các myeloid cell (tế bào dòng tủy) IDO1 dương, PD-L1 dương nằm trong vùng cạn kiệt IFN-gamma.
+Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc biệt là tryptophan, trong các loài lipid và acid béo, và trong các dấu ấn phù hợp với viêm và phá hủy mô. Thoái giáng tryptophan, qua enzyme IDO1, nối thẳng tới vi môi trường điều hòa miễn dịch mà McCaffrey và cộng sự lập bản đồ trong granuloma người, nơi các tế bào dòng tủy IDO1 dương, PD-L1 dương nằm trong vùng cạn kiệt IFN-gamma.
 
 ```order
 {"prompt": "Sắp xếp theo thứ tự chúng trở nên phát hiện được trước khi chẩn đoán lao", "items": ["Thay đổi chuyển hóa trong huyết thanh, sớm tới khoảng 12 tháng trước", "Chữ ký transcriptomics trong máu tăng lên, mạnh nhất trong vòng 3 đến 6 tháng", "Triệu chứng do người bệnh khai", "Bất thường trên X-quang", "Nuôi cấy đờm dương tính"]}
@@ -54,7 +54,7 @@ Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc bi�
 ## Ý chính
 
 - Metabolome là lớp phân tử nhỏ, gần kiểu hình hơn RNA và dễ bị chế độ ăn, thời điểm trong ngày và bảo quản làm nhiễu hơn.
-- Weiner và cộng sự rút ra chữ ký xuyên châu Phi nhận diện được người sẽ tiến triển thành lao, với khoảng 69% sensitivity ở 75% specificity trong vòng 5 tháng trước chẩn đoán.
+- Weiner và cộng sự rút ra chữ ký xuyên châu Phi nhận diện được người sẽ tiến triển thành lao, với khoảng 69% độ nhạy ở 75% độ đặc hiệu trong vòng 5 tháng trước chẩn đoán.
 - Thay đổi chuyển hóa phát hiện được sớm tới 12 tháng trước chẩn đoán, phù hợp với bệnh dưới lâm sàng đã đang tiến triển chứ không phải dự báo một sự kiện ngẫu nhiên trong tương lai.
 - Các con đường liên quan gồm chuyển hóa tryptophan và lipid, nối với vùng điều hòa miễn dịch giàu IDO1 mô tả trong granuloma người.
 
@@ -64,10 +64,18 @@ Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc bi�
 | --- | --- | --- |
 | Metabolome (hệ chuyển hóa) | Hóa sinh của cơ thể | Các phân tử nhỏ đo được trong một mẫu xác định tại một thời điểm, gồm cả sản phẩm của chế độ ăn và vi sinh vật |
 | Feature (đặc trưng) | Một chất chuyển hóa | Một cặp tỷ số khối lượng trên điện tích và thời gian lưu, có thể không bao giờ được định danh là hợp chất đã biết |
-| Subclinical disease (bệnh dưới lâm sàng) | Latent TB infection (nhiễm lao tiềm ẩn) | Bệnh đã hiện diện và đang tiến triển, nhưng chưa gây triệu chứng hay xét nghiệm thường quy dương tính |
+| Subclinical disease (bệnh dưới lâm sàng) | Nhiễm lao tiềm ẩn | Bệnh đã hiện diện và đang tiến triển, nhưng chưa gây triệu chứng hay xét nghiệm thường quy dương tính |
 
 ## Đọc thêm
 
 - Weiner J và cộng sự. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
 - McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Collins JM và cộng sự. Targeting Tryptophan Metabolism for Tuberculosis Biomarkers and Host-Directed Therapy. *J Infect Dis* 2026. [PMID 41037490](https://pubmed.ncbi.nlm.nih.gov/41037490/) · [DOI](https://doi.org/10.1093/infdis/jiaf510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12573232/)
+- Stasiak P và cộng sự. The Kynurenine Pathway in Tuberculosis: Focus on Immunometabolic Regulation, Compartment-Specific Biology, and Therapeutic Potential. *Life (Basel)* 2026. [PMID 42653038](https://pubmed.ncbi.nlm.nih.gov/42653038/) · [DOI](https://doi.org/10.3390/life16081350) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13514684/)
+- Nguyen HTT và cộng sự. Metabolomic Biomarkers for Monitoring Tuberculosis Treatment Response: A Comprehensive Literature Review. *Diagnostics (Basel)* 2026. [PMID 42121982](https://pubmed.ncbi.nlm.nih.gov/42121982/) · [DOI](https://doi.org/10.3390/diagnostics16091278) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13162725/)

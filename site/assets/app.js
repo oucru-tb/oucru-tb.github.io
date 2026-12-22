@@ -628,7 +628,7 @@
   }
 
   function pageCheats() {
-    var items = [['regimens', lang === 'vi' ? 'Phác đồ điều trị' : 'Treatment regimens'], ['resistance', lang === 'vi' ? 'Đột biến kháng thuốc' : 'Resistance mutations'], ['diagnostics', lang === 'vi' ? 'Thuật toán chẩn đoán' : 'Diagnostic algorithm']];
+    var items = [['regimens', lang === 'vi' ? 'Phác đồ điều trị' : 'Treatment regimens'], ['resistance', lang === 'vi' ? 'Đột biến kháng thuốc' : 'Resistance mutations'], ['diagnostics', lang === 'vi' ? 'Thuật toán chẩn đoán' : 'Diagnostic algorithm'], ['vietnam', lang === 'vi' ? 'Hướng dẫn quốc gia Việt Nam' : 'Viet Nam national guideline']];
     var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('cheats')) + '</div><h1>' + esc(t('cheats')) + '</h1></div><div class="grid cols-3">' +
       items.map(function (x) { return '<a class="card" href="#/cheatsheet/' + x[0] + '"><p class="eyebrow">' + esc(t('cheats')) + '</p><h3 style="margin:0">' + esc(x[1]) + '</h3></a>'; }).join('') + '</div>';
     main.innerHTML = h; setTitle(t('cheats'));

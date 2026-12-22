@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "Without changing the test at all, how can a programme raise its positive predictive value?",
-    "vi": "Không thay đổi gì ở xét nghiệm, chương trình có thể nâng positive predictive value (giá trị tiên đoán dương) bằng cách nào?"
+    "vi": "Không thay đổi gì ở xét nghiệm, chương trình có thể nâng giá trị tiên đoán dương bằng cách nào?"
    },
    "options": {
     "en": [
@@ -69,7 +69,7 @@
     "vi": [
      "Hạ ngưỡng xuống",
      "Xét nghiệm trên quần thể có xác suất tiền nghiệm cao hơn, như người tiếp xúc hộ gia đình hoặc người nhiễm HIV",
-     "Báo cáo sensitivity (độ nhạy) thay thế",
+     "Báo cáo độ nhạy thay thế",
      "Dùng thể tích mẫu lớn hơn"
     ]
    },

@@ -13,7 +13,7 @@
 
 Hai người uống cùng một liều của cùng một thuốc nhưng nồng độ trong máu chênh nhau ba lần. Một người khỏi; người kia thất bại và chủng của họ sinh kháng thuốc. Liều không sai; cái sai là mức phơi nhiễm.
 
-Pharmacokinetics (dược động học) là cách liều thuốc trở thành nồng độ. Pharmacodynamics (dược lực học) là cách nồng độ trở thành khả năng diệt khuẩn. Điều trị lao nhạy cảm bất thường với cả hai, vì thuốc phải tới được vi khuẩn nằm trong tổn thương hoại tử, ít mạch máu.
+Dược động học là cách liều thuốc trở thành nồng độ. Pharmacodynamics (dược lực học) là cách nồng độ trở thành khả năng diệt khuẩn. Điều trị lao nhạy cảm bất thường với cả hai, vì thuốc phải tới được vi khuẩn nằm trong tổn thương hoại tử, ít mạch máu.
 
 ## Khái niệm
 
@@ -49,13 +49,13 @@ Trên thực tế, chiến lược lấy mẫu giới hạn — thường là đ
 
 ### Giới hạn
 
-Các ngưỡng TDM trong lao chủ yếu rút ra từ nghiên cứu quan sát và mô hình pharmacokinetics (dược động học), không từ thử nghiệm ngẫu nhiên chứng minh rằng chỉnh liều làm tăng tỷ lệ khỏi. Đừng coi khoảng đích như luật. Hãy dùng TDM để tìm ra người có nồng độ lệch xa so với dự kiến, rồi xử trí theo đó.
+Các ngưỡng TDM trong lao chủ yếu rút ra từ nghiên cứu quan sát và mô hình dược động học, không từ thử nghiệm ngẫu nhiên chứng minh rằng chỉnh liều làm tăng tỷ lệ khỏi. Đừng coi khoảng đích như luật. Hãy dùng TDM để tìm ra người có nồng độ lệch xa so với dự kiến, rồi xử trí theo đó.
 
 ## Trong thực tế
 
-Một người nam 52 tuổi, đái tháo đường type 2 kiểm soát kém, vẫn nuôi cấy dương ở tháng 3 với phác đồ chuẩn. Đếm viên và gia đình đều xác nhận ông uống thuốc đều. Drug susceptibility testing (kháng sinh đồ) trên chủng tháng 3 cho thấy còn nhạy hoàn toàn.
+Một người nam 52 tuổi, đái tháo đường type 2 kiểm soát kém, vẫn nuôi cấy dương ở tháng 3 với phác đồ chuẩn. Đếm viên và gia đình đều xác nhận ông uống thuốc đều. Kháng sinh đồ trên chủng tháng 3 cho thấy còn nhạy hoàn toàn.
 
-Đây đúng là chỉ định của TDM. Đo rifampicin và isoniazid ở giờ thứ 2 và thứ 6 có thể cho thấy đỉnh thấp với thời điểm bình thường (hấp thu giảm) hoặc đỉnh thấp với thời điểm muộn (hấp thu chậm). Trường hợp đầu gợi ý tăng liều; trường hợp sau thường thì không. Dù sao, bạn cũng biết thêm một điều mà làm lại drug susceptibility testing không bao giờ nói cho bạn.
+Đây đúng là chỉ định của TDM. Đo rifampicin và isoniazid ở giờ thứ 2 và thứ 6 có thể cho thấy đỉnh thấp với thời điểm bình thường (hấp thu giảm) hoặc đỉnh thấp với thời điểm muộn (hấp thu chậm). Trường hợp đầu gợi ý tăng liều; trường hợp sau thường thì không. Dù sao, bạn cũng biết thêm một điều mà làm lại kháng sinh đồ không bao giờ nói cho bạn.
 
 ## Ý chính
 
@@ -78,3 +78,11 @@ Một người nam 52 tuổi, đái tháo đường type 2 kiểm soát kém, v�
 - Alsultan A, Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis: an update. *Drugs* 2014. [PMID 24846578](https://pubmed.ncbi.nlm.nih.gov/24846578/) · [DOI](https://doi.org/10.1007/s40265-014-0222-8)
 - Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis. *Drugs* 2002. [PMID 12381217](https://pubmed.ncbi.nlm.nih.gov/12381217/) · [DOI](https://doi.org/10.2165/00003495-200262150-00001)
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Noeriman AR và cộng sự. Therapeutic Drug Monitoring for Improving Tuberculosis Treatment Outcomes: A Scoping Review of Clinical Studies. *Clin Pharmacokinet* 2026. [PMID 41566098](https://pubmed.ncbi.nlm.nih.gov/41566098/) · [DOI](https://doi.org/10.1007/s40262-025-01609-x)
+- Metarfi Y và cộng sự. Therapeutic drug monitoring in anti-tuberculosis treatment: a systematic review. *J Antimicrob Chemother* 2025. [PMID 40256853](https://pubmed.ncbi.nlm.nih.gov/40256853/) · [DOI](https://doi.org/10.1093/jac/dkaf126)
+- Cevik M và cộng sự. A systematic review on the effect of diabetes mellitus on the pharmacokinetics of TB drugs. *Int J Tuberc Lung Dis* 2024. [PMID 39188008](https://pubmed.ncbi.nlm.nih.gov/39188008/) · [DOI](https://doi.org/10.5588/ijtld.23.0507)

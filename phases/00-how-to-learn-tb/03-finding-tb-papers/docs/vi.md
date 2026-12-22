@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Bạn cần bằng chứng về việc Xpert trên phân có dùng được cho trẻ em không. Tìm kiếm web thông thường cho bạn một trang web bệnh viện, hai thông cáo báo chí và một bài báo phải trả tiền. Trong khi đó, bài systematic review (tổng quan hệ thống) bạn thật sự cần, công bố năm ngoái và đọc miễn phí, lại không hề xuất hiện.
+Bạn cần bằng chứng về việc Xpert trên phân có dùng được cho trẻ em không. Tìm kiếm web thông thường cho bạn một trang web bệnh viện, hai thông cáo báo chí và một bài báo phải trả tiền. Trong khi đó, bài tổng quan hệ thống bạn thật sự cần, công bố năm ngoái và đọc miễn phí, lại không hề xuất hiện.
 
 Tìm tài liệu về lao là một kỹ năng với vài quy tắc đơn giản. Học một lần sẽ tiết kiệm hàng giờ mỗi tháng.
 
@@ -24,7 +24,7 @@ Tìm tài liệu về lao là một kỹ năng với vài quy tắc đơn giản
 | **PubMed** | Chỉ mục tài liệu y sinh, khoảng 37 triệu bản ghi | Gần như mọi tìm kiếm; điểm xuất phát mặc định |
 | **PubMed Central (PMC)** | Kho toàn văn các bài đọc miễn phí | Đọc trọn bài khi không có tài khoản thuê bao |
 | **Europe PMC** | Giống PMC, thêm preprint và liên kết tài trợ | Tìm preprint và tìm theo nhà tài trợ |
-| **Cochrane Library** | Systematic review, nhiều bài về chẩn đoán lao | Câu hỏi về độ chính xác chẩn đoán |
+| **Cochrane Library** | Tổng quan hệ thống, nhiều bài về chẩn đoán lao | Câu hỏi về độ chính xác chẩn đoán |
 | **bioRxiv / medRxiv** | Preprint, chưa bình duyệt | Công trình rất mới, đọc có cân nhắc |
 | **Ấn phẩm WHO** | Hướng dẫn, sổ tay, báo cáo toàn cầu | Khuyến cáo là gì, và số liệu toàn cầu |
 
@@ -33,14 +33,14 @@ Tìm tài liệu về lao là một kỹ năng với vài quy tắc đơn giản
 PubMed nối các từ của bạn bằng AND, nên mỗi từ thêm vào đều thu hẹp kết quả. Ba quy tắc:
 
 1. **Dùng ít từ.** Ba hoặc bốn khái niệm, không phải một câu. `stool Xpert children tuberculosis` thì được; "xét nghiệm Xpert trên phân có tốt để chẩn đoán lao ở trẻ nhỏ không?" thì không.
-2. **Dùng field tag khi đã biết mình muốn gì.** `Marks GB[Author]`, `Lancet[Journal]`, `tuberculosis[MeSH Terms]`, `systematic review[Publication Type]`.
+2. **Dùng field tag khi đã biết mình muốn gì.** `Marks GB[Author]`, `Lancet[Journal]`, `tuberculosis[MeSH Terms]`, `tổng quan hệ thống[Publication Type]`.
 3. **Dùng OR cho các lựa chọn thay thế, đặt trong ngoặc.** `(Xpert OR "nucleic acid amplification") AND stool AND tuberculosis`.
 
 Để tìm một bài cụ thể, hãy tìm theo DOI, hoặc tác giả đầu cộng năm cộng tạp chí. Cách đó nhanh và chắc chắn hơn gõ tiêu đề.
 
 ### Những bộ lọc thay đổi mọi thứ
 
-- **Publication type**: `systematic review[Publication Type]`, `randomized controlled trial[Publication Type]`, `guideline[Publication Type]`.
+- **Publication type**: `tổng quan hệ thống[Publication Type]`, `randomized controlled trial[Publication Type]`, `guideline[Publication Type]`.
 - **Thời gian**: giới hạn 5 năm gần nhất với bất cứ điều gì về phác đồ hay chẩn đoán, vì lĩnh vực này thay đổi nhanh.
 - **Free full text**: hữu ích, nhưng nhớ rằng nó làm lệch những gì bạn nhìn thấy.
 
@@ -49,7 +49,7 @@ PubMed nối các từ của bạn bằng AND, nên mỗi từ thêm vào đều
 Với một câu hỏi lâm sàng hoặc xét nghiệm, hãy đi theo thứ tự này:
 
 1. **Hướng dẫn WHO** hiện hành, để biết khuyến cáo là gì.
-2. Một **systematic review hoặc tổng quan Cochrane** gần đây, để biết bằng chứng gộp.
+2. Một **tổng quan hệ thống hoặc tổng quan Cochrane** gần đây, để biết bằng chứng gộp.
 3. Các **thử nghiệm riêng lẻ** mà tổng quan đó dựa vào, nếu câu trả lời đủ quan trọng.
 4. **Nghiên cứu gốc tại chính bối cảnh của bạn**, thường làm thay đổi cách diễn giải.
 
@@ -67,7 +67,7 @@ Hãy kiểm tra PMC trước. Nhiều bài về lao là truy cập mở vì nhà
 
 Câu hỏi: xét nghiệm LAM nước tiểu có giảm tử vong ở người nhiễm HIV nhập viện không?
 
-Một tìm kiếm tốt: `lipoarabinomannan HIV mortality tuberculosis` với bộ lọc `randomized controlled trial[Publication Type]`. Cách đó tìm ra các thử nghiệm. Sau đó tìm `lipoarabinomannan[Title] AND systematic review[Publication Type]` để có bằng chứng gộp, và kiểm tra khuyến cáo hiện hành của WHO Mô-đun 3 về LF-LAM. Ba lần tìm, mười phút, và bạn đã có hướng dẫn, tổng quan và các thử nghiệm.
+Một tìm kiếm tốt: `lipoarabinomannan HIV mortality tuberculosis` với bộ lọc `randomized controlled trial[Publication Type]`. Cách đó tìm ra các thử nghiệm. Sau đó tìm `lipoarabinomannan[Title] AND tổng quan hệ thống[Publication Type]` để có bằng chứng gộp, và kiểm tra khuyến cáo hiện hành của WHO Mô-đun 3 về LF-LAM. Ba lần tìm, mười phút, và bạn đã có hướng dẫn, tổng quan và các thử nghiệm.
 
 ## Ý chính
 
@@ -79,7 +79,7 @@ Một tìm kiếm tốt: `lipoarabinomannan HIV mortality tuberculosis` với b�
 
 ## Thuật ngữ chính
 
-**MeSH terms**, **publication type filter** (bộ lọc loại ấn phẩm), **systematic review** (tổng quan hệ thống), **preprint**, **open access** (truy cập mở).
+**MeSH terms**, **publication type filter** (bộ lọc loại ấn phẩm), **tổng quan hệ thống** (tổng quan hệ thống), **preprint**, **open access** (truy cập mở).
 
 
 ## Tự kiểm tra

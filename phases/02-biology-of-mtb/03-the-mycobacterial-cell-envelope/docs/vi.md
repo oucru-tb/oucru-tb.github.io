@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Vì sao nhuộm Gram không ăn thua với con vi khuẩn này? Vì sao nuôi cấy mất sáu tuần? Vì sao beta-lactam, nhóm thuốc gần như trị được mọi thứ, lại kém hiệu quả ở đây? Bốn điều thực tế nhất về bệnh lao đều bắt nguồn từ một cấu trúc: cell envelope (vỏ tế bào).
+Vì sao nhuộm Gram không ăn thua với con vi khuẩn này? Vì sao nuôi cấy mất sáu tuần? Vì sao beta-lactam, nhóm thuốc gần như trị được mọi thứ, lại kém hiệu quả ở đây? Bốn điều thực tế nhất về bệnh lao đều bắt nguồn từ một cấu trúc: vỏ tế bào.
 
 ## Khái niệm
 
@@ -23,10 +23,10 @@ Mycobacteria dựng một lớp vỏ không giống vi khuẩn Gram dương hay 
 4. **Mycolic acid.** Các acid béo phân nhánh rất dài, 60 đến 90 carbon, xếp sát nhau thành một lớp màng thứ hai có độ thấm cực thấp. **Isoniazid** chặn quá trình tổng hợp chúng qua InhA, sau khi được enzyme catalase-peroxidase KatG hoạt hóa.
 5. **Lipid tự do và capsule (vỏ nhầy).** Trehalose dimycolate ("cord factor"), sulfolipid, PDIM, phenolic glycolipid, cộng thêm một lớp ngoài lỏng lẻo gồm polysaccharide và protein, là thứ chạm vào tế bào ký chủ trước tiên.
 
-Đây là một sinh vật nặng về hóa học. Trong khoảng 4.000 gene của bộ gen, một tỷ lệ lớn bất thường mã hóa các enzyme tạo và phân giải lipid. Đó là một trong những kết luận đầu tiên khi bộ gen được sequencing (giải trình tự).
+Đây là một sinh vật nặng về hóa học. Trong khoảng 4.000 gene của bộ gen, một tỷ lệ lớn bất thường mã hóa các enzyme tạo và phân giải lipid. Đó là một trong những kết luận đầu tiên khi bộ gen được giải trình tự.
 
 ```media
-{"items": [{"kind": "image", "src": "media/cell-envelope.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9810820/", "title": "Các lớp của cell envelope vi khuẩn lao", "note": "Từ trong ra ngoài: màng tế bào, peptidoglycan, arabinogalactan, lớp mycolic acid, và capsule (vỏ nhầy). Các chuỗi dài uốn lượn là mycolic acid. Đây chính là hàng rào làm vi khuẩn bắt màu acid-fast, khó bắt màu thông thường và nhiều kháng sinh khó đi qua.", "credit": "Xu X và cộng sự, Front Microbiol 2022;13:1056608, Hình 1A (đã cắt). CC BY 4.0.", "w": 820, "h": 677}]}
+{"items": [{"kind": "image", "src": "media/cell-envelope.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9810820/", "title": "Các lớp của vỏ tế bào vi khuẩn lao", "note": "Từ trong ra ngoài: màng tế bào, peptidoglycan, arabinogalactan, lớp mycolic acid, và capsule (vỏ nhầy). Các chuỗi dài uốn lượn là mycolic acid. Đây chính là hàng rào làm vi khuẩn bắt màu acid-fast, khó bắt màu thông thường và nhiều kháng sinh khó đi qua.", "credit": "Xu X và cộng sự, Front Microbiol 2022;13:1056608, Hình 1A (đã cắt). CC BY 4.0.", "w": 820, "h": 677}]}
 ```
 
 ### Lớp vỏ giải thích được những gì
@@ -79,3 +79,11 @@ Mycobacteria dựng một lớp vỏ không giống vi khuẩn Gram dương hay 
 - Jackson M. The mycobacterial cell envelope - lipids. *Cold Spring Harb Perspect Med* 2014. [PMID 25104772](https://pubmed.ncbi.nlm.nih.gov/25104772/) · [DOI](https://doi.org/10.1101/cshperspect.a021105)
 - Cole ST và cộng sự. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
 - Koul A và cộng sự. The challenge of new drug discovery for tuberculosis. *Nature* 2011. [PMID 21270886](https://pubmed.ncbi.nlm.nih.gov/21270886/) · [DOI](https://doi.org/10.1038/nature09657)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Sakarin I và cộng sự. Adapting Architecture: Lipid Membrane Remodeling in Mycobacteria. *Annu Rev Microbiol* 2026. [PMID 42552248](https://pubmed.ncbi.nlm.nih.gov/42552248/) · [DOI](https://doi.org/10.1146/annurev-micro-042424-042401)
+- Radhakrishnan SK, Sundaramurthy V. The lipid language of tuberculosis: Mycobacterium tuberculosis surface molecules in host interaction and drug resistance. *mBio* 2026. [PMID 41627032](https://pubmed.ncbi.nlm.nih.gov/41627032/) · [DOI](https://doi.org/10.1128/mbio.03959-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12977573/)
+- Meyer FM, Bramkamp M. Cell wall synthesizing complexes in Mycobacteriales. *Curr Opin Microbiol* 2024. [PMID 38653035](https://pubmed.ncbi.nlm.nih.gov/38653035/) · [DOI](https://doi.org/10.1016/j.mib.2024.102478)

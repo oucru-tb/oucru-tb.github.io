@@ -18,7 +18,7 @@
      "Số guide cho mỗi gene",
      "Bước chọn lọc, vốn phải tách tế bào về mặt vật lý theo kiểu hình quan tâm",
      "Biến thể Cas9",
-     "Độ sâu sequencing (giải trình tự)"
+     "Độ sâu giải trình tự"
     ]
    },
    "answer": 1,
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "VPS18-knockout macrophages showed reduced pyrazinamide efficacy. Why is that notable?",
-    "vi": "Macrophage knockout VPS18 cho thấy pyrazinamide kém hiệu quả hơn. Vì sao điều đó đáng chú ý?"
+    "vi": "Đại thực bào knockout VPS18 cho thấy pyrazinamide kém hiệu quả hơn. Vì sao điều đó đáng chú ý?"
    },
    "options": {
     "en": [
@@ -69,7 +69,7 @@
     "vi": [
      "Thư viện nhỏ hơn",
      "Tìm ra gene ký chủ làm đổi việc vi khuẩn đang làm gì, như chuyển sang trạng thái dai dẳng, chứ không chỉ đổi số lượng",
-     "Sequencing (giải trình tự) nhanh hơn",
+     "Giải trình tự nhanh hơn",
      "Không cần dùng Cas9"
     ]
    },
@@ -95,7 +95,7 @@
     "vi": [
      "Chúng không bị guide nhắm tới",
      "Tế bào thiếu chúng chết bất kể có nhiễm trùng hay không, nên guide của chúng giảm đi vì lý do không liên quan tới vi khuẩn",
-     "Chúng không biểu hiện trong macrophage",
+     "Chúng không biểu hiện trong đại thực bào",
      "Chúng gây độc tính Cas9"
     ]
    },

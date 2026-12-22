@@ -15,18 +15,18 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 
 ## Khái niệm
 
-**BCG bảo vệ chống lại gì.** Một systematic review (tổng quan hệ thống) các thử nghiệm ngẫu nhiên cho thấy BCG bảo vệ mạnh nhất ở trẻ sơ sinh và ở trẻ được xét nghiệm để loại trừ nhiễm hoặc mẫn cảm trước đó, với mức bảo vệ cao chống miliary TB (lao kê) và TB meningitis (lao màng não). Mức bảo vệ chống lao phổi khác nhau nhiều giữa các thử nghiệm và thấp hơn ở vĩ độ gần xích đạo và ở người đã mẫn cảm ([Mangtani 2014](https://doi.org/10.1093/cid/cit790)).
+**BCG bảo vệ chống lại gì.** Một tổng quan hệ thống các thử nghiệm ngẫu nhiên cho thấy BCG bảo vệ mạnh nhất ở trẻ sơ sinh và ở trẻ được xét nghiệm để loại trừ nhiễm hoặc mẫn cảm trước đó, với mức bảo vệ cao chống lao kê và Lao màng não. Mức bảo vệ chống lao phổi khác nhau nhiều giữa các thử nghiệm và thấp hơn ở vĩ độ gần xích đạo và ở người đã mẫn cảm ([Mangtani 2014](https://doi.org/10.1093/cid/cit790)).
 
-**Trained immunity (miễn dịch huấn luyện).** Tế bào innate immunity (miễn dịch bẩm sinh) có thể giữ "trí nhớ" lâu dài sau một số kích thích như BCG. Trí nhớ này được lưu dưới dạng epigenetic reprogramming (tái lập trình biểu sinh) và chuyển hóa, không phải thụ thể đặc hiệu antigen (kháng nguyên), và khiến tế bào đáp ứng mạnh hơn với lần tiếp xúc sau ([Netea 2020](https://doi.org/10.1038/s41577-020-0285-6)). Ở chuột, BCG đến được tủy xương đã tái lập trình haematopoietic stem cell (tế bào gốc tạo máu) để sinh ra macrophage (đại thực bào) bảo vệ tốt hơn chống vi khuẩn lao ([Kaufmann 2018](https://doi.org/10.1016/j.cell.2017.12.031)).
+**Trained immunity (miễn dịch huấn luyện).** Tế bào miễn dịch bẩm sinh có thể giữ "trí nhớ" lâu dài sau một số kích thích như BCG. Trí nhớ này được lưu dưới dạng epigenetic reprogramming (tái lập trình biểu sinh) và chuyển hóa, không phải thụ thể đặc hiệu kháng nguyên, và khiến tế bào đáp ứng mạnh hơn với lần tiếp xúc sau ([Netea 2020](https://doi.org/10.1038/s41577-020-0285-6)). Ở chuột, BCG đến được tủy xương đã tái lập trình tế bào gốc tạo máu để sinh ra đại thực bào bảo vệ tốt hơn chống vi khuẩn lao ([Kaufmann 2018](https://doi.org/10.1016/j.cell.2017.12.031)).
 
-**Đường tiêm quan trọng.** Ở khỉ rhesus, tiêm BCG tĩnh mạch thay vì trong da tạo ra nhiều tế bào T đặc hiệu antigen hơn hẳn trong mô phổi, và phần lớn con vật được bảo vệ cao khi bị gây nhiễm sau đó ([Darrah 2020](https://doi.org/10.1038/s41586-019-1817-8)). Đây là phát hiện nghiên cứu về cách đạt được bảo vệ, không phải khuyến cáo tiêm BCG tĩnh mạch cho người.
+**Đường tiêm quan trọng.** Ở khỉ rhesus, tiêm BCG tĩnh mạch thay vì trong da tạo ra nhiều tế bào T đặc hiệu kháng nguyên hơn hẳn trong mô phổi, và phần lớn con vật được bảo vệ cao khi bị gây nhiễm sau đó ([Darrah 2020](https://doi.org/10.1038/s41586-019-1817-8)). Đây là phát hiện nghiên cứu về cách đạt được bảo vệ, không phải khuyến cáo tiêm BCG tĩnh mạch cho người.
 
-**Vắc-xin mới.** Vắc-xin protein có adjuvant (tá chất) M72/AS01E giảm khoảng một nửa tỷ lệ tiến triển thành lao phổi ở người lớn có IGRA dương tính trong thử nghiệm pha 2b ([Tait 2019](https://doi.org/10.1056/NEJMoa1909953)). Cần thử nghiệm lớn hơn để khẳng định (bài 14-08).
+**Vắc-xin mới.** Vắc-xin protein có tá chất M72/AS01E giảm khoảng một nửa tỷ lệ tiến triển thành lao phổi ở người lớn có IGRA dương tính trong thử nghiệm pha 2b ([Tait 2019](https://doi.org/10.1056/NEJMoa1909953)). Cần thử nghiệm lớn hơn để khẳng định (bài 14-08).
 
 | Loại trí nhớ | Tế bào | Đặc hiệu? | Cách lưu giữ |
 | --- | --- | --- | --- |
-| Trí nhớ thích ứng | Tế bào T và B | Có, với một antigen | Dòng tế bào tăng sinh có thụ thể đặc hiệu |
-| Trained immunity | Monocyte (bạch cầu đơn nhân), macrophage, tế bào NK và tiền thân | Không | Thay đổi biểu sinh và chuyển hóa |
+| Trí nhớ thích ứng | Tế bào T và B | Có, với một kháng nguyên | Dòng tế bào tăng sinh có thụ thể đặc hiệu |
+| Trained immunity | Bạch cầu đơn nhân, đại thực bào, tế bào NK và tiền thân | Không | Thay đổi biểu sinh và chuyển hóa |
 
 ```reveal
 [
@@ -41,8 +41,12 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 ```
 
 - **Lâm sàng.** Có sẹo BCG không loại trừ lao. BCG có thể làm TST dương tính nhưng không ảnh hưởng IGRA (bài 03-07).
-- **Bệnh BCG lan tỏa** ở trẻ nhỏ cần xét nghiệm HIV và primary immunodeficiency (suy giảm miễn dịch nguyên phát) (bài 03-06).
+- **Bệnh BCG lan tỏa** ở trẻ nhỏ cần xét nghiệm HIV và suy giảm miễn dịch nguyên phát (bài 03-06).
 - **Nghiên cứu.** Trained immunity đang được nghiên cứu để giải thích tác dụng của BCG ngoài bệnh lao và để thiết kế vắc-xin tốt hơn.
+
+```vn
+{"en": "**BCG in Viet Nam is delivered through the Expanded Programme on Immunization, not by the TB service.** Decision 162/QĐ-BYT sets out the practical detail: 0.05 mg intradermally into the outer aspect of the left upper arm, at the junction of the upper third and lower two thirds below the deltoid, raising a wheal of 4 to 5 mm. It is given to newborns and infants under one year, and to HIV-positive children **only if they have no clinical features of HIV/AIDS**.\n\nAbsolute contraindications are congenital immunodeficiency and symptomatic HIV disease. Prematurity, an acute infection and the period after measles or influenza are relative contraindications.\n\nThe guideline also states what to expect afterwards, which matters because worried parents will ask. A small swelling appears at 3 to 4 weeks, discharges, crusts and leaves a small pale scar. **BCG lymphadenitis occurs in under 1%**, usually within six months, on the same side as the injection; it is soft and mobile, may discharge for months and heals by itself. It is treated locally, **not with systemic anti-TB drugs**.", "vi": "**BCG tại Việt Nam do Chương trình Tiêm chủng mở rộng thực hiện, không phải do hệ thống chống lao.** Quyết định 162/QĐ-BYT nêu chi tiết thực hành: tiêm trong da 0,05 mg vào mặt ngoài chếch sau cánh tay trái, ở vùng giữa 1/3 trên và 2/3 dưới, phía dưới cơ Delta, tạo nốt sẩn đường kính 4 đến 5 mm. Chỉ định cho trẻ sơ sinh và trẻ dưới 01 tuổi, và cho trẻ nhiễm HIV **chỉ khi chưa có triệu chứng lâm sàng của HIV/AIDS**.\n\nChống chỉ định tuyệt đối là suy giảm miễn dịch bẩm sinh và nhiễm HIV đã có triệu chứng. Chống chỉ định tương đối gồm trẻ đẻ non thiếu tháng, đang nhiễm khuẩn cấp tính, và giai đoạn sau một bệnh cấp tính như cúm hoặc sởi.\n\nHướng dẫn cũng mô tả diễn biến sau tiêm, điều này quan trọng vì cha mẹ chắc chắn sẽ hỏi. Sau khoảng 3 đến 4 tuần, chỗ tiêm nổi nốt sưng nhỏ, rò dịch, đóng vảy rồi để lại sẹo nhỏ màu trắng. **Viêm hạch do BCG gặp ở dưới 1%**, thường trong 6 tháng đầu, ở cùng bên tiêm; hạch mềm, di động, có thể rò kéo dài vài tháng rồi tự lành. Xử trí tại chỗ, **không dùng thuốc chống lao toàn thân**."}
+```
 
 ## Ý chính
 
@@ -56,7 +60,7 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 
 ```reveal
 [
- {"q": "Trained immunity khác trí nhớ thích ứng thế nào?", "a": "Nó không đặc hiệu, nằm ở tế bào bẩm sinh và tiền thân của chúng, và được lưu dưới dạng thay đổi biểu sinh và chuyển hóa thay vì thụ thể đặc hiệu antigen."},
+ {"q": "Trained immunity khác trí nhớ thích ứng thế nào?", "a": "Nó không đặc hiệu, nằm ở tế bào bẩm sinh và tiền thân của chúng, và được lưu dưới dạng thay đổi biểu sinh và chuyển hóa thay vì thụ thể đặc hiệu kháng nguyên."},
  {"q": "Có sẹo BCG có nghĩa là không thể mắc lao?", "a": "Không. BCG chủ yếu bảo vệ trẻ nhỏ khỏi thể nặng; người lớn có sẹo BCG vẫn mắc lao phổi."}
 ]
 ```
@@ -65,7 +69,7 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa thực sự |
 | --- | --- | --- |
-| Trained immunity | Trí nhớ innate immunity | Tái lập trình chức năng lâu dài của tế bào bẩm sinh sau kích thích như BCG |
+| Trained immunity | Trí nhớ miễn dịch bẩm sinh | Tái lập trình chức năng lâu dài của tế bào bẩm sinh sau kích thích như BCG |
 | BCG | Vắc-xin lao | Chủng *M. bovis* sống giảm độc lực, thiếu vùng RD1 |
 | Mẫn cảm | Phơi nhiễm trước | Đáp ứng miễn dịch với environmental mycobacteria có thể làm giảm tác dụng của BCG |
 
@@ -76,3 +80,12 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 - Kaufmann E và cộng sự. BCG educates hematopoietic stem cells to generate protective innate immunity against tuberculosis. *Cell* 2018. [PMID 29328912](https://pubmed.ncbi.nlm.nih.gov/29328912/) · [DOI](https://doi.org/10.1016/j.cell.2017.12.031)
 - Darrah PA và cộng sự. Prevention of tuberculosis in macaques after intravenous BCG immunization. *Nature* 2020. [PMID 31894150](https://pubmed.ncbi.nlm.nih.gov/31894150/) · [DOI](https://doi.org/10.1038/s41586-019-1817-8)
 - Tait DR và cộng sự. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Ahmed N và cộng sự. The dual legacy of BCG: a century of tuberculosis prevention and the evolving pursuit of trained immunity-based therapies. *Immunotherapy* 2026. [PMID 42427259](https://pubmed.ncbi.nlm.nih.gov/42427259/) · [DOI](https://doi.org/10.1080/1750743X.2026.2698221) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13592111/)
+- Torracinta L và cộng sự. Immune mechanisms mediating the heterologous effects of BCG vaccination: a systematic review. *Front Immunol* 2025. [PMID 40458396](https://pubmed.ncbi.nlm.nih.gov/40458396/) · [DOI](https://doi.org/10.3389/fimmu.2025.1567111) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12127298/)
+- Hilligan KL và cộng sự. Deconvoluting the interplay of innate and adaptive immunity in BCG-induced nonspecific and TB-specific host resistance. *J Exp Med* 2025. [PMID 40100096](https://pubmed.ncbi.nlm.nih.gov/40100096/) · [DOI](https://doi.org/10.1084/jem.20240496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11917170/)

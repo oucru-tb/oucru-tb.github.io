@@ -15,10 +15,10 @@
      "Guinea pig serum"
     ],
     "vi": [
-     "Ấu trùng zebrafish (cá ngựa vằn) nhiễm M. marinum",
+     "Ấu trùng cá ngựa vằn nhiễm M. marinum",
      "Lách chuột",
      "Máu người",
-     "Huyết thanh guinea pig (chuột lang)"
+     "Huyết thanh chuột lang"
     ]
    },
    "answer": 0,
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "What does multiplexed imaging add over standard histology?",
-    "vi": "Multiplexed imaging (hình ảnh đa kênh) bổ sung gì so với histology (mô bệnh học) thông thường?"
+    "vi": "Multiplexed imaging (hình ảnh đa kênh) bổ sung gì so với mô bệnh học thông thường?"
    },
    "options": {
     "en": [

@@ -31,14 +31,14 @@ Cho đến gần đây, điều trị MDR-TB (lao đa kháng) nghĩa là 18 đ�
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "media/cxr-miliary.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_miliary_tuberculosis_1.jpg", "title": "Miliary TB (lao kê)", "note": "Các nốt nhỏ rải đều khắp hai phổi, do lan theo đường máu.", "credit": "Benjamín Herreros, Isabel Plaza, Rebeca García, Marta Chichó, CC BY 4.0, Wikimedia Commons", "w": 820, "h": 741}, {"kind": "image", "src": "media/cxr-hilar.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_x-ray_of_bilateral_hilar_adenopathy_of_primary_pulmonary_tuberculosis.jpg", "title": "Hạch rốn phổi trong lao tiên phát", "note": "Ở trẻ em, hạch rốn phổi to thường là dấu hiệu X-quang chính, chứ không phải hang lao.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons", "w": 263, "h": 228}]}
+{"items": [{"kind": "image", "src": "media/cxr-miliary.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_miliary_tuberculosis_1.jpg", "title": "Lao kê", "note": "Các nốt nhỏ rải đều khắp hai phổi, do lan theo đường máu.", "credit": "Benjamín Herreros, Isabel Plaza, Rebeca García, Marta Chichó, CC BY 4.0, Wikimedia Commons", "w": 820, "h": 741}, {"kind": "image", "src": "media/cxr-hilar.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_x-ray_of_bilateral_hilar_adenopathy_of_primary_pulmonary_tuberculosis.jpg", "title": "Hạch rốn phổi trong lao tiên phát", "note": "Ở trẻ em, hạch rốn phổi to thường là dấu hiệu X-quang chính, chứ không phải hang lao.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons", "w": 263, "h": 228}]}
 ```
 
 ```case
 {"title": "Chị H, 28 tuổi, lao kháng rifampicin", "start": "s1", "steps": {
  "s1": {"text": "Chị H, 28 tuổi, ho và sụt cân 6 tuần. Xpert Ultra đờm: phát hiện MTB mức trung bình, phát hiện kháng rifampicin. HIV âm tính, không mang thai. Chưa từng điều trị lao. Làm gì trước tiên?", "choices": [
-  {"label": "Chờ 6 đến 8 tuần để có kết quả nuôi cấy và drug susceptibility testing (kháng sinh đồ) kiểu hình", "feedback": "Điều trị nên bắt đầu dựa trên kết quả nhanh. Chờ đợi khiến bệnh tiến triển và lây lan.", "correct": false},
-  {"label": "Bắt đầu ngay phác đồ MDR-TB và gửi xét nghiệm nhanh kháng fluoroquinolone, nuôi cấy và drug susceptibility testing", "next": "s2"}]},
+  {"label": "Chờ 6 đến 8 tuần để có kết quả nuôi cấy và kháng sinh đồ kiểu hình", "feedback": "Điều trị nên bắt đầu dựa trên kết quả nhanh. Chờ đợi khiến bệnh tiến triển và lây lan.", "correct": false},
+  {"label": "Bắt đầu ngay phác đồ MDR-TB và gửi xét nghiệm nhanh kháng fluoroquinolone, nuôi cấy và kháng sinh đồ", "next": "s2"}]},
  "s2": {"text": "Đánh giá ban đầu trước BPaLM: nhóm kiểm tra nào quan trọng nhất?", "choices": [
   {"label": "Điện tâm đồ (QTcF), công thức máu, chức năng gan, thị lực và sắc giác, sàng lọc bệnh thần kinh, thử thai", "next": "s3"},
   {"label": "Chỉ chụp X-quang ngực", "feedback": "Mỗi thuốc có độc tính riêng. Điện tâm đồ và công thức máu ban đầu là bắt buộc.", "correct": false}]},
@@ -55,13 +55,17 @@ Cho đến gần đây, điều trị MDR-TB (lao đa kháng) nghĩa là 18 đ�
 {"prompt": "Sắp xếp các bước theo dõi BPaLM theo thứ tự hợp lý.", "items": ["Điện tâm đồ, công thức máu, chức năng gan, khám mắt và thần kinh ban đầu", "Bắt đầu BPaLM và tư vấn về tác dụng phụ", "Điều chỉnh theo kết quả nhanh fluoroquinolone (BPaLM hoặc BPaL)", "Định kỳ điện tâm đồ, công thức máu và khám thần kinh trong điều trị", "Soi và nuôi cấy đờm hằng tháng", "Kết luận kết quả điều trị và lập kế hoạch theo dõi sau điều trị"]}
 ```
 
+```vn
+{"en": "**Viet Nam has adopted BPaLM, and has written the stopping rules into the guideline.** Decision 162/QĐ-BYT sets BPaLM at **six months, seven days a week**, and BPaL at six to nine months for rifampicin plus fluoroquinolone resistance, for patients **aged 14 and over**.\n\nThe national contraindications are worth memorising, because several are easy to miss at enrolment: **QTcF above 500 ms**, **BMI below 17 or weight below 35 kg**, pregnancy, and severe extrapulmonary TB including TB of the central nervous system, bone and joint, and pericardium.\n\nThree rules govern interruptions. **No dose adjustment** is made for bedaquiline or pretomanid. Treatment may be interrupted for at most **14 consecutive days**, and for no more than **four weeks in total**. Avoid changing the linezolid dose in the **first nine weeks** unless toxicity forces it. And if bedaquiline or pretomanid has to be stopped permanently, **the whole regimen stops** and the patient moves to a longer regimen, because what is left is no longer BPaLM.", "vi": "**Việt Nam đã áp dụng BPaLM, và đã viết các quy tắc ngừng thuốc vào hướng dẫn.** Quyết định 162/QĐ-BYT quy định BPaLM dùng **06 tháng, 07 ngày mỗi tuần**, và BPaL dùng 06 đến 09 tháng cho trường hợp kháng rifampicin kèm kháng fluoroquinolone, áp dụng cho người bệnh **từ 14 tuổi trở lên**.\n\nCác chống chỉ định theo hướng dẫn quốc gia rất đáng thuộc, vì nhiều mục dễ bị bỏ qua lúc thu nhận người bệnh: **QTcF trên 500 ms**, **BMI dưới 17 hoặc cân nặng dưới 35 kg**, phụ nữ có thai, và lao ngoài phổi thể nặng gồm lao hệ thần kinh trung ương, lao xương khớp và lao màng ngoài tim.\n\nBa quy tắc chi phối việc gián đoạn điều trị. **Không giảm liều** bedaquiline và pretomanid. Thời gian gián đoạn tối đa **14 ngày liên tiếp**, và tổng cộng không quá **04 tuần**. Hạn chế thay đổi liều linezolid trong **09 tuần đầu** trừ khi buộc phải vì độc tính. Và nếu phải ngừng hẳn bedaquiline hoặc pretomanid thì **ngừng toàn bộ phác đồ**, chuyển người bệnh sang phác đồ dài hạn, bởi phần còn lại không còn là BPaLM nữa."}
+```
+
 ## Ý chính
 
 - BPaLM: bedaquiline, pretomanid, linezolid, moxifloxacin trong 6 tháng cho MDR-TB/kháng rifampicin.
 - Bỏ moxifloxacin (BPaL) nếu phát hiện kháng fluoroquinolone.
 - Linezolid gây phần lớn độc tính: thiếu máu, bệnh thần kinh, viêm thần kinh thị giác.
 - Bedaquiline và moxifloxacin kéo dài QT: theo dõi điện tâm đồ.
-- Bắt đầu theo kết quả phân tử nhanh; điều chỉnh khi có thêm drug susceptibility testing.
+- Bắt đầu theo kết quả phân tử nhanh; điều chỉnh khi có thêm kháng sinh đồ.
 
 ## Tự kiểm tra
 
@@ -85,3 +89,12 @@ Cho đến gần đây, điều trị MDR-TB (lao đa kháng) nghĩa là 18 đ�
 - Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis. *N Engl J Med* 2022 (TB-PRACTECAL). [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
 - Conradie F và cộng sự. Treatment of highly drug-resistant pulmonary tuberculosis. *N Engl J Med* 2020 (Nix-TB). [PMID 32130813](https://pubmed.ncbi.nlm.nih.gov/32130813/) · [DOI](https://doi.org/10.1056/NEJMoa1901814)
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 4: điều trị, trên Nền tảng chia sẻ kiến thức về lao. [WHO](https://www.who.int/publications/i/item/9789240107243)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Maria N và cộng sự. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
+- Silva DR và cộng sự. Bedaquiline, pretomanid, linezolid, and moxifloxacin (BPaLM) for multidrug- or rifampin-resistant tuberculosis: a systematic review. *J Bras Pneumol* 2025. [PMID 39813501](https://pubmed.ncbi.nlm.nih.gov/39813501/) · [DOI](https://doi.org/10.36416/1806-3756/e20240295) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11665299/)
+- Sepulcri C và cộng sự. Recent advances and unmet needs in the treatment of drug-resistant tuberculosis. *Expert Rev Clin Pharmacol* 2025. [PMID 41410344](https://pubmed.ncbi.nlm.nih.gov/41410344/) · [DOI](https://doi.org/10.1080/17512433.2025.2606982)

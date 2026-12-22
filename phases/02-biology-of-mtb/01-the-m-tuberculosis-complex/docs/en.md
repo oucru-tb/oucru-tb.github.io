@@ -71,3 +71,10 @@ Members are separated by **regions of difference (RDs)**: chunks of DNA deleted 
 - Brites D, Gagneux S. Co-evolution of Mycobacterium tuberculosis and Homo sapiens. *Immunol Rev* 2015. [PMID 25703549](https://pubmed.ncbi.nlm.nih.gov/25703549/) · [DOI](https://doi.org/10.1111/imr.12264)
 - Brosch R et al. A new evolutionary scenario for the Mycobacterium tuberculosis complex. *PNAS* 2002. [PMID 11891304](https://pubmed.ncbi.nlm.nih.gov/11891304/) · [DOI](https://doi.org/10.1073/pnas.052548299)
 - Caws M et al. The influence of host and bacterial genotype on the development of disseminated disease with Mycobacterium tuberculosis. *PLoS Pathog* 2008. [PMID 18369480](https://pubmed.ncbi.nlm.nih.gov/18369480/) · [DOI](https://doi.org/10.1371/journal.ppat.1000034)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Goig GA et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
+- Shah T et al. Cross-species infection of the Mycobacterium tuberculosis complex at the human-animal interface: a systematic review and meta-analysis. *Infect Dis Poverty* 2026. [PMID 43143552](https://pubmed.ncbi.nlm.nih.gov/43143552/) · [DOI](https://doi.org/10.1186/s40249-026-01518-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13839816/)

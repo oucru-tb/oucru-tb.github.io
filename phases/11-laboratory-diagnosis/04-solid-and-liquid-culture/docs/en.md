@@ -59,6 +59,10 @@ The tube contains a fluorescent indicator quenched by dissolved oxygen. As mycob
 {"prompt": "A laboratory's liquid-culture contamination rate changes. Match each rate with the likely cause.", "pairs": [["12% contaminated", "Under-decontamination, or specimens delayed in transport"], ["0.2% contaminated", "Over-decontamination: mycobacteria are being killed too"], ["4% contaminated", "Within the usual target range"], ["Sudden rise in one week only", "A batch or technique problem: reagents, buffer pH, or a new staff member"]]}
 ```
 
+```vn
+{"en": "**Decision 162/QĐ-BYT names liquid culture as the preferred method and culture as the gold standard.** The guideline states that liquid medium (BACTEC MGIT) should be preferred over solid Löwenstein-Jensen because it returns a result faster, that a positive culture is the **gold standard for diagnosing TB** and the substrate for subsequent drug susceptibility testing, and that culture can be performed on **every type of specimen except blood**, in laboratories with assured quality.\n\nFor monitoring, the guideline is equally direct: **culture is the best way to follow and judge treatment**, and should be used wherever a facility is equipped for it. The practical reading for a Vietnamese laboratory is that liquid culture is not a luxury for research; it is what the national standard asks for, both to confirm the diagnosis and to classify the outcome at the end of treatment.", "vi": "**Quyết định 162/QĐ-BYT xác định nuôi cấy môi trường lỏng là phương pháp ưu tiên và nuôi cấy là tiêu chuẩn vàng.** Hướng dẫn nêu rõ ưu tiên nuôi cấy trên môi trường lỏng (BACTEC MGIT) hơn môi trường đặc Löwenstein-Jensen vì cho kết quả nhanh hơn; nuôi cấy mọc vi khuẩn lao là **tiêu chuẩn vàng để chẩn đoán bệnh lao** và là nền để làm kháng sinh đồ tiếp theo; và nuôi cấy thực hiện được với **tất cả các loại bệnh phẩm trừ máu**, tại cơ sở xét nghiệm bảo đảm chất lượng.\n\nVề theo dõi điều trị, hướng dẫn cũng nói thẳng: **nuôi cấy là cách tốt nhất để theo dõi và đánh giá kết quả điều trị**, nên thực hiện ở những cơ sở đủ điều kiện. Với một phòng xét nghiệm tại Việt Nam, điều này có nghĩa nuôi cấy lỏng không phải thứ xa xỉ dành cho nghiên cứu; đó là điều chuẩn quốc gia yêu cầu, vừa để khẳng định chẩn đoán vừa để đánh giá kết quả khi kết thúc điều trị."}
+```
+
 ## Take it away
 
 - Culture is the only routine source of a live isolate, and so the basis for phenotypic DST, identification and sequencing.
@@ -92,3 +96,11 @@ The tube contains a fluorescent indicator quenched by dissolved oxygen. As mycob
 - WHO. Technical manual for drug susceptibility testing of medicines used in the treatment of tuberculosis. 2018. [WHO](https://www.who.int/publications-detail-redirect/9789241514842)
 - Cruciani M et al. Meta-analysis of BACTEC MGIT 960 and BACTEC 460 TB, with or without solid media, for detection of mycobacteria. *J Clin Microbiol* 2004. [PMID 15131224](https://pubmed.ncbi.nlm.nih.gov/15131224/) · [DOI](https://doi.org/10.1128/JCM.42.5.2321-2325.2004)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Conceição EC et al. Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis. *Microb Genom* 2025. [PMID 41277813](https://pubmed.ncbi.nlm.nih.gov/41277813/) · [DOI](https://doi.org/10.1099/mgen.0.001565) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

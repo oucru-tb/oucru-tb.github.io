@@ -84,3 +84,11 @@ This is the cell-biological explanation of things you already know clinically:
 - Jani C et al. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
 - Kalam H et al. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
 - Penn BH et al. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Dupuy P et al. From Phagosomes to Niches: Macrophage Biology in Tuberculosis Revisited. *Cold Spring Harb Perspect Med* 2026. [PMID 41184126](https://pubmed.ncbi.nlm.nih.gov/41184126/) · [DOI](https://doi.org/10.1101/cshperspect.a041819) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13065343/)
+- Li J et al. Autophagy in mycobacterial infections: molecular mechanisms, host-pathogen interactions, and therapeutic opportunities. *Front Cell Infect Microbiol* 2025. [PMID 40851798](https://pubmed.ncbi.nlm.nih.gov/40851798/) · [DOI](https://doi.org/10.3389/fcimb.2025.1640647) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367789/)
+- Shariq M et al. Exploring the multilayered response of TB bacterium Mycobacterial tuberculosis to lysosomal injury. *FEMS Microbiol Rev* 2025. [PMID 40891899](https://pubmed.ncbi.nlm.nih.gov/40891899/) · [DOI](https://doi.org/10.1093/femsre/fuaf040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13223741/)

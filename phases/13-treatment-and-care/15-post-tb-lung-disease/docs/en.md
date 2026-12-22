@@ -73,3 +73,11 @@ This is very likely an aspergilloma in a post-TB cavity, with a persistently pos
 - Romanowski K et al. Long-term all-cause mortality in people treated for tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2019. [PMID 31324519](https://pubmed.ncbi.nlm.nih.gov/31324519/) · [DOI](https://doi.org/10.1016/S1473-3099(19)30309-3)
 - Allwood BW et al. Post-tuberculosis lung health: perspectives from the First International Symposium. *Int J Tuberc Lung Dis* 2020. [PMID 32912387](https://pubmed.ncbi.nlm.nih.gov/32912387/) · [DOI](https://doi.org/10.5588/ijtld.20.0067)
 - Burney P et al. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Meghji J et al. Post-tuberculosis lung disease: towards prevention, diagnosis, and care. *Lancet Respir Med* 2025. [PMID 40127662](https://pubmed.ncbi.nlm.nih.gov/40127662/) · [DOI](https://doi.org/10.1016/S2213-2600%2824%2900429-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618543/)
+- Fumagalli G et al. Post-tuberculosis lung disease: a guide for clinicians. *Infection* 2026. [PMID 40996670](https://pubmed.ncbi.nlm.nih.gov/40996670/) · [DOI](https://doi.org/10.1007/s15010-025-02645-2)
+- Bisson GP et al. Post-tuberculosis lung disease: a case definition for use in research studies. *Lancet Infect Dis* 2026. [PMID 41232546](https://pubmed.ncbi.nlm.nih.gov/41232546/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900548-1)

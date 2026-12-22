@@ -78,6 +78,10 @@ This is why WHO recommends a rapid molecular test as the **initial** diagnostic 
  "s3": {"text": "Drug susceptibility testing from the baseline isolate shows a fully susceptible strain.", "end": "Smear measures load, not viability. Culture answers the viability question."}}}
 ```
 
+```vn
+{"en": "**The national guideline has demoted smear from first test to monitoring tool.** Decision 162/QĐ-BYT states plainly that laboratories should prioritise rapid molecular testing **in place of** direct AFB smear as the initial test, following WHO and the National TB Programme. Smear keeps two jobs: diagnosis where molecular testing is not available, and monitoring during treatment.\n\nThat second job is not optional. The guideline requires that when the diagnosis was made by a molecular test, **AFB smear must still be added before and during treatment** so that response can be followed and the outcome classified.\n\nSampling rules are specified: for outpatients, two specimens taken **at least two hours apart**; for inpatients, two early-morning specimens on **two consecutive days**. Both Ziehl-Neelsen and LED fluorescence microscopy are recognised.", "vi": "**Hướng dẫn quốc gia đã chuyển nhuộm soi từ xét nghiệm đầu tay thành công cụ theo dõi.** Quyết định 162/QĐ-BYT nêu rõ ưu tiên dùng xét nghiệm sinh học phân tử phát hiện lao nhanh **thay thế** nhuộm soi trực tiếp AFB làm xét nghiệm ban đầu, theo định hướng của WHO và Chương trình Chống lao quốc gia. Nhuộm soi giữ hai vai trò: chẩn đoán ở nơi chưa có xét nghiệm sinh học phân tử, và theo dõi trong quá trình điều trị.\n\nVai trò thứ hai không phải tùy chọn. Hướng dẫn yêu cầu khi chẩn đoán ban đầu bằng xét nghiệm sinh học phân tử thì **vẫn cần bổ sung nhuộm soi trực tiếp tìm AFB trước và trong quá trình điều trị**, để theo dõi đáp ứng và đánh giá kết quả điều trị.\n\nQuy định lấy mẫu cũng cụ thể: người bệnh ngoại trú lấy 2 mẫu cách nhau **ít nhất 02 giờ**; người bệnh nội trú lấy 2 mẫu đờm sáng sớm vào **02 ngày liên tiếp**. Cả nhuộm Ziehl-Neelsen và nhuộm huỳnh quang trên kính hiển vi đèn LED đều được công nhận."}
+```
+
 ## Take it away
 
 - Acid-fastness comes from the mycolic acid envelope, not from anything TB-specific.
@@ -111,3 +115,11 @@ This is why WHO recommends a rapid molecular test as the **initial** diagnostic 
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Steingart KR et al. Fluorescence versus conventional sputum smear microscopy for tuberculosis: a systematic review. *Lancet Infect Dis* 2006. [PMID 16931408](https://pubmed.ncbi.nlm.nih.gov/16931408/) · [DOI](https://doi.org/10.1016/S1473-3099(06)70578-3)
 - Davis JL et al. Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2013. [PMID 23099183](https://pubmed.ncbi.nlm.nih.gov/23099183/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70232-3)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Hänscheid T et al. Fluorescent acid-fast stains for diagnosing mycobacteria and beyond: back to the future? *Lancet Microbe* 2025. [PMID 41135557](https://pubmed.ncbi.nlm.nih.gov/41135557/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101233)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

@@ -78,6 +78,10 @@ Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lự
  "s3": {"text": "Anh hoàn thành sáu tháng và khỏi bệnh.", "end": "Cuộc trò chuyện ở tuần thứ 6 là một phần của điều trị, chứ không phải sự gián đoạn điều trị."}}}
 ```
 
+```vn
+{"en": "**Viet Nam's standard six-month regimen is not the one in the WHO handbook.** Decision 162/QĐ-BYT sets **regimen A1: 2HRZE/4RHE** for adults, that is, isoniazid, rifampicin, pyrazinamide and ethambutol for two months, then isoniazid, rifampicin **and ethambutol** for four. The continuation phase keeps ethambutol, where WHO's standard regimen drops it.\n\nFor children the national regimen is **A2: 2HRZE/4RH**, without ethambutol in the continuation phase.\n\nBoth regimens are given **daily, under direct observation**, and both are indicated for new and previously treated drug-susceptible TB, including in people living with HIV and in pregnancy. Neither A1 nor A2 is used for TB of the central nervous system or of bone and joint; those take the twelve-month regimens B1 and B2.", "vi": "**Phác đồ 6 tháng chuẩn của Việt Nam không giống phác đồ trong tài liệu WHO.** Quyết định 162/QĐ-BYT quy định **phác đồ A1: 2HRZE/4RHE** cho người lớn, tức isoniazid, rifampicin, pyrazinamid và ethambutol trong 02 tháng, sau đó isoniazid, rifampicin **và ethambutol** trong 04 tháng. Giai đoạn duy trì giữ lại ethambutol, trong khi phác đồ chuẩn của WHO bỏ thuốc này.\n\nVới trẻ em, phác đồ quốc gia là **A2: 2HRZE/4RH**, không có ethambutol trong giai đoạn duy trì.\n\nCả hai phác đồ đều dùng **hằng ngày, có kiểm soát trực tiếp**, và đều chỉ định cho lao mới cũng như lao đã điều trị trước đó còn nhạy cảm thuốc, kể cả ở người nhiễm HIV và phụ nữ có thai. Cả A1 và A2 đều không dùng cho lao hệ thần kinh trung ương và lao xương khớp; hai thể này dùng phác đồ 12 tháng B1 và B2."}
+```
+
 ## Ý chính
 
 - Phác đồ chuẩn là 2HRZE / 4HR, liều theo cân nặng.
@@ -103,7 +107,7 @@ Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lự
 | 2HRZE / 4HR | Một tên thương mại | Số tháng và chữ cái đầu của thuốc cho hai giai đoạn |
 | Thuốc đi kèm | Thuốc độn | Thuốc được đưa vào chủ yếu để bảo vệ các thuốc khác khỏi bị kháng |
 | Viên phối hợp liều cố định | Chuyện tiện lợi | Một biện pháp phòng ngừa việc tuân thủ nửa vời |
-| Chuyển âm sputum smear microscopy (soi đờm) | Khỏi bệnh | Một mốc đáp ứng, không phải là kết thúc điều trị |
+| Chuyển âm soi đờm | Khỏi bệnh | Một mốc đáp ứng, không phải là kết thúc điều trị |
 
 ## Đọc thêm
 
@@ -111,3 +115,11 @@ Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lự
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Dorman SE và cộng sự. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Saukkonen JJ và cộng sự. Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline. *Am J Respir Crit Care Med* 2025. [PMID 40693952](https://pubmed.ncbi.nlm.nih.gov/40693952/) · [DOI](https://doi.org/10.1164/rccm.202410-2096ST) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/)
+- Centis R và cộng sự. Update on Tuberculosis Treatment and Drug Regimens. *Cold Spring Harb Perspect Med* 2026. [PMID 41912288](https://pubmed.ncbi.nlm.nih.gov/41912288/) · [DOI](https://doi.org/10.1101/cshperspect.a041826) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138320/)

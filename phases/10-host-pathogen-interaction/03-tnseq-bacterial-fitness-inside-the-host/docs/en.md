@@ -69,3 +69,11 @@ This is a good example of a general lesson: an assumption built into a method be
 - Sassetti CM, Rubin EJ. Genetic requirements for mycobacterial survival during infection. *Proc Natl Acad Sci U S A* 2003. [PMID 14569030](https://pubmed.ncbi.nlm.nih.gov/14569030/) · [DOI](https://doi.org/10.1073/pnas.2134250100)
 - DeJesus MA et al. Comprehensive essentiality analysis of the Mycobacterium tuberculosis genome via saturating transposon mutagenesis. *mBio* 2017. [PMID 28096490](https://pubmed.ncbi.nlm.nih.gov/28096490/) · [DOI](https://doi.org/10.1128/mBio.02133-16)
 - Kalam H et al. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Torres M et al. Shedding light on bacteria-host interactions with the aid of TnSeq approaches. *mBio* 2024. [PMID 38722161](https://pubmed.ncbi.nlm.nih.gov/38722161/) · [DOI](https://doi.org/10.1128/mbio.00390-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11237515/)
+- Nolan LM et al. Throwing a spotlight on genomic dark matter: The power and potential of transposon-insertion sequencing. *J Biol Chem* 2025. [PMID 40378959](https://pubmed.ncbi.nlm.nih.gov/40378959/) · [DOI](https://doi.org/10.1016/j.jbc.2025.110231) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12173739/)
+- Silva M et al. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. *PLoS Pathog* 2025. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/) · [DOI](https://doi.org/10.1371/journal.ppat.1013749) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12680188/)

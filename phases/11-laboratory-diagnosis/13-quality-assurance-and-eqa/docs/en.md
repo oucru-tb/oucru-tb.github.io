@@ -108,3 +108,10 @@ A short set, reviewed monthly, catches most problems: smear positivity rate, cul
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Dave PV et al. Proficiency panel testing: a reliable tool in external quality assessment of sputum smear microscopy services in Gujarat, India. *Indian J Tuberc* 2011. [PMID 21941950](https://pubmed.ncbi.nlm.nih.gov/21941950/)
 - Chang E et al. External quality assessment of sputum smear microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Mesganaw B et al. Quality of tuberculosis diagnostic laboratories in Ethiopia assessed through External Quality Assessment components: a systematic review. *BMC Infect Dis* 2026. [PMID 41965557](https://pubmed.ncbi.nlm.nih.gov/41965557/) · [DOI](https://doi.org/10.1186/s12879-026-13309-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13195991/)
+- MacLean EL et al. Progress in tuberculosis diagnosis and laboratory services in the Western Pacific Region: a situational analysis of seven high tuberculosis burden countries. *Trop Med Health* 2026. [PMID 42152159](https://pubmed.ncbi.nlm.nih.gov/42152159/) · [DOI](https://doi.org/10.1186/s41182-025-00898-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13182110/)

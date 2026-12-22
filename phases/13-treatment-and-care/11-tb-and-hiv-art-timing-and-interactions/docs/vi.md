@@ -29,9 +29,9 @@ Tóm tắt được đồng thuận:
 | --- | --- |
 | Dưới 50 tế bào/mm³ | Trong 2 tuần đầu điều trị lao |
 | Từ 50 trở lên | Trong 8 tuần đầu |
-| TB meningitis (lao màng não) | Trì hoãn; ART sớm làm tăng biến cố bất lợi nặng mà không cải thiện sống còn |
+| Lao màng não | Trì hoãn; ART sớm làm tăng biến cố bất lợi nặng mà không cải thiện sống còn |
 
-TB meningitis là ngoại lệ có chủ ý, và là ngoại lệ lớn. Đừng áp quy tắc "bắt đầu sớm" cho nó.
+Lao màng não là ngoại lệ có chủ ý, và là ngoại lệ lớn. Đừng áp quy tắc "bắt đầu sớm" cho nó.
 
 ### IRIS
 
@@ -48,7 +48,7 @@ Hai quy tắc giúp xử trí được:
 
 - Thuốc ức chế integrase: dolutegravir phải dùng hai lần mỗi ngày khi có rifampicin.
 - Thuốc ức chế protease: nồng độ giảm rất mạnh. Rifabutin là rifamycin thay thế thông dụng.
-- **Bedaquiline với rifampicin**: tương tác lớn, liên quan khi người bệnh đồng thời có drug-resistant TB (lao kháng thuốc) và phơi nhiễm rifamycin khác.
+- **Bedaquiline với rifampicin**: tương tác lớn, liên quan khi người bệnh đồng thời có lao kháng thuốc và phơi nhiễm rifamycin khác.
 - Thuốc tránh thai nội tiết mất độ tin cậy; điều này phải được nói thành lời, không để trong tờ hướng dẫn.
 
 **Dự phòng bằng co-trimoxazole** nên được dùng cho người có HIV và lao; nó giảm tử vong độc lập với ART.
@@ -62,7 +62,7 @@ Hãy bắt đầu điều trị lao ngay. Bắt đầu ART trong vòng hai tuầ
 ## Ý chính
 
 - Bắt đầu ART trong 2 tuần nếu CD4 dưới 50, nếu không thì trong 8 tuần.
-- TB meningitis là ngoại lệ: trì hoãn ART.
+- Lao màng não là ngoại lệ: trì hoãn ART.
 - IRIS là chẩn đoán loại trừ; thường vẫn tiếp tục cả hai điều trị và dùng corticosteroid khi nặng.
 - Rifampicin cảm ứng CYP3A4: tăng gấp đôi liều dolutegravir, thay bằng rifabutin khi dùng thuốc ức chế protease, và dặn về biện pháp tránh thai.
 - Cho dự phòng bằng co-trimoxazole.
@@ -81,3 +81,11 @@ Hãy bắt đầu điều trị lao ngay. Bắt đầu ART trong vòng hai tuầ
 - Blanc FX và cộng sự. Earlier versus later start of antiretroviral therapy in HIV-infected adults with tuberculosis (CAMELIA). *N Engl J Med* 2011. [PMID 22010913](https://pubmed.ncbi.nlm.nih.gov/22010913/) · [DOI](https://doi.org/10.1056/NEJMoa1013911)
 - Havlir DV và cộng sự. Timing of antiretroviral therapy for HIV-1 infection and tuberculosis. *N Engl J Med* 2011. [PMID 22010914](https://pubmed.ncbi.nlm.nih.gov/22010914/) · [DOI](https://doi.org/10.1056/NEJMoa1013607)
 - Meintjes G và cộng sự. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Mave V và cộng sự. Tuberculosis disease among people with HIV: therapeutic advances. *Lancet HIV* 2025. [PMID 40147460](https://pubmed.ncbi.nlm.nih.gov/40147460/) · [DOI](https://doi.org/10.1016/S2352-3018%2825%2900040-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316657/)
+- Bruchfeld J và cộng sự. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Abadie M, Kay A. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/COH.0000000000001003)

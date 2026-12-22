@@ -31,7 +31,7 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 ## Trong thực tế
 
 - Mọi người bệnh lao nên được đề nghị xét nghiệm HIV, và mọi người nhiễm HIV nên được sàng lọc lao ở mỗi lần khám.
-- ARV được bắt đầu trong vòng 2 tuần sau khi điều trị lao ở phần lớn người nhiễm HIV, nhưng trì hoãn trong **TB meningitis (lao màng não)** vì các thử nghiệm cho thấy ARV sớm gây hại nhiều hơn (03-11, 13-12).
+- ARV được bắt đầu trong vòng 2 tuần sau khi điều trị lao ở phần lớn người nhiễm HIV, nhưng trì hoãn trong **Lao màng não** vì các thử nghiệm cho thấy ARV sớm gây hại nhiều hơn (03-11, 13-12).
 - **Rifampicin** làm giảm nồng độ nhiều thuốc ARV (ví dụ dolutegravir cần tăng liều, một số thuốc ức chế protease không dùng được). Tương tác thuốc được trình bày ở bài 13-11.
 - **IRIS** (hội chứng viêm phục hồi miễn dịch) có thể làm triệu chứng lao nặng hơn sau khi bắt đầu ARV (03-11).
 
@@ -47,7 +47,7 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 ```reveal
 [
  {"q": "Vì sao X-quang ngực có thể bình thường ở người nhiễm HIV bị lao?", "a": "Khi CD4 rất thấp, granuloma và hang hình thành kém, nên bệnh có thể lan tỏa hoặc ngoài phổi mà không có tổn thương phổi điển hình."},
- {"q": "Vì sao không bắt đầu ARV ngay trong TB meningitis?", "a": "Thử nghiệm cho thấy ARV sớm làm tăng biến cố nặng, có lẽ do phản ứng viêm (IRIS) trong khoang kín của não."}
+ {"q": "Vì sao không bắt đầu ARV ngay trong Lao màng não?", "a": "Thử nghiệm cho thấy ARV sớm làm tăng biến cố nặng, có lẽ do phản ứng viêm (IRIS) trong khoang kín của não."}
 ]
 ```
 
@@ -63,3 +63,11 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 
 - WHO consolidated guidelines on tuberculosis, Module 6: tuberculosis and comorbidities (HIV). Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/63875)
 - Bruchfeld J, Correia-Neves M, Källenius G. Tuberculosis and HIV coinfection. *Cold Spring Harb Perspect Med* 2015. [PMID 25722472](https://pubmed.ncbi.nlm.nih.gov/25722472/) · [DOI](https://doi.org/10.1101/cshperspect.a017871)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Bruchfeld J và cộng sự. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
+- Kumar M và cộng sự. Immunopathogenesis of TB-HIV Co-Infection: Mechanisms of Dual Immune Suppression and Viral-Bacterial Synergy. *Virology* 2026. [PMID 42679600](https://pubmed.ncbi.nlm.nih.gov/42679600/) · [DOI](https://doi.org/10.1016/j.virol.2026.111054)

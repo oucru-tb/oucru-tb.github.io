@@ -100,3 +100,10 @@ A practical rule of thumb for any new procedure: ask "could this put a droplet i
 - WHO. Tuberculosis laboratory biosafety manual. 2012. [WHO](https://www.who.int/publications/i/item/9789241504638)
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Dhawan S et al. Risk factors and mitigation strategies of laboratory-acquired infections in research and clinical laboratories worldwide: a systematic review. *Lancet Microbe* 2025. [PMID 40609561](https://pubmed.ncbi.nlm.nih.gov/40609561/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101157)
+- Blacksell SD et al. Laboratory-acquired infections and pathogen escapes worldwide between 2000 and 2021: a scoping review. *Lancet Microbe* 2024. [PMID 38101440](https://pubmed.ncbi.nlm.nih.gov/38101440/) · [DOI](https://doi.org/10.1016/S2666-5247%2823%2900319-1)

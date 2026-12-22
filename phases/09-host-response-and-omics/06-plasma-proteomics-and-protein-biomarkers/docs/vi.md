@@ -22,7 +22,7 @@ Nếu mục tiêu là một xét nghiệm chạy được ở bệnh viện tuy�
 | Hướng tiếp cận | Cách làm | Phạm vi |
 | --- | --- | --- |
 | Khối phổ (mass spectrometry) | Protein được cắt thành peptide, tách ra, định danh theo khối lượng | Khám phá không định kiến; từ hàng trăm tới vài nghìn protein |
-| Nền tảng ái lực (Olink, SomaScan) | Chất gắn, antibody (kháng thể) hoặc aptamer, đọc kết quả qua acid nucleic | Hàng nghìn protein đã chọn trước, rất nhạy |
+| Nền tảng ái lực (Olink, SomaScan) | Chất gắn, kháng thể hoặc aptamer, đọc kết quả qua acid nucleic | Hàng nghìn protein đã chọn trước, rất nhạy |
 
 ### Vấn đề dải động
 
@@ -64,7 +64,7 @@ pre-test-probability
 ## Ý chính
 
 - Protein là thứ mà xét nghiệm rẻ tại giường đo được, nên công việc dấu ấn ký chủ cuối cùng vẫn nhắm tới protein.
-- Khối phổ cho khám phá không định kiến; nền tảng ái lực cho sensitivity (độ nhạy) trên đích đã chọn trước. Mỗi cách nhìn thấy một lát cắt khác của proteome.
+- Khối phổ cho khám phá không định kiến; nền tảng ái lực cho độ nhạy trên đích đã chọn trước. Mỗi cách nhìn thấy một lát cắt khác của proteome.
 - Huyết tương trải mười bậc độ lớn về nồng độ, nên những gì một nghiên cứu báo cáo một phần là đặc tính của phương pháp.
 - Các ứng viên lặp lại trong lao gồm CRP, serum amyloid A, bổ thể, IP-10 và matrix metalloproteinase, và CRP ngưỡng 5 mg/L đã được WHO khuyến cáo sàng lọc ở người nhiễm HIV.
 - Transcript và protein chỉ tương quan vừa phải, nên xét nghiệm protein phải được phát triển bằng bằng chứng của riêng nó.
@@ -73,7 +73,7 @@ pre-test-probability
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Dynamic range (dải động) | Sensitivity | Tỷ số giữa nồng độ cao nhất và thấp nhất mà một phương pháp đo được trong cùng một lần chạy |
+| Dynamic range (dải động) | Độ nhạy | Tỷ số giữa nồng độ cao nhất và thấp nhất mà một phương pháp đo được trong cùng một lần chạy |
 | Acute-phase protein (protein pha cấp) | Dấu ấn lao | Protein có nồng độ thay đổi trong mọi tình trạng viêm toàn thân, không riêng gì lao |
 | Depletion (loại bỏ) | Làm sạch mẫu | Loại bỏ các protein dồi dào nhất để protein hiếm hơn trở nên phát hiện được |
 
@@ -83,3 +83,11 @@ pre-test-probability
 - Weiner J và cộng sự. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Gaeddert M và cộng sự. Host blood protein biomarkers to screen for tuberculosis disease: a systematic review and meta-analysis. *J Clin Microbiol* 2024. [PMID 39445833](https://pubmed.ncbi.nlm.nih.gov/39445833/) · [DOI](https://doi.org/10.1128/jcm.00786-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11559064/)
+- Alfarafisa NM và cộng sự. Systemic Host Proteomic Signatures as Dynamic Markers for Monitoring Pulmonary Tuberculosis Treatment Response. *Infect Drug Resist* 2026. [PMID 42631269](https://pubmed.ncbi.nlm.nih.gov/42631269/) · [DOI](https://doi.org/10.2147/IDR.S627174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13496254/)
+- Pandey D, Ghosh D. Proteomics-based host-specific biomarkers for tuberculosis: The future of TB diagnosis. *J Proteomics* 2024. [PMID 38942234](https://pubmed.ncbi.nlm.nih.gov/38942234/) · [DOI](https://doi.org/10.1016/j.jprot.2024.105245)

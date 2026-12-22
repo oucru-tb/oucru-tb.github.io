@@ -96,3 +96,11 @@ snp-distance
 - Phelan JE et al. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
 - Jouet A et al. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Liu S et al. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms and advanced detection to clinical implications. *Front Cell Infect Microbiol* 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/) · [DOI](https://doi.org/10.3389/fcimb.2026.1894646) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13437350/)
+- Zhang G et al. Heteroresistance of tuberculosis: Mechanism, detection, and clinical treatment. *Int J Antimicrob Agents* 2026. [PMID 42309267](https://pubmed.ncbi.nlm.nih.gov/42309267/) · [DOI](https://doi.org/10.1016/j.ijantimicag.2026.107889)
+- Du X et al. Screening for heterogeneous drug resistance in tuberculosis and its impact on clinical prognosis: A comprehensive review. *iScience* 2026. [PMID 41797898](https://pubmed.ncbi.nlm.nih.gov/41797898/) · [DOI](https://doi.org/10.1016/j.isci.2026.115049) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12962120/)

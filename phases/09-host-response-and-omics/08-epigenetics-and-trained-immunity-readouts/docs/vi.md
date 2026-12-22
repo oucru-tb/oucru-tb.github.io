@@ -1,6 +1,6 @@
 # Ngoại di truyền và cách đo miễn dịch huấn luyện
 
-> Innate immunity (miễn dịch bẩm sinh) lẽ ra không có trí nhớ. Một vắc-xin phòng lao đã chứng minh ngược lại.
+> Miễn dịch bẩm sinh lẽ ra không có trí nhớ. Một vắc-xin phòng lao đã chứng minh ngược lại.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức
@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Innate immunity lẽ ra không có trí nhớ. Sách giáo khoa chia rạch ròi như vậy: lympho bào thì nhớ, monocyte và macrophage thì không. Thế nhưng BCG, một vắc-xin phòng lao, hàng chục năm nay vẫn được ghi nhận gắn với giảm tử vong do mọi nguyên nhân ở trẻ nhỏ, vượt xa mức mà riêng việc phòng lao giải thích được.
+Miễn dịch bẩm sinh lẽ ra không có trí nhớ. Sách giáo khoa chia rạch ròi như vậy: lympho bào thì nhớ, bạch cầu đơn nhân và đại thực bào thì không. Thế nhưng BCG, một vắc-xin phòng lao, hàng chục năm nay vẫn được ghi nhận gắn với giảm tử vong do mọi nguyên nhân ở trẻ nhỏ, vượt xa mức mà riêng việc phòng lao giải thích được.
 
 Hoặc dịch tễ học sai, hoặc sách giáo khoa sai.
 
@@ -22,8 +22,8 @@ Hoặc dịch tễ học sai, hoặc sách giáo khoa sai.
 Kleinnijenhuis và cộng sự tiêm BCG cho người lớn khỏe mạnh tình nguyện rồi kích thích tế bào của họ bằng vi khuẩn và nấm không liên quan. Kết quả:
 
 - Tăng gấp bốn đến bảy lần sản xuất IFN-gamma, đúng như đáp ứng T cell được chờ đợi.
-- **Tăng gấp đôi cytokine từ monocyte, TNF và IL-1beta, khi đáp ứng với mầm bệnh không liên quan** như *Candida* và *Staphylococcus*.
-- Chức năng monocyte tăng cường này kéo dài ít nhất **3 tháng** sau tiêm, kèm theo CD11b và TLR4 cao hơn.
+- **Tăng gấp đôi cytokine từ bạch cầu đơn nhân, TNF và IL-1beta, khi đáp ứng với mầm bệnh không liên quan** như *Candida* và *Staphylococcus*.
+- Chức năng bạch cầu đơn nhân tăng cường này kéo dài ít nhất **3 tháng** sau tiêm, kèm theo CD11b và TLR4 cao hơn.
 - Hiệu ứng đi qua thụ thể **NOD2** và trung gian bởi tăng **trimethyl hóa histone 3 lysine 4**, một dấu hoạt hóa trên chromatin.
 - Ở chuột SCID, loại không có lympho T lẫn B, BCG vẫn bảo vệ chống nhiễm nấm Candida lan tỏa: 100% sống sót so với 30% ở nhóm chứng.
 
@@ -37,16 +37,16 @@ Epigenome (hệ ngoại di truyền) là lớp khiến điều này đo được
 | --- | --- |
 | ChIP-seq cho H3K4me3, H3K27ac | Dấu histone hoạt hóa nằm ở đâu trên toàn bộ hệ gen |
 | ATAC-seq | Vùng chromatin nào đang mở và do đó sẵn sàng cho yếu tố phiên mã |
-| Sequencing (giải trình tự) bisulfite, mảng methyl hóa | Methyl hóa DNA, một dấu ổn định hơn |
+| Giải trình tự bisulfite, mảng methyl hóa | Methyl hóa DNA, một dấu ổn định hơn |
 | Kích thích lại theo chức năng | Lượng cytokine tạo ra sau một kích thích thứ hai không liên quan: chính là định nghĩa của trạng thái được huấn luyện |
 
 Dòng cuối không phải tùy chọn. Một dấu ngoại di truyền là một giả thuyết; trained immunity là một tuyên bố về **chức năng** nên cần phép đo chức năng.
 
 ### Thí nghiệm thử thách trên người
 
-Arts và cộng sự đi xa hơn trong một nghiên cứu ngẫu nhiên có đối chứng giả dược trên người. Tiêm BCG gây tái lập trình ngoại di truyền trên toàn hệ gen của monocyte và **bảo vệ chống nhiễm thực nghiệm bằng chủng vắc-xin sốt vàng giảm độc lực**. Mức giảm virus trong máu tương quan với tăng **IL-1beta**, chứ không tương quan với đáp ứng IFN-gamma đặc hiệu.
+Arts và cộng sự đi xa hơn trong một nghiên cứu ngẫu nhiên có đối chứng giả dược trên người. Tiêm BCG gây tái lập trình ngoại di truyền trên toàn hệ gen của bạch cầu đơn nhân và **bảo vệ chống nhiễm thực nghiệm bằng chủng vắc-xin sốt vàng giảm độc lực**. Mức giảm virus trong máu tương quan với tăng **IL-1beta**, chứ không tương quan với đáp ứng IFN-gamma đặc hiệu.
 
-Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông qua monocyte, là minh chứng sạch sẽ nhất mà lĩnh vực này có được cho khái niệm này.
+Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông qua bạch cầu đơn nhân, là minh chứng sạch sẽ nhất mà lĩnh vực này có được cho khái niệm này.
 
 ### Vì sao điều này quan trọng với lao
 
@@ -71,7 +71,7 @@ Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông 
 ## Ý chính
 
 - Trained immunity là thay đổi chức năng, mã hóa bằng ngoại di truyền, ở tế bào bẩm sinh, làm đổi đáp ứng với kích thích không liên quan về sau.
-- BCG làm tăng khoảng gấp đôi đáp ứng TNF và IL-1beta của monocyte với mầm bệnh không liên quan, kéo dài ít nhất 3 tháng, qua NOD2 và trimethyl hóa H3K4.
+- BCG làm tăng khoảng gấp đôi đáp ứng TNF và IL-1beta của bạch cầu đơn nhân với mầm bệnh không liên quan, kéo dài ít nhất 3 tháng, qua NOD2 và trimethyl hóa H3K4.
 - BCG bảo vệ chuột SCID, loại thiếu T cell và B cell, chống nhiễm Candida lan tỏa, cho thấy hiệu ứng này không phải trí nhớ thích ứng.
 - Trong nghiên cứu thử thách trên người có ngẫu nhiên hóa, BCG làm giảm virus máu của vắc-xin sốt vàng, tương quan với IL-1beta chứ không phải IFN-gamma.
 - Chuẩn bằng chứng của lĩnh vực này là thí nghiệm kích thích lại theo chức năng, không phải chỉ một dấu chromatin.
@@ -89,3 +89,11 @@ Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông 
 - Kleinnijenhuis J và cộng sự. Bacille Calmette-Guerin induces NOD2-dependent nonspecific protection from reinfection via epigenetic reprogramming of monocytes. *Proc Natl Acad Sci U S A* 2012. [PMID 22988082](https://pubmed.ncbi.nlm.nih.gov/22988082/) · [DOI](https://doi.org/10.1073/pnas.1202870109)
 - Arts RJW và cộng sự. BCG vaccination protects against experimental viral infection in humans through the induction of cytokines associated with trained immunity. *Cell Host Microbe* 2018. [PMID 29324233](https://pubmed.ncbi.nlm.nih.gov/29324233/) · [DOI](https://doi.org/10.1016/j.chom.2017.12.010)
 - Nemes E và cộng sự. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Sundaram K và cộng sự. Epigenetic modulation in tuberculosis - mycobacterial defense mechanism to host immune responses. *Front Immunol* 2026. [PMID 42746448](https://pubmed.ncbi.nlm.nih.gov/42746448/) · [DOI](https://doi.org/10.3389/fimmu.2026.1943755) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13576054/)
+- Ding X và cộng sự. Epigenetic reprogramming in tuberculosis: mechanisms of immune evasion and host-directed therapies. *Biochem Pharmacol* 2026. [PMID 42055141](https://pubmed.ncbi.nlm.nih.gov/42055141/) · [DOI](https://doi.org/10.1016/j.bcp.2026.118010)
+- Singh PR, Nagaraja V. Epigenetic maneuvering: an emerging strategy for mycobacterial intracellular survival. *Trends Microbiol* 2025. [PMID 39613689](https://pubmed.ncbi.nlm.nih.gov/39613689/) · [DOI](https://doi.org/10.1016/j.tim.2024.10.007)

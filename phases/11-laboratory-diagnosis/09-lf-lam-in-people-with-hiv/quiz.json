@@ -17,7 +17,7 @@
     "vi": [
      "ADN mycobacteria trong đờm",
      "Một lipoglycan vách tế bào mycobacteria trong nước tiểu",
-     "Antibody (kháng thể) trong máu",
+     "Kháng thể trong máu",
      "Interferon gamma trong máu toàn phần"
     ]
    },
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Pooled sensitivity of LF-LAM in people with HIV is about:",
-    "vi": "Sensitivity (độ nhạy) gộp của LF-LAM ở người nhiễm HIV là khoảng:"
+    "vi": "Độ nhạy gộp của LF-LAM ở người nhiễm HIV là khoảng:"
    },
    "options": {
     "en": [
@@ -69,7 +69,7 @@
     "vi": [
      "Nó rẻ",
      "Các thử nghiệm ngẫu nhiên (LAM-RCT và STAMP) cho thấy nó làm giảm tử vong",
-     "Nó thay thế được culture",
+     "Nó thay thế được nuôi cấy",
      "Nó phát hiện kháng thuốc"
     ]
    },
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "Specificity is around 90%, and the regimen still needs resistance information. Treatment starts, testing continues.",
-    "vi": "Specificity (độ đặc hiệu) khoảng 90%, và phác đồ vẫn cần thông tin kháng thuốc. Điều trị bắt đầu, xét nghiệm vẫn tiếp tục."
+    "vi": "Độ đặc hiệu khoảng 90%, và phác đồ vẫn cần thông tin kháng thuốc. Điều trị bắt đầu, xét nghiệm vẫn tiếp tục."
    }
   }
  ]

@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Why does culture make sequencing easier?",
-    "vi": "Vì sao nuôi cấy làm việc sequencing (giải trình tự) dễ hơn?"
+    "vi": "Vì sao nuôi cấy làm việc giải trình tự dễ hơn?"
    },
    "options": {
     "en": [
@@ -15,7 +15,7 @@
      "It kills contaminating human cells only"
     ],
     "vi": [
-     "Nó loại bỏ các mutation (đột biến) kháng thuốc",
+     "Nó loại bỏ các đột biến kháng thuốc",
      "Nó nâng tỷ lệ DNA M. tuberculosis từ dưới 1% lên trên 95%",
      "Nó rút ngắn bộ gen",
      "Nó chỉ giết tế bào người gây nhiễm tạp"
@@ -41,7 +41,7 @@
      "It shortens read length"
     ],
     "vi": [
-     "Nó phá hủy các mutation (đột biến) kháng thuốc",
+     "Nó phá hủy các đột biến kháng thuốc",
      "Nó chọn lọc ưu ái một số quần thể, làm méo một nhiễm trùng hỗn hợp",
      "Nó đưa thêm DNA người vào",
      "Nó làm read ngắn lại"
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "Which sample is most likely to succeed with direct whole-genome sequencing?",
-    "vi": "Mẫu nào nhiều khả năng thành công nhất với sequencing (giải trình tự) toàn bộ gen trực tiếp?"
+    "vi": "Mẫu nào nhiều khả năng thành công nhất với giải trình tự toàn bộ gen trực tiếp?"
    },
    "options": {
     "en": [

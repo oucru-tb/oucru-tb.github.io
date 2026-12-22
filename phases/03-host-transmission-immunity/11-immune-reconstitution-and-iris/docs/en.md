@@ -79,3 +79,11 @@ Getting this wrong in either direction is harmful: calling failure "IRIS" delays
 
 - Meintjes G et al. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
 - Müller M et al. Immune reconstitution inflammatory syndrome in patients starting antiretroviral therapy for HIV infection: a systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20334848](https://pubmed.ncbi.nlm.nih.gov/20334848/) · [DOI](https://doi.org/10.1016/S1473-3099(10)70026-8)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Bruchfeld J et al. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Sasi S et al. Adjunctive infliximab for paradoxical reactions and immune reconstitution inflammatory syndrome in central nervous system tuberculosis: a scoping review. *Expert Rev Anti Infect Ther* 2026. [PMID 42961299](https://pubmed.ncbi.nlm.nih.gov/42961299/) · [DOI](https://doi.org/10.1080/14787210.2026.2758349)
+- Hermans SM et al. Post-tuberculosis treatment paradoxical reactions. *Infection* 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/) · [DOI](https://doi.org/10.1007/s15010-024-02310-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499416/)

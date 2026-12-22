@@ -76,3 +76,11 @@ A prospective cohort of South African adolescents identified a **16-gene blood R
 - Nemes E et al. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
 - Tait DR et al. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
 - Mangtani P et al. Protection by BCG vaccine against tuberculosis: a systematic review of randomized controlled trials. *Clin Infect Dis* 2014. [PMID 24336911](https://pubmed.ncbi.nlm.nih.gov/24336911/) · [DOI](https://doi.org/10.1093/cid/cit790)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Wang J et al. Immune correlates of protection as a game changer in tuberculosis vaccine development. *NPJ Vaccines* 2024. [PMID 39478007](https://pubmed.ncbi.nlm.nih.gov/39478007/) · [DOI](https://doi.org/10.1038/s41541-024-01004-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11526030/)
+- Lefrançais E et al. Finding and filling the knowledge gaps in mechanisms of T cell-mediated TB immunity to inform vaccine design. *Nat Rev Immunol* 2025. [PMID 40514544](https://pubmed.ncbi.nlm.nih.gov/40514544/) · [DOI](https://doi.org/10.1038/s41577-025-01192-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12720485/)
+- Lin T et al. Antigen-specific Th1 cytokine markers and protection against tuberculosis: a systematic review and meta-analysis stratified by progression to active disease and sustained IGRA conversion. *Front Cell Infect Microbiol* 2026 (correction: Front Cell Infect Microbiol. 2026 Jun 17;16:1838266). [PMID 41798754](https://pubmed.ncbi.nlm.nih.gov/41798754/) · [DOI](https://doi.org/10.3389/fcimb.2026.1780600) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12963246/)

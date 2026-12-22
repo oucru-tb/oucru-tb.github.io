@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Cases were sequenced in run 1 and controls in run 2. What is the strongest statement you can make about the resulting signature?",
-    "vi": "Nhóm bệnh được sequencing (giải trình tự) ở lần chạy 1 và nhóm chứng ở lần chạy 2. Phát biểu mạnh nhất bạn có thể đưa ra về chữ ký thu được là gì?"
+    "vi": "Nhóm bệnh được giải trình tự ở lần chạy 1 và nhóm chứng ở lần chạy 2. Phát biểu mạnh nhất bạn có thể đưa ra về chữ ký thu được là gì?"
    },
    "options": {
     "en": [

@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Có người hỏi bạn hiện nay điều trị drug-resistant TB (lao kháng thuốc) thế nào. Bạn tìm và thấy một bài tổng quan năm 2019, một hướng dẫn quốc gia năm 2017, một bài blog, và một trang WHO có bốn tài liệu mà tiêu đề đều bắt đầu bằng "WHO consolidated guidelines on tuberculosis". Ba trong số đó mâu thuẫn nhau. Cái nào đúng cho hôm nay?
+Có người hỏi bạn hiện nay điều trị lao kháng thuốc thế nào. Bạn tìm và thấy một bài tổng quan năm 2019, một hướng dẫn quốc gia năm 2017, một bài blog, và một trang WHO có bốn tài liệu mà tiêu đề đều bắt đầu bằng "WHO consolidated guidelines on tuberculosis". Ba trong số đó mâu thuẫn nhau. Cái nào đúng cho hôm nay?
 
 Hướng dẫn về lao thay đổi nhanh hơn gần như mọi lĩnh vực khác của bệnh truyền nhiễm. Biết WHO xuất bản thế nào, theo trật tự nào, sẽ giúp bạn khỏi trích một khuyến cáo đã bị rút hai năm trước.
 
@@ -30,10 +30,10 @@ Các mô-đun:
 
 | Mô-đun | Chủ đề |
 | --- | --- |
-| 1 | Dự phòng: điều trị latent TB (lao tiềm ẩn) |
+| 1 | Dự phòng: điều trị lao tiềm ẩn |
 | 2 | Sàng lọc: sàng lọc có hệ thống bệnh lao |
 | 3 | Chẩn đoán: xét nghiệm nhiễm lao và bệnh lao |
-| 4 | Điều trị: lao nhạy thuốc, drug-resistant TB, và chăm sóc hỗ trợ |
+| 4 | Điều trị: lao nhạy thuốc, lao kháng thuốc, và chăm sóc hỗ trợ |
 | 5 | Xử trí lao ở trẻ em và trẻ vị thành niên |
 | 6 | Lao và bệnh đồng mắc |
 

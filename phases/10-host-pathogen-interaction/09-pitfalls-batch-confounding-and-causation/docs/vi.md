@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-"Nhiễm Mtb cảm ứng đường phân ở macrophage." Một câu khẳng định nhân quả được chống đỡ bằng một mối tương quan. Vi khuẩn đã thúc đẩy sự chuyển đổi đó, hay macrophage chuyển đổi để chiến đấu, hay một yếu tố thứ ba làm cả hai cùng dịch chuyển? Thí nghiệm theo cách làm thông thường không trả lời được.
+"Nhiễm Mtb cảm ứng đường phân ở đại thực bào." Một câu khẳng định nhân quả được chống đỡ bằng một mối tương quan. Vi khuẩn đã thúc đẩy sự chuyển đổi đó, hay đại thực bào chuyển đổi để chiến đấu, hay một yếu tố thứ ba làm cả hai cùng dịch chuyển? Thí nghiệm theo cách làm thông thường không trả lời được.
 
 Đây là bài đáng mang theo nhất của cả giai đoạn, vì nó áp dụng cho mọi kết quả trong đó.
 
@@ -22,7 +22,7 @@
 | Mô thức | Ví dụ |
 | --- | --- |
 | A gây ra B | Mtb làm giảm SIRT3, từ đó tái lập trình chuyển hóa ty thể |
-| B gây ra A | Trạng thái chuyển hóa của macrophage quyết định Mtb có nhân lên hay không |
+| B gây ra A | Trạng thái chuyển hóa của đại thực bào quyết định Mtb có nhân lên hay không |
 | C gây ra cả hai | Liều gây nhiễm khác nhau giữa các giếng, kéo theo cả tải lượng vi khuẩn lẫn đáp ứng ký chủ |
 
 Sinh học nhiễm trùng đặc biệt dễ rơi vào trường hợp thứ ba, vì gần như mọi thứ đều tỷ lệ với số vi khuẩn đã vào được tế bào.
@@ -50,7 +50,7 @@ Rescue là bước hay bị bỏ qua nhất và là bước người phản bi�
 **Chọn lọc do sort.** Đã bàn ở bài 10-02 và 10-04 và đáng nhắc lại: quần thể bạn phân tích là quần thể sống sót tới lúc được sort.
 
 ```case
-{"title": "Có phải nhân quả không?", "steps": [{"text": "Macrophage đã nhiễm có biểu hiện gene đường phân cao hơn tế bào chưa nhiễm trong cùng một giếng. Lời giải thích thay thế đầu tiên cần loại trừ là gì?", "options": [{"label": "Rằng tế bào đã nhiễm và chưa nhiễm vốn đã khác nhau theo những cách không liên quan tới nhiễm trùng, kể cả việc tế bào nào đã nuốt vi khuẩn ngay từ đầu", "next": 1, "ok": true}, {"label": "Lỗi sequencing (giải trình tự)", "next": 2}, {"label": "Các gene đường phân bị chú giải sai", "next": 2}]}, {"text": "Đúng. Bạn lặp lại thí nghiệm với vi khuẩn đã bất hoạt bằng nhiệt và vẫn thấy sự chuyển đổi đó. Điều này nói lên gì?", "options": [{"label": "Sự chuyển đổi có thể do thành phần của vi khuẩn gây ra mà không cần nhiễm trùng sống, nên nó không phải do vi khuẩn nhân lên trong tế bào", "next": 3, "ok": true}, {"label": "Thí nghiệm thất bại", "next": 2}]}, {"text": "Đó là những lo ngại kỹ thuật, không phải yếu tố gây nhiễu chính ở đây. Những tế bào dễ thực bào vốn đã có thể khác với những tế bào không thực bào.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng, và đó là một bước thu hẹp hữu ích. Bước tiếp theo sẽ là dùng mutation (đột biến) vi khuẩn thiếu thành phần liên quan, kèm bổ trợ gene để khôi phục.", "options": []}]}
+{"title": "Có phải nhân quả không?", "steps": [{"text": "Đại thực bào đã nhiễm có biểu hiện gene đường phân cao hơn tế bào chưa nhiễm trong cùng một giếng. Lời giải thích thay thế đầu tiên cần loại trừ là gì?", "options": [{"label": "Rằng tế bào đã nhiễm và chưa nhiễm vốn đã khác nhau theo những cách không liên quan tới nhiễm trùng, kể cả việc tế bào nào đã nuốt vi khuẩn ngay từ đầu", "next": 1, "ok": true}, {"label": "Lỗi giải trình tự", "next": 2}, {"label": "Các gene đường phân bị chú giải sai", "next": 2}]}, {"text": "Đúng. Bạn lặp lại thí nghiệm với vi khuẩn đã bất hoạt bằng nhiệt và vẫn thấy sự chuyển đổi đó. Điều này nói lên gì?", "options": [{"label": "Sự chuyển đổi có thể do thành phần của vi khuẩn gây ra mà không cần nhiễm trùng sống, nên nó không phải do vi khuẩn nhân lên trong tế bào", "next": 3, "ok": true}, {"label": "Thí nghiệm thất bại", "next": 2}]}, {"text": "Đó là những lo ngại kỹ thuật, không phải yếu tố gây nhiễu chính ở đây. Những tế bào dễ thực bào vốn đã có thể khác với những tế bào không thực bào.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng, và đó là một bước thu hẹp hữu ích. Bước tiếp theo sẽ là dùng đột biến vi khuẩn thiếu thành phần liên quan, kèm bổ trợ gene để khôi phục.", "options": []}]}
 ```
 
 ## Trong thực tế
@@ -83,3 +83,10 @@ Rescue là bước hay bị bỏ qua nhất và là bước người phản bi�
 - Smulan LJ và cộng sự. Sirtuin 3 downregulation in Mycobacterium tuberculosis-infected macrophages reprograms mitochondrial metabolism and promotes cell death. *mBio* 2021. [PMID 33531400](https://pubmed.ncbi.nlm.nih.gov/33531400/) · [DOI](https://doi.org/10.1128/mBio.03140-20)
 - Penn BH và cộng sự. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
 - Jani C và cộng sự. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Yu Y và cộng sự. Assessing and mitigating batch effects in large-scale omics studies. *Genome Biol* 2024. [PMID 39363244](https://pubmed.ncbi.nlm.nih.gov/39363244/) · [DOI](https://doi.org/10.1186/s13059-024-03401-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11447944/)
+- Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)

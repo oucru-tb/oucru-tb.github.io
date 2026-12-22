@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Two diagnostic studies of the same test report sensitivity of 89% and 61%. What is the most likely explanation?",
-    "vi": "Hai nghiên cứu chẩn đoán về cùng một xét nghiệm báo cáo sensitivity (độ nhạy) 89% và 61%. Giải thích hợp lý nhất là gì?"
+    "vi": "Hai nghiên cứu chẩn đoán về cùng một xét nghiệm báo cáo độ nhạy 89% và 61%. Giải thích hợp lý nhất là gì?"
    },
    "options": {
     "en": [
@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "Spectrum bias: severity and prevalence in the study population drive the numbers.",
-    "vi": "Sai lệch phổ bệnh: mức độ nặng và prevalence (tỷ lệ hiện mắc) trong quần thể nghiên cứu chi phối các con số."
+    "vi": "Sai lệch phổ bệnh: mức độ nặng và tỷ lệ hiện mắc trong quần thể nghiên cứu chi phối các con số."
    }
   },
   {
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "A triage test with 95% sensitivity and 70% specificity was studied where 38% had TB. What happens in a community where 1% have TB?",
-    "vi": "Một xét nghiệm sàng lọc có sensitivity (độ nhạy) 95% và specificity (độ đặc hiệu) 70% được nghiên cứu ở nơi 38% mắc lao. Điều gì xảy ra trong cộng đồng nơi 1% mắc lao?"
+    "vi": "Một xét nghiệm sàng lọc có độ nhạy 95% và độ đặc hiệu 70% được nghiên cứu ở nơi 38% mắc lao. Điều gì xảy ra trong cộng đồng nơi 1% mắc lao?"
    },
    "options": {
     "en": [
@@ -119,16 +119,16 @@
      "Nothing changes"
     ],
     "vi": [
-     "Sensitivity giảm",
-     "Positive predictive value (giá trị tiên đoán dương) giảm mạnh; phần lớn ca dương là dương tính giả",
-     "Specificity tăng",
+     "Độ nhạy giảm",
+     "Giá trị tiên đoán dương giảm mạnh; phần lớn ca dương là dương tính giả",
+     "Độ đặc hiệu tăng",
      "Không có gì thay đổi"
     ]
    },
    "answer": 1,
    "explain": {
     "en": "Roughly 30 false positives per true positive at 1% prevalence.",
-    "vi": "Khoảng 30 ca dương tính giả trên mỗi ca dương thật khi prevalence (tỷ lệ hiện mắc) là 1%."
+    "vi": "Khoảng 30 ca dương tính giả trên mỗi ca dương thật khi tỷ lệ hiện mắc là 1%."
    }
   }
  ]

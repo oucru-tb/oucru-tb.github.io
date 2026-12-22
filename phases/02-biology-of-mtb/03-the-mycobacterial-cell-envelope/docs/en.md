@@ -79,3 +79,11 @@ This is a chemistry-heavy organism. Of the roughly 4,000 genes in the genome, an
 - Jackson M. The mycobacterial cell envelope - lipids. *Cold Spring Harb Perspect Med* 2014. [PMID 25104772](https://pubmed.ncbi.nlm.nih.gov/25104772/) · [DOI](https://doi.org/10.1101/cshperspect.a021105)
 - Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
 - Koul A et al. The challenge of new drug discovery for tuberculosis. *Nature* 2011. [PMID 21270886](https://pubmed.ncbi.nlm.nih.gov/21270886/) · [DOI](https://doi.org/10.1038/nature09657)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Sakarin I et al. Adapting Architecture: Lipid Membrane Remodeling in Mycobacteria. *Annu Rev Microbiol* 2026. [PMID 42552248](https://pubmed.ncbi.nlm.nih.gov/42552248/) · [DOI](https://doi.org/10.1146/annurev-micro-042424-042401)
+- Radhakrishnan SK, Sundaramurthy V. The lipid language of tuberculosis: Mycobacterium tuberculosis surface molecules in host interaction and drug resistance. *mBio* 2026. [PMID 41627032](https://pubmed.ncbi.nlm.nih.gov/41627032/) · [DOI](https://doi.org/10.1128/mbio.03959-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12977573/)
+- Meyer FM, Bramkamp M. Cell wall synthesizing complexes in Mycobacteriales. *Curr Opin Microbiol* 2024. [PMID 38653035](https://pubmed.ncbi.nlm.nih.gov/38653035/) · [DOI](https://doi.org/10.1016/j.mib.2024.102478)

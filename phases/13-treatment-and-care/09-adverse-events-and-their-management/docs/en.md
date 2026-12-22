@@ -76,3 +76,11 @@ Both are linezolid. Anaemia is usually reversible on dose reduction or interrupt
 - WHO operational handbook on tuberculosis, Module 4: treatment — drug-resistant tuberculosis treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Saukkonen JJ et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
 - Conradie F et al. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Maria N et al. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
+- Kumar R et al. Acute liver failure from anti-tuberculosis drug-induced liver injury: An update. *World J Hepatol* 2025. [PMID 40501479](https://pubmed.ncbi.nlm.nih.gov/40501479/) · [DOI](https://doi.org/10.4254/wjh.v17.i5.106618) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/)
+- Amiri M et al. Safety and tolerability of linezolid to treat tuberculosis: a systematic review and meta-analysis. *Respir Res Clin Pract* 2026. [PMID 42740774](https://pubmed.ncbi.nlm.nih.gov/42740774/) · [DOI](https://doi.org/10.36416/1806-3756/e20250464) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13568797/)

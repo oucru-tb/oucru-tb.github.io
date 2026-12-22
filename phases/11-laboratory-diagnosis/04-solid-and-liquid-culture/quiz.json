@@ -17,14 +17,14 @@
     "vi": [
      "Chi phí và tốc độ",
      "Diệt vi khuẩn tạp và đồng thời giết cả mycobacteria",
-     "An toàn và sensitivity",
+     "An toàn và độ nhạy",
      "Môi trường đặc và lỏng"
     ]
    },
    "answer": 1,
    "explain": {
     "en": "Typical protocols lose 20 to 50% of viable bacilli. Harsher decontamination buys fewer contaminated tubes at the cost of sensitivity.",
-    "vi": "Các quy trình thông thường làm mất 20 đến 50% vi khuẩn sống. Khử tạp mạnh hơn đổi lấy ít ống nhiễm tạp hơn nhưng phải trả giá bằng sensitivity (độ nhạy)."
+    "vi": "Các quy trình thông thường làm mất 20 đến 50% vi khuẩn sống. Khử tạp mạnh hơn đổi lấy ít ống nhiễm tạp hơn nhưng phải trả giá bằng độ nhạy."
    }
   },
   {
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "Which use of culture cannot currently be replaced by a molecular test?",
-    "vi": "Ứng dụng nào của culture hiện chưa thể thay bằng test phân tử?"
+    "vi": "Ứng dụng nào của nuôi cấy hiện chưa thể thay bằng test phân tử?"
    },
    "options": {
     "en": [
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "Molecular tests detect DNA from dead organisms too, so viability at the end of treatment still needs culture.",
-    "vi": "Test phân tử cũng phát hiện ADN của vi khuẩn đã chết, nên câu hỏi về sự sống ở cuối đợt điều trị vẫn cần culture."
+    "vi": "Test phân tử cũng phát hiện ADN của vi khuẩn đã chết, nên câu hỏi về sự sống ở cuối đợt điều trị vẫn cần nuôi cấy."
    }
   }
  ]

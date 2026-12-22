@@ -71,3 +71,11 @@ Progression was associated with changes in amino acid metabolism, particularly t
 - Weiner J et al. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
 - McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Collins JM et al. Targeting Tryptophan Metabolism for Tuberculosis Biomarkers and Host-Directed Therapy. *J Infect Dis* 2026. [PMID 41037490](https://pubmed.ncbi.nlm.nih.gov/41037490/) · [DOI](https://doi.org/10.1093/infdis/jiaf510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12573232/)
+- Stasiak P et al. The Kynurenine Pathway in Tuberculosis: Focus on Immunometabolic Regulation, Compartment-Specific Biology, and Therapeutic Potential. *Life (Basel)* 2026. [PMID 42653038](https://pubmed.ncbi.nlm.nih.gov/42653038/) · [DOI](https://doi.org/10.3390/life16081350) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13514684/)
+- Nguyen HTT et al. Metabolomic Biomarkers for Monitoring Tuberculosis Treatment Response: A Comprehensive Literature Review. *Diagnostics (Basel)* 2026. [PMID 42121982](https://pubmed.ncbi.nlm.nih.gov/42121982/) · [DOI](https://doi.org/10.3390/diagnostics16091278) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13162725/)

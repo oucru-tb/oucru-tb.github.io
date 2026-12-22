@@ -16,7 +16,7 @@
     ],
     "vi": [
      "Vỏ polysaccharide",
-     "Cell envelope (vỏ tế bào) mycolic acid giữ lại thuốc nhuộm trước acid-alcohol",
+     "Vỏ tế bào mycolic acid giữ lại thuốc nhuộm trước acid-alcohol",
      "Một enzyme cố định thuốc nhuộm",
      "Tốc độ mọc chậm của chúng"
     ]
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "Systematic review found about 10% higher sensitivity with similar specificity, and the lower magnification makes screening much faster.",
-    "vi": "Systematic review (tổng quan hệ thống) cho thấy sensitivity (độ nhạy) cao hơn khoảng 10% với specificity (độ đặc hiệu) tương đương, và độ phóng đại thấp hơn giúp sàng lọc nhanh hơn nhiều."
+    "vi": "Tổng quan hệ thống cho thấy độ nhạy cao hơn khoảng 10% với độ đặc hiệu tương đương, và độ phóng đại thấp hơn giúp sàng lọc nhanh hơn nhiều."
    }
   },
   {
@@ -83,7 +83,7 @@
    "stage": "check",
    "q": {
     "en": "Which of these can a smear result NOT tell you?",
-    "vi": "Kết quả soi smear KHÔNG cho bạn biết điều nào sau đây?"
+    "vi": "Kết quả nhuộm soi KHÔNG cho bạn biết điều nào sau đây?"
    },
    "options": {
     "en": [
@@ -93,23 +93,23 @@
      "Roughly how infectious the patient is"
     ],
     "vi": [
-     "Có bao nhiêu acid-fast bacilli (trực khuẩn kháng acid)",
+     "Có bao nhiêu trực khuẩn kháng acid",
      "Vi khuẩn còn sống hay không",
-     "Có acid-fast bacilli (trực khuẩn kháng acid) hay không",
+     "Có trực khuẩn kháng acid hay không",
      "Người bệnh lây ở mức nào"
     ]
    },
    "answer": 1,
    "explain": {
     "en": "Viability needs culture. This is the single most common misreading of a month-2 smear.",
-    "vi": "Khả năng sống cần culture mới biết. Đây là cách đọc sai phổ biến nhất của tiêu bản tháng 2."
+    "vi": "Khả năng sống cần nuôi cấy mới biết. Đây là cách đọc sai phổ biến nhất của tiêu bản tháng 2."
    }
   },
   {
    "stage": "post",
    "q": {
     "en": "Why has smear moved from being the initial diagnostic test to a monitoring test?",
-    "vi": "Vì sao soi smear đã chuyển từ xét nghiệm chẩn đoán đầu tay sang xét nghiệm theo dõi?"
+    "vi": "Vì sao nhuộm soi đã chuyển từ xét nghiệm chẩn đoán đầu tay sang xét nghiệm theo dõi?"
    },
    "options": {
     "en": [
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "Sensitivity and resistance detection are the two gaps. Smear remains valuable for infectiousness and for following treatment.",
-    "vi": "Sensitivity (độ nhạy) và phát hiện kháng thuốc là hai khoảng trống. Smear vẫn có giá trị để đánh giá khả năng lây và theo dõi điều trị."
+    "vi": "Độ nhạy và phát hiện kháng thuốc là hai khoảng trống. Smear vẫn có giá trị để đánh giá khả năng lây và theo dõi điều trị."
    }
   }
  ]

@@ -47,7 +47,7 @@ Cả hai kết quả đều hữu ích. Kết quả thứ nhất nói rằng có
 | Kháng fluoroquinolone (pre-XDR) | Phác đồ dài cá thể hóa; đừng mặc định rằng phác đồ ngắn sẽ hiệu quả |
 | Không dung nạp linezolid | Phác đồ có phơi nhiễm linezolid thấp hơn, hoặc thay thuốc trong phác đồ cá thể hóa |
 
-Mọi lựa chọn đều phụ thuộc vào kết quả drug susceptibility testing (kháng sinh đồ) fluoroquinolone. Không có nó thì bạn chỉ đang đoán mình ở cột nào.
+Mọi lựa chọn đều phụ thuộc vào kết quả kháng sinh đồ fluoroquinolone. Không có nó thì bạn chỉ đang đoán mình ở cột nào.
 
 ## Trong thực tế
 
@@ -55,12 +55,16 @@ Một phụ nữ 34 tuổi bị lao phổi kháng rifampicin. Xpert MTB/XDR khô
 
 BPaLM không phải lựa chọn đầu tay trong thai kỳ vì dữ liệu về pretomanid ở thai phụ còn hạn chế. Phác đồ 9 tháng hoàn toàn đường uống dựa trên bedaquiline, levofloxacin, linezolid, clofazimine và delamanid, do hội đồng chuyên môn chọn và theo dõi sát, là hướng đi thông thường. Quyết định thuộc về hội đồng hội chẩn, không phải một bác sĩ đọc bảng.
 
+```vn
+{"en": "**Viet Nam runs three shorter MDR regimens, and the choice between them turns on linezolid and on pregnancy.** Decision 162/QĐ-BYT sets out:\n\n- **C1a**: 4–6 Bdq(6) Lfx Pto E Z Hh Cfz / 5 Lfx Cfz Z E — the older shorter regimen, with prothionamide.\n- **C2a**: the same shape with **linezolid replacing prothionamide**. The guideline states this is **preferred where the facility can manage linezolid toxicity**, and that it is the regimen used **in pregnancy**, since C1a is not.\n- **C3**: 9–11 Bdq(6) Lfx Lzd Cfz (Z) — a shorter all-oral regimen with fewer drugs.\n\nAcross all three, bedaquiline runs for **six months** while the companion drugs run longer. The drug groups behind the choices are the familiar ones: Group A levofloxacin or moxifloxacin, bedaquiline, linezolid; Group B clofazimine, cycloserine or terizidone; Group C ethambutol, delamanid, pyrazinamide, carbapenems, amikacin, ethionamide or prothionamide, PAS and pretomanid.\n\nRemember the exclusion from the previous lesson: mutations in **both** *inhA* and *katG* rule out C1a and C2a.", "vi": "**Việt Nam dùng ba phác đồ MDR ngắn hạn, và lựa chọn giữa chúng xoay quanh linezolid và tình trạng thai nghén.** Quyết định 162/QĐ-BYT quy định:\n\n- **C1a**: 4–6 Bdq(6) Lfx Pto E Z Hh Cfz / 5 Lfx Cfz Z E — phác đồ ngắn hạn cũ hơn, có prothionamid.\n- **C2a**: cùng cấu trúc nhưng **thay prothionamid bằng linezolid**. Hướng dẫn nêu rõ đây là phác đồ **ưu tiên ở cơ sở có khả năng theo dõi và xử trí độc tính của linezolid**, và là phác đồ dùng cho **phụ nữ có thai**, vì C1a thì không.\n- **C3**: 9–11 Bdq(6) Lfx Lzd Cfz (Z) — phác đồ ngắn hạn toàn đường uống với ít thuốc hơn.\n\nỞ cả ba phác đồ, bedaquiline dùng **06 tháng** còn các thuốc phối hợp dùng dài hơn. Các nhóm thuốc đứng sau những lựa chọn này vẫn là nhóm quen thuộc: nhóm A gồm levofloxacin hoặc moxifloxacin, bedaquiline, linezolid; nhóm B gồm clofazimine, cycloserine hoặc terizidone; nhóm C gồm ethambutol, delamanid, pyrazinamid, carbapenem, amikacin, ethionamid hoặc prothionamid, PAS và pretomanid.\n\nNhớ lại điểm loại trừ ở bài trước: đột biến ở **cả hai** gene *inhA* và *katG* thì không dùng C1a và C2a."}
+```
+
 ## Ý chính
 
 - Các phác đồ 9 tháng hoàn toàn đường uống lấp khoảng trống nơi không dùng được BPaLM.
 - BDLLfxC và hai phác đồ endTB khác không thua kém standard of care ở MDR/RR-TB còn nhạy fluoroquinolone, với ít độc tính linezolid hơn.
 - endTB-Q **không** chứng minh được non-inferiority của BDLC rút ngắn ở lao kháng fluoroquinolone (pre-XDR); nhóm này có lẽ cần điều trị dài hơn và tăng cường.
-- Kết quả drug susceptibility testing fluoroquinolone là điểm rẽ cho mọi quyết định trên.
+- Kết quả kháng sinh đồ fluoroquinolone là điểm rẽ cho mọi quyết định trên.
 
 ## Thuật ngữ chính
 
@@ -76,3 +80,12 @@ BPaLM không phải lựa chọn đầu tay trong thai kỳ vì dữ liệu về
 - Mitnick CD và cộng sự. Shorter regimens for rifampin-resistant tuberculosis (endTB). *N Engl J Med* 2025. [PMID 39879593](https://pubmed.ncbi.nlm.nih.gov/39879593/) · [DOI](https://doi.org/10.1056/NEJMoa2400327)
 - Guglielmetti L và cộng sự. Bedaquiline, delamanid, linezolid, and clofazimine for rifampicin-resistant and fluoroquinolone-resistant tuberculosis (endTB-Q): a non-inferiority randomised controlled phase 3 trial. *Lancet Respir Med* 2025. [PMID 40683298](https://pubmed.ncbi.nlm.nih.gov/40683298/) · [DOI](https://doi.org/10.1016/S2213-2600(25)00194-8)
 - Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Saukkonen JJ và cộng sự. Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline. *Am J Respir Crit Care Med* 2025. [PMID 40693952](https://pubmed.ncbi.nlm.nih.gov/40693952/) · [DOI](https://doi.org/10.1164/rccm.202410-2096ST) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/)
+- Davoli C và cộng sự. Can 6-month long regimens become the standardized treatment for MDR-TB globally? *Int J Infect Dis* 2025. [PMID 40953688](https://pubmed.ncbi.nlm.nih.gov/40953688/) · [DOI](https://doi.org/10.1016/j.ijid.2025.108065)
+- Abraham Y và cộng sự. Efficacy and safety of shorter multidrug-resistant or rifampicin-resistant tuberculosis regimens: a network meta-analysis. *BMC Infect Dis* 2024. [PMID 39354416](https://pubmed.ncbi.nlm.nih.gov/39354416/) · [DOI](https://doi.org/10.1186/s12879-024-09960-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11443784/)

@@ -16,7 +16,7 @@
     ],
     "vi": [
      "Nó chỉ dùng một con vật",
-     "Mọi mutation (đột biến) cạnh tranh trong cùng một con vật, và kết quả đọc ra là độ dồi dào tương đối so với phần còn lại của thư viện",
+     "Mọi đột biến cạnh tranh trong cùng một con vật, và kết quả đọc ra là độ dồi dào tương đối so với phần còn lại của thư viện",
      "Các con vật giống hệt nhau về di truyền",
      "Nó được làm in vitro"
     ]
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "Single-mutant screens are blind to redundancy; detecting it needs double mutants or a different approach.",
-    "vi": "Sàng lọc mutation (đột biến) đơn mù trước sự dư thừa; muốn phát hiện nó cần mutation kép hoặc cách tiếp cận khác."
+    "vi": "Sàng lọc đột biến đơn mù trước sự dư thừa; muốn phát hiện nó cần đột biến kép hoặc cách tiếp cận khác."
    }
   },
   {
@@ -95,7 +95,7 @@
     "vi": [
      "Chúng dễ dòng hóa hơn",
      "Thuốc nhắm vào chúng ít có khả năng làm xáo trộn vi khuẩn khác, kể cả hệ vi sinh",
-     "Chúng ít mutation (đột biến) hơn",
+     "Chúng ít đột biến hơn",
      "Chúng luôn thiết yếu"
     ]
    },

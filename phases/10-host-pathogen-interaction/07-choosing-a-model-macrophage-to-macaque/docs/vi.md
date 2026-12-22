@@ -1,4 +1,4 @@
-# Chọn mô hình: từ macrophage tới khỉ
+# Chọn mô hình: từ đại thực bào tới khỉ
 
 > Một mô hình sai theo cách không liên quan tới câu hỏi của bạn vẫn là mô hình tốt.
 
@@ -19,14 +19,14 @@ Mọi kết quả trong giai đoạn này đều đến từ một mô hình, v�
 
 | Mô hình | Điểm mạnh | Không cho thấy được gì |
 | --- | --- | --- |
-| Dòng tế bào macrophage (THP-1, RAW) | Rẻ, mở rộng được, dễ thao tác di truyền; là nền cho sàng lọc CRISPR | Kiến trúc mô, adaptive immunity (miễn dịch thích ứng), khác biệt giữa người hiến |
-| Macrophage người nguyên phát từ monocyte | Sinh học người, biến dị di truyền giữa người hiến | Chuẩn hóa, sàng lọc quy mô lớn |
-| Macrophage biệt hóa từ iPSC | Của người, chỉnh sửa gene được, tái tạo được | Mức trưởng thành khác macrophage ở mô |
+| Dòng tế bào đại thực bào (THP-1, RAW) | Rẻ, mở rộng được, dễ thao tác di truyền; là nền cho sàng lọc CRISPR | Kiến trúc mô, miễn dịch thích ứng, khác biệt giữa người hiến |
+| Đại thực bào người nguyên phát từ bạch cầu đơn nhân | Sinh học người, biến dị di truyền giữa người hiến | Chuẩn hóa, sàng lọc quy mô lớn |
+| Đại thực bào biệt hóa từ iPSC | Của người, chỉnh sửa gene được, tái tạo được | Mức trưởng thành khác đại thực bào ở mô |
 | Nuôi cấy 3D giống granuloma | Có phần cấu trúc, dùng tế bào người | Mạch máu, toàn bộ phổ miễn dịch |
-| Ấu trùng zebrafish (cá ngựa vằn), *M. marinum* | Quan sát trực tiếp granuloma hình thành trong cơ thể sống; di truyền thuận | Không có phổi; adaptive immunity chưa trưởng thành ở giai đoạn ấu trùng |
-| Chuột, C57BL/6 và tương tự | Trong cơ thể sống, rẻ, bộ công cụ di truyền khổng lồ | Không tạo granuloma caseous necrosis (hoại tử bã đậu), thiếu oxy |
+| Ấu trùng cá ngựa vằn, *M. marinum* | Quan sát trực tiếp granuloma hình thành trong cơ thể sống; di truyền thuận | Không có phổi; miễn dịch thích ứng chưa trưởng thành ở giai đoạn ấu trùng |
+| Chuột, C57BL/6 và tương tự | Trong cơ thể sống, rẻ, bộ công cụ di truyền khổng lồ | Không tạo granuloma hoại tử bã đậu, thiếu oxy |
 | Chuột, C3HeB/FeJ | Tổn thương hoại tử, thiếu oxy, nên nghiên cứu được mức thấm thuốc | Vẫn là chuột; tổn thương biến thiên rất nhiều |
-| Thỏ, guinea pig (chuột lang) | Caseous necrosis, tạo hang ở thỏ | Hạn chế về hóa chất và công cụ di truyền |
+| Thỏ, chuột lang | Hoại tử bã đậu, tạo hang ở thỏ | Hạn chế về hóa chất và công cụ di truyền |
 | Khỉ | Toàn bộ phổ bệnh của người: tiềm ẩn, tái hoạt, granuloma đa dạng | Chi phí, đạo đức, số lượng ít |
 
 ### Hai điểm cụ thể đáng biết
@@ -39,12 +39,12 @@ Mọi kết quả trong giai đoạn này đều đến từ một mô hình, v�
 
 Hãy hỏi ba câu, theo thứ tự:
 
-1. **Tuyên bố là gì?** "Gene vi khuẩn này cần trong tổn thương hoại tử" là tuyên bố khác với "gene này cần trong macrophage".
+1. **Tuyên bố là gì?** "Gene vi khuẩn này cần trong tổn thương hoại tử" là tuyên bố khác với "gene này cần trong đại thực bào".
 2. **Mô hình nào có thể bác bỏ nó?** Không phải mô hình nào ủng hộ nó.
 3. **Điểm không khớp đã biết là gì?** Hãy nêu trong phần hạn chế trước khi người phản biện nêu.
 
 ```order
-{"prompt": "Sắp xếp các mô hình theo mức tương đồng cấu trúc tăng dần so với tổn thương lao ở người", "items": ["Dòng tế bào macrophage", "Macrophage người nguyên phát nuôi 2D", "Granuloma ở ấu trùng zebrafish", "Phổi chuột C57BL/6", "Tổn thương hoại tử ở chuột C3HeB/FeJ", "Granuloma ở khỉ"]}
+{"prompt": "Sắp xếp các mô hình theo mức tương đồng cấu trúc tăng dần so với tổn thương lao ở người", "items": ["Dòng tế bào đại thực bào", "Đại thực bào người nguyên phát nuôi 2D", "Granuloma ở ấu trùng cá ngựa vằn", "Phổi chuột C57BL/6", "Tổn thương hoại tử ở chuột C3HeB/FeJ", "Granuloma ở khỉ"]}
 ```
 
 ## Trong thực tế
@@ -76,3 +76,11 @@ Hãy hỏi ba câu, theo thứ tự:
 - Kramnik I và cộng sự. Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2000. [PMID 10890913](https://pubmed.ncbi.nlm.nih.gov/10890913/) · [DOI](https://doi.org/10.1073/pnas.150227197)
 - Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
 - Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Cooper AM, Pearl JE. The Mouse Model of Tuberculosis: Uses and Abuses. *Cold Spring Harb Perspect Med* 2026. [PMID 42045063](https://pubmed.ncbi.nlm.nih.gov/42045063/) · [DOI](https://doi.org/10.1101/cshperspect.a041820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847528/)
+- Nangpal P và cộng sự. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential and impediments. *Front Cell Infect Microbiol* 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/) · [DOI](https://doi.org/10.3389/fcimb.2025.1572547) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12095297/)
+- Meade RK, Smith CM. Immunological roads diverged: mapping tuberculosis outcomes in mice. *Trends Microbiol* 2025. [PMID 39034171](https://pubmed.ncbi.nlm.nih.gov/39034171/) · [DOI](https://doi.org/10.1016/j.tim.2024.06.007) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13527666/)

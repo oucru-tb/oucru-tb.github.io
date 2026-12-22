@@ -11,13 +11,13 @@
 
 ## Vấn đề
 
-Macrophage nuốt một vi khuẩn và đặt nó vào phagosome, rồi toan hóa khoang đó, nạp đầy enzyme thủy phân và hợp nhất với lysosome. Chuỗi thao tác đó giết được phần lớn vi khuẩn. *M. tuberculosis* đã bỏ ra hàng triệu năm để học cách không phải là "phần lớn vi khuẩn".
+Đại thực bào nuốt một vi khuẩn và đặt nó vào phagosome, rồi toan hóa khoang đó, nạp đầy enzyme thủy phân và hợp nhất với lysosome. Chuỗi thao tác đó giết được phần lớn vi khuẩn. *M. tuberculosis* đã bỏ ra hàng triệu năm để học cách không phải là "phần lớn vi khuẩn".
 
 Điều xảy ra trong khoang đó quyết định cuộc nhiễm trùng, và cũng quyết định thuốc của bạn có tác dụng hay không.
 
 ## Khái niệm
 
-### Macrophage cố làm gì
+### Đại thực bào cố làm gì
 
 1. **Toan hóa.** Bơm ATPase không bào đẩy proton vào, hạ pH về khoảng 4,5.
 2. **Trưởng thành và hợp nhất.** Phagosome lần lượt nhận các Rab GTPase rồi hợp nhất với lysosome.
@@ -28,13 +28,13 @@ Macrophage nuốt một vi khuẩn và đặt nó vào phagosome, rồi toan hó
 ### Mtb đối phó thế nào
 
 - **Chặn trưởng thành.** Mtb làm ngưng quá trình trưởng thành của phagosome, giữ pH gần 6,2 thay vì 4,5.
-- **Làm tổn thương màng.** ESX-1, từ bài 02-09, làm thủng màng phagosome, cho phép tiếp xúc với cytosol (bào tương), giải phóng DNA vi khuẩn tới các cảm biến cytosol, và trong một số bối cảnh cho phép thoát ra ngoài.
-- **Khai thác lipid.** Giọt lipid trong macrophage trở thành nguồn carbon, và bài 10-04 cho thấy thúc đẩy tích tụ giọt lipid đẩy Mtb sang trạng thái dai dẳng.
-- **Đấu lại dây chuyển hóa của ký chủ.** Macrophage đã nhiễm chuyển sang đường phân, một thay đổi kiểu Warburg. Smulan và cộng sự cho thấy Mtb làm giảm **SIRT3**, một deacetylase ty thể phụ thuộc NAD; điều này làm xáo trộn chu trình acid tricarboxylic, chuỗi vận chuyển điện tử và các enzyme đường phân, làm tăng gốc oxy hoạt động, giảm khả năng dọn chất chống oxy hóa, và gây stress ty thể cùng chết tế bào macrophage. Chuột thiếu *Sirt3* có tải lượng vi khuẩn và tổn thương miễn dịch nặng hơn, và chuột chỉ thiếu SIRT3 ở macrophage cũng vậy.
+- **Làm tổn thương màng.** ESX-1, từ bài 02-09, làm thủng màng phagosome, cho phép tiếp xúc với bào tương, giải phóng DNA vi khuẩn tới các cảm biến bào tương, và trong một số bối cảnh cho phép thoát ra ngoài.
+- **Khai thác lipid.** Giọt lipid trong đại thực bào trở thành nguồn carbon, và bài 10-04 cho thấy thúc đẩy tích tụ giọt lipid đẩy Mtb sang trạng thái dai dẳng.
+- **Đấu lại dây chuyển hóa của ký chủ.** Đại thực bào đã nhiễm chuyển sang đường phân, một thay đổi kiểu Warburg. Smulan và cộng sự cho thấy Mtb làm giảm **SIRT3**, một deacetylase ty thể phụ thuộc NAD; điều này làm xáo trộn chu trình acid tricarboxylic, chuỗi vận chuyển điện tử và các enzyme đường phân, làm tăng gốc oxy hoạt động, giảm khả năng dọn chất chống oxy hóa, và gây stress ty thể cùng chết tế bào đại thực bào. Chuột thiếu *Sirt3* có tải lượng vi khuẩn và tổn thương miễn dịch nặng hơn, và chuột chỉ thiếu SIRT3 ở đại thực bào cũng vậy.
 
 ### Vì sao toàn vẹn màng là bản lề
 
-Nếu phagosome còn nguyên, vi khuẩn bị nhốt trong một chiếc hộp thù địch nhưng kín. Nếu màng bị tổn thương, nội dung bên trong gặp cytosol, các con đường cảm nhận cytosol và chết tế bào khởi động, và cán cân dịch chuyển.
+Nếu phagosome còn nguyên, vi khuẩn bị nhốt trong một chiếc hộp thù địch nhưng kín. Nếu màng bị tổn thương, nội dung bên trong gặp bào tương, các con đường cảm nhận bào tương và chết tế bào khởi động, và cán cân dịch chuyển.
 
 Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là cần để sửa chữa tổn thương đó, và cho thấy pyrazinamide kém hiệu quả hơn khi việc sửa chữa thất bại. Hoạt tính của pyrazinamide phụ thuộc môi trường toan, nên một gene ký chủ chi phối toàn vẹn khoang cũng chi phối tác dụng của thuốc.
 
@@ -47,26 +47,26 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 | Ngưng trưởng thành phagosome | Vi khuẩn sống sót ngay trong tế bào lẽ ra phải giết nó |
 | ESX-1 làm tổn thương màng | Độc lực; BCG thiếu RD1 nên giảm độc lực, bài 02-09 |
 | Giọt lipid và trạng thái dai dẳng | Một quần thể nhỏ mà thuốc giết rất chậm, bài 02-08 |
-| Chết macrophage | Giải phóng vi khuẩn, phá hủy mô, hoại tử |
+| Chết đại thực bào | Giải phóng vi khuẩn, phá hủy mô, hoại tử |
 
 ```reveal
 [
  {"q": "Vì sao pH của phagosome lại quan trọng với pyrazinamide?", "a": "Hoạt tính của pyrazinamide phụ thuộc môi trường toan. Nếu toàn vẹn hoặc mức toan hóa của khoang thay đổi thì tác dụng của thuốc cũng đổi, đó là lý do một gene vận chuyển của ký chủ làm thay đổi hiệu lực pyrazinamide."},
- {"q": "Vì sao việc Mtb làm tổn thương màng phagosome lại là con dao hai lưỡi?", "a": "Tổn thương cho vi khuẩn tiếp cận dưỡng chất và lối đi trong cytosol, nhưng cũng phơi bày DNA vi khuẩn cho các cảm biến cytosol và kích hoạt đáp ứng ký chủ, trong đó có chết tế bào. Độc lực ở đây là một cán cân, không phải lợi thế một chiều."}
+ {"q": "Vì sao việc Mtb làm tổn thương màng phagosome lại là con dao hai lưỡi?", "a": "Tổn thương cho vi khuẩn tiếp cận dưỡng chất và lối đi trong bào tương, nhưng cũng phơi bày DNA vi khuẩn cho các cảm biến bào tương và kích hoạt đáp ứng ký chủ, trong đó có chết tế bào. Độc lực ở đây là một cán cân, không phải lợi thế một chiều."}
 ]
 ```
 
 ## Trong thực tế
 
 - **Khoang đó là một môi trường thuốc.** Khi một thuốc có tác dụng trong canh thang mà không có tác dụng trong tế bào, hãy hỏi về pH, hàm lượng lipid và khả năng thấm vào khoang, chứ không chỉ hỏi về bơm đẩy thuốc.
-- **Chết macrophage là một kết cục cần đo, không phải phiền toái.** Con đường chết nào, và vào lúc nào, quyết định vi khuẩn bị giữ lại hay được giải phóng.
-- **Knockout trên chuột vẫn là phép kiểm chứng.** Smulan và cộng sự khẳng định cơ chế từ nuôi cấy tế bào bằng knockout toàn thân và knockout riêng ở macrophage, đó là chuẩn nên kỳ vọng.
-- **Tái lập trình chuyển hóa đi cả hai chiều.** Macrophage đổi chuyển hóa để chiến đấu; vi khuẩn đổi chuyển hóa của macrophage để sống sót. Dữ liệu tương quan không cho biết chiều nào, và đó là nội dung bài 10-09.
+- **Chết đại thực bào là một kết cục cần đo, không phải phiền toái.** Con đường chết nào, và vào lúc nào, quyết định vi khuẩn bị giữ lại hay được giải phóng.
+- **Knockout trên chuột vẫn là phép kiểm chứng.** Smulan và cộng sự khẳng định cơ chế từ nuôi cấy tế bào bằng knockout toàn thân và knockout riêng ở đại thực bào, đó là chuẩn nên kỳ vọng.
+- **Tái lập trình chuyển hóa đi cả hai chiều.** Đại thực bào đổi chuyển hóa để chiến đấu; vi khuẩn đổi chuyển hóa của đại thực bào để sống sót. Dữ liệu tương quan không cho biết chiều nào, và đó là nội dung bài 10-09.
 
 ## Ý chính
 
-- Macrophage toan hóa, trưởng thành, bỏ đói và tấn công; Mtb chặn trưởng thành, làm tổn thương màng qua ESX-1, và dùng lipid của ký chủ.
-- Mtb làm giảm SIRT3, tái lập trình chuyển hóa ty thể, tăng gốc oxy hoạt động và thúc đẩy chết macrophage; chuột thiếu SIRT3 có tải lượng vi khuẩn cao hơn và tổn thương nặng hơn.
+- Đại thực bào toan hóa, trưởng thành, bỏ đói và tấn công; Mtb chặn trưởng thành, làm tổn thương màng qua ESX-1, và dùng lipid của ký chủ.
+- Mtb làm giảm SIRT3, tái lập trình chuyển hóa ty thể, tăng gốc oxy hoạt động và thúc đẩy chết đại thực bào; chuột thiếu SIRT3 có tải lượng vi khuẩn cao hơn và tổn thương nặng hơn.
 - Toàn vẹn màng phagosome là bản lề: VPS18 cần cho việc sửa chữa, và mất nó làm giảm hiệu lực pyrazinamide.
 - Khoang này vừa là môi trường miễn dịch vừa là môi trường thuốc.
 
@@ -75,8 +75,8 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
 | Phagosome maturation (trưởng thành phagosome) | Tiêu hóa | Việc lần lượt nhận các dấu ấn và hợp nhất với lysosome để khoang trở nên diệt khuẩn |
-| Warburg effect (hiệu ứng Warburg) | Chuyển hóa ung thư | Chuyển sang đường phân ngay cả khi có oxy; thấy ở macrophage đã hoạt hóa và đã nhiễm |
-| Permeabilisation (làm thủng màng) | Thoát ra ngoài | Làm màng rò rỉ, việc này có thể dẫn tới hoặc không dẫn tới thoát hẳn vào cytosol |
+| Warburg effect (hiệu ứng Warburg) | Chuyển hóa ung thư | Chuyển sang đường phân ngay cả khi có oxy; thấy ở đại thực bào đã hoạt hóa và đã nhiễm |
+| Permeabilisation (làm thủng màng) | Thoát ra ngoài | Làm màng rò rỉ, việc này có thể dẫn tới hoặc không dẫn tới thoát hẳn vào bào tương |
 
 ## Đọc thêm
 
@@ -84,3 +84,11 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 - Jani C và cộng sự. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
 - Kalam H và cộng sự. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
 - Penn BH và cộng sự. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Dupuy P và cộng sự. From Phagosomes to Niches: Macrophage Biology in Tuberculosis Revisited. *Cold Spring Harb Perspect Med* 2026. [PMID 41184126](https://pubmed.ncbi.nlm.nih.gov/41184126/) · [DOI](https://doi.org/10.1101/cshperspect.a041819) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13065343/)
+- Li J và cộng sự. Autophagy in mycobacterial infections: molecular mechanisms, host-pathogen interactions, and therapeutic opportunities. *Front Cell Infect Microbiol* 2025. [PMID 40851798](https://pubmed.ncbi.nlm.nih.gov/40851798/) · [DOI](https://doi.org/10.3389/fcimb.2025.1640647) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367789/)
+- Shariq M và cộng sự. Exploring the multilayered response of TB bacterium Mycobacterial tuberculosis to lysosomal injury. *FEMS Microbiol Rev* 2025. [PMID 40891899](https://pubmed.ncbi.nlm.nih.gov/40891899/) · [DOI](https://doi.org/10.1093/femsre/fuaf040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13223741/)

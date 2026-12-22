@@ -11,21 +11,21 @@
 
 ## Vấn đề
 
-Một gene vi khuẩn chỉ "cần cho độc lực" trong một bối cảnh cụ thể. Cần trong canh thang, cần trong macrophage, và cần trong phổi chuột là ba tuyên bố khác nhau, và tuyên bố thứ ba mới là điều có ý nghĩa với bệnh. Kiểm chứng từng gene một thì mất cả sự nghiệp.
+Một gene vi khuẩn chỉ "cần cho độc lực" trong một bối cảnh cụ thể. Cần trong canh thang, cần trong đại thực bào, và cần trong phổi chuột là ba tuyên bố khác nhau, và tuyên bố thứ ba mới là điều có ý nghĩa với bệnh. Kiểm chứng từng gene một thì mất cả sự nghiệp.
 
-Sequencing (giải trình tự) transposon kiểm chứng tất cả cùng một lúc.
+Giải trình tự transposon kiểm chứng tất cả cùng một lúc.
 
 ## Khái niệm
 
 ### Cách làm
 
-Một transposon chèn ngẫu nhiên vào hệ gen, tạo ra thư viện mutation (đột biến) mà gộp lại thì gần như mọi gene không thiết yếu đều bị phá hỏng ở một vi khuẩn nào đó. Gây nhiễm bằng cả thư viện, chờ, thu lại vi khuẩn, rồi sequencing các vị trí chèn. Gene nào mà mutation của nó biến mất là gene cần cho sống sót trong bối cảnh đó. Gene nào mà mutation của nó tăng lên là gene gây bất lợi.
+Một transposon chèn ngẫu nhiên vào hệ gen, tạo ra thư viện đột biến mà gộp lại thì gần như mọi gene không thiết yếu đều bị phá hỏng ở một vi khuẩn nào đó. Gây nhiễm bằng cả thư viện, chờ, thu lại vi khuẩn, rồi giải trình tự các vị trí chèn. Gene nào mà đột biến của nó biến mất là gene cần cho sống sót trong bối cảnh đó. Gene nào mà đột biến của nó tăng lên là gene gây bất lợi.
 
-Điểm tinh tế là kết quả đọc ra là **độ dồi dào tương đối**, nên mọi mutation cạnh tranh với nhau trong cùng một con vật, loại bỏ được biến thiên giữa các con vật.
+Điểm tinh tế là kết quả đọc ra là **độ dồi dào tương đối**, nên mọi đột biến cạnh tranh với nhau trong cùng một con vật, loại bỏ được biến thiên giữa các con vật.
 
 ### Nó đã tìm ra gì
 
-Sassetti và Rubin gây mutation gần như mọi gene không thiết yếu của *M. tuberculosis* và đo ảnh hưởng của từng phá hỏng lên tăng trưởng trong quá trình nhiễm. Họ xác định **194 gene cần riêng cho tăng trưởng trong cơ thể sống**. Hành vi của các mutation đó vẽ nên bức tranh về môi trường thay đổi mà vi khuẩn gặp phải khi nhiễm trùng tiến triển, và một tỷ lệ lớn đáng ngạc nhiên trong số đó chỉ có ở mycobacteria và các loài họ hàng gần.
+Sassetti và Rubin gây đột biến gần như mọi gene không thiết yếu của *M. tuberculosis* và đo ảnh hưởng của từng phá hỏng lên tăng trưởng trong quá trình nhiễm. Họ xác định **194 gene cần riêng cho tăng trưởng trong cơ thể sống**. Hành vi của các đột biến đó vẽ nên bức tranh về môi trường thay đổi mà vi khuẩn gặp phải khi nhiễm trùng tiến triển, và một tỷ lệ lớn đáng ngạc nhiên trong số đó chỉ có ở mycobacteria và các loài họ hàng gần.
 
 Điểm cuối này có cạnh thực tế: những gene không có đối ứng ở vi khuẩn khác là đích thuốc hấp dẫn, vì ức chế chúng ít có khả năng làm xáo trộn hệ vi sinh.
 
@@ -38,7 +38,7 @@ Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh gi
 Đây là ví dụ tốt cho một bài học chung: một giả định cài sẵn trong phương pháp sẽ trở nên vô hình, và hiệu chỉnh nó làm thay đổi kết luận về mọi đặc trưng nhỏ trước đây bị gọi là thiết yếu chỉ vì không có chèn.
 
 ```case
-{"title": "Diễn giải một kết quả TnSeq", "steps": [{"text": "Mutation của một gene bị suy giảm mạnh trong phổi chuột ở tuần 4 nhưng không suy giảm trong canh thang. Bạn có thể kết luận gì?", "options": [{"label": "Gene này cần trong cơ thể sống nhưng không cần cho tăng trưởng in vitro", "next": 1, "ok": true}, {"label": "Gene này là thiết yếu", "next": 2}, {"label": "Gene này là một đích thuốc", "next": 2}]}, {"text": "Đúng. Giờ cũng những mutation đó bị suy giảm ở tuần 4 nhưng vẫn còn ở tuần 1. Điều đó bổ sung gì?", "options": [{"label": "Nhu cầu với gene này xuất hiện khi môi trường thay đổi, có lẽ khi adaptive immunity (miễn dịch thích ứng) khởi động", "next": 3, "ok": true}, {"label": "Các mutation đã mọc trở lại", "next": 2}]}, {"text": "Quá mạnh. 'Thiết yếu' theo quy ước nghĩa là cần cho tăng trưởng trong môi trường chuẩn, còn một đích thuốc thì cần nhiều bằng chứng hơn hẳn một khiếm khuyết về độ khỏe.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Theo dõi theo thời gian là phần giàu thông tin nhất của một thí nghiệm TnSeq, vì nó lập bản đồ thời điểm từng áp lực được đặt lên.", "options": []}]}
+{"title": "Diễn giải một kết quả TnSeq", "steps": [{"text": "Đột biến của một gene bị suy giảm mạnh trong phổi chuột ở tuần 4 nhưng không suy giảm trong canh thang. Bạn có thể kết luận gì?", "options": [{"label": "Gene này cần trong cơ thể sống nhưng không cần cho tăng trưởng in vitro", "next": 1, "ok": true}, {"label": "Gene này là thiết yếu", "next": 2}, {"label": "Gene này là một đích thuốc", "next": 2}]}, {"text": "Đúng. Giờ cũng những đột biến đó bị suy giảm ở tuần 4 nhưng vẫn còn ở tuần 1. Điều đó bổ sung gì?", "options": [{"label": "Nhu cầu với gene này xuất hiện khi môi trường thay đổi, có lẽ khi miễn dịch thích ứng khởi động", "next": 3, "ok": true}, {"label": "Các đột biến đã mọc trở lại", "next": 2}]}, {"text": "Quá mạnh. 'Thiết yếu' theo quy ước nghĩa là cần cho tăng trưởng trong môi trường chuẩn, còn một đích thuốc thì cần nhiều bằng chứng hơn hẳn một khiếm khuyết về độ khỏe.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Theo dõi theo thời gian là phần giàu thông tin nhất của một thí nghiệm TnSeq, vì nó lập bản đồ thời điểm từng áp lực được đặt lên.", "options": []}]}
 ```
 
 ## Trong thực tế
@@ -50,7 +50,7 @@ Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh gi
 
 ## Ý chính
 
-- TnSeq phá hỏng gần như mọi gene không thiết yếu cùng một lúc và đọc ra mutation nào biến mất trong một điều kiện cho trước.
+- TnSeq phá hỏng gần như mọi gene không thiết yếu cùng một lúc và đọc ra đột biến nào biến mất trong một điều kiện cho trước.
 - Sassetti và Rubin tìm ra 194 gene cần riêng cho tăng trưởng của mycobacteria trong cơ thể sống, nhiều gene không có đối ứng ở vi khuẩn khác.
 - DeJesus và cộng sự cho thấy transposon Himar1 có thiên lệch trình tự khiến khoảng 9% vị trí TA ít cho phép chèn hơn, và hiệu chỉnh bằng mô hình Markov ẩn.
 - Phân tích sau hiệu chỉnh mở rộng được kết luận thiết yếu sang gene nhỏ, RNA không mã hóa, vị trí methyl hóa và promoter.
@@ -61,7 +61,7 @@ Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh gi
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
 | Essential gene (gene thiết yếu) | Gene mà vi khuẩn cần | Gene cần cho tăng trưởng trong một điều kiện xác định, mặc định là môi trường chuẩn nếu không nói khác |
-| Fitness defect (khiếm khuyết độ khỏe) | Mutation bị yếu | Độ dồi dào tương đối của một mutation giảm so với phần còn lại của thư viện trong điều kiện đó |
+| Fitness defect (khiếm khuyết độ khỏe) | Đột biến bị yếu | Độ dồi dào tương đối của một đột biến giảm so với phần còn lại của thư viện trong điều kiện đó |
 | Bottleneck (nút thắt cổ chai) | Ít vi khuẩn | Sự thu hẹp kích thước quần thể làm mất ngẫu nhiên các thành viên thư viện, trông giống như chọn lọc |
 
 ## Đọc thêm
@@ -69,3 +69,11 @@ Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh gi
 - Sassetti CM, Rubin EJ. Genetic requirements for mycobacterial survival during infection. *Proc Natl Acad Sci U S A* 2003. [PMID 14569030](https://pubmed.ncbi.nlm.nih.gov/14569030/) · [DOI](https://doi.org/10.1073/pnas.2134250100)
 - DeJesus MA và cộng sự. Comprehensive essentiality analysis of the Mycobacterium tuberculosis genome via saturating transposon mutagenesis. *mBio* 2017. [PMID 28096490](https://pubmed.ncbi.nlm.nih.gov/28096490/) · [DOI](https://doi.org/10.1128/mBio.02133-16)
 - Kalam H và cộng sự. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Torres M và cộng sự. Shedding light on bacteria-host interactions with the aid of TnSeq approaches. *mBio* 2024. [PMID 38722161](https://pubmed.ncbi.nlm.nih.gov/38722161/) · [DOI](https://doi.org/10.1128/mbio.00390-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11237515/)
+- Nolan LM và cộng sự. Throwing a spotlight on genomic dark matter: The power and potential of transposon-insertion sequencing. *J Biol Chem* 2025. [PMID 40378959](https://pubmed.ncbi.nlm.nih.gov/40378959/) · [DOI](https://doi.org/10.1016/j.jbc.2025.110231) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12173739/)
+- Silva M và cộng sự. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. *PLoS Pathog* 2025. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/) · [DOI](https://doi.org/10.1371/journal.ppat.1013749) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12680188/)

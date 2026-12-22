@@ -71,6 +71,10 @@ Three habits prevent most errors:
  "s3": {"text": "Culture and phenotypic DST later confirm the pattern and add bedaquiline and linezolid susceptibility.", "end": "Rapid tests choose the starting regimen; culture-based testing confirms it and covers the drugs no cartridge reaches."}}}
 ```
 
+```vn
+{"en": "**The national menu for second-line testing is broader than many laboratories realise.** Decision 162/QĐ-BYT lists, as recognised methods for detecting resistance beyond rifampicin: **Xpert MTB/XDR** (isoniazid, fluoroquinolones, ethionamide, amikacin), **line probe assays** for first- and second-line drugs, **high-complexity NAAT** including for pyrazinamide, **targeted next-generation sequencing**, and **whole-genome sequencing**.\n\nTwo consequences follow. First, a Vietnamese laboratory that reports a targeted-sequencing result is not improvising; it is using a method the national standard names. Second, because the guideline recognises these methods, a clinician cannot refuse to act on the result on the grounds that it is \"research only\". The clinical obligation runs with the recognised method.", "vi": "**Danh mục xét nghiệm kháng thuốc hàng hai của quốc gia rộng hơn nhiều phòng xét nghiệm vẫn nghĩ.** Quyết định 162/QĐ-BYT liệt kê các kỹ thuật được công nhận để phát hiện kháng thuốc ngoài rifampicin: **Xpert MTB/XDR** (isoniazid, fluoroquinolone, ethionamide, amikacin), **line probe assay** cho thuốc hàng một và hàng hai, **NAAT độ phức tạp cao** kể cả cho pyrazinamid, **giải trình tự thế hệ mới có chủ đích** và **giải trình tự toàn bộ hệ gen**.\n\nHai hệ quả. Thứ nhất, một phòng xét nghiệm tại Việt Nam trả kết quả giải trình tự có chủ đích không phải đang làm tự phát; đó là kỹ thuật được chuẩn quốc gia nêu tên. Thứ hai, vì hướng dẫn đã công nhận các kỹ thuật này, bác sĩ lâm sàng không thể từ chối hành động theo kết quả với lý do \"chỉ dùng cho nghiên cứu\". Trách nhiệm lâm sàng đi kèm với kỹ thuật đã được công nhận."}
+```
+
 ## Take it away
 
 - Xpert MTB/XDR adds isoniazid, fluoroquinolone, ethionamide and amikacin in about 90 minutes.
@@ -105,3 +109,12 @@ Three habits prevent most errors:
 - WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Pillay S et al. Xpert MTB/XDR for detection of pulmonary tuberculosis and resistance to isoniazid, fluoroquinolones, ethionamide, and amikacin. *Cochrane Database Syst Rev* 2022. [PMID 35583175](https://pubmed.ncbi.nlm.nih.gov/35583175/) · [DOI](https://doi.org/10.1002/14651858.CD014841.pub2)
 - Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Nguyen TM et al. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
+- Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13650977/)

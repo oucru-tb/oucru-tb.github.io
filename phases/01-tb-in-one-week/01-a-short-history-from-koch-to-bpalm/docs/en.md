@@ -63,3 +63,10 @@ The **24 March 1882** lecture in which Robert Koch announced the bacillus is rem
 
 - Daniel TM. The history of tuberculosis. *Respir Med* 2006. [PMID 16949809](https://pubmed.ncbi.nlm.nih.gov/16949809/) · [DOI](https://doi.org/10.1016/j.rmed.2006.08.006)
 - Medical Research Council. Streptomycin treatment of pulmonary tuberculosis. *BMJ* 1948. [PMID 18890300](https://pubmed.ncbi.nlm.nih.gov/18890300/)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. *Cold Spring Harb Perspect Med* 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/) · [DOI](https://doi.org/10.1101/cshperspect.a041821) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224853/)
+- Mousavi-Sagharchi SMA et al. Historical examination of tuberculosis; from ancient affliction to modern challenges. *J Infect Public Health* 2025. [PMID 39826381](https://pubmed.ncbi.nlm.nih.gov/39826381/) · [DOI](https://doi.org/10.1016/j.jiph.2024.102649)

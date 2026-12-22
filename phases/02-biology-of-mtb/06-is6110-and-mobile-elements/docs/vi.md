@@ -1,6 +1,6 @@
 # IS6110 và các yếu tố di động
 
-> Một đoạn trình tự biết nhảy được ta biến thành cây thước, trước khi phát hiện nó cũng gây mutation (đột biến).
+> Một đoạn trình tự biết nhảy được ta biến thành cây thước, trước khi phát hiện nó cũng gây đột biến.
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Hệ gen
@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Trước khi có whole-genome sequencing (giải trình tự toàn bộ hệ gen), cả lĩnh vực dịch tễ học phân tử bệnh lao dựa trên một đoạn ADN biết nhảy quanh nhiễm sắc thể. Hiểu IS6110 sẽ hiểu được cả những gì các nghiên cứu cũ chứng minh được lẫn vì sao các cụm của chúng đôi khi gây hiểu lầm.
+Trước khi có giải trình tự toàn bộ hệ gen, cả lĩnh vực dịch tễ học phân tử bệnh lao dựa trên một đoạn ADN biết nhảy quanh nhiễm sắc thể. Hiểu IS6110 sẽ hiểu được cả những gì các nghiên cứu cũ chứng minh được lẫn vì sao các cụm của chúng đôi khi gây hiểu lầm.
 
 ## Khái niệm
 
@@ -26,19 +26,19 @@ Phần lớn chủng *M. tuberculosis* mang **8 đến 15 bản sao**, nhưng kh
 | IS6110 RFLP fingerprinting | Số lượng và vị trí bản sao, dưới dạng mẫu băng | Cao, nhưng kém với chủng dưới sáu bản sao |
 | Spoligotyping | Có hay không 43 spacer ở locus DR giống CRISPR, nơi IS6110 hay chen vào | Thấp; tốt cho lineage, yếu cho lây truyền |
 | MIRU-VNTR | Số lần lặp tại các locus xác định, không phải chính IS6110 | Trung bình; bộ 24 locus gần bằng RFLP |
-| Whole-genome sequencing | Mọi vị trí biến đổi | Cao nhất; nay là chuẩn |
+| Giải trình tự toàn bộ hệ gen | Mọi vị trí biến đổi | Cao nhất; nay là chuẩn |
 
 Việc chuẩn hóa IS6110 RFLP năm 1993 là bước ngoặt: lần đầu tiên phòng xét nghiệm ở các nước khác nhau so sánh được mẫu hình với nhau. Việc chuẩn hóa MIRU-VNTR 24 locus năm 2006 làm điều tương tự cho một phương pháp dựa trên PCR, và một bộ con 15 locus giữ được 96% khả năng phân biệt đó.
 
 ```order
-{"prompt": "Sắp xếp các phương pháp định type theo khả năng phân biệt lây truyền gần đây tăng dần.", "items": ["Spoligotyping", "MIRU-VNTR, 12 locus", "MIRU-VNTR, 24 locus", "IS6110 RFLP", "Whole-genome sequencing"]}
+{"prompt": "Sắp xếp các phương pháp định type theo khả năng phân biệt lây truyền gần đây tăng dần.", "items": ["Spoligotyping", "MIRU-VNTR, 12 locus", "MIRU-VNTR, 24 locus", "IS6110 RFLP", "Giải trình tự toàn bộ hệ gen"]}
 ```
 
 ### Không chỉ là dấu ấn thụ động
 
 Dễ coi IS6110 như một cây thước trơ. Một bài tổng quan về vai trò của nó lập luận ngược lại: bằng cách chen vào trong hoặc gần các gene, nó tạo ra biến đổi kiểu gen dẫn tới biến đổi kiểu hình, và bản thân việc mang số bản sao vừa phải có thể là một lợi thế. Người ta đã tìm thấy các đoạn chèn ở vùng điều hòa, làm thay đổi mức biểu hiện của gene lân cận.
 
-Vậy IS6110 vừa là tác nhân gây mutation, vừa là cây thước ta dùng để đo.
+Vậy IS6110 vừa là tác nhân gây đột biến, vừa là cây thước ta dùng để đo.
 
 ## Trong thực tế
 
@@ -50,7 +50,7 @@ Vậy IS6110 vừa là tác nhân gây mutation, vừa là cây thước ta dùn
 
 - IS6110 là đoạn di động đặc hiệu MTBC, thường 8 đến 15 bản sao mỗi chủng.
 - Nó là nền của RFLP fingerprinting, chuẩn hóa năm 1993, và gián tiếp của spoligotyping.
-- MIRU-VNTR, chuẩn hóa ở 24 locus năm 2006, thay thế nó trước khi sequencing (giải trình tự) lên ngôi.
+- MIRU-VNTR, chuẩn hóa ở 24 locus năm 2006, thay thế nó trước khi giải trình tự lên ngôi.
 - IS6110 không trơ: các đoạn chèn của nó làm thay đổi biểu hiện gene và có thể góp phần vào thích nghi.
 
 ## Tự kiểm tra
@@ -58,7 +58,7 @@ Vậy IS6110 vừa là tác nhân gây mutation, vừa là cây thước ta dùn
 ```reveal
 [
  {"q": "Vì sao IS6110 RFLP không đáng tin với chủng ít bản sao?", "a": "Khi có dưới khoảng sáu băng, các chủng không liên quan vẫn có thể trùng mẫu hình do ngẫu nhiên, nên các cụm sẽ phóng đại mức lây truyền."},
- {"q": "Vì sao whole-genome sequencing thay thế tất cả những phương pháp này?", "a": "Nó đọc mọi vị trí biến đổi cùng lúc, cho khoảng cách tính bằng SNP thay vì so khớp mẫu hình, đồng thời trả về cả lineage và kháng thuốc trong cùng một lần chạy."}
+ {"q": "Vì sao giải trình tự toàn bộ hệ gen thay thế tất cả những phương pháp này?", "a": "Nó đọc mọi vị trí biến đổi cùng lúc, cho khoảng cách tính bằng SNP thay vì so khớp mẫu hình, đồng thời trả về cả lineage và kháng thuốc trong cùng một lần chạy."}
 ]
 ```
 
@@ -75,3 +75,9 @@ Vậy IS6110 vừa là tác nhân gây mutation, vừa là cây thước ta dùn
 - van Embden JD và cộng sự. Strain identification of Mycobacterium tuberculosis by DNA fingerprinting: recommendations for a standardized methodology. *J Clin Microbiol* 1993. [PMID 8381814](https://pubmed.ncbi.nlm.nih.gov/8381814/) · [DOI](https://doi.org/10.1128/jcm.31.2.406-409.1993)
 - Supply P và cộng sự. Proposal for standardization of optimized mycobacterial interspersed repetitive unit-variable-number tandem repeat typing of Mycobacterium tuberculosis. *J Clin Microbiol* 2006. [PMID 17005759](https://pubmed.ncbi.nlm.nih.gov/17005759/) · [DOI](https://doi.org/10.1128/JCM.01392-06)
 - McEvoy CRE và cộng sự. The role of IS6110 in the evolution of Mycobacterium tuberculosis. *Tuberculosis (Edinb)* 2007. [PMID 17627889](https://pubmed.ncbi.nlm.nih.gov/17627889/) · [DOI](https://doi.org/10.1016/j.tube.2007.05.010)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12065434/)

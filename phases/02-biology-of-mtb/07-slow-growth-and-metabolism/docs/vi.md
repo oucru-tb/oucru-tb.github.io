@@ -25,15 +25,15 @@ Mọc chậm không phải là lười. Đó là cái giá của một lối s�
 
 **Nó ăn gì trong cơ thể ta.** Hình dung trong sách giáo khoa về một vi khuẩn chọn ăn từng loại đường một không đúng ở đây. Phân tích metabolite với carbon đánh dấu cho thấy *M. tuberculosis* **đồng dị hóa (co-catabolise) nhiều nguồn carbon cùng lúc**, đưa mỗi nguồn tới một số phận chuyển hóa khác nhau qua đường phân, pentose phosphate hoặc chu trình TCA, và nhờ vậy mọc nhanh hơn. Đây là điều bất thường: phần lớn vi khuẩn dùng ức chế dị hóa và mọc theo hai pha.
 
-**Lipid của ký chủ là thức ăn.** Vi khuẩn nhập và phân giải **cholesterol của ký chủ** qua hệ vận chuyển *mce4*. Điều này không cần để gây nhiễm hay để mọc trong macrophage (đại thực bào) ở trạng thái nghỉ, nhưng thiết yếu để tồn tại dai dẳng trong phổi chuột nhiễm mạn tính và để mọc trong macrophage đã hoạt hóa bằng interferon-gamma. Nói cách khác, khi hệ miễn dịch cắt nguồn dinh dưỡng dễ kiếm, cholesterol là thứ giữ vi khuẩn sống.
+**Lipid của ký chủ là thức ăn.** Vi khuẩn nhập và phân giải **cholesterol của ký chủ** qua hệ vận chuyển *mce4*. Điều này không cần để gây nhiễm hay để mọc trong đại thực bào ở trạng thái nghỉ, nhưng thiết yếu để tồn tại dai dẳng trong phổi chuột nhiễm mạn tính và để mọc trong đại thực bào đã hoạt hóa bằng interferon-gamma. Nói cách khác, khi hệ miễn dịch cắt nguồn dinh dưỡng dễ kiếm, cholesterol là thứ giữ vi khuẩn sống.
 
 ```match
-{"prompt": "Ghép mỗi đặc điểm với hệ quả của nó.", "pairs": [["Vỏ có độ thấm thấp", "Hấp thu dinh dưỡng chậm và mọc chậm"], ["Chỉ một operon rRNA", "Trần giới hạn cho việc tạo ribosome"], ["Đồng dị hóa nhiều nguồn carbon", "Mọc một pha nhanh hơn, khác với diauxie kinh điển"], ["Nhập cholesterol qua mce4", "Tồn tại dai dẳng trong macrophage đã hoạt hóa"], ["Gene beta-oxy hóa acid béo tăng trong phagosome", "Lipid, không phải đường, nuôi đời sống nội bào"]]}
+{"prompt": "Ghép mỗi đặc điểm với hệ quả của nó.", "pairs": [["Vỏ có độ thấm thấp", "Hấp thu dinh dưỡng chậm và mọc chậm"], ["Chỉ một operon rRNA", "Trần giới hạn cho việc tạo ribosome"], ["Đồng dị hóa nhiều nguồn carbon", "Mọc một pha nhanh hơn, khác với diauxie kinh điển"], ["Nhập cholesterol qua mce4", "Tồn tại dai dẳng trong đại thực bào đã hoạt hóa"], ["Gene beta-oxy hóa acid béo tăng trong phagosome", "Lipid, không phải đường, nuôi đời sống nội bào"]]}
 ```
 
 ### Transcriptome của vi khuẩn nói gì về nơi nó sống
 
-Đọc xem *M. tuberculosis* bật gene nào khi ở trong macrophage là một cách lấy mẫu môi trường phagosome mà không cần đầu dò. Thí nghiệm đó cho thấy một môi trường **nhiều nitơ oxy hóa, nhiều oxy hóa, thiếu oxy về mặt chức năng, nghèo carbohydrate và gây tổn thương cell envelope (vỏ tế bào)**: gene thu gom sắt tăng, hô hấp chuyển từ hiếu khí sang kỵ khí, một regulon ngủ đông bật lên, gene hoạt hóa và beta-oxy hóa acid béo tăng, và gene sửa chữa vỏ cũng tăng.
+Đọc xem *M. tuberculosis* bật gene nào khi ở trong đại thực bào là một cách lấy mẫu môi trường phagosome mà không cần đầu dò. Thí nghiệm đó cho thấy một môi trường **nhiều nitơ oxy hóa, nhiều oxy hóa, thiếu oxy về mặt chức năng, nghèo carbohydrate và gây tổn thương vỏ tế bào**: gene thu gom sắt tăng, hô hấp chuyển từ hiếu khí sang kỵ khí, một regulon ngủ đông bật lên, gene hoạt hóa và beta-oxy hóa acid béo tăng, và gene sửa chữa vỏ cũng tăng.
 
 ## Trong thực tế
 
@@ -54,7 +54,7 @@ Mọc chậm không phải là lười. Đó là cái giá của một lối s�
 ```reveal
 [
  {"q": "Vì sao rút ngắn điều trị xuống dưới bốn tháng vẫn khó?", "a": "Vì diệt quần thể đang nhân lên mới là phần dễ. Trực khuẩn nhân lên chậm và không nhân lên, sống bằng lipid trong môi trường thiếu oxy, mới là đích của cái đuôi dài trong điều trị."},
- {"q": "Một thuốc chặn dị hóa cholesterol. Bạn mong thấy gì trên mô hình chuột?", "a": "Ít ảnh hưởng tới giai đoạn mọc sớm, nhưng giảm khả năng tồn tại dai dẳng ở pha mạn tính và mọc kém hơn trong macrophage đã hoạt hóa."}
+ {"q": "Một thuốc chặn dị hóa cholesterol. Bạn mong thấy gì trên mô hình chuột?", "a": "Ít ảnh hưởng tới giai đoạn mọc sớm, nhưng giảm khả năng tồn tại dai dẳng ở pha mạn tính và mọc kém hơn trong đại thực bào đã hoạt hóa."}
 ]
 ```
 
@@ -72,3 +72,11 @@ Mọc chậm không phải là lười. Đó là cái giá của một lối s�
 - Pandey AK, Sassetti CM. Mycobacterial persistence requires the utilization of host cholesterol. *Proc Natl Acad Sci U S A* 2008. [PMID 18334639](https://pubmed.ncbi.nlm.nih.gov/18334639/) · [DOI](https://doi.org/10.1073/pnas.0711159105)
 - Schnappinger D và cộng sự. Transcriptional adaptation of Mycobacterium tuberculosis within macrophages: insights into the phagosomal environment. *J Exp Med* 2003. [PMID 12953091](https://pubmed.ncbi.nlm.nih.gov/12953091/) · [DOI](https://doi.org/10.1084/jem.20030846)
 - Cole ST và cộng sự. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Yadav V và cộng sự. Redox metabolism at the host-pathogen interface in Mycobacterium tuberculosis. *J Exp Med* 2026. [PMID 43043362](https://pubmed.ncbi.nlm.nih.gov/43043362/) · [DOI](https://doi.org/10.1084/jem.20260044)
+- Farnia P và cộng sự. A Key Metabolic Protein in Active Mycobacterium tuberculosis: Insights into Carbon, Nitrogen, and Sulfur Metabolism. *Adv Exp Med Biol* 2026. [PMID 41207940](https://pubmed.ncbi.nlm.nih.gov/41207940/) · [DOI](https://doi.org/10.1007/978-3-031-96883-9_6)
+- Silva M và cộng sự. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. *PLoS Pathog* 2025. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/) · [DOI](https://doi.org/10.1371/journal.ppat.1013749) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12680188/)

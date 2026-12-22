@@ -36,9 +36,9 @@ Việc che vùng trông có vẻ thận trọng, và theo một nghĩa thì đú
 - **Một số vùng liên quan kháng thuốc nằm gần vùng lặp.** Gene ribosome *rrs* và *rrl* và vùng quanh *eis* là ví dụ mà một mặt nạ cẩu thả có thể xóa mất các vị trí liên quan.
 - **Tín hiệu lây truyền yếu đi.** Ít vị trí thông tin hơn nghĩa là ít sức mạnh hơn để tách hai chủng rất gần nhau.
 
-Marin và cộng sự đã đo cái giá đó chính xác. Che vùng lặp ở chất lượng gióng ≥ 40 cho sensitivity (độ nhạy) 70,2% và độ chính xác 99,6%; **không** che, ở cùng ngưỡng, cho sensitivity 85,8% và độ chính xác 99,1%.
+Marin và cộng sự đã đo cái giá đó chính xác. Che vùng lặp ở chất lượng gióng ≥ 40 cho độ nhạy 70,2% và độ chính xác 99,6%; **không** che, ở cùng ngưỡng, cho độ nhạy 85,8% và độ chính xác 99,1%.
 
-Tức là mất khoảng 15 điểm phần trăm sensitivity để đổi lấy nửa điểm độ chính xác.
+Tức là mất khoảng 15 điểm phần trăm độ nhạy để đổi lấy nửa điểm độ chính xác.
 
 ### Phát hiện quan trọng: phần lớn vị trí bị che thật ra vẫn tốt
 
@@ -47,7 +47,7 @@ Cũng nghiên cứu đó cho thấy **68% số vị trí thường bị loại k
 Vậy nên các mặt nạ tiêu chuẩn thô hơn mức cần thiết rất nhiều. Chúng được vẽ một cách thận trọng, theo từng họ gene, chứ không phải theo từng vị trí dựa trên một bộ dữ liệu chuẩn. Marin và cộng sự đã công bố một danh sách tinh chỉnh các vùng thật sự kém tin cậy, trùng khớp với vùng biến thể cấu trúc, tính duy nhất thấp và độ phủ thấp.
 
 ```match
-{"prompt": "Ghép mục tiêu với chính sách che vùng hợp lý", "pairs": [["Phân tích transmission cluster (cụm lây truyền), nơi một SNP giả làm đứt một mối liên hệ", "Che thận trọng; độ chính xác quan trọng nhất"], ["Tìm một cơ chế kháng thuốc mới", "Che tối thiểu; không thể tìm thấy thứ mình đã vứt đi"], ["Báo cáo kháng thuốc thường quy dùng danh mục cố định", "Che theo đúng định nghĩa của danh mục đó"], ["Nghiên cứu đa dạng antigen (kháng nguyên) PE/PPE", "Không che; dùng long read"]]}
+{"prompt": "Ghép mục tiêu với chính sách che vùng hợp lý", "pairs": [["Phân tích cụm lây truyền, nơi một SNP giả làm đứt một mối liên hệ", "Che thận trọng; độ chính xác quan trọng nhất"], ["Tìm một cơ chế kháng thuốc mới", "Che tối thiểu; không thể tìm thấy thứ mình đã vứt đi"], ["Báo cáo kháng thuốc thường quy dùng danh mục cố định", "Che theo đúng định nghĩa của danh mục đó"], ["Nghiên cứu đa dạng kháng nguyên PE/PPE", "Không che; dùng long read"]]}
 ```
 
 ### Che vùng là một lựa chọn phải được công bố
@@ -71,7 +71,7 @@ Nếu bạn so chủng của mình với một bộ dữ liệu công khai, bạ
 ## Ý chính
 
 - Các pipeline thường loại bỏ 3 đến 7% bộ gen, chủ yếu là họ PE/PPE, các bản sao IS*6110* và vùng lặp khác, vì read ở đó không đặt được vào một vị trí duy nhất.
-- Che vùng mua độ chính xác với cái giá lớn về sensitivity: 70,2% so với 85,8% sensitivity trong dữ liệu chuẩn, đổi lấy 99,6% so với 99,1% độ chính xác.
+- Che vùng mua độ chính xác với cái giá lớn về độ nhạy: 70,2% so với 85,8% độ nhạy trong dữ liệu chuẩn, đổi lấy 99,6% so với 99,1% độ chính xác.
 - Khoảng 68% số vị trí thường bị loại, kể cả 52 trong 168 gene PE/PPE, thật ra được short read gọi chính xác.
 - SNP distance chỉ so sánh được giữa các phân tích dùng cùng mặt nạ và cùng ngưỡng chất lượng gióng.
 - Hãy chọn mặt nạ theo câu hỏi: thận trọng cho lây truyền, tối thiểu cho khám phá, dùng long read khi câu trả lời nằm trong vùng bị che.
@@ -89,3 +89,10 @@ Nếu bạn so chủng của mình với một bộ dữ liệu công khai, bạ
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
 - Goig GA và cộng sự. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/)
+- Zhang Z và cộng sự. The PE/PPE family proteins of Mycobacterium tuberculosis: evolution, function, and prospects for tuberculosis control. *Front Immunol* 2025. [PMID 40599786](https://pubmed.ncbi.nlm.nih.gov/40599786/) · [DOI](https://doi.org/10.3389/fimmu.2025.1606311) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12209268/)

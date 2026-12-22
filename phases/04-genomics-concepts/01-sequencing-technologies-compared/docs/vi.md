@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Một phòng xét nghiệm tham chiếu được cấp kinh phí mua một máy sequencing (giải trình tự). Catalogue có những máy chênh nhau một trăm lần về giá, một nghìn lần về sản lượng, và mười lần về tỷ lệ lỗi. Tất cả đều ghi "whole genome sequencing". Chúng không nói về cùng một thứ.
+Một phòng xét nghiệm tham chiếu được cấp kinh phí mua một máy giải trình tự. Catalogue có những máy chênh nhau một trăm lần về giá, một nghìn lần về sản lượng, và mười lần về tỷ lệ lỗi. Tất cả đều ghi "whole genome giải trình tự". Chúng không nói về cùng một thứ.
 
 Chọn sai thì tốn kém và khó sửa, vì máy sai sẽ hỏng một cách lặng lẽ: dữ liệu vẫn ra, pipeline vẫn chạy, và kết quả sai một cách tinh vi.
 
@@ -38,13 +38,13 @@ Bộ gen dài 4,4 Mb và khoảng 10% là vùng lặp: họ gene PE/PPE, các b�
 
 ### Vì sao kiểu lỗi quan trọng
 
-Dự đoán kháng thuốc dựa trên từng base. Một lỗi thay thế base tạo ra mutation (đột biến) *rpoB* giả sẽ cho báo cáo "kháng rifampicin" sai. Một lỗi thêm/mất base trong đoạn homopolymer của *katG* tạo ra dịch khung giả, và cũng được đọc thành kháng thuốc.
+Dự đoán kháng thuốc dựa trên từng base. Một lỗi thay thế base tạo ra đột biến *rpoB* giả sẽ cho báo cáo "kháng rifampicin" sai. Một lỗi thêm/mất base trong đoạn homopolymer của *katG* tạo ra dịch khung giả, và cũng được đọc thành kháng thuốc.
 
 Short read ít mắc lỗi thay thế hơn nhiều, nên vẫn là chuẩn cho dự đoán kháng thuốc. Hóa học nanopore hiện nay đã thu hẹp khoảng cách đáng kể, nhưng kiểu lỗi vẫn khác.
 
 ### Độ sâu, không chỉ chiều dài
 
-**Depth of coverage (độ sâu bao phủ)** là trung bình có bao nhiêu read phủ lên mỗi base. Với *M. tuberculosis*, hầu hết các nhóm nhắm tối thiểu 30 đến 50 lần, và không có đoạn dài nào dưới khoảng 10 lần. Thấp hơn thì không phân biệt được biến thể thiểu số thật với lỗi sequencing.
+**Depth of coverage (độ sâu bao phủ)** là trung bình có bao nhiêu read phủ lên mỗi base. Với *M. tuberculosis*, hầu hết các nhóm nhắm tối thiểu 30 đến 50 lần, và không có đoạn dài nào dưới khoảng 10 lần. Thấp hơn thì không phân biệt được biến thể thiểu số thật với lỗi giải trình tự.
 
 Một lần chạy long read với độ sâu 15 lần kém hơn một lần chạy short read với độ sâu 60 lần khi gọi kháng thuốc, dù chiều dài read trông ấn tượng đến đâu.
 
@@ -60,7 +60,7 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 
 ## Trong thực tế
 
-- **Hỏi xem phòng xét nghiệm sẽ sequencing cái gì.** Chỉ chủng nuôi cấy, hay cả bệnh phẩm trực tiếp? Câu trả lời này thu hẹp lựa chọn hơn mọi thông số kỹ thuật.
+- **Hỏi xem phòng xét nghiệm sẽ giải trình tự cái gì.** Chỉ chủng nuôi cấy, hay cả bệnh phẩm trực tiếp? Câu trả lời này thu hẹp lựa chọn hơn mọi thông số kỹ thuật.
 - **Tính theo lô, không tính theo giá niêm yết.** Một lần chạy short read chỉ rẻ khi lấp đầy được. Phòng xét nghiệm làm bốn chủng một tuần sẽ mất một tháng mới đầy flow cell, hoặc phải trả tiền cho lần chạy gần như trống.
 - **Hỏi về dịch vụ, không chỉ hóa học.** Ở nhiều nơi, ràng buộc thật sự là nhập khẩu hóa chất, dây chuyền lạnh và kỹ thuật viên sửa được máy, chứ không phải độ chính xác base-calling.
 - **Luôn đọc độ sâu.** Báo cáo không ghi độ sâu trung bình và tỷ lệ bộ gen được bao phủ thì không diễn giải được.
@@ -75,7 +75,7 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 - Short read và long read hỏng ở những chỗ khác nhau: short read không bắc qua được vùng lặp, long read mắc nhiều lỗi thêm/mất base ở homopolymer.
 - Khoảng 10% bộ gen *M. tuberculosis* là vùng lặp, nên pipeline short read phải che những vùng mà long read giải quyết được.
 - Độ sâu bao phủ, thường từ 30 đến 50 lần trở lên, quan trọng ngang chiều dài read khi gọi kháng thuốc.
-- Sequencing trực tiếp từ bệnh phẩm là khả thi nhưng chưa trọn vẹn: trong nghiên cứu Oxford, 24 trên 40 mẫu soi dương tính (62%) cho dự đoán kháng thuốc đầy đủ.
+- Giải trình tự trực tiếp từ bệnh phẩm là khả thi nhưng chưa trọn vẹn: trong nghiên cứu Oxford, 24 trên 40 mẫu soi dương tính (62%) cho dự đoán kháng thuốc đầy đủ.
 - Máy phù hợp phụ thuộc vào số mẫu, chuỗi cung ứng và bảo trì ít nhất ngang với hóa học.
 
 ## Thuật ngữ chính
@@ -91,3 +91,11 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 - Votintseva AA và cộng sự. Same-day diagnostic and surveillance data for tuberculosis via whole-genome sequencing of direct respiratory samples. *J Clin Microbiol* 2017. [PMID 28275074](https://pubmed.ncbi.nlm.nih.gov/28275074/) · [DOI](https://doi.org/10.1128/JCM.02483-16)
 - Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Phelan JE và cộng sự. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Zhang LL, Peng JP. High-throughput Sequencing for Tuberculosis Diagnosis and Antimicrobial Resistance Detection: Progress, Challenges, and Future Perspectives. *Biomed Environ Sci* 2026. [PMID 41821332](https://pubmed.ncbi.nlm.nih.gov/41821332/) · [DOI](https://doi.org/10.3967/bes2025.164)
+- Deb S và cộng sự. An overview of next generation sequencing strategies and genomics tools used for tuberculosis research. *J Appl Microbiol* 2024. [PMID 39003248](https://pubmed.ncbi.nlm.nih.gov/39003248/) · [DOI](https://doi.org/10.1093/jambio/lxae174)
+- Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13297816/)

@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "Pre-chemotherapy cohorts showed the highest progression risk, and the highest risk of miliary disease and meningitis, in the youngest children.",
-    "vi": "Các đoàn hệ thời chưa có thuốc cho thấy nguy cơ tiến triển cao nhất, và nguy cơ miliary TB (lao kê) cùng TB meningitis (lao màng não) cao nhất, ở trẻ nhỏ tuổi nhất."
+    "vi": "Các đoàn hệ thời chưa có thuốc cho thấy nguy cơ tiến triển cao nhất, và nguy cơ lao kê cùng Lao màng não cao nhất, ở trẻ nhỏ tuổi nhất."
    }
   },
   {
@@ -43,7 +43,7 @@
     "vi": [
      "Được khẳng định bằng vi sinh",
      "Được chẩn đoán trên lâm sàng",
-     "Sputum smear microscopy (soi đờm) dương tính",
+     "Soi đờm dương tính",
      "Được chẩn đoán chỉ bằng IGRA"
     ]
    },
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "The trial enrolled children with non-severe, smear-negative disease in Africa and India and found four months non-inferior.",
-    "vi": "Thử nghiệm nhận trẻ mắc thể không nặng, sputum smear microscopy (soi đờm) âm tính ở châu Phi và Ấn Độ và kết luận bốn tháng không thua kém."
+    "vi": "Thử nghiệm nhận trẻ mắc thể không nặng, soi đờm âm tính ở châu Phi và Ấn Độ và kết luận bốn tháng không thua kém."
    }
   },
   {
@@ -96,7 +96,7 @@
      "Cấy máu",
      "Phân để làm Xpert",
      "Sinh thiết màng phổi",
-     "Dịch rửa phế quản alveoli (phế nang)"
+     "Dịch rửa phế quản phế nang"
     ]
    },
    "answer": 1,

@@ -26,7 +26,7 @@ Thử nghiệm SHINE định nghĩa rất rõ, và định nghĩa này nay là c
 - AFB âm tính trên bệnh phẩm hô hấp;
 - không suy dinh dưỡng nặng, không viêm phổi nặng lúc nhập viện.
 
-Mọi trường hợp khác — có hang, miliary TB (lao kê), AFB dương tính, TB meningitis (lao màng não), lao xương hay lao ổ bụng — đều là thể nặng và dùng đủ sáu tháng.
+Mọi trường hợp khác — có hang, lao kê, AFB dương tính, Lao màng não, lao xương hay lao ổ bụng — đều là thể nặng và dùng đủ sáu tháng.
 
 ### Thử nghiệm cho thấy gì
 
@@ -52,15 +52,19 @@ Rút ngắn điều trị giả định rằng bạn biết mình đang điều 
 
 Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (lao phổi AFB dương tính), X-quang ngực có hạch rốn phổi phải, không hang, Xpert Ultra trên phân âm tính. Bé dinh dưỡng tốt, không khó thở.
 
-Đây là lao trong lồng ngực không nặng. Bé đủ điều kiện điều trị bốn tháng. Bạn vẫn cần kết quả drug susceptibility testing (kháng sinh đồ) của người bố: nếu ông kháng rifampicin thì mọi thứ thay đổi, và bé cần được đánh giá hoàn toàn khác.
+Đây là lao trong lồng ngực không nặng. Bé đủ điều kiện điều trị bốn tháng. Bạn vẫn cần kết quả kháng sinh đồ của người bố: nếu ông kháng rifampicin thì mọi thứ thay đổi, và bé cần được đánh giá hoàn toàn khác.
+
+```vn
+{"en": "**Viet Nam has adopted the four-month paediatric regimen, with three conditions that must all hold.** Decision 162/QĐ-BYT calls it **regimen A2a: 2HRZE/2RH**, for children from **three months to 16 years** with non-severe TB.\n\nAll three criteria must be met:\n\n1. Chest X-ray showing **limited disease**, without cavitation or miliary pattern.\n2. Bacteriology that is **Xpert negative, trace, very low or low**, or nhuộm soi AFB negative.\n3. **Mild clinical features** with no danger signs and no severe malnutrition.\n\nIf any one fails, the child takes the six-month regimen A2. The guideline's point is that these criteria are a package, not a menu: a child with mild symptoms but a cavity on the film is not eligible. In a busy district hospital that is the mistake to guard against.", "vi": "**Việt Nam đã áp dụng phác đồ 4 tháng cho trẻ em, với ba điều kiện phải đồng thời thỏa mãn.** Quyết định 162/QĐ-BYT gọi đây là **phác đồ A2a: 2HRZE/2RH**, dùng cho trẻ từ **03 tháng đến 16 tuổi** mắc lao thể không nặng.\n\nCả ba tiêu chuẩn đều phải đạt:\n\n1. Xquang ngực cho thấy **tổn thương khu trú**, không có hang, không có hình ảnh lao kê.\n2. Kết quả vi sinh **Xpert âm tính, trace, rất thấp hoặc thấp**, hoặc nhuộm soi AFB âm tính.\n3. **Triệu chứng lâm sàng nhẹ**, không có dấu hiệu nguy hiểm, không suy dinh dưỡng nặng.\n\nThiếu một tiêu chuẩn thì trẻ dùng phác đồ 6 tháng A2. Ý của hướng dẫn là ba tiêu chuẩn này đi thành bộ, không phải để chọn lựa: một trẻ triệu chứng nhẹ nhưng có hang trên phim thì không đủ điều kiện. Ở một bệnh viện tuyến huyện đông bệnh nhân, đó chính là sai sót cần đề phòng."}
+```
 
 ## Ý chính
 
 - Trẻ bị lao không nặng, nhạy thuốc có thể điều trị bốn tháng thay vì sáu (SHINE).
 - Định nghĩa "không nặng" rất cụ thể: lao hạch hoặc lao trong lồng ngực giới hạn, không hang, AFB âm tính, không suy dinh dưỡng nặng.
-- Thể nặng, TB meningitis, lao xương khớp và miliary TB đều giữ phác đồ dài.
+- Thể nặng, Lao màng não, lao xương khớp và lao kê đều giữ phác đồ dài.
 - Nguyên tắc phía sau là thời gian điều trị nên theo tải lượng vi khuẩn.
-- Luôn kiểm tra drug susceptibility testing của nguồn lây trước khi điều trị một trẻ như lao nhạy thuốc.
+- Luôn kiểm tra kháng sinh đồ của nguồn lây trước khi điều trị một trẻ như lao nhạy thuốc.
 
 ## Thuật ngữ chính
 
@@ -74,3 +78,12 @@ Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (la
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 5: xử trí lao ở trẻ em và trẻ vị thành niên. 2022. [WHO](https://www.who.int/publications/b/63875)
 - Turkova A và cộng sự. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 - Marais BJ và cộng sự. The natural history of childhood intra-thoracic tuberculosis: a critical review of literature from the pre-chemotherapy era. *Int J Tuberc Lung Dis* 2004. [PMID 15141729](https://pubmed.ncbi.nlm.nih.gov/15141729/)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Marais BJ, Schaaf HS. Pediatric Tuberculosis: Epidemiology, Disease Spectrum, Diagnosis, and Management. *Cold Spring Harb Perspect Med* 2026. [PMID 41184127](https://pubmed.ncbi.nlm.nih.gov/41184127/) · [DOI](https://doi.org/10.1101/cshperspect.a041805) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138322/)
+- Owusu SK. Childhood Tuberculosis-Advances in Treatment and Prevention. *Pediatr Pulmonol* 2025. [PMID 39777908](https://pubmed.ncbi.nlm.nih.gov/39777908/) · [DOI](https://doi.org/10.1002/ppul.27375)
+- Prodanuk M và cộng sự. Adverse Events of First-Line Therapy for Pediatric Tuberculosis: A Systematic Review and Meta-Analysis. *Clin Infect Dis* 2026. [PMID 40127187](https://pubmed.ncbi.nlm.nih.gov/40127187/) · [DOI](https://doi.org/10.1093/cid/ciaf152)

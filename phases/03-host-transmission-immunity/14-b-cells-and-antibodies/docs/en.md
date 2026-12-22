@@ -75,3 +75,11 @@ Be honest about this gap. The functional antibody work is a genuine and interest
 
 - Lu LL et al. A functional role for antibodies in tuberculosis. *Cell* 2016. [PMID 27667685](https://pubmed.ncbi.nlm.nih.gov/27667685/) · [DOI](https://doi.org/10.1016/j.cell.2016.08.072)
 - O'Garra A et al. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- van Meijgaarden KE et al. Antibodies in tuberculosis: functional capacity as key determinant. *Infect Immun* 2026. [PMID 41563251](https://pubmed.ncbi.nlm.nih.gov/41563251/) · [DOI](https://doi.org/10.1128/iai.00394-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890035/)
+- Dutt TS et al. B cells and iBALT in TB immunity & pathogenesis. *Front Immunol* 2026. [PMID 41716389](https://pubmed.ncbi.nlm.nih.gov/41716389/) · [DOI](https://doi.org/10.3389/fimmu.2026.1743572) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12913489/)
+- Li H, Li H. Different antibody isotypes against tuberculosis: what we know and what we need to know. *Front Immunol* 2025. [PMID 41200176](https://pubmed.ncbi.nlm.nih.gov/41200176/) · [DOI](https://doi.org/10.3389/fimmu.2025.1682934) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12586064/)

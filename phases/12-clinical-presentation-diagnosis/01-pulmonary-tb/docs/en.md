@@ -70,6 +70,10 @@ The clinical reasoning is short: *could this be TB?* If yes, send a rapid molecu
 {"prompt": "Match each feature with how much weight it deserves.", "pairs": [["Haemoptysis", "Dramatic but often from an old cavity or bronchiectasis"], ["Normal chest examination", "Does not reduce the probability of TB"], ["No symptoms on direct questioning", "Common in prevalent TB; does not exclude infectious disease"], ["Weight loss with 3 weeks of cough in a person with diabetes", "Test now"], ["Cough for 10 days, no risk factors, feeling well", "Assess, treat the likely cause, and review"]]}
 ```
 
+```vn
+{"en": "**Viet Nam's suspect definition is wider than \"cough for two weeks\".** Decision 162/QĐ-BYT opens the diagnostic pathway through any one of three doors: clinical symptoms, a risk condition, or an abnormal chest X-ray.\n\nFor adults the symptom door is **cough lasting more than two weeks**, with or without weight loss, fever or night sweats, poor appetite, fatigue, chest pain, breathlessness or haemoptysis. For children it is at least two weeks of cough or wheeze, weight loss or failure to gain weight, fever, fatigue, poor appetite or night sweats, **or pneumonia that has not responded to two weeks of appropriate antibiotics**.\n\nThe risk-condition door lists household and close contacts, previous TB, HIV and other immunosuppression, diabetes, chronic kidney disease, malnourished or unvaccinated children, people in prisons, people who use drugs, alcohol or tobacco, and health workers. Note that the guideline names **older people and men** as high-risk in their own right, on the strength of the 2017 national prevalence survey.", "vi": "**Định nghĩa người nghi mắc lao của Việt Nam rộng hơn \"ho trên hai tuần\".** Quyết định 162/QĐ-BYT mở quy trình chẩn đoán qua một trong ba cửa: triệu chứng lâm sàng, tình trạng bệnh lý hoặc yếu tố nguy cơ, và hình ảnh Xquang ngực bất thường.\n\nỞ người lớn, cửa triệu chứng là **ho kéo dài trên 02 tuần**, kèm hoặc không kèm sụt cân, sốt, ra mồ hôi đêm, chán ăn, mệt mỏi, đau ngực, khó thở hoặc ho ra máu. Ở trẻ em là ho hoặc khò khè từ 02 tuần trở lên, sụt cân hoặc không tăng cân, sốt, mệt mỏi, chán ăn hoặc ra mồ hôi trộm, **hoặc viêm phổi không đáp ứng sau 02 tuần dùng kháng sinh phù hợp**.\n\nCửa yếu tố nguy cơ gồm người tiếp xúc hộ gia đình và tiếp xúc gần, tiền sử mắc lao, nhiễm HIV và các tình trạng suy giảm miễn dịch khác, đái tháo đường, bệnh thận mạn, trẻ suy dinh dưỡng hoặc chưa tiêm BCG, người ở trại giam, người sử dụng ma túy, rượu bia, thuốc lá, và nhân viên y tế. Đáng chú ý, hướng dẫn xếp **người cao tuổi và nam giới** thành nhóm nguy cơ cao riêng, dựa trên kết quả điều tra dịch tễ lao toàn quốc năm 2017."}
+```
+
 ## Take it away
 
 - The classic presentation is one of many; a substantial fraction of people with TB report no symptoms.
@@ -103,3 +107,11 @@ The clinical reasoning is short: *could this be TB?* If yes, send a rapid molecu
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Emery JC et al. Estimating the contribution of subclinical tuberculosis disease to transmission: an individual patient data analysis from prevalence surveys. *eLife* 2023. [PMID 38109277](https://pubmed.ncbi.nlm.nih.gov/38109277/) · [DOI](https://doi.org/10.7554/eLife.82469)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Pillay T et al. Tuberculosis. *Ann Intern Med* 2026. [PMID 42704895](https://pubmed.ncbi.nlm.nih.gov/42704895/) · [DOI](https://doi.org/10.7326/ANNALS-26-03002)
+- Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

@@ -73,6 +73,10 @@ In most national algorithms, LPAs have shifted from the front line to the refere
  "s3": {"text": "Sequencing later shows an uncommon katG mutation.", "end": "Missing bands matter. The strip told the truth; the first reading did not."}}}
 ```
 
+```vn
+{"en": "**In Viet Nam the LPA isoniazid result changes the regimen, not just the record.** Decision 162/QĐ-BYT makes the pattern of isoniazid resistance an explicit criterion for the shorter MDR regimens. Where the strain carries mutations in **both** *inhA* and *katG*, the shorter all-oral regimens C1a and C2a are **excluded**, because high-level isoniazid resistance and likely ethionamide cross-resistance undermine two of their drugs at once.\n\nThat single line is why a Vietnamese laboratory reporting a first-line LPA should always state **which** gene carries the mutation, not simply \"isoniazid resistance detected\". A report that stops at the drug name withholds the information the clinician needs to pick the regimen.", "vi": "**Tại Việt Nam, kết quả LPA về isoniazid làm thay đổi phác đồ, chứ không chỉ để ghi hồ sơ.** Quyết định 162/QĐ-BYT đưa kiểu đột biến kháng isoniazid thành tiêu chuẩn rõ ràng khi chọn phác đồ MDR ngắn hạn. Nếu chủng mang đột biến ở **cả hai** gene *inhA* và *katG* thì **không dùng** phác đồ ngắn hạn toàn đường uống C1a và C2a, vì kháng isoniazid mức độ cao kèm nhiều khả năng kháng chéo với ethionamide sẽ làm suy yếu đồng thời hai thuốc trong phác đồ.\n\nChính một dòng đó là lý do phòng xét nghiệm tại Việt Nam khi trả kết quả LPA hàng một luôn phải ghi rõ đột biến nằm ở **gene nào**, chứ không chỉ ghi \"phát hiện kháng isoniazid\". Một phiếu kết quả dừng ở tên thuốc là đã giữ lại đúng thông tin mà bác sĩ cần để chọn phác đồ."}
+```
+
 ## Take it away
 
 - An LPA reads a pattern of wild-type and mutation bands, not a single answer.
@@ -106,3 +110,11 @@ In most national algorithms, LPAs have shifted from the front line to the refere
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Nathavitharana RR et al. Accuracy of line probe assays for the diagnosis of pulmonary and multidrug-resistant tuberculosis: a systematic review and meta-analysis. *Eur Respir J* 2017. [PMID 28100546](https://pubmed.ncbi.nlm.nih.gov/28100546/) · [DOI](https://doi.org/10.1183/13993003.01075-2016)
 - Theron G et al. GenoType MTBDRsl assay for resistance to second-line anti-tuberculosis drugs. *Cochrane Database Syst Rev* 2016. [PMID 27605387](https://pubmed.ncbi.nlm.nih.gov/27605387/) · [DOI](https://doi.org/10.1002/14651858.CD010705.pub3)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Nguyen TM et al. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
+- Lin M et al. Systematic evaluation of line probe assays for the diagnosis of tuberculosis and drug-resistant tuberculosis. *Clin Chim Acta* 2022. [PMID 35792161](https://pubmed.ncbi.nlm.nih.gov/35792161/) · [DOI](https://doi.org/10.1016/j.cca.2022.06.020)

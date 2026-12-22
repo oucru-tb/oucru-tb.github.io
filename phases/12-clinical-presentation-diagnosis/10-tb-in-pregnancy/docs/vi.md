@@ -33,14 +33,14 @@ Bệnh không được điều trị gắn với kết cục xấu hơn cho cả
 
 - **Điều trị hàng một vẫn được dùng trong thai kỳ.** Phác đồ chuẩn được sử dụng, và không nên hoãn điều trị đến sau sinh.
 - **Pyridoxine** được cho kèm isoniazid.
-- **Một số thuốc hàng hai cần bàn theo từng ca** trong thai kỳ, và đó là lý do để chuyển chuyên khoa khi có drug-resistant TB (lao kháng thuốc), chứ không phải lý do để không điều trị.
+- **Một số thuốc hàng hai cần bàn theo từng ca** trong thai kỳ, và đó là lý do để chuyển chuyên khoa khi có lao kháng thuốc, chứ không phải lý do để không điều trị.
 - **Vẫn tiếp tục cho con bú.** Nồng độ thuốc trong sữa mẹ rất nhỏ và không phải lý do để ngừng bú.
 
 Bài này không nêu liều thuốc. Hãy dùng hướng dẫn liều quốc gia hoặc của WHO hiện hành.
 
 ### Trẻ sơ sinh
 
-Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào việc mẹ có khả năng lây tại thời điểm sinh hay không và trẻ có dấu hiệu bệnh hay không. Đã có một systematic review (tổng quan hệ thống) kèm hướng dẫn thực hành đồng thuận cho đúng câu hỏi này, vì thực hành trước đó rất khác nhau giữa các nơi. Cấu trúc của quyết định là:
+Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào việc mẹ có khả năng lây tại thời điểm sinh hay không và trẻ có dấu hiệu bệnh hay không. Đã có một tổng quan hệ thống kèm hướng dẫn thực hành đồng thuận cho đúng câu hỏi này, vì thực hành trước đó rất khác nhau giữa các nơi. Cấu trúc của quyết định là:
 
 1. Mẹ có khả năng lây tại thời điểm sinh hoặc gần đó không?
 2. Trẻ có dấu hiệu nào của lao bẩm sinh hay lao chu sinh không?
@@ -99,3 +99,11 @@ Giai đoạn sau sinh là thời kỳ tăng nguy cơ tiến triển và nguy cơ
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 5: xử trí lao ở trẻ em và trẻ vị thành niên. 2022. [WHO](https://www.who.int/publications/b/63875)
 - Hasan N và cộng sự. Management of the infant born to a mother with tuberculosis: a systematic review and consensus practice guideline. *Lancet Child Adolesc Health* 2024. [PMID 38522446](https://pubmed.ncbi.nlm.nih.gov/38522446/) · [DOI](https://doi.org/10.1016/S2352-4642(23)00345-0)
 - Meintjes G và cộng sự. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Rodrigues CS và cộng sự. Addressing the challenges of tuberculosis in pregnancy and postpartum: a question-and-answer-based review. *Respir Res Clin Pract* 2026. [PMID 43017610](https://pubmed.ncbi.nlm.nih.gov/43017610/) · [DOI](https://doi.org/10.36416/1806-3756/e20250341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13754188/)
+- Lima T và cộng sự. Navigating Tuberculosis in Pregnancy and Lactation: A Review of Maternal and Neonatal Considerations. *Diseases* 2026. [PMID 41892003](https://pubmed.ncbi.nlm.nih.gov/41892003/) · [DOI](https://doi.org/10.3390/diseases14030102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13025932/)
+- Mafirakureva N và cộng sự. Global estimates of tuberculosis incidence during pregnancy and postpartum: a rapid review and modelling analysis. *Lancet Glob Health* 2026. [PMID 41519136](https://pubmed.ncbi.nlm.nih.gov/41519136/) · [DOI](https://doi.org/10.1016/S2214-109X%2825%2900431-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12916327/)

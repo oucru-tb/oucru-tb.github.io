@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "What did serial sequencing of one XDR patient reveal?",
-    "vi": "Sequencing (giải trình tự) liên tiếp ở một người bệnh XDR-TB (lao siêu kháng) thuốc cho thấy gì?"
+    "vi": "Giải trình tự liên tiếp ở một người bệnh XDR-TB (lao siêu kháng) thuốc cho thấy gì?"
    },
    "options": {
     "en": [
@@ -68,7 +68,7 @@
     ],
     "vi": [
      "Kháng cùng một thuốc xuất hiện độc lập ở nhiều clone cạnh tranh",
-     "Một mutation (đột biến) duy nhất giải thích tất cả",
+     "Một đột biến duy nhất giải thích tất cả",
      "Vi khuẩn nhận được một plasmid kháng thuốc",
      "Chủng cũ bị thay bằng một lần nhiễm mới"
     ]
@@ -102,7 +102,7 @@
    "answer": 0,
    "explain": {
     "en": "It appears as a mutation in a fraction of reads; it is the population mid-competition.",
-    "vi": "Nó hiện ra thành một mutation (đột biến) ở một phần số read; đó là quần thể đang ở giữa cuộc cạnh tranh."
+    "vi": "Nó hiện ra thành một đột biến ở một phần số read; đó là quần thể đang ở giữa cuộc cạnh tranh."
    }
   },
   {
@@ -122,7 +122,7 @@
      "Đa dạng trong cùng người bệnh nghĩa là một khuẩn lạc có thể không đại diện cho cả quần thể",
      "Khuẩn lạc luôn bị tạp nhiễm",
      "Khuẩn lạc mất kháng thuốc khi cấy chuyền",
-     "Không thể sequencing (giải trình tự) một khuẩn lạc đơn lẻ"
+     "Không thể giải trình tự một khuẩn lạc đơn lẻ"
     ]
    },
    "answer": 0,

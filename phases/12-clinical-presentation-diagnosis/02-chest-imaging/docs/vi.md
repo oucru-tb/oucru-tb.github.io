@@ -32,7 +32,7 @@ Dòng cuối cùng là dòng gây hại. Rất nhiều người mang sẹo của
 
 ### X-quang yếu nhất ở đâu
 
-- **Người nhiễm HIV**, nhất là khi CD4 thấp, thường có phim không điển hình: tổn thương vùng thấp, hạch to, hoặc phim bình thường trong khi culture (nuôi cấy) dương tính.
+- **Người nhiễm HIV**, nhất là khi CD4 thấp, thường có phim không điển hình: tổn thương vùng thấp, hạch to, hoặc phim bình thường trong khi nuôi cấy (nuôi cấy) dương tính.
 - **Trẻ em**, phim khó đọc, mức đồng thuận giữa những người đọc thấp và hạch to rất kín đáo.
 - **Bệnh giai đoạn sớm hoặc ít vi khuẩn**, phim có thể bình thường.
 
@@ -42,7 +42,7 @@ Phần mềm đọc X-quang ngực và trả về điểm số bất thường n
 
 Hai điểm thực hành rút ra từ đó:
 
-1. **Ngưỡng là một lựa chọn, không phải thuộc tính của phần mềm.** Hạ ngưỡng xuống làm tăng sensitivity (độ nhạy) và tăng số người được gửi làm test khẳng định. Ngưỡng đúng phụ thuộc vào tỷ lệ mắc và chi phí mỗi test khẳng định.
+1. **Ngưỡng là một lựa chọn, không phải thuộc tính của phần mềm.** Hạ ngưỡng xuống làm tăng độ nhạy và tăng số người được gửi làm test khẳng định. Ngưỡng đúng phụ thuộc vào tỷ lệ mắc và chi phí mỗi test khẳng định.
 2. Phần mềm này là test **phân loại**. Mọi người trên ngưỡng vẫn cần một test phân tử nhanh.
 
 ### CT, và khi nào nó xứng với chi phí
@@ -60,10 +60,14 @@ CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất v
  "s1": {"text": "Phụ nữ 60 tuổi, điều trị lao cách đây 15 năm, nay ho 6 tuần. Phim cho thấy xơ hóa và co kéo thể tích vùng đỉnh, giống phim cách đây 5 năm. Bạn làm gì?", "choices": [
   {"label": "Gửi đờm làm test phân tử nhanh và nuôi cấy, đồng thời so sánh với phim cũ", "next": "s2"},
   {"label": "Bắt đầu điều trị lao: phim có tổn thương lao", "feedback": "Những tổn thương đó là sẹo của bệnh cũ. Bắt đầu điều trị mà không có bệnh phẩm là có nguy cơ dùng bốn thuốc lao để điều trị giãn phế quản, aspergillosis hay một nhiễm khuẩn thường.", "correct": false}]},
- "s2": {"text": "Xpert Ultra: không phát hiện MTB. Culture đang chờ. Việc so sánh phim cũ đóng góp gì?", "choices": [
+ "s2": {"text": "Xpert Ultra: không phát hiện MTB. Nuôi cấy đang chờ. Việc so sánh phim cũ đóng góp gì?", "choices": [
   {"label": "Hình ảnh không đổi trong 5 năm là lý lẽ phản đối bệnh mới đang hoạt động", "next": "s3"},
   {"label": "Không đóng góp gì: phim cũ không hữu ích", "feedback": "So sánh với phim trước là một trong những việc hữu ích nhất bạn có thể làm với X-quang ngực ở người có sẹo sau lao.", "correct": false}]},
  "s3": {"text": "CT cho thấy giãn phế quản ở vùng xơ. Đờm mọc vi khuẩn tạp; nuôi cấy mycobacteria âm tính.", "end": "Giãn phế quản sau lao, không phải tái phát. Chính phim cũ là chìa khóa."}}}
+```
+
+```vn
+{"en": "**Decision 162/QĐ-BYT makes the film an entry point in its own right, and allows software to help read it.** In the national guideline an abnormal chest X-ray suggestive of TB puts a person into the diagnostic pathway even with no symptoms at all, which is what makes X-ray screening of contacts and high-risk groups worth doing.\n\nThe guideline tabulates the patterns to look for: infiltrates and nodules, especially in the upper lobes and the apical segment of the lower lobe; cavitation; miliary shadowing; pleural effusion; hilar and mediastinal lymphadenopathy; fibrosis, calcification and volume loss in old disease. It notes that in people living with HIV and in young children the film is often atypical or normal, so a normal film does not close the question.\n\nIt also states that **software using artificial intelligence may be used to support chest X-ray reading**. In Viet Nam, computer-aided detection is not an experimental extra; it is named in the standard.", "vi": "**Quyết định 162/QĐ-BYT xem phim Xquang là một cửa vào độc lập, và cho phép dùng phần mềm hỗ trợ đọc phim.** Trong hướng dẫn quốc gia, hình ảnh Xquang ngực bất thường nghi lao đủ để đưa một người vào quy trình chẩn đoán ngay cả khi hoàn toàn không có triệu chứng, và đó chính là lý do sàng lọc bằng Xquang cho người tiếp xúc và nhóm nguy cơ cao là việc đáng làm.\n\nHướng dẫn lập bảng các hình thái cần tìm: thâm nhiễm và nốt, nhất là ở thùy trên và phân thùy đỉnh của thùy dưới; hang; hình ảnh lao kê; tràn dịch màng phổi; hạch rốn phổi và trung thất; xơ, vôi hóa và co kéo trong tổn thương cũ. Hướng dẫn lưu ý ở người nhiễm HIV và trẻ nhỏ, phim thường không điển hình hoặc bình thường, nên phim bình thường không loại trừ được bệnh.\n\nHướng dẫn cũng nêu **có thể sử dụng phần mềm trí tuệ nhân tạo hỗ trợ đọc phim Xquang ngực**. Tại Việt Nam, phần mềm hỗ trợ chẩn đoán không phải thứ thử nghiệm thêm vào; nó được nêu tên trong chuẩn quốc gia."}
 ```
 
 ## Ý chính
@@ -72,15 +76,15 @@ CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất v
 - Tổn thương cũ đã lành là cách đọc nhầm gây hại nhất; hãy so sánh với phim cũ bất cứ khi nào có thể.
 - Phim kém tin cậy nhất ở người nhiễm HIV và ở trẻ em.
 - WHO khuyến cáo dùng phát hiện có hỗ trợ máy tính để sàng lọc và phân loại ở người từ 15 tuổi trở lên.
-- Ngưỡng của phần mềm là một quyết định của chương trình, đánh đổi giữa sensitivity và chi phí test khẳng định.
+- Ngưỡng của phần mềm là một quyết định của chương trình, đánh đổi giữa độ nhạy và chi phí test khẳng định.
 
 ## Tự kiểm tra
 
 ```reveal
 [
  {"q": "Vì sao một tấm phim X-quang cũ thường là thăm dò giá trị nhất?", "a": "Vì sẹo sau lao là vĩnh viễn và trông giống bệnh. Ổn định qua nhiều năm là lý lẽ phản đối bệnh đang hoạt động; một thay đổi mới thì ủng hộ."},
- {"q": "Phim X-quang 'bình thường' nghĩa là gì ở người có HIV tiến triển và nghi lao?", "a": "Rất ít. Phim thường không điển hình hoặc bình thường khi CD4 thấp, và lao có culture dương tính vẫn xảy ra với phim bình thường."},
- {"q": "Nếu hạ ngưỡng của phần mềm phát hiện xuống thì điều gì xảy ra?", "a": "Sensitivity tăng và nhiều người hơn được chuyển làm test phân tử khẳng định, nên chi phí mỗi ca tìm được sẽ cao hơn. Điểm đúng phụ thuộc vào tỷ lệ mắc và nguồn lực."}
+ {"q": "Phim X-quang 'bình thường' nghĩa là gì ở người có HIV tiến triển và nghi lao?", "a": "Rất ít. Phim thường không điển hình hoặc bình thường khi CD4 thấp, và lao có nuôi cấy dương tính vẫn xảy ra với phim bình thường."},
+ {"q": "Nếu hạ ngưỡng của phần mềm phát hiện xuống thì điều gì xảy ra?", "a": "Độ nhạy tăng và nhiều người hơn được chuyển làm test phân tử khẳng định, nên chi phí mỗi ca tìm được sẽ cao hơn. Điểm đúng phụ thuộc vào tỷ lệ mắc và nguồn lực."}
 ]
 ```
 
@@ -99,3 +103,12 @@ CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất v
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Tavaziva G và cộng sự. Chest X-ray analysis with deep learning-based software as a triage test for pulmonary tuberculosis: an individual patient data meta-analysis of diagnostic accuracy. *Clin Infect Dis* 2022. [PMID 34286831](https://pubmed.ncbi.nlm.nih.gov/34286831/) · [DOI](https://doi.org/10.1093/cid/ciab639)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Bomanji JB và cộng sự. Imaging Modalities in Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41912289](https://pubmed.ncbi.nlm.nih.gov/41912289/) · [DOI](https://doi.org/10.1101/cshperspect.a041827) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13322062/)
+- Pattamapaspong N và cộng sự. Imaging of thoracic tuberculosis: pulmonary and extrapulmonary. *BJR Open* 2024. [PMID 39363908](https://pubmed.ncbi.nlm.nih.gov/39363908/) · [DOI](https://doi.org/10.1093/bjro/tzae031) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/)
+- Lawal IO và cộng sự. Updates on tuberculosis imaging. *Semin Nucl Med* 2026. [PMID 42025532](https://pubmed.ncbi.nlm.nih.gov/42025532/) · [DOI](https://doi.org/10.1053/j.semnuclmed.2026.04.005)

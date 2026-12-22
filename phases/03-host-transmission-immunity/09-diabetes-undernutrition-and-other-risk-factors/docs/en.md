@@ -79,3 +79,11 @@ pre-test-probability
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
 - Lönnroth K et al. A consistent log-linear relationship between tuberculosis incidence and body mass index. *Int J Epidemiol* 2010. [PMID 19820104](https://pubmed.ncbi.nlm.nih.gov/19820104/) · [DOI](https://doi.org/10.1093/ije/dyp308)
 - Bhargava A et al. Nutritional supplementation to prevent tuberculosis incidence in household contacts of patients with pulmonary tuberculosis in India (RATIONS): a field-based, open-label, cluster-randomised, controlled trial. *Lancet* 2023. A correction was published in *Lancet* 2024;404:340. [PMID 37567200](https://pubmed.ncbi.nlm.nih.gov/37567200/) · [DOI](https://doi.org/10.1016/S0140-6736(23)01231-X)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Coleman M et al. The tuberculogenic environment. *Lancet Glob Health* 2026. [PMID 41713446](https://pubmed.ncbi.nlm.nih.gov/41713446/) · [DOI](https://doi.org/10.1016/S2214-109X%2825%2900478-4)
+- Franco JV et al. Undernutrition as a risk factor for tuberculosis disease. *Cochrane Database Syst Rev* 2024. [PMID 38860538](https://pubmed.ncbi.nlm.nih.gov/38860538/) · [DOI](https://doi.org/10.1002/14651858.CD015890.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11165671/)
+- Franco JV et al. Diabetes as a risk factor for tuberculosis disease. *Cochrane Database Syst Rev* 2024. [PMID 39177079](https://pubmed.ncbi.nlm.nih.gov/39177079/) · [DOI](https://doi.org/10.1002/14651858.CD016013.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11342417/)

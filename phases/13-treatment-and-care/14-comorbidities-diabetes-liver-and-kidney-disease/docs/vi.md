@@ -19,7 +19,7 @@ Mỗi bệnh kèm đều làm thay đổi phác đồ, cách theo dõi, hoặc c
 
 ### Đái tháo đường
 
-Một systematic review (tổng quan hệ thống) gồm 33 nghiên cứu thấy đái tháo đường liên quan tới nguy cơ thất bại điều trị, tử vong và tái phát cao hơn ở người điều trị lao. Cơ chế có nhiều: chức năng neutrophil (bạch cầu trung tính) và macrophage suy giảm, pharmacokinetics (dược động học) thuốc thay đổi với phơi nhiễm rifampicin thấp hơn trong một số nghiên cứu, chuyển âm nuôi cấy chậm hơn, và tổn thương lan rộng hơn lúc chẩn đoán.
+Một tổng quan hệ thống gồm 33 nghiên cứu thấy đái tháo đường liên quan tới nguy cơ thất bại điều trị, tử vong và tái phát cao hơn ở người điều trị lao. Cơ chế có nhiều: chức năng bạch cầu trung tính và đại thực bào suy giảm, dược động học thuốc thay đổi với phơi nhiễm rifampicin thấp hơn trong một số nghiên cứu, chuyển âm nuôi cấy chậm hơn, và tổn thương lan rộng hơn lúc chẩn đoán.
 
 Hệ quả thực hành:
 
@@ -53,7 +53,7 @@ Cả hai đều làm xấu kết quả và cả hai đều thay đổi được.
 
 Một người nam 58 tuổi, đái tháo đường type 2 (HbA1c 10,2%), BMI 17, được chẩn đoán lao phổi AFB dương tính. Ở tháng 2 nuôi cấy vẫn dương.
 
-Trước khi nghĩ tới kháng thuốc: đái tháo đường của ông kiểm soát kém, BMI thấp, và cả hai đều dự báo chuyển âm chậm. Hãy kiểm tra tuân thủ, tối ưu kiểm soát đường huyết, bắt đầu hỗ trợ dinh dưỡng, cân nhắc đo nồng độ rifampicin và isoniazid, và làm lại drug susceptibility testing (kháng sinh đồ). Nhiều việc trong số này có thể làm cùng lúc.
+Trước khi nghĩ tới kháng thuốc: đái tháo đường của ông kiểm soát kém, BMI thấp, và cả hai đều dự báo chuyển âm chậm. Hãy kiểm tra tuân thủ, tối ưu kiểm soát đường huyết, bắt đầu hỗ trợ dinh dưỡng, cân nhắc đo nồng độ rifampicin và isoniazid, và làm lại kháng sinh đồ. Nhiều việc trong số này có thể làm cùng lúc.
 
 ## Ý chính
 
@@ -76,3 +76,11 @@ Trước khi nghĩ tới kháng thuốc: đái tháo đường của ông kiểm
 - Baker MA và cộng sự. The impact of diabetes on tuberculosis treatment outcomes: a systematic review. *BMC Med* 2011. [PMID 21722362](https://pubmed.ncbi.nlm.nih.gov/21722362/) · [DOI](https://doi.org/10.1186/1741-7015-9-81)
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
 - Saukkonen JJ và cộng sự. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Brake J và cộng sự. Metabolism as a missing link between diabetes, tuberculosis, and drug resistance? *Lancet Microbe* 2026. [PMID 42777746](https://pubmed.ncbi.nlm.nih.gov/42777746/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101523)
+- Chancharoenthana W và cộng sự. Management of latent tuberculosis infection in patients with kidney disease. *Clin Microbiol Rev* 2026. [PMID 42007724](https://pubmed.ncbi.nlm.nih.gov/42007724/) · [DOI](https://doi.org/10.1128/cmr.00353-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13255560/)
+- Boadu AA và cộng sự. Tuberculosis and diabetes mellitus: The complexity of the comorbid interactions. *Int J Infect Dis* 2024. [PMID 38885832](https://pubmed.ncbi.nlm.nih.gov/38885832/) · [DOI](https://doi.org/10.1016/j.ijid.2024.107140)

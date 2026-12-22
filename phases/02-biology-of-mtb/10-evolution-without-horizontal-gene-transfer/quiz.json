@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Why is a phylogeny of MTBC a true genealogy?",
-    "vi": "Vì sao phylogenetic tree (cây phát sinh loài) của MTBC là một gia phả thật?"
+    "vi": "Vì sao cây phát sinh loài của MTBC là một gia phả thật?"
    },
    "options": {
     "en": [
@@ -41,7 +41,7 @@
      "By conjugation with E. coli"
     ],
     "vi": [
-     "Bằng mutation (đột biến) trên nhiễm sắc thể xuất hiện và được chọn lọc ở từng người bệnh",
+     "Bằng đột biến trên nhiễm sắc thể xuất hiện và được chọn lọc ở từng người bệnh",
      "Bằng cách nhận plasmid kháng thuốc",
      "Bằng tải nạp từ NTM",
      "Bằng tiếp hợp với E. coli"
@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "What is a compensatory mutation?",
-    "vi": "Compensatory mutation (đột biến bù trừ) là gì?"
+    "vi": "Đột biến bù trừ là gì?"
    },
    "options": {
     "en": [
@@ -67,16 +67,16 @@
      "A mutation caused by the drug itself"
     ],
     "vi": [
-     "Mutation khôi phục độ khỏe đã mất vì mutation kháng thuốc",
-     "Mutation kháng thuốc thứ hai trong cùng gene",
-     "Mutation câm, không có tác dụng gì",
-     "Mutation do chính thuốc gây ra"
+     "Đột biến khôi phục độ khỏe đã mất vì đột biến kháng thuốc",
+     "Đột biến kháng thuốc thứ hai trong cùng gene",
+     "Đột biến câm, không có tác dụng gì",
+     "Đột biến do chính thuốc gây ra"
     ]
    },
    "answer": 0,
    "explain": {
     "en": "For example in rpoA or rpoC after an rpoB mutation; they decide whether a resistant strain spreads.",
-    "vi": "Ví dụ ở rpoA hay rpoC sau mutation (đột biến) rpoB; chúng quyết định chủng kháng thuốc có lan được không."
+    "vi": "Ví dụ ở rpoA hay rpoC sau đột biến rpoB; chúng quyết định chủng kháng thuốc có lan được không."
    }
   },
   {
@@ -102,14 +102,14 @@
    "answer": 0,
    "explain": {
     "en": "Weak removal of mildly deleterious mutations plus bottlenecks at transmission.",
-    "vi": "Việc loại bỏ các mutation (đột biến) hơi có hại rất yếu, cộng với nút thắt quần thể khi lây truyền."
+    "vi": "Việc loại bỏ các đột biến hơi có hại rất yếu, cộng với nút thắt quần thể khi lây truyền."
    }
   },
   {
    "stage": "post",
    "q": {
     "en": "An isolate sits in an odd place on your phylogenetic tree. What should you suspect first?",
-    "vi": "Một chủng nằm ở vị trí lạ trên phylogenetic tree (cây phát sinh loài) của bạn. Nên nghi gì trước?"
+    "vi": "Một chủng nằm ở vị trí lạ trên cây phát sinh loài của bạn. Nên nghi gì trước?"
    },
    "options": {
     "en": [

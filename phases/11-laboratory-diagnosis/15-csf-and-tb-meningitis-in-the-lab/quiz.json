@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Why does CSF volume matter so much in suspected TB meningitis?",
-    "vi": "Vì sao thể tích dịch não tủy lại quan trọng đến vậy khi nghi TB meningitis (lao màng não)?"
+    "vi": "Vì sao thể tích dịch não tủy lại quan trọng đến vậy khi nghi Lao màng não?"
    },
    "options": {
     "en": [
@@ -68,7 +68,7 @@
     ],
     "vi": [
      "Để hướng dẫn quyết định điều trị đầu tiên",
-     "Để khẳng định, có drug susceptibility testing kiểu hình đầy đủ và lưu hồ sơ",
+     "Để khẳng định, có kháng sinh đồ kiểu hình đầy đủ và lưu hồ sơ",
      "Không để làm gì",
      "Để thay thế Xpert"
     ]
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "The first decision is clinical; culture confirms the diagnosis and supplies the susceptibility result for the long course ahead.",
-    "vi": "Quyết định đầu tiên là quyết định lâm sàng; nuôi cấy khẳng định chẩn đoán và cung cấp drug susceptibility testing (kháng sinh đồ) cho đợt điều trị dài phía trước."
+    "vi": "Quyết định đầu tiên là quyết định lâm sàng; nuôi cấy khẳng định chẩn đoán và cung cấp kháng sinh đồ cho đợt điều trị dài phía trước."
    }
   },
   {

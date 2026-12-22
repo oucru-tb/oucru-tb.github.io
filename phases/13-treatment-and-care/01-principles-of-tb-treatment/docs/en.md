@@ -90,6 +90,10 @@ mono
 {"prompt": "Match each bacterial population to the drug that acts on it.", "pairs": [["Rapidly growing, extracellular", "Isoniazid"], ["Acidic, intracellular", "Pyrazinamide"], ["Slow, intermittently growing", "Rifampicin"], ["Dormant, non-replicating", "Almost nothing acts reliably"]]}
 ```
 
+```vn
+{"en": "**The national guideline states the principles in a form you can check a prescription against.** Decision 162/QĐ-BYT requires:\n\n- **Right drug, right dose, regularly, long enough**, in combination.\n- At least **three drugs** in the intensive phase and at least **two** in the continuation phase for drug-susceptible TB.\n- **Daily dosing**, under direct observation, for every patient. Second-line treatment is given six days a week.\n- Dose by **body weight**, and re-weigh the patient at each monthly visit so that the dose follows the weight.\n\nThe guideline also states the rule that costs most when it is broken: **never add a single drug to a failing regimen**. In a system where DOT is universal, an apparently failing regimen is more often the wrong regimen than a non-adherent patient, so the response is to retest for resistance, not to patch the prescription.", "vi": "**Hướng dẫn quốc gia phát biểu các nguyên tắc dưới dạng có thể dùng để đối chiếu với một đơn thuốc.** Quyết định 162/QĐ-BYT yêu cầu:\n\n- **Dùng đúng thuốc, đủ liều, đều đặn, đủ thời gian**, và phải phối hợp thuốc.\n- Ít nhất **03 loại thuốc** trong giai đoạn tấn công và ít nhất **02 loại** trong giai đoạn duy trì với lao nhạy cảm thuốc.\n- **Dùng thuốc hằng ngày**, có kiểm soát trực tiếp, với mọi người bệnh. Thuốc hàng hai dùng 06 ngày mỗi tuần.\n- Tính liều theo **cân nặng**, và cân lại người bệnh mỗi lần tái khám hằng tháng để liều thuốc đi theo cân nặng.\n\nHướng dẫn cũng nêu nguyên tắc mà vi phạm nó sẽ phải trả giá đắt nhất: **không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại**. Trong một hệ thống mà DOT áp dụng cho mọi người bệnh, một phác đồ có vẻ thất bại thường là phác đồ sai hơn là do người bệnh không tuân thủ, nên cách xử trí là làm lại xét nghiệm kháng thuốc, chứ không phải vá víu đơn thuốc."}
+```
+
 ## Take it away
 
 - Resistant mutants exist before treatment begins; combination therapy prevents their selection.
@@ -123,3 +127,12 @@ mono
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Dorman SE et al. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. *Cold Spring Harb Perspect Med* 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/) · [DOI](https://doi.org/10.1101/cshperspect.a041821) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224853/)
+- Centis R et al. Update on Tuberculosis Treatment and Drug Regimens. *Cold Spring Harb Perspect Med* 2026. [PMID 41912288](https://pubmed.ncbi.nlm.nih.gov/41912288/) · [DOI](https://doi.org/10.1101/cshperspect.a041826) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138320/)
+- Dartois VA et al. Strategies for shortening tuberculosis therapy. *Nat Med* 2025. [PMID 40514466](https://pubmed.ncbi.nlm.nih.gov/40514466/) · [DOI](https://doi.org/10.1038/s41591-025-03742-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12278330/)

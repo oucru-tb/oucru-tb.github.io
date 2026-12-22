@@ -83,3 +83,11 @@ pre-test-probability
 - Weiner J et al. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
 - Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Gaeddert M et al. Host blood protein biomarkers to screen for tuberculosis disease: a systematic review and meta-analysis. *J Clin Microbiol* 2024. [PMID 39445833](https://pubmed.ncbi.nlm.nih.gov/39445833/) · [DOI](https://doi.org/10.1128/jcm.00786-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11559064/)
+- Alfarafisa NM et al. Systemic Host Proteomic Signatures as Dynamic Markers for Monitoring Pulmonary Tuberculosis Treatment Response. *Infect Drug Resist* 2026. [PMID 42631269](https://pubmed.ncbi.nlm.nih.gov/42631269/) · [DOI](https://doi.org/10.2147/IDR.S627174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13496254/)
+- Pandey D, Ghosh D. Proteomics-based host-specific biomarkers for tuberculosis: The future of TB diagnosis. *J Proteomics* 2024. [PMID 38942234](https://pubmed.ncbi.nlm.nih.gov/38942234/) · [DOI](https://doi.org/10.1016/j.jprot.2024.105245)

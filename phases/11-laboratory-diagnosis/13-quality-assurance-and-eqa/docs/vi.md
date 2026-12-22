@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Một phòng xét nghiệm tuyến huyện báo tỷ lệ smear (tiêu bản nhuộm) dương tính là 2%, trong khi các huyện tương đương báo 8%. Không ai phàn nàn. Kính hiển vi vẫn chạy, nhân viên vẫn có mặt, sổ sách vẫn đầy đủ. Ở đâu đó trong phòng xét nghiệm đó, những ca dương tính thật đang bị đọc thành âm tính, và chỉ nhìn vào kết quả thì không ai phát hiện ra.
+Một phòng xét nghiệm tuyến huyện báo tỷ lệ nhuộm soi dương tính là 2%, trong khi các huyện tương đương báo 8%. Không ai phàn nàn. Kính hiển vi vẫn chạy, nhân viên vẫn có mặt, sổ sách vẫn đầy đủ. Ở đâu đó trong phòng xét nghiệm đó, những ca dương tính thật đang bị đọc thành âm tính, và chỉ nhìn vào kết quả thì không ai phát hiện ra.
 
 Đảm bảo chất lượng tồn tại vì **một phòng xét nghiệm không thể tự kiểm toán mình bằng chính kết quả của mình.** Một kết quả sai trông y hệt một kết quả đúng.
 
@@ -21,11 +21,11 @@ Một phòng xét nghiệm tuyến huyện báo tỷ lệ smear (tiêu bản nhu
 
 | Phần | Câu hỏi | Ví dụ |
 | --- | --- | --- |
-| Kiểm soát chất lượng (QC) | Lần chạy hôm nay có giá trị không? | Tiêu bản chứng dương và chứng âm nhuộm cùng mỗi lô; chạy chủng chứng cùng mỗi lô drug susceptibility testing (kháng sinh đồ) |
+| Kiểm soát chất lượng (QC) | Lần chạy hôm nay có giá trị không? | Tiêu bản chứng dương và chứng âm nhuộm cùng mỗi lô; chạy chủng chứng cùng mỗi lô kháng sinh đồ |
 | Đánh giá chất lượng từ bên ngoài (EQA) | Phòng xét nghiệm này có thống nhất với các nơi khác không? | Đọc lại mù các tiêu bản, bộ mẫu kiểm tra năng lực, giám sát tại chỗ |
 | Cải tiến chất lượng | Chúng ta sẽ thay đổi điều gì? | Đào tạo lại sau khi trượt EQA; thay lô hóa chất; sửa đèn kính hiển vi |
 
-### EQA cho soi smear
+### EQA cho nhuộm soi
 
 Ba phương pháp, thường kết hợp:
 
@@ -48,19 +48,19 @@ Tỷ lệ dương tính giả cao được xem xét đặc biệt nghiêm túc. 
 
 ### Ngoài soi kính
 
-- **Culture (nuôi cấy)**: tỷ lệ nhiễm tạp (theo cả hai chiều), thời gian phát hiện, và tỷ lệ chủng dương tính được định danh đúng.
+- **Nuôi cấy (nuôi cấy)**: tỷ lệ nhiễm tạp (theo cả hai chiều), thời gian phát hiện, và tỷ lệ chủng dương tính được định danh đúng.
 - **Test phân tử**: tỷ lệ lỗi và không hợp lệ theo từng mô-đun, chứng dương ngoại kiểm, theo dõi mô-đun hỏng.
-- **Drug susceptibility testing**: chạy một chủng tham chiếu (ví dụ *M. tuberculosis* H37Rv) trong mỗi lô, tham gia chương trình kiểm tra năng lực quốc tế.
-- **Sequencing (giải trình tự)**: ngưỡng độ bao phủ xác định cho từng đích, và chứng âm chạy qua toàn bộ quy trình để phát hiện nhảy chỉ mục và nhiễm bẩn.
+- **Kháng sinh đồ**: chạy một chủng tham chiếu (ví dụ *M. tuberculosis* H37Rv) trong mỗi lô, tham gia chương trình kiểm tra năng lực quốc tế.
+- **Giải trình tự**: ngưỡng độ bao phủ xác định cho từng đích, và chứng âm chạy qua toàn bộ quy trình để phát hiện nhảy chỉ mục và nhiễm bẩn.
 
 ### Những chỉ số đáng theo dõi
 
-Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần lớn vấn đề: tỷ lệ smear dương tính, tỷ lệ nhiễm tạp culture, tỷ lệ culture dương tính, tỷ lệ lỗi hoặc không hợp lệ của Xpert, tỷ lệ kháng rifampicin, và thời gian trả kết quả. Mỗi chỉ số là một con số mà *sự thay đổi* của nó quan trọng hơn giá trị tuyệt đối.
+Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần lớn vấn đề: tỷ lệ nhuộm soi dương tính, tỷ lệ nhiễm tạp nuôi cấy, tỷ lệ nuôi cấy dương tính, tỷ lệ lỗi hoặc không hợp lệ của Xpert, tỷ lệ kháng rifampicin, và thời gian trả kết quả. Mỗi chỉ số là một con số mà *sự thay đổi* của nó quan trọng hơn giá trị tuyệt đối.
 
 ## Trong thực tế
 
 ```match
-{"prompt": "Ghép mỗi quan sát với vấn đề chất lượng mà nó có khả năng báo hiệu nhất.", "pairs": [["Tỷ lệ smear dương giảm từ 8% xuống 2% trong một quý", "Vấn đề khi đọc hoặc nhuộm: nhiều âm tính giả"], ["Tỷ lệ nhiễm tạp culture giảm còn 0,2%", "Khử tạp quá mạnh; các ca dương thật đang bị giết"], ["Tỷ lệ kháng rifampicin tăng gấp đôi ở huyện có tỷ lệ kháng thấp", "Có thể nhiễm chéo hoặc lỗi hộp test/mô-đun: cần kiểm chứng"], ["Tỷ lệ lỗi Xpert tăng chỉ ở một mô-đun", "Một mô-đun đang hỏng, không phải vấn đề bệnh phẩm"], ["Khi đọc lại, phân độ khác nhau nhưng kết luận dương/âm thì giống", "Sai mức độ: kỹ thuật lệch dần, mức ưu tiên thấp hơn"]]}
+{"prompt": "Ghép mỗi quan sát với vấn đề chất lượng mà nó có khả năng báo hiệu nhất.", "pairs": [["Tỷ lệ smear dương giảm từ 8% xuống 2% trong một quý", "Vấn đề khi đọc hoặc nhuộm: nhiều âm tính giả"], ["Tỷ lệ nhiễm tạp nuôi cấy giảm còn 0,2%", "Khử tạp quá mạnh; các ca dương thật đang bị giết"], ["Tỷ lệ kháng rifampicin tăng gấp đôi ở huyện có tỷ lệ kháng thấp", "Có thể nhiễm chéo hoặc lỗi hộp test/mô-đun: cần kiểm chứng"], ["Tỷ lệ lỗi Xpert tăng chỉ ở một mô-đun", "Một mô-đun đang hỏng, không phải vấn đề bệnh phẩm"], ["Khi đọc lại, phân độ khác nhau nhưng kết luận dương/âm thì giống", "Sai mức độ: kỹ thuật lệch dần, mức ưu tiên thấp hơn"]]}
 ```
 
 ```case
@@ -106,5 +106,12 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
-- Dave PV và cộng sự. Proficiency panel testing: a reliable tool in external quality assessment of sputum smear microscopy services in Gujarat, India. *Indian J Tuberc* 2011. [PMID 21941950](https://pubmed.ncbi.nlm.nih.gov/21941950/)
-- Chang E và cộng sự. External quality assessment of sputum smear microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)
+- Dave PV và cộng sự. Proficiency panel testing: a reliable tool in external quality assessment of nhuộm soi đờm microscopy services in Gujarat, India. *Indian J Tuberc* 2011. [PMID 21941950](https://pubmed.ncbi.nlm.nih.gov/21941950/)
+- Chang E và cộng sự. External quality assessment of nhuộm soi đờm microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Mesganaw B và cộng sự. Quality of tuberculosis diagnostic laboratories in Ethiopia assessed through External Quality Assessment components: a systematic review. *BMC Infect Dis* 2026. [PMID 41965557](https://pubmed.ncbi.nlm.nih.gov/41965557/) · [DOI](https://doi.org/10.1186/s12879-026-13309-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13195991/)
+- MacLean EL và cộng sự. Progress in tuberculosis diagnosis and laboratory services in the Western Pacific Region: a situational analysis of seven high tuberculosis burden countries. *Trop Med Health* 2026. [PMID 42152159](https://pubmed.ncbi.nlm.nih.gov/42152159/) · [DOI](https://doi.org/10.1186/s41182-025-00898-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13182110/)

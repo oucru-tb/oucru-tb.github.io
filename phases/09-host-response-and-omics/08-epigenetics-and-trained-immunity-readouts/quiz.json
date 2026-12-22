@@ -17,7 +17,7 @@
     "vi": [
      "Rằng BCG có bất kỳ hiệu quả nào",
      "Rằng bảo vệ đó là do trí nhớ T cell và B cell kinh điển",
-     "Rằng monocyte có tham gia",
+     "Rằng bạch cầu đơn nhân có tham gia",
      "Rằng hiệu ứng này là ngoại di truyền"
     ]
    },
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "A paper shows BCG increases H3K4me3 at cytokine promoters in monocytes. What else is needed to claim trained immunity?",
-    "vi": "Một bài báo cho thấy BCG làm tăng H3K4me3 tại promoter của các gene cytokine trong monocyte. Còn cần gì nữa để tuyên bố là trained immunity?"
+    "vi": "Một bài báo cho thấy BCG làm tăng H3K4me3 tại promoter của các gene cytokine trong bạch cầu đơn nhân. Còn cần gì nữa để tuyên bố là trained immunity?"
    },
    "options": {
     "en": [
@@ -68,7 +68,7 @@
     ],
     "vi": [
      "IFN-gamma không được đo",
-     "Nó chỉ về một cơ chế bẩm sinh, từ monocyte, chứ không phải đáp ứng T cell kinh điển",
+     "Nó chỉ về một cơ chế bẩm sinh, từ bạch cầu đơn nhân, chứ không phải đáp ứng T cell kinh điển",
      "IL-1beta gây sốt vàng",
      "Nó cho thấy BCG là vắc-xin chống virus"
     ]

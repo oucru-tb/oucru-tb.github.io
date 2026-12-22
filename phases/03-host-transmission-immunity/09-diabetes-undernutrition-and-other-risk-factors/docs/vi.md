@@ -28,9 +28,9 @@ Các yếu tố nguy cơ tiến triển từ nhiễm sang bệnh không phải m
 
 ### 2. Chuyển hóa và dinh dưỡng
 
-**Đái tháo đường.** Một systematic review (tổng quan hệ thống) 13 nghiên cứu quan sát, trên hơn 1,7 triệu người tham gia và 17.698 ca lao, tìm thấy nguy cơ tương đối là **3,11** (KTC 95% 2,27 đến 4,26) trong các nghiên cứu thuần tập. Các nghiên cứu bệnh chứng không đồng nhất, tỷ số chênh từ 1,16 đến 7,83. Đây là một nguy cơ tương đối vừa phải gắn với một bệnh rất phổ biến, nên tác động ở mức quần thể là lớn.
+**Đái tháo đường.** Một tổng quan hệ thống 13 nghiên cứu quan sát, trên hơn 1,7 triệu người tham gia và 17.698 ca lao, tìm thấy nguy cơ tương đối là **3,11** (KTC 95% 2,27 đến 4,26) trong các nghiên cứu thuần tập. Các nghiên cứu bệnh chứng không đồng nhất, tỷ số chênh từ 1,16 đến 7,83. Đây là một nguy cơ tương đối vừa phải gắn với một bệnh rất phổ biến, nên tác động ở mức quần thể là lớn.
 
-**Thiếu dinh dưỡng.** Mối liên hệ với body mass index (chỉ số khối cơ thể, BMI) sạch sẽ đến bất ngờ. Qua sáu nghiên cứu thuần tập ở các bối cảnh khác nhau, incidence (tỷ lệ mới mắc) lao giảm theo **log tuyến tính** với BMI trong khoảng 18,5 đến 30 kg/m², trung bình **giảm 13,8% số ca mới mắc cho mỗi đơn vị BMI** (KTC 95% 13,4 đến 14,2). Dưới 18,5 và trên 30 thì mối liên hệ kém chắc chắn hơn.
+**Thiếu dinh dưỡng.** Mối liên hệ với body mass index (chỉ số khối cơ thể, BMI) sạch sẽ đến bất ngờ. Qua sáu nghiên cứu thuần tập ở các bối cảnh khác nhau, tỷ lệ mới mắc lao giảm theo **log tuyến tính** với BMI trong khoảng 18,5 đến 30 kg/m², trung bình **giảm 13,8% số ca mới mắc cho mỗi đơn vị BMI** (KTC 95% 13,4 đến 14,2). Dưới 18,5 và trên 30 thì mối liên hệ kém chắc chắn hơn.
 
 Thử nghiệm RATIONS sau đó kiểm tra xem mối liên hệ này có phải nhân quả không. Tại Jharkhand, Ấn Độ, người sống cùng nhà với bệnh nhân lao phổi được phân nhóm ngẫu nhiên theo cụm để nhận hoặc không nhận khẩu phần ăn hằng tháng. Trong 10.345 người tiếp xúc, 218 người mắc lao trong 21.869 người-năm theo dõi. Can thiệp làm giảm **39% số ca lao mọi thể** (IRR hiệu chỉnh 0,61; KTC 95% 0,43 đến 0,85) và **48% số ca lao phổi có khẳng định vi sinh**. Cần hỗ trợ khoảng 30 hộ gia đình để ngăn được một ca bệnh. Một đính chính cho bài báo đã được đăng năm 2024.
 
@@ -38,7 +38,7 @@ Thử nghiệm RATIONS sau đó kiểm tra xem mối liên hệ này có phải 
 
 ### 3. Tổn thương phổi và phơi nhiễm
 
-Hút thuốc, ô nhiễm không khí trong nhà do đun nấu bằng nhiên liệu sinh khối, bụi silic và rượu đều làm tăng nguy cơ, qua cơ chế tổn thương thanh thải nhầy-lông chuyển, suy giảm chức năng macrophage (đại thực bào), và riêng với rượu còn qua con đường xã hội và tuân thủ điều trị.
+Hút thuốc, ô nhiễm không khí trong nhà do đun nấu bằng nhiên liệu sinh khối, bụi silic và rượu đều làm tăng nguy cơ, qua cơ chế tổn thương thanh thải nhầy-lông chuyển, suy giảm chức năng đại thực bào, và riêng với rượu còn qua con đường xã hội và tuân thủ điều trị.
 
 ```calc
 pre-test-probability
@@ -53,7 +53,7 @@ pre-test-probability
 
 ```reveal
 [
- {"q": "Nguy cơ tương đối 3 của đái tháo đường nghe có vẻ nhỏ so với 20 của HIV. Vậy vì sao đái tháo đường lại quan trọng đến thế với chương trình chống lao?", "a": "Vì đái tháo đường phổ biến hơn nhiều. Phần nguy cơ quy thuộc quần thể phụ thuộc cả vào prevalence (tỷ lệ hiện mắc) lẫn nguy cơ tương đối, nên một nguy cơ vừa phải ở một bệnh rất phổ biến có thể tạo ra nhiều ca hơn một nguy cơ lớn ở một bệnh hiếm."},
+ {"q": "Nguy cơ tương đối 3 của đái tháo đường nghe có vẻ nhỏ so với 20 của HIV. Vậy vì sao đái tháo đường lại quan trọng đến thế với chương trình chống lao?", "a": "Vì đái tháo đường phổ biến hơn nhiều. Phần nguy cơ quy thuộc quần thể phụ thuộc cả vào tỷ lệ hiện mắc lẫn nguy cơ tương đối, nên một nguy cơ vừa phải ở một bệnh rất phổ biến có thể tạo ra nhiều ca hơn một nguy cơ lớn ở một bệnh hiếm."},
  {"q": "Mối liên hệ log tuyến tính với BMI hàm ý gì cho một chương trình?", "a": "Rằng trong khoảng bình thường không có ngưỡng nào mà dinh dưỡng hết quan trọng. Mỗi đơn vị BMI tăng thêm đi kèm giảm khoảng 14% số ca mới mắc lao, nên dinh dưỡng của cả quần thể chính là một can thiệp chống lao."}
 ]
 ```
@@ -70,7 +70,7 @@ pre-test-probability
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
 | Relative risk (nguy cơ tương đối) | Mức độ nguy hiểm | Cao gấp bao nhiêu lần so với người không có yếu tố đó |
-| Population attributable fraction (phần nguy cơ quy thuộc quần thể) | Giống nguy cơ tương đối | Tỷ lệ ca bệnh sẽ tránh được nếu loại bỏ yếu tố đó; còn phụ thuộc prevalence |
+| Population attributable fraction (phần nguy cơ quy thuộc quần thể) | Giống nguy cơ tương đối | Tỷ lệ ca bệnh sẽ tránh được nếu loại bỏ yếu tố đó; còn phụ thuộc tỷ lệ hiện mắc |
 | Undernutrition (thiếu dinh dưỡng) | Gầy | Một trạng thái đo được, ở đây đo bằng BMI, có liên hệ nhân quả với số ca lao mới |
 
 ## Đọc thêm
@@ -79,3 +79,11 @@ pre-test-probability
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
 - Lönnroth K và cộng sự. A consistent log-linear relationship between tuberculosis incidence and body mass index. *Int J Epidemiol* 2010. [PMID 19820104](https://pubmed.ncbi.nlm.nih.gov/19820104/) · [DOI](https://doi.org/10.1093/ije/dyp308)
 - Bhargava A và cộng sự. Nutritional supplementation to prevent tuberculosis incidence in household contacts of patients with pulmonary tuberculosis in India (RATIONS): a field-based, open-label, cluster-randomised, controlled trial. *Lancet* 2023. A correction was published in *Lancet* 2024;404:340. [PMID 37567200](https://pubmed.ncbi.nlm.nih.gov/37567200/) · [DOI](https://doi.org/10.1016/S0140-6736(23)01231-X)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Coleman M và cộng sự. The tuberculogenic environment. *Lancet Glob Health* 2026. [PMID 41713446](https://pubmed.ncbi.nlm.nih.gov/41713446/) · [DOI](https://doi.org/10.1016/S2214-109X%2825%2900478-4)
+- Franco JV và cộng sự. Undernutrition as a risk factor for tuberculosis disease. *Cochrane Database Syst Rev* 2024. [PMID 38860538](https://pubmed.ncbi.nlm.nih.gov/38860538/) · [DOI](https://doi.org/10.1002/14651858.CD015890.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11165671/)
+- Franco JV và cộng sự. Diabetes as a risk factor for tuberculosis disease. *Cochrane Database Syst Rev* 2024. [PMID 39177079](https://pubmed.ncbi.nlm.nih.gov/39177079/) · [DOI](https://doi.org/10.1002/14651858.CD016013.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11342417/)

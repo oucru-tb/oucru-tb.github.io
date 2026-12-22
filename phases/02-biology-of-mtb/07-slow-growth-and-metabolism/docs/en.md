@@ -72,3 +72,11 @@ Reading what *M. tuberculosis* switches on inside a macrophage is a way of sampl
 - Pandey AK, Sassetti CM. Mycobacterial persistence requires the utilization of host cholesterol. *Proc Natl Acad Sci U S A* 2008. [PMID 18334639](https://pubmed.ncbi.nlm.nih.gov/18334639/) · [DOI](https://doi.org/10.1073/pnas.0711159105)
 - Schnappinger D et al. Transcriptional adaptation of Mycobacterium tuberculosis within macrophages: insights into the phagosomal environment. *J Exp Med* 2003. [PMID 12953091](https://pubmed.ncbi.nlm.nih.gov/12953091/) · [DOI](https://doi.org/10.1084/jem.20030846)
 - Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Yadav V et al. Redox metabolism at the host-pathogen interface in Mycobacterium tuberculosis. *J Exp Med* 2026. [PMID 43043362](https://pubmed.ncbi.nlm.nih.gov/43043362/) · [DOI](https://doi.org/10.1084/jem.20260044)
+- Farnia P et al. A Key Metabolic Protein in Active Mycobacterium tuberculosis: Insights into Carbon, Nitrogen, and Sulfur Metabolism. *Adv Exp Med Biol* 2026. [PMID 41207940](https://pubmed.ncbi.nlm.nih.gov/41207940/) · [DOI](https://doi.org/10.1007/978-3-031-96883-9_6)
+- Silva M et al. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. *PLoS Pathog* 2025. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/) · [DOI](https://doi.org/10.1371/journal.ppat.1013749) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12680188/)

@@ -69,6 +69,10 @@ Grade 1 and above on the current reference card counts as positive. Two cautions
 {"prompt": "Match each patient with whether WHO recommends LF-LAM.", "pairs": [["Inpatient with HIV, CD4 80, severely ill", "Recommended"], ["Outpatient with HIV, CD4 60, no symptoms", "Recommended"], ["Outpatient with HIV, CD4 500, no symptoms", "Not recommended"], ["HIV-negative adult with chronic cough", "Not recommended"], ["Inpatient with HIV, CD4 180, symptoms of TB", "Recommended"]]}
 ```
 
+```vn
+{"en": "**LF-LAM is in the national guideline, with its own appendices.** Decision 162/QĐ-BYT includes urine LF-LAM for people living with HIV and sets out separate indications for **inpatients** and **outpatients** (Phụ lục 2a and 2b). It is an addition to molecular testing, never a replacement: the guideline keeps Xpert as the initial test and uses LF-LAM to catch the disseminated disease that sputum-based testing misses.\n\nThe guideline pairs it with another rule that widens the net for the same population: in people living with HIV, **CRP above 5 mg/L counts as a positive TB symptom screen**, alongside the four-symptom screen. Together these two rules mean that in a Vietnamese HIV clinic the threshold for investigating TB is deliberately set lower than elsewhere, because the consequence of missing it is death within weeks.", "vi": "**LF-LAM nằm trong hướng dẫn quốc gia, kèm phụ lục riêng.** Quyết định 162/QĐ-BYT đưa xét nghiệm LF-LAM nước tiểu vào cho người nhiễm HIV, với chỉ định riêng cho **người bệnh nội trú** và **ngoại trú** (Phụ lục 2a và 2b). Đây là xét nghiệm bổ sung cho xét nghiệm sinh học phân tử, không thay thế: hướng dẫn vẫn giữ Xpert là xét nghiệm ban đầu và dùng LF-LAM để bắt những ca lao lan tỏa mà xét nghiệm đờm bỏ sót.\n\nHướng dẫn ghép LF-LAM với một quy định khác cũng mở rộng diện sàng lọc trên cùng nhóm này: ở người nhiễm HIV, **CRP trên 5 mg/L được tính là sàng lọc triệu chứng lao dương tính**, bên cạnh bộ 4 triệu chứng. Hai quy định này cùng nhau có nghĩa là tại phòng khám HIV ở Việt Nam, ngưỡng để khởi động chẩn đoán lao được hạ xuống một cách có chủ ý, vì cái giá của việc bỏ sót là người bệnh tử vong trong vài tuần."}
+```
+
 ## Take it away
 
 - LF-LAM detects a mycobacterial cell wall lipoglycan in unprocessed urine, read by eye in 25 minutes.
@@ -103,3 +107,12 @@ Grade 1 and above on the current reference card counts as positive. Two cautions
 - Peter JG et al. Effect on mortality of point-of-care, urine-based lipoarabinomannan testing to guide tuberculosis treatment initiation in HIV-positive hospital inpatients. *Lancet* 2016. [PMID 26970721](https://pubmed.ncbi.nlm.nih.gov/26970721/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01092-2)
 - Gupta-Wright A et al. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
 - Bjerrum S et al. Lateral flow urine lipoarabinomannan assay for detecting active tuberculosis in people living with HIV. *Cochrane Database Syst Rev* 2019. [PMID 31633805](https://pubmed.ncbi.nlm.nih.gov/31633805/) · [DOI](https://doi.org/10.1002/14651858.CD011420.pub3)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Bjerrum S et al. Parallel use of low-complexity automated nucleic acid amplification tests and lateral flow urine lipoarabinomannan assays to detect tuberculosis disease in adults and adolescents living with HIV. *Cochrane Database Syst Rev* 2025. [PMID 40492485](https://pubmed.ncbi.nlm.nih.gov/40492485/) · [DOI](https://doi.org/10.1002/14651858.CD016070.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12150366/)
+- Taye B et al. FujiLAM assays for tuberculosis detection in people with HIV: a systematic review and meta-analysis. *BMC Infect Dis* 2025. [PMID 41388257](https://pubmed.ncbi.nlm.nih.gov/41388257/) · [DOI](https://doi.org/10.1186/s12879-025-12055-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12699939/)
+- Cuéllar-Nevárez GE et al. Current and Emerging Diagnostic Approaches for Tuberculosis in People Living with HIV: Challenges and Future Perspectives. *Trop Med Infect Dis* 2026. [PMID 42646790](https://pubmed.ncbi.nlm.nih.gov/42646790/) · [DOI](https://doi.org/10.3390/tropicalmed11080213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/)

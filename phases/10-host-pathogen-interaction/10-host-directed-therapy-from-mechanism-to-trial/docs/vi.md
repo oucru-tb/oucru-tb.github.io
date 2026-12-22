@@ -25,7 +25,7 @@ Vậy đích nhắm không phải lúc nào cũng là giết vi khuẩn nhanh h�
 
 | Cơ chế | Ví dụ | Mức bằng chứng |
 | --- | --- | --- |
-| Tăng khả năng diệt khuẩn của macrophage | Metformin, qua AMPK, gốc oxy hoạt động ở ty thể và hợp nhất phagosome với lysosome | Tiền lâm sàng cộng dữ liệu quan sát ở người |
+| Tăng khả năng diệt khuẩn của đại thực bào | Metformin, qua AMPK, gốc oxy hoạt động ở ty thể và hợp nhất phagosome với lysosome | Tiền lâm sàng cộng dữ liệu quan sát ở người |
 | Khôi phục cán cân viêm | Thuốc chống viêm hoặc gây viêm chọn theo kiểu gene LTA4H | Cơ chế cộng kết cục gắn với kiểu gene |
 | Hạn chế phá hủy mô | Thuốc ức chế phosphodiesterase, ức chế matrix metalloproteinase | Pha 2 |
 | Điều chỉnh chuyển hóa | Ức chế mTOR bằng everolimus | Pha 2 |
@@ -68,7 +68,7 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 ## Ý chính
 
 - Điều trị hướng ký chủ nhắm tới rút ngắn điều trị, ngăn kháng thuốc và quan trọng nhất là hạn chế tổn thương phổi còn lại sau khi khỏi bệnh.
-- Metformin tăng khả năng diệt khuẩn của macrophage qua AMPK và cải thiện kết cục trên chuột, nhưng dữ liệu ủng hộ ở người là dữ liệu quan sát.
+- Metformin tăng khả năng diệt khuẩn của đại thực bào qua AMPK và cải thiện kết cục trên chuột, nhưng dữ liệu ủng hộ ở người là dữ liệu quan sát.
 - Trong một thử nghiệm ngẫu nhiên pha 2, CC-11050 và everolimus đều an toàn và mỗi thuốc giúp hồi phục FEV1 thêm khoảng 6% ở ngày 180, không ảnh hưởng nuôi cấy đờm; auranofin và ergocalciferol gây biến cố bất lợi nghiêm trọng.
 - Việc chọn tiêu chí đánh giá quyết định một liệu pháp bảo vệ phổi có vẻ hiệu quả hay không.
 - Kiểu gene có thể quyết định ai hưởng lợi từ thuốc chống viêm hỗ trợ, điều mà hiệu quả điều trị trung bình có thể che giấu.
@@ -87,3 +87,11 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 - Wallis RS và cộng sự. Adjunctive host-directed therapies for pulmonary tuberculosis: a prospective, open-label, phase 2, randomised controlled trial. *Lancet Respir Med* 2021 (correction: *Lancet Respir Med* 2021;9:e55). [PMID 33740465](https://pubmed.ncbi.nlm.nih.gov/33740465/) · [DOI](https://doi.org/10.1016/S2213-2600(20)30448-3)
 - Singhal A và cộng sự. Metformin as adjunct antituberculosis therapy. *Sci Transl Med* 2014. [PMID 25411472](https://pubmed.ncbi.nlm.nih.gov/25411472/) · [DOI](https://doi.org/10.1126/scitranslmed.3009885)
 - Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Oehlers SH và cộng sự. Host-Directed Therapies for Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41802880](https://pubmed.ncbi.nlm.nih.gov/41802880/) · [DOI](https://doi.org/10.1101/cshperspect.a041823) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629475/)
+- van Laarhoven A và cộng sự. Host-directed therapy for mycobacterial disease: a clinical perspective. *Clin Microbiol Infect* 2026. [PMID 43067408](https://pubmed.ncbi.nlm.nih.gov/43067408/) · [DOI](https://doi.org/10.1016/j.cmi.2026.11.019)
+- Shaku MT, Bishai WR. Advances in host-directed therapies for tuberculosis. *Expert Rev Anti Infect Ther* 2026. [PMID 42911652](https://pubmed.ncbi.nlm.nih.gov/42911652/) · [DOI](https://doi.org/10.1080/14787210.2026.2750203)

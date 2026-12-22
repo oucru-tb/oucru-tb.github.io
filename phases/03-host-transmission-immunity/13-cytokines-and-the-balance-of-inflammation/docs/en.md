@@ -74,3 +74,11 @@ A patient with rheumatoid arthritis starts an anti-TNF drug and develops dissemi
 - McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022. [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Barber DL et al. Tuberculosis following PD-1 blockade for cancer immunotherapy. *Sci Transl Med* 2019. [PMID 30651320](https://pubmed.ncbi.nlm.nih.gov/30651320/) · [DOI](https://doi.org/10.1126/scitranslmed.aat2702)
 - Cadena AM, Fortune SM, Flynn JL. Heterogeneity in tuberculosis. *Nat Rev Immunol* 2017. [PMID 28736436](https://pubmed.ncbi.nlm.nih.gov/28736436/) · [DOI](https://doi.org/10.1038/nri.2017.69)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. *Trends Microbiol* 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/) · [DOI](https://doi.org/10.1016/j.tim.2025.11.003) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13234952/)
+- Vance RE. Tuberculosis as an unconventional interferonopathy. *Curr Opin Immunol* 2025. [PMID 39637776](https://pubmed.ncbi.nlm.nih.gov/39637776/) · [DOI](https://doi.org/10.1016/j.coi.2024.102508)
+- Maseeme M et al. Context-specific roles for IL-17 in tuberculosis. *PLoS Pathog* 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · [DOI](https://doi.org/10.1371/journal.ppat.1014054) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13098958/)

@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "Mutants in these small RNAs often have no visible growth phenotype, so their effect is only seen in the transcriptomes of both partners.",
-    "vi": "Mutation (đột biến) ở các RNA nhỏ này thường không có kiểu hình tăng trưởng nhìn thấy được, nên ảnh hưởng của chúng chỉ hiện ra trong transcriptome của cả hai bên."
+    "vi": "Đột biến ở các RNA nhỏ này thường không có kiểu hình tăng trưởng nhìn thấy được, nên ảnh hưởng của chúng chỉ hiện ra trong transcriptome của cả hai bên."
    }
   },
   {
@@ -96,7 +96,7 @@
      "Sort làm hỏng RNA",
      "Tế bào nhiễm nặng và nhiễm nhẹ sort khác nhau, còn tế bào đã chết thì hoàn toàn không có trong dữ liệu",
      "Sort quá chậm",
-     "Tế bào đã sort không sequencing (giải trình tự) được"
+     "Tế bào đã sort không giải trình tự được"
     ]
    },
    "answer": 1,

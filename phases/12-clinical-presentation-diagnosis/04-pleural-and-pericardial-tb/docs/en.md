@@ -99,3 +99,11 @@ In both syndromes, the decision to treat is usually made on a combination of a c
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Palma RM et al. Diagnostic accuracy of pleural fluid adenosine deaminase for diagnosing tuberculosis: meta-analysis of Spanish studies. *Arch Bronconeumol* 2019. [PMID 30612601](https://pubmed.ncbi.nlm.nih.gov/30612601/) · [DOI](https://doi.org/10.1016/j.arbres.2018.05.007)
 - Mayosi BM et al. Prednisolone and Mycobacterium indicus pranii in tuberculous pericarditis. *N Engl J Med* 2014. [PMID 25178809](https://pubmed.ncbi.nlm.nih.gov/25178809/) · [DOI](https://doi.org/10.1056/NEJMoa1407380)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Chan KKP et al. State of the art: practical evaluation and management of tuberculous pleural effusion. *Curr Opin Pulm Med* 2027. [PMID 42750391](https://pubmed.ncbi.nlm.nih.gov/42750391/) · [DOI](https://doi.org/10.1097/MCP.0000000000001317)
+- Kamal YA, Elkhayat H. Pleural Tuberculosis. *Thorac Surg Clin* 2026. [PMID 42336509](https://pubmed.ncbi.nlm.nih.gov/42336509/) · [DOI](https://doi.org/10.1016/j.thorsurg.2026.02.008)
+- Sang J et al. The Use of Corticosteroids in Patients With Pleural and Pericardial Tuberculosis. *J Community Hosp Intern Med Perspect* 2025. [PMID 40309295](https://pubmed.ncbi.nlm.nih.gov/40309295/) · [DOI](https://doi.org/10.55729/2000-9666.1453) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12039331/)

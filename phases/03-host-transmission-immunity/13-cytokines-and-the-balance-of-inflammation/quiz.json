@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "In zebrafish, what did changing TNF levels show?",
-    "vi": "Ở zebrafish (cá ngựa vằn), thay đổi mức TNF cho thấy gì?"
+    "vi": "Ở cá ngựa vằn, thay đổi mức TNF cho thấy gì?"
    },
    "options": {
     "en": [
@@ -93,8 +93,8 @@
      "No regulation"
     ],
     "vi": [
-     "Không có myeloid cell (tế bào dòng tủy)",
-     "Myeloid cell (tế bào dòng tủy) giàu PD-L1 và IDO1",
+     "Không có tế bào dòng tủy",
+     "Tế bào dòng tủy giàu PD-L1 và IDO1",
      "Chỉ có tế bào B",
      "Không có điều hòa"
     ]

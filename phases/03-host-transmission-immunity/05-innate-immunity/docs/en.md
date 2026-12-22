@@ -77,3 +77,11 @@ Why does a pathogen that is inhaled in tiny numbers so often survive the lung's 
 - Cambier CJ, Falkow S, Ramakrishnan L. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
 - Ernst JD. The immunological life cycle of tuberculosis. *Nat Rev Immunol* 2012. [PMID 22790178](https://pubmed.ncbi.nlm.nih.gov/22790178/) · [DOI](https://doi.org/10.1038/nri3259)
 - Pagán AJ, Ramakrishnan L. The formation and function of granulomas. *Annu Rev Immunol* 2018. [PMID 29400999](https://pubmed.ncbi.nlm.nih.gov/29400999/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-100022)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Nathan C, MacMicking J. Cell-Autonomous Defense against Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41997730](https://pubmed.ncbi.nlm.nih.gov/41997730/) · [DOI](https://doi.org/10.1101/cshperspect.a041818) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847527/)
+- Mvubu NE. Innate immune recognition of Mycobacterium tuberculosis: receptor engagement and inflammatory outcomes at the site of infection. *Cell Surf* 2025. [PMID 40893408](https://pubmed.ncbi.nlm.nih.gov/40893408/) · [DOI](https://doi.org/10.1016/j.tcsw.2025.100150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12396584/)
+- Raza M et al. Neutrophils and tuberculosis - insights into immunobiology and pathogenesis. *Mol Biol Rep* 2026. [PMID 42517976](https://pubmed.ncbi.nlm.nih.gov/42517976/) · [DOI](https://doi.org/10.1007/s11033-026-12453-y)

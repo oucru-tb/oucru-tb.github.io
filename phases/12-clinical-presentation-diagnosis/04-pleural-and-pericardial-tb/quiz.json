@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Lần chọc hút dịch thứ hai",
-     "Sinh thiết màng phổi để làm histology và nuôi cấy",
+     "Sinh thiết màng phổi để làm mô bệnh học và nuôi cấy",
      "Cấy máu",
      "LF-LAM nước tiểu"
     ]
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "Granulomatous pleuritis on histology plus culture of the tissue is far more informative than repeated fluid testing.",
-    "vi": "Viêm màng phổi dạng granuloma trên histology (mô bệnh học) cộng với nuôi cấy mô cho nhiều thông tin hơn hẳn việc xét nghiệm dịch nhiều lần."
+    "vi": "Viêm màng phổi dạng granuloma trên mô bệnh học cộng với nuôi cấy mô cho nhiều thông tin hơn hẳn việc xét nghiệm dịch nhiều lần."
    }
   },
   {
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "Those conditions also raise ADA, so specificity falls, and low prevalence lowers the predictive value of a positive result.",
-    "vi": "Các bệnh đó cũng làm tăng ADA nên specificity (độ đặc hiệu) giảm, và tỷ lệ mắc thấp làm giảm giá trị tiên đoán của kết quả dương tính."
+    "vi": "Các bệnh đó cũng làm tăng ADA nên độ đặc hiệu giảm, và tỷ lệ mắc thấp làm giảm giá trị tiên đoán của kết quả dương tính."
    }
   },
   {
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "It is cheap, it adds cases, and a positive result gives you a susceptibility test too.",
-    "vi": "Nó rẻ, nó phát hiện thêm ca bệnh, và kết quả dương tính còn cho bạn thêm một kết quả drug susceptibility testing (kháng sinh đồ)."
+    "vi": "Nó rẻ, nó phát hiện thêm ca bệnh, và kết quả dương tính còn cho bạn thêm một kết quả kháng sinh đồ."
    }
   }
  ]

@@ -99,3 +99,11 @@ Postpartum is a period of increased risk of progression and of unmasking, partic
 - WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents. 2022. [WHO](https://www.who.int/publications/b/63875)
 - Hasan N et al. Management of the infant born to a mother with tuberculosis: a systematic review and consensus practice guideline. *Lancet Child Adolesc Health* 2024. [PMID 38522446](https://pubmed.ncbi.nlm.nih.gov/38522446/) · [DOI](https://doi.org/10.1016/S2352-4642(23)00345-0)
 - Meintjes G et al. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Rodrigues CS et al. Addressing the challenges of tuberculosis in pregnancy and postpartum: a question-and-answer-based review. *Respir Res Clin Pract* 2026. [PMID 43017610](https://pubmed.ncbi.nlm.nih.gov/43017610/) · [DOI](https://doi.org/10.36416/1806-3756/e20250341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13754188/)
+- Lima T et al. Navigating Tuberculosis in Pregnancy and Lactation: A Review of Maternal and Neonatal Considerations. *Diseases* 2026. [PMID 41892003](https://pubmed.ncbi.nlm.nih.gov/41892003/) · [DOI](https://doi.org/10.3390/diseases14030102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13025932/)
+- Mafirakureva N et al. Global estimates of tuberculosis incidence during pregnancy and postpartum: a rapid review and modelling analysis. *Lancet Glob Health* 2026. [PMID 41519136](https://pubmed.ncbi.nlm.nih.gov/41519136/) · [DOI](https://doi.org/10.1016/S2214-109X%2825%2900431-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12916327/)

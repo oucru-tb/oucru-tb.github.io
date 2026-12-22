@@ -80,3 +80,11 @@ What not to do: add linezolid to the current regimen. What to do: treat this as 
 - WHO operational handbook on tuberculosis, Module 4: treatment — drug-resistant tuberculosis treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Ahmad N et al. Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis. *Lancet* 2018. [PMID 30215381](https://pubmed.ncbi.nlm.nih.gov/30215381/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31644-1)
 - Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Nkomo T et al. Clinical best practices for caring for people with expanded resistance to newer TB drugs. *IJTLD Open* 2025. [PMID 40530383](https://pubmed.ncbi.nlm.nih.gov/40530383/) · [DOI](https://doi.org/10.5588/ijtldopen.25.0240) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12168730/)
+- Sepulcri C et al. Recent advances and unmet needs in the treatment of drug-resistant tuberculosis. *Expert Rev Clin Pharmacol* 2025. [PMID 41410344](https://pubmed.ncbi.nlm.nih.gov/41410344/) · [DOI](https://doi.org/10.1080/17512433.2025.2606982)
+- Kwak N et al. Optimal dosing and duration of linezolid for the treatment of multidrug-resistant and rifampicin-resistant tuberculosis: an individual patient data meta-analysis. *Eur Respir J* 2025. [PMID 40675768](https://pubmed.ncbi.nlm.nih.gov/40675768/) · [DOI](https://doi.org/10.1183/13993003.00315-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371315/)

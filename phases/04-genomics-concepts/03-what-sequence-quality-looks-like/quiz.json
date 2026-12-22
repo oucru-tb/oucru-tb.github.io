@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Why can a run with 80-fold mean depth still fail to call a pncA mutation?",
-    "vi": "Vì sao một lần chạy có độ sâu trung bình 80 lần vẫn có thể không gọi được mutation (đột biến) pncA?"
+    "vi": "Vì sao một lần chạy có độ sâu trung bình 80 lần vẫn có thể không gọi được đột biến pncA?"
    },
    "options": {
     "en": [
@@ -17,7 +17,7 @@
     "vi": [
      "Vì pncA không có trong bộ gen tham chiếu",
      "Vì độ sâu trung bình là số trung bình, có thể che giấu một lỗ hổng độ phủ cục bộ",
-     "Vì mutation pncA luôn im lặng",
+     "Vì đột biến pncA luôn im lặng",
      "Vì 80 lần là quá cao"
     ]
    },
@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "In the Illumina versus PacBio benchmark, what was the maximum recall of short-read variant calling?",
-    "vi": "Trong so sánh Illumina với PacBio, sensitivity (độ nhạy) tối đa của gọi biến thể bằng short read là bao nhiêu?"
+    "vi": "Trong so sánh Illumina với PacBio, độ nhạy tối đa của gọi biến thể bằng short read là bao nhiêu?"
    },
    "options": {
     "en": [
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "Maximum recall was 89.0%, with minimum precision 98.5%. Short reads are very precise but miss a real fraction of true variants, mostly in repetitive and structurally variable regions.",
-    "vi": "Sensitivity tối đa là 89,0%, specificity (độ đặc hiệu) tối thiểu là 98,5%. Short read rất chính xác nhưng bỏ sót một phần biến thể thật, chủ yếu ở vùng lặp và vùng có biến thể cấu trúc."
+    "vi": "Độ nhạy tối đa là 89,0%, độ đặc hiệu tối thiểu là 98,5%. Short read rất chính xác nhưng bỏ sót một phần biến thể thật, chủ yếu ở vùng lặp và vùng có biến thể cấu trúc."
    }
   },
   {

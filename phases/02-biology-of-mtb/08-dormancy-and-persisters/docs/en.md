@@ -71,3 +71,11 @@ A patient finishes six months of fully supervised treatment, with negative cultu
 - Voskuil MI et al. Inhibition of respiration by nitric oxide induces a Mycobacterium tuberculosis dormancy program. *J Exp Med* 2003. [PMID 12953092](https://pubmed.ncbi.nlm.nih.gov/12953092/) · [DOI](https://doi.org/10.1084/jem.20030205)
 - Manina G, Dhar N, McKinney JD. Stress and host immunity amplify Mycobacterium tuberculosis phenotypic heterogeneity and induce nongrowing metabolically active forms. *Cell Host Microbe* 2015. [PMID 25543231](https://pubmed.ncbi.nlm.nih.gov/25543231/) · [DOI](https://doi.org/10.1016/j.chom.2014.11.016)
 - Mukamolova GV et al. Resuscitation-promoting factors reveal an occult population of tubercle bacilli in sputum. *Am J Respir Crit Care Med* 2010. [PMID 19875686](https://pubmed.ncbi.nlm.nih.gov/19875686/) · [DOI](https://doi.org/10.1164/rccm.200905-0661OC)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Datta D et al. Actionable mechanisms of drug tolerance and resistance in Mycobacterium tuberculosis. *FEBS J* 2024. [PMID 38676952](https://pubmed.ncbi.nlm.nih.gov/38676952/) · [DOI](https://doi.org/10.1111/febs.17142)
+- Garcia LS et al. Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments. *APMIS* 2026. [PMID 41806111](https://pubmed.ncbi.nlm.nih.gov/41806111/) · [DOI](https://doi.org/10.1111/apm.70166) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12974664/)
+- Zhang L et al. From Bacterial Persistence to Granuloma Failure: Mechanisms of LTBI Reactivation as a Framework for Tuberculosis Prevention and Treatment. *Antibiotics (Basel)* 2026. [PMID 43090087](https://pubmed.ncbi.nlm.nih.gov/43090087/) · [DOI](https://doi.org/10.3390/antibiotics15111048) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13799164/)

@@ -30,7 +30,7 @@ Sai lầm thứ nhất dễ mắc vì lao thì phổ biến, thuốc thì có s�
 | Paragonimiasis (ở vùng lưu hành) | Ăn cua hoặc tôm nước ngọt sống, tăng bạch cầu ái toan, ho ra máu |
 | Lymphoma | Hạch ở nơi khác, triệu chứng B, không đáp ứng điều trị lao |
 | **Bệnh phổi sau lao** | Đã điều trị lao trước đây, tổn thương cấu trúc, không có vi sinh |
-| **Bệnh phổi do NTM** | Sputum smear microscopy (soi đờm) dương tính mà Xpert âm tính |
+| **Bệnh phổi do NTM** | Soi đờm dương tính mà Xpert âm tính |
 
 ### Bệnh phổi sau lao không phải là tái phát
 
@@ -52,14 +52,14 @@ Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính
 
 1. **Hãy cố lấy vi sinh trước khi điều trị.** Đây là quy tắc duy nhất ngăn được cả hai sai lầm.
 2. **Nếu bạn điều trị theo kinh nghiệm, hãy nêu rõ bạn mong đợi đáp ứng gì và vào lúc nào.** Rồi hành động theo câu trả lời.
-3. **Không đáp ứng ở hai tháng là một thông tin.** Hãy kiểm tra tuân thủ, kiểm tra kết quả drug susceptibility testing (kháng sinh đồ), và xem xét lại chẩn đoán. Đừng chỉ kéo dài phác đồ ra.
+3. **Không đáp ứng ở hai tháng là một thông tin.** Hãy kiểm tra tuân thủ, kiểm tra kết quả kháng sinh đồ, và xem xét lại chẩn đoán. Đừng chỉ kéo dài phác đồ ra.
 4. **Soi dương tính mà Xpert âm tính nghĩa là hãy hỏi phòng xét nghiệm**, chứ không phải bỏ qua.
 
 ## Trong thực tế
 
 ```case
 {"title": "Soi dương tính, Xpert âm tính", "start": "s1", "steps": {
- "s1": {"text": "Nữ 62 tuổi đã điều trị lao tám năm trước, ho hằng ngày suốt một năm. Sputum smear microscopy: thấy acid-fast bacilli (trực khuẩn kháng acid). Xpert Ultra: không phát hiện MTB. Tổ hợp này có nghĩa gì?", "choices": [
+ "s1": {"text": "Nữ 62 tuổi đã điều trị lao tám năm trước, ho hằng ngày suốt một năm. Soi đờm: thấy trực khuẩn kháng acid. Xpert Ultra: không phát hiện MTB. Tổ hợp này có nghĩa gì?", "choices": [
   {"label": "Nghĩ đến nontuberculous mycobacteria và đề nghị phòng xét nghiệm nuôi cấy và định danh loài", "next": "s2"},
   {"label": "Bắt đầu điều trị lao vì soi dương tính", "feedback": "Soi không phân biệt được NTM với M. tuberculosis. Xpert nhắm vào MTBC và đang âm tính. Điều trị như lao ở đây đúng là sai lầm mà kiểu kết quả này đang cảnh báo.", "correct": false},
   {"label": "Bỏ qua kết quả soi, coi là lỗi phòng xét nghiệm", "feedback": "Kiểu kết quả này là đặc trưng chứ không phải lỗi. Bỏ qua nó là vứt đi manh mối.", "correct": false}]},
@@ -71,6 +71,10 @@ Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính
 
 ```match
 {"prompt": "Ghép mỗi kiểu biểu hiện với chẩn đoán mà nó nên gợi ra.", "pairs": [["Soi dương tính, Xpert âm tính", "Nontuberculous mycobacteria"], ["Ho nhiều năm sau khi hoàn thành điều trị lao, không có vi sinh", "Bệnh phổi sau lao"], ["Hang có khối nấm sau lao", "Aspergillosis phổi mạn"], ["Ăn cua nước ngọt sống, tăng bạch cầu ái toan, ho ra máu", "Paragonimiasis"]]}
+```
+
+```vn
+{"en": "**Viet Nam's national TB guideline devotes a whole part to non-tuberculous mycobacteria.** Part VI of Decision 162/QĐ-BYT covers NTM disease: how to distinguish colonisation from disease, which species matter, and which regimens to use. Few national TB guidelines do this, and its presence here tells you something about what Vietnamese laboratories actually see.\n\nThe practical consequence for the clinic is that an NTM result is not a dead end or someone else's problem. There is a national standard to follow, which means the patient stays in the system rather than being discharged with \"not TB\" and no plan.\n\nIt also sharpens the laboratory's obligation from earlier in this phase: identifying MTBC versus NTM is not an academic nicety, because the two paths diverge into different parts of the same guideline.", "vi": "**Hướng dẫn quốc gia về lao của Việt Nam dành hẳn một phần cho nontuberculous mycobacteria (vi khuẩn lao không điển hình).** Phần VI của Quyết định 162/QĐ-BYT đề cập bệnh do mycobacteria không lao (NTM): cách phân biệt tình trạng cư trú với bệnh thực sự, những loài đáng quan tâm, và các phác đồ điều trị. Rất ít hướng dẫn lao quốc gia làm điều này, và sự có mặt của nó nói lên phần nào những gì phòng xét nghiệm tại Việt Nam thực sự gặp.\n\nHệ quả thực hành trên lâm sàng là một kết quả NTM không phải ngõ cụt, cũng không phải việc của người khác. Đã có chuẩn quốc gia để theo, nghĩa là người bệnh vẫn ở trong hệ thống thay vì bị cho về với kết luận \"không phải lao\" và không có kế hoạch gì.\n\nĐiều này cũng làm rõ hơn trách nhiệm của phòng xét nghiệm đã nêu ở đầu giai đoạn này: định danh MTBC hay NTM không phải chuyện hàn lâm, vì hai hướng đó dẫn vào hai phần khác nhau của cùng một hướng dẫn."}
 ```
 
 ## Ý chính
@@ -107,3 +111,12 @@ Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính
 - Daley CL và cộng sự. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
 - Burney P và cộng sự. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Nguyen MH và cộng sự. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)
+- Moreira-Sousa D và cộng sự. Consensus on the management of refractory nontuberculous mycobacterial pulmonary disease. *Eur Respir J* 2026. [PMID 41198394](https://pubmed.ncbi.nlm.nih.gov/41198394/) · [DOI](https://doi.org/10.1183/13993003.00400-2025)
+- Bagheri B và cộng sự. Is it tuberculosis or chronic pulmonary aspergillosis? Diagnostic challenges, consequences of misdiagnosis, and potential solutions in resource-limited settings. *Clin Microbiol Rev* 2026. [PMID 42975123](https://pubmed.ncbi.nlm.nih.gov/42975123/) · [DOI](https://doi.org/10.1128/cmr.00195-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13854170/)

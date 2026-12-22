@@ -13,7 +13,7 @@
 
 Trình gọi biến thể nhìn vào một cột base và quyết định xem chủng này có khác bộ gen tham chiếu ở vị trí đó không. Đó là một quyết định trong điều kiện không chắc chắn, lặp lại hàng triệu lần, không có ai xem từng trường hợp cụ thể.
 
-Mọi thiết lập trong quyết định đó đều là đánh đổi giữa bỏ sót mutation (đột biến) thật và bịa ra mutation không có. Không có thiết lập nào tránh được cả hai.
+Mọi thiết lập trong quyết định đó đều là đánh đổi giữa bỏ sót đột biến thật và bịa ra đột biến không có. Không có thiết lập nào tránh được cả hai.
 
 ## Khái niệm
 
@@ -38,7 +38,7 @@ Hai trường hợp đầu thì dễ. Mọi chuyện thú vị nằm ở trườ
 | **Alternate allele fraction (tỷ lệ allele thay thế)** | tỷ lệ read mang base khác tham chiếu | ≥ 75% để gọi là cố định; 10 đến 75% thì đánh dấu là hỗn hợp |
 | **Chất lượng base và chất lượng gióng** | mức tin cậy vào chữ cái và vào vị trí | chất lượng base ≥ 20 đến 30, chất lượng gióng ≥ 30 đến 40 |
 
-Một trình gọi báo biến thể ở độ sâu 5 lần đang đưa ra khẳng định mà nó không chống đỡ nổi: năm read, một read sai, đã cho tỷ lệ allele thay thế 20% chỉ do lỗi sequencing (giải trình tự).
+Một trình gọi báo biến thể ở độ sâu 5 lần đang đưa ra khẳng định mà nó không chống đỡ nổi: năm read, một read sai, đã cho tỷ lệ allele thay thế 20% chỉ do lỗi giải trình tự.
 
 ### Thay thế, thêm và mất base không đáng tin như nhau
 
@@ -51,15 +51,15 @@ Sự bất đối xứng này quan trọng về mặt lâm sàng. Kháng thuốc
 
 ### Cố định, hỗn hợp, và vùng xám
 
-Biến thể **cố định (fixed)** là biến thể có ở gần như toàn bộ vi khuẩn được sequencing. Một lần gọi **hỗn hợp (mixed)** nghĩa là một phần mang, một phần không: hoặc đa dạng sinh học thật, hoặc nhiễm tạp, hoặc index hopping, hoặc lỗi gióng. Bài 04-08 bàn cách phân biệt.
+Biến thể **cố định (fixed)** là biến thể có ở gần như toàn bộ vi khuẩn được giải trình tự. Một lần gọi **hỗn hợp (mixed)** nghĩa là một phần mang, một phần không: hoặc đa dạng sinh học thật, hoặc nhiễm tạp, hoặc index hopping, hoặc lỗi gióng. Bài 04-08 bàn cách phân biệt.
 
 Các ngưỡng là quy ước, không phải sự thật tự nhiên. Một phòng xét nghiệm gọi cố định ở ≥ 90% và một phòng gọi ở ≥ 75% sẽ bất đồng về cùng một mẫu thật, và cả hai đều có thể đúng với dữ liệu.
 
 ### Thật ra chính xác đến đâu
 
-Đo lại bằng dữ liệu long read trên 36 chủng lâm sàng, gọi biến thể bằng short read đạt tối đa **89,0% sensitivity (độ nhạy) và tối thiểu 98,5% độ chính xác** trên các tham số đã thử. Đặt chất lượng gióng ≥ 40 cho 85,8% sensitivity ở 99,1% độ chính xác.
+Đo lại bằng dữ liệu long read trên 36 chủng lâm sàng, gọi biến thể bằng short read đạt tối đa **89,0% độ nhạy và tối thiểu 98,5% độ chính xác** trên các tham số đã thử. Đặt chất lượng gióng ≥ 40 cho 85,8% độ nhạy ở 99,1% độ chính xác.
 
-Nghĩa là khoảng một trên bảy đến tám biến thể thật bị bỏ sót, kể cả khi làm cẩn thận. Với dự đoán kháng thuốc thì chấp nhận được, vì mutation kháng thuốc tập trung ở những gene gióng tốt; với việc truy tìm toàn diện trên cả bộ gen thì không.
+Nghĩa là khoảng một trên bảy đến tám biến thể thật bị bỏ sót, kể cả khi làm cẩn thận. Với dự đoán kháng thuốc thì chấp nhận được, vì đột biến kháng thuốc tập trung ở những gene gióng tốt; với việc truy tìm toàn diện trên cả bộ gen thì không.
 
 ```calc
 snp
@@ -74,7 +74,7 @@ snp
 - **Khi hai pipeline bất đồng, hãy so pile-up, đừng so danh sách biến thể.** Bất đồng hầu như luôn là chuyện ngưỡng, không phải chuyện sinh học.
 
 ```case
-{"title": "Diễn giải một lần gọi biến thể", "start": "s1", "steps": {"s1": {"text": "Một báo cáo ghi rpoB S450L. Trang chi tiết cho thấy độ sâu 14, tỷ lệ allele thay thế 36%, độ sâu trung bình cả bộ gen 55 lần. Người bệnh chưa từng điều trị lao.", "choices": [{"label": "Báo kháng rifampicin", "next": "s2"}, {"label": "Báo là lần gọi hỗn hợp có thể xảy ra và yêu cầu xác nhận", "next": "s3"}, {"label": "Bỏ qua; tỷ lệ dưới 50%", "next": "s4"}]}, "s2": {"text": "Quá tự tin. Độ sâu 14 ở một vị trí mà cả bộ gen trung bình 55 lần tự nó đã là dấu hiệu cảnh báo, và 36% nằm đúng giữa vùng xám nơi nhiễm tạp và index hopping trú ngụ.", "choices": [{"label": "Xem lại", "next": "s3"}]}, "s3": {"text": "Đúng. Kiểm tra xem lần chạy đó có những mẫu nào, kiểm tra tỷ lệ nhiễm tạp, và xác nhận bằng drug susceptibility testing (kháng sinh đồ) kiểu hình hoặc một xét nghiệm đích. Nếu đó là heteroresistance thật thì nó quan trọng về lâm sàng và không được bỏ qua.", "end": true}, "s4": {"text": "Nguy hiểm. Một quần thể kháng thiểu số thật chính là cách kháng rifampicin xuất hiện, và việc gạt bỏ nó vì chiếm chưa tới một nửa số read là cách biến một ca chữa được thành một ca đa kháng.", "choices": [{"label": "Xem lại", "next": "s3"}]}}}
+{"title": "Diễn giải một lần gọi biến thể", "start": "s1", "steps": {"s1": {"text": "Một báo cáo ghi rpoB S450L. Trang chi tiết cho thấy độ sâu 14, tỷ lệ allele thay thế 36%, độ sâu trung bình cả bộ gen 55 lần. Người bệnh chưa từng điều trị lao.", "choices": [{"label": "Báo kháng rifampicin", "next": "s2"}, {"label": "Báo là lần gọi hỗn hợp có thể xảy ra và yêu cầu xác nhận", "next": "s3"}, {"label": "Bỏ qua; tỷ lệ dưới 50%", "next": "s4"}]}, "s2": {"text": "Quá tự tin. Độ sâu 14 ở một vị trí mà cả bộ gen trung bình 55 lần tự nó đã là dấu hiệu cảnh báo, và 36% nằm đúng giữa vùng xám nơi nhiễm tạp và index hopping trú ngụ.", "choices": [{"label": "Xem lại", "next": "s3"}]}, "s3": {"text": "Đúng. Kiểm tra xem lần chạy đó có những mẫu nào, kiểm tra tỷ lệ nhiễm tạp, và xác nhận bằng kháng sinh đồ kiểu hình hoặc một xét nghiệm đích. Nếu đó là heteroresistance thật thì nó quan trọng về lâm sàng và không được bỏ qua.", "end": true}, "s4": {"text": "Nguy hiểm. Một quần thể kháng thiểu số thật chính là cách kháng rifampicin xuất hiện, và việc gạt bỏ nó vì chiếm chưa tới một nửa số read là cách biến một ca chữa được thành một ca đa kháng.", "choices": [{"label": "Xem lại", "next": "s3"}]}}}
 ```
 
 ## Ý chính
@@ -82,7 +82,7 @@ snp
 - Gọi biến thể là một quyết định trong điều kiện không chắc chắn, chi phối bởi độ sâu, tỷ lệ allele thay thế, chất lượng base và chất lượng gióng.
 - SNP được gọi đáng tin; indel kém hơn; biến thể cấu trúc gần như không gọi được bằng short read.
 - Kháng thuốc do *katG* thường phát sinh qua dịch khung hoặc mất đoạn, vốn là loại biến thể khó nhất với short read.
-- Gọi biến thể bằng short read đạt tối đa khoảng 89% sensitivity với trên 98,5% độ chính xác, nên khoảng một trên bảy đến tám biến thể thật bị bỏ sót.
+- Gọi biến thể bằng short read đạt tối đa khoảng 89% độ nhạy với trên 98,5% độ chính xác, nên khoảng một trên bảy đến tám biến thể thật bị bỏ sót.
 - "Không phát hiện biến thể" và "không đánh giá được vị trí" là hai phát biểu khác nhau và phải được báo khác nhau.
 
 ## Thuật ngữ chính
@@ -98,3 +98,10 @@ snp
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Walker TM và cộng sự. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
 - Nimmo C và cộng sự. Dynamics of within-host Mycobacterium tuberculosis diversity and heteroresistance during treatment. *EBioMedicine* 2020 (correction *EBioMedicine* 2021;66:103295). [PMID 32361247](https://pubmed.ncbi.nlm.nih.gov/32361247/) · [DOI](https://doi.org/10.1016/j.ebiom.2020.102747)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Alshehri AA. Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting. *Front Microbiol* 2026. [PMID 42807760](https://pubmed.ncbi.nlm.nih.gov/42807760/) · [DOI](https://doi.org/10.3389/fmicb.2026.1849165) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13617433/)
+- Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13463831/)

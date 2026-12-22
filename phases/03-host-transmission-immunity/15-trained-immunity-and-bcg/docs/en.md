@@ -44,6 +44,10 @@ BCG is given to most newborns in high-burden countries, including Viet Nam. It c
 - **Disseminated BCG disease** in an infant should prompt testing for HIV and primary immunodeficiency (lesson 03-06).
 - **Research.** Trained immunity is being studied to explain BCG's effects beyond TB and to design better vaccines.
 
+```vn
+{"en": "**BCG in Viet Nam is delivered through the Expanded Programme on Immunization, not by the TB service.** Decision 162/QĐ-BYT sets out the practical detail: 0.05 mg intradermally into the outer aspect of the left upper arm, at the junction of the upper third and lower two thirds below the deltoid, raising a wheal of 4 to 5 mm. It is given to newborns and infants under one year, and to HIV-positive children **only if they have no clinical features of HIV/AIDS**.\n\nAbsolute contraindications are congenital immunodeficiency and symptomatic HIV disease. Prematurity, an acute infection and the period after measles or influenza are relative contraindications.\n\nThe guideline also states what to expect afterwards, which matters because worried parents will ask. A small swelling appears at 3 to 4 weeks, discharges, crusts and leaves a small pale scar. **BCG lymphadenitis occurs in under 1%**, usually within six months, on the same side as the injection; it is soft and mobile, may discharge for months and heals by itself. It is treated locally, **not with systemic anti-TB drugs**.", "vi": "**BCG tại Việt Nam do Chương trình Tiêm chủng mở rộng thực hiện, không phải do hệ thống chống lao.** Quyết định 162/QĐ-BYT nêu chi tiết thực hành: tiêm trong da 0,05 mg vào mặt ngoài chếch sau cánh tay trái, ở vùng giữa 1/3 trên và 2/3 dưới, phía dưới cơ Delta, tạo nốt sẩn đường kính 4 đến 5 mm. Chỉ định cho trẻ sơ sinh và trẻ dưới 01 tuổi, và cho trẻ nhiễm HIV **chỉ khi chưa có triệu chứng lâm sàng của HIV/AIDS**.\n\nChống chỉ định tuyệt đối là suy giảm miễn dịch bẩm sinh và nhiễm HIV đã có triệu chứng. Chống chỉ định tương đối gồm trẻ đẻ non thiếu tháng, đang nhiễm khuẩn cấp tính, và giai đoạn sau một bệnh cấp tính như cúm hoặc sởi.\n\nHướng dẫn cũng mô tả diễn biến sau tiêm, điều này quan trọng vì cha mẹ chắc chắn sẽ hỏi. Sau khoảng 3 đến 4 tuần, chỗ tiêm nổi nốt sưng nhỏ, rò dịch, đóng vảy rồi để lại sẹo nhỏ màu trắng. **Viêm hạch do BCG gặp ở dưới 1%**, thường trong 6 tháng đầu, ở cùng bên tiêm; hạch mềm, di động, có thể rò kéo dài vài tháng rồi tự lành. Xử trí tại chỗ, **không dùng thuốc chống lao toàn thân**."}
+```
+
 ## Take it away
 
 - BCG protects infants and young children well against severe TB.
@@ -76,3 +80,12 @@ BCG is given to most newborns in high-burden countries, including Viet Nam. It c
 - Kaufmann E et al. BCG educates hematopoietic stem cells to generate protective innate immunity against tuberculosis. *Cell* 2018. [PMID 29328912](https://pubmed.ncbi.nlm.nih.gov/29328912/) · [DOI](https://doi.org/10.1016/j.cell.2017.12.031)
 - Darrah PA et al. Prevention of tuberculosis in macaques after intravenous BCG immunization. *Nature* 2020. [PMID 31894150](https://pubmed.ncbi.nlm.nih.gov/31894150/) · [DOI](https://doi.org/10.1038/s41586-019-1817-8)
 - Tait DR et al. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Ahmed N et al. The dual legacy of BCG: a century of tuberculosis prevention and the evolving pursuit of trained immunity-based therapies. *Immunotherapy* 2026. [PMID 42427259](https://pubmed.ncbi.nlm.nih.gov/42427259/) · [DOI](https://doi.org/10.1080/1750743X.2026.2698221) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13592111/)
+- Torracinta L et al. Immune mechanisms mediating the heterologous effects of BCG vaccination: a systematic review. *Front Immunol* 2025. [PMID 40458396](https://pubmed.ncbi.nlm.nih.gov/40458396/) · [DOI](https://doi.org/10.3389/fimmu.2025.1567111) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12127298/)
+- Hilligan KL et al. Deconvoluting the interplay of innate and adaptive immunity in BCG-induced nonspecific and TB-specific host resistance. *J Exp Med* 2025. [PMID 40100096](https://pubmed.ncbi.nlm.nih.gov/40100096/) · [DOI](https://doi.org/10.1084/jem.20240496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11917170/)

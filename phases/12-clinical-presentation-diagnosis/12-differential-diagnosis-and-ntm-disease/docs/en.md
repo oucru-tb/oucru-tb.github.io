@@ -73,6 +73,10 @@ NTM disease is not diagnosed from a single positive culture. The ATS/ERS/ESCMID/
 {"prompt": "Match each pattern to the diagnosis it should raise.", "pairs": [["Smear positive, Xpert negative", "Nontuberculous mycobacteria"], ["Cough years after completed TB treatment, no bacteriology", "Post-TB lung disease"], ["Cavity with a fungal ball after TB", "Chronic pulmonary aspergillosis"], ["Raw freshwater crab, eosinophilia, haemoptysis", "Paragonimiasis"]]}
 ```
 
+```vn
+{"en": "**Viet Nam's national TB guideline devotes a whole part to non-tuberculous mycobacteria.** Part VI of Decision 162/QĐ-BYT covers NTM disease: how to distinguish colonisation from disease, which species matter, and which regimens to use. Few national TB guidelines do this, and its presence here tells you something about what Vietnamese laboratories actually see.\n\nThe practical consequence for the clinic is that an NTM result is not a dead end or someone else's problem. There is a national standard to follow, which means the patient stays in the system rather than being discharged with \"not TB\" and no plan.\n\nIt also sharpens the laboratory's obligation from earlier in this phase: identifying MTBC versus NTM is not an academic nicety, because the two paths diverge into different parts of the same guideline.", "vi": "**Hướng dẫn quốc gia về lao của Việt Nam dành hẳn một phần cho vi khuẩn lao không điển hình.** Phần VI của Quyết định 162/QĐ-BYT đề cập bệnh do mycobacteria không lao (NTM): cách phân biệt tình trạng cư trú với bệnh thực sự, những loài đáng quan tâm, và các phác đồ điều trị. Rất ít hướng dẫn lao quốc gia làm điều này, và sự có mặt của nó nói lên phần nào những gì phòng xét nghiệm tại Việt Nam thực sự gặp.\n\nHệ quả thực hành trên lâm sàng là một kết quả NTM không phải ngõ cụt, cũng không phải việc của người khác. Đã có chuẩn quốc gia để theo, nghĩa là người bệnh vẫn ở trong hệ thống thay vì bị cho về với kết luận \"không phải lao\" và không có kế hoạch gì.\n\nĐiều này cũng làm rõ hơn trách nhiệm của phòng xét nghiệm đã nêu ở đầu giai đoạn này: định danh MTBC hay NTM không phải chuyện hàn lâm, vì hai hướng đó dẫn vào hai phần khác nhau của cùng một hướng dẫn."}
+```
+
 ## Take it away
 
 - Both errors are costly: treating non-TB as TB, and treating TB as something else.
@@ -107,3 +111,12 @@ NTM disease is not diagnosed from a single positive culture. The ATS/ERS/ESCMID/
 - Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
 - Burney P et al. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Nguyen MH et al. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)
+- Moreira-Sousa D et al. Consensus on the management of refractory nontuberculous mycobacterial pulmonary disease. *Eur Respir J* 2026. [PMID 41198394](https://pubmed.ncbi.nlm.nih.gov/41198394/) · [DOI](https://doi.org/10.1183/13993003.00400-2025)
+- Bagheri B et al. Is it tuberculosis or chronic pulmonary aspergillosis? Diagnostic challenges, consequences of misdiagnosis, and potential solutions in resource-limited settings. *Clin Microbiol Rev* 2026. [PMID 42975123](https://pubmed.ncbi.nlm.nih.gov/42975123/) · [DOI](https://doi.org/10.1128/cmr.00195-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13854170/)

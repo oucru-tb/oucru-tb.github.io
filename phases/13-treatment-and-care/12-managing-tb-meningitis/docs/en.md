@@ -74,6 +74,10 @@ TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where
 {"prompt": "Match each first-line drug to its CSF penetration.", "pairs": [["Isoniazid", "Good"], ["Pyrazinamide", "Good"], ["Rifampicin", "Poor"], ["Ethambutol", "Poor"]]}
 ```
 
+```vn
+{"en": "**Decision 162/QĐ-BYT sets the regimen, the steroid and the duration for you.** For central nervous system TB the national regimens are **B1: 2HRZE/10RHE** for adults and **B2: 2HRZE/10RH** for children, both twelve months, plus **B2a: 6HRZEto**, a six-month ethionamide-containing regimen for patients aged 0 to 19 that is **not** used in people living with HIV. Regimens A1 and A2 are explicitly excluded.\n\nCorticosteroid is required, not optional: dexamethasone or prednisolone, **tapered over six to eight weeks**. In severe disease streptomycin may be added.\n\nTwo things follow for practice here. First, the choice between B1, B2 and B2a is made on **age and HIV status**, so both must be established before the first prescription. Second, because B2a contains ethionamide, which penetrates the cerebrospinal fluid well but is poorly tolerated, the support and monitoring you set up on day one largely decide whether the patient finishes it.", "vi": "**Quyết định 162/QĐ-BYT đã quy định sẵn phác đồ, loại corticosteroid và thời gian điều trị.** Với lao hệ thần kinh trung ương, phác đồ quốc gia là **B1: 2HRZE/10RHE** cho người lớn và **B2: 2HRZE/10RH** cho trẻ em, đều 12 tháng, cùng với **B2a: 6HRZEto**, phác đồ 06 tháng có ethionamid dành cho người bệnh từ 0 đến 19 tuổi và **không** dùng cho người nhiễm HIV. Phác đồ A1 và A2 bị loại trừ rõ ràng.\n\nCorticosteroid là bắt buộc chứ không tùy chọn: dexamethasone hoặc prednisolone, **giảm liều dần trong 06 đến 08 tuần**. Với thể nặng có thể phối hợp thêm streptomycin.\n\nHai điều rút ra cho thực hành. Thứ nhất, lựa chọn giữa B1, B2 và B2a dựa trên **tuổi và tình trạng HIV**, nên cả hai thông tin phải được xác định trước khi kê đơn lần đầu. Thứ hai, vì B2a chứa ethionamid, thuốc thấm tốt vào dịch não tủy nhưng dung nạp kém, nên việc hỗ trợ và theo dõi mà bạn thiết lập ngay ngày đầu phần lớn quyết định người bệnh có hoàn thành được phác đồ hay không."}
+```
+
 ## Take it away
 
 - Isoniazid and pyrazinamide penetrate the CSF well; rifampicin and ethambutol do not.
@@ -109,3 +113,12 @@ TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where
 - Heemskerk AD et al. Intensified antituberculosis therapy in adults with tuberculous meningitis. *N Engl J Med* 2016. [PMID 26760084](https://pubmed.ncbi.nlm.nih.gov/26760084/) · [DOI](https://doi.org/10.1056/NEJMoa1507062)
 - Wilkinson RJ et al. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Abdool Karim SS et al. Integration of antiretroviral therapy with tuberculosis treatment (SAPiT). *N Engl J Med* 2011. [PMID 22010915](https://pubmed.ncbi.nlm.nih.gov/22010915/) · [DOI](https://doi.org/10.1056/NEJMoa1014181)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Donovan J et al. A clinical practice guideline for tuberculous meningitis. *Lancet Infect Dis* 2026 (correction: Lancet Infect Dis. 2025 Dec;25(12):e684). [PMID 40840485](https://pubmed.ncbi.nlm.nih.gov/40840485/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900364-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12419961/)
+- Gray RM et al. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
+- Nasiri MJ et al. A systematic review and meta-analysis of steroid use for treatment of TB meningitis. *Int J Tuberc Lung Dis* 2026. [PMID 42374702](https://pubmed.ncbi.nlm.nih.gov/42374702/) · [DOI](https://doi.org/10.5588/ijtld.25.0588)

@@ -16,7 +16,7 @@
     ],
     "vi": [
      "Thuốc đơn lẻ quá độc",
-     "Các mutation kháng thuốc đã có sẵn và sẽ được chọn lọc",
+     "Các đột biến kháng thuốc đã có sẵn và sẽ được chọn lọc",
      "Một thuốc thì quá đắt",
      "Thuốc đơn lẻ không thấm vào mô"
     ]
@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "In a large lesion, mutants resistant to any one drug are present before the first dose.",
-    "vi": "Trong một tổn thương lớn, các mutation (đột biến) kháng với bất kỳ thuốc nào cũng đã có trước liều đầu tiên."
+    "vi": "Trong một tổn thương lớn, các đột biến kháng với bất kỳ thuốc nào cũng đã có trước liều đầu tiên."
    }
   },
   {

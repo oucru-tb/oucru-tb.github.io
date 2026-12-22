@@ -69,7 +69,7 @@
     "vi": [
      "Nuôi cấy giết vi khuẩn kháng thuốc",
      "Nhiều tuần mọc trong chai không có thuốc là một bước chọn lọc làm thay đổi tỷ lệ",
-     "Nuôi cấy thêm mutation (đột biến) vào",
+     "Nuôi cấy thêm đột biến vào",
      "Nuôi cấy loại bỏ gene kháng thuốc"
     ]
    },
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "A 4% variant in gyrA matches a sample sequenced in the adjacent well. What is the most likely explanation?",
-    "vi": "Một biến thể chiếm 4% ở gyrA trùng với mẫu được sequencing (giải trình tự) ở giếng kế bên. Giải thích khả dĩ nhất là gì?"
+    "vi": "Một biến thể chiếm 4% ở gyrA trùng với mẫu được giải trình tự ở giếng kế bên. Giải thích khả dĩ nhất là gì?"
    },
    "options": {
     "en": [

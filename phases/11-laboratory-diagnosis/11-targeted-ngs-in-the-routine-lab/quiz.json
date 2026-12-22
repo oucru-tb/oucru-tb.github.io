@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "Which task still requires culture even when tNGS is available?",
-    "vi": "Việc nào vẫn cần culture ngay cả khi đã có tNGS?"
+    "vi": "Việc nào vẫn cần nuôi cấy ngay cả khi đã có tNGS?"
    },
    "options": {
     "en": [
@@ -119,7 +119,7 @@
      "Detecting heteroresistance"
     ],
     "vi": [
-     "Phát hiện mutation rpoB",
+     "Phát hiện đột biến rpoB",
      "Khẳng định còn vi khuẩn sống hay không trong quá trình điều trị",
      "Gọi tên biến thể gyrA",
      "Phát hiện heteroresistance"
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "Sequencing reads DNA, alive or dead. Viability, phenotype for unlisted drugs and isolate storage still need culture.",
-    "vi": "Sequencing (giải trình tự) đọc ADN, dù sống hay chết. Khả năng sống, kiểu hình cho thuốc ngoài bảng và lưu chủng đều vẫn cần culture."
+    "vi": "Giải trình tự đọc ADN, dù sống hay chết. Khả năng sống, kiểu hình cho thuốc ngoài bảng và lưu chủng đều vẫn cần nuôi cấy."
    }
   }
  ]

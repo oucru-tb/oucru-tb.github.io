@@ -93,7 +93,7 @@
      "Resistance disappears after treatment"
     ],
     "vi": [
-     "Dung nạp là một trạng thái sinh lý, không có mutation kháng thuốc",
+     "Dung nạp là một trạng thái sinh lý, không có đột biến kháng thuốc",
      "Hai thứ là một",
      "Dung nạp luôn di truyền",
      "Kháng thuốc biến mất sau điều trị"
@@ -102,7 +102,7 @@
    "answer": 0,
    "explain": {
     "en": "Sequencing will not reveal tolerance, because there is no mutation to find.",
-    "vi": "Sequencing (giải trình tự) không phát hiện được dung nạp, vì không có mutation (đột biến) nào để tìm."
+    "vi": "Giải trình tự không phát hiện được dung nạp, vì không có đột biến nào để tìm."
    }
   },
   {

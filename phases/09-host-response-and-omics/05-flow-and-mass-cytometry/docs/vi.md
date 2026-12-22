@@ -21,7 +21,7 @@ Cytometry (đo dòng tế bào) trả lời điều đó, từng tế bào một
 
 | | Flow cytometry | Mass cytometry (CyTOF) |
 | --- | --- | --- |
-| Nhãn đánh dấu | Antibody (kháng thể) gắn huỳnh quang | Antibody gắn đồng vị kim loại hiếm |
+| Nhãn đánh dấu | Kháng thể gắn huỳnh quang | Kháng thể gắn đồng vị kim loại hiếm |
 | Cách đọc | Ánh sáng ở các bước sóng khác nhau | Khối phổ thời gian bay |
 | Giới hạn thực tế | Khoảng 10 đến 28 thông số | Khoảng 40 đến 50 thông số |
 | Tốc độ | Hàng nghìn tế bào mỗi giây | Hàng trăm mỗi giây |
@@ -34,31 +34,31 @@ Hạn chế của flow cytometry là **chồng phổ**: các chất huỳnh quan
 
 1. **Có những tế bào nào.** Dấu ấn dòng tế bào: CD3, CD4, CD8, CD14, CD19, CD56.
 2. **Chúng đang ở trạng thái nào.** Hoạt hóa: HLA-DR, CD38, CD69. Biệt hóa: CCR7, CD45RA, CD27. Kiệt sức hoặc điều hòa: PD-1, CTLA-4, PD-L1.
-3. **Chúng tạo ra cái gì.** Nhuộm cytokine nội bào sau khi kích thích ngắn bằng antigen (kháng nguyên) Mtb: IFN-gamma, TNF, IL-2, IL-17.
+3. **Chúng tạo ra cái gì.** Nhuộm cytokine nội bào sau khi kích thích ngắn bằng kháng nguyên Mtb: IFN-gamma, TNF, IL-2, IL-17.
 
-Mục thứ ba là nền tảng của **xét nghiệm T cell đặc hiệu antigen**, họ hàng chi tiết hơn của IGRA. IGRA (bài 03-07) cho một con số, tổng lượng IFN-gamma. Flow cytometry cho thấy T cell nào tạo ra nó, và còn tạo ra gì khác cùng lúc. Kiểu đồng sản xuất này nhiều lần được đề xuất để phân biệt các trạng thái nhiễm, và cũng nhiều lần tỏ ra kém lặp lại giữa các đoàn hệ hơn kỳ vọng.
+Mục thứ ba là nền tảng của **xét nghiệm T cell đặc hiệu kháng nguyên**, họ hàng chi tiết hơn của IGRA. IGRA (bài 03-07) cho một con số, tổng lượng IFN-gamma. Flow cytometry cho thấy T cell nào tạo ra nó, và còn tạo ra gì khác cùng lúc. Kiểu đồng sản xuất này nhiều lần được đề xuất để phân biệt các trạng thái nhiễm, và cũng nhiều lần tỏ ra kém lặp lại giữa các đoàn hệ hơn kỳ vọng.
 
 ### Hạn chế cần nói thẳng
 
-Panel antibody là hướng giả thuyết. Bạn chỉ nhìn thấy những dấu ấn bạn đã chọn. Sequencing (giải trình tự) RNA đơn tế bào tìm ra loại tế bào bạn không ngờ tới; cytometry định lượng loại bạn đã biết. Hai cách bổ sung cho nhau, và ngày càng được kết hợp, bằng cách đọc thẻ gắn antibody song song với RNA trong cùng một giọt.
+Panel kháng thể là hướng giả thuyết. Bạn chỉ nhìn thấy những dấu ấn bạn đã chọn. Giải trình tự RNA đơn tế bào tìm ra loại tế bào bạn không ngờ tới; cytometry định lượng loại bạn đã biết. Hai cách bổ sung cho nhau, và ngày càng được kết hợp, bằng cách đọc thẻ gắn kháng thể song song với RNA trong cùng một giọt.
 
 ```match
-{"prompt": "Ghép câu hỏi với công cụ phù hợp hơn", "pairs": [["Trong granuloma này có quần thể tế bào mới nào không ngờ tới không?", "Sequencing RNA đơn tế bào"], ["Bao nhiêu phần trăm CD4 T cell tạo IFN-gamma và TNF sau khi kích thích bằng ESAT-6?", "Flow cytometry kèm nhuộm nội bào"], ["Tôi cần 40 dấu ấn protein trên cùng một tế bào", "Mass cytometry"], ["Tôi cần phân lập các tế bào này ra để nuôi cấy", "Flow cytometry có sort"]]}
+{"prompt": "Ghép câu hỏi với công cụ phù hợp hơn", "pairs": [["Trong granuloma này có quần thể tế bào mới nào không ngờ tới không?", "Giải trình tự RNA đơn tế bào"], ["Bao nhiêu phần trăm CD4 T cell tạo IFN-gamma và TNF sau khi kích thích bằng ESAT-6?", "Flow cytometry kèm nhuộm nội bào"], ["Tôi cần 40 dấu ấn protein trên cùng một tế bào", "Mass cytometry"], ["Tôi cần phân lập các tế bào này ra để nuôi cấy", "Flow cytometry có sort"]]}
 ```
 
 ## Trong thực tế
 
 - **Gating là một phán đoán, nên hãy làm cho nó lặp lại được.** Lưu lại chiến lược gating, dùng chứng fluorescence-minus-one, và khi có thể thì dùng phân cụm tự động để kết quả không phụ thuộc vào người vẽ khung.
-- **Điều kiện kích thích quyết định câu trả lời.** Thời gian kích thích, antigen, và chất ức chế vận chuyển protein đều làm thay đổi kết quả cytokine. Hai phòng xét nghiệm báo cáo khác nhau thường là khác ở chỗ này, không phải khác về sinh học.
-- **Hiệu ứng lô cũng áp dụng ở đây.** Lô antibody trôi theo thời gian. Hãy chạy một mẫu tham chiếu, cùng một ống PBMC đông lạnh, trong mọi lô.
-- **PBMC đông lạnh mất bạch cầu hạt.** Nếu neutrophil quan trọng với câu hỏi của bạn thì phải dùng máu toàn phần tươi.
+- **Điều kiện kích thích quyết định câu trả lời.** Thời gian kích thích, kháng nguyên, và chất ức chế vận chuyển protein đều làm thay đổi kết quả cytokine. Hai phòng xét nghiệm báo cáo khác nhau thường là khác ở chỗ này, không phải khác về sinh học.
+- **Hiệu ứng lô cũng áp dụng ở đây.** Lô kháng thể trôi theo thời gian. Hãy chạy một mẫu tham chiếu, cùng một ống PBMC đông lạnh, trong mọi lô.
+- **PBMC đông lạnh mất bạch cầu hạt.** Nếu bạch cầu trung tính quan trọng với câu hỏi của bạn thì phải dùng máu toàn phần tươi.
 
 ## Ý chính
 
 - Cytometry đo protein trên từng tế bào; flow cytometry cho phép sort và phổ biến, mass cytometry mang nhiều dấu ấn hơn nhưng phá hủy tế bào.
-- Một panel cho lao thường hỏi có tế bào nào, chúng ở trạng thái nào, và tạo ra cytokine gì sau kích thích antigen.
-- Phân tích cytokine đặc hiệu antigen là bản chi tiết của IGRA, và các chữ ký đề xuất từ đó thường không lặp lại được giữa các đoàn hệ.
-- Panel chỉ nhìn thấy dấu ấn bạn đã chọn, nên cytometry định lượng quần thể đã biết còn sequencing RNA đơn tế bào khám phá quần thể chưa biết.
+- Một panel cho lao thường hỏi có tế bào nào, chúng ở trạng thái nào, và tạo ra cytokine gì sau kích thích kháng nguyên.
+- Phân tích cytokine đặc hiệu kháng nguyên là bản chi tiết của IGRA, và các chữ ký đề xuất từ đó thường không lặp lại được giữa các đoàn hệ.
+- Panel chỉ nhìn thấy dấu ấn bạn đã chọn, nên cytometry định lượng quần thể đã biết còn giải trình tự RNA đơn tế bào khám phá quần thể chưa biết.
 
 ## Thuật ngữ chính
 
@@ -73,3 +73,10 @@ Panel antibody là hướng giả thuyết. Bạn chỉ nhìn thấy những d�
 - Esaulova E và cộng sự. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
 - Nemes E và cộng sự. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
 - Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Nasir Goronyo N và cộng sự. CD137 in tuberculosis: a scoping review of an emerging immune checkpoint at the crossroads of diagnosis, prognosis, and therapy. *Front Immunol* 2025. [PMID 41256867](https://pubmed.ncbi.nlm.nih.gov/41256867/) · [DOI](https://doi.org/10.3389/fimmu.2025.1682269) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12620493/)
+- Zhu Y và cộng sự. Spectral flow cytometry for high-dimensional immune profiling: from technological advances to multimodal precision immunology. *Front Immunol* 2026. [PMID 43005481](https://pubmed.ncbi.nlm.nih.gov/43005481/) · [DOI](https://doi.org/10.3389/fimmu.2026.2005073) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13746239/)

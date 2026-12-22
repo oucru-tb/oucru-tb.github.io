@@ -41,7 +41,7 @@
 
 Đừng cho lại tất cả cùng lúc, và đừng khởi động lại y nguyên phác đồ cũ một cách máy móc.
 
-### Kéo dài QT trong các phác đồ drug-resistant TB (lao kháng thuốc) hiện nay
+### Kéo dài QT trong các phác đồ lao kháng thuốc hiện nay
 
 Bedaquiline, delamanid, clofazimine và các fluoroquinolone đều kéo dài khoảng QT, và phác đồ hiện nay phối hợp nhiều thuốc trong số đó. Quy tắc thực hành: làm điện tâm đồ nền, chỉnh kali, magie và canxi, biết người bệnh còn dùng thuốc kéo dài QT nào khác, và dùng QTcF chứ không dùng QT chưa hiệu chỉnh. Hãy hành động khi QTcF trên 500 ms được khẳng định.
 
@@ -53,7 +53,7 @@ aDSM (giám sát và xử trí chủ động an toàn thuốc lao) là khung c�
 
 Một người nam dùng BPaLM được một tháng có hemoglobin giảm từ 12,5 xuống 8,9 g/dL và kể bị tê bàn chân.
 
-Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm liều hoặc tạm ngừng; bệnh thần kinh ngoại biên thì có thể không. Hãy kiểm tra công thức máu, đánh giá bệnh thần kinh, bàn với hội đồng drug-resistant TB về giảm liều hoặc tạm ngừng, và báo cáo qua aDSM. Đừng chỉ tiếp tục và hy vọng.
+Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm liều hoặc tạm ngừng; bệnh thần kinh ngoại biên thì có thể không. Hãy kiểm tra công thức máu, đánh giá bệnh thần kinh, bàn với hội đồng lao kháng thuốc về giảm liều hoặc tạm ngừng, và báo cáo qua aDSM. Đừng chỉ tiếp tục và hy vọng.
 
 ## Ý chính
 
@@ -76,3 +76,11 @@ Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm li�
 - Sổ tay thực hành của WHO về lao, Mô-đun 4: điều trị lao kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Saukkonen JJ và cộng sự. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
 - Conradie F và cộng sự. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Maria N và cộng sự. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
+- Kumar R và cộng sự. Acute liver failure from anti-tuberculosis drug-induced liver injury: An update. *World J Hepatol* 2025. [PMID 40501479](https://pubmed.ncbi.nlm.nih.gov/40501479/) · [DOI](https://doi.org/10.4254/wjh.v17.i5.106618) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/)
+- Amiri M và cộng sự. Safety and tolerability of linezolid to treat tuberculosis: a systematic review and meta-analysis. *Respir Res Clin Pract* 2026. [PMID 42740774](https://pubmed.ncbi.nlm.nih.gov/42740774/) · [DOI](https://doi.org/10.36416/1806-3756/e20250464) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13568797/)

@@ -19,13 +19,13 @@ Chữ "không tuân thủ" chỉ gọi tên kết cục và quy lỗi cho ngư�
 
 ### Bằng chứng thực sự ủng hộ điều gì
 
-Một systematic review (tổng quan hệ thống) và phân tích gộp về các can thiệp tuân thủ trong lao thấy nhiều cách tiếp cận cải thiện kết quả điều trị so với tự uống thuốc, trong đó có điều trị có giám sát trực tiếp ở một số hình thức, nhưng lợi ích rõ và nhất quán hơn đến từ **giáo dục và tư vấn người bệnh**, **hỗ trợ tâm lý và vật chất**, và **nhắc nhở cùng truy tìm khi bỏ liều**. Phối hợp nhiều biện pháp hiệu quả hơn bất kỳ biện pháp đơn lẻ nào.
+Một tổng quan hệ thống và phân tích gộp về các can thiệp tuân thủ trong lao thấy nhiều cách tiếp cận cải thiện kết quả điều trị so với tự uống thuốc, trong đó có điều trị có giám sát trực tiếp ở một số hình thức, nhưng lợi ích rõ và nhất quán hơn đến từ **giáo dục và tư vấn người bệnh**, **hỗ trợ tâm lý và vật chất**, và **nhắc nhở cùng truy tìm khi bỏ liều**. Phối hợp nhiều biện pháp hiệu quả hơn bất kỳ biện pháp đơn lẻ nào.
 
 Hãy để ý điều này *không* nói gì. Điều trị có giám sát trực tiếp không mặc nhiên ưu việt; cách tổ chức, và việc nó tạo thêm gánh nặng hay tạo thêm hỗ trợ, mới quyết định nó có ích hay không.
 
 ### Điều trị có giám sát qua video
 
-Một randomised controlled trial (thử nghiệm ngẫu nhiên có đối chứng) ở Anh so sánh giám sát qua video với giám sát trực tiếp. Số người hoàn thành ít nhất 80% số lần giám sát theo lịch cao hơn rõ rệt ở nhóm giám sát qua video. Cách này ít gánh nặng hơn cho người đang đi làm, và bỏ được chi phí đi lại.
+Một thử nghiệm ngẫu nhiên có đối chứng ở Anh so sánh giám sát qua video với giám sát trực tiếp. Số người hoàn thành ít nhất 80% số lần giám sát theo lịch cao hơn rõ rệt ở nhóm giám sát qua video. Cách này ít gánh nặng hơn cho người đang đi làm, và bỏ được chi phí đi lại.
 
 Nó cũng đòi hỏi điện thoại, có mạng, và một người sẵn lòng để mình được quay khi uống thuốc. Đây là lựa chọn tốt, không phải lựa chọn cho tất cả.
 
@@ -54,6 +54,10 @@ Một công nhân xây dựng 26 tuổi bỏ hai tuần thuốc ở tháng thứ
 
 Hãy hỏi thay vì dán nhãn. Anh chuyển tới công trường cách 40 km để làm việc, không tới giám sát hàng ngày được, và không biết là có thể chuyển nơi điều trị. Những vấn đề sửa được là chuyển tuyến điều trị, mô hình giám sát qua video hoặc do gia đình hỗ trợ, và cấp thuốc sao cho không phải đi lại mỗi ngày. Không điều nào trong đó là quyết định dược lý.
 
+```vn
+{"en": "**One sentence in the national guideline shapes care for every Vietnamese TB patient: treatment is directly observed, daily, for everyone.** Decision 162/QĐ-BYT does not restrict DOT to selected patients or to the intensive phase. Second-line treatment is given six days a week, first-line daily.\n\nThat rule is the backbone of person-centred care here, and also its hardest edge: a patient who works away from home, or who is ashamed to be seen at the commune health station, meets the system's requirement head on. The guideline's answer is support rather than enforcement — nutritional, psychological and social support, palliative care, and particular attention to people on long MDR regimens, who face months of daily contact with the health service.\n\nWhen you design a support package in Viet Nam, start from this: the patient has already agreed to be seen every day for months. What you add should reduce the cost of that, not add a second obligation on top of it.", "vi": "**Một câu trong hướng dẫn quốc gia định hình toàn bộ việc chăm sóc người bệnh lao tại Việt Nam: điều trị có kiểm soát trực tiếp, hằng ngày, với mọi người bệnh.** Quyết định 162/QĐ-BYT không giới hạn DOT cho một nhóm người bệnh chọn lọc hay chỉ cho giai đoạn tấn công. Thuốc hàng hai dùng 06 ngày mỗi tuần, thuốc hàng một dùng hằng ngày.\n\nQuy định đó là xương sống của chăm sóc lấy người bệnh làm trung tâm ở đây, đồng thời cũng là cạnh sắc nhất của nó: người bệnh đi làm xa nhà, hoặc ngại bị nhìn thấy ở trạm y tế xã, sẽ va thẳng vào yêu cầu này của hệ thống. Câu trả lời của hướng dẫn là hỗ trợ chứ không phải ép buộc — hỗ trợ dinh dưỡng, tâm lý và xã hội, chăm sóc giảm nhẹ, và quan tâm đặc biệt đến người bệnh lao kháng thuốc dùng phác đồ dài, những người phải tiếp xúc với cơ sở y tế hằng ngày suốt nhiều tháng.\n\nKhi thiết kế một gói hỗ trợ tại Việt Nam, hãy xuất phát từ điều này: người bệnh đã chấp nhận đến gặp nhân viên y tế mỗi ngày trong nhiều tháng. Những gì bạn thêm vào nên làm giảm cái giá của việc đó, chứ không chồng thêm một nghĩa vụ mới."}
+```
+
 ## Ý chính
 
 - Tuân thủ là đặc tính của hệ thống xung quanh người bệnh, không phải nét tính cách.
@@ -74,3 +78,12 @@ Hãy hỏi thay vì dán nhãn. Anh chuyển tới công trường cách 40 km �
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 4: điều trị — chăm sóc và hỗ trợ người bệnh lao. 2022. [WHO](https://www.who.int/publications/i/item/9789240047716)
 - Alipanah N và cộng sự. Tuân thủ điều trị interventions and outcomes of tuberculosis treatment: a systematic review and meta-analysis of trials and observational studies. *PLoS Med* 2018. [PMID 29969463](https://pubmed.ncbi.nlm.nih.gov/29969463/) · [DOI](https://doi.org/10.1371/journal.pmed.1002595)
 - Story A và cộng sự. Smartphone-enabled video-observed versus directly observed treatment for tuberculosis: a randomised controlled superiority trial. *Lancet* 2019. [PMID 30799062](https://pubmed.ncbi.nlm.nih.gov/30799062/) · [DOI](https://doi.org/10.1016/S0140-6736(18)32993-3)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Ramos JP và cộng sự. Comparing adherence strategies and facility DOT in TB care: a systematic review with meta-analysis. *Int J Tuberc Lung Dis* 2026. [PMID 42538630](https://pubmed.ncbi.nlm.nih.gov/42538630/) · [DOI](https://doi.org/10.5588/ijtld.25.0604)
+- Chilala CI và cộng sự. Implementation outcomes of tuberculosis digital adherence technologies: a scoping review using the RE-AIM framework. *BMJ Glob Health* 2025. [PMID 39947715](https://pubmed.ncbi.nlm.nih.gov/39947715/) · [DOI](https://doi.org/10.1136/bmjgh-2024-016535) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11831268/)
+- Bin Qamar RA và cộng sự. Psychosocial Interventions for Improving Treatment Adherence in Tuberculosis Patients: A Scoping Review of Evidence-Based Approaches. *Adv Respir Med* 2026. [PMID 42201235](https://pubmed.ncbi.nlm.nih.gov/42201235/) · [DOI](https://doi.org/10.3390/arm94030032) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13214482/)

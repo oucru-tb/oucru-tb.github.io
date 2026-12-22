@@ -15,8 +15,8 @@
      "Epithelial goblet cell"
     ],
     "vi": [
-     "Neutrophil (bạch cầu trung tính)",
-     "Macrophage (đại thực bào)",
+     "Bạch cầu trung tính",
+     "Đại thực bào",
      "Hồng cầu",
      "Tế bào hình đài biểu mô"
     ]
@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "Alveolar macrophages are the first and main host cells.",
-    "vi": "Alveolar macrophage (đại thực bào phế nang) là tế bào chủ đầu tiên và chính."
+    "vi": "Đại thực bào phế nang là tế bào chủ đầu tiên và chính."
    }
   },
   {
@@ -57,7 +57,7 @@
    "stage": "post",
    "q": {
     "en": "Which type of macrophage death tends to favour bacterial spread?",
-    "vi": "Kiểu chết nào của macrophage (đại thực bào) thường có lợi cho vi khuẩn lan rộng?"
+    "vi": "Kiểu chết nào của đại thực bào thường có lợi cho vi khuẩn lan rộng?"
    },
    "options": {
     "en": [

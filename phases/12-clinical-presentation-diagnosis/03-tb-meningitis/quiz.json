@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "What most strongly predicts outcome in TB meningitis?",
-    "vi": "Yếu tố nào dự báo mạnh nhất kết cục của TB meningitis (lao màng não)?"
+    "vi": "Yếu tố nào dự báo mạnh nhất kết cục của Lao màng não?"
    },
    "options": {
     "en": [
@@ -41,8 +41,8 @@
      "The patient has viral meningitis"
     ],
     "vi": [
-     "Đã loại trừ TB meningitis (lao màng não)",
-     "Chưa loại trừ TB meningitis (lao màng não); hãy tiếp tục điều trị và gửi nuôi cấy",
+     "Đã loại trừ Lao màng não",
+     "Chưa loại trừ Lao màng não; hãy tiếp tục điều trị và gửi nuôi cấy",
      "Mẫu không đạt",
      "Người bệnh bị viêm màng não do virus"
     ]
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "Sensitivity on CSF is limited because the bacillary load is very low. The clinical picture carries weight.",
-    "vi": "Sensitivity (độ nhạy) trên dịch não tủy có giới hạn vì lượng vi khuẩn rất thấp. Bệnh cảnh lâm sàng có trọng lượng riêng."
+    "vi": "Độ nhạy trên dịch não tủy có giới hạn vì lượng vi khuẩn rất thấp. Bệnh cảnh lâm sàng có trọng lượng riêng."
    }
   },
   {
@@ -102,14 +102,14 @@
    "answer": 1,
    "explain": {
     "en": "Sensitivity of smear, Xpert and culture all rise with the volume that can be centrifuged.",
-    "vi": "Sensitivity (độ nhạy) của soi, Xpert và nuôi cấy đều tăng theo thể tích có thể đem ly tâm."
+    "vi": "Độ nhạy của soi, Xpert và nuôi cấy đều tăng theo thể tích có thể đem ly tâm."
    }
   },
   {
    "stage": "post",
    "q": {
     "en": "Which cranial nerve palsy is most characteristic of TB meningitis?",
-    "vi": "Liệt dây thần kinh sọ nào đặc trưng nhất cho TB meningitis (lao màng não)?"
+    "vi": "Liệt dây thần kinh sọ nào đặc trưng nhất cho Lao màng não?"
    },
    "options": {
     "en": [

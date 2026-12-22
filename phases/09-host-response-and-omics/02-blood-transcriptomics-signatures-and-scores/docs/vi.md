@@ -32,7 +32,7 @@ Câu trả lời trung thực đến từ một phân tích gộp, chứ không 
 
 ### Ba gene của Sweeney
 
-Một phân tích đa đoàn hệ trên 14 bộ dữ liệu, 2.572 mẫu, cả người lớn và trẻ em, ở 10 nước, rút ra ba gene từ ba bộ dữ liệu khám phá rồi thẩm định trên mười một bộ còn lại. Diện tích dưới đường cong ROC là 0,90 so với người khỏe, 0,88 so với latent TB infection (nhiễm lao tiềm ẩn) và 0,84 so với bệnh khác. Điểm số không bị nhiễu bởi tình trạng HIV, kháng thuốc hay tiêm BCG, và nó giảm dần trong quá trình điều trị.
+Một phân tích đa đoàn hệ trên 14 bộ dữ liệu, 2.572 mẫu, cả người lớn và trẻ em, ở 10 nước, rút ra ba gene từ ba bộ dữ liệu khám phá rồi thẩm định trên mười một bộ còn lại. Diện tích dưới đường cong ROC là 0,90 so với người khỏe, 0,88 so với nhiễm lao tiềm ẩn và 0,84 so với bệnh khác. Điểm số không bị nhiễu bởi tình trạng HIV, kháng thuốc hay tiêm BCG, và nó giảm dần trong quá trình điều trị.
 
 ### Phân tích gộp đã đặt lại kỳ vọng
 
@@ -41,8 +41,8 @@ Gupta, Turner và cộng sự lấy 17 chữ ký đã công bố và so trực t
 Những điểm chính còn quan trọng hơn bất kỳ chữ ký riêng lẻ nào:
 
 - **Tám chữ ký cho hiệu năng tương đương.** Diện tích dưới đường cong cho lao incipient (sắp phát bệnh) trong hai năm dao động 0,70 đến 0,77. Kích thước chữ ký, từ 1 đến 25 transcript, không tạo khác biệt.
-- **Hiệu năng gần như phụ thuộc hoàn toàn vào việc người đó sắp phát bệnh đến mức nào.** Với ngưỡng ưu tiên specificity (độ đặc hiệu), sensitivity (độ nhạy) trong 24 tháng là 25% đến 40%; trong 3 tháng cuối trước chẩn đoán là 47% đến 81%.
-- **Positive predictive value (giá trị tiên đoán dương) thấp.** Với xác suất tiền nghiệm 2%, PPV là 7% đến 9% trong 24 tháng và 11% đến 14% trong 3 tháng.
+- **Hiệu năng gần như phụ thuộc hoàn toàn vào việc người đó sắp phát bệnh đến mức nào.** Với ngưỡng ưu tiên độ đặc hiệu, độ nhạy trong 24 tháng là 25% đến 40%; trong 3 tháng cuối trước chẩn đoán là 47% đến 81%.
+- **Giá trị tiên đoán dương thấp.** Với xác suất tiền nghiệm 2%, PPV là 7% đến 9% trong 24 tháng và 11% đến 14% trong 3 tháng.
 - **Không chữ ký nào đạt hồ sơ sản phẩm mục tiêu của WHO trong hai năm.** Chúng chỉ tiệm cận mốc đó khi áp dụng trong cửa sổ 3 đến 6 tháng.
 
 Kết luận không phải là chữ ký thất bại. Mà là chúng đo **nguy cơ ngắn hạn**, nên muốn dùng thì phải xét nghiệm lặp lại trên nhóm nguy cơ cao đã chọn lọc.
@@ -67,7 +67,7 @@ pre-test-probability
 - Chữ ký là một danh sách gene cộng quy tắc tạo ra một điểm số duy nhất.
 - Ba gene của Sweeney (GBP5, DUSP3, KLF2) đạt AUC 0,84 đến 0,90 trên 14 bộ dữ liệu và không bị nhiễu bởi HIV, kháng thuốc hay BCG.
 - Trong phân tích gộp so trực tiếp 17 chữ ký, tám chữ ký tương đương nhau, AUC 0,70 đến 0,77 cho lao incipient trong hai năm, bất kể kích thước.
-- Chữ ký đo nguy cơ ngắn hạn: sensitivity tăng mạnh trong vòng 3 tháng trước chẩn đoán, và không chữ ký nào đạt mốc WHO trong trọn hai năm.
+- Chữ ký đo nguy cơ ngắn hạn: độ nhạy tăng mạnh trong vòng 3 tháng trước chẩn đoán, và không chữ ký nào đạt mốc WHO trong trọn hai năm.
 
 ## Thuật ngữ chính
 
@@ -79,8 +79,16 @@ pre-test-probability
 
 ## Đọc thêm
 
-- WHO. Hồ sơ sản phẩm mục tiêu cho xét nghiệm dự báo tiến triển thành lao (lao sắp phát bệnh). 2024. [WHO](https://www.who.int/publications/i/item/9789240092013)
+- WHO. Hồ sơ sản phẩm mục tiêu cho xét nghiệm dự báo tiến triển thành lao (incipient TB). 2024. [WHO](https://www.who.int/publications/i/item/9789240092013)
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
 - Berry MPR và cộng sự. An interferon-inducible neutrophil-driven blood transcriptional signature in human tuberculosis. *Nature* 2010. [PMID 20725040](https://pubmed.ncbi.nlm.nih.gov/20725040/) · [DOI](https://doi.org/10.1038/nature09247)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Zhang X và cộng sự. A narrative review of transcriptomic biomarkers for non-sputum tuberculosis diagnosis and triage: From bench to bedside. *J Infect Public Health* 2026. [PMID 42585900](https://pubmed.ncbi.nlm.nih.gov/42585900/) · [DOI](https://doi.org/10.1016/j.jiph.2026.103329)
+- Yan N và cộng sự. Host-response biomarkers for precision tuberculosis: from immune transcriptomic signatures to clinical risk stratification. *Front Cell Dev Biol* 2026. [PMID 42707592](https://pubmed.ncbi.nlm.nih.gov/42707592/) · [DOI](https://doi.org/10.3389/fcell.2026.1916291) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13547665/)
+- Greenan-Barrett J và cộng sự. Single-gene transcripts for subclinical tuberculosis: an individual participant data meta-analysis. *Lancet Microbe* 2025. [PMID 41046860](https://pubmed.ncbi.nlm.nih.gov/41046860/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101186)

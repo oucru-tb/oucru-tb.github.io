@@ -43,8 +43,8 @@
     "vi": [
      "Vùng lặp làm việc map read mơ hồ và tạo biến thể giả",
      "Các gene này không được phiên mã",
-     "Chúng không chứa mutation (đột biến) nào",
-     "Hóa chất sequencing (giải trình tự) hỏng ở đó"
+     "Chúng không chứa đột biến nào",
+     "Hóa chất giải trình tự hỏng ở đó"
     ]
    },
    "answer": 0,
@@ -93,7 +93,7 @@
      "Nothing could be measured"
     ],
     "vi": [
-     "Tập hợp antigen (kháng nguyên) thay đổi nhưng khả năng bảo vệ không cải thiện",
+     "Tập hợp kháng nguyên thay đổi nhưng khả năng bảo vệ không cải thiện",
      "Khả năng bảo vệ cải thiện rõ rệt",
      "Chủng trở nên có độc lực",
      "Không đo được gì"
@@ -119,7 +119,7 @@
      "Counting smear grade"
     ],
     "vi": [
-     "Chọn antigen cho vắc-xin",
+     "Chọn kháng nguyên cho vắc-xin",
      "Báo cáo kháng isoniazid",
      "Đo thời gian dương tính của nuôi cấy",
      "Đếm mức độ AFB khi soi"
@@ -128,7 +128,7 @@
    "answer": 0,
    "explain": {
     "en": "Antigen questions live precisely in the masked regions.",
-    "vi": "Câu hỏi về antigen (kháng nguyên) nằm đúng trong những vùng bị che."
+    "vi": "Câu hỏi về kháng nguyên nằm đúng trong những vùng bị che."
    }
   }
  ]

@@ -13,7 +13,7 @@
 
 Phác đồ chuẩn được thiết kế cho trường hợp thường gặp. Một số người không thuộc trường hợp thường gặp: kháng cả fluoroquinolone lẫn bedaquiline, từng thất bại với phác đồ rút ngắn, tổn thương hang lan rộng, hoặc có thuốc không dùng được vì thai kỳ, bệnh gan hay tương tác thuốc. Với họ, bạn phải **xây dựng phác đồ**, không phải chọn phác đồ.
 
-Xây phác đồ từ một danh sách thuốc chính là nơi xảy ra phần lớn sai lầm nghiêm trọng trong điều trị drug-resistant TB (lao kháng thuốc), vì cám dỗ là thêm bất cứ thuốc nào sẵn có thay vì đếm xem có mấy thuốc còn khả năng tác dụng.
+Xây phác đồ từ một danh sách thuốc chính là nơi xảy ra phần lớn sai lầm nghiêm trọng trong điều trị lao kháng thuốc, vì cám dỗ là thêm bất cứ thuốc nào sẵn có thay vì đếm xem có mấy thuốc còn khả năng tác dụng.
 
 ## Khái niệm
 
@@ -33,11 +33,11 @@ Phác đồ dài thường bắt đầu với **ít nhất bốn thuốc nhiều
 
 Một thuốc được tính là nhiều khả năng còn tác dụng khi:
 
-- drug susceptibility testing (kháng sinh đồ) cho thấy còn nhạy, với thuốc có xét nghiệm đáng tin cậy; **và**
+- kháng sinh đồ cho thấy còn nhạy, với thuốc có xét nghiệm đáng tin cậy; **và**
 - người bệnh chưa từng thất bại với phác đồ chứa thuốc đó quá một tháng; **và**
 - không có bằng chứng kháng thuốc đó ở nguồn lây.
 
-Hãy để ý các lỗ hổng. Với cycloserine, ethionamide và p-aminosalicylic acid, drug susceptibility testing kiểu hình không đáng tin và chưa có xét nghiệm phân tử tốt. Bạn đang tính những thuốc đó theo xác suất, không theo bằng chứng.
+Hãy để ý các lỗ hổng. Với cycloserine, ethionamide và p-aminosalicylic acid, kháng sinh đồ kiểu hình không đáng tin và chưa có xét nghiệm phân tử tốt. Bạn đang tính những thuốc đó theo xác suất, không theo bằng chứng.
 
 ### Thời gian và hình dạng của một phác đồ dài
 
@@ -55,21 +55,21 @@ Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất b�
 
 ## Trong thực tế
 
-Một người nam 41 tuổi đã dùng phác đồ rút ngắn được năm tháng. Nuôi cấy âm tính ở tháng 2 nhưng dương tính trở lại ở tháng 4 và 5. Drug susceptibility testing lặp lại trên chủng tháng 4 cho thấy kháng rifampicin, isoniazid và fluoroquinolone, còn tính nhạy bedaquiline chưa rõ vì phòng xét nghiệm không làm.
+Một người nam 41 tuổi đã dùng phác đồ rút ngắn được năm tháng. Nuôi cấy âm tính ở tháng 2 nhưng dương tính trở lại ở tháng 4 và 5. Kháng sinh đồ lặp lại trên chủng tháng 4 cho thấy kháng rifampicin, isoniazid và fluoroquinolone, còn tính nhạy bedaquiline chưa rõ vì phòng xét nghiệm không làm.
 
-Việc không nên làm: thêm linezolid vào phác đồ hiện tại. Việc nên làm: coi đây là thất bại điều trị, gửi chủng làm drug susceptibility testing kiểu hình với bedaquiline và sequencing (giải trình tự) (gồm cả *Rv0678*), rà lại tuân thủ và hấp thu, và để hội đồng xây phác đồ dài mới với ít nhất bốn thuốc nhiều khả năng còn tác dụng.
+Việc không nên làm: thêm linezolid vào phác đồ hiện tại. Việc nên làm: coi đây là thất bại điều trị, gửi chủng làm kháng sinh đồ kiểu hình với bedaquiline và giải trình tự (gồm cả *Rv0678*), rà lại tuân thủ và hấp thu, và để hội đồng xây phác đồ dài mới với ít nhất bốn thuốc nhiều khả năng còn tác dụng.
 
 ## Ý chính
 
 - Phác đồ dài là xây, không phải chọn: ít nhất bốn thuốc nhiều khả năng còn tác dụng, ít nhất ba sau khi ngừng một thuốc.
 - Nhóm A (fluoroquinolone, bedaquiline, linezolid) là lõi; thuốc tiêm bị loại vì kết quả kém hơn.
-- "Nhiều khả năng còn tác dụng" cần có drug susceptibility testing nơi có xét nghiệm đáng tin, chưa thất bại với thuốc đó, và nguồn lây không kháng thuốc đó.
+- "Nhiều khả năng còn tác dụng" cần có kháng sinh đồ nơi có xét nghiệm đáng tin, chưa thất bại với thuốc đó, và nguồn lây không kháng thuốc đó.
 - Nền bằng chứng là một phân tích gộp dữ liệu từng người bệnh cỡ lớn, không phải thử nghiệm ngẫu nhiên.
 - Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại.
 
 ## Thuật ngữ chính
 
-**Group A, B and C drugs** (thuốc nhóm A, B, C), **likely effective drug** (thuốc nhiều khả năng còn tác dụng), **individual patient data meta-analysis** (phân tích gộp dữ liệu từng người bệnh), **culture conversion** (chuyển âm nuôi cấy).
+**Group A, B and C drugs** (thuốc nhóm A, B, C), **likely effective drug** (thuốc nhiều khả năng còn tác dụng), **individual patient data meta-analysis** (phân tích gộp dữ liệu từng người bệnh), **nuôi cấy conversion** (chuyển âm nuôi cấy).
 
 
 ## Tự kiểm tra
@@ -80,3 +80,11 @@ Việc không nên làm: thêm linezolid vào phác đồ hiện tại. Việc n
 - Sổ tay thực hành của WHO về lao, Mô-đun 4: điều trị lao kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Ahmad N và cộng sự. Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis. *Lancet* 2018. [PMID 30215381](https://pubmed.ncbi.nlm.nih.gov/30215381/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31644-1)
 - Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Nkomo T và cộng sự. Clinical best practices for caring for people with expanded resistance to newer TB drugs. *IJTLD Open* 2025. [PMID 40530383](https://pubmed.ncbi.nlm.nih.gov/40530383/) · [DOI](https://doi.org/10.5588/ijtldopen.25.0240) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12168730/)
+- Sepulcri C và cộng sự. Recent advances and unmet needs in the treatment of drug-resistant tuberculosis. *Expert Rev Clin Pharmacol* 2025. [PMID 41410344](https://pubmed.ncbi.nlm.nih.gov/41410344/) · [DOI](https://doi.org/10.1080/17512433.2025.2606982)
+- Kwak N và cộng sự. Optimal dosing and duration of linezolid for the treatment of multidrug-resistant and rifampicin-resistant tuberculosis: an individual patient data meta-analysis. *Eur Respir J* 2025. [PMID 40675768](https://pubmed.ncbi.nlm.nih.gov/40675768/) · [DOI](https://doi.org/10.1183/13993003.00315-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371315/)

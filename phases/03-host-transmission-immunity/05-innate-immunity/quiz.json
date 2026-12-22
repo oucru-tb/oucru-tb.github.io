@@ -15,7 +15,7 @@
      "Platelet"
     ],
     "vi": [
-     "Alveolar macrophage",
+     "Đại thực bào phế nang",
      "Tế bào B",
      "Bạch cầu ái toan",
      "Tiểu cầu"
@@ -24,7 +24,7 @@
    "answer": 0,
    "explain": {
     "en": "Alveolar macrophages line the airspaces.",
-    "vi": "Alveolar macrophage (đại thực bào phế nang) nằm trong lòng alveoli (phế nang)."
+    "vi": "Đại thực bào phế nang nằm trong lòng phế nang."
    }
   },
   {
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Tạo bào tử",
-     "Làm tổn thương màng phagosome và vào cytosol (bào tương)",
+     "Làm tổn thương màng phagosome và vào bào tương",
      "Kháng isoniazid",
      "Mọc nhanh hơn trong môi trường cấy"
     ]
@@ -67,8 +67,8 @@
      "BCG blocks it"
     ],
     "vi": [
-     "Không có antigen (kháng nguyên)",
-     "Dendritic cell (tế bào đuôi gai) bị nhiễm di chuyển chậm đến hạch",
+     "Không có kháng nguyên",
+     "Tế bào đuôi gai bị nhiễm di chuyển chậm đến hạch",
      "Tế bào T không nhận biết vi khuẩn lao",
      "BCG ngăn chặn"
     ]

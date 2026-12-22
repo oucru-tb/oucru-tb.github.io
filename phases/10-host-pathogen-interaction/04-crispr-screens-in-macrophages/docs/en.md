@@ -71,3 +71,10 @@ Notice the design choice: the screen selected on bacterial **phenotype**, not on
 - Jani C et al. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
 - Kalam H et al. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
 - Sassetti CM, Rubin EJ. Genetic requirements for mycobacterial survival during infection. *Proc Natl Acad Sci U S A* 2003. [PMID 14569030](https://pubmed.ncbi.nlm.nih.gov/14569030/) · [DOI](https://doi.org/10.1073/pnas.2134250100)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Srivastava K, Pandit B. Genome-wide CRISPR screens and their applications in infectious disease. *Front Genome Ed* 2023. [PMID 37794981](https://pubmed.ncbi.nlm.nih.gov/37794981/) · [DOI](https://doi.org/10.3389/fgeed.2023.1243731) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10546192/)
+- Li J et al. Host-directed therapeutic targets in macrophages and their ligands against mycobacteria tuberculosis. *Infect Immun* 2025. [PMID 40853278](https://pubmed.ncbi.nlm.nih.gov/40853278/) · [DOI](https://doi.org/10.1128/iai.00063-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519779/)

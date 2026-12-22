@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Sequencing (giải trình tự) từ nuôi cấy thì đáng tin nhưng chậm. Sequencing thẳng từ đờm thì nhanh nhưng không đáng tin. Cả hai câu đều không phải khẩu hiệu: chúng mô tả một đánh đổi đo được mà phòng xét nghiệm phải chọn, thường là chọn cho từng mẫu chứ không chọn một lần cho cả dịch vụ.
+Giải trình tự từ nuôi cấy thì đáng tin nhưng chậm. Giải trình tự thẳng từ đờm thì nhanh nhưng không đáng tin. Cả hai câu đều không phải khẩu hiệu: chúng mô tả một đánh đổi đo được mà phòng xét nghiệm phải chọn, thường là chọn cho từng mẫu chứ không chọn một lần cho cả dịch vụ.
 
 Lý do là số học. Mẫu đờm chủ yếu là DNA người và vi khuẩn khoang miệng. Phần DNA *M. tuberculosis* có thể dưới 1%, đôi khi dưới 0,1%. Trong khi chủng nuôi cấy gần như thuần *M. tuberculosis*.
 
@@ -27,7 +27,7 @@ Lý do là số học. Mẫu đờm chủ yếu là DNA người và vi khuẩn 
 | Nguy cơ chọn lọc | chủng mọc ra có thể không đại diện cả quần thể | mẫu đúng như người bệnh khạc ra |
 | Chi phí mỗi bộ gen dùng được | thấp | cao hơn, vì nhiều lần chạy thất bại |
 
-Nuôi cấy là một bộ khuếch đại. Sáu tuần mọc biến vài trăm trực khuẩn thành hàng tỷ, đúng thứ máy sequencing cần.
+Nuôi cấy là một bộ khuếch đại. Sáu tuần mọc biến vài trăm trực khuẩn thành hàng tỷ, đúng thứ máy giải trình tự cần.
 
 ### Nuôi cấy lấy đi gì
 
@@ -35,13 +35,13 @@ Hai thứ, và thứ thứ hai ít được để ý.
 
 **Thời gian.** Sáu tuần là quá muộn để hướng dẫn phác đồ đầu tiên.
 
-**Chọn lọc.** Mọc trong chai là một môi trường chọn lọc. Nếu người bệnh mang hỗn hợp một quần thể nhạy cảm chiếm đa số và một quần thể kháng thiểu số, chai nuôi cấy có thể ưu ái một bên. Quần thể kháng chiếm 3% trong đờm có thể thành 60% sau nuôi cấy, hoặc mất hẳn. Điều này quan trọng với heteroresistance (bài 04-08) và là một lý do khiến sequencing trực tiếp không chỉ là chuyện tiện lợi.
+**Chọn lọc.** Mọc trong chai là một môi trường chọn lọc. Nếu người bệnh mang hỗn hợp một quần thể nhạy cảm chiếm đa số và một quần thể kháng thiểu số, chai nuôi cấy có thể ưu ái một bên. Quần thể kháng chiếm 3% trong đờm có thể thành 60% sau nuôi cấy, hoặc mất hẳn. Điều này quan trọng với heteroresistance (bài 04-08) và là một lý do khiến giải trình tự trực tiếp không chỉ là chuyện tiện lợi.
 
 ### Cái gì quyết định thành công khi không nuôi cấy
 
-Yếu tố dự đoán tốt nhất là tải lượng vi khuẩn, trên thực tế là mức độ sputum smear microscopy (soi đờm) hoặc phân loại bán định lượng của Xpert.
+Yếu tố dự đoán tốt nhất là tải lượng vi khuẩn, trên thực tế là mức độ soi đờm hoặc phân loại bán định lượng của Xpert.
 
-- **Soi dương tính, tải lượng cao:** sequencing trực tiếp thường chạy được.
+- **Soi dương tính, tải lượng cao:** giải trình tự trực tiếp thường chạy được.
 - **Soi âm tính, Xpert "very low":** thường không đủ DNA.
 
 Votintseva và cộng sự tách DNA trực tiếp từ 40 bệnh phẩm hô hấp soi dương tính. *M. tuberculosis* được nhận diện ở cả 39 mẫu tách được DNA, nhưng chỉ 24 mẫu (62%) cho đủ dữ liệu để dự đoán kháng thuốc. Mọi dự đoán đưa ra đều khớp kiểu hình của phòng xét nghiệm tham chiếu, và vị trí phát sinh loài khớp với chủng nuôi cấy.
@@ -54,34 +54,34 @@ Nếu không tăng được lượng DNA *M. tuberculosis*, bạn có thể bỏ
 
 - **Differential lysis (ly giải chọn lọc)** phá tế bào người và rửa trôi DNA của chúng trước khi phá vỡ vi khuẩn lao.
 - **Target capture (bắt đích)** dùng đầu dò gắn biotin bổ sung với bộ gen *M. tuberculosis* để câu DNA của nó ra.
-- **Khuếch đại đích** (bài 04-11) từ bỏ cả bộ gen và chỉ khuếch đại những gene quan trọng, nên chạy được ở tải lượng mà sequencing toàn bộ gen không chạy nổi. Jouet và cộng sự dự đoán được kiểu hình kháng thuốc không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên 1.494 mẫu đờm khó ở Cộng hòa Dân chủ Congo.
+- **Khuếch đại đích** (bài 04-11) từ bỏ cả bộ gen và chỉ khuếch đại những gene quan trọng, nên chạy được ở tải lượng mà giải trình tự toàn bộ gen không chạy nổi. Jouet và cộng sự dự đoán được kiểu hình kháng thuốc không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên 1.494 mẫu đờm khó ở Cộng hòa Dân chủ Congo.
 
 ```match
-{"prompt": "Ghép bệnh phẩm với hướng xử lý hợp lý", "pairs": [["Đờm soi 3+, nghi MDR-TB (lao đa kháng), cần kết quả trong tuần này", "Sequencing đích trực tiếp"], ["Đờm soi âm tính, giám sát thường quy", "Nuôi cấy, rồi sequencing toàn bộ gen"], ["Chai nuôi cấy dương tính ở phòng xét nghiệm tham chiếu", "Sequencing toàn bộ gen từ nuôi cấy"], ["Dịch não tủy tải lượng rất thấp", "Không dùng cả hai; dùng Xpert Ultra và điều trị"]]}
+{"prompt": "Ghép bệnh phẩm với hướng xử lý hợp lý", "pairs": [["Đờm soi 3+, nghi MDR-TB (lao đa kháng), cần kết quả trong tuần này", "Giải trình tự đích trực tiếp"], ["Đờm soi âm tính, giám sát thường quy", "Nuôi cấy, rồi giải trình tự toàn bộ gen"], ["Chai nuôi cấy dương tính ở phòng xét nghiệm tham chiếu", "Giải trình tự toàn bộ gen từ nuôi cấy"], ["Dịch não tủy tải lượng rất thấp", "Không dùng cả hai; dùng Xpert Ultra và điều trị"]]}
 ```
 
 ### Nhiễm tạp là cái giá ẩn
 
-Sequencing trực tiếp nghĩa là sequencing mọi thứ trong mẫu. Nếu pipeline không loại các read không phải vi khuẩn lao, một số sẽ gióng vào bộ gen tham chiếu một cách tồi tệ và tạo ra biến thể không có thật. Goig và cộng sự cho thấy chỉ nhiễm tạp nhẹ cũng đủ sinh ra hàng trăm SNP dương tính giả và âm tính giả. Bài 04-04 bàn về chuyện này.
+Giải trình tự trực tiếp nghĩa là giải trình tự mọi thứ trong mẫu. Nếu pipeline không loại các read không phải vi khuẩn lao, một số sẽ gióng vào bộ gen tham chiếu một cách tồi tệ và tạo ra biến thể không có thật. Goig và cộng sự cho thấy chỉ nhiễm tạp nhẹ cũng đủ sinh ra hàng trăm SNP dương tính giả và âm tính giả. Bài 04-04 bàn về chuyện này.
 
 ## Trong thực tế
 
 - **Quyết định theo từng mẫu, không theo cả phòng xét nghiệm.** Mức độ soi đã có sẵn trên phiếu. Hãy dùng nó.
 - **Lường trước tỷ lệ thất bại và chuẩn bị sẵn.** Quy trình trực tiếp thành công 60% là hữu ích nếu phương án dự phòng là nuôi cấy, và nguy hiểm nếu không có phương án dự phòng.
 - **Không bao giờ báo "nhạy cảm" từ một lần chạy trực tiếp thất bại.** Không có dữ liệu không phải bằng chứng của nhạy cảm. Hãy báo "không đủ dữ liệu" và chờ nuôi cấy.
-- **Giữ nuôi cấy song song cho mọi mẫu sẽ dùng cho giám sát hoặc phân tích lây truyền.** Những lần chạy trực tiếp thất bại để lại lỗ hổng trong phylogenetic tree (cây phát sinh loài), và các lỗ hổng đó có quy luật: tải lượng thấp, thường là người nhiễm HIV, thường là trẻ em.
+- **Giữ nuôi cấy song song cho mọi mẫu sẽ dùng cho giám sát hoặc phân tích lây truyền.** Những lần chạy trực tiếp thất bại để lại lỗ hổng trong cây phát sinh loài, và các lỗ hổng đó có quy luật: tải lượng thấp, thường là người nhiễm HIV, thường là trẻ em.
 - **Tính cả bước làm giàu vào thời gian trả kết quả.** Target capture thêm một ngày làm việc.
 
 ```case
-{"title": "Chọn đường nào cho mẫu này?", "start": "s1", "steps": {"s1": {"text": "Nam 34 tuổi, đã điều trị lao trước đây, đờm soi 3+, Xpert MTB/RIF Ultra dương tính và phát hiện kháng rifampicin. Bác sĩ muốn có hồ sơ kháng thuốc đầy đủ càng nhanh càng tốt.", "choices": [{"label": "Chỉ gửi nuôi cấy rồi sequencing toàn bộ gen", "next": "s2"}, {"label": "Sequencing đích sâu trực tiếp trên đờm, đồng thời nuôi cấy song song", "next": "s3"}, {"label": "Điều trị theo kinh nghiệm, không sequencing gì cả", "next": "s4"}]}, "s2": {"text": "Cuối cùng vẫn đúng, nhưng chậm. Bốn đến sáu tuần nữa mới có hồ sơ đầy đủ. Người bệnh cần phác đồ hàng hai ngay bây giờ, mà chọn giữa phác đồ ngắn có bedaquiline và phác đồ cá thể hóa lại phụ thuộc vào tình trạng fluoroquinolone.", "choices": [{"label": "Thêm một xét nghiệm trực tiếp", "next": "s3"}]}, "s3": {"text": "Đây là hướng tốt hơn. Mức soi cao dự báo đủ DNA cho phương pháp trực tiếp. Sequencing đích cho kết quả fluoroquinolone và hàng hai trong vài ngày; nuôi cấy song song cung cấp xác nhận kiểu hình và một bộ gen cho giám sát.", "end": true}, "s4": {"text": "Ở người đã điều trị trước đây và đã xác nhận kháng rifampicin, điều trị theo kinh nghiệm mà không biết tình trạng fluoroquinolone có nguy cơ cho một phác đồ trông có vẻ hiệu quả nhưng chỉ có hai thuốc còn tác dụng.", "choices": [{"label": "Xem lại", "next": "s3"}]}}}
+{"title": "Chọn đường nào cho mẫu này?", "start": "s1", "steps": {"s1": {"text": "Nam 34 tuổi, đã điều trị lao trước đây, đờm soi 3+, Xpert MTB/RIF Ultra dương tính và phát hiện kháng rifampicin. Bác sĩ muốn có hồ sơ kháng thuốc đầy đủ càng nhanh càng tốt.", "choices": [{"label": "Chỉ gửi nuôi cấy rồi giải trình tự toàn bộ gen", "next": "s2"}, {"label": "Giải trình tự đích sâu trực tiếp trên đờm, đồng thời nuôi cấy song song", "next": "s3"}, {"label": "Điều trị theo kinh nghiệm, không giải trình tự gì cả", "next": "s4"}]}, "s2": {"text": "Cuối cùng vẫn đúng, nhưng chậm. Bốn đến sáu tuần nữa mới có hồ sơ đầy đủ. Người bệnh cần phác đồ hàng hai ngay bây giờ, mà chọn giữa phác đồ ngắn có bedaquiline và phác đồ cá thể hóa lại phụ thuộc vào tình trạng fluoroquinolone.", "choices": [{"label": "Thêm một xét nghiệm trực tiếp", "next": "s3"}]}, "s3": {"text": "Đây là hướng tốt hơn. Mức soi cao dự báo đủ DNA cho phương pháp trực tiếp. Giải trình tự đích cho kết quả fluoroquinolone và hàng hai trong vài ngày; nuôi cấy song song cung cấp xác nhận kiểu hình và một bộ gen cho giám sát.", "end": true}, "s4": {"text": "Ở người đã điều trị trước đây và đã xác nhận kháng rifampicin, điều trị theo kinh nghiệm mà không biết tình trạng fluoroquinolone có nguy cơ cho một phác đồ trông có vẻ hiệu quả nhưng chỉ có hai thuốc còn tác dụng.", "choices": [{"label": "Xem lại", "next": "s3"}]}}}
 ```
 
 ## Ý chính
 
-- Nuôi cấy cô đặc DNA *M. tuberculosis* từ dưới 1% của mẫu đờm lên trên 95%, nên vẫn là nền tảng của phần lớn công việc sequencing.
+- Nuôi cấy cô đặc DNA *M. tuberculosis* từ dưới 1% của mẫu đờm lên trên 95%, nên vẫn là nền tảng của phần lớn công việc giải trình tự.
 - Cái giá là sáu tuần và một bước chọn lọc có thể làm méo tỷ lệ của quần thể hỗn hợp.
-- Sequencing toàn bộ gen trực tiếp thành công ở 62% mẫu soi dương tính trong nghiên cứu Oxford, và ít khả năng thành công hơn nhiều khi soi âm tính.
-- Làm giàu bằng differential lysis, target capture hoặc khuếch đại đích là con đường trung gian thực tế; sequencing amplicon đích dự đoán được kiểu hình không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên các mẫu đờm khó ở Congo.
+- Giải trình tự toàn bộ gen trực tiếp thành công ở 62% mẫu soi dương tính trong nghiên cứu Oxford, và ít khả năng thành công hơn nhiều khi soi âm tính.
+- Làm giàu bằng differential lysis, target capture hoặc khuếch đại đích là con đường trung gian thực tế; giải trình tự amplicon đích dự đoán được kiểu hình không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên các mẫu đờm khó ở Congo.
 - Một lần chạy trực tiếp thất bại nghĩa là không có thông tin, không bao giờ là "nhạy cảm".
 
 ## Thuật ngữ chính
@@ -97,3 +97,11 @@ Sequencing trực tiếp nghĩa là sequencing mọi thứ trong mẫu. Nếu pi
 - Jouet A và cộng sự. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Goig GA và cộng sự. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Chen Y và cộng sự. Transforming tuberculosis diagnosis with clinical metagenomics: progress and roadblocks. *J Clin Microbiol* 2025. [PMID 40970697](https://pubmed.ncbi.nlm.nih.gov/40970697/) · [DOI](https://doi.org/10.1128/jcm.00537-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12710363/)
+- Mann BC và cộng sự. Systematic review and meta-analysis of protocols and sequencing yield for whole genome sequencing of Mycobacterium tuberculosis directly from sputum samples. *Tuberculosis (Edinb)* 2026. [PMID 41633150](https://pubmed.ncbi.nlm.nih.gov/41633150/) · [DOI](https://doi.org/10.1016/j.tube.2026.102743)
+- Conceição EC và cộng sự. Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis. *Microb Genom* 2025. [PMID 41277813](https://pubmed.ncbi.nlm.nih.gov/41277813/) · [DOI](https://doi.org/10.1099/mgen.0.001565) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/)

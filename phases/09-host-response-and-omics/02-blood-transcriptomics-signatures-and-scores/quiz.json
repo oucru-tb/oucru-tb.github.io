@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Sensitivity was 25 to 40% over 24 months but 47 to 81% over 3 months. What is the practical implication?",
-    "vi": "Sensitivity (độ nhạy) là 25 đến 40% trong 24 tháng nhưng 47 đến 81% trong 3 tháng. Hệ quả thực tế là gì?"
+    "vi": "Độ nhạy là 25 đến 40% trong 24 tháng nhưng 47 đến 81% trong 3 tháng. Hệ quả thực tế là gì?"
    },
    "options": {
     "en": [
@@ -44,7 +44,7 @@
      "Nên dùng xét nghiệm một lần, thật sớm",
      "Nên xét nghiệm lặp lại theo chu kỳ trên nhóm nguy cơ cao đã chọn lọc",
      "Xét nghiệm này vô dụng",
-     "Nên hạ specificity (độ đặc hiệu) xuống"
+     "Nên hạ độ đặc hiệu xuống"
     ]
    },
    "answer": 1,
@@ -69,8 +69,8 @@
     "vi": [
      "Khoảng 8 người trong số đó sẽ phát bệnh lao và 92 người thì không",
      "Khoảng 92 người trong số đó sẽ phát bệnh lao",
-     "Cả 100 người đều latent TB infection (nhiễm lao tiềm ẩn)",
-     "Specificity (độ đặc hiệu) của xét nghiệm là 8%"
+     "Cả 100 người đều nhiễm lao tiềm ẩn",
+     "Độ đặc hiệu của xét nghiệm là 8%"
     ]
    },
    "answer": 0,

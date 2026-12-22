@@ -147,3 +147,11 @@ The bacterium is not passive either. It manipulates host lipid metabolism to cre
 - Clay H, Volkman HE, Ramakrishnan L. Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and macrophage death. *Immunity* 2008;29:283–94. [PMID 18691913](https://pubmed.ncbi.nlm.nih.gov/18691913/) · [DOI](https://doi.org/10.1016/j.immuni.2008.06.011)
 - Lin PL et al. Tumor necrosis factor neutralization results in disseminated disease in acute and latent *Mycobacterium tuberculosis* infection with normal granuloma structure in a cynomolgus macaque model. *Arthritis Rheum* 2010;62:340–50. [PMID 20112395](https://pubmed.ncbi.nlm.nih.gov/20112395/) · [DOI](https://doi.org/10.1002/art.27271)
 - [TB Granulomas Atlas, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022): multiplexed tissue images to explore.
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Mastrostefano E et al. Granuloma-like structures in tuberculosis a critical review of their biology, quantitative behavior, and translational use. *FEMS Microbiol Rev* 2026. [PMID 42905457](https://pubmed.ncbi.nlm.nih.gov/42905457/) · [DOI](https://doi.org/10.1093/femsre/fuag053) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13741237/)
+- Lyu J et al. Understanding the development of tuberculous granulomas: insights into host protection and pathogenesis, a review in humans and animals. *Front Immunol* 2024. [PMID 39717773](https://pubmed.ncbi.nlm.nih.gov/39717773/) · [DOI](https://doi.org/10.3389/fimmu.2024.1427559) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11663721/)
+- Krueger G et al. Microenvironments of tuberculous granuloma: advances and opportunities for therapy. *Front Immunol* 2025. [PMID 40196129](https://pubmed.ncbi.nlm.nih.gov/40196129/) · [DOI](https://doi.org/10.3389/fimmu.2025.1575133) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11973276/)

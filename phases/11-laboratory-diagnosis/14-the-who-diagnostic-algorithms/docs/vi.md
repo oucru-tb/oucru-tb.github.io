@@ -11,23 +11,23 @@
 
 ## Vấn đề
 
-Mỗi bài trước trong giai đoạn này mô tả một xét nghiệm. Người bệnh không đến với một xét nghiệm; họ đến với một cơn ho, một cơn sốt, hay một hạch cổ. Thuật toán chính là thứ biến một thực đơn xét nghiệm thành một chuỗi quyết định, và đó cũng là nơi các xét nghiệm tốt hay bị lãng phí nhất: một hộp test dùng cho sai người, một culture (nuôi cấy) không bao giờ được gửi, một kết quả kháng thuốc về đến nơi sau khi phác đồ đã chốt.
+Mỗi bài trước trong giai đoạn này mô tả một xét nghiệm. Người bệnh không đến với một xét nghiệm; họ đến với một cơn ho, một cơn sốt, hay một hạch cổ. Thuật toán chính là thứ biến một thực đơn xét nghiệm thành một chuỗi quyết định, và đó cũng là nơi các xét nghiệm tốt hay bị lãng phí nhất: một hộp test dùng cho sai người, một nuôi cấy (nuôi cấy) không bao giờ được gửi, một kết quả kháng thuốc về đến nơi sau khi phác đồ đã chốt.
 
 ## Khái niệm
 
 ### Một quy tắc đã thay đổi tất cả
 
-**Một test phân tử nhanh, chứ không phải soi smear (tiêu bản nhuộm), là xét nghiệm đầu tiên cho mọi người nghi lao.** WHO nêu điều này cho cả người lớn và trẻ em, cả lao phổi và ngoài phổi, có hay không nhiễm HIV. Mọi phần còn lại của thuật toán đều suy ra từ đó.
+**Một test phân tử nhanh, chứ không phải nhuộm soi, là xét nghiệm đầu tiên cho mọi người nghi lao.** WHO nêu điều này cho cả người lớn và trẻ em, cả lao phổi và ngoài phổi, có hay không nhiễm HIV. Mọi phần còn lại của thuật toán đều suy ra từ đó.
 
-Lý do là phép tính số học. Soi smear bỏ sót khoảng một nửa số ca lao phổi và toàn bộ tình trạng kháng thuốc. Test phân tử tìm được nhiều ca hơn và báo luôn rifampicin trong cùng một lần chạy.
+Lý do là phép tính số học. Nhuộm soi bỏ sót khoảng một nửa số ca lao phổi và toàn bộ tình trạng kháng thuốc. Test phân tử tìm được nhiều ca hơn và báo luôn rifampicin trong cùng một lần chạy.
 
 ### Chuỗi cốt lõi
 
 1. **Nghi lao** → test phân tử nhanh (Xpert Ultra, Truenat, hoặc test được khuyến cáo khác) trên bệnh phẩm tốt nhất có được.
-2. **Phát hiện lao** → hành động ngay theo kết quả rifampicin, và gửi làm xét nghiệm kháng thuốc tiếp theo: Xpert MTB/XDR, LPA, tNGS hoặc drug susceptibility testing (kháng sinh đồ) dựa trên nuôi cấy.
+2. **Phát hiện lao** → hành động ngay theo kết quả rifampicin, và gửi làm xét nghiệm kháng thuốc tiếp theo: Xpert MTB/XDR, LPA, tNGS hoặc kháng sinh đồ dựa trên nuôi cấy.
 3. **Phát hiện lao, phát hiện kháng rifampicin** → bắt đầu phác đồ phù hợp; khẳng định lại ở nơi xác suất tiền nghiệm thấp; xét nghiệm tình trạng fluoroquinolone khẩn trương.
-4. **Không phát hiện lao, nhưng nghi ngờ lâm sàng vẫn còn** → đừng dừng lại. Làm lại trên bệnh phẩm tốt hơn, gửi culture, cân nhắc loại bệnh phẩm khác, và cân nhắc điều trị theo lâm sàng ở người bệnh nặng.
-5. **Culture và drug susceptibility testing song song** cho mọi người nếu nguồn lực cho phép, và luôn luôn ở người đã từng điều trị và người thất bại điều trị.
+4. **Không phát hiện lao, nhưng nghi ngờ lâm sàng vẫn còn** → đừng dừng lại. Làm lại trên bệnh phẩm tốt hơn, gửi nuôi cấy, cân nhắc loại bệnh phẩm khác, và cân nhắc điều trị theo lâm sàng ở người bệnh nặng.
+5. **Nuôi cấy và kháng sinh đồ song song** cho mọi người nếu nguồn lực cho phép, và luôn luôn ở người đã từng điều trị và người thất bại điều trị.
 
 ### Thuật toán rẽ nhánh ở đâu
 
@@ -35,7 +35,7 @@ Lý do là phép tính số học. Soi smear bỏ sót khoảng một nửa số
 | --- | --- |
 | Người nhiễm HIV, bệnh nặng hoặc CD4 thấp | Thêm LF-LAM nước tiểu; không chờ đờm; điều trị sớm |
 | Trẻ em | Chấp nhận bệnh phẩm không phải đờm (phân, dịch dạ dày, dịch hút mũi họng); coi kết quả trace là dương tính; test âm tính không loại trừ lao |
-| Nghi lao ngoài phổi | Xpert Ultra được khuyến cáo trên dịch não tủy, hạch và một số bệnh phẩm khác; gửi thể tích lớn nhất có thể; luôn gửi culture và histology (mô bệnh học) khi có mô |
+| Nghi lao ngoài phổi | Xpert Ultra được khuyến cáo trên dịch não tủy, hạch và một số bệnh phẩm khác; gửi thể tích lớn nhất có thể; luôn gửi nuôi cấy và mô bệnh học khi có mô |
 | Đã từng điều trị, tiếp xúc ca kháng thuốc, hoặc đang thất bại điều trị | Xét nghiệm kháng thuốc không phải tùy chọn; bắt đầu cùng lúc với chẩn đoán |
 | Sàng lọc (ví dụ người tiếp xúc, trại giam, người nhiễm HIV) | Công cụ sàng lọc khác công cụ chẩn đoán: triệu chứng, X-quang ngực, phát hiện có hỗ trợ máy tính và CRP để phân loại trước, rồi mới đến test phân tử khẳng định |
 
@@ -52,19 +52,23 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 ## Trong thực tế
 
 ```order
-{"prompt": "Sắp xếp các bước chẩn đoán theo đúng thứ tự thuật toán của WHO.", "items": ["Xác định một người nghi lao", "Lấy bệnh phẩm tốt nhất có được", "Test phân tử nhanh làm xét nghiệm đầu tiên", "Hành động theo kết quả rifampicin và gửi xét nghiệm kháng thuốc tiếp theo", "Gửi culture và drug susceptibility testing, nhất là khi test phân tử âm tính mà vẫn còn nghi ngờ"], "explain": "Bước hay bị bỏ qua nhất là bước cuối. Một test nhanh âm tính ở người bệnh mà bạn vẫn còn lo lắng không phải là điểm kết thúc."}
+{"prompt": "Sắp xếp các bước chẩn đoán theo đúng thứ tự thuật toán của WHO.", "items": ["Xác định một người nghi lao", "Lấy bệnh phẩm tốt nhất có được", "Test phân tử nhanh làm xét nghiệm đầu tiên", "Hành động theo kết quả rifampicin và gửi xét nghiệm kháng thuốc tiếp theo", "Gửi nuôi cấy và kháng sinh đồ, nhất là khi test phân tử âm tính mà vẫn còn nghi ngờ"], "explain": "Bước hay bị bỏ qua nhất là bước cuối. Một test nhanh âm tính ở người bệnh mà bạn vẫn còn lo lắng không phải là điểm kết thúc."}
 ```
 
 ```case
 {"title": "Vẫn ho sau khi xét nghiệm âm tính", "start": "s1", "steps": {
  "s1": {"text": "Phụ nữ 38 tuổi ho 6 tuần, sụt cân, X-quang ngực bất thường. Xpert Ultra trên một mẫu: không phát hiện MTB. Làm gì tiếp?", "choices": [
-  {"label": "Làm lại trên một mẫu bệnh phẩm chất lượng tốt và gửi culture", "next": "s2"},
+  {"label": "Làm lại trên một mẫu bệnh phẩm chất lượng tốt và gửi nuôi cấy", "next": "s2"},
   {"label": "Trấn an rằng đã loại trừ lao", "feedback": "Một test nhanh âm tính đơn lẻ không loại trừ lao, nhất là khi triệu chứng và hình ảnh đều phù hợp. Thuật toán vẫn tiếp tục.", "correct": false},
   {"label": "Bắt đầu điều trị lao ngay", "feedback": "Người bệnh không nặng và vẫn có thể làm thêm xét nghiệm. Điều trị theo kinh nghiệm dành cho người không thể chờ.", "correct": false}]},
- "s2": {"text": "Xpert làm lại cũng âm tính. Culture đang chờ. Người bệnh không nặng. Giờ làm gì?", "choices": [
-  {"label": "Thăm dò các chẩn đoán khác trong khi chờ culture, và hẹn khám lại", "next": "s3"},
-  {"label": "Kết luận không mắc lao và cho về", "feedback": "Culture đang chờ và nó phát hiện thêm ca so với test phân tử. Khám lại là một phần của thuật toán.", "correct": false}]},
- "s3": {"text": "Culture mọc M. tuberculosis sau 3 tuần; drug susceptibility testing cho thấy chủng nhạy cảm hoàn toàn.", "end": "Culture tìm ra điều mà hai test phân tử đã bỏ sót. Đó đúng là lý do thuật toán vẫn giữ nó."}}}
+ "s2": {"text": "Xpert làm lại cũng âm tính. Nuôi cấy đang chờ. Người bệnh không nặng. Giờ làm gì?", "choices": [
+  {"label": "Thăm dò các chẩn đoán khác trong khi chờ nuôi cấy, và hẹn khám lại", "next": "s3"},
+  {"label": "Kết luận không mắc lao và cho về", "feedback": "Nuôi cấy đang chờ và nó phát hiện thêm ca so với test phân tử. Khám lại là một phần của thuật toán.", "correct": false}]},
+ "s3": {"text": "Nuôi cấy mọc M. tuberculosis sau 3 tuần; kháng sinh đồ cho thấy chủng nhạy cảm hoàn toàn.", "end": "Nuôi cấy tìm ra điều mà hai test phân tử đã bỏ sót. Đó đúng là lý do thuật toán vẫn giữ nó."}}}
+```
+
+```vn
+{"en": "**Viet Nam has its own numbered algorithms, and two national twists worth knowing.** Decision 162/QĐ-BYT contains eight diagnostic algorithms (Sơ đồ 1 to 8) covering adults, children, people living with HIV, extrapulmonary disease and drug-resistant TB. They follow the WHO logic you have just learned, with the molecular test first.\n\nTwo details are specific to the national guideline. First, **software using artificial intelligence may be used to assist chest X-ray reading**, which the guideline states explicitly rather than leaving to local practice. Second, the three entry doors to investigation are written into the suspect definition: clinical symptoms, a risk condition, **or** an abnormal chest X-ray alone. A person with no symptoms at all enters the pathway on the film.\n\nWhen you apply an algorithm in Viet Nam, check it against the numbered sơ đồ rather than the WHO figure, because the two differ in the detail that decides the next test.", "vi": "**Việt Nam có hệ thống sơ đồ đánh số riêng, kèm hai điểm đặc thù đáng nhớ.** Quyết định 162/QĐ-BYT gồm tám sơ đồ chẩn đoán (Sơ đồ 1 đến 8) bao phủ người lớn, trẻ em, người nhiễm HIV, lao ngoài phổi và lao kháng thuốc. Các sơ đồ này theo đúng logic của WHO mà bạn vừa học, với xét nghiệm sinh học phân tử đứng đầu.\n\nHai chi tiết mang tính đặc thù quốc gia. Thứ nhất, **có thể sử dụng phần mềm trí tuệ nhân tạo hỗ trợ đọc phim Xquang ngực**, điều mà hướng dẫn nêu rõ chứ không để tuyến dưới tự quyết. Thứ hai, ba cửa vào quy trình chẩn đoán được viết thẳng vào định nghĩa người nghi mắc lao: triệu chứng lâm sàng, tình trạng bệnh lý hoặc yếu tố nguy cơ, **hoặc** chỉ riêng hình ảnh bất thường nghi lao trên Xquang ngực. Một người hoàn toàn không có triệu chứng vẫn vào quy trình nhờ phim chụp.\n\nKhi áp dụng một sơ đồ tại Việt Nam, hãy đối chiếu với sơ đồ đánh số trong hướng dẫn quốc gia thay vì hình trong tài liệu WHO, vì hai bên khác nhau đúng ở chi tiết quyết định xét nghiệm kế tiếp."}
 ```
 
 ## Ý chính
@@ -79,9 +83,9 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 
 ```reveal
 [
- {"q": "Vì sao WHO đặt test phân tử, chứ không phải soi smear, ở vị trí đầu tiên?", "a": "Soi smear bỏ sót khoảng một nửa số ca lao phổi và không nói gì về kháng thuốc. Test phân tử tìm được nhiều ca hơn và cho kết quả rifampicin trong cùng một lần chạy."},
+ {"q": "Vì sao WHO đặt test phân tử, chứ không phải nhuộm soi, ở vị trí đầu tiên?", "a": "Nhuộm soi bỏ sót khoảng một nửa số ca lao phổi và không nói gì về kháng thuốc. Test phân tử tìm được nhiều ca hơn và cho kết quả rifampicin trong cùng một lần chạy."},
  {"q": "Vì sao cùng một kết quả Xpert lại mang ý nghĩa khác nhau ở bước 1 và bước 4 của thuật toán?", "a": "Vì xác suất tiền nghiệm khác nhau. Quần thể đi đến bước 4 đã được lọc qua rồi, nên giá trị tiên đoán thay đổi."},
- {"q": "Thất bại thuật toán thường gặp nhất mà chính bạn có thể ngăn được là gì?", "a": "Dừng lại sau một test âm tính trên bệnh phẩm kém. Làm lại trên bệnh phẩm tốt và gửi culture thường nằm trong tầm tay."}
+ {"q": "Thất bại thuật toán thường gặp nhất mà chính bạn có thể ngăn được là gì?", "a": "Dừng lại sau một test âm tính trên bệnh phẩm kém. Làm lại trên bệnh phẩm tốt và gửi nuôi cấy thường nằm trong tầm tay."}
 ]
 ```
 
@@ -101,3 +105,12 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 - Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Kay AW và cộng sự. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Léveillé N và cộng sự. A review of tuberculosis diagnostic guidelines: identification of areas of consensus and divergence to support diagnostic access decision-making. *J Clin Microbiol* 2026. [PMID 43012554](https://pubmed.ncbi.nlm.nih.gov/43012554/) · [DOI](https://doi.org/10.1128/jcm.01206-25)
+- Kendall EA và cộng sự. Whom tuberculosis tests detect and why it matters: implications for diagnostic algorithms. *Lancet Microbe* 2025. [PMID 41115442](https://pubmed.ncbi.nlm.nih.gov/41115442/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101237) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/)
+- Olbrich L và cộng sự. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)

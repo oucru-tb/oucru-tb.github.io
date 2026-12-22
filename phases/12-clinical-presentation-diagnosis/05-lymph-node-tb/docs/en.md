@@ -104,3 +104,10 @@ Both are why response is judged clinically over time, not by node size on one da
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Fontanilla JM, Barnes A, von Reyn CF. Current diagnosis and management of peripheral tuberculous lymphadenitis. *Clin Infect Dis* 2011. [PMID 21865192](https://pubmed.ncbi.nlm.nih.gov/21865192/) · [DOI](https://doi.org/10.1093/cid/cir454)
 - Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Chen ZK et al. Exploring the accuracy of the Xpert MTB/RIF assay in detecting lymph node tuberculosis: A systematic review and meta-analysis. *PLoS One* 2025. [PMID 40333873](https://pubmed.ncbi.nlm.nih.gov/40333873/) · [DOI](https://doi.org/10.1371/journal.pone.0321507) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12057916/)
+- Biswas C et al. The Effect of Add-On Corticosteroids on Treatment Outcomes in Lymph Node Tuberculosis: A Systematic Review and Meta-Analysis. *Trop Med Int Health* 2026. [PMID 41387332](https://pubmed.ncbi.nlm.nih.gov/41387332/) · [DOI](https://doi.org/10.1111/tmi.70065)

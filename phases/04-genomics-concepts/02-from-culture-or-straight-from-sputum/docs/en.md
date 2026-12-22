@@ -97,3 +97,11 @@ Direct sequencing means sequencing everything in the sample. If the pipeline doe
 - Jouet A et al. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Goig GA et al. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Chen Y et al. Transforming tuberculosis diagnosis with clinical metagenomics: progress and roadblocks. *J Clin Microbiol* 2025. [PMID 40970697](https://pubmed.ncbi.nlm.nih.gov/40970697/) · [DOI](https://doi.org/10.1128/jcm.00537-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12710363/)
+- Mann BC et al. Systematic review and meta-analysis of protocols and sequencing yield for whole genome sequencing of Mycobacterium tuberculosis directly from sputum samples. *Tuberculosis (Edinb)* 2026. [PMID 41633150](https://pubmed.ncbi.nlm.nih.gov/41633150/) · [DOI](https://doi.org/10.1016/j.tube.2026.102743)
+- Conceição EC et al. Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis. *Microb Genom* 2025. [PMID 41277813](https://pubmed.ncbi.nlm.nih.gov/41277813/) · [DOI](https://doi.org/10.1099/mgen.0.001565) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/)

@@ -79,6 +79,10 @@ Case definitions for use in resource-limited settings exist precisely because IR
 {"prompt": "Match each situation to its correct interpretation.", "pairs": [["Normal chest film, CD4 60, fever for a month", "TB is not excluded; investigate further"], ["Worsening 3 weeks after antiretrovirals start, no resistance", "Paradoxical IRIS"], ["TB found only after antiretrovirals start", "Unmasking IRIS"], ["Negative IGRA in advanced HIV", "Carries little weight"]]}
 ```
 
+```vn
+{"en": "**Viet Nam lowers the threshold for investigating TB in people living with HIV in three concrete ways.** Decision 162/QĐ-BYT adds to the four-symptom screen a rule that **CRP above 5 mg/L counts as a positive TB symptom screen**; it includes **urine LF-LAM**, with separate indications for inpatients and outpatients; and it accepts an Xpert Ultra **trace** result as bacteriological confirmation.\n\nOn treatment, the standard regimen A1 is used, including in people living with HIV. But the four-month regimen **A1a is excluded when the CD4 count is below 100 cells/mm³**, which is exactly the group in which it is most tempting to shorten treatment.\n\nPut those together and the national position is clear: investigate earlier, accept weaker bacteriological evidence, and do not shorten treatment in the most immunosuppressed. Each of the three moves trades specificity for the chance to treat before the patient dies.", "vi": "**Việt Nam hạ ngưỡng khởi động chẩn đoán lao ở người nhiễm HIV theo ba cách rất cụ thể.** Quyết định 162/QĐ-BYT bổ sung vào bộ 4 triệu chứng một quy định: **CRP trên 5 mg/L được tính là sàng lọc triệu chứng lao dương tính**; đưa vào **LF-LAM nước tiểu**, với chỉ định riêng cho người bệnh nội trú và ngoại trú; và chấp nhận kết quả **trace** trên Xpert Ultra là bằng chứng vi khuẩn khẳng định lao.\n\nVề điều trị, phác đồ chuẩn A1 vẫn được dùng, kể cả ở người nhiễm HIV. Nhưng phác đồ 4 tháng **A1a bị loại trừ khi số lượng CD4 dưới 100 tế bào/mm³**, đúng ở nhóm mà việc rút ngắn điều trị trông hấp dẫn nhất.\n\nGhép ba điều đó lại, quan điểm quốc gia khá rõ: khởi động chẩn đoán sớm hơn, chấp nhận bằng chứng vi khuẩn yếu hơn, và không rút ngắn điều trị ở người suy giảm miễn dịch nặng nhất. Cả ba lựa chọn đều đánh đổi độ đặc hiệu để lấy cơ hội điều trị trước khi người bệnh tử vong."}
+```
+
 ## Take it away
 
 - A normal chest radiograph does not exclude TB in advanced HIV.
@@ -114,3 +118,12 @@ Case definitions for use in resource-limited settings exist precisely because IR
 - Blanc FX et al. Earlier versus later start of antiretroviral therapy in HIV-infected adults with tuberculosis (CAMELIA). *N Engl J Med* 2011. [PMID 22010913](https://pubmed.ncbi.nlm.nih.gov/22010913/) · [DOI](https://doi.org/10.1056/NEJMoa1013911)
 - Meintjes G et al. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
 - Gupta-Wright A et al. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Cuéllar-Nevárez GE et al. Current and Emerging Diagnostic Approaches for Tuberculosis in People Living with HIV: Challenges and Future Perspectives. *Trop Med Infect Dis* 2026. [PMID 42646790](https://pubmed.ncbi.nlm.nih.gov/42646790/) · [DOI](https://doi.org/10.3390/tropicalmed11080213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/)
+- Maartens G. The changing landscape of diagnosing HIV-associated tuberculosis. *S Afr Med J* 2026. [PMID 42563647](https://pubmed.ncbi.nlm.nih.gov/42563647/) · [DOI](https://doi.org/10.7196/SAMJ.2026.v116i6b.3965)
+- Boyles T et al. Empiric tuberculosis treatment in hospitalised adults with advanced HIV disease in Africa: applying the therapeutic threshold to clinical practice. *Lancet Infect Dis* 2026. [PMID 42508442](https://pubmed.ncbi.nlm.nih.gov/42508442/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900351-8)

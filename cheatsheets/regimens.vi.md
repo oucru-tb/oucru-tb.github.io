@@ -6,11 +6,11 @@
 
 | Phác đồ | Thuốc | Thời gian | Đối tượng |
 | --- | --- | --- | --- |
-| 2HRZE/4HR | Isoniazid, rifampicin, pyrazinamide, ethambutol 2 tháng, sau đó isoniazid và rifampicin 4 tháng | 6 tháng | Chuẩn cho mọi lứa tuổi và thể bệnh, trừ TB meningitis (lao màng não) và lao xương thường điều trị dài hơn |
+| 2HRZE/4HR | Isoniazid, rifampicin, pyrazinamide, ethambutol 2 tháng, sau đó isoniazid và rifampicin 4 tháng | 6 tháng | Chuẩn cho mọi lứa tuổi và thể bệnh, trừ Lao màng não và lao xương thường điều trị dài hơn |
 | 2HPZM/2HPM | Isoniazid, rifapentine, pyrazinamide, moxifloxacin 2 tháng, sau đó isoniazid, rifapentine, moxifloxacin 2 tháng | 4 tháng | Người từ 12 tuổi trở lên bị lao phổi |
 | 2HRZ(E)/2HR | Như phác đồ chuẩn, rút ngắn | 4 tháng | Trẻ từ 3 tháng đến 16 tuổi bị lao không nặng |
 
-## Drug-resistant TB (lao kháng thuốc)
+## Lao kháng thuốc
 
 | Phác đồ | Thuốc | Thời gian | Ghi chú |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@
 | 4R | Rifampicin hằng ngày | 4 tháng |
 | 6Lfx | Levofloxacin hằng ngày, cho người tiếp xúc với MDR-TB | 6 tháng |
 
-Nguồn: [Nền tảng chia sẻ kiến thức về lao của WHO](https://tbksp.who.int/en/node/2972) và [Cập nhật điều trị drug-resistant TB của WHO, tháng 4/2025](https://www.who.int/news/item/15-04-2025-who-announces-landmark-changes-in-treatment-of-drug-resistant-tuberculosis).
+Nguồn: [Nền tảng chia sẻ kiến thức về lao của WHO](https://tbksp.who.int/en/node/2972) và [Cập nhật điều trị lao kháng thuốc của WHO, tháng 4/2025](https://www.who.int/news/item/15-04-2025-who-announces-landmark-changes-in-treatment-of-drug-resistant-tuberculosis).
 
 ```match
 {"prompt": "Ghép mỗi phác đồ với chỉ định chính.", "pairs": [["2HRZE/4HR", "Lao nhạy cảm, phác đồ chuẩn"], ["2HPZM/2HPM", "Lao phổi nhạy cảm, từ 12 tuổi, 4 tháng"], ["BPaLM", "MDR-TB, 6 tháng, có moxifloxacin"], ["3HP", "Dự phòng, hằng tuần trong 3 tháng"], ["6Lfx", "Dự phòng cho người tiếp xúc MDR-TB"]]}

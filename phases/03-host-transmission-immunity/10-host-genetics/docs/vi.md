@@ -72,3 +72,11 @@ Các nghiên cứu genome-wide association study (GWAS, nghiên cứu kết hợ
 - Abel L và cộng sự. Genetics of human susceptibility to active and latent tuberculosis: present knowledge and future perspectives. *Lancet Infect Dis* 2018. [PMID 29111156](https://pubmed.ncbi.nlm.nih.gov/29111156/) · [DOI](https://doi.org/10.1016/S1473-3099(17)30623-0)
 - Cobat A và cộng sự. Two loci control tuberculin skin test reactivity in an area hyperendemic for tuberculosis. *J Exp Med* 2009. [PMID 19901083](https://pubmed.ncbi.nlm.nih.gov/19901083/) · [DOI](https://doi.org/10.1084/jem.20090892)
 - Simmons JD và cộng sự. Immunological mechanisms of human resistance to persistent Mycobacterium tuberculosis infection. *Nat Rev Immunol* 2018. [PMID 29895826](https://pubmed.ncbi.nlm.nih.gov/29895826/) · [DOI](https://doi.org/10.1038/s41577-018-0025-3)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Palittapongarnpim P và cộng sự. Genomic Interactions Between Mycobacterium tuberculosis and Humans. *Annu Rev Genomics Hum Genet* 2024. [PMID 38640230](https://pubmed.ncbi.nlm.nih.gov/38640230/) · [DOI](https://doi.org/10.1146/annurev-genom-021623-101844)
+- Dashian MA và cộng sự. Genetic Susceptibility to Tuberculosis and the Utility of Polygenic Scores in Population Stratification. *Int J Mol Sci* 2025. [PMID 41096810](https://pubmed.ncbi.nlm.nih.gov/41096810/) · [DOI](https://doi.org/10.3390/ijms26199544) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12524525/)
+- Silva-Miranda M và cộng sự. The burden of tuberculosis in Latin America: Immunogenetic and socioepidemiological determinants. *Semin Immunol* 2026. [PMID 42594551](https://pubmed.ncbi.nlm.nih.gov/42594551/) · [DOI](https://doi.org/10.1016/j.smim.2026.102054)

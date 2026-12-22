@@ -113,3 +113,11 @@ CSF is handled with the same care as other potentially infectious material, and 
 - Wilkinson RJ et al. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Leiva-Ordoñez JE, Quintero B. Diagnosis of Tuberculous Meningitis: Integrating Clinical Assessment and Molecular Diagnostics. *Diagnostics (Basel)* 2026. [PMID 41750700](https://pubmed.ncbi.nlm.nih.gov/41750700/) · [DOI](https://doi.org/10.3390/diagnostics16040552) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12939813/)
+- Imron A et al. Cerebrospinal fluid analysis in tuberculous meningitis: A literature review. *Surg Neurol Int* 2025. [PMID 40656496](https://pubmed.ncbi.nlm.nih.gov/40656496/) · [DOI](https://doi.org/10.25259/SNI_1131_2024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12255168/)
+- Stadelman-Behar AM et al. Diagnostic Prediction Model for Tuberculous Meningitis: An Individual Participant Data Meta-Analysis. *Am J Trop Med Hyg* 2024. [PMID 39013385](https://pubmed.ncbi.nlm.nih.gov/39013385/) · [DOI](https://doi.org/10.4269/ajtmh.23-0789) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11376156/)

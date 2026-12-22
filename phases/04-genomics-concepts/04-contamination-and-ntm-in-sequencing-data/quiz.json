@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "Why should negative controls be sequenced, not just run?",
-    "vi": "Vì sao mẫu chứng âm nên được sequencing (giải trình tự), chứ không chỉ chạy?"
+    "vi": "Vì sao mẫu chứng âm nên được giải trình tự, chứ không chỉ chạy?"
    },
    "options": {
     "en": [
@@ -93,7 +93,7 @@
      "It is required for billing"
     ],
     "vi": [
-     "Để kiểm tra hiệu chuẩn máy sequencing",
+     "Để kiểm tra hiệu chuẩn máy giải trình tự",
      "Để mô tả nền DNA vi sinh vật trong hóa chất",
      "Để đo chiều dài read",
      "Vì quy định thanh toán yêu cầu"

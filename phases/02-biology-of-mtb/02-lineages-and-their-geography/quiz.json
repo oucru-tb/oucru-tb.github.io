@@ -67,7 +67,7 @@
      "There was no measurable difference"
     ],
     "vi": [
-     "Lineage 2 có tốc độ mutation cao hơn và thu nhận kháng thuốc nhanh hơn",
+     "Lineage 2 có tốc độ đột biến cao hơn và thu nhận kháng thuốc nhanh hơn",
      "Lineage 4 dễ lây hơn",
      "Chủng lineage 2 luôn đa kháng thuốc",
      "Không có khác biệt đo được nào"
@@ -76,7 +76,7 @@
    "answer": 0,
    "explain": {
     "en": "Higher in vitro mutation rate, matching whole-genome data from clinical isolates; a stochastic model predicted more resistance at diagnosis.",
-    "vi": "Tốc độ mutation (đột biến) cao hơn trong ống nghiệm, khớp với dữ liệu sequencing (giải trình tự) từ chủng lâm sàng; mô hình ngẫu nhiên dự đoán nhiều kháng thuốc hơn tại thời điểm chẩn đoán."
+    "vi": "Tốc độ đột biến cao hơn trong ống nghiệm, khớp với dữ liệu giải trình tự từ chủng lâm sàng; mô hình ngẫu nhiên dự đoán nhiều kháng thuốc hơn tại thời điểm chẩn đoán."
    }
   },
   {
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "A sequencing report gives a lineage. What should change in the patient's management?",
-    "vi": "Phiếu sequencing (giải trình tự) cho biết lineage. Điều gì trong xử trí người bệnh nên thay đổi?"
+    "vi": "Phiếu giải trình tự cho biết lineage. Điều gì trong xử trí người bệnh nên thay đổi?"
    },
    "options": {
     "en": [

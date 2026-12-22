@@ -65,6 +65,10 @@ This lesson gives no doses. Use the current national or WHO dosing tables with t
 {"prompt": "Rank these age groups from highest to lowest risk of progressing to disease after infection.", "items": ["Infants under 1 year", "Children aged 1 to 2 years", "Adolescents", "Children aged 5 to 10 years"], "explain": "Risk is highest in infancy, falls through the school years, and rises again in adolescence when disease starts to resemble adult pulmonary TB."}
 ```
 
+```vn
+{"en": "**The national guideline gives children their own entry criteria, their own regimens and their own trace rule.** In Decision 162/QĐ-BYT a child is investigated for TB after **two weeks or more** of cough or wheeze, weight loss or failure to gain weight, fever, fatigue, poor appetite or night sweats, **or after pneumonia that has not responded to two weeks of appropriate antibiotics**.\n\nFor diagnosis, a **trace** result on Xpert Ultra counts as bacteriological confirmation in children, as it does in people living with HIV and in extrapulmonary specimens. That one rule converts a large number of Vietnamese children from \"clinically diagnosed\" to \"bacteriologically confirmed\".\n\nFor treatment the national regimens are **A2 (2HRZE/4RH)** for six months, **A2a (2HRZE/2RH)** for four months in non-severe disease from three months to 16 years, and **B2 or B2a** for central nervous system disease. Malnourished and unvaccinated children are named as a risk group in their own right.", "vi": "**Hướng dẫn quốc gia dành cho trẻ em tiêu chuẩn tiếp cận riêng, phác đồ riêng và quy tắc trace riêng.** Theo Quyết định 162/QĐ-BYT, một trẻ được khám phát hiện lao khi có **từ 02 tuần trở lên** ho hoặc khò khè, sụt cân hoặc không tăng cân, sốt, mệt mỏi, chán ăn hoặc ra mồ hôi trộm, **hoặc sau khi viêm phổi không đáp ứng với 02 tuần kháng sinh phù hợp**.\n\nVề chẩn đoán, kết quả **trace** trên Xpert Ultra được tính là bằng chứng vi khuẩn khẳng định lao ở trẻ em, cũng như ở người nhiễm HIV và bệnh phẩm ngoài phổi. Chỉ một quy tắc đó đã chuyển rất nhiều trẻ em Việt Nam từ nhóm \"chẩn đoán lâm sàng\" sang nhóm \"có bằng chứng vi khuẩn\".\n\nVề điều trị, phác đồ quốc gia là **A2 (2HRZE/4RH)** trong 06 tháng, **A2a (2HRZE/2RH)** trong 04 tháng cho thể không nặng ở trẻ từ 03 tháng đến 16 tuổi, và **B2 hoặc B2a** cho lao hệ thần kinh trung ương. Trẻ suy dinh dưỡng và trẻ chưa tiêm BCG được xếp thành nhóm nguy cơ riêng."}
+```
+
 ## Take it away
 
 - Risk of progression after infection is highest in infants and children under two, and the dangerous window is the first year.
@@ -99,3 +103,12 @@ This lesson gives no doses. Use the current national or WHO dosing tables with t
 - Marais BJ et al. The natural history of childhood intra-thoracic tuberculosis: a critical review of literature from the pre-chemotherapy era. *Int J Tuberc Lung Dis* 2004. [PMID 15141729](https://pubmed.ncbi.nlm.nih.gov/15141729/)
 - Turkova A et al. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 - Kay AW et al. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Marais BJ, Schaaf HS. Pediatric Tuberculosis: Epidemiology, Disease Spectrum, Diagnosis, and Management. *Cold Spring Harb Perspect Med* 2026. [PMID 41184127](https://pubmed.ncbi.nlm.nih.gov/41184127/) · [DOI](https://doi.org/10.1101/cshperspect.a041805) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138322/)
+- Moore BK et al. Pediatric Tuberculosis: A Review of Evidence-Based Best Practices for Clinicians and Health Care Providers. *Pathogens* 2024. [PMID 38921765](https://pubmed.ncbi.nlm.nih.gov/38921765/) · [DOI](https://doi.org/10.3390/pathogens13060467) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11206390/)
+- Olbrich L et al. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)

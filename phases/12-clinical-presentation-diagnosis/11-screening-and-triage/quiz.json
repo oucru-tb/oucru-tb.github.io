@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "Analysis of prevalence survey data estimated a substantial contribution from subclinical disease.",
-    "vi": "Phân tích dữ liệu điều tra prevalence ước tính bệnh cận lâm sàng đóng góp một phần đáng kể."
+    "vi": "Phân tích dữ liệu điều tra tỷ lệ hiện mắc ước tính bệnh cận lâm sàng đóng góp một phần đáng kể."
    }
   },
   {
@@ -94,7 +94,7 @@
     ],
     "vi": [
      "Chỉ để tiết kiệm tiền",
-     "Vì giá trị tiên đoán sụp đổ ở prevalence thấp",
+     "Vì giá trị tiên đoán sụp đổ ở tỷ lệ hiện mắc thấp",
      "Vì sàng lọc là phi đạo đức",
      "Vì không có xét nghiệm"
     ]
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "At low prevalence most positive screens are false, so cost and harm outweigh benefit.",
-    "vi": "Ở prevalence thấp, phần lớn kết quả sàng lọc dương tính là sai, nên chi phí và tác hại vượt lợi ích."
+    "vi": "Ở tỷ lệ hiện mắc thấp, phần lớn kết quả sàng lọc dương tính là sai, nên chi phí và tác hại vượt lợi ích."
    }
   }
  ]

@@ -11,16 +11,16 @@
 
 ## Vấn đề
 
-Một sinh viên y đã tiêm BCG có phản ứng da 12 mm. Một người đàn ông nhiễm HIV bị miliary TB (lao kê) có IGRA âm tính. Cả hai kết quả đều hợp lý khi bạn biết xét nghiệm đo gì.
+Một sinh viên y đã tiêm BCG có phản ứng da 12 mm. Một người đàn ông nhiễm HIV bị lao kê có IGRA âm tính. Cả hai kết quả đều hợp lý khi bạn biết xét nghiệm đo gì.
 
 ## Khái niệm
 
-Cả hai xét nghiệm đều phát hiện **trí nhớ tế bào T** với antigen (kháng nguyên) vi khuẩn lao. Không xét nghiệm nào phát hiện vi khuẩn.
+Cả hai xét nghiệm đều phát hiện **trí nhớ tế bào T** với kháng nguyên vi khuẩn lao. Không xét nghiệm nào phát hiện vi khuẩn.
 
 | | Phản ứng da tuberculin (TST) | Xét nghiệm giải phóng interferon-gamma (IGRA) |
 | --- | --- | --- |
-| Antigen | PPD: hỗn hợp thô hơn 200 protein vi khuẩn lao | ESAT-6 và CFP-10 (một số xét nghiệm có thêm TB7.7), mã hóa ở vùng RD1 |
-| Thực hiện | Tiêm trong da; đọc vùng cứng sau 48 đến 72 giờ | Ủ máu với antigen trong phòng xét nghiệm; đo IFN-γ |
+| Kháng nguyên | PPD: hỗn hợp thô hơn 200 protein vi khuẩn lao | ESAT-6 và CFP-10 (một số xét nghiệm có thêm TB7.7), mã hóa ở vùng RD1 |
+| Thực hiện | Tiêm trong da; đọc vùng cứng sau 48 đến 72 giờ | Ủ máu với kháng nguyên trong phòng xét nghiệm; đo IFN-γ |
 | Phản ứng chéo với BCG | Có, nhất là khi tiêm BCG sau sơ sinh hoặc tiêm nhắc | Không: RD1 đã mất ở mọi chủng BCG |
 | Phản ứng chéo với phần lớn NTM | Có | Không, trừ *M. kansasii*, *M. marinum*, *M. szulgai* |
 | Số lần đến khám | Hai | Một |
@@ -31,8 +31,8 @@ Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc m�
 
 ```reveal
 [
- {"q": "Vì sao sinh viên đã tiêm BCG có thể có TST dương tính nhưng IGRA âm tính?", "a": "PPD có antigen chung với BCG, còn ESAT-6 và CFP-10 không có trong BCG. Phản ứng TST có thể do BCG, không phải do nhiễm lao."},
- {"q": "Vì sao IGRA có thể âm tính ở người bệnh miliary TB nhiễm HIV giai đoạn muộn?", "a": "Xét nghiệm cần tế bào T còn chức năng để giải phóng IFN-γ. Suy giảm miễn dịch nặng hoặc bệnh quá nặng làm giảm đáp ứng."}
+ {"q": "Vì sao sinh viên đã tiêm BCG có thể có TST dương tính nhưng IGRA âm tính?", "a": "PPD có kháng nguyên chung với BCG, còn ESAT-6 và CFP-10 không có trong BCG. Phản ứng TST có thể do BCG, không phải do nhiễm lao."},
+ {"q": "Vì sao IGRA có thể âm tính ở người bệnh lao kê nhiễm HIV giai đoạn muộn?", "a": "Xét nghiệm cần tế bào T còn chức năng để giải phóng IFN-γ. Suy giảm miễn dịch nặng hoặc bệnh quá nặng làm giảm đáp ứng."}
 ]
 ```
 
@@ -43,13 +43,17 @@ Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc m�
 ```
 
 - Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao, và không dự đoán tốt ai sẽ tiến triển. Công dụng chính là tìm người nhiễm lao có thể hưởng lợi từ điều trị dự phòng.
-- Các xét nghiệm da mới dùng antigen ESAT-6 và CFP-10 (TBST) được WHO khuyến cáo như một lựa chọn thay thế TST và IGRA.
+- Các xét nghiệm da mới dùng kháng nguyên ESAT-6 và CFP-10 (TBST) được WHO khuyến cáo như một lựa chọn thay thế TST và IGRA.
 - Kết quả âm tính không bao giờ loại trừ lao hoạt động ở người đang ốm.
+
+```vn
+{"en": "**Viet Nam uses a single tuberculin cut-off, and it is lower than the one most textbooks teach.** Decision 162/QĐ-BYT defines a Mantoux test as **positive when the transverse diameter of the induration is 5 mm or more**, and negative below 5 mm, for everyone. There are no 10 mm or 15 mm tiers.\n\nThe guideline is equally specific about technique, which is where most false results are made:\n\n- 0.1 ml of PPD, intradermally, into the upper third of the **left** volar forearm, with a 27-gauge needle on a single-use 1 ml syringe.\n- Inject within **20 minutes** of drawing up.\n- Read at 48 to 72 hours, and **preferably at 65 to 72 hours**, which is a narrower window than the usual advice.\n- Discard an opened vial after **one month**, or earlier if it changes colour.\n\nThe guideline also recognises the newer antigen-based skin tests (Diaskintest, C-Tb, C-TST) and IGRAs (QuantiFERON, T-SPOT), but notes that the National TB Programme currently works with TST and IGRA, and will issue detailed instructions for the others once approved.", "vi": "**Việt Nam dùng một ngưỡng tuberculin duy nhất, và ngưỡng đó thấp hơn mức mà phần lớn sách giáo khoa dạy.** Quyết định 162/QĐ-BYT quy định phản ứng Mantoux **dương tính khi đường kính ngang của cục sẩn từ 5 mm trở lên**, âm tính khi dưới 5 mm, áp dụng cho mọi đối tượng. Không có các mốc 10 mm hay 15 mm.\n\nHướng dẫn cũng rất cụ thể về kỹ thuật, vốn là nơi phát sinh phần lớn kết quả sai:\n\n- Tiêm trong da 0,1 ml Tuberculin PPD vào 1/3 trên mặt trước cẳng tay **trái**, dùng kim cỡ 27 gauge trên bơm tiêm nhựa 1 ml dùng một lần.\n- Tiêm trong vòng **20 phút** sau khi lấy thuốc vào bơm tiêm.\n- Đọc kết quả sau 48 đến 72 giờ, và **nên đọc ở thời điểm 65 đến 72 giờ**, tức là khoảng hẹp hơn khuyến cáo thường gặp.\n- Hủy lọ đã mở nắp sau **01 tháng**, hoặc sớm hơn nếu sinh phẩm đổi màu.\n\nHướng dẫn cũng công nhận các test da thế hệ mới dùng kháng nguyên đặc hiệu (Diaskintest, Cy-Tb, C-TST) và IGRA (QuantiFERON, T-SPOT), nhưng nêu rõ Chương trình Chống lao hiện làm việc với TST và IGRA, và sẽ có hướng dẫn chi tiết cho các kỹ thuật còn lại sau khi được Bộ Y tế phê duyệt."}
+```
 
 ## Ý chính
 
 - TST và IGRA đo trí nhớ tế bào T, không phải vi khuẩn.
-- Antigen IGRA thuộc vùng RD1, không có trong BCG, nên IGRA tránh được phản ứng chéo với BCG.
+- Kháng nguyên IGRA thuộc vùng RD1, không có trong BCG, nên IGRA tránh được phản ứng chéo với BCG.
 - Cả hai có thể âm tính khi suy giảm miễn dịch nặng và khi đang bị lao hoạt động.
 - Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao.
 
@@ -57,7 +61,7 @@ Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc m�
 
 ```quiz
 [
- {"q": "IGRA dùng antigen nào?", "options": ["PPD", "ESAT-6 và CFP-10", "Lipoarabinomannan", "Acid mycolic"], "answer": 1, "explain": "ESAT-6 và CFP-10 được mã hóa ở vùng RD1."},
+ {"q": "IGRA dùng kháng nguyên nào?", "options": ["PPD", "ESAT-6 và CFP-10", "Lipoarabinomannan", "Acid mycolic"], "answer": 1, "explain": "ESAT-6 và CFP-10 được mã hóa ở vùng RD1."},
  {"q": "IGRA âm tính ở người ho, sốt và có hang trên X-quang nghĩa là…", "options": ["Loại trừ lao", "Vẫn có khả năng cao là lao; xét nghiệm đờm", "Người bệnh bị NTM", "BCG đã có tác dụng"], "answer": 1, "explain": "IGRA không phải xét nghiệm chẩn đoán lao hoạt động."}
 ]
 ```
@@ -66,11 +70,20 @@ Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc m�
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| IGRA | Xét nghiệm máu chẩn đoán bệnh lao | Xét nghiệm máu đo trí nhớ tế bào T với antigen lao |
+| IGRA | Xét nghiệm máu chẩn đoán bệnh lao | Xét nghiệm máu đo trí nhớ tế bào T với kháng nguyên lao |
 | RD1 | Gen kháng thuốc | Vùng bộ gen có ở M. tuberculosis nhưng đã mất ở BCG |
-| Mất đáp ứng (anergy) | Mệt mỏi | Tế bào T không đáp ứng với antigen lẽ ra phải nhận diện |
+| Mất đáp ứng (anergy) | Mệt mỏi | Tế bào T không đáp ứng với kháng nguyên lẽ ra phải nhận diện |
 
 ## Đọc thêm
 
 - Pai M và cộng sự. Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. *Clin Microbiol Rev* 2014. [PMID 24396134](https://pubmed.ncbi.nlm.nih.gov/24396134/) · [DOI](https://doi.org/10.1128/CMR.00034-13)
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, tests for TB infection. 2022. [WHO](https://www.who.int/publications/i/item/9789240056084)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Goletti D và cộng sự. Diagnosing Tuberculosis Infection: From the Host to the Pathogen. *Cold Spring Harb Perspect Med* 2026. [PMID 41558830](https://pubmed.ncbi.nlm.nih.gov/41558830/) · [DOI](https://doi.org/10.1101/cshperspect.a041955) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224861/)
+- Apriani L và cộng sự. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays for Mycobacterium tuberculosis Infection: An Updated Systematic Review and Meta-analysis. *Clin Infect Dis* 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/) · [DOI](https://doi.org/10.1093/cid/ciag102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13341243/)
+- Wang MS và cộng sự. Conversion or Reversion of Interferon γ Release Assays for Mycobacterium tuberculosis Infection: A Systematic Review and Meta-analysis. *Clin Infect Dis* 2025. [PMID 38954503](https://pubmed.ncbi.nlm.nih.gov/38954503/) · [DOI](https://doi.org/10.1093/cid/ciae357)

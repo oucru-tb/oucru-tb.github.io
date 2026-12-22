@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Một bác sĩ thấy IGRA dương tính ở một người 30 tuổi trông khỏe mạnh và băn khoăn: người này "latent TB (lao tiềm ẩn)", "sắp bệnh", hay đã bệnh nhưng chưa ho? Một nhà nghiên cứu xem dữ liệu phiên mã máu và thấy vài người "tiềm ẩn" trông giống bệnh nhân. Mô hình hai ô cũ, tiềm ẩn và hoạt động, không giải thích được cả hai trường hợp.
+Một bác sĩ thấy IGRA dương tính ở một người 30 tuổi trông khỏe mạnh và băn khoăn: người này "lao tiềm ẩn", "sắp bệnh", hay đã bệnh nhưng chưa ho? Một nhà nghiên cứu xem dữ liệu phiên mã máu và thấy vài người "tiềm ẩn" trông giống bệnh nhân. Mô hình hai ô cũ, tiềm ẩn và hoạt động, không giải thích được cả hai trường hợp.
 
 ## Khái niệm
 
@@ -48,7 +48,7 @@ Ngày nay lao được mô tả như một **phổ** trạng thái. Một ngư�
 
 ```case
 {"title": "Người tiếp xúc có IGRA dương tính", "start": "s1", "steps": {
- "s1": {"text": "Một phụ nữ 24 tuổi ngủ chung phòng với em trai, người được chẩn đoán lao phổi tháng trước. Cô thấy khỏe. IGRA dương tính.", "choices": [{"label": "Nói cô bị latent TB và không cần làm gì thêm", "feedback": "Người tiếp xúc có thể đã có bệnh cận lâm sàng. Phải loại trừ lao hoạt động trước."}, {"label": "Hỏi triệu chứng và chụp X-quang ngực trước", "next": "s2"}]},
+ "s1": {"text": "Một phụ nữ 24 tuổi ngủ chung phòng với em trai, người được chẩn đoán lao phổi tháng trước. Cô thấy khỏe. IGRA dương tính.", "choices": [{"label": "Nói cô bị lao tiềm ẩn và không cần làm gì thêm", "feedback": "Người tiếp xúc có thể đã có bệnh cận lâm sàng. Phải loại trừ lao hoạt động trước."}, {"label": "Hỏi triệu chứng và chụp X-quang ngực trước", "next": "s2"}]},
  "s2": {"text": "X-quang ngực có một thâm nhiễm nhỏ ở thùy trên phải. Cô vẫn không ho.", "choices": [{"label": "Bắt đầu điều trị dự phòng", "feedback": "Điều trị dự phòng cho người có thể đang bệnh có nguy cơ điều trị thiếu và gây kháng thuốc. Hãy xét nghiệm đờm trước."}, {"label": "Lấy đờm làm Xpert MTB/RIF Ultra và nuôi cấy", "next": "s3"}]},
  "s3": {"text": "Xpert Ultra: phát hiện MTB, không phát hiện kháng rifampicin.", "end": "Cô bị subclinical TB: bệnh được xác nhận nhưng không có triệu chứng. Cô cần một liệu trình điều trị đầy đủ, không phải điều trị dự phòng. Mô hình hai ô sẽ bỏ sót trường hợp này."}
 }}
@@ -76,7 +76,7 @@ Ngày nay lao được mô tả như một **phổ** trạng thái. Một ngư�
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa thực sự |
 | --- | --- | --- |
-| Latent TB | Vi khuẩn ngủ ở mọi người có xét nghiệm dương tính | Thuật ngữ chung cho bằng chứng miễn dịch về nhiễm mà không có bệnh; một số người đã loại trừ vi khuẩn |
+| Lao tiềm ẩn | Vi khuẩn ngủ ở mọi người có xét nghiệm dương tính | Thuật ngữ chung cho bằng chứng miễn dịch về nhiễm mà không có bệnh; một số người đã loại trừ vi khuẩn |
 | Incipient TB | Lao sớm | Vi khuẩn đang tăng và viêm có khả năng tiến triển, trước khi xét nghiệm dương tính |
 | Subclinical TB | Người mang mầm bệnh thầm lặng | Bệnh phát hiện được nhưng không có triệu chứng được nhận biết |
 
@@ -87,3 +87,11 @@ Ngày nay lao được mô tả như một **phổ** trạng thái. Một ngư�
 - Behr MA, Edelstein PH, Ramakrishnan L. Revisiting the timetable of tuberculosis. *BMJ* 2018. [PMID 30139910](https://pubmed.ncbi.nlm.nih.gov/30139910/) · [DOI](https://doi.org/10.1136/bmj.k2738)
 - Lin PL và cộng sự. Sterilization of granulomas is common in active and latent tuberculosis despite within-host variability in bacterial killing. *Nat Med* 2014. [PMID 24336248](https://pubmed.ncbi.nlm.nih.gov/24336248/) · [DOI](https://doi.org/10.1038/nm.3412)
 - Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection: a re-estimation using mathematical modelling. *PLoS Med* 2016. [PMID 27780211](https://pubmed.ncbi.nlm.nih.gov/27780211/) · [DOI](https://doi.org/10.1371/journal.pmed.1002152)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Duarte BB và cộng sự. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
+- Saraiva M và cộng sự. The host immune response to Mycobacterium tuberculosis determining protection or disease progression. *Nat Immunol* 2026. [PMID 42151479](https://pubmed.ncbi.nlm.nih.gov/42151479/) · [DOI](https://doi.org/10.1038/s41590-026-02529-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619501/)
+- Araújo-Pereira M và cộng sự. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)

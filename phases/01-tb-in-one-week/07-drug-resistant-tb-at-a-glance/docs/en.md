@@ -63,3 +63,10 @@
 
 - WHO. Meeting report on the definition of extensively drug-resistant TB. 2021. [WHO](https://www.who.int/publications/i/item/9789240018662)
 - Kendall EA et al. Burden of transmitted MDR-TB. *Lancet Respir Med* 2015. [PMID 26597127](https://pubmed.ncbi.nlm.nih.gov/26597127/) · [DOI](https://doi.org/10.1016/S2213-2600(15)00458-0)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Yapa HM et al. Drug-resistant tuberculosis: a priority pathogen for enhanced public health research and practice. *Clin Microbiol Rev* 2025. [PMID 41186421](https://pubmed.ncbi.nlm.nih.gov/41186421/) · [DOI](https://doi.org/10.1128/cmr.00064-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12697195/)
+- Farhat M et al. Drug-resistant tuberculosis: a persistent global health concern. *Nat Rev Microbiol* 2024. [PMID 38519618](https://pubmed.ncbi.nlm.nih.gov/38519618/) · [DOI](https://doi.org/10.1038/s41579-024-01025-1)

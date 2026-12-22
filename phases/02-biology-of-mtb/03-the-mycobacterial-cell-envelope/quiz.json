@@ -17,7 +17,7 @@
     "vi": [
      "Peptidoglycan",
      "Lớp mycolic acid",
-     "Màng cytosol (bào tương)",
+     "Màng bào tương",
      "Capsule"
     ]
    },
@@ -83,7 +83,7 @@
    "stage": "check",
    "q": {
     "en": "What was striking about the H37Rv genome's gene content when first sequenced?",
-    "vi": "Điều gì đáng chú ý ở thành phần gene của bộ gen H37Rv khi mới sequencing (giải trình tự)?"
+    "vi": "Điều gì đáng chú ý ở thành phần gene của bộ gen H37Rv khi mới giải trình tự?"
    },
    "options": {
     "en": [

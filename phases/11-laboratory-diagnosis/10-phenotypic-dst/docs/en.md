@@ -71,6 +71,10 @@ The practical lesson is not "molecular is better" but: **a discordant result is 
  "s3": {"text": "The patient starts an MDR regimen and responds.", "end": "The reference standard is not always right. Know which mutations are disputed and why."}}}
 ```
 
+```vn
+{"en": "**The national guideline says plainly which phenotypic results to trust.** Decision 162/QĐ-BYT recognises phenotypic DST for first-line drugs, second-line drugs, high-dose isoniazid, pyrazinamide, and the newer agents **bedaquiline, linezolid, clofazimine, delamanid and pretomanid** in liquid medium.\n\nIt is equally plain about the limits. Phenotypic testing for **ethambutol is unreliable** and its result should be interpreted with caution. Pyrazinamide testing requires acid medium and a laboratory with assured quality. And because liquid DST for the newer drugs takes weeks, the guideline expects rapid molecular testing to drive the initial regimen, with phenotypic DST confirming or correcting it later.\n\nFor a Vietnamese laboratory this sets the order of work: report the molecular result fast, then follow with phenotypic DST for the drugs where it still decides something.", "vi": "**Hướng dẫn quốc gia nói rõ kết quả kháng sinh đồ kiểu hình nào đáng tin.** Quyết định 162/QĐ-BYT công nhận kháng sinh đồ kiểu hình cho thuốc hàng một, thuốc hàng hai, isoniazid liều cao, pyrazinamid, và các thuốc mới **bedaquiline, linezolid, clofazimine, delamanid và pretomanid** trên môi trường lỏng.\n\nHướng dẫn cũng nói rõ giới hạn. Kháng sinh đồ kiểu hình với **ethambutol có độ tin cậy thấp**, cần thận trọng khi diễn giải. Xét nghiệm pyrazinamid đòi hỏi môi trường acid và phòng xét nghiệm bảo đảm chất lượng. Và vì kháng sinh đồ lỏng cho thuốc mới mất nhiều tuần, hướng dẫn kỳ vọng xét nghiệm sinh học phân tử nhanh sẽ quyết định phác đồ ban đầu, còn kháng sinh đồ kiểu hình để khẳng định hoặc hiệu chỉnh về sau.\n\nVới phòng xét nghiệm tại Việt Nam, điều này định ra thứ tự công việc: trả kết quả sinh học phân tử thật nhanh, sau đó mới đến kháng sinh đồ kiểu hình cho những thuốc mà nó còn quyết định được điều gì."}
+```
+
 ## Take it away
 
 - Phenotypic DST is a binary test at a single critical concentration, not a measure of how resistant a strain is.
@@ -105,3 +109,11 @@ The practical lesson is not "molecular is better" but: **a discordant result is 
 - WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Van Deun A et al. Rifampin drug resistance tests for tuberculosis: challenging the gold standard. *J Clin Microbiol* 2013. [PMID 23761144](https://pubmed.ncbi.nlm.nih.gov/23761144/) · [DOI](https://doi.org/10.1128/JCM.00553-13)
 - Schön T et al. Antimicrobial susceptibility testing of Mycobacterium tuberculosis complex isolates: the EUCAST broth microdilution reference method for MIC determination. *Clin Microbiol Infect* 2020. [PMID 32750539](https://pubmed.ncbi.nlm.nih.gov/32750539/) · [DOI](https://doi.org/10.1016/j.cmi.2020.07.036)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- D DR et al. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13556204/)
+- Sanchini A et al. Exploring diagnostic methods for drug-resistant tuberculosis: A comprehensive overview. *Tuberculosis (Edinb)* 2024. [PMID 38850839](https://pubmed.ncbi.nlm.nih.gov/38850839/) · [DOI](https://doi.org/10.1016/j.tube.2024.102522)

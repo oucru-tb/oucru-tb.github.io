@@ -87,3 +87,11 @@ The interpretation is the point: two agents improved lung function recovery with
 - Wallis RS et al. Adjunctive host-directed therapies for pulmonary tuberculosis: a prospective, open-label, phase 2, randomised controlled trial. *Lancet Respir Med* 2021 (correction: *Lancet Respir Med* 2021;9:e55). [PMID 33740465](https://pubmed.ncbi.nlm.nih.gov/33740465/) · [DOI](https://doi.org/10.1016/S2213-2600(20)30448-3)
 - Singhal A et al. Metformin as adjunct antituberculosis therapy. *Sci Transl Med* 2014. [PMID 25411472](https://pubmed.ncbi.nlm.nih.gov/25411472/) · [DOI](https://doi.org/10.1126/scitranslmed.3009885)
 - Tobin DM et al. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Oehlers SH et al. Host-Directed Therapies for Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41802880](https://pubmed.ncbi.nlm.nih.gov/41802880/) · [DOI](https://doi.org/10.1101/cshperspect.a041823) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629475/)
+- van Laarhoven A et al. Host-directed therapy for mycobacterial disease: a clinical perspective. *Clin Microbiol Infect* 2026. [PMID 43067408](https://pubmed.ncbi.nlm.nih.gov/43067408/) · [DOI](https://doi.org/10.1016/j.cmi.2026.11.019)
+- Shaku MT, Bishai WR. Advances in host-directed therapies for tuberculosis. *Expert Rev Anti Infect Ther* 2026. [PMID 42911652](https://pubmed.ncbi.nlm.nih.gov/42911652/) · [DOI](https://doi.org/10.1080/14787210.2026.2750203)

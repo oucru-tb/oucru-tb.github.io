@@ -1,6 +1,6 @@
 # LF-LAM: xét nghiệm nước tiểu cứu được mạng sống
 
-> Hãy đánh giá một xét nghiệm bằng điều gì xảy ra khi không có nó, chứ không chỉ bằng sensitivity (độ nhạy).
+> Hãy đánh giá một xét nghiệm bằng điều gì xảy ra khi không có nó, chứ không chỉ bằng độ nhạy.
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
@@ -23,9 +23,9 @@ Lipoarabinomannan là một lipoglycan của vách tế bào mycobacteria. Trong
 
 ### Độ chính xác của nó thấp, và đó không phải là vấn đề
 
-Ở người nhiễm HIV, sensitivity (độ nhạy) gộp khoảng 40% nói chung, tăng lên khi CD4 giảm, còn specificity (độ đặc hiệu) khoảng 90%. Ở người không nhiễm HIV, hiệu năng kém đến mức không được khuyến cáo.
+Ở người nhiễm HIV, độ nhạy gộp khoảng 40% nói chung, tăng lên khi CD4 giảm, còn độ đặc hiệu khoảng 90%. Ở người không nhiễm HIV, hiệu năng kém đến mức không được khuyến cáo.
 
-Một test có sensitivity 40% trông có vẻ vô dụng, cho đến khi bạn hỏi nó đang cạnh tranh với cái gì. Với người bệnh không khạc được đờm, lựa chọn thay thế không phải là Xpert, mà là **không có xét nghiệm vi sinh nào cả**. LF-LAM biến một phần những người bệnh đó thành người được chẩn đoán và điều trị ngay trong ngày nhập viện.
+Một test có độ nhạy 40% trông có vẻ vô dụng, cho đến khi bạn hỏi nó đang cạnh tranh với cái gì. Với người bệnh không khạc được đờm, lựa chọn thay thế không phải là Xpert, mà là **không có xét nghiệm vi sinh nào cả**. LF-LAM biến một phần những người bệnh đó thành người được chẩn đoán và điều trị ngay trong ngày nhập viện.
 
 ### Bằng chứng quan trọng là về tử vong, không phải về độ chính xác
 
@@ -49,7 +49,7 @@ LF-LAM được khuyến cáo cho người nhiễm HIV có:
 Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là dương tính. Hai lưu ý:
 
 1. **Vạch mờ** là nguồn bất đồng thường gặp nhất; cần hai người đọc và ánh sáng tốt.
-2. Kết quả dương tính là chỉ định **bắt đầu điều trị và tiếp tục tìm** bằng chứng vi sinh, không phải là lý do ngừng xét nghiệm. Specificity (độ đặc hiệu) khoảng 90%, nên vẫn có dương tính giả.
+2. Kết quả dương tính là chỉ định **bắt đầu điều trị và tiếp tục tìm** bằng chứng vi sinh, không phải là lý do ngừng xét nghiệm. Độ đặc hiệu khoảng 90%, nên vẫn có dương tính giả.
 
 ## Trong thực tế
 
@@ -61,7 +61,7 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
   {"label": "Điều trị theo kinh nghiệm mà không làm xét nghiệm nào", "feedback": "Có thể vẫn cần điều trị theo kinh nghiệm, nhưng một xét nghiệm mất 25 phút và chỉ cần nước tiểu thì nên làm trước hoặc làm song song.", "correct": false}]},
  "s2": {"text": "LF-LAM dương tính mức 2. Bạn làm gì?", "choices": [
   {"label": "Bắt đầu điều trị lao hôm nay và tiếp tục tìm bằng chứng vi sinh", "next": "s3"},
-  {"label": "Bắt đầu điều trị và dừng mọi xét nghiệm khác", "feedback": "Specificity khoảng 90%, và bạn vẫn cần thông tin về kháng thuốc. Công việc khẳng định vẫn tiếp tục.", "correct": false}]},
+  {"label": "Bắt đầu điều trị và dừng mọi xét nghiệm khác", "feedback": "Độ đặc hiệu khoảng 90%, và bạn vẫn cần thông tin về kháng thuốc. Công việc khẳng định vẫn tiếp tục.", "correct": false}]},
  "s3": {"text": "Đờm cảm ứng hai ngày sau dương tính với Xpert, nhạy rifampicin.", "end": "LF-LAM đã mua được hai ngày điều trị. Ở HIV giai đoạn tiến triển, chính hai ngày đó là can thiệp."}}}
 ```
 
@@ -69,10 +69,14 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 {"prompt": "Ghép mỗi người bệnh với việc WHO có khuyến cáo dùng LF-LAM hay không.", "pairs": [["Người bệnh nội trú nhiễm HIV, CD4 80, bệnh nặng", "Có khuyến cáo"], ["Người bệnh ngoại trú nhiễm HIV, CD4 60, không triệu chứng", "Có khuyến cáo"], ["Người bệnh ngoại trú nhiễm HIV, CD4 500, không triệu chứng", "Không khuyến cáo"], ["Người lớn không nhiễm HIV, ho kéo dài", "Không khuyến cáo"], ["Người bệnh nội trú nhiễm HIV, CD4 180, có triệu chứng lao", "Có khuyến cáo"]]}
 ```
 
+```vn
+{"en": "**LF-LAM is in the national guideline, with its own appendices.** Decision 162/QĐ-BYT includes urine LF-LAM for people living with HIV and sets out separate indications for **inpatients** and **outpatients** (Phụ lục 2a and 2b). It is an addition to molecular testing, never a replacement: the guideline keeps Xpert as the initial test and uses LF-LAM to catch the disseminated disease that sputum-based testing misses.\n\nThe guideline pairs it with another rule that widens the net for the same population: in people living with HIV, **CRP above 5 mg/L counts as a positive TB symptom screen**, alongside the four-symptom screen. Together these two rules mean that in a Vietnamese HIV clinic the threshold for investigating TB is deliberately set lower than elsewhere, because the consequence of missing it is death within weeks.", "vi": "**LF-LAM nằm trong hướng dẫn quốc gia, kèm phụ lục riêng.** Quyết định 162/QĐ-BYT đưa xét nghiệm LF-LAM nước tiểu vào cho người nhiễm HIV, với chỉ định riêng cho **người bệnh nội trú** và **ngoại trú** (Phụ lục 2a và 2b). Đây là xét nghiệm bổ sung cho xét nghiệm sinh học phân tử, không thay thế: hướng dẫn vẫn giữ Xpert là xét nghiệm ban đầu và dùng LF-LAM để bắt những ca lao lan tỏa mà xét nghiệm đờm bỏ sót.\n\nHướng dẫn ghép LF-LAM với một quy định khác cũng mở rộng diện sàng lọc trên cùng nhóm này: ở người nhiễm HIV, **CRP trên 5 mg/L được tính là sàng lọc triệu chứng lao dương tính**, bên cạnh bộ 4 triệu chứng. Hai quy định này cùng nhau có nghĩa là tại phòng khám HIV ở Việt Nam, ngưỡng để khởi động chẩn đoán lao được hạ xuống một cách có chủ ý, vì cái giá của việc bỏ sót là người bệnh tử vong trong vài tuần."}
+```
+
 ## Ý chính
 
 - LF-LAM phát hiện một lipoglycan của vách tế bào mycobacteria trong nước tiểu chưa xử lý, đọc bằng mắt sau 25 phút.
-- Sensitivity khoảng 40% ở người nhiễm HIV và tăng lên khi CD4 giảm; không được khuyến cáo ở người không nhiễm HIV.
+- Độ nhạy khoảng 40% ở người nhiễm HIV và tăng lên khi CD4 giảm; không được khuyến cáo ở người không nhiễm HIV.
 - Hai thử nghiệm ngẫu nhiên, LAM-RCT và STAMP, cho thấy giảm tử vong, vì vậy nó được khuyến cáo dù độ chính xác chỉ ở mức vừa phải.
 - Kết quả dương tính nghĩa là bắt đầu điều trị và tiếp tục tìm bằng chứng khẳng định, không phải ngừng xét nghiệm.
 - Giá trị của nó nằm ở chỗ không cần đờm, không cần máy và không cần phòng xét nghiệm.
@@ -81,7 +85,7 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 
 ```reveal
 [
- {"q": "Vì sao một xét nghiệm có sensitivity 40% lại được WHO khuyến cáo?", "a": "Vì ở nhóm đích của nó, thứ để so sánh thường là không có xét nghiệm vi sinh nào cả, và các thử nghiệm ngẫu nhiên cho thấy dùng nó làm giảm tử vong."},
+ {"q": "Vì sao một xét nghiệm có độ nhạy 40% lại được WHO khuyến cáo?", "a": "Vì ở nhóm đích của nó, thứ để so sánh thường là không có xét nghiệm vi sinh nào cả, và các thử nghiệm ngẫu nhiên cho thấy dùng nó làm giảm tử vong."},
  {"q": "Vì sao LF-LAM hoạt động tốt hơn khi CD4 giảm?", "a": "Bệnh lan tỏa nhiều hơn, lượng vi khuẩn cao hơn và tổn thương thận đều làm tăng lượng LAM thải vào nước tiểu."},
  {"q": "Một người nhiễm HIV, CD4 500, bị ho. Có nên chỉ định LF-LAM không?", "a": "Không. Hiệu năng ở người ít suy giảm miễn dịch rất kém. Hãy dùng test phân tử nhanh trên đờm."}
 ]
@@ -91,10 +95,10 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| LAM | Một antigen (kháng nguyên) lao trong máu | Một lipoglycan vách tế bào được phát hiện trong nước tiểu |
+| LAM | Một kháng nguyên lao trong máu | Một lipoglycan vách tế bào được phát hiện trong nước tiểu |
 | Test dòng chảy bên | Một xét nghiệm của phòng xét nghiệm | Một que thử đọc bằng mắt, không cần máy |
 | Mức 1 | Ranh giới, bỏ qua | Là dương tính theo thẻ tham chiếu hiện hành |
-| Sensitivity thấp | Xét nghiệm vô dụng | Chỉ vô dụng nếu thực sự làm được một xét nghiệm tốt hơn cho người bệnh này |
+| Độ nhạy thấp | Xét nghiệm vô dụng | Chỉ vô dụng nếu thực sự làm được một xét nghiệm tốt hơn cho người bệnh này |
 
 ## Đọc thêm
 
@@ -103,3 +107,12 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 - Peter JG và cộng sự. Effect on mortality of point-of-care, urine-based lipoarabinomannan testing to guide tuberculosis treatment initiation in HIV-positive hospital inpatients. *Lancet* 2016. [PMID 26970721](https://pubmed.ncbi.nlm.nih.gov/26970721/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01092-2)
 - Gupta-Wright A và cộng sự. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
 - Bjerrum S và cộng sự. Lateral flow urine lipoarabinomannan assay for detecting active tuberculosis in people living with HIV. *Cochrane Database Syst Rev* 2019. [PMID 31633805](https://pubmed.ncbi.nlm.nih.gov/31633805/) · [DOI](https://doi.org/10.1002/14651858.CD011420.pub3)
+- Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Bjerrum S và cộng sự. Parallel use of low-complexity automated nucleic acid amplification tests and lateral flow urine lipoarabinomannan assays to detect tuberculosis disease in adults and adolescents living with HIV. *Cochrane Database Syst Rev* 2025. [PMID 40492485](https://pubmed.ncbi.nlm.nih.gov/40492485/) · [DOI](https://doi.org/10.1002/14651858.CD016070.pub2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12150366/)
+- Taye B và cộng sự. FujiLAM assays for tuberculosis detection in people with HIV: a systematic review and meta-analysis. *BMC Infect Dis* 2025. [PMID 41388257](https://pubmed.ncbi.nlm.nih.gov/41388257/) · [DOI](https://doi.org/10.1186/s12879-025-12055-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12699939/)
+- Cuéllar-Nevárez GE và cộng sự. Current and Emerging Diagnostic Approaches for Tuberculosis in People Living with HIV: Challenges and Future Perspectives. *Trop Med Infect Dis* 2026. [PMID 42646790](https://pubmed.ncbi.nlm.nih.gov/42646790/) · [DOI](https://doi.org/10.3390/tropicalmed11080213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/)

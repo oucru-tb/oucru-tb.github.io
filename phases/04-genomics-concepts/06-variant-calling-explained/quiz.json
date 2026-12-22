@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Which class of variant is hardest for short-read sequencing to call?",
-    "vi": "Loại biến thể nào khó gọi nhất với sequencing (giải trình tự) short read?"
+    "vi": "Loại biến thể nào khó gọi nhất với giải trình tự short read?"
    },
    "options": {
     "en": [
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Tỷ lệ quá cao",
-     "Một phần năm của năm read là một read; lỗi sequencing (giải trình tự) thuần túy cũng cho hình ảnh y hệt",
+     "Một phần năm của năm read là một read; lỗi giải trình tự thuần túy cũng cho hình ảnh y hệt",
      "Độ sâu 5 là rất tốt",
      "Không có gì, đây là lần gọi bình thường"
     ]
@@ -96,7 +96,7 @@
      "Kiểu hoang dại",
      "Không đánh giá được",
      "Nhạy cảm",
-     "Không có mutation (đột biến)"
+     "Không có đột biến"
     ]
    },
    "answer": 1,

@@ -15,7 +15,7 @@
      "Culture"
     ],
     "vi": [
-     "Soi smear",
+     "Nhuộm soi",
      "Một test phân tử chẩn đoán nhanh",
      "X-quang ngực",
      "Nuôi cấy"
@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "For adults and children, pulmonary and extrapulmonary, with or without HIV. Smear misses too many cases and reports no resistance.",
-    "vi": "Cho cả người lớn và trẻ em, lao phổi và ngoài phổi, có hay không nhiễm HIV. Soi smear bỏ sót quá nhiều ca và không báo kháng thuốc."
+    "vi": "Cho cả người lớn và trẻ em, lao phổi và ngoài phổi, có hay không nhiễm HIV. Nhuộm soi bỏ sót quá nhiều ca và không báo kháng thuốc."
    }
   },
   {
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Ngừng xét nghiệm",
-     "Làm lại trên bệnh phẩm tốt hơn, gửi culture, và đánh giá lại",
+     "Làm lại trên bệnh phẩm tốt hơn, gửi nuôi cấy, và đánh giá lại",
      "Chỉ điều trị viêm phổi",
      "Chờ sáu tháng"
     ]
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "A negative result does not exclude TB. Culture still finds cases that molecular tests miss.",
-    "vi": "Kết quả âm tính không loại trừ lao. Culture vẫn tìm ra những ca mà test phân tử bỏ sót."
+    "vi": "Kết quả âm tính không loại trừ lao. Nuôi cấy vẫn tìm ra những ca mà test phân tử bỏ sót."
    }
   },
   {
@@ -95,7 +95,7 @@
     "vi": [
      "Không thay đổi",
      "Thêm LF-LAM nước tiểu, không chờ đờm, và điều trị sớm",
-     "Dùng soi smear trước",
+     "Dùng nhuộm soi trước",
      "Bỏ qua xét nghiệm kháng thuốc"
     ]
    },

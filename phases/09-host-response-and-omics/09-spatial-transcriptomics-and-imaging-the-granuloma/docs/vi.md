@@ -32,7 +32,7 @@ Phát hiện trung tâm là một **vi môi trường cạn kiệt IFN-gamma**, 
 
 - TGF-beta
 - T cell điều hòa
-- myeloid cell (tế bào dòng tủy) IDO1 dương, PD-L1 dương
+- tế bào dòng tủy IDO1 dương, PD-L1 dương
 
 Nói cách khác, một vùng đang tích cực ức chế miễn dịch, nằm ngay trong một tổn thương mà sách giáo khoa mô tả là nơi miễn dịch bảo vệ do IFN-gamma dẫn dắt. Sau đó tác giả cho thấy chính các xu hướng điều hòa miễn dịch đó cũng xuất hiện trong phân tích gộp transcriptomics máu ngoại vi, và **biểu hiện PD-L1 gắn với tiến triển thành lao hoạt động và với đáp ứng điều trị**.
 
@@ -40,7 +40,7 @@ Nói cách khác, một vùng đang tích cực ức chế miễn dịch, nằm 
 
 ### Vì sao vị trí quan trọng về mặt cơ chế
 
-Một vi khuẩn ở trung tâm caseous necrosis (hoại tử bã đậu) đối mặt với oxy thấp, pH thấp và rất ít tế bào miễn dịch. Cũng vi khuẩn ấy cách đó 200 micromet lại bị bao quanh bởi macrophage đã hoạt hóa. Ở bài 02-08, hai môi trường đó tạo ra sinh lý vi khuẩn khác nhau và tính nhạy cảm thuốc khác nhau; ở bài 13-07 chúng tạo ra mức thấm thuốc khác nhau. Vị trí không phải thứ trang trí.
+Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy thấp, pH thấp và rất ít tế bào miễn dịch. Cũng vi khuẩn ấy cách đó 200 micromet lại bị bao quanh bởi đại thực bào đã hoạt hóa. Ở bài 02-08, hai môi trường đó tạo ra sinh lý vi khuẩn khác nhau và tính nhạy cảm thuốc khác nhau; ở bài 13-07 chúng tạo ra mức thấm thuốc khác nhau. Vị trí không phải thứ trang trí.
 
 ### Tự nhìn thấy nó
 
@@ -48,12 +48,12 @@ Một vi khuẩn ở trung tâm caseous necrosis (hoại tử bã đậu) đối
 
 - [CyCIF TB Granulomas Atlas (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022)
 
-**Một hoạt động.** Mở atlas, chọn một granuloma, và trả lời ba câu: trung tâm hoại tử ở đâu, T cell nằm ở đâu so với trung tâm đó, và có vùng nào mà dấu ấn macrophage và dấu ấn T cell chồng lên nhau không? Hãy viết ra điều bạn dự đoán trước khi nhìn.
+**Một hoạt động.** Mở atlas, chọn một granuloma, và trả lời ba câu: trung tâm hoại tử ở đâu, T cell nằm ở đâu so với trung tâm đó, và có vùng nào mà dấu ấn đại thực bào và dấu ấn T cell chồng lên nhau không? Hãy viết ra điều bạn dự đoán trước khi nhìn.
 
 ```reveal
 [
  {"q": "Vì sao từ một nghiên cứu chụp hình mô lại rút ra được xét nghiệm máu?", "a": "Vì công việc trên mô xác định phân tử và trạng thái tế bào nào mới quan trọng. Nhóm McCaffrey tìm ra một chương trình điều hòa miễn dịch trong granuloma rồi chứng minh chính các xu hướng đó, gồm cả PD-L1, phát hiện được trong transcriptome máu."},
- {"q": "Vì sao một vùng cạn kiệt IFN-gamma lại gây bất ngờ?", "a": "Vì hoạt hóa macrophage do IFN-gamma dẫn dắt là cơ chế bảo vệ kinh điển trong lao. Tìm thấy một vùng bị điều hòa và ức chế ngay trong tổn thương cho thấy granuloma chứa cả chân phanh, không chỉ chân ga."}
+ {"q": "Vì sao một vùng cạn kiệt IFN-gamma lại gây bất ngờ?", "a": "Vì hoạt hóa đại thực bào do IFN-gamma dẫn dắt là cơ chế bảo vệ kinh điển trong lao. Tìm thấy một vùng bị điều hòa và ức chế ngay trong tổn thương cho thấy granuloma chứa cả chân phanh, không chỉ chân ga."}
 ]
 ```
 
@@ -68,7 +68,7 @@ Một vi khuẩn ở trung tâm caseous necrosis (hoại tử bã đậu) đối
 
 - Phương pháp không gian giữ lại đúng đặc điểm mà việc tách rời tế bào phá hủy: mỗi tế bào đã nằm ở đâu.
 - Chụp MIBI-TOF 37 protein trên mô lao người đã lập bản đồ 19 phân nhóm tế bào trên 8 vi môi trường.
-- Một vi môi trường then chốt cạn kiệt IFN-gamma và giàu TGF-beta, T cell điều hòa và myeloid cell IDO1 dương PD-L1 dương, cho thấy có điều hòa miễn dịch tích cực ngay trong tổn thương.
+- Một vi môi trường then chốt cạn kiệt IFN-gamma và giàu TGF-beta, T cell điều hòa và tế bào dòng tủy IDO1 dương PD-L1 dương, cho thấy có điều hòa miễn dịch tích cực ngay trong tổn thương.
 - Chính các xu hướng điều hòa miễn dịch đó phát hiện được trong máu, và PD-L1 gắn với tiến triển bệnh và với đáp ứng điều trị.
 - Atlas CyCIF cho phép bạn khám phá trực tiếp ảnh granuloma người.
 
@@ -85,3 +85,10 @@ Một vi khuẩn ở trung tâm caseous necrosis (hoại tử bã đậu) đối
 - McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
 - Esaulova E và cộng sự. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Oh T. Advances in Spatial Transcriptomics for Infectious Disease Research: Insight for Vaccine Development. *Vaccines (Basel)* 2026. [PMID 41746079](https://pubmed.ncbi.nlm.nih.gov/41746079/) · [DOI](https://doi.org/10.3390/vaccines14020158) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944962/)
+- Lawrence AE, Tan S. Building Spatiotemporal Understanding of Mycobacterium tuberculosis-Host Interactions. *ACS Infect Dis* 2025. [PMID 39847659](https://pubmed.ncbi.nlm.nih.gov/39847659/) · [DOI](https://doi.org/10.1021/acsinfecdis.4c00840) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11828672/)

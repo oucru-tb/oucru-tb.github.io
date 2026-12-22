@@ -71,3 +71,10 @@ This is the most important conceptual result in the field in recent years, and i
 - Esaulova E et al. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
 - Gideon HP et al. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
 - McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Zhan Y et al. Single-cell RNA sequencing in tuberculosis: Application and future perspectives. *Chin Med J (Engl)* 2025. [PMID 39111829](https://pubmed.ncbi.nlm.nih.gov/39111829/) · [DOI](https://doi.org/10.1097/CM9.0000000000003095) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12273648/)
+- Zeng Y et al. Single-cell sequencing: Current applications in various tuberculosis specimen types. *Cell Prolif* 2024. [PMID 38956399](https://pubmed.ncbi.nlm.nih.gov/38956399/) · [DOI](https://doi.org/10.1111/cpr.13698) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11533074/)

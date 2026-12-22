@@ -76,3 +76,11 @@ Before you suspect resistance: his diabetes is poorly controlled, his BMI is low
 - Baker MA et al. The impact of diabetes on tuberculosis treatment outcomes: a systematic review. *BMC Med* 2011. [PMID 21722362](https://pubmed.ncbi.nlm.nih.gov/21722362/) · [DOI](https://doi.org/10.1186/1741-7015-9-81)
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
 - Saukkonen JJ et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- Brake J et al. Metabolism as a missing link between diabetes, tuberculosis, and drug resistance? *Lancet Microbe* 2026. [PMID 42777746](https://pubmed.ncbi.nlm.nih.gov/42777746/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101523)
+- Chancharoenthana W et al. Management of latent tuberculosis infection in patients with kidney disease. *Clin Microbiol Rev* 2026. [PMID 42007724](https://pubmed.ncbi.nlm.nih.gov/42007724/) · [DOI](https://doi.org/10.1128/cmr.00353-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13255560/)
+- Boadu AA et al. Tuberculosis and diabetes mellitus: The complexity of the comorbid interactions. *Int J Infect Dis* 2024. [PMID 38885832](https://pubmed.ncbi.nlm.nih.gov/38885832/) · [DOI](https://doi.org/10.1016/j.ijid.2024.107140)

@@ -37,7 +37,7 @@ Bài này nói về lao ổ bụng, và nói ngắn gọn về những vị trí
 
 - **Dịch báng.** Dịch tiết ưu thế lympho. **Adenosine deaminase (ADA)** trong dịch báng là một xét nghiệm hỗ trợ hữu ích, với độ chính xác gộp tốt trong phân tích tổng hợp, nhưng không phải bằng chứng đứng một mình.
 - **Mô bệnh phẩm.** Nội soi sinh thiết cho tổn thương ruột; chọc hút dưới hướng dẫn siêu âm hoặc CT cho tổn thương tạng đặc và hạch; nội soi ổ bụng sinh thiết màng bụng khi các đường ít xâm lấn hơn thất bại.
-- **Xpert.** Nhanh, nhưng sensitivity (độ nhạy) thấp trên dịch báng và mô. Kết quả âm tính không loại trừ.
+- **Xpert.** Nhanh, nhưng độ nhạy thấp trên dịch báng và mô. Kết quả âm tính không loại trừ.
 - **Điều trị thử để chẩn đoán** là một lựa chọn được chấp nhận ở vùng dịch tễ cao khi mọi cách khác đã thất bại, nhưng chỉ khi đã nêu trước các tiêu chí đánh giá khách quan, chẳng hạn niêm mạc lành ở hai tháng và báng bụng hết, để còn có thể phán xét được kết quả của lần thử đó.
 
 ### Điều trị và di chứng
@@ -47,7 +47,7 @@ Sáu tháng điều trị chuẩn là đủ cho phần lớn lao ổ bụng. H�
 ### Các vị trí khác, nói ngắn
 
 - **Lao tiết niệu sinh dục.** Tiểu mủ vô khuẩn, tiểu máu, đau hông lưng; vô sinh ở phụ nữ. Cần lấy nước tiểu đầu buổi sáng nhiều lần để nuôi cấy mycobacteria; cấy nước tiểu thông thường thì theo định nghĩa là âm tính.
-- **Miliary TB (lao kê) (lao lan tỏa).** Lan theo đường máu với các nốt rất nhỏ ở nhiều cơ quan. Hãy tìm nó ở bất kỳ ai rất mệt kèm sốt không rõ nguồn, và luôn soi đáy mắt cũng như cân nhắc chọc dò tủy sống, vì tổn thương màng não làm thay đổi cách điều trị.
+- **Lao kê (lao lan tỏa).** Lan theo đường máu với các nốt rất nhỏ ở nhiều cơ quan. Hãy tìm nó ở bất kỳ ai rất mệt kèm sốt không rõ nguồn, và luôn soi đáy mắt cũng như cân nhắc chọc dò tủy sống, vì tổn thương màng não làm thay đổi cách điều trị.
 - **Lao da và lao tai, mắt, vú hay tuyến thượng thận** không thường gặp, và mỗi thể đều được chẩn đoán theo cùng một cách: nghĩ đến nó, lấy mô, chia bệnh phẩm.
 
 ## Trong thực tế
@@ -60,8 +60,8 @@ Sáu tháng điều trị chuẩn là đủ cho phần lớn lao ổ bụng. H�
   {"label": "Cho lợi tiểu để giảm báng bụng", "feedback": "Đây là dịch tiết kèm triệu chứng toàn thân, không phải tăng áp cửa. Lợi tiểu không điều trị được gì ở đây.", "correct": false}]},
  "s2": {"text": "Dịch tiết ưu thế lympho, ADA cao, tế bào học âm tính với ác tính, Xpert trên dịch âm tính. Bước tiếp theo là gì?", "choices": [
   {"label": "Nội soi ổ bụng sinh thiết màng bụng làm giải phẫu bệnh và nuôi cấy", "next": "s3"},
-  {"label": "Kết luận loại trừ lao vì Xpert âm tính", "feedback": "Xpert có sensitivity thấp trên dịch báng. Kết quả âm tính ở đây có rất ít giá trị.", "correct": false}]},
- "s3": {"text": "Sinh thiết: granuloma caseous necrosis (hoại tử bã đậu); sau đó nuôi cấy mọc M. tuberculosis. Điều trị sáu tháng; báng bụng hết ở tháng thứ 3.", "end": "Lần chọc dịch làm dấy nghi ngờ và loại trừ ác tính; sinh thiết cho loài và kết quả drug susceptibility testing (kháng sinh đồ)."}}}
+  {"label": "Kết luận loại trừ lao vì Xpert âm tính", "feedback": "Xpert có độ nhạy thấp trên dịch báng. Kết quả âm tính ở đây có rất ít giá trị.", "correct": false}]},
+ "s3": {"text": "Sinh thiết: granuloma hoại tử bã đậu; sau đó nuôi cấy mọc M. tuberculosis. Điều trị sáu tháng; báng bụng hết ở tháng thứ 3.", "end": "Lần chọc dịch làm dấy nghi ngờ và loại trừ ác tính; sinh thiết cho loài và kết quả kháng sinh đồ."}}}
 ```
 
 ```match
@@ -101,3 +101,11 @@ Sáu tháng điều trị chuẩn là đủ cho phần lớn lao ổ bụng. H�
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
 - Jha DK, Pathiyil MM, Sharma V. Evidence-based approach to diagnosis and management of abdominal tuberculosis. *Indian J Gastroenterol* 2023. [PMID 36899289](https://pubmed.ncbi.nlm.nih.gov/36899289/) · [DOI](https://doi.org/10.1007/s12664-023-01343-x)
 - Palma RM và cộng sự. Diagnostic accuracy of pleural fluid adenosine deaminase for diagnosing tuberculosis: meta-analysis of Spanish studies. *Arch Bronconeumol* 2019. [PMID 30612601](https://pubmed.ncbi.nlm.nih.gov/30612601/) · [DOI](https://doi.org/10.1016/j.arbres.2018.05.007)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Tulu B và cộng sự. Host- and pathogen-related determinants of pulmonary versus extrapulmonary tuberculosis. *Eur Respir Rev* 2026. [PMID 41605541](https://pubmed.ncbi.nlm.nih.gov/41605541/) · [DOI](https://doi.org/10.1183/16000617.0174-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12873656/)
+- Chatterjee A và cộng sự. Mistakes to avoid in the management of abdominal tuberculosis. *Expert Rev Anti Infect Ther* 2025. [PMID 39953910](https://pubmed.ncbi.nlm.nih.gov/39953910/) · [DOI](https://doi.org/10.1080/14787210.2025.2468331)
+- Figueiredo AA và cộng sự. Current insights into urogenital tuberculosis in clinical settings. *Expert Rev Anti Infect Ther* 2025. [PMID 41213826](https://pubmed.ncbi.nlm.nih.gov/41213826/) · [DOI](https://doi.org/10.1080/14787210.2025.2588598)

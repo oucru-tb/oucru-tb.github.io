@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "What did the randomised trial of intensified therapy in TB meningitis find?",
-    "vi": "Thử nghiệm ngẫu nhiên về phác đồ tăng cường trong TB meningitis (lao màng não) cho thấy gì?"
+    "vi": "Thử nghiệm ngẫu nhiên về phác đồ tăng cường trong Lao màng não cho thấy gì?"
    },
    "options": {
     "en": [
@@ -76,14 +76,14 @@
    "answer": 1,
    "explain": {
     "en": "Most early deterioration in TB meningitis is a complication of the inflammatory process, not drug failure.",
-    "vi": "Phần lớn các đợt xấu đi sớm trong TB meningitis (lao màng não) là biến chứng của quá trình viêm, không phải thuốc thất bại."
+    "vi": "Phần lớn các đợt xấu đi sớm trong Lao màng não là biến chứng của quá trình viêm, không phải thuốc thất bại."
    }
   },
   {
    "stage": "post",
    "q": {
     "en": "How does TB meningitis differ from other TB regarding antiretroviral therapy timing?",
-    "vi": "TB meningitis (lao màng não) khác các thể lao khác thế nào về thời điểm dùng thuốc kháng virus?"
+    "vi": "Lao màng não khác các thể lao khác thế nào về thời điểm dùng thuốc kháng virus?"
    },
    "options": {
     "en": [

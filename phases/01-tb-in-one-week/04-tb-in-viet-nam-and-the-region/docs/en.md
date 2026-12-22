@@ -37,6 +37,10 @@ The **ACT3 trial** in Cà Mau province tested community-wide screening: every ad
  "s3": {"text": "Xpert confirms TB in 1 in 10 people tested. They start treatment, and household contacts are offered evaluation and preventive treatment.", "end": "Screen broadly, confirm with a rapid test, then treat and protect contacts."}}}
 ```
 
+```vn
+{"en": "**The national guideline is the document that governs practice here.** Viet Nam's current standard is *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, issued with Decision 162/QĐ-BYT on 19 January 2024. It binds every health worker in public and private facilities alike, and it is the document a reviewer will hold your work against.\n\nTwo numbers from it are worth carrying in your head, both from the second national TB prevalence survey of 2017. Prevalence was highest in people aged 65 and over, at 665 per 100,000. Among men it was 514 per 100,000, **4.2 times** the rate in women. Those two findings are why the guideline names older people and men in a TB-affected household as high-risk groups in their own right, and why a screening programme that ignores them will miss most of the disease it is looking for.", "vi": "**Hướng dẫn quốc gia là văn bản chi phối thực hành tại Việt Nam.** Chuẩn hiện hành là *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định 162/QĐ-BYT ngày 19/01/2024. Văn bản này ràng buộc mọi nhân viên y tế ở cả cơ sở công lập và tư nhân, và cũng là văn bản mà người thẩm định sẽ dùng để đối chiếu công việc của bạn.\n\nCó hai con số nên nhớ, đều lấy từ điều tra dịch tễ lao toàn quốc lần thứ hai năm 2017. Tỷ lệ hiện mắc cao nhất ở nhóm từ 65 tuổi trở lên, 665/100.000 dân. Ở nam giới là 514/100.000 dân, gấp **4,2 lần** nữ giới. Hai phát hiện này lý giải vì sao hướng dẫn xếp người cao tuổi và nam giới trong hộ gia đình có người mắc lao thành nhóm nguy cơ cao riêng, và vì sao một chương trình sàng lọc bỏ qua hai nhóm đó sẽ bỏ sót phần lớn số ca bệnh cần tìm."}
+```
+
 ## Take it away
 
 - Viet Nam is a high-burden country for TB and MDR/RR-TB.
@@ -65,3 +69,12 @@ The **ACT3 trial** in Cà Mau province tested community-wide screening: every ad
 
 - Marks GB et al. Community-wide screening for tuberculosis in a high-prevalence setting. *N Engl J Med* 2019. [PMID 31577876](https://pubmed.ncbi.nlm.nih.gov/31577876/) · [DOI](https://doi.org/10.1056/NEJMoa1902129)
 - Nguyen HV et al. The second national tuberculosis prevalence survey in Vietnam. *PLoS One* 2020. [PMID 32324806](https://pubmed.ncbi.nlm.nih.gov/32324806/) · [DOI](https://doi.org/10.1371/journal.pone.0232142)
+- Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+
+### Recent reviews
+
+> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
+
+- MacLean EL et al. Progress in tuberculosis diagnosis and laboratory services in the Western Pacific Region: a situational analysis of seven high tuberculosis burden countries. *Trop Med Health* 2026. [PMID 42152159](https://pubmed.ncbi.nlm.nih.gov/42152159/) · [DOI](https://doi.org/10.1186/s41182-025-00898-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13182110/)
+- Oh KH et al. Progress and challenges in tuberculosis preventive treatment in the Western Pacific Region: a situational analysis of seven high tuberculosis burden countries. *Trop Med Health* 2025. [PMID 40890887](https://pubmed.ncbi.nlm.nih.gov/40890887/) · [DOI](https://doi.org/10.1186/s41182-025-00805-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12403340/)
+- Boccia D et al. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region: a social protection baseline assessment and policy entry points. *Trop Med Health* 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/) · [DOI](https://doi.org/10.1186/s41182-025-00887-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12980936/)

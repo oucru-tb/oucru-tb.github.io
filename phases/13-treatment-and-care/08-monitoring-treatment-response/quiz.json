@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "How is culture conversion defined?",
-    "vi": "Culture conversion được định nghĩa thế nào?"
+    "vi": "Nuôi cấy conversion được định nghĩa thế nào?"
    },
    "options": {
     "en": [
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "Pooled sensitivity around 40%: useful as a programme indicator, not as proof of cure.",
-    "vi": "Sensitivity (độ nhạy) gộp khoảng 40%: hữu ích như chỉ số chương trình, không phải bằng chứng đã khỏi."
+    "vi": "Độ nhạy gộp khoảng 40%: hữu ích như chỉ số chương trình, không phải bằng chứng đã khỏi."
    }
   },
   {

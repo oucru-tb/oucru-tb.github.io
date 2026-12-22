@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Chương trình ghi một người là "khỏi" và đóng hồ sơ. Nhưng một systematic review (tổng quan hệ thống) về theo dõi dài hạn cho thấy người từng điều trị lao có tỷ lệ tử vong do mọi nguyên nhân cao hơn đáng kể trong nhiều năm sau đó so với người tương đồng chưa từng mắc lao. Nhiều người trong số họ khó thở, nhiều người bị giãn phế quản, và một số sẽ nhập viện lặp đi lặp lại.
+Chương trình ghi một người là "khỏi" và đóng hồ sơ. Nhưng một tổng quan hệ thống về theo dõi dài hạn cho thấy người từng điều trị lao có tỷ lệ tử vong do mọi nguyên nhân cao hơn đáng kể trong nhiều năm sau đó so với người tương đồng chưa từng mắc lao. Nhiều người trong số họ khó thở, nhiều người bị giãn phế quản, và một số sẽ nhập viện lặp đi lặp lại.
 
 Khỏi về mặt vi sinh không đồng nghĩa với hồi phục. Bệnh phổi sau lao là phần của chăm sóc lao mà phần lớn chương trình chưa đo lường.
 
@@ -73,3 +73,11 @@ Một phụ nữ 45 tuổi hoàn thành điều trị lao thể hang lan rộng 
 - Romanowski K và cộng sự. Long-term all-cause mortality in people treated for tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2019. [PMID 31324519](https://pubmed.ncbi.nlm.nih.gov/31324519/) · [DOI](https://doi.org/10.1016/S1473-3099(19)30309-3)
 - Allwood BW và cộng sự. Post-tuberculosis lung health: perspectives from the First International Symposium. *Int J Tuberc Lung Dis* 2020. [PMID 32912387](https://pubmed.ncbi.nlm.nih.gov/32912387/) · [DOI](https://doi.org/10.5588/ijtld.20.0067)
 - Burney P và cộng sự. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Meghji J và cộng sự. Post-tuberculosis lung disease: towards prevention, diagnosis, and care. *Lancet Respir Med* 2025. [PMID 40127662](https://pubmed.ncbi.nlm.nih.gov/40127662/) · [DOI](https://doi.org/10.1016/S2213-2600%2824%2900429-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618543/)
+- Fumagalli G và cộng sự. Post-tuberculosis lung disease: a guide for clinicians. *Infection* 2026. [PMID 40996670](https://pubmed.ncbi.nlm.nih.gov/40996670/) · [DOI](https://doi.org/10.1007/s15010-025-02645-2)
+- Bisson GP và cộng sự. Post-tuberculosis lung disease: a case definition for use in research studies. *Lancet Infect Dis* 2026. [PMID 41232546](https://pubmed.ncbi.nlm.nih.gov/41232546/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900548-1)

@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "Reserve 'sensitivity' for the performance of a test.",
-    "vi": "Hãy dành 'sensitivity' cho hiệu năng của xét nghiệm."
+    "vi": "Hãy dành 'độ nhạy' cho hiệu năng của xét nghiệm."
    }
   },
   {
@@ -41,8 +41,8 @@
      "It is not weaker"
     ],
     "vi": [
-     "Sequencing (giải trình tự) kém chính xác hơn với tính nhạy",
-     "Danh mục liệt kê các mutation (đột biến) kháng đã biết; biến thể không có trong danh mục không chứng minh là không kháng",
+     "Giải trình tự kém chính xác hơn với tính nhạy",
+     "Danh mục liệt kê các đột biến kháng đã biết; biến thể không có trong danh mục không chứng minh là không kháng",
      "Tính nhạy không nằm trong bộ gen",
      "Nó không yếu hơn"
     ]
@@ -94,7 +94,7 @@
     ],
     "vi": [
      "'Người bệnh kháng thuốc'",
-     "'Phát hiện mutation (đột biến) katG S315T', rồi nêu diễn giải riêng",
+     "'Phát hiện đột biến katG S315T', rồi nêu diễn giải riêng",
      "'Đã khẳng định kháng thuốc'",
      "'Xét nghiệm dương tính'"
     ]
@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "A sequencing report predicts rifampicin resistance from rpoB L430P, but MGIT says susceptible. What is the useful question?",
-    "vi": "Báo cáo sequencing (giải trình tự) dự đoán kháng rifampicin do rpoB L430P, nhưng MGIT nói còn nhạy. Câu hỏi hữu ích là gì?"
+    "vi": "Báo cáo giải trình tự dự đoán kháng rifampicin do rpoB L430P, nhưng MGIT nói còn nhạy. Câu hỏi hữu ích là gì?"
    },
    "options": {
     "en": [
@@ -120,7 +120,7 @@
     ],
     "vi": [
      "Máy nào hỏng",
-     "Người bệnh cần gì, khi có một mutation ranh giới",
+     "Người bệnh cần gì, khi có một đột biến ranh giới",
      "Đổ lỗi cho phòng xét nghiệm nào",
      "Có nên lặp lại cả hai xét nghiệm mãi không"
     ]
@@ -128,7 +128,7 @@
    "answer": 1,
    "explain": {
     "en": "Borderline rpoB mutations confer low-level resistance often missed at the critical concentration.",
-    "vi": "Các mutation (đột biến) rpoB ranh giới gây kháng mức thấp, thường bị bỏ sót ở critical concentration (nồng độ tới hạn)."
+    "vi": "Các đột biến rpoB ranh giới gây kháng mức thấp, thường bị bỏ sót ở critical concentration (nồng độ tới hạn)."
    }
   }
  ]

@@ -11,7 +11,7 @@
 
 ## Vấn đề
 
-Một lần chạy sequencing (giải trình tự) luôn cho ra file. File lúc nào trông cũng hợp lý. Pipeline lúc nào cũng chạy đến hết và lúc nào cũng in ra hồ sơ kháng thuốc và lineage. Không có khâu nào trong chuỗi đó dừng lại khi đầu vào xấu.
+Một lần chạy giải trình tự luôn cho ra file. File lúc nào trông cũng hợp lý. Pipeline lúc nào cũng chạy đến hết và lúc nào cũng in ra hồ sơ kháng thuốc và lineage. Không có khâu nào trong chuỗi đó dừng lại khi đầu vào xấu.
 
 Kiểm soát chất lượng là khâu duy nhất làm được việc đó. Nó cũng là khâu hay bị bỏ qua nhất, vì không tạo ra con số nào hấp dẫn về lâm sàng và lại mất thời gian.
 
@@ -41,7 +41,7 @@ Câu hỏi đúng không bao giờ chỉ là "độ sâu trung bình bao nhiêu"
 - **Vùng lặp.** Read từ vùng lặp hoặc gióng vào khắp nơi, hoặc không gióng vào đâu cả.
 - **DNA đầu vào ít.** Càng ít phân tử gốc thì việc lấy mẫu càng không đều, và tỷ lệ trùng lặp càng cao.
 
-Marin và cộng sự, dùng 36 chủng lâm sàng được sequencing bằng cả Illumina và PacBio, thấy gọi biến thể từ short read đạt tối đa 89,0% sensitivity (độ nhạy), và cho thấy các vị trí bao phủ kém trùng khớp mạnh với vùng có tính duy nhất thấp, biến thể cấu trúc và độ phủ thấp. Cũng nghiên cứu đó thấy 68% vị trí thường bị loại khỏi phân tích thật ra lại được short read gọi chính xác, kể cả 52 trong 168 gene PE/PPE.
+Marin và cộng sự, dùng 36 chủng lâm sàng được giải trình tự bằng cả Illumina và PacBio, thấy gọi biến thể từ short read đạt tối đa 89,0% độ nhạy, và cho thấy các vị trí bao phủ kém trùng khớp mạnh với vùng có tính duy nhất thấp, biến thể cấu trúc và độ phủ thấp. Cũng nghiên cứu đó thấy 68% vị trí thường bị loại khỏi phân tích thật ra lại được short read gọi chính xác, kể cả 52 trong 168 gene PE/PPE.
 
 ### Chất lượng ở mức read: bước trước khi gióng
 
@@ -55,7 +55,7 @@ Trước khi gióng, read thô mang theo điểm chất lượng của riêng m�
 
 Có ba kiểu đáng gọi tên:
 
-- **Lần chạy mỏng.** Độ sâu trung bình 12 lần. Cái gì cũng được gọi, không cái gì chắc chắn. Biến thể thiểu số thì vô hình, còn lỗi sequencing thì đội lốt biến thể thật.
+- **Lần chạy mỏng.** Độ sâu trung bình 12 lần. Cái gì cũng được gọi, không cái gì chắc chắn. Biến thể thiểu số thì vô hình, còn lỗi giải trình tự thì đội lốt biến thể thật.
 - **Lần chạy lẫn.** Tỷ lệ gióng 94%, nhưng 20% read được phân loại là thứ khác, không phải MTBC. Những read đó vẫn gióng vào đâu đó, và tạo ra SNP không có thật.
 - **Lần chạy trùng lặp.** Độ sâu thô 200 lần, độ sâu sau khi loại trùng chỉ còn 15 lần. Thư viện có rất ít phân tử gốc và bị khuếch đại mạnh. Con số ấn tượng chỉ là ảo giác.
 
@@ -68,7 +68,7 @@ Có ba kiểu đáng gọi tên:
 - **Lưu chỉ số chất lượng cùng với dữ liệu.** Khi một kết quả bị chất vấn vài tháng sau, chỉ số là cách duy nhất để dựng lại xem nó có đáng tin không.
 
 ```reveal
-{"prompt": "Một báo cáo ghi: độ sâu trung bình 85 lần, 99,1% bộ gen ở mức ≥10 lần, 97% read là MTBC, tỷ lệ trùng lặp 6%. Độ phủ pncA không được ghi và kết quả pyrazinamide là 'không phát hiện mutation (đột biến)'. Bạn làm gì?", "answer": "Hỏi độ phủ riêng của pncA trước khi chấp nhận 'không phát hiện mutation' là 'nhạy cảm'. Các con số tổng thể đều tốt, nhưng pncA là gene nhỏ mà kháng thuốc phát sinh qua nhiều mutation mất chức năng rải rác, nên một lỗ hổng độ phủ cục bộ sẽ cho ra đúng kết quả này. Nếu pncA được phủ tốt thì báo cáo là đáng tin."}
+{"prompt": "Một báo cáo ghi: độ sâu trung bình 85 lần, 99,1% bộ gen ở mức ≥10 lần, 97% read là MTBC, tỷ lệ trùng lặp 6%. Độ phủ pncA không được ghi và kết quả pyrazinamide là 'không phát hiện đột biến'. Bạn làm gì?", "answer": "Hỏi độ phủ riêng của pncA trước khi chấp nhận 'không phát hiện đột biến' là 'nhạy cảm'. Các con số tổng thể đều tốt, nhưng pncA là gene nhỏ mà kháng thuốc phát sinh qua nhiều đột biến mất chức năng rải rác, nên một lỗ hổng độ phủ cục bộ sẽ cho ra đúng kết quả này. Nếu pncA được phủ tốt thì báo cáo là đáng tin."}
 ```
 
 ## Ý chính
@@ -76,7 +76,7 @@ Có ba kiểu đáng gọi tên:
 - Pipeline lúc nào cũng cho ra kết quả; chỉ có kiểm soát chất lượng mới quyết định kết quả đó có nghĩa hay không.
 - Độ sâu trung bình, độ rộng bao phủ, tỷ lệ gióng, tỷ lệ đúng loài và tỷ lệ trùng lặp là năm con số cần tìm.
 - Độ rộng quan trọng hơn độ sâu trung bình, vì số trung bình che giấu lỗ hổng độ phủ đúng ở những gene quyết định điều trị.
-- Gọi biến thể từ short read đạt tối đa 89,0% sensitivity trong một so sánh cẩn thận với long read, với lỗi tập trung ở vùng có tính duy nhất thấp.
+- Gọi biến thể từ short read đạt tối đa 89,0% độ nhạy trong một so sánh cẩn thận với long read, với lỗi tập trung ở vùng có tính duy nhất thấp.
 - Hãy trả chỉ số chất lượng cùng kết quả, và định nghĩa trước thế nào là một lần chạy thất bại.
 
 ## Thuật ngữ chính
@@ -92,3 +92,10 @@ Có ba kiểu đáng gọi tên:
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Goig GA và cộng sự. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+
+### Tổng quan gần đây
+
+> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
+
+- Deb S và cộng sự. An overview of next generation sequencing strategies and genomics tools used for tuberculosis research. *J Appl Microbiol* 2024. [PMID 39003248](https://pubmed.ncbi.nlm.nih.gov/39003248/) · [DOI](https://doi.org/10.1093/jambio/lxae174)
+- Alshehri AA. Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting. *Front Microbiol* 2026. [PMID 42807760](https://pubmed.ncbi.nlm.nih.gov/42807760/) · [DOI](https://doi.org/10.3389/fmicb.2026.1849165) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13617433/)
