@@ -1,0 +1,1037 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Granuloma Structure</title>
+  <script>window.ready = new Promise(r => { window.__seekReady = r; });</script>
+  <script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from "three";
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { clamp, lerp, smoothstep, TAU, createRng } from "/core/runtime/motion.js";
+
+// ── Shots: [heading, phrase A, phrase B] — 6 s each ─────────────────────
+const shots = [
+  ["Granuloma", "Granuloma là dấu ấn bệnh học của lao.", "Nó hình thành nơi vi khuẩn lao cư trú."],
+  ["Phổ bệnh lao", "Nhiễm lao là một phổ liên tục,", "từ loại trừ vi khuẩn đến bệnh nặng."],
+  ["Thực bào", "Đại thực bào phế nang nuốt vi khuẩn.", "Nhưng vi khuẩn vẫn sống bên trong."],
+  ["Một vi khuẩn, một u hạt", "Phần lớn granuloma bắt nguồn từ một vi khuẩn.", "Mỗi u là một vi môi trường riêng."],
+  ["Hình thành", "Vi khuẩn tăng trong khoảng 4 tuần đầu.", "Tế bào T đến, vi khuẩn bắt đầu bị tiêu diệt."],
+  ["Cắt ngang", "Cắt ngang granuloma,", "ta thấy ba vùng: lõi, vòng trong, vòng ngoài."],
+  ["Lõi", "Lõi là chất bã đậu, hoại tử, không có tế bào.", "Vi khuẩn ở đây sống chậm."],
+  ["Vòng trong", "Vòng trong chủ yếu là đại thực bào,", "kèm tế bào khổng lồ, bạch cầu trung tính và tế bào tua."],
+  ["Vòng ngoài", "Vòng ngoài là tế bào T CD4+, CD8+ và tế bào B.", "Ngoài cùng có thể có viền xơ."],
+  ["Cân bằng viêm", "Trung tâm tiền viêm, ngoại vi kháng viêm.", "Cân bằng hai bên quyết định số phận của u."],
+  ["Nhiều dạng granuloma", "Granuloma có nhiều dạng khác nhau,", "ngay trong cùng một người."],
+  ["Mỗi u một số phận", "Mỗi granuloma có số phận riêng:", "vô khuẩn, ổn định, hoặc lan tràn."],
+  ["U hạt quyết định kết cục", "Chỉ cần một vài granuloma mất kiểm soát", "là đủ dẫn tới lao hoạt động."],
+  ["Kín và hở", "Granuloma kín chứa ít vi khuẩn.", "Còn hang lao thông phế quản, đầy vi khuẩn và gây lây."],
+  ["Lan tràn và tái hoạt", "U mới và viêm tăng sớm báo trước lao hoạt động.", "HIV và thuốc ức chế TNF làm tăng nguy cơ tái hoạt."],
+  ["Vi khuẩn tồn lưu", "Thiếu oxy khiến vi khuẩn ngừng nhân lên, dung nạp thuốc.", "Vì vậy điều trị cần ít nhất 6 tháng."],
+  ["Thuốc thấm khác nhau", "Mỗi thuốc thấm vào granuloma khác nhau.", "Rifampicin thấm tốt, moxifloxacin kém vào bã đậu."],
+];
+const SH = 9, SH0 = 6, TS = SH0 / SH;
+// Per-shot holds [internalTime, extraSeconds]: the shot's own clock pauses there so the voiceover can finish.
+const HOLDS = [[], [[5.6, 0.041]], [], [], [], [[4.4, 0.8], [5.05, 0.8], [5.6, 0.692]], [], [[1.2, 1.079], [5.6, 1.181]], [], [[1.45, 2.784], [2.9, 2.027], [4.1, 1.184], [5.6, 1.285]], [[0.38, 1.477], [0.83, 0.242], [1.28, 0.485], [1.73, 0.972], [2.18, 0.388], [2.63, 0.453], [3.3, 0.215]], [], [], [], [[2.2, 1.66], [2.9, 4.275], [3.5, 4.915]], [[2.1, 0.245], [3.3, 1.768], [5.6, 6.043]], [[5.6, 0.865]]];
+const DURS = HOLDS.map(h => SH + h.reduce((s, [, e]) => s + e, 0));
+const STARTS = DURS.map((_, i) => DURS.slice(0, i).reduce((a, b) => a + b, 0));
+const DUR = STARTS[STARTS.length - 1] + DURS[DURS.length - 1];
+const realOf = (i, x) => x / TS + HOLDS[i].reduce((s, [a, e]) => s + (a < x ? e : 0), 0);
+function internalOf(i, u) {
+  let acc = 0;
+  for (const [a, e] of HOLDS[i]) { const r = a / TS + acc; if (u < r) break; if (u < r + e) return a; acc += e; }
+  return (u - acc) * TS;
+}
+const chapters = shots.map(([title], i) => ({ title, start: STARTS[i], end: STARTS[i] + DURS[i] }));
+const captions = shots.map(([, a, b], i) => ({ start: STARTS[i], end: STARTS[i] + DURS[i], text: a + " " + b }));
+const st = new ExplainerStage({
+  id: "granuloma-structure", title: "Granuloma Structure", duration: DUR, fps: 30,
+  bg: "#000000", chapters, captions,
+  events: [
+    ...Array.from({ length: 17 }, (_, i) => ({ t: STARTS[i] + 0.15, sfx: "whoosh", gain: 0.45 })),
+    ...[[0, 2.2, "pop"], [1, 1.0, "data_tick"], [2, 2.6, "pop"], [3, 2.0, "pop"], [4, 3.0, "data_tick"], [5, 1.6, "riser"], [5, 3.2, "shutter"],
+        [6, 0.8, "chime"], [7, 0.4, "chime"], [8, 0.4, "chime"], [9, 0.6, "radar_ping"], [10, 0.6, "pop"], [11, 0.6, "radar_ping"],
+        [12, 3.0, "glitch"], [13, 2.4, "pop"], [14, 1.2, "pop"], [15, 2.4, "chime"], [16, 4.4, "chime"]]
+      .map(([i, uu, sfx]) => ({ t: STARTS[i] + realOf(i, uu), sfx, gain: 0.45 })),
+  ],
+});
+st.meta.narration = captions.map(c => c.text).join(" ");
+st.meta.lang = "vi";
+st.meta.bgm = "editorial_pulse";
+const noCaptions = new URLSearchParams(location.search).get("nocap") === "1";
+const c = st.ctx;
+let T = 0; // global stage time for idle motion
+const easeOutBack = (x, k = 1.4) => { x = clamp(x); return 1 + (k + 1) * (x - 1) ** 3 + k * (x - 1) ** 2; };
+const smoother = (a, b, x) => { const v = clamp((x - a) / (b - a)); return v * v * v * (v * (v * 6 - 15) + 10); };
+const { sin, cos, PI, sqrt, atan2, hypot } = Math;
+
+// ── Colour roles ───────────────────────────────────────────────────────
+const COL = {
+  field: "#000000", type: "#FFFFFF",
+  lungDark: "#3A0F1E", lung: "#E7C1C3",
+  mtb: "#F43F5E", caseum: "#EBC184",
+  mac: "#C084FC", lym: "#38BDF8", fib: "#95C9C2",
+  control: "#81E6CA", progress: "#FFA36D",
+};
+const hexA = (hex, a) => hex + Math.round(clamp(a) * 255).toString(16).padStart(2, "0");
+
+// ── Camera (Three.js projection, canvas drawing) ───────────────────────
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 80);
+const M4 = new THREE.Matrix4(), V4 = new THREE.Vector4();
+const vec = (x, y, z) => new THREE.Vector3(x, y, z);
+let focal = 100;
+function frame(x, y, z, px, py, scale, yaw, pitch) {
+  const target = vec(x, y, z), distance = 16;
+  camera.position.setFromSphericalCoords(distance, PI / 2 - pitch, yaw).add(target);
+  camera.lookAt(target);
+  focal = distance * scale;
+  camera.fov = 360 / PI * Math.atan(st.H / (2 * focal));
+  camera.setViewOffset(st.W, st.H, st.W / 2 - px, st.H / 2 - py, st.W, st.H);
+  camera.updateProjectionMatrix();
+  camera.updateMatrixWorld();
+  M4.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse);
+}
+function project(x, y, z) {
+  V4.set(x, y, z, 1).applyMatrix4(M4);
+  return { x: (1 + V4.x / V4.w) * st.W / 2, y: (1 - V4.y / V4.w) * st.H / 2, s: focal / V4.w, depth: V4.w };
+}
+function cameraCut(i, u) {
+  const k = smoother(0, SH0, u), CX = 1230 + 10 * sin(T * 0.35), CY = 470 + 6 * cos(T * 0.29);
+  const settle = 1 - smoother(0, 1.6, u);
+  switch (i) {
+    case 2: return frame(0, 0, 0, CX, CY, 112 + 8 * k - 10 * settle, -0.35 + 0.25 * k, 0.16 + 0.04 * sin(T * 0.4));
+    case 3: return frame(0, 0, 0, CX, CY, 112 + 6 * k, -0.62 + 0.92 * smoother(0, 4.8, u), 0.2 - 0.08 * k);
+    case 4: { const p = smoother(0, 3.0, u); return frame(0, 0, 0, CX, CY, lerp(118, 250, p) + 10 * k, 0.3 - 0.08 * k, 0.12); }
+    case 5: { const a = lerp(-0.25, 0.85, smoother(0, 6, u)); return frame(1.55 * cos(a), 1.55 * sin(a), 0, CX, CY, 255 - 14 * settle, 0.22 - 0.1 * k, 0.1); }
+    case 6: { const a = lerp(0.95, 2.05, smoother(0, 6, u)); return frame(2.45 * cos(a), 2.45 * sin(a), 0, CX, CY, 225 - 14 * settle, 0.12 + 0.1 * k, 0.12); }
+    case 10: return frame(0, 0, 0, CX, CY, 128 - 6 * settle, 0.1 - 0.08 * k, 0.1);
+    case 9: return frame(0, 0, 0, CX, CY, lerp(150, 122, smoother(0, 3.5, u)), 0.18 - 0.14 * k, 0.1);
+    default: return frame(0, 0, 0, CX, CY, 115, 0, 0);
+  }
+}
+
+// ── Deterministic tissue model ──────────────────────────────────────────
+const rng = createRng(303);
+const R_CORE = 1.12, R_INNER = 2.0, R_OUTER = 2.95;
+function randDir() {
+  const zz = rng() * 2 - 1, a = rng() * TAU, r = sqrt(1 - zz * zz);
+  return [r * cos(a), r * sin(a), zz];
+}
+// Outer surface of the dome (seen before the cut)
+const dome = Array.from({ length: 1700 }, () => {
+  const [dx, dy, dz] = randDir(), r = lerp(2.62, 2.95, rng());
+  return { x: dx * r, y: dy * r, z: dz * r, nx: dx, ny: dy, nz: dz, type: rng() < 0.74 ? "lym" : "fib", rot: rng() * TAU, seed: rng() };
+});
+// Cross-section slice (z between -0.45 and 0), area-uniform in each ring
+function annulus(n, r0, r1, pick) {
+  return Array.from({ length: n }, () => {
+    const r = sqrt(lerp(r0 * r0, r1 * r1, rng())), a = rng() * TAU;
+    return { x: r * cos(a), y: r * sin(a), z: -0.45 * rng(), type: pick(r), rot: rng() * TAU, seed: rng() };
+  });
+}
+const slice = [
+  ...annulus(150, R_CORE + 0.05, R_INNER, () => { const q = rng(); return q < 0.07 ? "giant" : q < 0.33 ? "foam" : q < 0.42 ? "neu" : q < 0.47 ? "dc" : "mac"; }),
+  ...annulus(430, R_INNER, R_OUTER, (r) => (r > 2.45 && rng() < 0.42) ? "fib" : (q => q < 0.2 ? "bcell" : q < 0.24 ? "nk" : "lym")(rng())),
+].sort((a, b) => a.z - b.z);
+const crumbs = annulus(260, 0, R_CORE - 0.04, () => "crumb");
+const coreBacilli = annulus(46, 0.1, R_CORE - 0.1, () => "mtb");
+const collagen = Array.from({ length: 26 }, () => ({ r: lerp(2.55, 2.92, rng()), a0: rng() * TAU, len: lerp(0.35, 0.9, rng()) }));
+// Formation (shot 2): converging macrophages and incoming T cells
+const formMacs = Array.from({ length: 230 }, () => {
+  const [dx, dy, dz] = randDir(), r = lerp(0.2, 2.0, Math.cbrt(rng()));
+  return { x: dx * r, y: dy * r, z: dz * r, d: [dx, dy, dz], delay: rng() * 2.4, type: rng() < 0.3 ? "foam" : "mac", infected: r < 0.9, rot: rng() * TAU, seed: rng() };
+});
+const formT = Array.from({ length: 140 }, () => {
+  const [dx, dy, dz] = randDir(), r = lerp(2.0, 2.8, rng());
+  return { x: dx * r, y: dy * r, z: dz * r, delay: 2.6 + rng() * 2.6, lane: rng() * 2 - 1, rot: rng() * TAU, seed: rng() };
+});
+
+// ── Drawing primitives ─────────────────────────────────────────────────
+function stops(g, colors) { colors.forEach((col, i) => g.addColorStop(i / (colors.length - 1), col)); return g; }
+const radial = (x, y, r, ...cs) => stops(c.createRadialGradient(x, y, 0, x, y, r), cs);
+const linear = (x, y, X, Y, ...cs) => stops(c.createLinearGradient(x, y, X, Y), cs);
+function oval(x, y, rx, ry, fill, angle = 0) { c.beginPath(); c.ellipse(x, y, Math.max(0.1, rx), Math.max(0.1, ry), angle, 0, TAU); c.fillStyle = fill; c.fill(); }
+function glow(x, y, r, color, a = 0.5) { oval(x, y, r, r, radial(x, y, r, hexA(color, a), hexA(color, 0))); }
+function strokePath(path, color, width) { c.save(); c.strokeStyle = color; c.lineWidth = width; c.lineJoin = c.lineCap = "round"; c.stroke(path); c.restore(); }
+function poly(pts, close = false) { const p = new Path2D(); pts.forEach(({ x, y }, i) => i ? p.lineTo(x, y) : p.moveTo(x, y)); if (close) p.closePath(); return p; }
+// ── NIH BioArt sprites (public domain, NIAID Visual & Medical Arts) ─────
+const ART = {};
+const ART_NAMES = ["neu1","neu2","dc1","nk1","mac1","mac2","epi1","epi2","foam1","foam2","giant307","giant309","t1","t2","b1","fib1","fib2","rbc","lungs","alv","pill","cyto","cough","vessel","rod"];
+const ART_BIG = ["alv","lungs","cough","vessel"];
+function trimCanvas(cv) {
+  const g = cv.getContext("2d"), W = cv.width, H = cv.height, d = g.getImageData(0, 0, W, H).data;
+  let x0 = W, y0 = H, x1 = -1, y1 = -1;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (d[(y * W + x) * 4 + 3] > 6) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  if (x1 < 0) return cv;
+  const o = document.createElement("canvas"); o.width = x1 - x0 + 1; o.height = y1 - y0 + 1;
+  o.getContext("2d").drawImage(cv, -x0, -y0); return o;
+}
+function mainAxis(cv) {
+  const W = cv.width, H = cv.height, d = cv.getContext("2d").getImageData(0, 0, W, H).data;
+  let n = 0, sx = 0, sy = 0, sxx = 0, syy = 0, sxy = 0;
+  for (let y = 0; y < H; y += 2) for (let x = 0; x < W; x += 2) if (d[(y * W + x) * 4 + 3] > 40) { n++; sx += x; sy += y; sxx += x * x; syy += y * y; sxy += x * y; }
+  const mx = sx / n, my = sy / n;
+  return 0.5 * Math.atan2(2 * (sxy / n - mx * my), (sxx / n - mx * mx) - (syy / n - my * my));
+}
+async function loadOne(n) {
+  const txt = await (await fetch("./bioart/" + n + ".svg")).text();
+  const vb = (txt.match(/viewBox="([^"]+)"/) || [, "0 0 500 500"])[1].trim().split(/[\s,]+/).map(Number);
+  const url = URL.createObjectURL(new Blob([txt], { type: "image/svg+xml" }));
+  const im = new Image(); im.src = url; await im.decode();
+  const M = ART_BIG.includes(n) ? 1500 : 420, k = M / Math.max(vb[2], vb[3]);
+  let cv = document.createElement("canvas"); cv.width = Math.round(vb[2] * k); cv.height = Math.round(vb[3] * k);
+  cv.getContext("2d").drawImage(im, 0, 0, cv.width, cv.height);
+  cv = trimCanvas(cv);
+  if (n === "rod" || n.startsWith("fib")) { // rotate so the long axis is horizontal
+    const a = mainAxis(cv), D = Math.ceil(Math.hypot(cv.width, cv.height));
+    const r = document.createElement("canvas"); r.width = r.height = D;
+    const g = r.getContext("2d"); g.translate(D / 2, D / 2); g.rotate(-a); g.drawImage(cv, -cv.width / 2, -cv.height / 2);
+    cv = trimCanvas(r);
+  }
+  ART[n] = cv;
+}
+await Promise.all(ART_NAMES.map(n => loadOne(n).catch(e => console.error("art " + n + " " + e))));
+// Giant cell: BioArt macrophage with its nucleus hidden, plus a Langhans horseshoe of nuclei.
+for (const n of ["giant307", "giant309"]) {
+  const src = ART[n]; if (!src) continue;
+  const g = src.getContext("2d"), W = src.width, H = src.height, cx = W * 0.5, cy = H * 0.52, R = Math.min(W, H) * 0.3;
+  for (let j = 0; j < 12; j++) {
+    const a = PI * 0.15 + j / 11 * PI * 1.7;
+    const x = cx + Math.cos(a + PI / 2) * R, y = cy + Math.sin(a + PI / 2) * R * 0.85;
+    g.save(); g.translate(x, y); g.rotate(a);
+    g.beginPath(); g.ellipse(0, 0, R * 0.2, R * 0.13, 0, 0, TAU);
+    g.fillStyle = "#9A87B0"; g.fill(); g.lineWidth = 2; g.strokeStyle = "#5E4E78"; g.stroke();
+    g.beginPath(); g.ellipse(-R * 0.05, -R * 0.03, R * 0.07, R * 0.04, 0, 0, TAU); g.fillStyle = "#C9BEDA"; g.fill();
+    g.restore();
+  }
+}
+function spr(name, x, y, w, rot = 0, alpha = 1) {
+  const a = ART[name]; if (!a || alpha <= 0.01 || w < 0.5) return;
+  const h = w * a.height / a.width;
+  c.save(); c.globalAlpha *= alpha; c.translate(x, y); if (rot) c.rotate(rot);
+  c.drawImage(a, -w / 2, -h / 2, w, h); c.restore();
+}
+function bacillus(x, y, s, angle, alpha = 1) {
+  const L = Math.max(10, s * 0.24);
+  spr("rod", x, y, L, angle + 0.18 * sin(T * 1.4 + x * 0.013 + y * 0.009), alpha);
+}
+const CELLSPR = { mac: ["mac1", "mac2", "mac1", "epi1"], foam: ["foam1", "foam2"], giant: ["giant309", "giant307"], lym: ["t1", "t2", "t1"], bcell: ["b1"], fib: ["fib2"], neu: ["neu1", "neu2"], dc: ["dc1"], nk: ["nk1"] };
+const CELLW = { mac: 0.5, foam: 0.52, giant: 1.0, lym: 0.27, bcell: 0.3, fib: 0.66, neu: 0.3, dc: 0.46, nk: 0.27 };
+function cell(type, x, y, s, rot, seed, alpha = 1, infected = false) {
+  if (s < 0.5 || alpha <= 0.01) return;
+  if (type === "crumb") {
+    c.save(); c.globalAlpha *= alpha;
+    const r = s * (0.05 + 0.05 * seed);
+    oval(x, y, r, r * 0.8, seed < 0.5 ? "#C9A15F" : "#F7DCA8", rot);
+    c.restore(); return;
+  }
+  const ph = seed * 40;
+  x += s * 0.022 * sin(T * 1.6 + ph); y += s * 0.022 * cos(T * 1.3 + ph * 1.7);
+  s *= 1 + 0.035 * sin(T * 2.1 + ph * 0.7);
+  const list = CELLSPR[type] || CELLSPR.mac;
+  const name = list[Math.floor(seed * 997) % list.length];
+  const r = type === "fib" ? rot + 0.12 * sin(T * 0.9 + ph) : 0.35 * rot + 0.08 * sin(T * 0.9 + ph);
+  spr(name, x, y, s * CELLW[type], r, alpha);
+  if (infected) { bacillus(x - s * 0.05, y, s * 0.8, rot, 0.95 * alpha); bacillus(x + s * 0.06, y + s * 0.05, s * 0.7, rot + 1.2, 0.9 * alpha); }
+}
+function ringPoly(r, z = 0, n = 90) { return poly(Array.from({ length: n }, (_, j) => { const a = j / n * TAU; const p = project(r * cos(a), r * sin(a), z); return p; }), true); }
+
+// ── Type helpers ───────────────────────────────────────────────────────
+const FAM = 'Inter, "Inter Display", "DejaVu Sans", sans-serif';
+function type(text, x, y, size, maxWidth, opts = {}) {
+  return st.drawText(text, x, y, { size, maxWidth, family: FAM, weight: 700, baseline: "middle", color: COL.type, shadowColor: "#000", shadowBlur: 9, role: "label", ...opts });
+}
+function leader(target, ...points) {
+  const line = poly([...points, target]);
+  strokePath(line, "#0009", 6); strokePath(line, "#FFFFFF", 3);
+  oval(target.x, target.y, 5, 5, "#FFFFFF");
+}
+const LX = 104; // left text column
+function heading(text, u, y = 250) {
+  const e = smoother(0, 0.7, u);
+  type(text, LX - 30 * (1 - e), y, 112, 640, { role: "title", alpha: e });
+}
+// Two-line bilingual label: English term on top, Vietnamese term in brackets below.
+function term(en, vi, y, alpha = 1, target = null, color = COL.type) {
+  if (alpha <= 0.01) return;
+  const e = smoother(0, 1, alpha), dx = -28 * (1 - e);
+  const a = type(en, LX + dx, y, 54, 620, { weight: 700, alpha: e, color });
+  type(`(${vi})`, LX + dx, y + 56, 38, 620, { weight: 500, alpha: smoother(0.25, 1, alpha), color: "#E5E7EB" });
+  if (target) {
+    const draw = smoother(0.35, 1, alpha);
+    if (draw <= 0) return;
+    c.save(); c.globalAlpha *= e;
+    const ax = LX + Math.min(620, a.width || 300) + 26;
+    const p0 = { x: ax, y }, p1 = { x: ax + 46, y };
+    const tgt = { x: lerp(p1.x, target.x, draw), y: lerp(p1.y, target.y, draw) };
+    const line = poly([p0, p1, tgt]);
+    strokePath(line, "#0009", 6); strokePath(line, "#FFFFFF", 3);
+    const pr = 5 + 6 * (1 - draw) * (draw > 0.95 ? 1 : 0);
+    if (draw > 0.95) { glow(target.x, target.y, 22, "#FFFFFF", 0.35 * (1 + sin(T * 4)) / 2); oval(target.x, target.y, 5, 5, "#FFFFFF"); }
+    c.restore();
+  }
+}
+function leftMatte() {
+  c.fillStyle = linear(0, 0, 900, 0, "#000000F2", "#000000D0", "#00000000");
+  c.fillRect(0, 0, 900, st.H);
+}
+function bottomMatte() {
+  c.fillStyle = linear(0, 860, 0, 1080, "#00000000", "#000000E6");
+  c.fillRect(0, 860, st.W, 220);
+}
+
+// ── Lungs (BioArt) ─────────────────────────────────────────────────────
+function lungs(cx, cy, s, alpha = 1, cavity = 0) {
+  const a = ART.lungs; if (!a) return;
+  const br = 1 + 0.02 * sin(T * 1.6);
+  const h = 1.9 * s * br, w = h * a.width / a.height;
+  c.save(); c.globalAlpha *= alpha;
+  c.drawImage(a, cx - w / 2, cy - 0.1 * s - h / 2, w, h);
+  c.restore();
+  if (cavity > 0) {
+    const x = cx + 0.36 * s * br, y = cy - 0.22 * s, r = 0.15 * s * cavity;
+    c.save(); c.globalAlpha *= alpha;
+    oval(x, y, r * 1.5, r * 1.3, radial(x, y, r * 1.5, hexA(COL.caseum, 0.6), hexA(COL.caseum, 0)));
+    oval(x, y, r * 1.15, r, radial(x - r * 0.3, y - r * 0.3, r * 1.3, "#2A0A12", "#120207"));
+    c.strokeStyle = hexA(COL.caseum, 0.95); c.lineWidth = Math.max(2, r * 0.16);
+    c.beginPath(); c.ellipse(x, y, r * 1.15, r, 0, 0, TAU); c.stroke();
+    c.restore();
+    for (let j = 0; j < 6; j++) { const q = j * 1.05 + 0.3; bacillus(x + cos(q) * r * 0.55, y + sin(q) * r * 0.45, s * 0.42, q + 1.4, cavity * alpha); }
+  }
+}
+
+// ── Shot renderers ─────────────────────────────────────────────────────
+// Tiny granuloma marker inside a lung: ring of immune cells around caseum.
+function lungGran(x, y, R, a = 1, col = COL.control) {
+  if (a <= 0.01) return;
+  c.save(); c.globalAlpha *= a;
+  glow(x, y, R * 2.4, col, 0.55);
+  oval(x, y, R * 1.05, R * 1.05, "#0E1A26");
+  for (let j = 0; j < 10; j++) { const q = j / 10 * TAU; cell(j % 2 ? "lym" : "mac", x + cos(q) * R * 0.78, y + sin(q) * R * 0.78, R * 0.9, q, (j * 0.29) % 1); }
+  oval(x, y, R * 0.42, R * 0.42, radial(x, y, R * 0.42, "#F7DCA8", COL.caseum));
+  c.strokeStyle = col; c.lineWidth = 2.5; c.beginPath(); c.arc(x, y, R * 1.25, 0, TAU); c.stroke();
+  c.restore();
+}
+function shot0(u) {
+  const xs = [1010, 1560], cy = 500, s = 270;
+  // inhaled droplets from a coughing person (top centre)
+  const src = { x: 1238, y: 96 };
+  spr("cough", 1290, 140, 150, 0, 0.9);
+  const fadeDrops = 1 - smoothstep(2.6, 3.4, u);
+  for (let j = 0; j < 40; j++) {
+    const side = j % 2, ph = ((u * 0.5 + j * 0.057) % 1);
+    const tx = xs[side], ty = cy - 0.95 * s;
+    const x = lerp(src.x, tx, ph) + 16 * sin(j * 2.1 + u * 2), y = lerp(src.y, ty, ph) - 46 * sin(PI * ph) + 30 * ph;
+    const r = 4 + (j % 3) * 1.6;
+    c.save(); c.globalAlpha = 0.9 * fadeDrops * smoothstep(0, 0.1, ph) * (1 - smoothstep(0.88, 1, ph));
+    oval(x, y, r * 1.8, r * 1.8, radial(x, y, r * 1.8, "#FFFFFF55", "#FFFFFF00"));
+    oval(x, y, r, r, radial(x - r * 0.3, y - r * 0.3, r, "#FFFFFF", "#CFE8F5AA"));
+    if (j % 3 === 0) bacillus(x, y, 60, j, 1);
+    c.restore();
+  }
+  lungs(xs[0], cy, s, 1);
+  lungs(xs[1], cy, s, 1);
+  // granulomas form in BOTH lungs
+  const G = [[-0.38, -0.2], [0.42, 0.05], [-0.3, 0.35], [0.33, -0.32]];
+  G.forEach(([gx, gy], j) => {
+    const a = smoothstep(2.0 + j * 0.3, 2.6 + j * 0.3, u);
+    lungGran(xs[0] + gx * s, cy + gy * s, 20, a, COL.control);
+    const grow = j === 1 ? 1 + 0.7 * smoothstep(4.0, 5.4, u) : 1;
+    lungGran(xs[1] + gx * s, cy + gy * s, 20 * grow, a, j === 1 ? COL.progress : COL.control);
+  });
+  const la = smoothstep(3.3, 3.9, u);
+  type("Latent TB infection", xs[0], 800, 38, 460, { align: "center", weight: 700, color: COL.control, alpha: la });
+  type("(nhiễm lao tiềm ẩn)", xs[0], 848, 32, 460, { align: "center", weight: 500, color: "#E5E7EB", alpha: la });
+  type("Active TB", xs[1], 800, 38, 460, { align: "center", weight: 700, color: COL.progress, alpha: la });
+  type("(lao hoạt động)", xs[1], 848, 32, 460, { align: "center", weight: 500, color: "#E5E7EB", alpha: la });
+  const dy = 10 * (1 - smoothstep(0, 0.6, u));
+  type("GRANULOMA", LX, 330 + dy, 124, 680, { role: "title" });
+  type("(U hạt)", LX, 452 + dy, 84, 680, { role: "title", weight: 600 });
+  type("cấu trúc và diễn tiến", LX, 548 + dy, 52, 680, { weight: 500, color: "#E5E7EB" });
+  const ka = smoothstep(4.2, 4.8, u);
+  type("Có ở cả hai tình trạng:", LX, 660, 36, 640, { weight: 600, alpha: ka });
+  type("phản ứng khu trú vi khuẩn", LX, 708, 36, 640, { weight: 500, alpha: ka, color: "#E5E7EB" });
+}
+
+// Granuloma vs cavity: side by side, the right one turns into a cavity.
+function shot8(u) {
+  const dy = 10 * (1 - smoothstep(0, 0.6, u));
+  type("Kín và hở", LX, 150 + dy, 92, 1700, { role: "title" });
+  const L = { x: 600, y: 480 }, Rr = { x: 1360, y: 480 }, R = 200;
+  const liq = smoothstep(1.0, 2.2, u), open = smoothstep(2.2, 3.0, u), air = smoothstep(2.6, 3.6, u);
+  // left: closed granuloma
+  miniGran(L.x, L.y, R, 0, 0);
+  for (let j = 0; j < 5; j++) { const q = j * 1.3; bacillus(L.x + cos(q) * R * 0.25, L.y + sin(q) * R * 0.2, 200, q, 0.85); }
+  // right: bronchus grows in, core liquefies, opens, fills with air, bacilli multiply and leave
+  const bA = smoothstep(1.8, 2.4, u);
+  if (bA > 0) {
+    c.save(); c.globalAlpha = bA;
+    c.fillStyle = linear(Rr.x - 46, 0, Rr.x + 46, 0, "#7A2B40", "#C9707F", "#7A2B40");
+    c.beginPath(); c.roundRect(Rr.x - 46, Rr.y - 360, 92, 360 - R * 0.9, 18); c.fill();
+    c.fillStyle = "#2A0A12"; c.fillRect(Rr.x - 26, Rr.y - 360, 52, 360 - R * 0.9);
+    for (let k = 0; k < 6; k++) { c.strokeStyle = "#E7C1C3AA"; c.lineWidth = 4; c.beginPath(); c.moveTo(Rr.x - 46, Rr.y - 340 + k * 34); c.lineTo(Rr.x - 28, Rr.y - 340 + k * 34); c.moveTo(Rr.x + 28, Rr.y - 340 + k * 34); c.lineTo(Rr.x + 46, Rr.y - 340 + k * 34); c.stroke(); }
+    c.restore();
+  }
+  miniGran(Rr.x, Rr.y, R, liq, open);
+  if (air > 0) oval(Rr.x, Rr.y, R * 0.5 * air, R * 0.46 * air, radial(Rr.x, Rr.y - 10, R * 0.5, "#020001", "#0A0204"));
+  const nB = Math.round(lerp(5, 34, smoothstep(2.4, 4.4, u)));
+  for (let j = 0; j < nB; j++) {
+    const q = j * 2.399, rr = R * 0.38 * sqrt((j + 0.5) / 34);
+    let bx = Rr.x + cos(q) * rr, by = Rr.y + sin(q) * rr * 0.9;
+    if (open > 0.9 && j % 3 === 0) { const ph = ((u * 0.6 + j / 34) % 1); bx = Rr.x + 14 * sin(j * 2.7 + u * 3); by = lerp(Rr.y - R * 0.4, Rr.y - 360, ph); }
+    bacillus(bx, by, 200, q + u * 0.3, 0.95);
+  }
+  // labels
+  const la = smoothstep(0.3, 0.9, u), ra = smoothstep(2.8, 3.4, u);
+  type("Closed granuloma", L.x, 745, 44, 560, { align: "center", color: COL.control, alpha: la });
+  type("(u hạt kín)", L.x, 791, 32, 560, { align: "center", weight: 500, color: "#E5E7EB", alpha: la });
+  type("Open granuloma, cavity", Rr.x, 745, 44, 620, { align: "center", color: COL.progress, alpha: ra });
+  type("(u hạt hở, hang lao)", Rr.x, 791, 32, 560, { align: "center", weight: 500, color: "#E5E7EB", alpha: ra });
+  const ca = smoothstep(3.6, 4.2, u);
+  type("Ít vi khuẩn · khó nuôi cấy", L.x, 842, 30, 600, { align: "center", weight: 500, color: COL.control, alpha: ca });
+  type("Đầy vi khuẩn · dễ nuôi cấy · lây qua đờm", Rr.x, 842, 30, 640, { align: "center", weight: 500, color: COL.progress, alpha: ca });
+  // arrow between
+  const aa = smoothstep(0.8, 1.4, u);
+  if (aa > 0) {
+    c.save(); c.globalAlpha = aa;
+    strokePath(poly([{ x: 860, y: 480 }, { x: 1100, y: 480 }]), "#E5E7EB", 4);
+    strokePath(poly([{ x: 1090, y: 465 }, { x: 1112, y: 480 }, { x: 1090, y: 495 }]), "#E5E7EB", 4);
+    c.restore();
+    type("lõi hóa lỏng", 985, 448, 28, 240, { align: "center", weight: 500, color: "#E5E7EB", alpha: aa });
+  }
+}
+
+// Dissemination: its own shot.
+function shot9d(u) {
+  const gx = 1260, gy = 360, R = 150, vy = 650;
+  miniGran(gx, gy, R, 0.6, 0);
+  spr("vessel", gx, vy, 980, 0, 1);
+  for (let j = 0; j < 16; j++) { const ph = ((u * 0.3 + j / 16) % 1); spr("rbc", lerp(gx - 420, gx + 420, ph), vy + 12 * sin(j * 1.7), 52, j * 0.8 + u, 0.95); }
+  const leak = smoothstep(0.8, 1.8, u);
+  for (let j = 0; j < 18; j++) {
+    const ph = ((u * 0.4 + j / 18) % 1);
+    const bx = lerp(gx - 10, gx + 430, ph), by = lerp(gy + R * 0.6, vy, smoothstep(0, 0.25, ph)) + 10 * sin(j * 3.1);
+    bacillus(bx, by, 240, 0.2 * j, leak);
+  }
+  leftMatte();
+  heading("Lan tràn và tái hoạt", u, 230);
+  term("Dissemination", "lan tràn: lao kê, lao màng não", 420, smoothstep(0.8, 1.4, u), { x: gx + 120, y: vy }, COL.mtb);
+  const ka = smoothstep(2.4, 3.0, u);
+  type("Tuần 3–6: u mới, viêm tăng", LX, 600, 36, 680, { weight: 600, alpha: ka });
+  type("→ báo trước lao hoạt động (khỉ)", LX, 646, 30, 680, { weight: 500, alpha: ka, color: "#E5E7EB" });
+  const ra = smoothstep(3.0, 3.6, u);
+  type("Tăng nguy cơ tái hoạt:", LX, 724, 36, 680, { weight: 600, alpha: ra, color: COL.progress });
+  type("HIV · thuốc ức chế TNF", LX, 772, 34, 680, { weight: 600, alpha: ra, color: "#FFFFFF" });
+  type("Không phải u nào cũng tái hoạt", LX, 836, 30, 700, { weight: 500, alpha: smoothstep(3.6, 4.2, u), color: "#E5E7EB" });
+}
+
+function shot1(u) {
+  // BioArt alveolus as the stage, softly vignetted into black
+  const A = ART.alv, cx = 1250, cy = 480, W = 820, H = A ? W * A.height / A.width : 760;
+  const zoom = 1 + 0.04 * smoothstep(0, 6, u);
+  c.save();
+  c.translate(cx, cy); c.scale(zoom, zoom);
+  c.beginPath(); c.roundRect(-W / 2, -H / 2, W, H, 40); c.clip();
+  if (A) c.drawImage(A, -W / 2, -H / 2, W, H);
+  c.restore();
+  c.save();
+  c.fillStyle = radial(cx, cy, W * 0.78, "#00000000", "#00000000", "#000000F0");
+  c.fillRect(cx - W, cy - H, W * 2, H * 2);
+  c.restore();
+  // macrophage crawls toward an incoming bacillus and engulfs it
+  const eng = smoothstep(2.0, 3.2, u);
+  const bx = lerp(cx + 120, cx + 10, smoothstep(0, 2.2, u)), by = lerp(cy - 230, cy - 110, smoothstep(0, 2.2, u));
+  const mx = lerp(cx - 190, cx - 30, smoothstep(0, 2.6, u)), my = lerp(cy + 40, cy - 40, smoothstep(0, 2.6, u));
+  const mw = 300 * (1 + 0.03 * sin(T * 2.2));
+  c.save(); c.shadowColor = "#00000088"; c.shadowBlur = 30; c.shadowOffsetY = 10;
+  spr("mac1", mx, my, mw, -0.1 + 0.05 * sin(T * 0.9));
+  c.restore();
+  const px = lerp(bx, mx + 40, eng), py = lerp(by, my - 30, eng);
+  if (eng > 0.6) {
+    const pa = smoothstep(0.6, 1, eng);
+    oval(px + 10, py + 10, 78 * pa, 58 * pa, "#FFFFFF1F");
+    c.save(); c.globalAlpha = pa * 0.7; c.strokeStyle = "#FFFFFF"; c.lineWidth = 2; c.setLineDash([6, 6]);
+    c.beginPath(); c.ellipse(px + 10, py + 10, 78, 58, 0.2, 0, TAU); c.stroke(); c.restore();
+  }
+  bacillus(px, py, 300, -0.6 + u * 0.1);
+  const split = smoothstep(3.6, 4.6, u), split2 = smoothstep(4.6, 5.5, u);
+  if (split > 0) bacillus(px + 40 * split, py + 30 * split, 290, 0.4, split);
+  if (split2 > 0) { bacillus(px - 30 * split2, py + 38 * split2, 270, 1.2, split2); bacillus(px + 18, py - 32 * split2, 270, -1.1, split2); }
+  leftMatte();
+  heading("Thực bào", u);
+  term("Alveolar macrophage", "đại thực bào phế nang", 470, smoothstep(0.6, 1.2, u), { x: mx - mw * 0.32, y: my + 30 });
+  term("M. tuberculosis", "vẫn sống bên trong", 650, smoothstep(3.6, 4.2, u), { x: px - 10, y: py });
+}
+
+function shot2(u) {
+  cameraCut(2, u);
+  const items = [];
+  for (const m of formMacs) {
+    const raw = clamp((u - m.delay) / 1.5);
+    if (raw <= 0) continue;
+    const k = easeOutBack(raw, 1.2);
+    const far = 2.6 * (1 - k);
+    items.push({ x: m.x + m.d[0] * far, y: m.y + m.d[1] * far, z: m.z + m.d[2] * far, type: m.type, rot: m.rot + (1 - raw) * 2, seed: m.seed, a: smoother(0, 0.35, raw), inf: m.infected });
+  }
+  for (const t of formT) {
+    const raw = clamp((u - t.delay) / 1.6);
+    if (raw <= 0) continue;
+    const k = smoother(0, 1, raw);
+    const sx = 8.5, sy = -1.5 + t.lane * 1.2;
+    const arc = sin(PI * k) * (1.1 + 0.6 * t.lane);
+    items.push({ x: lerp(sx, t.x, k), y: lerp(sy, t.y, k) + arc, z: lerp(0, t.z, k) + 0.6 * sin(PI * k) * t.lane, type: "lym", rot: t.rot, seed: t.seed, a: smoother(0, 0.25, raw) });
+  }
+  const proj = items.map(it => ({ ...it, p: project(it.x, it.y, it.z) })).sort((a, b) => b.p.depth - a.p.depth);
+  for (const it of proj) cell(it.type, it.p.x, it.p.y, it.p.s, it.rot, it.seed, it.a, it.inf && it.a > 0.6);
+  // lymph node at the right edge
+  const ln = project(8.8, -1.5, 0);
+  oval(ln.x, ln.y, 70, 50, radial(ln.x, ln.y, 80, "#7DD3FC66", "#0EA5E933", "#0EA5E900"));
+  leftMatte();
+  heading("Hình thành", u);
+  term("Macrophage recruitment", "thu hút đại thực bào", 440, smoothstep(0.5, 1.1, u) * (1 - smoothstep(2.6, 3.0, u)), project(1.2, 0.8, 0.8));
+  const ta = smoothstep(3.0, 3.6, u);
+  term("T cell", "tế bào T, đến sau", 440, ta, project(2.4, -0.6, 0.6), COL.lym);
+  timelinePanel(u, smoothstep(0.4, 1.0, u));
+}
+
+// Granuloma body (shots 3–6, 9). cut ∈ [0,1]: front half lifts away.
+function granuloma(t, cut, opts = {}) {
+  const camDir = camera.position.clone().normalize();
+  // back half of the dome (z <= 0), only outward-facing cells
+  const list = [];
+  for (const d of dome) {
+    const front = d.z > 0;
+    let { x, y, z } = d, a = 1;
+    if (front && cut > 0) {
+      const e = smoother(0, 1, cut) ** 1.4;
+      x += (d.seed - 0.5) * 1.8 * e; y += (4.2 + 1.5 * d.seed) * e + 0.9 * d.z * e; z += 3 * e;
+      a = 1 - smoother(0.4, 0.95, cut); if (a <= 0) continue;
+    }
+    if (cut >= 0.999 && !front) continue; // hidden behind the cut face
+    const facing = d.nx * camDir.x + d.ny * camDir.y + d.nz * camDir.z;
+    if (facing < -0.1) continue;
+    list.push({ x, y, z, type: d.type, rot: d.rot, seed: d.seed, a });
+  }
+  const faceA = smoothstep(0.05, 0.5, cut);
+  const proj = list.map(it => ({ ...it, p: project(it.x, it.y, it.z) })).sort((a, b) => b.p.depth - a.p.depth);
+  // Draw far cells, then the face, then near (lifting) cells
+  const split = proj.findIndex(it => it.z > 0);
+  const far = split < 0 ? proj : proj.slice(0, split), near = split < 0 ? [] : proj.slice(split);
+  const o = project(0, 0, 0);
+  oval(o.x, o.y, o.s * 2.8, o.s * 2.8, radial(o.x - o.s * 0.8, o.y - o.s * 0.9, o.s * 3.6, "#1B5A73", "#0B2E3E", "#04121A"));
+  far.forEach(it => cell(it.type, it.p.x, it.p.y, it.p.s, it.rot, it.seed, it.a));
+  if (faceA > 0) face(t, faceA, opts);
+  if (cut > 0.02 && cut < 0.98) {
+    c.save(); c.globalAlpha = sin(PI * cut) * 0.9;
+    strokePath(ringPoly(R_OUTER * (0.6 + 0.4 * smoother(0, 0.6, cut)), 0.02), "#FFFFFF", 3);
+    c.globalAlpha *= 0.4; strokePath(ringPoly(R_OUTER, 0.02), COL.lym, 14);
+    c.restore();
+  }
+  near.forEach(it => cell(it.type, it.p.x, it.p.y, it.p.s, it.rot, it.seed, it.a));
+}
+function face(t, alpha, opts) {
+  c.save(); c.globalAlpha *= alpha;
+  c.fillStyle = "#0E1A26"; c.fill(ringPoly(R_OUTER));
+  c.fillStyle = "#3B1D57"; c.fill(ringPoly(R_INNER));
+  const ctr = project(0, 0, 0);
+  c.fillStyle = radial(ctr.x, ctr.y, ctr.s * R_CORE, "#F7DCA8", COL.caseum, "#A8824A"); c.fill(ringPoly(R_CORE));
+  // collagen strands
+  for (const cs of collagen) {
+    const pts = Array.from({ length: 12 }, (_, j) => { const a = cs.a0 + j / 11 * cs.len; return project(cs.r * cos(a), cs.r * sin(a), -0.02); });
+    strokePath(poly(pts), hexA(COL.fib, 0.55), Math.max(1.5, ctr.s * 0.025));
+  }
+  for (const cr of crumbs) { const p = project(cr.x, cr.y, 0); cell("crumb", p.x, p.y, p.s, cr.rot, cr.seed); }
+  const dim = opts.bacDim ?? 1;
+  for (const b of coreBacilli) { const p = project(b.x, b.y, 0); bacillus(p.x, p.y, p.s, b.rot + t * 0.05, dim); }
+  for (const s of slice) { const p = project(s.x, s.y, 0); cell(s.type, p.x, p.y, p.s, s.rot, s.seed); }
+  // a few bacilli inside inner-ring macrophages
+  for (let j = 0; j < 14; j++) { const s = slice[j * 9]; if (s.type === "lym" || s.type === "fib") continue; const p = project(s.x, s.y, 0); bacillus(p.x, p.y, p.s * 0.75, s.rot); }
+  c.restore();
+}
+
+
+// Zone highlight on the cut face: dim the other zones, outline the one being described.
+const ZONES = { core: [0, R_CORE, "#EBC184"], inner: [R_CORE, R_INNER, "#C084FC"], outer: [R_INNER, R_OUTER, "#38BDF8"] };
+function zoneHighlight(name, a) {
+  if (a <= 0.01) return;
+  const [r0, r1, col] = ZONES[name];
+  const dim = new Path2D();
+  if (r1 < R_OUTER) { dim.addPath(ringPoly(R_OUTER + 0.25, 0.03)); dim.addPath(ringPoly(r1, 0.03)); }
+  if (r0 > 0) dim.addPath(ringPoly(r0, 0.03));
+  c.save(); c.globalAlpha = 0.62 * a; c.fillStyle = "#000000"; c.fill(dim, "evenodd"); c.restore();
+  c.save(); c.globalAlpha = a;
+  for (const r of [r0, r1]) {
+    if (r <= 0) continue;
+    const p = ringPoly(r, 0.03);
+    c.globalAlpha = a * 0.5; strokePath(p, col, 14);
+    c.globalAlpha = a; c.setLineDash([16, 10]); c.lineDashOffset = -T * 40; strokePath(p, "#FFFFFF", 3); c.setLineDash([]);
+  }
+  c.restore();
+}
+function shot3(u) {
+  cameraCut(3, u);
+  const cut = smoother(1.6, 4.0, u);
+  granuloma(18 + u, cut);
+  ["core", "inner", "outer"].forEach((z, j) => zoneHighlight(z, smoothstep(4.0 + j * 0.65, 4.25 + j * 0.65, u) * (j < 2 ? 1 - smoothstep(4.55 + j * 0.65, 4.7 + j * 0.65, u) : 1)));
+  leftMatte();
+  heading("Cắt ngang", u);
+  const a = smoothstep(0.5, 1.1, u);
+  term("Granuloma", "u hạt", 470, a, project(-1.4, 2.0, 2.0));
+  if (u > 3.6) {
+    const k = smoothstep(3.8, 4.5, u);
+    type("3 vùng: lõi · vòng trong · vòng ngoài", LX, 650, 36, 640, { weight: 500, alpha: k, color: "#E5E7EB" });
+  }
+}
+
+function shot4(u) {
+  cameraCut(4, u);
+  granuloma(24 + u, 1, { bacDim: lerp(1, 0.55, smoothstep(3.6, 5, u)) });
+  zoneHighlight("core", smoothstep(0.4, 1.0, u));
+  leftMatte();
+  heading("Lõi", u);
+  const swap = smoothstep(2.4, 2.9, u);
+  const tgt = project(-0.3, 0.2, 0);
+  term("Caseous necrosis", "hoại tử bã đậu", 470, smoothstep(0.5, 1.1, u) * (1 - swap), tgt);
+  term("Caseum", "chất bã đậu, không có tế bào", 470, swap, project(0.35, -0.3, 0), COL.caseum);
+  type("Vi khuẩn ngoài tế bào, chậm phát triển,", LX, 650, 34, 640, { weight: 500, alpha: smoothstep(3.4, 4, u), color: "#E5E7EB" });
+  type("không nhân lên mạnh", LX, 700, 34, 640, { weight: 500, alpha: smoothstep(3.4, 4, u), color: "#E5E7EB" });
+}
+
+function nearest(type, ax, ay, rmin, rmax) {
+  let best = null, bd = 1e9;
+  for (const s of slice) {
+    if (s.type !== type) continue;
+    const r = hypot(s.x, s.y); if (r < rmin || r > rmax) continue;
+    const d = hypot(s.x - ax, s.y - ay); if (d < bd) { bd = d; best = s; }
+  }
+  return best;
+}
+
+// Pick a labelled cell once per step, by where it sits on screen at that moment,
+// so the leader never jumps and the target sits in clear view on the right.
+const PICKS = {};
+function pickOnScreen(key, shot, tu, type, [sx, sy], rmin, rmax, u) {
+  if (!PICKS[key]) {
+    cameraCut(shot, tu);
+    let best = null, bd = 1e9;
+    for (const s of slice) {
+      if (s.type !== type) continue;
+      const r = hypot(s.x, s.y); if (r < rmin || r > rmax) continue;
+      const p = project(s.x, s.y, 0); if (p.x < 1000) continue;
+      const d = hypot(p.x - sx, p.y - sy); if (d < bd) { bd = d; best = s; }
+    }
+    PICKS[key] = best;
+    cameraCut(shot, u);
+  }
+  return PICKS[key];
+}
+// Highlight the cell a label points at: soft dark halo, redraw it larger on top, ring it.
+function focusCell(s, p, a) {
+  if (!s || a <= 0.01) return;
+  const k = smoother(0, 1, a), sc = 1 + 0.3 * k;
+  const r = p.s * CELLW[s.type] * (s.type === "fib" ? 0.42 : 0.6) * sc + 10;
+  c.save(); c.globalAlpha = 0.6 * k;
+  oval(p.x, p.y, r * 1.9, r * 1.9, radial(p.x, p.y, r * 1.9, "#000000", "#000000AA", "#00000000"));
+  c.globalAlpha = 0.35 * k; oval(p.x, p.y, r, r, radial(p.x, p.y, r, "#FFFFFF", "#FFFFFF55", "#FFFFFF00"));
+  c.restore();
+  cell(s.type, p.x, p.y, p.s * sc, s.rot, s.seed, k);
+  c.save(); c.globalAlpha = k * (0.8 + 0.2 * sin(T * 4));
+  c.strokeStyle = "#FFFFFF"; c.lineWidth = 3; c.setLineDash([10, 7]); c.lineDashOffset = -T * 30;
+  c.beginPath(); c.arc(p.x, p.y, r * 1.05, 0, TAU); c.stroke();
+  c.restore();
+}
+
+
+// Illustrative lesion trajectories (normalised, no units)
+const lesions = [
+  { x: -0.42, y: -0.32, f: t => 1 - 0.72 * smoothstep(0.08, 0.7, t), col: COL.control },
+  { x: 0.5, y: 0.2, f: t => 1 - 0.6 * smoothstep(0.25, 0.9, t), col: COL.control },
+  { x: -0.55, y: 0.3, f: t => 1 + 0.06 * sin(t * 9), col: "#CBD5E1" },
+  { x: 0.3, y: 0.5, f: t => 0.9 + 0.04 * sin(t * 7 + 1), col: "#CBD5E1" },
+  { x: -0.3, y: 0.05, f: t => 1 + 1.1 * smoothstep(0.2, 1, t), col: COL.progress },
+  { x: 0.42, y: -0.3, f: t => 1 + 0.5 * smoothstep(0.1, 0.45, t) + 0.9 * smoothstep(0.6, 1, t), col: COL.mtb },
+];
+function chart(progress, box, alphaAll = 1) {
+  const { x, y, w, h } = box; // y = baseline
+  c.save(); c.globalAlpha *= alphaAll;
+  const base = poly([{ x, y }, { x: x + w, y }]);
+  strokePath(base, "#CBD6E5", 3);
+  strokePath(poly([{ x, y }, { x, y: y - h - 20 }]), "#CBD6E5", 3);
+  type("Thời gian", x + w, y + 40, 32, 260, { align: "right", weight: 400, alpha: alphaAll });
+  type("Kích thước tổn thương", x + 14, y - h - 34, 32, 420, { weight: 400, alpha: alphaAll });
+  for (const L of lesions) {
+    const pts = Array.from({ length: 121 }, (_, j) => { const a = j / 120 * progress; return { x: x + w * a, y: y - h * L.f(a) / 2.2 }; });
+    const curve = poly(pts);
+    strokePath(curve, "#000", 11);
+    strokePath(curve, L.col, 6);
+    const e = pts.at(-1);
+    if (progress < 1) { glow(e.x, e.y, 26, L.col, 0.6); oval(e.x, e.y, 8, 8, L.col); }
+  }
+  c.restore();
+}
+function lungWithLesions(cx, cy, s, progress) {
+  lungs(cx, cy, s, 1);
+  lesions.forEach((L, j) => {
+    const v = L.f(progress), px = cx + L.x * s, py = cy + L.y * s;
+    glow(px, py, (34 * v + 10) * (1 + 0.12 * sin(T * 3 + j)), L.col, 0.75);
+    oval(px, py, 9 * v + 3, 9 * v + 3, L.col);
+  });
+}
+function shot7(u) {
+  const prog = smoother(0.6, 5.8, u);
+  lungWithLesions(470, 600, 300, prog);
+  chart(prog, { x: 930, y: 800, w: 740, h: 430 });
+  const oa = smoothstep(4.8, 5.4, u);
+  type("→ Active TB", 1700, 360, 28, 210, { weight: 700, color: COL.progress, alpha: oa });
+  type("(lao hoạt động)", 1700, 398, 24, 210, { weight: 500, color: "#E5E7EB", alpha: oa });
+  type("→ Kiểm soát", 1700, 690, 28, 210, { weight: 700, color: COL.control, alpha: oa });
+  type("(thường gặp ở", 1700, 726, 24, 210, { weight: 500, color: "#E5E7EB", alpha: oa });
+  type("nhiễm lao tiềm ẩn)", 1700, 756, 24, 210, { weight: 500, color: "#E5E7EB", alpha: oa });
+  const dy = 10 * (1 - smoothstep(0, 0.6, u));
+  type("Mỗi u một số phận", LX, 150 + dy, 92, 1700, { role: "title" });
+  type("Illustrative model", 930, 225, 34, 600, { weight: 400, color: "#E5E7EB" });
+  // legend
+  const ly = 292;
+  [["Vô khuẩn", COL.control], ["Ổn định", "#CBD5E1"], ["Lớn dần", COL.progress], ["Lan tràn", COL.mtb]].forEach(([lab, col], j) => {
+    const lx = 930 + j * 190;
+    strokePath(poly([{ x: lx, y: ly }, { x: lx + 40, y: ly }]), col, 7);
+    type(lab, lx + 52, ly, 26, 135, { weight: 500, color: col });
+  });
+}
+function miniGran(cx, cy, R, liq = 0, open = 0) {
+  oval(cx, cy, R * 1.08, R * 1.08, radial(cx, cy, R * 1.1, "#0B2E3E", "#0E1A26", "#04121A00"));
+  for (let j = 0; j < 30; j++) { const a = j / 30 * TAU + 0.1; cell(j % 7 === 0 ? "fib" : (j % 5 === 0 ? "bcell" : "lym"), cx + cos(a) * R * 0.92, cy + sin(a) * R * 0.92, R * 0.62, a + PI / 2, (j * 0.137) % 1); }
+  for (let j = 0; j < 18; j++) { const a = j / 18 * TAU; cell(j % 6 === 0 ? "foam" : "mac", cx + cos(a) * R * 0.7, cy + sin(a) * R * 0.7, R * 0.55, a, (j * 0.311) % 1); }
+  const rc = R * 0.52;
+  oval(cx, cy, rc, rc, radial(cx - rc * 0.3, cy - rc * 0.3, rc * 1.2, liq > 0.5 ? "#3A1A0A" : "#F7DCA8", liq > 0.5 ? "#2A1206" : COL.caseum, "#A8824A"));
+  if (open > 0) { c.fillStyle = "#050003"; c.beginPath(); c.roundRect(cx - 28, cy - R * 1.05, 56, R * 0.6 * open + 10, 20); c.fill(); }
+}
+const drugs = Array.from({ length: 150 }, (_, j) => ({ a: rng() * TAU, t0: rng() * 3.4, z: -0.02 }));
+
+// ═════ Review-based shots (Cadena, Fortune & Flynn, Nat Rev Immunol 2017) ═════
+const SPEC = ["#81E6CA", "#A3E635", "#FACC15", "#FFA36D", "#F43F5E"];
+function sub(text, y, a, color = "#E5E7EB", size = 32) { type(text, LX, y, size, 700, { weight: 500, alpha: a, color }); }
+
+// 1. Intro: hallmark
+function sIntro(u) {
+  const cx = 1330, cy = 520, s = 300;
+  for (let j = 0; j < 10; j++) { // bacilli drifting down the trachea
+    const ph = ((u * 0.35 + j / 10) % 1), a = 1 - smoothstep(2.4, 3.2, u);
+    bacillus(cx + 10 * sin(j * 2.3 + u), lerp(80, cy - 0.6 * s, ph), 110, j, a * smoothstep(0, 0.15, ph) * (1 - smoothstep(0.85, 1, ph)));
+  }
+  lungs(cx, cy, s, 1);
+  const G = [[-0.4, -0.25], [0.4, 0.08], [-0.32, 0.38], [0.34, -0.36], [-0.5, 0.08], [0.5, 0.42]];
+  G.forEach(([gx, gy], j) => lungGran(cx + gx * s, cy + gy * s, 21, smoothstep(2.0 + j * 0.25, 2.6 + j * 0.25, u), COL.control));
+  const dy = 10 * (1 - smoothstep(0, 0.6, u));
+  type("GRANULOMA", LX, 330 + dy, 124, 680, { role: "title" });
+  type("(U hạt)", LX, 452 + dy, 84, 680, { role: "title", weight: 600 });
+  const k = smoothstep(3.4, 4.0, u);
+  type("Pathological hallmark of TB", LX, 600, 44, 680, { weight: 700, alpha: k, color: COL.caseum });
+  sub("(dấu ấn bệnh học của bệnh lao)", 652, k);
+}
+
+// 2. Spectrum
+function sSpectrum(u) {
+  const x0 = 990, x1 = 1720, y = 540;
+  const stops = [["Cleared", "đã loại trừ vi khuẩn"], ["LTBI", "nhiễm lao tiềm ẩn"], ["Subclinical TB", "lao chưa có biểu hiện lâm sàng"], ["Active TB", "lao hoạt động"], ["Severe TB", "lao nặng"]];
+  const grow = smoother(0.2, 1.6, u);
+  c.save();
+  c.fillStyle = linear(x0, 0, x1, 0, ...SPEC);
+  c.beginPath(); c.roundRect(x0, y - 12, (x1 - x0) * grow, 24, 12); c.fill();
+  c.restore();
+  stops.forEach(([en, vi], j) => {
+    const x = lerp(x0, x1, j / 4), a = smoothstep(0.8 + j * 0.35, 1.3 + j * 0.35, u);
+    if (a <= 0) return;
+    c.save(); c.globalAlpha = a;
+    oval(x, y, 26, 26, "#000"); c.strokeStyle = SPEC[j]; c.lineWidth = 5; c.beginPath(); c.arc(x, y, 24, 0, TAU); c.stroke();
+    // bacteria inside the stop marker grow along the spectrum
+    for (let b = 0; b < j * 2; b++) bacillus(x + 10 * cos(b * 2.4), y + 9 * sin(b * 2.4), 70, b, 1);
+    c.restore();
+    const up = j % 2 === 0, ly = up ? y - 150 : y + 80;
+    type(en, x, ly, 38, 340, { align: "center", color: SPEC[j], alpha: a });
+    const vl = j === 2 ? ["(lao chưa có biểu", "hiện lâm sàng)"] : [`(${vi})`];
+    vl.forEach((t, m) => type(t, x, ly + 44 + m * 32, 28, 340, { align: "center", weight: 500, color: "#E5E7EB", alpha: a }));
+  });
+  // sliding marker
+  const m = smoothstep(3.2, 5.6, u);
+  if (m > 0 && m < 1) glow(lerp(x0, x1, m), y, 40, "#FFFFFF", 0.6);
+  leftMatte();
+  heading("Phổ bệnh lao", u);
+  term("Spectrum", "phổ bệnh", 470, smoothstep(0.5, 1.1, u), { x: x0 - 40, y });
+  const k = smoothstep(2.6, 3.2, u);
+  sub("Không chỉ có hai trạng thái", 650, k, "#FFFFFF", 36);
+  sub("LTBI ≈ 90% số ca nhiễm", 706, smoothstep(3.4, 4.0, u), COL.control, 36);
+}
+
+// 4. One bacterium founds one granuloma
+const FOUND = [{ x: 1040, y: 430, col: "#60A5FA" }, { x: 1400, y: 320, col: "#FACC15" }, { x: 1580, y: 640, col: "#F472B6" }];
+function sFounder(u) {
+  // faint alveolar field
+  c.save(); c.globalAlpha = 0.1;
+  for (let j = 0; j < 26; j++) { const x = 900 + (j * 173) % 1000, y = 160 + (j * 97) % 700; c.strokeStyle = "#E7C1C3"; c.lineWidth = 3; c.beginPath(); c.arc(x, y, 60 + (j % 4) * 14, 0, TAU); c.stroke(); }
+  c.restore();
+  FOUND.forEach((f, j) => {
+    const land = smoother(0.2 + j * 0.3, 1.3 + j * 0.3, u);
+    const bx = lerp(f.x + 220, f.x, land), by = lerp(f.y - 260, f.y, land);
+    const R = lerp(0, 62, smoother(1.6 + j * 0.2, 4.2 + j * 0.2, u));
+    if (R > 4) lungGran(f.x, f.y, R, 1, f.col);
+    bacillus(bx, by, 240, j + u * 0.4, 1 - smoothstep(3.6, 4.4, u) * 0.4);
+    // barcode tag
+    const ba = smoothstep(3.0 + j * 0.2, 3.6 + j * 0.2, u);
+    if (ba > 0) {
+      c.save(); c.globalAlpha = ba; c.fillStyle = f.col;
+      let x = f.x - 40; for (let k = 0; k < 9; k++) { const w = 2 + ((j * 7 + k * 5) % 5) * 1.6; c.fillRect(x, f.y + 100, w, 34); x += w + 4; }
+      c.restore();
+    }
+  });
+  leftMatte();
+  { const e = smoother(0, 0.7, u); type("Một vi khuẩn,", LX - 30 * (1 - e), 200, 96, 700, { role: "title", alpha: e }); type("một u hạt", LX - 30 * (1 - e), 300, 96, 700, { role: "title", alpha: e }); }
+  term("Single founder bacterium", "khởi đầu từ một vi khuẩn", 470, smoothstep(0.6, 1.2, u), FOUND[0], COL.mtb);
+  sub("Mỗi u là một vi môi trường độc lập", 650, smoothstep(3.4, 4.0, u), "#FFFFFF", 36);
+  sub("Barcoding vi khuẩn, mô hình khỉ", 706, smoothstep(3.8, 4.4, u), "#9CA3AF", 28);
+}
+
+// 5. Formation timeline panel (drawn inside shot2)
+function timelinePanel(u, a) {
+  if (a <= 0.01) return;
+  const x = LX, y = 600, w = 600, h = 200;
+  c.save(); c.globalAlpha = a;
+  c.fillStyle = "#0B1220E6"; c.strokeStyle = "#334155"; c.lineWidth = 2;
+  c.beginPath(); c.roundRect(x - 16, y - 30, w + 40, h + 92, 18); c.fill(); c.stroke();
+  const X = wk => x + 10 + (w - 20) * wk / 12, Y = v => y + h - v * (h - 20);
+  strokePath(poly([{ x: X(0), y: Y(0) }, { x: X(12), y: Y(0) }]), "#CBD6E5", 2);
+  const burden = wk => wk < 4 ? 0.12 + 0.78 * smoothstep(0, 4, wk) : 0.9 - 0.55 * smoothstep(4, 11, wk);
+  const p = smoother(0.2, 5.6, u) * 12;
+  const pts = Array.from({ length: 61 }, (_, j) => { const wk = p * j / 60; return { x: X(wk), y: Y(burden(wk)) }; });
+  strokePath(poly(pts), COL.mtb, 5);
+  // markers
+  if (p > 4) { strokePath(poly([{ x: X(4), y: Y(0) }, { x: X(4), y: Y(1) }]), COL.lym, 2); spr("t1", X(4), Y(1) + 6, 30); }
+  if (p > 11) { strokePath(poly([{ x: X(11), y: Y(0) }, { x: X(11), y: Y(1) }]), COL.control, 2); }
+  c.restore();
+  type("Vi khuẩn trong mỗi u", x, y - 8, 24, 300, { weight: 500, color: "#E5E7EB", alpha: a });
+  type("0", X(0), y + h + 26, 22, 60, { align: "center", weight: 400, alpha: a, color: "#9CA3AF" });
+  type("4 tuần: tế bào T đến", X(4) - 6, y + h + 26, 22, 260, { weight: 600, alpha: a * smoothstep(1.9, 2.3, u), color: COL.lym });
+  type("11 tuần: ~10% u vô khuẩn", X(11), y + h + 54, 22, 300, { align: "right", weight: 600, alpha: a * smoothstep(5.0, 5.4, u), color: COL.control });
+}
+
+// 10. Inflammatory balance
+function sInflam(u) {
+  cameraCut(10, u);
+  granuloma(60 + u, 1);
+  const o = project(0, 0, 0), pulse = 0.85 + 0.15 * sin(T * 2.4);
+  const pa = smoothstep(0.4, 1.2, u), aa = smoothstep(1.8, 2.6, u);
+  c.save();
+  // pro-inflammatory: caseum + myeloid cuff, strongest at the necrotic rim
+  c.globalAlpha = 0.5 * pa * pulse;
+  const inner = new Path2D(); inner.addPath(ringPoly(R_INNER, 0.03));
+  c.fillStyle = radial(o.x, o.y, o.s * R_INNER, "#FF453A55", "#FF453A88", "#FF453ACC", "#FF453A66"); c.fill(inner);
+  c.globalAlpha = 0.45 * aa * pulse;
+  const ring = new Path2D(); ring.addPath(ringPoly(R_OUTER + 0.05, 0.03)); ring.addPath(ringPoly(R_INNER, 0.03));
+  c.fillStyle = "#38BDF8"; c.fill(ring, "evenodd");
+  c.restore();
+  if (pa > 0.01) { c.save(); c.globalAlpha = pa * (1 - aa * 0.5); c.setLineDash([16, 10]); c.lineDashOffset = -T * 40; strokePath(ringPoly(R_INNER, 0.03), "#FF8A80", 3); c.restore(); }
+  if (aa > 0.01) { c.save(); c.globalAlpha = aa; c.setLineDash([16, 10]); c.lineDashOffset = -T * 40; strokePath(ringPoly(R_OUTER, 0.03), "#7DD3FC", 3); c.restore(); }
+  leftMatte();
+  heading("Cân bằng viêm", u);
+  term("Pro-inflammatory", "tiền viêm: rìa hoại tử, myeloid cuff", 470, pa * (1 - smoothstep(1.6, 1.9, u)), project(1.35 * cos(2.3), 1.35 * sin(2.3), 0), "#FF6B61");
+  term("Anti-inflammatory", "kháng viêm: lymphoid cuff", 470, aa, project(-1.2, 2.2, 0), COL.lym);
+  const k = smoothstep(3.2, 3.8, u);
+  sub("< 10% tế bào T tiết cytokine", 650, k, "#FFFFFF", 34);
+  sub("IFN-γ · TNF · IL-2 · IL-10 · IL-17", 700, smoothstep(3.6, 4.2, u), "#E5E7EB", 30);
+  sub("Cân bằng tốt → u dễ vô khuẩn hơn", 760, smoothstep(4.4, 5.0, u), COL.control, 32);
+}
+
+// 11. Granuloma types gallery
+function tileCells(x, y, R, rings) { rings.forEach(([rr, n, type, sc]) => { for (let j = 0; j < n; j++) { const q = j / n * TAU + rr * 3; cell(type, x + cos(q) * R * rr, y + sin(q) * R * rr, R * sc, q + PI / 2, (j * 0.37 + rr) % 1); } }); }
+function drawType(k, x, y, R) {
+  oval(x, y, R * 1.12, R * 1.12, "#0E1A26");
+  if (k === 0) { miniGran(x, y, R); for (let j = 0; j < 4; j++) bacillus(x + 18 * cos(j * 1.6), y + 14 * sin(j * 1.6), 120, j, 0.9); }
+  else if (k === 1) tileCells(x, y, R, [[0.92, 26, "lym", 0.55], [0.68, 16, "mac", 0.6], [0.4, 9, "mac", 0.6], [0.0, 1, "giant", 0.6]]);
+  else if (k === 2) { miniGran(x, y, R); tileCells(x, y, R, [[0.3, 7, "neu", 0.75], [0.0, 1, "neu", 0.75]]); }
+  else if (k === 3) {
+    tileCells(x, y, R, [[0.92, 26, "lym", 0.55], [0.7, 18, "fib", 0.6]]);
+    oval(x, y, R * 0.55, R * 0.55, radial(x - R * 0.2, y - R * 0.2, R * 0.6, "#FFFFFF", "#D4D4D8", "#8A8A93"));
+    for (let j = 0; j < 22; j++) { const q = j * 2.4, r = R * 0.45 * sqrt(j / 22); oval(x + cos(q) * r, y + sin(q) * r, 3, 3, "#71717A"); }
+  } else if (k === 4) { tileCells(x, y, R, [[0.95, 24, "fib", 0.7], [0.72, 18, "fib", 0.7], [0.48, 12, "fib", 0.7]]); oval(x, y, R * 0.22, R * 0.22, hexA(COL.caseum, 0.6)); }
+  else { miniGran(x, y, R, 1, 1); oval(x, y, R * 0.42, R * 0.38, "#020001"); for (let j = 0; j < 12; j++) bacillus(x + 26 * cos(j * 2.4) * sqrt(j / 12), y + 22 * sin(j * 2.4) * sqrt(j / 12), 110, j, 0.95); }
+}
+function sTypes(u) {
+  const T6 = [["Caseous", "bã đậu"], ["Non-necrotizing", "không hoại tử"], ["Neutrophil-rich", "giàu bạch cầu trung tính"], ["Mineralized", "vôi hóa"], ["Fibrotic", "xơ hóa"], ["Cavitary", "hang"]];
+  const xs = [1010, 1340, 1670], ys = [330, 660], R = 92;
+  T6.forEach(([en, vi], k) => {
+    const x = xs[k % 3], y = ys[Math.floor(k / 3)], a = smoothstep(0.4 + k * 0.45, 0.9 + k * 0.45, u);
+    if (a <= 0) return;
+    c.save(); c.globalAlpha = a; c.translate(x, y); const sc = 0.85 + 0.15 * easeOutBack(a); c.scale(sc, sc); c.translate(-x, -y);
+    drawType(k, x, y, R); c.restore();
+    type(en, x, y + R + 36, 28, 300, { align: "center", alpha: a });
+    type(`(${vi})`, x, y + R + 70, 22, 300, { align: "center", weight: 500, color: "#E5E7EB", alpha: a });
+  });
+  leftMatte();
+  { const e = smoother(0, 0.7, u); type("Nhiều dạng", LX - 30 * (1 - e), 200, 100, 700, { role: "title", alpha: e }); type("granuloma", LX - 30 * (1 - e), 305, 100, 700, { role: "title", alpha: e }); }
+  sub("Có thể cùng lúc trong một người", 480, smoothstep(3.4, 4.0, u), "#FFFFFF", 36);
+}
+
+// 13. Granuloma states decide host outcome
+function sOutcome(u) {
+  const dy = 10 * (1 - smoothstep(0, 0.6, u));
+  type("U hạt quyết định kết cục", LX, 150 + dy, 92, 1700, { role: "title" });
+  const P = [
+    { x: 420, col: SPEC[0], en: "Clearance", vi: "loại trừ vi khuẩn", rule: "Tất cả u đã lành", g: [0, 0, 0, 0] },
+    { x: 960, col: SPEC[2], en: "Latent / Subclinical", vi: "tiềm ẩn / chưa có biểu hiện lâm sàng", rule: "≥ 1 u còn vi khuẩn sống", g: [0, 0, 1, 0] },
+    { x: 1500, col: SPEC[4], en: "Active TB", vi: "lao hoạt động", rule: "≥ 1 u mất kiểm soát, lan tràn", g: [0, 1, 2, 0] },
+  ];
+  const G = [[-0.4, -0.25], [0.42, 0.05], [-0.3, 0.38], [0.35, -0.36]];
+  P.forEach((p, j) => {
+    const a = smoothstep(0.4 + j * 0.9, 1.0 + j * 0.9, u), cy = 500, s = 190;
+    if (a <= 0) return;
+    c.save(); c.globalAlpha = a; lungs(p.x, cy, s, 1); c.restore();
+    G.forEach(([gx, gy], k) => {
+      const st = p.g[k], x = p.x + gx * s, y = cy + gy * s;
+      const col = st === 0 ? SPEC[0] : st === 1 ? SPEC[2] : SPEC[4];
+      lungGran(x, y, st === 2 ? 20 : 15, a, col);
+      if (st >= 1) bacillus(x, y, 90, k, a);
+      if (st === 2) { // dissemination: satellites
+        for (let m = 0; m < 5; m++) {
+          const q = m * 1.3 + 0.4, ph = ((u * 0.4 + m / 5) % 1) * smoothstep(3.0, 3.6, u);
+          bacillus(x + cos(q) * 90 * ph, y + sin(q) * 70 * ph, 90, q, a * (1 - ph * 0.5));
+        }
+      }
+    });
+    type(p.en, p.x, 760, 36, 480, { align: "center", color: p.col, alpha: a });
+    type(`(${p.vi})`, p.x, 802, 24, 480, { align: "center", weight: 500, color: "#E5E7EB", alpha: a });
+    type(p.rule, p.x, 846, 26, 480, { align: "center", weight: 600, color: p.col, alpha: a * smoothstep(1.0 + j * 0.9, 1.5 + j * 0.9, u) });
+  });
+}
+
+// 16. Non-replicating persistence under hypoxia
+const PERS = Array.from({ length: 46 }, (_, j) => ({ r: sqrt((j + 0.5) / 46), q: j * 2.399, rot: rng() * TAU }));
+function sPersist(u) {
+  const cx = 1290, cy = 480, R = 340;
+  oval(cx, cy, R * 1.12, R * 1.12, radial(cx, cy, R * 1.12, "#3B1D57", "#2A1440", "#0E1A26"));
+  tileCells(cx, cy, R, [[1.04, 40, "mac", 0.32]]);
+  oval(cx, cy, R, R, radial(cx - R * 0.25, cy - R * 0.25, R * 1.1, "#F7DCA8", COL.caseum, "#A8824A"));
+  for (const cr of crumbs) cell("crumb", cx + cr.x / R_CORE * R * 0.95, cy + cr.y / R_CORE * R * 0.95, 300, cr.rot, cr.seed);
+  const hyp = smoothstep(0.6, 1.8, u);
+  c.save(); c.globalAlpha = 0.6 * hyp; oval(cx, cy, R, R, radial(cx, cy, R, "#0B1E3A", "#0B1E3A99", "#0B1E3A00")); c.restore();
+  // oxygen diffusing in from the rim and fading
+  for (let j = 0; j < 30; j++) { const ph = ((u * 0.25 + j / 30) % 1), q = j * 2.1; const r = R * (1.02 - 0.55 * ph); oval(cx + cos(q) * r, cy + sin(q) * r, 5, 5, hexA("#7DD3FC", (1 - ph) * hyp)); }
+  for (const b of PERS) {
+    const x = cx + cos(b.q) * b.r * R * 0.9, y = cy + sin(b.q) * b.r * R * 0.9;
+    if (b.r < 0.72 && hyp > 0.3) { c.save(); c.filter = `grayscale(${0.9 * hyp}) brightness(${1 - 0.35 * hyp})`; bacillus(x, y, 230, b.rot, 1); c.restore(); }
+    else { bacillus(x, y, 230, b.rot + u * 0.6, 1); if (b.r >= 0.72 && sin(u * 2 + b.q) > 0.6) bacillus(x + 12, y + 10, 230, b.rot + 0.5, 0.8); }
+  }
+  leftMatte();
+  heading("Vi khuẩn tồn lưu", u, 230);
+  term("Hypoxia", "thiếu oxy trong lõi", 420, smoothstep(0.6, 1.2, u) * (1 - smoothstep(2.0, 2.3, u)), { x: cx, y: cy });
+  term("Non-replicating persistence", "tồn lưu không nhân lên", 420, smoothstep(2.3, 2.9, u), { x: cx + cos(PERS[5].q) * PERS[5].r * R * 0.9, y: cy + sin(PERS[5].q) * PERS[5].r * R * 0.9 });
+  sub("→ Drug tolerance (dung nạp thuốc)", 600, smoothstep(3.4, 4.0, u), "#FFFFFF", 36);
+  sub("Phác đồ chuẩn 6 tháng:", 690, smoothstep(4.2, 4.8, u), "#FFFFFF", 38);
+  sub("isoniazid · rifampicin", 746, smoothstep(4.4, 5.0, u), COL.control, 36);
+  sub("pyrazinamide · ethambutol", 796, smoothstep(4.4, 5.0, u), COL.control, 36);
+}
+
+// 17. Drugs reach granulomas unequally
+const DRUGS2 = Array.from({ length: 160 }, (_, j) => ({ a: rng() * TAU, t0: rng() * 3.2, rif: j % 2 === 0 }));
+function sDrugs(u) {
+  cameraCut(9, u);
+  granuloma(70 + u, 1, { bacDim: 0.6 });
+  const fade = 1 - smoothstep(4.0, 4.4, u);
+  for (const d of DRUGS2) {
+    const dt = u - d.t0; if (dt <= 0) continue;
+    const tIn = (R_OUTER + 0.1 - R_CORE) / 1.05;
+    let r = R_OUTER + 0.1 - 1.05 * dt;
+    if (dt > tIn) r = d.rif ? Math.max(0.15, R_CORE - 0.55 * (dt - tIn)) : R_CORE + 0.05 + 0.04 * sin(dt * 5 + d.a);
+    const p = project(r * cos(d.a), r * sin(d.a), 0.05);
+    c.save(); c.globalAlpha = fade;
+    glow(p.x, p.y, 18, d.rif ? "#FF7A45" : "#2DD4BF", 0.6); spr("pill", p.x, p.y, 26, d.a + dt * 0.8, 1);
+    c.restore();
+  }
+  leftMatte();
+  heading("Thuốc thấm khác nhau", u, 230);
+  const la = smoothstep(0.8, 1.4, u) * fade;
+  type("Rifampicin", LX, 420, 44, 640, { color: "#FF7A45", alpha: la });
+  sub("thấm tốt vào mọi u hạt", 468, la);
+  const ma = smoothstep(1.6, 2.2, u) * fade;
+  type("Moxifloxacin", LX, 560, 44, 640, { color: "#2DD4BF", alpha: ma });
+  sub("thấm kém vào chất bã đậu", 608, ma);
+  const pa = smoothstep(2.6, 3.2, u) * fade;
+  type("Pyrazinamide", LX, 700, 40, 640, { color: COL.caseum, alpha: pa });
+  sub("hoạt động trong môi trường acid", 744, pa, "#E5E7EB", 30);
+  const endA = smoothstep(4.3, 4.9, u);
+  if (endA > 0) {
+    type("Granuloma (u hạt)", LX, 400, 64, 700, { alpha: endA });
+    type("Bài 03-03 · Khóa học Lao OUCRU", LX, 480, 36, 700, { weight: 500, alpha: endA, color: "#E5E7EB" });
+    type("Nguồn: Cadena AM, Fortune SM, Flynn JL.", LX, 580, 28, 720, { weight: 500, alpha: endA, color: "#E5E7EB" });
+    type("Heterogeneity in tuberculosis.", LX, 620, 28, 720, { weight: 500, style: "italic", alpha: endA, color: "#E5E7EB" });
+    type("Nat Rev Immunol 2017;17:691–702", LX, 660, 28, 720, { weight: 500, alpha: endA, color: "#E5E7EB" });
+    type("Mô hình minh họa, không theo tỉ lệ · Hình: NIH BioArt", LX, 730, 24, 720, { weight: 400, alpha: endA, color: "#9CA3AF" });
+  }
+}
+
+// 8. Inner ring (4 cell types)
+function shot5(u) {
+  cameraCut(5, u);
+  granuloma(30 + u, 1);
+  zoneHighlight("inner", smoothstep(0.2, 0.8, u));
+  leftMatte();
+  heading("Vòng trong", u);
+  const steps = [
+    ["Epithelioid macrophage", "đại thực bào dạng biểu mô", "mac", 0.0, [1240, 380]],
+    ["Foamy macrophage", "đại thực bào bọt", "foam", 1.5, [1330, 520]],
+    ["Multinucleated giant cell", "tế bào khổng lồ nhiều nhân", "giant", 3.0, [1250, 640]],
+    ["Neutrophil, dendritic cell", "bạch cầu trung tính, tế bào tua", "neu", 4.5, [1300, 560]],
+  ];
+  steps.forEach(([en, vi, ty, t0, pt], j) => {
+    const a = smoothstep(t0 + 0.15, t0 + 0.55, u) * (j < 3 ? 1 - smoothstep(t0 + 1.3, t0 + 1.5, u) : 1);
+    if (a <= 0) return;
+    const s = pickOnScreen("s5" + j, 5, t0 + 0.8, ty, pt, R_CORE + 0.1, R_INNER - 0.05, u);
+    const p = s ? project(s.x, s.y, 0) : project(1.5, 0, 0);
+    focusCell(s, p, a);
+    term(en, vi, 470, a, p, COL.mac);
+  });
+}
+// 9. Outer ring
+function shot6(u) {
+  cameraCut(6, u);
+  granuloma(36 + u, 1);
+  zoneHighlight("outer", smoothstep(0.2, 0.8, u));
+  leftMatte();
+  heading("Vòng ngoài", u);
+  const steps = [
+    ["CD4+, CD8+ T cell", "tế bào T", "lym", 0.2, [1330, 520], COL.lym],
+    ["B cell", "tế bào B", "bcell", 2.1, [1300, 560], "#FFD28B"],
+    ["Fibrotic edge", "viền xơ", "fib", 4.0, [1250, 420], COL.fib],
+  ];
+  steps.forEach(([en, vi, ty, t0, pt, col], j) => {
+    const a = smoothstep(t0 + 0.1, t0 + 0.6, u) * (j < 2 ? 1 - smoothstep(t0 + 1.6, t0 + 1.9, u) : 1);
+    if (a <= 0) return;
+    const s = pickOnScreen("s6" + j, 6, t0 + 0.9, ty, pt, R_INNER, R_OUTER, u);
+    const p = s ? project(s.x, s.y, 0) : project(2.4, 0, 0);
+    focusCell(s, p, a);
+    term(en, vi, 470, a, p, col);
+  });
+}
+
+const RENDER = [sIntro, sSpectrum, shot1, sFounder, shot2, shot3, shot4, shot5, shot6, sInflam, sTypes, shot7, sOutcome, shot8, shot9d, sPersist, sDrugs];
+st.start(t => {
+  T = t;
+  let i = 0; while (i < shots.length - 1 && t >= STARTS[i + 1]) i++;
+  const u = t - STARTS[i];
+  c.fillStyle = COL.field; c.fillRect(0, 0, st.W, st.H);
+  RENDER[i](internalOf(i, u));
+  // short dip to black between shots
+  const edge = Math.min(u, DURS[i] - u);
+  if (edge < 0.32 && t > 0.1 && t < DUR - 0.1) { const d = 0.5 + 0.5 * cos(PI * edge / 0.32); c.fillStyle = `rgba(0,0,0,${d * 0.9})`; c.fillRect(0, 0, st.W, st.H); }
+  if (!noCaptions) {
+    bottomMatte();
+    type(captions[i].text, 960, st.safe.bottom - 42, 40, st.safe.w - 48, { align: "center", role: "caption", weight: 500 });
+  }
+});
+window.seek = (t) => st.seekTo(t);
+window.__seekReady();
+</script>
+</body>
+</html>

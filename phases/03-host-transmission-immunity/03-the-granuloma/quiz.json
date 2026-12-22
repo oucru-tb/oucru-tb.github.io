@@ -80,6 +80,58 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "Where in a granuloma are pro-inflammatory signals concentrated?",
+    "vi": "Tín hiệu tiền viêm tập trung ở vùng nào của granuloma (u hạt)?"
+   },
+   "options": {
+    "en": [
+     "The lymphoid cuff",
+     "The centre and the macrophages lining the necrotic rim",
+     "The fibrotic edge",
+     "Evenly everywhere"
+    ],
+    "vi": [
+     "Vòng tế bào lympho",
+     "Trung tâm và lớp macrophage lót rìa hoại tử",
+     "Viền xơ",
+     "Phân bố đều khắp nơi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Pro-inflammatory mediators sit in the centre and myeloid cuff; the periphery is comparatively anti-inflammatory.",
+    "vi": "Chất trung gian tiền viêm nằm ở trung tâm và vòng tế bào dòng tủy; vùng ngoại vi mang đặc điểm kháng viêm hơn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which drug diffuses poorly into caseum?",
+    "vi": "Thuốc nào khuếch tán kém vào chất bã đậu?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin",
+     "Pyrazinamide",
+     "Moxifloxacin",
+     "Isoniazid"
+    ],
+    "vi": [
+     "Rifampicin",
+     "Pyrazinamide",
+     "Moxifloxacin",
+     "Isoniazid"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Moxifloxacin concentrates in cellular regions but penetrates caseum poorly; rifampicin even accumulates in caseum.",
+    "vi": "Moxifloxacin tập trung ở vùng có tế bào nhưng thấm kém vào chất bã đậu; rifampicin thậm chí tích lũy trong chất bã đậu."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Why are patients screened for TB infection before anti-TNF therapy?",
