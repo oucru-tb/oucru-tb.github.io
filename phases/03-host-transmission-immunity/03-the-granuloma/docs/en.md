@@ -10,7 +10,7 @@
 **Reviewer:** To be assigned
 
 ```media
-{"items": [{"kind": "video", "embed": "https://www.youtube-nocookie.com/embed/WY4RWRQEN6E?autoplay=1&rel=0", "href": "https://youtu.be/WY4RWRQEN6E", "title": "Video: The granuloma in tuberculosis", "note": "A 3-minute narrated animation (in Vietnamese): the TB spectrum, the three zones, granuloma types and fates, cavities, persistent bacilli and drug penetration.", "credit": "OUCRU · NIH BioArt (public domain) · Cadena et al. 2017"}]}
+{"items": [{"kind": "video", "embed": "https://www.youtube.com/embed/WY4RWRQEN6E?autoplay=1&rel=0", "href": "https://youtu.be/WY4RWRQEN6E", "title": "Video: The granuloma in tuberculosis", "note": "A 3-minute narrated animation (in Vietnamese): the TB spectrum, the three zones, granuloma types and fates, cavities, persistent bacilli and drug penetration.", "credit": "OUCRU · NIH BioArt (public domain) · Cadena et al. 2017"}]}
 ```
 
 ## The problem

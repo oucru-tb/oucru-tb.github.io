@@ -10,7 +10,7 @@
 **Người duyệt:** Chưa phân công
 
 ```media
-{"items": [{"kind": "video", "embed": "https://www.youtube-nocookie.com/embed/WY4RWRQEN6E?autoplay=1&rel=0", "href": "https://youtu.be/WY4RWRQEN6E", "title": "Video: Granuloma (u hạt) trong bệnh lao", "note": "Video minh họa 3 phút có lồng tiếng: phổ bệnh lao, cấu trúc ba vùng, các dạng và số phận của granuloma, hang lao, vi khuẩn tồn lưu và khả năng thấm của thuốc.", "credit": "OUCRU · NIH BioArt (public domain) · Cadena et al. 2017"}]}
+{"items": [{"kind": "video", "embed": "https://www.youtube.com/embed/WY4RWRQEN6E?autoplay=1&rel=0", "href": "https://youtu.be/WY4RWRQEN6E", "title": "Video: Granuloma (u hạt) trong bệnh lao", "note": "Video minh họa 3 phút có lồng tiếng: phổ bệnh lao, cấu trúc ba vùng, các dạng và số phận của granuloma, hang lao, vi khuẩn tồn lưu và khả năng thấm của thuốc.", "credit": "OUCRU · NIH BioArt (public domain) · Cadena et al. 2017"}]}
 ```
 
 ## Đặt vấn đề

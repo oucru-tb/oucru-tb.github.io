@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   'use strict';
   var D = window.TB_DATA || { phases: [], paths: {}, pages: {} };
   var $ = function (s, el) { return (el || document).querySelector(s); };
@@ -30,46 +30,46 @@
       quiz: 'Quiz', check: 'Check', pre: 'Before you start', checkS: 'Check', post: 'After the lesson', score: 'Score',
       retry: 'Try again', flash: 'Flashcards', flip: 'Click the card to flip', terms: 'Practise the key terms',
       caseT: 'Interactive case', restart: 'Restart case', order: 'Put in order', checkOrder: 'Check order', match: 'Match',
-      checkMatch: 'Check answers', reveal: 'Check yourself', calc: 'Calculator', choose1: 'Chooseâ€¦',
+      checkMatch: 'Check answers', reveal: 'Check yourself', calc: 'Calculator', choose1: 'Choose…',
       vn: 'In Viet Nam', media: 'See it for real', openSrc: 'Open the source', playVid: 'Play the video', offline: 'These items load from their original sites, so they need an internet connection.',
       safety: 'Educational content. It does not replace national or local guidelines or clinical judgement.',
       tracksPage: 'Learning tracks', tracksPageLead: 'Pick the role closest to your work. Each track lists its lessons in the order to take them.', whoFor: 'Who it is for', youWill: 'By the end you will be able to', stage: 'Stage',
       roadmapLead: 'Status of every lesson. A lesson is complete only when both languages are written and a reviewer has signed off.',
-      glossary: 'Glossary', myths: 'Common myths', cheats: 'Cheatsheets', search: 'Search lessonsâ€¦',
+      glossary: 'Glossary', myths: 'Common myths', cheats: 'Cheatsheets', search: 'Search lessons…',
       minutes: 'min', type: { learn: 'Learn', bench: 'Bench', genome: 'Genome', 'case': 'Case' },
-      footer: 'OUCRU TB Course Â· text CC BY 4.0 Â· structure inspired by AI Engineering from Scratch',
+      footer: 'OUCRU TB Course · text CC BY 4.0 · structure inspired by AI Engineering from Scratch',
       progress: 'Your progress', reset: 'Reset my progress', resetQ: 'Clear all completed lessons on this device?',
       empty: 'Nothing here yet.'
     },
     vi: {
-      nav: [['#/', 'Trang chá»§'], ['#/phases', 'ChÆ°Æ¡ng trÃ¬nh'], ['#/tracks', 'Lá»™ trÃ¬nh'], ['#/roadmap', 'Tiáº¿n Ä‘á»™'], ['#/glossary', 'Thuáº­t ngá»¯'], ['#/cheatsheets', 'TÃ³m táº¯t']],
-      heroA: 'Bá»‡nh lao', heroB: 'tá»« cÆ¡ báº£n',
-      lead: 'KhÃ³a há»c song ngá»¯ miá»…n phÃ­ vá» bá»‡nh lao cho bÃ¡c sÄ© lÃ¢m sÃ ng, nhÃ  vi sinh, nhÃ  sinh há»c táº¿ bÃ o, nhÃ  miá»…n dá»‹ch há»c vÃ  chuyÃªn gia tin sinh há»c. Báº¯t Ä‘áº§u tá»« vi khuáº©n, xem cÆ¡ thá»ƒ chá»‘ng láº¡i nÃ³ tháº¿ nÃ o, theo nÃ³ qua phÃ²ng xÃ©t nghiá»‡m vÃ  lÃ¢m sÃ ng, vÃ  káº¿t thÃºc á»Ÿ cá»™ng Ä‘á»“ng.',
-      start: 'Báº¯t Ä‘áº§u há»c', choose: 'Chá»n lá»™ trÃ¬nh', roadmap: 'Tiáº¿n Ä‘á»™',
-      lessons: 'bÃ i há»c', phases: 'giai Ä‘oáº¡n', hours: 'giá»', langs: 'ngÃ´n ngá»¯',
-      loopTitle: 'Má»i bÃ i há»c Ä‘á»u theo cÃ¹ng má»™t vÃ²ng',
-      loop: [['Váº¥n Ä‘á»', 'Má»™t tÃ¬nh huá»‘ng tháº­t, nÆ¡i thiáº¿u kiáº¿n thá»©c nÃ y gÃ¢y háº¡i cho ngÆ°á»i bá»‡nh, phÃ²ng xÃ©t nghiá»‡m hay chÆ°Æ¡ng trÃ¬nh.'], ['KhÃ¡i niá»‡m', 'CÆ¡ cháº¿, kÃ¨m sÆ¡ Ä‘á»“, trÆ°á»›c khi Ä‘áº¿n hÆ°á»›ng dáº«n.'], ['Trong thá»±c táº¿', 'PhÃ²ng xÃ©t nghiá»‡m, lÃ¢m sÃ ng vÃ  hÆ°á»›ng dáº«n cá»§a WHO xá»­ lÃ½ tháº¿ nÃ o.'], ['Ã chÃ­nh', 'Má»™t trang tÃ³m táº¯t, báº£ng kiá»ƒm hoáº·c cÃ´ng cá»¥ ra quyáº¿t Ä‘á»‹nh.']],
-      tracksTitle: 'Lá»™ trÃ¬nh theo vá»‹ trÃ­ cÃ´ng viá»‡c', tracksLead: 'Táº¥t cáº£ báº¯t Ä‘áº§u vá»›i 12 bÃ i lÃµi chung, sau Ä‘Ã³ há»c cÃ¡c bÃ i Ä‘Æ°á»£c chá»n cho cÃ´ng viá»‡c cá»§a mÃ¬nh, vÃ  káº¿t thÃºc báº±ng má»™t dá»± Ã¡n tá»•ng há»£p.',
-      curriculum: 'ChÆ°Æ¡ng trÃ¬nh há»c', all: 'Xem táº¥t cáº£ giai Ä‘oáº¡n',
-      written: 'Ä‘Ã£ viáº¿t', yours: 'báº¡n Ä‘Ã£ hoÃ n thÃ nh', phase: 'Giai Ä‘oáº¡n', lesson: 'BÃ i',
-      planned: 'Káº¿ hoáº¡ch', draft: 'Báº£n nhÃ¡p, chá» duyá»‡t', reviewed: 'ÄÃ£ duyá»‡t',
-      plannedTitle: 'BÃ i há»c nÃ y Ä‘ang Ä‘Æ°á»£c lÃªn káº¿ hoáº¡ch', plannedText: 'BÃ i chÆ°a Ä‘Æ°á»£c viáº¿t. Trang Tiáº¿n Ä‘á»™ cho biáº¿t cÃ¡c bÃ i sáº¯p cÃ³.',
-      viMissing: 'Báº£n tiáº¿ng Viá»‡t cá»§a bÃ i nÃ y chÆ°a Ä‘Æ°á»£c viáº¿t, nÃªn Ä‘ang hiá»ƒn thá»‹ báº£n tiáº¿ng Anh.',
-      enMissing: 'Báº£n tiáº¿ng Anh cá»§a bÃ i nÃ y chÆ°a Ä‘Æ°á»£c viáº¿t, nÃªn Ä‘ang hiá»ƒn thá»‹ báº£n tiáº¿ng Viá»‡t.',
-      markDone: 'ÄÃ¡nh dáº¥u hoÃ n thÃ nh', isDone: 'ÄÃ£ hoÃ n thÃ nh', prev: 'BÃ i trÆ°á»›c', next: 'BÃ i sau',
-      quiz: 'CÃ¢u há»i', check: 'Kiá»ƒm tra', pre: 'TrÆ°á»›c khi há»c', checkS: 'Kiá»ƒm tra', post: 'Sau bÃ i há»c', score: 'Äiá»ƒm',
-      retry: 'LÃ m láº¡i', flash: 'Tháº» ghi nhá»›', flip: 'Nháº¥n vÃ o tháº» Ä‘á»ƒ láº­t', terms: 'Luyá»‡n thuáº­t ngá»¯ chÃ­nh',
-      caseT: 'Ca bá»‡nh tÆ°Æ¡ng tÃ¡c', restart: 'LÃ m láº¡i ca bá»‡nh', order: 'Sáº¯p xáº¿p thá»© tá»±', checkOrder: 'Kiá»ƒm tra thá»© tá»±', match: 'GhÃ©p cáº·p',
-      checkMatch: 'Kiá»ƒm tra Ä‘Ã¡p Ã¡n', reveal: 'Tá»± kiá»ƒm tra', calc: 'CÃ´ng cá»¥ tÃ­nh', choose1: 'Chá»nâ€¦',
-      vn: 'á»ž Viá»‡t Nam', media: 'Xem ngoÃ i Ä‘á»i thá»±c', openSrc: 'Má»Ÿ nguá»“n gá»‘c', playVid: 'PhÃ¡t video', offline: 'CÃ¡c má»¥c nÃ y táº£i tá»« trang gá»‘c nÃªn cáº§n káº¿t ná»‘i internet.',
-      safety: 'Ná»™i dung giÃ¡o dá»¥c. KhÃ´ng thay tháº¿ hÆ°á»›ng dáº«n quá»‘c gia, hÆ°á»›ng dáº«n táº¡i cÆ¡ sá»Ÿ hay Ä‘Ã¡nh giÃ¡ lÃ¢m sÃ ng.',
-      tracksPage: 'Lá»™ trÃ¬nh há»c', tracksPageLead: 'Chá»n vá»‹ trÃ­ gáº§n vá»›i cÃ´ng viá»‡c cá»§a báº¡n. Má»—i lá»™ trÃ¬nh liá»‡t kÃª cÃ¡c bÃ i theo thá»© tá»± nÃªn há»c.', whoFor: 'DÃ nh cho ai', youWill: 'Sau lá»™ trÃ¬nh, báº¡n cÃ³ thá»ƒ', stage: 'Cháº·ng',
-      roadmapLead: 'Tráº¡ng thÃ¡i cá»§a tá»«ng bÃ i. Má»™t bÃ i chá»‰ hoÃ n thÃ nh khi cÃ³ Ä‘á»§ hai ngÃ´n ngá»¯ vÃ  Ä‘Ã£ Ä‘Æ°á»£c duyá»‡t.',
-      glossary: 'Thuáº­t ngá»¯', myths: 'Nhá»¯ng hiá»ƒu láº§m thÆ°á»ng gáº·p', cheats: 'TÃ³m táº¯t nhanh', search: 'TÃ¬m bÃ i há»câ€¦',
-      minutes: 'phÃºt', type: { learn: 'Kiáº¿n thá»©c', bench: 'XÃ©t nghiá»‡m', genome: 'Há»‡ gen', 'case': 'Ca bá»‡nh' },
-      footer: 'KhÃ³a há»c Lao OUCRU Â· ná»™i dung CC BY 4.0 Â· cáº¥u trÃºc láº¥y cáº£m há»©ng tá»« AI Engineering from Scratch',
-      progress: 'Tiáº¿n Ä‘á»™ cá»§a báº¡n', reset: 'XÃ³a tiáº¿n Ä‘á»™', resetQ: 'XÃ³a táº¥t cáº£ bÃ i Ä‘Ã£ hoÃ n thÃ nh trÃªn thiáº¿t bá»‹ nÃ y?',
-      empty: 'ChÆ°a cÃ³ ná»™i dung.'
+      nav: [['#/', 'Trang chủ'], ['#/phases', 'Chương trình'], ['#/tracks', 'Lộ trình'], ['#/roadmap', 'Tiến độ'], ['#/glossary', 'Thuật ngữ'], ['#/cheatsheets', 'Tóm tắt']],
+      heroA: 'Bệnh lao', heroB: 'từ cơ bản',
+      lead: 'Khóa học song ngữ miễn phí về bệnh lao cho bác sĩ lâm sàng, nhà vi sinh, nhà sinh học tế bào, nhà miễn dịch học và chuyên gia tin sinh học. Bắt đầu từ vi khuẩn, xem cơ thể chống lại nó thế nào, theo nó qua phòng xét nghiệm và lâm sàng, và kết thúc ở cộng đồng.',
+      start: 'Bắt đầu học', choose: 'Chọn lộ trình', roadmap: 'Tiến độ',
+      lessons: 'bài học', phases: 'giai đoạn', hours: 'giờ', langs: 'ngôn ngữ',
+      loopTitle: 'Mọi bài học đều theo cùng một vòng',
+      loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Ý chính', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
+      tracksTitle: 'Lộ trình theo vị trí công việc', tracksLead: 'Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình, và kết thúc bằng một dự án tổng hợp.',
+      curriculum: 'Chương trình học', all: 'Xem tất cả giai đoạn',
+      written: 'đã viết', yours: 'bạn đã hoàn thành', phase: 'Giai đoạn', lesson: 'Bài',
+      planned: 'Kế hoạch', draft: 'Bản nháp, chờ duyệt', reviewed: 'Đã duyệt',
+      plannedTitle: 'Bài học này đang được lên kế hoạch', plannedText: 'Bài chưa được viết. Trang Tiến độ cho biết các bài sắp có.',
+      viMissing: 'Bản tiếng Việt của bài này chưa được viết, nên đang hiển thị bản tiếng Anh.',
+      enMissing: 'Bản tiếng Anh của bài này chưa được viết, nên đang hiển thị bản tiếng Việt.',
+      markDone: 'Đánh dấu hoàn thành', isDone: 'Đã hoàn thành', prev: 'Bài trước', next: 'Bài sau',
+      quiz: 'Câu hỏi', check: 'Kiểm tra', pre: 'Trước khi học', checkS: 'Kiểm tra', post: 'Sau bài học', score: 'Điểm',
+      retry: 'Làm lại', flash: 'Thẻ ghi nhớ', flip: 'Nhấn vào thẻ để lật', terms: 'Luyện thuật ngữ chính',
+      caseT: 'Ca bệnh tương tác', restart: 'Làm lại ca bệnh', order: 'Sắp xếp thứ tự', checkOrder: 'Kiểm tra thứ tự', match: 'Ghép cặp',
+      checkMatch: 'Kiểm tra đáp án', reveal: 'Tự kiểm tra', calc: 'Công cụ tính', choose1: 'Chọn…',
+      vn: 'Ở Việt Nam', media: 'Xem ngoài đời thực', openSrc: 'Mở nguồn gốc', playVid: 'Phát video', offline: 'Các mục này tải từ trang gốc nên cần kết nối internet.',
+      safety: 'Nội dung giáo dục. Không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng.',
+      tracksPage: 'Lộ trình học', tracksPageLead: 'Chọn vị trí gần với công việc của bạn. Mỗi lộ trình liệt kê các bài theo thứ tự nên học.', whoFor: 'Dành cho ai', youWill: 'Sau lộ trình, bạn có thể', stage: 'Chặng',
+      roadmapLead: 'Trạng thái của từng bài. Một bài chỉ hoàn thành khi có đủ hai ngôn ngữ và đã được duyệt.',
+      glossary: 'Thuật ngữ', myths: 'Những hiểu lầm thường gặp', cheats: 'Tóm tắt nhanh', search: 'Tìm bài học…',
+      minutes: 'phút', type: { learn: 'Kiến thức', bench: 'Xét nghiệm', genome: 'Hệ gen', 'case': 'Ca bệnh' },
+      footer: 'Khóa học Lao OUCRU · nội dung CC BY 4.0 · cấu trúc lấy cảm hứng từ AI Engineering from Scratch',
+      progress: 'Tiến độ của bạn', reset: 'Xóa tiến độ', resetQ: 'Xóa tất cả bài đã hoàn thành trên thiết bị này?',
+      empty: 'Chưa có nội dung.'
     }
   };
   var t = function (k) { return T[lang][k]; };
@@ -114,7 +114,7 @@
     });
   }
   function box(tag, title, extra) {
-    return '<div class="ix"><div class="ix-head"><span><span class="tag">â– </span> ' + esc(tag) + (title ? ' Â· ' + esc(title) : '') + '</span>' + (extra || '') + '</div><div class="ix-body"></div></div>';
+    return '<div class="ix"><div class="ix-head"><span><span class="tag">■</span> ' + esc(tag) + (title ? ' · ' + esc(title) : '') + '</span>' + (extra || '') + '</div><div class="ix-body"></div></div>';
   }
 
   var MOUNT = {
@@ -138,7 +138,7 @@
           head.addEventListener('click', function () {
             var fr = document.createElement('iframe');
             fr.src = it.embed; fr.loading = 'lazy'; fr.allowFullscreen = true;
-            fr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); fr.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+            fr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); fr.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen');
             fr.setAttribute('title', L(it.title) || 'video');
             head.replaceWith(fr);
           });
@@ -207,7 +207,7 @@
       var b = $('.ix-body', el);
       var correct = data.items.slice();
       var cur = shuffle(correct.slice());
-      var hint = lang === 'vi' ? 'KÃ©o tháº£ Ä‘á»ƒ sáº¯p xáº¿p (hoáº·c chá»n má»™t má»¥c vÃ  dÃ¹ng phÃ­m â†‘ â†“).' : 'Drag and drop to reorder (or focus an item and use the â†‘ â†“ keys).';
+      var hint = lang === 'vi' ? 'Kéo thả để sắp xếp (hoặc chọn một mục và dùng phím ↑ ↓).' : 'Drag and drop to reorder (or focus an item and use the ↑ ↓ keys).';
       var moveItem = function (from, to) { var x = cur[from]; cur.splice(from, 1); cur.splice(to, 0, x); };
       var draw = function (checked, focusIdx) {
         b.innerHTML = (data.prompt ? '<p>' + esc(data.prompt) + '</p>' : '') + '<p class="muted hint">' + esc(hint) + '</p><ol class="sort-list"></ol><p style="margin-top:14px"><button class="btn small" type="button">' + esc(t('checkOrder')) + '</button> <span class="res mono"></span></p>';
@@ -217,7 +217,7 @@
           li.tabIndex = 0;
           li.setAttribute('data-v', it);
           if (checked) li.className = it === correct[i] ? 'right' : 'wrong';
-          li.innerHTML = '<span class="grip" aria-hidden="true">â‹®â‹®</span><span class="num mono muted">' + (i + 1) + '</span><span class="txt">' + esc(it) + '</span>';
+          li.innerHTML = '<span class="grip" aria-hidden="true">⋮⋮</span><span class="num mono muted">' + (i + 1) + '</span><span class="txt">' + esc(it) + '</span>';
           li.addEventListener('keydown', function (e) {
             var j = cur.indexOf(it);
             if (e.key === 'ArrowUp' && j > 0) { e.preventDefault(); moveItem(j, j - 1); draw(false, j - 1); }
@@ -332,7 +332,7 @@
     var draw = function () {
       var c = cards[i];
       b.innerHTML = '<div class="fc-stage"><div class="fc" tabindex="0" role="button"><div class="fc-face front">' + esc(c.front || c[0]) + '</div><div class="fc-face back"><div>' + md(c.back || c[1]) + '</div></div></div></div>' +
-        '<div class="fc-nav"><button class="btn small" type="button">â†</button><span>' + (i + 1) + ' / ' + cards.length + '</span><button class="btn small" type="button">â†’</button></div>';
+        '<div class="fc-nav"><button class="btn small" type="button">←</button><span>' + (i + 1) + ' / ' + cards.length + '</span><button class="btn small" type="button">→</button></div>';
       var fc = $('.fc', b);
       fc.onclick = function () { fc.classList.toggle('flip'); };
       fc.onkeydown = function (e) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); fc.classList.toggle('flip'); } };
@@ -350,9 +350,9 @@
     function go(id) {
       var s = data.steps[id];
       if (!s) return;
-      var h = log.length ? '<div class="case-log">' + log.map(function (x) { return '<p>' + md(x.text).replace(/^<p>|<\/p>\s*$/g, '') + '</p><p class="pick">â†’ ' + esc(x.pick) + '</p>'; }).join('') + '</div>' : '';
+      var h = log.length ? '<div class="case-log">' + log.map(function (x) { return '<p>' + md(x.text).replace(/^<p>|<\/p>\s*$/g, '') + '</p><p class="pick">→ ' + esc(x.pick) + '</p>'; }).join('') + '</div>' : '';
       h += '<div class="case-step">' + md(s.text);
-      if (s.end) h += '<p class="case-end">â–  ' + esc(s.end === true ? 'End' : s.end) + '</p>';
+      if (s.end) h += '<p class="case-end">■ ' + esc(s.end === true ? 'End' : s.end) + '</p>';
       h += '<div class="opts">' + (s.choices || []).map(function (c, i) { return '<button type="button" class="opt" data-i="' + i + '"><span class="k">' + 'ABCDEFG'[i] + '</span><span>' + esc(c.label) + '</span></button>'; }).join('') + '</div></div>';
       b.innerHTML = h;
       $$('.case-step .opt', b).forEach(function (btn) {
@@ -366,7 +366,7 @@
             $('.case-step', b).appendChild(fb);
             return;
           }
-          log.push({ text: s.text.split('\n')[0], pick: c.label + (c.feedback ? ' â€” ' + c.feedback : '') });
+          log.push({ text: s.text.split('\n')[0], pick: c.label + (c.feedback ? ' — ' + c.feedback : '') });
           go(c.next);
         };
       });
@@ -376,8 +376,8 @@
 
   var CALC = {
     accuracy: function (el) {
-      var V = lang === 'vi' ? { s: 'Sensitivity (Ä‘á»™ nháº¡y)', sp: 'Specificity (Ä‘á»™ Ä‘áº·c hiá»‡u)', p: 'Prevalence (tá»· lá»‡ hiá»‡n máº¯c) trong nhÃ³m xÃ©t nghiá»‡m', n: 'Sá»‘ ngÆ°á»i Ä‘Æ°á»£c xÃ©t nghiá»‡m', ppv: 'PPV (giÃ¡ trá»‹ tiÃªn Ä‘oÃ¡n dÆ°Æ¡ng)', npv: 'NPV (giÃ¡ trá»‹ tiÃªn Ä‘oÃ¡n Ã¢m)', fp: 'False positive (dÆ°Æ¡ng tÃ­nh giáº£)', fn: 'False negative (Ã¢m tÃ­nh giáº£)' } : { s: 'Sensitivity', sp: 'Specificity', p: 'Prevalence among people tested', n: 'People tested', ppv: 'Positive predictive value', npv: 'Negative predictive value', fp: 'False positives', fn: 'False negatives' };
-      el.innerHTML = box(t('calc'), lang === 'vi' ? 'Diagnostic accuracy (Ä‘á»™ chÃ­nh xÃ¡c cháº©n Ä‘oÃ¡n)' : 'Diagnostic accuracy');
+      var V = lang === 'vi' ? { s: 'Sensitivity (độ nhạy)', sp: 'Specificity (độ đặc hiệu)', p: 'Prevalence (tỷ lệ hiện mắc) trong nhóm xét nghiệm', n: 'Số người được xét nghiệm', ppv: 'PPV (giá trị tiên đoán dương)', npv: 'NPV (giá trị tiên đoán âm)', fp: 'False positive (dương tính giả)', fn: 'False negative (âm tính giả)' } : { s: 'Sensitivity', sp: 'Specificity', p: 'Prevalence among people tested', n: 'People tested', ppv: 'Positive predictive value', npv: 'Negative predictive value', fp: 'False positives', fn: 'False negatives' };
+      el.innerHTML = box(t('calc'), lang === 'vi' ? 'Diagnostic accuracy (độ chính xác chẩn đoán)' : 'Diagnostic accuracy');
       var b = $('.ix-body', el);
       b.innerHTML = '<div class="calc">' +
         '<label>' + V.s + ': <b class="v-s"></b></label><input type="range" min="50" max="100" step="1" value="90" class="i-s">' +
@@ -397,21 +397,21 @@
       $$('input', b).forEach(function (i) { i.oninput = upd; }); upd();
     },
     snp: function (el) {
-      var V = lang === 'vi' ? { d: 'SNP distance (khoáº£ng cÃ¡ch SNP) giá»¯a hai chá»§ng', r: 'Diá»…n giáº£i' } : { d: 'SNP distance between two isolates', r: 'Interpretation' };
-      el.innerHTML = box(t('calc'), lang === 'vi' ? 'SNP distance (khoáº£ng cÃ¡ch SNP)' : 'SNP distance');
+      var V = lang === 'vi' ? { d: 'SNP distance (khoảng cách SNP) giữa hai chủng', r: 'Diễn giải' } : { d: 'SNP distance between two isolates', r: 'Interpretation' };
+      el.innerHTML = box(t('calc'), lang === 'vi' ? 'SNP distance (khoảng cách SNP)' : 'SNP distance');
       var b = $('.ix-body', el);
       b.innerHTML = '<div class="calc"><label>' + V.d + ': <b class="v-d"></b></label><input type="range" min="0" max="40" value="3" class="i-d"><div class="out"><div style="grid-column:1/-1"><span>' + V.r + '</span><p class="o-r" style="margin:6px 0 0"></p></div></div></div>';
       var txt = lang === 'vi'
-        ? ['Ráº¥t cÃ³ thá»ƒ cÃ¹ng chuá»—i lÃ¢y truyá»n gáº§n Ä‘Ã¢y (thÆ°á»ng dÃ¹ng ngÆ°á»¡ng â‰¤5 SNP). Váº«n cáº§n dá»¯ liá»‡u dá»‹ch tá»… Ä‘á»ƒ xÃ¡c nháº­n.', 'VÃ¹ng xÃ¡m (6â€“12 SNP): cÃ³ thá»ƒ liÃªn quan, cÃ³ thá»ƒ lÃ¢y truyá»n xa hÆ¡n. Cáº§n thÃªm dá»¯ liá»‡u tiáº¿p xÃºc.', 'KhÃ³ cÃ³ kháº£ nÄƒng lÃ¢y truyá»n gáº§n Ä‘Ã¢y (>12 SNP). CÃ³ thá»ƒ cÃ¹ng dÃ²ng nhÆ°ng khÃ´ng cÃ¹ng á»• dá»‹ch.']
-        : ['Likely part of a recent transmission chain (a common threshold is â‰¤5 SNPs). Epidemiological data is still needed to confirm.', 'Grey zone (6â€“12 SNPs): possibly linked, perhaps through more distant transmission. Look for contact data.', 'Recent transmission unlikely (>12 SNPs). They may share a lineage but not an outbreak.'];
+        ? ['Rất có thể cùng chuỗi lây truyền gần đây (thường dùng ngưỡng ≤5 SNP). Vẫn cần dữ liệu dịch tễ để xác nhận.', 'Vùng xám (6–12 SNP): có thể liên quan, có thể lây truyền xa hơn. Cần thêm dữ liệu tiếp xúc.', 'Khó có khả năng lây truyền gần đây (>12 SNP). Có thể cùng dòng nhưng không cùng ổ dịch.']
+        : ['Likely part of a recent transmission chain (a common threshold is ≤5 SNPs). Epidemiological data is still needed to confirm.', 'Grey zone (6–12 SNPs): possibly linked, perhaps through more distant transmission. Look for contact data.', 'Recent transmission unlikely (>12 SNPs). They may share a lineage but not an outbreak.'];
       var upd = function () { var d = +$('.i-d', b).value; $('.v-d', b).textContent = d; $('.o-r', b).textContent = d <= 5 ? txt[0] : d <= 12 ? txt[1] : txt[2]; };
       $('.i-d', b).oninput = upd; upd();
     },
     mono: function (el) {
       var vi = lang === 'vi';
       var V = vi
-        ? { t: 'Äá»™t biáº¿n khÃ¡ng thuá»‘c cÃ³ sáºµn', load: 'Sá»‘ vi khuáº©n trong tá»•n thÆ°Æ¡ng (log10)', rate: 'Táº§n suáº¥t Ä‘á»™t biáº¿n vá»›i má»™t thuá»‘c (1 trÃªn 10^x)',
-            one: 'Sá»‘ vi khuáº©n dá»± kiáº¿n khÃ¡ng 1 thuá»‘c', two: 'Sá»‘ vi khuáº©n dá»± kiáº¿n khÃ¡ng cáº£ 2 thuá»‘c', note: 'Diá»…n giáº£i' }
+        ? { t: 'Đột biến kháng thuốc có sẵn', load: 'Số vi khuẩn trong tổn thương (log10)', rate: 'Tần suất đột biến với một thuốc (1 trên 10^x)',
+            one: 'Số vi khuẩn dự kiến kháng 1 thuốc', two: 'Số vi khuẩn dự kiến kháng cả 2 thuốc', note: 'Diễn giải' }
         : { t: 'Pre-existing resistant mutants', load: 'Organisms in the lesion (log10)', rate: 'Mutation frequency per drug (1 in 10^x)',
             one: 'Expected mutants resistant to 1 drug', two: 'Expected mutants resistant to both drugs', note: 'Interpretation' };
       el.innerHTML = box(t('calc'), V.t);
@@ -424,22 +424,22 @@
         '<div style="grid-column:1/-1"><span>' + V.note + '</span><p class="o-n" style="margin:6px 0 0"></p></div></div></div>';
       function fmt(e) {
         if (e >= 1) { return e >= 1000 ? '10^' + Math.round(e * 10) / 10 : String(Math.round(Math.pow(10, e))); }
-        return '1 ' + (vi ? 'trÃªn' : 'in') + ' 10^' + (Math.round(-e * 10) / 10);
+        return '1 ' + (vi ? 'trên' : 'in') + ' 10^' + (Math.round(-e * 10) / 10);
       }
       var upd = function () {
         var load = +$('.i-l', b).value, rate = +$('.i-r', b).value;
         var e1 = load - rate, e2 = load - 2 * rate;
         $('.v-l', b).textContent = '10^' + load;
-        $('.v-r', b).textContent = '1 ' + (vi ? 'trÃªn' : 'in') + ' 10^' + rate;
+        $('.v-r', b).textContent = '1 ' + (vi ? 'trên' : 'in') + ' 10^' + rate;
         $('.o-1', b).textContent = fmt(e1);
         $('.o-2', b).textContent = fmt(e2);
         $('.o-n', b).textContent = e1 >= 0
           ? (e2 >= 0
-             ? (vi ? 'á»ž má»©c nÃ y, ngay cáº£ hai thuá»‘c cÅ©ng khÃ´ng Ä‘á»§: váº«n cÃ²n vi khuáº©n khÃ¡ng cáº£ hai ngay tá»« Ä‘áº§u. ÄÃ¢y lÃ  lÃ½ do phÃ¡c Ä‘á»“ cáº§n nhiá»u hÆ¡n hai thuá»‘c, nháº¥t lÃ  khi táº£i lÆ°á»£ng vi khuáº©n cao.'
+             ? (vi ? 'Ở mức này, ngay cả hai thuốc cũng không đủ: vẫn còn vi khuẩn kháng cả hai ngay từ đầu. Đây là lý do phác đồ cần nhiều hơn hai thuốc, nhất là khi tải lượng vi khuẩn cao.'
                    : 'At this load even two drugs are not enough: organisms resistant to both are present from the start. This is why regimens use more than two drugs, especially at high bacterial load.')
-             : (vi ? 'Äá»™t biáº¿n khÃ¡ng má»™t thuá»‘c Ä‘Ã£ cÃ³ sáºµn trÆ°á»›c liá»u Ä‘áº§u tiÃªn, nhÆ°ng khÃ´ng cÃ³ vi khuáº©n nÃ o khÃ¡ng cáº£ hai. PhÃ¡c Ä‘á»“ phá»‘i há»£p hiá»‡u quáº£ chÃ­nh nhá» phÃ©p nhÃ¢n nÃ y.'
+             : (vi ? 'Đột biến kháng một thuốc đã có sẵn trước liều đầu tiên, nhưng không có vi khuẩn nào kháng cả hai. Phác đồ phối hợp hiệu quả chính nhờ phép nhân này.'
                    : 'Mutants resistant to one drug are present before the first dose, but none is resistant to both. Combination therapy works because of exactly this multiplication.'))
-          : (vi ? 'Táº£i lÆ°á»£ng tháº¥p: cÃ³ thá»ƒ chÆ°a cÃ³ Ä‘á»™t biáº¿n khÃ¡ng thuá»‘c nÃ o. ÄÃ¢y lÃ  tÃ¬nh huá»‘ng cá»§a nhiá»…m lao tiá»m áº©n, vÃ  lÃ  lÃ½ do Ä‘iá»u trá»‹ dá»± phÃ²ng cÃ³ thá»ƒ dÃ¹ng má»™t hoáº·c hai thuá»‘c.'
+          : (vi ? 'Tải lượng thấp: có thể chưa có đột biến kháng thuốc nào. Đây là tình huống của nhiễm lao tiềm ẩn, và là lý do điều trị dự phòng có thể dùng một hoặc hai thuốc.'
                 : 'Low load: there may be no resistant mutant at all. This is the situation in latent infection, and the reason preventive treatment can use one or two drugs.');
       };
       $('.i-l', b).oninput = upd; $('.i-r', b).oninput = upd; upd();
@@ -448,7 +448,7 @@
 
   /* ---------- pages ---------- */
   var main = $('#main');
-  function setTitle(s) { document.title = (s ? s + ' | ' : '') + (lang === 'vi' ? 'Bá»‡nh lao tá»« cÆ¡ báº£n' : 'Tuberculosis from Scratch'); }
+  function setTitle(s) { document.title = (s ? s + ' | ' : '') + (lang === 'vi' ? 'Bệnh lao từ cơ bản' : 'Tuberculosis from Scratch'); }
   function statusChip(st) { return '<span class="chip ' + (st === 'reviewed' ? 'ok' : st === 'draft' ? 'blue' : '') + '">' + esc(t(st)) + '</span>'; }
   function phaseStats(p) {
     var n = p.lessons.length, w = p.lessons.filter(function (l) { return isWritten(l); }).length, m = p.lessons.filter(function (l) { return done[l.id]; }).length;
@@ -460,12 +460,12 @@
   }
   function phaseCard(p) {
     var first = p.lessons[0];
-    return '<a class="card phase-card" href="#/phase/' + p.num + '"><div class="num">' + p.num + '</div><h3>' + esc(L(p.title)) + '</h3><p>' + esc(p.lessons.slice(0, 3).map(function (l) { return L(l.title); }).join(' Â· ')) + (first ? ' â€¦' : '') + '</p>' + bar(p) + '</a>';
+    return '<a class="card phase-card" href="#/phase/' + p.num + '"><div class="num">' + p.num + '</div><h3>' + esc(L(p.title)) + '</h3><p>' + esc(p.lessons.slice(0, 3).map(function (l) { return L(l.title); }).join(' · ')) + (first ? ' …' : '') + '</p>' + bar(p) + '</a>';
   }
 
   function heroArt() {
     var vi = lang === 'vi';
-    var lab = vi ? ['Vi khuáº©n', 'Miá»…n dá»‹ch', 'XÃ©t nghiá»‡m & há»‡ gen', 'NgÆ°á»i bá»‡nh & cá»™ng Ä‘á»“ng'] : ['Bacterium', 'Immunity', 'Lab & genome', 'Patient & community'];
+    var lab = vi ? ['Vi khuẩn', 'Miễn dịch', 'Xét nghiệm & hệ gen', 'Người bệnh & cộng đồng'] : ['Bacterium', 'Immunity', 'Lab & genome', 'Patient & community'];
     function tile(x, y, fill, label, icon) {
       return '<g transform="translate(' + x + ',' + y + ')"><rect width="170" height="120" rx="22" fill="' + fill + '"/>' + icon + '<text x="85" y="104" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="13" font-weight="600" fill="#1d2a35">' + label + '</text></g>';
     }
@@ -495,24 +495,24 @@
   function trackCard(k, withProgress) {
     var p = D.paths[k], ls = trackLessons(p);
     var hrs = Math.round(ls.reduce(function (a, l) { return a + l.mins; }, 0) / 60), m = ls.filter(function (l) { return done[l.id]; }).length;
-    return '<a class="card track-card" href="#/track/' + k + '"><div class="icon">' + (TRACK_ICONS[p.icon] || '') + '</div><h3>' + esc(L(p.title)) + '</h3><p class="who">' + esc(L(p.who)) + '</p><p class="mono muted meta">' + ls.length + ' ' + t('lessons') + ' Â· ~' + hrs + ' ' + t('hours') + '</p>' +
+    return '<a class="card track-card" href="#/track/' + k + '"><div class="icon">' + (TRACK_ICONS[p.icon] || '') + '</div><h3>' + esc(L(p.title)) + '</h3><p class="who">' + esc(L(p.who)) + '</p><p class="mono muted meta">' + ls.length + ' ' + t('lessons') + ' · ~' + hrs + ' ' + t('hours') + '</p>' +
       (withProgress ? '<div class="bar"><i class="mine" style="width:' + (ls.length ? 100 * m / ls.length : 0) + '%"></i></div><div class="bar-label"><span>' + m + ' ' + t('yours') + '</span></div>' : '') + '</a>';
   }
 
   function pageHome() {
     var n = lessonsFlat.length;
-    var h = '<section class="hero"><div><p class="eyebrow">OUCRU Â· ' + (lang === 'vi' ? 'KhÃ³a há»c vá» bá»‡nh lao' : 'Tuberculosis course') + ' Â· EN / VI</p><h1>' + esc(t('heroA')) + '<br><em>' + esc(t('heroB')) + '</em></h1><p class="lead">' + esc(t('lead')) + '</p>' +
-      '<div class="hero-actions"><a class="btn primary" href="#/lesson/' + (lessonsFlat.filter(anyWritten)[0] || lessonsFlat[0]).id + '">' + esc(t('start')) + ' â†’</a><a class="btn" href="#/tracks">' + esc(t('choose')) + '</a><a class="btn" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>' +
+    var h = '<section class="hero"><div><p class="eyebrow">OUCRU · ' + (lang === 'vi' ? 'Khóa học về bệnh lao' : 'Tuberculosis course') + ' · EN / VI</p><h1>' + esc(t('heroA')) + '<br><em>' + esc(t('heroB')) + '</em></h1><p class="lead">' + esc(t('lead')) + '</p>' +
+      '<div class="hero-actions"><a class="btn primary" href="#/lesson/' + (lessonsFlat.filter(anyWritten)[0] || lessonsFlat[0]).id + '">' + esc(t('start')) + ' →</a><a class="btn" href="#/tracks">' + esc(t('choose')) + '</a><a class="btn" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>' +
       '<div class="stats"><div><b>' + n + '</b><span>' + t('lessons') + '</span></div><div><b>' + D.phases.length + '</b><span>' + t('phases') + '</span></div><div><b>~' + Math.round(totalMins / 60) + '</b><span>' + t('hours') + '</span></div><div><b>2</b><span>' + t('langs') + '</span></div></div></div>' +
       '<div class="hero-art">' + heroArt() + '</div></section>';
     h += '<section class="block"><h2>' + esc(t('loopTitle')) + '</h2><div class="loop">' + t('loop').map(function (x, i) { return '<div><div class="n">0' + (i + 1) + '</div><h4>' + esc(x[0]) + '</h4><p>' + esc(x[1]) + '</p></div>'; }).join('') + '</div></section>';
     h += '<section class="block"><h2>' + esc(t('tracksTitle')) + '</h2><p class="muted">' + esc(t('tracksLead')) + '</p><div class="grid cols-3">' + trackKeysSorted().map(function (k) { return trackCard(k, false); }).join('') + '</div></section>';
-    h += '<section class="block"><div class="section-title"><h2>' + esc(t('curriculum')) + '</h2><a href="#/phases" class="mono">' + esc(t('all')) + ' â†’</a></div><div class="grid cols-4">' + D.phases.map(phaseCard).join('') + '</div></section>';
+    h += '<section class="block"><div class="section-title"><h2>' + esc(t('curriculum')) + '</h2><a href="#/phases" class="mono">' + esc(t('all')) + ' →</a></div><div class="grid cols-4">' + D.phases.map(phaseCard).join('') + '</div></section>';
     main.innerHTML = h; setTitle('');
   }
 
   function pagePhases() {
-    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('curriculum')) + '</div><h1>' + esc(t('curriculum')) + '</h1><p>' + lessonsFlat.length + ' ' + t('lessons') + ' Â· ' + D.phases.length + ' ' + t('phases') + ' Â· ~' + Math.round(totalMins / 60) + ' ' + t('hours') + '</p></div>';
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('curriculum')) + '</div><h1>' + esc(t('curriculum')) + '</h1><p>' + lessonsFlat.length + ' ' + t('lessons') + ' · ' + D.phases.length + ' ' + t('phases') + ' · ~' + Math.round(totalMins / 60) + ' ' + t('hours') + '</p></div>';
     h += '<div class="grid cols-4">' + D.phases.map(phaseCard).join('') + '</div>';
     main.innerHTML = h; setTitle(t('curriculum'));
   }
@@ -524,7 +524,7 @@
   function pagePhase(num) {
     var p = D.phases.filter(function (x) { return x.num === num; })[0];
     if (!p) return pageHome();
-    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/phases">' + esc(t('curriculum')) + '</a> / ' + p.num + '</div><p class="eyebrow">' + esc(t('phase')) + ' ' + p.num + ' Â· ' + esc(p.tracks) + '</p><h1>' + esc(L(p.title)) + '</h1>' + (L(p.intro) ? '<div class="prose">' + md(L(p.intro)) + '</div>' : '') + '<div style="max-width:420px;margin-top:16px">' + bar(p) + '</div></div>';
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/phases">' + esc(t('curriculum')) + '</a> / ' + p.num + '</div><p class="eyebrow">' + esc(t('phase')) + ' ' + p.num + ' · ' + esc(p.tracks) + '</p><h1>' + esc(L(p.title)) + '</h1>' + (L(p.intro) ? '<div class="prose">' + md(L(p.intro)) + '</div>' : '') + '<div style="max-width:420px;margin-top:16px">' + bar(p) + '</div></div>';
     h += '<ul class="lesson-list">' + p.lessons.map(lessonRow).join('') + '</ul>';
     main.innerHTML = h; setTitle(L(p.title)); mountWidgets(main);
   }
@@ -541,11 +541,11 @@
   }
 
   function termsToCards(body) {
-    var m = body.match(/## (Key terms|Thuáº­t ngá»¯ chÃ­nh)\s*\n([\s\S]*?)(\n## |$)/);
+    var m = body.match(/## (Key terms|Thuật ngữ chính)\s*\n([\s\S]*?)(\n## |$)/);
     if (!m) return [];
     return m[2].split('\n').filter(function (r) { return /^\|/.test(r) && !/^\|\s*-/.test(r); }).slice(1).map(function (r) {
       var c = r.split('|').slice(1, -1).map(function (x) { return x.trim(); });
-      return c.length >= 3 && c[0] ? { front: c[0].replace(/\*\*/g, ''), back: c[2] + (c[1] ? '\n\n*' + (lang === 'vi' ? 'Hiá»ƒu láº§m: ' : 'Myth: ') + c[1] + '*' : '') } : null;
+      return c.length >= 3 && c[0] ? { front: c[0].replace(/\*\*/g, ''), back: c[2] + (c[1] ? '\n\n*' + (lang === 'vi' ? 'Hiểu lầm: ' : 'Myth: ') + c[1] + '*' : '') } : null;
     }).filter(Boolean);
   }
 
@@ -557,20 +557,20 @@
     var src = l.md[use], parts = splitMeta(src);
     widgets = [];
     var idx = lessonsFlat.indexOf(l), prev = lessonsFlat[idx - 1], next = lessonsFlat[idx + 1];
-    var side = '<aside class="side"><h4 class="side-toggle" tabindex="0" role="button">' + esc(t('phase')) + ' ' + p.num + ' Â· ' + esc(L(p.title)) + '</h4><ol>' + p.lessons.map(function (x) {
-      return '<li><a href="#/lesson/' + x.id + '" class="' + (x.id === l.id ? 'cur ' : '') + (done[x.id] ? 'done ' : '') + (anyWritten(x) ? '' : 'planned') + '">' + x.id.slice(3) + ' Â· ' + esc(L(x.title)) + '</a></li>';
+    var side = '<aside class="side"><h4 class="side-toggle" tabindex="0" role="button">' + esc(t('phase')) + ' ' + p.num + ' · ' + esc(L(p.title)) + '</h4><ol>' + p.lessons.map(function (x) {
+      return '<li><a href="#/lesson/' + x.id + '" class="' + (x.id === l.id ? 'cur ' : '') + (done[x.id] ? 'done ' : '') + (anyWritten(x) ? '' : 'planned') + '">' + x.id.slice(3) + ' · ' + esc(L(x.title)) + '</a></li>';
     }).join('') + '</ol></aside>';
     var h = '<div class="lesson-layout">' + side + '<article class="prose"><div class="crumbs"><a href="#/">TB</a> / <a href="#/phase/' + p.num + '">' + esc(t('phase')) + ' ' + p.num + '</a> / ' + esc(t('lesson')) + ' ' + l.id.slice(3) + '</div>';
-    h += '<h1>' + esc(parts.title || L(l.title)) + '</h1><div class="meta"><span class="chip blue">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[use]) + ((parts.meta['Guideline version'] || parts.meta['PhiÃªn báº£n hÆ°á»›ng dáº«n'] || '[').charAt(0) !== '[' ? '<span class="chip">' + esc(parts.meta['Guideline version'] || parts.meta['PhiÃªn báº£n hÆ°á»›ng dáº«n']) + '</span>' : '') + '</div>';
-    var pre = parts.meta['Prerequisites'] || parts.meta['BÃ i cáº§n há»c trÆ°á»›c'];
-    if (pre && !/^\[/.test(pre)) h += '<p class="muted prereq" style="font-size:13px">' + esc(lang === 'vi' ? 'Cáº§n há»c trÆ°á»›c: ' : 'Prerequisites: ') + esc(pre).replace(/\b(\d\d-\d\d)\b/g, function (m) { return byId[m] ? '<a href="#/lesson/' + m + '">' + m + ' ' + esc(L(byId[m].title)) + '</a>' : m; }) + '</p>';
+    h += '<h1>' + esc(parts.title || L(l.title)) + '</h1><div class="meta"><span class="chip blue">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[use]) + ((parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn'] || '[').charAt(0) !== '[' ? '<span class="chip">' + esc(parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn']) + '</span>' : '') + '</div>';
+    var pre = parts.meta['Prerequisites'] || parts.meta['Bài cần học trước'];
+    if (pre && !/^\[/.test(pre)) h += '<p class="muted prereq" style="font-size:13px">' + esc(lang === 'vi' ? 'Cần học trước: ' : 'Prerequisites: ') + esc(pre).replace(/\b(\d\d-\d\d)\b/g, function (m) { return byId[m] ? '<a href="#/lesson/' + m + '">' + m + ' ' + esc(L(byId[m].title)) + '</a>' : m; }) + '</p>';
     h += note;
     if (!anyWritten(l)) {
       var inTracks = Object.keys(D.paths).filter(function (k) { return trackLessons(D.paths[k]).indexOf(l) >= 0; });
       var ready = p.lessons.filter(function (x) { return anyWritten(x); });
       h += '<div class="planned-box"><div class="display">' + esc(t('plannedTitle')) + '</div><p>' + esc(t('plannedText')) + '</p><a class="btn small" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>';
-      if (inTracks.length) h += '<h3>' + esc(lang === 'vi' ? 'BÃ i nÃ y thuá»™c cÃ¡c lá»™ trÃ¬nh' : 'This lesson is part of') + '</h3><p>' + inTracks.map(function (k) { return '<a class="chip" href="#/track/' + k + '">' + esc(L(D.paths[k].title)) + '</a>'; }).join(' ') + '</p>';
-      if (ready.length) h += '<h3>' + esc(lang === 'vi' ? 'Äá»c trÆ°á»›c trong giai Ä‘oáº¡n nÃ y' : 'Read now in this phase') + '</h3><ul class="lesson-list">' + ready.map(function (x) { return lessonRow(x); }).join('') + '</ul>';
+      if (inTracks.length) h += '<h3>' + esc(lang === 'vi' ? 'Bài này thuộc các lộ trình' : 'This lesson is part of') + '</h3><p>' + inTracks.map(function (k) { return '<a class="chip" href="#/track/' + k + '">' + esc(L(D.paths[k].title)) + '</a>'; }).join(' ') + '</p>';
+      if (ready.length) h += '<h3>' + esc(lang === 'vi' ? 'Đọc trước trong giai đoạn này' : 'Read now in this phase') + '</h3><ul class="lesson-list">' + ready.map(function (x) { return lessonRow(x); }).join('') + '</ul>';
     } else {
       if (p.num === '10' || p.num === '11' || l.type === 'case') h += '<div class="notice blue">' + esc(t('safety')) + '</div>';
       h += md(parts.body);
@@ -578,9 +578,9 @@
       if (cards.length) { widgets.push({ kind: 'flashcards', data: cards }); h += '<h3>' + esc(t('terms')) + '</h3><div class="ix-mount" data-w="' + (widgets.length - 1) + '"></div>'; }
       if (l.quiz && l.quiz.length) { widgets.push({ kind: 'quiz', data: l.quiz }); h += '<h2>' + esc(t('quiz')) + '</h2><div class="ix-mount" data-w="' + (widgets.length - 1) + '"></div>'; }
     }
-    h += '<div class="lesson-foot">' + (prev ? '<a class="btn small" href="#/lesson/' + prev.id + '">â† ' + esc(t('prev')) + '</a>' : '<span></span>') +
-      (anyWritten(l) ? '<button class="btn small complete-btn' + (done[l.id] ? ' on' : '') + '" type="button">' + esc(done[l.id] ? 'âœ“ ' + t('isDone') : t('markDone')) + '</button>' : '') +
-      (next ? '<a class="btn small" href="#/lesson/' + next.id + '">' + esc(t('next')) + ' â†’</a>' : '<span></span>') + '</div></article></div>';
+    h += '<div class="lesson-foot">' + (prev ? '<a class="btn small" href="#/lesson/' + prev.id + '">← ' + esc(t('prev')) + '</a>' : '<span></span>') +
+      (anyWritten(l) ? '<button class="btn small complete-btn' + (done[l.id] ? ' on' : '') + '" type="button">' + esc(done[l.id] ? '✓ ' + t('isDone') : t('markDone')) + '</button>' : '') +
+      (next ? '<a class="btn small" href="#/lesson/' + next.id + '">' + esc(t('next')) + ' →</a>' : '<span></span>') + '</div></article></div>';
     main.innerHTML = h; setTitle(parts.title || L(l.title)); mountWidgets(main);
     var tg = $('.side-toggle', main); if (tg) { var flip = function () { tg.parentNode.classList.toggle('open'); }; tg.addEventListener('click', flip); tg.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } }); }
     var cb = $('.complete-btn', main);
@@ -597,7 +597,7 @@
   function pageTrack(k) {
     var p = D.paths[k]; if (!p) return pageTracks();
     var ls = trackLessons(p), hrs = Math.round(ls.reduce(function (a, l) { return a + l.mins; }, 0) / 60);
-    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/tracks">' + esc(t('tracksPage')) + '</a> / ' + esc(L(p.title)) + '</div><h1>' + esc(L(p.title)) + '</h1><p>' + esc(L(p.summary)) + '</p><p class="mono muted">' + ls.length + ' ' + t('lessons') + ' Â· ~' + hrs + ' ' + t('hours') + '</p></div>';
+    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / <a href="#/tracks">' + esc(t('tracksPage')) + '</a> / ' + esc(L(p.title)) + '</div><h1>' + esc(L(p.title)) + '</h1><p>' + esc(L(p.summary)) + '</p><p class="mono muted">' + ls.length + ' ' + t('lessons') + ' · ~' + hrs + ' ' + t('hours') + '</p></div>';
     h += '<div class="track-intro"><div class="card"><h4>' + esc(t('whoFor')) + '</h4><p>' + esc(L(p.who)) + '</p></div><div class="card"><h4>' + esc(t('youWill')) + '</h4><ul>' + ((p.outcomes && p.outcomes[lang]) || (p.outcomes && p.outcomes.en) || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div></div>';
     (p.stages || []).forEach(function (st, i) {
       var sl = st.lessons.map(function (x) { return lessonsFlat.filter(function (l) { return l.id === x; })[0]; }).filter(Boolean);
@@ -612,7 +612,7 @@
     var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('roadmap')) + '</div><h1>' + esc(t('roadmap')) + '</h1><p>' + esc(t('roadmapLead')) + '</p></div>';
     h += '<div class="legend"><span><i class="status-dot reviewed"></i>' + esc(t('reviewed')) + ' (' + counts.reviewed + ')</span><span><i class="status-dot draft"></i>' + esc(t('draft')) + ' (' + counts.draft + ')</span><span><i class="status-dot planned"></i>' + esc(t('planned')) + ' (' + counts.planned + ')</span></div>';
     D.phases.forEach(function (p) {
-      h += '<h3>' + p.num + ' Â· ' + esc(L(p.title)) + '</h3><div class="table-wrap"><table><thead><tr><th>#</th><th>' + esc(t('lesson')) + '</th><th>EN</th><th>VI</th><th>' + esc(t('minutes')) + '</th></tr></thead><tbody>' +
+      h += '<h3>' + p.num + ' · ' + esc(L(p.title)) + '</h3><div class="table-wrap"><table><thead><tr><th>#</th><th>' + esc(t('lesson')) + '</th><th>EN</th><th>VI</th><th>' + esc(t('minutes')) + '</th></tr></thead><tbody>' +
         p.lessons.map(function (l) { return '<tr><td class="mono">' + l.id.slice(3) + '</td><td><a href="#/lesson/' + l.id + '">' + esc(L(l.title)) + '</a></td><td><i class="status-dot ' + l.status.en + '" title="' + esc(t(l.status.en)) + '"></i></td><td><i class="status-dot ' + l.status.vi + '" title="' + esc(t(l.status.vi)) + '"></i></td><td class="mono">' + l.mins + '</td></tr>'; }).join('') + '</tbody></table></div>';
     });
     h += '<p style="margin-top:32px"><button class="btn small" type="button" id="reset">' + esc(t('reset')) + '</button></p>';
@@ -628,7 +628,7 @@
   }
 
   function pageCheats() {
-    var items = [['regimens', lang === 'vi' ? 'PhÃ¡c Ä‘á»“ Ä‘iá»u trá»‹' : 'Treatment regimens'], ['resistance', lang === 'vi' ? 'Äá»™t biáº¿n khÃ¡ng thuá»‘c' : 'Resistance mutations'], ['diagnostics', lang === 'vi' ? 'Thuáº­t toÃ¡n cháº©n Ä‘oÃ¡n' : 'Diagnostic algorithm']];
+    var items = [['regimens', lang === 'vi' ? 'Phác đồ điều trị' : 'Treatment regimens'], ['resistance', lang === 'vi' ? 'Đột biến kháng thuốc' : 'Resistance mutations'], ['diagnostics', lang === 'vi' ? 'Thuật toán chẩn đoán' : 'Diagnostic algorithm']];
     var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('cheats')) + '</div><h1>' + esc(t('cheats')) + '</h1></div><div class="grid cols-3">' +
       items.map(function (x) { return '<a class="card" href="#/cheatsheet/' + x[0] + '"><p class="eyebrow">' + esc(t('cheats')) + '</p><h3 style="margin:0">' + esc(x[1]) + '</h3></a>'; }).join('') + '</div>';
     main.innerHTML = h; setTitle(t('cheats'));
@@ -638,7 +638,7 @@
   var sOv = $('#search'), sIn = $('#search-input'), sRes = $('#search-results'), sel = 0;
   function openSearch() { sOv.hidden = false; sIn.placeholder = t('search'); sIn.value = ''; runSearch(); sIn.focus(); }
   function closeSearch() { sOv.hidden = true; }
-  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/Ä‘/g, 'd'); }
+  function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }
   function runSearch() {
     var q = norm(sIn.value.trim()), res = [];
     lessonsFlat.forEach(function (l) {
@@ -646,7 +646,7 @@
       if (!q || hay.indexOf(q) !== -1) res.push(l);
     });
     sel = 0;
-    sRes.innerHTML = res.slice(0, 30).map(function (l, i) { return '<li><a href="#/lesson/' + l.id + '"' + (i === 0 ? ' class="sel"' : '') + '><small>' + l.id + ' Â· ' + esc(L(l.phase.title)) + '</small>' + esc(L(l.title)) + '</a></li>'; }).join('');
+    sRes.innerHTML = res.slice(0, 30).map(function (l, i) { return '<li><a href="#/lesson/' + l.id + '"' + (i === 0 ? ' class="sel"' : '') + '><small>' + l.id + ' · ' + esc(L(l.phase.title)) + '</small>' + esc(L(l.title)) + '</a></li>'; }).join('');
   }
   sIn.addEventListener('input', runSearch);
   sIn.addEventListener('keydown', function (e) {
