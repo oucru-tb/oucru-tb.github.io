@@ -47,7 +47,7 @@ def field(md, *names):
 # Phases whose written lessons are published on the site. Lessons in any other
 # phase keep their title and plan but are shown as "planned" and their text is
 # left out of data.js. Set to None to publish every phase.
-VISIBLE_PHASES = {"00", "01", "02", "03"}
+VISIBLE_PHASES = None  # None = hiện mọi giai đoạn; hoặc một tập như {"00", "01"}
 
 
 def status_of(md):

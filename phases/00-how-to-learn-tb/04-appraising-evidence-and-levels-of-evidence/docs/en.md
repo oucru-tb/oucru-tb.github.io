@@ -9,6 +9,10 @@
 **Status:** Draft
 **Reviewer:** To be assigned
 
+```media
+{"items": [{"kind": "video", "embed": "https://www.youtube.com/embed/AJ4Kx9-lYdM?rel=0", "href": "https://youtu.be/AJ4Kx9-lYdM", "title": "Video: Appraising biomedical evidence", "note": "A narrated animation (in Vietnamese): what question a study answered, in whom, and how to read a confidence interval before you read a conclusion.", "credit": "OUCRU"}]}
+```
+
 ## The problem
 
 Two papers reach opposite conclusions about the same test. One says sensitivity is 89%, the other says 61%. Neither is fraudulent. Both may be correct, for the populations they studied.

@@ -9,6 +9,10 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
+```media
+{"items": [{"kind": "video", "embed": "https://www.youtube.com/embed/AJ4Kx9-lYdM?rel=0", "href": "https://youtu.be/AJ4Kx9-lYdM", "title": "Video: Đánh giá bằng chứng y sinh", "note": "Video minh họa có lồng tiếng: một nghiên cứu trả lời câu hỏi gì, trên nhóm người nào, và cách đọc khoảng tin cậy trước khi đọc kết luận.", "credit": "OUCRU"}]}
+```
+
 ## Đặt vấn đề
 
 Hai bài báo đưa ra kết luận trái ngược về cùng một xét nghiệm: một bài báo độ nhạy 89%, bài kia báo 61%. Không bài nào có sai sót về trung thực khoa học. Cả hai đều có thể đúng, mỗi bài đúng với quần thể mà nghiên cứu đó thực hiện.
