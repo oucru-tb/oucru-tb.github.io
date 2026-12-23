@@ -44,6 +44,10 @@ Nguồn cuối cùng đáng được nhấn mạnh. Index hopping tạo ra read 
 
 Chuyện này thường gặp trên lâm sàng. Một người bệnh giãn phế quản có thể bị NTM cư trú đồng thời mắc lao. Chủng nuôi cấy có thể chứa cả hai. Trình tự khi đó cũng chứa cả hai.
 
+```media
+{"items": [{"kind": "image", "src": "media/contaminant-false-variants.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053099/", "title": "Đoạn đọc của vi khuẩn khác gióng nhầm vào bộ gen M. tuberculosis (a) và số biến thể sai do nhiễm tạp gây ra (b)", "note": "Hình a: đoạn đọc của các loài mycobacteria khác (trái) phủ gần khắp bộ gen tham chiếu, trong khi các vi khuẩn không thuộc chi này (phải) chỉ phủ một số ít vùng. Hình b: cột đỏ là biến thể dương tính giả, trục tung theo thang logarit. Lọc theo phân loại loài (hàng trên) giảm phần lớn lỗi này.", "credit": "Goig GA et al., BMC Biol 2020;18:24, Figure 4. CC BY 4.0.", "w": 772, "h": 700}]}
+```
+
 ```match
 {"prompt": "Ghép quan sát với nguyên nhân khả dĩ nhất", "pairs": [["Tỷ lệ gióng 55%, phần lớn read không gióng được là Streptococcus và Prevotella", "Vi hệ khoang miệng trong mẫu đờm trực tiếp"], ["Cùng một sinh vật ở mức thấp trong mọi mẫu của lần chạy, kể cả mẫu trắng", "Nhiễm tạp từ hóa chất"], ["Một biến thể chiếm 3% trùng với mẫu ở giếng bên cạnh", "Index hopping"], ["Gióng loang lổ với các điểm lệch cụm lại ở gen bảo tồn", "Mycobacteria không lao"]]}
 ```

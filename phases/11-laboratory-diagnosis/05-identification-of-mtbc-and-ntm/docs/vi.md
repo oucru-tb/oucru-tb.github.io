@@ -34,6 +34,10 @@ Hai lưu ý về MPT64:
 1. Một số chủng MTBC mang đột biến hoặc mất đoạn ở *mpt64* và cho **âm tính giả**. Chủng có biểu hiện lâm sàng và hình thái giống lao nhưng MPT64 âm cần được khẳng định bằng xét nghiệm phân tử.
 2. *M. bovis* BCG cũng tiết MPT64, nên xét nghiệm dương tính ở trẻ có tổn thương tại chỗ tiêm BCG tự nó không phân biệt được bệnh do BCG với lao.
 
+```media
+{"items": [{"kind": "image", "src": "media/mpt64-false-positive.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977626/", "title": "Xét nghiệm MPT64 dương tính giả do nhiễm Staphylococcus aureus", "note": "Mũi tên chỉ vạch mờ ở vị trí T. Các ống nuôi cấy này chỉ có Staphylococcus aureus, không có vi khuẩn lao. Vì vậy cần nhuộm soi ống dương tính để xác nhận có trực khuẩn kháng acid trước khi đọc kết quả MPT64.", "credit": "Kochan M et al., J Clin Microbiol 2026;64:e0171125, Figure 1. CC BY 4.0.", "w": 617, "h": 293}]}
+```
+
 ### Những dấu hiệu trước khi có kết quả định danh
 
 Trong lúc chờ, vài đặc điểm có ích:

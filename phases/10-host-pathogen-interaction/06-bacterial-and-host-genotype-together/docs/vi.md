@@ -1,6 +1,6 @@
 # Kiểu gen vi khuẩn và ký chủ cùng lúc
 
-> Dexamethasone có giúp ích hay không có thể phụ thuộc kiểu gen người bệnh, và điều đó được chứng minh tại Việt Nam.
+> Lợi ích của dexamethasone có phụ thuộc vào kiểu gen của người bệnh không? Giả thuyết này được nêu ra, rồi được kiểm chứng bằng thử nghiệm ngẫu nhiên, tại Việt Nam.
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
 **Loại bài:** Kiến thức
@@ -36,10 +36,16 @@ Tobin và cộng sự làm việc trên cá ngựa vằn nhiễm *M. marinum* v�
 
 Cả hai thái cực đều hội tụ về TNF bị rối loạn điều hòa, và mỗi thái cực đáp ứng với một loại thuốc khác nhau. Sau đó các tác giả tìm ra một đa hình đơn nucleotide trong **promoter của LTA4H** điều hòa hoạt tính phiên mã của gen này ở người.
 
-Trong **Lao màng não**, đa hình đó gắn với mức tập trung tế bào viêm, với tỷ lệ sống của người bệnh, và với **đáp ứng với điều trị chống viêm hỗ trợ**. Nói cách khác, việc dexamethasone có giúp ích hay không một phần phụ thuộc vào kiểu gen của người bệnh.
+Trong **Lao màng não**, đa hình đó gắn với mức tập trung tế bào viêm, với tỷ lệ sống của người bệnh, và với **đáp ứng với điều trị chống viêm hỗ trợ**. Kết quả này gợi ý rằng lợi ích của dexamethasone một phần phụ thuộc vào kiểu gen: rõ nhất ở kiểu gen TT, chưa chắc chắn ở kiểu gen CC và CT.
+
+**Giả thuyết này sau đó được kiểm chứng bằng thử nghiệm ngẫu nhiên.** Thử nghiệm LAST ACT ([Donovan 2026](https://doi.org/10.1038/s41591-025-04138-z)) tuyển người lớn mắc lao màng não không nhiễm HIV tại Việt Nam và phân ngẫu nhiên 613 người có kiểu gen CC hoặc CT vào nhóm dexamethasone hoặc giả dược. Tỷ lệ tử vong hoặc có biến cố thần kinh mới trong 12 tháng là 35,4% và 35,7% (tỷ số nguy cơ 0,99; khoảng tin cậy 96% từ 0,748 đến 1,31). Thử nghiệm không chứng minh được giả dược không kém hơn hay tốt hơn dexamethasone. Vì vậy, kết quả không ủng hộ việc bỏ dexamethasone dựa trên kiểu gen CC hoặc CT. Cả 89 người có kiểu gen TT đều dùng dexamethasone và kết cục không tốt hơn có ý nghĩa thống kê. Do không có người nào mang kiểu gen TT dùng giả dược, thử nghiệm không cho biết dexamethasone có lợi đến mức nào ở nhóm này.
+
+```media
+{"items": [{"kind": "image", "src": "media/lta4h-trial-survival.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004695/", "title": "Thử nghiệm dexamethasone theo kiểu gen LTA4H ở người lớn mắc lao màng não tại Việt Nam, công bố năm 2026", "note": "Thử nghiệm chọn ngẫu nhiên 613 người có kiểu gen CC hoặc CT, không nhiễm HIV. Hai đường giả dược và dexamethasone gần như trùng nhau. Khoảng tin cậy của tỷ số nguy cơ chạm ngưỡng 0,75, nên chưa kết luận được giả dược không kém hơn dexamethasone. Kết quả này không khẳng định giả thuyết chọn corticosteroid theo kiểu gen.", "credit": "Donovan J et al., Nat Med 2026;32:849-858, Figure 3. CC BY 4.0.", "w": 704, "h": 978}]}
+```
 
 ```vn
-{"en": "**The human part of this work was done in Viet Nam.** The tuberculous meningitis cohort came from Pham Ngoc Thach Hospital and the Hospital for Tropical Diseases in Ho Chi Minh City, with Vietnamese investigators among the authors. It is one of the clearest examples of a laboratory mechanism, found in a fish, being tested against survival in Vietnamese patients, and it connects directly to the dexamethasone trial in lesson 12-03 and to the treatment lesson 13-12. The practical lesson for a lab here is that a TBM cohort with stored DNA, careful outcome data and the strain available is a globally scarce resource.", "vi": "**Phần nghiên cứu trên người của công trình này được thực hiện tại Việt Nam.** Đoàn hệ lao màng não đến từ Bệnh viện Phạm Ngọc Thạch và Bệnh viện Bệnh Nhiệt đới ở TP. Hồ Chí Minh, với các nhà nghiên cứu Việt Nam trong nhóm tác giả. Đây là một trong những ví dụ rõ nhất về việc một cơ chế phòng thí nghiệm, tìm ra trên cá, được kiểm chứng bằng chính tỷ lệ sống của người bệnh Việt Nam, và nó nối thẳng với thử nghiệm dexamethasone ở bài 12-03 và bài điều trị 13-12. Điều rút ra trên thực tế cho một phòng nghiên cứu ở đây là: một đoàn hệ lao màng não có lưu DNA, có dữ liệu kết cục cẩn thận và có sẵn chủng vi khuẩn là nguồn tài nguyên khan hiếm trên toàn thế giới."}
+{"en": "**The human part of this work was done in Viet Nam.** The tuberculous meningitis cohort came from Pham Ngoc Thach Hospital and the Hospital for Tropical Diseases in Ho Chi Minh City, with Vietnamese investigators among the authors. It is one of the clearest examples of a laboratory mechanism, found in a fish, being tested against survival in Vietnamese patients, and it connects directly to the dexamethasone trial in lesson 12-03 and to the treatment lesson 13-12. The practical lesson for a lab here is that a TBM cohort with stored DNA, careful outcome data and the strain available is a globally scarce resource.", "vi": "**Phần nghiên cứu trên người của công trình này được thực hiện tại Việt Nam.** Đoàn hệ lao màng não đến từ Bệnh viện Phạm Ngọc Thạch và Bệnh viện Bệnh Nhiệt đới ở TP. Hồ Chí Minh, với các nhà nghiên cứu Việt Nam trong nhóm tác giả. Đây là một trong những ví dụ rõ nhất về việc một cơ chế phòng thí nghiệm, tìm ra trên cá, được kiểm chứng bằng chính tỷ lệ sống của người bệnh Việt Nam, và nó nối thẳng với thử nghiệm dexamethasone ở bài 12-03 và bài điều trị 13-12. Giả thuyết sau đó được đưa vào thử nghiệm ngẫu nhiên LAST ACT, cũng tại Việt Nam, và kết quả không ủng hộ việc dựa vào kiểu gen để chọn người không cần dexamethasone. Điều rút ra trên thực tế cho một phòng nghiên cứu ở đây là: một đoàn hệ lao màng não có lưu DNA, có dữ liệu kết cục cẩn thận và có sẵn chủng vi khuẩn là nguồn tài nguyên khan hiếm trên toàn thế giới."}
 ```
 
 ### Kiểu gen vi khuẩn cũng quan trọng, và riêng ở Việt Nam
@@ -52,7 +58,7 @@ Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu ch�
 
 - **Lưu chủng vi khuẩn và DNA cùng nhau.** Một đoàn hệ có kết cục mà không có chủng, hoặc có chủng mà không có DNA ký chủ, về sau không kiểm chứng được tương tác.
 - **Tương tác cần cỡ mẫu lớn hơn nhiều so với hiệu ứng chính.** Tính lực thống kê cho tương tác ngay từ đầu, thay vì phát hiện nó sau khi đã có dữ liệu, là khác biệt giữa một phát hiện và một giả thuyết.
-- **Cẩn thận với phân tích nhóm nhỏ.** Phần lớn tương tác gen và điều trị được báo cáo đều không lặp lại được. Kết quả LTA4H đáng chú ý vì nó đi kèm một cơ chế và một mô hình, không chỉ một trị số p.
+- **Cẩn thận với phân tích nhóm nhỏ.** Phần lớn tương tác gen và điều trị được báo cáo đều không lặp lại được. Kết quả LTA4H có cả cơ chế và mô hình động vật, không chỉ một trị số p, nhưng thử nghiệm ngẫu nhiên vẫn không ủng hộ việc dựa vào kết quả đó để bỏ điều trị. Cơ chế hợp lý là lý do để làm thử nghiệm, không thay thế được thử nghiệm.
 - **Hãy báo cáo lineage.** Ở Việt Nam, tối thiểu là phân biệt Beijing với không phải Beijing, vì bằng chứng ở trên nối lineage với tái phát và kháng thuốc.
 
 ```reveal
@@ -66,7 +72,7 @@ Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu ch�
 
 - Một tương tác ký chủ và mầm bệnh thật sự cần đo cả hai kiểu gen trên cùng một đoàn hệ, với một kết cục quan trọng trên lâm sàng.
 - LTA4H điều khiển cán cân giữa leukotriene B4 gây viêm và lipoxin chống viêm, và cả hai thái cực đều hội tụ về TNF bị rối loạn điều hòa.
-- Một đa hình ở promoter LTA4H của người gắn với tỷ lệ sống trong lao màng não và với đáp ứng điều trị chống viêm hỗ trợ; phần nghiên cứu trên người đó làm tại Việt Nam.
+- Một đa hình ở promoter LTA4H của người gắn với tỷ lệ sống trong lao màng não và với đáp ứng điều trị chống viêm hỗ trợ trong một đoàn hệ tại Việt Nam. Thử nghiệm ngẫu nhiên năm 2026 không chứng minh được rằng người có kiểu gen CC hoặc CT có thể bỏ dexamethasone một cách an toàn.
 - Ở Việt Nam, chủng lineage Beijing gắn với tái phát, với kết cục không thuận lợi và với lan truyền kháng thuốc, nên lineage phải nằm trong phân tích.
 
 ## Thuật ngữ chính
@@ -80,6 +86,7 @@ Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu ch�
 ## Đọc thêm
 
 - Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Donovan J và cộng sự. Genotype-stratified adjunctive dexamethasone for tuberculous meningitis in HIV-negative adults: a randomized controlled phase 3 trial. *Nat Med* 2026. [PMID 41540106](https://pubmed.ncbi.nlm.nih.gov/41540106/) · [DOI](https://doi.org/10.1038/s41591-025-04138-z)
 - Caws M và cộng sự. The influence of host and bacterial genotype on the development of disseminated disease with Mycobacterium tuberculosis. *PLoS Pathog* 2008. [PMID 18369480](https://pubmed.ncbi.nlm.nih.gov/18369480/) · [DOI](https://doi.org/10.1371/journal.ppat.1000034)
 - Silcocks M và cộng sự. Evolution and transmission of antibiotic resistance is driven by Beijing lineage Mycobacterium tuberculosis in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
 - Huyen MNT và cộng sự. Tuberculosis relapse in Vietnam is significantly associated with Mycobacterium tuberculosis Beijing genotype infections. *J Infect Dis* 2013. [PMID 23408848](https://pubmed.ncbi.nlm.nih.gov/23408848/) · [DOI](https://doi.org/10.1093/infdis/jit048)

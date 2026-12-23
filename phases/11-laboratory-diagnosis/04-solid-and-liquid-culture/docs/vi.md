@@ -49,6 +49,10 @@ Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu 
 4. **Bệnh khó hoặc ít vi khuẩn**: xét nghiệm phân tử âm tính không loại trừ lao, và nuôi cấy phát hiện thêm ca.
 5. **Giám sát và nghiên cứu**: lưu giữ chủng để giải trình tự và điều tra ổ dịch.
 
+```media
+{"items": [{"kind": "image", "src": "media/mgit-to-sequencing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/", "title": "Từ ống nuôi cấy MGIT dương tính đến kết quả giải trình tự toàn bộ hệ gen", "note": "Mười bước cho thấy nuôi cấy vẫn là nguồn ADN cho giải trình tự. Chú ý bước 3, kiểm tra ống dương tính có đúng là vi khuẩn lao hay bị tạp nhiễm, và bước 5, bất hoạt bằng nhiệt trước khi đưa mẫu ra khỏi khu vực an toàn sinh học.", "credit": "Conceição EC et al., Microb Genom 2025;11:None, Figure 5. CC BY 4.0.", "w": 735, "h": 441}]}
+```
+
 ## Trong thực tế
 
 ```order

@@ -42,6 +42,10 @@ Cả hai đều được quyết định trước khi mẫu tới bàn xét nghi
 
 **Nếu thể tích nhỏ, phòng xét nghiệm và bác sĩ phải chọn.** Gửi 0,5 mL cho năm xét nghiệm khác nhau sẽ cho ra năm kết quả không nói lên điều gì. Hãy thống nhất hai xét nghiệm nào sẽ thực sự được dùng để ra quyết định.
 
+```media
+{"items": [{"kind": "image", "src": "media/tbm-molecular-tiers.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12939813/", "title": "Các lớp xét nghiệm phân tử trong chẩn đoán lao màng não", "note": "Lớp 1 là xét nghiệm được WHO khuyến cáo và làm trước. Lớp 2 và lớp 3 là đề xuất của tác giả cho nơi có điều kiện, phần lớn còn mang tính nghiên cứu. Cả ba lớp dùng chung một lượng dịch não tủy ít ỏi, nên cần quyết định trước mẫu sẽ dành cho xét nghiệm nào.", "credit": "Leiva-Ordoñez JE and Quintero B, Diagnostics (Basel) 2026;16:552, Figure 1. CC BY 4.0.", "w": 738, "h": 494}]}
+```
+
 ### Các kết quả có nghĩa gì
 
 - **Xpert Ultra dương tính gần như là kết luận** trong bối cảnh lâm sàng phù hợp, và cho luôn kết quả rifampicin trong cùng một lần chạy. Lưu ý rằng mức bán định lượng thấp nhất của Ultra ("trace") cần được diễn giải dựa trên bệnh cảnh lâm sàng và chính sách tại chỗ.

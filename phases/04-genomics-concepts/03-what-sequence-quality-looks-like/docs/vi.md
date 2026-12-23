@@ -47,6 +47,10 @@ Marin và cộng sự, dùng 36 chủng lâm sàng được giải trình tự b
 
 Trước khi gióng, read thô mang theo điểm chất lượng của riêng mình, mỗi base một điểm. Việc cắt tỉa (trimming) tiêu chuẩn loại bỏ trình tự adapter và phần đuôi chất lượng thấp. Cắt tỉa quá tay cũng là một kiểu hỏng: cắt mạnh làm read ngắn lại, khiến chúng khó gióng vào một vị trí duy nhất hơn.
 
+```media
+{"items": [{"kind": "image", "src": "media/fastqc-quality-gc.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10686480/", "title": "Báo cáo chất lượng của 79 mẫu nuôi cấy: điểm chất lượng theo vị trí trên đoạn đọc (A) và phân bố tỷ lệ GC (B)", "note": "Biểu đồ A: các đường nằm trong vùng xanh là đạt chất lượng. Biểu đồ B: đỉnh chính ở khoảng 65% ứng với M. tuberculosis. Đỉnh nhỏ ở khoảng 40 đến 50% gợi ý có ADN của sinh vật khác, dù điểm chất lượng ở biểu đồ A vẫn tốt.", "credit": "Heupink TH et al., PLoS Comput Biol 2023;19:e1011648, Figure 1. CC BY 4.0.", "w": 1400, "h": 1031}]}
+```
+
 ```order
 {"prompt": "Sắp xếp các bước kiểm soát chất lượng theo đúng thứ tự", "items": ["Kiểm tra điểm chất lượng read thô và hàm lượng adapter", "Cắt adapter và phần đuôi chất lượng kém", "Phân loại read theo phân loại học và loại bỏ read không phải MTBC", "Gióng vào bộ gen tham chiếu", "Kiểm tra độ sâu trung bình, độ rộng và độ phủ từng gen", "Gọi biến thể"]}
 ```

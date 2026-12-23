@@ -69,6 +69,10 @@ Và việc dùng nhiều hơn sẽ cải thiện cả độ chính xác lẫn t�
 
 Chuẩn mực được đề xuất ở đây không phải là độ chính xác mà là tính hữu ích trong khuôn khổ các hạn chế đã nêu, và nó đi kèm một nghĩa vụ: đối chiếu ước tính với những gì chương trình thực sự tìm thấy, và sửa mô hình khi hai bên không khớp.
 
+```media
+{"items": [{"kind": "image", "src": "media/pakistan-district-detection.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11419375/", "title": "Tỷ lệ phát hiện ca bệnh ước tính theo huyện tại Pakistan", "note": "Màu hồng là các huyện phát hiện dưới 25% số ca ước tính. Màu đen là các huyện trên 100%, tức số ca thông báo cao hơn số ước tính. Điều đó không thể xảy ra nếu ước tính đúng và người bệnh chỉ được báo cáo ở nơi họ sống, nên cần xem lại cả hai giả định.", "credit": "Schwalb A et al., PLOS Glob Public Health 2024;4:e0003653, Figure 3. CC BY 4.0.", "w": 1400, "h": 1283}]}
+```
+
 ### Những lỗi thường gặp
 
 - **Coi số thông báo là số mới mắc.** Hai con số khác nhau đúng bằng phần mà hệ thống y tế bỏ sót.

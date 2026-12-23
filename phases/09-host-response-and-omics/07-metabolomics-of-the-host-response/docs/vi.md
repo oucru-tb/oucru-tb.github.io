@@ -40,6 +40,10 @@ Cách tác giả diễn giải còn quan trọng hơn các con số: những tha
 
 Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc biệt là tryptophan, trong các loài lipid và acid béo, và trong các dấu ấn phù hợp với viêm và phá hủy mô. Thoái giáng tryptophan, qua enzyme IDO1, nối thẳng tới vi môi trường điều hòa miễn dịch mà McCaffrey và cộng sự lập bản đồ trong u hạt (granuloma) người, nơi các tế bào dòng tủy IDO1 dương, PD-L1 dương nằm trong vùng cạn kiệt IFN-gamma.
 
+```media
+{"items": [{"kind": "image", "src": "media/metabolites-before-tb.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6283869/", "title": "Sáu chất chuyển hóa trong máu ở những tháng trước khi chẩn đoán lao", "note": "Trục ngang là thời gian đến lúc chẩn đoán, số 0 là lúc chẩn đoán. Đường tím là người sẽ mắc bệnh; đường xanh là trung vị của nhóm chứng. Kynurenine, sản phẩm thoái giáng của tryptophan, tăng dần khi gần đến lúc chẩn đoán, còn glutamine giảm.", "credit": "Weiner J et al., Nat Commun 2018;9:5208, Figure 5. CC BY 4.0.", "w": 720, "h": 513}]}
+```
+
 ```order
 {"prompt": "Sắp xếp theo thứ tự chúng trở nên phát hiện được trước khi chẩn đoán lao", "items": ["Thay đổi chuyển hóa trong huyết thanh, sớm tới khoảng 12 tháng trước", "Chữ ký transcriptomics trong máu tăng lên, mạnh nhất trong vòng 3 đến 6 tháng", "Triệu chứng do người bệnh khai", "Bất thường trên X-quang", "Nuôi cấy đờm dương tính"]}
 ```

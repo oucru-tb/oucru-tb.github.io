@@ -30,6 +30,10 @@ The stigma literature distinguishes forms that need different responses ([Aitamb
 
 Anticipated stigma is the one most often missed. A person who expects to be dismissed from work if their diagnosis is known may delay seeking care, and no discrimination has yet taken place.
 
+```media
+{"items": [{"kind": "image", "src": "media/stigma-framework.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6376797/", "title": "A framework for health stigma, from causes to consequences", "note": "Read from the bottom up. Fear of infection and social norms lead to marking, then to the experiences of those stigmatised (left) and the behaviour of those who stigmatise (right). The forms of stigma in the table sit in the left box. Interventions can act at any level.", "credit": "Stangl AL et al., BMC Med 2019;17:31, Figure 1. CC BY 4.0.", "w": 709, "h": 729}]}
+```
+
 ### What has been tried
 
 A systematic review of 15 studies of stigma reduction interventions published between 2015 and 2025 grouped them as ([Aitambayeva 2025](https://doi.org/10.3390/healthcare13151846)):

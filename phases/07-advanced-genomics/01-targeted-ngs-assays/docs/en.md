@@ -25,6 +25,10 @@ WHO's 2025 consolidated guidelines and operational handbook place it in a specif
 
 That is the sentence to remember. Targeted sequencing does not replace Xpert at the front, and it does not replace whole-genome sequencing at the back. It replaces the long wait in the middle.
 
+```media
+{"items": [{"kind": "image", "src": "media/tngs-specimen-to-report.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839338/", "title": "Targeted sequencing from specimen to report", "note": "The process starts after an initial molecular test has confirmed TB. Note the two side branches: switch to DNA from culture when the specimen holds too few bacteria, and do further testing when the result is unclear.", "credit": "Jung S, Biomedicines 2026;14:93, Figure 1. CC BY 4.0.", "w": 758, "h": 1335}]}
+```
+
 ### How well it works
 
 A systematic review and test-accuracy meta-analysis (PROSPERO CRD42022368707) screened 2,920 reports, selected 124 for review and included 24 accuracy studies, mostly against phenotypic susceptibility testing ([Schwab 2024](https://doi.org/10.1016/S1473-3099%2824%2900263-9)):

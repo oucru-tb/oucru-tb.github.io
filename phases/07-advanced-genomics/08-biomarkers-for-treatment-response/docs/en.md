@@ -29,6 +29,10 @@ A trial of a four-month regimen needs to know within weeks whether the regimen w
 
 A marker validated for one does not transfer to the others.
 
+```media
+{"items": [{"kind": "image", "src": "media/eba-biomarker-trajectories.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13733376/", "title": "Bacterial biomarkers during the first two weeks of treatment, patient by patient", "note": "Each grey line is one patient and the coloured line is the median. Colony counts (CFU) and bacterial RNA (TB-MBLA) fall; time to culture positivity (TTP) rises. Variation between patients is large compared with the overall change.", "credit": "McClean MCW et al., CPT Pharmacometrics Syst Pharmacol 2026;15:e70311, Figure 1. CC BY 4.0.", "w": 1064, "h": 595}]}
+```
+
 ### What the trial literature has found
 
 A systematic review of biomarkers for measuring treatment effect in clinical trials (PROSPERO CRD42021225507) analysed **41 studies, 5,884 trial participants and 678 novel biomarkers**, evaluating each against WHO target product profile thresholds ([McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306)). The results are sobering:

@@ -27,6 +27,10 @@ Giải trình tự không sửa được thiết kế. Bài này nói về nhữ
 
 Dòng thứ ba hàm chứa một lựa chọn thiết kế: với đáp ứng điều trị, **theo dõi dọc tốt hơn cắt ngang**, vì mỗi người tự làm chứng cho chính mình và biến thiên giữa các cá thể biến mất.
 
+```media
+{"items": [{"kind": "image", "src": "media/signature-comparator-heatmap.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3734176/", "title": "Vì sao nhóm so sánh quyết định kết luận", "note": "Thanh màu dưới cùng cho biết chẩn đoán của từng người. Máy xếp nhóm theo biểu hiện gen, không biết chẩn đoán. Phần lớn người khỏe (xanh lam) nằm bên trái đường đứt; người mắc lao (xanh lục) nằm bên phải, xen với sarcoidosis (xám). Chỉ so với người khỏe thì chữ ký có vẻ rất tốt; so với bệnh phổi khác thì khó hơn nhiều.", "credit": "Bloom CI et al., PLoS One 2013;8:e70630, Figure 1. CC BY 4.0.", "w": 1400, "h": 614}]}
+```
+
 ### Bốn nguồn biến thiên bắt buộc phải kiểm soát
 
 1. **Thời điểm trong ngày.** Biểu hiện gen miễn dịch theo nhịp sinh học ngày đêm. Lấy máu nhóm bệnh và nhóm chứng vào giờ tương đương nhau.

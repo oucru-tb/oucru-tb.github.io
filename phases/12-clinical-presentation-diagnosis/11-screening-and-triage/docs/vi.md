@@ -33,6 +33,10 @@ Sàng lọc triệu chứng dựa trên giả định rằng người mắc lao 
 
 Đây là thay đổi quan trọng nhất gần đây trong cách người ta nghĩ về sàng lọc: bệnh và triệu chứng không phải là một.
 
+```media
+{"items": [{"kind": "image", "src": "media/asymptomatic-tb-spectrum.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749079/", "title": "Vị trí của lao không triệu chứng trong phổ bệnh lao, và cách phát hiện từng giai đoạn", "note": "Hàng giữa cho biết cách phát hiện chính ở mỗi giai đoạn: chỉ người có triệu chứng mới tự đến khám. Giai đoạn 2 và 3 phải được tìm chủ động bằng X-quang và xét nghiệm. Diễn tiến có thể đi theo cả hai chiều, không nhất thiết nặng dần.", "credit": "Wang MS et al., Front Cell Infect Microbiol 2026;16:1935260, Figure 1. CC BY 4.0.", "w": 1400, "h": 753}]}
+```
+
 ### X-quang ngực và phát hiện có hỗ trợ máy tính
 
 X-quang ngực nhạy hơn sàng lọc triệu chứng rất nhiều. Điểm yếu của nó là cần người đọc phim. Phần mềm **phát hiện có hỗ trợ máy tính (CAD)** đọc phim và trả về một điểm số, và một phân tích tổng hợp dữ liệu từng người bệnh đã thấy nhiều sản phẩm CAD hoạt động tương đương người đọc phim khi dùng làm xét nghiệm phân loại cho lao phổi.

@@ -51,6 +51,10 @@ A review of delamanid identified resistance mutations across all of these, and s
 
 Reassuringly, the South African review found **no confirmed phenotypic pretomanid resistance** across the included cohorts ([Kaapu 2026](https://doi.org/10.3390/antibiotics15060543)). That is a statement about one country up to the end of 2025, not a guarantee, and the absence partly reflects how rarely pretomanid susceptibility is tested at all.
 
+```media
+{"items": [{"kind": "image", "src": "media/delamanid-f420-activation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13139648/", "title": "The F420 cycle that activates delamanid", "note": "On the left the enzyme Fgd1 loads electrons on to F420. On the right Ddn uses them to activate the drug. FbiA, FbiB and FbiC make F420. If any link breaks, the drug is not activated. Pretomanid uses the same pathway.", "credit": "Islam MM et al., Health Sci Rep 2026;9:e72481, Figure 2. CC BY 4.0. Panel B only, cropped.", "w": 362, "h": 348}]}
+```
+
 ### Why surveillance is the real issue
 
 For all three drugs there is no widely deployed rapid test. Resistance is therefore detected late, usually at treatment failure, which is exactly when the review found 33% linezolid resistance. The structural answer is to test minimum inhibitory concentrations in failing patients and to sequence the whole set of candidate genes rather than a hotspot.

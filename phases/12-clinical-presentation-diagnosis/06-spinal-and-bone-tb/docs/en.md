@@ -45,6 +45,10 @@ Two consequences follow from that anatomy:
 - **MRI is the imaging test of choice.** It shows marrow oedema, paravertebral and epidural collections, and cord compression before plain films show anything.
 - **CT** guides biopsy well and shows bone destruction.
 
+```media
+{"items": [{"kind": "image", "src": "media/spine-tb-lumbosacral-mri.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13390883/", "title": "Spinal TB at L5 and S1 on MRI", "note": "A (T1): abnormal dark marrow in L5 and S1. B (T2): inflamed areas are bright and the disc between them is involved. D: disease extends into the epidural space and narrows the canal. With the disc involved, imaging alone cannot separate TB from pyogenic infection; biopsy is needed.", "credit": "Kag Y et al., Cureus 2026;18:e111298, Figure 1. CC BY 4.0.", "w": 750, "h": 417}]}
+```
+
 ### Getting a microbiological diagnosis
 
 Imaging suggests; tissue decides. Image-guided biopsy of the affected vertebra or of a paravertebral collection should be obtained **before treatment where it can be done safely**, and sent for Xpert, culture with drug susceptibility, and histology. The reasons are the same as everywhere else in TB: species identification, and a drug susceptibility result that will matter for the next nine to twelve months.

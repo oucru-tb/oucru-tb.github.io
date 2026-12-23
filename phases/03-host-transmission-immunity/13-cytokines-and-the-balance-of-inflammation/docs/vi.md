@@ -15,7 +15,7 @@ Một người bệnh viêm khớp dạng thấp bắt đầu dùng thuốc khá
 
 ## Khái niệm
 
-**TNF: cần thiết nhưng có hại khi quá mức.** TNF giúp đại thực bào tiêu diệt vi khuẩn và giữ u hạt (granuloma) bền vững. Ức chế TNF bằng infliximab dẫn đến nhiều báo cáo lao, thường ngoài phổi hoặc lan tỏa, thường sớm sau khi bắt đầu điều trị ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). Ở cá ngựa vằn, cả quá ít lẫn quá nhiều TNF đều làm nhiễm nặng hơn. Cùng nghiên cứu đó cho thấy một biến thể gen *LTA4H* ở người, làm lệch cân bằng viêm, liên quan đến sống còn trong lao màng não và đến việc ai được lợi từ dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
+**TNF: cần thiết nhưng có hại khi quá mức.** TNF giúp đại thực bào tiêu diệt vi khuẩn và giữ u hạt (granuloma) bền vững. Ức chế TNF bằng infliximab dẫn đến nhiều báo cáo lao, thường ngoài phổi hoặc lan tỏa, thường sớm sau khi bắt đầu điều trị ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). Ở cá ngựa vằn, cả quá ít lẫn quá nhiều TNF đều làm nhiễm nặng hơn. Cùng nghiên cứu đó cho thấy một biến thể gen *LTA4H* ở người, làm lệch cân bằng viêm, liên quan đến sống còn trong lao màng não và đến việc ai được lợi từ dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)). Một thử nghiệm ngẫu nhiên sau đó không ủng hộ việc bỏ dexamethasone dựa trên kiểu gen này ([Donovan 2026](https://doi.org/10.1038/s41591-025-04138-z)).
 
 **IL-1 đối lập interferon type I.** IL-1 và chất trung gian lipid prostaglandin E2 giúp kiểm soát nhiễm, trong khi interferon type I đối kháng chúng và có lợi cho vi khuẩn. Ở chuột, tăng cường phía IL-1/PGE2 làm giảm bệnh ([Mayer-Barber 2014](https://doi.org/10.1038/nature13489)).
 

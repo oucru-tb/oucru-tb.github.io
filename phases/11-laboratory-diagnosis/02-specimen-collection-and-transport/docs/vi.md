@@ -31,6 +31,10 @@ Những quy tắc thực hành làm thay đổi tỷ lệ phát hiện:
 
 Cách lấy trong ngày ("tại chỗ - tại chỗ"), hai mẫu cách nhau một giờ, cho kết quả tương đương lịch cũ (tại chỗ - sáng - tại chỗ) và mất ít người bệnh không quay lại hơn nhiều. Một phân tích gộp (meta-analysis) so sánh nhuộm soi trong ngày với lịch chuẩn đã chứng minh điều đó.
 
+```media
+{"items": [{"kind": "image", "src": "media/sputum-quality-yield.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13867445/", "title": "Tỷ lệ phát hiện vi khuẩn lao bằng xét nghiệm phân tử theo chất lượng mẫu đờm", "note": "Bảng nhỏ phía trên: mẫu chủ yếu là nhầy có tỷ lệ dương tính cao nhất (8,8%). Tuy vậy, mẫu giống nước bọt vẫn dương tính 3,9%, và chiếm 26% số mẫu dương tính. Mẫu kém chất lượng nên được lấy lại, nhưng không nên loại bỏ mà không xét nghiệm.", "credit": "Berhanu RH et al., IJTLD Open 2026;3:795-800, Figure 1. CC BY 4.0.", "w": 1400, "h": 1440}]}
+```
+
 ### Vận chuyển và bảo quản
 
 *M. tuberculosis* mọc chậm và chịu đựng kém hơn nhiều người nghĩ. Vi khuẩn tạp mọc nhanh hơn hẳn trong một cốc đờm ấm.

@@ -30,6 +30,10 @@ Câu trả lời trung thực đến từ một phân tích gộp, chứ không 
 
 **Điểm số** thường là hiệu giữa biểu hiện trung bình của nhóm gen tăng và nhóm gen giảm, sau khi chuẩn hóa. Một con số, một ngưỡng.
 
+```media
+{"items": [{"kind": "image", "src": "media/signature-genes-network.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7113839/", "title": "Các gen trong tám chữ ký phiên mã và những yếu tố điều hòa chung", "note": "Phần A: mỗi cột là một chữ ký, ô màu là gen có trong chữ ký đó. Các chữ ký có ít gen trùng nhau. Phần B: phần lớn các gen vẫn nối về IFNG và STAT1, nên những danh sách khác nhau đang đo cùng một đáp ứng interferon.", "credit": "Gupta RK et al., Lancet Respir Med 2020;8:395-406, Figure 1. CC BY 4.0.", "w": 758, "h": 628}]}
+```
+
 ### Ba gen của Sweeney
 
 Một phân tích đa đoàn hệ trên 14 bộ dữ liệu, 2.572 mẫu, cả người lớn và trẻ em, ở 10 nước, rút ra ba gen từ ba bộ dữ liệu khám phá rồi thẩm định trên mười một bộ còn lại. Diện tích dưới đường cong ROC là 0,90 so với người khỏe, 0,88 so với nhiễm lao tiềm ẩn và 0,84 so với bệnh khác. Điểm số không bị nhiễu bởi tình trạng HIV, kháng thuốc hay tiêm BCG, và nó giảm dần trong quá trình điều trị.
@@ -46,6 +50,10 @@ Những điểm chính còn quan trọng hơn bất kỳ chữ ký riêng lẻ n
 - **Không chữ ký nào đạt hồ sơ sản phẩm mục tiêu của WHO trong hai năm.** Chúng chỉ tiệm cận mốc đó khi áp dụng trong cửa sổ 3 đến 6 tháng.
 
 Kết luận không phải là chữ ký thất bại. Mà là chúng đo **nguy cơ ngắn hạn**, nên muốn dùng thì phải xét nghiệm lặp lại trên nhóm nguy cơ cao đã chọn lọc.
+
+```media
+{"items": [{"kind": "image", "src": "media/signature-roc-by-time.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7113839/", "title": "Độ chính xác của tám chữ ký theo khoảng thời gian từ lúc lấy mẫu đến khi phát bệnh", "note": "Đường cong càng gần góc trên bên trái thì xét nghiệm càng tốt. So sánh khung 0 đến 24 tháng với khung 0 đến 3 tháng: chữ ký dự báo tốt hơn khi bệnh sắp xuất hiện. Tám đường gần như chồng lên nhau, nghĩa là không chữ ký nào vượt trội rõ rệt.", "credit": "Gupta RK et al., Lancet Respir Med 2020;8:395-406, Figure 3. CC BY 4.0.", "w": 716, "h": 728}]}
+```
 
 ```calc
 pre-test-probability

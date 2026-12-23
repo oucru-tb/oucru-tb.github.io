@@ -46,6 +46,10 @@ Một bài tổng quan hướng lâm sàng về RISK6 đưa ra nhận định nh
 
 Mức không đồng nhất giữa các nghiên cứu đủ lớn để không thể làm phân tích gộp (meta-analysis) chính thức, nên các con số hiệu năng đã báo cáo không so sánh trực tiếp được giữa các bài.
 
+```media
+{"items": [{"kind": "image", "src": "media/risk6-spectrum.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13210066/", "title": "Điểm RISK6 tăng dần từ nhiễm lao đến lao giai đoạn đầu và lao hoạt động", "note": "Các gen liên quan interferon tăng biểu hiện khi bệnh tiến triển. Hình minh họa xu hướng trung bình của nhóm. Ở từng người bệnh, điểm số dao động và chồng lấn giữa các giai đoạn, nên ranh giới thực tế không rõ như trong hình.", "credit": "Mamudi C et al., Pathogens 2026;15:489, Figure 3. CC BY 4.0.", "w": 708, "h": 474}]}
+```
+
 ### Các chỉ dấu hỏng ở đâu
 
 Cả hai bài tổng quan đều nêu cùng những hạn chế:

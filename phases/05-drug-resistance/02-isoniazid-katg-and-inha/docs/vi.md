@@ -38,6 +38,10 @@ KatG có hai chức năng. Hoạt tính **peroxidase** hoạt hóa isoniazid; ho
 
 Đột biến trong vùng mã hóa của *katG* ngoài codon 315, và đột biến nằm trong chính gen *inhA* thay vì vùng khởi động, vẫn xảy ra nhưng ít gặp hơn nhiều ([Roshdi Maleki 2025](https://doi.org/10.2147/IDR.S542287)).
 
+```media
+{"items": [{"kind": "image", "src": "media/inha-promoter-versus-gene.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9887390/", "title": "Vị trí các đột biến ở inhA: vùng khởi động (màu vàng) và phần mã hóa (màu xanh)", "note": "Đột biến C(-15)T nằm trong vùng màu vàng, trước gen. Đột biến này làm tăng lượng InhA chứ không đổi hình dạng protein. Các đột biến trong vùng màu xanh thay đổi chính protein InhA.", "credit": "Rossini NO and Dias MVB, Genet Mol Biol 2023;46:e20220261, Figure 4. CC BY 4.0. Đã cắt, chỉ lấy phần C.", "w": 666, "h": 247}]}
+```
+
 ### Vì sao con đường kháng thuốc làm thay đổi xử trí
 
 - **S315T.** Kháng mức cao. Isoniazid, kể cả liều cao, hầu như không được kỳ vọng có đóng góp. Ethionamide không bị ảnh hưởng.

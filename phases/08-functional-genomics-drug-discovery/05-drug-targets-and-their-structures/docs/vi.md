@@ -58,6 +58,10 @@ Các bài tổng quan xếp những đích hiện có và đang nổi vào một
 
 Biến đổi peptidoglycan là một hướng mới hơn, và các bài tổng quan cho rằng ức chế các enzyme phụ trách có thể góp phần **rút ngắn thời gian điều trị**, mục tiêu quan trọng nhất.
 
+```media
+{"items": [{"kind": "image", "src": "media/cell-wall-drug-targets.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11533868/", "title": "Các đích tác dụng trên con đường tổng hợp vách tế bào và những chất ức chế tương ứng", "note": "Tên đích in đen, tên chất ức chế in đỏ. Hãy tìm InhA, MmpL3 và DprE1 trong bảng ở trên. Isoniazid và ethambutol là thuốc hàng một; nhiều chất còn lại vẫn đang ở giai đoạn nghiên cứu.", "credit": "Zhang X et al., Front Med (Lausanne) 2024;11:1455715, Figure 1. CC BY 4.0.", "w": 767, "h": 535}]}
+```
+
 ### Ngoài các phân tử nhỏ thông thường
 
 Cũng các bài tổng quan đó đề cập ba chiến lược khác: **peptide kháng khuẩn**, **điều trị hướng vật chủ (host-directed therapy)** (bài 08-10), và **đưa thuốc bằng hạt nano**. Khâu đưa thuốc đáng được xem là vấn đề riêng, tách khỏi việc chọn đích. Một hợp chất gắn đích hoàn hảo nhưng không đến được vi khuẩn bên trong u hạt (granuloma) thì chưa giải quyết được vấn đề lâm sàng.

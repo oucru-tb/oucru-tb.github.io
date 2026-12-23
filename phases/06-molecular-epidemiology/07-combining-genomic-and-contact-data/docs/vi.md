@@ -35,6 +35,10 @@ Dữ liệu hệ gen và dữ liệu tiếp xúc trả lời hai nửa khác nha
 
 Chỉ ô trên bên trái ủng hộ một khẳng định về lây truyền, và ngay cả ở đó chiều lây truyền vẫn chưa rõ.
 
+```media
+{"items": [{"kind": "image", "src": "media/cluster-investigation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3556524/", "title": "Điều tra một cụm bằng ba nguồn dữ liệu: di truyền (A), quan hệ tiếp xúc (B) và thời gian (C)", "note": "Hình A cho biết chủng nào gần nhau. Hình B cho biết ai cùng nhà hoặc cùng đến một quán rượu. Hình C cho biết ai có triệu chứng và còn khả năng lây vào lúc nào. Người bệnh P076 ở trung tâm của cả ba nguồn, và đó là lý do kết luận trở nên vững hơn.", "credit": "Walker TM et al., Lancet Infect Dis 2013;13:137-146, Figure 5. CC BY 4.0.", "w": 627, "h": 489}]}
+```
+
 ### Kiểm chứng giả định về hộ gia đình
 
 Thuần tập Lima mô tả trong bài 06-06 là ví dụ rõ nhất về việc kết hợp hai nguồn dữ liệu. Các ca chỉ điểm và người tiếp xúc trong hộ được theo dõi một năm và các chủng được giải trình tự; **109 trong 175 cặp (62%) có liên hệ di truyền** ở ngưỡng từ 12 SNP trở xuống. Phần tổng quan hệ thống (systematic review) kèm theo trên 22 nghiên cứu bao phủ các nơi có tỷ lệ mắc từ 6,7 đến 845 trên 100.000 người-năm và ghi nhận tỷ lệ liên hệ từ 61% trở lên ở mọi nơi có tỷ lệ mắc từ 250 trên 100.000 trở xuống, còn vùng gánh nặng cao thì dao động nhiều hơn hẳn ([Huang 2026](https://doi.org/10.1093/ije/dyag042)).

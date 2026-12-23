@@ -69,6 +69,10 @@ And that greater use improves both accuracy and usefulness over time, **if estim
 
 The standard being proposed is not accuracy but usefulness under stated limitations, and it comes with an obligation: compare the estimate with what the programme finds, and fix the model when they disagree.
 
+```media
+{"items": [{"kind": "image", "src": "media/pakistan-district-detection.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11419375/", "title": "Estimated case detection by district in Pakistan", "note": "Pink districts detect less than 25% of estimated cases. Black districts exceed 100%, meaning more cases notified than estimated. That cannot happen if the estimate is right and patients are reported only where they live, so both assumptions need checking.", "credit": "Schwalb A et al., PLOS Glob Public Health 2024;4:e0003653, Figure 3. CC BY 4.0.", "w": 1400, "h": 1283}]}
+```
+
 ### Common mistakes
 
 - **Treating notifications as incidence.** They differ by whatever the health system misses.

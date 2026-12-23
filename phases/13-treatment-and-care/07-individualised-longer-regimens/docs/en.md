@@ -49,6 +49,10 @@ There is no randomised trial of individualised longer regimens against each othe
 
 Observational data cannot settle dose or duration. That is why these regimens are built by committee and monitored closely, and why enrolling such patients in trials matters.
 
+```media
+{"items": [{"kind": "image", "src": "media/reinforced-core-regimen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068452/", "title": "Adding drugs to bedaquiline, linezolid and clofazimine: benefit not shown", "note": "Each row is one way to reinforce the regimen in people for whom a fluoroquinolone was unlikely to work. The estimates lie to the right of zero, but every confidence interval crosses zero. These are observational data analysed to emulate a trial.", "credit": "Zeng C et al., IJTLD Open 2025;2:269-275, Figure 1. CC BY 4.0.", "w": 750, "h": 198}]}
+```
+
 ### The rule that never changes
 
 Never add a single drug to a failing regimen. If a regimen is failing, the resistant population has already been selected; adding one drug gives it a new target to select against. Rebuild the whole regimen with at least four likely-effective drugs, or none.

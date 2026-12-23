@@ -3,7 +3,7 @@
 > Một khối sưng chậm và không đau, và mẫu bệnh phẩm quyết định mọi thứ.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
@@ -24,6 +24,10 @@ Lao hạch ngoại biên là thể lao ngoài phổi hay gặp nhất ở phần
 - **Triệu chứng toàn thân thường không có.** Chưa tới một nửa số người bệnh có sốt hay sụt cân. Việc không có các triệu chứng đó không có nghĩa là yên tâm được.
 - **X-quang ngực thường bình thường** ở người lớn chỉ có lao hạch ngoại biên đơn thuần.
 
+```media
+{"items": [{"kind": "image", "src": "media/cervical-node-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676446/", "title": "Lao hạch cổ trên phim cắt lớp vi tính", "note": "Mũi tên chỉ chuỗi hạch to bên phải cổ. Phần giữa hạch tối hơn vùng rìa vì đã hoại tử. Các hạch xếp thành chuỗi và bắt đầu dính nhau, đúng với mô tả lâm sàng ở trên.", "credit": "Habib Y et al., Cureus 2026;18:e116443, Figure 2. CC BY 4.0.", "w": 1400, "h": 1376}]}
+```
+
 ### Làm sao có chẩn đoán
 
 Nguyên tắc quan trọng nhất: **lấy cho được mô hoặc dịch chọc hút, và gửi cả cho vi sinh lẫn giải phẫu bệnh.**
@@ -43,6 +47,10 @@ Có ba điều liên tục bị làm sai:
 ### Nhà giải phẫu bệnh nhìn thấy gì
 
 U hạt hoại tử bã đậu kèm tế bào khổng lồ Langhans rất gợi ý ở nơi gánh nặng lao cao, nhưng u hạt không hoại tử cũng gặp, và sarcoidosis, bệnh do NTM, nhiễm nấm, bệnh mèo cào và lymphoma đều nằm trong chẩn đoán phân biệt. Chỉ một tỷ lệ nhỏ thấy được trực khuẩn kháng trực khuẩn kháng cồn kháng toan (acid).
+
+```media
+{"items": [{"kind": "image", "src": "media/node-histology-afb-negative.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13688662/", "title": "Mô bệnh học lao hạch ổ bụng: có u hạt và hoại tử nhưng không thấy trực khuẩn", "note": "Phần a và b nhuộm hematoxylin và eosin: u hạt tế bào dạng biểu mô kèm hoại tử. Phần c nhuộm Ziehl-Neelsen: không có trực khuẩn kháng acid. Nhuộm âm tính không loại trừ lao, vì vậy cần gửi mô làm nuôi cấy và xét nghiệm phân tử.", "credit": "Morii M et al., Case Rep Gastroenterol 2026;20:370-376, Figure 2. CC BY 4.0.", "w": 1400, "h": 1047}]}
+```
 
 ### Điều trị và chuyện xảy ra trong lúc điều trị
 

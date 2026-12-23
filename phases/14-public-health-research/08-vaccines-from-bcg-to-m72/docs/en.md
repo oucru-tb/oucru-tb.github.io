@@ -52,6 +52,10 @@ Three obstacles recur ([Shaji 2025](https://doi.org/10.3389/fimmu.2025.1608104),
 
 The third point leads the same review to argue for a **precision medicine approach** that considers genetic make-up and host immunity in clinical management, noting that 50 years of systematic treatment has overlooked pharmacokinetics, immune response and treatment duration as individual variables ([Shaji 2025](https://doi.org/10.3389/fimmu.2025.1608104)).
 
+```media
+{"items": [{"kind": "image", "src": "media/vaccine-platforms-bottlenecks.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853234/", "title": "TB vaccine platforms, where they are expected to act, and what is unresolved", "note": "The top row shows stages of disease and the middle rows show each platform. The right column and bottom row list the open problems; the missing correlate of protection is shared by every platform. The sites of action are hypotheses, not proven effects.", "credit": "Moonan PK et al., Front Tuberc 2026;4:1988091, Figure 4. CC BY 4.0.", "w": 1400, "h": 889}]}
+```
+
 ### Preventive treatment: the intervention that already exists
 
 A vaccine is not the only way to prevent disease. **Tuberculosis preventive treatment** treats infection before it becomes disease (lesson 13-14), and WHO classifies the regimens as ([da Costa 2026](https://doi.org/10.1016/j.lanmic.2026.101443)):

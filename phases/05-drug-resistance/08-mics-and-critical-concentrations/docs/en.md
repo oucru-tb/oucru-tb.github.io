@@ -35,6 +35,10 @@ The three can coincide, and often do, but they answer different questions. A str
 
 For new drugs, ECOFFs are often all that exist, because there are not yet enough treated patients to define a clinical breakpoint.
 
+```media
+{"items": [{"kind": "image", "src": "media/pretomanid-mic-distribution.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811102/", "title": "Pretomanid MICs of 335 clinical isolates in China", "note": "Most isolates sit at 0.06 and 0.125 mg/L. The red arrow marks 0.25 mg/L, which the authors give as the 99th percentile. A small group at 16 mg/L or more stands apart. The value comes from one laboratory and does not yet qualify as a formal ECOFF.", "credit": "Zheng H et al., Ann Clin Microbiol Antimicrob 2026;25:46, Figure 3. CC BY 4.0. Panel A only, cropped.", "w": 752, "h": 439}]}
+```
+
 ### Why categorical reporting loses information
 
 "Resistant" collapses a continuous measurement into one of two labels. Three things are lost:

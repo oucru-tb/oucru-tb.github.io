@@ -3,7 +3,7 @@
 > X-quang ngực làm dịch chuyển mức nghi ngờ của bạn. X-quang không bao giờ kết thúc câu hỏi.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -29,6 +29,14 @@ Cách sửa là nói rõ phim làm được gì và không làm được gì. **
 | Xơ hóa, co kéo thể tích, giãn phế quản co kéo, vôi hóa | Tổn thương cũ đã lành | Rất dễ đọc nhầm thành bệnh đang hoạt động |
 
 Dòng cuối cùng là dòng gây hại. Rất nhiều người mang sẹo của lao đã điều trị suốt đời. Một người có tổn thương xơ thùy trên kèm ho có thể bị giãn phế quản, một nhiễm trùng mới, aspergillosis hay lao tái phát, và riêng tấm phim không cho bạn biết là cái nào.
+
+```media
+{"items": [{"kind": "image", "src": "media/cxr-cavity-followup.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "Hang lao thùy trên phải và diễn tiến trong năm năm", "note": "A: hang thành dày (mũi tên). B: hai năm sau, tổn thương lành và để lại xơ. C và D: năm năm sau, một khối tròn trong hang cũ là u nấm, với liềm khí trên phim cắt lớp vi tính. Bất thường mới trên nền sẹo cũ không mặc nhiên là lao tái phát.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 2. CC BY 4.0.", "w": 755, "h": 752}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/ct-tree-in-bud-cavity.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "Nốt dạng nụ cây, hang và giãn phế quản co kéo trên phim cắt lớp vi tính", "note": "Đầu mũi tên đen chỉ các nốt nhỏ nối với nhánh phế quản, giống chồi trên cành. Đầu mũi tên trắng ở phần B là hang; mũi tên đen là phế quản giãn. Những dấu hiệu này gợi ý lan theo đường phế quản, nhưng cũng gặp ở nhiễm trùng khác.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 4. CC BY 4.0.", "w": 755, "h": 356}]}
+```
 
 ### X-quang yếu nhất ở đâu
 

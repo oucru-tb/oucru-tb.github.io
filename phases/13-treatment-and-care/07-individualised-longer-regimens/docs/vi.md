@@ -3,7 +3,7 @@
 > Khi không phác đồ chuẩn nào phù hợp, bạn đếm thuốc còn tác dụng và tự xây phác đồ.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 13-06
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
@@ -48,6 +48,10 @@ Phác đồ dài thường kéo dài tổng cộng 18 đến 20 tháng, và nhi�
 Không có thử nghiệm ngẫu nhiên so sánh các phác đồ dài cá thể hóa với nhau. Bằng chứng là phân tích gộp (meta-analysis) dữ liệu từng người bệnh (individual patient data meta-analysis) năm 2018 trên khoảng 12.000 người từ 25 quốc gia, và đó là nghiên cứu quan sát. Phân tích này thấy kết quả tốt hơn với fluoroquinolone thế hệ sau, linezolid, bedaquiline và clofazimine, và kết quả xấu hơn với thuốc tiêm kanamycin và capreomycin. Chính phân tích đó là lý do thuốc tiêm bị loại bỏ và nhóm A có hình dạng như hiện nay.
 
 Dữ liệu quan sát không thể quyết định liều hay thời gian. Vì vậy các phác đồ này do hội đồng xây dựng và được theo dõi sát, và vì vậy việc đưa những người bệnh này vào thử nghiệm là quan trọng.
+
+```media
+{"items": [{"kind": "image", "src": "media/reinforced-core-regimen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068452/", "title": "Thêm thuốc vào bộ ba bedaquiline, linezolid và clofazimine: chưa chứng minh được lợi ích", "note": "Mỗi dòng là một cách tăng cường phác đồ ở người mà fluoroquinolone nhiều khả năng không còn hiệu quả. Các ước lượng nằm bên phải số 0, nhưng mọi khoảng tin cậy đều cắt số 0. Đây là số liệu quan sát, phân tích theo cách mô phỏng một thử nghiệm.", "credit": "Zeng C et al., IJTLD Open 2025;2:269-275, Figure 1. CC BY 4.0.", "w": 750, "h": 198}]}
+```
 
 ### Quy tắc không bao giờ thay đổi
 

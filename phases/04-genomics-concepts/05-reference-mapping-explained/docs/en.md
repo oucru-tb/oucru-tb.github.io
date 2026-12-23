@@ -25,6 +25,10 @@ Each alignment comes with a **mapping quality** score, which answers a different
 
 A read that matches perfectly in three different places has excellent alignment quality and terrible mapping quality. This distinction does most of the work in *M. tuberculosis* analysis, because of the repetitive regions.
 
+```media
+{"items": [{"kind": "image", "src": "media/mapping-signatures.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9545713/", "title": "Reads mapped to a reference genome, and the signature each variant type leaves", "note": "Blue is the reference genome, orange is the sample, and arrows are read pairs. A deletion, inversion or duplication in the sample changes the distance or direction of the pairs. The figure was drawn for the human genome, but the principle is the same.", "credit": "Zverinova S and Guryev V, Hum Mutat 2022;43:976-985, Figure 2. CC BY 4.0.", "w": 667, "h": 860}]}
+```
+
 ### Why mapping and not assembly
 
 | | **Mapping** | **De novo assembly** |

@@ -25,6 +25,10 @@ Mỗi lần gióng đi kèm một điểm **chất lượng gióng (mapping qual
 
 Một read khớp hoàn hảo ở ba chỗ khác nhau có chất lượng khớp xuất sắc và chất lượng gióng rất tệ. Phân biệt này làm phần lớn công việc trong phân tích *M. tuberculosis*, vì các vùng lặp.
 
+```media
+{"items": [{"kind": "image", "src": "media/mapping-signatures.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9545713/", "title": "Đoạn đọc gióng lên bộ gen tham chiếu và dấu hiệu của từng loại biến thể", "note": "Đường xanh là bộ gen tham chiếu, đường cam là bộ gen của mẫu, mũi tên là các cặp đoạn đọc. Khi mẫu có mất đoạn, đảo đoạn hoặc nhân đôi, khoảng cách hoặc hướng của cặp đoạn đọc sẽ thay đổi. Hình được vẽ cho bộ gen người, nhưng nguyên tắc giống nhau.", "credit": "Zverinova S and Guryev V, Hum Mutat 2022;43:976-985, Figure 2. CC BY 4.0.", "w": 667, "h": 860}]}
+```
+
 ### Vì sao dùng mapping mà không dùng assembly
 
 | | **Gióng (mapping)** | **Lắp ráp từ đầu (De novo assembly)** |

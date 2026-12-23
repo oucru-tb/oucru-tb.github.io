@@ -29,6 +29,10 @@ DNA passes through a protein pore and the change in ionic current is read as a s
 
 The devices differ in scale: MinION is the portable one, GridION a benchtop, PromethION the high-throughput platform, Flongle the small single-use flow cell.
 
+```media
+{"items": [{"kind": "image", "src": "media/nanopore-principle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604371/", "title": "How nanopore sequencing works", "note": "A motor protein unwinds double-stranded DNA and feeds one strand through the pore. Each group of nucleotides changes the electric current in its own way, and software turns the signal into sequence. Because the molecule is read directly, reads can be very long.", "credit": "Azamfirei L et al., Biomedicines 2026;14:1910, Figure 1. CC BY 4.0.", "w": 1400, "h": 883}]}
+```
+
 ### Two very different uses
 
 A review of nanopore in mycobacterial diagnostics, covering 35 records with searches refreshed in April 2026, separates the two clearly ([Wang 2026](https://doi.org/10.3390/diagnostics16121850)):

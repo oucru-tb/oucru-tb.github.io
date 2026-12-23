@@ -28,6 +28,10 @@ Mô hình ngăn vẫn thường được dùng để định hướng kiểm so�
 
 Với bệnh lao, sự phân biệt này quan trọng hơn phần lớn các bệnh khác, vì lây truyền tập trung ở một số nơi: hộ gia đình, nơi làm việc, trại giam và một số khu dân cư nhất định. Một mô hình cho quần thể tiếp xúc ngẫu nhiên sẽ ước tính sai tác động của bất kỳ can thiệp nào nhắm vào những nơi đó.
 
+```media
+{"items": [{"kind": "image", "src": "media/simple-compartmental-model.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590968/", "title": "Mô hình ngăn đơn giản nhất về bệnh lao", "note": "Mỗi chữ là một ngăn, mỗi mũi tên là một tốc độ chuyển. Từ chưa nhiễm có hai đường đến lao hoạt động: tiến triển nhanh, hoặc qua giai đoạn nhiễm lao tiềm ẩn. Mô hình này đã bỏ qua tái nhiễm, tự khỏi và tử vong, là những phần mà mô hình thực tế thường có.", "credit": "Zwerling A et al., Adv Med 2015;2015:907267, Figure 1. CC BY 3.0.", "w": 419, "h": 834}]}
+```
+
 ### Một tổng quan hệ thống (systematic review) về mô hình tác nhân tìm thấy gì
 
 Một tổng quan trên 26 mô hình tác nhân, mô hình cá thể và mô hình vi mô về lây truyền cho thấy ([Bui 2024](https://doi.org/10.1186/s12879-024-10245-y)):

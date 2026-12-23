@@ -31,6 +31,10 @@ Ba quyết định xác định mọi cụm:
 
 **Tỷ lệ tạo cụm**, tức phần ca bệnh nằm trong bất kỳ cụm nào, thường được dùng làm chỉ dấu thay thế cho lây truyền gần đây. Chỉ số này phụ thuộc nặng vào tỷ lệ lấy mẫu: nếu chỉ giải trình tự một nửa số ca thì sẽ bỏ sót một nửa số liên hệ, nên tỷ lệ tạo cụm giảm dù lây truyền không hề thay đổi.
 
+```media
+{"items": [{"kind": "image", "src": "media/community-clusters.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3556524/", "title": "Mười một cụm lây truyền trong cộng đồng, dựng từ khoảng cách SNP", "note": "Mỗi vòng xanh là một nhóm người bệnh có chủng giống hệt nhau. Số trong vòng là năm chẩn đoán tính từ ca đầu tiên. Mỗi chấm đen là một SNP. Cụm 6 và cụm 9 có cấu trúc rất khác nhau dù cùng được gọi là cụm.", "credit": "Walker TM et al., Lancet Infect Dis 2013;13:137-146, Figure 4. CC BY 4.0.", "w": 624, "h": 573}]}
+```
+
 ### Cụm trong không gian
 
 Chỉ riêng giải trình tự cho biết mức độ quan hệ gần gũi chứ không cho biết vị trí. Một tổng quan phạm vi đã xác định **142 nghiên cứu công bố từ 1994 đến 2024** kết hợp di truyền học tác nhân gây bệnh với dữ liệu vị trí, và ghi nhận rằng giải trình tự hệ gen đã thay thế phần lớn các phương pháp định type độ phân giải thấp kể từ năm 2020 ([Lan 2025](https://doi.org/10.1016/j.lanmic.2025.101094)). Các nghiên cứu này trả lời bốn câu hỏi, và đây là danh sách kiểm tra hữu ích khi đọc bất kỳ phân tích nào loại này:

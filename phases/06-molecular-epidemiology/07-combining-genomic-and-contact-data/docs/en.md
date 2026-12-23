@@ -35,6 +35,10 @@ A **genetic link with no contact** means either an unsampled intermediate, a con
 
 Only the top-left cell supports a transmission claim, and even there direction remains open.
 
+```media
+{"items": [{"kind": "image", "src": "media/cluster-investigation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3556524/", "title": "Investigating one cluster with three kinds of data: genetic (A), contact (B) and time (C)", "note": "Panel A shows which isolates are close. Panel B shows who shared a home or a pub. Panel C shows who had symptoms and was infectious, and when. Patient P076 is central in all three, which is what makes the conclusion stronger.", "credit": "Walker TM et al., Lancet Infect Dis 2013;13:137-146, Figure 5. CC BY 4.0.", "w": 627, "h": 489}]}
+```
+
 ### Testing the household assumption
 
 The Lima cohort described in lesson 06-06 is the clearest worked example of combining the two. Index patients and their household contacts were followed for a year and their isolates sequenced; **109 of 175 pairs (62%) were genetically linked** at 12 SNPs or fewer. The accompanying systematic review of 22 studies spanned settings with incidence from 6.7 to 845 per 100,000 person-years and found linkage of 61% or more wherever incidence was at or below 250 per 100,000, with high-burden settings much more variable ([Huang 2026](https://doi.org/10.1093/ije/dyag042)).

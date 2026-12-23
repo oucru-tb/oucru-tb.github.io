@@ -31,6 +31,10 @@ Three design choices account for most of its value:
 
 The 2023 WHO mutation catalogue rests substantially on this kind of paired data. Without it, there is nothing to curate.
 
+```media
+{"items": [{"kind": "image", "src": "media/cryptic-data-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9363010/", "title": "How CRyPTIC paired sequencing with the MIC of the same isolate", "note": "The left branch is sequencing, the right is the 96-well plate. Each plate was read in three independent ways: by a scientist, by software and by volunteers. Quality control removed 2,922 isolates and left 12,289.", "credit": "The CRyPTIC Consortium, PLoS Biol 2022;20:e3001721, Figure 1. CC BY 4.0.", "w": 1400, "h": 1301}]}
+```
+
 ### Lesson one: a threshold throws information away
 
 Phenotypic testing usually reports resistant or susceptible against a critical concentration. CRyPTIC reported the concentration itself. That distinction is what allows a variant to be recognised as causing a small shift in minimum inhibitory concentration, which matters for drugs where the critical concentration sits close to the wild-type distribution, and it is the basis for the epidemiological cut-off idea of lesson 05-03.

@@ -3,7 +3,7 @@
 > Sáu tháng, toàn bộ đường uống, bốn thuốc: phác đồ hiệu quả nếu bạn bảo vệ linezolid và theo dõi tim.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 13-01
 **Thời gian:** ~75 phút
 **Phiên bản hướng dẫn:** Hướng dẫn hợp nhất của WHO, Mô-đun 4: điều trị (từ 2022; kiểm tra ấn bản hiện hành)

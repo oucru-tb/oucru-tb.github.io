@@ -3,7 +3,7 @@
 > Tổn thương chậm với một khoảng cửa sổ để điều trị, và một dấu hiệu làm thay đổi mọi thứ.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -44,6 +44,10 @@ Từ giải phẫu đó có hai hệ quả:
 - **X-quang thường quy** kém nhạy ở giai đoạn sớm. Phải mất 30 đến 50 phần trăm chất khoáng của xương thì mới thấy thay đổi, nên phim bình thường không loại trừ được.
 - **MRI là phương tiện hình ảnh được chọn.** Nó cho thấy phù tủy xương, ổ dịch cạnh cột sống và ngoài màng cứng, cùng tình trạng chèn ép tủy, trước khi phim thường có bất cứ thay đổi nào.
 - **CT** hướng dẫn sinh thiết tốt và cho thấy mức độ phá hủy xương.
+
+```media
+{"items": [{"kind": "image", "src": "media/spine-tb-lumbosacral-mri.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13390883/", "title": "Lao cột sống ở vị trí L5 và S1 trên cộng hưởng từ", "note": "A (T1): tủy xương L5 và S1 tối bất thường. B (T2): vùng viêm sáng lên và đĩa đệm giữa hai đốt đã tổn thương. D: tổn thương lan vào khoang ngoài màng cứng và làm hẹp ống sống. Đĩa đệm đã tổn thương nên hình ảnh không tự phân biệt được lao với vi khuẩn sinh mủ; cần sinh thiết.", "credit": "Kag Y et al., Cureus 2026;18:e111298, Figure 1. CC BY 4.0.", "w": 750, "h": 417}]}
+```
 
 ### Lấy chẩn đoán vi sinh
 

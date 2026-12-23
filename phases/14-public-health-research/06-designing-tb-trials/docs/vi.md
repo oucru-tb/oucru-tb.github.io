@@ -43,6 +43,10 @@ Các nguyên tắc được đề xuất là thử nghiệm thực dụng nên t
 
 Vế cuối chính là ràng buộc. Thực dụng không có nghĩa là cẩu thả: một thử nghiệm mà kết quả xét nghiệm không đáng tin cậy thì không trả lời được câu hỏi nào cả.
 
+```media
+{"items": [{"kind": "image", "src": "media/precis-2-wheel-example.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11974200/", "title": "Một bánh xe PRECIS-2 đã chấm điểm, lấy từ một thử nghiệm xạ trị", "note": "Mỗi nan là một chiều, điểm 5 ở vành ngoài là thực dụng nhất. Thử nghiệm này rất thực dụng về tiêu chuẩn chọn người và theo dõi, nhưng chỉ đạt khoảng 2 điểm về bối cảnh. Hình cho thấy một thử nghiệm có thể thực dụng ở chiều này mà không thực dụng ở chiều khác. Đây không phải thử nghiệm về lao.", "credit": "Young S et al., BMC Palliat Care 2025;24:96, Figure 2. CC BY 4.0.", "w": 669, "h": 546}]}
+```
+
 ### Phân nhóm ngẫu nhiên theo cá nhân hay theo cụm
 
 Bài tổng quan bàn cả thiết kế phân nhóm ngẫu nhiên theo cá nhân và theo cụm ([Phillips 2026](https://doi.org/10.1016/S1473-3099%2826%2900359-2)). Lựa chọn phụ thuộc vào thứ đang được thử nghiệm:
@@ -59,6 +63,10 @@ Thử nghiệm phát hiện ca bệnh chủ động toàn cộng đồng ở bà
 Lập luận là cần thuốc mới và tốt hơn, nhưng cũng cần **các chiến lược điều trị hợp lý**, và **phân tầng người bệnh dựa trên yếu tố vật chủ và yếu tố mầm bệnh là chìa khóa để đưa đúng phác đồ trong đúng thời gian** ([Dartois 2025](https://doi.org/10.1038/s41591-025-03742-3)). Hiểu được điểm dễ tổn thương của vi khuẩn ở nhóm dễ điều trị và nhóm khó điều trị sẽ giảm bớt sự không chắc chắn trong chẩn đoán.
 
 Với thiết kế thử nghiệm, điều này có hệ quả trực tiếp. Một thử nghiệm phác đồ ngắn hơn trên quần thể chưa phân tầng là đang hỏi phác đồ đó có đủ **cho tất cả mọi người** hay không, câu hỏi này khó hơn câu hỏi phác đồ có đủ cho những người thực sự sẽ nhận nó hay không. Các thiết kế có phân tầng là cách mà lĩnh vực này kỳ vọng sẽ làm cho việc rút ngắn trở nên khả thi, và chúng phụ thuộc vào các dấu ấn sinh học ở bài 07-08.
+
+```media
+{"items": [{"kind": "image", "src": "media/pragmatic-tb-trial-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619440/", "title": "Hoạt động thường quy và hoạt động riêng của thử nghiệm trong một thử nghiệm lao thực dụng", "note": "Dải cam là chăm sóc thường quy, gồm theo dõi an toàn, cấp thuốc và hỗ trợ tuân thủ. Dải xanh phía trên là phần thử nghiệm thêm vào: chỉ có lần khám sàng lọc, theo dõi sau điều trị và một lần khám cuối ở tháng 24.", "credit": "Phillips PPJ et al., Lancet Infect Dis 2026;26:e453-e462, Figure 1. CC BY 4.0.", "w": 1400, "h": 437}]}
+```
 
 ### Cần hỏi gì với bất kỳ thử nghiệm bệnh lao nào
 

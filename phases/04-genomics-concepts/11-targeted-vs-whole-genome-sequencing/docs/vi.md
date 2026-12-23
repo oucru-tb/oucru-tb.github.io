@@ -34,6 +34,10 @@ Bộ đích được thiết kế đi ngược từ phác đồ điều trị. T
 
 Hai nguyên tắc thiết kế cần lưu ý. Với các gen mà đột biến kháng thuốc rải rác khắp gen chứ không tập trung ở một điểm nóng, như *pncA* và *Rv0678*, bộ đích phải bao phủ toàn bộ gen. Và vị trí gắn mồi phải tránh các đa hình đơn nucleotide đặc trưng cho dòng, nếu không phản ứng khuếch đại sẽ thất bại ở dòng này nhưng thành công ở dòng khác, tạo ra kết quả không đọc được cho một số thuốc, trông như một sự cố phòng xét nghiệm trong khi thực chất là lỗi thiết kế.
 
+```media
+{"items": [{"kind": "image", "src": "media/deeplex-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8174722/", "title": "Kết quả giải trình tự có đích của một mẫu đờm: mỗi ô là một thuốc và các gen đích tương ứng", "note": "Màu đỏ là có đột biến liên quan kháng thuốc, màu xanh lá là không phát hiện đột biến, màu xanh dương là có đột biến chưa rõ ý nghĩa. Vùng màu cam là nơi độ sâu đọc thấp nên khó phát hiện quần thể kháng thuốc chiếm tỷ lệ nhỏ. Chủng này kháng nhiều thuốc hàng một.", "credit": "Jouet A et al., Eur Respir J 2021;57:2002338, Figure 1. CC BY 4.0.", "w": 600, "h": 639}]}
+```
+
 ### Giải trình tự có đích chính xác đến mức nào
 
 Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) từ 24 nghiên cứu độ chính xác, phần lớn so với xét nghiệm kiểu hình, cho con số gộp trên tất cả các thuốc là **độ nhạy 94,1%** (khoảng tin cậy 90,9–96,3) và **độ đặc hiệu 98,1%** (97,0–98,9) ([Schwab 2024](https://doi.org/10.1016/S1473-3099%2824%2900263-9)).

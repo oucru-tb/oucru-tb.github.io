@@ -66,6 +66,10 @@ Một sàng lọc CRISPR can thiệp cho thấy giảm biểu hiện gen A đi 5
 
 Cả hai gen đều thiết yếu, và gen A là đích tác dụng tốt hơn. Một hợp chất tác động lên gen A chỉ cần ức chế một nửa hoạt tính là đã hiệu quả, còn hợp chất tác động lên gen B phải ức chế gần như hoàn toàn, mà điều đó thường đồng nghĩa với nồng độ cao hơn, biên an toàn hẹp hơn, và khả năng đạt được liều hữu ích trên người bệnh thấp hơn.
 
+```media
+{"items": [{"kind": "image", "src": "media/crispri-lung-screen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170276/", "title": "Một sàng lọc CRISPR can thiệp trên tế bào phổi chuột đã nhiễm lao", "note": "Đọc theo ba cột: chuẩn bị tế bào phổi, chuẩn bị thư viện vi khuẩn, giải trình tự. Kết quả đến từ việc so sánh số lượng từng ARN dẫn đường trước (Input) và sau (Output) khi vi khuẩn sống trong tế bào phổi. ARN dẫn đường nào giảm đi cho biết gen đích cần cho vi khuẩn trong môi trường đó.", "credit": "Theriault ME et al., mBio 2026;17:e0061026, Figure 1. CC BY 4.0.", "w": 735, "h": 589}]}
+```
+
 ## Ý chính
 
 - CRISPR can thiệp dùng Cas9 bất hoạt xúc tác để chặn phiên mã mà không cắt DNA, cho mức giảm biểu hiện đảo ngược được và điều chỉnh được.

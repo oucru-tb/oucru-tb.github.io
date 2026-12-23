@@ -3,7 +3,7 @@
 > Bốn nhiệm vụ cùng lúc, và phần lớn tổn hại không phải do vi khuẩn gây ra.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-03
 **Thời gian:** ~65 phút
 **Trạng thái:** Bản nháp
@@ -24,6 +24,10 @@ Khả năng thấm vào dịch não tủy khác nhau rõ rệt giữa các thu�
 Phản ứng hiển nhiên là tăng liều rifampicin và thêm một fluoroquinolone, và điều đó đã được thử nghiệm đàng hoàng. Một thử nghiệm ngẫu nhiên tại Việt Nam về phác đồ tăng cường với rifampicin liều cao và levofloxacin **đã không cải thiện sống còn nói chung**. Kết quả đó là lý do việc tăng cường không phải là chuẩn mực, và đây là một ví dụ hay về việc vì sao một cơ chế nghe rất thuyết phục vẫn phải được kiểm chứng.
 
 **Thời gian điều trị dài**, thường khoảng mười hai tháng, quyết định theo phác đồ sử dụng và hướng dẫn quốc gia. Bài này không nêu liều thuốc; hãy dùng hướng dẫn quốc gia hoặc của WHO hiện hành.
+
+```media
+{"items": [{"kind": "image", "src": "media/cns-drug-penetration-rabbit.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436124/", "title": "Mức thấm của sáu thuốc vào dịch não tủy và mô thần kinh so với huyết tương, trên thỏ mắc lao màng não", "note": "Cột màu cam là dịch não tủy. Pyrazinamide (0,98) và isoniazid (0,85) thấm tốt, rifampicin chỉ 0,08. Bedaquiline gần như không có trong dịch não tủy (0,01) nhưng rất cao ở màng não, nên nồng độ trong dịch não tủy không đại diện cho mô. Đây là số liệu trên động vật.", "credit": "Calderin JM et al., Antimicrob Agents Chemother 2026;70:e0026126, Figure 4. CC BY 4.0.", "w": 735, "h": 357}]}
+```
 
 ### Nhiệm vụ 2: corticosteroid
 

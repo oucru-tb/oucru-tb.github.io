@@ -27,6 +27,10 @@ It is not one thing. The common patterns are:
 - **Cavitary residua**, which can be colonised by *Aspergillus*, producing chronic pulmonary aspergillosis — a cause of haemoptysis in a "cured" patient that is often mistaken for TB relapse.
 - **Pulmonary hypertension and cor pulmonale** in the most damaged lungs.
 
+```media
+{"items": [{"kind": "image", "src": "media/post-tb-lung-framework.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618543/", "title": "From pulmonary TB to post-TB lung disease and disability", "note": "Follow the bottom row from left to right. The boxes above show that other illnesses, tobacco and air pollution contribute, and that social conditions act at both ends of the chain. Dashed lines mark possible effects.", "credit": "Meghji J et al., Lancet Respir Med 2025;13:460-472, Figure 1. CC BY 4.0.", "w": 800, "h": 365}]}
+```
+
 ### How common and how serious
 
 The global burden of chronic respiratory disease attributable to prior TB is not small: in population studies across low and middle income countries, a history of TB is among the strongest risk factors for airflow obstruction, comparable to or exceeding smoking in some settings.

@@ -22,7 +22,7 @@ Sao chép một thư mục bài đọc và điền nội dung. Mỗi bài phải
 > Một câu ý chính dễ nhớ
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
+**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Tình huống
 **Bài cần đọc trước:** 02-01
 **Thời gian:** ~60 phút
 **Phiên bản hướng dẫn:** Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025 (chỉ bài lâm sàng)

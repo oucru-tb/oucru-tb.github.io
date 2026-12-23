@@ -32,6 +32,10 @@ Lõi hoại tử là ranh giới lặp đi lặp lại. Ở người, u hạt c�
 
 Điều này giải thích vị trí của dòng C3HeB/FeJ trong lĩnh vực này. Tính nhạy cảm của nó bắt nguồn từ **locus sst1** trên nhiễm sắc thể 1, do Kramnik và cộng sự xác định từ phép lai với chuột C57BL/6 đề kháng; sst1 kiểm soát sự hình thành u hạt và hoại tử phổi, và gen *Ipr1* nằm trong locus đó chịu trách nhiệm ([Nangpal 2025](https://doi.org/10.3389/fcimb.2025.1572547), bài 10-07).
 
+```media
+{"items": [{"kind": "image", "src": "media/mouse-necrotic-granuloma.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9211424/", "title": "U hạt có hoại tử trung tâm ở phổi chuột nhắt biểu hiện quá mức interleukin-13", "note": "Chữ n là vùng hoại tử, chữ c là vùng tổn thương giàu tế bào. Phần C cho thấy vỏ xơ màu xanh lam, phần D cho thấy viền đại thực bào màu nâu. Đây là dòng chuột BALB/c biến đổi gen, không có trong bảng trên. Hình cho thấy cấu trúc mà chuột BALB/c thông thường không tạo ra.", "credit": "Walter K et al., Antimicrob Agents Chemother 2022;66:e0158821, Figure 1. CC BY 4.0.", "w": 666, "h": 534}]}
+```
+
 ### Ngoài động vật
 
 Mô hình mô ba chiều, mô hình nhiễm khuẩn **phổi trên chip**, mô hình u hạt trong ống nghiệm và **tổ chức mô nuôi cấy ba chiều** là những hệ thống mới hơn ([Nangpal 2025](https://doi.org/10.3389/fcimb.2025.1572547)). Tổ chức mô nuôi cấy ba chiều là các khối tế bào tự tổ chức nuôi từ tế bào gốc, tái hiện được cấu trúc và tính đa dạng tế bào của mô người.

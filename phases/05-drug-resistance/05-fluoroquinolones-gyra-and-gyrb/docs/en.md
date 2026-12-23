@@ -21,6 +21,10 @@ Fluoroquinolones target the bacterial **type II topoisomerases**. They do not si
 
 Most bacteria have two type II topoisomerases, gyrase and topoisomerase IV. ***M. tuberculosis* has only gyrase**, encoded by *gyrA* and *gyrB*. That is why there is a single target, and why resistance in TB is concentrated in so few codons.
 
+```media
+{"items": [{"kind": "image", "src": "media/gyrase-cleavage-balance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11019561/", "title": "Two ways to upset the balance of DNA cutting and joining by gyrase", "note": "Fluoroquinolones belong to the right branch, the poisons: they hold the enzyme after it has cut DNA, so breaks build up and the cell dies. The left branch is drugs that only stop the enzyme. The figure covers bacteria in general; M. tuberculosis has no topoisomerase IV.", "credit": "Collins JA and Osheroff N, ACS Infect Dis 2024;10:1097-1115, Figure 4. CC BY 4.0.", "w": 1400, "h": 565}]}
+```
+
 ### Where the mutations are
 
 Resistance substitutions cluster in the **quinolone resistance determining region** of *gyrA*, chiefly at **codons 90, 91 and 94**:
@@ -57,6 +61,10 @@ The same review draws a distinction worth keeping. **Tolerance** is a state in w
 Fluoroquinolones hold on to gyrase through a "bridge" made of a magnesium ion and its surrounding water molecules. Crystal structures of *M. tuberculosis* gyrase with five fluoroquinolones show **fewer contacts** in this bridge, consistent with the low intrinsic susceptibility of the bacterium ([Blower 2016](https://doi.org/10.1073/pnas.1525047113)).
 
 The same study found that the drugs bind in almost the same way despite very different potency. What tracked with potency was the **stability of the three-part complex** of drug, gyrase and DNA: the harder it is to come apart, the stronger the drug. These are data from purified protein, and offer one explanation of why moxifloxacin and levofloxacin differ in potency while sharing a target.
+
+```media
+{"items": [{"kind": "image", "src": "media/fluoroquinolone-magnesium-bridge.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11019561/", "title": "The magnesium and water bridge between a fluoroquinolone and gyrase", "note": "The orange ball is a magnesium ion and the green balls are water molecules. In many bacteria the bridge holds on to two amino acids, a serine and an aspartic or glutamic acid. Gyrase of M. tuberculosis offers fewer contacts, so the grip is weaker than drawn here.", "credit": "Collins JA and Osheroff N, ACS Infect Dis 2024;10:1097-1115, Figure 6. CC BY 4.0.", "w": 803, "h": 792}]}
+```
 
 ### Mechanisms beyond gyrase
 

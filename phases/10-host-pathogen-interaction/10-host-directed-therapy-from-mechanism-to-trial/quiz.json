@@ -82,8 +82,8 @@
   {
    "stage": "post",
    "q": {
-    "en": "Based on the LTA4H work, what might happen in a trial of an anti-inflammatory adjunct that ignores genotype?",
-    "vi": "Dựa trên công trình LTA4H, điều gì có thể xảy ra trong một thử nghiệm thuốc chống viêm hỗ trợ mà bỏ qua kiểu gene?"
+    "en": "Under the LTA4H hypothesis, what might happen in a trial of an anti-inflammatory adjunct that ignores genotype?",
+    "vi": "Theo giả thuyết LTA4H, điều gì có thể xảy ra trong một thử nghiệm thuốc chống viêm hỗ trợ mà bỏ qua kiểu gene?"
    },
    "options": {
     "en": [
@@ -101,8 +101,8 @@
    },
    "answer": 1,
    "explain": {
-    "en": "This is the practical consequence of an interaction, and the reason genotype-stratified trials have been proposed.",
-    "vi": "Đây là hệ quả thực tế của một tương tác, và là lý do người ta đề xuất thử nghiệm phân tầng theo kiểu gene."
+    "en": "This is the practical consequence of an interaction, and the reason a genotype-stratified trial was run. That trial, published in 2026, did not support withholding dexamethasone in the CC and CT genotypes.",
+    "vi": "Đây là hệ quả thực tế của một tương tác, và là lý do một thử nghiệm phân tầng theo kiểu gen đã được thực hiện. Thử nghiệm đó, công bố năm 2026, không ủng hộ việc bỏ dexamethasone ở kiểu gen CC và CT."
    }
   }
  ]

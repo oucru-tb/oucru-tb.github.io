@@ -29,6 +29,10 @@ Mọi kết quả trong giai đoạn này đều đến từ một mô hình, v�
 | Thỏ, chuột lang | Hoại tử bã đậu, tạo hang ở thỏ | Hạn chế về hóa chất và công cụ di truyền |
 | Khỉ | Toàn bộ phổ bệnh của người: tiềm ẩn, tái hoạt, u hạt đa dạng | Chi phí, đạo đức, số lượng ít |
 
+```media
+{"items": [{"kind": "image", "src": "media/animal-model-share.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12256473/", "title": "Tỷ trọng các công bố về bệnh lao theo loài động vật thí nghiệm", "note": "Chuột nhắt chiếm gần một nửa, còn linh trưởng, mô hình gần người nhất, chỉ chiếm 1,5%. Mức phổ biến phản ánh chi phí và sự thuận tiện, không phản ánh mức độ giống bệnh ở người. Số liệu dựa trên tìm kiếm PubMed tháng 11 năm 2024.", "credit": "Schmidiger S and Portevin D, Front Cell Infect Microbiol 2025;15:1595076, Figure 1. CC BY 4.0.", "w": 781, "h": 562}]}
+```
+
 ### Hai điểm cụ thể đáng biết
 
 **Locus sst1.** Kramnik và cộng sự lập bản đồ một locus trên nhiễm sắc thể 1 của chuột điều khiển tính dễ mắc lao, khác với Nramp1 và tác động theo cách đặc hiệu cho phổi. Chuột dễ mắc có hoại tử lan rộng với vi khuẩn nhân lên ngoại bào không bị kìm hãm, còn chuột đề kháng tạo u hạt kẽ và kiểm soát được vi khuẩn. Đó là lý do **chuột C3HeB/FeJ tạo tổn thương hoại tử giống người** còn các dòng phòng thí nghiệm chuẩn thì không, và là lý do nghiên cứu thuốc trên hai dòng có thể cho kết quả trái nhau.

@@ -31,6 +31,10 @@ So the clinical skill is not recognising the classic case. It is knowing how wid
 
 Analyses of prevalence surveys suggest that people with subclinical disease, who would not report symptoms in a clinic, contribute materially to transmission. This has two consequences. First, symptom screening alone misses people. Second, a person who says they feel well can still be infectious.
 
+```media
+{"items": [{"kind": "image", "src": "media/subclinical-proportion.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10727500/", "title": "Subclinical TB in prevalence surveys, including Viet Nam", "note": "Chart A: in both Vietnamese surveys (2007 and 2018), more than half of the people with TB reported no symptoms. Chart B: some of them were still smear-positive. Chart D is a model estimate of the transmission they cause, with very wide uncertainty.", "credit": "Emery JC et al., eLife 2023;12:e82469, Figure 3. CC BY 4.0.", "w": 694, "h": 815}]}
+```
+
 ### Who is at higher risk, and why it matters at the bedside
 
 Risk factors are not a formality. They change your pre-test probability and therefore how you read a negative test.

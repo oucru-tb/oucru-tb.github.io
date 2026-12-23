@@ -23,6 +23,10 @@ A deep learning model trained on labelled radiographs returns an **abnormality s
 
 The threshold, not the model, determines what the tool does in practice. A low threshold catches more disease and sends more people for testing; a high one saves tests and misses more. This is the same triage logic as lesson 07-06, with the same consequence: the tool is calibrated to the programme's purpose, not shipped with a single correct setting.
 
+```media
+{"items": [{"kind": "image", "src": "media/cad-heatmap.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13649030/", "title": "Software output on a chest X-ray with an abnormality score of 95", "note": "Red and yellow mark the areas the software finds most abnormal. The colour map tells the reader where to look, not what the cause is. A high score is a reason for confirmatory testing, not a diagnosis of TB.", "credit": "Yonally Phillips E et al., PLOS Glob Public Health 2026;6:e0007429, Figure 2. CC BY 4.0.", "w": 1043, "h": 1161}]}
+```
+
 ### Where WHO stands
 
 A state-of-the-art review drawing on WHO policy documents, independent validation initiatives and studies published between 2010 and 2026 summarises the position ([Nguyen 2026](https://doi.org/10.3390/diagnostics16081127)): computer-aided detection on chest radiographs is **the most mature artificial intelligence application in tuberculosis** and is recommended by WHO for screening and triage in people **aged 15 years and over**, in specific contexts.
@@ -40,6 +44,10 @@ This is why independent evaluation matters. An independent validation platform u
 Experience from low- and middle-income countries is encouraging and specific ([Vijayan 2026](https://doi.org/10.1093/bjro/tzag007)). Chest radiography works as a triage tool, multiple models have increased the number of cases detected in high-burden settings, and adopting the software improved both diagnostic accuracy and turnaround time. A point worth noting: the software identifies radiological involvement **irrespective of clinical symptoms**, which is how subclinical disease (lesson 11-02) gets found.
 
 The broader opportunity is a unified pathway: one chest radiograph read for several chest disorders at once, with linkage to the right care for each, which is more defensible economically than a tuberculosis-only programme.
+
+```media
+{"items": [{"kind": "image", "src": "media/cad-threshold-tradeoff.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114820/", "title": "Choosing the threshold: sensitivity (solid line) against the number of confirmatory tests (dashed line)", "note": "Raising the threshold cuts confirmatory tests, but also cuts the number of cases found. These are illustrative curves, not data from a specific product.", "credit": "Nguyen HTT et al., Diagnostics (Basel) 2026;16:1127, Figure 1. CC BY 4.0.", "w": 718, "h": 381}]}
+```
 
 ### Governance
 

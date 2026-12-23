@@ -30,6 +30,10 @@ Phần khó không phải thư viện. Phần khó là **phép chọn lọc**: b
 | Sort theo chỉ thị tổn thương phagosome, như tập trung galectin | Gene duy trì hoặc sửa chữa toàn vẹn màng |
 | Sort theo chỉ thị stress của vi khuẩn | Gene áp đặt một loại stress nhất định lên Mtb |
 
+```media
+{"items": [{"kind": "image", "src": "media/crispr-macrophage-screen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11784855/", "title": "Một sàng lọc CRISPR trên toàn hệ gen ở đại thực bào nhiễm M. tuberculosis", "note": "Đọc từ trái sang phải: đưa thư viện ARN dẫn đường vào tế bào THP-1, biệt hóa thành đại thực bào, gây nhiễm, nhuộm chỉ thị rồi tách tế bào theo tín hiệu. Bước cuối là phép chọn lọc. Nhóm tế bào màu xanh được giải trình tự và so với nhóm màu cam.", "credit": "Jani C et al., Sci Adv 2025;11:eadr6166, Figure 2. CC BY-NC 4.0. Đã cắt, chỉ lấy phần A.", "w": 785, "h": 157}]}
+```
+
 ### Hai kết quả đáng biết
 
 **Toàn vẹn màng phagosome.** Jani và cộng sự dùng sàng lọc CRISPR toàn hệ gen để tìm yếu tố ký chủ cần cho sửa chữa màng phagosome bị Mtb làm tổn thương. **VPS18**, một thành phần của phức hợp vận chuyển HOPS và CORVET, nằm trong nhóm kết quả hàng đầu. VPS18 đồng định vị với Mtb ngay sau khi nhiễm; đại thực bào knockout VPS18 có nhiều tổn thương phagosome hơn mà không bị suy giảm tự thực (autophagy); Mtb mọc tốt hơn trong các tế bào đó; và đáng chú ý, **pyrazinamide kém hiệu quả hơn** ở những tế bào này. Một gen ký chủ làm thay đổi mức hiệu quả của thuốc hàng một là cây cầu trực tiếp từ sinh học tế bào sang điều trị.

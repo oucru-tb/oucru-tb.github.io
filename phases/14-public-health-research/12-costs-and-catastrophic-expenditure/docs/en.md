@@ -39,6 +39,10 @@ Four out of five households with multidrug-resistant tuberculosis spend a fifth 
 
 The heterogeneity is high, as expected when pooling across countries with different health systems, so the pooled figure describes a pattern rather than a precise global value.
 
+```media
+{"items": [{"kind": "image", "src": "media/drtb-catastrophic-cost.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10724290/", "title": "Share facing catastrophic costs from drug-resistant TB in 11 studies", "note": "The diamond is the pooled result, 81.58%. Single studies range from 53.76% to 98.28%, so the pooled figure hides large differences between settings. The axis of the original is labelled only up to 40; read the values in the right-hand column.", "credit": "Akalu TY et al., Sci Rep 2023;13:22361, Figure 3. CC BY 4.0.", "w": 708, "h": 515}]}
+```
+
 ### Programme costs
 
 From the system's side, a review of 11 economic evaluations published between 2013 and 2024 reported ([Lestyoningrum 2026](https://doi.org/10.21315/mjms-05-2025-377)):

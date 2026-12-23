@@ -49,6 +49,10 @@ Lý do là phép tính số học. Nhuộm soi bỏ sót khoảng một nửa s�
 
 Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. Cùng một kết quả Xpert mang ý nghĩa khác nhau ở bước 1 và bước 4, vì quần thể đi đến bước 4 đã khác. Đây chính là lập luận về giá trị tiên đoán, áp dụng theo chuỗi, và nó giải thích vì sao xét nghiệm khẳng định được viết vào một số nhánh chứ không phải mọi nhánh.
 
+```media
+{"items": [{"kind": "image", "src": "media/sensitivity-by-population.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/", "title": "Độ nhạy của cùng một xét nghiệm thay đổi theo người được xét nghiệm và tiêu chuẩn tham chiếu", "note": "Trong bảng, độ nhạy của Xpert so với nuôi cấy là 85% ở người tự đến khám, nhưng 73% ở người có ho được tìm thấy khi điều tra cộng đồng. Xét nghiệm \"Novel\" là một xét nghiệm giả định. Khi đọc một thuật toán, cần hỏi số liệu lấy từ quần thể nào.", "credit": "Kendall EA et al., Lancet Microbe 2025;6:101237, Figure 3. CC BY 4.0.", "w": 1400, "h": 568}]}
+```
+
 ## Trong thực tế
 
 ```order

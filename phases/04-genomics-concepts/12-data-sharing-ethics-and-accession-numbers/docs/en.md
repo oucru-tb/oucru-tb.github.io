@@ -58,6 +58,10 @@ A review of data sharing in collaborative human genomic research in low- and mid
 
 "Inequity within collaborations" is the one most often met in TB genomics. Samples are collected in a high-burden country, sequenced elsewhere, analysed elsewhere, and published with the collecting site in the middle of the author list. The data is shared; the capacity is not.
 
+```media
+{"items": [{"kind": "image", "src": "media/data-provenance-pathway.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817699/", "title": "Four steps for sharing pathogen genomes while keeping credit with those who produced them", "note": "The steps are: describe where the data came from, attach identifiers and permitted uses, share while the data stay with the host institution, then verify and give credit. The authors say the first two can begin now with accessible tools.", "credit": "Uberoi D et al., Bull World Health Organ 2026;104:827-835, Figure 1. CC BY 3.0 IGO.", "w": 1400, "h": 608}]}
+```
+
 ### The opportunity that already exists
 
 The COVID-19 pandemic expanded sequencing capacity in many low- and middle-income countries: public health institutions acquired platforms and local people learned to run real-time pathogen surveillance ([Mboowa 2026](https://doi.org/10.3390/pathogens14100975)). That capacity now exists and is under-used for TB. Where it is used, genomics supports rapid detection of resistant strains and high-resolution mapping of transmission.

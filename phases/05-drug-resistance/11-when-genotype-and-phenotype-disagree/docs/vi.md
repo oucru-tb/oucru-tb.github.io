@@ -29,6 +29,10 @@ Bất đồng kết quả không phải là lỗi của phòng xét nghiệm. N�
 
 **5. Đột biến câm và lỗi gắn đầu dò.** Một thay đổi đồng nghĩa làm nhiễu việc gắn đầu dò và xét nghiệm báo kháng thuốc trong khi protein không thay đổi (bài 05-03).
 
+```media
+{"items": [{"kind": "image", "src": "media/heteroresistance-population-profile.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9559723/", "title": "Tỷ lệ vi khuẩn sống sót khi tăng dần nồng độ thuốc", "note": "Đường xám là chủng nhạy: phần lớn chết ngay tại MIC. Đường xanh dương là quần thể kháng thuốc không đồng nhất, giảm từ từ vì có lẫn vi khuẩn kháng. Một xét nghiệm chỉ dùng một nồng độ không phân biệt được đường này với hai đường còn lại.", "credit": "Singh A et al., Front Cell Infect Microbiol 2022;12:938032, Figure 1. CC BY 4.0.", "w": 1400, "h": 1108}]}
+```
+
 ### Bất đồng kết quả thực tế trông như thế nào
 
 Một nghiên cứu trên 265 chủng lâm sàng xét nghiệm song song trên môi trường Löwenstein-Jensen và hệ thống MGIT 960 trong giai đoạn 2016 đến 2023 ghi nhận **11,7% bất đồng (31 trên 265)**: 17 chủng kháng trên Löwenstein-Jensen nhưng nhạy trên MGIT, 14 chủng ngược lại ([Chen 2026](https://doi.org/10.1128/spectrum.03261-25)). Lưu ý cả hai nhánh đều là xét nghiệm kiểu hình: hai phương pháp nuôi cấy bất đồng với nhau.

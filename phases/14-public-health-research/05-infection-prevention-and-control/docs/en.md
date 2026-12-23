@@ -31,6 +31,10 @@ Improvements in diagnostic technology have made detection faster and more accura
 
 The order matters. **Primary prevention is where the leverage is**, because a person who is never exposed does not need to be screened or treated. Ventilation is unglamorous and acts on everyone in the building at once.
 
+```media
+{"items": [{"kind": "image", "src": "media/isolation-room-controls.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12656276/", "title": "An isolation room with mechanical ventilation, upper-room ultraviolet light and a mixing fan", "note": "In photo A, air enters at the ceiling and leaves near the floor. The ultraviolet lamp points upwards and the fan lifts air into the treated zone. These measures work without anyone having to remember them. Photo B is the transmission study facility on the ward roof.", "credit": "Daradkeh AF et al., Trop Med Infect Dis 2025;10:316, Figure 1. CC BY 4.0.", "w": 758, "h": 926}]}
+```
+
 ### Where the hierarchy puts personal protective equipment
 
 In the standard hierarchy of controls, administrative and environmental measures come before personal protective equipment:

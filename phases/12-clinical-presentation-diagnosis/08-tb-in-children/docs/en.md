@@ -34,6 +34,10 @@ This is why contact investigation in young children is urgent rather than routin
 
 A consequence: **a bacteriological diagnosis is not achievable in most children**, and WHO guidance accordingly allows treatment to start on clinical grounds in a child with a suggestive picture, a contact history and supportive imaging. Waiting for confirmation in a sick young child is the error, not treating without it.
 
+```media
+{"items": [{"kind": "image", "src": "media/child-primary-tb-spine.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "Primary pulmonary TB with thoracic spine TB in a three-year-old", "note": "A: the left upper lobe infiltrate (arrow) is subtle and easy to miss; arrowheads mark swelling beside the spine. B, MRI: the consolidation and paravertebral abscesses are obvious. In small children, look for disease outside the lung even when the chest film shows little.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 1. CC BY 4.0.", "w": 755, "h": 342}]}
+```
+
 ### Contact history is a diagnostic test
 
 In a young child, a documented household contact with infectious TB carries more weight than most investigations. Ask explicitly: who in the house has coughed for weeks, who is on TB treatment, who died of a chest illness.

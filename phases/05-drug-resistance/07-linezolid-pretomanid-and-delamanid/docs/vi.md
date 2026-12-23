@@ -51,6 +51,10 @@ Một bài tổng quan về delamanid đã xác định các đột biến khán
 
 Một điểm đáng yên tâm là tổng quan tại Nam Phi **không ghi nhận trường hợp kháng pretomanid nào được khẳng định trên kiểu hình** trong các thuần tập đưa vào phân tích ([Kaapu 2026](https://doi.org/10.3390/antibiotics15060543)). Đây là nhận định về một quốc gia cho đến hết năm 2025, không phải một bảo đảm, và việc không ghi nhận cũng phản ánh thực tế rất hiếm khi làm kháng sinh đồ với pretomanid.
 
+```media
+{"items": [{"kind": "image", "src": "media/delamanid-f420-activation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13139648/", "title": "Vòng F420 hoạt hóa delamanid", "note": "Bên trái, enzyme Fgd1 nạp điện tử cho F420. Bên phải, enzyme Ddn dùng điện tử đó để hoạt hóa thuốc. FbiA, FbiB và FbiC tạo ra F420. Hỏng bất kỳ mắt xích nào, thuốc cũng không được hoạt hóa. Pretomanid dùng chung con đường này.", "credit": "Islam MM et al., Health Sci Rep 2026;9:e72481, Figure 2. CC BY 4.0. Đã cắt, chỉ lấy phần B.", "w": 362, "h": 348}]}
+```
+
 ### Vì sao giám sát mới là vấn đề thực sự
 
 Với cả ba thuốc, chưa có xét nghiệm nhanh nào được triển khai rộng. Vì vậy kháng thuốc được phát hiện muộn, thường vào lúc thất bại điều trị, đúng là thời điểm mà tổng quan ghi nhận 33% kháng linezolid. Giải pháp mang tính hệ thống là đo nồng độ ức chế tối thiểu ở người bệnh thất bại điều trị và giải trình tự toàn bộ nhóm gen ứng viên thay vì chỉ một điểm nóng.

@@ -32,6 +32,10 @@ Investigation typically focuses on contacts of ([Madan 2025](https://doi.org/10.
 
 This allocates resources efficiently, but it **excludes the contacts of many people with tuberculosis**: children, people diagnosed clinically without bacteriological confirmation, and people with extrapulmonary disease ([Madan 2025](https://doi.org/10.5588/pha.24.0052)).
 
+```media
+{"items": [{"kind": "image", "src": "media/hcmc-contact-investigation-timing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7724701/", "title": "When household contacts were investigated and when disease was found, in Ho Chi Minh City", "note": "Pale bars: two thirds of contact investigations were completed within a month of the index patient starting treatment. Dark bars: 35.9% of contacts with TB were found after more than 6 months. One early visit is not enough. Only 78 cases were found.", "credit": "Vo LNQ et al., Infect Dis Poverty 2020;9:166, Figure 5. CC BY 4.0.", "w": 708, "h": 533}]}
+```
+
 ### What the excluded groups would yield
 
 A targeted review of 13 studies reporting yields from these usually excluded index patients found ([Madan 2025](https://doi.org/10.5588/pha.24.0052)):
@@ -62,6 +66,10 @@ A scoping review of nine studies of **mobile health tools** supporting community
 The pattern is worth noticing: the facilitators are mostly about people and process, and only one is about the technology. A tool that community health workers were not trained on, or that the community does not accept, does not work regardless of its design.
 
 The review also notes the implementation strategies specified **actors, actions, targets, temporality, dose and justification**, which is the vocabulary of implementation science and a useful checklist when describing any intervention of this kind.
+
+```media
+{"items": [{"kind": "image", "src": "media/mhealth-contact-tracing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250872/", "title": "Mobile health tools link community health workers (CHWs) to facilities and the programme", "note": "Community health workers sit at the lower centre: they collect data from patients, send it to the server, and receive reminders and decision support in return. Dashed lines are feedback from higher levels.", "credit": "Izhar MD et al., Glob Health Action 2026;19:2684132, Figure 2. CC BY 4.0.", "w": 800, "h": 591}]}
+```
 
 ### What contact investigation delivers besides case finding
 

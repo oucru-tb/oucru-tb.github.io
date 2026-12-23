@@ -52,6 +52,10 @@ Có ba trở ngại lặp lại ([Shaji 2025](https://doi.org/10.3389/fimmu.2025
 
 Điểm thứ ba khiến cũng bài tổng quan đó lập luận cho một **cách tiếp cận y học chính xác**, có tính đến cấu trúc di truyền và miễn dịch của vật chủ trong xử trí lâm sàng, đồng thời lưu ý rằng 50 năm điều trị theo cách hệ thống đã bỏ qua dược động học, đáp ứng miễn dịch và thời gian điều trị như những biến số của từng cá nhân ([Shaji 2025](https://doi.org/10.3389/fimmu.2025.1608104)).
 
+```media
+{"items": [{"kind": "image", "src": "media/vaccine-platforms-bottlenecks.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13853234/", "title": "Các nền tảng vắc xin lao, vị trí tác động dự kiến và điểm còn vướng", "note": "Hàng trên là các giai đoạn của bệnh, các hàng giữa là từng nền tảng vắc xin. Cột phải và hàng cuối nêu điểm còn vướng; thiếu chỉ dấu bảo vệ là vấn đề chung của mọi nền tảng. Các vị trí tác động là giả thuyết, chưa phải hiệu quả đã chứng minh.", "credit": "Moonan PK et al., Front Tuberc 2026;4:1988091, Figure 4. CC BY 4.0.", "w": 1400, "h": 889}]}
+```
+
 ### Điều trị dự phòng: can thiệp đã có sẵn
 
 Vắc xin không phải cách duy nhất để phòng bệnh. **Điều trị dự phòng lao** xử lý tình trạng nhiễm lao trước khi thành bệnh (bài 13-14), và WHO xếp loại các phác đồ như sau ([da Costa 2026](https://doi.org/10.1016/j.lanmic.2026.101443)):

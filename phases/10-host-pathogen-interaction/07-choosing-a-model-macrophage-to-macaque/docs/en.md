@@ -29,6 +29,10 @@ Every result in this phase came from a model, and no model is a patient. The que
 | Rabbit, guinea pig | Caseation, cavitation in rabbits | Limited reagents and genetics |
 | Macaque | The full human spectrum: latency, reactivation, varied granulomas | Cost, ethics, small numbers |
 
+```media
+{"items": [{"kind": "image", "src": "media/animal-model-share.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12256473/", "title": "Share of TB publications by animal species", "note": "Mice account for almost half, while non-human primates, the model closest to humans, make up only 1.5%. Popularity reflects cost and convenience, not resemblance to human disease. The numbers come from a PubMed search in November 2024.", "credit": "Schmidiger S and Portevin D, Front Cell Infect Microbiol 2025;15:1595076, Figure 1. CC BY 4.0.", "w": 781, "h": 562}]}
+```
+
 ### Two specific points worth knowing
 
 **The sst1 locus.** Kramnik and colleagues mapped a locus on mouse chromosome 1 controlling tuberculosis susceptibility, distinct from Nramp1 and acting in a lung-specific way. Susceptible mice developed extensive necrosis with unrestricted extracellular bacterial multiplication, while resistant mice formed interstitial granulomas and controlled the bacteria. This is why **C3HeB/FeJ mice form human-like necrotic lesions** and standard laboratory strains do not, and why drug studies in the two can disagree.

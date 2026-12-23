@@ -59,6 +59,10 @@ The trials that changed practice tested **regimens**: Nix-TB, ZeNix, TB-PRACTECA
 
 A compound's value therefore depends on what it can be combined with. SQ109 shows mixed efficacy signals, and **its further development depends on its partner drugs** ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)).
 
+```media
+{"items": [{"kind": "image", "src": "media/tb-trial-phases.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13482786/", "title": "Phases of TB drug trials and how long each lasts", "note": "Phase 2a lasts 7 to 14 days. From phase 2b on, what is tested is a combination. Phases 2c and 3 treat for about 4 months and then follow up. The diamond marks the trial endpoint.", "credit": "Gillespie SH et al., Lancet Microbe 2024;5:100869, Figure 1. CC BY 4.0.", "w": 1050, "h": 555}]}
+```
+
 ### Long-acting formulations and host-directed therapy
 
 **Long-acting formulations** are in late-stage evaluation ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). They address adherence rather than potency, which matters given that adherence is among the causes of death during treatment.

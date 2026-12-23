@@ -42,6 +42,10 @@ The epigenome is the layer that makes this measurable. The relevant assays:
 
 The last row is not optional. An epigenetic mark is a hypothesis; trained immunity is a **functional** claim and needs a functional readout.
 
+```media
+{"items": [{"kind": "image", "src": "media/trained-immunity-epigenetics.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13842775/", "title": "Layers of epigenetic regulation in trained immunity", "note": "Panel A shows the histone marks usually measured: H3K4me3 at promoters, H3K4me1 and H3K27ac at enhancers. Panel B is a proposed model of how cells keep the imprint after the first stimulus has gone. The authors state that it is not known whether it holds for every cell type.", "credit": "Deng Y et al., Front Immunol 2026;17:1966923, Figure 2. CC BY 4.0.", "w": 1400, "h": 924}]}
+```
+
 ### The human challenge experiment
 
 Arts and colleagues went further in a randomised, placebo-controlled human study. BCG vaccination induced genome-wide epigenetic reprogramming of monocytes and **protected against experimental infection with an attenuated yellow fever vaccine strain**. Reduction in viraemia correlated with upregulation of **IL-1beta**, not with the specific IFN-gamma response.

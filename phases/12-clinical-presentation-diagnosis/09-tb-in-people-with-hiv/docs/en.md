@@ -37,6 +37,10 @@ HIV depletes CD4 T cells, the cells on which the granuloma depends. Containment 
 - **Urine LF-LAM.** A lateral flow urine test for a mycobacterial cell wall antigen. It is insensitive in general but its sensitivity rises as CD4 falls, so it is recommended in seriously ill people with HIV and in those with low CD4 counts. A trial of LAM-guided treatment reported reduced mortality in hospitalised adults with HIV.
 - **Mycobacterial blood culture** in people who are very unwell with advanced disease.
 
+```media
+{"items": [{"kind": "image", "src": "media/hiv-tb-diagnostic-pathway.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/", "title": "Choosing TB tests in people with HIV by clinical situation", "note": "The three columns are three situations: inpatients or severe illness, outpatients, and suspected extrapulmonary TB. In column A tests are done in parallel and treatment is not delayed for results. This is the review authors’ scheme, not a national guideline.", "credit": "Cuéllar-Nevárez GE et al., Trop Med Infect Dis 2026;11:213, Figure 1. CC BY 4.0.", "w": 1400, "h": 764}]}
+```
+
 ### Timing antiretroviral therapy
 
 This is the question that comes up at every bedside. Two randomised trials settled the shape of the answer: starting antiretroviral therapy early during TB treatment improves survival, and the sickest patients, those with the lowest CD4 counts, benefit most from starting early.

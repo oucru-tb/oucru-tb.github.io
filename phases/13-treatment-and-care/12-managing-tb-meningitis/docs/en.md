@@ -25,6 +25,10 @@ The obvious response, give more rifampicin and add a fluoroquinolone, was tested
 
 **Duration is long**, commonly around twelve months, decided by the regimen used and national guidance. This lesson gives no doses; use current national or WHO guidance.
 
+```media
+{"items": [{"kind": "image", "src": "media/cns-drug-penetration-rabbit.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436124/", "title": "Penetration of six drugs into cerebrospinal fluid and nervous tissue relative to plasma, in rabbits with TB meningitis", "note": "Orange bars are cerebrospinal fluid. Pyrazinamide (0.98) and isoniazid (0.85) enter well, rifampicin only 0.08. Bedaquiline is almost absent from the fluid (0.01) yet very high in the meninges, so fluid levels do not stand for tissue. These are animal data.", "credit": "Calderin JM et al., Antimicrob Agents Chemother 2026;70:e0026126, Figure 4. CC BY 4.0.", "w": 735, "h": 357}]}
+```
+
 ### Job 2: corticosteroids
 
 Adjunctive dexamethasone improved survival in a randomised trial in adolescents and adults with TB meningitis. Steroids are therefore standard adjunctive treatment, tapered over weeks. The benefit is on survival; it is less clear that steroids reduce disability among survivors.

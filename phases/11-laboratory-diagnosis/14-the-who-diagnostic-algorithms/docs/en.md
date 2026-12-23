@@ -49,6 +49,10 @@ The reason is arithmetic. Smear misses about half of pulmonary TB and all resist
 
 An algorithm encodes the pre-test probability of each step. The same Xpert result means different things at step 1 and step 4, because the population reaching step 4 is different. This is the same reasoning as predictive value, applied in sequence, and it explains why confirmatory testing is written into some branches and not others.
 
+```media
+{"items": [{"kind": "image", "src": "media/sensitivity-by-population.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/", "title": "The sensitivity of one test changes with the people tested and the reference standard", "note": "In the table, Xpert sensitivity against culture is 85% in people seeking care but 73% in people with cough found in a community survey. The “Novel” test is hypothetical. When you read an algorithm, ask which population the numbers came from.", "credit": "Kendall EA et al., Lancet Microbe 2025;6:101237, Figure 3. CC BY 4.0.", "w": 1400, "h": 568}]}
+```
+
 ## See it in practice
 
 ```order

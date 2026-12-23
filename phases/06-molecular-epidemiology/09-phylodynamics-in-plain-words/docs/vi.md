@@ -33,6 +33,10 @@ Khác biệt giữa chủng lâm sàng và chủng mô hình có ý nghĩa trên
 
 Kết luận của nhóm tác giả là phần dùng được: tốc độ ở chủng lâm sàng **dưới 1 SNP trên mỗi hệ gen mỗi năm**. Đó chính là con số đứng sau các ngưỡng 12 SNP và 5 SNP trong bài 06-05: với khoảng nửa SNP mỗi năm, 12 SNP tương ứng khoảng hai thập kỷ phân kỳ và 5 SNP tương ứng khoảng một thập kỷ, tính cả thời gian nhiễm tiềm ẩn ở cả hai người bệnh.
 
+```media
+{"items": [{"kind": "image", "src": "media/clock-rates.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6759198/", "title": "Tốc độ đồng hồ phân tử ước tính cho các dòng và bộ dữ liệu khác nhau của M. tuberculosis", "note": "Mỗi điểm là một ước tính, thanh dọc là khoảng bất định 95%. Trục tung theo thang logarit. Nhiều thanh rất dài và các ước tính khác nhau giữa các dòng, vì vậy không nên quy đổi số SNP thành số năm bằng một con số duy nhất.", "credit": "Menardo F et al., PLoS Pathog 2019;15:e1008067, Figure 2. CC BY 4.0.", "w": 1400, "h": 1078}]}
+```
+
 ### Khoảng dự đoán nghĩa là gì
 
 Khoảng dự đoán 95% từ 0,04 đến 1,22 rộng hơn khoảng tin cậy, và đây là con số nên nêu khi áp dụng tốc độ cho một vụ dịch mới. Khoảng tin cậy nói tốc độ trung bình nằm ở đâu; khoảng dự đoán nói nghiên cứu tiếp theo có thể cho tốc độ bao nhiêu. Với mức không đồng nhất I² = 92,7%, một cụm đơn lẻ hoàn toàn có thể đang tiến hóa nhanh hoặc chậm gấp hai đến ba lần ước tính gộp.
@@ -47,6 +51,10 @@ Khi đã có đồng hồ được hiệu chỉnh, một cây phát sinh chủng
 - **Quy mô quần thể theo thời gian.** Số ca nhiễm mang dòng này đang tăng, đi ngang hay giảm.
 - **Số sinh sản hiệu dụng.** Ước tính từ cách cây phân nhánh, có thể so với con số tính từ số ca được báo cáo.
 - **Ca nhập từ nơi khác so với lây truyền tại chỗ.** Dòng này mới du nhập gần đây hay đã lưu hành tại chỗ hàng chục năm.
+
+```media
+{"items": [{"kind": "image", "src": "media/effective-population-size.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804184/", "title": "Quy mô quần thể hiệu dụng của các dòng M. tuberculosis tại Botswana, ước tính theo thời gian", "note": "Mỗi đường là một dòng, vùng màu là khoảng bất định, trục tung theo thang logarit. Đường đi lên gợi ý dòng đó đang lan rộng. Vùng bất định rất rộng ở quá khứ xa. Các mốc HIV chỉ trùng về thời gian, bản thân hình không chứng minh quan hệ nhân quả.", "credit": "Wang Q et al., Sci Rep 2025;16:1813, Figure 2. CC BY 4.0.", "w": 669, "h": 367}]}
+```
 
 ### Hạn chế chính
 

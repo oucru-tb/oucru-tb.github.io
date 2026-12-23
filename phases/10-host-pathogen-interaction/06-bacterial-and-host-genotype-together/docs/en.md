@@ -1,6 +1,6 @@
 # Bacterial and host genotype together
 
-> Whether dexamethasone helps may depend on the patient’s genotype, and that was shown in Viet Nam.
+> Does the benefit of dexamethasone depend on the patient’s genotype? The idea was raised, and then put to a randomised trial, in Viet Nam.
 
 **Phase:** 10 Host-pathogen interaction
 **Type:** Learn
@@ -36,10 +36,16 @@ Tobin and colleagues worked in zebrafish infected with *M. marinum* and found th
 
 Both extremes converge on dysregulated TNF, and each extreme responds to a different drug. The authors then found a single nucleotide polymorphism in the **LTA4H promoter** that regulates its transcriptional activity in humans.
 
-In **tuberculous meningitis**, that polymorphism was associated with inflammatory cell recruitment, with patient survival, and with **response to adjunctive anti-inflammatory therapy**. In other words, whether dexamethasone helped depended in part on the patient's genotype.
+In **tuberculous meningitis**, that polymorphism was associated with inflammatory cell recruitment, with patient survival, and with **response to adjunctive anti-inflammatory therapy**. This suggested that the benefit of dexamethasone depends in part on genotype: clearest in TT, uncertain in CC and CT.
+
+**A randomised trial then tested the idea.** LAST ACT ([Donovan 2026](https://doi.org/10.1038/s41591-025-04138-z)) enrolled HIV-negative adults with tuberculous meningitis in Viet Nam and randomised 613 people with CC or CT genotype to dexamethasone or placebo. Death or a new neurological event within 12 months occurred in 35.4% and 35.7% (hazard ratio 0.99, 96% CI 0.748 to 1.31). Neither non-inferiority nor superiority of placebo was established, so the trial does not support withholding dexamethasone on the basis of CC or CT genotype. All 89 people with TT genotype received dexamethasone, and their outcomes were not significantly better. Because nobody with TT received placebo, the trial cannot say how much dexamethasone helps that group.
+
+```media
+{"items": [{"kind": "image", "src": "media/lta4h-trial-survival.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13004695/", "title": "A trial of dexamethasone by LTA4H genotype in adults with TB meningitis in Viet Nam, published in 2026", "note": "The trial randomised 613 HIV-negative people with CC or CT genotype. The placebo and dexamethasone curves almost coincide. The confidence interval of the hazard ratio reaches the 0.75 margin, so placebo was not shown to be non-inferior. The result does not confirm the idea of choosing corticosteroids by genotype.", "credit": "Donovan J et al., Nat Med 2026;32:849-858, Figure 3. CC BY 4.0.", "w": 704, "h": 978}]}
+```
 
 ```vn
-{"en": "**The human part of this work was done in Viet Nam.** The tuberculous meningitis cohort came from Pham Ngoc Thach Hospital and the Hospital for Tropical Diseases in Ho Chi Minh City, with Vietnamese investigators among the authors. It is one of the clearest examples of a laboratory mechanism, found in a fish, being tested against survival in Vietnamese patients, and it connects directly to the dexamethasone trial in lesson 12-03 and to the treatment lesson 13-12. The practical lesson for a lab here is that a TBM cohort with stored DNA, careful outcome data and the strain available is a globally scarce resource.", "vi": "**Phần nghiên cứu trên người của công trình này được thực hiện tại Việt Nam.** Đoàn hệ lao màng não đến từ Bệnh viện Phạm Ngọc Thạch và Bệnh viện Bệnh Nhiệt đới ở TP. Hồ Chí Minh, với các nhà nghiên cứu Việt Nam trong nhóm tác giả. Đây là một trong những ví dụ rõ nhất về việc một cơ chế phòng thí nghiệm, tìm ra trên cá, được kiểm chứng bằng chính tỷ lệ sống của bệnh nhân Việt Nam, và nó nối thẳng với thử nghiệm dexamethasone ở bài 12-03 và bài điều trị 13-12. Điều rút ra trên thực tế cho một phòng nghiên cứu ở đây là: một đoàn hệ lao màng não có lưu DNA, có dữ liệu kết cục cẩn thận và có sẵn chủng vi khuẩn là nguồn tài nguyên khan hiếm trên toàn thế giới."}
+{"en": "**The human part of this work was done in Viet Nam.** The tuberculous meningitis cohort came from Pham Ngoc Thach Hospital and the Hospital for Tropical Diseases in Ho Chi Minh City, with Vietnamese investigators among the authors. It is one of the clearest examples of a laboratory mechanism, found in a fish, being tested against survival in Vietnamese patients, and it connects directly to the dexamethasone trial in lesson 12-03 and to the treatment lesson 13-12. The hypothesis then went to a randomised trial, LAST ACT, also in Viet Nam, which did not support choosing by genotype who can go without dexamethasone. The practical lesson for a lab here is that a TBM cohort with stored DNA, careful outcome data and the strain available is a globally scarce resource.", "vi": "**Phần nghiên cứu trên người của công trình này được thực hiện tại Việt Nam.** Đoàn hệ lao màng não đến từ Bệnh viện Phạm Ngọc Thạch và Bệnh viện Bệnh Nhiệt đới ở TP. Hồ Chí Minh, với các nhà nghiên cứu Việt Nam trong nhóm tác giả. Đây là một trong những ví dụ rõ nhất về việc một cơ chế phòng thí nghiệm, tìm ra trên cá, được kiểm chứng bằng chính tỷ lệ sống của bệnh nhân Việt Nam, và nó nối thẳng với thử nghiệm dexamethasone ở bài 12-03 và bài điều trị 13-12. Điều rút ra trên thực tế cho một phòng nghiên cứu ở đây là: một đoàn hệ lao màng não có lưu DNA, có dữ liệu kết cục cẩn thận và có sẵn chủng vi khuẩn là nguồn tài nguyên khan hiếm trên toàn thế giới."}
 ```
 
 ### Bacterial genotype matters too, and in Viet Nam specifically
@@ -52,7 +58,7 @@ So the two sides are both doing work, and a study that genotypes only one of the
 
 - **Store the strain and the DNA together.** A cohort with outcomes but no isolate, or isolates but no host DNA, cannot test an interaction later.
 - **Interaction needs much larger samples than main effects.** Powering a study for interaction, rather than discovering one post hoc, is the difference between a finding and a hypothesis.
-- **Beware the subgroup.** Most reported gene-by-treatment interactions do not replicate. The LTA4H result is notable because it came with a mechanism and a model, not only a p value.
+- **Beware the subgroup.** Most reported gene-by-treatment interactions do not replicate. The LTA4H result came with a mechanism and an animal model, not only a p value, and the randomised trial still did not support using it to withhold treatment. A plausible mechanism is a reason to run a trial, not a substitute for one.
 - **Report lineage.** In Viet Nam that means at least distinguishing Beijing from non-Beijing, since the evidence above ties lineage to relapse and resistance.
 
 ```reveal
@@ -66,7 +72,7 @@ So the two sides are both doing work, and a study that genotypes only one of the
 
 - A true host-pathogen interaction needs both genotypes measured in the same cohort, with a clinically important outcome.
 - LTA4H controls the balance between pro-inflammatory leukotriene B4 and anti-inflammatory lipoxins, and both extremes converge on dysregulated TNF.
-- A human LTA4H promoter polymorphism was associated with survival in tuberculous meningitis and with response to adjunctive anti-inflammatory therapy; that human work was done in Viet Nam.
+- A human LTA4H promoter polymorphism was associated with survival in tuberculous meningitis and with response to adjunctive anti-inflammatory therapy in a cohort in Viet Nam. The 2026 randomised trial did not establish that people with CC or CT genotype can safely go without dexamethasone.
 - In Viet Nam, Beijing lineage strains are linked to relapse, to unfavourable outcomes and to the spread of resistance, so lineage belongs in the analysis.
 
 ## Key terms
@@ -80,6 +86,7 @@ So the two sides are both doing work, and a study that genotypes only one of the
 ## Further reading
 
 - Tobin DM et al. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Donovan J et al. Genotype-stratified adjunctive dexamethasone for tuberculous meningitis in HIV-negative adults: a randomized controlled phase 3 trial. *Nat Med* 2026. [PMID 41540106](https://pubmed.ncbi.nlm.nih.gov/41540106/) · [DOI](https://doi.org/10.1038/s41591-025-04138-z)
 - Caws M et al. The influence of host and bacterial genotype on the development of disseminated disease with Mycobacterium tuberculosis. *PLoS Pathog* 2008. [PMID 18369480](https://pubmed.ncbi.nlm.nih.gov/18369480/) · [DOI](https://doi.org/10.1371/journal.ppat.1000034)
 - Silcocks M et al. Evolution and transmission of antibiotic resistance is driven by Beijing lineage Mycobacterium tuberculosis in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
 - Huyen MNT et al. Tuberculosis relapse in Vietnam is significantly associated with Mycobacterium tuberculosis Beijing genotype infections. *J Infect Dis* 2013. [PMID 23408848](https://pubmed.ncbi.nlm.nih.gov/23408848/) · [DOI](https://doi.org/10.1093/infdis/jit048)

@@ -48,6 +48,10 @@ NTM disease is not diagnosed from a single positive culture. The ATS/ERS/ESCMID/
 
 **Treatment is completely different** from TB, is species-specific, and is long. Treating *M. avium* complex disease with a standard TB regimen does not work.
 
+```media
+{"items": [{"kind": "image", "src": "media/ntm-ct-progression.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13511514/", "title": "NTM lung disease progressing over two years on CT", "note": "The left column is 2023 and the right is 2025 at the same levels. New cavities at the left apex (blue arrows) and tree-in-bud nodules (green circles) look just like TB. Only identifying the organism separates the two.", "credit": "Constantin AA, Reports (MDPI) 2026;9:265, Figure 2. CC BY 4.0.", "w": 1400, "h": 1425}]}
+```
+
 ### How to think about this in practice
 
 1. **Try to get bacteriology before treating.** This is the single rule that prevents both errors.

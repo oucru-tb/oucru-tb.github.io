@@ -47,6 +47,10 @@ Two distinct jobs follow:
 
 **Feeling better is not the same as being cured.** The gap between symptomatic improvement at two weeks and sterilisation at months is the entire reason treatment lasts as long as it does, and the entire reason people stop early.
 
+```media
+{"items": [{"kind": "image", "src": "media/resistance-tolerance-lesion.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13783125/", "title": "Four groups of factors that reduce bacterial killing", "note": "Compare the two upper boxes. Resistance is heritable and raises the minimum inhibitory concentration. Tolerance only slows killing and leaves that concentration unchanged. The lower left box lists mechanisms that still need testing.", "credit": "Zhang L et al., Front Microbiol 2026;17:1963558, Figure 2. CC BY 4.0.", "w": 1400, "h": 1004}]}
+```
+
 ### Why the phases exist
 
 The standard structure, an intensive phase followed by a continuation phase, reflects this. The intensive phase kills the large rapidly dividing population quickly and protects the companion drugs from resistance. The continuation phase finishes the sterilising work on the small residual population.

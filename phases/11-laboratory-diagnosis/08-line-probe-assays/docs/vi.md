@@ -38,6 +38,10 @@ Mỗi thanh có hai loại probe:
 
 Dòng thứ hai là dòng người ta hay đọc sai. **Một vạch bị thiếu là một phát hiện dương tính.** Vạch thiếu nghĩa là đầu dò không gắn được vì trình tự đã thay đổi. Người mới làm thường đọc vạch thiếu thành "không có gì".
 
+```media
+{"items": [{"kind": "image", "src": "media/lpa-strip-patterns.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169422/", "title": "Hai thanh GenoType MTBDRplus: chủng kháng rifampicin và isoniazid (A), chủng nhạy cảm (B)", "note": "Trước hết kiểm tra các vạch chứng ở phía trên. Ở thanh A, vạch rpoB WT8 mất và vạch rpoB MUT3 xuất hiện; vạch katG WT mất và vạch katG MUT2 xuất hiện. Ở thanh B có đủ các vạch WT và không có vạch MUT nào.", "credit": "Javed H et al., Front Microbiol 2018;9:2265, Figure 1. CC BY 4.0.", "w": 714, "h": 575}]}
+```
+
 ### Các bộ xét nghiệm chính
 
 | Bộ xét nghiệm | Bao phủ | Bệnh phẩm |

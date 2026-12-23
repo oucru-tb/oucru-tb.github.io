@@ -29,6 +29,10 @@ Từ này được dùng rất lỏng lẻo. Có ba nghĩa riêng biệt, cần 
 
 Nghĩa thứ ba là nghĩa thống kê chặt chẽ: ảnh hưởng của yếu tố này phụ thuộc vào mức của yếu tố kia. Cách hiểu này cũng hiếm nhất, vì cần giải trình tự cả hai bên trên đủ nhiều người.
 
+```media
+{"items": [{"kind": "image", "src": "media/interaction-scales.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13098198/", "title": "Tương tác giữa ký chủ và vi khuẩn ở ba cấp: tế bào, mô, cơ thể", "note": "Hàng trên: cùng bị nhiễm nhưng mỗi tế bào có kết cục riêng, gồm vi khuẩn nhân lên, bị loại bỏ hoặc tồn tại dai dẳng. Hàng dưới: khác biệt đó lan lên mô và toàn cơ thể. Khi nói đến tương tác, cần nêu rõ đang đo ở cấp nào.", "credit": "Redondo JA et al., mSystems 2026;11:e0180425, Figure 1. CC BY 4.0.", "w": 736, "h": 662}]}
+```
+
 ### Bản đồ vật lý
 
 Penn và cộng sự dùng tinh sạch bằng thẻ ái lực kết hợp khối phổ để dựng bản đồ **187 tương tác protein Mtb với protein người, liên quan 34 protein tiết của Mtb**. Một cặp tỏ ra có chức năng: protein tiết **LpqN** của Mtb gắn vào ubiquitin ligase **CBL** của người. Đột biến *lpqN* bị giảm độc lực trong đại thực bào, và loại bỏ CBL thì nó mọc lại được. Riêng rẽ, đại thực bào thiếu CBL lại đề kháng tốt hơn với nhiễm virus, cho thấy CBL điều khiển một công tắc giữa miễn dịch kháng khuẩn và kháng virus.

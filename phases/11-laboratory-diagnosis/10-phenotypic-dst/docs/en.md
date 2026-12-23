@@ -53,6 +53,10 @@ Some *rpoB* mutations (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe) raise the
 
 The practical lesson is not "molecular is better" but: **a discordant result is information, not an error.** Read it against the drug, the mutation and the patient, and when a core drug is in question, take the result that errs toward the patient's safety.
 
+```media
+{"items": [{"kind": "image", "src": "media/disputed-rpob-mic.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6694172/", "title": "Rifampicin MIC in strains with disputed rpoB mutations", "note": "The dashed line is the critical concentration of 1 µg/mL used at the time of the study. S450L strains (brown) sit well to the right and are read as resistant. Most L430P, D435Y, L452P and I491F strains sit to the left and are read as susceptible. Mutation names here use M. tuberculosis numbering.", "credit": "Torrea G et al., Sci Rep 2019;9:11826, Figure 1. CC BY 4.0. Panel A only, cropped.", "w": 660, "h": 439}]}
+```
+
 ## See it in practice
 
 ```match

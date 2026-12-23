@@ -33,6 +33,10 @@ Symptom screening rests on the assumption that people with infectious TB cough. 
 
 This is the single most important recent change in how screening is thought about: disease and symptoms are not the same thing.
 
+```media
+{"items": [{"kind": "image", "src": "media/asymptomatic-tb-spectrum.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749079/", "title": "Where asymptomatic TB sits on the disease spectrum and how each stage is found", "note": "The middle row gives the main way each stage is detected: only people with symptoms come to care themselves. Stages 2 and 3 must be looked for actively with X-ray and testing. Movement can go either way and is not always towards worse disease.", "credit": "Wang MS et al., Front Cell Infect Microbiol 2026;16:1935260, Figure 1. CC BY 4.0.", "w": 1400, "h": 753}]}
+```
+
 ### Chest radiography and computer-aided detection
 
 Chest radiography is far more sensitive than symptom screening. Its weakness is that it needs a reader. **Computer-aided detection (CAD)** software reads the film and returns a score, and an individual patient data meta-analysis found that several CAD products performed comparably to human readers as a triage test for pulmonary TB.

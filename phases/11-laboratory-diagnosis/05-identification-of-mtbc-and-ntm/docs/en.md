@@ -34,6 +34,10 @@ Two cautions on MPT64:
 1. Some MTBC strains carry *mpt64* mutations or deletions and give a **false negative**. A strain that looks like TB clinically and by morphology but is MPT64-negative needs molecular confirmation.
 2. *M. bovis* BCG also secretes MPT64, so a positive test in a child with a BCG-site lesion does not by itself distinguish BCG disease from TB.
 
+```media
+{"items": [{"kind": "image", "src": "media/mpt64-false-positive.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977626/", "title": "False-positive MPT64 tests caused by Staphylococcus aureus", "note": "Arrows point to a faint line at position T. These culture tubes held only Staphylococcus aureus and no TB bacteria. This is why a positive tube should be stained to confirm acid-fast bacilli before the MPT64 result is read.", "credit": "Kochan M et al., J Clin Microbiol 2026;64:e0171125, Figure 1. CC BY 4.0.", "w": 617, "h": 293}]}
+```
+
 ### Clues before the identification result
 
 While waiting, some features are informative:

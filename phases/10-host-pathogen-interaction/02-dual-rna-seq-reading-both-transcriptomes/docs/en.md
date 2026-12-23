@@ -21,6 +21,10 @@ Dual RNA-seq is the set of tricks that makes both readable at once.
 
 A macrophage contains vastly more RNA than a bacterium, and a typical infection has a handful of bacilli per cell. Multiply the two and bacterial reads can be well under 1% of the library. Worse, most of what bacterial RNA you do capture is ribosomal RNA, not the messages you want.
 
+```media
+{"items": [{"kind": "image", "src": "media/dual-rnaseq-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5313147/", "title": "A dual RNA-seq workflow, shown for Salmonella", "note": "Two steps in the middle deal with the ratio problem: step 4 keeps only cells that contain bacteria, and step 5 removes ribosomal RNA from both sides. This is a Salmonella experiment; M. tuberculosis is harder because its cell wall is difficult to break.", "credit": "Westermann AJ et al., PLoS Pathog 2017;13:e1006033, Figure 2. CC BY 4.0.", "w": 1400, "h": 843}]}
+```
+
 ### The tricks
 
 | Step | Purpose |

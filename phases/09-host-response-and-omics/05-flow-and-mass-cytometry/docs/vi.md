@@ -30,6 +30,10 @@ Transcriptomics cho biết RNA nào đang có. Phép đo đó không cho biết 
 
 Hạn chế của flow cytometry là **chồng phổ**: các chất huỳnh quang phát xạ trên những dải rộng chồng lên nhau, nên càng thêm màu thì bù trừ (compensation) càng khó. Đồng vị kim loại không chồng nhau, nên mass cytometry mang được nhiều dấu ấn đến vậy. Cái giá là mất tế bào và mất tốc độ.
 
+```media
+{"items": [{"kind": "image", "src": "media/spectral-flow-principle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13746239/", "title": "Đo tế bào dòng chảy thông thường và đo tế bào dòng chảy toàn phổ", "note": "Phần A: mỗi chất huỳnh quang có một kênh riêng, phổ chồng lấn nhau nên phải bù trừ tín hiệu. Phần B: máy ghi toàn bộ phổ rồi dùng phần mềm tách từng chất. Máy đo khối phổ tế bào giải quyết cùng vấn đề chồng lấn theo cách khác, bằng nhãn kim loại; hình này không vẽ loại máy đó.", "credit": "Zhu Y et al., Front Immunol 2026;17:2005073, Figure 1. CC BY 4.0.", "w": 1400, "h": 1046}]}
+```
+
 ### Một panel cho lao thường hỏi gì
 
 1. **Có những tế bào nào.** Dấu ấn dòng tế bào: CD3, CD4, CD8, CD14, CD19, CD56.

@@ -58,6 +58,10 @@ Two cautions apply to all of these. First, **these are population-level associat
 
 A practical use that is not confounded: lineage affects how well some diagnostic and typing methods perform, since discriminatory power of spoligotyping and MIRU-VNTR differs by lineage ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)).
 
+```media
+{"items": [{"kind": "image", "src": "media/vietnam-lineages-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830128/", "title": "Phylogeny of 287 isolates from Viet Nam (A) and lineage proportions by province (B)", "note": "Blue is lineage 2, pink is lineage 1, red is lineage 4. Lineage 2 dominates at every site sampled. The isolates come from the VQUIN MDR trial, that is, households of people with multidrug-resistant TB, so they do not represent all TB in Viet Nam.", "credit": "Solomon OE et al., Sci Rep 2026;16:41088, Figure 4. CC BY 4.0.", "w": 1400, "h": 724}]}
+```
+
 ## See it in practice
 
 A report gives "lineage 4.3.3 (LAM)". A colleague asks whether this strain is more dangerous.

@@ -38,6 +38,10 @@ KatG is bifunctional. Its **peroxidase** activity activates isoniazid; its **cat
 
 Mutations in the *katG* coding sequence outside codon 315, and mutations within *inhA* itself rather than its promoter, occur but are much less common ([Roshdi Maleki 2025](https://doi.org/10.2147/IDR.S542287)).
 
+```media
+{"items": [{"kind": "image", "src": "media/inha-promoter-versus-gene.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9887390/", "title": "Where inhA mutations sit: the promoter (yellow) and the coding region (blue)", "note": "C(-15)T lies in the yellow part, ahead of the gene. It raises the amount of InhA and does not change the protein. Mutations in the blue part change the InhA protein itself.", "credit": "Rossini NO and Dias MVB, Genet Mol Biol 2023;46:e20220261, Figure 4. CC BY 4.0. Panel C only, cropped.", "w": 666, "h": 247}]}
+```
+
 ### Why the route changes what you do
 
 - **S315T.** High-level resistance. Isoniazid, even at high dose, is expected to contribute almost nothing. Ethionamide is unaffected.

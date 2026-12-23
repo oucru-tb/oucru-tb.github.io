@@ -58,6 +58,10 @@ The reviews group current and emerging targets into a small number of processes 
 
 Peptidoglycan modification is a newer line, with the reviews suggesting that inhibiting the enzymes responsible could contribute to **shortening treatment**, which is the goal that matters most.
 
+```media
+{"items": [{"kind": "image", "src": "media/cell-wall-drug-targets.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11533868/", "title": "Targets in cell wall synthesis and the compounds that inhibit them", "note": "Targets are in black, inhibitors in red. Find InhA, MmpL3 and DprE1 from the table above. Isoniazid and ethambutol are first-line drugs; many of the others are still investigational.", "credit": "Zhang X et al., Front Med (Lausanne) 2024;11:1455715, Figure 1. CC BY 4.0.", "w": 767, "h": 535}]}
+```
+
 ### Beyond conventional small molecules
 
 The same reviews cover three other strategies: **antimicrobial peptides**, **host-directed therapies** (lesson 08-10), and **nanoparticle-based drug delivery**. Delivery is worth noting as a separate problem from target choice. A compound that binds its target perfectly but cannot reach the bacterium inside a granuloma has not solved the clinical problem.

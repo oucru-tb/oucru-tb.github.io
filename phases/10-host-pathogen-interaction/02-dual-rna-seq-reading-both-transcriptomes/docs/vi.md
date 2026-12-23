@@ -21,6 +21,10 @@ Dual RNA-seq là tập hợp những mẹo khiến đọc được cả hai cùn
 
 Một đại thực bào chứa lượng RNA lớn hơn rất nhiều so với một vi khuẩn, và một ca nhiễm điển hình chỉ có vài vi khuẩn mỗi tế bào. Nhân hai yếu tố đó lại, read của vi khuẩn có thể thấp hơn 1% thư viện. Tệ hơn, phần lớn RNA vi khuẩn bắt được lại là RNA ribosome, không phải những bản tin bạn cần.
 
+```media
+{"items": [{"kind": "image", "src": "media/dual-rnaseq-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5313147/", "title": "Quy trình đọc đồng thời hệ phiên mã của ký chủ và vi khuẩn, ví dụ trên Salmonella", "note": "Hai bước giữa quy trình xử lý đúng vấn đề tỷ lệ: bước 4 chỉ giữ lại tế bào thật sự có vi khuẩn, bước 5 loại RNA ribosome của cả hai bên. Đây là thí nghiệm trên Salmonella; M. tuberculosis khó hơn vì thành tế bào khó phá vỡ.", "credit": "Westermann AJ et al., PLoS Pathog 2017;13:e1006033, Figure 2. CC BY 4.0.", "w": 1400, "h": 843}]}
+```
+
 ### Các mẹo
 
 | Bước | Mục đích |

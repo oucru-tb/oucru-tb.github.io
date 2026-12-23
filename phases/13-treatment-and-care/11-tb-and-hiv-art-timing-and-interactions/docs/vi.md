@@ -3,7 +3,7 @@
 > Hai phương pháp điều trị hiệu quả nhưng xung đột nhau, và một chiếc đồng hồ đặt theo CD4.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-09
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp

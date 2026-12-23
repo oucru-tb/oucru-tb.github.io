@@ -46,6 +46,10 @@ Một tổng quan hệ thống kèm phân tích gộp (meta-analysis) theo từn
 
 Kết luận của nhóm tác giả nêu rõ vị thế thực tiễn: giải trình tự các gen ứng viên không đủ nhạy để chẩn đoán kháng bedaquiline trên lâm sàng, nhưng khi xác định được các đột biến cụ thể thì một số đột biến cần được coi là chỉ dấu kháng thuốc, và công cụ hệ gen nhiều khả năng chỉ hiệu quả khi kết hợp với xét nghiệm kiểu hình nhanh ([Nimmo 2024](https://doi.org/10.1016/S2666-5247%2823%2900317-8)). Nghiên cứu có hạn chế do lấy mẫu có chọn lọc và do chỉ xét từng locus đơn lẻ là nguyên nhân gây kháng thuốc.
 
+```media
+{"items": [{"kind": "image", "src": "media/rv0678-variant-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11072239/", "title": "Các thay thế acid amin liên quan đến kháng bedaquiline trên protein MmpR5, do gen Rv0678 mã hóa", "note": "Các vị trí màu tím nằm rải trên nhiều đoạn của protein, phần lớn ở vùng gắn ADN. Không có một điểm nóng duy nhất như ở rpoB, nên khó xây dựng xét nghiệm nhanh dựa trên vài đột biến.", "credit": "Nimmo C et al., Lancet Microbe 2024;5:e164-e172, Figure 3. CC BY 4.0.", "w": 1400, "h": 704}]}
+```
+
 ### Kháng thuốc phân bố không đồng đều
 
 Tổng quan toàn cầu ghi nhận khác biệt rõ theo vùng: cao nhất ở khu vực Đông Địa Trung Hải và thấp nhất ở khu vực Tây Thái Bình Dương; xét theo châu lục thì cao nhất ở châu Phi và thấp nhất ở châu Mỹ ([Sakhi 2026](https://doi.org/10.1186/s12879-026-13171-3)). Trong các nước được phân tích, tỷ lệ báo cáo cao hơn ở Iran, Moldova và Armenia, thấp hơn ở Ý và Philippines, dù cỡ mẫu giữa các nước chênh lệch nhiều.
@@ -59,6 +63,10 @@ Cấu trúc ATP synthase của *M. smegmatis* cho thấy bedaquiline gắn chặ
 Bedaquiline không diệt vi khuẩn ngay. Khi ATP synthase bị ức chế, vi khuẩn tăng hô hấp và chuyển qua lại giữa hai enzyme oxidase cuối chuỗi để giữ mức ATP. Sự linh hoạt này lại tạo cơ hội phối hợp thuốc: khi chuỗi vận chuyển điện tử hoạt động mạnh hơn, clofazimine tạo ra nhiều gốc oxy hoạt động hơn và diệt vi khuẩn nhanh hơn, cả trong ống nghiệm lẫn trong đại thực bào ([Lamprecht 2016](https://doi.org/10.1038/ncomms12393)).
 
 Sau khi tiếp xúc với bedaquiline, vi khuẩn còn kích thích tổng hợp ATP và hoạt hóa hai yếu tố phiên mã Rv0324 và Rv0880, góp phần vào dung nạp thuốc ([Goossens 2020](https://doi.org/10.1128/cmr.00141-20)).
+
+```media
+{"items": [{"kind": "image", "src": "media/electron-transport-drug-targets.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12069392/", "title": "Chuỗi vận chuyển điện tử của vi khuẩn lao và vị trí tác động của thuốc", "note": "Hai enzyme cuối chuỗi là cytochrome bcc/aa₃ và cytochrome bd; vi khuẩn chuyển qua lại giữa hai nhánh này khi bedaquiline ức chế ATP synthase ở bên phải. Clofazimine tác động ở đầu chuỗi, tại NDH-2.", "credit": "Kufa M et al., Acta Pharm Sin B 2025;15:1311-1332, Figure 10. CC BY 4.0.", "w": 790, "h": 399}]}
+```
 
 ### Bên trong bơm đẩy MmpS5-MmpL5
 

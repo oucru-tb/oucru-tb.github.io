@@ -58,6 +58,10 @@ Một tổng quan về thực hành chia sẻ dữ liệu trong nghiên cứu h�
 
 "Thiếu công bằng trong hợp tác" là vấn đề hay gặp nhất trong hệ gen học bệnh lao. Mẫu được thu thập ở một nước gánh nặng cao, giải trình tự ở nơi khác, phân tích ở nơi khác, rồi công bố với đơn vị thu thập mẫu nằm giữa danh sách tác giả. Dữ liệu thì được chia sẻ, còn năng lực thì không.
 
+```media
+{"items": [{"kind": "image", "src": "media/data-provenance-pathway.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817699/", "title": "Bốn bước chia sẻ dữ liệu hệ gen của tác nhân gây bệnh mà vẫn ghi nhận nơi tạo ra dữ liệu", "note": "Các bước gồm mô tả nguồn gốc dữ liệu, gắn mã định danh và điều kiện sử dụng, chia sẻ khi dữ liệu vẫn nằm tại cơ sở gốc, rồi kiểm tra và ghi công. Theo các tác giả, hai bước đầu có thể làm ngay bằng công cụ sẵn có.", "credit": "Uberoi D et al., Bull World Health Organ 2026;104:827-835, Figure 1. CC BY 3.0 IGO.", "w": 1400, "h": 608}]}
+```
+
 ### Cơ hội đã có sẵn
 
 Đại dịch COVID-19 đã mở rộng năng lực giải trình tự tại nhiều nước thu nhập thấp và trung bình: các viện y tế công cộng được trang bị máy móc và nhân lực tại chỗ học được cách giám sát tác nhân gây bệnh theo thời gian thực ([Mboowa 2026](https://doi.org/10.3390/pathogens14100975)). Năng lực đó hiện đã có và đang được dùng chưa đủ cho bệnh lao. Ở những nơi đã sử dụng, hệ gen học hỗ trợ phát hiện nhanh các chủng kháng thuốc và lập bản đồ lây truyền ở độ phân giải cao.

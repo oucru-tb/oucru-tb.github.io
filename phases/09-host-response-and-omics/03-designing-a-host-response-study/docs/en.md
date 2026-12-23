@@ -27,6 +27,10 @@ Sequencing cannot repair a design. This lesson is about the choices made before 
 
 The third row carries a design choice: **longitudinal beats cross-sectional** for treatment response, because each person is their own control and between-person variation disappears.
 
+```media
+{"items": [{"kind": "image", "src": "media/signature-comparator-heatmap.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3734176/", "title": "Why the comparison group decides the conclusion", "note": "The colour bar at the bottom gives each person’s diagnosis. The computer grouped people by gene expression without knowing it. Most healthy controls (blue) fall left of the dotted line; TB (green) falls on the right, mixed with sarcoidosis (grey). Against healthy people alone the signature looks excellent; against other lung disease it is much harder.", "credit": "Bloom CI et al., PLoS One 2013;8:e70630, Figure 1. CC BY 4.0.", "w": 1400, "h": 614}]}
+```
+
 ### Four sources of variation you must control
 
 1. **Time of day.** Immune gene expression follows a circadian rhythm. Draw cases and controls at similar times.

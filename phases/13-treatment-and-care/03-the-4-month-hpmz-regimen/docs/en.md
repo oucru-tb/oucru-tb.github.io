@@ -40,6 +40,10 @@ This is the first shortening of first-line TB treatment in about forty years.
 
 The 2014 trials (REMoxTB, OFLOTUB, RIFAQUIN) swapped in a fluoroquinolone and cut to four months. All three showed more relapse. What was different here was the **rifamycin exposure**: high-dose daily rifapentine with food, not rifampicin. The lesson is that in TB the rifamycin is the backbone, and how much of it reaches the lesion sets how short you can go.
 
+```media
+{"items": [{"kind": "image", "src": "media/lesion-coverage-hypothesis.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812089/", "title": "Hypothesis: regimens that reach the lesion help hard-to-treat patients most", "note": "Compare the two plots on the right. With poor lesion coverage the orange line, people with cavities and many bacilli, falls far below the blue line. With good coverage the lines stay close. This sketch shows the study hypothesis, not a trial result.", "credit": "Ernest JP et al., Nat Commun 2026;17:12061, Figure 1. CC BY 4.0. Panel b only, cropped.", "w": 1400, "h": 570}]}
+```
+
 ### Who it is for, and who it is not for
 
 The regimen is recommended for people aged 12 and over with drug-susceptible pulmonary TB. Before you use it you need to have excluded resistance to rifampicin and, because moxifloxacin is in the regimen, to fluoroquinolones.

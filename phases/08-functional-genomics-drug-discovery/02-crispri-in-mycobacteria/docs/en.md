@@ -66,6 +66,10 @@ A CRISPR interference screen finds that knocking down gene A by 50% stops growth
 
 Both genes are essential, and gene A is the better drug target. A compound against gene A need only inhibit half its activity to be effective, while a compound against gene B must achieve near-complete inhibition, which usually means higher concentrations, a narrower safety margin, and a lower chance of reaching a useful dose in a patient.
 
+```media
+{"items": [{"kind": "image", "src": "media/crispri-lung-screen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170276/", "title": "A CRISPR interference screen in lung cells from infected mice", "note": "Read the three columns: preparing lung cells, preparing the bacterial library, sequencing. The result comes from comparing the abundance of each guide RNA before (Input) and after (Output) the bacteria live in lung cells. A guide that drops out points to a gene the bacterium needs in that setting.", "credit": "Theriault ME et al., mBio 2026;17:e0061026, Figure 1. CC BY 4.0.", "w": 735, "h": 589}]}
+```
+
 ## Take it away
 
 - CRISPR interference uses catalytically inactive Cas9 to block transcription without cutting DNA, giving reversible, tunable knockdown.

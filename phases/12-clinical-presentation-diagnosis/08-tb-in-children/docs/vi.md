@@ -3,7 +3,7 @@
 > Không phải người lớn thu nhỏ: nguy cơ khác, xét nghiệm kém hơn, ít thời gian hơn.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
@@ -33,6 +33,10 @@ Trước khi có thuốc điều trị, những nghiên cứu đoàn hệ tỉ m
 - **Hình ảnh khó đọc.** Hạch rốn phổi to chèn ép đường thở là hình ảnh đặc trưng của lao sơ nhiễm, và mức độ đồng thuận giữa những người đọc phim nhi là thấp.
 
 Hệ quả: **phần lớn trẻ em không thể có chẩn đoán vi sinh**, và vì vậy hướng dẫn của WHO cho phép bắt đầu điều trị trên cơ sở lâm sàng ở một trẻ có bệnh cảnh gợi ý, có tiền sử tiếp xúc và có hình ảnh phù hợp. Chờ khẳng định ở một trẻ nhỏ đang bệnh mới là sai lầm, chứ không phải điều trị khi chưa có khẳng định.
+
+```media
+{"items": [{"kind": "image", "src": "media/child-primary-tb-spine.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "Lao phổi tiên phát kèm lao cột sống ngực ở một trẻ ba tuổi", "note": "A: thâm nhiễm thùy trên trái (mũi tên) khá mờ và dễ bỏ sót; đầu mũi tên chỉ phần mềm cạnh cột sống phồng lên. B, cộng hưởng từ: vùng đông đặc và áp xe cạnh cột sống hiện rõ. Ở trẻ nhỏ, cần tìm tổn thương ngoài phổi ngay cả khi phim phổi ít bất thường.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 1. CC BY 4.0.", "w": 755, "h": 342}]}
+```
 
 ### Tiền sử tiếp xúc là một xét nghiệm chẩn đoán
 

@@ -41,6 +41,10 @@ Berry and colleagues profiled whole blood in TB patients, people with latent inf
 
 That last observation reframed latent infection from a binary state into a spectrum, which is what Phase 03 lesson 04 describes.
 
+```media
+{"items": [{"kind": "image", "src": "media/blood-signature-pathways.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3734176/", "title": "Blood gene expression in TB, sarcoidosis, pneumonia, lung cancer and healthy controls", "note": "Each column is a person, each row a transcript; red is raised, blue is lowered. The middle cluster, which holds the interferon genes, is raised in TB (green) but also in sarcoidosis (grey). The interferon response is prominent in TB but not unique to it.", "credit": "Bloom CI et al., PLoS One 2013;8:e70630, Figure 2. CC BY 4.0.", "w": 1383, "h": 1500}]}
+```
+
 ```quiz
 [
  {"q": "A person with HIV has a CD4 count of 60 and a negative sputum Xpert, but you still suspect TB. Why might a host-response signature help here?", "options": ["It detects bacterial DNA more sensitively than Xpert", "It measures the immune reaction, which does not depend on how many bacilli are in the sample", "It replaces the need for culture confirmation", "It is unaffected by HIV"], "answer": 1, "explain": "Host signatures are independent of bacillary load in the specimen. Note that HIV does change the signature, which is one reason signatures must be validated separately in people living with HIV."},

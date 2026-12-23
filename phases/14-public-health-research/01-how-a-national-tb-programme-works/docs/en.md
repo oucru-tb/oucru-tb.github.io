@@ -47,6 +47,10 @@ Two reasons stand out ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.10143
 
 A notification figure is therefore a measure of the health system as much as of the epidemic.
 
+```media
+{"items": [{"kind": "image", "src": "media/viet-nam-estimate-notification.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8061668/", "title": "Estimated incidence and notifications in the Philippines and Viet Nam, 2000 to 2018", "note": "The gap between the solid and dashed lines is people not found or not reported. In Viet Nam the gap narrowed mainly because estimated incidence fell; notifications stayed almost flat. The pale band is the uncertainty of the estimate.", "credit": "Viney K et al., Bull World Health Organ 2021;99:330-341A, Figure 1. CC BY 3.0 IGO.", "w": 1400, "h": 652}]}
+```
+
 ### The care cascade as the programme's self-assessment
 
 A **care cascade** shows the proportion of people reaching each milestone along the care pathway, from the number with the disease in the population to those completing treatment well; the gaps between milestones are the people lost at each stage ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)). Lesson 14-02 covers it in detail.

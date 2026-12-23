@@ -36,6 +36,10 @@ Bộ gen dài 4,4 Mb và khoảng 10% là vùng lặp: họ gen PE/PPE, các b�
 
 Đó là lý do pipeline short read che (mask) các vùng lặp (xem bài 04-07), còn pipeline long read thì không cần.
 
+```media
+{"items": [{"kind": "image", "src": "media/short-vs-long-read-coverage.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9932330/", "title": "Phần bộ gen M. tuberculosis được bao phủ khi giải trình tự bằng đoạn đọc ngắn, đoạn đọc dài và phối hợp cả hai", "note": "Màu vàng là đoạn đọc ngắn, màu xanh là đoạn đọc dài, màu đỏ là phối hợp. Trong biểu đồ tròn B, vạch đen là nơi thiếu độ phủ. Vòng đoạn đọc ngắn có nhiều vạch nhất, phần lớn nằm ở các gen PE/PPE (chữ đỏ).", "credit": "Di Marco F et al., Front Microbiol 2023;14:1104456, Figure 2. CC BY 4.0.", "w": 1400, "h": 827}]}
+```
+
 ### Vì sao kiểu lỗi quan trọng
 
 Dự đoán kháng thuốc dựa trên từng base. Một lỗi thay thế base tạo ra đột biến *rpoB* giả sẽ cho báo cáo "kháng rifampicin" sai. Một lỗi thêm/mất base trong đoạn homopolymer của *katG* tạo ra dịch khung giả, và cũng được đọc thành kháng thuốc.

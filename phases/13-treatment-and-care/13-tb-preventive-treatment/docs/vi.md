@@ -3,7 +3,7 @@
 > Tìm những người có nguy cơ đủ cao để xứng đáng dùng thuốc, và cho họ phác đồ họ sẽ uống hết.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 03-07
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -38,6 +38,10 @@ Mọi thứ phụ thuộc vào việc **loại trừ lao hoạt động trước
 | 6H hoặc 9H: isoniazid hàng ngày | 6 hoặc 9 tháng | Chuẩn cũ; điểm yếu là tỷ lệ hoàn thành |
 
 Hãy để ý quy luật: các phác đồ mới không hiệu quả hơn nhiều, mà là **dễ hoàn thành hơn**. Một phác đồ được 80% người uống hết tốt hơn một phác đồ tốt hơn nhưng chỉ 50% uống hết.
+
+```media
+{"items": [{"kind": "image", "src": "media/tpt-completion-by-regimen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8439495/", "title": "Tỷ lệ hoàn thành điều trị dự phòng lao theo phác đồ, ở người nhiễm HIV trong các thử nghiệm ngẫu nhiên", "note": "Mỗi chấm là một nhánh thử nghiệm, chấm càng to thì càng đông người. INH là isoniazid, số đứng trước là số tháng. Các phác đồ 3HP và 1HP ở bên phải đều trên 85%, còn isoniazid 24 và 72 tháng dưới 50%. Isoniazid 6 tháng dao động rất rộng giữa các thử nghiệm.", "credit": "Yanes-Lane M et al., PLoS Med 2021;18:e1003738, Figure 3. CC BY 4.0.", "w": 1400, "h": 902}]}
+```
 
 ### Xét nghiệm nhiễm lao: khi nào nó thay đổi điều gì
 

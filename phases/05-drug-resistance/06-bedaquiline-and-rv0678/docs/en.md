@@ -46,6 +46,10 @@ A systematic review and individual-isolate meta-analysis assembled 18 studies an
 
 The authors' conclusion states the practical position plainly: sequencing candidate genes is insufficiently sensitive to diagnose clinical bedaquiline resistance, but where specific mutations are identified, some should be assumed to indicate resistance, and genomic tools are most likely to be effective combined with rapid phenotypic diagnostics ([Nimmo 2024](https://doi.org/10.1016/S2666-5247%2823%2900317-8)). The study was limited by selective sampling and by considering single loci as causative.
 
+```media
+{"items": [{"kind": "image", "src": "media/rv0678-variant-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11072239/", "title": "Substitutions linked to bedaquiline resistance on the protein MmpR5, encoded by Rv0678", "note": "The purple positions are spread over many parts of the protein, mostly in the DNA-binding domain. There is no single hot spot as in rpoB, so a rapid test built on a few mutations is hard to make.", "credit": "Nimmo C et al., Lancet Microbe 2024;5:e164-e172, Figure 3. CC BY 4.0.", "w": 1400, "h": 704}]}
+```
+
 ### Resistance is not evenly distributed
 
 The global review found marked regional variation: highest in the Eastern Mediterranean region and lowest in the Western Pacific, and across continents highest in Africa and lowest in the Americas ([Sakhi 2026](https://doi.org/10.1186/s12879-026-13171-3)). Reported rates were higher in Iran, Moldova and Armenia and lower in Italy and the Philippines among the countries analysed, though sample sizes varied widely between them.
@@ -59,6 +63,10 @@ Structures of *M. smegmatis* ATP synthase show bedaquiline held tightly in pocke
 Bedaquiline does not kill at once. When ATP synthase is blocked, the bacterium increases respiration and switches between its two terminal oxidases to hold its ATP level. That flexibility creates an opening for combinations: as the electron transport chain runs harder, clofazimine generates more reactive oxygen species and kills faster, both in the test tube and in macrophages ([Lamprecht 2016](https://doi.org/10.1038/ncomms12393)).
 
 After exposure to bedaquiline, bacteria also stimulate ATP synthesis and activate the transcription factors Rv0324 and Rv0880, which contribute to tolerance ([Goossens 2020](https://doi.org/10.1128/cmr.00141-20)).
+
+```media
+{"items": [{"kind": "image", "src": "media/electron-transport-drug-targets.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12069392/", "title": "The electron transport chain of M. tuberculosis and where drugs act", "note": "The two terminal enzymes are cytochrome bcc/aa₃ and cytochrome bd; the bacterium shifts between these branches when bedaquiline blocks ATP synthase on the right. Clofazimine acts at the start of the chain, at NDH-2.", "credit": "Kufa M et al., Acta Pharm Sin B 2025;15:1311-1332, Figure 10. CC BY 4.0.", "w": 790, "h": 399}]}
+```
 
 ### Inside the MmpS5-MmpL5 pump
 

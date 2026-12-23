@@ -32,6 +32,10 @@ The necrotic core is the recurring dividing line. In human disease, granulomas w
 
 This explains the C3HeB/FeJ strain's place in the field. Its susceptibility traces to the **sst1 locus** on chromosome 1, identified by Kramnik and colleagues from a cross with resistant C57BL/6 mice; sst1 controls granuloma formation and lung necrosis, and the *Ipr1* gene within it is responsible ([Nangpal 2025](https://doi.org/10.3389/fcimb.2025.1572547), lesson 10-07).
 
+```media
+{"items": [{"kind": "image", "src": "media/mouse-necrotic-granuloma.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9211424/", "title": "A centrally necrotic granuloma in the lung of a mouse overexpressing interleukin-13", "note": "The letter n marks necrosis and c a cellular lesion. Panel C shows the fibrous cuff in blue, panel D the rim of macrophages in brown. This is a genetically modified BALB/c line, not in the table above. It shows the structure that ordinary BALB/c mice do not form.", "credit": "Walter K et al., Antimicrob Agents Chemother 2022;66:e0158821, Figure 1. CC BY 4.0.", "w": 666, "h": 534}]}
+```
+
 ### Beyond animals
 
 Three-dimensional tissue models, **lung-on-chip** infection models, in vitro granuloma models and **organoids** are newer systems ([Nangpal 2025](https://doi.org/10.3389/fcimb.2025.1572547)). Organoids are self-organising multicellular aggregates grown from stem cells that reproduce the structure and cellular heterogeneity of human tissue.

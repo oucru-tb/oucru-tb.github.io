@@ -42,6 +42,10 @@ Nimmo và cộng sự theo dõi đa dạng trong ký chủ suốt quá trình đ
 
 Cách đọc thực tế: một biến thể kháng thuốc thiểu số thường không phải nhiễu, và thường không biến mất. Nhưng điều ngược lại, rằng bạn có thể thấy kháng thuốc sắp đến từ trong dữ liệu trước khi nó đến, thì không có bằng chứng ủng hộ.
 
+```media
+{"items": [{"kind": "image", "src": "media/allele-frequency-competition.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7884073/", "title": "Tần suất các đột biến kháng thuốc thay đổi giữa hai lần lấy mẫu ở năm người bệnh", "note": "Mỗi đường là một đột biến. Ở hai ô đầu, nhiều đột biến tần suất thấp cùng tồn tại, sau đó chỉ một đột biến chiếm toàn bộ quần thể còn các đột biến khác biến mất. Đó là dấu hiệu các dòng vi khuẩn cạnh tranh trong cùng một người bệnh.", "credit": "Vargas R et al., eLife 2021;10:e61805, Figure 2. CC BY 4.0. Đã cắt, chỉ lấy phần A.", "w": 701, "h": 313}]}
+```
+
 ### Vì sao nuôi cấy che giấu điều này
 
 Một chủng nuôi cấy dương tính là sản phẩm của nhiều tuần chọn lọc trong một chai không có thuốc. Nếu quần thể kháng thiểu số phải trả giá về độ khỏe, nó có thể bị lấn át và biến mất. Nếu môi trường tình cờ ưu ái nó, nó có thể chiếm lĩnh. Cách nào thì tỷ lệ trong chai cũng không phải tỷ lệ trong phổi.

@@ -30,6 +30,14 @@ The fix is to be clear about what the film can and cannot do. **A chest radiogra
 
 The last row is the one that causes harm. Many people carry the scars of treated TB for life. A patient with fibrotic upper-lobe change and a cough may have bronchiectasis, a new infection, aspergillosis or recurrent TB, and the film alone cannot tell you which.
 
+```media
+{"items": [{"kind": "image", "src": "media/cxr-cavity-followup.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "A right upper lobe cavity followed for five years", "note": "A: a thick-walled cavity (arrows). B: two years later it has healed with fibrosis. C and D: five years later, a round opacity in the old cavity is a fungal ball, with an air crescent on CT. A new abnormality in an old scar is not automatically relapse.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 2. CC BY 4.0.", "w": 755, "h": 752}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/ct-tree-in-bud-cavity.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "Tree-in-bud nodules, a cavity and traction bronchiectasis on CT", "note": "Black arrowheads mark small nodules joined to branching airways, like buds on a twig. The white arrowhead in B is a cavity; the arrows are dilated bronchi. These signs suggest spread through the airways, but other infections can look the same.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 4. CC BY 4.0.", "w": 755, "h": 356}]}
+```
+
 ### Where radiography is weakest
 
 - **People living with HIV**, especially with low CD4, often have atypical films: lower zone disease, lymphadenopathy, or a normal radiograph with culture-positive TB.

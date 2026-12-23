@@ -38,6 +38,10 @@ Typical fluid: a **lymphocyte-predominant exudate**, with protein high, glucose 
 
 A practical sequence: fluid for cell count, protein, ADA, Xpert and culture; **pleural biopsy in the same session** where it is available; sputum sent even if the patient has no cough.
 
+```media
+{"items": [{"kind": "image", "src": "media/pleural-ultrasound-septations.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13000056/", "title": "Ultrasound of tuberculous pleural effusion: thin fibrin strands (a) and thick septa (b)", "note": "Black areas are fluid. In a, strands are thin and mobile. In b, thick septa divide the space into compartments, so drainage is hard to complete. Ultrasound helps choose where to aspirate and biopsy.", "credit": "Inchingolo R et al., J Ultrasound 2026;29:1-11, Figure 2. CC BY 4.0.", "w": 708, "h": 273}]}
+```
+
 ### Pericardial TB
 
 The presentation is a spectrum from an incidental effusion to tamponade to constriction. The same principles apply, with three additions:
@@ -45,6 +49,10 @@ The presentation is a spectrum from an incidental effusion to tamponade to const
 1. **Echocardiography** is the first-line imaging test; look for effusion, fibrin strands and signs of tamponade or constriction.
 2. **Pericardiocentesis** is both diagnostic and therapeutic in tamponade. Send fluid for the same panel; pericardial biopsy where available.
 3. **Corticosteroids**: the IMPI trial randomised patients with tuberculous pericarditis to prednisolone and to *Mycobacterium indicus pranii*. Neither reduced the primary composite outcome, though prednisolone reduced constrictive pericarditis and hospitalisation. Guidance therefore varies and the HIV-positive subgroup is an area of concern.
+
+```media
+{"items": [{"kind": "image", "src": "media/pericardial-effusion-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "TB pericarditis with pleurisy in one patient", "note": "A: an enlarged, water-bottle heart shadow. B: grey fluid surrounds the heart. C and D: a thickened, enhancing pericardium (white arrowheads) with pleural fluid and thickening (small arrows). The disease sits in the membrane, which is where to sample.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 11. CC BY 4.0.", "w": 755, "h": 752}]}
+```
 
 ### The clinical decision
 

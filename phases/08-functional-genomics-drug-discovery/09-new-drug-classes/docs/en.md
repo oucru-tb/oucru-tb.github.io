@@ -23,6 +23,10 @@ Linezolid is a **repurposed oxazolidinone**, developed for other bacteria and br
 
 A systematic search of the literature identified eight oxazolidinones besides linezolid: **sutezolid, tedizolid, delpazolid, eperezolid, radezolid, contezolid, posizolid and TBI-223**, with 32 preclinical and 21 clinical studies between them ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
 
+```media
+{"items": [{"kind": "image", "src": "media/oxazolidinone-structures.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11207443/", "title": "Structures of linezolid and seven other oxazolidinones studied for TB", "note": "The five-membered ring with oxygen and nitrogen is shared by the whole class. The groups on either side vary, and that is where differences in potency and toxicity come from. Radezolid is not shown.", "credit": "Chen RH et al., Pharmaceutics 2024;16:818, Figure 1. CC BY 4.0.", "w": 773, "h": 337}]}
+```
+
 ### Where each one stands
 
 | Compound | Status |

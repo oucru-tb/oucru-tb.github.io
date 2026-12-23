@@ -35,6 +35,10 @@ Ba phương pháp, thường kết hợp:
 
 Mỗi phương pháp trả lời một câu hỏi khác nhau, và chỉ dùng bộ mẫu là yếu nhất, vì nó bỏ qua toàn bộ những gì xảy ra trước khi đọc. Các nghiên cứu về kiểm tra năng lực bằng bộ mẫu và đọc lại mù trong mạng lưới quốc gia đã cho thấy cả hai đều phát hiện được sai sót thật và rằng sai sót tập trung ở một thiểu số cơ sở.
 
+```media
+{"items": [{"kind": "image", "src": "media/eqa-blinded-rechecking.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5661208/", "title": "Quy trình đọc lại mù tiêu bản qua ba tuyến phòng xét nghiệm, ví dụ ở Tajikistan", "note": "Tiêu bản đi từ tuyến cơ sở lên tuyến trung gian để đọc lại mù, rồi kết quả được tổng hợp ở tuyến quốc gia. Mũi tên phản hồi ở phía trên là phần hay bị bỏ quên: nếu kết quả không quay về nơi đọc ban đầu, sai sót sẽ không được sửa.", "credit": "Chang E et al., Cent Asian J Glob Health 2015;4:230, Figure 1. CC BY 4.0.", "w": 704, "h": 338}]}
+```
+
 ### Sai sót đều có tên gọi
 
 | Sai sót | Điều đã xảy ra | Nguyên nhân thường gặp |

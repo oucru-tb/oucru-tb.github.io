@@ -3,7 +3,7 @@
 > Điều trị đang có tác dụng. Chính vì vậy mà người bệnh trông có vẻ nặng hơn.
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 03-08
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp

@@ -3,7 +3,7 @@
 > Tác dụng phụ làm ngừng điều trị, và ngừng điều trị chính là cách tạo ra kháng thuốc.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 13-02
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
@@ -41,9 +41,17 @@
 
 Đừng cho lại tất cả cùng lúc, và đừng khởi động lại y nguyên phác đồ cũ.
 
+```media
+{"items": [{"kind": "image", "src": "media/antituberculosis-drug-liver-injury.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/", "title": "Cơ chế có thể gây tổn thương gan của isoniazid (INH), rifampicin (RIF) và pyrazinamide (PYZ)", "note": "Theo dõi nhánh isoniazid bên trái: enzyme NAT2 quyết định tốc độ chuyển hóa, còn rifampicin đẩy thêm isoniazid về phía hydrazine. Vì cả ba thuốc cùng dẫn đến một kết cục, cần cho dùng lại từng thuốc một. Các cơ chế này chưa được hiểu đầy đủ.", "credit": "Kumar R et al., World J Hepatol 2025;17:106618, Figure 1. CC BY-NC 4.0.", "w": 771, "h": 411}]}
+```
+
 ### Kéo dài QT trong các phác đồ lao kháng thuốc hiện nay
 
 Bedaquiline, delamanid, clofazimine và các fluoroquinolone đều kéo dài khoảng QT, và phác đồ hiện nay phối hợp nhiều thuốc trong số đó. Quy tắc thực hành: làm điện tâm đồ nền, chỉnh kali, magie và canxi, biết người bệnh còn dùng thuốc kéo dài QT nào khác, và dùng QTcF chứ không dùng QT chưa hiệu chỉnh. Hãy hành động khi QTcF trên 500 ms được khẳng định.
+
+```media
+{"items": [{"kind": "image", "src": "media/bedaquiline-qt-change.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070233/", "title": "Mức kéo dài QT trung bình khi điều trị bằng bedaquiline", "note": "Ước lượng gộp là khoảng 20 mili giây (khoảng tin cậy 95% từ 12 đến 27). Mức tăng trung bình này nhỏ hơn nhiều so với ngưỡng hành động, nhưng các nghiên cứu rất khác nhau (I² = 98%) và số trung bình không cho biết từng người. Vì vậy vẫn cần điện tâm đồ nền và theo dõi.", "credit": "Liastuti LD et al., Glob Cardiol Sci Pract 2025;2025:e202553, Figure 2. CC BY 4.0.", "w": 812, "h": 471}]}
+```
 
 ### aDSM: vì sao báo cáo lại quan trọng
 

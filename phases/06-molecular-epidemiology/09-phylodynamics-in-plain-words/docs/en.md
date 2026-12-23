@@ -33,6 +33,10 @@ The difference between clinical and model strains was significant on meta-regres
 
 The authors' conclusion is the usable one: the rate in clinical strains is **below 1 SNP per genome per year**. That is the number behind the 12-SNP and 5-SNP thresholds of lesson 06-05: at roughly half a SNP a year, 12 SNPs is on the order of two decades of divergence and 5 SNPs on the order of a decade, including the time spent latent in both patients.
 
+```media
+{"items": [{"kind": "image", "src": "media/clock-rates.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6759198/", "title": "Estimated molecular clock rates for different lineages and data sets of M. tuberculosis", "note": "Each point is an estimate and the vertical bar is its 95% interval. The y axis is logarithmic. Many bars are long and estimates differ between lineages, so SNPs should not be converted to years with one fixed number.", "credit": "Menardo F et al., PLoS Pathog 2019;15:e1008067, Figure 2. CC BY 4.0.", "w": 1400, "h": 1078}]}
+```
+
 ### What the prediction interval means
 
 The 95% prediction interval of 0.04 to 1.22 is wider than the confidence interval, and it is the one to quote when applying the rate to a new outbreak. The confidence interval says where the average rate lies; the prediction interval says what rate the next study might find. With heterogeneity at I² = 92.7%, a single cluster can plausibly be evolving two or three times faster or slower than the pooled estimate.
@@ -47,6 +51,10 @@ With a calibrated clock, a dated phylogeny supports inferences the tree alone do
 - **Population size over time.** Whether the number of infections carrying this lineage has been growing, flat or shrinking.
 - **Effective reproduction number.** Estimated from how the tree branches, which can be compared with the number from case notifications.
 - **Importation against local transmission.** Whether the lineage arrived recently from elsewhere or has been circulating locally for decades.
+
+```media
+{"items": [{"kind": "image", "src": "media/effective-population-size.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804184/", "title": "Effective population size of M. tuberculosis lineages in Botswana, estimated over time", "note": "Each line is a lineage, the shading is uncertainty, and the y axis is logarithmic. A rising line suggests that the lineage was spreading. Uncertainty is very wide in the distant past. The HIV milestones coincide in time; the plot alone does not prove cause.", "credit": "Wang Q et al., Sci Rep 2025;16:1813, Figure 2. CC BY 4.0.", "w": 669, "h": 367}]}
+```
 
 ### The main limitation
 

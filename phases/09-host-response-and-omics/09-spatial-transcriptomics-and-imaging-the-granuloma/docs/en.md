@@ -38,6 +38,10 @@ In other words, a zone that is actively immunoregulatory, sitting inside a lesio
 
 That is the pattern worth noticing: a spatial finding in tissue, confirmed as a measurable signal in blood. Tissue tells you what to look for; blood is what you can sample.
 
+```media
+{"items": [{"kind": "image", "src": "media/mibi-human-granuloma.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8810384/", "title": "A human TB granuloma imaged by MIBI-TOF", "note": "Panel b: the same granuloma, one protein per small tile. PD-L1 sits in the same area as CD11c and CD206, which are myeloid markers. Panel d: every cell is coloured by type, with macrophages (orange) in the middle and CD4 T cells (blue) towards the outside.", "credit": "McCaffrey EF et al., Nat Immunol 2022;23:318-329, Figure 1. CC BY 4.0. Panels b, d only, cropped.", "w": 389, "h": 432}]}
+```
+
 ### Why position matters mechanistically
 
 A bacterium in the caseous centre faces low oxygen, low pH and few immune cells. The same bacterium 200 micrometres away is surrounded by activated macrophages. In lesson 02-08 those two environments produce different bacterial physiology and different drug susceptibility; in lesson 13-07 they produce different drug penetration. Position is not decoration.

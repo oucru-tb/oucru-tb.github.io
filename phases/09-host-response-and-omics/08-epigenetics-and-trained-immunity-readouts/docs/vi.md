@@ -42,6 +42,10 @@ Hệ ngoại di truyền (epigenome) là lớp khiến điều này đo được
 
 Dòng cuối không phải tùy chọn. Một dấu ngoại di truyền là một giả thuyết; miễn dịch huấn luyện là một tuyên bố về **chức năng** nên cần phép đo chức năng.
 
+```media
+{"items": [{"kind": "image", "src": "media/trained-immunity-epigenetics.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13842775/", "title": "Các lớp điều hòa ngoại di truyền trong miễn dịch huấn luyện", "note": "Phần A là các dấu histone thường đo: H3K4me3 ở promoter, H3K4me1 và H3K27ac ở enhancer. Phần B là mô hình đề xuất về cách tế bào giữ dấu ấn sau khi kích thích ban đầu đã hết. Tác giả ghi rõ chưa biết mô hình này có đúng với mọi loại tế bào hay không.", "credit": "Deng Y et al., Front Immunol 2026;17:1966923, Figure 2. CC BY 4.0.", "w": 1400, "h": 924}]}
+```
+
 ### Thí nghiệm thử thách trên người
 
 Arts và cộng sự đi xa hơn trong một nghiên cứu ngẫu nhiên có đối chứng (randomised controlled trial) giả dược trên người. Tiêm BCG gây tái lập trình ngoại di truyền trên toàn hệ gen của bạch cầu đơn nhân và **bảo vệ chống nhiễm thực nghiệm bằng chủng vắc-xin sốt vàng giảm độc lực**. Mức giảm virus trong máu tương quan với tăng **IL-1beta**, chứ không tương quan với đáp ứng IFN-gamma đặc hiệu.

@@ -34,6 +34,10 @@ A panel is designed backwards from the regimen. Typical contents: *rpoB* for rif
 
 Two design rules matter. Where resistance mutations are scattered across a gene rather than clustered in a hotspot, as in *pncA* and *Rv0678*, the panel must cover the whole gene. And primer sites must avoid lineage-defining single nucleotide polymorphisms, or amplification will fail in some lineages and succeed in others, producing drug-specific no-calls that look like a laboratory problem rather than a design flaw.
 
+```media
+{"items": [{"kind": "image", "src": "media/deeplex-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8174722/", "title": "Targeted sequencing result from one sputum sample: each segment is a drug and its target genes", "note": "Red means a resistance-associated mutation, green means none was found, and blue means a mutation of uncertain meaning. Orange zones have lower read depth, so a small resistant subpopulation is harder to detect there. This strain is resistant to several first-line drugs.", "credit": "Jouet A et al., Eur Respir J 2021;57:2002338, Figure 1. CC BY 4.0.", "w": 600, "h": 639}]}
+```
+
 ### How accurate is targeted sequencing
 
 A systematic review and meta-analysis of 24 accuracy studies, mostly against phenotypic testing, gives pooled figures across all drugs of **94.1% sensitivity** (95% credible interval 90.9–96.3) and **98.1% specificity** (97.0–98.9) ([Schwab 2024](https://doi.org/10.1016/S1473-3099%2824%2900263-9)).

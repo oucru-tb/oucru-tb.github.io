@@ -35,6 +35,10 @@ The MIC is the other half of every one of these ratios. A strain with a borderli
 - **Drug interactions.** Rifampicin induces CYP3A4 and reduces exposure to many co-administered drugs, including bedaquiline, some antiretrovirals, hormonal contraceptives and anticoagulants. This runs in both directions.
 - **Food.** Rifampicin absorption falls with food; rifapentine absorption rises with it.
 
+```media
+{"items": [{"kind": "image", "src": "media/child-drug-exposure-by-weight.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9155615/", "title": "Exposure to four first-line drugs in children, by weight band", "note": "Red dashed lines are adult reference values. Children within one weight band differ widely. The lightest group, 4 to 7.9 kg, has low rifampicin and pyrazinamide exposure; ethambutol is below the reference in almost every band.", "credit": "Chabala C et al., Clin Infect Dis 2022;74:1767-1775, Figure 1. CC BY 4.0.", "w": 728, "h": 599}]}
+```
+
 ### What therapeutic drug monitoring is for
 
 TDM measures the person's actual concentration and lets you adjust the dose. It is not routine. Use it when:

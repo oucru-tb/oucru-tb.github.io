@@ -25,6 +25,10 @@ Hướng dẫn hợp nhất năm 2025 của WHO và sổ tay vận hành đặt 
 
 Đó là câu cần nhớ. Giải trình tự có đích không thay thế Xpert ở đầu vào, và không thay thế giải trình tự toàn bộ hệ gen ở đầu ra. Nó thay thế khoảng chờ dài ở giữa.
 
+```media
+{"items": [{"kind": "image", "src": "media/tngs-specimen-to-report.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839338/", "title": "Quy trình giải trình tự có đích từ bệnh phẩm đến phiếu kết quả", "note": "Quy trình bắt đầu sau khi xét nghiệm phân tử ban đầu đã xác nhận lao. Lưu ý hai nhánh bên phải: chuyển sang ADN từ nuôi cấy khi tải lượng vi khuẩn trong bệnh phẩm quá thấp, và làm thêm xét nghiệm khi kết quả không rõ ràng.", "credit": "Jung S, Biomedicines 2026;14:93, Figure 1. CC BY 4.0.", "w": 758, "h": 1335}]}
+```
+
 ### Kỹ thuật này chính xác đến đâu
 
 Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) về độ chính xác chẩn đoán (PROSPERO CRD42022368707) đã sàng 2.920 báo cáo, chọn 124 bài cho tổng quan và đưa 24 nghiên cứu độ chính xác vào phân tích gộp, phần lớn so với kháng sinh đồ kiểu hình ([Schwab 2024](https://doi.org/10.1016/S1473-3099%2824%2900263-9)):

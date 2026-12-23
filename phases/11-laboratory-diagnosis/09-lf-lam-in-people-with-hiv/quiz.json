@@ -62,21 +62,21 @@
    "options": {
     "en": [
      "It is cheap",
-     "Randomised trials (LAM-RCT and STAMP) showed it reduces mortality",
+     "A randomised trial (LAM-RCT) showed lower mortality when it guided treatment in inpatients with HIV",
      "It replaces culture",
      "It detects drug resistance"
     ],
     "vi": [
      "Nó rẻ",
-     "Các thử nghiệm ngẫu nhiên (LAM-RCT và STAMP) cho thấy nó làm giảm tử vong",
+     "Một thử nghiệm ngẫu nhiên (LAM-RCT) cho thấy tử vong giảm khi dùng xét nghiệm này để định hướng điều trị cho người bệnh nội trú nhiễm HIV",
      "Nó thay thế được nuôi cấy",
      "Nó phát hiện kháng thuốc"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Very few TB diagnostics have randomised mortality evidence. This one does.",
-    "vi": "Rất ít xét nghiệm chẩn đoán lao có bằng chứng ngẫu nhiên về tử vong. Xét nghiệm này thì có."
+    "en": "Very few TB diagnostics have randomised mortality evidence. In STAMP the overall reduction was not significant; lower mortality was seen only in high-risk subgroups.",
+    "vi": "Rất ít xét nghiệm chẩn đoán lao có bằng chứng về tử vong từ thử nghiệm ngẫu nhiên. Trong STAMP, mức giảm chung không có ý nghĩa thống kê; tử vong chỉ thấp hơn ở các phân nhóm nguy cơ cao."
    }
   },
   {

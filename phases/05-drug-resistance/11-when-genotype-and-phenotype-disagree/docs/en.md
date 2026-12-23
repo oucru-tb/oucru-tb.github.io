@@ -29,6 +29,10 @@ Disagreement is not a failure of the laboratory. It is informative, and the kind
 
 **5. Silent mutations and probe failure.** A synonymous change disturbs probe binding and the assay reports resistance where the protein is unchanged (lesson 05-03).
 
+```media
+{"items": [{"kind": "image", "src": "media/heteroresistance-population-profile.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9559723/", "title": "Fraction of bacteria that survive as drug concentration rises", "note": "The grey line is a susceptible strain: most cells die at the MIC. The blue line is a heteroresistant population, which declines slowly because resistant cells are mixed in. A test at one concentration cannot tell this line from the other two.", "credit": "Singh A et al., Front Cell Infect Microbiol 2022;12:938032, Figure 1. CC BY 4.0.", "w": 1400, "h": 1108}]}
+```
+
 ### What real discordance looks like
 
 A study of 265 clinical isolates tested in parallel on Löwenstein-Jensen medium and the MGIT 960 system between 2016 and 2023 found **11.7% discordance (31 of 265)**: 17 Löwenstein-Jensen resistant and MGIT susceptible, 14 the reverse ([Chen 2026](https://doi.org/10.1128/spectrum.03261-25)). Note that both arms were phenotypic: two culture methods disagreed with each other.

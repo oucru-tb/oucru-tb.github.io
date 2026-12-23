@@ -29,6 +29,10 @@ Chữ "dấu ấn sinh học" bao trùm ba nhiệm vụ cần những bằng ch�
 
 Một dấu ấn đã được thẩm định cho nhiệm vụ này không chuyển sang được nhiệm vụ khác.
 
+```media
+{"items": [{"kind": "image", "src": "media/eba-biomarker-trajectories.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13733376/", "title": "Diễn biến các dấu ấn vi khuẩn trong hai tuần đầu điều trị, theo từng người bệnh", "note": "Mỗi đường xám là một người bệnh, đường màu là trung vị. Số khuẩn lạc (CFU) và lượng RNA vi khuẩn (TB-MBLA) giảm; thời gian đến khi nuôi cấy dương tính (TTP) tăng. Mức dao động giữa các người bệnh rất lớn so với thay đổi chung.", "credit": "McClean MCW et al., CPT Pharmacometrics Syst Pharmacol 2026;15:e70311, Figure 1. CC BY 4.0.", "w": 1064, "h": 595}]}
+```
+
 ### Y văn thử nghiệm lâm sàng cho thấy gì
 
 Một tổng quan hệ thống (systematic review) về dấu ấn sinh học đo hiệu quả điều trị trong thử nghiệm lâm sàng (PROSPERO CRD42021225507) đã phân tích **41 nghiên cứu, 5.884 người tham gia và 678 dấu ấn sinh học mới**, đối chiếu từng dấu ấn với ngưỡng trong hồ sơ đặc tính sản phẩm mục tiêu của WHO ([McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306)). Kết quả đáng suy nghĩ:

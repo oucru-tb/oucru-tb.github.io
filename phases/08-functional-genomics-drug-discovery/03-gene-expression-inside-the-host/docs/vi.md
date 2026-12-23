@@ -37,6 +37,10 @@ Ba khác biệt về cơ chế so với *E. coli* có ý nghĩa khi diễn giả
 
 Điểm về yếu tố sigma có ý nghĩa thực tiễn nhất. Một vi khuẩn có nhiều yếu tố sigma có thể chuyển cả một chương trình biểu hiện gen cùng lúc, và đó đúng là điều cần thiết để thích nghi với môi trường vật chủ luôn thay đổi.
 
+```media
+{"items": [{"kind": "image", "src": "media/rnap-rbpa-card.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12288462/", "title": "RbpA và CarD tham gia điều hòa RNA polymerase của M. tuberculosis", "note": "Phần A: khi không có RbpA, RNA polymerase gắn yếu tố sigma B tự ghép thành phức hợp tám đơn vị không hoạt động. RbpA ngăn quá trình này và đưa enzyme về dạng hoạt động. Phần B: vị trí của RbpA (tím) và CarD (xanh lục đậm) trên phức hợp mở.", "credit": "Hazra N and Mukhopadhyay J, J Bacteriol 2025;207:e0015425, Figure 5. CC BY 4.0.", "w": 683, "h": 684}]}
+```
+
 ### Đọc biểu hiện gen bên trong vật chủ
 
 Đo hoạt động phiên mã trong đờm người bệnh, trong đại thực bào nhiễm khuẩn hay trong mô động vật khó về mặt kỹ thuật, vì cùng lý do với giải trình tự hệ gen quần thể (bài 07-02): RNA của vi khuẩn chỉ chiếm một phần rất nhỏ trong tổng lượng, bị RNA của vật chủ lấn át, và các bản phiên mã của vi khuẩn không có đuôi polyA nên không làm giàu được bằng cách đơn giản.

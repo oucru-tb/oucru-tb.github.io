@@ -49,6 +49,10 @@ Một trình gọi báo biến thể ở độ sâu 5 lần đang đưa ra khẳ
 
 Sự bất đối xứng này quan trọng về mặt lâm sàng. Kháng thuốc do *katG* thường phát sinh qua dịch khung hoặc mất đoạn, mà đó đúng là loại biến thể short read gọi kém tin cậy nhất.
 
+```media
+{"items": [{"kind": "image", "src": "media/variant-callers-depth.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10446864/", "title": "Độ nhạy (xanh) và độ chính xác của kết quả dương tính (cam) của tám công cụ gọi biến thể theo độ sâu, trên dữ liệu M. tuberculosis mô phỏng", "note": "Hàng a là đa hình đơn nucleotide, hàng b là chèn, hàng c là mất đoạn. Với đa hình đơn nucleotide, các công cụ gần như đều đạt tối đa khi độ sâu đủ lớn. Với chèn và mất đoạn, một số công cụ vẫn bỏ sót nhiều dù tăng độ sâu.", "credit": "Seah YM et al., J Clin Microbiol 2023;61:e0184222, Figure 4. CC BY 4.0.", "w": 768, "h": 364}]}
+```
+
 ### Cố định, hỗn hợp, và vùng xám
 
 Biến thể **cố định (fixed)** là biến thể có ở gần như toàn bộ vi khuẩn được giải trình tự. Một lần gọi **hỗn hợp (mixed)** nghĩa là một phần mang, một phần không: hoặc đa dạng sinh học thật, hoặc nhiễm tạp, hoặc index hopping, hoặc lỗi gióng. Bài 04-08 bàn cách phân biệt.

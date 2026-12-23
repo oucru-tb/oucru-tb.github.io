@@ -41,6 +41,10 @@ Berry và cộng sự phân tích máu toàn phần ở người mắc lao, ngư
 
 Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạng thái nhị phân thành một phổ liên tục, đúng như bài 03-04 mô tả.
 
+```media
+{"items": [{"kind": "image", "src": "media/blood-signature-pathways.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3734176/", "title": "Biểu hiện gen trong máu ở người mắc lao, sarcoidosis, viêm phổi, ung thư phổi và người khỏe", "note": "Mỗi cột là một người, mỗi hàng là một bản phiên mã; đỏ là tăng, xanh là giảm. Cụm gen giữa, gồm các gen liên quan interferon, tăng ở người mắc lao (xanh lục) nhưng cũng tăng ở người mắc sarcoidosis (xám). Đáp ứng interferon nổi bật trong lao nhưng không chỉ có ở lao.", "credit": "Bloom CI et al., PLoS One 2013;8:e70630, Figure 2. CC BY 4.0.", "w": 1383, "h": 1500}]}
+```
+
 ```quiz
 [
  {"q": "Một người nhiễm HIV có CD4 là 60 và Xpert đờm âm tính, nhưng bạn vẫn nghi lao. Vì sao chữ ký đáp ứng ký chủ có thể giúp ích?", "options": ["Nó phát hiện DNA vi khuẩn nhạy hơn Xpert", "Nó đo phản ứng miễn dịch, không phụ thuộc vào có bao nhiêu vi khuẩn trong mẫu", "Nó thay thế được nhu cầu khẳng định bằng nuôi cấy", "Nó không bị HIV ảnh hưởng"], "answer": 1, "explain": "Chữ ký ký chủ độc lập với tải lượng vi khuẩn trong bệnh phẩm. Lưu ý rằng HIV có làm thay đổi chữ ký, đó là một lý do phải thẩm định riêng chữ ký ở người nhiễm HIV."},

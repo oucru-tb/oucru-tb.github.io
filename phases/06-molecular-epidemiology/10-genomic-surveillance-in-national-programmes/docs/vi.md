@@ -41,6 +41,10 @@ Cũng tổng quan đó ghi nhận các cấu trúc tổ chức khác nhau giữa
 
 Một ví dụ cụ thể từ tổng quan rất đáng chú ý: một cụm mà điều tra người tiếp xúc ban đầu không tìm được mối liên hệ dịch tễ nào giữa các ca, nhưng tất cả người bệnh đều cùng một nền văn hóa và ngôn ngữ. Nhóm làm việc mở rộng tìm kiếm bằng bản đồ không gian và các cách khác, rồi chuyển hướng sang gắn kết và truyền thông với những người có uy tín ở các địa điểm liên quan. Kết quả hệ gen không nêu tên một mối tiếp xúc nào; nó cho nhóm biết rằng có tồn tại một mối liên hệ và rằng những câu hỏi điều tra tiếp xúc thường dùng là không phù hợp.
 
+```media
+{"items": [{"kind": "image", "src": "media/singapore-wgs-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10711301/", "title": "Dòng thông tin trong chương trình giải trình tự toàn quốc của Singapore", "note": "Phòng xét nghiệm bệnh viện gửi ADN đến phòng xét nghiệm y tế công cộng quốc gia. Kết quả kháng thuốc trả về bệnh viện để điều trị; kết quả phân tích cụm chuyển đến chương trình chống lao để điều tra. Hai kết quả phục vụ hai mục đích khác nhau.", "credit": "Lim AYH et al., Microb Genom 2023;9:None, Figure 1. CC BY 4.0.", "w": 791, "h": 409}]}
+```
+
 ### Kết quả đáng suy nghĩ
 
 Việc đánh giá **chủ yếu dựa trên quy trình**: các chương trình đo thời gian trả kết quả giải trình tự và tốc độ dữ liệu phân cụm đến được các nhóm y tế công cộng. Có tương đối ít đánh giá thường quy về hiệu quả y tế công cộng, và **chưa có chỉ số đầu ra nào được xác lập rõ ràng**. Nhóm tác giả gợi ý những chỉ số còn thiếu: số người tiếp xúc trước đó chưa được nhận diện, tỷ lệ người tiếp xúc có bằng chứng nhiễm, và tỷ lệ chung các ca được xếp vào cụm.

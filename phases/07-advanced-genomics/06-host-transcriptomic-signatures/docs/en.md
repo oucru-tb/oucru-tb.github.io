@@ -46,6 +46,10 @@ A clinically oriented review of RISK6 reaches a nuanced verdict ([Mamudi 2026](h
 
 Heterogeneity across the studies was substantial enough to preclude formal meta-analysis, so the reported performance figures are not directly comparable between papers.
 
+```media
+{"items": [{"kind": "image", "src": "media/risk6-spectrum.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13210066/", "title": "The RISK6 score rises from TB infection to incipient and active TB", "note": "Interferon-related genes increase as disease progresses. The figure shows the average trend. In individual patients scores vary and overlap between stages, so the real boundaries are less clear than drawn.", "credit": "Mamudi C et al., Pathogens 2026;15:489, Figure 3. CC BY 4.0.", "w": 708, "h": 474}]}
+```
+
 ### Where the signatures break
 
 Both reviews name the same limitations:

@@ -27,11 +27,19 @@ This lesson covers abdominal TB and, briefly, the other extrapulmonary sites tha
 | Lymph nodal | Mesenteric nodes, sometimes with central necrosis on CT |
 | Solid organ | Liver, spleen, pancreas: focal lesions mistaken for tumour or abscess |
 
+```media
+{"items": [{"kind": "image", "src": "media/peritoneal-tb-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860924/", "title": "Peritoneal TB on CT", "note": "a: the omentum is thickened into a cake (star) and the parietal peritoneum is smoothly thick and enhancing (arrow). c: large-volume ascites (asterisk). d: necrotic mesenteric nodes (white arrows). An omental cake is also seen in peritoneal metastasis.", "credit": "Khang LV et al., J Clin Med 2026;15:9542, Figure 4. CC BY 4.0.", "w": 1400, "h": 1055}]}
+```
+
 ### The two differentials that matter
 
 **Peritoneal TB against peritoneal carcinomatosis.** Both give ascites with a high protein content. Cytology for malignant cells, imaging and, where needed, laparoscopy with peritoneal biopsy settle it. Blind antitubercular treatment in an undiagnosed malignancy wastes the only time that patient has.
 
 **Intestinal TB against Crohn's disease.** This is the dangerous one, because the treatments are opposite. Giving corticosteroids or a biologic to someone with intestinal TB can be catastrophic. Features that favour TB include ascites, a patulous ileocaecal valve, transverse ulcers, and a positive tuberculin or IGRA result in the right setting; features favouring Crohn's include perianal disease, longitudinal ulcers, skip lesions with rectal involvement, and cobblestoning. None is decisive on its own.
+
+```media
+{"items": [{"kind": "image", "src": "media/intestinal-tb-vs-crohn.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13117682/", "title": "Colonoscopy: intestinal TB (A, B) and Crohn’s disease (C to F)", "note": "A is a stenosing ulcer running round the bowel, which suggests TB. E has a cobblestone pattern, which suggests Crohn’s disease. The other images show how much the two overlap, so histology, microbiology and imaging must be combined.", "credit": "Cazacu SM et al., Medicina (Kaunas) 2026;62:794, Figure 2. CC BY 4.0.", "w": 715, "h": 774}]}
+```
 
 ### How a diagnosis is reached
 

@@ -3,7 +3,7 @@
 > Lần rút ngắn đầu tiên của điều trị lao hàng một sau bốn mươi năm, và lý do nó thành công.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 13-02
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -39,6 +39,10 @@ Study 31/A5349 phân ngẫu nhiên 2.516 người lao phổi nhạy thuốc vào
 ### Vì sao các nỗ lực trước thất bại còn lần này thì không
 
 Ba thử nghiệm năm 2014 (REMoxTB, OFLOTUB, RIFAQUIN) đều thay bằng fluoroquinolone và cắt còn bốn tháng. Cả ba đều tái phát nhiều hơn. Điểm khác lần này là **mức phơi nhiễm rifamycin**: rifapentine liều cao uống hàng ngày cùng thức ăn, chứ không phải rifampicin. Điều rút ra là trong lao, rifamycin là xương sống, và lượng thuốc tới được tổn thương quyết định có rút ngắn được hay không.
+
+```media
+{"items": [{"kind": "image", "src": "media/lesion-coverage-hypothesis.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812089/", "title": "Giả thuyết: phác đồ thấm tốt vào tổn thương giúp ích nhiều nhất cho người bệnh khó điều trị", "note": "So hai biểu đồ bên phải. Khi thuốc bao phủ tổn thương kém, đường màu cam, là nhóm có hang và nhiều vi khuẩn, tụt xa đường màu xanh. Khi bao phủ tốt, hai đường gần nhau. Đây là sơ đồ minh họa giả thuyết của nghiên cứu, không phải kết quả thử nghiệm.", "credit": "Ernest JP et al., Nat Commun 2026;17:12061, Figure 1. CC BY 4.0. Đã cắt, chỉ lấy phần b.", "w": 1400, "h": 570}]}
+```
 
 ### Dùng cho ai, và không dùng cho ai
 

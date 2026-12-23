@@ -44,6 +44,10 @@ The last one deserves emphasis. Index hopping produces reads that are genuinely 
 
 This is clinically common. A patient with bronchiectasis may be colonised with NTM and have TB. The culture may contain both. The sequence then contains both.
 
+```media
+{"items": [{"kind": "image", "src": "media/contaminant-false-variants.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7053099/", "title": "Reads from other bacteria mapping to the M. tuberculosis genome (a) and the false variants they cause (b)", "note": "Panel a: reads from other mycobacteria (left) cover almost the whole reference, while bacteria outside the genus (right) cover only a few regions. Panel b: red bars are false-positive variants, on a log scale. Taxonomic filtering (top row) removes most of them.", "credit": "Goig GA et al., BMC Biol 2020;18:24, Figure 4. CC BY 4.0.", "w": 772, "h": 700}]}
+```
+
 ```match
 {"prompt": "Match the observation to the most likely cause", "pairs": [["Mapping rate 55%, most unmapped reads are Streptococcus and Prevotella", "Oral flora in a direct sputum sample"], ["Same low-level organism in every sample on the run, including the blank", "Reagent contamination"], ["A 3% variant matching the sample sequenced in the next well", "Index hopping"], ["Patchy mapping with clustered mismatches in conserved genes", "Non-tuberculous mycobacteria"]]}
 ```

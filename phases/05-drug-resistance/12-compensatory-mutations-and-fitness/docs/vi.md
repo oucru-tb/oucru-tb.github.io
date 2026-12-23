@@ -41,6 +41,10 @@ Có hai hệ quả về cách lao kháng thuốc vận hành như một dịch b
 
 Các đột biến *rpoC* Lys71Asn và Glu49Gly có mặt ở những chủng dòng Beijing cho kết quả bất đồng mô tả trong bài 05-11, bên cạnh các đột biến kháng thuốc trên *rpoB* của chúng ([Chen 2026](https://doi.org/10.1128/spectrum.03261-25)). Bù trừ nhìn thấy được trong dữ liệu giải trình tự thường quy, nếu quy trình phân tích có báo cáo.
 
+```media
+{"items": [{"kind": "image", "src": "media/compensatory-mutation-positions.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055236/", "title": "Vị trí các đột biến được cho là bù trừ ở rpoA, rpoB và rpoC trên 206 chủng lao kháng rifampicin tại Hồ Nam, Trung Quốc", "note": "Số chủng mang đột biến ở rpoC (44) nhiều hơn hẳn rpoB (11) và rpoA (8). Trong nghiên cứu này, chủng có đột biến bù trừ không tạo cụm lây truyền nhiều hơn (21,7% so với 32,8%, P = 0,113). Bằng chứng về lây truyền vì vậy chưa thống nhất.", "credit": "He W et al., Microbiol Spectr 2026;14:e0259725, Figure 2. CC BY 4.0.", "w": 787, "h": 460}]}
+```
+
 ### Dòng 2 và câu hỏi về khả năng sinh tồn
 
 Dòng 2, tức dòng Đông Á hay Beijing, liên quan đến độc lực cao, khả năng lây truyền tăng và sự lan rộng của các chủng lao đa kháng ([Atavliyeva 2024](https://doi.org/10.3389/fmicb.2024.1384791)). Việc dòng 2 có dễ thu nhận đột biến bù trừ hơn hay chỉ đơn giản có nhiều cơ hội hơn vì lưu hành ở nơi kháng thuốc phổ biến thì vẫn chưa ngã ngũ. Mối liên quan trong dữ liệu quan sát không tách bạch được hai khả năng này, và việc lấy mẫu ở vùng gánh nặng cao không đồng đều.

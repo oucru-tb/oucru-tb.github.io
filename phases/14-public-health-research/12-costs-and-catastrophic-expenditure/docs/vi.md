@@ -39,6 +39,10 @@ Bốn trong năm hộ gia đình có người mắc lao đa kháng thuốc phả
 
 Mức không đồng nhất cao, như dự kiến khi gộp số liệu từ các nước có hệ thống y tế khác nhau, nên con số gộp mô tả một quy luật chung chứ không phải một giá trị toàn cầu chính xác.
 
+```media
+{"items": [{"kind": "image", "src": "media/drtb-catastrophic-cost.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10724290/", "title": "Tỷ lệ chịu chi phí thảm họa do lao kháng thuốc trong 11 nghiên cứu", "note": "Hình thoi là kết quả gộp, 81,58%. Các nghiên cứu trải từ 53,76% đến 98,28%, nên con số gộp che đi khác biệt lớn giữa các nơi. Trục ngang của hình gốc chỉ ghi số đến 40; hãy đọc giá trị ở cột bên phải.", "credit": "Akalu TY et al., Sci Rep 2023;13:22361, Figure 3. CC BY 4.0.", "w": 708, "h": 515}]}
+```
+
 ### Chi phí của chương trình
 
 Nhìn từ phía hệ thống, một tổng quan trên 11 đánh giá kinh tế công bố giai đoạn 2013 đến 2024 báo cáo ([Lestyoningrum 2026](https://doi.org/10.21315/mjms-05-2025-377)):

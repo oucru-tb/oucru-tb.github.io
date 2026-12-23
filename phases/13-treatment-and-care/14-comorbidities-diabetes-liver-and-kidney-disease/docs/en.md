@@ -28,6 +28,10 @@ Practical consequences:
 - Control glycaemia during treatment, remembering that rifampicin lowers the exposure of sulfonylureas and some other oral agents.
 - Diabetes is a reason to consider therapeutic drug monitoring.
 
+```media
+{"items": [{"kind": "image", "src": "media/diabetes-failure-death.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155828/", "title": "Risk of treatment failure or death in TB patients with diabetes", "note": "The diamond at the bottom is the pooled result: 1.69 times the risk (95% confidence interval 1.36 to 2.12). Most single studies have intervals that cross 1; the signal is clear only when they are combined.", "credit": "Baker MA et al., BMC Med 2011;9:81, Figure 3. CC BY 2.0.", "w": 600, "h": 355}]}
+```
+
 ### Liver disease
 
 Isoniazid, rifampicin and pyrazinamide are all hepatotoxic; pyrazinamide most of all. In established chronic liver disease:

@@ -30,6 +30,10 @@ The hard part is not the library. It is the **selection**: you must turn the bio
 | Sorting on a phagosome damage reporter, such as galectin recruitment | Genes maintaining or repairing membrane integrity |
 | Sorting on a bacterial stress reporter | Genes that impose a particular stress on Mtb |
 
+```media
+{"items": [{"kind": "image", "src": "media/crispr-macrophage-screen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11784855/", "title": "A genome-wide CRISPR screen in macrophages infected with M. tuberculosis", "note": "Read left to right: guide library into THP-1 cells, differentiation into macrophages, infection, staining for a reporter, then sorting on the signal. The last step is the selection. The blue population is sequenced and compared with the orange one.", "credit": "Jani C et al., Sci Adv 2025;11:eadr6166, Figure 2. CC BY-NC 4.0. Panel A only, cropped.", "w": 785, "h": 157}]}
+```
+
 ### Two results worth knowing
 
 **Phagosome membrane integrity.** Jani and colleagues used a genome-wide CRISPR screen to find host factors needed to repair Mtb-damaged phagosomal membranes. **VPS18**, a component of the HOPS and CORVET trafficking complexes, was among the top hits. It colocalised with Mtb shortly after infection; VPS18-knockout macrophages showed more phagosomal damage without impaired autophagy; Mtb grew better in them; and, strikingly, **pyrazinamide was less effective** in those cells. A host gene that changes how well a first-line drug works is a direct bridge from cell biology to treatment.

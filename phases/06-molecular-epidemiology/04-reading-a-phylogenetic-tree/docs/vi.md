@@ -25,6 +25,10 @@ Cây phát sinh chủng loại là một giả thuyết được vẽ thành hì
 - **Gốc** là nơi cây được neo, thường dùng nhóm ngoài như *M. canettii* hoặc một dòng xa.
 - **Hình thái phân nhánh** là thứ tự phân nhánh, và đây chính là phần mang nhận định tiến hóa.
 
+```media
+{"items": [{"kind": "image", "src": "media/hcmc-rr-phylogeny.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13312105/", "title": "Cây phát sinh loài của các chủng lao kháng rifampicin tại Thành phố Hồ Chí Minh", "note": "Hãy đọc từ trong ra ngoài: gốc ở giữa, các nút trong là tổ tiên chung, mỗi ngọn là một chủng. Màu nhánh là dòng 1, 2 và 4. Vòng ngoài là mức kháng thuốc. Thước tỷ lệ phía trên cho biết chiều dài nhánh là khoảng cách di truyền, không phải thời gian.", "credit": "Spies R et al., Lancet Reg Health West Pac 2026;71:101906, Figure 3. CC BY 4.0.", "w": 785, "h": 785}]}
+```
+
 ### Bốn quy tắc khi đọc cây
 
 **1. Trục dọc không có ý nghĩa.** Các ngọn có thể xoay quanh bất kỳ nút nào mà cây không đổi. Hai chủng vẽ cạnh nhau có thể rất xa nhau; chỉ đường đi dọc theo các nhánh mới có ý nghĩa.

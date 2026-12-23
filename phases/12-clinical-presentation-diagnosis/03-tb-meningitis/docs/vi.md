@@ -3,7 +3,7 @@
 > Hãy điều trị khi còn nghi ngờ. Giai đoạn bạn bắt đầu quyết định kết cục.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
@@ -30,6 +30,10 @@ Những đặc điểm khiến bạn nên nghĩ đến lao hơn là viêm màng 
 - Nhiễm HIV, hoặc có tiếp xúc nguồn lây lao.
 - Đột quỵ ở người trẻ kèm sốt.
 
+```media
+{"items": [{"kind": "image", "src": "media/tbm-mri.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13377397/", "title": "Cộng hưởng từ sọ não ở một người bệnh lao màng não", "note": "Phần d, sau tiêm thuốc: màng não ở nền sọ dày và ngấm thuốc mạnh (mũi tên trắng). Đó là nơi các dây thần kinh sọ đi qua, nên liệt dây thần kinh sọ là dấu hiệu thường gặp. Phần a đến c cho thấy não thất giãn và tổn thương thiếu máu ở nhân nền.", "credit": "Megat Mohamad Aminuddin PNA et al., Cureus 2026;18:e111014, Figure 2. CC BY 4.0.", "w": 750, "h": 253}]}
+```
+
 ### Dịch não tủy
 
 | Chỉ số | Thường gặp trong lao màng não |
@@ -43,6 +47,10 @@ Những đặc điểm khiến bạn nên nghĩ đến lao hơn là viêm màng 
 | Nuôi cấy | Là tiêu chuẩn tham chiếu, nhưng phải chờ nhiều tuần |
 
 **Thể tích là thứ duy nhất bạn kiểm soát được.** Độ nhạy của mọi xét nghiệm dịch não tủy đều tăng theo thể tích đem ly tâm. Hãy gửi thể tích lớn nhất an toàn được, và ghi rõ trên phiếu là nghi lao.
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-diagnostic-algorithm.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12419961/", "title": "Các bước tiếp cận người nghi lao màng não theo hướng dẫn thực hành lâm sàng quốc tế", "note": "Ô xám là khuyến cáo dựa trên bằng chứng, ô trắng là đồng thuận chuyên gia. Hãy theo nhánh bên phải: xét nghiệm âm tính không kết thúc quá trình. Khi nghi ngờ lâm sàng vẫn cao, có thể điều trị theo kinh nghiệm và chọc dịch não tủy lại.", "credit": "Donovan J et al., Lancet Infect Dis 2026;26:e96-e111, Figure 1. CC BY 4.0.", "w": 800, "h": 901}]}
+```
 
 ### Phân độ, yếu tố quyết định tiên lượng
 

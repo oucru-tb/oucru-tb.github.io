@@ -29,6 +29,10 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 
 **Các quần thể trong cơ thể người bệnh:** vi khuẩn phân chia nhanh ở thành hang (bị isoniazid diệt nhanh), vi khuẩn phân chia chậm trong môi trường acid hoặc bã đậu (rifampicin, pyrazinamide, bedaquiline), và **tế bào tồn lưu** gần như ngủ, dung nạp thuốc mà không có kháng thuốc di truyền. Giai đoạn duy trì kéo dài nhắm vào những vi khuẩn sống sót này.
 
+```media
+{"items": [{"kind": "image", "src": "media/drug-gene-mechanism-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12449273/", "title": "Từ thuốc đến gen kháng thuốc và cơ chế kháng thuốc", "note": "Đọc theo hàng ngang. Phần lớn thuốc bị kháng do đích tác động thay đổi. Các tiền thuốc như isoniazid và pyrazinamide bị kháng do vi khuẩn không còn hoạt hóa được thuốc. Sơ đồ đã lược bớt, ví dụ không có Rv0678 của bedaquiline.", "credit": "Roshdi Maleki M, Infect Drug Resist 2025;18:4901-4915, Figure 2. CC BY-NC 4.0.", "w": 753, "h": 570}]}
+```
+
 ```match
 {"prompt": "Ghép mỗi thuốc với đích tác động.", "pairs": [["Rifampicin", "RNA polymerase"], ["Isoniazid", "Tổng hợp acid mycolic (InhA)"], ["Bedaquiline", "ATP synthase"], ["Moxifloxacin", "DNA gyrase"], ["Linezolid", "Ribosome"]]}
 ```

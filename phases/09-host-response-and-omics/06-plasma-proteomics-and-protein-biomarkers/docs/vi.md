@@ -39,6 +39,10 @@ Hai nhận xét thẳng thắn:
 - **C-reactive protein rẻ, sẵn có, và đã có ích.** WHO khuyến cáo dùng CRP với ngưỡng 5 mg/L làm công cụ sàng lọc lao ở người nhiễm HIV. Chỉ số này không đặc hiệu, nhưng là một dấu ấn ký chủ dựa trên protein có thật, đã triển khai, và các ứng viên cầu kỳ hơn phải vượt được nó.
 - **Nhiều panel nhiều protein không vượt CRP đủ nhiều để bù lại chi phí.** Đó là mốc so sánh cần hỏi khi đọc một panel mới.
 
+```media
+{"items": [{"kind": "image", "src": "media/crp-saa-children.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12276249/", "title": "CRP và serum amyloid A trong huyết tương trẻ em, theo mức chắc chắn của chẩn đoán lao", "note": "Ba nhóm bên trái đều có triệu chứng: lao đã khẳng định, lao chưa khẳng định và ít khả năng lao. Cả ba cao hơn nhóm trẻ khỏe mạnh nhưng chồng lấn nhau nhiều. Những protein này báo hiệu tình trạng viêm và không đủ để phân biệt lao với bệnh hô hấp khác.", "credit": "Fossati A et al., Nat Commun 2025;16:6657, Figure 3. CC BY 4.0. Đã cắt, chỉ lấy phần a.", "w": 460, "h": 275}]}
+```
+
 ### Protein và RNA không khớp nhau
 
 Tương quan giữa mức transcript và protein tương ứng trong huyết tương chỉ ở mức vừa phải. Lý do là sinh học chứ không phải kỹ thuật: dịch mã được điều hòa, protein có thời gian bán hủy khác nhau, và một protein huyết tương có thể do một mô tiết ra mà mô đó chưa bao giờ được lấy mẫu RNA. Vì vậy một chữ ký transcriptomics không chuyển thẳng thành xét nghiệm protein; bản protein phải được khám phá riêng.

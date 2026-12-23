@@ -23,6 +23,10 @@ A transposon inserts randomly into the genome, creating a library of mutants in 
 
 The elegance is that the readout is **relative abundance**, so every mutant is competing against every other in the same animal, which removes between-animal variation.
 
+```media
+{"items": [{"kind": "image", "src": "media/tnseq-fitness-input-output.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237515/", "title": "How TnSeq measures the fitness of each mutant", "note": "Look at the two charts in column 4. Mutants in genes B and C are plentiful at the start and almost gone after selection, so those genes are needed in that condition. Mutants in gene D increase, so losing it is an advantage.", "credit": "Torres M et al., mBio 2024;15:e0039024, Figure 2. CC BY 4.0. Panel A only, cropped.", "w": 747, "h": 376}]}
+```
+
 ### What it found
 
 Sassetti and Rubin mutated virtually every non-essential gene of *M. tuberculosis* and measured the effect of each disruption on growth during infection. They identified **194 genes specifically required for growth in vivo**. The behaviour of those mutants gave a picture of the changing environment the bacterium meets as infection proceeds, and a surprisingly large fraction were unique to mycobacteria and close relatives.
@@ -36,6 +40,10 @@ DeJesus and colleagues built a fully saturated library in *M. tuberculosis* and,
 Accounting for this bias with a hidden Markov model let them assess features with as few as **2 TA sites**, producing an essentiality catalogue that covered small open reading frames, non-coding RNAs, methylation sites and promoters, and that identified essential regions not corresponding to any known feature.
 
 This is a good example of a general lesson: an assumption built into a method becomes invisible, and correcting it changes conclusions about every small feature previously called essential by gap alone.
+
+```media
+{"items": [{"kind": "image", "src": "media/tnseq-saturation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5241402/", "title": "Pooling libraries approaches saturation", "note": "Grey bars show the fraction of TA sites with an insertion in each data set; the black line is the running total. After about eight sets the curve flattens at just over 0.8. What remains is essential regions and sites that rarely accept an insertion.", "credit": "DeJesus MA et al., mBio 2017;8:e02133-16, Figure 1. CC BY 4.0.", "w": 566, "h": 640}]}
+```
 
 ```case
 {"title": "Interpreting a TnSeq hit", "steps": [{"text": "A gene's mutants are strongly depleted in mouse lung at week 4 but not in broth. What is the claim you can make?", "options": [{"label": "The gene is required in vivo but not for growth in vitro", "next": 1, "ok": true}, {"label": "The gene is essential", "next": 2}, {"label": "The gene is a drug target", "next": 2}]}, {"text": "Correct. Now the same mutants are depleted at week 4 but present at week 1. What does that add?", "options": [{"label": "The requirement appears as the environment changes, probably with the onset of adaptive immunity", "next": 3, "ok": true}, {"label": "The mutants grew back", "next": 2}]}, {"text": "Too strong. 'Essential' conventionally means required for growth in standard medium, and a drug target needs much more evidence than a fitness defect.", "options": [{"label": "Go back", "next": 0}]}, {"text": "Yes. The time course is the most informative part of a TnSeq experiment, because it maps when each pressure is applied.", "options": []}]}

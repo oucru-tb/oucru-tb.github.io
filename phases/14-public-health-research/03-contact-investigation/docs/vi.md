@@ -32,6 +32,10 @@ Việc điều tra thường tập trung vào người tiếp xúc của ([Madan
 
 Cách này phân bổ nguồn lực hiệu quả, nhưng **bỏ sót người tiếp xúc của nhiều người mắc lao**: trẻ em, người được chẩn đoán lâm sàng mà không có xác nhận vi khuẩn học, và người mắc lao ngoài phổi ([Madan 2025](https://doi.org/10.5588/pha.24.0052)).
 
+```media
+{"items": [{"kind": "image", "src": "media/hcmc-contact-investigation-timing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7724701/", "title": "Thời điểm khám người tiếp xúc và thời điểm phát hiện bệnh trong hộ gia đình tại Thành phố Hồ Chí Minh", "note": "Cột nhạt: hai phần ba lượt khám người tiếp xúc hoàn tất trong tháng đầu sau khi người bệnh đầu tiên bắt đầu điều trị. Cột đậm: 35,9% số người tiếp xúc mắc lao được phát hiện sau hơn 6 tháng. Khám một lần lúc đầu là chưa đủ. Số ca phát hiện chỉ có 78 người.", "credit": "Vo LNQ et al., Infect Dis Poverty 2020;9:166, Figure 5. CC BY 4.0.", "w": 708, "h": 533}]}
+```
+
 ### Các nhóm bị bỏ sót sẽ cho hiệu suất bao nhiêu
 
 Một bài tổng quan có định hướng trên 13 nghiên cứu báo cáo hiệu suất phát hiện từ các ca chỉ điểm thường bị loại trừ này cho thấy ([Madan 2025](https://doi.org/10.5588/pha.24.0052)):
@@ -62,6 +66,10 @@ Một tổng quan định hướng phạm vi trên chín nghiên cứu về **c�
 Có một điểm đáng chú ý: phần lớn các yếu tố thuận lợi là về con người và quy trình, chỉ một yếu tố là về công nghệ. Một công cụ mà nhân viên y tế cộng đồng chưa được đào tạo, hoặc cộng đồng không chấp nhận, thì không hoạt động được dù thiết kế thế nào.
 
 Bài tổng quan cũng ghi nhận rằng các chiến lược triển khai đều nêu rõ **chủ thể thực hiện, hành động, đối tượng đích, thời điểm, liều lượng và lý do**, đó là cách diễn đạt của khoa học triển khai và là một danh mục kiểm tra hữu ích khi mô tả bất kỳ can thiệp nào thuộc loại này.
+
+```media
+{"items": [{"kind": "image", "src": "media/mhealth-contact-tracing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250872/", "title": "Công cụ y tế di động nối nhân viên y tế cộng đồng (CHWs) với cơ sở y tế và chương trình", "note": "Nhân viên y tế cộng đồng ở vị trí trung tâm phía dưới: họ thu thập số liệu từ người bệnh, gửi lên máy chủ và nhận lại lời nhắc cùng hỗ trợ ra quyết định. Đường nét đứt là phản hồi từ tuyến trên.", "credit": "Izhar MD et al., Glob Health Action 2026;19:2684132, Figure 2. CC BY 4.0.", "w": 800, "h": 591}]}
+```
 
 ### Điều tra người tiếp xúc mang lại gì ngoài việc phát hiện ca bệnh
 

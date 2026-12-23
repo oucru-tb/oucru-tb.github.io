@@ -25,6 +25,10 @@ A tree is a hypothesis drawn as a picture. This lesson is about reading it as a 
 - **The root** is where the tree is anchored, often using an outgroup such as *M. canettii* or a distant lineage.
 - **Topology** is the branching order, which is the part that carries the evolutionary claim.
 
+```media
+{"items": [{"kind": "image", "src": "media/hcmc-rr-phylogeny.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13312105/", "title": "Phylogeny of rifampicin-resistant TB isolates from Ho Chi Minh City", "note": "Read it from the inside out: the root is in the centre, internal nodes are shared ancestors, and each tip is one isolate. Branch colours are lineages 1, 2 and 4. The outer ring is the resistance category. The scale bar shows that branch length is genetic distance, not time.", "credit": "Spies R et al., Lancet Reg Health West Pac 2026;71:101906, Figure 3. CC BY 4.0.", "w": 785, "h": 785}]}
+```
+
 ### Four rules for reading one
 
 **1. The vertical axis means nothing.** Tips can be rotated around any node without changing the tree. Two isolates drawn next to each other may be distant; only the path along branches counts.

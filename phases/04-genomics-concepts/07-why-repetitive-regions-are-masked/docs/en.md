@@ -46,6 +46,10 @@ The same work showed that **68% of the positions typically excluded from *M. tub
 
 So the standard masks are far too blunt. They were drawn conservatively, gene family by gene family, rather than position by position against a truth set. Marin and colleagues published a refined list of genuinely low-confidence regions, which overlap with structural variation, low sequence uniqueness and low coverage.
 
+```media
+{"items": [{"kind": "image", "src": "media/pe-ppe-analyzable.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542625/", "title": "The parts of 168 PE and PPE genes that short reads can analyse", "note": "Blue (PE) and red (PPE) are reliable regions; white is unreliable. Many genes are almost fully coloured, so masking the whole family discards positions that could be read. Plot B shows the analysable share of each gene.", "credit": "Gan M et al., mSystems 2025;10:e0089825, Figure 1. CC BY 4.0.", "w": 766, "h": 752}]}
+```
+
 ```match
 {"prompt": "Match the goal to the sensible masking policy", "pairs": [["Transmission cluster analysis, where one false SNP breaks a link", "Mask conservatively; precision matters most"], ["Searching for a novel resistance mechanism", "Mask minimally; you cannot find what you discard"], ["Routine resistance report using a fixed catalogue", "Mask per the catalogue's own definition"], ["Studying PE/PPE antigen diversity", "Do not mask; use long reads"]]}
 ```

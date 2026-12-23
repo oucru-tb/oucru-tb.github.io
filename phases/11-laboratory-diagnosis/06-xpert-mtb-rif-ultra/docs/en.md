@@ -24,6 +24,14 @@ Xpert is a cartridge-based, automated real-time PCR. The sample (usually sputum)
 
 **Trace** means only the multi-copy targets were detected. Rifampicin result is then always "indeterminate".
 
+```media
+{"items": [{"kind": "image", "src": "media/xpert-ultra-lod.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574709/", "title": "Limit of detection of Xpert (top) and Ultra (bottom)", "note": "The two charts on the left are detection of TB: Ultra needs about 16 CFU/mL, Xpert about 113 CFU/mL. The two on the right are rifampicin results: the two tests are almost equal. That gap explains trace results with rifampicin indeterminate.", "credit": "Chakravorty S et al., mBio 2017;8:e00812-17, Figure 1. CC BY 4.0.", "w": 696, "h": 468}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/xpert-ultra-melt.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574709/", "title": "How Ultra recognises rpoB mutations from probe melting temperature", "note": "Panel A is wild type: four coloured peaks at their standard positions. In panels B to G, arrows mark a peak that has shifted because the probe is bound to a mutated sequence. Which peak shifts hints at where the mutation lies.", "credit": "Chakravorty S et al., mBio 2017;8:e00812-17, Figure 2. CC BY 4.0.", "w": 760, "h": 402}]}
+```
+
 ## See it in practice
 
 ```match

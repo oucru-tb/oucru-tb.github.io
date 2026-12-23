@@ -59,6 +59,10 @@ Các thử nghiệm làm thay đổi thực hành đều thử nghiệm **phác 
 
 Vì vậy giá trị của một hợp chất phụ thuộc vào thuốc có thể phối hợp cùng. SQ109 cho tín hiệu hiệu lực không đồng nhất, và **việc phát triển tiếp phụ thuộc vào các thuốc phối hợp** ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)).
 
+```media
+{"items": [{"kind": "image", "src": "media/tb-trial-phases.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13482786/", "title": "Các giai đoạn thử nghiệm lâm sàng thuốc lao và thời gian của từng giai đoạn", "note": "Pha 2a kéo dài 7 đến 14 ngày. Ngay từ pha 2b, đối tượng thử nghiệm đã là phối hợp thuốc. Pha 2c và pha 3 điều trị khoảng 4 tháng rồi theo dõi tiếp. Hình thoi là thời điểm đánh giá kết cục.", "credit": "Gillespie SH et al., Lancet Microbe 2024;5:100869, Figure 1. CC BY 4.0.", "w": 1050, "h": 555}]}
+```
+
 ### Dạng bào chế tác dụng kéo dài và điều trị hướng vật chủ (host-directed therapy)
 
 **Dạng bào chế tác dụng kéo dài** đang ở giai đoạn đánh giá muộn ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). Những dạng này giải quyết vấn đề tuân thủ điều trị chứ không phải hiệu lực, điều đáng kể vì tuân thủ nằm trong số nguyên nhân gây tử vong trong quá trình điều trị.

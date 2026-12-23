@@ -47,6 +47,10 @@ Có hai lý do nổi bật ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.
 
 Vì vậy một con số thông báo phản ánh hệ thống y tế không kém gì phản ánh dịch tễ.
 
+```media
+{"items": [{"kind": "image", "src": "media/viet-nam-estimate-notification.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8061668/", "title": "Số mới mắc ước tính và số ca thông báo tại Philippines và Việt Nam, 2000 đến 2018", "note": "Khoảng cách giữa đường liền và đường đứt là những người chưa được phát hiện hoặc chưa được báo cáo. Ở Việt Nam, khoảng cách thu hẹp chủ yếu do số mới mắc ước tính giảm; số ca thông báo gần như đi ngang. Vùng màu nhạt là khoảng không chắc chắn của ước tính.", "credit": "Viney K et al., Bull World Health Organ 2021;99:330-341A, Figure 1. CC BY 3.0 IGO.", "w": 1400, "h": 652}]}
+```
+
 ### Chuỗi chăm sóc như một cách chương trình tự đánh giá
 
 **Chuỗi chăm sóc** cho thấy tỷ lệ người đạt được từng mốc trên hành trình chăm sóc, từ số người mắc bệnh trong quần thể đến số người hoàn thành điều trị với kết quả tốt; khoảng cách giữa các mốc chính là số người mất đi ở mỗi bước ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)). Bài 14-02 bàn chi tiết về nội dung này.

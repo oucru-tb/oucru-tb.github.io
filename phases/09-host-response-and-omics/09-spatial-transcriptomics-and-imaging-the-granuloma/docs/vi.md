@@ -38,6 +38,10 @@ Nói cách khác, một vùng đang tích cực ức chế miễn dịch, nằm 
 
 Đó là mô thức đáng chú ý: một phát hiện không gian trong mô, được khẳng định thành tín hiệu đo được trong máu. Mô cho biết cần tìm gì; máu mới là thứ lấy mẫu được.
 
+```media
+{"items": [{"kind": "image", "src": "media/mibi-human-granuloma.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8810384/", "title": "Một u hạt lao ở người chụp bằng MIBI-TOF", "note": "Phần b: cùng một u hạt, mỗi ô nhỏ là một protein. PD-L1 tập trung cùng vùng với CD11c và CD206, là các dấu ấn dòng tủy. Phần d: mỗi tế bào được tô màu theo loại, đại thực bào (cam) ở giữa và tế bào T CD4 (xanh lam) ở phía ngoài.", "credit": "McCaffrey EF et al., Nat Immunol 2022;23:318-329, Figure 1. CC BY 4.0. Đã cắt, chỉ lấy phần b, d.", "w": 389, "h": 432}]}
+```
+
 ### Vì sao vị trí quan trọng về mặt cơ chế
 
 Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy thấp, pH thấp và rất ít tế bào miễn dịch. Cũng vi khuẩn ấy cách đó 200 micromet lại bị bao quanh bởi đại thực bào đã hoạt hóa. Ở bài 02-08, hai môi trường đó tạo ra sinh lý vi khuẩn khác nhau và tính nhạy cảm thuốc khác nhau; ở bài 13-07 chúng tạo ra mức thấm thuốc khác nhau. Vị trí không phải thứ trang trí.

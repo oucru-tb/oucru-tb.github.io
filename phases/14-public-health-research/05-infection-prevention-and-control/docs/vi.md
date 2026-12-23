@@ -31,6 +31,10 @@ Tiến bộ của công nghệ chẩn đoán đã giúp phát hiện nhanh hơn 
 
 Thứ tự này có ý nghĩa. **Dự phòng cấp một là nơi có đòn bẩy lớn nhất**, vì một người không bao giờ bị phơi nhiễm thì không cần sàng lọc hay điều trị. Thông khí nghe không hấp dẫn nhưng tác động lên tất cả mọi người trong tòa nhà cùng lúc.
 
+```media
+{"items": [{"kind": "image", "src": "media/isolation-room-controls.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12656276/", "title": "Buồng cách ly có thông khí cơ học, đèn cực tím phía trên và quạt trộn khí", "note": "Trong ảnh A, không khí vào từ trần và ra ở vị trí gần sàn. Đèn cực tím chiếu lên trên, quạt đưa không khí từ dưới lên vùng được chiếu. Các biện pháp này hoạt động mà không cần ai phải nhớ thực hiện. Ảnh B là khu nghiên cứu lây truyền trên mái của khoa.", "credit": "Daradkeh AF et al., Trop Med Infect Dis 2025;10:316, Figure 1. CC BY 4.0.", "w": 758, "h": 926}]}
+```
+
 ### Thiết bị bảo hộ cá nhân nằm ở đâu trong thứ bậc kiểm soát
 
 Trong thứ bậc kiểm soát chuẩn, biện pháp hành chính và biện pháp môi trường đứng trước thiết bị bảo hộ cá nhân:

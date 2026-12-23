@@ -63,6 +63,10 @@ Successful case studies in tuberculosis have targeted **energy metabolism, cell 
 
 Both traditional medicinal chemistry and **in silico** methods are used, the computational route searching large libraries for molecules that present the same interaction pattern on a different skeleton.
 
+```media
+{"items": [{"kind": "image", "src": "media/scaffold-hop-q203.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12557394/", "title": "Scaffold hopping from Q203 (telacebec) to TB47 and ND-1543", "note": "The part in red is the scaffold being swapped; the rest of Q203 and TB47 is almost unchanged. The right-hand box shows that TB47 keeps the key hydrogen bond with QcrB. Both new compounds have a higher MIC than Q203, so a new scaffold does not automatically mean a more potent drug.", "credit": "Kovar O et al., J Med Chem 2025;68:20903-20929, Figure 2. CC BY 4.0.", "w": 1400, "h": 542}]}
+```
+
 ### What a tuberculosis compound must do that others need not
 
 - **Penetrate the envelope**, or act outside it.

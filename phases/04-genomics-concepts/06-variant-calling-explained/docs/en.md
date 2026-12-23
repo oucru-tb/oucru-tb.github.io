@@ -49,6 +49,10 @@ A caller that reports a variant at 5-fold depth is making a claim it cannot supp
 
 This asymmetry matters clinically. *katG* resistance often arises by frameshift or deletion, and those are exactly the variants short reads call least reliably.
 
+```media
+{"items": [{"kind": "image", "src": "media/variant-callers-depth.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10446864/", "title": "Recall (blue) and precision (orange) of eight variant callers by read depth, on simulated M. tuberculosis data", "note": "Row a is SNPs, row b insertions, row c deletions. For SNPs almost every tool is near perfect once depth is adequate. For insertions and deletions, some tools still miss many even at high depth.", "credit": "Seah YM et al., J Clin Microbiol 2023;61:e0184222, Figure 4. CC BY 4.0.", "w": 768, "h": 364}]}
+```
+
 ### Fixed, mixed, and the grey zone
 
 A **fixed** variant is present in essentially all the bacteria sequenced. A **mixed** call means some carry it and some do not: real biological heterogeneity, or contamination, or index hopping, or an alignment artefact. Lesson 04-08 deals with telling these apart.

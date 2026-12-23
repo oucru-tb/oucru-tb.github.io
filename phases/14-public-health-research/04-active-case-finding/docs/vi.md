@@ -25,6 +25,10 @@ Một chương trình chờ người bệnh tự đến cơ sở y tế sẽ b�
 
 Nếu phần lớn lây truyền xảy ra trước khi có triệu chứng thì một hệ thống khởi động bằng triệu chứng không thể chặn được lây truyền. Đó chính là toàn bộ lập luận cho phát hiện ca bệnh chủ động.
 
+```media
+{"items": [{"kind": "image", "src": "media/asymptomatic-duration-countries.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579670/", "title": "Thời gian mắc lao có vi khuẩn trước khi được chẩn đoán, ước tính ở 11 nước", "note": "Vùng màu đỏ là giai đoạn chưa có triệu chứng. Ở Việt Nam, giai đoạn này ước tính khoảng nửa năm, còn tổng thời gian trước khi được phát hiện là 21 tháng (khoảng tin cậy 95% từ 18 đến 24). Hệ thống chờ người bệnh tự đến khám không thể rút ngắn phần màu đỏ. Đây là kết quả mô hình.", "credit": "Ku CC et al., BMC Med 2021;19:298, Figure 2. CC BY 4.0.", "w": 778, "h": 517}]}
+```
+
 ### Thử nghiệm tại Việt Nam
 
 Một can thiệp phát hiện ca bệnh chủ động trên toàn cộng đồng kéo dài bốn năm đã **làm giảm tỷ lệ hiện mắc lao 44% so với nhóm không can thiệp, với tỷ số hiện mắc 0,56 (khoảng tin cậy 95% từ 0,40 đến 0,78, p < 0,001)** ([Coleman 2024](https://doi.org/10.3390/tropicalmed9090214)).

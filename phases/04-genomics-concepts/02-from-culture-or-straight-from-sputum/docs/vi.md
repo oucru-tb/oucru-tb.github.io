@@ -29,6 +29,10 @@ Lý do là số học. Mẫu đờm chủ yếu là DNA người và vi khuẩn 
 
 Nuôi cấy là một bộ khuếch đại. Sáu tuần mọc biến vài trăm trực khuẩn thành hàng tỷ, đúng thứ máy giải trình tự cần.
 
+```media
+{"items": [{"kind": "image", "src": "media/direct-vs-culture-reads.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405248/", "title": "Nguồn gốc các đoạn đọc khi giải trình tự trực tiếp từ bệnh phẩm (a) và sau nuôi cấy MGIT (b)", "note": "Mỗi cột là một mẫu; màu xanh dương là phức hợp M. tuberculosis. Sau nuôi cấy, gần như toàn bộ đoạn đọc là của vi khuẩn lao. Khi giải trình tự trực tiếp, nhiều mẫu chủ yếu chứa ADN của người (đỏ) và của vi khuẩn vùng mũi họng (xanh lá).", "credit": "Votintseva AA et al., J Clin Microbiol 2017;55:1285-1298, Figure 2. CC BY 4.0.", "w": 660, "h": 352}]}
+```
+
 ### Nuôi cấy lấy đi gì
 
 Hai thứ, và thứ thứ hai ít được để ý.

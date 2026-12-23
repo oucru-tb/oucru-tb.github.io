@@ -29,6 +29,10 @@ Why does TB treatment need several drugs for months, when a urinary infection ne
 
 **Populations inside a patient:** rapidly dividing bacilli in cavity walls (killed fast by isoniazid), slowly dividing bacilli in acidic or caseous environments (rifampicin, pyrazinamide, bedaquiline), and near-dormant **persisters** that tolerate drugs without genetic resistance. The long continuation phase targets these survivors.
 
+```media
+{"items": [{"kind": "image", "src": "media/drug-gene-mechanism-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12449273/", "title": "From drug to resistance gene to mechanism", "note": "Read across each row. Most drugs lose effect because the target changes. Prodrugs such as isoniazid and pyrazinamide lose effect because the bacterium no longer activates them. The map is simplified; for example, it leaves out Rv0678 for bedaquiline.", "credit": "Roshdi Maleki M, Infect Drug Resist 2025;18:4901-4915, Figure 2. CC BY-NC 4.0.", "w": 753, "h": 570}]}
+```
+
 ```match
 {"prompt": "Match each drug to its target.", "pairs": [["Rifampicin", "RNA polymerase"], ["Isoniazid", "Mycolic acid synthesis (InhA)"], ["Bedaquiline", "ATP synthase"], ["Moxifloxacin", "DNA gyrase"], ["Linezolid", "Ribosome"]]}
 ```

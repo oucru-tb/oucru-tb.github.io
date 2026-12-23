@@ -15,6 +15,10 @@ Hai người bệnh khám ở cùng một phòng khám. Hai ca này có cùng m�
 
 ## Khái niệm
 
+```media
+{"items": [{"kind": "image", "src": "media/four-genotyping-methods.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13806609/", "title": "Bốn phương pháp định kiểu gen M. tuberculosis và phần bộ gen mà mỗi phương pháp đọc", "note": "(a) IS6110 RFLP đọc số lượng và vị trí IS6110. (b) MIRU-VNTR đếm số lần lặp. (c) Spoligotyping đọc các spacer. (d) Giải trình tự toàn bộ hệ gen so từng vị trí với bộ gen tham chiếu. Ba phương pháp đầu chỉ đọc một phần rất nhỏ của bộ gen.", "credit": "Valencia-Trujillo D et al., Pathogens 2026;15:1168, Figure 2. CC BY 4.0.", "w": 1400, "h": 917}]}
+```
+
 ### Đa hình chiều dài đoạn cắt giới hạn IS6110
 
 Phương pháp đầu tiên được dùng rộng rãi. *IS6110* là một trình tự chèn có số bản sao thay đổi, thường từ 1 đến 25 bản, ở các vị trí khác nhau trong hệ gen. Cắt ADN hệ gen bằng enzyme giới hạn rồi lai với đầu dò *IS6110* sẽ cho một kiểu vạch đặc trưng.

@@ -23,6 +23,10 @@ Linezolid là một **oxazolidinone tái định hướng**, được phát tri�
 
 Một tìm kiếm có hệ thống trong y văn xác định được tám oxazolidinone ngoài linezolid: **sutezolid, tedizolid, delpazolid, eperezolid, radezolid, contezolid, posizolid và TBI-223**, với tổng cộng 32 nghiên cứu tiền lâm sàng và 21 nghiên cứu lâm sàng ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
 
+```media
+{"items": [{"kind": "image", "src": "media/oxazolidinone-structures.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11207443/", "title": "Cấu trúc của linezolid và bảy oxazolidinone khác được nghiên cứu cho bệnh lao", "note": "Vòng năm cạnh chứa oxy và nitơ là phần chung của cả nhóm. Các phần gắn hai bên thay đổi theo từng chất, và là nơi tạo ra khác biệt về hiệu lực và độc tính. Hình không có radezolid.", "credit": "Chen RH et al., Pharmaceutics 2024;16:818, Figure 1. CC BY 4.0.", "w": 773, "h": 337}]}
+```
+
 ### Mỗi thuốc đang ở đâu
 
 | Hợp chất | Tình trạng |

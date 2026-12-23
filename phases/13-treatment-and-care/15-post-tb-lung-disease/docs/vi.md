@@ -27,6 +27,10 @@ Nó không phải một bệnh duy nhất. Các kiểu thường gặp:
 - **Hang tồn dư**, có thể bị *Aspergillus* cư trú, gây nấm phổi mạn tính (chronic pulmonary aspergillosis) — một nguyên nhân ho ra máu ở người "đã khỏi" và thường bị nhầm là lao tái phát.
 - **Tăng áp phổi và tâm phế mạn** ở những lá phổi tổn thương nặng nhất.
 
+```media
+{"items": [{"kind": "image", "src": "media/post-tb-lung-framework.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618543/", "title": "Từ lao phổi đến bệnh phổi sau lao và tàn tật", "note": "Đi theo hàng dưới từ trái sang phải. Các ô phía trên cho thấy bệnh kèm theo, thuốc lá và ô nhiễm không khí cũng góp phần, còn điều kiện xã hội tác động ở cả đầu và cuối chuỗi. Đường nét đứt là những ảnh hưởng có thể có.", "credit": "Meghji J et al., Lancet Respir Med 2025;13:460-472, Figure 1. CC BY 4.0.", "w": 800, "h": 365}]}
+```
+
 ### Phổ biến và nghiêm trọng đến đâu
 
 Gánh nặng bệnh hô hấp mạn tính quy cho tiền sử lao trên toàn cầu không hề nhỏ: trong các nghiên cứu cộng đồng ở nước thu nhập thấp và trung bình, tiền sử lao là một trong những yếu tố nguy cơ mạnh nhất của tắc nghẽn luồng khí, tương đương hoặc vượt cả hút thuốc ở một số nơi.

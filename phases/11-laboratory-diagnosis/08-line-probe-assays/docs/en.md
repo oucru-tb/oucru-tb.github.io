@@ -38,6 +38,10 @@ Each strip has two kinds of probe:
 
 The second row is the one people misread. **A missing band is a positive finding.** It means the probe did not bind because the sequence changed. Trainees often read a missing band as "nothing there".
 
+```media
+{"items": [{"kind": "image", "src": "media/lpa-strip-patterns.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6169422/", "title": "Two GenoType MTBDRplus strips: rifampicin and isoniazid resistant (A) and susceptible (B)", "note": "Check the control bands at the top first. On strip A, rpoB WT8 is missing and rpoB MUT3 is present; katG WT is missing and katG MUT2 is present. Strip B has every WT band and no MUT band.", "credit": "Javed H et al., Front Microbiol 2018;9:2265, Figure 1. CC BY 4.0.", "w": 714, "h": 575}]}
+```
+
 ### The main assays
 
 | Assay | Covers | Specimen |

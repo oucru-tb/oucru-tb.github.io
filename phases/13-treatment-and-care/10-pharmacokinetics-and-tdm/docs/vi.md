@@ -35,6 +35,10 @@ MIC là nửa còn lại của mọi tỷ số trên. Một chủng có MIC sát
 - **Tương tác thuốc.** Rifampicin cảm ứng CYP3A4 và làm giảm phơi nhiễm nhiều thuốc dùng kèm, gồm bedaquiline, một số thuốc kháng virus, thuốc tránh thai nội tiết và thuốc chống đông. Tương tác xảy ra theo cả hai chiều.
 - **Thức ăn.** Hấp thu rifampicin giảm khi ăn; hấp thu rifapentine lại tăng.
 
+```media
+{"items": [{"kind": "image", "src": "media/child-drug-exposure-by-weight.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9155615/", "title": "Mức phơi nhiễm bốn thuốc hàng một ở trẻ em, theo dải cân nặng", "note": "Đường đứt đỏ là mức tham chiếu của người lớn. Trong cùng một dải cân nặng, các trẻ khác nhau rất nhiều. Nhóm nhẹ cân nhất, từ 4 đến 7,9 kg, có mức rifampicin và pyrazinamide thấp; ethambutol thấp hơn mức tham chiếu ở hầu hết các dải.", "credit": "Chabala C et al., Clin Infect Dis 2022;74:1767-1775, Figure 1. CC BY 4.0.", "w": 728, "h": 599}]}
+```
+
 ### Theo dõi nồng độ thuốc (therapeutic drug monitoring, TDM) để làm gì
 
 TDM đo nồng độ thực tế của người bệnh và cho phép chỉnh liều. Đây không phải việc thường quy. Dùng khi:

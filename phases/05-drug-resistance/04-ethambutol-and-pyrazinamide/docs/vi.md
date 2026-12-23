@@ -33,6 +33,10 @@ Bất kỳ thay đổi nào phá hủy chức năng enzyme đều đủ gây kh�
 
 Xét nghiệm kiểu hình cũng khó, vì phải thực hiện ở pH acid, nơi *M. tuberculosis* phát triển kém và ảnh hưởng của lượng vi khuẩn cấy vào rất lớn. Cả hai con đường xét nghiệm đều yếu, điều này là bất thường.
 
+```media
+{"items": [{"kind": "image", "src": "media/pnca-mutations-scattered.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9887390/", "title": "Đột biến ở pncA nằm rải khắp gen", "note": "So với bản đồ rpoB ở bài 05-03: không có đoạn ngắn nào tập trung đột biến. Chữ đỏ là các đột biến chèn hoặc mất đoạn. Vì vậy phải giải trình tự cả gen, một bộ đầu dò ngắn không đủ.", "credit": "Rossini NO and Dias MVB, Genet Mol Biol 2023;46:e20220261, Figure 6. CC BY 4.0. Đã cắt, chỉ lấy phần A.", "w": 666, "h": 530}]}
+```
+
 ### Kháng pyrazinamide thực sự gây thiệt hại gì cho người bệnh
 
 Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên bảy nghiên cứu thuần tập (cohort study) ở người lớn mắc lao kháng thuốc cho thấy kháng pyrazinamide **không liên quan có ý nghĩa với kết cục điều trị chung** (OR 0,77; KTC 95% 0,38 đến 1,53) nhưng **liên quan nhất quán với chậm chuyển âm đờm nuôi cấy** ([Edwar 2026](https://doi.org/10.1016/j.jctube.2026.100649)):
@@ -73,11 +77,19 @@ Nói cách khác, pyrazinamide hoạt động như một **chất gây phân h�
 
 Các kết quả này chưa khớp nhau hoàn toàn. pH bã đậu ở người cũng dao động: một nghiên cứu trên 10 người bệnh đang dùng pyrazinamide đo được trung vị 5,5, trong khi phần lớn tổn thương trưởng thành được mô tả là gần trung tính ([Sarathy 2020](https://doi.org/10.1128/cmr.00159-19)). Vì vậy, "pyrazinamide tác dụng ở vùng acid" là một nhận định đúng nhưng chưa đủ.
 
+```media
+{"items": [{"kind": "image", "src": "media/pyrazinamide-acid-cycle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11361689/", "title": "Đường đi của pyrazinamide (PZA) và acid pyrazinoic (POA) qua màng vi khuẩn", "note": "Trong tế bào, PZA được chuyển thành POA rồi bị đẩy ra ngoài. Ở môi trường acid, POA nhận thêm ion hydro thành HPOA và đi ngược vào trong. Vòng lặp này giải thích vì sao thuốc phụ thuộc vào độ acid của nơi vi khuẩn cư trú.", "credit": "Requena D et al., PLoS One 2024;19:e0309352, Figure 1. CC BY 4.0. Đã cắt, chỉ lấy phần A.", "w": 1272, "h": 657}]}
+```
+
 ### Ethambutol gắn vào chỗ của cả hai cơ chất
 
 Cấu trúc của phức hợp EmbA-EmbB và EmbC-EmbC cho thấy ethambutol chiếm đúng vị trí mà cả chất cho và chất nhận đường cần gắn vào, và phần lớn đột biến kháng thuốc nằm gần vị trí này ([Zhang 2020](https://doi.org/10.1126/science.aba9102)).
 
 Một đột biến đơn lẻ thường chỉ nâng nồng độ ức chế tối thiểu ở mức vừa phải. Trên 159 chủng lao đa kháng tại Trung Quốc, 109 trong 114 chủng kháng ethambutol có ít nhất một đột biến ở các vùng liên quan, và kháng mức cao đi kèm với **nhiều đột biến cùng lúc**. Giải trình tự đoạn embB300-500 cùng vùng giữa *embC* và *embA* đạt độ chính xác 91,2% ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)).
+
+```media
+{"items": [{"kind": "image", "src": "media/embb-ethambutol-inhibition.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305291/", "title": "EmbB gắn đường arabinose vào thành tế bào, và ethambutol ức chế bước này", "note": "Phần A cho thấy vị trí của arabinogalactan trong thành tế bào. Ở phần B, nhìn vạch NV12 trên bản sắc ký: vạch xuất hiện khi có EmbB và mờ đi khi thêm ethambutol. Vạch mờ nghĩa là enzyme tạo ra ít sản phẩm hơn.", "credit": "Zhang L et al., Protein Cell 2020;11:505-517, Figure 1. CC BY 4.0.", "w": 750, "h": 312}]}
+```
 
 ## Trong thực tế
 

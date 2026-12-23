@@ -25,6 +25,14 @@ Three substitutions dominate: **S450L**, **H445Y/D** and **D435V**. S450L alone 
 
 Codon numbering is a recurring source of confusion. Older papers use *Escherichia coli* numbering, where the same position is 531 rather than 450. S450L and S531L are the same mutation.
 
+```media
+{"items": [{"kind": "image", "src": "media/rpob-rrdr-codon-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844990/", "title": "Map of rpoB codons linked to rifampicin resistance", "note": "The green RRDR is a very small part of the gene. Red marks common substitutions, at codons 435, 445 and 450. Yellow marks disputed mutations. Codons 170 and 491 lie outside the RRDR, so tests that cover only that stretch miss them.", "credit": "Soidah S et al., Pathogens 2025;15:16, Figure 1. CC BY 4.0.", "w": 787, "h": 416}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/rifampicin-binding-s450l-h445y.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844990/", "title": "S450L and H445Y remove the bond between rifampicin and RNA polymerase", "note": "Compare left with right in each row. On the left, the green dashed line is the hydrogen bond that holds rifampicin in place. On the right, the substituted amino acid removes that bond and also crowds the drug.", "credit": "Soidah S et al., Pathogens 2025;15:16, Figure 6. CC BY 4.0.", "w": 788, "h": 706}]}
+```
+
 ### Why rifampicin resistance stands for multidrug resistance
 
 Rifampicin resistance rarely occurs alone. By the time it appears, isoniazid resistance is usually already present, so in most settings rifampicin resistance predicts multidrug resistance well enough that WHO treats rifampicin-resistant and multidrug-resistant TB as one programmatic category, **MDR/RR-TB**. This is a statement about epidemiology, not about the gene.

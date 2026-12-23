@@ -3,7 +3,7 @@
 > Lao hiếm khi là vấn đề duy nhất, và mỗi bệnh kèm viết lại một phần kế hoạch điều trị.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 13-09
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -27,6 +27,10 @@ Hệ quả thực hành:
 - Hãy lường trước đáp ứng chậm; đừng vội quy ngay là kháng thuốc.
 - Kiểm soát đường huyết trong lúc điều trị, nhớ rằng rifampicin làm giảm phơi nhiễm của sulfonylurea và một số thuốc uống khác.
 - Đái tháo đường là lý do để cân nhắc therapeutic drug monitoring.
+
+```media
+{"items": [{"kind": "image", "src": "media/diabetes-failure-death.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155828/", "title": "Nguy cơ thất bại điều trị hoặc tử vong ở người bệnh lao có đái tháo đường", "note": "Hình thoi ở dưới cùng là kết quả gộp: nguy cơ cao gấp 1,69 lần (khoảng tin cậy 95% từ 1,36 đến 2,12). Phần lớn nghiên cứu riêng lẻ có khoảng tin cậy cắt số 1; tín hiệu chỉ rõ khi gộp lại.", "credit": "Baker MA et al., BMC Med 2011;9:81, Figure 3. CC BY 2.0.", "w": 600, "h": 355}]}
+```
 
 ### Bệnh gan
 

@@ -40,6 +40,10 @@ Các nghiên cứu về người tiếp xúc trong hộ gia đình giả định
 
 Như vậy, khoảng bốn trong mười cặp trong thuần tập Lima không có liên hệ di truyền: những người tiếp xúc đó đã nhiễm từ cộng đồng. Ở nơi gánh nặng thấp hơn, giả định về hộ gia đình đúng khá tốt; ở vùng gánh nặng cao, mức đóng góp của nó chưa rõ. Các nghiên cứu giả định lây truyền trong hộ mà không kiểm chứng sẽ phân loại sai kết cục, và sai lệch phân loại đó làm méo kết quả.
 
+```media
+{"items": [{"kind": "image", "src": "media/household-pairs-vietnam.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830128/", "title": "Khoảng cách SNP giữa 30 cặp chủng của người bệnh và người tiếp xúc hộ gia đình tại Việt Nam", "note": "Màu đỏ: 16 cặp (53%) cách nhau trên 12 SNP, nên không phải lây trong nhà. Màu xanh: 12 cặp (40%) dưới 6 SNP, phù hợp với lây trong nhà. Số cặp ít và chỉ gồm hộ gia đình của người bệnh kháng rifampicin.", "credit": "Solomon OE et al., Sci Rep 2026;16:41088, Figure 3. CC BY 4.0.", "w": 915, "h": 1015}]}
+```
+
 ### Tái phát hay tái nhiễm, và ảnh hưởng của thời gian theo dõi
 
 Lao tái diễn có thể là tái phát với chủng ban đầu hoặc tái nhiễm với chủng mới. Định type phân tử phân biệt được hai tình huống, nhưng câu trả lời phụ thuộc vào thời gian theo dõi người bệnh. Một tổng quan hệ thống và phân tích gộp (meta-analysis) cho thấy **với thời gian theo dõi dưới 2 năm, tỷ lệ tái nhiễm gộp là 22%, tăng lên 34% (KTC 95% 26 đến 42) khi theo dõi từ 2 năm trở lên**, với tỷ số chênh (odds ratio) hiệu chỉnh 1,94 ([Zhou 2026](https://doi.org/10.3390/pathogens15111115)). Thời gian theo dõi ngắn hơn liên quan đến tỷ lệ tái nhiễm quan sát được thấp hơn gần 12 điểm phần trăm.

@@ -42,6 +42,10 @@ Kết quả LpqN ở bài 10-01 là một khuôn mẫu: interactome cho ra một
 
 So sánh với một hình cho thấy 37 gen được chia sẻ giữa danh sách proteomics và danh sách transcriptomics. Hình thứ hai gần như không nói gì, vì chẳng có gì bị đặt vào thế rủi ro.
 
+```media
+{"items": [{"kind": "image", "src": "media/multiomics-framework.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13783125/", "title": "Khung tích hợp nhiều lớp dữ liệu, từ thiết kế nghiên cứu đến ứng dụng lâm sàng", "note": "Cột giữa cho thấy tích hợp chỉ là một bước. Trước bước này phải kiểm soát chất lượng từng lớp dữ liệu; sau đó phải kiểm định trên quần thể độc lập. Cột phải bắt đầu bằng thí nghiệm chức năng, là nơi một giả thuyết có thể bị bác bỏ.", "credit": "Zhang L et al., Front Microbiol 2026;17:1963558, Figure 1. CC BY 4.0.", "w": 1400, "h": 737}]}
+```
+
 ### Một quy tắc thực hành
 
 Trước khi tích hợp, hãy viết ra câu kết luận bạn mong muốn. Nếu câu đó là "lớp A và lớp B đồng thuận", hãy dừng lại: đó là một phép kiểm tra chất lượng, không phải một phát hiện. Nếu câu đó là "X tác động qua Y để làm đổi Z", thì việc tích hợp có đích đến và có cách để sai.

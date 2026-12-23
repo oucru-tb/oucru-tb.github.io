@@ -30,6 +30,10 @@ Cytometry answers that, one cell at a time, by protein.
 
 The constraint in flow cytometry is **spectral overlap**: fluorochromes emit across wide, overlapping bands, so every added colour makes compensation harder. Metal isotopes do not overlap, which is why mass cytometry can carry so many markers. The price is losing the cells and losing speed.
 
+```media
+{"items": [{"kind": "image", "src": "media/spectral-flow-principle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13746239/", "title": "Conventional and spectral flow cytometry", "note": "Panel A: each fluorophore has its own channel, and because spectra overlap the signal must be compensated. Panel B: the machine records the whole spectrum and software separates the dyes. Mass cytometry solves the same overlap problem in another way, with metal tags; it is not drawn here.", "credit": "Zhu Y et al., Front Immunol 2026;17:2005073, Figure 1. CC BY 4.0.", "w": 1400, "h": 1046}]}
+```
+
 ### What a TB panel is usually asking
 
 1. **Which cells are present.** Lineage markers: CD3, CD4, CD8, CD14, CD19, CD56.

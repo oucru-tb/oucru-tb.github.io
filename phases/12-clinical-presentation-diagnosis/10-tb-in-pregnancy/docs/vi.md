@@ -3,7 +3,7 @@
 > Hai nỗi sợ gây hại, và chẩn đoán bị quy cho thai kỳ.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
@@ -24,6 +24,10 @@ Thêm hai nỗi sợ nữa, đều phổ biến và đều sai theo cách thư�
 - Bác sĩ ngần ngại chỉ định X-quang ngực.
 
 **Một phim X-quang ngực có che chắn vùng bụng cho liều lên thai nhi thấp hơn rất nhiều so với ngưỡng cần cân nhắc về nguy cơ.** Từ chối chụp phim cho một thai phụ nghi lao không bảo vệ được đứa bé; chính bệnh lao không được điều trị mới là mối nguy.
+
+```media
+{"items": [{"kind": "image", "src": "media/pregnancy-tb-irr.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916327/", "title": "Tỷ số tỷ suất mới mắc lao trong thai kỳ (hàng trên) và sau sinh (hàng dưới)", "note": "Cột trái là phụ nữ không nhiễm HIV: tỷ suất cao gấp khoảng 1,3 lần trong thai kỳ và 1,9 lần sau sinh. Cột phải là phụ nữ nhiễm HIV: ước tính cao hơn, nhưng chỉ dựa trên một nghiên cứu chưa công bố và khoảng tin cậy rất rộng.", "credit": "Mafirakureva N et al., Lancet Glob Health 2026;14:e337-e346, Figure 2. CC BY 4.0.", "w": 793, "h": 386}]}
+```
 
 ### Vì sao lao không điều trị trong thai kỳ lại nguy hiểm
 
@@ -48,6 +52,10 @@ Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào vi�
 4. Tách mẹ và con không phải là thường quy, và nên giữ mẹ con bên nhau trong lúc cả hai được điều trị.
 
 **Lao bẩm sinh** hiếm nhưng có thật, biểu hiện trong những tuần đầu với gan lách to, suy hô hấp, sốt và bú kém. Bệnh cảnh này rất dễ bị nhầm với nhiễm khuẩn huyết sơ sinh.
+
+```media
+{"items": [{"kind": "image", "src": "media/congenital-tb-routes.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13025932/", "title": "Các đường lây lao từ mẹ sang con", "note": "Vi khuẩn có thể qua tĩnh mạch rốn đến gan thai nhi, hoặc vào phổi và đường tiêu hóa khi thai hít hay nuốt nước ối nhiễm khuẩn. Đường qua gan giải thích vì sao gan to là dấu hiệu gợi ý lao bẩm sinh.", "credit": "Lima T et al., Diseases 2026;14:102, Figure 2. CC BY 4.0.", "w": 730, "h": 421}]}
+```
 
 ### Sau sinh
 

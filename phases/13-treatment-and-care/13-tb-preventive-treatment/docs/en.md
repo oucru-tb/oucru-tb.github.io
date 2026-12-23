@@ -39,6 +39,10 @@ Everything hinges on **excluding active TB first**. Giving a preventive regimen 
 
 Notice the pattern: the newer regimens are not dramatically more effective, they are **more completable**. A regimen finished by 80% of people beats a better regimen finished by 50%.
 
+```media
+{"items": [{"kind": "image", "src": "media/tpt-completion-by-regimen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8439495/", "title": "Completion of TB preventive treatment by regimen, in people with HIV in randomised trials", "note": "Each dot is one trial arm; larger dots mean more people. INH is isoniazid and the number before it is months. The 3HP and 1HP arms on the right are all above 85%, while 24 and 72 months of isoniazid are below 50%. Six months of isoniazid varies widely between trials.", "credit": "Yanes-Lane M et al., PLoS Med 2021;18:e1003738, Figure 3. CC BY 4.0.", "w": 1400, "h": 902}]}
+```
+
 ### Testing for infection: when it changes anything
 
 TST and IGRA identify immune sensitisation, not disease, and they do not predict progression well. Use them where a negative result would change your decision. In people living with HIV in high-burden settings, and in young child contacts, WHO recommends offering TPT without requiring a positive test, because the risk is high enough and the tests perform poorly in exactly those groups.

@@ -19,6 +19,10 @@ Nothing in that file says "resistant". But everything needed to answer the quest
 
 A VCF file (Variant Call Format) lists the positions where the sample differs from the reference genome, and nothing else. Positions that match the reference are absent. A VCF for one *M. tuberculosis* isolate typically holds between 500 and 2,000 lines.
 
+```media
+{"items": [{"kind": "image", "src": "media/vcf-example.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3137218/", "title": "An example VCF file: header, body, and how each variant type is written", "note": "Panel a marks the boundary between the header (lines starting with ##) and the body. Panels b to f put an alignment next to the matching VCF line. The example uses the human genome and two diploid samples; a M. tuberculosis file has the same structure.", "credit": "Danecek P et al., Bioinformatics 2011;27:2156-2158, Figure 1. CC BY-NC 2.5.", "w": 642, "h": 554}]}
+```
+
 ### The header
 
 Every line starting with `##` is metadata. Three of them matter:

@@ -32,9 +32,13 @@ A test with 40% sensitivity looks useless until you ask what it is competing aga
 Two randomised trials asked the question that counts.
 
 - The **LAM-RCT** trial randomised HIV-positive hospital inpatients to LF-LAM-guided treatment or not, and found a reduction in 8-week mortality.
-- The **STAMP** trial randomised HIV-positive inpatients to urine-based screening (LF-LAM plus urine Xpert) in addition to sputum testing, and found reduced mortality, with the benefit concentrated in those with severe illness, low CD4 or anaemia.
+- The **STAMP** trial randomised HIV-positive inpatients to urine-based screening (LF-LAM plus urine Xpert) in addition to sputum testing, and **did not show a significant reduction in overall 56-day mortality**: 18% against 21% (adjusted difference -2.8 percentage points, 95% CI -5.8 to 0.3). Mortality was lower in three prespecified subgroups: CD4 below 100, severe anaemia, and clinically suspected TB. The authors describe these subgroup analyses as underpowered.
 
-This is unusual in TB diagnostics: most tests are judged on accuracy, and this one earned its place by changing survival.
+This is unusual in TB diagnostics: most tests are judged on accuracy alone, and this one has been tested against survival.
+
+```media
+{"items": [{"kind": "image", "src": "media/stamp-mortality.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6078909/", "title": "Deaths over 56 days in the STAMP trial", "note": "Chart A is everyone in the trial: the difference is not statistically significant (p = 0.086). Charts B (CD4 below 100) and D (haemoglobin below 8 g/dL) are the sicker groups, where the red intervention line falls below. The benefit is clearer in high-risk patients.", "credit": "Gupta-Wright A et al., Lancet 2018;392:292-301, Figure 3. CC BY 4.0.", "w": 756, "h": 867}]}
+```
 
 ### Who should be tested, per WHO
 
@@ -50,6 +54,10 @@ Grade 1 and above on the current reference card counts as positive. Two cautions
 
 1. **Faint bands** are the usual source of disagreement; two readers and a good light matter.
 2. A positive result is an indication to **start treatment and keep looking** for microbiological confirmation, not to stop testing. The specificity is around 90%, so false positives occur.
+
+```media
+{"items": [{"kind": "image", "src": "media/lf-lam-reference-card.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13753829/", "title": "An LF-LAM strip beside the reference card", "note": "Row A is the reference card with its positive and negative grades. Rows B and C are the same urine before and after concentration with an experimental method. Compare the patient line in B and C to see how a faint line leads to disagreement.", "credit": "Ahmed K et al., J Clin Microbiol 2026;64:e0155925, Figure 1. CC BY 4.0.", "w": 1400, "h": 714}]}
+```
 
 ## See it in practice
 
@@ -77,7 +85,7 @@ Grade 1 and above on the current reference card counts as positive. Two cautions
 
 - LF-LAM detects a mycobacterial cell wall lipoglycan in unprocessed urine, read by eye in 25 minutes.
 - Sensitivity is around 40% in people with HIV and rises as CD4 falls; it is not recommended in HIV-negative people.
-- Two randomised trials, LAM-RCT and STAMP, showed reduced mortality, which is why it is recommended despite modest accuracy.
+- LAM-RCT showed lower 8-week mortality in inpatients with HIV and TB symptoms. STAMP, which screened all inpatients with HIV, showed no significant overall reduction, only signals in high-risk subgroups. This mortality evidence supports its use despite modest accuracy.
 - A positive result means start treatment and keep seeking confirmation, not stop testing.
 - Its value is that it needs no sputum, no instrument and no laboratory.
 
@@ -85,7 +93,7 @@ Grade 1 and above on the current reference card counts as positive. Two cautions
 
 ```reveal
 [
- {"q": "Why does a test with 40% sensitivity earn a WHO recommendation?", "a": "Because in its target group the comparator is often no microbiological test at all, and randomised trials showed that using it reduces mortality."},
+ {"q": "Why does a test with 40% sensitivity earn a WHO recommendation?", "a": "Because in its target group the comparator is often no microbiological test at all, and in the LAM-RCT randomised trial using it reduced 8-week mortality. The STAMP trial did not show a significant overall reduction, but high-risk subgroups appeared to benefit."},
  {"q": "Why does LF-LAM perform better as CD4 falls?", "a": "More disseminated disease, higher bacillary burden and renal involvement all increase LAM shedding into urine."},
  {"q": "A patient with HIV, CD4 500, has a cough. Should you order LF-LAM?", "a": "No. Performance in less immunosuppressed people is poor. Use a rapid molecular test on sputum."}
 ]

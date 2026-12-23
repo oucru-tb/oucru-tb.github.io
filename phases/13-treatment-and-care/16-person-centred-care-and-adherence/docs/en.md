@@ -29,6 +29,10 @@ A randomised controlled trial in the United Kingdom compared video-observed ther
 
 It also requires a phone, a network, and a person willing to be filmed taking tablets. It is a good option, not a universal one.
 
+```media
+{"items": [{"kind": "image", "src": "media/vot-versus-dot-observation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6429626/", "title": "Each treatment day observed: in person (top) and by video (bottom)", "note": "Each row is one patient and each dot one scheduled day. Black dots are observed doses and grey dots are not. The video group is almost solid black. The figure shows whether doses were observed, not how treatment turned out.", "credit": "Story A et al., Lancet 2019;393:1216-1224, Figure 2. CC BY 4.0.", "w": 716, "h": 944}]}
+```
+
 ### The costs that are not in the drug budget
 
 WHO's catastrophic-cost surveys consistently find that a large share of TB-affected households face costs exceeding 20% of annual household income, even where drugs and tests are free. The costs are transport, lost income, food, and informal payments. A programme that provides free drugs and nothing else is still asking a family to pay for its cure.

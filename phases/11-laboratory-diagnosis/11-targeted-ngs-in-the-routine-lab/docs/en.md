@@ -43,6 +43,10 @@ This is where tNGS earns its keep. Within one patient, a minority subpopulation 
 
 Whether a 5% variant should change the regimen is a separate, and unsettled, question. Report it, and discuss it, rather than silently applying a threshold.
 
+```media
+{"items": [{"kind": "image", "src": "media/tngs-depth-vs-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13670635/", "title": "tNGS depth by the amount of bacteria in the specimen", "note": "Each dot is one specimen. The vertical axis is the Ct value: higher means fewer bacteria. As Ct rises, depth falls, and the three samples that could not be interpreted (red) all have a high Ct. Low depth also means losing the ability to see minority variants.", "credit": "Iannucci I et al., Genome Med 2026;18:152, Figure 1. CC BY 4.0.", "w": 1400, "h": 922}]}
+```
+
 ### The limits you must state in a report
 
 1. **Panel-limited.** A resistance mechanism outside the panel is invisible, exactly as for a cartridge.

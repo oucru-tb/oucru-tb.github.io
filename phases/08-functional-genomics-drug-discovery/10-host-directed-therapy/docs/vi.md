@@ -57,6 +57,10 @@ Với phản ứng viêm nghịch thường ở người không nhiễm HIV, cá
 
 Mô hình của metformin rất đáng chú ý: cơ chế mạnh, số liệu quan sát ủng hộ, và một thử nghiệm ngẫu nhiên không khẳng định được.
 
+```media
+{"items": [{"kind": "image", "src": "media/hdt-targets.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13791489/", "title": "Nơi tác động của các thuốc hướng vật chủ", "note": "Khung trên là đích trong đại thực bào: metformin và rapamycin tăng tự thực. Hàng dưới là đích ở u hạt và đáp ứng viêm. Đây là cơ chế đề xuất, phần lớn dựa trên nghiên cứu tiền lâm sàng; sơ đồ không cho biết thuốc có lợi cho người bệnh hay không.", "credit": "Uriarte I et al., Front Immunol 2026;17:1923450, Figure 2. CC BY 4.0.", "w": 1400, "h": 969}]}
+```
+
 ### Vì sao ức chế điểm kiểm soát miễn dịch là ví dụ cảnh báo
 
 Trong ung thư, ức chế PD-1 và PD-L1 giải phóng các tế bào T đã kiệt sức. Trong bệnh lao, cùng can thiệp đó **có thể gây tái hoạt động bệnh theo hướng nghịch thường** ([He 2026](https://doi.org/10.3389/fimmu.2026.1859046)).

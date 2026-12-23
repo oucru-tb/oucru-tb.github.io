@@ -29,6 +29,10 @@ The reason is arithmetic. A sputum sample is mostly human DNA and mouth bacteria
 
 Culture is an amplifier. Six weeks of growth converts a few hundred bacilli into billions, which is exactly what a sequencer wants.
 
+```media
+{"items": [{"kind": "image", "src": "media/direct-vs-culture-reads.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405248/", "title": "Where the reads come from when sequencing directly from specimens (a) and after MGIT culture (b)", "note": "Each bar is one sample; blue is the M. tuberculosis complex. After culture nearly all reads are TB. Sequenced directly, many samples are mostly human DNA (red) or nasopharyngeal flora (green).", "credit": "Votintseva AA et al., J Clin Microbiol 2017;55:1285-1298, Figure 2. CC BY 4.0.", "w": 660, "h": 352}]}
+```
+
 ### What culture costs you
 
 Two things, and the second is underappreciated.

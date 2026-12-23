@@ -33,6 +33,10 @@ A systematic review of 15 studies covering 20 distinct models found both familie
 - A hierarchical attention network with task transfer reached an area under the curve of **97.9% for isoniazid and 99.1% for rifampicin**.
 - **Pyrazinamide** was the hardest, with sensitivity ranging from **56% to 98%** across models; one whole-genome gradient boosting approach reached 95% sensitivity and 99% specificity on one dataset.
 
+```media
+{"items": [{"kind": "image", "src": "media/ml-mic-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11326700/", "title": "A machine learning workflow that predicts MIC and susceptibility to 13 drugs from sequencing data", "note": "The input is short sequence fragments taken from the reads, not a list of known mutations. Each drug has its own model. The output is a predicted minimum inhibitory concentration and a call of resistant (R) or susceptible (S).", "credit": "CRyPTIC consortium, PLoS Comput Biol 2024;20:e1012260, Figure 1. CC BY 4.0.", "w": 1400, "h": 441}]}
+```
+
 ### Does learning beat a catalogue?
 
 Not clearly, which is the finding that matters most. A systematic review and meta-analysis of tool performance (PROSPERO CRD420261342739) compiled 28 drug-level evaluations from seven tools and compared the approaches ([Peng 2026](https://doi.org/10.3390/microorganisms14081824)):

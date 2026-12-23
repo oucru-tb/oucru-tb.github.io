@@ -31,6 +31,10 @@ Ba lựa chọn thiết kế tạo nên phần lớn giá trị của dự án:
 
 Danh mục đột biến WHO năm 2023 dựa đáng kể vào loại dữ liệu ghép cặp này. Không có nó thì không có gì để biên soạn.
 
+```media
+{"items": [{"kind": "image", "src": "media/cryptic-data-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9363010/", "title": "Cách CRyPTIC ghép dữ liệu giải trình tự với nồng độ ức chế tối thiểu của cùng một chủng", "note": "Nhánh trái là giải trình tự, nhánh phải là khay 96 giếng. Mỗi khay được đọc theo ba cách độc lập: nhà khoa học, phần mềm và cộng đồng tình nguyện. Kiểm soát chất lượng loại 2.922 chủng, còn lại 12.289 chủng.", "credit": "The CRyPTIC Consortium, PLoS Biol 2022;20:e3001721, Figure 1. CC BY 4.0.", "w": 1400, "h": 1301}]}
+```
+
 ### Điều rút ra thứ nhất: một ngưỡng làm mất thông tin
 
 Kháng sinh đồ kiểu hình thường chỉ báo kháng hay nhạy so với một nồng độ tới hạn (critical concentration). CRyPTIC báo chính nồng độ đó. Khác biệt này cho phép nhận ra một biến thể gây dịch chuyển nhỏ về nồng độ ức chế tối thiểu, điều quan trọng với những thuốc có nồng độ tới hạn nằm sát phân bố của chủng hoang dại, và đây là cơ sở của khái niệm ngưỡng cắt dịch tễ học trong bài 05-03.

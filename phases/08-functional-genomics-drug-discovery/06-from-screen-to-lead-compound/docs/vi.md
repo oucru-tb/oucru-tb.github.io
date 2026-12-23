@@ -63,6 +63,10 @@ Các trường hợp thành công trong bệnh lao nhắm vào **chuyển hóa n
 
 Cả hóa dược truyền thống lẫn các phương pháp **mô phỏng trên máy tính** đều được dùng, trong đó hướng tính toán tìm trong các thư viện lớn những phân tử trình bày cùng mô hình tương tác trên một bộ khung khác.
 
+```media
+{"items": [{"kind": "image", "src": "media/scaffold-hop-q203.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12557394/", "title": "Thay đổi bộ khung phân tử từ Q203 (telacebec) sang TB47 và ND-1543", "note": "Phần tô màu đỏ là bộ khung được thay; phần còn lại của Q203 và TB47 gần như giữ nguyên. Khung bên phải cho thấy TB47 vẫn giữ liên kết hydro quan trọng với QcrB. Nồng độ ức chế tối thiểu (MIC) của hai chất mới cao hơn Q203, nên thay bộ khung không tự động làm thuốc mạnh hơn.", "credit": "Kovar O et al., J Med Chem 2025;68:20903-20929, Figure 2. CC BY 4.0.", "w": 1400, "h": 542}]}
+```
+
 ### Một hợp chất chống lao phải làm được những gì mà thuốc khác không cần
 
 - **Thấm qua lớp vỏ**, hoặc tác động từ bên ngoài.

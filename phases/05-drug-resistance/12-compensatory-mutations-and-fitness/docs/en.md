@@ -41,6 +41,10 @@ Two consequences follow for how drug-resistant TB behaves as an epidemic:
 
 The *rpoC* mutations Lys71Asn and Glu49Gly were present in the discordant Beijing-lineage isolates described in lesson 05-11, alongside their *rpoB* resistance mutations ([Chen 2026](https://doi.org/10.1128/spectrum.03261-25)). Compensation is visible in routine sequencing data, if the pipeline reports it.
 
+```media
+{"items": [{"kind": "image", "src": "media/compensatory-mutation-positions.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13055236/", "title": "Positions of putative compensatory mutations in rpoA, rpoB and rpoC in 206 rifampicin-resistant isolates from Hunan, China", "note": "Far more isolates carry a mutation in rpoC (44) than in rpoB (11) or rpoA (8). In this study compensated strains did not cluster more often (21.7% against 32.8%, P = 0.113). The evidence on transmission is therefore mixed.", "credit": "He W et al., Microbiol Spectr 2026;14:e0259725, Figure 2. CC BY 4.0.", "w": 787, "h": 460}]}
+```
+
 ### Lineage 2 and the fitness question
 
 Lineage 2, the East Asian or Beijing lineage, is associated with high virulence, increased transmissibility and the spread of multidrug-resistant strains ([Atavliyeva 2024](https://doi.org/10.3389/fmicb.2024.1384791)). Whether lineage 2 acquires compensatory mutations more readily, or simply has more opportunity because it circulates where resistance is common, is not settled. Association in observational data does not separate the two, and sampling in high-burden settings is uneven.

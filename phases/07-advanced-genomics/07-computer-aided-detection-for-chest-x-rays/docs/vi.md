@@ -23,6 +23,10 @@ Một mô hình học sâu được huấn luyện trên phim X quang đã gán 
 
 Chính ngưỡng, chứ không phải mô hình, quyết định công cụ làm được gì trong thực tế. Ngưỡng thấp bắt được nhiều ca bệnh hơn và gửi nhiều người đi xét nghiệm hơn; ngưỡng cao tiết kiệm xét nghiệm và bỏ sót nhiều hơn. Đây cũng là logic sàng lọc phân loại của bài 07-06, với cùng hệ quả: công cụ phải được hiệu chỉnh theo mục đích của chương trình, chứ không có sẵn một thiết lập đúng duy nhất.
 
+```media
+{"items": [{"kind": "image", "src": "media/cad-heatmap.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13649030/", "title": "Kết quả của phần mềm trên một phim X-quang ngực có điểm bất thường 95", "note": "Vùng đỏ và vàng là nơi phần mềm cho là bất thường nhất. Bản đồ màu giúp người đọc phim biết cần nhìn vào đâu, nhưng không cho biết nguyên nhân. Điểm cao là lý do để làm xét nghiệm khẳng định, không phải là chẩn đoán lao.", "credit": "Yonally Phillips E et al., PLOS Glob Public Health 2026;6:e0007429, Figure 2. CC BY 4.0.", "w": 1043, "h": 1161}]}
+```
+
 ### WHO đứng ở đâu
 
 Một bài tổng quan cập nhật dựa trên tài liệu chính sách của WHO, các sáng kiến thẩm định độc lập và các nghiên cứu công bố từ 2010 đến 2026 tóm tắt quan điểm hiện nay ([Nguyen 2026](https://doi.org/10.3390/diagnostics16081127)): phát hiện có máy tính hỗ trợ trên phim X quang ngực là **ứng dụng trí tuệ nhân tạo trưởng thành nhất trong bệnh lao** và được WHO khuyến cáo cho sàng lọc và phân loại ở người **từ 15 tuổi trở lên**, trong những bối cảnh cụ thể.
@@ -40,6 +44,10 @@ Bài tổng quan nói thẳng về vấn đề phương pháp: nhiều nghiên c
 Kinh nghiệm từ các nước thu nhập thấp và trung bình khả quan và cụ thể ([Vijayan 2026](https://doi.org/10.1093/bjro/tzag007)). X quang ngực hoạt động tốt như một công cụ sàng lọc phân loại, nhiều mô hình đã làm tăng số ca phát hiện ở nơi gánh nặng cao, và việc áp dụng phần mềm cải thiện cả độ chính xác chẩn đoán lẫn thời gian trả kết quả. Một điểm đáng chú ý: phần mềm nhận diện tổn thương trên phim **bất kể người bệnh có triệu chứng hay không**, và đó là cách phát hiện bệnh dưới lâm sàng (bài 11-02).
 
 Cơ hội rộng hơn là một luồng khám thống nhất: một phim X quang ngực được đọc cho nhiều bệnh lý lồng ngực cùng lúc, kèm chuyển tiếp đúng tuyến chăm sóc cho từng bệnh, và cách này vững hơn về mặt kinh tế so với một chương trình chỉ dành riêng cho bệnh lao.
+
+```media
+{"items": [{"kind": "image", "src": "media/cad-threshold-tradeoff.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114820/", "title": "Chọn ngưỡng: độ nhạy (đường liền) và số xét nghiệm khẳng định cần làm (đường đứt)", "note": "Khi nâng ngưỡng, số xét nghiệm khẳng định giảm nhưng số ca bệnh phát hiện được cũng giảm. Đây là đường cong minh họa, không phải số liệu của một phần mềm cụ thể.", "credit": "Nguyen HTT et al., Diagnostics (Basel) 2026;16:1127, Figure 1. CC BY 4.0.", "w": 718, "h": 381}]}
+```
 
 ### Quản trị
 

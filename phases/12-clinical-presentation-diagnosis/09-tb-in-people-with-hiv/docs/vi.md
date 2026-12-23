@@ -3,7 +3,7 @@
 > Biểu hiện khác, xét nghiệm khác, và một đợt nặng lên không phải là thất bại.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~65 phút
 **Trạng thái:** Bản nháp
@@ -36,6 +36,10 @@ HIV làm cạn kiệt tế bào T CD4, chính những tế bào mà u hạt (gra
 - **Xpert MTB/RIF Ultra** trên đờm và trên bệnh phẩm ngoài phổi, làm xét nghiệm ban đầu.
 - **LF-LAM nước tiểu.** Một xét nghiệm sắc ký miễn dịch trên nước tiểu tìm kháng nguyên vách tế bào mycobacteria. Nhìn chung nó kém nhạy nhưng độ nhạy tăng lên khi CD4 giảm, nên được khuyến cáo ở người nhiễm HIV đang bệnh nặng và ở người có CD4 thấp. Một thử nghiệm điều trị dựa trên kết quả LAM báo cáo giảm tử vong ở người lớn nhiễm HIV nhập viện.
 - **Cấy máu tìm mycobacteria** ở người rất mệt với bệnh giai đoạn tiến triển.
+
+```media
+{"items": [{"kind": "image", "src": "media/hiv-tb-diagnostic-pathway.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/", "title": "Chọn xét nghiệm lao ở người nhiễm HIV theo bệnh cảnh", "note": "Ba cột ứng với ba tình huống: người bệnh nội trú hoặc bệnh nặng, người bệnh ngoại trú, và người nghi lao ngoài phổi. Ở cột A, các xét nghiệm được làm song song và không trì hoãn điều trị để chờ kết quả. Đây là sơ đồ của nhóm tác giả tổng quan, không phải hướng dẫn quốc gia.", "credit": "Cuéllar-Nevárez GE et al., Trop Med Infect Dis 2026;11:213, Figure 1. CC BY 4.0.", "w": 1400, "h": 764}]}
+```
 
 ### Thời điểm bắt đầu thuốc kháng virus
 

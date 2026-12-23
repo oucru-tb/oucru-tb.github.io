@@ -25,6 +25,14 @@ Ba thay thế chiếm ưu thế: **S450L**, **H445Y/D** và **D435V**. Riêng S4
 
 Cách đánh số codon là nguồn nhầm lẫn thường gặp. Các bài báo cũ dùng cách đánh số của *Escherichia coli*, trong đó cùng vị trí đó là 531 thay vì 450. S450L và S531L là cùng một đột biến.
 
+```media
+{"items": [{"kind": "image", "src": "media/rpob-rrdr-codon-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844990/", "title": "Bản đồ các codon của rpoB liên quan đến kháng rifampicin", "note": "Đoạn RRDR màu xanh lá chỉ chiếm một phần rất nhỏ của gen. Chữ đỏ là thay thế thường gặp, tập trung ở codon 435, 445 và 450. Chữ vàng là đột biến còn tranh cãi. Codon 170 và 491 nằm ngoài RRDR nên xét nghiệm chỉ khảo sát đoạn này sẽ bỏ sót.", "credit": "Soidah S et al., Pathogens 2025;15:16, Figure 1. CC BY 4.0.", "w": 787, "h": 416}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/rifampicin-binding-s450l-h445y.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844990/", "title": "Đột biến S450L và H445Y làm mất liên kết giữa rifampicin và RNA polymerase", "note": "So hình trái với hình phải ở từng hàng. Bên trái, đường đứt màu xanh là liên kết hydro giữ rifampicin tại chỗ. Bên phải, acid amin thay thế làm mất liên kết này và còn chiếm chỗ của thuốc.", "credit": "Soidah S et al., Pathogens 2025;15:16, Figure 6. CC BY 4.0.", "w": 788, "h": 706}]}
+```
+
 ### Vì sao kháng rifampicin được dùng thay cho lao đa kháng (MDR-TB)
 
 Kháng rifampicin hiếm khi xuất hiện đơn độc. Khi nó xuất hiện thì thường đã có sẵn kháng isoniazid, nên ở hầu hết bối cảnh, kháng rifampicin dự báo lao đa kháng đủ tốt để WHO xếp lao kháng rifampicin và lao đa kháng vào cùng một nhóm trong chương trình, **MDR/RR-TB**. Đây là một nhận định về dịch tễ học, không phải về bản thân gen.

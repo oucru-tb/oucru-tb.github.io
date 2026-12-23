@@ -48,6 +48,10 @@ Two lessons come out of the shape. First, the **largest single loss is usually b
 
 A treatment success rate of 85% calculated on step 4 would hide almost all of this.
 
+```media
+{"items": [{"kind": "image", "src": "media/care-cascade-eleven-countries.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579670/", "title": "Modelled care cascade in 11 countries, starting from everyone who falls ill", "note": "The pale blue bar is all new cases, set at 100%. In Viet Nam only a little over half are estimated to start treatment (green), and the completion bar is only slightly lower. Most of the loss comes before treatment. Some countries lack the orange bar because care-seeking was not reported.", "credit": "Ku CC et al., BMC Med 2021;19:298, Figure 4. CC BY 4.0.", "w": 778, "h": 605}]}
+```
+
 ### Why cascades are hard to measure
 
 The authors, who estimated cascades in India, Madagascar, Nigeria, Peru, South Africa and Zambia, name the obstacles ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
@@ -65,6 +69,10 @@ There is a second cascade, for preventive treatment ([Matteelli 2024](https://do
 WHO has recommended treating tuberculosis infection since 2015, about a quarter of the world's population is estimated to be infected, yet **coverage of preventive treatment remains low and the tools for an impactful intervention are still missing** ([Matteelli 2024](https://doi.org/10.1371/journal.pgph.0003306)). The review argues that community demand generation, adequate sustained financing, and above all **an effective universal monitoring and evaluation system** are prerequisites for progress ([Matteelli 2024](https://doi.org/10.1371/journal.pgph.0003306)).
 
 Monitoring is a prerequisite, not a by-product. A cascade that is not measured cannot be improved.
+
+```media
+{"items": [{"kind": "image", "src": "media/prevention-cascade-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11218967/", "title": "Finding TB disease and giving preventive treatment (TPT) share one pathway", "note": "The left branch ends in treatment of disease, the right branch in preventive treatment. People investigated for TB in whom disease is ruled out also move across to be assessed for prevention, a step that is easily missed.", "credit": "Matteelli A et al., PLOS Glob Public Health 2024;4:e0003306, Figure 1. CC BY 4.0.", "w": 1400, "h": 1191}]}
+```
 
 ### What determines where people are lost
 

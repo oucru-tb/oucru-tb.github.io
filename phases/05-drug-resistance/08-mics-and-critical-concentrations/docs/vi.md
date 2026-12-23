@@ -35,6 +35,10 @@ Ba ngưỡng này có thể trùng nhau, và thường trùng, nhưng chúng tr�
 
 Với các thuốc mới, thường chỉ có ECOFF, vì chưa đủ số người bệnh được điều trị để xác định ngưỡng phân định lâm sàng.
 
+```media
+{"items": [{"kind": "image", "src": "media/pretomanid-mic-distribution.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13811102/", "title": "Phân bố MIC của pretomanid trên 335 chủng lâm sàng tại Trung Quốc", "note": "Phần lớn chủng nằm ở 0,06 và 0,125 mg/L. Mũi tên đỏ chỉ 0,25 mg/L, là bách phân vị thứ 99 theo nhóm tác giả. Một nhóm nhỏ ở mức từ 16 mg/L tách hẳn ra. Ngưỡng này từ một phòng xét nghiệm, chưa đủ điều kiện để gọi là ECOFF chính thức.", "credit": "Zheng H et al., Ann Clin Microbiol Antimicrob 2026;25:46, Figure 3. CC BY 4.0. Đã cắt, chỉ lấy phần A.", "w": 752, "h": 439}]}
+```
+
 ### Vì sao báo cáo theo phân loại làm mất thông tin
 
 Chữ "kháng" nén một phép đo liên tục thành một trong hai nhãn. Ba điều bị mất:

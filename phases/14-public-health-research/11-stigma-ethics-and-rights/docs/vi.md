@@ -30,6 +30,10 @@ Y văn về kỳ thị phân biệt các dạng cần cách ứng phó khác nha
 
 Kỳ thị dự đoán trước là dạng hay bị bỏ sót nhất. Một người lo sẽ bị cho thôi việc nếu chẩn đoán bị biết đến có thể trì hoãn đi khám, trong khi chưa hề có hành vi phân biệt đối xử nào xảy ra.
 
+```media
+{"items": [{"kind": "image", "src": "media/stigma-framework.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6376797/", "title": "Khung phân tích kỳ thị trong y tế: từ nguyên nhân đến hậu quả", "note": "Đọc từ dưới lên. Nỗi sợ lây bệnh và chuẩn mực xã hội dẫn đến việc gán nhãn, rồi đến trải nghiệm của người bị kỳ thị (bên trái) và hành vi của người kỳ thị (bên phải). Các dạng kỳ thị trong bảng nằm ở ô bên trái. Can thiệp có thể đặt ở bất kỳ tầng nào.", "credit": "Stangl AL et al., BMC Med 2019;17:31, Figure 1. CC BY 4.0.", "w": 709, "h": 729}]}
+```
+
 ### Những gì đã được thử
 
 Một tổng quan hệ thống (systematic review) trên 15 nghiên cứu về can thiệp giảm kỳ thị công bố giai đoạn 2015 đến 2025 xếp chúng thành ([Aitambayeva 2025](https://doi.org/10.3390/healthcare13151846)):

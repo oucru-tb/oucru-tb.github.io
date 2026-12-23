@@ -32,6 +32,10 @@ What happens in that compartment decides the infection, and it also decides whet
 - **Exploits lipids.** Lipid droplets in the macrophage become a carbon source, and lesson 10-04 showed that driving droplet accumulation pushes Mtb towards persistence.
 - **Rewires host metabolism.** Infected macrophages shift towards glycolysis, a Warburg-like change. Smulan and colleagues showed Mtb downregulates **SIRT3**, an NAD-dependent mitochondrial deacetylase; this perturbs tricarboxylic acid cycle, electron transport chain and glycolytic enzymes, raises reactive oxygen species, reduces antioxidant scavenging, and triggers mitochondrial stress and macrophage death. *Sirt3*-deficient mice had greater bacterial burden and immune pathology, and so did mice lacking SIRT3 only in macrophages.
 
+```media
+{"items": [{"kind": "image", "src": "media/macrophage-fate-pathways.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "What can happen to a macrophage after it takes up M. tuberculosis", "note": "Bacterial factors are in red-brown, host factors in blue. ESX-1 appears on many branches: it damages the phagosome membrane and the plasma membrane and is linked to several kinds of cell death. Membrane damage also triggers autophagy, which mostly protects the host.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 4. CC BY 4.0.", "w": 800, "h": 719}]}
+```
+
 ### Why membrane integrity is the pivot
 
 If the phagosome holds, the bacterium is contained in a hostile but sealed box. If it is damaged, the contents meet the cytosol, cytosolic sensing and cell death pathways engage, and the balance shifts.

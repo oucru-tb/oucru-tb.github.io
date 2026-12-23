@@ -30,6 +30,10 @@ Features that should make you think of TB rather than bacterial meningitis:
 - HIV infection, or a known TB contact.
 - Stroke in a young person with fever.
 
+```media
+{"items": [{"kind": "image", "src": "media/tbm-mri.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13377397/", "title": "Brain MRI in a patient with TB meningitis", "note": "Panel d, after contrast: the meninges at the base of the brain are thick and enhance strongly (white arrow). The cranial nerves run through here, which is why cranial nerve palsy is common. Panels a to c show dilated ventricles and ischaemic damage in the basal ganglia.", "credit": "Megat Mohamad Aminuddin PNA et al., Cureus 2026;18:e111014, Figure 2. CC BY 4.0.", "w": 750, "h": 253}]}
+```
+
 ### The CSF
 
 | Finding | Typical in TB meningitis |
@@ -43,6 +47,10 @@ Features that should make you think of TB rather than bacterial meningitis:
 | Culture | The reference standard, but weeks away |
 
 **Volume is the single thing you control.** Sensitivity of every CSF test rises with the volume centrifuged. Send the largest volume that is safe, and say on the request that TB is suspected.
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-diagnostic-algorithm.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12419961/", "title": "Approach to suspected TB meningitis in an international clinical practice guideline", "note": "Grey boxes are evidence-based recommendations, white boxes expert consensus. Follow the right-hand branch: negative tests do not end the process. When suspicion stays high, empirical treatment and a repeat lumbar puncture are options.", "credit": "Donovan J et al., Lancet Infect Dis 2026;26:e96-e111, Figure 1. CC BY 4.0.", "w": 800, "h": 901}]}
+```
 
 ### Staging, which drives prognosis
 

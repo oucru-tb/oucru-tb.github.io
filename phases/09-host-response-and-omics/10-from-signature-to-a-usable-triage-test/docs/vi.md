@@ -43,6 +43,10 @@ Hai cách cải thiện phép số học này mà không cần xét nghiệm t�
 1. **Nâng xác suất tiền nghiệm.** Xét nghiệm người tiếp xúc trong hộ gia đình, người nhiễm HIV, hoặc người đến khám có triệu chứng, thay vì dân số chung.
 2. **Xét nghiệm lặp lại.** Vì chữ ký đo nguy cơ ngắn hạn, xét nghiệm mỗi sáu tháng sẽ bắt được người nằm trong cửa sổ đó.
 
+```media
+{"items": [{"kind": "image", "src": "media/triage-decision-curve.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619260/", "title": "Lợi ích ròng của các cách phân loại người cần xét nghiệm khẳng định lao", "note": "Trục ngang là ngưỡng xác suất mà cơ sở y tế chọn để chỉ định xét nghiệm khẳng định. Đường cao nhất tại một ngưỡng là cách làm có lợi nhất tại đó. Khi ngưỡng thấp, xét nghiệm cho tất cả là tốt nhất; khi ngưỡng cao hơn, chữ ký RNA Roe3 vượt CRP. Lựa chọn phụ thuộc vào ngưỡng, không chỉ vào xét nghiệm.", "credit": "Mann T et al., Lancet Microbe 2025;6:101153, Figure 3. CC BY 4.0.", "w": 800, "h": 612}]}
+```
+
 ```calc
 pre-test-probability
 ```

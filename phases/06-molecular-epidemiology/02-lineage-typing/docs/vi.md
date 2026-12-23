@@ -58,6 +58,10 @@ Hai điểm thận trọng áp dụng cho tất cả những nhận định trê
 
 Một ứng dụng thực tế không bị nhiễu: dòng vi khuẩn ảnh hưởng đến hiệu năng của một số phương pháp chẩn đoán và định type, vì khả năng phân biệt của spoligotyping và MIRU-VNTR khác nhau giữa các dòng ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)).
 
+```media
+{"items": [{"kind": "image", "src": "media/vietnam-lineages-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830128/", "title": "Cây phát sinh loài của 287 chủng tại Việt Nam (A) và tỷ lệ các dòng theo địa phương (B)", "note": "Màu xanh là dòng 2, màu hồng là dòng 1, màu đỏ là dòng 4. Dòng 2 chiếm ưu thế ở mọi địa phương được lấy mẫu. Các chủng đến từ thử nghiệm VQUIN MDR, tức hộ gia đình của người bệnh lao đa kháng thuốc, nên không đại diện cho mọi ca lao tại Việt Nam.", "credit": "Solomon OE et al., Sci Rep 2026;16:41088, Figure 4. CC BY 4.0.", "w": 1400, "h": 724}]}
+```
+
 ## Trong thực tế
 
 Một phiếu kết quả ghi "dòng 4.3.3 (LAM)". Một đồng nghiệp hỏi chủng này có nguy hiểm hơn không.

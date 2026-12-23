@@ -40,6 +40,10 @@ Household contact studies assume that a contact who develops TB was infected by 
 
 So roughly four in ten household pairs in that Lima cohort were not linked: those contacts were infected in the community. In lower-burden settings the household assumption holds reasonably well; in high-burden settings its contribution is unclear. Studies that assume household transmission without checking will misclassify outcomes, and that misclassification biases results.
 
+```media
+{"items": [{"kind": "image", "src": "media/household-pairs-vietnam.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830128/", "title": "SNP distances between 30 pairs of isolates from patients and household contacts in Viet Nam", "note": "Red: 16 pairs (53%) differ by more than 12 SNPs, which rules out household transmission. Green: 12 pairs (40%) differ by fewer than 6 SNPs, which fits household transmission. The number of pairs is small and covers only households of people with rifampicin-resistant TB.", "credit": "Solomon OE et al., Sci Rep 2026;16:41088, Figure 3. CC BY 4.0.", "w": 915, "h": 1015}]}
+```
+
 ### Relapse against reinfection, and the effect of follow-up
 
 Recurrent TB may be relapse of the original strain or reinfection with a new one. Genotyping separates them, but the answer depends on how long patients are followed. A systematic review and meta-analysis found that with **less than 2 years of follow-up the pooled reinfection proportion was 22%, rising to 34% (95% CI 26 to 42) when follow-up was at least 2 years**, with an adjusted odds ratio of 1.94 ([Zhou 2026](https://doi.org/10.3390/pathogens15111115)). Shorter follow-up was associated with an observed reinfection proportion nearly 12 percentage points lower.

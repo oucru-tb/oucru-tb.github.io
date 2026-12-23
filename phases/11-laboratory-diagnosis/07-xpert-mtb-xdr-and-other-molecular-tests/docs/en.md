@@ -32,6 +32,10 @@ A Cochrane review of Xpert MTB/XDR found high sensitivity and specificity for is
 
 Note the pairing in the table: the *inhA* promoter appears twice. A mutation there raises isoniazid MIC modestly **and** causes ethionamide cross-resistance, because both drugs need InhA. A *katG* S315T mutation, by contrast, gives high-level isoniazid resistance and leaves ethionamide alone. One test result therefore carries two pieces of regimen information.
 
+```media
+{"items": [{"kind": "image", "src": "media/melt-curve-katg-inha.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170168/", "title": "Melting temperature analysis for rpoB (A) and for katG, inhA and fabG1 (B)", "note": "Compare each panel with the WT panel at the top of its column; arrows mark shifted peaks. In column B, katG S315T and inhA C-15T are two common isoniazid resistance mutations. The figure comes from another cartridge assay in development, not Xpert MTB/XDR, but it also relies on melting temperature.", "credit": "Rudra P et al., J Clin Microbiol 2026;64:e0110025, Figure 3. CC BY 4.0.", "w": 570, "h": 417}]}
+```
+
 ### Where it fits in the sequence
 
 1. Xpert Ultra (or another rapid test) on everyone with presumed TB: is this TB, and is rifampicin resistant?

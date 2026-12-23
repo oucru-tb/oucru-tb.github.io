@@ -19,6 +19,10 @@ Trong tệp không có chỗ nào ghi "kháng thuốc". Nhưng mọi thông tin 
 
 Tệp VCF (Variant Call Format, định dạng ghi biến thể) liệt kê các vị trí mà mẫu khác với hệ gen tham chiếu, và chỉ liệt kê những vị trí đó. Các vị trí giống hệ gen tham chiếu không xuất hiện trong tệp. Một tệp VCF của một chủng *M. tuberculosis* thường có từ 500 đến 2.000 dòng.
 
+```media
+{"items": [{"kind": "image", "src": "media/vcf-example.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3137218/", "title": "Ví dụ một tệp VCF: phần đầu tệp, phần dữ liệu và cách ghi từng loại biến thể", "note": "Phần a chỉ ra ranh giới giữa phần đầu tệp (bắt đầu bằng ##) và phần dữ liệu. Các phần b đến f đặt trình tự gióng cạnh cách ghi tương ứng trong tệp. Ví dụ dùng bộ gen người và hai mẫu lưỡng bội; tệp của M. tuberculosis có cùng cấu trúc.", "credit": "Danecek P et al., Bioinformatics 2011;27:2156-2158, Figure 1. CC BY-NC 2.5.", "w": 642, "h": 554}]}
+```
+
 ### Phần đầu tệp
 
 Mọi dòng bắt đầu bằng `##` là siêu dữ liệu. Ba dòng cần chú ý:

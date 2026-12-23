@@ -47,6 +47,10 @@ Từ đó có hai nhiệm vụ riêng biệt:
 
 **Thấy khỏe lên không phải là đã khỏi.** Khoảng cách giữa việc hết triệu chứng ở tuần thứ hai và việc tiệt khuẩn sau nhiều tháng chính là toàn bộ lý do điều trị kéo dài như vậy, và cũng là toàn bộ lý do người bệnh bỏ thuốc sớm.
 
+```media
+{"items": [{"kind": "image", "src": "media/resistance-tolerance-lesion.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13783125/", "title": "Bốn nhóm yếu tố làm thuốc diệt vi khuẩn kém hơn", "note": "Phân biệt hai ô phía trên. Kháng thuốc di truyền được và làm tăng nồng độ ức chế tối thiểu. Dung nạp chỉ làm vi khuẩn chết chậm hơn, nồng độ ức chế tối thiểu không đổi. Ô dưới bên trái là các cơ chế còn cần kiểm chứng.", "credit": "Zhang L et al., Front Microbiol 2026;17:1963558, Figure 2. CC BY 4.0.", "w": 1400, "h": 1004}]}
+```
+
 ### Vì sao có các giai đoạn
 
 Cấu trúc chuẩn gồm giai đoạn tấn công rồi đến giai đoạn duy trì phản ánh đúng điều này. Giai đoạn tấn công diệt nhanh quần thể lớn đang chia nhanh và bảo vệ các thuốc đi kèm khỏi bị kháng. Giai đoạn duy trì hoàn tất công việc tiệt khuẩn trên phần quần thể nhỏ còn lại.

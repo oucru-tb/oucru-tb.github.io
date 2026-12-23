@@ -31,6 +31,10 @@ Practical rules that change yield:
 
 Same-day ("spot-spot") collection, with two specimens an hour apart, performs about as well as the old spot-morning-spot schedule and loses far fewer patients who never return. This was shown in a meta-analysis of same-day versus standard microscopy.
 
+```media
+{"items": [{"kind": "image", "src": "media/sputum-quality-yield.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13867445/", "title": "Molecular test yield by sputum quality", "note": "Small table at the top: mostly mucoid specimens had the highest yield (8.8%). Even so, specimens graded as saliva were positive in 3.9% and made up 26% of all positives. A poor specimen should be repeated, but not discarded untested.", "credit": "Berhanu RH et al., IJTLD Open 2026;3:795-800, Figure 1. CC BY 4.0.", "w": 1400, "h": 1440}]}
+```
+
 ### Transport and storage
 
 *M. tuberculosis* is slow-growing and tolerates less than people assume. Contaminating flora grow much faster in a warm pot.

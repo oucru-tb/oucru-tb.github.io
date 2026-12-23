@@ -21,6 +21,10 @@ Fluoroquinolone tác động lên các **topoisomerase loại II** của vi khu�
 
 Phần lớn vi khuẩn có hai topoisomerase loại II là gyrase và topoisomerase IV. ***M. tuberculosis* chỉ có gyrase**, do *gyrA* và *gyrB* mã hóa. Đó là lý do chỉ có một đích tác động, và là lý do kháng thuốc trong bệnh lao tập trung ở rất ít codon.
 
+```media
+{"items": [{"kind": "image", "src": "media/gyrase-cleavage-balance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11019561/", "title": "Hai cách làm mất cân bằng cắt và nối ADN của gyrase", "note": "Fluoroquinolone thuộc nhánh phải, nhóm \"poison\": thuốc giữ enzyme ở trạng thái đã cắt ADN, làm chỗ đứt tích tụ và vi khuẩn chết. Nhánh trái là thuốc chỉ làm enzyme ngừng hoạt động. Hình vẽ chung cho vi khuẩn; M. tuberculosis không có topoisomerase IV.", "credit": "Collins JA and Osheroff N, ACS Infect Dis 2024;10:1097-1115, Figure 4. CC BY 4.0.", "w": 1400, "h": 565}]}
+```
+
 ### Các đột biến nằm ở đâu
 
 Các thay thế gây kháng thuốc tập trung ở **vùng quyết định kháng quinolone** của *gyrA*, chủ yếu tại **codon 90, 91 và 94**:
@@ -57,6 +61,10 @@ Cũng bài tổng quan đó nêu một phân biệt đáng ghi nhớ. **Dung n�
 Fluoroquinolone bám vào gyrase qua một "cầu nối" gồm ion magnesi và các phân tử nước quanh ion này. Cấu trúc tinh thể của gyrase *M. tuberculosis* cùng với năm fluoroquinolone cho thấy cầu nối này có **ít điểm tiếp xúc hơn**, phù hợp với độ nhạy vốn thấp của vi khuẩn lao ([Blower 2016](https://doi.org/10.1073/pnas.1525047113)).
 
 Cùng nghiên cứu cho thấy các fluoroquinolone gắn vào enzyme gần như giống nhau, dù hiệu lực rất khác nhau. Yếu tố tương ứng với hiệu lực là **độ bền của phức hợp ba thành phần** gồm thuốc, gyrase và ADN: phức hợp càng khó tách ra thì thuốc càng mạnh. Đây là dữ liệu với protein tinh khiết, và là một cách giải thích vì sao moxifloxacin và levofloxacin có hiệu lực khác nhau dù cùng đích.
+
+```media
+{"items": [{"kind": "image", "src": "media/fluoroquinolone-magnesium-bridge.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11019561/", "title": "Cầu nối ion magnesi và nước giữa fluoroquinolone và gyrase", "note": "Quả cầu cam là ion magnesi, các quả cầu xanh là phân tử nước. Ở nhiều vi khuẩn, cầu nối bám vào hai acid amin: serin và acid aspartic hoặc glutamic. Gyrase của M. tuberculosis có ít điểm bám hơn, nên thuốc giữ kém chắc hơn so với hình này.", "credit": "Collins JA and Osheroff N, ACS Infect Dis 2024;10:1097-1115, Figure 6. CC BY 4.0.", "w": 803, "h": 792}]}
+```
 
 ### Các cơ chế ngoài gyrase
 

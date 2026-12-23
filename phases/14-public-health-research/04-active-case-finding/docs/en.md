@@ -25,6 +25,10 @@ A programme that waits for people to come to a clinic will miss the people who d
 
 If most transmission happens before symptoms, then a system triggered by symptoms cannot stop transmission. That is the whole case for active case finding.
 
+```media
+{"items": [{"kind": "image", "src": "media/asymptomatic-duration-countries.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579670/", "title": "Time with bacteriologically positive TB before diagnosis, estimated in 11 countries", "note": "Red is the period without symptoms. In Viet Nam it is estimated at about half a year, and the total time before detection at 21 months (95% credible interval 18 to 24). A system that waits for patients to come cannot shorten the red part. These are model results.", "credit": "Ku CC et al., BMC Med 2021;19:298, Figure 2. CC BY 4.0.", "w": 778, "h": 517}]}
+```
+
 ### The Viet Nam trial
 
 A community-wide active case finding intervention run for four years **reduced tuberculosis prevalence by 44% compared with the non-intervention group, with a prevalence ratio of 0.56 (95% confidence interval 0.40 to 0.78, p < 0.001)** ([Coleman 2024](https://doi.org/10.3390/tropicalmed9090214)).

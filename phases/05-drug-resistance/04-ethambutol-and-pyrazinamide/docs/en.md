@@ -33,6 +33,10 @@ Any change that destroys enzyme function will do: missense, frameshift, insertio
 
 Phenotypic testing is also hard, because the assay must be run at acid pH, where *M. tuberculosis* grows poorly and inoculum effects are large. Both routes are weak, which is unusual.
 
+```media
+{"items": [{"kind": "image", "src": "media/pnca-mutations-scattered.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9887390/", "title": "Mutations in pncA are spread along the whole gene", "note": "Compare with the rpoB map in lesson 05-03: no short stretch holds most of the mutations. Red marks insertions and deletions. This is why the whole gene must be sequenced and a short set of probes is not enough.", "credit": "Rossini NO and Dias MVB, Genet Mol Biol 2023;46:e20220261, Figure 6. CC BY 4.0. Panel A only, cropped.", "w": 666, "h": 530}]}
+```
+
 ### What pyrazinamide resistance actually costs the patient
 
 A systematic review and meta-analysis of seven cohort studies in adults with drug-resistant TB found that pyrazinamide resistance was **not significantly associated with overall treatment outcome** (OR 0.77, 95% CI 0.38 to 1.53) but **was consistently associated with delayed sputum culture conversion** ([Edwar 2026](https://doi.org/10.1016/j.jctube.2026.100649)):
@@ -73,11 +77,19 @@ The clinical contribution of these genes is still small. In 296 isolates, mostly
 
 These findings do not fully agree. Human caseum pH also varies: one study of 10 patients taking pyrazinamide measured a median of 5.5, whereas most mature lesions are described as near neutral ([Sarathy 2020](https://doi.org/10.1128/cmr.00159-19)). "Pyrazinamide works in acid" is therefore true but incomplete.
 
+```media
+{"items": [{"kind": "image", "src": "media/pyrazinamide-acid-cycle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11361689/", "title": "The path of pyrazinamide (PZA) and pyrazinoic acid (POA) across the bacterial membrane", "note": "Inside the cell PZA becomes POA, which is pumped out. In an acidic setting POA picks up a hydrogen ion, becomes HPOA and moves back in. This loop explains why the drug depends on how acidic the surroundings are.", "credit": "Requena D et al., PLoS One 2024;19:e0309352, Figure 1. CC BY 4.0. Panel A only, cropped.", "w": 1272, "h": 657}]}
+```
+
 ### Ethambutol occupies the place of both substrates
 
 Structures of the EmbA-EmbB and EmbC-EmbC complexes show ethambutol sitting exactly where both the sugar donor and the acceptor need to bind, with most resistance mutations close by ([Zhang 2020](https://doi.org/10.1126/science.aba9102)).
 
 A single mutation usually raises the minimum inhibitory concentration only modestly. Among 159 multidrug-resistant isolates from China, 109 of 114 ethambutol-resistant isolates had at least one mutation in the associated regions, and high-level resistance went with **several mutations together**. Sequencing embB300-500 plus the *embC*-*embA* intergenic region was 91.2% accurate ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)).
+
+```media
+{"items": [{"kind": "image", "src": "media/embb-ethambutol-inhibition.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305291/", "title": "EmbB adds arabinose to the cell wall, and ethambutol blocks the step", "note": "Part A shows where arabinogalactan sits in the wall. In part B, look at the NV12 band on the chromatogram: it appears when EmbB is present and fades when ethambutol is added. A fainter band means the enzyme made less product.", "credit": "Zhang L et al., Protein Cell 2020;11:505-517, Figure 1. CC BY 4.0.", "w": 750, "h": 312}]}
+```
 
 ## See it in practice
 

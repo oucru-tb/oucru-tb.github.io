@@ -28,6 +28,10 @@ Compartmental models have often been used to guide tuberculosis control, but **t
 
 For tuberculosis the distinction matters more than for most diseases, because transmission is concentrated: households, workplaces, prisons and specific neighbourhoods. A model that mixes the population at random will misestimate the effect of any intervention targeted at those settings.
 
+```media
+{"items": [{"kind": "image", "src": "media/simple-compartmental-model.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4590968/", "title": "The simplest compartmental model of TB", "note": "Each label is a compartment and each arrow a rate. From uninfected there are two routes to active TB: rapid progression, or by way of latent infection. The model leaves out reinfection, self-cure and death, which working models usually include.", "credit": "Zwerling A et al., Adv Med 2015;2015:907267, Figure 1. CC BY 3.0.", "w": 419, "h": 834}]}
+```
+
 ### What a systematic review of agent-based models found
 
 A review of 26 agent-based, individual-based and microsimulation models of transmission found ([Bui 2024](https://doi.org/10.1186/s12879-024-10245-y)):

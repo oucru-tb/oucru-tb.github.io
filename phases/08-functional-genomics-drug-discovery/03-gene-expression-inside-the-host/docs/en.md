@@ -37,6 +37,10 @@ Three mechanistic differences from *E. coli* matter for interpretation:
 
 The sigma factor point is the practically important one. A bacterium with many sigma factors can switch whole programmes of gene expression at once, and that is exactly what adaptation to a changing host environment requires.
 
+```media
+{"items": [{"kind": "image", "src": "media/rnap-rbpa-card.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12288462/", "title": "RbpA and CarD help regulate the M. tuberculosis RNA polymerase", "note": "Panel A: without RbpA, RNA polymerase bound to sigma factor B assembles into an inactive complex of eight units. RbpA blocks this and takes the enzyme to its active form. Panel B: where RbpA (purple) and CarD (dark green) sit on the open complex.", "credit": "Hazra N and Mukhopadhyay J, J Bacteriol 2025;207:e0015425, Figure 5. CC BY 4.0.", "w": 683, "h": 684}]}
+```
+
 ### Reading expression inside the host
 
 Measuring transcription in a patient's sputum, in infected macrophages or in animal tissue is technically hard for the same reason as metagenomics (lesson 07-02): the bacterial RNA is a tiny fraction of the total, dominated by host RNA, and bacterial transcripts are not polyadenylated so they cannot be enriched the easy way.

@@ -47,6 +47,10 @@ Marin and colleagues, using 36 clinical isolates sequenced with both Illumina an
 
 Before any alignment, the raw reads carry their own quality scores, one per base. Standard trimming removes adapter sequence and low-quality tails. Over-trimming is also a failure: aggressive trimming shortens reads, which makes them harder to place uniquely.
 
+```media
+{"items": [{"kind": "image", "src": "media/fastqc-quality-gc.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10686480/", "title": "Quality report for 79 cultured samples: quality score along the read (A) and GC content (B)", "note": "Plot A: lines in the green zone pass. Plot B: the main peak near 65% matches M. tuberculosis. The small bump around 40 to 50% suggests DNA from another organism, even though the quality scores in plot A look fine.", "credit": "Heupink TH et al., PLoS Comput Biol 2023;19:e1011648, Figure 1. CC BY 4.0.", "w": 1400, "h": 1031}]}
+```
+
 ```order
 {"prompt": "Put the quality steps in the order they happen", "items": ["Check raw read quality scores and adapter content", "Trim adapters and poor-quality tails", "Classify reads taxonomically and remove non-MTBC", "Map to the reference genome", "Check mean depth, breadth and per-gene coverage", "Call variants"]}
 ```

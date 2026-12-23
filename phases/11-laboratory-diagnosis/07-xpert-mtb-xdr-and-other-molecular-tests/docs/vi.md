@@ -32,6 +32,10 @@ Một tổng quan Cochrane về Xpert MTB/XDR cho thấy độ nhạy và độ 
 
 Hãy chú ý sự ghép đôi trong bảng: vùng promoter *inhA* xuất hiện hai lần. Một đột biến ở đó làm tăng MIC isoniazid ở mức vừa **và đồng thời** gây kháng chéo ethionamide, vì cả hai thuốc đều cần InhA. Ngược lại, đột biến *katG* S315T gây kháng isoniazid mức cao mà không ảnh hưởng ethionamide. Vì vậy một kết quả xét nghiệm mang hai thông tin cho việc chọn phác đồ.
 
+```media
+{"items": [{"kind": "image", "src": "media/melt-curve-katg-inha.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170168/", "title": "Phân tích nhiệt độ nóng chảy để tìm đột biến rpoB (A) và katG, inhA, fabG1 (B)", "note": "So sánh từng khung với khung WT ở đầu cột; mũi tên chỉ đỉnh bị lệch. Ở cột B, katG S315T và inhA C-15T là hai đột biến kháng isoniazid thường gặp. Hình lấy từ một xét nghiệm dạng hộp khác đang được phát triển, không phải Xpert MTB/XDR, nhưng cùng dựa trên nhiệt độ nóng chảy.", "credit": "Rudra P et al., J Clin Microbiol 2026;64:e0110025, Figure 3. CC BY 4.0.", "w": 570, "h": 417}]}
+```
+
 ### Vị trí của nó trong chuỗi xét nghiệm
 
 1. Hoặc xét nghiệm nhanh khác (Xpert Ultra) cho mọi người nghi lao: có phải lao không, và rifampicin có kháng không?

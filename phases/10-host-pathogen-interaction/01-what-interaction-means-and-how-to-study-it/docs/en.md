@@ -29,6 +29,10 @@ The word is used loosely. Three distinct meanings, which need different experime
 
 The third is the strict statistical sense: the effect of one factor depends on the level of the other. It is also the rarest, because it needs both sides genotyped in enough people.
 
+```media
+{"items": [{"kind": "image", "src": "media/interaction-scales.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13098198/", "title": "Host and pathogen interaction at three scales: cell, tissue, organism", "note": "Top row: cells exposed to the same infection end differently, with replication, clearance or persistence. Bottom row: those differences carry up to tissue and whole body. When you say interaction, say which scale you measured.", "credit": "Redondo JA et al., mSystems 2026;11:e0180425, Figure 1. CC BY 4.0.", "w": 736, "h": 662}]}
+```
+
 ### The physical map
 
 Penn and colleagues used affinity tag purification with mass spectrometry to build a map of **187 Mtb-human protein-protein interactions involving 34 secreted Mtb proteins**. One pairing proved functional: the secreted Mtb protein **LpqN** binds the human ubiquitin ligase **CBL**. An *lpqN* mutant was attenuated in macrophages, and removing CBL restored its growth. Separately, CBL-deficient macrophages were more resistant to viral infection, showing that CBL regulates a switch between antibacterial and antiviral immunity.

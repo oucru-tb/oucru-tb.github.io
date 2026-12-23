@@ -3,7 +3,7 @@
 > Bệnh nằm ở màng, không nằm trong dịch. Hãy lấy bệnh phẩm theo đúng chỗ đó.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -38,6 +38,10 @@ Dịch điển hình: **dịch tiết ưu thế lympho**, protein cao, glucose t
 
 Một trình tự thực hành: lấy dịch để đếm tế bào, định lượng protein, ADA, Xpert và nuôi cấy; **sinh thiết màng phổi ngay trong cùng lần thủ thuật** ở nơi làm được; gửi đờm ngay cả khi người bệnh không ho.
 
+```media
+{"items": [{"kind": "image", "src": "media/pleural-ultrasound-septations.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13000056/", "title": "Siêu âm tràn dịch màng phổi do lao: dải fibrin mảnh (a) và vách dày (b)", "note": "Vùng đen là dịch. Ở phần a, dải fibrin còn mảnh và di động. Ở phần b, vách dày chia khoang màng phổi thành nhiều ngăn, nên chọc hút khó lấy hết dịch. Siêu âm giúp chọn vị trí chọc và sinh thiết.", "credit": "Inchingolo R et al., J Ultrasound 2026;29:1-11, Figure 2. CC BY 4.0.", "w": 708, "h": 273}]}
+```
+
 ### Lao màng ngoài tim
 
 Bệnh cảnh trải từ tràn dịch tình cờ phát hiện, đến chèn ép tim, đến co thắt màng ngoài tim. Các nguyên tắc tương tự, kèm ba điểm bổ sung:
@@ -45,6 +49,10 @@ Bệnh cảnh trải từ tràn dịch tình cờ phát hiện, đến chèn ép
 1. **Siêu âm tim** là thăm dò hình ảnh hàng đầu; tìm dịch, dải fibrin và dấu hiệu chèn ép hay co thắt.
 2. **Chọc dịch màng ngoài tim** vừa để chẩn đoán vừa để điều trị khi có chèn ép. Gửi dịch làm cùng bộ xét nghiệm; sinh thiết màng ngoài tim ở nơi làm được.
 3. **Corticosteroid**: thử nghiệm IMPI phân ngẫu nhiên người bệnh lao màng ngoài tim dùng prednisolone và dùng *Mycobacterium indicus pranii*. Cả hai đều không làm giảm tiêu chí gộp chính, dù prednisolone có làm giảm co thắt màng ngoài tim và giảm nhập viện. Vì vậy các hướng dẫn khác nhau, và nhóm nhiễm HIV là vấn đề cần cân nhắc.
+
+```media
+{"items": [{"kind": "image", "src": "media/pericardial-effusion-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/", "title": "Lao màng ngoài tim kèm lao màng phổi ở một người bệnh", "note": "A: bóng tim to, hình bầu nước. B: lớp dịch xám bao quanh tim. C và D: màng ngoài tim dày và ngấm thuốc (đầu mũi tên trắng), kèm dịch và dày màng phổi (mũi tên nhỏ). Tổn thương nằm ở màng, đúng nơi cần lấy bệnh phẩm.", "credit": "Pattamapaspong N et al., BJR Open 2024;6:tzae031, Figure 11. CC BY 4.0.", "w": 755, "h": 752}]}
+```
 
 ### Quyết định lâm sàng
 

@@ -57,6 +57,10 @@ For paradoxical inflammatory reactions in HIV-negative patients, case series sup
 
 The metformin pattern is instructive: strong mechanism, supportive observational data, and a randomised trial that did not confirm it.
 
+```media
+{"items": [{"kind": "image", "src": "media/hdt-targets.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13791489/", "title": "Where host-directed drugs act", "note": "The upper box shows targets in the macrophage: metformin and rapamycin increase autophagy. The lower row shows targets in the granuloma and in inflammation. These are proposed mechanisms, largely from preclinical work; the diagram does not say whether a drug benefits patients.", "credit": "Uriarte I et al., Front Immunol 2026;17:1923450, Figure 2. CC BY 4.0.", "w": 1400, "h": 969}]}
+```
+
 ### Why checkpoint blockade is the cautionary case
 
 In cancer, blocking PD-1 and PD-L1 releases exhausted T cells. In tuberculosis the same intervention **can paradoxically trigger reactivation** ([He 2026](https://doi.org/10.3389/fimmu.2026.1859046)).

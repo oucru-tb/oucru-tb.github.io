@@ -28,6 +28,10 @@ The SHINE trial defined it carefully, and the definition is now the gate for the
 
 Anything else — cavitation, miliary disease, smear positivity, TB meningitis, bone or abdominal TB — is severe and gets the full six months.
 
+```media
+{"items": [{"kind": "image", "src": "media/child-cxr-severe-nonsevere.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274902/", "title": "Chest X-rays of children read as severe (top row) and non-severe (bottom row)", "note": "The top row was called severe because of airway compression. The bottom row shows uncomplicated intrathoracic nodes or consolidation of less than one lobe. These films were chosen because software scores disagreed with the readers, so do not use such scores to judge severity.", "credit": "Palmer M et al., PLOS Glob Public Health 2026;6:e0006547, Figure 6. CC BY 4.0.", "w": 1400, "h": 780}]}
+```
+
 ### What the trial showed
 
 SHINE randomised 1,204 children under 16 with non-severe, symptomatic, presumed drug-susceptible TB to four months or six months of standard treatment. 11% were living with HIV; about 14% were bacteriologically confirmed.

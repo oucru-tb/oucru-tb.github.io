@@ -3,7 +3,7 @@
 > Trẻ có tổn thương giới hạn mang ít vi khuẩn hơn, và cần ít điều trị hơn.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-08
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -27,6 +27,10 @@ Thử nghiệm SHINE định nghĩa rất rõ, và định nghĩa này nay là c
 - không suy dinh dưỡng nặng, không viêm phổi nặng lúc nhập viện.
 
 Mọi trường hợp khác — có hang, lao kê, AFB dương tính, lao màng não, lao xương hay lao ổ bụng — đều là thể nặng và dùng đủ sáu tháng.
+
+```media
+{"items": [{"kind": "image", "src": "media/child-cxr-severe-nonsevere.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13274902/", "title": "X-quang ngực của trẻ em được người đọc phân loại là nặng (hàng trên) và không nặng (hàng dưới)", "note": "Hàng trên được xếp là nặng vì có chèn ép đường thở. Hàng dưới gồm hạch trong lồng ngực không biến chứng hoặc đông đặc dưới một thùy. Các phim này được chọn vì phần mềm cho điểm ngược với người đọc, nên không dùng điểm phần mềm để xác định mức độ nặng.", "credit": "Palmer M et al., PLOS Glob Public Health 2026;6:e0006547, Figure 6. CC BY 4.0.", "w": 1400, "h": 780}]}
+```
 
 ### Thử nghiệm cho thấy gì
 

@@ -48,6 +48,10 @@ Hình dạng của chuỗi cho thấy hai điều. Thứ nhất, **phần mất 
 
 Một tỷ lệ điều trị thành công 85% tính trên bước 4 sẽ che gần như toàn bộ phần này.
 
+```media
+{"items": [{"kind": "image", "src": "media/care-cascade-eleven-countries.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579670/", "title": "Chuỗi chăm sóc ước tính ở 11 nước, tính từ toàn bộ số người mới mắc", "note": "Cột xanh nhạt là toàn bộ số người mới mắc, bằng 100%. Ở Việt Nam, ước tính chỉ hơn một nửa bắt đầu điều trị (cột xanh lá), và cột hoàn thành điều trị chỉ thấp hơn một chút. Phần lớn mất mát xảy ra trước khi điều trị. Một số nước thiếu cột cam vì không có số liệu về đi khám.", "credit": "Ku CC et al., BMC Med 2021;19:298, Figure 4. CC BY 4.0.", "w": 778, "h": 605}]}
+```
+
 ### Vì sao chuỗi chăm sóc khó đo
 
 Các tác giả, những người đã ước tính chuỗi chăm sóc ở Ấn Độ, Madagascar, Nigeria, Peru, Nam Phi và Zambia, nêu rõ các trở ngại ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
@@ -65,6 +69,10 @@ Còn một chuỗi thứ hai, cho điều trị dự phòng ([Matteelli 2024](ht
 WHO đã khuyến cáo điều trị nhiễm lao từ năm 2015, ước tính khoảng một phần tư dân số thế giới đã nhiễm, nhưng **độ bao phủ của điều trị dự phòng vẫn thấp và vẫn còn thiếu công cụ để can thiệp có tác động** ([Matteelli 2024](https://doi.org/10.1371/journal.pgph.0003306)). Bài tổng quan cho rằng việc tạo nhu cầu từ cộng đồng, nguồn tài chính đủ và bền vững, và trên hết là **một hệ thống theo dõi và đánh giá hiệu quả, áp dụng chung**, là điều kiện tiên quyết để có tiến bộ ([Matteelli 2024](https://doi.org/10.1371/journal.pgph.0003306)).
 
 Theo dõi là điều kiện tiên quyết, không phải sản phẩm phụ. Một chuỗi không được đo thì không thể cải thiện.
+
+```media
+{"items": [{"kind": "image", "src": "media/prevention-cascade-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11218967/", "title": "Phát hiện bệnh lao và điều trị dự phòng (TPT) nằm trên cùng một quy trình", "note": "Nhánh trái dẫn đến điều trị bệnh lao, nhánh phải dẫn đến điều trị dự phòng. Người nghi mắc lao nhưng xét nghiệm loại trừ bệnh cũng được chuyển sang đánh giá dự phòng, bước này dễ bị bỏ qua.", "credit": "Matteelli A et al., PLOS Glob Public Health 2024;4:e0003306, Figure 1. CC BY 4.0.", "w": 1400, "h": 1191}]}
+```
 
 ### Điều gì quyết định người bệnh mất đi ở đâu
 

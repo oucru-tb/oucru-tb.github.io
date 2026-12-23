@@ -3,7 +3,7 @@
 > Bậc thầy bắt chước của vùng bụng, và hai sai lầm mà nó mời gọi.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -27,11 +27,19 @@ Bài này nói về lao ổ bụng, và nói ngắn gọn về những vị trí
 | Lao hạch mạc treo | Hạch mạc treo, đôi khi có hoại tử trung tâm trên CT |
 | Lao tạng đặc | Gan, lách, tụy: tổn thương khu trú bị nhầm là u hoặc áp xe |
 
+```media
+{"items": [{"kind": "image", "src": "media/peritoneal-tb-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860924/", "title": "Lao màng bụng trên phim cắt lớp vi tính", "note": "a: mạc nối dày thành mảng (ngôi sao) và phúc mạc thành dày đều, ngấm thuốc (mũi tên). c: báng bụng lượng nhiều (dấu hoa thị). d: hạch mạc treo hoại tử (mũi tên trắng). Mạc nối dày thành mảng cũng gặp trong ung thư di căn màng bụng.", "credit": "Khang LV et al., J Clin Med 2026;15:9542, Figure 4. CC BY 4.0.", "w": 1400, "h": 1055}]}
+```
+
 ### Hai chẩn đoán phân biệt quan trọng
 
 **Lao màng bụng với ung thư di căn màng bụng.** Cả hai đều cho báng bụng giàu protein. Tế bào học tìm tế bào ác tính, chẩn đoán hình ảnh và khi cần thì nội soi ổ bụng sinh thiết màng bụng sẽ phân định. Điều trị lao mò trên một ung thư chưa được chẩn đoán là lãng phí quãng thời gian duy nhất mà người bệnh đó còn.
 
 **Lao ruột với bệnh Crohn.** Đây mới là cặp nguy hiểm, vì hai cách điều trị ngược nhau. Cho corticosteroid hay thuốc sinh học cho người bị lao ruột có thể gây hậu quả thảm khốc. Những đặc điểm nghiêng về lao gồm báng bụng, van hồi manh tràng há rộng, loét ngang, và tuberculin hay IGRA dương tính trong bối cảnh phù hợp; những đặc điểm nghiêng về Crohn gồm tổn thương quanh hậu môn, loét dọc, tổn thương nhảy cóc có kèm trực tràng, và hình ảnh lát đá. Không dấu hiệu nào tự nó quyết định được.
+
+```media
+{"items": [{"kind": "image", "src": "media/intestinal-tb-vs-crohn.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13117682/", "title": "Nội soi đại tràng: lao ruột (A, B) và bệnh Crohn (C đến F)", "note": "A là ổ loét vòng quanh lòng ruột gây hẹp, gợi ý lao. E là hình ảnh lát đá, gợi ý bệnh Crohn. Các ảnh còn lại cho thấy hai bệnh chồng lấn nhiều, nên phải kết hợp mô bệnh học, vi sinh và chẩn đoán hình ảnh.", "credit": "Cazacu SM et al., Medicina (Kaunas) 2026;62:794, Figure 2. CC BY 4.0.", "w": 715, "h": 774}]}
+```
 
 ### Chẩn đoán được đưa ra thế nào
 

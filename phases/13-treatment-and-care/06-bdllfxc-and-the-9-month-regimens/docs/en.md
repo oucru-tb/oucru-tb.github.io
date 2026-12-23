@@ -49,6 +49,10 @@ Both results are useful. The first says you can shorten and de-intensify when th
 
 Every choice depends on having a fluoroquinolone DST result. Without it you are guessing which column you are in.
 
+```media
+{"items": [{"kind": "image", "src": "media/inspire-tb-fq-split.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107636/", "title": "The fluoroquinolone result decides the treatment branch: design of the INSPIRE-TB trial", "note": "Right after rifampicin resistance is found, Xpert MTB/XDR splits patients into fluoroquinolone-susceptible, FQ(S), and fluoroquinolone-resistant, FQ(R). Each group has its own comparator. Red crosses mark arms closed to recruitment. This is a study design, not a result.", "credit": "Zhang Y et al., BMC Infect Dis 2026;26:828, Figure 1. CC BY 4.0.", "w": 798, "h": 502}]}
+```
+
 ## See it in practice
 
 A 34-year-old woman has rifampicin-resistant pulmonary TB. Xpert MTB/XDR shows no fluoroquinolone resistance. She is 14 weeks pregnant.

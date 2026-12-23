@@ -15,7 +15,7 @@ A patient with rheumatoid arthritis starts an anti-TNF drug and develops dissemi
 
 ## The concept
 
-**TNF: necessary, but harmful in excess.** TNF helps macrophages kill and holds granulomas together. Blocking it with infliximab led to many reports of TB, often extrapulmonary or disseminated, usually soon after starting treatment ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). In zebrafish, both too little and too much TNF made infection worse. The same study found that a human *LTA4H* gene variant, which shifts this inflammatory balance, was linked to survival in TB meningitis and to who benefited from dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
+**TNF: necessary, but harmful in excess.** TNF helps macrophages kill and holds granulomas together. Blocking it with infliximab led to many reports of TB, often extrapulmonary or disseminated, usually soon after starting treatment ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). In zebrafish, both too little and too much TNF made infection worse. The same study found that a human *LTA4H* gene variant, which shifts this inflammatory balance, was linked to survival in TB meningitis and to who benefited from dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)). A later randomised trial did not support withholding dexamethasone on the basis of this genotype ([Donovan 2026](https://doi.org/10.1038/s41591-025-04138-z)).
 
 **IL-1 versus type I interferon.** IL-1 and the lipid mediator prostaglandin E2 help control infection, while type I interferons oppose them and favour bacterial growth. In mice, boosting the IL-1/PGE2 side reduced disease ([Mayer-Barber 2014](https://doi.org/10.1038/nature13489)).
 

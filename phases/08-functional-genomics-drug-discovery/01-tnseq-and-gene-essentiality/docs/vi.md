@@ -38,6 +38,10 @@ Bốn biến thể của kỹ thuật được công bố năm 2009, gọi là T
 
 Cách tiếp cận này đã làm thay đổi hiểu biết về cơ chế gây bệnh, hình thành màng sinh học, tương tác giữa nhiều loài vi sinh và kháng kháng sinh trên nhiều loại vi khuẩn.
 
+```media
+{"items": [{"kind": "image", "src": "media/tnseq-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12173739/", "title": "Các bước giải trình tự vị trí chèn transposon", "note": "Mỗi vi khuẩn trong thư viện mang một transposon (màu đỏ) chèn ngẫu nhiên vào hệ gen. ADN được cắt nhỏ, khuếch đại phần chứa transposon, giải trình tự rồi đối chiếu về hệ gen tham chiếu. Vùng không có vị trí chèn nào trên vòng hệ gen là nơi có thể chứa gen thiết yếu.", "credit": "Nolan LM et al., J Biol Chem 2025;301:110231, Figure 1. CC BY 4.0.", "w": 748, "h": 276}]}
+```
+
 ### "Thiết yếu" luôn gắn với điều kiện
 
 Đây là điểm hay bị bỏ qua nhất. Một gen được gọi là thiết yếu thì thiết yếu **trong điều kiện đã thử nghiệm**. Một gen không cần thiết trong môi trường giàu dinh dưỡng có thể lại cần thiết trong đại thực bào, trong chuột, hoặc dưới áp lực acid hay thiếu oxy. Ngược lại, một gen thiết yếu trong phòng xét nghiệm có thể lại không cần thiết trong cơ thể vật chủ, nơi có sẵn những chất chuyển hóa mà môi trường nuôi cấy không cung cấp.

@@ -15,6 +15,10 @@ Two patients attend the same clinic. Are their infections the same strain? Twent
 
 ## The concept
 
+```media
+{"items": [{"kind": "image", "src": "media/four-genotyping-methods.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13806609/", "title": "Four genotyping methods for M. tuberculosis and the part of the genome each one reads", "note": "(a) IS6110 RFLP reads the number and position of IS6110. (b) MIRU-VNTR counts repeats. (c) Spoligotyping reads spacers. (d) Whole-genome sequencing compares every position with the reference. The first three read only a tiny part of the genome.", "credit": "Valencia-Trujillo D et al., Pathogens 2026;15:1168, Figure 2. CC BY 4.0.", "w": 1400, "h": 917}]}
+```
+
 ### IS6110 restriction fragment length polymorphism
 
 The first widely used method. *IS6110* is an insertion sequence present in variable copy number, typically 1 to 25 copies, at variable positions in the genome. Cutting genomic DNA with a restriction enzyme and probing for *IS6110* gives a banding pattern.

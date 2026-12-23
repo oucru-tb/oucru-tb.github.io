@@ -41,9 +41,17 @@ This is the one that most often stops first-line treatment. A workable approach:
 
 Do not reintroduce everything at once, and do not simply restart the same regimen blindly.
 
+```media
+{"items": [{"kind": "image", "src": "media/antituberculosis-drug-liver-injury.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/", "title": "Possible mechanisms of liver injury from isoniazid (INH), rifampicin (RIF) and pyrazinamide (PYZ)", "note": "Follow the isoniazid branch on the left: the enzyme NAT2 sets the pace of metabolism, and rifampicin pushes more isoniazid towards hydrazine. All three drugs lead to the same end, which is why they are reintroduced one at a time. The mechanisms are not fully understood.", "credit": "Kumar R et al., World J Hepatol 2025;17:106618, Figure 1. CC BY-NC 4.0.", "w": 771, "h": 411}]}
+```
+
 ### QT prolongation in modern DR-TB regimens
 
 Bedaquiline, delamanid, clofazimine and the fluoroquinolones all prolong the QT interval, and modern regimens combine several of them. The practical rules: get a baseline ECG, correct potassium, magnesium and calcium, know the other QT-prolonging drugs the person takes, and use QTcF rather than an uncorrected QT. Act on a confirmed QTcF above 500 ms.
+
+```media
+{"items": [{"kind": "image", "src": "media/bedaquiline-qt-change.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070233/", "title": "Mean QT prolongation during bedaquiline treatment", "note": "The pooled estimate is about 20 milliseconds (95% confidence interval 12 to 27). That average is far smaller than the action threshold, but the studies differ widely (I² = 98%) and an average says nothing about one person. A baseline and follow-up electrocardiogram are still needed.", "credit": "Liastuti LD et al., Glob Cardiol Sci Pract 2025;2025:e202553, Figure 2. CC BY 4.0.", "w": 812, "h": 471}]}
+```
 
 ### aDSM: why reporting matters
 

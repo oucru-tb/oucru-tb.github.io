@@ -46,7 +46,7 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 ```
 
 ```case
-{"title": "Một ca bệnh nhỏ", "start": "s1", "steps": {
+{"title": "Một tình huống nhỏ", "start": "s1", "steps": {
  "s1": {"text": "Trong ca bệnh, bạn chọn bước tiếp theo. Lựa chọn sai sẽ hiện phản hồi và cho bạn thử lại. Bạn sẽ làm gì đầu tiên trong tài liệu này?", "choices": [
   {"label": "Nhảy thẳng đến các giai đoạn lâm sàng", "feedback": "Các giai đoạn lâm sàng cần kiến thức phần lõi. Hãy bắt đầu với Giai đoạn 00 đến 03.", "correct": false},
   {"label": "Chọn lộ trình và bắt đầu Giai đoạn 01", "next": "s2"}]},

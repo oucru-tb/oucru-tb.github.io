@@ -36,6 +36,10 @@ The genome is 4.4 Mb and about 10% of it is repetitive: the PE/PPE gene families
 
 This is why short-read pipelines mask repetitive regions (see lesson 04-07) and long-read pipelines do not have to.
 
+```media
+{"items": [{"kind": "image", "src": "media/short-vs-long-read-coverage.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9932330/", "title": "How much of the M. tuberculosis genome is covered by short reads, long reads and both combined", "note": "Yellow is short reads, blue is long reads, red is the hybrid approach. In circular plot B, black marks show missing coverage. The short-read ring has the most, mainly in PE/PPE genes (red labels).", "credit": "Di Marco F et al., Front Microbiol 2023;14:1104456, Figure 2. CC BY 4.0.", "w": 1400, "h": 827}]}
+```
+
 ### Why error profile matters
 
 Resistance prediction turns on single bases. A substitution error that invents a *rpoB* mutation produces a false "rifampicin-resistant" report. An indel error inside a homopolymer in *katG* can produce a false frameshift, which also reads as resistance.

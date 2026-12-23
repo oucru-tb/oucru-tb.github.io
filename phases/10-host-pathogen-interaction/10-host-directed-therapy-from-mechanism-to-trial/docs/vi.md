@@ -3,7 +3,7 @@
 > Hai thuốc cải thiện chức năng phổi mà không đụng tới vi khuẩn. Chọn sai tiêu chí đánh giá sẽ gọi đó là thất bại.
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 10-06
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
@@ -26,7 +26,7 @@ Vậy đích nhắm không phải lúc nào cũng là giết vi khuẩn nhanh h�
 | Cơ chế | Ví dụ | Mức bằng chứng |
 | --- | --- | --- |
 | Tăng khả năng diệt khuẩn của đại thực bào | Metformin, qua AMPK, gốc oxy hoạt động ở ty thể và hợp nhất phagosome với lysosome | Tiền lâm sàng cộng dữ liệu quan sát ở người |
-| Khôi phục cán cân viêm | Thuốc chống viêm hoặc gây viêm chọn theo kiểu gen LTA4H | Cơ chế cộng kết cục gắn với kiểu gen |
+| Khôi phục cán cân viêm | Thuốc chống viêm hoặc gây viêm chọn theo kiểu gen LTA4H | Cơ chế cộng kết cục gắn với kiểu gen; thử nghiệm ngẫu nhiên năm 2026 không ủng hộ việc bỏ dexamethasone theo kiểu gen |
 | Hạn chế phá hủy mô | Thuốc ức chế phosphodiesterase, ức chế matrix metalloproteinase | Pha 2 |
 | Điều chỉnh chuyển hóa | Ức chế mTOR bằng everolimus | Pha 2 |
 
@@ -43,6 +43,14 @@ Kết quả, rất đáng đọc kỹ:
 - **Vi sinh.** **Không thuốc nào trong bốn thuốc ảnh hưởng tới tình trạng nuôi cấy đờm.**
 
 Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện hồi phục chức năng phổi mà không ảnh hưởng tới việc làm sạch vi khuẩn. Đó đúng là điều một thuốc hướng ký chủ bảo vệ phổi nên làm, và nó hoàn toàn vô hình với một thử nghiệm chỉ lấy chuyển âm nuôi cấy làm tiêu chí. Một đính chính cho bài báo này được công bố năm 2021.
+
+```media
+{"items": [{"kind": "image", "src": "media/hdt-trial-culture-conversion.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8332197/", "title": "Tỷ lệ chuyển âm nuôi cấy bền vững theo thời gian ở các nhóm điều trị", "note": "So sánh từng đường màu với đường chứng màu xám. Các đường bám sát nhau ở cả hai biểu đồ: thuốc hướng ký chủ không làm vi khuẩn hết nhanh hơn rõ rệt.", "credit": "Wallis RS et al., Lancet Respir Med 2021;9:897-908, Figure 2. CC BY 4.0.", "w": 714, "h": 762}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/hdt-trial-lung-function.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8332197/", "title": "Chức năng phổi theo thời gian trong cùng thử nghiệm", "note": "Biểu đồ trên là FEV1, biểu đồ dưới là FVC. Các nhóm khởi đầu ở mức khác nhau, nên phép so sánh đã hiệu chỉnh theo giá trị ban đầu. Ở ngày 180, FEV1 của nhóm everolimus (*) và CC-11050 (†) khác có ý nghĩa so với nhóm chứng. Trục tung không bắt đầu từ 0.", "credit": "Wallis RS et al., Lancet Respir Med 2021;9:897-908, Figure 3. CC BY 4.0.", "w": 780, "h": 1388}]}
+```
 
 ### Cách đọc y văn của lĩnh vực này
 
@@ -62,7 +70,7 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 
 - **Hãy hỏi một thuốc hỗ trợ được đề xuất nên làm thay đổi tiêu chí nào,** trước khi hỏi nó có hiệu quả hay không.
 - **Coi các mối liên quan từ thuốc tái định hướng là giả thuyết.** Chúng bị nhiễu bởi chỉ định, điều mà không phép hiệu chỉnh thống kê nào loại bỏ hoàn toàn.
-- **Hãy chờ đợi hiệu ứng phụ thuộc kiểu gen.** Công trình LTA4H ở bài 10-06 hàm ý rằng với thuốc chống viêm hỗ trợ, hiệu ứng trung bình có thể gần bằng không trong khi hiệu ứng trong từng nhóm kiểu gen lại lớn và ngược chiều nhau.
+- **Kiểm định hiệu ứng phụ thuộc kiểu gen, không mặc định là có.** Về lý thuyết, hiệu ứng trung bình gần bằng không có thể che giấu các hiệu ứng lớn và ngược chiều ở từng nhóm kiểu gen. Công trình LTA4H ở bài 10-06 đã nêu khả năng này, nhưng thử nghiệm ngẫu nhiên không thấy hiệu quả khác nhau giữa nhóm CC và nhóm CT.
 - **Đừng quên bệnh phổi sau lao.** Đó mới là kết cục mà phần lớn liệu pháp hướng ký chủ thực sự nhắm tới, và nó thường không được đo.
 
 ## Ý chính

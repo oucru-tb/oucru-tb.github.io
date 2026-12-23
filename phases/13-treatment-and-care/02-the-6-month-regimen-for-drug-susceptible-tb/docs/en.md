@@ -60,6 +60,10 @@ Most programmes use fixed-dose combination tablets. The reason is not convenienc
 
 The regimen succeeded because it balanced three things: efficacy, tolerability and relapse. Shorter versions with the same drugs relapse more. That is why the alternatives, discussed in lesson 13-03, had to replace drugs rather than just cut the duration.
 
+```media
+{"items": [{"kind": "image", "src": "media/four-versus-six-month-subgroups.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6685538/", "title": "Unfavourable outcomes with 4-month fluoroquinolone regimens against 6 months", "note": "The further right a square sits, the worse the 4-month regimen did. Overall it had 7.3 percentage points more unfavourable outcomes. Red marks subgroups that met non-inferiority, mostly people with few bacilli in sputum or no cavity.", "credit": "Imperial MZ et al., Nat Med 2018;24:1708-1715, Figure 3. CC BY 4.0. Panel a only, cropped.", "w": 704, "h": 424}]}
+```
+
 ## See it in practice
 
 ```order

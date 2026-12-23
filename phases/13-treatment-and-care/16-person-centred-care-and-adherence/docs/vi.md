@@ -3,7 +3,7 @@
 > Mọi phác đồ đều giả định rằng thuốc được nuốt; bài này nói về chính giả định đó.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 13-02
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
@@ -28,6 +28,10 @@ Hãy để ý điều này *không* nói gì. Điều trị có giám sát trự
 Một thử nghiệm ngẫu nhiên có đối chứng ở Anh so sánh giám sát qua video với giám sát trực tiếp. Số người hoàn thành ít nhất 80% số lần giám sát theo lịch cao hơn rõ rệt ở nhóm giám sát qua video. Cách này ít gánh nặng hơn cho người đang đi làm, và bỏ được chi phí đi lại.
 
 Nó cũng đòi hỏi điện thoại, có mạng, và một người sẵn lòng để mình được quay khi uống thuốc. Đây là lựa chọn tốt, không phải lựa chọn cho tất cả.
+
+```media
+{"items": [{"kind": "image", "src": "media/vot-versus-dot-observation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6429626/", "title": "Từng ngày điều trị được giám sát: trực tiếp (trên) và qua video (dưới)", "note": "Mỗi hàng là một người bệnh, mỗi chấm là một ngày cần giám sát. Chấm đen là liều đã được quan sát, chấm xám là liều không được quan sát. Nhóm qua video gần như phủ kín màu đen. Hình cho biết liều có được quan sát hay không, không cho biết kết cục điều trị.", "credit": "Story A et al., Lancet 2019;393:1216-1224, Figure 2. CC BY 4.0.", "w": 716, "h": 944}]}
+```
 
 ### Những chi phí không nằm trong ngân sách thuốc
 

@@ -43,6 +43,10 @@ Two ways to improve the arithmetic without a better test:
 1. **Raise the pre-test probability.** Test household contacts, people living with HIV, or symptomatic attendees rather than the general population.
 2. **Test repeatedly.** Since signatures measure short-term risk, six-monthly testing catches people inside the window.
 
+```media
+{"items": [{"kind": "image", "src": "media/triage-decision-curve.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619260/", "title": "Net benefit of different ways to choose who gets confirmatory TB testing", "note": "The horizontal axis is the threshold probability at which a service decides to test. The highest line at a given threshold is the best strategy there. At low thresholds testing everyone is best; at higher ones the Roe3 RNA signature beats CRP. The choice depends on the threshold, not only on the test.", "credit": "Mann T et al., Lancet Microbe 2025;6:101153, Figure 3. CC BY 4.0.", "w": 800, "h": 612}]}
+```
+
 ```calc
 pre-test-probability
 ```

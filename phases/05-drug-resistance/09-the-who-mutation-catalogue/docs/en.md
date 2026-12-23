@@ -31,6 +31,10 @@ The grades are five:
 
 **Grade 3 is the largest category for most drugs**, and it is the one that causes trouble. "Uncertain" does not mean susceptible and does not mean resistant; it means the evidence is insufficient. A report that silently treats grade 3 as susceptible is making a clinical decision that the catalogue declined to make.
 
+```media
+{"items": [{"kind": "image", "src": "media/who-rpob-grading-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844990/", "title": "How WHO grades confidence in a mutation, using rpoB", "note": "PPV is positive predictive value. \"Solo\" counts resistant isolates that carry only the mutation in question. Rare mutations seldom reach the required count, so they often stop at interim or uncertain. Uncertain does not mean harmless.", "credit": "Soidah S et al., Pathogens 2025;15:16, Figure 3. CC BY 4.0.", "w": 750, "h": 644}]}
+```
+
 ### Why the edition matters
 
 The catalogue is revised. Mutations move between grades as data accumulate, and most movement is from grade 3 upward as rarer variants finally reach the threshold of evidence. A result produced against one edition is not interchangeable with a result produced against a later one.
@@ -54,6 +58,10 @@ A second meta-analysis, of 28 drug-level evaluations from seven tools, pooled se
 The same analysis compared algorithm types and found pooled sensitivity of 0.920 for rule-based tools against 0.899 for machine-learning ones. The difference is small and the comparison is exploratory, so it does not establish that one approach beats the other.
 
 The pattern across both reviews is consistent and worth carrying: **rifampicin and isoniazid prediction is good enough to act on; pyrazinamide is not; newer drugs have too little data to assess.**
+
+```media
+{"items": [{"kind": "image", "src": "media/wgs-tools-first-line-accuracy.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13463831/", "title": "Sensitivity (top) and specificity (bottom) of six tools that predict resistance from genomes", "note": "Each colour is one tool and the dotted line is the WHO minimum target. For rifampicin (RIF) the tools are nearly equal. For pyrazinamide (PYR) sensitivity varies widely and mostly misses the target.", "credit": "Dewaele K et al., J Clin Microbiol 2026;64:e0032126, Figure 2. CC BY 4.0.", "w": 748, "h": 361}]}
+```
 
 ### What the catalogue cannot do
 

@@ -53,6 +53,10 @@ Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe)
 
 Điều rút ra trên thực tiễn không phải là "phân tử tốt hơn", mà là: **kết quả không khớp nhau là một thông tin, không phải một lỗi.** Hãy đọc nó cùng với thuốc, đột biến và người bệnh, và khi một thuốc cốt lõi đang bị đặt dấu hỏi, hãy chọn kết quả nghiêng về phía an toàn cho người bệnh.
 
+```media
+{"items": [{"kind": "image", "src": "media/disputed-rpob-mic.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6694172/", "title": "Nồng độ ức chế tối thiểu của rifampicin ở các chủng mang đột biến rpoB gây tranh cãi", "note": "Đường đứt là nồng độ tới hạn 1 µg/mL dùng ở thời điểm nghiên cứu. Chủng S450L (nâu) nằm hẳn bên phải và được đọc là kháng. Phần lớn chủng L430P, D435Y, L452P và I491F nằm bên trái đường đứt nên bị đọc là nhạy cảm. Tên đột biến ở đây dùng cách đánh số của M. tuberculosis.", "credit": "Torrea G et al., Sci Rep 2019;9:11826, Figure 1. CC BY 4.0. Đã cắt, chỉ lấy phần A.", "w": 660, "h": 439}]}
+```
+
 ## Trong thực tế
 
 ```match

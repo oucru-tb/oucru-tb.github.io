@@ -29,6 +29,10 @@ Phân tử DNA đi qua một lỗ protein và thay đổi dòng ion được đ�
 
 Các thiết bị khác nhau về quy mô: MinION là loại xách tay, GridION đặt bàn, PromethION là nền tảng công suất cao, Flongle là ô chạy nhỏ dùng một lần.
 
+```media
+{"items": [{"kind": "image", "src": "media/nanopore-principle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604371/", "title": "Nguyên lý giải trình tự nanopore", "note": "Protein động cơ tách ADN sợi kép và đưa một sợi qua lỗ nano. Mỗi nhóm nucleotide làm dòng điện thay đổi theo cách riêng, và phần mềm chuyển tín hiệu đó thành trình tự. Vì đọc trực tiếp phân tử, đoạn đọc có thể rất dài.", "credit": "Azamfirei L et al., Biomedicines 2026;14:1910, Figure 1. CC BY 4.0.", "w": 1400, "h": 883}]}
+```
+
 ### Hai công dụng rất khác nhau
 
 Một bài tổng quan về nanopore trong chẩn đoán mycobacteria, dựa trên 35 tài liệu với tìm kiếm cập nhật đến tháng 4 năm 2026, phân biệt rõ hai công dụng ([Wang 2026](https://doi.org/10.3390/diagnostics16121850)):

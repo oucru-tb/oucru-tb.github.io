@@ -29,6 +29,10 @@ Three consequences follow, and they are where such trials are misread:
 - **"Non-inferior" does not mean "equal".** The point estimate may be worse; the claim is only that the confidence interval excludes a difference larger than the margin.
 - **Sloppiness favours the new regimen.** In a superiority trial, poor follow-up and misclassification push the result towards no difference, which is conservative. In a non-inferiority trial, the same sloppiness pushes towards the conclusion the trial wants. This is why the laboratory quality clause of lesson 14-06 matters so much.
 
+```media
+{"items": [{"kind": "image", "src": "media/non-inferiority-outcomes.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3113981/", "title": "Five possible results of a non-inferiority trial", "note": "The dashed line is the non-inferiority margin and the solid line is no difference. Look only at the left end of the interval: if it does not cross the dashed line, the drug is non-inferior. Note the fourth row: a new drug can be non-inferior and still truly worse.", "credit": "Schumi J and Wittes JT, Trials 2011;12:106, Figure 2. CC BY 2.0.", "w": 600, "h": 384}]}
+```
+
 ### What counts as a case
 
 Vaccine efficacy trials traditionally use **bacteriologically confirmed symptomatic tuberculosis** as the primary endpoint, detected by symptom-triggered case finding ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X), [Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
@@ -48,6 +52,10 @@ The second route to the same problem is to keep the endpoint but change how case
 A proposed framework integrates symptom-agnostic screening into vaccine efficacy trials, with a worked example using parameters from the placebo arm of the **M72/AS01E** phase 2b trial, illustrating the effect on endpoint detection and on the **case-verification burden** ([Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
 
 That last term names the cost. Screening everyone regardless of symptoms finds more candidate cases, each of which must be verified, so the trial trades statistical power against laboratory and clinical workload.
+
+```media
+{"items": [{"kind": "image", "src": "media/endpoint-specificity-bias.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016917/", "title": "A less specific endpoint makes the difference between two vaccines look smaller", "note": "A made-up example. With 100% specificity the new vaccine carries twice the risk. At 90% specificity, false positives (FP) are added to both arms and the ratio falls to 1.33. Wider screening finds more cases, but they must be verified carefully.", "credit": "Grint DJ et al., Int J Epidemiol 2026;55:dyag034, Figure 1. CC BY 4.0.", "w": 750, "h": 408}]}
+```
 
 ### Biomarkers as endpoints, and why they are not ready
 

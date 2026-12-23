@@ -3,7 +3,7 @@
 > Bệnh cảnh điển hình chỉ là một kiểu biểu hiện. Nhiều người mắc lao không có bệnh cảnh đó.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 01-03
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -30,6 +30,10 @@ Vậy nên kỹ năng lâm sàng không phải là nhận ra ca điển hình. �
 | Hoàn toàn không triệu chứng | Một tỷ lệ đáng kể các ca hiện mắc | Lý do vì sao sàng lọc tìm ra những người mà phòng khám không tìm ra |
 
 Các phân tích từ điều tra tỷ lệ hiện mắc gợi ý rằng người mắc bệnh ở thể cận lâm sàng, tức là sẽ không kể triệu chứng gì khi đến phòng khám, đóng góp đáng kể vào lây truyền. Thực tế đó có hai hệ quả. Thứ nhất, chỉ sàng lọc bằng triệu chứng sẽ bỏ sót người bệnh. Thứ hai, một người nói mình vẫn khỏe vẫn có thể đang lây bệnh.
+
+```media
+{"items": [{"kind": "image", "src": "media/subclinical-proportion.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10727500/", "title": "Tỷ lệ lao cận lâm sàng trong các điều tra tỷ lệ hiện mắc, trong đó có Việt Nam", "note": "Biểu đồ A: ở cả hai cuộc điều tra tại Việt Nam (2007 và 2018), hơn một nửa số người mắc lao không khai báo triệu chứng. Biểu đồ B: một phần trong số đó vẫn soi đờm dương tính. Biểu đồ D là ước tính từ mô hình về phần lây truyền do nhóm này, với khoảng bất định rất rộng.", "credit": "Emery JC et al., eLife 2023;12:e82469, Figure 3. CC BY 4.0.", "w": 694, "h": 815}]}
+```
 
 ### Ai có nguy cơ cao hơn, và vì sao điều đó quan trọng tại giường bệnh
 

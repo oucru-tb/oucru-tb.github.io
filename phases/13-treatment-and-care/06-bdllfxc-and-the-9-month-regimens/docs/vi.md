@@ -3,7 +3,7 @@
 > Cho gì khi BPaLM không phù hợp, và các thử nghiệm nói gì về việc rút ngắn thêm.
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 13-05
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
@@ -48,6 +48,10 @@ Cả hai kết quả đều hữu ích. Kết quả thứ nhất nói rằng có
 | Không dung nạp linezolid | Phác đồ có phơi nhiễm linezolid thấp hơn, hoặc thay thuốc trong phác đồ cá thể hóa |
 
 Mọi lựa chọn đều phụ thuộc vào kết quả kháng sinh đồ fluoroquinolone. Không có nó thì bạn chỉ đang đoán mình ở cột nào.
+
+```media
+{"items": [{"kind": "image", "src": "media/inspire-tb-fq-split.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107636/", "title": "Kết quả nhạy cảm với fluoroquinolone quyết định nhánh điều trị: sơ đồ thử nghiệm INSPIRE-TB", "note": "Ngay sau khi xác định kháng rifampicin, xét nghiệm Xpert MTB/XDR chia người bệnh thành hai nhóm: nhạy, FQ(S), và kháng fluoroquinolone, FQ(R). Mỗi nhóm có phác đồ so sánh riêng. Dấu nhân đỏ là nhánh đã ngừng tuyển. Đây là thiết kế nghiên cứu, chưa phải kết quả.", "credit": "Zhang Y et al., BMC Infect Dis 2026;26:828, Figure 1. CC BY 4.0.", "w": 798, "h": 502}]}
+```
 
 ## Trong thực tế
 

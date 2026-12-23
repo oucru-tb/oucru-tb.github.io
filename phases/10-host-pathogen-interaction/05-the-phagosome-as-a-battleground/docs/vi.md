@@ -32,6 +32,10 @@
 - **Khai thác lipid.** Giọt lipid trong đại thực bào trở thành nguồn carbon, và bài 10-04 cho thấy thúc đẩy tích tụ giọt lipid đẩy Mtb sang trạng thái dai dẳng.
 - **Đấu lại dây chuyển hóa của ký chủ.** Đại thực bào đã nhiễm chuyển sang đường phân, một thay đổi kiểu Warburg. Smulan và cộng sự cho thấy Mtb làm giảm **SIRT3**, một deacetylase ty thể phụ thuộc NAD; điều này làm xáo trộn chu trình acid tricarboxylic, chuỗi vận chuyển điện tử và các enzyme đường phân, làm tăng gốc oxy hoạt động, giảm khả năng dọn chất chống oxy hóa, và gây stress ty thể cùng chết tế bào đại thực bào. Chuột thiếu *Sirt3* có tải lượng vi khuẩn và tổn thương miễn dịch nặng hơn, và chuột chỉ thiếu SIRT3 ở đại thực bào cũng vậy.
 
+```media
+{"items": [{"kind": "image", "src": "media/macrophage-fate-pathways.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "Các hướng diễn tiến của đại thực bào sau khi thực bào M. tuberculosis", "note": "Chữ nâu đỏ là yếu tố của vi khuẩn, chữ xanh là yếu tố của ký chủ. ESX-1 xuất hiện ở nhiều nhánh: làm tổn thương màng phagosome, màng tế bào và liên quan đến nhiều kiểu chết tế bào. Tổn thương màng cũng khởi động tự thực, là đáp ứng chủ yếu có lợi cho ký chủ.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 4. CC BY 4.0.", "w": 800, "h": 719}]}
+```
+
 ### Vì sao toàn vẹn màng là bản lề
 
 Nếu phagosome còn nguyên, vi khuẩn bị nhốt trong một chiếc hộp thù địch nhưng kín. Nếu màng bị tổn thương, nội dung bên trong gặp bào tương, các con đường cảm nhận bào tương và chết tế bào khởi động, và cán cân dịch chuyển.

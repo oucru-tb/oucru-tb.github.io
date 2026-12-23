@@ -36,6 +36,10 @@ Hệ gen toàn loài là toàn bộ vốn gen của tất cả các thành viên
 
 Một bài tổng quan về hệ gen toàn loài của *M. tuberculosis* mô tả **cấu trúc rất bảo tồn**, với ước tính hệ gen lõi dao động từ **1.166 đến 3.767 gen** tùy ngưỡng và phương pháp ([Negrete-Paz 2025](https://doi.org/10.3389/fmicb.2025.1695567)). Khoảng dao động đó hơn ba lần, và lý do mới là điều đáng chú ý.
 
+```media
+{"items": [{"kind": "image", "src": "media/pangenome-core-accessory.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/", "title": "Hệ gen toàn loài của M. tuberculosis: phần lõi chung và phần phụ của từng chủng", "note": "Phần lõi là các gen mà mọi chủng đều có. Mỗi cánh là phần gen phụ của một chủng. Khi thêm chủng mới, phần phụ có thể tăng lên. Các hình xung quanh là những lĩnh vực có thể ứng dụng.", "credit": "Negrete-Paz AM et al., Front Microbiol 2025;16:1695567, Figure 2. CC BY 4.0.", "w": 1400, "h": 1090}]}
+```
+
 ### Vì sao các ước tính không thống nhất
 
 Bài tổng quan quy sự bất đồng về việc hệ gen toàn loài là mở hay đóng chủ yếu cho **phương pháp chứ không phải sinh học**: khác nhau về quy trình phân tích (Roary, BPGA, Panaroo), về tiêu chí xếp vào lõi (có mặt ở 95% đến 100%), và về thành phần bộ dữ liệu.

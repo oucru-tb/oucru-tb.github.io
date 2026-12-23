@@ -42,6 +42,10 @@ Nimmo and colleagues followed within-host diversity through treatment in cohorts
 
 The practical reading: a minority resistance variant is usually not noise, and usually does not disappear. But the converse, that you can see resistance coming in the data before it arrives, is not supported.
 
+```media
+{"items": [{"kind": "image", "src": "media/allele-frequency-competition.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7884073/", "title": "Resistance mutation frequencies shifting between two samples in five patients", "note": "Each line is one mutation. In the first two panels, several low-frequency mutations coexist, then one takes over the population and the rest vanish. That is the signature of clones competing inside one patient.", "credit": "Vargas R et al., eLife 2021;10:e61805, Figure 2. CC BY 4.0. Panel A only, cropped.", "w": 701, "h": 313}]}
+```
+
 ### Why culture hides it
 
 A positive culture is the product of weeks of selection in a drug-free bottle. If a resistant minority carries a fitness cost, it may be out-competed and vanish. If the medium happens to favour it, it may take over. Either way the proportions in the bottle are not the proportions in the lung.

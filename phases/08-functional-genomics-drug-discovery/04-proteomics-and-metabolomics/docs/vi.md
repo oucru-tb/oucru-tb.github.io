@@ -62,6 +62,10 @@ Cả hai bài tổng quan đều chỉ ra cùng những trở ngại:
 - **Thiết kế.** Bệnh chứng với người chứng khỏe mạnh làm đẹp cho mọi dấu ấn, đúng như bài 07-10.
 - **Nền bằng chứng phân mảnh**, và đó là lý do không bài tổng quan nào gộp được kết quả về mặt định lượng.
 
+```media
+{"items": [{"kind": "image", "src": "media/arginine-metabolites-species.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12568366/", "title": "Thay đổi của các chất chuyển hóa quanh arginine trong bệnh lao, theo loài và loại mẫu", "note": "Chữ H là người, G là chuột lang, M là chuột nhắt; màu ô là loại mẫu. Hãy so hướng mũi tên trong cùng một chất: có chất tăng ở loại mẫu này nhưng giảm ở loại mẫu khác. Vì vậy không thể gộp các nghiên cứu mà bỏ qua loài và loại mẫu.", "credit": "Caudron R et al., Front Mol Biosci 2025;12:1688882, Figure 6. CC BY 4.0.", "w": 1045, "h": 780}]}
+```
+
 ### Liên hệ với lâm sàng
 
 Các hồ sơ đặc tính sản phẩm mục tiêu ở bài 07-06 áp dụng nguyên vẹn ở đây: độ nhạy 90% và độ đặc hiệu 70% cho sàng lọc phân loại, 80% và 98% cho chẩn đoán không dùng đờm. Một chỉ dấu lipid hay protein được đánh giá bằng cùng mốc chuẩn với chỉ dấu phiên mã, và tổng quan bao trùm ở bài 07-08 xếp protein của vật chủ vào nhóm có bằng chứng phát hiện bệnh mạnh nhất.

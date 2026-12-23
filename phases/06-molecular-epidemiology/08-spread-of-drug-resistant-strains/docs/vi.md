@@ -32,6 +32,10 @@ Hệ quả thực tiễn là hai hướng xử trí khác nhau:
 
 Như các đột biến bù trừ cho thấy (bài 05-12), chủng kháng thuốc không nhất thiết kém khả năng sinh tồn, nên kháng thuốc tiên phát có thể chiếm ưu thế.
 
+```media
+{"items": [{"kind": "image", "src": "media/resistance-nodes-tips.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714959/", "title": "Vị trí phát sinh đột biến kháng isoniazid, rifampicin và streptomycin trên cây phát sinh loài", "note": "Chấm xanh là đột biến ở ngọn, tức chỉ có ở một chủng, phù hợp với kháng thuốc phát sinh ở chính người bệnh đó. Chấm đỏ là đột biến ở nút trong, tức nhiều chủng cùng thừa hưởng, phù hợp với kháng thuốc đã lây truyền.", "credit": "Silcocks M et al., Microbiol Spectr 2023;11:e0256223, Figure 3. CC BY 4.0.", "w": 772, "h": 755}]}
+```
+
 ### Dòng Beijing như một nghiên cứu tình huống
 
 Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên 356 nghiên cứu định type công bố trước cuối năm 2024 ước tính **tỷ lệ dòng Beijing gộp toàn cầu là 41% (KTC 95% 38 đến 43)** ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)). Chính nhóm tác giả khuyến cáo thận trọng: mức không đồng nhất I² = 99,8% và có sai lệch công bố, nên con số toàn cầu đơn lẻ gần như không mang ý nghĩa gì nếu đứng riêng. Thông tin nằm ở kết quả phân nhóm:

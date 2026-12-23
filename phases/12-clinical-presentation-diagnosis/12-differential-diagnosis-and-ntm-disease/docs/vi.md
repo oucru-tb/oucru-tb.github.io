@@ -3,7 +3,7 @@
 > Hai sai lầm ngược nhau, và kiểu kết quả xét nghiệm bắt được một trong hai.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
-**Loại bài:** Ca bệnh
+**Loại bài:** Tình huống
 **Bài cần đọc trước:** 12-01
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
@@ -47,6 +47,10 @@ Nontuberculous mycobacteria là vi khuẩn môi trường. Chúng kháng acid, n
 Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính. Hướng dẫn của ATS/ERS/ESCMID/IDSA đòi hỏi kết hợp các tiêu chí lâm sàng, hình ảnh và vi sinh, trong đó có việc phân lập lặp lại cùng một loài, vì những vi khuẩn này có mặt khắp nơi và làm nhiễm bẩn bệnh phẩm.
 
 **Điều trị hoàn toàn khác** với lao, tùy theo loài, và kéo dài. Điều trị bệnh do phức hợp *M. avium* bằng phác đồ lao chuẩn thì không hiệu quả.
+
+```media
+{"items": [{"kind": "image", "src": "media/ntm-ct-progression.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13511514/", "title": "Bệnh phổi do NTM tiến triển trong hai năm trên phim cắt lớp vi tính", "note": "Cột trái chụp năm 2023, cột phải chụp năm 2025 ở cùng vị trí. Hang mới ở đỉnh phổi trái (mũi tên xanh lam) và nốt dạng nụ cây (vòng xanh lục) giống hệt hình ảnh lao. Chỉ định danh vi khuẩn mới phân biệt được hai bệnh.", "credit": "Constantin AA, Reports (MDPI) 2026;9:265, Figure 2. CC BY 4.0.", "w": 1400, "h": 1425}]}
+```
 
 ### Cách nghĩ về việc này trong thực hành
 

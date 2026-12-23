@@ -41,6 +41,10 @@ The same review found that the organising structures differ between programmes b
 
 One worked example from that review is instructive: a cluster where initial contact investigation found no epidemiological links between the cases, but all the patients came from the same cultural and language background. The team widened the search using geospatial maps and other approaches, and moved toward community engagement and education with leaders at the sites involved. The genomic result did not name a contact; it told the team that a connection existed and that the usual contact-tracing questions were the wrong ones.
 
+```media
+{"items": [{"kind": "image", "src": "media/singapore-wgs-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10711301/", "title": "How information flows in the national sequencing programme of Singapore", "note": "Hospital laboratories send DNA to the national public health laboratory. Resistance results go back to the hospital for treatment; cluster results go to the TB programme for investigation. The two outputs serve different purposes.", "credit": "Lim AYH et al., Microb Genom 2023;9:None, Figure 1. CC BY 4.0.", "w": 791, "h": 409}]}
+```
+
 ### The uncomfortable finding
 
 Evaluation was **primarily process-driven**: programmes measured turnaround time for sequencing results and how quickly clustering data reached public health teams. There was relatively little routine evaluation of public health effectiveness, and **no clearly established outcome metrics**. The authors suggest the kind of measure that is missing: previously unrecognised contacts identified, the proportion of contacts with evidence of infection, the overall proportion of cases found to be clustered.

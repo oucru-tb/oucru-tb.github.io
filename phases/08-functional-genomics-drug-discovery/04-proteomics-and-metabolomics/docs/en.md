@@ -62,6 +62,10 @@ Both reviews point at the same obstacles:
 - **Design.** Case-control with healthy controls flatters any marker, exactly as in lesson 07-10.
 - **Fragmented evidence base**, which is why neither review could pool results quantitatively.
 
+```media
+{"items": [{"kind": "image", "src": "media/arginine-metabolites-species.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12568366/", "title": "Changes in metabolites around arginine in TB, by species and sample type", "note": "H is human, G guinea pig, M mouse; the box colour is the sample type. Compare arrows within one metabolite: some rise in one sample type and fall in another. Studies cannot be pooled without regard to species and sample.", "credit": "Caudron R et al., Front Mol Biosci 2025;12:1688882, Figure 6. CC BY 4.0.", "w": 1045, "h": 780}]}
+```
+
 ### Where it connects to the clinic
 
 The target product profiles of lesson 07-06 apply here unchanged: 90% sensitivity and 70% specificity for triage, 80% and 98% for a non-sputum diagnostic. A lipid or protein signature is judged by the same bar as a transcriptomic one, and the umbrella review of lesson 07-08 found host proteins among the classes with the strongest detection evidence.

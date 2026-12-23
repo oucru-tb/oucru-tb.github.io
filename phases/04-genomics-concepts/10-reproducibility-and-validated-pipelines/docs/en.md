@@ -28,6 +28,10 @@ Four things decide the output and all four change over time:
 
 A result is reproducible only if all four are recorded with it. A report that says "TB-Profiler" without a version number cannot be reproduced, and cannot be defended if a treatment decision is later questioned.
 
+```media
+{"items": [{"kind": "image", "src": "media/mtbseq-pipeline.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734750/", "title": "The sequential steps of the MTBseq pipeline", "note": "Each step feeds the next: alignment, refinement, pile-up, position lists, variant calling, statistics and strain typing. A change in version or settings at any step can therefore change the final result.", "credit": "Sharma A et al., Microorganisms 2025;13:2685, Figure 1. CC BY 4.0.", "w": 761, "h": 738}]}
+```
+
 ### How much do tools actually differ
 
 A systematic review and meta-analysis covering 39 studies and 144,623 genomes compared six maintained open-access prediction tools: TB-Profiler, Mykrobe, PhyResSE, MTBseq, GenTB and SAM-TB ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)).

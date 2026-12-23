@@ -43,6 +43,10 @@ The proposed principles are that pragmatic trials should maximise generalisabili
 
 That last clause is the constraint. Pragmatic does not mean careless: a trial whose laboratory results are unreliable answers neither question.
 
+```media
+{"items": [{"kind": "image", "src": "media/precis-2-wheel-example.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11974200/", "title": "A scored PRECIS-2 wheel, from a radiotherapy trial", "note": "Each spoke is one domain; 5 at the rim is most pragmatic. This trial is very pragmatic on eligibility and follow-up but scores only about 2 on setting. A trial can be pragmatic on one domain and not on another. This is not a TB trial.", "credit": "Young S et al., BMC Palliat Care 2025;24:96, Figure 2. CC BY 4.0.", "w": 669, "h": 546}]}
+```
+
 ### Individual or cluster randomisation
 
 The review discusses both individually randomised and cluster-randomised designs ([Phillips 2026](https://doi.org/10.1016/S1473-3099%2826%2900359-2)). The choice follows from what is being tested:
@@ -59,6 +63,10 @@ Current treatment relies on **overtreating most patients to ensure high cure rat
 The argument is that new and better drugs are needed, but that **rational treatment strategies** will also be required, and that **patient stratification based on host and pathogen factors is key to giving the right regimen for the right duration** ([Dartois 2025](https://doi.org/10.1038/s41591-025-03742-3)). Understanding bacterial vulnerabilities in easy-to-treat and hard-to-treat patients would reduce diagnostic uncertainty.
 
 For trial design, this has a direct consequence. A trial of a shorter regimen in an unstratified population asks whether the regimen is adequate **for everyone**, which is a harder question than whether it is adequate for the patients who would actually receive it. Stratified designs are how the field expects to make shortening feasible, and they depend on the biomarkers of lesson 07-08.
+
+```media
+{"items": [{"kind": "image", "src": "media/pragmatic-tb-trial-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619440/", "title": "Routine care and trial-only activities in a pragmatic TB trial", "note": "The orange band is routine care, including safety monitoring, dispensing and adherence support. The blue band above is what the trial adds: only a screening visit, follow-up after treatment, and one final visit at month 24.", "credit": "Phillips PPJ et al., Lancet Infect Dis 2026;26:e453-e462, Figure 1. CC BY 4.0.", "w": 1400, "h": 437}]}
+```
 
 ### What to ask of any tuberculosis trial
 

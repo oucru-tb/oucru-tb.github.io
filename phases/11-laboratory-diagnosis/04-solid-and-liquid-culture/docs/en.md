@@ -49,6 +49,10 @@ The tube contains a fluorescent indicator quenched by dissolved oxygen. As mycob
 4. **Difficult or paucibacillary disease**: a negative molecular test does not exclude TB, and culture adds cases.
 5. **Surveillance and research**: storing isolates for sequencing and outbreak work.
 
+```media
+{"items": [{"kind": "image", "src": "media/mgit-to-sequencing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/", "title": "From a positive MGIT culture to a whole-genome sequence", "note": "The ten steps show that culture is still the source of DNA for sequencing. Note step 3, checking that a positive tube holds TB bacteria and not a contaminant, and step 5, heat inactivation before the sample leaves the biosafety area.", "credit": "Conceição EC et al., Microb Genom 2025;11:None, Figure 5. CC BY 4.0.", "w": 735, "h": 441}]}
+```
+
 ## See it in practice
 
 ```order

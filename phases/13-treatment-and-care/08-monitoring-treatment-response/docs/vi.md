@@ -27,6 +27,10 @@ Bạn đã bắt đầu điều trị. Giờ phải trả lời hai câu hỏi, 
 
 Hàng cuối là sai lầm thường gặp và tốn kém. **Không dùng Xpert để theo dõi điều trị.** Nó sẽ vẫn dương tính và làm mọi người hoảng.
 
+```media
+{"items": [{"kind": "image", "src": "media/bacillary-load-endpoints.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615592/", "title": "Số lượng vi khuẩn trong đờm theo thời gian điều trị và các mốc đánh giá", "note": "Đường nét đứt là ngưỡng phát hiện của nuôi cấy. Vùng xám bên dưới là phần xét nghiệm không thấy: cấy âm chưa có nghĩa là hết vi khuẩn. Hai đường cong đi lên sau tháng thứ 6 là tái phát sớm và tái phát muộn.", "credit": "Davies G et al., PLoS Med 2019;16:e1002851, Figure 2. CC BY 3.0 IGO.", "w": 1400, "h": 918}]}
+```
+
 ### Chuyển âm nuôi cấy (nuôi cấy conversion)
 
 Nuôi cấy conversion được định nghĩa là hai lần nuôi cấy âm tính liên tiếp, cách nhau ít nhất 30 ngày, và lấy mốc là lần đầu tiên. Đây là chỉ dấu trung gian chuẩn trong chương trình lao kháng thuốc và trong thử nghiệm.

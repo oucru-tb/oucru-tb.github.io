@@ -27,6 +27,10 @@ You have started treatment. Now you need to answer two questions, repeatedly, fo
 
 The last row is a common and expensive error. **Do not use Xpert to monitor treatment.** It will stay positive and you will frighten everybody.
 
+```media
+{"items": [{"kind": "image", "src": "media/bacillary-load-endpoints.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615592/", "title": "Bacterial load in sputum during treatment and the points used to judge it", "note": "The dashed line is the detection limit of culture. The grey zone below it is what the test cannot see: a negative culture does not mean no bacilli. The curves that rise after month 6 are early and late relapse.", "credit": "Davies G et al., PLoS Med 2019;16:e1002851, Figure 2. CC BY 3.0 IGO.", "w": 1400, "h": 918}]}
+```
+
 ### Culture conversion
 
 Culture conversion is defined as two consecutive negative cultures taken at least 30 days apart, dated to the first of them. It is the standard intermediate marker in DR-TB programmes and in trials.

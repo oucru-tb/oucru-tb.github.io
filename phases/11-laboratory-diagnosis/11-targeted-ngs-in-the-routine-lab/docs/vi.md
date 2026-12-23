@@ -43,6 +43,10 @@ Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-a
 
 Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không là câu hỏi riêng và chưa ngã ngũ. Hãy báo cáo nó và bàn bạc, thay vì âm thầm áp một ngưỡng.
 
+```media
+{"items": [{"kind": "image", "src": "media/tngs-depth-vs-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13670635/", "title": "Độ sâu bao phủ của tNGS theo lượng vi khuẩn trong bệnh phẩm", "note": "Mỗi chấm là một bệnh phẩm. Trục tung là giá trị Ct: càng cao thì càng ít vi khuẩn. Khi Ct tăng, độ sâu bao phủ giảm; ba mẫu không đọc được kết quả (chấm đỏ) đều có Ct cao. Độ sâu thấp cũng làm mất khả năng thấy biến thể thiểu số.", "credit": "Iannucci I et al., Genome Med 2026;18:152, Figure 1. CC BY 4.0.", "w": 1400, "h": 922}]}
+```
+
 ### Những giới hạn phải nêu rõ trong phiếu kết quả
 
 1. **Giới hạn bởi bảng xét.** Cơ chế kháng thuốc nằm ngoài bảng xét là vô hình, y hệt như với bộ xét nghiệm đóng hộp.

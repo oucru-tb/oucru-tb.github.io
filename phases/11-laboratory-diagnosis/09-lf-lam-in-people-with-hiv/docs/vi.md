@@ -32,9 +32,13 @@ Một xét nghiệm có độ nhạy 40% trông có vẻ vô dụng, cho đến 
 Hai thử nghiệm ngẫu nhiên đã đặt đúng câu hỏi cần thiết.
 
 - Thử nghiệm **LAM-RCT** phân ngẫu nhiên người bệnh nội trú nhiễm HIV vào nhóm có hoặc không dùng LF-LAM để định hướng điều trị, và thấy giảm tử vong ở tuần thứ 8.
-- Thử nghiệm **STAMP** phân ngẫu nhiên người bệnh nội trú nhiễm HIV vào nhóm được sàng lọc bằng nước tiểu (LF-LAM kèm Xpert nước tiểu) bổ sung cho xét nghiệm đờm, và thấy giảm tử vong, với lợi ích tập trung ở nhóm bệnh nặng, CD4 thấp hoặc thiếu máu.
+- Thử nghiệm **STAMP** phân ngẫu nhiên người bệnh nội trú nhiễm HIV vào nhóm được sàng lọc bằng nước tiểu (LF-LAM kèm Xpert nước tiểu) bổ sung cho xét nghiệm đờm, nhưng **không cho thấy giảm tử vong chung có ý nghĩa thống kê** sau 56 ngày: 18% so với 21% (chênh lệch hiệu chỉnh -2,8 điểm phần trăm; khoảng tin cậy 95% từ -5,8 đến 0,3). Tử vong thấp hơn ở ba phân nhóm xác định trước: CD4 dưới 100, thiếu máu nặng và nghi mắc lao trên lâm sàng. Nhóm tác giả lưu ý các phân tích phân nhóm này không đủ lực thống kê.
 
 Đó là điều bất thường trong chẩn đoán lao: phần lớn xét nghiệm được đánh giá bằng độ chính xác, còn xét nghiệm này giành được chỗ đứng vì làm thay đổi khả năng sống còn.
+
+```media
+{"items": [{"kind": "image", "src": "media/stamp-mortality.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6078909/", "title": "Tử vong trong 56 ngày ở thử nghiệm STAMP", "note": "Biểu đồ A là toàn bộ người tham gia: khác biệt chưa có ý nghĩa thống kê (p = 0,086). Biểu đồ B (CD4 dưới 100) và D (hemoglobin dưới 8 g/dL) là hai nhóm bệnh nặng, nơi đường đỏ của nhóm can thiệp tách xuống dưới. Lợi ích rõ hơn ở nhóm nguy cơ cao.", "credit": "Gupta-Wright A et al., Lancet 2018;392:292-301, Figure 3. CC BY 4.0.", "w": 756, "h": 867}]}
+```
 
 ### Theo WHO, ai nên được làm xét nghiệm
 
@@ -50,6 +54,10 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 
 1. **Vạch mờ** là nguồn bất đồng thường gặp nhất; cần hai người đọc và ánh sáng tốt.
 2. Kết quả dương tính là chỉ định **bắt đầu điều trị và tiếp tục tìm** bằng chứng vi sinh, không phải là lý do ngừng xét nghiệm. Độ đặc hiệu khoảng 90%, nên vẫn có dương tính giả.
+
+```media
+{"items": [{"kind": "image", "src": "media/lf-lam-reference-card.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13753829/", "title": "Thanh LF-LAM đặt cạnh thẻ tham chiếu", "note": "Hàng A là thẻ tham chiếu, gồm các mức dương tính và âm tính. Hàng B và C là cùng một mẫu nước tiểu, trước và sau khi cô đặc bằng một kỹ thuật đang nghiên cứu. Hãy so vạch bệnh nhân ở hàng B và C để thấy vạch mờ dễ gây bất đồng thế nào.", "credit": "Ahmed K et al., J Clin Microbiol 2026;64:e0155925, Figure 1. CC BY 4.0.", "w": 1400, "h": 714}]}
+```
 
 ## Trong thực tế
 
@@ -77,7 +85,7 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 
 - LF-LAM phát hiện một lipoglycan của vách tế bào mycobacteria trong nước tiểu chưa xử lý, đọc bằng mắt sau 25 phút.
 - Độ nhạy khoảng 40% ở người nhiễm HIV và tăng lên khi CD4 giảm; không được khuyến cáo ở người không nhiễm HIV.
-- Hai thử nghiệm ngẫu nhiên, LAM-RCT và STAMP, cho thấy giảm tử vong, vì vậy nó được khuyến cáo dù độ chính xác chỉ ở mức vừa phải.
+- Thử nghiệm LAM-RCT cho thấy giảm tử vong sau 8 tuần ở người bệnh nội trú nhiễm HIV có triệu chứng nghi lao. Thử nghiệm STAMP sàng lọc mọi người bệnh nội trú nhiễm HIV và không thấy giảm tử vong chung có ý nghĩa thống kê, chỉ có tín hiệu ở các phân nhóm nguy cơ cao. Bằng chứng về tử vong này ủng hộ việc dùng LF-LAM dù độ chính xác chỉ ở mức vừa phải.
 - Kết quả dương tính nghĩa là bắt đầu điều trị và tiếp tục tìm bằng chứng khẳng định, không phải ngừng xét nghiệm.
 - Giá trị của nó nằm ở chỗ không cần đờm, không cần máy và không cần phòng xét nghiệm.
 
@@ -85,7 +93,7 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 
 ```reveal
 [
- {"q": "Vì sao một xét nghiệm có độ nhạy 40% lại được WHO khuyến cáo?", "a": "Vì ở nhóm đích của nó, thứ để so sánh thường là không có xét nghiệm vi sinh nào cả, và các thử nghiệm ngẫu nhiên cho thấy dùng nó làm giảm tử vong."},
+ {"q": "Vì sao một xét nghiệm có độ nhạy 40% lại được WHO khuyến cáo?", "a": "Vì ở nhóm đích của nó, thứ để so sánh thường là không có xét nghiệm vi sinh nào cả, và trong thử nghiệm ngẫu nhiên LAM-RCT, dùng xét nghiệm này làm giảm tử vong sau 8 tuần. Thử nghiệm STAMP không thấy giảm tử vong chung có ý nghĩa thống kê, nhưng các phân nhóm nguy cơ cao có vẻ được lợi."},
  {"q": "Vì sao LF-LAM hoạt động tốt hơn khi CD4 giảm?", "a": "Bệnh lan tỏa nhiều hơn, lượng vi khuẩn cao hơn và tổn thương thận đều làm tăng lượng LAM thải vào nước tiểu."},
  {"q": "Một người nhiễm HIV, CD4 500, bị ho. Có nên chỉ định LF-LAM không?", "a": "Không. Hiệu năng ở người ít suy giảm miễn dịch rất kém. Hãy dùng xét nghiệm phân tử nhanh trên đờm."}
 ]

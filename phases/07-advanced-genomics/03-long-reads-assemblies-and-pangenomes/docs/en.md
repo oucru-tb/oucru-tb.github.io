@@ -36,6 +36,10 @@ A pangenome is the complete gene repertoire across all sequenced members of a sp
 
 A review of the *M. tuberculosis* pangenome describes a **highly conserved structure**, with core genome estimates ranging from **1,166 to 3,767 genes** depending on thresholds and methods ([Negrete-Paz 2025](https://doi.org/10.3389/fmicb.2025.1695567)). That range is more than threefold, and the reason matters.
 
+```media
+{"items": [{"kind": "image", "src": "media/pangenome-core-accessory.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/", "title": "The M. tuberculosis pangenome: a shared core and the accessory genes of each strain", "note": "The core holds the genes that every strain has. Each petal is the accessory genome of one strain. Adding strains can enlarge the accessory part. The pictures around it are possible applications.", "credit": "Negrete-Paz AM et al., Front Microbiol 2025;16:1695567, Figure 2. CC BY 4.0.", "w": 1400, "h": 1090}]}
+```
+
 ### Why the estimates disagree
 
 The review attributes the disagreement over whether the pangenome is open or closed primarily to **methodology rather than biology**: different pipelines (Roary, BPGA, Panaroo), different core inclusion criteria (95% to 100% presence), and different datasets.

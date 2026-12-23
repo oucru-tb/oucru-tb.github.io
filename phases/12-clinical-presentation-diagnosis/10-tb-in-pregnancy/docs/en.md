@@ -25,6 +25,10 @@ Two further fears, both common and both mistaken as usually applied, cause harm:
 
 **A chest radiograph with abdominal shielding delivers a fetal dose far below the threshold at which risk is a consideration.** Declining to image a pregnant woman with suspected TB does not protect her baby; the untreated disease is the danger.
 
+```media
+{"items": [{"kind": "image", "src": "media/pregnancy-tb-irr.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916327/", "title": "TB incidence rate ratios in pregnancy (top) and postpartum (bottom)", "note": "On the left, women without HIV: about 1.3 times the rate in pregnancy and 1.9 times postpartum. On the right, women with HIV: higher estimates, but from a single unpublished study with very wide intervals.", "credit": "Mafirakureva N et al., Lancet Glob Health 2026;14:e337-e346, Figure 2. CC BY 4.0.", "w": 793, "h": 386}]}
+```
+
 ### Why untreated TB in pregnancy is dangerous
 
 Untreated disease is associated with poorer outcomes for both mother and infant. The important clinical principle is therefore the reverse of the instinct: **treatment is the safe course, delay is the risk.**
@@ -48,6 +52,10 @@ The management of an infant born to a mother with TB depends on whether the moth
 4. Separation of mother and infant is not routine, and mother and infant should be kept together while both are treated.
 
 **Congenital TB** is rare but real, and presents in the first weeks with hepatosplenomegaly, respiratory distress, fever and poor feeding. It is easily mistaken for bacterial sepsis.
+
+```media
+{"items": [{"kind": "image", "src": "media/congenital-tb-routes.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13025932/", "title": "Routes of TB transmission from mother to child", "note": "Bacteria can travel through the umbilical vein to the fetal liver, or reach the lungs and gut when the fetus inhales or swallows infected amniotic fluid. The liver route explains why an enlarged liver points to congenital TB.", "credit": "Lima T et al., Diseases 2026;14:102, Figure 2. CC BY 4.0.", "w": 730, "h": 421}]}
+```
 
 ### After delivery
 

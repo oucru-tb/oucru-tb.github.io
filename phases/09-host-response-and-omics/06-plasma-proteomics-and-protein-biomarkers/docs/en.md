@@ -39,6 +39,10 @@ Two honest observations:
 - **C-reactive protein is cheap, available, and already useful.** WHO recommends CRP at a 5 mg/L threshold as a screening tool for TB in people living with HIV. It is not specific, but it is a real, deployed, protein-based host marker, and the fancier candidates have to beat it.
 - **Many multi-protein panels have not outperformed CRP by enough to justify their cost.** That is the benchmark to ask about when reading a new panel.
 
+```media
+{"items": [{"kind": "image", "src": "media/crp-saa-children.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12276249/", "title": "CRP and serum amyloid A in children’s plasma, by certainty of TB diagnosis", "note": "The three groups on the left all have symptoms: confirmed TB, unconfirmed TB and unlikely TB. All are higher than healthy children but overlap heavily with one another. These proteins signal inflammation and cannot alone separate TB from other respiratory illness.", "credit": "Fossati A et al., Nat Commun 2025;16:6657, Figure 3. CC BY 4.0. Panel a only, cropped.", "w": 460, "h": 275}]}
+```
+
 ### Protein and RNA do not agree
 
 Correlation between transcript level and the corresponding plasma protein is modest. The reasons are biological, not technical: translation is regulated, proteins have different half-lives, and a plasma protein may have been secreted by a tissue that was never sampled for RNA. A transcriptomic signature therefore does not translate directly into a protein test; the protein version has to be discovered on its own.

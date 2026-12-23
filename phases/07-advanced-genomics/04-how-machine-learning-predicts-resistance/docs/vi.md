@@ -33,6 +33,10 @@ Một tổng quan hệ thống (systematic review) trên 15 nghiên cứu bao g�
 - Một mạng chú ý phân cấp có chuyển giao nhiệm vụ đạt diện tích dưới đường cong **97,9% với isoniazid và 99,1% với rifampicin**.
 - **Pyrazinamide** là thuốc khó nhất, với độ nhạy dao động từ **56% đến 98%** giữa các mô hình; một phương pháp tăng cường độ dốc trên toàn hệ gen đạt độ nhạy 95% và độ đặc hiệu 99% trên một bộ dữ liệu.
 
+```media
+{"items": [{"kind": "image", "src": "media/ml-mic-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11326700/", "title": "Quy trình học máy dự đoán nồng độ ức chế tối thiểu và mức nhạy cảm với 13 thuốc từ dữ liệu giải trình tự", "note": "Đầu vào là các đoạn trình tự ngắn lấy từ đoạn đọc, không phải danh sách đột biến đã biết. Mỗi thuốc có một mô hình riêng. Đầu ra gồm nồng độ ức chế tối thiểu dự đoán và kết luận kháng (R) hoặc nhạy (S).", "credit": "CRyPTIC consortium, PLoS Comput Biol 2024;20:e1012260, Figure 1. CC BY 4.0.", "w": 1400, "h": 441}]}
+```
+
 ### Học máy có hơn danh mục đột biến không?
 
 Chưa rõ ràng, và đây mới là kết quả quan trọng nhất. Một tổng quan hệ thống và phân tích gộp (meta-analysis) về hiệu năng các công cụ (PROSPERO CRD420261342739) tổng hợp 28 đánh giá theo từng thuốc từ bảy công cụ và so sánh các cách tiếp cận ([Peng 2026](https://doi.org/10.3390/microorganisms14081824)):

@@ -46,6 +46,10 @@ Cũng nghiên cứu đó cho thấy **68% số vị trí thường bị loại k
 
 Vậy nên các mặt nạ tiêu chuẩn thô hơn mức cần thiết rất nhiều. Chúng được vẽ một cách thận trọng, theo từng họ gen, chứ không phải theo từng vị trí dựa trên một bộ dữ liệu chuẩn. Marin và cộng sự đã công bố một danh sách tinh chỉnh các vùng thật sự kém tin cậy, trùng khớp với vùng biến thể cấu trúc, tính duy nhất thấp và độ phủ thấp.
 
+```media
+{"items": [{"kind": "image", "src": "media/pe-ppe-analyzable.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542625/", "title": "Phần phân tích được bằng đoạn đọc ngắn trong 168 gen PE và PPE", "note": "Màu xanh (PE) và đỏ (PPE) là phần tin cậy, màu trắng là phần không tin cậy. Nhiều gen có màu gần như kín, vì vậy che toàn bộ họ gen này sẽ bỏ đi cả những vị trí đọc được. Biểu đồ B cho thấy tỷ lệ phân tích được của từng gen.", "credit": "Gan M et al., mSystems 2025;10:e0089825, Figure 1. CC BY 4.0.", "w": 766, "h": 752}]}
+```
+
 ```match
 {"prompt": "Ghép mục tiêu với chính sách che vùng hợp lý", "pairs": [["Phân tích cụm lây truyền, nơi một SNP giả làm đứt một mối liên hệ", "Che thận trọng; độ chính xác quan trọng nhất"], ["Tìm một cơ chế kháng thuốc mới", "Che tối thiểu; không thể tìm thấy thứ mình đã vứt đi"], ["Báo cáo kháng thuốc thường quy dùng danh mục cố định", "Che theo đúng định nghĩa của danh mục đó"], ["Nghiên cứu đa dạng kháng nguyên PE/PPE", "Không che; dùng long read"]]}
 ```

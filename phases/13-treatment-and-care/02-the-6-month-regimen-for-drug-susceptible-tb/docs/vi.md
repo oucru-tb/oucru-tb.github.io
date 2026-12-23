@@ -60,6 +60,10 @@ Phần lớn chương trình dùng viên phối hợp liều cố định. Lý d
 
 Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lực, khả năng dung nạp và tái phát. Các bản rút ngắn với cùng bộ thuốc thì tái phát nhiều hơn. Đó là lý do các phác đồ thay thế, bàn ở bài 13-03, phải thay thuốc chứ không chỉ cắt bớt thời gian.
 
+```media
+{"items": [{"kind": "image", "src": "media/four-versus-six-month-subgroups.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6685538/", "title": "Kết cục không thuận lợi của phác đồ 4 tháng có fluoroquinolone so với phác đồ 6 tháng", "note": "Ô nằm càng về bên phải thì phác đồ 4 tháng càng kém hơn. Tính chung, phác đồ 4 tháng có thêm 7,3 điểm phần trăm kết cục không thuận lợi. Màu đỏ là phân nhóm đạt tiêu chuẩn không kém hơn, chủ yếu gồm người có ít vi khuẩn trong đờm hoặc không có hang.", "credit": "Imperial MZ et al., Nat Med 2018;24:1708-1715, Figure 3. CC BY 4.0. Đã cắt, chỉ lấy phần a.", "w": 704, "h": 424}]}
+```
+
 ## Trong thực tế
 
 ```order

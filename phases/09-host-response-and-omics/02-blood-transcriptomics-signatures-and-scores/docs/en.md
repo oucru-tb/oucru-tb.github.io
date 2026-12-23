@@ -30,6 +30,10 @@ Berry's 393 transcripts were a discovery, not a product. Making a usable test me
 
 **The score** is usually the difference between the mean expression of the up-regulated genes and the mean of the down-regulated genes, after normalisation. One number, one threshold.
 
+```media
+{"items": [{"kind": "image", "src": "media/signature-genes-network.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7113839/", "title": "Genes in eight transcriptional signatures and their shared regulators", "note": "Panel A: each column is a signature, and a coloured box is a gene it contains. Few genes overlap. Panel B: most of the genes still trace back to IFNG and STAT1, so different lists are measuring the same interferon response.", "credit": "Gupta RK et al., Lancet Respir Med 2020;8:395-406, Figure 1. CC BY 4.0.", "w": 758, "h": 628}]}
+```
+
 ### Sweeney's three genes
 
 A multi-cohort analysis of 14 datasets, 2,572 samples, adults and children, 10 countries, derived three genes from three discovery datasets and validated them in the remaining eleven. Areas under the ROC curve were 0.90 against healthy controls, 0.88 against latent infection and 0.84 against other diseases. The score was not confounded by HIV status, drug resistance or BCG vaccination, and it fell during treatment.
@@ -46,6 +50,10 @@ The headline findings matter more than any single signature:
 - **No signature met the WHO target product profile over two years.** They only approach the benchmark when applied over a 3 to 6 month window.
 
 The conclusion is not that signatures fail. It is that they measure **short-term risk**, so they would have to be used with serial testing in a selected high-risk group.
+
+```media
+{"items": [{"kind": "image", "src": "media/signature-roc-by-time.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7113839/", "title": "Accuracy of eight signatures by time from sampling to disease", "note": "The closer a curve is to the top left corner, the better the test. Compare 0 to 24 months with 0 to 3 months: signatures predict better when disease is near. The eight curves nearly overlap, so none is clearly superior.", "credit": "Gupta RK et al., Lancet Respir Med 2020;8:395-406, Figure 3. CC BY 4.0.", "w": 716, "h": 728}]}
+```
 
 ```calc
 pre-test-probability

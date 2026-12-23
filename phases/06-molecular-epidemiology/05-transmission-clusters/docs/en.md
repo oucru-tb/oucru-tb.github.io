@@ -31,6 +31,10 @@ Three decisions define every cluster:
 
 The **clustered proportion**, the share of cases falling in any cluster, is often used as a proxy for recent transmission. It is heavily dependent on the sampling fraction: sequence half the cases and you miss half the links, so the clustered proportion falls even though transmission has not changed.
 
+```media
+{"items": [{"kind": "image", "src": "media/community-clusters.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3556524/", "title": "Eleven community transmission clusters drawn from SNP distances", "note": "Each blue circle is a group of patients with identical isolates. Numbers inside are the year of diagnosis counted from the first case. Each black dot is one SNP. Clusters 6 and 9 have very different shapes, though both are called clusters.", "credit": "Walker TM et al., Lancet Infect Dis 2013;13:137-146, Figure 4. CC BY 4.0.", "w": 624, "h": 573}]}
+```
+
 ### Clusters in space
 
 Sequencing alone gives relatedness but not location. A scoping review identified **142 studies published between 1994 and 2024** that combined pathogen genetics with location data, and found that genome sequencing has largely replaced lower-resolution genotyping since 2020 ([Lan 2025](https://doi.org/10.1016/j.lanmic.2025.101094)). The studies addressed four questions, which are a useful checklist for reading any such analysis:

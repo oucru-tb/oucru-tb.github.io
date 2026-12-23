@@ -24,6 +24,14 @@ Xpert là xét nghiệm PCR thời gian thực tự động dạng hộp. Bệnh
 
 **Trace** nghĩa là chỉ phát hiện được các đích nhiều bản sao. Khi đó kết quả rifampicin luôn là "không xác định".
 
+```media
+{"items": [{"kind": "image", "src": "media/xpert-ultra-lod.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574709/", "title": "Giới hạn phát hiện của Xpert (hàng trên) và Ultra (hàng dưới)", "note": "Hai biểu đồ bên trái là phát hiện vi khuẩn lao: Ultra cần khoảng 16 CFU/mL, Xpert cần khoảng 113 CFU/mL. Hai biểu đồ bên phải là xác định kháng rifampicin: hai xét nghiệm gần như bằng nhau. Khoảng cách này giải thích vì sao có kết quả trace kèm rifampicin không xác định.", "credit": "Chakravorty S et al., mBio 2017;8:e00812-17, Figure 1. CC BY 4.0.", "w": 696, "h": 468}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/xpert-ultra-melt.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574709/", "title": "Ultra nhận biết đột biến rpoB bằng nhiệt độ nóng chảy của đầu dò", "note": "Khung A là chủng hoang dại: bốn đỉnh màu nằm ở vị trí chuẩn. Ở các khung B đến G, mũi tên chỉ đỉnh đã lệch khỏi vị trí đó vì đầu dò gắn với trình tự có đột biến. Vị trí đỉnh lệch gợi ý vùng có đột biến.", "credit": "Chakravorty S et al., mBio 2017;8:e00812-17, Figure 2. CC BY 4.0.", "w": 760, "h": 402}]}
+```
+
 ## Trong thực tế
 
 ```match

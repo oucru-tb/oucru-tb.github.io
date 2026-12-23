@@ -42,6 +42,10 @@ Both are decided before the sample reaches the bench, which is why laboratory an
 
 **If the volume is small, the laboratory and clinician must choose.** Sending 0.5 mL to five different tests produces five uninformative results. Agree which two tests will actually be acted on.
 
+```media
+{"items": [{"kind": "image", "src": "media/tbm-molecular-tiers.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12939813/", "title": "Tiers of molecular testing for TB meningitis", "note": "Tier 1 is recommended by WHO and comes first. Tiers 2 and 3 are the authors’ proposal for well-equipped settings and are largely research tools. All three draw on the same small volume of cerebrospinal fluid, so decide beforehand which tests it will go to.", "credit": "Leiva-Ordoñez JE and Quintero B, Diagnostics (Basel) 2026;16:552, Figure 1. CC BY 4.0.", "w": 738, "h": 494}]}
+```
+
 ### What the results mean
 
 - **A positive Xpert Ultra is near-conclusive** in the right clinical setting, and gives a rifampicin result in the same run. Note that Ultra's lowest semi-quantitative category ("trace") needs interpretation against the clinical picture and local policy.

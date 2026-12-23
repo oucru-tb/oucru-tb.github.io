@@ -40,6 +40,10 @@ That is the same conclusion the transcriptomic meta-analysis reached by a differ
 
 Progression was associated with changes in amino acid metabolism, particularly tryptophan, in lipid and fatty acid species, and in markers consistent with inflammation and tissue breakdown. Tryptophan catabolism, through the enzyme IDO1, connects directly to the immunoregulatory microenvironment McCaffrey and colleagues mapped in human granulomas, where IDO1-positive, PD-L1-positive myeloid cells sat in an IFN-gamma-depleted zone.
 
+```media
+{"items": [{"kind": "image", "src": "media/metabolites-before-tb.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6283869/", "title": "Six blood metabolites in the months before a TB diagnosis", "note": "The horizontal axis is time to diagnosis, with 0 at diagnosis. The purple line is people who went on to develop TB; the green line is the median of controls. Kynurenine, a breakdown product of tryptophan, climbs as diagnosis approaches, while glutamine falls.", "credit": "Weiner J et al., Nat Commun 2018;9:5208, Figure 5. CC BY 4.0.", "w": 720, "h": 513}]}
+```
+
 ```order
 {"prompt": "Put these in the order they become detectable before a TB diagnosis", "items": ["Metabolic changes in serum, up to about 12 months before", "Blood transcriptomic signature rising, strongest within 3 to 6 months", "Symptoms reported by the person", "Radiographic abnormality", "Positive sputum culture"]}
 ```

@@ -26,7 +26,7 @@ So the target is not always killing bacteria faster. Often it is protecting the 
 | Mechanism | Example | Evidence level |
 | --- | --- | --- |
 | Enhancing macrophage killing | Metformin, via AMPK, mitochondrial reactive oxygen species and phagosome-lysosome fusion | Preclinical plus observational human data |
-| Restoring the inflammatory balance | Anti-inflammatory or pro-inflammatory agents chosen by LTA4H genotype | Mechanism plus genotype-associated outcomes |
+| Restoring the inflammatory balance | Anti-inflammatory or pro-inflammatory agents chosen by LTA4H genotype | Mechanism plus genotype-associated outcomes; a 2026 randomised trial did not support withholding dexamethasone by genotype |
 | Limiting tissue destruction | Phosphodiesterase inhibitors, matrix metalloproteinase inhibitors | Phase 2 |
 | Modulating metabolism | mTOR inhibition with everolimus | Phase 2 |
 
@@ -43,6 +43,14 @@ The results, which repay careful reading:
 - **Microbiology.** **No effect on sputum culture status** for any of the four.
 
 The interpretation is the point: two agents improved lung function recovery without affecting bacterial clearance. That is exactly what a lung-protective host-directed therapy should look like, and it is invisible to a trial whose only endpoint is culture conversion. A correction to this paper was published in 2021.
+
+```media
+{"items": [{"kind": "image", "src": "media/hdt-trial-culture-conversion.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8332197/", "title": "Stable culture conversion over time by treatment group", "note": "Compare each coloured line with the grey control line. The lines stay close together in both charts: the host-directed drugs did not clearly speed up clearance of bacteria.", "credit": "Wallis RS et al., Lancet Respir Med 2021;9:897-908, Figure 2. CC BY 4.0.", "w": 714, "h": 762}]}
+```
+
+```media
+{"items": [{"kind": "image", "src": "media/hdt-trial-lung-function.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8332197/", "title": "Lung function over time in the same trial", "note": "The upper chart is FEV1, the lower FVC. Groups started at different levels, so comparisons were adjusted for baseline. At day 180, FEV1 differed significantly from control for everolimus (*) and CC-11050 (†). The vertical axes do not start at 0.", "credit": "Wallis RS et al., Lancet Respir Med 2021;9:897-908, Figure 3. CC BY 4.0.", "w": 780, "h": 1388}]}
+```
 
 ### What this means for how you read the field
 
@@ -62,7 +70,7 @@ The interpretation is the point: two agents improved lung function recovery with
 
 - **Ask what endpoint a proposed adjunct should change,** before asking whether it worked.
 - **Treat repurposing associations as hypotheses.** They are confounded by indication, which no statistical adjustment fully removes.
-- **Expect genotype-dependent effects.** The LTA4H work in lesson 10-06 implies that for anti-inflammatory adjuncts, the average effect may be near zero while the effects in each genotype group are large and opposite.
+- **Test for genotype-dependent effects; do not assume them.** In theory an average effect near zero can hide large, opposite effects in different genotype groups. The LTA4H work in lesson 10-06 raised that possibility, but the randomised trial found no difference in effect between the CC and CT groups.
 - **Remember post-TB lung disease.** It is the outcome most host-directed therapies are actually aiming at, and it is often not measured.
 
 ## Take it away

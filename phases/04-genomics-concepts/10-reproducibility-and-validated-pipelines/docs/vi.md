@@ -28,6 +28,10 @@ Bốn thành phần quyết định kết quả, và cả bốn đều thay đ�
 
 Một kết quả chỉ tái lập được khi cả bốn thành phần được ghi kèm. Một phiếu kết quả ghi "TB-Profiler" mà không ghi số phiên bản thì không tái lập được, và không bảo vệ được nếu sau này quyết định điều trị bị đặt câu hỏi.
 
+```media
+{"items": [{"kind": "image", "src": "media/mtbseq-pipeline.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12734750/", "title": "Các bước nối tiếp của quy trình MTBseq", "note": "Kết quả của mỗi bước là đầu vào của bước sau: gióng trình tự, tinh chỉnh, xếp chồng đoạn đọc, liệt kê vị trí, gọi biến thể, thống kê và xác định dòng. Vì vậy, thay đổi phiên bản hoặc tham số ở một bước có thể làm thay đổi kết quả cuối cùng.", "credit": "Sharma A et al., Microorganisms 2025;13:2685, Figure 1. CC BY 4.0.", "w": 761, "h": 738}]}
+```
+
 ### Các công cụ khác nhau đến mức nào
 
 Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên 39 nghiên cứu với 144.623 hệ gen đã so sánh sáu công cụ dự đoán mã nguồn mở đang được duy trì: TB-Profiler, Mykrobe, PhyResSE, MTBseq, GenTB và SAM-TB ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)).

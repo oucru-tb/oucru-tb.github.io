@@ -24,6 +24,10 @@ Peripheral lymph node TB is the most common form of extrapulmonary TB in most se
 - **Systemic symptoms are often absent.** Fewer than half have fever or weight loss. Their absence is not reassuring.
 - **The chest film is usually normal** in adults with isolated peripheral node TB.
 
+```media
+{"items": [{"kind": "image", "src": "media/cervical-node-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676446/", "title": "TB of the cervical lymph nodes on CT", "note": "Arrows mark a chain of enlarged nodes on the right of the neck. The centre of each node is darker than the rim because it is necrotic. The nodes lie in a chain and begin to merge, matching the clinical description above.", "credit": "Habib Y et al., Cureus 2026;18:e116443, Figure 2. CC BY 4.0.", "w": 1400, "h": 1376}]}
+```
+
 ### How to get the diagnosis
 
 The single most important rule: **get tissue or aspirate, and send it for both microbiology and histology.**
@@ -43,6 +47,10 @@ Three things are repeatedly got wrong:
 ### What the pathologist sees
 
 Caseating granulomas with Langhans giant cells are strongly suggestive in a high-burden setting, but non-caseating granulomas also occur, and sarcoidosis, NTM disease, fungal infection, cat-scratch disease and lymphoma all enter the differential. Acid-fast bacilli are seen in a minority.
+
+```media
+{"items": [{"kind": "image", "src": "media/node-histology-afb-negative.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13688662/", "title": "Histology of abdominal lymph node TB: granulomas and necrosis but no bacilli seen", "note": "Panels a and b are haematoxylin and eosin: epithelioid granulomas with necrosis. Panel c is Ziehl-Neelsen: no acid-fast bacilli. A negative stain does not exclude TB, so tissue should also go for culture and molecular testing.", "credit": "Morii M et al., Case Rep Gastroenterol 2026;20:370-376, Figure 2. CC BY 4.0.", "w": 1400, "h": 1047}]}
+```
 
 ### Treatment and what happens during it
 

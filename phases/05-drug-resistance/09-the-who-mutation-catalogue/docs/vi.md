@@ -31,6 +31,10 @@ Có năm mức:
 
 **Mức 3 là nhóm lớn nhất với phần lớn thuốc**, và cũng là nhóm gây rắc rối. "Chưa rõ" không có nghĩa là nhạy thuốc, cũng không có nghĩa là kháng thuốc; nghĩa là bằng chứng chưa đủ. Một phiếu kết quả lặng lẽ coi mức 3 là nhạy thuốc tức là đang đưa ra một quyết định lâm sàng mà chính danh mục đã từ chối đưa ra.
 
+```media
+{"items": [{"kind": "image", "src": "media/who-rpob-grading-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12844990/", "title": "Cách WHO xếp mức tin cậy cho một đột biến, ví dụ với rpoB", "note": "PPV là giá trị dự đoán dương. \"Solo\" là số chủng kháng thuốc chỉ mang riêng đột biến đang xét. Đột biến hiếm khó đạt đủ số chủng này, nên thường dừng ở mức tạm thời hoặc chưa rõ ý nghĩa. Chưa rõ ý nghĩa không có nghĩa là vô hại.", "credit": "Soidah S et al., Pathogens 2025;15:16, Figure 3. CC BY 4.0.", "w": 750, "h": 644}]}
+```
+
 ### Vì sao phiên bản danh mục quan trọng
 
 Danh mục được cập nhật. Các đột biến chuyển mức khi dữ liệu tích lũy thêm, và phần lớn chuyển từ mức 3 đi lên khi những biến thể hiếm cuối cùng cũng đạt ngưỡng bằng chứng. Một kết quả tạo ra theo phiên bản này không thể dùng thay cho kết quả tạo ra theo phiên bản sau.
@@ -54,6 +58,10 @@ Một phân tích gộp thứ hai, trên 28 đánh giá theo từng thuốc từ
 Cũng phân tích đó so sánh các loại thuật toán và cho thấy độ nhạy gộp là 0,920 với công cụ dựa trên quy tắc so với 0,899 với công cụ học máy. Khác biệt nhỏ và phép so sánh mang tính thăm dò, nên chưa khẳng định được cách tiếp cận nào vượt trội.
 
 Quy luật chung từ cả hai tổng quan nhất quán và đáng ghi nhớ: **dự đoán rifampicin và isoniazid đủ tốt để hành động theo; pyrazinamide thì không; các thuốc mới còn quá ít dữ liệu để đánh giá.**
+
+```media
+{"items": [{"kind": "image", "src": "media/wgs-tools-first-line-accuracy.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13463831/", "title": "Độ nhạy (trên) và độ đặc hiệu (dưới) của sáu công cụ dự đoán kháng thuốc từ hệ gen", "note": "Mỗi màu là một công cụ, đường chấm là mục tiêu tối thiểu của WHO. Với rifampicin (RIF), các công cụ gần như ngang nhau. Với pyrazinamide (PYR), độ nhạy chênh lệch lớn và phần lớn không đạt mục tiêu.", "credit": "Dewaele K et al., J Clin Microbiol 2026;64:e0032126, Figure 2. CC BY 4.0.", "w": 748, "h": 361}]}
+```
 
 ### Danh mục không làm được gì
 

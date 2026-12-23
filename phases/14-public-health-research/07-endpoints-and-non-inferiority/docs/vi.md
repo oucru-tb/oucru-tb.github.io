@@ -29,6 +29,10 @@ Có ba hệ quả, và đó là chỗ những thử nghiệm này hay bị đọ
 - **"Không thua kém" không có nghĩa là "bằng nhau".** Ước lượng điểm có thể kém hơn; điều được khẳng định chỉ là khoảng tin cậy loại trừ mức chênh lệch lớn hơn biên.
 - **Sự cẩu thả có lợi cho phác đồ mới.** Trong thử nghiệm chứng minh ưu thế, theo dõi kém và phân loại sai đẩy kết quả về phía không khác biệt, tức là theo hướng thận trọng. Trong thử nghiệm không thua kém, cũng sự cẩu thả đó lại đẩy về phía kết luận mà thử nghiệm mong muốn. Đây là lý do điều khoản về chất lượng xét nghiệm ở bài 14-06 lại quan trọng đến vậy.
 
+```media
+{"items": [{"kind": "image", "src": "media/non-inferiority-outcomes.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3113981/", "title": "Năm kết quả có thể gặp của một thử nghiệm không thua kém", "note": "Đường nét đứt là biên không thua kém, đường liền là không có khác biệt. Chỉ cần nhìn đầu trái của khoảng tin cậy: không vượt sang trái đường nét đứt là không thua kém. Dòng thứ tư đáng chú ý: thuốc mới vừa không thua kém vừa thực sự kém hơn.", "credit": "Schumi J and Wittes JT, Trials 2011;12:106, Figure 2. CC BY 2.0.", "w": 600, "h": 384}]}
+```
+
 ### Thế nào được tính là một ca bệnh
 
 Các thử nghiệm hiệu lực vắc xin xưa nay dùng **lao có triệu chứng được xác nhận vi khuẩn học** làm tiêu chí đánh giá chính, phát hiện bằng cách tìm ca bệnh khởi động từ triệu chứng ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X), [Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
@@ -48,6 +52,10 @@ Con đường thứ hai cho cùng vấn đề là giữ nguyên tiêu chí đán
 Một khung phân tích được đề xuất để lồng ghép sàng lọc không phụ thuộc triệu chứng vào thử nghiệm hiệu lực vắc xin, với một ví dụ tính toán dùng thông số từ nhánh giả dược của thử nghiệm giai đoạn 2b **M72/AS01E**, minh họa ảnh hưởng lên việc phát hiện tiêu chí đánh giá và lên **khối lượng công việc xác minh ca bệnh** ([Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
 
 Cụm từ cuối chỉ ra cái giá phải trả. Sàng lọc mọi người bất kể triệu chứng sẽ tìm ra nhiều ca nghi ngờ hơn, mỗi ca đều phải được xác minh, nên thử nghiệm đánh đổi lực thống kê lấy khối lượng công việc xét nghiệm và lâm sàng.
+
+```media
+{"items": [{"kind": "image", "src": "media/endpoint-specificity-bias.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016917/", "title": "Tiêu chí đánh giá kém đặc hiệu làm khác biệt giữa hai vắc xin có vẻ nhỏ đi", "note": "Ví dụ giả định. Khi độ đặc hiệu là 100%, vắc xin mới có nguy cơ gấp 2 lần. Khi độ đặc hiệu giảm còn 90%, dương tính giả (FP) cộng thêm vào cả hai nhóm và tỷ số chỉ còn 1,33. Sàng lọc rộng hơn tìm thêm ca bệnh, nhưng cần xác minh kỹ.", "credit": "Grint DJ et al., Int J Epidemiol 2026;55:dyag034, Figure 1. CC BY 4.0.", "w": 750, "h": 408}]}
+```
 
 ### Dấu ấn sinh học làm tiêu chí đánh giá, và vì sao chưa sẵn sàng
 

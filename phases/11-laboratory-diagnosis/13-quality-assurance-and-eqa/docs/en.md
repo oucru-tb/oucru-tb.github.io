@@ -35,6 +35,10 @@ Three methods, usually combined:
 
 Each method answers a different question, and panel testing alone is the weakest, because it skips everything that happens before reading. Studies of proficiency panel testing and blinded rechecking in national networks have shown both that they detect real errors and that errors concentrate in a minority of sites.
 
+```media
+{"items": [{"kind": "image", "src": "media/eqa-blinded-rechecking.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5661208/", "title": "Blinded rechecking of slides across three laboratory levels, an example from Tajikistan", "note": "Slides go from the peripheral laboratory to the intermediate one for blinded rechecking, and results are compiled nationally. The feedback arrows at the top are the part often forgotten: if results do not return to the original reader, errors are not corrected.", "credit": "Chang E et al., Cent Asian J Glob Health 2015;4:230, Figure 1. CC BY 4.0.", "w": 704, "h": 338}]}
+```
+
 ### Errors have names
 
 | Error | What happened | Usual cause |

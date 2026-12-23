@@ -32,6 +32,10 @@ The practical consequence is a different response:
 
 As compensatory mutations show (lesson 05-12), resistant strains need not be less fit, so primary resistance can dominate.
 
+```media
+{"items": [{"kind": "image", "src": "media/resistance-nodes-tips.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10714959/", "title": "Where isoniazid, rifampicin and streptomycin resistance mutations arose on the phylogeny", "note": "Blue dots are mutations on tips, seen in one isolate only, which fits resistance arising in that patient. Red dots are mutations on internal nodes, inherited by several isolates, which fits resistance that has been transmitted.", "credit": "Silcocks M et al., Microbiol Spectr 2023;11:e0256223, Figure 3. CC BY 4.0.", "w": 772, "h": 755}]}
+```
+
 ### The Beijing lineage as a case study
 
 A systematic review and meta-analysis of 356 genotyping studies published before the end of 2024 estimated a **global pooled Beijing lineage prevalence of 41% (95% CI 38 to 43)** ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)). The authors themselves urge caution: heterogeneity was I² = 99.8% and publication bias was present, so the single global figure is close to meaningless on its own. The subgroup results carry the information:

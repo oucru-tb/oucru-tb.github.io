@@ -38,6 +38,10 @@ Four variants were published in 2009, named TraDIS, Tn-seq, INSeq and HITS. They
 
 The approach has reshaped understanding of pathogenesis, biofilm development, polymicrobial interactions and antimicrobial resistance across bacteria.
 
+```media
+{"items": [{"kind": "image", "src": "media/tnseq-workflow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12173739/", "title": "The steps of transposon insertion sequencing", "note": "Each bacterium in the library carries one transposon (red) inserted at random. DNA is fragmented, transposon-containing pieces are amplified, sequenced and mapped to the reference genome. Stretches of the genome ring with no insertions may hold essential genes.", "credit": "Nolan LM et al., J Biol Chem 2025;301:110231, Figure 1. CC BY 4.0.", "w": 748, "h": 276}]}
+```
+
 ### "Essential" is conditional
 
 This is the point that is most often lost. A gene called essential is essential **under the condition tested**. A gene dispensable in rich broth may be required in a macrophage, in a mouse, or under acid or hypoxic stress. Likewise a gene essential in the laboratory may be dispensable in the host, where metabolites are available that the medium does not supply.

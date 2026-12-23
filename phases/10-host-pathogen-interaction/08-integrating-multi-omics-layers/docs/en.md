@@ -42,6 +42,10 @@ The LpqN result in lesson 10-01 is a template: an interactome gave a candidate p
 
 Compare that with a figure showing that 37 genes are shared between a proteomics list and a transcriptomics list. The second tells you almost nothing, because nothing is at risk.
 
+```media
+{"items": [{"kind": "image", "src": "media/multiomics-framework.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13783125/", "title": "A framework for multi-omics integration, from study design to clinical use", "note": "The middle column shows that integration is only one step. Quality control of each layer comes before it and validation in an independent population comes after. The right-hand column starts with functional testing, which is where a hypothesis can be refuted.", "credit": "Zhang L et al., Front Microbiol 2026;17:1963558, Figure 1. CC BY 4.0.", "w": 1400, "h": 737}]}
+```
+
 ### A practical rule
 
 Before integrating, write the sentence you hope to end with. If the sentence is "layer A and layer B agree", stop: that is a quality check, not a finding. If the sentence is "X acts through Y to change Z", the integration has a target and a way to be wrong.
