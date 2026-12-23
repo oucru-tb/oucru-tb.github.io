@@ -15,7 +15,7 @@ Mọi đột biến trong lĩnh vực lao đều được ghi theo một hệ t�
 
 ## Khái niệm
 
-**H37Rv** là một chủng *M. tuberculosis* dùng trong phòng thí nghiệm, phân lập từ một người bệnh năm 1905 và được duy trì ở trạng thái còn độc lực. Chữ "Rv" viết tắt của virulent, nghĩa là có độc lực; chủng cùng nguồn gốc H37Ra đã giảm độc lực. Bộ gen H37Rv công bố năm 1998 gồm **4.411.529 cặp base**, khoảng 4.000 gen, hàm lượng guanine và cytosine cao, một nhiễm sắc thể vòng duy nhất và không có plasmid.
+**H37Rv** là một chủng *M. tuberculosis* dùng trong phòng thí nghiệm, phân lập từ một người bệnh năm 1905 và được duy trì ở trạng thái còn độc lực. Chữ "Rv" viết tắt của virulent, nghĩa là có độc lực; chủng cùng nguồn gốc H37Ra đã giảm độc lực. Bộ gen H37Rv được công bố năm 1998. Trình tự tham chiếu hiện hành, NC_000962.3, dài **4.411.532 cặp base**; bài báo năm 1998 ghi 4.411.529. Bộ gen có khoảng 4.000 gen, hàm lượng guanine và cytosine cao, một nhiễm sắc thể vòng duy nhất và không có plasmid.
 
 Ba điều khiến nó thành bản tham chiếu:
 
@@ -60,7 +60,7 @@ Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc 
 - Nếu phòng xét nghiệm chuyển sang bản tham chiếu mới hoặc một bản lắp ráp hoàn chỉnh từ chủng lâm sàng, toàn bộ tọa độ đã lưu phải được quy đổi. Nếu không, kết quả cũ và kết quả mới sẽ không khớp nhau.
 
 ```match
-{"prompt": "Ghép mỗi ký hiệu với thứ nó chỉ tới.", "pairs": [["Rv1908c", "katG, nằm trên mạch bổ sung"], ["Rv0667", "rpoB, tiểu đơn vị beta của RNA polymerase"], ["H37Ra", "Chủng anh em đã giảm độc lực của H37Rv"], ["4.411.529 bp", "Chiều dài nhiễm sắc thể H37Rv"], ["Đoạn đọc không gióng được", "Phần trình tự có ở chủng lâm sàng nhưng không có ở bản tham chiếu"]]}
+{"prompt": "Ghép mỗi ký hiệu với thứ nó chỉ tới.", "pairs": [["Rv1908c", "katG, nằm trên mạch bổ sung"], ["Rv0667", "rpoB, tiểu đơn vị beta của RNA polymerase"], ["H37Ra", "Chủng anh em đã giảm độc lực của H37Rv"], ["4.411.532 bp", "Chiều dài nhiễm sắc thể H37Rv theo NC_000962.3"], ["Đoạn đọc không gióng được", "Phần trình tự có ở chủng lâm sàng nhưng không có ở bản tham chiếu"]]}
 ```
 
 ## Ý chính

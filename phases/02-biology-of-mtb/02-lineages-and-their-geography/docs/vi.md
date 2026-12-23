@@ -45,7 +45,7 @@ Phần này cần đọc kỹ. Một số khác biệt đã được đo lườn
 
 **Khá vững:**
 
-- **Tốc độ đột biến.** Trong thực nghiệm, chủng dòng 2 thu nhận kháng thuốc nhanh hơn chủng dòng 4, đi kèm tốc độ đột biến cao hơn. Thứ tự này cũng được ghi nhận khi giải trình tự các chủng phân lập từ người bệnh.
+- **Tốc độ đột biến.** Y văn chưa thống nhất về việc dòng 2 có đột biến nhanh hơn hay không. [Ford 2013](https://doi.org/10.1038/ng.2656) ghi nhận trong phòng thí nghiệm chủng dòng 2 thu nhận kháng thuốc nhanh hơn chủng dòng 4 và cho rằng nguyên nhân là tốc độ đột biến cao hơn. Tốc độ đo trong phòng thí nghiệm tương quan với tốc độ ước tính từ các chủng phân lập ở người bệnh. Ngược lại, [Werngren và Hoffner 2003](https://doi.org/10.1128/JCM.41.4.1520-1524.2003) không thấy chủng Beijing phát sinh kháng rifampicin với tốc độ cao hơn. [Castro 2020](https://doi.org/10.1093/molbev/msz214) chỉ thấy khác biệt rất nhỏ về tốc độ đột biến giữa ba chủng, trong đó có một chủng Beijing.
 - **Sự tương hợp với quần thể ký chủ.** Tại một thành phố đa sắc tộc, mỗi dòng lan truyền dễ hơn rõ rệt trong nhóm dân cư mà dòng đó gắn bó về mặt lịch sử. Các trường hợp lây vượt qua ranh giới này tập trung ở người suy giảm miễn dịch.
 - **Trôi dạt di truyền (genetic drift), không chỉ do chọn lọc.** Phức hợp MTBC chịu chọn lọc thanh lọc rất yếu. Vì vậy nhiều khác biệt giữa các dòng có thể ảnh hưởng đến chức năng dù không phải do chọn lọc tạo ra.
 
@@ -86,7 +86,7 @@ Một tổng quan hệ thống (systematic review) và phân tích gộp từ 35
 
 - Dòng là nhánh cố định trên cây phả hệ của phức hợp MTBC, được xác định bằng các đột biến và đoạn mất dùng chung.
 - Phân bố địa lý của các dòng đi theo những đợt di cư cổ xưa của loài người, không theo biên giới quốc gia hiện nay.
-- Dòng 2 có tốc độ đột biến cao hơn và thu nhận kháng thuốc nhanh hơn, cả trong thực nghiệm lẫn trên người bệnh.
+- Dòng 2 nhiều lần được ghi nhận liên quan đến lao đa kháng thuốc. Chưa rõ tốc độ đột biến cao hơn có phải là nguyên nhân hay không, vì các nghiên cứu thực nghiệm cho kết quả trái ngược nhau.
 - Riêng thông tin về dòng không làm thay đổi điều trị. Thông tin này phục vụ dịch tễ học, không phải căn cứ kê đơn.
 
 ## Tự kiểm tra
@@ -94,7 +94,7 @@ Một tổng quan hệ thống (systematic review) và phân tích gộp từ 35
 ```reveal
 [
  {"q": "Hai chủng từ cùng một hộ gia đình được xác định là dòng 2.2.1 và dòng 4.3.3. Người này có thể lây cho người kia không?", "a": "Không. Hai dòng khác nhau nghĩa là hai nhánh tổ tiên khác nhau, nên hai chủng này không thể nằm trong cùng một chuỗi lây truyền gần đây. Cần tìm hai nguồn lây riêng biệt, hoặc kiểm tra khả năng nhầm mẫu tại phòng xét nghiệm."},
- {"q": "Phiếu kết quả ghi dòng Beijing. Có nên đổi phác đồ không?", "a": "Không đổi phác đồ chỉ vì thông tin về dòng. Căn cứ để quyết định là dự đoán kháng thuốc và kết quả kháng sinh đồ. Dòng 2 có tốc độ đột biến cao hơn, đó là lý do để theo dõi đáp ứng điều trị sát hơn, không phải lý do để đổi thuốc."}
+ {"q": "Phiếu kết quả ghi dòng Beijing. Có nên đổi phác đồ không?", "a": "Không đổi phác đồ chỉ vì thông tin về dòng. Căn cứ để quyết định là dự đoán kháng thuốc và kết quả kháng sinh đồ. Có nghiên cứu ghi nhận dòng 2 có tốc độ đột biến cao hơn, có nghiên cứu không ghi nhận, nên thông tin về dòng không phải lý do để đổi thuốc."}
 ]
 ```
 
@@ -111,6 +111,8 @@ Một tổng quan hệ thống (systematic review) và phân tích gộp từ 35
 - Comas I và cộng sự. Out-of-Africa migration and Neolithic coexpansion of Mycobacterium tuberculosis with modern humans. *Nat Genet* 2013. [PMID 23995134](https://pubmed.ncbi.nlm.nih.gov/23995134/) · [DOI](https://doi.org/10.1038/ng.2744)
 - Gagneux S và cộng sự. Variable host-pathogen compatibility in Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2006. [PMID 16477032](https://pubmed.ncbi.nlm.nih.gov/16477032/) · [DOI](https://doi.org/10.1073/pnas.0511240103)
 - Ford CB và cộng sự. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
+- Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
+- Castro RAD và cộng sự. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 - Hershberg R và cộng sự. High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography. *PLoS Biol* 2008. [PMID 19090620](https://pubmed.ncbi.nlm.nih.gov/19090620/) · [DOI](https://doi.org/10.1371/journal.pbio.0060311)
 
 ### Tổng quan gần đây

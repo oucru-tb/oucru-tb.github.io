@@ -75,8 +75,8 @@
    },
    "answer": 0,
    "explain": {
-    "en": "4,411,529 bp with around 4,000 genes.",
-    "vi": "4.411.529 bp với khoảng 4.000 gene."
+    "en": "4,411,532 bp in the current reference NC_000962.3 (4,411,529 in the 1998 paper), with around 4,000 genes.",
+    "vi": "4.411.532 cặp base theo trình tự tham chiếu hiện hành NC_000962.3 (bài báo năm 1998 ghi 4.411.529), với khoảng 4.000 gen."
    }
   },
   {

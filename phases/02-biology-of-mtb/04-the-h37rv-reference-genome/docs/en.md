@@ -15,7 +15,7 @@ Every mutation you will ever read about in TB is written against one yardstick: 
 
 ## The concept
 
-**H37Rv** is a laboratory strain of *M. tuberculosis*, isolated from a patient in 1905 and kept virulent (the "Rv" means virulent; its sibling H37Ra is attenuated). Its genome was published in 1998: **4,411,529 base pairs**, around 4,000 genes, high guanine and cytosine content, and a single circular chromosome with no plasmid.
+**H37Rv** is a laboratory strain of *M. tuberculosis*, isolated from a patient in 1905 and kept virulent (the "Rv" means virulent; its sibling H37Ra is attenuated). Its genome was published in 1998. The current reference sequence, NC_000962.3, is **4,411,532 base pairs** long; the 1998 paper reported 4,411,529. The genome has around 4,000 genes, high guanine and cytosine content, and a single circular chromosome with no plasmid.
 
 Three things make it the reference:
 
@@ -60,7 +60,7 @@ Why this matters at the bench. A pipeline that maps everything to H37Rv and disc
 - If a laboratory switches to a newer reference or a complete clinical assembly, every stored coordinate must be translated, or old and new results stop lining up.
 
 ```match
-{"prompt": "Match each identifier to what it refers to.", "pairs": [["Rv1908c", "katG, read on the complementary strand"], ["Rv0667", "rpoB, the RNA polymerase beta subunit"], ["H37Ra", "The attenuated sibling of H37Rv"], ["4,411,529 bp", "The length of the H37Rv chromosome"], ["Unmapped reads", "Content present in the clinical strain but absent from the reference"]]}
+{"prompt": "Match each identifier to what it refers to.", "pairs": [["Rv1908c", "katG, read on the complementary strand"], ["Rv0667", "rpoB, the RNA polymerase beta subunit"], ["H37Ra", "The attenuated sibling of H37Rv"], ["4,411,532 bp", "The length of the H37Rv chromosome in NC_000962.3"], ["Unmapped reads", "Content present in the clinical strain but absent from the reference"]]}
 ```
 
 ## Take it away

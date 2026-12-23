@@ -44,7 +44,7 @@ Two lessons follow. First, within-host diversity is real: a single colony picked
 
 ### Why some strains get there faster
 
-Lineage 2 strains acquired resistance faster than lineage 4 strains in vitro, through a higher mutation rate, and the same ordering appeared in patients. A stochastic model predicted that a patient infected with a drug-susceptible lineage 2 strain is substantially more likely to already harbour multidrug-resistant bacteria at diagnosis.
+Bacterial genotype may matter, but the evidence is inconsistent. In [Ford 2013](https://doi.org/10.1038/ng.2656), lineage 2 strains acquired resistance faster than lineage 4 strains in vitro, which the authors attributed to a higher mutation rate. Their stochastic model predicted that a patient infected with a drug-susceptible lineage 2 strain is substantially more likely to already harbour multidrug-resistant bacteria at diagnosis. Other laboratory studies did not find a higher rate in Beijing strains, the main sublineage of lineage 2 ([Werngren and Hoffner 2003](https://doi.org/10.1128/JCM.41.4.1520-1524.2003); [Castro 2020](https://doi.org/10.1093/molbev/msz214)).
 
 ```order
 {"prompt": "Put these events in the usual order as resistance emerges in one patient.", "items": ["A large bacterial population, containing rare pre-existing resistant mutants", "Drug exposure that is uneven, for example through poor adherence or poor penetration", "Selective survival of the resistant subpopulation", "Competing resistant clones, with one eventually prevailing", "Compensatory mutations restoring fitness, allowing onward transmission"]}
@@ -76,7 +76,7 @@ The practical question for a laboratory is what proportion its methods can detec
 - Resistant mutants pre-exist in large lesions; combination therapy exists to stop them being selected.
 - Never add a single drug to a failing regimen.
 - Within one patient, resistance to the same drug can arise in several competing clones before one prevails.
-- Lineage 2 strains acquire resistance faster, through a measurably higher mutation rate.
+- Lineage 2 strains acquired resistance faster in one laboratory study, but others did not confirm a higher mutation rate.
 
 ## Check yourself
 
@@ -100,6 +100,8 @@ The practical question for a laboratory is what proportion its methods can detec
 - WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Eldholm V et al. Evolution of extensively drug-resistant Mycobacterium tuberculosis from a susceptible ancestor in a single patient. *Genome Biol* 2014. [PMID 25418686](https://pubmed.ncbi.nlm.nih.gov/25418686/) · [DOI](https://doi.org/10.1186/s13059-014-0490-3)
 - Ford CB et al. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
+- Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
+- Castro RAD et al. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 
 ### Recent reviews
 

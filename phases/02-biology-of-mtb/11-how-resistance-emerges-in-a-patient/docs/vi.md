@@ -44,7 +44,7 @@ Hai điều rút ra. Thứ nhất, tính đa dạng trong cùng một người b
 
 ### Vì sao một số chủng tới đích nhanh hơn
 
-Chủng dòng 2 thu nhận kháng thuốc nhanh hơn chủng dòng 4 trong ống nghiệm, nhờ tốc độ đột biến cao hơn, và thứ tự tương tự cũng thấy ở người bệnh. Một mô hình ngẫu nhiên dự đoán rằng người nhiễm chủng lineage 2 còn nhạy cảm thuốc có khả năng cao hơn đáng kể đã mang sẵn vi khuẩn đa kháng ngay tại thời điểm chẩn đoán.
+Kiểu gen của vi khuẩn có thể có vai trò, nhưng bằng chứng chưa thống nhất. Trong [Ford 2013](https://doi.org/10.1038/ng.2656), chủng dòng 2 thu nhận kháng thuốc nhanh hơn chủng dòng 4 trong phòng thí nghiệm, và các tác giả cho rằng nguyên nhân là tốc độ đột biến cao hơn. Mô hình ngẫu nhiên của nghiên cứu này dự đoán rằng người nhiễm chủng dòng 2 còn nhạy cảm với thuốc có khả năng cao hơn đáng kể đã mang sẵn vi khuẩn đa kháng thuốc tại thời điểm chẩn đoán. Các nghiên cứu thực nghiệm khác không thấy tốc độ cao hơn ở chủng Beijing, dòng phụ chính của dòng 2 ([Werngren và Hoffner 2003](https://doi.org/10.1128/JCM.41.4.1520-1524.2003); [Castro 2020](https://doi.org/10.1093/molbev/msz214)).
 
 ```order
 {"prompt": "Sắp xếp các sự kiện theo thứ tự thường gặp khi kháng thuốc hình thành ở một người bệnh.", "items": ["Quần thể vi khuẩn lớn, chứa sẵn những thể đột biến kháng thuốc hiếm", "Phơi nhiễm thuốc không đều, ví dụ do tuân thủ kém hoặc thuốc thấm kém", "Quần thể con kháng thuốc sống sót do chọn lọc", "Các clone kháng thuốc cạnh tranh, cuối cùng một clone thắng thế", "Đột biến bù trừ khôi phục độ khỏe, cho phép lây tiếp sang người khác"]}
@@ -76,7 +76,7 @@ Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp c�
 - Thể đột biến kháng thuốc đã có sẵn trong tổn thương lớn; điều trị phối hợp tồn tại để chúng không bị chọn lọc.
 - Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại.
 - Trong cùng một người bệnh, kháng cùng một thuốc có thể xuất hiện ở nhiều dòng vô tính cạnh tranh trước khi một dòng thắng.
-- Chủng dòng 2 thu nhận kháng thuốc nhanh hơn, do tốc độ đột biến đo được cao hơn.
+- Trong một nghiên cứu thực nghiệm, chủng dòng 2 thu nhận kháng thuốc nhanh hơn, nhưng các nghiên cứu khác không xác nhận tốc độ đột biến cao hơn.
 
 ## Tự kiểm tra
 
@@ -100,6 +100,8 @@ Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp c�
 - WHO. Danh mục đột biến ở phức hợp Mycobacterium tuberculosis và liên quan với kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Eldholm V và cộng sự. Evolution of extensively drug-resistant Mycobacterium tuberculosis from a susceptible ancestor in a single patient. *Genome Biol* 2014. [PMID 25418686](https://pubmed.ncbi.nlm.nih.gov/25418686/) · [DOI](https://doi.org/10.1186/s13059-014-0490-3)
 - Ford CB và cộng sự. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
+- Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
+- Castro RAD và cộng sự. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 
 ### Tổng quan gần đây
 

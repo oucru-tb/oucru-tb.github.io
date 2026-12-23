@@ -45,7 +45,7 @@ This is where careful reading matters. There is good evidence that lineages diff
 
 **Reasonably well supported:**
 
-- **Mutation rate.** Lineage 2 strains acquired drug resistance faster than lineage 4 strains in vitro, and this tracked a higher mutation rate; the same ordering appeared in clinical isolates sequenced from patients.
+- **Mutation rate.** Whether lineage 2 mutates faster is unsettled. [Ford 2013](https://doi.org/10.1038/ng.2656) found that lineage 2 strains acquired resistance faster than lineage 4 strains in vitro, attributed this to a higher mutation rate, and reported that the in vitro rates correlated with rates estimated from clinical isolates. [Werngren and Hoffner 2003](https://doi.org/10.1128/JCM.41.4.1520-1524.2003) found no higher rate of rifampicin resistance in Beijing strains, and [Castro 2020](https://doi.org/10.1093/molbev/msz214) found minimal differences in mutation rate between three strains, one of them Beijing.
 - **Host-population match.** In a cosmopolitan city, lineages spread much more readily in patient populations they are historically associated with than in others, and cases that crossed that line were enriched for people with impaired immunity.
 - **Genetic drift, not only selection.** MTBC is under strongly reduced purifying selection, so much of the diversity between lineages is likely to have functional consequences without having been selected for.
 
@@ -86,7 +86,7 @@ A systematic review and meta-analysis of 356 genotyping studies gives the cleare
 
 - Lineages are permanent branches of the MTBC tree, defined by shared mutations and deletions.
 - Their geography follows ancient human migration, not modern borders.
-- Lineage 2 has a higher mutation rate and acquires resistance faster in experiments and in patients.
+- Lineage 2 is repeatedly associated with multidrug resistance. Whether a higher mutation rate explains this is unsettled, because laboratory studies disagree.
 - Lineage alone does not change treatment. Use it for epidemiology, not for prescribing.
 
 ## Check yourself
@@ -94,7 +94,7 @@ A systematic review and meta-analysis of 356 genotyping studies gives the cleare
 ```reveal
 [
  {"q": "Two isolates from the same household are called lineage 2.2.1 and lineage 4.3.3. Could one have infected the other?", "a": "No. Different lineages mean different ancestral branches, so they cannot be part of one recent transmission chain. Look for two separate sources, or a laboratory mix-up."},
- {"q": "A report says Beijing lineage. Should the regimen change?", "a": "Not on the lineage alone. Act on the drug-resistance prediction and the phenotypic result. Lineage 2 does carry a higher measured mutation rate, which is a reason to monitor treatment response closely, not a reason to change drugs."}
+ {"q": "A report says Beijing lineage. Should the regimen change?", "a": "Not on the lineage alone. Act on the drug-resistance prediction and the phenotypic result. Some studies measured a higher mutation rate in lineage 2 and others did not, so the lineage is not a reason to change drugs."}
 ]
 ```
 
@@ -111,6 +111,8 @@ A systematic review and meta-analysis of 356 genotyping studies gives the cleare
 - Comas I et al. Out-of-Africa migration and Neolithic coexpansion of Mycobacterium tuberculosis with modern humans. *Nat Genet* 2013. [PMID 23995134](https://pubmed.ncbi.nlm.nih.gov/23995134/) · [DOI](https://doi.org/10.1038/ng.2744)
 - Gagneux S et al. Variable host-pathogen compatibility in Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2006. [PMID 16477032](https://pubmed.ncbi.nlm.nih.gov/16477032/) · [DOI](https://doi.org/10.1073/pnas.0511240103)
 - Ford CB et al. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
+- Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
+- Castro RAD et al. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 - Hershberg R et al. High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography. *PLoS Biol* 2008. [PMID 19090620](https://pubmed.ncbi.nlm.nih.gov/19090620/) · [DOI](https://doi.org/10.1371/journal.pbio.0060311)
 
 ### Recent reviews
