@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Hai người uống cùng một liều của cùng một thuốc nhưng nồng độ trong máu chênh nhau ba lần. Một người khỏi; người kia thất bại và chủng của họ sinh kháng thuốc. Liều không sai; cái sai là mức phơi nhiễm.
 
-Dược động học là cách liều thuốc trở thành nồng độ. Pharmacodynamics (dược lực học) là cách nồng độ trở thành khả năng diệt khuẩn. Điều trị lao nhạy cảm bất thường với cả hai, vì thuốc phải tới được vi khuẩn nằm trong tổn thương hoại tử, ít mạch máu.
+Dược động học là cách liều thuốc trở thành nồng độ. Dược lực học (pharmacodynamics) là cách nồng độ trở thành khả năng diệt khuẩn. Điều trị lao nhạy cảm bất thường với cả hai, vì thuốc phải tới được vi khuẩn nằm trong tổn thương hoại tử, ít mạch máu.
 
 ## Khái niệm
 
@@ -35,7 +35,7 @@ MIC là nửa còn lại của mọi tỷ số trên. Một chủng có MIC sát
 - **Tương tác thuốc.** Rifampicin cảm ứng CYP3A4 và làm giảm phơi nhiễm nhiều thuốc dùng kèm, gồm bedaquiline, một số thuốc kháng virus, thuốc tránh thai nội tiết và thuốc chống đông. Tương tác xảy ra theo cả hai chiều.
 - **Thức ăn.** Hấp thu rifampicin giảm khi ăn; hấp thu rifapentine lại tăng.
 
-### Therapeutic drug monitoring (theo dõi nồng độ thuốc) để làm gì
+### Theo dõi nồng độ thuốc (Therapeutic drug monitoring) để làm gì
 
 TDM đo nồng độ thực tế của người bệnh và cho phép chỉnh liều. Đây không phải việc thường quy. Dùng khi:
 

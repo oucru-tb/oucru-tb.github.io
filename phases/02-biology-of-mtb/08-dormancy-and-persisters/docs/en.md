@@ -36,6 +36,18 @@ A patient finishes six months of fully supervised treatment, with negative cultu
 {"prompt": "Put these in order, from the easiest to the hardest population to kill with isoniazid.", "items": ["Actively replicating bacilli", "Slowly replicating bacilli", "Non-replicating but metabolically active bacilli", "Deeply quiescent, resuscitation-dependent bacilli"]}
 ```
 
+### Dormancy has an address: the biofilm
+
+Most teaching about dormancy describes single bacilli slowing down. A 2026 review argues that an important part of the picture is bacilli living in **structured multicellular communities inside a self-produced extracellular matrix**, that is, biofilms.
+
+The mechanism is physical as much as metabolic. The matrix restricts how much antibiotic reaches the cells inside it and shields them from immune effectors. Inside the aggregate, oxygen, nutrients and pH vary from the edge to the core, so one biofilm contains a spread of physiological states, and the slow-growing or non-replicating cells sit where the drug concentration is lowest. Tolerance here is not a mutation. It is position plus physiology.
+
+Evidence from experiment and from clinical material supports biofilm-like communities inside TB lesions, and links this growth mode to chronicity, treatment failure and relapse.
+
+What follows for therapy is a different kind of strategy: combinations and peptide-antibiotic approaches designed to disrupt the architecture itself, so that the drug reaches the cells, rather than only raising the dose of a drug that cannot get in.
+
+*Source: Garcia LS et al. Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments. 2026. [PMID 41806111](https://pubmed.ncbi.nlm.nih.gov/41806111/)*
+
 ## See it in practice
 
 - **Culture-negative does not mean bacteria-free.** A negative culture at month two is a good prognostic marker, not proof of sterilisation.

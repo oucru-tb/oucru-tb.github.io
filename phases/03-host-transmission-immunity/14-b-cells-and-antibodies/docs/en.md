@@ -43,6 +43,16 @@ Be honest about this gap. The functional antibody work is a genuine and interest
 {"prompt": "Match each statement to whether it reflects current evidence.", "pairs": [["Commercial TB serology should not be used", "Established: a WHO negative recommendation"], ["Antibody quality differs between latent infection and disease", "Reported in functional studies"], ["Antibodies can arm macrophages to kill intracellular bacteria", "Shown in vitro"], ["An antibody titre can tell you if someone is protected", "Not established"], ["Antibody-based diagnosis is ready for clinics", "Not established"]]}
 ```
 
+### Function, not titre; and a structure in the lung
+
+**Titre is the wrong measurement.** Antibodies reactive to *M. tuberculosis* are found widely: in people with active disease, in people with infection, and in healthy controls. A 2026 perspective argues that their presence tells you almost nothing, because the capacity to control mycobacterial growth is **variable and present in only a proportion of individuals**. Antibodies that bind purified protein derivative, which is a mixture of degraded antigens from culture, are common but not uniformly functional.
+
+What determines function is **Fc characteristics and epitope specificity**, not how much antibody is present. This is why serological tests for TB have failed repeatedly: they measure the quantity that does not matter. The authors propose high-throughput functional screening, using phagocytosis assays and direct mycobacterial binding, as the starting point for judging whether an antibody response is doing anything.
+
+**B cells build structures, not just antibodies.** A second 2026 review describes **inducible bronchus-associated lymphoid tissue (iBALT)**, a tertiary lymphoid structure formed in the lung. It is a site where B cells and T cells meet and where high-affinity antibodies are generated, which means part of the adaptive response is organised locally in the lung rather than in distant lymph nodes. Recent work suggests **sex differences in iBALT formation** influence TB immunity, a finding worth watching because it offers one concrete mechanism behind epidemiological sex differences in TB.
+
+*Sources: van Meijgaarden KE et al. Antibodies in tuberculosis: functional capacity as key determinant. 2026. [PMID 41563251](https://pubmed.ncbi.nlm.nih.gov/41563251/) · Dutt TS et al. B cells and iBALT in TB immunity and pathogenesis. 2026. [PMID 41716389](https://pubmed.ncbi.nlm.nih.gov/41716389/)*
+
 ## See it in practice
 
 - **Do not order TB serology.** If a commercial antibody test is offered in your setting, the WHO recommendation against it is the answer.

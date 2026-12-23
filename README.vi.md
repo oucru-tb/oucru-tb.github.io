@@ -4,7 +4,7 @@
 
 Khóa học miễn phí, song ngữ (tiếng Anh và tiếng Việt) về bệnh lao dành cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Nội dung đi từ sinh học của *M. tuberculosis*, qua phòng xét nghiệm và lâm sàng, đến y tế công cộng. Đây là khóa học kiến thức: không cần lập trình.
 
-> 156 bài · 14 giai đoạn · khoảng 160 giờ · tiếng Anh và tiếng Việt
+> 177 bài · 16 giai đoạn · khoảng 180 giờ · tiếng Anh và tiếng Việt
 
 **Trạng thái:** bản nháp ban đầu. 27 bài đã được viết bằng cả hai ngôn ngữ (toàn bộ Giai đoạn 01, phần miễn dịch cốt lõi của Giai đoạn 03 và các bài thử nghiệm). Mọi bài đã viết đều trích dẫn bài báo có trên PubMed hoặc tài liệu chính thức của WHO; các bài còn lại đang lên kế hoạch. Xem [ROADMAP.md](ROADMAP.md).
 

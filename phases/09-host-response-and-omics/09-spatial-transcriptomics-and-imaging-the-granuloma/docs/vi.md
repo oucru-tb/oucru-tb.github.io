@@ -1,6 +1,6 @@
-# Phiên mã không gian và chụp hình granuloma
+# Phiên mã không gian và chụp hình u hạt (granuloma)
 
-> Granuloma không phải một túi tế bào. Nó là cấu trúc trong đó vị trí quyết định số phận.
+> U hạt (granuloma) không phải một túi tế bào. Nó là cấu trúc trong đó vị trí quyết định số phận.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức
@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Mọi phương pháp cho tới đây đều phá hủy mô. RNA máu, protein huyết tương, tế bào đơn đã tách rời: tất cả đều vứt bỏ đúng thứ làm nên một granuloma, đó là sự sắp xếp. Granuloma không phải một túi tế bào. Nó là một cấu trúc trong đó vị trí quyết định số phận.
+Mọi phương pháp cho tới đây đều phá hủy mô. RNA máu, protein huyết tương, tế bào đơn đã tách rời: tất cả đều vứt bỏ đúng thứ làm nên một u hạt (granuloma), đó là sự sắp xếp. U hạt không phải một túi tế bào. Nó là một cấu trúc trong đó vị trí quyết định số phận.
 
 Các phương pháp không gian giữ lại tấm bản đồ.
 
@@ -21,10 +21,10 @@ Các phương pháp không gian giữ lại tấm bản đồ.
 
 | Họ | Ví dụ | Cho ra gì |
 | --- | --- | --- |
-| Spatial transcriptomics (phiên mã không gian) | Visium, GeoMx, MERFISH, Xenium | RNA của nhiều gene kèm tọa độ; độ phân giải từ chấm 55 micromet tới từng phân tử |
+| Phiên mã không gian (spatial transcriptomics) | Visium, GeoMx, MERFISH, Xenium | RNA của nhiều gene kèm tọa độ; độ phân giải từ chấm 55 micromet tới từng phân tử |
 | Chụp hình đa dấu ấn | MIBI-TOF, CyCIF, CODEX, imaging mass cytometry | 20 đến 60 protein trên cùng một lát cắt mô, ở độ phân giải đơn tế bào |
 
-### Chụp hình đã tìm thấy gì trong granuloma người
+### Chụp hình đã tìm thấy gì trong u hạt người
 
 McCaffrey và cộng sự dùng MIBI-TOF để chụp **37 protein** trên mô của người mắc lao hoạt động, và dựng một atlas lập bản đồ **19 phân nhóm tế bào trên 8 vi môi trường không gian**.
 
@@ -44,16 +44,16 @@ Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy th
 
 ### Tự nhìn thấy nó
 
-**CyCIF Tuberculosis Granulomas Atlas** công bố ảnh đa dấu ấn của granuloma lao ở người mà bạn có thể kéo và phóng to ngay trên trình duyệt, theo từng kênh màu. Đi qua một tổn thương, bật tắt từng dấu ấn, dạy bạn về tổ chức của granuloma trong hai mươi phút nhiều hơn cả một trang mô tả.
+**CyCIF Tuberculosis Granulomas Atlas** công bố ảnh đa dấu ấn của u hạt lao ở người mà bạn có thể kéo và phóng to ngay trên trình duyệt, theo từng kênh màu. Đi qua một tổn thương, bật tắt từng dấu ấn, dạy bạn về tổ chức của u hạt trong hai mươi phút nhiều hơn cả một trang mô tả.
 
 - [CyCIF TB Granulomas Atlas (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022)
 
-**Một hoạt động.** Mở atlas, chọn một granuloma, và trả lời ba câu: trung tâm hoại tử ở đâu, T cell nằm ở đâu so với trung tâm đó, và có vùng nào mà dấu ấn đại thực bào và dấu ấn T cell chồng lên nhau không? Hãy viết ra điều bạn dự đoán trước khi nhìn.
+**Một hoạt động.** Mở atlas, chọn một u hạt, và trả lời ba câu: trung tâm hoại tử ở đâu, T cell nằm ở đâu so với trung tâm đó, và có vùng nào mà dấu ấn đại thực bào và dấu ấn T cell chồng lên nhau không? Hãy viết ra điều bạn dự đoán trước khi nhìn.
 
 ```reveal
 [
- {"q": "Vì sao từ một nghiên cứu chụp hình mô lại rút ra được xét nghiệm máu?", "a": "Vì công việc trên mô xác định phân tử và trạng thái tế bào nào mới quan trọng. Nhóm McCaffrey tìm ra một chương trình điều hòa miễn dịch trong granuloma rồi chứng minh chính các xu hướng đó, gồm cả PD-L1, phát hiện được trong transcriptome máu."},
- {"q": "Vì sao một vùng cạn kiệt IFN-gamma lại gây bất ngờ?", "a": "Vì hoạt hóa đại thực bào do IFN-gamma dẫn dắt là cơ chế bảo vệ kinh điển trong lao. Tìm thấy một vùng bị điều hòa và ức chế ngay trong tổn thương cho thấy granuloma chứa cả chân phanh, không chỉ chân ga."}
+ {"q": "Vì sao từ một nghiên cứu chụp hình mô lại rút ra được xét nghiệm máu?", "a": "Vì công việc trên mô xác định phân tử và trạng thái tế bào nào mới quan trọng. Nhóm McCaffrey tìm ra một chương trình điều hòa miễn dịch trong u hạt rồi chứng minh chính các xu hướng đó, gồm cả PD-L1, phát hiện được trong transcriptome máu."},
+ {"q": "Vì sao một vùng cạn kiệt IFN-gamma lại gây bất ngờ?", "a": "Vì hoạt hóa đại thực bào do IFN-gamma dẫn dắt là cơ chế bảo vệ kinh điển trong lao. Tìm thấy một vùng bị điều hòa và ức chế ngay trong tổn thương cho thấy u hạt chứa cả chân phanh, không chỉ chân ga."}
 ]
 ```
 
@@ -62,7 +62,7 @@ Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy th
 - **Kiểm tra độ phân giải.** Một chấm 55 micromet chứa nhiều tế bào, nên "loại tế bào" của Visium là một ước lượng giải chập (deconvolution), không phải một quan sát.
 - **Kiểm tra panel.** Chụp hình chỉ thấy những gì bạn đã nhuộm, với mọi hạn chế đã mô tả ở bài 09-05.
 - **Tự phát huỳnh quang và chất lượng mô chi phối rất nhiều.** Khối mô cố định formalin lưu trữ thay đổi rất lớn, và mô hoại tử là trường hợp tệ nhất.
-- **Lấy mẫu cả tổn thương.** Một lát cắt qua granuloma là lát hai chiều của một cấu trúc ba chiều; cắt theo mặt phẳng nào sẽ quyết định bạn nhìn thấy gì.
+- **Lấy mẫu cả tổn thương.** Một lát cắt qua u hạt là lát hai chiều của một cấu trúc ba chiều; cắt theo mặt phẳng nào sẽ quyết định bạn nhìn thấy gì.
 
 ## Ý chính
 
@@ -70,15 +70,15 @@ Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy th
 - Chụp MIBI-TOF 37 protein trên mô lao người đã lập bản đồ 19 phân nhóm tế bào trên 8 vi môi trường.
 - Một vi môi trường then chốt cạn kiệt IFN-gamma và giàu TGF-beta, T cell điều hòa và tế bào dòng tủy IDO1 dương PD-L1 dương, cho thấy có điều hòa miễn dịch tích cực ngay trong tổn thương.
 - Chính các xu hướng điều hòa miễn dịch đó phát hiện được trong máu, và PD-L1 gắn với tiến triển bệnh và với đáp ứng điều trị.
-- Atlas CyCIF cho phép bạn khám phá trực tiếp ảnh granuloma người.
+- Atlas CyCIF cho phép bạn khám phá trực tiếp ảnh u hạt người.
 
 ## Thuật ngữ chính
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Spatial transcriptomics (phiên mã không gian) | Chụp hình RNA | Đo RNA mà vẫn giữ tọa độ, độ phân giải từ chấm nhiều tế bào tới từng phân tử |
-| Microenvironment (vi môi trường) | Một vùng của tổn thương | Một vùng lân cận được định nghĩa bằng thống kê, có thành phần tế bào đặc trưng |
-| Deconvolution (giải chập) | Phân tích | Ước lượng những loại tế bào nào tạo nên một phép đo gộp nhiều tế bào, dựa trên bộ dữ liệu tham chiếu |
+| Phiên mã không gian (spatial transcriptomics) | Chụp hình RNA | Đo RNA mà vẫn giữ tọa độ, độ phân giải từ chấm nhiều tế bào tới từng phân tử |
+| Vi môi trường (microenvironment) | Một vùng của tổn thương | Một vùng lân cận được định nghĩa bằng thống kê, có thành phần tế bào đặc trưng |
+| Giải chập (deconvolution) | Phân tích | Ước lượng những loại tế bào nào tạo nên một phép đo gộp nhiều tế bào, dựa trên bộ dữ liệu tham chiếu |
 
 ## Đọc thêm
 

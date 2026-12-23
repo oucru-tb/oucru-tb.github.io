@@ -36,6 +36,21 @@ Both tests can be **falsely negative** when T cells are depleted or anergic: adv
 ]
 ```
 
+### Eight new IGRAs, measured against the established ones
+
+Several commercial interferon-gamma release assays are now on the market, and a laboratory choosing between them needs comparative data rather than manufacturer claims. A systematic review and meta-analysis, searching to December 2025, screened 3,039 records and included 39 reports covering **eight new IGRAs**: STANDARD E TB-Feron, LIAISON XL Analyzer, Ichroma IGRA-TB, STANDARD F TB-Feron, VIDAS TB-IGRA, ASACIR.TB, Wantai CLIA and AdvanSure I3 TB-IGRA.
+
+Two results are worth carrying:
+
+- **STANDARD E TB-Feron** versus QFT-Plus: sensitivity 2.8% lower (95% CI −11.8 to 6.2) and specificity 3.6% lower (95% CI −10.0 to 2.7), neither statistically significant, with agreement kappa 0.802 (95% CI 0.729 to 0.874).
+- **LIAISON XL Analyzer** versus QFT-Plus or QFT-GIT: specificity 0.1% higher (95% CI −6.2 to 6.4), agreement kappa 0.846 (95% CI 0.814 to 0.878).
+
+How to read those numbers. The confidence intervals cross zero in both directions, so the honest statement is that these two tests have not been shown to differ from the established assays, not that they have been shown to be equivalent. The width of the intervals reflects how few head-to-head studies exist. For the other six tests the evidence was thinner still.
+
+Kappa around 0.80 to 0.85 means good but not perfect agreement. In practice a proportion of patients will be positive on one platform and negative on another, which matters when a laboratory changes supplier mid-cohort.
+
+*Source: Apriani L et al. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays: An Updated Systematic Review and Meta-analysis. 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/)*
+
 ## See it in practice
 
 ```media

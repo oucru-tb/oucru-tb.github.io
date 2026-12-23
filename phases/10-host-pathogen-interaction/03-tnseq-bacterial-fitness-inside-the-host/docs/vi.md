@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một gene vi khuẩn chỉ "cần cho độc lực" trong một bối cảnh cụ thể. Cần trong canh thang, cần trong đại thực bào, và cần trong phổi chuột là ba tuyên bố khác nhau, và tuyên bố thứ ba mới là điều có ý nghĩa với bệnh. Kiểm chứng từng gene một thì mất cả sự nghiệp.
 
@@ -60,9 +60,9 @@ Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh gi
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Essential gene (gene thiết yếu) | Gene mà vi khuẩn cần | Gene cần cho tăng trưởng trong một điều kiện xác định, mặc định là môi trường chuẩn nếu không nói khác |
-| Fitness defect (khiếm khuyết độ khỏe) | Đột biến bị yếu | Độ dồi dào tương đối của một đột biến giảm so với phần còn lại của thư viện trong điều kiện đó |
-| Bottleneck (nút thắt cổ chai) | Ít vi khuẩn | Sự thu hẹp kích thước quần thể làm mất ngẫu nhiên các thành viên thư viện, trông giống như chọn lọc |
+| Gene thiết yếu (Essential gene) | Gene mà vi khuẩn cần | Gene cần cho tăng trưởng trong một điều kiện xác định, mặc định là môi trường chuẩn nếu không nói khác |
+| Khiếm khuyết độ khỏe (Fitness defect) | Đột biến bị yếu | Độ dồi dào tương đối của một đột biến giảm so với phần còn lại của thư viện trong điều kiện đó |
+| Nút thắt cổ chai (bottleneck) | Ít vi khuẩn | Sự thu hẹp kích thước quần thể làm mất ngẫu nhiên các thành viên thư viện, trông giống như chọn lọc |
 
 ## Đọc thêm
 

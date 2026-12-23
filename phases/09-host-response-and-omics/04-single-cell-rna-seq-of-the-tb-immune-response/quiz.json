@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Gideon and colleagues found granulomas within one animal differed in their ability to kill bacteria. What does this imply for studies that homogenise a whole lung?",
-    "vi": "Gideon và cộng sự thấy các granuloma trong cùng một con vật khác nhau về khả năng diệt vi khuẩn. Điều đó hàm ý gì với các nghiên cứu nghiền đồng nhất cả lá phổi?"
+    "vi": "Gideon và cộng sự thấy các u hạt (granuloma) trong cùng một con vật khác nhau về khả năng diệt vi khuẩn. Điều đó hàm ý gì với các nghiên cứu nghiền đồng nhất cả lá phổi?"
    },
    "options": {
     "en": [
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Không hàm ý gì, giá trị trung bình là đại diện",
-     "Giá trị trung bình trộn lẫn granuloma kiểm soát được với granuloma dung túng, che đi chính khác biệt giải thích việc kiểm soát",
+     "Giá trị trung bình trộn lẫn u hạt kiểm soát được với u hạt dung túng, che đi chính khác biệt giải thích việc kiểm soát",
      "Dịch nghiền phổi nhạy hơn",
      "Chỉ nên nghiên cứu động vật nhiễm tiềm ẩn"
     ]

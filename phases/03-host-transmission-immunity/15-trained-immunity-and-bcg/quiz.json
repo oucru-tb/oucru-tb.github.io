@@ -17,7 +17,7 @@
     "vi": [
      "Lao kê và Lao màng não ở trẻ em",
      "Lao phổi người lớn",
-     "MDR-TB (lao đa kháng)",
+     "Lao đa kháng (MDR-TB)",
      "Lao hạch ở người lớn"
     ]
    },
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Trained immunity is stored as…",
-    "vi": "Trained immunity (miễn dịch huấn luyện) được lưu giữ dưới dạng…"
+    "vi": "Miễn dịch huấn luyện (trained immunity) được lưu giữ dưới dạng…"
    },
    "options": {
     "en": [
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Kháng thể",
-     "Epigenetic reprogramming (tái lập trình biểu sinh) và chuyển hóa ở tế bào bẩm sinh",
+     "Tái lập trình biểu sinh (epigenetic reprogramming) và chuyển hóa ở tế bào bẩm sinh",
      "Thụ thể tế bào T mới",
      "ADN vi khuẩn"
     ]

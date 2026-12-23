@@ -28,6 +28,22 @@ People with HIV are far more likely to develop TB, their TB is harder to diagnos
 {"prompt": "Match the tool to its role in people with HIV.", "pairs": [["Urine LF-LAM", "Rapid test that performs best in advanced HIV and seriously ill patients"], ["Xpert MTB/RIF Ultra", "First-line molecular test; trace counts as positive"], ["C-reactive protein", "Screening test for TB in people with HIV"], ["TB preventive treatment", "Reduces TB risk in people with HIV on ART"], ["Early ART", "Restores immunity and lowers TB incidence and death"]]}
 ```
 
+### Asymptomatic TB in people with HIV, and the burden that outlives cure
+
+A 2025 review of HIV-associated TB in adults makes several points that shift the clinical picture.
+
+**Roughly half of bacteriologically confirmed TB in people without HIV is asymptomatic**, and the proportion appears similar or slightly lower in people with HIV. Within that group it depends on immune status: people who maintain their CD4 count have an asymptomatic proportion close to HIV-negative patients, while the symptomatic proportion rises as CD4 counts fall.
+
+A caution about reading those numbers. Reported prevalence depends heavily on the definition used, specifically whether "asymptomatic" means no symptoms at all or only no cough. That distinction matters most in people with HIV, who more often have extrapulmonary disease with or without pulmonary involvement. One cohort of people with HIV found that a diagnosis of asymptomatic rather than symptomatic bacteriologically confirmed TB was associated with **lower mortality**.
+
+**The burden does not end at cure.** Total disability and premature mortality attributed to TB, counting both active disease and the period afterwards, was estimated at **122 million disability-adjusted life years in 2019 (95% uncertainty interval 98 to 151), of which 47% came from post-TB sequelae**. Disability weights were higher for TB-HIV coinfection, and higher still when HIV was untreated.
+
+**Where the global burden sits.** About 70% of HIV-associated TB in 2023, roughly 460,000 cases, occurred in the African region, with Southern and Eastern Africa alone accounting for 54%, about 360,000.
+
+**The prevention tools work.** Effective antiretroviral therapy and TB preventive therapy both prevent HIV-associated TB and deaths from it, and AlereLAM and Xpert both reduce mortality. Against the UNAIDS 95-95-95 target, in 2023 86% of people with HIV knew their status, 77% were receiving antiretroviral therapy and 72% were virally suppressed.
+
+*Source: Sossen B et al. Tuberculosis and HIV coinfection: progress and challenges towards reducing incidence and mortality. Int J Infect Dis 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/)*
+
 ## See it in practice
 
 - Every person with TB should be offered an HIV test, and every person with HIV should be screened for TB at each visit.
@@ -68,6 +84,6 @@ People with HIV are far more likely to develop TB, their TB is harder to diagnos
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Bruchfeld J et al. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Sossen B et al. Tuberculosis and HIV coinfection: Progress and challenges towards reducing incidence and mortality. *Int J Infect Dis* 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/) · [DOI](https://doi.org/10.1016/j.ijid.2025.107876)
 - Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
 - Kumar M et al. Immunopathogenesis of TB-HIV Co-Infection: Mechanisms of Dual Immune Suppression and Viral-Bacterial Synergy. *Virology* 2026. [PMID 42679600](https://pubmed.ncbi.nlm.nih.gov/42679600/) · [DOI](https://doi.org/10.1016/j.virol.2026.111054)

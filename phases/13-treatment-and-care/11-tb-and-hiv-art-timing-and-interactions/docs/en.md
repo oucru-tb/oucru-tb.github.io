@@ -87,5 +87,5 @@ Start TB treatment now. Start ART within two weeks, with a dolutegravir-based re
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Mave V et al. Tuberculosis disease among people with HIV: therapeutic advances. *Lancet HIV* 2025. [PMID 40147460](https://pubmed.ncbi.nlm.nih.gov/40147460/) · [DOI](https://doi.org/10.1016/S2352-3018%2825%2900040-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316657/)
-- Bruchfeld J et al. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Sossen B et al. Tuberculosis and HIV coinfection: Progress and challenges towards reducing incidence and mortality. *Int J Infect Dis* 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/) · [DOI](https://doi.org/10.1016/j.ijid.2025.107876)
 - Abadie M, Kay A. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/COH.0000000000001003)

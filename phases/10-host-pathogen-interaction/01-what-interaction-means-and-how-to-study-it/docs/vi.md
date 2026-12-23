@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Giai đoạn 09 đo ký chủ. Giai đoạn 02 và 04 đo vi khuẩn. Cả hai đều chưa đủ, vì thứ quyết định kết cục không phải riêng bên nào. Một gene vi khuẩn chỉ gây độc lực trong một loại tế bào ký chủ nhất định; một gene ký chủ chỉ bảo vệ được trước một chủng nhất định.
 
@@ -41,15 +41,15 @@ Penn và cộng sự dùng tinh sạch bằng thẻ ái lực kết hợp khối
 | --- | --- | --- |
 | Dòng tế bào đại thực bào | Quy mô lớn, sàng lọc, di truyền rẻ | Cấu trúc mô, miễn dịch thích ứng |
 | Đại thực bào người nguyên phát | Biến dị di truyền ở người | Chuẩn hóa, sàng lọc quy mô lớn |
-| Chuột | Trong cơ thể sống, di truyền, chi phí | Granuloma hoại tử giống người ở các dòng chuột thông thường |
+| Chuột | Trong cơ thể sống, di truyền, chi phí | U hạt (granuloma) hoại tử giống người ở các dòng chuột thông thường |
 | Chuột C3HeB/FeJ | Tổn thương hoại tử, thiếu oxy | Vẫn là chuột |
-| Ấu trùng cá ngựa vằn | Quan sát trực tiếp quá trình hình thành granuloma | Phổi, miễn dịch thích ứng ở giai đoạn ấu trùng |
+| Ấu trùng cá ngựa vằn | Quan sát trực tiếp quá trình hình thành u hạt (granuloma) | Phổi, miễn dịch thích ứng ở giai đoạn ấu trùng |
 | Khỉ | Toàn bộ phổ bệnh ở người, cả tiềm ẩn lẫn bệnh | Chi phí, đạo đức, số lượng |
 
 Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng không phải người tái hiện được toàn bộ phổ kết cục ở người, kể cả tình trạng tiềm ẩn, và vì sao đó là mô hình tham chiếu dù tốn kém. Công trình của Kramnik xác định locus **sst1**, lý do khiến chuột C3HeB/FeJ tạo ra tổn thương hoại tử mà các dòng chuột phòng thí nghiệm thông thường không tạo ra, và cũng là lý do các nghiên cứu thuốc trên chuột không phải cái nào cũng tương đương nhau.
 
 ```match
-{"prompt": "Ghép câu hỏi với mô hình phù hợp", "pairs": [["Gene vi khuẩn này có vai trò gì trong đại thực bào người không?", "Đại thực bào người nguyên phát"], ["Thuốc này có thấm vào tổn thương hoại tử không?", "Chuột C3HeB/FeJ"], ["Granuloma hình thành thế nào, quan sát trực tiếp?", "Ấu trùng cá ngựa vằn"], ["Vắc-xin này có phòng được nhiễm trên toàn phổ bệnh không?", "Khỉ"]]}
+{"prompt": "Ghép câu hỏi với mô hình phù hợp", "pairs": [["Gene vi khuẩn này có vai trò gì trong đại thực bào người không?", "Đại thực bào người nguyên phát"], ["Thuốc này có thấm vào tổn thương hoại tử không?", "Chuột C3HeB/FeJ"], ["U hạt hình thành thế nào, quan sát trực tiếp?", "Ấu trùng cá ngựa vằn"], ["Vắc-xin này có phòng được nhiễm trên toàn phổ bệnh không?", "Khỉ"]]}
 ```
 
 ## Trong thực tế
@@ -70,8 +70,8 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Interaction (tương tác) | Các thứ ảnh hưởng lẫn nhau | Tùy ngữ cảnh: gắn kết vật lý, điều hòa qua lại, hoặc phụ thuộc thống kê giữa hai yếu tố |
-| Attenuated (giảm độc lực) | Yếu đi | Một đột biến mọc kém hơn chủng hoang dại trong một mô hình xác định, nên là tuyên bố gắn với mô hình đó |
+| Tương tác (interaction) | Các thứ ảnh hưởng lẫn nhau | Tùy ngữ cảnh: gắn kết vật lý, điều hòa qua lại, hoặc phụ thuộc thống kê giữa hai yếu tố |
+| Giảm độc lực (attenuated) | Yếu đi | Một đột biến mọc kém hơn chủng hoang dại trong một mô hình xác định, nên là tuyên bố gắn với mô hình đó |
 | Interactome | Một mạng lưới | Tập các bạn gắn kết ứng viên đã đo được, với tỷ lệ dương tính giả phụ thuộc vào phương pháp |
 
 ## Đọc thêm

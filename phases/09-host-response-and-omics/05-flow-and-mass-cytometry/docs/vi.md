@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Transcriptomics cho biết RNA nào đang có. Nó không cho biết protein có được tạo ra không, nằm ở đâu trên tế bào, hay tế bào đó có phải loại bạn phân lập ra để nghiên cứu được không. Với miễn dịch học, đó thường là toàn bộ câu hỏi: không phải gene nào thay đổi, mà tế bào nào đang làm gì.
 
-Cytometry (đo dòng tế bào) trả lời điều đó, từng tế bào một, bằng protein.
+Đo dòng tế bào (cytometry) trả lời điều đó, từng tế bào một, bằng protein.
 
 ## Khái niệm
 
@@ -25,10 +25,10 @@ Cytometry (đo dòng tế bào) trả lời điều đó, từng tế bào một
 | Cách đọc | Ánh sáng ở các bước sóng khác nhau | Khối phổ thời gian bay |
 | Giới hạn thực tế | Khoảng 10 đến 28 thông số | Khoảng 40 đến 50 thông số |
 | Tốc độ | Hàng nghìn tế bào mỗi giây | Hàng trăm mỗi giây |
-| Thu lại được tế bào không? | Có, sort (phân lập) được | Không, tế bào bị bốc hơi |
+| Thu lại được tế bào không? | Có, phân lập (sort) được | Không, tế bào bị bốc hơi |
 | Chi phí và khả năng tiếp cận | Phổ biến | Rất ít trung tâm |
 
-Hạn chế của flow cytometry là **chồng phổ**: các chất huỳnh quang phát xạ trên những dải rộng chồng lên nhau, nên càng thêm màu thì compensation (bù trừ) càng khó. Đồng vị kim loại không chồng nhau, nên mass cytometry mang được nhiều dấu ấn đến vậy. Cái giá là mất tế bào và mất tốc độ.
+Hạn chế của flow cytometry là **chồng phổ**: các chất huỳnh quang phát xạ trên những dải rộng chồng lên nhau, nên càng thêm màu thì bù trừ (compensation) càng khó. Đồng vị kim loại không chồng nhau, nên mass cytometry mang được nhiều dấu ấn đến vậy. Cái giá là mất tế bào và mất tốc độ.
 
 ### Một panel cho lao thường hỏi gì
 
@@ -43,7 +43,7 @@ Mục thứ ba là nền tảng của **xét nghiệm T cell đặc hiệu khán
 Panel kháng thể là hướng giả thuyết. Bạn chỉ nhìn thấy những dấu ấn bạn đã chọn. Giải trình tự RNA đơn tế bào tìm ra loại tế bào bạn không ngờ tới; cytometry định lượng loại bạn đã biết. Hai cách bổ sung cho nhau, và ngày càng được kết hợp, bằng cách đọc thẻ gắn kháng thể song song với RNA trong cùng một giọt.
 
 ```match
-{"prompt": "Ghép câu hỏi với công cụ phù hợp hơn", "pairs": [["Trong granuloma này có quần thể tế bào mới nào không ngờ tới không?", "Giải trình tự RNA đơn tế bào"], ["Bao nhiêu phần trăm CD4 T cell tạo IFN-gamma và TNF sau khi kích thích bằng ESAT-6?", "Flow cytometry kèm nhuộm nội bào"], ["Tôi cần 40 dấu ấn protein trên cùng một tế bào", "Mass cytometry"], ["Tôi cần phân lập các tế bào này ra để nuôi cấy", "Flow cytometry có sort"]]}
+{"prompt": "Ghép câu hỏi với công cụ phù hợp hơn", "pairs": [["Trong u hạt (granuloma) này có quần thể tế bào mới nào không ngờ tới không?", "Giải trình tự RNA đơn tế bào"], ["Bao nhiêu phần trăm CD4 T cell tạo IFN-gamma và TNF sau khi kích thích bằng ESAT-6?", "Flow cytometry kèm nhuộm nội bào"], ["Tôi cần 40 dấu ấn protein trên cùng một tế bào", "Mass cytometry"], ["Tôi cần phân lập các tế bào này ra để nuôi cấy", "Flow cytometry có sort"]]}
 ```
 
 ## Trong thực tế
@@ -66,7 +66,7 @@ Panel kháng thể là hướng giả thuyết. Bạn chỉ nhìn thấy những
 | --- | --- | --- |
 | Gating | Chọn tế bào | Một chuỗi ranh giới do người vẽ để định nghĩa từng quần thể; là nguồn biến thiên lớn giữa các phòng xét nghiệm |
 | Polyfunctional T cell | T cell tốt hơn | Tế bào tạo đồng thời từ hai cytokine trở lên; ý nghĩa bảo vệ của nó trong lao vẫn chưa ngã ngũ |
-| Compensation (bù trừ) | Một phép hiệu chỉnh | Trừ bằng toán học phần tín hiệu mà một chất huỳnh quang đóng góp vào đầu dò khác |
+| Bù trừ (compensation) | Một phép hiệu chỉnh | Trừ bằng toán học phần tín hiệu mà một chất huỳnh quang đóng góp vào đầu dò khác |
 
 ## Đọc thêm
 

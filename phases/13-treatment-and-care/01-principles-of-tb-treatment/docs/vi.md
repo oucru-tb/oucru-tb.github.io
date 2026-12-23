@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mọi quy tắc trong điều trị lao đều có vẻ tùy tiện cho đến khi bạn biết nó đang phòng thủ trước điều gì. Vì sao phải nhiều thuốc? Vì sao phải lâu đến thế? Vì sao không bao giờ được thêm một thuốc đơn lẻ vào một phác đồ đang thất bại? Vì sao ngừng sớm lại nghiêm trọng đến vậy?
 

@@ -83,6 +83,20 @@ The bacterium is not passive either. It manipulates host lipid metabolism to cre
 {"prompt": "Put the steps of granuloma formation and failure in order.", "items": ["Alveolar macrophage engulfs a single inhaled bacillus", "Infected macrophages recruit more macrophages and other cells", "Bacteria multiply in the young granuloma for about 4 weeks", "T cells arrive after priming in lymph nodes and killing begins", "An organised granuloma forms with a necrotic centre", "In a failing lesion the caseous centre liquefies and erodes into an airway", "A cavity forms and bacilli are coughed out"], "explain": "Adaptive immunity arrives late, about 4 weeks in macaques, which gives the bacterium time to multiply first. Most granulomas never reach the last two steps."}
 ```
 
+### Granulomas are not one thing, and that is the finding
+
+Two 2026 reviews converge on a point that is easy to state and hard to accept: there is no such thing as *the* granuloma.
+
+**Heterogeneity is the rule, within one person as well as between people.** Structure, cell composition and microenvironment vary considerably from lesion to lesion in the same patient. A chest radiograph averages all of them into one picture; the biology does not average.
+
+**The protective and the destructive granuloma are not different structures.** One review works through sixteen components, including epithelioid macrophages, type 1 and type 2 adaptive responses, tumour necrosis factor, interleukin-12, interleukin-17, matrix metalloproteinases, hypoxia and HIF-1 alpha, aerobic glycolysis, indoleamine 2,3-dioxygenase, heme oxygenase-1, immune checkpoints, leukotriene A4 hydrolase, NF-kappaB and transforming growth factor beta. For each one, **both too little and too much** push the granuloma toward the less protective form. Reports that look contradictory are usually describing opposite ends of the same curve. What protects is not more immunity but immunity that is precisely scaled and correctly timed.
+
+**Size is not cosmetic.** Human blood cells infected in culture form granuloma-like structures that reproduce early granuloma formation: macrophage differentiation, lymphocyte recruitment and cytokine dynamics. Across protocols and donors, bacterial growth trajectories and aggregate sizes recur. A simple theoretical model in the same review shows how aggregate size alone can change drug efficacy, through physical limits on penetration and through the biology of the cells inside. This is the mechanism behind a clinical observation you already know: a drug concentration that works in plasma may not work in the middle of a lesion.
+
+A caution for anyone reading granuloma experiments. Cell line monolayers such as THP-1 lack lymphocytes, dendritic cells and the wider cytokine network, and cannot reproduce spatial or temporal heterogeneity. Granuloma-like structures sit between monolayers and animal models, and the reviewers note that they are still under-used in drug screening, partly because the heterogeneity that makes them realistic also makes them hard to standardise.
+
+*Sources: Mastrostefano E et al. Granuloma-like structures in tuberculosis: a critical review. 2026. [PMID 42905457](https://pubmed.ncbi.nlm.nih.gov/42905457/) · Lyu J et al. Understanding the development of tuberculous granulomas. 2025. [PMID 39717773](https://pubmed.ncbi.nlm.nih.gov/39717773/)*
+
 ## See it in practice
 
 ```media

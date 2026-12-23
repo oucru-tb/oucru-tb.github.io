@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "You want to watch granulomas form in real time. Which model?",
-    "vi": "Bạn muốn quan sát granuloma hình thành theo thời gian thực. Dùng mô hình nào?"
+    "vi": "Bạn muốn quan sát u hạt (granuloma) hình thành theo thời gian thực. Dùng mô hình nào?"
    },
    "options": {
     "en": [
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "The larva's transparency allows continuous imaging of granuloma formation in a living animal, which no mammalian model offers.",
-    "vi": "Sự trong suốt của ấu trùng cho phép chụp hình liên tục quá trình hình thành granuloma trong cơ thể sống, điều không mô hình động vật có vú nào làm được."
+    "vi": "Sự trong suốt của ấu trùng cho phép chụp hình liên tục quá trình hình thành u hạt trong cơ thể sống, điều không mô hình động vật có vú nào làm được."
    }
   }
  ]

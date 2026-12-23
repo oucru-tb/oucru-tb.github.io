@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "Subclinical TB means…",
-    "vi": "Subclinical TB (lao cận lâm sàng) nghĩa là…"
+    "vi": "Lao cận lâm sàng (subclinical TB) nghĩa là…"
    },
    "options": {
     "en": [
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "In macaques with active TB, granulomas in the same animal…",
-    "vi": "Ở khỉ có lao hoạt động, các granuloma (u hạt) trong cùng một con…"
+    "vi": "Ở khỉ có lao hoạt động, các u hạt (granuloma) trong cùng một con…"
    },
    "options": {
     "en": [

@@ -9,13 +9,13 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Với sởi, ta đo được hiệu giá kháng thể và nói được người này có được bảo vệ hay không. Với lao, sau một thế kỷ dùng BCG và nhiều thập kỷ nghiên cứu, ta vẫn không nói được. Không có xét nghiệm máu nào cho biết "người này đã được bảo vệ". Hiểu vì sao chính là hiểu điều khó nhất của vắc-xin lao.
+Với bệnh sởi, hiệu giá kháng thể đủ để kết luận một người có được bảo vệ hay không. Với bệnh lao, sau một thế kỷ sử dụng BCG và nhiều thập kỷ nghiên cứu, chưa có chỉ số tương đương. Không có xét nghiệm máu nào khẳng định được rằng một người đã có miễn dịch bảo vệ. Đây là khó khăn lớn nhất trong phát triển vắc-xin lao.
 
 ## Khái niệm
 
-**Correlate of protection (chỉ dấu tương quan với bảo vệ)** là một chỉ dấu miễn dịch đo được, dự báo khả năng được bảo vệ đủ tin cậy để thay cho tiêu chí lâm sàng. Bệnh lao không có chỉ dấu nào như vậy. Lý do như sau.
+**Chỉ dấu tương quan với bảo vệ (Correlate of protection)** là một chỉ dấu miễn dịch đo được, dự báo khả năng được bảo vệ đủ tin cậy để thay cho tiêu chí lâm sàng. Bệnh lao không có chỉ dấu nào như vậy. Lý do như sau.
 
 ### IFN-gamma là cần nhưng không đủ
 
@@ -31,7 +31,7 @@ Một nghiên cứu thuần tập tiến cứu trên thiếu niên Nam Phi tìm 
 
 ### Những thử nghiệm đã định hình vấn đề
 
-- **BCG** bảo vệ tốt trước thể lan tỏa ở trẻ nhũ nhi và bảo vệ không ổn định trước lao phổi người lớn, và ta vẫn chưa nói được vì sao mức bảo vệ lại dao động như vậy.
+- **BCG** bảo vệ tốt trước thể lan tỏa ở trẻ nhũ nhi và bảo vệ không ổn định trước lao phổi người lớn, và đến nay vẫn chưa giải thích được vì sao mức bảo vệ dao động như vậy.
 - **MVA85A** làm tăng đáp ứng miễn dịch đo được và không ngăn được bệnh.
 - **H4:IC31 và tiêm nhắc BCG** được thử nghiệm để dự phòng tình trạng nhiễm *M. tuberculosis* kéo dài ở thiếu niên. Tiêm nhắc BCG làm giảm tỷ lệ chuyển dương kéo dài; vắc-xin không đạt ý nghĩa thống kê với tiêu chí chính. Thử nghiệm này đã định nghĩa lại chính tiêu chí đánh giá, đo nhiễm thay vì đo bệnh.
 - **M72/AS01E** cho hiệu lực khoảng 50% với lao phổi ở người đã nhiễm, đây là kết quả hiện đại đáng khích lệ nhất, và nó cũng không xác định được chỉ dấu tương quan nào.
@@ -39,6 +39,20 @@ Một nghiên cứu thuần tập tiến cứu trên thiếu niên Nam Phi tìm 
 ```order
 {"prompt": "Sắp xếp theo thứ tự từ điều ta đo được chắc chắn đến điều ta hoàn toàn không đo được.", "items": ["Một người đã nhiễm hay chưa (IGRA, TST)", "Một người có nguy cơ tiến triển cao trong năm tới hay không (chữ ký RNA)", "Một vắc-xin có làm tăng một đáp ứng miễn dịch cụ thể hay không", "Một người có được bảo vệ khỏi bệnh trong tương lai hay không"]}
 ```
+
+### Giả thuyết Th1, cuối cùng đã được đo lường
+
+Suốt ba mươi năm, giả định làm việc của chuyên ngành là các cytokine Th1 đặc hiệu kháng nguyên, gồm interferon gamma, interleukin-2 và yếu tố hoại tử u alpha, đặc biệt là các tế bào T đa chức năng sản xuất đồng thời nhiều cytokine, sẽ trở thành chỉ dấu tương quan với bảo vệ. Một tổng quan hệ thống và phân tích gộp năm 2026 đã kiểm định giả định này trên dữ liệu theo dõi dọc ở người.
+
+Từ 1.268 bản ghi, 10 nghiên cứu đạt tiêu chuẩn. Trong phân tích chính về tiến triển thành bệnh lao hoạt động trên 6 nghiên cứu, tỷ số chênh gộp của interferon gamma, interleukin-2, yếu tố hoại tử u alpha và đáp ứng đa chức năng **đều xấp xỉ 1,0, trong khoảng từ 0,97 đến 1,11**, với khoảng tin cậy bao trùm giá trị không và mức không đồng nhất **I² bằng 0%**.
+
+Con số cuối cùng cần được chú ý. Mức không đồng nhất thấp đi kèm kết quả âm tính không phải là trường hợp nhiễu che lấp một tác động có thật. Các nghiên cứu thống nhất với nhau, và điều chúng thống nhất là không có mối liên quan.
+
+Phân tích thứ cấp về chuyển đổi IGRA bền vững trên 5 nghiên cứu ghi nhận xu hướng nhất quán nhưng yếu: tỷ số chênh gộp 1,13 với interferon gamma và 1,07 với interleukin-2, khoảng tin cậy vẫn bao trùm giá trị 1,0.
+
+Kết luận của nhóm tác giả cũng là nội dung chính của bài học này: mức độ cytokine Th1 ở máu ngoại vi, dù xét riêng từng cytokine hay xét dưới dạng kiểu đáp ứng đa chức năng, **không phải chỉ dấu tương quan với bảo vệ đáng tin cậy khi dùng đơn độc**. Các đáp ứng này phản ánh trạng thái hoạt hóa miễn dịch do tiếp xúc kháng nguyên gần đây, tức là chỉ dấu của nguy cơ nhiễm chứ không phải của sự bảo vệ. Chuyên ngành cần tìm hướng khác ngoài việc đo nồng độ cytokine trong máu.
+
+*Nguồn: Lin T và cộng sự. Antigen-specific Th1 cytokine markers and protection against tuberculosis: a systematic review and meta-analysis. 2026. [PMID 41798754](https://pubmed.ncbi.nlm.nih.gov/41798754/) · Wang J và cộng sự. Immune correlates of protection as a game changer in tuberculosis vaccine development. 2024. [PMID 39478007](https://pubmed.ncbi.nlm.nih.gov/39478007/)*
 
 ## Trong thực tế
 
@@ -50,7 +64,7 @@ Một nghiên cứu thuần tập tiến cứu trên thiếu niên Nam Phi tìm 
 ```reveal
 [
  {"q": "Vì sao một vắc-xin có thể làm tăng đáp ứng IFN-gamma mà vẫn không bảo vệ được?", "a": "Vì IFN-gamma là cần để kiểm soát nhưng lượng của nó không đi theo mức bảo vệ. Khả năng bảo vệ có lẽ phụ thuộc vào đúng loại tế bào, ở đúng mô, vào đúng thời điểm, điều mà một xét nghiệm trên máu không nắm bắt được."},
- {"q": "Khác biệt thực tế giữa chỉ dấu tương quan với nguy cơ và chỉ dấu tương quan với bảo vệ là gì?", "a": "Chỉ dấu nguy cơ xác định những người nhiều khả năng mắc bệnh, giúp nhắm đúng đối tượng dự phòng. Correlate of protection (chỉ dấu bảo vệ) sẽ cho phép một thử nghiệm kết luận bằng miễn dịch học thay vì phải chờ đếm ca bệnh. Trong bệnh lao, chỉ có loại thứ nhất tồn tại."}
+ {"q": "Khác biệt thực tế giữa chỉ dấu tương quan với nguy cơ và chỉ dấu tương quan với bảo vệ là gì?", "a": "Chỉ dấu nguy cơ xác định những người nhiều khả năng mắc bệnh, giúp nhắm đúng đối tượng dự phòng. Chỉ dấu bảo vệ (correlate of protection) sẽ cho phép một thử nghiệm kết luận bằng miễn dịch học thay vì phải chờ đếm ca bệnh. Trong bệnh lao, chỉ có loại thứ nhất tồn tại."}
 ]
 ```
 
@@ -67,7 +81,7 @@ Một nghiên cứu thuần tập tiến cứu trên thiếu niên Nam Phi tìm 
 | --- | --- | --- |
 | Correlate of protection | Một chỉ dấu miễn dịch | Chỉ dấu dự báo khả năng bảo vệ đủ tốt để thay thế tiêu chí lâm sàng |
 | Correlate of risk | Cũng như trên | Chỉ dấu dự báo ai sẽ tiến triển thành bệnh; không xác định được ai đang được bảo vệ |
-| Immunogenicity (tính sinh miễn dịch) | Hiệu lực | Vắc-xin có gây được đáp ứng miễn dịch đo được hay không, khác với việc nó có hiệu quả hay không |
+| Tính sinh miễn dịch (immunogenicity) | Hiệu lực | Vắc-xin có gây được đáp ứng miễn dịch đo được hay không, khác với việc nó có hiệu quả hay không |
 
 ## Đọc thêm
 

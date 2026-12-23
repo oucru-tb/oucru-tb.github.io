@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Lao ổ bụng là bậc thầy bắt chước của vùng bụng. Nó biểu hiện như báng bụng giống ung thư, như tổn thương hồi manh tràng giống bệnh Crohn, như một khối giống ung thư, và như tắc ruột phải lên bàn mổ. Hai sai lầm mà nó mời gọi thì ngược nhau và đều đắt giá: điều trị ung thư như lao, và điều trị lao như Crohn bằng thuốc ức chế miễn dịch.
 
@@ -61,7 +61,7 @@ Sáu tháng điều trị chuẩn là đủ cho phần lớn lao ổ bụng. H�
  "s2": {"text": "Dịch tiết ưu thế lympho, ADA cao, tế bào học âm tính với ác tính, Xpert trên dịch âm tính. Bước tiếp theo là gì?", "choices": [
   {"label": "Nội soi ổ bụng sinh thiết màng bụng làm giải phẫu bệnh và nuôi cấy", "next": "s3"},
   {"label": "Kết luận loại trừ lao vì Xpert âm tính", "feedback": "Xpert có độ nhạy thấp trên dịch báng. Kết quả âm tính ở đây có rất ít giá trị.", "correct": false}]},
- "s3": {"text": "Sinh thiết: granuloma hoại tử bã đậu; sau đó nuôi cấy mọc M. tuberculosis. Điều trị sáu tháng; báng bụng hết ở tháng thứ 3.", "end": "Lần chọc dịch làm dấy nghi ngờ và loại trừ ác tính; sinh thiết cho loài và kết quả kháng sinh đồ."}}}
+ "s3": {"text": "Sinh thiết: u hạt (granuloma) hoại tử bã đậu; sau đó nuôi cấy mọc M. tuberculosis. Điều trị sáu tháng; báng bụng hết ở tháng thứ 3.", "end": "Lần chọc dịch làm dấy nghi ngờ và loại trừ ác tính; sinh thiết cho loài và kết quả kháng sinh đồ."}}}
 ```
 
 ```match

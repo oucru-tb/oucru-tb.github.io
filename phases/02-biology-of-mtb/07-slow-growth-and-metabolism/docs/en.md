@@ -35,6 +35,30 @@ Slow growth is not laziness. It is the price of a particular way of making a liv
 
 Reading what *M. tuberculosis* switches on inside a macrophage is a way of sampling the phagosome without a probe. That experiment showed an environment that is **nitrosative, oxidative, functionally hypoxic, poor in carbohydrate, and damaging to the cell envelope**: iron scavenging goes up, respiration shifts from aerobic towards anaerobic, a dormancy regulon switches on, fatty acid activation and beta-oxidation genes rise, and envelope repair genes rise too.
 
+### Redundancy is the reason this organism is hard to starve
+
+A 2026 review asks a question worth sitting with: why does an obligate human pathogen, after millennia of co-evolution with one host, still carry duplicate ways of doing the same job?
+
+Complete redundancy should not survive evolution. If two genes do exactly the same thing, one of them drifts into a pseudogene. Redundancy persists when the overlap is only partial, when each copy has a divergent secondary function. That asymmetry buys **phenotypic plasticity**: an essential function keeps working while the environment changes around it.
+
+*M. tuberculosis* keeps this redundancy at several levels, and energy metabolism is the clearest example. The bacterium meets very different niches inside one person, inside a macrophage and outside one, in a caseous centre and in a well-oxygenated lesion edge. Redundant routes in energy metabolism mirror that heterogeneity directly.
+
+For drug development this cuts both ways. A target with a redundant backup will not kill the bacterium when it is inhibited, which is why many biochemically attractive targets fail. On the other hand, the conditions that force the bacterium onto one particular route also remove its alternatives, and a drug given at that moment has no backup to overcome.
+
+*Source: Silva M et al. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. 2026. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/)*
+
+### Nitrogen and sulfur, the two elements usually left out
+
+Discussions of mycobacterial metabolism stay on carbon. Nitrogen and sulfur explain two things carbon does not: how the bacterium builds amino acids inside a host cell, and how it survives the oxidative burst ([Farnia 2026, chapter 6](https://doi.org/10.1007/978-3-031-96883-9_6)).
+
+**A split tricarboxylic acid cycle.** The cycle in *M. tuberculosis* is branched into an oxidative and a reductive arm. Under hypoxia or when carbohydrate is scarce, flux shifts to the reductive arm, which conserves carbon while keeping redox balance. The organism also replaces the usual α-ketoglutarate dehydrogenase with Kgd. The glyoxylate shunt, through isocitrate lyase and malate synthase, runs alongside and conserves carbon during lipid catabolism. Fumarase (fumC) sits in the reductive arm and is being examined as a drug target.
+
+**Nitrogen.** Ammonium enters through the transporter AMtb, whose activity is controlled by the PII protein GlnK. Under nitrogen limitation GlnK binds ATP and 2-oxoglutarate and stays in the cytosol, leaving uptake open; when nitrogen is plentiful it binds ADP, moves to the membrane and shuts the transporter down. The bacterium prefers amino acids such as asparagine and aspartate over inorganic ammonium, which fits the nutrient composition of the host cell, and it co-metabolises several nitrogen sources at once, just as it does with carbon. Alanine dehydrogenase works in both directions, using alanine and assimilating ammonium.
+
+**Sulfur.** The sulfate assimilation pathway produces cysteine, the precursor of the low-molecular-weight thiols mycothiol and ergothioneine. These are the organism's main antioxidants against the oxidative stress of the macrophage. The trans-sulfuration pathway converts methionine to cysteine, which links methylation to antioxidant capacity.
+
+The pattern across all three elements is the same one seen with carbon: several sources used at once, and pathways that can be rerouted rather than switched off.
+
 ## See it in practice
 
 - **Culture time.** Solid media take 3 to 8 weeks; liquid MGIT shortens this but cannot beat the organism's doubling time. Time to positivity is a crude measure of bacterial load.

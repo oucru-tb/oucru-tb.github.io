@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một người sẽ phát bệnh lao sau một năm hiện vẫn trông khỏe mạnh, X-quang ngực bình thường, và không ai tìm ra vi khuẩn. Phải có điều gì đó đã khác đi. Nếu hệ miễn dịch đã bắt đầu đáp ứng, thì cái giá chuyển hóa của đáp ứng đó phải hiện ra trong máu từ rất lâu trước khi mọi thứ khác hiện ra.
 
-Đó là giả thuyết mà metabolomics (hệ chuyển hóa) kiểm định, và nó đã được trả lời bằng dữ liệu thật.
+Đó là giả thuyết mà hệ chuyển hóa (metabolomics) kiểm định, và nó đã được trả lời bằng dữ liệu thật.
 
 ## Khái niệm
 
@@ -38,7 +38,7 @@ Cách tác giả diễn giải còn quan trọng hơn các con số: những tha
 
 ### Những chất chuyển hóa nào
 
-Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc biệt là tryptophan, trong các loài lipid và acid béo, và trong các dấu ấn phù hợp với viêm và phá hủy mô. Thoái giáng tryptophan, qua enzyme IDO1, nối thẳng tới vi môi trường điều hòa miễn dịch mà McCaffrey và cộng sự lập bản đồ trong granuloma người, nơi các tế bào dòng tủy IDO1 dương, PD-L1 dương nằm trong vùng cạn kiệt IFN-gamma.
+Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc biệt là tryptophan, trong các loài lipid và acid béo, và trong các dấu ấn phù hợp với viêm và phá hủy mô. Thoái giáng tryptophan, qua enzyme IDO1, nối thẳng tới vi môi trường điều hòa miễn dịch mà McCaffrey và cộng sự lập bản đồ trong u hạt (granuloma) người, nơi các tế bào dòng tủy IDO1 dương, PD-L1 dương nằm trong vùng cạn kiệt IFN-gamma.
 
 ```order
 {"prompt": "Sắp xếp theo thứ tự chúng trở nên phát hiện được trước khi chẩn đoán lao", "items": ["Thay đổi chuyển hóa trong huyết thanh, sớm tới khoảng 12 tháng trước", "Chữ ký transcriptomics trong máu tăng lên, mạnh nhất trong vòng 3 đến 6 tháng", "Triệu chứng do người bệnh khai", "Bất thường trên X-quang", "Nuôi cấy đờm dương tính"]}
@@ -49,22 +49,22 @@ Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc bi�
 - **Chuẩn hóa khâu lấy mẫu, nếu không thì mất tín hiệu.** Tình trạng nhịn ăn, thời điểm trong ngày, loại ống và khoảng thời gian trước khi đông lạnh phải được quy định trong đề cương, không để tùy nếp phòng khám.
 - **Hệ vi sinh đường ruột nằm sẵn trong dữ liệu của bạn.** Nhiều chất chuyển hóa huyết thanh là sản phẩm của vi khuẩn. Kháng sinh, kể cả chính thuốc lao, làm chúng thay đổi.
 - **Hãy trung thực về các đặc trưng chưa định danh.** Phần lớn đặc trưng khối phổ không bao giờ được gán một danh tính hóa học. Một mô hình dự báo có thể phụ thuộc vào những đặc trưng không ai gọi được tên, điều đó chấp nhận được với dự báo và vô dụng với cơ chế.
-- **Dùng nó song song, không phải thay thế.** Giá trị thực tế của metabolomics trong lao đến nay là nó củng cố và mở rộng transcriptomics, và chỉ ra con đường tryptophan và lipid nối với sinh học granuloma đã biết.
+- **Dùng nó song song, không phải thay thế.** Giá trị thực tế của metabolomics trong lao đến nay là nó củng cố và mở rộng transcriptomics, và chỉ ra con đường tryptophan và lipid nối với sinh học u hạt đã biết.
 
 ## Ý chính
 
 - Metabolome là lớp phân tử nhỏ, gần kiểu hình hơn RNA và dễ bị chế độ ăn, thời điểm trong ngày và bảo quản làm nhiễu hơn.
 - Weiner và cộng sự rút ra chữ ký xuyên châu Phi nhận diện được người sẽ tiến triển thành lao, với khoảng 69% độ nhạy ở 75% độ đặc hiệu trong vòng 5 tháng trước chẩn đoán.
 - Thay đổi chuyển hóa phát hiện được sớm tới 12 tháng trước chẩn đoán, phù hợp với bệnh dưới lâm sàng đã đang tiến triển chứ không phải dự báo một sự kiện ngẫu nhiên trong tương lai.
-- Các con đường liên quan gồm chuyển hóa tryptophan và lipid, nối với vùng điều hòa miễn dịch giàu IDO1 mô tả trong granuloma người.
+- Các con đường liên quan gồm chuyển hóa tryptophan và lipid, nối với vùng điều hòa miễn dịch giàu IDO1 mô tả trong u hạt người.
 
 ## Thuật ngữ chính
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Metabolome (hệ chuyển hóa) | Hóa sinh của cơ thể | Các phân tử nhỏ đo được trong một mẫu xác định tại một thời điểm, gồm cả sản phẩm của chế độ ăn và vi sinh vật |
-| Feature (đặc trưng) | Một chất chuyển hóa | Một cặp tỷ số khối lượng trên điện tích và thời gian lưu, có thể không bao giờ được định danh là hợp chất đã biết |
-| Subclinical disease (bệnh dưới lâm sàng) | Nhiễm lao tiềm ẩn | Bệnh đã hiện diện và đang tiến triển, nhưng chưa gây triệu chứng hay xét nghiệm thường quy dương tính |
+| Hệ chuyển hóa (metabolome) | Hóa sinh của cơ thể | Các phân tử nhỏ đo được trong một mẫu xác định tại một thời điểm, gồm cả sản phẩm của chế độ ăn và vi sinh vật |
+| Đặc trưng (feature) | Một chất chuyển hóa | Một cặp tỷ số khối lượng trên điện tích và thời gian lưu, có thể không bao giờ được định danh là hợp chất đã biết |
+| Bệnh dưới lâm sàng (Subclinical disease) | Nhiễm lao tiềm ẩn | Bệnh đã hiện diện và đang tiến triển, nhưng chưa gây triệu chứng hay xét nghiệm thường quy dương tính |
 
 ## Đọc thêm
 

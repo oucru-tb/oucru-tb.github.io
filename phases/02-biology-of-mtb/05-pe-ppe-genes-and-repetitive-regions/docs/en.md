@@ -39,6 +39,18 @@ What is better established:
 ]
 ```
 
+### Why these genes resist the usual tools, and why vaccines want them anyway
+
+A 2025 review of the PE/PPE family makes two points that matter in opposite directions.
+
+**Structure explains the sequencing problem.** The family splits into PE and PE_PGRS, and into PPE and PPE_MPTR. The N-terminal domains are relatively conserved; the C-terminal regions of PE_PGRS and PPE_MPTR are where the variability sits, built from glycine-rich repeats such as Gly-Gly-Ala and Gly-Gly-Asn. Short sequencing reads cannot be placed unambiguously inside a long run of near-identical repeats, which is exactly why these regions are usually masked.
+
+**The same regions are immunologically valuable.** PE/PPE genes make up about 10% of the genome, they are clustered near the ESX-1 and ESX-5 secretion loci, and the conserved N-terminal domains are rich in T-cell epitopes. Two vaccine candidates built on this family, M72/AS01E and ID93/GLA-SE, have reached clinical trials.
+
+So the field is holding two facts at once: the part of the genome that routine pipelines discard contains some of the most promising vaccine antigens. Epitope variability and functional redundancy within the family remain the main obstacles.
+
+*Source: Zhang Z et al. The PE/PPE family proteins of Mycobacterium tuberculosis: evolution, function, and prospects. 2025. [PMID 40599786](https://pubmed.ncbi.nlm.nih.gov/40599786/)*
+
 ## See it in practice
 
 - **Routine resistance calling is unaffected.** No first-line or second-line resistance determinant sits in a PE/PPE gene, so masking them does not hurt a TB-Profiler report.

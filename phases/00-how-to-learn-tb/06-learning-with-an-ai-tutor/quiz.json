@@ -109,7 +109,7 @@
    "stage": "post",
    "q": {
     "en": "A model says BPaLM for a pregnant woman with MDR-TB. What do you do?",
-    "vi": "Mô hình nói dùng BPaLM cho phụ nữ mang thai bị MDR-TB. Bạn làm gì?"
+    "vi": "Mô hình nói dùng BPaLM cho phụ nữ mang thai bị lao đa kháng (MDR-TB). Bạn làm gì?"
    },
    "options": {
     "en": [

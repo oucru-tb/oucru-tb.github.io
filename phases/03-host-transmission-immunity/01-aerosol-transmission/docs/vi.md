@@ -9,13 +9,13 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một điều dưỡng thắc mắc vì sao đồng nghiệp bị lao ở khoa mà mọi người đều đeo khẩu trang y tế. Một gia đình hỏi có cần luộc bát đĩa của người bệnh không. Hiểu rõ cách lao lây giữa người với người giúp tránh cả nguy cơ thật lẫn kỳ thị không cần thiết.
+Một điều dưỡng thắc mắc vì sao đồng nghiệp vẫn mắc lao trong khi cả khoa đều đeo khẩu trang y tế. Một gia đình hỏi có cần luộc bát đĩa của người bệnh hay không. Hiểu đúng cơ chế lây truyền của bệnh lao giúp phòng ngừa được nguy cơ thực sự và tránh kỳ thị không cần thiết.
 
 ## Khái niệm
 
-Người bệnh lao phổi hoặc lao thanh quản thải vi khuẩn khi ho, nói, hát, thậm chí khi thở. Giọt lớn rơi xuống nhanh; **hạt nhân giọt bắn** khoảng 1 đến 5 µm lơ lửng trong không khí hàng giờ và đến phế nang khi hít vào. Chỉ vài vi khuẩn cũng có thể gây nhiễm.
+Người bệnh lao phổi hoặc lao thanh quản thải vi khuẩn khi ho, nói, hát, thậm chí khi thở. Các giọt lớn rơi xuống nhanh. **Hạt nhân giọt bắn** kích thước khoảng 1 đến 5 µm lơ lửng trong không khí nhiều giờ và đi tới phế nang khi người khác hít vào. Chỉ cần một lượng nhỏ vi khuẩn cũng đủ gây nhiễm.
 
 Nguy cơ lây phụ thuộc vào:
 
@@ -32,11 +32,25 @@ Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạ
 {"prompt": "Mỗi biện pháp tác động chủ yếu qua cơ chế nào?", "pairs": [["Mở cửa sổ hoặc thông khí cơ học", "Pha loãng và loại bỏ hạt nhân giọt bắn"], ["Bắt đầu điều trị hiệu quả sớm", "Giảm lượng vi khuẩn nguồn lây thải ra"], ["Khẩu trang N95 / FFP2 cho nhân viên y tế", "Lọc hạt khi hít vào"], ["Khẩu trang y tế cho người bệnh đang ho", "Chặn giọt bắn tại nguồn"], ["Đèn UV diệt khuẩn phía trên phòng", "Tiêu diệt vi khuẩn trong không khí"]]}
 ```
 
+### Người bệnh này lây đến mức nào, và lây trong bao lâu?
+
+Một bài tổng quan năm 2025 tập hợp bằng chứng làm cơ sở cho quyết định cách ly, và bằng chứng này chia rõ thành hai giai đoạn: trước và sau khi bắt đầu điều trị.
+
+**Trước điều trị, tải lượng vi khuẩn dự đoán được khả năng lây truyền.** Kết quả nhuộm soi đờm, thời gian dương tính của nuôi cấy và giá trị chu kỳ ngưỡng của Xpert MTB/RIF đều dự đoán được nguy cơ lây cho người tiếp xúc. Người bệnh có kết quả nhuộm soi âm tính có nguy cơ lây thấp hơn người bệnh nhuộm soi dương tính. Người tiếp xúc trong hộ gia đình dễ bị nhiễm hơn khi ca chỉ điểm có **giá trị chu kỳ ngưỡng Xpert thấp**, tức là tải lượng vi khuẩn cao. Các đặc điểm lâm sàng cũng có giá trị: cường độ và tần suất ho, cùng hình ảnh hang trên phim chụp ngực.
+
+Các phương pháp mới có thể dự đoán tốt hơn tất cả những chỉ số trên. **Lấy mẫu hạt khí dung khi ho** và **lấy mẫu từ khẩu trang** phát hiện vi khuẩn trong chính thứ mà người bệnh thải ra, gần với đại lượng thật sự có ý nghĩa hơn so với lượng vi khuẩn lấy được trên một tiêu bản.
+
+**Sau khi bắt đầu điều trị, kết quả nhuộm soi và nuôi cấy dự đoán khả năng lây rất kém.** Đây là điểm thường gây bất ngờ nhất. Cả các nghiên cứu lây truyền từ người sang chuột lang lẫn các nghiên cứu lâm sàng đều cho thấy điều trị có hiệu lực làm **giảm nhanh khả năng lây, bất kể nhuộm soi hay nuôi cấy đã chuyển âm hay chưa**. Các nghiên cứu về hoạt tính diệt khuẩn sớm, nghiên cứu phiên mã và nghiên cứu lấy mẫu hạt khí dung khi ho đều ủng hộ kết luận này.
+
+Hệ quả thực hành: kết quả nhuộm soi vẫn dương tính kéo dài ở người bệnh đang dùng phác đồ có hiệu lực là lý do để kiểm tra việc tuân thủ và kiểm tra tính nhạy cảm với thuốc, nhưng là bằng chứng yếu cho việc người bệnh vẫn đang lây cho người khác. Thời gian lây chính xác sau khi bắt đầu điều trị đến nay vẫn chưa được xác định.
+
+*Nguồn: Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/)*
+
 ## Trong thực tế
 
 - Hướng dẫn kiểm soát nhiễm khuẩn của WHO kết hợp **biện pháp hành chính** (phân loại, ưu tiên người ho, chẩn đoán nhanh), **biện pháp môi trường** (thông khí, UV) và **bảo vệ hô hấp** (khẩu trang N95 cho nhân viên, khẩu trang y tế cho người bệnh).
-- Khả năng lây giảm nhanh khi bắt đầu điều trị hiệu quả. Nguy hiểm lớn hơn là người bệnh chưa được chẩn đoán, hoặc bị kháng thuốc chưa phát hiện đang dùng sai phác đồ.
-- Nghiên cứu lấy mẫu hơi thở cho thấy cả người ít ho cũng có thể thải vi khuẩn sống, phù hợp với vai trò của subclinical TB (lao cận lâm sàng).
+- Khả năng lây truyền giảm nhanh sau khi bắt đầu phác đồ điều trị hiệu quả. Nguy cơ lớn hơn nằm ở người bệnh chưa được chẩn đoán, hoặc người bệnh kháng thuốc chưa được phát hiện và đang dùng phác đồ không phù hợp.
+- Nghiên cứu lấy mẫu hơi thở cho thấy cả người ít ho cũng có thể thải vi khuẩn sống, phù hợp với vai trò của lao cận lâm sàng (subclinical TB).
 
 ## Ý chính
 

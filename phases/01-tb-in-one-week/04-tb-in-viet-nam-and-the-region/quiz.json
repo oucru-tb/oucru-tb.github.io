@@ -16,7 +16,7 @@
     ],
     "vi": [
      "Chỉ lao",
-     "Lao và MDR-TB/kháng rifampicin",
+     "Lao và lao đa kháng/kháng rifampicin",
      "Chỉ HIV",
      "Không danh sách nào"
     ]
@@ -24,7 +24,7 @@
    "answer": 1,
    "explain": {
     "en": "Both TB and MDR/RR-TB.",
-    "vi": "Cả lao và MDR-TB (lao đa kháng)/kháng rifampicin."
+    "vi": "Cả lao và Lao đa kháng (MDR-TB)/kháng rifampicin."
    }
   },
   {

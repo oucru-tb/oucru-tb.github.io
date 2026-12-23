@@ -9,45 +9,78 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Dòng "Phát hiện kháng rifampicin" trên phiếu Xpert làm thay đổi phác đồ, các xét nghiệm tiếp theo, việc quản lý người tiếp xúc và cuộc sống của người bệnh trong nhiều tháng. Cả nhóm cần dùng chung thuật ngữ và cùng một cách hiểu.
+Dòng "Phát hiện kháng rifampicin" trên phiếu kết quả Xpert làm thay đổi phác đồ, các xét nghiệm tiếp theo, cách quản lý người tiếp xúc và cuộc sống của người bệnh trong nhiều tháng. Cả nhóm chuyên môn cần dùng chung một bộ thuật ngữ và một cách hiểu.
 
 ## Khái niệm
 
 | Phân loại | Định nghĩa (WHO, 2021) |
 | --- | --- |
 | Lao kháng rifampicin (RR-TB) | Kháng rifampicin |
-| MDR-TB (lao đa kháng) | Kháng ít nhất isoniazid và rifampicin |
+| Lao đa kháng (MDR-TB) | Kháng ít nhất isoniazid và rifampicin |
 | Lao kháng isoniazid (Hr-TB) | Kháng isoniazid, nhạy rifampicin |
-| Pre-XDR-TB (lao tiền siêu kháng) | MDR-TB/kháng rifampicin kèm kháng bất kỳ fluoroquinolone nào |
-| XDR-TB (lao siêu kháng) | Pre-XDR-TB kèm kháng bedaquiline hoặc linezolid (hoặc cả hai) |
+| Lao tiền siêu kháng (pre-XDR-TB) | Lao đa kháng/kháng rifampicin kèm kháng bất kỳ fluoroquinolone nào |
+| Lao siêu kháng (XDR-TB) | Lao tiền siêu kháng kèm kháng bedaquiline hoặc linezolid (hoặc cả hai) |
 
 ```match
-{"prompt": "Phân loại từng kiểu kháng thuốc.", "pairs": [["Kháng rifampicin và isoniazid, nhạy fluoroquinolone", "MDR-TB"], ["Chỉ kháng isoniazid", "Lao kháng isoniazid"], ["MDR-TB kèm kháng levofloxacin", "Pre-XDR-TB"], ["MDR-TB kèm kháng moxifloxacin và bedaquiline", "XDR-TB"], ["Kháng rifampicin, chưa xét nghiệm isoniazid", "Lao kháng rifampicin"]]}
+{"prompt": "Phân loại từng kiểu kháng thuốc.", "pairs": [["Kháng rifampicin và isoniazid, nhạy fluoroquinolone", "Lao đa kháng"], ["Chỉ kháng isoniazid", "Lao kháng isoniazid"], ["Lao đa kháng kèm kháng levofloxacin", "Lao tiền siêu kháng"], ["Lao đa kháng kèm kháng moxifloxacin và bedaquiline", "Lao siêu kháng"], ["Kháng rifampicin, chưa xét nghiệm isoniazid", "Lao kháng rifampicin"]]}
 ```
 
-**Kháng thuốc xuất hiện thế nào.** *M. tuberculosis* không trao đổi gen kháng thuốc giữa các tế bào. Kháng thuốc đến từ đột biến nhiễm sắc thể xảy ra ngẫu nhiên. Trong một quần thể lớn (một hang có thể chứa 10⁸ đến 10⁹ vi khuẩn), luôn có sẵn chủng đột biến kháng với bất kỳ thuốc nào. Phối hợp thuốc hiệu quả sẽ tiêu diệt chúng; điều trị không đầy đủ sẽ chọn lọc chúng. Đó là kháng thuốc **mắc phải**. Khi người bệnh lao kháng thuốc lây cho người khác, đó là kháng thuốc **lây truyền** (nguyên phát), hiện là nguồn chính của MDR-TB trên thế giới.
+**Kháng thuốc xuất hiện thế nào.** *M. tuberculosis* không trao đổi gen kháng thuốc giữa các tế bào. Kháng thuốc đến từ đột biến nhiễm sắc thể xảy ra ngẫu nhiên. Trong một quần thể vi khuẩn lớn, chẳng hạn một hang lao chứa 10⁸ đến 10⁹ vi khuẩn, luôn có sẵn chủng đột biến kháng với bất kỳ thuốc nào. Phối hợp thuốc đủ mạnh sẽ tiêu diệt các chủng này, còn điều trị không đầy đủ sẽ chọn lọc chúng. Đó là kháng thuốc **mắc phải**. Khi người mắc lao kháng thuốc lây sang người khác, đó là kháng thuốc **lây truyền**, còn gọi là kháng thuốc nguyên phát. Đây hiện là nguồn chính của lao đa kháng trên thế giới.
+
+### Số liệu đằng sau nhận định "phần lớn lao kháng thuốc là do lây truyền"
+
+Một bài tổng quan năm 2025 trên Clinical Microbiology Reviews cung cấp các con số và một xu hướng dễ bị hiểu sai.
+
+**Quy mô năm 2023.** Ước tính có **400.000 ca lao đa kháng hoặc kháng rifampicin mới mắc** (khoảng không chắc chắn 95% từ 360.000 đến 440.000), gồm cả người mới được chẩn đoán lẫn người đã điều trị lao trước đó. Trong số này, ước tính **19% thuộc nhóm tiền siêu kháng** (khoảng tin cậy 95% từ 17 đến 21%), tức có thêm tình trạng kháng fluoroquinolone.
+
+**Tỷ lệ đang giảm nhẹ, trong khi số ca tuyệt đối thì không.**
+
+| Nhóm | Năm 2015 | Năm 2023 |
+| --- | --- | --- |
+| Tỷ lệ lao đa kháng hoặc kháng rifampicin trong số ca mới | 4,0% (3,1 đến 5,0) | 3,2% (2,5 đến 3,8) |
+| Tỷ lệ trong số ca đã điều trị trước đó | 20% (11 đến 30) | 16% (9 đến 24) |
+
+Cần đọc bảng này một cách thận trọng. Tổng số ca lao mắc mới trên toàn cầu năm 2023 đã trở lại mức trước đại dịch COVID-19, nên *tỷ lệ phần trăm* giảm không đồng nghĩa với số người bệnh giảm. Nhóm tác giả cho rằng tỷ lệ giảm là nhờ **độ bao phủ điều trị và tỷ lệ hoàn thành điều trị tốt hơn**, làm giảm tình trạng kháng thuốc mắc phải ở những người đã điều trị trước đó. Điều này phù hợp với luận điểm chính của bài học: khi kháng thuốc mắc phải giảm xuống thì phần kháng thuốc do lây truyền chiếm tỷ trọng lớn hơn.
+
+**Phân bố địa lý.** Tỷ lệ lao kháng rifampicin cao nhất, ở cả nhóm mới mắc lẫn nhóm đã điều trị trước đó, thuộc về khu vực châu Âu, trong đó có các nước thuộc Liên Xô cũ.
+
+**Kháng thuốc không kết thúc khi người bệnh khỏi.** Bài tổng quan nhấn mạnh gánh nặng tàn tật sau khi khỏi lao kháng thuốc, **đặc biệt là bệnh phổi mạn tính**, ảnh hưởng đến chất lượng sống rất lâu sau khi kết thúc điều trị. Các phác đồ ngắn hoàn toàn bằng đường uống vừa ngắn hơn vừa hiệu quả hơn các phác đồ cũ có thuốc tiêm. Kháng sinh đồ nhanh cho thuốc hàng hai cũng nằm trong nhóm kỹ thuật chẩn đoán đang được đưa vào sử dụng.
+
+*Nguồn: Yapa HM và cộng sự. Drug-resistant tuberculosis: a priority pathogen for enhanced public health research and practice. Clin Microbiol Rev 2025. [PMID 41186421](https://pubmed.ncbi.nlm.nih.gov/41186421/)*
+
+### Phần lớn lao kháng thuốc là do lây nhiễm, không phải do phát sinh trong điều trị
+
+Một kết quả kháng thuốc dễ bị quy cho việc người bệnh không tuân thủ điều trị. Dữ liệu dịch tễ cho thấy điều ngược lại ([Farhat 2024](https://doi.org/10.1038/s41579-024-01025-1)).
+
+- **Kháng thuốc lây truyền chiếm ưu thế.** Tại các nước có gánh nặng cao, trên 90% số ca lao đa kháng thuốc hoặc kháng rifampicin mới mắc là do lây nhiễm một chủng vốn đã kháng thuốc, chứ không phải do kháng thuốc phát sinh trong quá trình điều trị. Một ước tính gộp từ 20 quốc gia cho thấy ít nhất 46% số ca lao đa kháng thuốc và kháng rifampicin là do lây truyền, với mức dao động lớn giữa các nước.
+- **Chủng kháng thuốc lây truyền gần tương đương chủng nhạy cảm.** Các nghiên cứu trên người tiếp xúc hộ gia đình, có sử dụng định kiểu gen để xác định lây truyền gần đây, ghi nhận tỷ lệ lây truyền của lao kháng thuốc tương tự lao nhạy cảm thuốc.
+- **Chậm trễ làm tình hình xấu thêm.** Thời gian đến khi chẩn đoán và bắt đầu điều trị ở lao đa kháng thuốc và lao kháng rifampicin dài hơn so với lao nhạy cảm thuốc, nên những người bệnh này còn khả năng lây trong thời gian dài hơn. Đây là một lý do vì sao xét nghiệm phân tử nhanh ngay từ lần khám đầu tiên là một biện pháp y tế công cộng, không chỉ là một bước chẩn đoán lâm sàng.
+- **Kháng thuốc mắc phải là chỉ dấu của hệ thống y tế.** Tình trạng phát sinh kháng thuốc trong vòng hai đến năm năm sau đợt điều trị đầu tiên phổ biến hơn nhiều ở các hệ thống y tế thiếu nguồn lực, và hiếm gặp ở các hệ thống đủ nguồn lực.
+- **Điều trị có giám sát trực tiếp không đạt hiệu quả như kỳ vọng ban đầu.** Biện pháp này trở thành chuẩn mực từ đầu thập niên 1990 nhằm ngăn phát sinh kháng thuốc, nhưng các nghiên cứu sau đó cho thấy tác dụng hạn chế hoặc không có tác dụng đối với việc phát sinh kháng thuốc và kết quả điều trị. Khác biệt về dược động học giữa các cá thể có vai trò lớn hơn.
+
+Ý nghĩa thực hành: khi gặp một người bệnh lao kháng thuốc, cần đặt câu hỏi nguồn lây đến từ đâu và tiến hành điều tra những người tiếp xúc.
 
 ## Trong thực tế
 
-- Năm 2025, WHO ước tính khoảng 370.000 người mắc lao kháng rifampicin và khoảng 140.000 người tử vong; chỉ 42% được điều trị ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
-- Điều trị thay đổi rất nhanh: từ 18 đến 24 tháng có thuốc tiêm sang phác đồ uống 6 tháng như **BPaLM** và **BDLLfxC** (Giai đoạn 11).
-- Sau kết quả kháng rifampicin, phòng xét nghiệm làm nhanh xét nghiệm kháng fluoroquinolone (Xpert MTB/XDR, LPA hoặc tNGS) và nuôi cấy làm kháng sinh đồ với bedaquiline và linezolid.
+- Năm 2025, WHO ước tính khoảng 370.000 người mắc lao kháng rifampicin và khoảng 140.000 người tử vong. Chỉ 42% số này được điều trị ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
+- Điều trị thay đổi rất nhanh, từ phác đồ 18 đến 24 tháng có thuốc tiêm sang phác đồ uống 6 tháng như **BPaLM** và **BDLLfxC** (Giai đoạn 11).
+- Sau khi có kết quả kháng rifampicin, phòng xét nghiệm làm ngay xét nghiệm kháng fluoroquinolone bằng Xpert MTB/XDR, line probe assay hoặc giải trình tự có chủ đích, đồng thời nuôi cấy để làm kháng sinh đồ với bedaquiline và linezolid.
 
 ## Ý chính
 
-- Lao kháng rifampicin được xử trí như MDR-TB; kháng thêm fluoroquinolone là "tiền siêu kháng".
-- Kháng thuốc đến từ đột biến nhiễm sắc thể được chọn lọc khi điều trị không đầy đủ, sau đó lan qua lây truyền.
+- Lao kháng rifampicin được xử trí như lao đa kháng. Khi có thêm kháng fluoroquinolone thì gọi là lao tiền siêu kháng.
+- Kháng thuốc bắt nguồn từ đột biến nhiễm sắc thể, được chọn lọc khi điều trị không đầy đủ, sau đó lan rộng qua lây truyền.
 - Phần lớn người bệnh kháng rifampicin vẫn chưa được điều trị.
-- Phác đồ uống ngắn hạn hiện là tiêu chuẩn cho MDR-TB/kháng rifampicin.
+- Phác đồ uống ngắn hạn hiện là phác đồ chuẩn cho lao đa kháng và lao kháng rifampicin.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao vi khuẩn lao không 'nhận' gen kháng thuốc từ vi khuẩn khác như E. coli?", "a": "M. tuberculosis không có plasmid và hầu như không chuyển gen ngang. Kháng thuốc đến từ đột biến trên nhiễm sắc thể của chính nó."},
- {"q": "Một người chưa từng điều trị lao bị MDR-TB. Họ mắc bằng cách nào?", "a": "Khả năng cao là kháng thuốc lây truyền: họ bị nhiễm một chủng đã kháng sẵn."}
+ {"q": "Vì sao vi khuẩn lao không 'nhận' gen kháng thuốc từ vi khuẩn khác như E. coli?", "a": "M. tuberculosis không mang plasmid và hầu như không nhận gen theo con đường chuyển gen ngang. Kháng thuốc phát sinh từ đột biến trên nhiễm sắc thể của chính vi khuẩn."},
+ {"q": "Một người chưa từng điều trị lao bị lao đa kháng. Họ mắc bằng cách nào?", "a": "Nhiều khả năng là kháng thuốc lây truyền, tức người bệnh nhiễm phải một chủng vốn đã kháng thuốc."}
 ]
 ```
 
@@ -55,9 +88,9 @@ Dòng "Phát hiện kháng rifampicin" trên phiếu Xpert làm thay đổi phá
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Kháng thuốc mắc phải | Do người bệnh không uống thuốc | Kháng thuốc được chọn lọc trong khi điều trị, thường do lỗi hệ thống như sai phác đồ hay thiếu thuốc |
-| Kháng thuốc lây truyền | Hiếm gặp | Nhiễm chủng đã kháng sẵn; con đường chính hiện nay |
-| XDR-TB | Kháng tất cả các thuốc | Tiền siêu kháng kèm kháng bedaquiline hoặc linezolid (định nghĩa 2021) |
+| Kháng thuốc mắc phải | Do người bệnh không uống thuốc | Kháng thuốc được chọn lọc trong quá trình điều trị, thường do lỗi hệ thống như kê sai phác đồ hoặc thiếu thuốc |
+| Kháng thuốc lây truyền | Hiếm gặp | Nhiễm phải chủng vốn đã kháng thuốc. Đây là con đường chính hiện nay |
+| Lao siêu kháng | Kháng tất cả các thuốc | Lao tiền siêu kháng kèm kháng bedaquiline hoặc linezolid, theo định nghĩa năm 2021 |
 
 ## Đọc thêm
 

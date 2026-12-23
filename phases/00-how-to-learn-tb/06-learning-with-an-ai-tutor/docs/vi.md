@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một đồng nghiệp hỏi chatbot về phác đồ MDR-TB hiện hành. Nó trả lời trôi chảy, một đoạn văn tự tin, một tài liệu tham khảo nghe rất hợp lý và một liều thuốc. Phác đồ nó nêu đã bị thay thế ba năm trước, tài liệu tham khảo không tồn tại, và liều thì sai với trẻ em.
+Khi được hỏi về phác đồ lao đa kháng (MDR-TB) thuốc (MDR-TB) hiện hành, một mô hình ngôn ngữ có thể trả lời trôi chảy, kèm một tài liệu tham khảo nghe hợp lý và một liều thuốc cụ thể. Trên thực tế, phác đồ được nêu đã bị thay thế từ ba năm trước, tài liệu tham khảo không tồn tại và liều dùng sai đối với trẻ em.
 
-Mô hình ngôn ngữ nay đã là một phần của cách người ta học y, kể cả khóa học này. Dùng cẩu thả, chúng tạo ra lỗi sai được viết rất đẹp và rất tự tin. Dùng cẩn thận, chúng là người bạn học tốt nhất mà phần lớn chúng ta từng có. Khác biệt nằm hoàn toàn ở cách bạn dùng.
+Mô hình ngôn ngữ đã trở thành một phần của việc học trong y khoa, kể cả trong khóa học này. Nếu dùng thiếu thận trọng, chúng tạo ra những câu trả lời sai nhưng được trình bày rất thuyết phục. Nếu dùng đúng cách, đây là công cụ hỗ trợ học tập hiệu quả. Khác biệt nằm ở cách sử dụng.
 
 ## Khái niệm
 
@@ -28,7 +28,7 @@ Những cách dùng tốt khi học về lao:
 - **Tạo câu hỏi luyện tập** về một chủ đề, rồi tranh luận với đáp án của nó.
 - **Dịch thuật ngữ** giữa tin sinh học, vi sinh và lâm sàng — chính là nội dung bài 00-05.
 - **Viết nháp**, rồi tự biên tập: một bản tóm tắt, một slide giảng dạy, một lá thư.
-- **Tìm tên của thứ bạn mô tả được nhưng không gọi tên được.** "Xét nghiệm mà ta nhuộm màu rồi vi khuẩn lao vẫn giữ màu đỏ sau khi tẩy bằng cồn acid."
+- **Tìm tên của thứ bạn mô tả được nhưng không gọi tên được.** "Xét nghiệm trong đó vi khuẩn lao vẫn giữ màu đỏ sau khi tẩy bằng cồn acid."
 
 ### Chúng kém ở đâu, và vì sao
 
@@ -60,9 +60,9 @@ Không hợp lý: hỏi nó phác đồ hiện hành là gì rồi làm theo câ
 
 ## Trong thực tế
 
-Bạn hỏi một mô hình về điều trị cho phụ nữ mang thai bị MDR-TB. Nó trả lời rõ ràng, nêu BPaLM.
+Khi được hỏi về điều trị lao đa kháng thuốc ở phụ nữ mang thai, mô hình trả lời rõ ràng và đề xuất phác đồ BPaLM.
 
-Hãy đối chiếu với bài 13-06 và hướng dẫn Mô-đun 4 hiện hành: dữ liệu về pretomanid trong thai kỳ còn hạn chế, và BPaLM không phải lựa chọn đầu tay thông thường. Câu trả lời của mô hình trôi chảy, có cấu trúc, và sai đúng ở chỗ quan trọng. Bước tiếp theo hữu ích không phải là bỏ công cụ, mà là hỏi: "Có bằng chứng gì về pretomanid trong thai kỳ, và WHO nói gì?" — rồi đi đọc xem WHO nói gì.
+Đối chiếu với bài 13-06 và hướng dẫn Mô-đun 4 hiện hành cho thấy dữ liệu về pretomanid trong thai kỳ còn hạn chế, và BPaLM không phải lựa chọn đầu tay thông thường trong tình huống này. Câu trả lời của mô hình trôi chảy và có cấu trúc, nhưng sai ở điểm quan trọng nhất. Cách xử lý phù hợp không phải là bỏ công cụ, mà là đặt câu hỏi: "Có bằng chứng gì về pretomanid trong thai kỳ và WHO khuyến cáo thế nào?", rồi tra cứu trực tiếp tài liệu của WHO.
 
 ## Ý chính
 
@@ -74,7 +74,7 @@ Hãy đối chiếu với bài 13-06 và hướng dẫn Mô-đun 4 hiện hành:
 
 ## Thuật ngữ chính
 
-**Hallucinated citation** (trích dẫn bịa), **training cutoff** (mốc cắt dữ liệu huấn luyện), **premise acceptance** (chấp nhận tiền đề), **information governance** (quản trị thông tin), **verification** (kiểm chứng).
+**Trích dẫn bịa (hallucinated citation)**, **mốc cắt dữ liệu huấn luyện (training cutoff)**, **chấp nhận tiền đề), **information governance** (quản trị thông tin), **verification** (kiểm chứng).
 
 
 ## Tự kiểm tra

@@ -37,6 +37,23 @@ This is a reminder that in TB, "resistance to infection" and "resistance to dise
 {"prompt": "Match each observation to its level of genetic effect.", "pairs": [["Disseminated BCG disease in a healthy-seeming child", "Rare variant, very large effect (MSMD)"], ["A GWAS hit with odds ratio 1.2 that does not replicate", "Common variant, small effect"], ["Persistent TST negativity despite years of exposure", "A separate phenotype with its own loci"], ["Complete IFNGR1 deficiency", "Proof that the IFN-gamma axis is necessary in humans"], ["Family clustering of NTM lung disease", "Suggested heritable susceptibility, mechanism unclear"]]}
 ```
 
+### Why there is still no genetic risk score for TB
+
+Polygenic risk scores are routine in cardiovascular and metabolic medicine. A 2025 review explains why none exists for tuberculosis.
+
+The genetic architecture has two parts. **Rare variants of high penetrance** cause monogenic susceptibility; *TYK2* P1104A is the clearest example. But most inherited risk comes from the **cumulative effect of many common variants**, each small, which is exactly the situation a polygenic score is designed for. Despite that, **no polygenic risk score for TB susceptibility has been consistently validated**.
+
+The obstacles are instructive because they are the same ones that trouble any genetic study of this disease:
+
+- **Phenotypic heterogeneity.** "TB" covers pulmonary and extrapulmonary disease, a spectrum of severity, and outcomes that depend on treatment. Cases defined differently are not the same phenotype.
+- **Control definition.** A control who tests negative may be a resister, or may simply never have been exposed. Those are different biology grouped under one label.
+- **Population specificity.** Host and pathogen have co-evolved regionally, so a variant that matters in one population may be irrelevant in another. A score built elsewhere should not be assumed to transfer to a Vietnamese population.
+- **Previous GWAS have been sparse and incongruent**, with results that do not replicate.
+
+The practical reading: when a paper reports a genetic association with TB, check how cases and controls were defined and in which population, before checking the p value.
+
+*Source: Dashian MA et al. Genetic Susceptibility to Tuberculosis and the Utility of Polygenic Scores in Population Stratification. 2025. [PMID 41096810](https://pubmed.ncbi.nlm.nih.gov/41096810/)*
+
 ## See it in practice
 
 - **Do not order genetic testing routinely.** For ordinary TB in an adult, host genotype changes nothing you would do.

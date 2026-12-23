@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Bạn đã bắt đầu điều trị. Giờ phải trả lời hai câu hỏi, lặp đi lặp lại trong nhiều tháng: **thuốc có hiệu quả không**, và **thuốc có đang gây hại không**. Bài này nói về câu hỏi thứ nhất. Các xét nghiệm bạn có đều không hoàn hảo, và mỗi xét nghiệm trả lời một câu hơi khác câu bạn đang hỏi.
 
@@ -47,8 +47,8 @@ Nghi ngờ thất bại khi nuôi cấy còn dương ở tháng 4 trở đi, khi
 Trước khi kết luận là kháng thuốc, hãy kiểm tra ba thứ trông y hệt kháng thuốc:
 
 1. **Tuân thủ.** Đếm viên, hồ sơ điều trị có giám sát qua video, trò chuyện thẳng thắn.
-2. **Hấp thu.** Nôn, tiêu chảy nặng, ruột ngắn, đái tháo đường không kiểm soát, bệnh lý ruột do HIV. Đây chính là lý do của therapeutic drug monitoring (theo dõi nồng độ thuốc).
-3. **Chẩn đoán đúng.** Có phần nào là bệnh phổi mạn tính, aspergilloma (u nấm), giãn phế quản, hay nontuberculous mycobacteria thay vì lao đang thất bại không?
+2. **Hấp thu.** Nôn, tiêu chảy nặng, ruột ngắn, đái tháo đường không kiểm soát, bệnh lý ruột do HIV. Đây chính là lý do của theo dõi nồng độ thuốc (therapeutic drug monitoring).
+3. **Chẩn đoán đúng.** Có phần nào là bệnh phổi mạn tính, u nấm (aspergilloma), giãn phế quản, hay vi khuẩn lao không điển hình (nontuberculous mycobacteria) thay vì lao đang thất bại không?
 
 Sau đó mới làm lại kháng sinh đồ.
 

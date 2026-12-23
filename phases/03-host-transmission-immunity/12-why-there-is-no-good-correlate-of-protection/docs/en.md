@@ -40,6 +40,20 @@ A prospective cohort of South African adolescents identified a **16-gene blood R
 {"prompt": "Put these in order, from what we can measure confidently to what we cannot measure at all.", "items": ["Whether a person has been infected (IGRA, TST)", "Whether a person is at raised risk of progressing in the next year (RNA signature)", "Whether a vaccine boosted a particular immune response", "Whether a person is protected against future disease"]}
 ```
 
+### The Th1 hypothesis, finally measured
+
+For thirty years the working assumption was that antigen-specific Th1 cytokines, meaning interferon gamma, interleukin-2 and tumour necrosis factor alpha, and especially polyfunctional T cells making more than one of them, would turn out to be the correlate of protection. A 2026 systematic review and meta-analysis tested that assumption against prospective human data.
+
+From 1,268 records, 10 studies qualified. In the primary analysis of progression to active TB disease across 6 studies, the pooled odds ratios for interferon gamma, interleukin-2, tumour necrosis factor alpha and polyfunctional responses were **all close to 1.0, in the range 0.97 to 1.11**, with confidence intervals spanning the null and heterogeneity of **I² = 0%**.
+
+That last figure deserves attention. Low heterogeneity with a null result is not a failure to detect an effect through noise. The studies agree with each other, and what they agree on is the absence of an association.
+
+The secondary analysis of sustained IGRA conversion across 5 studies found a consistent but modest trend: pooled odds ratios 1.13 for interferon gamma and 1.07 for interleukin-2, with confidence intervals still including 1.0.
+
+The authors' conclusion is the one this lesson rests on: peripheral Th1 cytokine magnitude, singly or as a polyfunctional profile, is **not a reliable standalone correlate of protection**. These responses track immune activation from recent antigen exposure, which is a marker of infection risk, not of protection. The field has to look beyond cytokine levels in blood.
+
+*Sources: Lin T et al. Antigen-specific Th1 cytokine markers and protection against tuberculosis: a systematic review and meta-analysis. 2026. [PMID 41798754](https://pubmed.ncbi.nlm.nih.gov/41798754/) · Wang J et al. Immune correlates of protection as a game changer in tuberculosis vaccine development. 2024. [PMID 39478007](https://pubmed.ncbi.nlm.nih.gov/39478007/)*
+
 ## See it in practice
 
 - **Every TB vaccine trial needs a clinical endpoint.** Without a correlate, there is no shortcut: you must follow thousands of people for years and count cases.

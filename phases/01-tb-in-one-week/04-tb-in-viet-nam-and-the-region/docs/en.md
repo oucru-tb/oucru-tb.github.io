@@ -21,6 +21,18 @@ Key features of TB in Viet Nam (check the latest [WHO country profile](https://w
 - **Lineage mix.** Lineage 2 (the Beijing family) is very common and associated with drug resistance in many studies; Lineage 1 (East-African-Indian) is also frequent, especially in the south.
 - **Organised programme.** The National TB Programme (Chương trình Chống lao Quốc gia) runs a network from national to commune level, with provincial lung hospitals and laboratories.
 
+### Viet Nam in its region: three WHO assessments
+
+Between 2022 and 2025 the WHO Western Pacific Regional Office assessed diagnostics, preventive treatment and social protection across the region's high-burden countries. Viet Nam is in all three. The comparisons place national practice in context.
+
+**Diagnostic services (2024 assessment, seven countries: Cambodia, China, Lao PDR, Mongolia, Papua New Guinea, the Philippines, Viet Nam).** National guidelines in every country place Xpert as the initial test for everyone with presumptive TB, **except Viet Nam**, whose guidelines differ at this point. Truenat MTB Plus is available in Cambodia, the Philippines, Papua New Guinea and Viet Nam, typically through donors such as USAID or through research partnerships rather than as part of routine procurement. Donor-dependent supply is a specific vulnerability: a test available this year through a project may not be available next year.
+
+**Preventive treatment (2015 to 2023 programme data, same seven countries).** Six of seven have issued national guidelines and five now offer shorter rifapentine- or rifampicin-based regimens. All seven cover household contacts under 5 years of bacteriologically confirmed pulmonary TB. Five, including Viet Nam, extend eligibility to contacts aged 5 and over, adolescents and adults. Chest radiography to rule out disease is used mainly for contacts aged 5 and over in the Philippines and Viet Nam. The tuberculin skin test is available in four countries including Viet Nam, while IGRA is offered only in China and Mongolia.
+
+**Social protection (baseline assessment 2022 to 2023 in Mongolia, Lao PDR, the Philippines, Cambodia, Viet Nam).** This was the region's first such assessment. In Viet Nam the National Tuberculosis Programme established the **PASTB charity fund in 2018** to reduce financial barriers to care and support adherence. The assessment identified recurring implementation problems, including difficulty establishing eligibility for disability grants in Lao PDR, Cambodia and Viet Nam, and the need to register and often pay fees to access existing benefits, as with social health insurance in Viet Nam.
+
+*Sources: MacLean EL et al. Progress in tuberculosis diagnosis and laboratory services in the Western Pacific Region. 2026. [PMID 42152159](https://pubmed.ncbi.nlm.nih.gov/42152159/) · Oh KH et al. Progress and challenges in tuberculosis preventive treatment in the Western Pacific Region. 2025. [PMID 40890887](https://pubmed.ncbi.nlm.nih.gov/40890887/) · Boccia D et al. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region. 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/)*
+
 ## See it in practice
 
 The **ACT3 trial** in Cà Mau province tested community-wide screening: every adult was offered sputum testing with Xpert, regardless of symptoms, every year for 3 years. After 4 years, TB prevalence was about 44% lower in intervention communities than in control communities (Marks et al., *NEJM* 2019). The trial influenced WHO guidance on systematic screening.

@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Hai bài báo đưa ra kết luận trái ngược nhau về cùng một xét nghiệm. Một bài nói độ nhạy 89%, bài kia nói 61%. Không bài nào gian lận. Cả hai có thể đều đúng, với quần thể mà chúng nghiên cứu.
+Hai bài báo đưa ra kết luận trái ngược về cùng một xét nghiệm: một bài báo độ nhạy 89%, bài kia báo 61%. Không bài nào có sai sót về trung thực khoa học. Cả hai đều có thể đúng, mỗi bài đúng với quần thể mà nghiên cứu đó thực hiện.
 
-Thẩm định không phải là quyết định một bài báo tốt hay dở. Nó là việc xác định **nghiên cứu đó thực sự trả lời câu hỏi gì, và cho ai.**
+Thẩm định bằng chứng không nhằm kết luận một bài báo tốt hay dở, mà nhằm xác định **nghiên cứu đó trả lời câu hỏi gì và áp dụng cho quần thể nào.**
 
 ## Khái niệm
 
@@ -49,7 +49,7 @@ Mỗi loại nghiên cứu có một bảng kiểm mà tác giả lẽ ra phải
 
 ### Non-inferiority, nói ngắn gọn
 
-Phần lớn thử nghiệm phác đồ lao là thử nghiệm non-inferiority (không thua kém): chúng hỏi phác đồ mới có kém hơn phác đồ chuẩn quá một ngưỡng định trước hay không. Hai điều rút ra. "Không thua kém" không có nghĩa là "tốt bằng", và ngưỡng đó là một phán đoán được đưa ra trước khi thử nghiệm bắt đầu. Ngưỡng 6,6 điểm phần trăm là biện minh được cho một phác đồ ngắn hơn, an toàn hơn; cùng ngưỡng đó sẽ không biện minh được cho một phác đồ độc hơn.
+Phần lớn thử nghiệm phác đồ lao là thử nghiệm không thua kém (non-inferiority): chúng hỏi phác đồ mới có kém hơn phác đồ chuẩn quá một ngưỡng định trước hay không. Hai điều rút ra. "Không thua kém" không có nghĩa là "tốt bằng", và ngưỡng đó là một phán đoán được đưa ra trước khi thử nghiệm bắt đầu. Ngưỡng 6,6 điểm phần trăm là biện minh được cho một phác đồ ngắn hơn, an toàn hơn; cùng ngưỡng đó sẽ không biện minh được cho một phác đồ độc hơn.
 
 ### Những cái bẫy riêng của lĩnh vực lao
 
@@ -62,7 +62,7 @@ Phần lớn thử nghiệm phác đồ lao là thử nghiệm non-inferiority (
 
 Một bài báo cho biết một xét nghiệm sàng lọc mới có độ nhạy 95% và độ đặc hiệu 70% với bệnh lao. Nghiên cứu tiến hành trên người bệnh nội trú tại bệnh viện tuyến cuối, nơi 38% người được xét nghiệm mắc lao.
 
-Trong một chương trình sàng lọc cộng đồng nơi 1% mắc lao, cùng xét nghiệm đó với cùng độ nhạy và độ đặc hiệu sẽ cho khoảng 30 ca dương tính giả trên mỗi ca dương tính thật. Không có gì ở xét nghiệm thay đổi; quần thể mới thay đổi. Đó là cách đọc sai phổ biến nhất của một bài báo chẩn đoán.
+Trong một chương trình sàng lọc cộng đồng với tỷ lệ mắc lao 1%, cùng xét nghiệm đó, với cùng độ nhạy và độ đặc hiệu, sẽ cho khoảng 30 ca dương tính giả trên mỗi ca dương tính thật. Bản thân xét nghiệm không thay đổi, chỉ quần thể thay đổi. Đây là sai sót phổ biến nhất khi đọc một nghiên cứu về xét nghiệm chẩn đoán.
 
 ## Ý chính
 

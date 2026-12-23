@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "A paper shows BCG increases H3K4me3 at cytokine promoters in monocytes. What else is needed to claim trained immunity?",
-    "vi": "Một bài báo cho thấy BCG làm tăng H3K4me3 tại promoter của các gene cytokine trong bạch cầu đơn nhân. Còn cần gì nữa để tuyên bố là trained immunity?"
+    "vi": "Một bài báo cho thấy BCG làm tăng H3K4me3 tại promoter của các gene cytokine trong bạch cầu đơn nhân. Còn cần gì nữa để tuyên bố là miễn dịch huấn luyện (trained immunity)?"
    },
    "options": {
     "en": [
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "Why does trained immunity complicate the search for a correlate of protection in TB?",
-    "vi": "Vì sao trained immunity làm phức tạp việc đi tìm chỉ dấu tương quan bảo vệ trong lao?"
+    "vi": "Vì sao miễn dịch huấn luyện (trained immunity) làm phức tạp việc đi tìm chỉ dấu tương quan bảo vệ trong lao?"
    },
    "options": {
     "en": [

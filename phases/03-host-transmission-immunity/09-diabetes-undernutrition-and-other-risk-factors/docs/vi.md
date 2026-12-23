@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Hai người hít phải cùng những trực khuẩn ấy trong cùng một căn phòng. Một người dọn sạch được. Người kia tám tháng sau có lao thể hang. Vi khuẩn giống hệt nhau. Khác biệt nằm ở ký chủ, và phần lớn khác biệt đó đo được từ trước khi ai đó đổ bệnh.
+Hai người hít phải cùng một nguồn trực khuẩn trong cùng một căn phòng. Một người loại trừ được vi khuẩn. Người còn lại mắc lao thể hang sau tám tháng. Vi khuẩn giống hệt nhau, nên khác biệt nằm ở phía ký chủ, và phần lớn khác biệt này đo được từ trước khi bệnh xuất hiện.
 
 ## Khái niệm
 
@@ -30,9 +30,9 @@ Các yếu tố nguy cơ tiến triển từ nhiễm sang bệnh không phải m
 
 **Đái tháo đường.** Một tổng quan hệ thống 13 nghiên cứu quan sát, trên hơn 1,7 triệu người tham gia và 17.698 ca lao, tìm thấy nguy cơ tương đối là **3,11** (KTC 95% 2,27 đến 4,26) trong các nghiên cứu thuần tập. Các nghiên cứu bệnh chứng không đồng nhất, tỷ số chênh từ 1,16 đến 7,83. Đây là một nguy cơ tương đối vừa phải gắn với một bệnh rất phổ biến, nên tác động ở mức quần thể là lớn.
 
-**Thiếu dinh dưỡng.** Mối liên hệ với body mass index (chỉ số khối cơ thể, BMI) sạch sẽ đến bất ngờ. Qua sáu nghiên cứu thuần tập ở các bối cảnh khác nhau, tỷ lệ mới mắc lao giảm theo **log tuyến tính** với BMI trong khoảng 18,5 đến 30 kg/m², trung bình **giảm 13,8% số ca mới mắc cho mỗi đơn vị BMI** (KTC 95% 13,4 đến 14,2). Dưới 18,5 và trên 30 thì mối liên hệ kém chắc chắn hơn.
+**Thiếu dinh dưỡng.** Mối liên hệ với chỉ số khối cơ thể (BMI) sạch sẽ đến bất ngờ. Qua sáu nghiên cứu thuần tập ở các bối cảnh khác nhau, tỷ lệ mới mắc lao giảm theo **log tuyến tính** với BMI trong khoảng 18,5 đến 30 kg/m², trung bình **giảm 13,8% số ca mới mắc cho mỗi đơn vị BMI** (KTC 95% 13,4 đến 14,2). Dưới 18,5 và trên 30 thì mối liên hệ kém chắc chắn hơn.
 
-Thử nghiệm RATIONS sau đó kiểm tra xem mối liên hệ này có phải nhân quả không. Tại Jharkhand, Ấn Độ, người sống cùng nhà với bệnh nhân lao phổi được phân nhóm ngẫu nhiên theo cụm để nhận hoặc không nhận khẩu phần ăn hằng tháng. Trong 10.345 người tiếp xúc, 218 người mắc lao trong 21.869 người-năm theo dõi. Can thiệp làm giảm **39% số ca lao mọi thể** (IRR hiệu chỉnh 0,61; KTC 95% 0,43 đến 0,85) và **48% số ca lao phổi có khẳng định vi sinh**. Cần hỗ trợ khoảng 30 hộ gia đình để ngăn được một ca bệnh. Một đính chính cho bài báo đã được đăng năm 2024.
+Thử nghiệm RATIONS sau đó kiểm tra xem mối liên hệ này có phải nhân quả không. Tại Jharkhand, Ấn Độ, người sống cùng nhà với người bệnh lao phổi được phân nhóm ngẫu nhiên theo cụm để nhận hoặc không nhận khẩu phần ăn hằng tháng. Trong 10.345 người tiếp xúc, 218 người mắc lao trong 21.869 người-năm theo dõi. Can thiệp làm giảm **39% số ca lao mọi thể** (IRR hiệu chỉnh 0,61; KTC 95% 0,43 đến 0,85) và **48% số ca lao phổi có khẳng định vi sinh**. Cần hỗ trợ khoảng 30 hộ gia đình để ngăn được một ca bệnh. Một đính chính cho bài báo đã được đăng năm 2024.
 
 Đó là một trong những kết quả quan trọng nhất của lĩnh vực lao trong thập kỷ qua, và nó nói về cái ăn chứ không phải thuốc.
 
@@ -43,6 +43,22 @@ Hút thuốc, ô nhiễm không khí trong nhà do đun nấu bằng nhiên li�
 ```calc
 pre-test-probability
 ```
+
+### Hai tổng quan Cochrane, hai con số, và mức độ tin cậy của chúng
+
+Các yếu tố nguy cơ thường được trích dẫn dưới dạng một hệ số đơn giản. Hai tổng quan Cochrane năm 2024 về giá trị tiên lượng cung cấp cả con số lẫn mức độ tin cậy của con số đó.
+
+**Thiếu dinh dưỡng.** 51 nghiên cứu thuần tập, hơn 27 triệu người tham gia, thời gian theo dõi trung vị 3,5 năm. Thiếu dinh dưỡng có thể làm tăng nguy cơ mắc bệnh lao, tỷ số nguy cơ **2,23** (khoảng tin cậy 95% từ 1,83 đến 2,72; 23 nghiên cứu, 2.883.266 người tham gia). Mức độ tin cậy của bằng chứng: **thấp**, do nguy cơ sai lệch ở mức trung bình và do tính không nhất quán giữa các nghiên cứu. Nếu chỉ xét các nghiên cứu theo dõi dưới 10 năm, ước tính nhất quán hơn, tỷ số nguy cơ 2,02 (khoảng tin cậy 95% từ 1,74 đến 2,34), mức độ tin cậy **trung bình**.
+
+**Đái tháo đường.** 48 nghiên cứu thuần tập, hơn 61 triệu người tham gia, thời gian theo dõi trung vị 5 năm. Đái tháo đường có thể làm tăng nguy cơ mắc bệnh lao, tỷ số nguy cơ **1,90** (khoảng tin cậy 95% từ 1,51 đến 2,40; 10 nghiên cứu, 11.713.023 người tham gia), mức độ tin cậy **thấp**. Với thời gian theo dõi dưới 10 năm, tỷ số nguy cơ 1,52 (khoảng tin cậy 95% từ 1,47 đến 1,57), mức độ tin cậy **trung bình**. Quy về con số tuyệt đối, trên nền tỷ lệ 129 ca trên 100.000 dân, mức tăng này tương ứng với **102 ca mắc thêm trên 100.000 dân** (từ 59 đến 153 ca).
+
+Ba điểm cần rút ra:
+
+- **Cần đọc khoảng dự đoán, không chỉ khoảng tin cậy.** Với thiếu dinh dưỡng, khoảng dự đoán chạy từ 0,98 đến 5,05; với đái tháo đường, từ 0,83 đến 4,39. Cả hai đều bao trùm giá trị 1. Nghĩa là một nghiên cứu mới trên một quần thể mới hoàn toàn có thể không tìm thấy mối liên quan nào. Ước tính gộp mô tả các nghiên cứu đã thực hiện, không dự báo kết quả tại địa bàn của bạn.
+- **Con số tuyệt đối làm thay đổi cách thảo luận.** Tỷ số nguy cơ 1,90 nghe rất lớn, nhưng con số 102 ca mắc thêm trên 100.000 dân mỗi năm mới cho cán bộ chương trình biết việc sàng lọc sẽ thu được gì.
+- **Chất lượng bằng chứng không đồng đều.** Trong tổng quan về đái tháo đường, chỉ 12 trên 48 nghiên cứu khẳng định bệnh lao bằng nuôi cấy hoặc bằng xét nghiệm phân tử nhanh được WHO khuyến cáo. Chỉ một nghiên cứu đến từ khu vực châu Phi, trong khi 19 nghiên cứu từ Trung Quốc và 8 nghiên cứu từ Hàn Quốc, với các khoảng thời gian chồng lấn nhau.
+
+*Nguồn: Franco JV và cộng sự. Undernutrition as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 38860538](https://pubmed.ncbi.nlm.nih.gov/38860538/) · Franco JV và cộng sự. Diabetes as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 39177079](https://pubmed.ncbi.nlm.nih.gov/39177079/)*
 
 ## Trong thực tế
 
@@ -69,9 +85,9 @@ pre-test-probability
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
-| Relative risk (nguy cơ tương đối) | Mức độ nguy hiểm | Cao gấp bao nhiêu lần so với người không có yếu tố đó |
-| Population attributable fraction (phần nguy cơ quy thuộc quần thể) | Giống nguy cơ tương đối | Tỷ lệ ca bệnh sẽ tránh được nếu loại bỏ yếu tố đó; còn phụ thuộc tỷ lệ hiện mắc |
-| Undernutrition (thiếu dinh dưỡng) | Gầy | Một trạng thái đo được, ở đây đo bằng BMI, có liên hệ nhân quả với số ca lao mới |
+| Nguy cơ tương đối (Relative risk) | Mức độ nguy hiểm | Cao gấp bao nhiêu lần so với người không có yếu tố đó |
+| Phần nguy cơ quy thuộc quần thể (Population attributable fraction) | Giống nguy cơ tương đối | Tỷ lệ ca bệnh sẽ tránh được nếu loại bỏ yếu tố đó; còn phụ thuộc tỷ lệ hiện mắc |
+| Thiếu dinh dưỡng (undernutrition) | Gầy | Một trạng thái đo được, ở đây đo bằng BMI, có liên hệ nhân quả với số ca lao mới |
 
 ## Đọc thêm
 

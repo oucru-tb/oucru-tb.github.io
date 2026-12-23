@@ -8,46 +8,58 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Nhân viên mới thường coi việc điều trị lao là một bộ quy tắc cố định: bốn thuốc, sáu tháng, xét nghiệm đờm. Không biết lịch sử thì khó hiểu vì sao có những quy tắc đó, vì sao một số đang thay đổi nhanh và vì sao kháng thuốc luôn theo sau mỗi thuốc mới. Lịch sử là cách nhanh nhất để hiểu hướng dẫn hiện nay.
+Nhân viên mới thường xem điều trị bệnh lao là một bộ quy định cố định: bốn thuốc, sáu tháng, xét nghiệm đờm. Nếu không nắm được lịch sử, người học khó hiểu cơ sở của các quy định này, lý do một số quy định đang thay đổi nhanh và vì sao tình trạng kháng thuốc luôn xuất hiện sau mỗi thuốc mới. Tìm hiểu lịch sử là cách nhanh nhất để hiểu các hướng dẫn hiện hành.
 
 ## Khái niệm
 
 ```order
-{"prompt": "Sắp xếp các mốc sau theo thời gian.", "items": ["Koch xác định trực khuẩn lao (1882)", "Lần đầu sử dụng vắc-xin BCG (1921)", "Streptomycin được thử trong thử nghiệm ngẫu nhiên có đối chứng đầu tiên (1948)", "Isoniazid được đưa vào sử dụng (1952)", "Điều trị ngắn hạn dựa trên rifampicin được chứng minh qua thử nghiệm (thập niên 1970)", "WHO tuyên bố lao là tình trạng khẩn cấp toàn cầu (1993)", "WHO khuyến cáo Xpert MTB/RIF (2010)", "WHO khuyến cáo phác đồ BPaLM 6 tháng cho MDR-TB (lao đa kháng) (2022)"], "explain": "Hãy chú ý quy luật: mỗi thuốc mới khi dùng đơn độc đều dẫn đến kháng thuốc, từ đó ra đời điều trị phối hợp."}
+{"prompt": "Sắp xếp các mốc sau theo thời gian.", "items": ["Koch xác định trực khuẩn lao (1882)", "Lần đầu sử dụng vắc-xin BCG (1921)", "Streptomycin được thử trong thử nghiệm ngẫu nhiên có đối chứng đầu tiên (1948)", "Isoniazid được đưa vào sử dụng (1952)", "Điều trị ngắn hạn dựa trên rifampicin được chứng minh qua thử nghiệm (thập niên 1970)", "WHO tuyên bố lao là tình trạng khẩn cấp toàn cầu (1993)", "WHO khuyến cáo Xpert MTB/RIF (2010)", "WHO khuyến cáo phác đồ BPaLM 6 tháng cho lao đa kháng (MDR-TB) (2022)"], "explain": "Quy luật cần chú ý: mỗi thuốc mới khi dùng đơn độc đều dẫn đến kháng thuốc. Từ đó hình thành nguyên tắc điều trị phối hợp."}
 ```
 
 | Thời kỳ | Thay đổi chính | Bài học hôm nay |
 | --- | --- | --- |
-| Trước thập niên 1940 | Viện điều dưỡng, nghỉ ngơi, liệu pháp xẹp phổi | Cách ly và dinh dưỡng có ích, nhưng một nửa người bệnh lao hoạt động tử vong |
-| 1944 đến 1952 | Streptomycin, PAS, isoniazid | Thuốc đơn độc chọn lọc chủng kháng trong vài tháng; phối hợp thuốc ngăn được điều này |
-| 1960 đến 1980 | Rifampicin và pyrazinamide cho phép điều trị 6 tháng | Rifampicin là xương sống; mất rifampicin (kháng rifampicin) thay đổi mọi thứ |
-| Thập niên 1990 | Chiến lược DOTS, đại dịch HIV, các ổ dịch MDR-TB | Chương trình, không chỉ thuốc, quyết định kết quả |
+| Trước thập niên 1940 | Viện điều dưỡng, nghỉ ngơi, liệu pháp xẹp phổi | Cách ly và dinh dưỡng có ích, nhưng khoảng một nửa số người mắc lao hoạt động vẫn tử vong |
+| 1944 đến 1952 | Streptomycin, PAS, isoniazid | Dùng thuốc đơn độc chọn lọc chủng kháng thuốc trong vài tháng. Phối hợp thuốc ngăn được hiện tượng này |
+| 1960 đến 1980 | Rifampicin và pyrazinamide cho phép điều trị 6 tháng | Rifampicin là thuốc nền tảng. Khi vi khuẩn kháng rifampicin, toàn bộ hướng điều trị thay đổi |
+| Thập niên 1990 | Chiến lược DOTS, đại dịch HIV, các ổ dịch lao đa kháng | Kết quả điều trị do chương trình chống lao quyết định, không chỉ do thuốc |
 | Thập niên 2010 | Xpert, bedaquiline, delamanid | Chẩn đoán phân tử nhanh và các thuốc lao mới đầu tiên sau 40 năm |
-| Thập niên 2020 | BPaLM, phác đồ 4 tháng, BDLLfxC (2025), kháng sinh đồ kiểu gen | Điều trị lao kháng thuốc giảm từ khoảng 2 năm xuống 6 tháng |
+| Thập niên 2020 | BPaLM, phác đồ 4 tháng, BDLLfxC (2025), kháng sinh đồ kiểu gen | Thời gian điều trị lao kháng thuốc giảm từ khoảng 2 năm xuống còn 6 tháng |
 
-Bài giảng ngày **24/3/1882**, khi Robert Koch công bố trực khuẩn lao, được kỷ niệm hằng năm là Ngày Thế giới phòng chống lao.
+Ngày **24/3/1882**, Robert Koch công bố phát hiện trực khuẩn lao. Ngày này được kỷ niệm hằng năm là Ngày Thế giới phòng chống lao.
+
+### Vì sao phác đồ điều trị vẫn chưa ngắn lại được bao nhiêu
+
+Một bài tổng quan năm 2026 về quá trình phát triển điều trị lao mô tả lịch sử này như một nghịch lý. Hóa trị liệu lao từng là thành tựu lớn của y học hiện đại. Tuy nhiên, **phác đồ hàng một hiện nay về cơ bản không khác phác đồ được đưa vào sử dụng cách đây hơn năm mươi năm**, và vẫn cần tối thiểu sáu tháng điều trị phối hợp nhiều thuốc để đạt khỏi bệnh bền vững. Các thuốc mới có hiệu lực trên lao kháng thuốc đang xuất hiện, nhưng **việc đưa chúng vào những phác đồ ngắn hơn và hiệu quả hơn vẫn rất khó khăn**.
+
+Lập luận trung tâm của bài tổng quan giải thích nguyên nhân. Hóa trị liệu phối hợp được xây dựng theo kinh nghiệm, với hai mục tiêu: ngăn thất bại điều trị do kháng thuốc và giữ độc tính ở mức chấp nhận được. Quá trình theo đuổi hai mục tiêu đó đã phát hiện ra một điều mà những người xây dựng phác đồ ban đầu không nhắm tới. **Yếu tố quyết định thời gian điều trị không phải chỉ là hiệu lực diệt khuẩn.** Các đặc tính khác của thuốc cũng quan trọng: thuốc phân bố vào tổn thương như thế nào, sinh lý của tổn thương tác động lên thuốc ra sao, và các quần thể vi khuẩn tại đó đang nhân lên hay đang ở trạng thái tồn lưu.
+
+Điều này đặt lại một câu hỏi xuyên suốt khóa học. Câu hỏi "vì sao phải sáu tháng?" không được trả lời bằng khả năng diệt khuẩn của thuốc trong ống nghiệm, mà bằng việc thuốc đi tới đâu, vi khuẩn đang ở trạng thái nào khi thuốc tới, và quần thể nào còn sống sót.
+
+Điều này cũng giải thích vì sao một thuốc mới có hoạt tính rất tốt trong phòng thí nghiệm không tự động rút ngắn được thời gian điều trị, và vì sao chỉ có thử nghiệm trên cả phác đồ, chứ không phải thử nghiệm từng thuốc riêng lẻ, mới trả lời được câu hỏi đó.
+
+*Nguồn: Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. Cold Spring Harb Perspect Med 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/)*
 
 ## Trong thực tế
 
-- Quy tắc "không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại" bắt nguồn từ thời streptomycin.
-- Thử nghiệm streptomycin năm 1948 của Hội đồng Nghiên cứu Y khoa Anh thường được coi là thử nghiệm ngẫu nhiên có đối chứng hiện đại đầu tiên. Nghiên cứu lao vẫn định hình cách tiến hành thử nghiệm.
-- Các phác đồ rút ngắn ngày nay dựa trên hàng chục năm thử nghiệm, thường là thử nghiệm không kém hơn (Giai đoạn 12).
+- Quy tắc "không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại" có từ thời streptomycin.
+- Thử nghiệm streptomycin năm 1948 của Hội đồng Nghiên cứu Y khoa Anh thường được coi là thử nghiệm ngẫu nhiên có đối chứng hiện đại đầu tiên. Nghiên cứu về bệnh lao đến nay vẫn định hình cách thiết kế và tiến hành thử nghiệm lâm sàng.
+- Các phác đồ rút ngắn hiện nay dựa trên hàng chục năm thử nghiệm lâm sàng, phần lớn theo thiết kế không thua kém (Giai đoạn 12).
 
 ## Ý chính
 
-- Đơn trị liệu gây kháng thuốc. Phối hợp thuốc là nguyên tắc cốt lõi.
-- Rifampicin giúp điều trị 6 tháng trở thành hiện thực; kháng rifampicin quyết định hướng xử trí lao kháng thuốc.
-- Chương trình (phát hiện ca bệnh, hỗ trợ tuân thủ, cung ứng thuốc) quan trọng ngang với thuốc.
-- 15 năm qua đã thay đổi chẩn đoán và điều trị lao kháng thuốc nhiều hơn 40 năm trước đó.
+- Đơn trị liệu gây kháng thuốc. Phối hợp thuốc là nguyên tắc cốt lõi của điều trị bệnh lao.
+- Rifampicin làm cho phác đồ 6 tháng trở thành hiện thực. Tình trạng kháng rifampicin quyết định hướng xử trí lao kháng thuốc.
+- Hoạt động của chương trình chống lao, gồm phát hiện ca bệnh, hỗ trợ tuân thủ điều trị và cung ứng thuốc, quan trọng ngang với bản thân thuốc.
+- Trong 15 năm qua, chẩn đoán và điều trị lao kháng thuốc thay đổi nhiều hơn 40 năm trước đó.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao điều trị chỉ bằng streptomycin thường thất bại sau khi cải thiện ban đầu?", "a": "Các đột biến kháng thuốc vốn tồn tại ngẫu nhiên trong quần thể vi khuẩn lớn được chọn lọc. Sau vài tháng chúng thay thế vi khuẩn nhạy cảm."},
- {"q": "Điều gì giúp điều trị 6 tháng trở thành hiện thực?", "a": "Bổ sung rifampicin và pyrazinamide, các thuốc diệt vi khuẩn nhân lên chậm và bán ngủ, vào phác đồ có isoniazid."}
+ {"q": "Vì sao điều trị chỉ bằng streptomycin thường thất bại sau khi cải thiện ban đầu?", "a": "Trong quần thể vi khuẩn lớn luôn có sẵn những đột biến kháng thuốc phát sinh ngẫu nhiên. Streptomycin dùng đơn độc chọn lọc các chủng này, và sau vài tháng chúng thay thế vi khuẩn nhạy cảm."},
+ {"q": "Điều gì giúp điều trị 6 tháng trở thành hiện thực?", "a": "Việc bổ sung rifampicin và pyrazinamide vào phác đồ có isoniazid. Hai thuốc này diệt được vi khuẩn nhân lên chậm và vi khuẩn ở trạng thái bán ngủ."}
 ]
 ```
 
@@ -55,9 +67,9 @@ Bài giảng ngày **24/3/1882**, khi Robert Koch công bố trực khuẩn lao,
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Đơn trị liệu | Dùng ngắn hạn thì không sao | Chỉ dùng một thuốc có hiệu lực, làm chọn lọc chủng đột biến kháng |
-| DOTS | Giám sát người bệnh uống thuốc | Chiến lược 5 thành phần của WHO từ thập niên 1990 (cam kết, chẩn đoán, thuốc, điều trị có giám sát, theo dõi) |
-| Điều trị ngắn hạn | Bất kỳ phác đồ ngắn nào | Phác đồ 6 tháng dựa trên rifampicin cho lao nhạy cảm, nay có thêm lựa chọn 4 tháng |
+| Đơn trị liệu | Dùng trong thời gian ngắn thì không sao | Điều trị chỉ bằng một thuốc có hiệu lực. Cách điều trị này chọn lọc các chủng vi khuẩn mang đột biến kháng thuốc |
+| DOTS | Việc giám sát người bệnh uống thuốc | Chiến lược 5 thành phần của WHO từ thập niên 1990 (cam kết, chẩn đoán, thuốc, điều trị có giám sát, theo dõi) |
+| Điều trị ngắn hạn | Bất kỳ phác đồ nào có thời gian ngắn | Phác đồ 6 tháng dựa trên rifampicin cho lao nhạy cảm, nay có thêm lựa chọn 4 tháng |
 
 ## Đọc thêm
 

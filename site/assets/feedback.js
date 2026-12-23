@@ -322,6 +322,8 @@
     if (old) old.remove();
     var id = lessonId();
     if (!host || !id) return;
+    // A lesson that is not published yet has no text to review.
+    if (document.querySelector('.planned-box')) return;
     var box = document.createElement('section');
     box.className = 'fb-review';
     var done = reviews()[id];

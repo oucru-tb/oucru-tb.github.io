@@ -40,6 +40,20 @@ A single positive NTM culture may mean colonisation, transient presence, or cont
 {"prompt": "Match each finding to the most likely interpretation.", "pairs": [["AFB-positive smear, Xpert MTB positive", "TB; start treatment"], ["AFB-positive culture, Xpert negative, identified as M. avium", "Possible NTM disease; apply full criteria"], ["One NTM culture, no symptoms, normal imaging", "Likely colonisation or contamination"], ["Rapid growth in 3 days on solid media", "A rapid-growing NTM such as M. abscessus"], ["Household contact with the same NTM species", "Shared environmental source, not transmission"]]}
 ```
 
+### NTM in the water supply, including the hospital's
+
+A 2025 multidisciplinary review on nontuberculous mycobacteria makes three points that belong in a laboratory's working knowledge.
+
+**There are around 200 species.** "NTM" is not a small category. The term covers every mycobacterial species except the *M. tuberculosis* complex and *M. leprae*, and it goes under several older names that still appear in the literature: atypical mycobacteria, anonymous mycobacteria, mycobacteria other than tuberculosis, and environmental mycobacteria.
+
+**They live in water, including piped water.** NTM are found in domestic water supplies, natural aquatic environments and soil. The species reported most often from drinking water and from **hospital water distribution systems** are *M. avium*, *M. chelonae*, *M. fortuitum*, *M. gordonae*, *M. kansasii* and *M. xenopi*. This is the direct explanation for a laboratory problem: an NTM growing from a specimen may have come from the patient, or from the water used in processing.
+
+**Disease is not limited to immunocompromised people.** NTM are classified as opportunistic pathogens, but they are also detected in people with intact immune systems, and both pulmonary and extrapulmonary cases are rising globally.
+
+For identification, DNA probes and gene sequencing allow species-level identification, which matters because treatment differs by species and because *M. gordonae* in particular is far more often a contaminant than a pathogen.
+
+*Source: Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: a multidisciplinary review. 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/)*
+
 ## See it in practice
 
 - **Do not start TB treatment on an AFB smear alone** where NTM are common. Confirm MTBC with a rapid molecular test.

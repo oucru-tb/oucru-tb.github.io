@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Người nhiễm HIV giai đoạn muộn mắc lao nhiều hơn rất nhiều. Trẻ sinh ra với khiếm khuyết con đường IL-12/IFN-γ bị bệnh nặng ngay cả với BCG. Như vậy tế bào T rõ ràng quan trọng. Nhưng các vắc-xin làm tăng đáp ứng IFN-γ của tế bào T lại chưa phòng được lao một cách chắc chắn. Làm sao cả hai điều đều đúng?
+Người nhiễm HIV giai đoạn muộn mắc lao nhiều hơn rất nhiều. Trẻ sinh ra với khiếm khuyết con đường IL-12/IFN-γ bị bệnh nặng ngay cả với BCG. Như vậy tế bào T giữ vai trò thiết yếu. Tuy nhiên, các vắc-xin làm tăng đáp ứng IFN-γ của tế bào T lại chưa cho hiệu quả bảo vệ ổn định. Bài học này giải thích vì sao cả hai nhận định đều đúng.
 
 ## Khái niệm
 
@@ -31,7 +31,7 @@ Bằng chứng cho thấy trục này là cần thiết:
 **Vì sao cần thiết nhưng chưa đủ.**
 
 - Tế bào T đến muộn (bài 03-05), khi vi khuẩn đã nhiều.
-- Trong granuloma (u hạt), tế bào T có thể không tiếp cận được đại thực bào bị nhiễm, và các tín hiệu điều hòa có thể kìm hãm chúng (bài 03-13).
+- Trong u hạt (granuloma), tế bào T có thể không tiếp cận được đại thực bào bị nhiễm, và các tín hiệu điều hòa có thể kìm hãm chúng (bài 03-13).
 - Quá nhiều IFN-γ hay hoạt hóa tế bào T cũng có thể gây hại mô.
 - Vì vậy *lượng* IFN-γ trong máu không dự đoán tốt khả năng bảo vệ (bài 03-12).
 
@@ -41,10 +41,27 @@ Bằng chứng cho thấy trục này là cần thiết:
 {"prompt": "Sắp xếp các bước của đáp ứng Th1.", "items": ["Đại thực bào phế nang và tế bào đuôi gai bắt vi khuẩn", "Tế bào đuôi gai di chuyển đến hạch", "Tế bào T CD4 được hoạt hóa và IL-12 định hướng Th1", "Tế bào Th1 di chuyển đến phổi", "IFN-γ và TNF hoạt hóa đại thực bào bị nhiễm"], "explain": "Ở bệnh lao quá trình này mất hàng tuần, lâu hơn nhiều so với nhiều bệnh nhiễm cấp."}
 ```
 
+### Kháng nguyên ưu thế miễn dịch không đồng nghĩa với kháng nguyên bảo vệ
+
+Một bài tổng quan năm 2026 về các kháng nguyên được tế bào T CD4+ và CD8+ của người nhận diện đã phân tách rõ bốn đặc tính cần được hiểu riêng rẽ. Một kháng nguyên có thể:
+
+- **ưu thế miễn dịch**, nghĩa là được nhiều người nhiễm nhận diện và nhận diện mạnh;
+- **có tính bảo vệ**, nghĩa là việc nhận diện gắn với khả năng khống chế vi khuẩn;
+- **đặc hiệu theo giai đoạn**, nghĩa là mức nhận diện khác nhau giữa nhiễm lao và bệnh lao;
+- **được trình diện**, nghĩa là tế bào nhiễm thực sự đưa kháng nguyên đó lên bề mặt, điều đặc biệt quan trọng với tế bào T CD8+.
+
+Bốn đặc tính này không đi kèm nhau. Nhóm Ag85A, Ag85B và Ag85C là các kháng nguyên được nghiên cứu nhiều nhất trong bộ protein tiết của vi khuẩn lao và đã được đưa vào các ứng viên vắc-xin thế hệ đầu, chỉ dựa trên tính ưu thế miễn dịch. ESAT-6 và CFP10, mã hóa trong các locus tiết type VII của hệ ESX, có số lượng epitope đã xác định nhiều bất thường, và đó là lý do xét nghiệm IGRA được xây dựng trên hai kháng nguyên này. Tuy nhiên, đáp ứng mạnh với chúng là dấu hiệu của tình trạng nhiễm, không phải bằng chứng của sự bảo vệ.
+
+Hai yếu tố làm vấn đề phức tạp thêm. Thứ nhất, tính đa dạng HLA giữa các quần thể người khiến một kháng nguyên ưu thế ở quần thể này có thể không ưu thế ở quần thể khác, và đây là trở ngại thật sự với một vắc-xin dùng trên toàn cầu. Thứ hai, riêng với nhận diện của tế bào T CD8+, nhiều trường hợp vẫn chưa rõ tế bào nhiễm có thực sự trình diện kháng nguyên đó hay không.
+
+Cách đọc có ý nghĩa thực hành cho bài học này: một đáp ứng tế bào T mạnh với kháng nguyên cho biết hệ miễn dịch đã gặp vi khuẩn. Nó không cho biết đáp ứng đó có mang lại lợi ích hay không.
+
+*Nguồn: Lewinsohn DA và cộng sự. Immunodominant Tuberculosis Antigens Recognized by Human CD4+ and CD8+ T Cells. 2026. [PMID 41997731](https://pubmed.ncbi.nlm.nih.gov/41997731/)*
+
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "media/tcell-balance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9797505/", "title": "T cell (tế bào T) giữ thế cân bằng trong tổn thương", "note": "Bên trái là nguồn tế bào: tissue-resident immune cell (tế bào miễn dịch thường trú ở mô) và tế bào đến từ máu. Ở giữa là các lực kéo đẩy lên CD8+ T cell: Treg, MDSC và tolerogenic tế bào đuôi gai kìm lại, còn CD4+ T cell và NK cell thúc đẩy. Kiểm soát quá ít thì vi khuẩn nhân lên; viêm quá mạnh thì mô bị phá hủy.", "credit": "Ashenafi S, Brighenti S. Front Immunol 2022;13:1059725, Figure 3. CC BY 4.0.", "w": 900, "h": 375}]}
+{"items": [{"kind": "image", "src": "media/tcell-balance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9797505/", "title": "Tế bào T (T cell) giữ thế cân bằng trong tổn thương", "note": "Bên trái là nguồn tế bào: tế bào miễn dịch thường trú ở mô (tissue-resident immune cell) và tế bào đến từ máu. Ở giữa là các lực kéo đẩy lên CD8+ T cell: Treg, MDSC và tolerogenic tế bào đuôi gai kìm lại, còn CD4+ T cell và NK cell thúc đẩy. Kiểm soát quá ít thì vi khuẩn nhân lên; viêm quá mạnh thì mô bị phá hủy.", "credit": "Ashenafi S, Brighenti S. Front Immunol 2022;13:1059725, Figure 3. CC BY 4.0.", "w": 900, "h": 375}]}
 ```
 
 - **Lâm sàng.** Hỏi về HIV, thuốc sinh học kháng TNF, corticoid và thuốc ghép tạng ở mọi người nghi lao, vì mỗi thứ làm yếu một phần của trục này.

@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một người đàn ông nhiễm HIV giai đoạn tiến triển nhập viện trong tình trạng khó thở, suy kiệt, CD4 là 40. Ông không khạc được đờm. X-quang ngực không đặc hiệu. Ông rất có thể tử vong trong vài ngày nếu không được điều trị lao, và cũng rất có thể tử vong nếu điều trị bị trì hoãn để chờ một mẫu bệnh phẩm mà ông không thể cho.
 

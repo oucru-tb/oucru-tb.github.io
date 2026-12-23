@@ -31,6 +31,31 @@ Key bacterial tricks:
 
 The macrophage fights back with **autophagy**, acidification, nitric oxide and help from T cells (IFN-γ activation). **Apoptosis** (tidy cell death) tends to help the host; **necrosis** tends to help the bacterium spread.
 
+### The macrophage is shaped by the tissue it lives in
+
+A 2025 review makes a point that changes how to read any macrophage experiment: macrophages are the most common tissue-resident immune cells, and in health they differentiate **in a largely predictable, tissue-specific way**. An alveolar macrophage is not a peritoneal macrophage with a different address. The local metabolic environment of the organ shapes what the cell becomes.
+
+Chronic infection with a human-adapted pathogen adds another layer of complexity to that differentiation, and the mycobacteria make a good test case because they span a range: *M. tuberculosis*, which is highly specific to humans, infects many organs yet produces tissue-specific disease patterns, while environmental mycobacteria infect humans only accidentally.
+
+The review's proposal is that tissue tropism is only partly explained by how the organism is acquired and by its own characteristics. **Evolutionary convergence between the pathogen and the macrophages of the target organ, driven by that organ's metabolic features**, probably contributes to both resistance to infection and immunopathology.
+
+Two consequences for this lesson. First, results from a monocyte-derived macrophage in culture may not transfer to an alveolar macrophage in a lung, because the differentiation signals are absent. Second, when a mycobacterial species shows a preference for a particular organ, part of the explanation may lie in the metabolism of that organ's resident macrophages rather than in the bacterium alone.
+
+*Source: Macrophage Differentiation and Metabolic Adaptation in Mycobacterial Infections. 2025. [PMID 40014665](https://pubmed.ncbi.nlm.nih.gov/40014665/)*
+
+### Not one macrophage, but two lineages
+
+Textbooks speak of "the macrophage" as a single cell type. The lung holds two separate lineages, and they handle *M. tuberculosis* differently ([Russell 2025](https://doi.org/10.1038/s41577-024-01124-3)).
+
+**Alveolar macrophages** are embryonically derived and self-renewing. They sit in the airways and outnumber interstitial macrophages in the healthy lung. **Interstitial macrophages** are recruited from blood monocytes and sit in the lung tissue.
+
+- **Who is infected first.** In mice given aerosolised bacteria, almost every infected cell at 48 hours is an alveolar macrophage. By three weeks the infected population has broadened to neutrophils and recruited monocyte-derived macrophages.
+- **They run on different fuel.** Even before infection, alveolar macrophages are committed to oxidative phosphorylation and fatty acid oxidation, while interstitial macrophages are more glycolytic. Glycolysis supports the microbicidal programme, which is one reason the two lineages control the bacillus to different degrees. In mice, metformin raises glycolysis in alveolar macrophages and improves bacterial control.
+- **The first ten days favour the bacillus.** Early alveolar macrophages run an antioxidant, cell-protective programme driven by NRF2 that limits inflammation, and limiting inflammation also limits killing. A higher proportion of pro-inflammatory CD38-positive alveolar macrophages goes with better control.
+- **Which death matters.** Apoptosis restricts the bacillus; necrosis spreads it. Mice whose myeloid cells cannot undergo apoptosis carry a higher bacterial burden and more inflammation, and drugs that release the brake on apoptosis improve clearance. Virulent strains actively push the cell towards necrosis, using ESX-1, ESAT-6 and PDIM to damage the phagosomal membrane.
+
+The practical consequence is that a host-directed therapy is not one intervention. Pushing a macrophage towards glycolysis or towards apoptosis helps only if it reaches the lineage that is actually carrying the bacteria at that stage of disease.
+
 ## See it in practice
 
 - The ESX-1 region (RD1) is missing in BCG, one reason BCG is attenuated, and the source of the IGRA antigens (03-07).

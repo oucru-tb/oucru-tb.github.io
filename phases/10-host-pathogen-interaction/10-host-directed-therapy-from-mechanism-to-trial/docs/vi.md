@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Mọi cơ chế trong giai đoạn này đều thú vị. Rất ít cơ chế đã làm thay đổi thứ mà người bệnh thực sự nhận được. Điều trị hướng ký chủ (host-directed therapy) là nơi hai giai đoạn này gặp lâm sàng, và cũng là nơi khoảng cách giữa một cơ chế thuyết phục và một thử nghiệm thuyết phục rộng nhất.
+Mọi cơ chế trong giai đoạn này đều thú vị. Rất ít cơ chế đã làm thay đổi thứ mà người bệnh thực sự nhận được. Điều trị hướng ký chủ (điều trị hướng vật chủ (host-directed therapy)) là nơi hai giai đoạn này gặp lâm sàng, và cũng là nơi khoảng cách giữa một cơ chế thuyết phục và một thử nghiệm thuyết phục rộng nhất.
 
 ## Khái niệm
 
@@ -77,9 +77,9 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Host-directed therapy (điều trị hướng ký chủ) | Một thuốc lao mới | Điều trị tác động lên người bệnh thay vì lên vi khuẩn, thường thêm vào điều trị chuẩn |
-| Confounding by indication (nhiễu do chỉ định) | Sai lệch | Người ta được dùng một thuốc vì một bệnh lý, mà chính bệnh lý đó đã làm thay đổi kết cục, như metformin và đái tháo đường |
-| Paradoxical reaction (phản ứng nghịch thường) | Điều trị thất bại | Bệnh nặng lên trên lâm sàng do đáp ứng miễn dịch đang hồi phục, không phải do vi khuẩn tăng sinh không kiểm soát |
+| Điều trị hướng ký chủ (Host-directed therapy) | Một thuốc lao mới | Điều trị tác động lên người bệnh thay vì lên vi khuẩn, thường thêm vào điều trị chuẩn |
+| Nhiễu do chỉ định (Confounding by indication) | Sai lệch | Người ta được dùng một thuốc vì một bệnh lý, mà chính bệnh lý đó đã làm thay đổi kết cục, như metformin và đái tháo đường |
+| Phản ứng nghịch thường (Paradoxical reaction) | Điều trị thất bại | Bệnh nặng lên trên lâm sàng do đáp ứng miễn dịch đang hồi phục, không phải do vi khuẩn tăng sinh không kiểm soát |
 
 ## Đọc thêm
 

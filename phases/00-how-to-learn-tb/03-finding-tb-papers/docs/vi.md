@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Bạn cần bằng chứng về việc Xpert trên phân có dùng được cho trẻ em không. Tìm kiếm web thông thường cho bạn một trang web bệnh viện, hai thông cáo báo chí và một bài báo phải trả tiền. Trong khi đó, bài tổng quan hệ thống bạn thật sự cần, công bố năm ngoái và đọc miễn phí, lại không hề xuất hiện.
+Khi cần bằng chứng về việc xét nghiệm Xpert trên mẫu phân có dùng được cho trẻ em hay không, một tìm kiếm web thông thường thường trả về trang của một bệnh viện, hai thông cáo báo chí và một bài báo phải trả tiền. Bài tổng quan hệ thống đúng với câu hỏi, công bố năm trước và truy cập miễn phí, lại không xuất hiện.
 
-Tìm tài liệu về lao là một kỹ năng với vài quy tắc đơn giản. Học một lần sẽ tiết kiệm hàng giờ mỗi tháng.
+Tra cứu tài liệu về bệnh lao là một kỹ năng dựa trên vài quy tắc đơn giản. Nắm được các quy tắc này sẽ tiết kiệm nhiều thời gian về sau.
 
 ## Khái niệm
 
@@ -67,7 +67,7 @@ Hãy kiểm tra PMC trước. Nhiều bài về lao là truy cập mở vì nhà
 
 Câu hỏi: xét nghiệm LAM nước tiểu có giảm tử vong ở người nhiễm HIV nhập viện không?
 
-Một tìm kiếm tốt: `lipoarabinomannan HIV mortality tuberculosis` với bộ lọc `randomized controlled trial[Publication Type]`. Cách đó tìm ra các thử nghiệm. Sau đó tìm `lipoarabinomannan[Title] AND tổng quan hệ thống[Publication Type]` để có bằng chứng gộp, và kiểm tra khuyến cáo hiện hành của WHO Mô-đun 3 về LF-LAM. Ba lần tìm, mười phút, và bạn đã có hướng dẫn, tổng quan và các thử nghiệm.
+Một chiến lược tìm kiếm phù hợp: `lipoarabinomannan HIV mortality tuberculosis` kèm bộ lọc `randomized controlled trial[Publication Type]` để tìm các thử nghiệm. Sau đó tìm `lipoarabinomannan[Title] AND systematic review[Publication Type]` để có bằng chứng tổng hợp, rồi đối chiếu với khuyến cáo hiện hành của WHO Mô-đun 3 về LF-LAM. Ba lần tìm trong khoảng mười phút cho đủ cả hướng dẫn, tổng quan và thử nghiệm gốc.
 
 ## Ý chính
 

@@ -1,6 +1,6 @@
 # Yếu tố độc lực: ESX-1 và PDIM
 
-> Một vùng bị mất làm BCG trở nên an toàn, và tặng kèm cho ta một xét nghiệm chẩn đoán.
+> Một vùng gene bị mất làm BCG trở nên an toàn, và đồng thời tạo cơ sở cho một xét nghiệm chẩn đoán.
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Kiến thức
@@ -9,17 +9,17 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-BCG là *M. bovis* được cấy chuyền 230 lần cho đến khi không còn gây bệnh. Nó đã mất chính xác điều gì? Câu trả lời hóa ra là một đoạn ADN ngắn, và câu trả lời đó đã viết lại cách chúng ta nghĩ về độc lực của vi khuẩn lao.
+BCG là chủng *M. bovis* được cấy chuyền 230 lần cho đến khi mất khả năng gây bệnh. Câu hỏi đặt ra là chủng này đã mất chính xác điều gì. Câu trả lời nằm ở một đoạn ADN ngắn, và câu trả lời đó đã thay đổi cách hiểu về độc lực của vi khuẩn lao.
 
 ## Khái niệm
 
 ### ESX-1 và vùng RD1
 
-**RD1** là một region of difference (vùng khác biệt), khoảng 9,5 kilobase, có ở các thành viên MTBC còn độc lực và không có ở BCG cũng như *M. microti*. Nó mã hóa một phần của **ESX-1**, một hệ thống type VII secretion, cùng hai protein tiết nổi tiếng là **ESAT-6** và **CFP-10**.
+**RD1** là một vùng khác biệt (region of difference), khoảng 9,5 kilobase, có ở các thành viên MTBC còn độc lực và không có ở BCG cũng như *M. microti*. Nó mã hóa một phần của **ESX-1**, một hệ thống type VII secretion, cùng hai protein tiết nổi tiếng là **ESAT-6** và **CFP-10**.
 
-Thí nghiệm quyết định là một phép đưa gene vào chứ không phải đánh gene ra: đặt RD1 trở lại BCG và *M. microti*. Kết quả là hình thái khuẩn lạc chuyển về giống trực khuẩn có độc lực, ba protein do RD1 mã hóa xuất hiện trong thành tế bào, ESAT-6 và CFP-10 có trong dịch nổi nuôi cấy, vi khuẩn mọc mạnh hơn ở chuột suy giảm miễn dịch kèm lách to và tạo granuloma (u hạt), và độc lực hồi phục một phần ở chuột có miễn dịch bình thường. Đưa trở lại năm locus RD khác thì không có tác dụng gì. Một vùng duy nhất, gần như toàn bộ sự giảm độc lực.
+Thí nghiệm quyết định là một phép đưa gene vào chứ không phải đánh gene ra: đặt RD1 trở lại BCG và *M. microti*. Kết quả là hình thái khuẩn lạc chuyển về giống trực khuẩn có độc lực, ba protein do RD1 mã hóa xuất hiện trong thành tế bào, ESAT-6 và CFP-10 có trong dịch nổi nuôi cấy, vi khuẩn mọc mạnh hơn ở chuột suy giảm miễn dịch kèm lách to và tạo u hạt (granuloma), và độc lực hồi phục một phần ở chuột có miễn dịch bình thường. Đưa trở lại năm locus RD khác thì không có tác dụng gì. Một vùng duy nhất, gần như toàn bộ sự giảm độc lực.
 
 ESX-1 làm gì cho vi khuẩn: nó phá màng phagosome, cho phép tiếp xúc với bào tương, từ đó thúc đẩy viêm, chết tế bào và lan sang tế bào mới.
 
@@ -35,12 +35,30 @@ Một cảnh báo thực tế: **PDIM rất dễ mất khi cấy chuyền trong 
 {"prompt": "Ghép mỗi yếu tố với vai trò của nó.", "pairs": [["ESX-1 / RD1", "Phá màng phagosome; không có ở BCG"], ["ESAT-6 và CFP-10", "Kháng nguyên tiết dùng trong IGRA"], ["PDIM", "Lipid bề mặt giúp thoát phagosome và ra khỏi tế bào ký chủ"], ["Mất RD1", "Lý do chính khiến BCG giảm độc lực"], ["Mất PDIM khi cấy chuyền", "Nguyên nhân thường gặp của mất độc lực không rõ lý do trong phòng thí nghiệm"]]}
 ```
 
+### ESX-1 và PDIM gây tổn thương màng phagosome như thế nào, và tế bào đáp trả ra sao
+
+Một bài tổng quan năm 2025 trình bày cơ chế này chi tiết hơn những gì bài học đã nêu.
+
+**PDIM phát huy tác dụng một phần nhờ hình dạng phân tử.** Lipid kỵ nước này có **hình nón**, và chính hình dạng đó thúc đẩy quá trình thực bào trực khuẩn. Như vậy, một yếu tố độc lực không nhất thiết phải là độc tố hay enzyme; một đặc tính vật lý của phân tử cũng chính là một cơ chế.
+
+**ESX-1 và PDIM cùng gây tổn thương màng phagosome.** Protein hiệu ứng EsxA của hệ tiết (secretion system) type VII, quen thuộc hơn với tên ESAT-6, và lipid PDIM đều góp phần gây tổn thương này. Không yếu tố nào một mình giải thích được toàn bộ hiện tượng.
+
+**Tế bào ký chủ có hệ thống sửa chữa màng, và vi khuẩn can thiệp vào hệ thống đó.** Ba phát hiện từ bài tổng quan:
+
+- Khi màng phagosome bị tổn thương, **các hạt stress trong bào tương hình thành và bịt kín các chỗ rách**, giữ ổn định màng cho đến khi bộ máy sửa chữa hoạt động đầy đủ.
+- **Các protein của lưới nội chất tham gia sửa chữa được huy động đến phagosome chứa vi khuẩn lao theo cơ chế phụ thuộc ESX-1**, cho thấy đáp ứng sửa chữa được kích hoạt bởi chính hệ thống đã gây tổn thương.
+- Hiện tượng **sphingomyelin lộ ra ở mặt bào tương của màng cũng phụ thuộc ESX-1**.
+
+Cách hiểu hữu ích: phagosome không đơn giản bị chọc thủng. Tổn thương và sửa chữa diễn ra đồng thời, và kết cục của một đại thực bào nhiễm phụ thuộc vào quá trình nào chiếm ưu thế. Đó là lý do cùng những yếu tố độc lực đó xuất hiện trong các thí nghiệm vừa với vai trò giúp vi khuẩn thoát ra, vừa với vai trò khởi phát đáp ứng bảo vệ của ký chủ.
+
+*Nguồn: Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
+
 ## Trong thực tế
 
-- **Khi đọc kết quả IGRA.** IGRA dương ở người đã tiêm BCG phản ánh nhiễm lao, không phải do vắc-xin, vì BCG không có các kháng nguyên đó. Nhưng dương tính ở người mắc bệnh do *M. kansasii* thì có thể không phải lao.
-- **An toàn của BCG.** Chính đoạn mất làm BCG an toàn cũng giới hạn những gì nó dạy được cho hệ miễn dịch. Đánh đổi đó là bài toán trung tâm trong thiết kế vắc-xin lao.
-- **Công việc phòng thí nghiệm.** Nếu một chủng độc lực bỗng hành xử hiền lành trong mô hình của bạn, hãy kiểm tra PDIM trước khi đổ lỗi cho mô hình.
-- **Đích thuốc và vắc-xin.** ESX-1 và PDIM hấp dẫn vì chúng cần cho độc lực chứ không cần cho tăng trưởng, nên chặn chúng là tước vũ khí chứ không phải giết.
+- **Khi đọc kết quả IGRA.** IGRA dương tính ở người đã tiêm BCG phản ánh tình trạng nhiễm lao chứ không phải phản ứng với vắc-xin, vì BCG không mang các kháng nguyên này. Tuy nhiên, kết quả dương tính ở người mắc bệnh do *M. kansasii* có thể không phải do lao.
+- **Tính an toàn của BCG.** Chính đoạn mất giúp BCG an toàn cũng giới hạn các kháng nguyên mà vắc-xin trình diện cho hệ miễn dịch. Sự đánh đổi này là vấn đề trung tâm trong thiết kế vắc-xin lao.
+- **Trong công việc phòng thí nghiệm.** Nếu một chủng vốn có độc lực bỗng mất độc lực trong mô hình thực nghiệm, cần kiểm tra PDIM trước khi kết luận là do mô hình.
+- **Đích tác động của thuốc và vắc-xin.** ESX-1 và PDIM được quan tâm vì cần cho độc lực nhưng không cần cho tăng trưởng, nên ức chế chúng làm vi khuẩn mất khả năng gây bệnh thay vì tiêu diệt vi khuẩn.
 
 ## Ý chính
 

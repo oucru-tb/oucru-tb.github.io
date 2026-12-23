@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Gây nhiễm một đại thực bào, tách RNA, giải trình tự. Hơn 99% số read là của người. Vi khuẩn, chính thứ bạn dùng để gây nhiễm, chỉ là sai số làm tròn trong dữ liệu. Suốt nhiều năm, phép tính đó nghĩa là bạn nghiên cứu được transcriptome của ký chủ hoặc của vi khuẩn, chứ không được cả hai từ cùng một mẫu.
 
@@ -73,8 +73,8 @@ Bài tổng quan của Westermann, Barquist và Vogel đưa ra hướng dẫn c�
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
 | Dual RNA-seq | Giải trình tự cả hai | Đo đồng thời transcriptome của ký chủ và mầm bệnh từ cùng một mẫu |
-| rRNA depletion (loại rRNA) | Làm sạch thư viện | Loại bỏ RNA ribosome vốn chiếm ưu thế; rRNA người và vi khuẩn cần đầu dò khác nhau |
-| Cross-mapping (ánh xạ chéo) | Một lỗi ánh xạ | Những read khớp với cả hai hệ gen, cần xử lý tường minh chứ không gán ngầm |
+| loại rRNA (rRNA depletion) | Làm sạch thư viện | Loại bỏ RNA ribosome vốn chiếm ưu thế; rRNA người và vi khuẩn cần đầu dò khác nhau |
+| Ánh xạ chéo (Cross-mapping) | Một lỗi ánh xạ | Những read khớp với cả hai hệ gen, cần xử lý tường minh chứ không gán ngầm |
 
 ## Đọc thêm
 

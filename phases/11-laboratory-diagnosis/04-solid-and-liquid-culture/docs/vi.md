@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Test phân tử trả lời trong hai giờ. Nuôi cấy (nuôi cấy) mất hai đến sáu tuần. Vậy vì sao mọi chương trình chống lao quốc gia vẫn duy trì phòng nuôi cấy?
 
@@ -31,7 +31,7 @@ Sự đánh đổi rất thẳng thừng: **NaOH cũng giết mycobacteria.** C�
 | Độ nhạy | Thấp hơn | Cao hơn |
 | Nhiễm tạp | Dễ thấy và dễ loại | Khó hơn; ống nhiễm tạp có thể báo dương tính |
 | Hình thái khuẩn lạc | Nhìn thấy được: sần, màu nâu nhạt, tạo thừng | Không nhìn thấy |
-| Chi phí và an toàn | Rẻ, cần ít thiết bị | Cần máy; ống dương tính là nguồn aerosol (hạt khí dung) nguy cơ cao |
+| Chi phí và an toàn | Rẻ, cần ít thiết bị | Cần máy; ống dương tính là nguồn hạt khí dung (aerosol) nguy cơ cao |
 
 Phân tích gộp so sánh MGIT 960 với môi trường đặc cho thấy nuôi cấy lỏng phát hiện được nhiều hơn và nhanh hơn, vì vậy WHO khuyến cáo nuôi cấy lỏng kèm định danh loài nhanh làm tiêu chuẩn tham chiếu ở nơi có thể vận hành an toàn.
 

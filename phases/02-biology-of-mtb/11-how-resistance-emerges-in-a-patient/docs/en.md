@@ -42,6 +42,20 @@ Lineage 2 strains acquired resistance faster than lineage 4 strains in vitro, th
 {"prompt": "Put these events in the usual order as resistance emerges in one patient.", "items": ["A large bacterial population, containing rare pre-existing resistant mutants", "Drug exposure that is uneven, for example through poor adherence or poor penetration", "Selective survival of the resistant subpopulation", "Competing resistant clones, with one eventually prevailing", "Compensatory mutations restoring fitness, allowing onward transmission"]}
 ```
 
+### Heteroresistance is the stage before resistance
+
+A 2026 review argues that heteroresistance deserves to be treated as a defined stage in its own right rather than as a laboratory oddity. **Heteroresistance means susceptible and resistant subpopulations coexisting within one bacterial population in one patient.**
+
+The clinically important property follows directly from the definition. Because the resistant subpopulation is a small fraction of the whole, it is **easily missed in routine diagnosis**. A phenotypic drug susceptibility test reports the behaviour of the majority. A molecular test reports the variant it can detect above its own threshold. Both can return "susceptible" while a resistant minority is already present.
+
+The review covers both genetic and phenotypic mechanisms, meaning that a mixed population can arise through mutation under selection, and also through differences in physiological state that do not involve a mutation at all. These two routes have different consequences: one is heritable and will be fixed if selection continues, the other is reversible.
+
+Why this belongs in this lesson. Heteroresistance is the moment captured between a fully susceptible population and a fully resistant one. It is the precursor stage of treatment failure and relapse, and it is the point at which a regimen change can still prevent the resistant subpopulation from taking over. After it is fixed, the opportunity is gone.
+
+The practical question for a laboratory is what proportion its methods can detect, because any result of "susceptible" is really "no resistant subpopulation above our limit of detection".
+
+*Source: Liu S et al. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms to advanced detection. 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/)*
+
 ## See it in practice
 
 - **Monotherapy is not only one drug in a prescription.** Functional monotherapy happens when a regimen contains only one drug the strain is still susceptible to, or when only one drug reaches the lesion.

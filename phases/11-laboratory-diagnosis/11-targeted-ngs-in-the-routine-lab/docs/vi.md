@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một người bệnh MDR-TB (lao đa kháng) cần phác đồ ngay hôm nay. Các hộp test bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Giải trình tự toàn bộ hệ gen sẽ bao phủ tất cả, nhưng nó cần nuôi cấy (nuôi cấy), nên câu trả lời đến sau nhiều tuần.
+Một người bệnh lao đa kháng (MDR-TB) cần phác đồ ngay hôm nay. Các hộp test bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Giải trình tự toàn bộ hệ gen sẽ bao phủ tất cả, nhưng nó cần nuôi cấy (nuôi cấy), nên câu trả lời đến sau nhiều tuần.
 
 Targeted next-generation giải trình tự (giải trình tự thế hệ mới có chủ đích, tNGS) là nỗ lực đạt được độ rộng gần như toàn hệ gen ngay từ bệnh phẩm, mà không phải chờ nuôi cấy.
 
@@ -39,7 +39,7 @@ Một tổng quan hệ thống và phân tích gộp về tNGS cho lao kháng th
 
 ### Độ sâu bao phủ và heteroresistance
 
-Đây là nơi tNGS chứng minh giá trị của mình. Trong cùng một người bệnh, một quần thể thiểu số có thể đã mang đột biến kháng thuốc. Xét nghiệm kiểu hình ở một critical concentration (nồng độ tới hạn) duy nhất có thể bỏ sót nó; xét nghiệm dựa trên probe thường cũng vậy. Với một nghìn lượt đọc trên một vị trí, một biến thể có mặt ở 5% quần thể là nhìn thấy được.
+Đây là nơi tNGS chứng minh giá trị của mình. Trong cùng một người bệnh, một quần thể thiểu số có thể đã mang đột biến kháng thuốc. Xét nghiệm kiểu hình ở một nồng độ tới hạn (critical concentration) duy nhất có thể bỏ sót nó; xét nghiệm dựa trên probe thường cũng vậy. Với một nghìn lượt đọc trên một vị trí, một biến thể có mặt ở 5% quần thể là nhìn thấy được.
 
 Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không là câu hỏi riêng và chưa ngã ngũ. Hãy báo cáo nó và bàn bạc, thay vì âm thầm áp một ngưỡng.
 

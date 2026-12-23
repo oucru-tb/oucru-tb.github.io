@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 RNA là bản kế hoạch. Protein mới là thứ hành động, thứ lưu hành trong máu, và thứ mà một xét nghiệm rẻ tiền có thể đo ngay tại giường bệnh. Que thử sắc ký (lateral flow) đọc protein. Chưa ai làm được que thử đọc cả một transcriptome.
 
@@ -73,9 +73,9 @@ pre-test-probability
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Dynamic range (dải động) | Độ nhạy | Tỷ số giữa nồng độ cao nhất và thấp nhất mà một phương pháp đo được trong cùng một lần chạy |
-| Acute-phase protein (protein pha cấp) | Dấu ấn lao | Protein có nồng độ thay đổi trong mọi tình trạng viêm toàn thân, không riêng gì lao |
-| Depletion (loại bỏ) | Làm sạch mẫu | Loại bỏ các protein dồi dào nhất để protein hiếm hơn trở nên phát hiện được |
+| Dải động (Dynamic range) | Độ nhạy | Tỷ số giữa nồng độ cao nhất và thấp nhất mà một phương pháp đo được trong cùng một lần chạy |
+| Protein pha cấp (Acute-phase protein) | Dấu ấn lao | Protein có nồng độ thay đổi trong mọi tình trạng viêm toàn thân, không riêng gì lao |
+| Loại bỏ (depletion) | Làm sạch mẫu | Loại bỏ các protein dồi dào nhất để protein hiếm hơn trở nên phát hiện được |
 
 ## Đọc thêm
 

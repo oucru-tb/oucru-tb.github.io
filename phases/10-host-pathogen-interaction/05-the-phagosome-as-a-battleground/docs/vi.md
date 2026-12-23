@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Đại thực bào nuốt một vi khuẩn và đặt nó vào phagosome, rồi toan hóa khoang đó, nạp đầy enzyme thủy phân và hợp nhất với lysosome. Chuỗi thao tác đó giết được phần lớn vi khuẩn. *M. tuberculosis* đã bỏ ra hàng triệu năm để học cách không phải là "phần lớn vi khuẩn".
 
@@ -74,9 +74,9 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Phagosome maturation (trưởng thành phagosome) | Tiêu hóa | Việc lần lượt nhận các dấu ấn và hợp nhất với lysosome để khoang trở nên diệt khuẩn |
-| Warburg effect (hiệu ứng Warburg) | Chuyển hóa ung thư | Chuyển sang đường phân ngay cả khi có oxy; thấy ở đại thực bào đã hoạt hóa và đã nhiễm |
-| Permeabilisation (làm thủng màng) | Thoát ra ngoài | Làm màng rò rỉ, việc này có thể dẫn tới hoặc không dẫn tới thoát hẳn vào bào tương |
+| Trưởng thành phagosome (Phagosome maturation) | Tiêu hóa | Việc lần lượt nhận các dấu ấn và hợp nhất với lysosome để khoang trở nên diệt khuẩn |
+| Hiệu ứng Warburg (Warburg effect) | Chuyển hóa ung thư | Chuyển sang đường phân ngay cả khi có oxy; thấy ở đại thực bào đã hoạt hóa và đã nhiễm |
+| Làm thủng màng (permeabilisation) | Thoát ra ngoài | Làm màng rò rỉ, việc này có thể dẫn tới hoặc không dẫn tới thoát hẳn vào bào tương |
 
 ## Đọc thêm
 

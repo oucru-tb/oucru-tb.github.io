@@ -47,6 +47,22 @@ This is where careful reading matters. There is good evidence that lineages diff
 
 **Contested or setting-specific:** reported differences in transmissibility, in rate of progression to disease, and in severity. These findings often do not reproduce across settings, because lineage is tangled with where people live, how crowded they are, and how late they present.
 
+### What the newest lineage reviews add
+
+Two recent reviews sharpen several points in this lesson.
+
+**The tree is still growing.** Ten human-associated lineages are now recognised. L1 to L4 are *M. tuberculosis* sensu stricto, with L2 and L4 the most widely disseminated. L5, L6 and L9 belong to *M. africanum*; L10, described in 2024 from an analysis of more than 100,000 MTBC genomes, is a deeply branching Central African lineage. The two L10 genomes shared 375 lineage-specific SNPs, 243 of which were absent from the 102,001-genome reference set. L8, found in 2020 in isolates from Rwanda and Uganda, retains an intact *cobF* region that *M. canettii* has and every other major lineage has lost, which makes it a window onto the transition from smooth tubercle bacilli to the obligate pathogen.
+
+Two practical consequences: new lineages are still being found wherever genomic sampling has been thin, and a laboratory that has not updated its typing database will silently misassign them.
+
+**Beijing and transmission, with a number.** A meta-analysis of 46 studies and 42,700 patients from 27 countries found Beijing strains more likely than non-Beijing strains to fall into transmission-related clusters (odds ratio 1.81, 95% CI 1.5 to 2.2). This is a real but moderate effect, and clustering is a proxy for recent transmission, not a direct measurement of it.
+
+**One deletion with a functional story.** The split between the lineages historically called ancestral and those called modern is marked by TbD1, a region lost in lineages 2, 3 and 4. That loss may itself be part of their success, by altering how the bacterium responds to the low oxygen inside a granuloma.
+
+**Names are not yet harmonised.** Lineage, sublineage, family, genotype and clade have not been used consistently for equivalent phylogenetic levels. Read any lineage claim together with the method that produced it.
+
+*Sources: Valencia-Trujillo D et al. Lineage Diversity in the Mycobacterium tuberculosis Complex. 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · Sweeney MI et al. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/)*
+
 ## See it in practice
 
 - A lineage call on a sequencing report tells you where the strain sits on the tree. It does not by itself change the regimen. The resistance prediction in the same report does.

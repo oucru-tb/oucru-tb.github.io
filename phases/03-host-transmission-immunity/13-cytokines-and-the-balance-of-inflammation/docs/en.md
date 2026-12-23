@@ -34,6 +34,16 @@ A patient with rheumatoid arthritis starts an anti-TNF drug and develops dissemi
 {"prompt": "Match each clinical situation to the immune signal involved.", "pairs": [["TB after starting infliximab", "Loss of TNF"], ["Steroids in TB meningitis", "Dampening excess inflammation"], ["TB risk with PD-1 blockade in cancer patients", "Release of T-cell regulation"], ["Worse disease with high interferon signature", "Type I interferon"]]}
 ```
 
+### Two cytokines that are neither friend nor foe
+
+**Interleukin-17.** Studies of correlates of protection keep identifying interleukin-17 responses as important in natural and vaccine-induced protection. At the same time, interleukin-17 has been proposed as a main driver of the immunopathology behind TB morbidity and mortality. The consequence is that one group of researchers is designing vaccines to promote interleukin-17 responses while another looks for host-directed therapies to block it. A 2026 review concludes that whether interleukin-17 helps or harms is **context-dependent**, which is an honest answer rather than an evasion: the same cytokine at a different site, a different time or a different concentration does different work.
+
+**Type I interferons.** These are usually taught as simply pathological in TB, and they are among the earliest signatures of progressive infection. But evidence also supports a protective role in vaccination and as an adjunct to chemotherapy. A 2026 review proposes an **interferon type switching model** to account for the duality, with crosstalk between type I and type II interferon signalling determining the outcome.
+
+What both reviews share is a lesson about reading immunology papers: a cytokine is not good or bad. The experiment that found harm and the experiment that found benefit may both be correct, and the difference lies in timing, site and dose. Before accepting a claim that a cytokine drives disease, ask at what stage of infection it was measured and in what tissue.
+
+*Sources: Maseeme M et al. Context-specific roles for IL-17 in tuberculosis. 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/)*
+
 ## See it in practice
 
 - **Before biologics.** Screen for TB infection (IGRA or TST plus symptoms and X-ray) before anti-TNF drugs and other biologics, and offer preventive treatment if positive.

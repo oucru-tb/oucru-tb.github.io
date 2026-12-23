@@ -35,6 +35,24 @@ A practical warning: **PDIM is lost readily on laboratory passage.** A PDIM-nega
 {"prompt": "Match each factor to what it does.", "pairs": [["ESX-1 / RD1", "Damages the phagosomal membrane; absent from BCG"], ["ESAT-6 and CFP-10", "Secreted antigens used in IGRA"], ["PDIM", "Surface lipid enabling phagosomal escape and host cell exit"], ["Loss of RD1", "A main reason BCG is attenuated"], ["Loss of PDIM on passage", "A common cause of unexplained loss of virulence in the laboratory"]]}
 ```
 
+### How ESX-1 and PDIM actually damage the phagosome, and how the cell fights back
+
+A 2025 review sets out the mechanism in more detail than this lesson has so far.
+
+**PDIM works partly through its shape.** This hydrophobic lipid adopts a **conical shape**, and that geometry promotes phagocytosis of the bacillus. A virulence factor here is not only a toxin or an enzyme; a physical property of a molecule is itself a mechanism.
+
+**ESX-1 and PDIM damage the phagosomal membrane together.** The type VII secretion effector EsxA, better known as ESAT-6, and the lipid PDIM both contribute to that damage. Neither alone accounts for it.
+
+**The host has a repair system, and the bacterium interferes with it.** Three findings from the review:
+
+- When the phagosomal membrane is damaged, **cytosolic stress granules form and plug the breaks**, stabilising the membrane until the full repair machinery is active.
+- **Endoplasmic reticulum proteins associated with repair are recruited to the mycobacterial phagosome in an ESX-1-dependent way**, which suggests the repair response is triggered by the same system that caused the damage.
+- Exposure of **sphingomyelin on the cytosolic face is also ESX-1-dependent**.
+
+The useful way to hold this: the phagosome is not simply breached. Damage and repair happen at once, and the outcome of an infected macrophage depends on which process wins. That is why the same virulence factors appear in experiments both as drivers of bacterial escape and as triggers of host defence.
+
+*Source: Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
+
 ## See it in practice
 
 - **Reading an IGRA result.** A positive IGRA in a BCG-vaccinated person reflects infection, not vaccination, because BCG lacks the antigens. A positive result in someone with *M. kansasii* disease may not.

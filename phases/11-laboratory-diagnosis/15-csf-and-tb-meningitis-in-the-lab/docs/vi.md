@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mọi xét nghiệm Lao màng não đều đang chiến đấu với cùng một kẻ thù: trong ống nghiệm gần như không có gì. Một mẫu dịch não tủy của người mắc Lao màng não có thể chứa ít vi khuẩn trong một mililít hơn số vi khuẩn mà một mẫu đờm chứa trong một microlít. Mọi việc phòng xét nghiệm làm, và mọi việc bác sĩ làm trước khi mẫu tới nơi, đều là nỗ lực xoay xở quanh đúng sự thật đó.
 

@@ -41,6 +41,23 @@ Evidence that this axis is necessary:
 {"prompt": "Put the steps of the Th1 response in order.", "items": ["Alveolar macrophages and dendritic cells take up bacilli", "Dendritic cells migrate to the lymph node", "Naïve CD4 T cells are primed and IL-12 drives Th1", "Th1 cells travel to the lung", "IFN-γ and TNF activate infected macrophages"], "explain": "This takes weeks in TB, much longer than in many acute infections."}
 ```
 
+### Immunodominant does not mean protective
+
+A 2026 review of the antigens recognised by human CD4+ and CD8+ T cells draws a distinction worth keeping separate in your head. An antigen can be:
+
+- **immunodominant**, meaning commonly and strongly recognised by infected people;
+- **protective**, meaning recognition is associated with control of the bacterium;
+- **stage-specific**, meaning recognition differs between infection and disease;
+- **displayed**, meaning an infected cell actually presents it on its surface, which matters most for CD8+ T cells.
+
+These four properties do not travel together. Ag85A, B and C are the most studied antigens of the mycobacterial secretome and were built into early vaccine candidates on the strength of immunodominance alone. ESAT-6 and CFP10, encoded in the ESX type VII secretion loci, carry an unusually large number of defined epitopes, which is why the IGRA is built on them, but a strong response to them is a marker of infection rather than evidence of protection.
+
+Two further complications. HLA diversity across human populations means an antigen dominant in one population may not be in another, which is a real issue for a vaccine intended for global use. And for CD8+ recognition specifically, whether the infected cell displays the antigen at all is often simply unknown.
+
+The practical reading for this lesson: a strong T-cell response to an antigen tells you the immune system has seen the bacterium. It does not tell you the response is doing any good.
+
+*Source: Lewinsohn DA et al. Immunodominant Tuberculosis Antigens Recognized by Human CD4+ and CD8+ T Cells. 2026. [PMID 41997731](https://pubmed.ncbi.nlm.nih.gov/41997731/)*
+
 ## See it in practice
 
 ```media

@@ -36,6 +36,33 @@ Why does a pathogen that is inhaled in tiny numbers so often survive the lung's 
 {"prompt": "Match the innate component to its main role in TB.", "pairs": [["Alveolar macrophage", "First cell to take up inhaled bacilli"], ["Dendritic cell", "Carries antigen to the lymph node to prime T cells"], ["TLR2", "Senses mycobacterial lipoproteins at the cell surface"], ["cGAS–STING", "Senses bacterial DNA in the cytosol"], ["Neutrophil", "Abundant in active disease and linked to tissue damage"]]}
 ```
 
+### One receptor map, and one warning
+
+A 2025 review assembles what is known about which pattern recognition receptors each cell type at the site of infection actually carries. The division of labour is sharper than a single diagram suggests.
+
+- **Alveolar macrophages and dendritic cells** carry the full range: Toll-like receptors, C-type lectin receptors, NOD-like receptors, scavenger receptors, RIG-I-like receptors, complement receptors and Fc receptors.
+- **Pulmonary epithelial cells** carry a narrower set: Toll-like receptors, NOD-like receptors, scavenger receptors and surfactant proteins. They sense the bacterium, but with a smaller vocabulary.
+
+That difference has a practical consequence: the first cell a bacillus meets is not always the cell best equipped to recognise it, and the inflammatory signal that follows depends on which cell did the sensing.
+
+**The warning.** The review frames the resulting inflammation as a double-edged sword. The same response that contains the bacterium damages tissue when it is excessive or uncontrolled, with high tumour necrosis factor alpha production the clearest example. This is the same curve seen in the granuloma lesson: the question is never whether the immune response is strong, but whether it is proportionate.
+
+This is also why host-directed therapy is hard. A drug that raises innate activation may help one patient and harm another, depending on where that person already sits on the curve.
+
+*Source: Mvubu NE. Innate immune recognition of Mycobacterium tuberculosis: receptor engagement and inflammatory outcomes at the site of infection. 2025. [PMID 40893408](https://pubmed.ncbi.nlm.nih.gov/40893408/)*
+
+### Neutrophils: protective early, damaging late
+
+Neutrophils are the most abundant circulating leukocyte and one of the hardest cells to place in TB, because their effect depends on when they act ([Raza 2026](https://doi.org/10.1007/s11033-026-12453-y)).
+
+- **Timing decides the outcome.** In animal models neutrophils are most effective in the first week of infection; suboptimal activation at that point is followed by greater bacterial dissemination. Prolonged neutrophilia does not sustain that protection.
+- **Active disease turns them pathogenic.** ESAT-6, CFP-10 and mannose-capped lipoarabinomannan together suppress the neutrophil oxidative burst and push the cell towards necrotic death, which favours bacterial persistence.
+- **Extracellular traps work poorly against this organism.** Neutrophil extracellular traps are webs of extracellular DNA decorated with histones, antimicrobial peptides and neutrophil elastase. The thick lipid-rich envelope of *M. tuberculosis*, in particular lipoarabinomannan and trehalose-6,6-dimycolate, resists the peptides and the DNA-associated toxicity these traps deliver. The bacterium also carries nucleases (Rv1108c, Rv0888, Rv0631c) that may limit the damage, although Rv0888 has the opposite effect of triggering trap formation, so the role of these factors may be stage-specific.
+- **Inside a granuloma, hypoxia changes the balance.** A hypoxic core reduces neutrophil apoptosis, so neutrophils live longer and keep releasing proteases, collagenases and oxidative radicals. Early granulomas depend on neutrophils for control; late granulomas are damaged by them.
+- **Caseating granulomas accumulate extracellular DNA**, consistent with ongoing trap formation, and that DNA is enriched in the more stable Z-DNA conformation, suggesting a structurally robust, biofilm-like bacterial community.
+
+This is the clearest example in TB immunology of a cell that cannot be labelled protective or harmful without saying when and where.
+
 ## See it in practice
 
 ```media

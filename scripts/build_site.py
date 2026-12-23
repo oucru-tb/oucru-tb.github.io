@@ -44,6 +44,12 @@ def field(md, *names):
     return ""
 
 
+# Phases whose written lessons are published on the site. Lessons in any other
+# phase keep their title and plan but are shown as "planned" and their text is
+# left out of data.js. Set to None to publish every phase.
+VISIBLE_PHASES = {"00", "01", "02", "03"}
+
+
 def status_of(md):
     s = field(md, "Status", "Trạng thái").lower()
     if s.startswith("reviewed") or s.startswith("đã duyệt"):
@@ -148,11 +154,22 @@ def main():
         pages[key] = {"en": read(ROOT / f"{base}.en.md"), "vi": read(ROOT / f"{base}.vi.md")}
     data = {"phases": phases, "paths": paths, "pages": pages}
     write_roadmap(phases)
+    hidden = 0
+    if VISIBLE_PHASES is not None:
+        for ph in phases:
+            if ph["num"] in VISIBLE_PHASES:
+                continue
+            for l in ph["lessons"]:
+                if l["status"]["en"] != "planned":
+                    hidden += 1
+                l["status"] = {"en": "planned", "vi": "planned"}
+                l["md"] = {"en": "", "vi": ""}
+                l["quiz"] = []
     out = SITE / "assets" / "data.js"
     out.write_text("window.TB_DATA=" + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
     n = sum(len(p["lessons"]) for p in phases)
     w = sum(1 for p in phases for l in p["lessons"] if l["status"]["en"] != "planned")
-    print(f"wrote {out.relative_to(ROOT)}: {len(phases)} phases, {n} lessons, {w} written")
+    print(f"wrote {out.relative_to(ROOT)}: {len(phases)} phases, {n} lessons, {w} published, {hidden} written but hidden")
 
 
 if __name__ == "__main__":

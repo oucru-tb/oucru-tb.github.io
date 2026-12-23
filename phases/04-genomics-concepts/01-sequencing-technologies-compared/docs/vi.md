@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một phòng xét nghiệm tham chiếu được cấp kinh phí mua một máy giải trình tự. Catalogue có những máy chênh nhau một trăm lần về giá, một nghìn lần về sản lượng, và mười lần về tỷ lệ lỗi. Tất cả đều ghi "whole genome giải trình tự". Chúng không nói về cùng một thứ.
 
@@ -44,7 +44,7 @@ Short read ít mắc lỗi thay thế hơn nhiều, nên vẫn là chuẩn cho d
 
 ### Độ sâu, không chỉ chiều dài
 
-**Depth of coverage (độ sâu bao phủ)** là trung bình có bao nhiêu read phủ lên mỗi base. Với *M. tuberculosis*, hầu hết các nhóm nhắm tối thiểu 30 đến 50 lần, và không có đoạn dài nào dưới khoảng 10 lần. Thấp hơn thì không phân biệt được biến thể thiểu số thật với lỗi giải trình tự.
+**Độ sâu bao phủ (Depth of coverage)** là trung bình có bao nhiêu read phủ lên mỗi base. Với *M. tuberculosis*, hầu hết các nhóm nhắm tối thiểu 30 đến 50 lần, và không có đoạn dài nào dưới khoảng 10 lần. Thấp hơn thì không phân biệt được biến thể thiểu số thật với lỗi giải trình tự.
 
 Một lần chạy long read với độ sâu 15 lần kém hơn một lần chạy short read với độ sâu 60 lần khi gọi kháng thuốc, dù chiều dài read trông ấn tượng đến đâu.
 
@@ -81,7 +81,7 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 ## Thuật ngữ chính
 
 - **Read** — một đoạn trình tự liên tục do máy tạo ra.
-- **Depth of coverage (độ sâu bao phủ)** — bao nhiêu read phủ lên một base.
+- **Độ sâu bao phủ (Depth of coverage)** — bao nhiêu read phủ lên một base.
 - **Homopolymer** — chuỗi lặp cùng một base, ví dụ GGGGGG, khó đo đúng chiều dài.
 - **Base-caller** — phần mềm chuyển tín hiệu thô thành chữ cái; trên nanopore nó được cập nhật thường xuyên và làm thay đổi độ chính xác.
 

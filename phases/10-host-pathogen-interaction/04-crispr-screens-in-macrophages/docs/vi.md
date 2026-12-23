@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 TnSeq hỏi gene nào của vi khuẩn là quan trọng. Câu hỏi đối xứng là gene nào của **ký chủ** quan trọng, và cho tới gần đây vẫn chưa có công cụ tương đương. Bạn có thể knockout một gene ở chuột rồi chờ một năm, hoặc kiểm chứng từng ứng viên một trên tế bào.
 
@@ -47,7 +47,7 @@ Hãy để ý lựa chọn thiết kế: sàng lọc chọn theo **kiểu hình*
 - **Sàng lọc chỉ tốt bằng phép chọn lọc của nó.** Phần lớn sàng lọc thất bại là do phép chọn lọc không tách được kiểu hình một cách dứt khoát.
 - **Phải thẩm định riêng từng kết quả.** Một "hit" chỉ là sự tăng lên của guide. Bằng chứng là một knockout độc lập, lý tưởng là có bổ trợ gene (complementation).
 - **Coi chừng gene thiết yếu.** Tế bào mất gene cần cho chính sự sống của nó sẽ rụng đi bất kể nhiễm trùng, tạo ra kết quả dương tính giả.
-- **Là dòng tế bào, không phải bệnh nhân.** Sàng lọc thường làm trên đại thực bào bất tử hóa hoặc biệt hóa từ iPSC, hành vi khác tế bào người nguyên phát, chưa nói tới khác một tổn thương thật.
+- **Là dòng tế bào, không phải người bệnh.** Sàng lọc thường làm trên đại thực bào bất tử hóa hoặc biệt hóa từ iPSC, hành vi khác tế bào người nguyên phát, chưa nói tới khác một tổn thương thật.
 - **Hãy hỏi liệu hit đó có làm đổi tác dụng thuốc không.** Kết quả VPS18 cho thấy đây là câu hỏi đáng đặt ra với mọi yếu tố ký chủ tìm được.
 
 ## Ý chính
@@ -62,8 +62,8 @@ Hãy để ý lựa chọn thiết kế: sàng lọc chọn theo **kiểu hình*
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Pooled screen (sàng lọc gộp) | Kiểm chứng mọi gene | Một quần thể trộn lẫn trong đó mỗi tế bào thiếu một gene khác nhau, đọc ra bằng giải trình tự guide |
-| Selection (chọn lọc) | Thí nghiệm | Bước tách tế bào về mặt vật lý theo kiểu hình; chính nó định nghĩa sàng lọc phát hiện được gì |
+| Sàng lọc gộp (Pooled screen) | Kiểm chứng mọi gene | Một quần thể trộn lẫn trong đó mỗi tế bào thiếu một gene khác nhau, đọc ra bằng giải trình tự guide |
+| Chọn lọc (selection) | Thí nghiệm | Bước tách tế bào về mặt vật lý theo kiểu hình; chính nó định nghĩa sàng lọc phát hiện được gì |
 | Hit | Một gene quan trọng | Một guide tăng hoặc giảm vượt ngưỡng thống kê, và vẫn cần được thẩm định |
 
 ## Đọc thêm

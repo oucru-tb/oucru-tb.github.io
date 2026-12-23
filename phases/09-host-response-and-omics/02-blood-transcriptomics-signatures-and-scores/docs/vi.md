@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một chữ ký (signature) là một danh sách gene cộng với một quy tắc. Đã có hàng chục chữ ký được công bố. Chúng khác nhau về kích thước, về gene, và tác giả nào cũng báo cáo hiệu năng rất tốt. Một bác sĩ đọc y văn này sẽ hỏi rất hợp lý: nên dùng cái nào, và có cái nào đủ tốt chưa?
 
@@ -40,7 +40,7 @@ Gupta, Turner và cộng sự lấy 17 chữ ký đã công bố và so trực t
 
 Những điểm chính còn quan trọng hơn bất kỳ chữ ký riêng lẻ nào:
 
-- **Tám chữ ký cho hiệu năng tương đương.** Diện tích dưới đường cong cho lao incipient (sắp phát bệnh) trong hai năm dao động 0,70 đến 0,77. Kích thước chữ ký, từ 1 đến 25 transcript, không tạo khác biệt.
+- **Tám chữ ký cho hiệu năng tương đương.** Diện tích dưới đường cong cho lao sắp phát bệnh (incipient TB) trong hai năm dao động 0,70 đến 0,77. Kích thước chữ ký, từ 1 đến 25 transcript, không tạo khác biệt.
 - **Hiệu năng gần như phụ thuộc hoàn toàn vào việc người đó sắp phát bệnh đến mức nào.** Với ngưỡng ưu tiên độ đặc hiệu, độ nhạy trong 24 tháng là 25% đến 40%; trong 3 tháng cuối trước chẩn đoán là 47% đến 81%.
 - **Giá trị tiên đoán dương thấp.** Với xác suất tiền nghiệm 2%, PPV là 7% đến 9% trong 24 tháng và 11% đến 14% trong 3 tháng.
 - **Không chữ ký nào đạt hồ sơ sản phẩm mục tiêu của WHO trong hai năm.** Chúng chỉ tiệm cận mốc đó khi áp dụng trong cửa sổ 3 đến 6 tháng.
@@ -73,9 +73,9 @@ pre-test-probability
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Incipient TB (lao sắp phát bệnh) | Lao sớm | Nhiễm trùng sẽ tiến triển thành bệnh, trước khi có triệu chứng hay xét nghiệm vi khuẩn dương |
-| Signature score (điểm chữ ký) | Kết quả xét nghiệm | Một con số duy nhất tính từ các transcript đã chọn theo công thức cố định |
-| Target product profile (hồ sơ sản phẩm mục tiêu) | Một danh sách mong muốn | Tài liệu của WHO nêu độ chính xác tối thiểu và tối ưu mà một xét nghiệm phải đạt để có ích |
+| Lao sắp phát bệnh (Incipient TB) | Lao sớm | Nhiễm trùng sẽ tiến triển thành bệnh, trước khi có triệu chứng hay xét nghiệm vi khuẩn dương |
+| Điểm chữ ký (Signature score) | Kết quả xét nghiệm | Một con số duy nhất tính từ các transcript đã chọn theo công thức cố định |
+| Hồ sơ sản phẩm mục tiêu (Target product profile) | Một danh sách mong muốn | Tài liệu của WHO nêu độ chính xác tối thiểu và tối ưu mà một xét nghiệm phải đạt để có ích |
 
 ## Đọc thêm
 

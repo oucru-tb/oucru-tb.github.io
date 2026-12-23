@@ -9,27 +9,27 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Kết quả giải trình tự trả về: "Lineage 2.2.1 (Beijing)". Một đồng nghiệp nói như vậy nghĩa là chủng này nguy hiểm hơn. Người khác nói lineage chỉ là cái nhãn, giống như họ của một người. Ai đúng, và vì nó mà ta phải làm khác đi điều gì?
+Kết quả giải trình tự trả về "dòng 2.2.1 (Beijing)". Một đồng nghiệp cho rằng kết quả này nghĩa là chủng vi khuẩn nguy hiểm hơn. Đồng nghiệp khác cho rằng dòng chỉ là một cái nhãn phân loại. Bài học này trả lời hai câu hỏi: ai đúng, và kết quả về dòng làm thay đổi điều gì trong thực hành.
 
 ## Khái niệm
 
-Các thành viên MTBC thích nghi với người được chia thành các **lineage (dòng)**: những nhánh sâu của cây phả hệ, mỗi nhánh được xác định bằng các đột biến và mất đoạn mà mọi thành viên bên dưới đều có và không thành viên nào bên trên có. Vì *M. tuberculosis* không trao đổi ADN với vi khuẩn khác, các nhánh này không bao giờ nhập lại. Vì vậy lineage là một địa chỉ cố định, không phải một đặc tính thay đổi được.
+Các thành viên MTBC thích nghi với người được chia thành các **dòng (lineage)**: những nhánh sâu của cây phả hệ, mỗi nhánh được xác định bằng các đột biến và mất đoạn mà mọi thành viên bên dưới đều có và không thành viên nào bên trên có. Vì *M. tuberculosis* không trao đổi ADN với vi khuẩn khác, các nhánh này không bao giờ nhập lại với nhau. Do đó dòng là một vị trí cố định trên cây phả hệ, không phải một đặc tính có thể thay đổi.
 
 | Lineage | Tên thường gọi | Nơi phổ biến |
 | --- | --- | --- |
 | L1 | Indo-Oceanic | Nam và Đông Nam Á, ven biển Đông Phi |
-| L2 | East-Asian (gồm họ Beijing) | Đông và Đông Nam Á, Trung Á, Nga |
+| L2 | East-Asian, gồm họ Beijing | Đông Á, Đông Nam Á, Trung Á và Nga |
 | L3 | East-African-Indian (CAS) | Đông Phi, Ấn Độ, Trung Á |
-| L4 | Euro-American | Châu Âu, châu Mỹ, châu Phi; lineage phân bố rộng nhất |
+| L4 | Euro-American | Châu Âu, châu Mỹ và châu Phi; đây là dòng phân bố rộng nhất |
 | L5, L6 | *M. africanum* West African 1 và 2 | Chỉ ở Tây Phi |
 | L7 | Ethiopian | Ethiopia và cộng đồng người Ethiopia |
-| L8, L9, L10 | Mới được mô tả | Đông Phi (L8), Đông Phi và vùng Sừng châu Phi (L9, L10) |
+| L8, L9, L10 | Mới được mô tả gần đây | L8 ở Đông Phi; L9 và L10 ở Đông Phi và vùng Sừng châu Phi |
 
-Lineage 1, 5, 6 và 7 thường được gọi là **ancient (cổ)** hay **early-branching (tách nhánh sớm)**; lineage 2, 3 và 4 được gọi là **modern (hiện đại)**. Chữ "hiện đại" ở đây chỉ vị trí trên cây, không phải thời điểm xuất hiện.
+Dòng 1, dòng 5, dòng 6 và dòng 7 thường được gọi là **dòng cổ (ancient)** hay **dòng tách nhánh sớm (early-branching)**; dòng 2, dòng 3 và dòng 4 được gọi là **hiện đại (modern)**. Chữ "hiện đại" ở đây chỉ vị trí trên cây phả hệ, không chỉ thời điểm xuất hiện.
 
-Vì sao các lineage lại nằm ở những nơi đó? Một nghiên cứu giải trình tự toàn bộ hệ gen trên 259 chủng MTBC ước tính tổ tiên chung có từ khoảng 70.000 năm trước, và thấy đường lan của vi khuẩn đi theo đợt di cư ra khỏi châu Phi của người hiện đại, rồi bùng lên cùng với mật độ dân số thời đồ đá mới. Bản đồ lineage phần lớn là bản đồ của những chuyến đi xa xưa của loài người.
+Vì sao các dòng lại phân bố ở những khu vực đó? Một nghiên cứu giải trình tự toàn bộ hệ gen trên 259 chủng MTBC ước tính tổ tiên chung có từ khoảng 70.000 năm trước, và thấy đường lan của vi khuẩn đi theo đợt di cư ra khỏi châu Phi của người hiện đại, rồi bùng lên cùng với mật độ dân số thời đồ đá mới. Như vậy, bản đồ phân bố các dòng phần lớn phản ánh các đợt di cư xa xưa của loài người.
 
 ```order
 {"prompt": "Sắp xếp theo thứ tự thường gặp trên cây MTBC, từ nhánh tách sớm nhất đến nhánh tách muộn nhất.", "items": ["M. africanum (L5, L6)", "Lineage 1 (Indo-Oceanic)", "Lineage 3 (East-African-Indian)", "Lineage 2 (East-Asian)", "Lineage 4 (Euro-American)"]}
@@ -37,35 +37,51 @@ Vì sao các lineage lại nằm ở những nơi đó? Một nghiên cứu gi�
 
 ### Lineage có làm vi khuẩn hành xử khác đi không?
 
-Đây là chỗ cần đọc kỹ. Có bằng chứng tốt cho một số khác biệt đo được, và bằng chứng yếu hoặc còn tranh cãi cho những khác biệt khác.
+Phần này cần đọc kỹ. Một số khác biệt đã được đo lường với bằng chứng khá vững; một số khác biệt khác chỉ có bằng chứng yếu hoặc còn tranh cãi.
 
 **Khá vững:**
 
-- **Tốc độ đột biến.** Chủng lineage 2 thu nhận kháng thuốc nhanh hơn chủng lineage 4 trong ống nghiệm, và điều này đi cùng tốc độ đột biến cao hơn; thứ tự tương tự cũng thấy khi giải trình tự các chủng phân lập từ người bệnh.
-- **Hợp với quần thể ký chủ.** Ở một thành phố đa sắc tộc, các lineage lan dễ hơn nhiều trong nhóm dân cư mà chúng gắn bó trong lịch sử; những ca vượt ranh giới đó tập trung ở người suy giảm miễn dịch.
-- **Trôi dạt di truyền (genetic drift), không chỉ chọn lọc.** MTBC chịu chọn lọc thanh lọc rất yếu, nên nhiều khác biệt giữa các lineage có khả năng ảnh hưởng đến chức năng dù không phải do chọn lọc tạo ra.
+- **Tốc độ đột biến.** Trong thực nghiệm, chủng dòng 2 thu nhận kháng thuốc nhanh hơn chủng dòng 4, đi kèm tốc độ đột biến cao hơn. Thứ tự này cũng được ghi nhận khi giải trình tự các chủng phân lập từ người bệnh.
+- **Sự tương hợp với quần thể ký chủ.** Tại một thành phố đa sắc tộc, mỗi dòng lan truyền dễ hơn rõ rệt trong nhóm dân cư mà dòng đó gắn bó về mặt lịch sử. Các trường hợp lây vượt qua ranh giới này tập trung ở người suy giảm miễn dịch.
+- **Trôi dạt di truyền (genetic drift), không chỉ do chọn lọc.** Phức hợp MTBC chịu chọn lọc thanh lọc rất yếu. Vì vậy nhiều khác biệt giữa các dòng có thể ảnh hưởng đến chức năng dù không phải do chọn lọc tạo ra.
 
-**Còn tranh cãi hoặc tùy bối cảnh:** các báo cáo về khác biệt khả năng lây, tốc độ tiến triển thành bệnh, và mức độ nặng. Những kết quả này thường không lặp lại được giữa các nơi, vì lineage gắn chặt với chỗ ở, mức độ đông đúc và thời điểm người bệnh đến khám.
+**Còn tranh cãi hoặc phụ thuộc bối cảnh:** các báo cáo về khác biệt khả năng lây truyền, tốc độ tiến triển thành bệnh và mức độ nặng. Những kết quả này thường không lặp lại được giữa các địa bàn, vì dòng vi khuẩn gắn chặt với nơi cư trú, mức độ đông đúc và thời điểm người bệnh đến khám.
+
+### Những điểm mới từ các tổng quan gần đây về dòng vi khuẩn
+
+Hai bài tổng quan gần đây làm rõ thêm một số nội dung của bài học này.
+
+**Cây phả hệ vẫn đang được bổ sung.** Hiện đã ghi nhận mười dòng thích nghi với người. Dòng 1 đến dòng 4 thuộc *M. tuberculosis* nghĩa hẹp, trong đó dòng 2 và dòng 4 phân bố rộng nhất. Dòng 5, dòng 6 và dòng 9 thuộc *M. africanum*. Dòng 10, được mô tả năm 2024 từ phân tích hơn 100.000 bộ gen MTBC, là một nhánh phân tách sâu ở Trung Phi; hai bộ gen thuộc dòng 10 có chung 375 biến thể SNP đặc trưng cho dòng, trong đó 243 biến thể không xuất hiện trong bộ dữ liệu tham chiếu gồm 102.001 bộ gen. Dòng 8, phát hiện năm 2020 trên các chủng phân lập tại Rwanda và Uganda, vẫn giữ nguyên vùng *cobF*, vùng mà *M. canettii* có còn mọi dòng chính khác đều đã mất. Nhờ vậy, dòng 8 cho phép quan sát giai đoạn chuyển tiếp từ trực khuẩn lao dạng khuẩn lạc nhẵn sang tác nhân gây bệnh bắt buộc.
+
+Hai hệ quả thực hành: các dòng mới vẫn tiếp tục được phát hiện ở những nơi trước đây ít được giải trình tự, và phòng xét nghiệm không cập nhật cơ sở dữ liệu định type sẽ phân loại sai các dòng này mà không nhận ra.
+
+**Dòng Beijing và khả năng lây truyền, kèm con số cụ thể.** Một phân tích gộp trên 46 nghiên cứu với 42.700 người bệnh tại 27 quốc gia cho thấy chủng Beijing có khả năng nằm trong các cụm liên quan đến lây truyền cao hơn chủng không thuộc Beijing, với tỷ số chênh 1,81 (khoảng tin cậy 95% từ 1,5 đến 2,2). Đây là khác biệt có thật nhưng ở mức trung bình. Ngoài ra, việc nằm trong cùng một cụm chỉ là chỉ số gián tiếp của lây truyền gần đây, không phải phép đo trực tiếp.
+
+**Một đoạn mất có ý nghĩa chức năng.** Ranh giới giữa nhóm dòng vẫn được gọi là cổ và nhóm được gọi là hiện đại được đánh dấu bằng vùng TbD1, vùng đã mất ở dòng 2, dòng 3 và dòng 4. Chính việc mất vùng này có thể góp phần vào sự thành công của các dòng đó, thông qua thay đổi cách vi khuẩn đáp ứng với tình trạng thiếu oxy bên trong u hạt (granuloma).
+
+**Danh pháp chưa được thống nhất.** Các từ dòng, dòng phụ, họ, kiểu gen và nhánh chưa được dùng nhất quán cho cùng một cấp phân loại phả hệ. Vì vậy, khi đọc một kết luận về dòng vi khuẩn, cần đọc kèm phương pháp đã tạo ra kết luận đó.
+
+*Nguồn: Valencia-Trujillo D và cộng sự. Lineage Diversity in the Mycobacterium tuberculosis Complex. 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · Sweeney MI và cộng sự. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/)*
 
 ## Trong thực tế
 
-- Lineage trên phiếu giải trình tự cho biết chủng nằm ở đâu trên cây. Tự nó không làm đổi phác đồ. Phần dự đoán kháng thuốc trên cùng phiếu đó mới làm đổi.
-- Lineage hữu ích khi điều tra ổ dịch: hai chủng khác lineage không thể cùng một chuỗi lây truyền gần đây, dù dịch tễ gợi ý thế nào.
-- Ở phòng xét nghiệm tham chiếu, một lineage hiếm gặp với nước mình đáng xem lại: có thể là ca nhập, hoặc nhầm mẫu.
+- Dòng ghi trên phiếu giải trình tự cho biết chủng vi khuẩn nằm ở đâu trên cây phả hệ. Riêng thông tin này không làm thay đổi phác đồ. Phần dự đoán kháng thuốc trên cùng phiếu mới là căn cứ để thay đổi điều trị.
+- Dòng vi khuẩn hữu ích khi điều tra ổ dịch: hai chủng thuộc hai dòng khác nhau không thể nằm trong cùng một chuỗi lây truyền gần đây, dù yếu tố dịch tễ gợi ý điều ngược lại.
+- Tại phòng xét nghiệm tham chiếu, một dòng hiếm gặp ở trong nước cần được kiểm tra lại: đó có thể là ca bệnh xâm nhập, cũng có thể do nhầm mẫu.
 
 ## Ý chính
 
-- Lineage là nhánh cố định của cây MTBC, xác định bằng đột biến và mất đoạn dùng chung.
-- Phân bố địa lý của chúng theo dòng di cư cổ xưa của loài người, không theo biên giới hiện nay.
-- Lineage 2 có tốc độ đột biến cao hơn và thu nhận kháng thuốc nhanh hơn, cả trong thực nghiệm lẫn trên người bệnh.
-- Riêng lineage không làm đổi điều trị. Dùng nó cho dịch tễ, không dùng để kê đơn.
+- Dòng là nhánh cố định trên cây phả hệ của phức hợp MTBC, được xác định bằng các đột biến và đoạn mất dùng chung.
+- Phân bố địa lý của các dòng đi theo những đợt di cư cổ xưa của loài người, không theo biên giới quốc gia hiện nay.
+- Dòng 2 có tốc độ đột biến cao hơn và thu nhận kháng thuốc nhanh hơn, cả trong thực nghiệm lẫn trên người bệnh.
+- Riêng thông tin về dòng không làm thay đổi điều trị. Thông tin này phục vụ dịch tễ học, không phải căn cứ kê đơn.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Hai chủng từ cùng một hộ gia đình được xác định là lineage 2.2.1 và lineage 4.3.3. Người này có thể lây cho người kia không?", "a": "Không. Khác lineage nghĩa là khác nhánh tổ tiên, nên không thể cùng một chuỗi lây truyền gần đây. Hãy tìm hai nguồn lây riêng, hoặc kiểm tra xem có nhầm mẫu ở phòng xét nghiệm không."},
- {"q": "Phiếu ghi lineage Beijing. Có nên đổi phác đồ không?", "a": "Không đổi chỉ vì lineage. Hãy dựa vào dự đoán kháng thuốc và kết quả kháng sinh đồ. Lineage 2 đúng là có tốc độ đột biến đo được cao hơn, đó là lý do để theo dõi đáp ứng điều trị sát hơn, không phải lý do để đổi thuốc."}
+ {"q": "Hai chủng từ cùng một hộ gia đình được xác định là dòng 2.2.1 và dòng 4.3.3. Người này có thể lây cho người kia không?", "a": "Không. Hai dòng khác nhau nghĩa là hai nhánh tổ tiên khác nhau, nên hai chủng này không thể nằm trong cùng một chuỗi lây truyền gần đây. Cần tìm hai nguồn lây riêng biệt, hoặc kiểm tra khả năng nhầm mẫu tại phòng xét nghiệm."},
+ {"q": "Phiếu kết quả ghi dòng Beijing. Có nên đổi phác đồ không?", "a": "Không đổi phác đồ chỉ vì thông tin về dòng. Căn cứ để quyết định là dự đoán kháng thuốc và kết quả kháng sinh đồ. Dòng 2 có tốc độ đột biến cao hơn, đó là lý do để theo dõi đáp ứng điều trị sát hơn, không phải lý do để đổi thuốc."}
 ]
 ```
 
@@ -73,9 +89,9 @@ Vì sao các lineage lại nằm ở những nơi đó? Một nghiên cứu gi�
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
-| Lineage (dòng) | Chủng | Một nhánh sâu của cây MTBC, xác định bằng các dấu ấn dùng chung, không đảo ngược |
-| Beijing | Một chủng nguy hiểm | Một sublineage lớn trong lineage 2, phổ biến ở Đông Á |
-| Modern lineage | Mới tiến hóa gần đây | Một vị trí trên cây (L2, L3, L4), không phải thời điểm xuất hiện |
+| Dòng (lineage) | Chủng | Một nhánh sâu của cây MTBC, xác định bằng các dấu ấn dùng chung, không đảo ngược |
+| Beijing | Một chủng nguy hiểm | Một dòng phụ lớn thuộc dòng 2, phổ biến ở Đông Á |
+| Dòng hiện đại (modern lineage) | Dòng mới tiến hóa gần đây | Một vị trí trên cây phả hệ, gồm dòng 2, dòng 3 và dòng 4, không phải thời điểm xuất hiện |
 
 ## Đọc thêm
 

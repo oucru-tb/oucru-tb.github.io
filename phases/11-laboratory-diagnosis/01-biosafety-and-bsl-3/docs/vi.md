@@ -10,11 +10,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một kỹ thuật viên ở phòng xét nghiệm bệnh viện tuyến huyện mắc lao. Không ai chỉ ra được một sự cố đổ vỡ hay tai nạn nào. Đây là câu chuyện thường gặp: lao mắc phải trong phòng xét nghiệm hiếm khi đến từ một sự cố lớn, mà đến từ nhiều tháng mở cốc đờm trên bàn hở, vortex một ống nuôi cấy (nuôi cấy) rồi mở ngay, hoặc dùng máy ly tâm không có cốc kín.
 
-An toàn sinh học không phải là tập tài liệu để trên giá. Đó là thói quen dựa trên một sự thật: *M. tuberculosis* lây qua hít phải aerosol (hạt khí dung), và công việc thường ngày trong phòng xét nghiệm sinh ra aerosol.
+An toàn sinh học không phải là tập tài liệu để trên giá. Đó là thói quen dựa trên một sự thật: *M. tuberculosis* lây qua hít phải hạt khí dung (aerosol), và công việc thường ngày trong phòng xét nghiệm sinh ra aerosol.
 
 ## Khái niệm
 
@@ -23,8 +23,8 @@ Sổ tay an toàn sinh học phòng xét nghiệm lao của WHO đã thay hệ t
 | Mức | Công việc điển hình | Biện pháp kiểm soát chính |
 | --- | --- | --- |
 | Nguy cơ thấp | Nhuộm soi trực tiếp, Xpert và các test hộp tương tự trên đờm chưa xử lý | Luồng khí có hướng, thông khí tốt, không có bước sinh aerosol trên bàn hở |
-| Nguy cơ trung bình | Xử lý và cô đặc bệnh phẩm, làm kháng sinh đồ trực tiếp trên bệnh phẩm đã xử lý | Biological safety cabinet (tủ an toàn sinh học, BSC), cốc ly tâm kín, nhân viên được đào tạo |
-| Nguy cơ cao (phòng lưu giữ lao) | Thao tác trên nuôi cấy, định danh, kháng sinh đồ kiểu hình trên nuôi cấy | Phòng áp suất âm, ≥6 đến 12 lần thay khí mỗi giờ, BSC, kiểm soát ra vào, khẩu trang chuyên dụng |
+| Nguy cơ trung bình | Xử lý và cô đặc bệnh phẩm, làm kháng sinh đồ trực tiếp trên bệnh phẩm đã xử lý | Tủ an toàn sinh học (biological safety cabinet, BSC), cốc ly tâm kín, nhân viên được đào tạo |
+| Nguy cơ phòng lưu giữ lao (cao) | Thao tác trên nuôi cấy, định danh, kháng sinh đồ kiểu hình trên nuôi cấy | Phòng áp suất âm, ≥6 đến 12 lần thay khí mỗi giờ, BSC, kiểm soát ra vào, khẩu trang chuyên dụng |
 
 Logic của cách xếp hạng này là **lượng vi khuẩn và khả năng sinh aerosol**. Một mẫu đờm chưa xử lý chứa nhiều nhất khoảng 10⁴ đến 10⁶ vi khuẩn mỗi mililit, và bước nhuộm soi hay Xpert hầu như không tạo aerosol. Một ống nuôi cấy lỏng dương tính có thể chứa 10⁸ vi khuẩn mỗi mililit, và chỉ một lần vortex có thể tung chúng vào không khí.
 

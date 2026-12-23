@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một người trẻ có tràn dịch màng phổi một bên, sốt và sụt cân. Ở nơi tỷ lệ mắc cao, đây là lao cho đến khi chứng minh được điều ngược lại, vậy mà dịch màng phổi lại âm tính với nuôi cấy (nuôi cấy) trong đa số trường hợp, và Xpert riêng trên dịch bỏ sót phần lớn ca bệnh. Người bệnh được điều trị dựa trên lâm sàng, và một số trong đó thực ra bị lymphoma hoặc mủ màng phổi.
 
@@ -30,7 +30,7 @@ Chỉ một sự thật đó đã giải thích mọi điều tiếp theo: **hã
 | Soi dịch màng phổi | Rất thấp |
 | Nuôi cấy dịch màng phổi | Thấp |
 | Xpert Ultra trên dịch màng phổi | Thấp; kết quả âm tính không mang nhiều thông tin |
-| Mô bệnh học **sinh thiết** màng phổi kèm nuôi cấy | Cao hơn nhiều; granuloma có hoặc không kèm AFB |
+| Mô bệnh học **sinh thiết** màng phổi kèm nuôi cấy | Cao hơn nhiều; u hạt (granuloma) có hoặc không kèm AFB |
 | Adenosine deaminase (ADA) trong dịch | Công cụ hỗ trợ khẳng định hoặc loại trừ hữu ích với dịch tiết ưu thế lympho ở vùng tỷ lệ mắc cao |
 | Đờm (kể cả khi không ho) | Vẫn nên gửi; một tỷ lệ cho kết quả dương tính |
 
@@ -64,7 +64,7 @@ Bệnh cảnh trải từ tràn dịch tình cờ phát hiện, đến chèn ép
  "s2": {"text": "Nhóm điều trị hỏi còn nên làm gì trước khi bắt đầu. Bổ sung mạnh nhất là gì?", "choices": [
   {"label": "Sinh thiết màng phổi để làm mô bệnh học và nuôi cấy", "next": "s3"},
   {"label": "Làm lại Xpert dịch trên lần chọc hút thứ hai", "feedback": "Lặp lại một xét nghiệm có tỷ lệ phát hiện thấp trên cùng một khoang thì thêm rất ít. Bệnh nằm ở màng.", "correct": false}]},
- "s3": {"text": "Sinh thiết cho thấy viêm màng phổi dạng granuloma; nuôi cấy sau đó mọc M. tuberculosis, nhạy cảm hoàn toàn.", "end": "Sinh thiết đã biến một chẩn đoán lâm sàng thành chẩn đoán khẳng định, kèm theo cả kết quả độ nhạy cảm thuốc."}}}
+ "s3": {"text": "Sinh thiết cho thấy viêm màng phổi dạng u hạt; nuôi cấy sau đó mọc M. tuberculosis, nhạy cảm hoàn toàn.", "end": "Sinh thiết đã biến một chẩn đoán lâm sàng thành chẩn đoán khẳng định, kèm theo cả kết quả độ nhạy cảm thuốc."}}}
 ```
 
 ## Ý chính

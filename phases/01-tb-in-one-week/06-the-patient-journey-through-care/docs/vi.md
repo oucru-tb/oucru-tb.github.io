@@ -9,17 +9,17 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn; bác sĩ chỉ gặp người bệnh khi được chuyển đến; nhà vi sinh chỉ thấy bệnh phẩm. Mỗi người chỉ thấy một phần của hành trình. Phần lớn tử vong và lây truyền xảy ra ở những đoạn không ai theo dõi: trước chẩn đoán, và sau khi người bệnh bỏ điều trị.
+Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn. Bác sĩ chỉ gặp người bệnh khi họ được chuyển đến. Nhà vi sinh chỉ thấy bệnh phẩm. Mỗi vai trò nhìn thấy một phần của hành trình. Phần lớn số tử vong và lây truyền lại xảy ra ở những đoạn không ai theo dõi: trước khi chẩn đoán, và sau khi người bệnh bỏ điều trị.
 
 ## Khái niệm
 
 ```order
-{"prompt": "Sắp xếp các bước của chuỗi chăm sóc.", "items": ["Có triệu chứng hoặc sàng lọc dương tính", "Đi khám, thường đầu tiên ở nhà thuốc hoặc phòng khám tư", "Được làm xét nghiệm phân tử nhanh", "Chẩn đoán được báo cáo cho chương trình", "Bắt đầu điều trị", "Hoàn thành điều trị và được theo dõi", "Ghi nhận kết quả (khỏi, hoàn thành, thất bại, tử vong, bỏ điều trị)"], "explain": "Người bệnh bị mất ở mọi bước. Chậm trễ trước chẩn đoán thường kéo dài vài tuần đến vài tháng."}
+{"prompt": "Sắp xếp các bước của chuỗi chăm sóc.", "items": ["Có triệu chứng hoặc sàng lọc dương tính", "Đi khám, thường đầu tiên ở nhà thuốc hoặc phòng khám tư", "Được làm xét nghiệm phân tử nhanh", "Chẩn đoán được báo cáo cho chương trình", "Bắt đầu điều trị", "Hoàn thành điều trị và được theo dõi", "Ghi nhận kết quả (khỏi, hoàn thành, thất bại, tử vong, bỏ điều trị)"], "explain": "Người bệnh bị mất dấu ở mọi bước. Thời gian chậm trễ trước chẩn đoán thường kéo dài từ vài tuần đến vài tháng."}
 ```
 
-**Chậm trễ** được chia thành *chậm trễ do người bệnh* (từ khi có triệu chứng đến lần khám đầu) và *chậm trễ do hệ thống y tế* (từ lần khám đầu đến khi điều trị). Việc khám nhiều lần ở nơi không xét nghiệm lao là phổ biến.
+**Chậm trễ** được chia thành *chậm trễ do người bệnh* (từ khi có triệu chứng đến lần khám đầu) và *chậm trễ do hệ thống y tế* (từ lần khám đầu đến khi điều trị). Người bệnh thường đi khám nhiều lần ở những cơ sở không làm xét nghiệm lao.
 
 **Kết quả điều trị theo WHO** (định nghĩa sửa đổi năm 2021):
 
@@ -27,36 +27,64 @@ Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn;
 | --- | --- |
 | Khỏi | Lao có bằng chứng vi khuẩn học, hoàn thành điều trị, có bằng chứng đáp ứng |
 | Hoàn thành điều trị | Hoàn thành nhưng không đủ bằng chứng để kết luận khỏi |
-| Thất bại | Phải dừng hoặc đổi phác đồ do không đáp ứng hoặc tác dụng phụ, theo định nghĩa |
+| Thất bại | Phải ngừng hoặc đổi phác đồ do không đáp ứng điều trị hoặc do tác dụng không mong muốn, theo đúng định nghĩa |
 | Tử vong | Tử vong do bất kỳ nguyên nhân nào trước hoặc trong khi điều trị |
 | Bỏ điều trị | Không bắt đầu, hoặc ngừng điều trị liên tục từ 2 tháng trở lên |
 | Không đánh giá | Không có kết quả, ví dụ chuyển đi |
 
 Điều trị thành công = khỏi + hoàn thành điều trị.
 
+### Điều gì thật sự làm người bệnh đi khám muộn
+
+Một phân tích gộp năm 2026 trên 42 nghiên cứu với **492.448 người bệnh** đã lượng hóa các yếu tố liên quan đến việc người bệnh đi khám muộn, tức khoảng thời gian từ khi xuất hiện triệu chứng đến lần tiếp xúc đầu tiên với cơ sở y tế.
+
+**Các yếu tố liên quan đến đi khám muộn:**
+
+| Yếu tố | Tỷ số chênh (khoảng tin cậy 95%) |
+| --- | --- |
+| Hiểu biết kém về bệnh lao | 2,09 (1,61 đến 2,71) |
+| Kỳ thị | 1,87 (1,48 đến 2,36) |
+| Nơi cư trú | 1,66 (1,44 đến 1,92) |
+| Sử dụng rượu bia | 1,43 (1,29 đến 1,59) |
+| Trình độ học vấn | 1,37 (1,007 đến 1,76) |
+| Phân loại bệnh lao | 1,31 (1,15 đến 1,49) |
+| Nghề nghiệp | 1,20 (1,10 đến 1,30) |
+
+**Các yếu tố không liên quan đến đi khám muộn:** tuổi, giới, tình trạng hôn nhân, chỉ số khối cơ thể, tình trạng bảo hiểm, hút thuốc, có người quen mắc lao, và **khoảng cách đến cơ sở y tế**.
+
+Hai kết quả đáng chú ý vì trái với giả định thường gặp.
+
+Thứ nhất, **khoảng cách không dự đoán được việc đi khám muộn**, và bảo hiểm cũng vậy. Nhiều chương trình vẫn coi khả năng tiếp cận về mặt địa lý là rào cản chính. Theo bằng chứng này thì không phải. Hai yếu tố dự đoán mạnh nhất là hiểu biết kém và kỳ thị, cả hai đều thuộc về nhận thức của người bệnh chứ không phải khả năng tiếp cận.
+
+Thứ hai, **đái tháo đường (tỷ số chênh 0,62) và nhiễm HIV (tỷ số chênh 0,80) lại liên quan đến việc đi khám sớm hơn**, chứ không muộn hơn. Cách giải thích hợp lý nhất là những người bệnh này vốn đã tiếp xúc thường xuyên với cơ sở y tế, nên triệu chứng được phát hiện sớm hơn.
+
+Kết luận của nhóm tác giả đi thẳng từ các kết quả trên: muốn giảm tình trạng đi khám muộn thì cần truyền thông giáo dục sức khỏe, một hệ thống dịch vụ vận hành thông suốt và sàng lọc sớm, chứ không phải đưa cơ sở y tế đến gần hơn.
+
+*Nguồn: Liu Y và cộng sự. Factors associated with tuberculosis patient delay: a meta-analysis. 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/)*
+
 ## Trong thực tế
 
 ```case
 {"title": "Thời gian bị mất ở đâu?", "start": "s1", "steps": {
- "s1": {"text": "Anh A, 45 tuổi, ngư dân, ho 3 tuần. Anh mua siro ho và kháng sinh ở nhà thuốc. Sau 2 tuần nữa anh đến bác sĩ tư, được kê thêm một loại kháng sinh khác. Lẽ ra ở lần khám tư nên làm gì?", "choices": [
-  {"label": "Thêm một tuần kháng sinh rồi khám lại", "feedback": "Dùng kháng sinh nhiều đợt là nguyên nhân chậm trễ thường gặp. Fluoroquinolone còn có thể che lấp lao và chọn lọc kháng thuốc.", "correct": false},
+ "s1": {"text": "Người bệnh nam 45 tuổi, làm nghề đánh cá, ho 3 tuần. Người bệnh tự mua siro ho và kháng sinh ở nhà thuốc. Sau 2 tuần, người bệnh đến phòng khám tư và được kê thêm một loại kháng sinh khác. Lẽ ra ở lần khám đó cần làm gì?", "choices": [
+  {"label": "Thêm một tuần kháng sinh rồi khám lại", "feedback": "Dùng kháng sinh nhiều đợt là nguyên nhân chậm trễ thường gặp. Riêng fluoroquinolone còn có thể che lấp triệu chứng lao và chọn lọc chủng kháng thuốc.", "correct": false},
   {"label": "Lấy đờm làm xét nghiệm phân tử nhanh, hoặc chuyển đến nơi có xét nghiệm", "next": "s2"}]},
- "s2": {"text": "Xpert phát hiện MTB, không phát hiện kháng rifampicin. Anh bắt đầu điều trị. Đến tháng thứ 2 anh thấy khỏe và đi biển 10 tuần không mang theo thuốc. Nếu anh không quay lại, kết quả được ghi nhận thế nào?", "choices": [
-  {"label": "Thất bại điều trị", "feedback": "Thất bại liên quan đến việc không đáp ứng. Ngừng thuốc từ 2 tháng trở lên là một kết quả khác.", "correct": false},
+ "s2": {"text": "Xpert phát hiện MTB, không phát hiện kháng rifampicin. Người bệnh bắt đầu điều trị. Đến tháng thứ 2, người bệnh thấy khỏe nên đi biển 10 tuần và không mang theo thuốc. Nếu người bệnh không quay lại, kết quả điều trị được ghi nhận thế nào?", "choices": [
+  {"label": "Thất bại điều trị", "feedback": "Thất bại điều trị là tình trạng không đáp ứng với phác đồ. Ngừng thuốc từ 2 tháng trở lên thuộc một nhóm kết quả khác.", "correct": false},
   {"label": "Bỏ điều trị", "next": "s3"}]},
- "s3": {"text": "Đúng. Nhân viên y tế cộng đồng lẽ ra có thể cấp thuốc cho chuyến đi hoặc hỗ trợ điều trị qua video. Hỗ trợ lấy người bệnh làm trung tâm giúp giảm bỏ điều trị.", "end": "Chậm trễ và bỏ điều trị là vấn đề của hệ thống, không chỉ là lựa chọn của người bệnh."}}}
+ "s3": {"text": "Đúng. Nhân viên y tế cộng đồng có thể cấp thuốc mang theo cho chuyến đi hoặc hỗ trợ điều trị qua video. Hỗ trợ lấy người bệnh làm trung tâm giúp giảm tỷ lệ bỏ điều trị.", "end": "Chậm trễ và bỏ điều trị là vấn đề của hệ thống, không chỉ là lựa chọn của người bệnh."}}}
 ```
 
 ```vn
-{"en": "**Viet Nam has already made the change that many countries are still debating.** Decision 162/QĐ-BYT instructs laboratories to **use a rapid molecular test (Xpert MTB/RIF, Xpert Ultra, Truenat or a moderate-complexity NAAT) in place of direct smear microscopy as the initial test**, following WHO and the National TB Programme. Smear is kept, but mainly for monitoring treatment.\n\nTwo other rules shape the journey here. A person counts as a TB suspect through any one of three doors, not only symptoms: clinical symptoms, a risk condition, or an abnormal chest X-ray. And **treatment must be directly observed, daily, for every patient**, not only for selected ones. When you map a patient's path through care in Viet Nam, those are the fixed points.", "vi": "**Việt Nam đã thực hiện thay đổi mà nhiều nước còn đang tranh luận.** Quyết định 162/QĐ-BYT hướng dẫn **ưu tiên dùng xét nghiệm sinh học phân tử phát hiện lao nhanh (Xpert MTB/RIF, Xpert Ultra, Truenat hoặc NAAT độ phức tạp vừa) thay cho nhuộm soi trực tiếp làm xét nghiệm ban đầu**, theo định hướng của WHO và Chương trình Chống lao quốc gia. Nhuộm soi vẫn được giữ, nhưng chủ yếu để theo dõi điều trị.\n\nHai quy định khác định hình hành trình người bệnh tại Việt Nam. Một người được coi là nghi mắc lao qua bất kỳ cửa nào trong ba cửa, không chỉ triệu chứng: triệu chứng lâm sàng, tình trạng bệnh lý hoặc yếu tố nguy cơ, hoặc hình ảnh bất thường nghi lao trên Xquang ngực. Và **điều trị phải được kiểm soát trực tiếp, hằng ngày, với mọi người bệnh lao**, chứ không chỉ với một số đối tượng chọn lọc. Khi vẽ lại hành trình chăm sóc của người bệnh tại Việt Nam, đó là những mốc cố định."}
+{"en": "**Viet Nam has already made the change that many countries are still debating.** Decision 162/QĐ-BYT instructs laboratories to **use a rapid molecular test (Xpert MTB/RIF, Xpert Ultra, Truenat or a moderate-complexity NAAT) in place of direct smear microscopy as the initial test**, following WHO and the National TB Programme. Smear is kept, but mainly for monitoring treatment.\n\nTwo other rules shape the journey here. A person counts as a TB suspect through any one of three doors, not only symptoms: clinical symptoms, a risk condition, or an abnormal chest X-ray. And **treatment must be directly observed, daily, for every patient**, not only for selected ones. When you map a patient's path through care in Viet Nam, those are the fixed points.", "vi": "**Việt Nam đã thực hiện thay đổi mà nhiều nước còn đang tranh luận.** Quyết định 162/QĐ-BYT hướng dẫn **ưu tiên dùng xét nghiệm sinh học phân tử phát hiện lao nhanh (Xpert MTB/RIF, Xpert Ultra, Truenat hoặc NAAT độ phức tạp vừa) thay cho nhuộm soi trực tiếp làm xét nghiệm ban đầu**, theo định hướng của WHO và Chương trình Chống lao quốc gia. Nhuộm soi vẫn được giữ, nhưng chủ yếu để theo dõi điều trị.\n\nHai quy định khác định hình hành trình người bệnh tại Việt Nam. Một người được coi là nghi mắc lao qua bất kỳ cửa nào trong ba cửa, không chỉ triệu chứng: triệu chứng lâm sàng, tình trạng bệnh lý hoặc yếu tố nguy cơ, hoặc hình ảnh bất thường nghi lao trên Xquang ngực. Và **điều trị phải được kiểm soát trực tiếp, hằng ngày, với mọi người bệnh lao**, chứ không chỉ với một số đối tượng chọn lọc. Khi mô tả hành trình chăm sóc người bệnh tại Việt Nam, đó là những mốc cố định."}
 ```
 
 ## Ý chính
 
-- Người bệnh bị mất trước chẩn đoán, giữa chẩn đoán và điều trị, và trong khi điều trị.
-- Dùng kháng sinh không đặc hiệu nhiều đợt là nguyên nhân chậm trễ thường gặp.
-- Nắm vững định nghĩa kết quả điều trị của WHO: đó là cách chương trình đo lường thành công.
-- Hỗ trợ phù hợp với cuộc sống của người bệnh giúp ngăn bỏ điều trị.
+- Người bệnh bị mất dấu ở ba đoạn: trước chẩn đoán, giữa chẩn đoán và điều trị, và trong quá trình điều trị.
+- Dùng nhiều đợt kháng sinh không đặc hiệu là nguyên nhân chậm trễ thường gặp.
+- Cần nắm vững định nghĩa kết quả điều trị của WHO, vì đó là cách chương trình đo lường thành công.
+- Hình thức hỗ trợ phù hợp với điều kiện sống của người bệnh giúp ngăn tình trạng bỏ điều trị.
 
 ## Tự kiểm tra
 
@@ -71,9 +99,9 @@ Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn;
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Chuỗi chăm sóc | Giai đoạn điều trị | Mọi bước từ khi mắc bệnh đến kết quả thành công, có thất thoát ở mỗi bước |
+| Chuỗi chăm sóc | Giai đoạn điều trị | Toàn bộ các bước từ khi mắc bệnh đến khi có kết quả điều trị thành công. Ở mỗi bước đều có người bệnh bị mất dấu |
 | Bỏ điều trị | Người bệnh từ chối | Không bắt đầu hoặc ngừng điều trị từ 2 tháng trở lên, vì bất kỳ lý do gì |
-| Điều trị thành công | Khỏi bệnh | Khỏi cộng hoàn thành điều trị |
+| Điều trị thành công | Khỏi bệnh | Tổng của nhóm khỏi và nhóm hoàn thành điều trị |
 
 ## Đọc thêm
 

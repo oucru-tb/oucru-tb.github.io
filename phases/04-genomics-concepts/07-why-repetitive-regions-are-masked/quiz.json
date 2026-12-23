@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "Two laboratories report SNP distances that differ for the same pair of isolates. What should you check first?",
-    "vi": "Hai phòng xét nghiệm báo SNP distance (khoảng cách SNP) khác nhau cho cùng một cặp chủng. Bạn kiểm tra gì trước?"
+    "vi": "Hai phòng xét nghiệm báo Khoảng cách SNP (SNP distance) khác nhau cho cùng một cặp chủng. Bạn kiểm tra gì trước?"
    },
    "options": {
     "en": [
@@ -76,7 +76,7 @@
    "answer": 1,
    "explain": {
     "en": "SNP distance is only comparable within one pipeline configuration. Different masks easily account for tens of positions on a whole genome.",
-    "vi": "SNP distance chỉ so sánh được trong cùng một cấu hình pipeline. Mặt nạ khác nhau dễ dàng giải thích chênh lệch vài chục vị trí trên cả bộ gen."
+    "vi": "khoảng cách SNP chỉ so sánh được trong cùng một cấu hình pipeline. Mặt nạ khác nhau dễ dàng giải thích chênh lệch vài chục vị trí trên cả bộ gen."
    }
   },
   {

@@ -14,7 +14,7 @@
 - Short sentences, plain words. Define every abbreviation the first time.
 - Lead with the point. One idea per paragraph.
 - Use tables for comparisons and diagrams for processes.
-- Vietnamese text follows the terminology rule below: key scientific terms stay in English, with the Vietnamese term (using National TB Programme wording where it exists) in brackets at first mention.
+- Vietnamese text leads with Vietnamese, in the register of Vietnamese medical writing: clear, concise, no abbreviations. English goes in brackets at first mention only for a difficult term. Use National TB Programme wording where it exists.
 
 ## Viết bài
 

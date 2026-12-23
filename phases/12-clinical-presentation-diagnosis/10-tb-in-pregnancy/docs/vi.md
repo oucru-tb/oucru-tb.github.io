@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mang thai không bảo vệ khỏi bệnh lao, và lao trong thai kỳ nguy hiểm cho hai người cùng lúc. Vậy mà nó bị chẩn đoán sót một cách có hệ thống, vì một lý do rất dễ nói: những triệu chứng sớm của lao, mệt mỏi, lên cân kém, khó thở và uể oải, đều bị quy cho thai kỳ.
 

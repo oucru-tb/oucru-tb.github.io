@@ -43,6 +43,31 @@ Clonality does not mean stasis. Three forces operate:
 {"prompt": "Match each observation to the mechanism that explains it.", "pairs": [["Lineage assignment is stable and unambiguous", "No recombination, so branches never merge"], ["XDR arises in a single patient over months", "Stepwise mutation under drug selection"], ["Much strain-to-strain diversity has functional effects", "Reduced purifying selection plus genetic drift"], ["A resistant strain starts transmitting well", "Compensatory mutations restoring fitness"], ["A region of difference never comes back", "No horizontal gene transfer to restore it"]]}
 ```
 
+### What the bacterium actually changes inside one person
+
+A 2026 meta-analysis gives the clearest picture so far of in-host evolution. The authors assembled **5,882 high-quality genomes from 1,044 patients** who each had more than one isolate sequenced, then looked for genes mutated far more often than chance would allow across unrelated patients. Convergent evolution of that kind is strong evidence of selection rather than drift.
+
+They identified **21 genes, 25 operons and 27 promoter regions** enriched for mutations. The list falls into two groups:
+
+- **Drug resistance**, including loci for first-line, second-line and last-line drugs, plus candidate drug-tolerance genes such as *prpR*, *fadD11*, *ndhA*, *fadE5* and the *mce1* operon.
+- **Virulence**, specifically regulators (*phoR*, *whiB6*, *mycP1*) and effectors (*espK*, *eccE1*) of the ESX-1 locus. The bacterium is not only dodging drugs; it is adjusting how it interacts with the immune system during a single infection.
+
+One finding is directly clinical: **fluoroquinolone resistance was acquired more often during treatment than resistance to other drugs**. The authors offer two explanations, both plausible in Viet Nam. Fluoroquinolones are used empirically for community-acquired infections, so the bacterium often meets the drug before anyone suspects TB; and heteroresistance to fluoroquinolones is more common, giving selection a resistant minority to work on.
+
+The study counted only fixed variants and excluded heterozygous ones, so mutations still on their way to fixation were not included. The true rate of adaptation is therefore likely higher than reported.
+
+*Source: Zhang H et al. In-host mutational adaptation of Mycobacterium tuberculosis complex strains during tuberculosis. 2026. [PMID 42047497](https://pubmed.ncbi.nlm.nih.gov/42047497/)*
+
+### Why lineage 2 keeps turning up in multidrug-resistant outbreaks
+
+Clonality explains how resistance arises, but not why some genotypes spread it further than others ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
+
+- **The scale of the problem is regional.** About 3% of new TB cases worldwide are multidrug-resistant, but in parts of Eastern Europe and Central Asia up to 40% of newly diagnosed cases and 60% of retreatment cases are.
+- **Poor programme performance is the main driver**, but bacterial factors contribute. L2 is repeatedly associated with multidrug-resistant disease. One hypothesis is a higher mutation rate; laboratory studies testing it have given contradictory results. A second hypothesis, not mutually exclusive, is that the fitness cost of a resistance mutation is lower in L2 than in other genotypes, so resistant L2 strains keep transmitting.
+- **Some genotypes are named because they spread.** W148 (L2.2.1) is distributed across Eastern Europe and Central Asia; the Central Asia Outbreak strain, the Beijing W strain of the first reported multidrug-resistant outbreak, the Ural genotype (L4.3.3) and LAM4/KZN (L4.3.3) are others. There is no formal definition of a "dominant multidrug-resistant genotype", so the term describes an observation, not a category.
+- **Measuring transmission has its own pitfalls.** SNP clustering and terminal branch lengths both depend on the molecular clock rate and on how densely a setting was sampled, so comparing clustering rates between lineages or between studies is not straightforward.
+- **One patient can carry more than one genotype.** Within-host diversity comes from microevolution of a single strain and from polyclonal infection, whether simultaneous or by later superinfection. Both produce mixed signals in sequencing data, and they need different clinical interpretations.
+
 ## See it in practice
 
 - **Outbreak work.** A SNP distance can be interpreted as time since a common ancestor only because there is no recombination. In *Streptococcus pneumoniae*, by contrast, recombination makes the same calculation unsafe.

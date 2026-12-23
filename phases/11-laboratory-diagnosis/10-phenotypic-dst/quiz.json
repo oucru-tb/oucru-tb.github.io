@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "What is a critical concentration based on?",
-    "vi": "Critical concentration (nồng độ tới hạn) dựa trên cái gì?"
+    "vi": "Nồng độ tới hạn (critical concentration) dựa trên cái gì?"
    },
    "options": {
     "en": [
@@ -18,7 +18,7 @@
      "Nồng độ thuốc đạt được trong máu",
      "Phân bố MIC của các chủng hoang dại",
      "Liều dung nạp tối đa",
-     "Nồng độ bên trong granuloma"
+     "Nồng độ bên trong u hạt (granuloma)"
     ]
    },
    "answer": 1,
@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Có bất kỳ sự mọc nào",
-     "Ít nhất 1% quần thể mọc được ở critical concentration (nồng độ tới hạn)",
+     "Ít nhất 1% quần thể mọc được ở nồng độ tới hạn (critical concentration)",
      "MIC vượt nồng độ trong máu",
      "Mọc nhanh hơn ống chứng"
     ]
@@ -69,7 +69,7 @@
     "vi": [
      "Thuốc không bền dưới ánh sáng",
      "Nó cần pH acid, mà pH đó cũng ức chế mycobacteria mọc",
-     "Không có critical concentration (nồng độ tới hạn)",
+     "Không có nồng độ tới hạn (critical concentration)",
      "Nó chỉ có tác dụng trong cơ thể người"
     ]
    },
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "The MIC rises only modestly, so the strain grows below the critical concentration, yet patients do badly on rifampicin.",
-    "vi": "MIC chỉ tăng vừa phải nên chủng không mọc trên critical concentration (nồng độ tới hạn), nhưng người bệnh vẫn có kết cục xấu với rifampicin."
+    "vi": "MIC chỉ tăng vừa phải nên chủng không mọc trên nồng độ tới hạn (critical concentration), nhưng người bệnh vẫn có kết cục xấu với rifampicin."
    }
   },
   {

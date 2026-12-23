@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Lao hiếm khi là vấn đề duy nhất. Đái tháo đường làm tăng gấp đôi nguy cơ mắc lao và làm kết quả điều trị xấu đi. Bệnh gan biến ba trong bốn thuốc hàng một thành mối nguy. Suy thận làm thay đổi cách thải trừ của hai thuốc. Suy dinh dưỡng là yếu tố nguy cơ quy thuộc lớn nhất của bệnh lao ở nhiều nước gánh nặng cao, trong đó có Nam Á và Đông Nam Á.
 

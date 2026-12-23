@@ -31,6 +31,19 @@ Most human TB immunology uses blood, because it is easy to collect. But the bact
 
 **What spatial data adds.** In human granulomas, multiplexed imaging mapped regulatory myeloid cells near the core and fewer activated T cells, suggesting why T cells may not reach infected cells ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)).
 
+### No model gives the whole picture, and that is the point
+
+A 2025 overview of model systems for TB research sets out what each one can and cannot do. Its central conclusion is worth stating plainly: **none of the available models reproduces human infection, disease and progression completely.**
+
+- **In vitro and ex vivo macrophage infection models** have been used extensively to study bacterial physiology. They isolate one interaction cleanly, at the cost of everything else.
+- **Animal models** have produced most of what is known about pathogenesis and host response, and remain the basis for evaluating drug regimens and vaccine candidates. Each species reproduces some features of human disease and misses others.
+- **Omics approaches** have deepened understanding of the host-pathogen interface, and can be applied across any of these systems.
+- **Three-dimensional tissue models** are newer and sit between cell culture and animals.
+
+How to use this when reading a paper. A finding is a statement about the model as much as about the disease. Before accepting a mechanism, ask which model produced it, which features of human TB that model does reproduce, and whether the finding has been seen in a second, structurally different system. A mechanism confirmed in a macrophage monolayer and in a granuloma model carries more weight than one shown twice in the same kind of experiment.
+
+*Source: Nangpal P et al. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential. 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/)*
+
 ## See it in practice
 
 **Explore real images.** The [CyCIF TB Granulomas Atlas (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) lets you zoom through multiplexed images of TB granulomas in your browser. Try this:

@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Điều trị Lao màng não không phải là điều trị lao phổi ở một cơ quan khác. Những thuốc hiệu quả nhất ở phổi lại không phải những thuốc vào được não, thời gian điều trị dài gấp đôi hoặc hơn, và phần lớn tình trạng tàn tật là do các biến chứng mà kháng sinh không chạm tới được.
 

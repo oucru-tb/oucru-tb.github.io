@@ -9,40 +9,54 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một điều dưỡng hỏi: "IGRA của tôi dương tính. Tôi có bị lao không?" Một người cha hỏi vì sao con bị bệnh mà mình thì không. Trả lời cả hai câu cần một bức tranh rõ ràng về những gì xảy ra sau khi một người hít phải *M. tuberculosis*.
+Một điều dưỡng hỏi: "Xét nghiệm IGRA của tôi dương tính. Tôi có mắc lao không?" Một người cha hỏi vì sao con mình mắc bệnh còn bản thân thì không. Để trả lời cả hai câu hỏi, cần nắm rõ những gì xảy ra sau khi một người hít phải *M. tuberculosis*.
 
 ## Khái niệm
 
 ```order
-{"prompt": "Sắp xếp diễn tiến có thể xảy ra sau phơi nhiễm.", "items": ["Phơi nhiễm: hít phải hạt nhỏ từ người bệnh lao đang lây", "Nhiễm lao: vi khuẩn định cư ở phổi và hình thành trí nhớ miễn dịch", "Phần lớn người nhiễm kiểm soát được suốt đời", "Một số tiến triển, chủ yếu trong 2 năm đầu", "Bệnh cận lâm sàng: phát hiện được vi khuẩn, ít hoặc không có triệu chứng", "Bệnh có triệu chứng: ho, sốt, sụt cân, đổ mồ hôi đêm"], "explain": "Diễn tiến không chỉ theo một chiều. Người bệnh có thể chuyển qua lại giữa cận lâm sàng và có triệu chứng, và một số người loại bỏ được vi khuẩn."}
+{"prompt": "Sắp xếp diễn tiến có thể xảy ra sau phơi nhiễm.", "items": ["Phơi nhiễm: hít phải hạt nhỏ từ người bệnh lao đang lây", "Nhiễm lao: vi khuẩn định cư ở phổi và hình thành trí nhớ miễn dịch", "Phần lớn người nhiễm kiểm soát được suốt đời", "Một số tiến triển, chủ yếu trong 2 năm đầu", "Bệnh cận lâm sàng: phát hiện được vi khuẩn, ít hoặc không có triệu chứng", "Bệnh có triệu chứng: ho, sốt, sụt cân, đổ mồ hôi đêm"], "explain": "Diễn tiến không đi theo một chiều. Người bệnh có thể chuyển qua lại giữa thể cận lâm sàng và thể có triệu chứng, và một số người loại bỏ được vi khuẩn."}
 ```
 
 | Trạng thái | Phát hiện được vi khuẩn? | Triệu chứng? | Lây? |
 | --- | --- | --- | --- |
 | Phơi nhiễm, không nhiễm | Không | Không | Không |
 | Nhiễm lao | Không (chỉ có bằng chứng miễn dịch, IGRA hoặc TST) | Không | Không |
-| Subclinical TB (lao cận lâm sàng) | Có (nuôi cấy hoặc xét nghiệm phân tử) | Không có hoặc không nhận thấy | Có thể |
+| Lao cận lâm sàng (subclinical TB) | Có (nuôi cấy hoặc xét nghiệm phân tử) | Không có hoặc không nhận thấy | Có thể |
 | Lao có triệu chứng | Có, thường gặp | Có | Thường có, nhất là khi có hang |
 
 Một số con số tham khảo, đều là ước tính:
 
-- Khoảng **một phần tư** dân số thế giới có bằng chứng miễn dịch của nhiễm lao (ước tính mô hình, Houben và Dodd 2016). Nhiều người có thể không còn mang vi khuẩn sống.
-- Nguy cơ mắc bệnh suốt đời sau khi nhiễm thường được nêu là **5 đến 10%**, phần lớn trong **2 năm đầu**.
-- Không điều trị, khoảng **70%** người bệnh lao phổi AFB dương tính tử vong trong 10 năm (Tiemersma và cộng sự, 2011).
+- Khoảng **một phần tư** dân số thế giới có bằng chứng miễn dịch của nhiễm lao, theo ước tính mô hình của Houben và Dodd năm 2016. Nhiều người trong số đó có thể không còn mang vi khuẩn sống.
+- Nguy cơ mắc bệnh trong suốt cuộc đời sau khi nhiễm thường được nêu ở mức **5 đến 10%**, phần lớn xảy ra trong **2 năm đầu**.
+- Nếu không được điều trị, khoảng **70%** người mắc lao phổi có AFB dương tính tử vong trong vòng 10 năm (Tiemersma và cộng sự, 2011).
 
-Nguy cơ tiến triển cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, suy dinh dưỡng, đái tháo đường, bụi phổi silic hoặc dùng thuốc ức chế miễn dịch.
+Nguy cơ tiến triển thành bệnh cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, người suy dinh dưỡng, người mắc đái tháo đường hoặc bụi phổi silic, và người đang dùng thuốc ức chế miễn dịch.
+
+### Điều gì duy trì vòng lây truyền, nhìn từ phía vi khuẩn
+
+Một bài tổng quan năm 2025 tổng kết những hiểu biết tích lũy kể từ khi bộ gen *M. tuberculosis* đầu tiên được công bố năm 1998 đã mô tả diễn tiến tự nhiên của bệnh như một **vòng gồm lây truyền, nhiễm và bệnh** trên một vật chủ bắt buộc là người, rồi đặt câu hỏi vi khuẩn làm gì để duy trì vòng đó.
+
+Hai nội dung của bài tổng quan thuộc về bài học này.
+
+**Sống sót, né tránh và lợi dụng là ba chiến lược riêng biệt.** Sống sót là chịu đựng được những gì ký chủ làm. Né tránh là không bị phát hiện. Lợi dụng là sử dụng chính bộ máy của tế bào ký chủ cho mục đích của vi khuẩn. Bài tổng quan nhóm các cơ chế thích nghi của vi khuẩn theo từng yếu tố miễn dịch bẩm sinh cụ thể: bạch cầu hạt, tổn thương màng phagosome và quá trình sửa chữa màng, quá trình tự thực, và các hình thức chết tế bào ký chủ. Bản thân việc tế bào chết theo hình thức nào cũng là một phần của kết cục, không phải hậu quả phụ.
+
+**Nhiễm lao không triệu chứng và lây truyền từ những người này hiện được xem là vấn đề trung tâm, không phải vấn đề bên lề.** Đây là lý do phổ bệnh trong bài học này không có ranh giới dứt khoát ở chỗ bắt đầu "mắc bệnh". Nhóm tác giả cho rằng nghiên cứu trong phòng thí nghiệm và nghiên cứu lâm sàng cần gắn kết chặt hơn nhiều so với hiện nay, và bối cảnh môi trường nơi quá trình nhiễm tự nhiên diễn ra phải được đưa vào phân tích thay vì bị loại bỏ như một yếu tố gây nhiễu.
+
+Nhóm tác giả nói rõ những điều còn chưa biết, và đây là thông tin hữu ích cho một khóa học: chuyên ngành vẫn chưa tích hợp được ký chủ, vi khuẩn và môi trường vào một khung giải thích chung, trong khi đó chính là điều mà các chiến lược can thiệp cần đến.
+
+*Nguồn: Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "media/cxr-ghon.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_of_a_Ghon%E2%80%99s_focus.jpg", "title": "Tổn thương Ghon", "note": "Tổn thương ngoại vi của nhiễm trùng tiên phát. Cùng với hạch dẫn lưu, nó tạo thành phức hợp Ghon.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons", "w": 264, "h": 323}, {"kind": "image", "src": "media/cxr-advanced.jpg", "href": "https://commons.wikimedia.org/wiki/File:Tuberculosis-x-ray-1.jpg", "title": "Lao phổi hai bên giai đoạn tiến triển", "note": "Thâm nhiễm lan rộng hai bên kèm tạo hang. Người bệnh như thế này có khả năng lây rất cao.", "credit": "Unknown author, Public domain, Wikimedia Commons", "w": 590, "h": 542}]}
+{"items": [{"kind": "image", "src": "media/cxr-ghon.jpg", "href": "https://commons.wikimedia.org/wiki/File:Chest_X-ray_of_a_Ghon%E2%80%99s_focus.jpg", "title": "Tổn thương Ghon", "note": "Tổn thương ngoại vi của nhiễm lao tiên phát. Tổn thương này cùng với hạch dẫn lưu tạo thành phức hợp Ghon.", "credit": "Basem Abbas Al Ubaidi, CC BY 4.0, Wikimedia Commons", "w": 264, "h": 323}, {"kind": "image", "src": "media/cxr-advanced.jpg", "href": "https://commons.wikimedia.org/wiki/File:Tuberculosis-x-ray-1.jpg", "title": "Lao phổi hai bên giai đoạn tiến triển", "note": "Thâm nhiễm lan rộng hai bên kèm tạo hang. Người bệnh ở giai đoạn này có khả năng lây rất cao.", "credit": "Unknown author, Public domain, Wikimedia Commons", "w": 590, "h": 542}]}
 ```
 
-- IGRA hoặc TST dương tính nghĩa là đã từng nhiễm. Nó không chứng minh có vi khuẩn sống hay bệnh, và không dự đoán tốt ai sẽ tiến triển.
-- Các điều tra ở châu Á phát hiện nhiều người có lao được xác nhận nhưng không báo cáo triệu chứng. Vì vậy sàng lọc bằng X-quang được sử dụng.
-- Trẻ dưới 5 tuổi bị nhiễm tiến triển nhanh và thường thành thể nặng, nên là đối tượng ưu tiên trong truy vết tiếp xúc và điều trị dự phòng.
+- Kết quả IGRA hoặc TST dương tính chỉ cho biết người đó đã từng nhiễm lao. Kết quả này không chứng minh còn vi khuẩn sống hay đã mắc bệnh, và dự báo kém ai sẽ tiến triển thành bệnh.
+- Các điều tra tại châu Á phát hiện nhiều người mắc lao có bằng chứng vi khuẩn học nhưng không có triệu chứng. Vì vậy sàng lọc bằng X-quang ngực được sử dụng.
+- Trẻ dưới 5 tuổi khi nhiễm lao tiến triển nhanh và thường thành thể nặng, nên là đối tượng ưu tiên trong điều tra tiếp xúc và điều trị dự phòng.
 
 ```vn
 {"en": "**The national guideline puts the same arithmetic in plain terms.** Decision 162/QĐ-BYT states that about **10%** of immunocompetent people infected in childhood will progress to disease at some point in life, and that HIV raises that risk roughly **20-fold**.\n\nIt also states the number that governs infection control at the bedside: infectiousness **falls sharply after two to four weeks of effective treatment**. That single sentence is the justification for the whole Vietnamese approach of finding and treating early rather than isolating for long periods, and it is the answer to give a family who ask how long the patient must stay apart from the children.", "vi": "**Hướng dẫn quốc gia diễn đạt cùng phép tính đó bằng ngôn ngữ đơn giản.** Quyết định 162/QĐ-BYT nêu rõ khoảng **10%** số người có miễn dịch bình thường nhiễm lao từ nhỏ sẽ chuyển thành bệnh lao vào một thời điểm nào đó trong đời, và nhiễm HIV làm nguy cơ này tăng khoảng **20 lần**.\n\nHướng dẫn cũng nêu con số chi phối việc kiểm soát lây nhiễm tại giường bệnh: khả năng lây **giảm mạnh sau 2 đến 4 tuần điều trị hiệu quả**. Chỉ một câu đó đã là cơ sở cho toàn bộ cách tiếp cận của Việt Nam, tức là phát hiện và điều trị sớm thay vì cách ly kéo dài, và cũng là câu trả lời cho gia đình khi họ hỏi người bệnh phải ở riêng với trẻ nhỏ trong bao lâu."}
@@ -51,15 +65,15 @@ Nguy cơ tiến triển cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, 
 ## Ý chính
 
 - Phơi nhiễm, nhiễm lao và bệnh lao là các trạng thái khác nhau.
-- Phần lớn người nhiễm không bị bệnh; nguy cơ cao nhất ở giai đoạn sớm và ở người suy giảm miễn dịch.
-- Subclinical TB phổ biến và có thể lây.
-- Lao không điều trị thường gây tử vong.
+- Phần lớn người nhiễm lao không mắc bệnh. Nguy cơ cao nhất ở giai đoạn sớm sau nhiễm và ở người suy giảm miễn dịch.
+- Lao cận lâm sàng (subclinical TB) khá phổ biến và vẫn có thể lây.
+- Bệnh lao không được điều trị thường dẫn đến tử vong.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Một người 30 tuổi khỏe mạnh có IGRA dương tính và X-quang ngực bình thường. Khả năng cao nhất là trạng thái nào?", "a": "Nhiễm lao không có bệnh. Có thể đề nghị điều trị dự phòng tùy theo yếu tố nguy cơ và chính sách quốc gia."},
+ {"q": "Một người 30 tuổi khỏe mạnh có IGRA dương tính và X-quang ngực bình thường. Khả năng cao nhất là trạng thái nào?", "a": "Nhiễm lao nhưng chưa mắc bệnh. Có thể chỉ định điều trị dự phòng tùy theo yếu tố nguy cơ và quy định quốc gia."},
  {"q": "Vì sao người mới tiếp xúc là đối tượng ưu tiên để khám?", "a": "Phần lớn trường hợp tiến triển thành bệnh xảy ra trong 2 năm sau khi nhiễm."}
 ]
 ```
@@ -68,9 +82,9 @@ Nguy cơ tiến triển cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, 
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Nhiễm lao | Lao tiềm ẩn, vô hại | Bằng chứng miễn dịch của nhiễm khuẩn không có bệnh; nguồn của các ca bệnh tương lai |
-| Subclinical TB | Không phải lao thật | Bệnh được xác nhận nhưng không báo cáo triệu chứng |
-| Tiến triển | Chắc chắn xảy ra | Chuyển từ nhiễm sang bệnh, ở một số ít người, chủ yếu sớm |
+| Nhiễm lao | Lao tiềm ẩn, vô hại | Bằng chứng miễn dịch của tình trạng nhiễm khuẩn khi chưa có bệnh. Đây là nguồn của các ca bệnh trong tương lai |
+| Lao cận lâm sàng | Không phải lao thật | Bệnh có bằng chứng vi khuẩn học nhưng người bệnh không có triệu chứng |
+| Tiến triển | Chắc chắn xảy ra | Chuyển từ nhiễm lao sang bệnh lao, chỉ xảy ra ở một số ít người và chủ yếu trong vài năm đầu |
 
 ## Đọc thêm
 

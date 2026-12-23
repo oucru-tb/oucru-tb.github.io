@@ -32,6 +32,22 @@ The strategy has three pillars:
 {"prompt": "Match each activity to the pillar it belongs to.", "pairs": [["Preventive treatment for household contacts", "Pillar 1: care and prevention"], ["Social protection so patients do not lose income", "Pillar 2: policies and systems"], ["A phase 3 vaccine trial", "Pillar 3: research and innovation"], ["Testing every patient for rifampicin resistance", "Pillar 1: care and prevention"], ["Mandatory notification by private clinics", "Pillar 2: policies and systems"]]}
 ```
 
+### How far behind the targets are we, in numbers
+
+The same 2026 review measures the End TB Strategy against what was actually delivered in 2024. Three gaps define the distance.
+
+**The detection gap.** 2.4 million of the 10.7 million people who developed TB were never diagnosed or never reported. No strategy that depends on treating people can close a gap made of people the system never meets.
+
+**The preventive treatment gap.** Preventive treatment reached 5.3 million people: 58% of eligible people living with HIV, but **only 25% of eligible household contacts**. Household contacts are the group easiest to identify, because the index patient names them.
+
+**The financing gap.** US$5.9 billion was available in 2024 against a target of US$22 billion a year by 2027, which is about 27%. Research funding was US$1.2 billion in 2023 against a US$5 billion target.
+
+The review's own conclusion is worth stating carefully, because it is not the usual call for more science. The authors argue that **the policy tools already exist**: expanding preventive therapy, decentralising care, strengthening laboratory networks, protecting households from catastrophic costs, and integrating TB services into primary health care. What is insufficient is the scale and consistency of political commitment to implement them universally. New vaccines and diagnostics will produce durable population-level effects **only if embedded in resilient health systems with sustainable financing**.
+
+For this lesson, that is the honest reading of the targets: they are not failing primarily for lack of tools.
+
+*Source: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+
 ## See it in practice
 
 - By 2025 incidence had fallen 14% from 2015, far from the 50% milestone ([WHO Global TB Report 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).

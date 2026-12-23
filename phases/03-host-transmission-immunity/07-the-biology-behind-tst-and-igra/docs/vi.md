@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một sinh viên y đã tiêm BCG có phản ứng da 12 mm. Một người đàn ông nhiễm HIV bị lao kê có IGRA âm tính. Cả hai kết quả đều hợp lý khi bạn biết xét nghiệm đo gì.
+Một sinh viên y khoa đã tiêm BCG có phản ứng da 12 mm. Một người đàn ông nhiễm HIV mắc lao kê lại có IGRA âm tính. Cả hai kết quả đều giải thích được khi nắm rõ các xét nghiệm này đo cái gì.
 
 ## Khái niệm
 
@@ -35,6 +35,21 @@ Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc m�
  {"q": "Vì sao IGRA có thể âm tính ở người bệnh lao kê nhiễm HIV giai đoạn muộn?", "a": "Xét nghiệm cần tế bào T còn chức năng để giải phóng IFN-γ. Suy giảm miễn dịch nặng hoặc bệnh quá nặng làm giảm đáp ứng."}
 ]
 ```
+
+### Tám xét nghiệm IGRA mới, so với các xét nghiệm đã được công nhận
+
+Hiện có nhiều xét nghiệm IGRA thương mại trên thị trường, và một phòng xét nghiệm khi lựa chọn cần dữ liệu so sánh chứ không phải thông tin quảng cáo của nhà sản xuất. Một tổng quan hệ thống và phân tích gộp, tìm kiếm y văn đến tháng 12 năm 2025, đã sàng lọc 3.039 bản ghi và đưa vào 39 báo cáo về **tám xét nghiệm IGRA mới**: STANDARD E TB-Feron, LIAISON XL Analyzer, Ichroma IGRA-TB, STANDARD F TB-Feron, VIDAS TB-IGRA, ASACIR.TB, Wantai CLIA và AdvanSure I3 TB-IGRA.
+
+Hai kết quả đáng ghi nhớ:
+
+- **STANDARD E TB-Feron** so với QFT-Plus: độ nhạy thấp hơn 2,8% (khoảng tin cậy 95% từ −11,8 đến 6,2) và độ đặc hiệu thấp hơn 3,6% (khoảng tin cậy 95% từ −10,0 đến 2,7), cả hai đều không có ý nghĩa thống kê; mức đồng thuận kappa bằng 0,802 (khoảng tin cậy 95% từ 0,729 đến 0,874).
+- **LIAISON XL Analyzer** so với QFT-Plus hoặc QFT-GIT: độ đặc hiệu cao hơn 0,1% (khoảng tin cậy 95% từ −6,2 đến 6,4); mức đồng thuận kappa bằng 0,846 (khoảng tin cậy 95% từ 0,814 đến 0,878).
+
+Cách đọc các con số này. Khoảng tin cậy của cả hai đều bao trùm số không theo cả hai phía, nên kết luận trung thực là chưa chứng minh được hai xét nghiệm này khác biệt so với các xét nghiệm đã được công nhận, chứ không phải đã chứng minh được chúng tương đương. Khoảng tin cậy rộng phản ánh số nghiên cứu so sánh trực tiếp còn ít. Với sáu xét nghiệm còn lại, bằng chứng thậm chí còn mỏng hơn.
+
+Mức kappa khoảng 0,80 đến 0,85 nghĩa là đồng thuận tốt nhưng chưa hoàn toàn. Trên thực tế, sẽ có một tỷ lệ người bệnh cho kết quả dương tính trên hệ thống này nhưng âm tính trên hệ thống khác. Điều này có ý nghĩa khi phòng xét nghiệm đổi nhà cung cấp giữa chừng trong một nghiên cứu thuần tập.
+
+*Nguồn: Apriani L và cộng sự. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays: An Updated Systematic Review and Meta-analysis. 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/)*
 
 ## Trong thực tế
 

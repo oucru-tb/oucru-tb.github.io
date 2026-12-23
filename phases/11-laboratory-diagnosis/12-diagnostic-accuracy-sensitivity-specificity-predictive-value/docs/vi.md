@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một huyện bắt đầu sàng lọc toàn bộ công nhân nhà máy bằng một xét nghiệm "đặc hiệu 98%". Trong vòng một tháng, hàng chục công nhân khỏe mạnh được báo là mắc lao. Xét nghiệm không có lỗi gì. Nhóm đã quên rằng giá trị tiên đoán phụ thuộc vào tỷ lệ hiện mắc.
 

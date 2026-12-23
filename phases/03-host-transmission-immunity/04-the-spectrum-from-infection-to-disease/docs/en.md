@@ -36,6 +36,18 @@ Key ideas:
 {"prompt": "Put these states in order from least to most bacterial activity.", "items": ["Cleared infection", "TB infection (controlled)", "Incipient TB", "Subclinical TB", "Active clinical TB"], "explain": "The spectrum runs from eliminated bacteria to clinically apparent disease. People can move in both directions."}
 ```
 
+### Resisters: the end of the spectrum we understand least
+
+The spectrum in this lesson has one more group at its far end. **Resisters** are people who are heavily and repeatedly exposed to *M. tuberculosis* and yet never convert on a tuberculin skin test or an interferon-gamma release assay. They are not simply unexposed, and they are not latently infected.
+
+This matters because every current attempt to define a correlate of protection has one hard problem: the people who control infection best may be the ones who never register on our tests at all.
+
+A 2026 review gathers what is known. Resisters show a distinct monocyte metabolic transcriptional programme that separates them from people with latent infection, marked by free fatty acid transcriptional programmes and by genetic variation in AMPK, a central regulator of metabolism. A genome-wide association study comparing resisters with infected people has also been performed. The hypothesis under test is that innate mechanisms clear the bacterium before an adaptive response is ever primed, which would explain the negative test.
+
+The same review makes a second point that belongs in this lesson: outcome is shaped by the diversity of the bacterium as well as the host. Where a person lands on the spectrum is a property of the pair, not of the person alone.
+
+*Source: Saraiva M et al. The host immune response to Mycobacterium tuberculosis determining protection or disease progression. 2026. [PMID 42151479](https://pubmed.ncbi.nlm.nih.gov/42151479/)*
+
 ## See it in practice
 
 ```media

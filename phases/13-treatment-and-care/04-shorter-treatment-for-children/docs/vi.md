@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Suốt nhiều thập kỷ, trẻ em được điều trị như người lớn thu nhỏ: cùng phác đồ sáu tháng, chia liều theo cân nặng. Cách đó an toàn, nhưng bỏ qua một điều đúng về lao trẻ em. Phần lớn trẻ mắc lao có bệnh **paucibacillary** (ít vi khuẩn): vài nghìn vi khuẩn trong một hạch nhỏ hoặc một đám thâm nhiễm giới hạn, chứ không phải 10⁸ trực khuẩn như trong hang của người lớn. Nếu tải lượng vi khuẩn quyết định thời gian điều trị, thì trẻ bị bệnh nhẹ hẳn cần ít hơn.
 
@@ -32,7 +32,7 @@ Mọi trường hợp khác — có hang, lao kê, AFB dương tính, Lao màng 
 
 SHINE phân ngẫu nhiên 1.204 trẻ dưới 16 tuổi bị lao không nặng, có triệu chứng, giả định nhạy thuốc, vào nhóm bốn tháng hoặc sáu tháng điều trị chuẩn. 11% có HIV; khoảng 14% được khẳng định vi sinh.
 
-- Kết cục không thuận lợi ở tuần 72: **16/573 (3%) ở nhóm bốn tháng so với 18/575 (3%) ở nhóm sáu tháng**; chênh lệch hiệu chỉnh −0,3 điểm phần trăm (KTC 95% −1,9 đến 1,3). Non-inferiority (không thua kém) được chứng minh.
+- Kết cục không thuận lợi ở tuần 72: **16/573 (3%) ở nhóm bốn tháng so với 18/575 (3%) ở nhóm sáu tháng**; chênh lệch hiệu chỉnh −0,3 điểm phần trăm (KTC 95% −1,9 đến 1,3). Không thua kém (Non-inferiority) được chứng minh.
 - biến cố bất lợi tương đương; nhóm bốn tháng ít hơn ở nửa sau của điều trị, đúng như mong đợi khi dùng ít thuốc hơn.
 - Kết quả giữ nguyên ở trẻ có HIV và ở trẻ được khẳng định vi sinh, dù hai phân nhóm này nhỏ.
 
@@ -42,7 +42,7 @@ SHINE phân ngẫu nhiên 1.204 trẻ dưới 16 tuổi bị lao không nặng, 
 
 ### Chẩn đoán vẫn là phần khó
 
-Rút ngắn điều trị giả định rằng bạn biết mình đang điều trị cái gì. Ở trẻ em, chỉ một số ít được khẳng định vi sinh: bệnh phẩm hô hấp khó lấy, tải lượng vi khuẩn thấp. Xpert Ultra trên phân, dịch dạ dày, đờm kích thích và dịch hút mũi họng đều giúp ích, và các treatment decision algorithm (thuật toán quyết định điều trị) của WHO cho phép bắt đầu điều trị khi chưa khẳng định. Nhưng một trẻ được điều trị theo lâm sàng vì "lao không nặng" mà thực ra mắc bệnh khác thì dù sao cũng sẽ trông như điều trị thành công. Hãy luôn xem lại chẩn đoán.
+Rút ngắn điều trị giả định rằng bạn biết mình đang điều trị cái gì. Ở trẻ em, chỉ một số ít được khẳng định vi sinh: bệnh phẩm hô hấp khó lấy, tải lượng vi khuẩn thấp. Xpert Ultra trên phân, dịch dạ dày, đờm kích thích và dịch hút mũi họng đều giúp ích, và các thuật toán quyết định điều trị (treatment decision algorithm) của WHO cho phép bắt đầu điều trị khi chưa khẳng định. Nhưng một trẻ được điều trị theo lâm sàng vì "lao không nặng" mà thực ra mắc bệnh khác thì dù sao cũng sẽ trông như điều trị thành công. Hãy luôn xem lại chẩn đoán.
 
 ### Liều và dạng bào chế
 
@@ -55,7 +55,7 @@ Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (la
 Đây là lao trong lồng ngực không nặng. Bé đủ điều kiện điều trị bốn tháng. Bạn vẫn cần kết quả kháng sinh đồ của người bố: nếu ông kháng rifampicin thì mọi thứ thay đổi, và bé cần được đánh giá hoàn toàn khác.
 
 ```vn
-{"en": "**Viet Nam has adopted the four-month paediatric regimen, with three conditions that must all hold.** Decision 162/QĐ-BYT calls it **regimen A2a: 2HRZE/2RH**, for children from **three months to 16 years** with non-severe TB.\n\nAll three criteria must be met:\n\n1. Chest X-ray showing **limited disease**, without cavitation or miliary pattern.\n2. Bacteriology that is **Xpert negative, trace, very low or low**, or nhuộm soi AFB negative.\n3. **Mild clinical features** with no danger signs and no severe malnutrition.\n\nIf any one fails, the child takes the six-month regimen A2. The guideline's point is that these criteria are a package, not a menu: a child with mild symptoms but a cavity on the film is not eligible. In a busy district hospital that is the mistake to guard against.", "vi": "**Việt Nam đã áp dụng phác đồ 4 tháng cho trẻ em, với ba điều kiện phải đồng thời thỏa mãn.** Quyết định 162/QĐ-BYT gọi đây là **phác đồ A2a: 2HRZE/2RH**, dùng cho trẻ từ **03 tháng đến 16 tuổi** mắc lao thể không nặng.\n\nCả ba tiêu chuẩn đều phải đạt:\n\n1. Xquang ngực cho thấy **tổn thương khu trú**, không có hang, không có hình ảnh lao kê.\n2. Kết quả vi sinh **Xpert âm tính, trace, rất thấp hoặc thấp**, hoặc nhuộm soi AFB âm tính.\n3. **Triệu chứng lâm sàng nhẹ**, không có dấu hiệu nguy hiểm, không suy dinh dưỡng nặng.\n\nThiếu một tiêu chuẩn thì trẻ dùng phác đồ 6 tháng A2. Ý của hướng dẫn là ba tiêu chuẩn này đi thành bộ, không phải để chọn lựa: một trẻ triệu chứng nhẹ nhưng có hang trên phim thì không đủ điều kiện. Ở một bệnh viện tuyến huyện đông bệnh nhân, đó chính là sai sót cần đề phòng."}
+{"en": "**Viet Nam has adopted the four-month paediatric regimen, with three conditions that must all hold.** Decision 162/QĐ-BYT calls it **regimen A2a: 2HRZE/2RH**, for children from **three months to 16 years** with non-severe TB.\n\nAll three criteria must be met:\n\n1. Chest X-ray showing **limited disease**, without cavitation or miliary pattern.\n2. Bacteriology that is **Xpert negative, trace, very low or low**, or nhuộm soi AFB negative.\n3. **Mild clinical features** with no danger signs and no severe malnutrition.\n\nIf any one fails, the child takes the six-month regimen A2. The guideline's point is that these criteria are a package, not a menu: a child with mild symptoms but a cavity on the film is not eligible. In a busy district hospital that is the mistake to guard against.", "vi": "**Việt Nam đã áp dụng phác đồ 4 tháng cho trẻ em, với ba điều kiện phải đồng thời thỏa mãn.** Quyết định 162/QĐ-BYT gọi đây là **phác đồ A2a: 2HRZE/2RH**, dùng cho trẻ từ **03 tháng đến 16 tuổi** mắc lao thể không nặng.\n\nCả ba tiêu chuẩn đều phải đạt:\n\n1. Xquang ngực cho thấy **tổn thương khu trú**, không có hang, không có hình ảnh lao kê.\n2. Kết quả vi sinh **Xpert âm tính, trace, rất thấp hoặc thấp**, hoặc nhuộm soi AFB âm tính.\n3. **Triệu chứng lâm sàng nhẹ**, không có dấu hiệu nguy hiểm, không suy dinh dưỡng nặng.\n\nThiếu một tiêu chuẩn thì trẻ dùng phác đồ 6 tháng A2. Ý của hướng dẫn là ba tiêu chuẩn này đi thành bộ, không phải để chọn lựa: một trẻ triệu chứng nhẹ nhưng có hang trên phim thì không đủ điều kiện. Ở một bệnh viện tuyến huyện đông người bệnh, đó chính là sai sót cần đề phòng."}
 ```
 
 ## Ý chính

@@ -9,17 +9,17 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một bệnh nhân viêm khớp dạng thấp bắt đầu dùng thuốc kháng TNF và bị lao lan tỏa sau vài tháng. Một bệnh nhân Lao màng não khác tử vong dù được dùng thuốc hiệu quả, do viêm não. Cả hai câu chuyện đều liên quan đến cytokine, nhưng theo hai hướng ngược nhau.
+Một người bệnh viêm khớp dạng thấp bắt đầu dùng thuốc kháng TNF và mắc lao lan tỏa sau vài tháng. Một người bệnh lao màng não khác tử vong vì phản ứng viêm tại não, dù đang dùng phác đồ có hiệu lực. Cả hai trường hợp đều liên quan đến cytokine, nhưng theo hai hướng ngược nhau.
 
 ## Khái niệm
 
-**TNF: cần thiết nhưng có hại khi quá mức.** TNF giúp đại thực bào tiêu diệt vi khuẩn và giữ granuloma (u hạt) bền vững. Ức chế TNF bằng infliximab dẫn đến nhiều báo cáo lao, thường ngoài phổi hoặc lan tỏa, thường sớm sau khi bắt đầu điều trị ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). Ở cá ngựa vằn, cả quá ít lẫn quá nhiều TNF đều làm nhiễm nặng hơn. Cùng nghiên cứu đó cho thấy một biến thể gen *LTA4H* ở người, làm lệch cân bằng viêm, liên quan đến sống còn trong Lao màng não và đến việc ai được lợi từ dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
+**TNF: cần thiết nhưng có hại khi quá mức.** TNF giúp đại thực bào tiêu diệt vi khuẩn và giữ u hạt (granuloma) bền vững. Ức chế TNF bằng infliximab dẫn đến nhiều báo cáo lao, thường ngoài phổi hoặc lan tỏa, thường sớm sau khi bắt đầu điều trị ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). Ở cá ngựa vằn, cả quá ít lẫn quá nhiều TNF đều làm nhiễm nặng hơn. Cùng nghiên cứu đó cho thấy một biến thể gen *LTA4H* ở người, làm lệch cân bằng viêm, liên quan đến sống còn trong Lao màng não và đến việc ai được lợi từ dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
 
 **IL-1 đối lập interferon type I.** IL-1 và chất trung gian lipid prostaglandin E2 giúp kiểm soát nhiễm, trong khi interferon type I đối kháng chúng và có lợi cho vi khuẩn. Ở chuột, tăng cường phía IL-1/PGE2 làm giảm bệnh ([Mayer-Barber 2014](https://doi.org/10.1038/nature13489)).
 
-**Điều hòa trong granuloma người.** Multiplexed imaging (hình ảnh đa kênh) trên granuloma phổi người được phẫu thuật cho thấy tế bào dòng tủy giàu phân tử điều hòa miễn dịch **PD-L1** và **IDO1**, và tương đối ít tế bào T hoạt hóa gần lõi ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)). Điều hòa có thể bảo vệ mô nhưng cũng có thể giúp vi khuẩn tồn tại. Gỡ bỏ điều hòa không đơn giản là tốt: đã có báo cáo lao ở bệnh nhân ung thư sau khi dùng thuốc ức chế PD-1 ([Barber 2019](https://doi.org/10.1126/scitranslmed.aat2702)).
+**Điều hòa trong u hạt người.** Hình ảnh đa kênh (multiplexed imaging) trên u hạt phổi người được phẫu thuật cho thấy tế bào dòng tủy giàu phân tử điều hòa miễn dịch **PD-L1** và **IDO1**, và tương đối ít tế bào T hoạt hóa gần lõi ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)). Điều hòa có thể bảo vệ mô nhưng cũng có thể giúp vi khuẩn tồn tại. Gỡ bỏ điều hòa không đơn giản là tốt: đã có báo cáo lao ở người bệnh ung thư sau khi dùng thuốc ức chế PD-1 ([Barber 2019](https://doi.org/10.1126/scitranslmed.aat2702)).
 
 | Tín hiệu | Chủ yếu giúp kiểm soát | Chủ yếu gây tổn thương hoặc tồn tại dai dẳng |
 | --- | --- | --- |
@@ -33,11 +33,21 @@ Một bệnh nhân viêm khớp dạng thấp bắt đầu dùng thuốc kháng 
 {"prompt": "Ghép mỗi tình huống lâm sàng với tín hiệu miễn dịch liên quan.", "pairs": [["Lao sau khi bắt đầu infliximab", "Mất TNF"], ["Corticoid trong Lao màng não", "Giảm viêm quá mức"], ["Nguy cơ lao khi dùng thuốc ức chế PD-1 trong ung thư", "Gỡ bỏ cơ chế điều hòa tế bào T"], ["Bệnh nặng hơn khi có dấu ấn interferon cao", "Interferon type I"]]}
 ```
 
+### Hai cytokine không hoàn toàn có lợi cũng không hoàn toàn có hại
+
+**Interleukin-17.** Các nghiên cứu về chỉ dấu tương quan với bảo vệ liên tục xác định đáp ứng interleukin-17 là yếu tố quan trọng trong bảo vệ tự nhiên và bảo vệ do vắc-xin tạo ra. Đồng thời, interleukin-17 cũng được cho là yếu tố chính thúc đẩy tổn thương mô miễn dịch, vốn là nền tảng của bệnh tật và tử vong do lao. Hệ quả là một nhóm nghiên cứu đang thiết kế vắc-xin nhằm tăng đáp ứng interleukin-17, trong khi nhóm khác tìm các liệu pháp hướng ký chủ để ức chế chính cytokine này. Một bài tổng quan năm 2026 kết luận rằng interleukin-17 có lợi hay có hại là **tùy bối cảnh**. Đây là câu trả lời trung thực chứ không phải cách né tránh: cùng một cytokine, ở vị trí khác, thời điểm khác hoặc nồng độ khác, sẽ có tác dụng khác.
+
+**Interferon type I.** Nhóm cytokine này thường được giảng dạy như yếu tố gây bệnh trong lao, và chúng nằm trong số những dấu hiệu sớm nhất của nhiễm trùng đang tiến triển. Tuy vậy, cũng có bằng chứng về vai trò bảo vệ của chúng trong tiêm chủng và khi dùng hỗ trợ cho hóa trị liệu. Một bài tổng quan năm 2026 đề xuất **mô hình chuyển đổi loại interferon** để giải thích tính hai mặt này, trong đó sự tương tác giữa tín hiệu interferon type I và type II quyết định kết cục.
+
+Điểm chung của hai bài tổng quan là một bài học về cách đọc tài liệu miễn dịch học: một cytokine tự nó không tốt cũng không xấu. Thí nghiệm kết luận có hại và thí nghiệm kết luận có lợi đều có thể đúng, khác biệt nằm ở thời điểm, vị trí và liều lượng. Trước khi chấp nhận một kết luận rằng cytokine nào đó thúc đẩy bệnh, cần hỏi cytokine đó được đo ở giai đoạn nào của nhiễm trùng và trong mô nào.
+
+*Nguồn: Maseeme M và cộng sự. Context-specific roles for IL-17 in tuberculosis. 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/)*
+
 ## Trong thực tế
 
 - **Trước thuốc sinh học.** Sàng lọc nhiễm lao (IGRA hoặc TST cùng triệu chứng và X-quang) trước khi dùng thuốc kháng TNF và các thuốc sinh học khác, và điều trị dự phòng nếu dương tính.
 - **Corticoid hỗ trợ.** Corticoid được dùng trong Lao màng não và lao màng ngoài tim để hạn chế viêm gây hại. Theo hướng dẫn hiện hành của WHO và quốc gia.
-- **Host-directed therapy (điều trị hướng vật chủ).** Các thuốc cân bằng lại phản ứng viêm đang được thử nghiệm phối hợp với kháng sinh (bài 08-10).
+- **Điều trị hướng vật chủ (host-directed therapy).** Các thuốc cân bằng lại phản ứng viêm đang được thử nghiệm phối hợp với kháng sinh (bài 08-10).
 - **IRIS.** Khi điều trị HIV phục hồi tế bào T, phản ứng viêm có thể bùng lên chống lại ổ lao sẵn có (bài 03-11).
 
 ## Ý chính
@@ -45,14 +55,14 @@ Một bệnh nhân viêm khớp dạng thấp bắt đầu dùng thuốc kháng 
 - TNF thiết yếu: thuốc kháng TNF làm lao tái hoạt.
 - Viêm quá mức cũng có hại, đặc biệt ở não và màng ngoài tim.
 - IL-1 và interferon type I kéo theo hai hướng ngược nhau.
-- Granuloma người chứa nhiều tín hiệu điều hòa như PD-L1 và IDO1.
+- U hạt người chứa nhiều tín hiệu điều hòa như PD-L1 và IDO1.
 - Sàng lọc nhiễm lao trước khi dùng thuốc sinh học ức chế miễn dịch.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao cả quá ít lẫn quá nhiều TNF đều có hại?", "a": "Quá ít làm giảm khả năng tiêu diệt và duy trì granuloma; quá nhiều gây chết tế bào và hoại tử giúp vi khuẩn lan rộng."},
+ {"q": "Vì sao cả quá ít lẫn quá nhiều TNF đều có hại?", "a": "Quá ít làm giảm khả năng tiêu diệt và duy trì u hạt; quá nhiều gây chết tế bào và hoại tử giúp vi khuẩn lan rộng."},
  {"q": "Cần làm gì trước khi bắt đầu thuốc kháng TNF?", "a": "Sàng lọc nhiễm lao và bệnh lao, và điều trị dự phòng nếu có nhiễm và đã loại trừ bệnh."}
 ]
 ```
@@ -61,7 +71,7 @@ Một bệnh nhân viêm khớp dạng thấp bắt đầu dùng thuốc kháng 
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa thực sự |
 | --- | --- | --- |
-| TNF | Cytokine gây viêm | Cytokine thiết yếu để duy trì granuloma và giúp đại thực bào tiêu diệt vi khuẩn |
+| TNF | Cytokine gây viêm | Cytokine thiết yếu để duy trì u hạt và giúp đại thực bào tiêu diệt vi khuẩn |
 | Interferon type I | Tín hiệu kháng virus | IFN-α/β; trong bệnh lao có thể đối kháng IL-1 và làm kết cục xấu hơn |
 | Host-directed therapy | Thuốc tăng miễn dịch | Điều trị nhắm vào phản ứng của vật chủ, dùng cùng kháng sinh |
 

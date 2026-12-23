@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 X-quang ngực là xét nghiệm vừa bị đọc quá tay vừa bị dùng chưa đủ trong bệnh lao. Bị đọc quá tay, vì dòng chữ "tổn thương dạng lao" được viết trên những phiếu kết quả có thể mô tả năm bệnh khác, và người bệnh được bắt đầu điều trị chỉ dựa trên một đám mờ. Bị dùng chưa đủ, vì X-quang là một công cụ phân loại rất tốt: nhạy, nhanh, và tìm ra những người mà sàng lọc bằng triệu chứng bỏ sót.
 

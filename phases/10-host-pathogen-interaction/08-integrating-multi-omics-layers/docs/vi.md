@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một nghiên cứu ngày nay thường cho ra transcriptome ký chủ, transcriptome vi khuẩn, proteome, metabolome và một sàng lọc CRISPR. Cám dỗ là đặt tất cả vào một hình rồi gọi phần giao nhau là kết quả. Phần giao nhau giữa các danh sách nhiễu phần lớn chỉ là số học.
 
@@ -69,9 +69,9 @@ Trước khi tích hợp, hãy viết ra câu kết luận bạn mong muốn. N�
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Multi-omics integration (tích hợp đa omics) | Gộp dữ liệu | Một tập phương pháp riêng biệt được chọn theo mục đích, mỗi phương pháp có giả định riêng |
-| Latent factor (nhân tố ẩn) | Một mô thức ẩn | Một biến ít chiều được suy ra để giải thích phần biến thiên tương quan giữa các lớp |
-| Null model (mô hình null) | Một đối chứng | Mô hình tường minh về việc kết quả sẽ trông thế nào nếu không có hiệu ứng thật, dùng để đánh giá phần giao |
+| Tích hợp đa omics (Multi-omics integration) | Gộp dữ liệu | Một tập phương pháp riêng biệt được chọn theo mục đích, mỗi phương pháp có giả định riêng |
+| Nhân tố ẩn (Latent factor) | Một mô thức ẩn | Một biến ít chiều được suy ra để giải thích phần biến thiên tương quan giữa các lớp |
+| Mô hình null (Null model) | Một đối chứng | Mô hình tường minh về việc kết quả sẽ trông thế nào nếu không có hiệu ứng thật, dùng để đánh giá phần giao |
 
 ## Đọc thêm
 

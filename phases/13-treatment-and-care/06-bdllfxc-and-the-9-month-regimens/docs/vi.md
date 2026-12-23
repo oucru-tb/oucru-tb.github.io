@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 BPaLM giải được một bài toán: phác đồ sáu tháng, hoàn toàn đường uống, hiệu quả cao cho phần lớn người bị lao kháng rifampicin. Nhưng nó có một khoảng trống rõ ràng. Xương sống của nó có fluoroquinolone (moxifloxacin), và linezolid ở liều gây độc tính thật sự. Vậy cho gì với người **không dùng được fluoroquinolone** vì chủng đã kháng, hoặc không dung nạp linezolid?
 
@@ -25,7 +25,7 @@ Thành phần đã thay đổi theo thời gian. Thực hành hiện nay xoay qu
 
 ### endTB cho thấy gì
 
-endTB là thử nghiệm nhãn mở, ngẫu nhiên, non-inferiority (không thua kém), so sánh năm phác đồ ngắn hoàn toàn đường uống với standard of care (chăm sóc chuẩn) của WHO, ở người MDR/RR-TB còn nhạy fluoroquinolone.
+endTB là thử nghiệm nhãn mở, ngẫu nhiên, không thua kém (non-inferiority), so sánh năm phác đồ ngắn hoàn toàn đường uống với chăm sóc chuẩn (standard of care) của WHO, ở người MDR/RR-TB còn nhạy fluoroquinolone.
 
 Ba trong năm phác đồ 9 tháng không thua kém standard of care ở tuần 73, trong đó có tổ hợp bedaquiline-delamanid-linezolid-levofloxacin-clofazimine. Các phác đồ này dùng **phơi nhiễm linezolid thấp hơn** so với BPaL, và đó là điểm thực tế: ít người phải ngừng linezolid vì thiếu máu hay bệnh thần kinh ngoại biên.
 

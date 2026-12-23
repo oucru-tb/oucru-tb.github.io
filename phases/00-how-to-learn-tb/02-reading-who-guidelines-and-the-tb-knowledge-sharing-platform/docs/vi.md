@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Có người hỏi bạn hiện nay điều trị lao kháng thuốc thế nào. Bạn tìm và thấy một bài tổng quan năm 2019, một hướng dẫn quốc gia năm 2017, một bài blog, và một trang WHO có bốn tài liệu mà tiêu đề đều bắt đầu bằng "WHO consolidated guidelines on tuberculosis". Ba trong số đó mâu thuẫn nhau. Cái nào đúng cho hôm nay?
+Khi tra cứu phác đồ điều trị lao kháng thuốc hiện hành, kết quả tìm kiếm thường gồm một bài tổng quan năm 2019, một hướng dẫn quốc gia năm 2017, một bài blog và một trang của WHO với bốn tài liệu cùng bắt đầu bằng "WHO consolidated guidelines on tuberculosis". Ba trong số đó mâu thuẫn với nhau. Bài học này giúp xác định tài liệu nào còn hiệu lực.
 
-Hướng dẫn về lao thay đổi nhanh hơn gần như mọi lĩnh vực khác của bệnh truyền nhiễm. Biết WHO xuất bản thế nào, theo trật tự nào, sẽ giúp bạn khỏi trích một khuyến cáo đã bị rút hai năm trước.
+Hướng dẫn về lao thay đổi nhanh hơn gần như mọi lĩnh vực khác của bệnh truyền nhiễm. Nắm được cách WHO xuất bản và trật tự các tài liệu sẽ tránh được việc trích dẫn một khuyến cáo đã bị thay thế từ nhiều năm trước.
 
 ## Khái niệm
 
@@ -66,9 +66,9 @@ Chúng không thay thế chính sách quốc gia. Chương trình chống lao qu
 
 ## Trong thực tế
 
-Một đồng nghiệp gửi bạn bài báo năm 2021 nói phác đồ khuyến cáo cho MDR-TB là 9 đến 11 tháng hoàn toàn đường uống, và hỏi vì sao bệnh viện bạn dùng phác đồ 6 tháng.
+Một bài báo năm 2021 nêu phác đồ khuyến cáo cho lao đa kháng (MDR-TB) thuốc (MDR-TB) là phác đồ 9 đến 11 tháng hoàn toàn đường uống, trong khi bệnh viện đang dùng phác đồ 6 tháng.
 
-Cả hai phát biểu đều đúng vào thời điểm của chúng. Bài báo mô tả hướng dẫn 2020; khuyến cáo BPaLM 6 tháng ra năm 2022. Cách xử lý đúng là mở hướng dẫn hợp nhất Mô-đun 4 hiện hành, tìm khuyến cáo, đọc phần ghi chú của nó, rồi kiểm tra hướng dẫn quốc gia.
+Cả hai đều đúng tại thời điểm công bố. Bài báo mô tả hướng dẫn năm 2020, còn khuyến cáo BPaLM 6 tháng được ban hành năm 2022. Cách xử lý đúng là mở hướng dẫn hợp nhất Mô-đun 4 hiện hành, tìm khuyến cáo tương ứng, đọc phần ghi chú kèm theo, rồi đối chiếu với hướng dẫn quốc gia.
 
 ## Ý chính
 

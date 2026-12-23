@@ -9,13 +9,13 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đoán hơn và gây tử vong nhiều hơn. Năm 2025, 137.000 trong số 1,13 triệu ca tử vong do lao là người nhiễm HIV ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)). Bất kỳ ai làm việc về lao cũng cần biết hai bệnh này tương tác thế nào.
 
 ## Khái niệm
 
-- **Mất tế bào T CD4** làm suy yếu khả năng kiểm soát của granuloma (u hạt). Nguy cơ lao tăng ngay trong năm đầu nhiễm HIV, trước khi CD4 giảm nhiều, và tiếp tục tăng khi CD4 giảm.
+- **Mất tế bào T CD4** làm suy yếu khả năng kiểm soát của u hạt (granuloma). Nguy cơ lao tăng ngay trong năm đầu nhiễm HIV, trước khi CD4 giảm nhiều, và tiếp tục tăng khi CD4 giảm.
 - Người nhiễm HIV có nguy cơ tiến triển từ nhiễm lao thành bệnh lao cao hơn nhiều so với người không nhiễm; ARV làm giảm nhưng không xóa bỏ nguy cơ này.
 - **Biểu hiện thay đổi theo CD4:**
 
@@ -27,6 +27,22 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 ```match
 {"prompt": "Ghép công cụ với vai trò của nó ở người nhiễm HIV.", "pairs": [["LF-LAM nước tiểu", "Xét nghiệm nhanh hiệu quả nhất ở HIV giai đoạn muộn và người bệnh nặng"], ["Xpert MTB/RIF Ultra", "Xét nghiệm phân tử đầu tay; trace được coi là dương tính"], ["Protein phản ứng C", "Xét nghiệm sàng lọc lao ở người nhiễm HIV"], ["điều trị dự phòng lao", "Giảm nguy cơ lao ở người nhiễm HIV đang dùng ARV"], ["ARV sớm", "Phục hồi miễn dịch, giảm mắc lao và tử vong"]]}
 ```
+
+### Lao không triệu chứng ở người nhiễm HIV, và gánh nặng còn lại sau khi khỏi bệnh
+
+Một bài tổng quan năm 2025 về lao ở người lớn nhiễm HIV nêu nhiều điểm làm thay đổi bức tranh lâm sàng.
+
+**Khoảng một nửa số ca lao được khẳng định về vi sinh ở người không nhiễm HIV là không có triệu chứng**, và tỷ lệ này ở người nhiễm HIV tương đương hoặc thấp hơn một chút. Trong nhóm nhiễm HIV, tỷ lệ phụ thuộc vào tình trạng miễn dịch: người duy trì được số lượng tế bào CD4 có tỷ lệ không triệu chứng gần với người không nhiễm HIV, còn tỷ lệ có triệu chứng tăng lên khi số lượng CD4 giảm.
+
+Một lưu ý khi đọc các con số này. Tỷ lệ hiện mắc được báo cáo phụ thuộc rất nhiều vào định nghĩa được sử dụng, cụ thể là "không triệu chứng" nghĩa là hoàn toàn không có triệu chứng nào hay chỉ là không ho. Khác biệt này quan trọng nhất ở người nhiễm HIV, vì nhóm này thường mắc lao ngoài phổi, có hoặc không kèm tổn thương phổi. Một nghiên cứu thuần tập trên người nhiễm HIV cho thấy chẩn đoán lao không triệu chứng, so với lao có triệu chứng được khẳng định về vi sinh, liên quan với **tỷ lệ tử vong thấp hơn**.
+
+**Gánh nặng bệnh không kết thúc khi người bệnh khỏi.** Tổng gánh nặng tàn tật và tử vong sớm do lao, tính cả giai đoạn bệnh hoạt động lẫn giai đoạn sau đó, được ước tính là **122 triệu năm sống hiệu chỉnh theo mức độ tàn tật trong năm 2019 (khoảng không chắc chắn 95% từ 98 đến 151), trong đó 47% đến từ di chứng sau lao**. Trọng số tàn tật cao hơn ở nhóm đồng nhiễm lao và HIV, và cao hơn nữa khi HIV chưa được điều trị.
+
+**Phân bố gánh nặng toàn cầu.** Khoảng 70% số ca lao ở người nhiễm HIV trong năm 2023, tương đương khoảng 460.000 ca, xảy ra tại khu vực châu Phi, riêng Nam Phi và Đông Phi đã chiếm 54%, khoảng 360.000 ca.
+
+**Các công cụ dự phòng đều có hiệu quả.** Điều trị kháng virus hiệu quả và điều trị lao tiềm ẩn đều dự phòng được bệnh lao và tử vong do lao ở người nhiễm HIV. Cả AlereLAM và Xpert đều làm giảm tỷ lệ tử vong. So với mục tiêu 95-95-95 của UNAIDS, năm 2023 có 86% người nhiễm HIV biết tình trạng nhiễm của mình, 77% đang điều trị kháng virus và 72% đạt ức chế virus.
+
+*Nguồn: Sossen B và cộng sự. Tuberculosis and HIV coinfection: progress and challenges towards reducing incidence and mortality. Int J Infect Dis 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/)*
 
 ## Trong thực tế
 
@@ -46,7 +62,7 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 
 ```reveal
 [
- {"q": "Vì sao X-quang ngực có thể bình thường ở người nhiễm HIV bị lao?", "a": "Khi CD4 rất thấp, granuloma và hang hình thành kém, nên bệnh có thể lan tỏa hoặc ngoài phổi mà không có tổn thương phổi điển hình."},
+ {"q": "Vì sao X-quang ngực có thể bình thường ở người nhiễm HIV bị lao?", "a": "Khi CD4 rất thấp, u hạt và hang hình thành kém, nên bệnh có thể lan tỏa hoặc ngoài phổi mà không có tổn thương phổi điển hình."},
  {"q": "Vì sao không bắt đầu ARV ngay trong Lao màng não?", "a": "Thử nghiệm cho thấy ARV sớm làm tăng biến cố nặng, có lẽ do phản ứng viêm (IRIS) trong khoang kín của não."}
 ]
 ```
@@ -68,6 +84,6 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Bruchfeld J và cộng sự. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Sossen B và cộng sự. Tuberculosis and HIV coinfection: Progress and challenges towards reducing incidence and mortality. *Int J Infect Dis* 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/) · [DOI](https://doi.org/10.1016/j.ijid.2025.107876)
 - Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
 - Kumar M và cộng sự. Immunopathogenesis of TB-HIV Co-Infection: Mechanisms of Dual Immune Suppression and Viral-Bacterial Synergy. *Virology* 2026. [PMID 42679600](https://pubmed.ncbi.nlm.nih.gov/42679600/) · [DOI](https://doi.org/10.1016/j.virol.2026.111054)

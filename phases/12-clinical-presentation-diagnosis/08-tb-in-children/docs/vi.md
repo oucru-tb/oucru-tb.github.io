@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một đứa trẻ mắc lao không phải là một người lớn mắc lao thu nhỏ. Bệnh diễn biến khác, các xét nghiệm hoạt động kém hơn, và cái giá của việc chậm trễ được tính bằng tháng chứ không phải bằng năm. Vậy mà trẻ em thường xuyên bị bỏ ra ngoài công tác phát hiện ca bệnh, vì các em hiếm khi khạc được đờm và hiếm khi lây cho người khác, nên một hệ thống được xây quanh đờm và quanh sự lây truyền thì không nhìn thấy các em.
 

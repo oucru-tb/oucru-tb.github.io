@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mỗi bài trước trong giai đoạn này mô tả một xét nghiệm. Người bệnh không đến với một xét nghiệm; họ đến với một cơn ho, một cơn sốt, hay một hạch cổ. Thuật toán chính là thứ biến một thực đơn xét nghiệm thành một chuỗi quyết định, và đó cũng là nơi các xét nghiệm tốt hay bị lãng phí nhất: một hộp test dùng cho sai người, một nuôi cấy (nuôi cấy) không bao giờ được gửi, một kết quả kháng thuốc về đến nơi sau khi phác đồ đã chốt.
 

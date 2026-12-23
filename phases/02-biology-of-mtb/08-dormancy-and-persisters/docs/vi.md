@@ -9,13 +9,13 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một người bệnh hoàn thành sáu tháng điều trị có giám sát đầy đủ, nuôi cấy âm tính từ tháng thứ hai. Hai năm sau bệnh tái phát, và giải trình tự cho thấy vẫn là chủng cũ. Không ai làm sai. Một thứ gì đó đã sống sót. Suốt thời gian ấy nó làm gì?
+Một người bệnh hoàn thành sáu tháng điều trị có giám sát đầy đủ, nuôi cấy âm tính từ tháng thứ hai. Hai năm sau bệnh tái phát, và giải trình tự cho thấy vẫn là chủng cũ. Không có sai sót nào trong quá trình điều trị. Điều đó nghĩa là một phần quần thể vi khuẩn đã sống sót. Câu hỏi của bài học này là trong suốt thời gian đó, quần thể ấy ở trạng thái nào.
 
 ## Khái niệm
 
-"Dormancy (ngủ đông)" là một chữ dùng cho nhiều trạng thái khác nhau, và sự khác biệt đó rất quan trọng.
+Thuật ngữ "ngủ đông (dormancy)" được dùng cho nhiều trạng thái sinh lý khác nhau, và việc phân biệt các trạng thái này rất quan trọng.
 
 | Trạng thái | Nghĩa là gì | Phát hiện bằng cách nào |
 | --- | --- | --- |
@@ -24,28 +24,40 @@ Một người bệnh hoàn thành sáu tháng điều trị có giám sát đ�
 | Không nhân lên nhưng còn hoạt động chuyển hóa | Không phân chia, vẫn tạo RNA và ATP | Có thể cần yếu tố hồi sinh; dung nạp nhiều thuốc |
 | Ngủ sâu hoặc không nuôi cấy được | Im lìm sâu | Hoàn toàn không thấy trên nuôi cấy thường quy |
 
-**Mô hình Wayne** là hệ thống kinh điển trong phòng thí nghiệm. Giảm oxy từ từ trong môi trường khuấy nhẹ đưa trực khuẩn qua hai giai đoạn tồn tại không nhân lên khác nhau rõ rệt: giai đoạn vi hiếu khí, độ đục tăng mà không có đơn vị tạo khuẩn lạc mới, và giai đoạn kỵ khí dưới khoảng 0,06% oxy hòa tan, nơi cả điều đó cũng dừng lại. Mức nhạy cảm với thuốc khác nhau giữa hai giai đoạn, và đó chính là điểm mấu chốt: cùng một vi khuẩn trở thành một đích thuốc khác tùy theo nó đang làm gì.
+**Mô hình Wayne** là hệ thống kinh điển trong phòng thí nghiệm. Giảm oxy từ từ trong môi trường khuấy nhẹ đưa trực khuẩn qua hai giai đoạn tồn tại không nhân lên khác nhau rõ rệt: giai đoạn vi hiếu khí, độ đục tăng mà không có đơn vị tạo khuẩn lạc mới, và giai đoạn kỵ khí dưới khoảng 0,06% oxy hòa tan, nơi cả điều đó cũng dừng lại. Mức nhạy cảm với thuốc khác nhau giữa hai giai đoạn. Đây là điểm mấu chốt: cùng một chủng vi khuẩn trở thành một đích tác động khác nhau tùy theo trạng thái chuyển hóa của nó.
 
-**Regulon DosR.** Nitric oxide ở nồng độ thấp không độc cùng với oxy hạn chế sẽ bật một regulon gồm 48 gene và tắt hô hấp hiếu khí cùng sự tăng trưởng một cách có thể đảo ngược. Oxy và nitric oxide cạnh tranh nhau tại thứ nhiều khả năng là một oxidase tận cùng chứa heme, cảm nhận cả hai và truyền tín hiệu tới regulon. Đây là một mối nối sinh lý trực tiếp giữa đáp ứng miễn dịch và trạng thái im lìm của vi khuẩn: chính nitric oxide của đại thực bào góp phần ru vi khuẩn ngủ thay vì diệt nó.
+**Regulon DosR.** Nitric oxide ở nồng độ thấp không độc cùng với oxy hạn chế sẽ bật một regulon gồm 48 gene và tắt hô hấp hiếu khí cùng sự tăng trưởng một cách có thể đảo ngược. Oxy và nitric oxide cạnh tranh nhau tại thứ nhiều khả năng là một oxidase tận cùng chứa heme, cảm nhận cả hai và truyền tín hiệu tới regulon. Đây là mối liên hệ sinh lý trực tiếp giữa đáp ứng miễn dịch và trạng thái không nhân lên của vi khuẩn: chính nitric oxide do đại thực bào sản xuất góp phần đưa vi khuẩn vào trạng thái ngủ đông thay vì tiêu diệt nó.
 
-**Tính không đồng nhất, không phải một công tắc.** Soi kính time-lapse từng tế bào cho thấy tốc độ nhân lên và hoạt động ribosome khác nhau giữa các trực khuẩn ngay cả khi nuôi cấy bình thường, và stress khuếch đại điều đó. Trong phổi chuột nhiễm mạn tính có một quần thể con **không mọc nhưng vẫn hoạt động chuyển hóa**. Quần thể con đó không có ở chuột thiếu interferon-gamma và trở nên nổi bật sau khi điều trị isoniazid, chỉ thẳng vào hiện tượng tái phát sau điều trị.
+**Đây là một phổ trạng thái, không phải một công tắc bật tắt.** Theo dõi từng tế bào bằng kính hiển vi ghi hình liên tục cho thấy tốc độ nhân lên và hoạt động ribosome khác nhau giữa các trực khuẩn ngay cả trong điều kiện nuôi cấy bình thường, và các yếu tố gây stress làm khác biệt này rõ rệt hơn. Trong phổi chuột nhiễm mạn tính có một quần thể con **không mọc nhưng vẫn hoạt động chuyển hóa**. Quần thể con đó không có ở chuột thiếu interferon-gamma và trở nên nổi bật sau khi điều trị isoniazid, và đây chính là cơ chế của hiện tượng tái phát sau điều trị.
 
-**Vô hình với nuôi cấy.** Trong đờm của người bệnh chưa điều trị, 80 đến 99,99% số trực khuẩn có thể mọc được **chỉ** phát hiện được khi thêm resuscitation-promoting factor (yếu tố thúc đẩy hồi sinh). Những tế bào này vô hình với phép đếm khuẩn lạc thường quy, và tỷ lệ của chúng tăng lên trong quá trình hóa trị liệu.
+**Không phát hiện được bằng nuôi cấy thường quy.** Trong đờm của người bệnh chưa điều trị, từ 80 đến 99,99% số trực khuẩn còn khả năng mọc **chỉ** phát hiện được khi bổ sung yếu tố thúc đẩy hồi sinh (resuscitation-promoting factor). Các tế bào này không xuất hiện khi đếm khuẩn lạc theo quy trình thường quy, và tỷ lệ của chúng tăng lên trong quá trình hóa trị liệu.
 
 ```order
 {"prompt": "Sắp xếp theo thứ tự từ quần thể dễ diệt nhất đến khó diệt nhất bằng isoniazid.", "items": ["Trực khuẩn đang nhân lên tích cực", "Trực khuẩn nhân lên chậm", "Trực khuẩn không nhân lên nhưng còn hoạt động chuyển hóa", "Trực khuẩn im lìm sâu, phụ thuộc yếu tố hồi sinh"]}
 ```
 
+### Trạng thái ngủ đông có một vị trí cụ thể: màng sinh học
+
+Phần lớn tài liệu giảng dạy mô tả ngủ đông như hiện tượng từng trực khuẩn riêng lẻ giảm chuyển hóa. Một bài tổng quan năm 2026 cho rằng một phần quan trọng của bức tranh là các trực khuẩn sống thành **cộng đồng đa bào có cấu trúc, nằm trong một chất nền ngoại bào do chính chúng tạo ra**, tức là màng sinh học (biofilm).
+
+Cơ chế ở đây vừa mang tính vật lý vừa mang tính chuyển hóa. Chất nền hạn chế lượng kháng sinh đi tới các tế bào bên trong và che chắn chúng khỏi các yếu tố miễn dịch. Bên trong khối tập hợp, nồng độ oxy, chất dinh dưỡng và pH thay đổi dần từ rìa vào lõi, nên một màng sinh học chứa cả một phổ trạng thái sinh lý khác nhau. Các tế bào mọc chậm hoặc không nhân lên nằm đúng ở nơi nồng độ thuốc thấp nhất. Khả năng dung nạp thuốc ở đây không do đột biến, mà do vị trí kết hợp với trạng thái sinh lý.
+
+Bằng chứng từ thực nghiệm và từ bệnh phẩm lâm sàng đều ủng hộ sự tồn tại của các cộng đồng dạng màng sinh học trong tổn thương lao, đồng thời gắn kiểu tăng trưởng này với tính mạn tính, thất bại điều trị và tái phát.
+
+Hệ quả đối với điều trị là một hướng tiếp cận khác: phối hợp thuốc và các liệu pháp kết hợp peptide với kháng sinh nhằm phá vỡ chính cấu trúc màng sinh học để thuốc đi tới được tế bào vi khuẩn, thay vì chỉ tăng liều một thuốc vốn không thấm vào được.
+
+*Nguồn: Garcia LS và cộng sự. Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments. 2026. [PMID 41806111](https://pubmed.ncbi.nlm.nih.gov/41806111/)*
+
 ## Trong thực tế
 
 - **Nuôi cấy âm tính không có nghĩa là hết vi khuẩn.** Nuôi cấy âm ở tháng thứ hai là chỉ dấu tiên lượng tốt, không phải bằng chứng đã tiệt khuẩn.
-- **Dung nạp thuốc không phải kháng thuốc.** Quần thể dung nạp không mang đột biến kháng thuốc; nó sống sót nhờ trạng thái sinh lý. Giải trình tự sẽ không thấy được.
-- **Vì sao phác đồ dùng nhiều thuốc.** Rifampicin và pyrazinamide vẫn tác dụng lên quần thể nhân lên chậm và quần thể ở môi trường acid mà isoniazid không với tới.
-- **Vì sao bedaquiline quan trọng.** Nhắm vào ATP synthase là đánh trúng những trực khuẩn vẫn cần năng lượng nhưng không phân chia.
+- **Dung nạp thuốc không phải kháng thuốc.** Quần thể dung nạp không mang đột biến kháng thuốc; quần thể này sống sót nhờ trạng thái sinh lý, nên giải trình tự không phát hiện được.
+- **Vì sao phác đồ dùng nhiều thuốc.** Rifampicin và pyrazinamide vẫn có tác dụng trên quần thể nhân lên chậm và quần thể nằm trong môi trường acid, là những quần thể mà isoniazid không tác động tới.
+- **Vì sao bedaquiline có vai trò quan trọng.** Thuốc tác động lên enzyme ATP synthase, nhờ đó diệt được những trực khuẩn vẫn cần năng lượng nhưng không phân chia.
 
 ```reveal
 [
- {"q": "Một người bệnh tái phát với chủng giống hệt về di truyền. Đây có phải kháng thuốc không?", "a": "Không hẳn. Tái phát với chủng nhạy cảm giống hệt thường phản ánh sự tồn tại dai dẳng của một quần thể con dung nạp thuốc, không phải kháng thuốc. Vẫn nên làm kháng sinh đồ, nhưng đừng mặc định là người bệnh không tuân thủ."},
+ {"q": "Một người bệnh tái phát với chủng giống hệt về di truyền. Đây có phải kháng thuốc không?", "a": "Không hẳn. Tái phát với chủng nhạy cảm giống hệt thường phản ánh sự tồn tại dai dẳng của một quần thể con dung nạp thuốc, không phải kháng thuốc. Vẫn nên làm kháng sinh đồ, nhưng không nên mặc định rằng người bệnh không tuân thủ điều trị."},
  {"q": "Vì sao đếm khuẩn lạc trong đờm có thể ước tính thấp tải lượng vi khuẩn?", "a": "Vì một phần lớn trực khuẩn còn sống cần yếu tố thúc đẩy hồi sinh mới mọc được và không tạo khuẩn lạc trên môi trường thường quy."}
 ]
 ```
@@ -61,8 +73,8 @@ Một người bệnh hoàn thành sáu tháng điều trị có giám sát đ�
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
-| Dormancy (ngủ đông) | Vi khuẩn đã chết | Một nhóm trạng thái không nhân lên, một số vẫn hoạt động chuyển hóa |
-| Tolerance (dung nạp) | Kháng thuốc | Sống sót nhờ trạng thái sinh lý, không có đột biến kháng thuốc |
+| Ngủ đông (dormancy) | Vi khuẩn đã chết | Một nhóm trạng thái không nhân lên, một số vẫn hoạt động chuyển hóa |
+| Dung nạp (tolerance) | Kháng thuốc | Sống sót nhờ trạng thái sinh lý, không có đột biến kháng thuốc |
 | Rpf | Một loại môi trường nuôi cấy | Resuscitation-promoting factor, protein tiết ra giúp trực khuẩn im lìm mọc trở lại |
 
 ## Đọc thêm

@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi nhiễm trùng tiết niệu chỉ cần một thuốc trong vài ngày? Vì sao kháng rifampicin thay đổi mọi thứ còn kháng ethambutol ít ảnh hưởng? Câu trả lời nằm ở đích tác động của thuốc và các quần thể vi khuẩn khác nhau trong cơ thể người bệnh.
 
@@ -17,7 +17,7 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 
 | Thuốc | Đích tác động | Tác dụng chính |
 | --- | --- | --- |
-| Isoniazid (H) | Tổng hợp acid mycolic (InhA), sau khi được KatG hoạt hóa | Diệt nhanh vi khuẩn đang phân chia (diệt khuẩn sớm) |
+| Isoniazid (H) | Tổng hợp acid mycolic (InhA), sau khi được KatG hoạt hóa | Diệt nhanh vi khuẩn đang phân diệt khuẩn sớm (chia) |
 | Rifampicin (R) | RNA polymerase (RpoB) | Diệt vi khuẩn đang phân chia và bán ngủ; thuốc tiệt khuẩn chủ chốt |
 | Pyrazinamide (Z) | Được PncA hoạt hóa thành acid pyrazinoic; tác dụng tốt nhất ở pH acid | Tiệt khuẩn ở vùng acid, viêm, chủ yếu trong 2 tháng đầu |
 | Ethambutol (E) | Tổng hợp arabinogalactan (EmbB) | Chủ yếu bảo vệ các thuốc đi kèm khỏi kháng thuốc |

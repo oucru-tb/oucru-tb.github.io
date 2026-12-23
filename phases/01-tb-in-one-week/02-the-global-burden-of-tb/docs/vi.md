@@ -8,9 +8,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một khoa đầy bệnh nhân lao có thể khiến bệnh có vẻ phổ biến, nhưng con số trong khoa không cho thấy ai đang bị bỏ sót. Chương trình lập kế hoạch sàng lọc, xét nghiệm, thuốc và ngân sách dựa trên ước tính quốc gia và toàn cầu. Đọc đúng các ước tính này là kỹ năng cơ bản của mọi người làm công tác chống lao.
+Một khoa điều trị đông người bệnh lao có thể tạo cảm giác bệnh rất phổ biến, nhưng số liệu của một khoa không cho biết những người bệnh nào đang bị bỏ sót. Chương trình chống lao lập kế hoạch sàng lọc, xét nghiệm, thuốc và ngân sách dựa trên ước tính quốc gia và toàn cầu. Đọc đúng các ước tính này là kỹ năng cơ bản của mọi người làm công tác chống lao.
 
 ## Khái niệm
 
@@ -26,11 +26,11 @@ Một khoa đầy bệnh nhân lao có thể khiến bệnh có vẻ phổ biế
 | Ca mới được làm xét nghiệm nhanh đầu tiên | 59% |
 | Mức giảm tỷ suất mới mắc từ 2015 | 14% (mốc của Chiến lược chấm dứt lao là 50%) |
 
-Ba ý giúp đọc các con số:
+Có ba điểm cần nắm khi đọc các con số này:
 
-1. **Tỷ suất mới mắc và số ca báo cáo.** Tỷ suất mới mắc là số người ước tính mắc bệnh. Số báo cáo là số người được chẩn đoán và báo cáo. Khoảng chênh (khoảng 2 triệu người mỗi năm) là những người "bị bỏ sót".
+1. **Tỷ suất mới mắc và số ca báo cáo.** Tỷ suất mới mắc là số người ước tính mắc bệnh. Số báo cáo là số người được chẩn đoán và báo cáo. Khoảng chênh giữa hai số, khoảng 2 triệu người mỗi năm, chính là số người bệnh bị bỏ sót.
 2. **Tỷ suất và số tuyệt đối.** Tỷ suất trên 100.000 dân dùng để so sánh các nước có quy mô khác nhau. Số tuyệt đối cho thấy nơi có nhiều người bệnh nhất.
-3. **Ước tính có độ không chắc chắn.** WHO báo cáo khoảng giá trị, kết hợp điều tra tỷ lệ hiện mắc, dữ liệu báo cáo và mô hình.
+3. **Ước tính có độ không chắc chắn.** WHO công bố ước tính kèm khoảng giá trị, dựa trên kết hợp giữa điều tra tỷ lệ hiện mắc, số liệu báo cáo và mô hình toán học.
 
 ```quiz
 [
@@ -39,29 +39,59 @@ Ba ý giúp đọc các con số:
 ]
 ```
 
+### Số liệu năm 2024 và những khoảng trống bên trong
+
+Một bài tổng quan năm 2026 trên Lancet Microbe, dựa trên Báo cáo Lao toàn cầu năm 2025 của WHO, cung cấp bức tranh cập nhật nhất.
+
+| Chỉ số, năm 2024 | Số liệu |
+| --- | --- |
+| Số người mắc lao mới | 10,7 triệu, trong đó khoảng 620.000 người nhiễm HIV |
+| Số ca tử vong | 1,23 triệu, trong đó khoảng 150.000 ca ở người nhiễm HIV |
+| Số ca được chẩn đoán và báo cáo cho chương trình quốc gia | 8,3 triệu |
+| Số ca chưa được chẩn đoán hoặc không được báo cáo | 2,4 triệu |
+| Số người bắt đầu điều trị | khoảng 7,5 triệu |
+| Số người hoàn thành điều trị | khoảng 6,8 triệu |
+| Số người được điều trị dự phòng | khoảng 5,3 triệu |
+
+**Chuỗi chăm sóc mất người bệnh ở mọi bước.** Trong 10,7 triệu người mắc lao, 8,3 triệu được báo cáo, 7,5 triệu bắt đầu điều trị và 6,8 triệu hoàn thành điều trị. Con số 2,4 triệu người chưa từng được chẩn đoán hoặc không được báo cáo là khoảng trống lớn nhất, và đó chính là lý do tồn tại của hoạt động phát hiện ca bệnh chủ động.
+
+**Số ca báo cáo đang hồi phục sau đại dịch nhưng chưa hoàn toàn:** 5,8 triệu năm 2020, 6,4 triệu năm 2021, 7,5 triệu năm 2022, 8,2 triệu năm 2023 và 8,3 triệu năm 2024.
+
+**Lao kháng thuốc là nơi chuỗi chăm sóc đứt gãy nặng nhất.** Trong khoảng 390.000 ca lao đa kháng (MDR-TB) hoặc kháng rifampicin ước tính năm 2024, **chỉ 42% được bắt đầu điều trị**, dù tỷ lệ điều trị thành công trong nhóm được điều trị đã tăng lên 71%.
+
+**Điều trị dự phòng tiếp cận được 5,3 triệu người**, trong đó 58% số người nhiễm HIV nhưng chỉ **25% số người tiếp xúc hộ gia đình thuộc diện chỉ định**, cả hai đều thấp hơn nhiều so với mục tiêu toàn cầu.
+
+**Hai con số về tài chính.** Kinh phí cho dự phòng, chẩn đoán và điều trị đạt 5,9 tỷ đô la Mỹ năm 2024, tương đương khoảng **27% mục tiêu 22 tỷ đô la Mỹ mỗi năm cho đến năm 2027**. Kinh phí nghiên cứu đạt 1,2 tỷ đô la Mỹ năm 2023, so với mục tiêu 5 tỷ đô la Mỹ mỗi năm.
+
+**Và một con số về hộ gia đình:** gần một nửa số hộ gia đình có người mắc lao phải chịu chi phí y tế thảm họa.
+
+Tám quốc gia có gánh nặng lao cao nhất chiếm khoảng hai phần ba số ca mắc mới trên toàn cầu.
+
+*Nguồn: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "media/mtb-sem.jpg", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Ảnh hiển vi điện tử quét M. tuberculosis", "note": "Chính những trực khuẩn bạn đếm trên tiêu bản, nhìn ở dạng ba chiều.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons", "w": 798, "h": 988}]}
+{"items": [{"kind": "image", "src": "media/mtb-sem.jpg", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Ảnh hiển vi điện tử quét M. tuberculosis", "note": "Chính là trực khuẩn được đếm trên tiêu bản nhuộm, nhìn ở dạng ba chiều.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons", "w": 798, "h": 988}]}
 ```
 
-- Phần lớn bệnh lao tập trung ở một số ít quốc gia thuộc Đông Nam Á, Tây Thái Bình Dương và châu Phi. Hồ sơ quốc gia trên cổng dữ liệu lao của WHO cho thấy ước tính, số báo cáo và kết quả điều trị của từng nước.
-- Ở hầu hết nơi, nam giới chịu gánh nặng cao hơn nữ, một phần do phơi nhiễm nhiều hơn, hút thuốc, rượu bia, và một phần do đi khám muộn.
-- Suy dinh dưỡng, HIV, đái tháo đường, rượu bia và hút thuốc là các yếu tố nguy cơ ở cấp quần thể mà WHO theo dõi.
+- Phần lớn bệnh lao tập trung ở một số ít quốc gia thuộc Đông Nam Á, Tây Thái Bình Dương và châu Phi. Hồ sơ từng quốc gia trên cổng dữ liệu lao của WHO trình bày số ước tính, số báo cáo và kết quả điều trị của nước đó.
+- Ở hầu hết các nơi, gánh nặng bệnh lao ở nam giới cao hơn nữ giới. Nguyên nhân một phần do nam giới phơi nhiễm nhiều hơn, hút thuốc lá và uống rượu bia, một phần do đi khám muộn hơn.
+- WHO theo dõi năm yếu tố nguy cơ ở cấp quần thể: suy dinh dưỡng, nhiễm HIV, đái tháo đường, uống rượu bia và hút thuốc lá.
 
 ## Ý chính
 
 - Khoảng 10,6 triệu người mắc và 1,13 triệu người tử vong do lao năm 2025.
 - Khoảng một trong năm người bệnh lao không được chẩn đoán hoặc báo cáo.
 - Chưa đến một nửa người bệnh kháng rifampicin được điều trị.
-- Tiến bộ từ 2015 còn cách xa mục tiêu của Chiến lược chấm dứt lao.
+- Tiến độ từ năm 2015 đến nay còn cách xa mục tiêu của Chiến lược chấm dứt bệnh lao.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Một nước báo cáo 80.000 ca với tỷ suất mới mắc ước tính 110.000. Khoảng chênh có ý nghĩa gì?", "a": "Khoảng 30.000 người bệnh lao chưa được chẩn đoán hoặc báo cáo. Chương trình cần xem xét tiếp cận chẩn đoán, báo cáo từ khu vực tư nhân và phát hiện ca bệnh."},
- {"q": "Vì sao so sánh các nước bằng tỷ suất thay vì số tuyệt đối?", "a": "Nước lớn sẽ có nhiều ca hơn dù nguy cơ của mỗi người thấp hơn. Tỷ suất trên 100.000 dân phản ánh nguy cơ; số tuyệt đối cho thấy nơi có nhiều người bệnh."}
+ {"q": "Một nước báo cáo 80.000 ca với tỷ suất mới mắc ước tính 110.000. Khoảng chênh có ý nghĩa gì?", "a": "Khoảng 30.000 người bệnh lao chưa được chẩn đoán hoặc báo cáo. Chương trình cần rà soát khả năng tiếp cận chẩn đoán, việc báo cáo từ khu vực y tế tư nhân và hoạt động phát hiện ca bệnh."},
+ {"q": "Vì sao so sánh các nước bằng tỷ suất thay vì số tuyệt đối?", "a": "Một nước đông dân sẽ có nhiều ca bệnh hơn ngay cả khi nguy cơ của mỗi người dân thấp hơn. Tỷ suất trên 100.000 dân phản ánh nguy cơ; số tuyệt đối cho thấy nơi có nhiều người bệnh."}
 ]
 ```
 
@@ -71,7 +101,7 @@ Ba ý giúp đọc các con số:
 | --- | --- | --- |
 | Tỷ suất mới mắc | Số ca được báo cáo | Số người mới mắc ước tính trong năm, dù có được báo cáo hay không |
 | Số ca báo cáo | Số ca thật | Số người được chẩn đoán và báo cáo cho chương trình |
-| Khoảng trống phát hiện | Lỗi của phòng xét nghiệm | Chênh lệch giữa tỷ suất mới mắc và số ca báo cáo |
+| Khoảng trống phát hiện | Lỗi của phòng xét nghiệm | Chênh lệch giữa số ca ước tính mới mắc và số ca được báo cáo |
 
 ## Đọc thêm
 

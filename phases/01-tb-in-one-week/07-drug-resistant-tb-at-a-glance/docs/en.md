@@ -29,6 +29,39 @@
 
 **How resistance arises.** *M. tuberculosis* does not swap resistance genes between cells. Resistance comes from chromosomal mutations that arise by chance. In a large population (a cavity can hold 10⁸ to 10⁹ bacilli), mutants resistant to any one drug already exist. Effective combinations kill them; inadequate treatment selects them. This is **acquired** resistance. When a person with resistant TB infects others, it is **transmitted** (primary) resistance, now the main source of MDR-TB worldwide.
 
+### The numbers behind "most drug-resistant TB is transmitted"
+
+A 2025 review in Clinical Microbiology Reviews gives the figures and one trend that is easy to misread.
+
+**Scale in 2023.** An estimated **400,000 incident cases of multidrug-resistant or rifampicin-resistant TB** (95% uncertainty interval 360,000 to 440,000), covering both newly diagnosed and previously treated patients. Among them, an estimated **19% had pre-extensively drug-resistant TB** (95% CI 17 to 21%), meaning additional fluoroquinolone resistance.
+
+**The proportion is falling slightly, while the absolute number is not.**
+
+| Group | 2015 | 2023 |
+| --- | --- | --- |
+| New TB cases that are MDR or RR | 4.0% (3.1 to 5.0) | 3.2% (2.5 to 3.8) |
+| Previously treated cases that are MDR or RR | 20% (11 to 30) | 16% (9 to 24) |
+
+This has to be read carefully. Total global TB incidence returned to pre-COVID levels in 2023, so a falling *percentage* does not mean fewer patients. The authors attribute the decline in proportion to **better treatment coverage and completion**, which reduces acquired resistance among people treated before. That is consistent with the lesson's main point: as acquired resistance falls, the share of resistance that is transmitted rises.
+
+**Geography.** The highest proportion of rifampicin-resistant TB among both new and previously treated patients was in the European region, which includes the former Soviet republics.
+
+**Resistance does not end at cure.** The review highlights substantial post-disease disability after drug-resistant TB, **chronic lung disease in particular**, affecting quality of life long after treatment finishes. Shorter all-oral regimens are both shorter and more effective than the older injectable-containing ones, and rapid drug susceptibility testing for second-line drugs is among the diagnostics now emerging.
+
+*Source: Yapa HM et al. Drug-resistant tuberculosis: a priority pathogen for enhanced public health research and practice. Clin Microbiol Rev 2025. [PMID 41186421](https://pubmed.ncbi.nlm.nih.gov/41186421/)*
+
+### Most resistant TB is caught, not created
+
+It is tempting to read a drug-resistant result as a failure of the patient in front of you. The epidemiology says otherwise ([Farhat 2024](https://doi.org/10.1038/s41579-024-01025-1)).
+
+- **Transmitted resistance dominates.** In high-burden settings, more than 90% of incident multidrug-resistant or rifampicin-resistant TB comes from transmission of an already resistant strain rather than from resistance acquired during treatment. A pooled estimate across 20 countries attributed at least 46% of multidrug-resistant and rifampicin-resistant TB to transmission, with wide variation between countries.
+- **Resistant strains transmit about as well as susceptible ones.** Household contact studies that used genotyping to confirm recent transmission found similar transmission rates for drug-resistant and drug-susceptible TB.
+- **Delay makes it worse.** Diagnosis and treatment initiation take longer for multidrug-resistant and rifampicin-resistant TB than for drug-susceptible TB, so these patients stay infectious longer. This is one reason rapid molecular testing at first presentation matters as a public-health measure, not only a clinical one.
+- **Acquired resistance is a health-system marker.** Acquiring resistance within two to five years of a first treatment course is far more common in lower-resource systems and is rare in well-resourced ones.
+- **Directly observed therapy did less than hoped.** It became standard in the early 1990s to prevent acquired resistance, but it has been shown to have limited or no effect on resistance acquisition or treatment outcome. Between-patient variation in drug pharmacokinetics appears to matter more.
+
+The practical reading: when a patient presents with resistant disease, ask where it came from, and check the people around them.
+
 ## See it in practice
 
 - In 2025 WHO estimated about 370,000 people developed RR-TB and about 140,000 died; only 42% started treatment ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).

@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Giải trình tự từ nuôi cấy thì đáng tin nhưng chậm. Giải trình tự thẳng từ đờm thì nhanh nhưng không đáng tin. Cả hai câu đều không phải khẩu hiệu: chúng mô tả một đánh đổi đo được mà phòng xét nghiệm phải chọn, thường là chọn cho từng mẫu chứ không chọn một lần cho cả dịch vụ.
 
@@ -52,12 +52,12 @@ Hãy chú ý nghiên cứu đó **không** kiểm tra: mẫu soi âm tính, bệ
 
 Nếu không tăng được lượng DNA *M. tuberculosis*, bạn có thể bỏ bớt phần còn lại hoặc câu lấy phần mình cần.
 
-- **Differential lysis (ly giải chọn lọc)** phá tế bào người và rửa trôi DNA của chúng trước khi phá vỡ vi khuẩn lao.
-- **Target capture (bắt đích)** dùng đầu dò gắn biotin bổ sung với bộ gen *M. tuberculosis* để câu DNA của nó ra.
+- **Ly giải chọn lọc (Differential lysis)** phá tế bào người và rửa trôi DNA của chúng trước khi phá vỡ vi khuẩn lao.
+- **Bắt đích (Target capture)** dùng đầu dò gắn biotin bổ sung với bộ gen *M. tuberculosis* để câu DNA của nó ra.
 - **Khuếch đại đích** (bài 04-11) từ bỏ cả bộ gen và chỉ khuếch đại những gene quan trọng, nên chạy được ở tải lượng mà giải trình tự toàn bộ gen không chạy nổi. Jouet và cộng sự dự đoán được kiểu hình kháng thuốc không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên 1.494 mẫu đờm khó ở Cộng hòa Dân chủ Congo.
 
 ```match
-{"prompt": "Ghép bệnh phẩm với hướng xử lý hợp lý", "pairs": [["Đờm soi 3+, nghi MDR-TB (lao đa kháng), cần kết quả trong tuần này", "Giải trình tự đích trực tiếp"], ["Đờm soi âm tính, giám sát thường quy", "Nuôi cấy, rồi giải trình tự toàn bộ gen"], ["Chai nuôi cấy dương tính ở phòng xét nghiệm tham chiếu", "Giải trình tự toàn bộ gen từ nuôi cấy"], ["Dịch não tủy tải lượng rất thấp", "Không dùng cả hai; dùng Xpert Ultra và điều trị"]]}
+{"prompt": "Ghép bệnh phẩm với hướng xử lý hợp lý", "pairs": [["Đờm soi 3+, nghi lao đa kháng (MDR-TB), cần kết quả trong tuần này", "Giải trình tự đích trực tiếp"], ["Đờm soi âm tính, giám sát thường quy", "Nuôi cấy, rồi giải trình tự toàn bộ gen"], ["Chai nuôi cấy dương tính ở phòng xét nghiệm tham chiếu", "Giải trình tự toàn bộ gen từ nuôi cấy"], ["Dịch não tủy tải lượng rất thấp", "Không dùng cả hai; dùng Xpert Ultra và điều trị"]]}
 ```
 
 ### Nhiễm tạp là cái giá ẩn
@@ -87,8 +87,8 @@ Giải trình tự trực tiếp nghĩa là giải trình tự mọi thứ trong
 ## Thuật ngữ chính
 
 - **Tải lượng vi khuẩn** — số vi khuẩn trong mẫu; ước lượng qua mức soi hoặc phân loại Xpert.
-- **Differential lysis (ly giải chọn lọc)** — phá tế bào ký chủ trước để rửa trôi DNA của chúng.
-- **Target capture (bắt đích)** — dùng đầu dò để làm giàu DNA cần quan tâm.
+- **Ly giải chọn lọc (Differential lysis)** — phá tế bào ký chủ trước để rửa trôi DNA của chúng.
+- **Bắt đích (Target capture)** — dùng đầu dò để làm giàu DNA cần quan tâm.
 - **Làm giàu (enrichment)** — mọi bước làm tăng tỷ lệ DNA mình cần.
 
 ## Đọc thêm

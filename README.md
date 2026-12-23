@@ -4,7 +4,7 @@
 
 A free, bilingual (English and Vietnamese) course on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
 
-> 156 lessons · 14 phases · about 160 hours · English and Vietnamese
+> 177 lessons · 16 phases · about 180 hours · English and Vietnamese
 
 **Status:** early draft. 27 lessons are written in both languages (all of Phase 01, the immunology core of Phase 03 and pilot lessons). Every written lesson cites PubMed-indexed papers or official WHO documents; the rest are planned. See [ROADMAP.md](ROADMAP.md).
 

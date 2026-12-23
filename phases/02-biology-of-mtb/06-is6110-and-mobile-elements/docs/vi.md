@@ -1,6 +1,6 @@
 # IS6110 và các yếu tố di động
 
-> Một đoạn trình tự biết nhảy được ta biến thành cây thước, trước khi phát hiện nó cũng gây đột biến.
+> Một trình tự có khả năng di chuyển được dùng làm thước đo, trước khi người ta phát hiện chính nó cũng gây đột biến.
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Hệ gen
@@ -9,22 +9,22 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Trước khi có giải trình tự toàn bộ hệ gen, cả lĩnh vực dịch tễ học phân tử bệnh lao dựa trên một đoạn ADN biết nhảy quanh nhiễm sắc thể. Hiểu IS6110 sẽ hiểu được cả những gì các nghiên cứu cũ chứng minh được lẫn vì sao các cụm của chúng đôi khi gây hiểu lầm.
+Trước khi có giải trình tự toàn bộ hệ gen, toàn bộ dịch tễ học phân tử bệnh lao dựa trên một đoạn ADN có khả năng di chuyển trên nhiễm sắc thể. Hiểu IS6110 sẽ hiểu được cả những gì các nghiên cứu cũ chứng minh được lẫn vì sao các cụm của chúng đôi khi gây hiểu lầm.
 
 ## Khái niệm
 
-**IS6110** là một insertion sequence (trình tự chèn): một đoạn di động ngắn, khoảng 1.355 cặp base, mang một transposase cho phép nó tự cắt ra và dán vào chỗ khác trên nhiễm sắc thể. Nó chỉ có ở MTBC, vì vậy trở thành đích của phép lấy vân tay ADN đầu tiên được dùng rộng rãi.
+**IS6110** là một trình tự chèn (insertion sequence): một đoạn di động ngắn, khoảng 1.355 cặp base, mang gene transposase cho phép trình tự này tự cắt ra và chèn vào một vị trí khác trên nhiễm sắc thể. Trình tự này chỉ có ở phức hợp MTBC, nên đã trở thành đích của kỹ thuật lấy vân tay ADN đầu tiên được sử dụng rộng rãi.
 
-Phần lớn chủng *M. tuberculosis* mang **8 đến 15 bản sao**, nhưng khoảng dao động từ không bản nào đến hơn 25. Hai chủng có bản sao ở vị trí khác nhau là hai chủng khác nhau; hai chủng có cùng mẫu hình thì nhiều khả năng có liên quan.
+Phần lớn chủng *M. tuberculosis* mang **8 đến 15 bản sao**, nhưng khoảng dao động từ không bản nào đến hơn 25. Hai chủng có bản sao nằm ở các vị trí khác nhau là hai chủng khác nhau. Hai chủng có cùng mẫu hình thì nhiều khả năng có liên quan với nhau.
 
 ### Các phương pháp dựng trên nó
 
 | Phương pháp | Đọc cái gì | Khả năng phân biệt |
 | --- | --- | --- |
 | IS6110 RFLP fingerprinting | Số lượng và vị trí bản sao, dưới dạng mẫu băng | Cao, nhưng kém với chủng dưới sáu bản sao |
-| Spoligotyping | Có hay không 43 spacer ở locus DR giống CRISPR, nơi IS6110 hay chen vào | Thấp; tốt cho lineage, yếu cho lây truyền |
+| Spoligotyping | Có hay không 43 spacer ở locus DR giống CRISPR, nơi IS6110 hay chen vào | Thấp; phù hợp để xác định dòng, yếu khi truy vết lây truyền |
 | MIRU-VNTR | Số lần lặp tại các locus xác định, không phải chính IS6110 | Trung bình; bộ 24 locus gần bằng RFLP |
 | Giải trình tự toàn bộ hệ gen | Mọi vị trí biến đổi | Cao nhất; nay là chuẩn |
 
@@ -38,13 +38,25 @@ Việc chuẩn hóa IS6110 RFLP năm 1993 là bước ngoặt: lần đầu tiê
 
 Dễ coi IS6110 như một cây thước trơ. Một bài tổng quan về vai trò của nó lập luận ngược lại: bằng cách chen vào trong hoặc gần các gene, nó tạo ra biến đổi kiểu gen dẫn tới biến đổi kiểu hình, và bản thân việc mang số bản sao vừa phải có thể là một lợi thế. Người ta đã tìm thấy các đoạn chèn ở vùng điều hòa, làm thay đổi mức biểu hiện của gene lân cận.
 
-Vậy IS6110 vừa là tác nhân gây đột biến, vừa là cây thước ta dùng để đo.
+Như vậy IS6110 vừa là tác nhân gây đột biến, vừa là thước đo được dùng để theo dõi chính các đột biến đó.
+
+### Giới hạn của kỹ thuật định type bằng IS6110
+
+Một bài tổng quan năm 2025 về các phương pháp định type phân tử nêu rõ giới hạn của kỹ thuật này, và giới hạn đó đặc biệt quan trọng đối với khu vực Đông Nam Á.
+
+Kỹ thuật IS6110-RFLP có khả năng phân biệt cao khi chủng vi khuẩn mang nhiều bản sao, vì cả số bản sao lẫn vị trí trên nhiễm sắc thể đều thay đổi. Ngược lại, kỹ thuật này **có khả năng phân biệt thấp khi chủng chỉ mang từ năm bản sao trở xuống**, mà các chủng ít bản sao như vậy chiếm **từ 47% đến 72% số trực khuẩn đang lưu hành ở một số vùng tại châu Á**. Trong bối cảnh đó, phương pháp có thể xếp các chủng không liên quan vào cùng một kiểu hình, dẫn đến kết luận sai về một ổ dịch không có thật.
+
+Hai điểm thực hành khác. Kỹ thuật IS6110-RFLP đòi hỏi lượng ADN lớn từ chủng nuôi cấy thuần, quy trình nhiều công đoạn và độ lặp lại giữa các phòng xét nghiệm kém. Đây là lý do các phương pháp dựa trên PCR, rồi sau đó là giải trình tự toàn bộ hệ gen, đã thay thế chứ không chỉ bổ sung cho kỹ thuật này. Ngoài ra, kỹ thuật spoligotyping nhắm vào các spacer CRISPR trong locus direct repeat, tức là một loại chỉ dấu khác hẳn, gồm các đoạn lặp 36 cặp base xen kẽ các spacer dài từ 35 đến 41 cặp base.
+
+Bài tổng quan cũng cho thấy quy mô dữ liệu tham chiếu hiện có: hệ cơ sở dữ liệu SITVIT lưu thông tin của hơn 128.000 chủng MTBC từ 160 quốc gia.
+
+*Nguồn: Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, software and analytical tools. 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/)*
 
 ## Trong thực tế
 
-- **Các nghiên cứu cụm thời trước.** Một cụm được báo cáo từ thập niên 1990 dùng RFLP. Chủng ít bản sao dễ tạo cụm giả, nên mức lây truyền ở những bối cảnh đó có thể đã bị ước tính cao hơn thực tế.
+- **Các nghiên cứu về cụm lây truyền trước đây.** Các cụm được báo cáo trong thập niên 1990 đều dựa trên kỹ thuật RFLP. Chủng mang ít bản sao dễ tạo cụm giả, nên mức độ lây truyền tại những bối cảnh đó có thể đã bị ước tính cao hơn thực tế.
 - **Xpert và các test PCR khác** khuếch đại IS6110 hoặc một đích đặc hiệu MTBC khác. Chủng không có bản sao IS6110 nào sẽ bị bỏ sót nếu xét nghiệm chỉ dựa vào IS6110, đó là một lý do các xét nghiệm hiện đại dùng thêm đích khác.
-- **Khi đọc bài báo cũ.** Hãy hỏi họ dùng phương pháp nào và các chủng có bao nhiêu bản sao, trước khi tin vào một khẳng định về lây truyền.
+- **Khi đọc các bài báo cũ.** Cần xác định nghiên cứu đã dùng phương pháp nào và các chủng mang bao nhiêu bản sao, trước khi chấp nhận một kết luận về lây truyền.
 
 ## Ý chính
 
@@ -58,7 +70,7 @@ Vậy IS6110 vừa là tác nhân gây đột biến, vừa là cây thước ta
 ```reveal
 [
  {"q": "Vì sao IS6110 RFLP không đáng tin với chủng ít bản sao?", "a": "Khi có dưới khoảng sáu băng, các chủng không liên quan vẫn có thể trùng mẫu hình do ngẫu nhiên, nên các cụm sẽ phóng đại mức lây truyền."},
- {"q": "Vì sao giải trình tự toàn bộ hệ gen thay thế tất cả những phương pháp này?", "a": "Nó đọc mọi vị trí biến đổi cùng lúc, cho khoảng cách tính bằng SNP thay vì so khớp mẫu hình, đồng thời trả về cả lineage và kháng thuốc trong cùng một lần chạy."}
+ {"q": "Vì sao giải trình tự toàn bộ hệ gen thay thế tất cả những phương pháp này?", "a": "Phương pháp này đọc mọi vị trí biến đổi cùng lúc, cho khoảng cách tính bằng SNP thay vì so khớp mẫu hình, đồng thời trả về cả lineage và kháng thuốc trong cùng một lần chạy."}
 ]
 ```
 

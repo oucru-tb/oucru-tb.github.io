@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "Why were macaques necessary for the per-granuloma single-cell work?",
-    "vi": "Vì sao cần khỉ cho công trình đơn tế bào theo từng granuloma?"
+    "vi": "Vì sao cần khỉ cho công trình đơn tế bào theo từng u hạt (granuloma)?"
    },
    "options": {
     "en": [
@@ -68,7 +68,7 @@
     ],
     "vi": [
      "Chúng dễ chụp hình hơn",
-     "Chúng tạo đủ dải granuloma gồm cả loại kiểm soát được lẫn loại dung túng, và từng tổn thương có thể theo dõi và lấy mẫu kèm đếm vi khuẩn",
+     "Chúng tạo đủ dải u hạt gồm cả loại kiểm soát được lẫn loại dung túng, và từng tổn thương có thể theo dõi và lấy mẫu kèm đếm vi khuẩn",
      "Chúng giống hệt nhau về di truyền",
      "Máu của chúng giống người"
     ]

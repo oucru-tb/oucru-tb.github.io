@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Nhuộm soi là xét nghiệm lao lâu đời nhất còn dùng hằng ngày, và cũng dễ bị coi nhẹ nhất. Nó bỏ sót khoảng một nửa số người mắc lao phổi. Vậy mà mỗi năm nó vẫn được làm hàng triệu lần, và có lý do chính đáng: rẻ, không cần máy móc ngốn điện, và nó trả lời một câu hỏi mà không xét nghiệm phân tử nào trả lời trực tiếp, đó là *người này đang lây đến mức nào*.
 
@@ -25,7 +25,7 @@ Hai phương pháp nhuộm chiếm ưu thế:
 
 | Phương pháp | Nguồn sáng | Cách đọc | Độ nhạy tương đối |
 | --- | --- | --- | --- |
-| Ziehl-Neelsen (carbol fuchsin) | Trường sáng, vật kính dầu 1000× | Trực khuẩn đỏ trên nền xanh | Mốc so sánh |
+| Carbol fuchsin (Ziehl-Neelsen) | Trường sáng, vật kính dầu 1000× | Trực khuẩn đỏ trên nền xanh | Mốc so sánh |
 | Auramine O (huỳnh quang) | Huỳnh quang LED, 200 đến 400× | Trực khuẩn vàng lục phát sáng trên nền tối | Nhạy hơn khoảng 10%, và đọc nhanh hơn nhiều |
 
 Theo tổng quan hệ thống, soi huỳnh quang nhạy hơn Ziehl-Neelsen thường khoảng 10% với độ đặc hiệu tương đương, và độ phóng đại thấp hơn cho phép đọc một tiêu bản trong một phần tư thời gian. Chính các bộ đèn LED huỳnh quang giá rẻ đã làm cho cách này khả thi ngoài phạm vi phòng xét nghiệm tham chiếu, và WHO nay khuyến cáo dùng huỳnh quang LED thay cho soi kính thường.

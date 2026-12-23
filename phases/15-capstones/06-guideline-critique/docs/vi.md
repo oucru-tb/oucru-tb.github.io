@@ -9,7 +9,7 @@
 **Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
 **Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
 
-## Vấn đề
+## Đặt vấn đề
 
 ## Khái niệm
 

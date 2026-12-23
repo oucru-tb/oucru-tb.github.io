@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Báo cáo WGS đang đến với giường bệnh. Một báo cáo ghi "Pre-XDR-TB (lao tiền siêu kháng)" sẽ làm thay đổi phác đồ của người bệnh. Nhưng chính báo cáo đó có thể dựa trên độ phủ thấp, đồng nhiễm nhiều chủng, hoặc một đột biến chưa rõ ý nghĩa. Cần đọc nó như một kết quả xét nghiệm, không phải một phán quyết.
+Báo cáo WGS đang đến với giường bệnh. Một báo cáo ghi "Lao tiền siêu kháng (pre-XDR-TB)" sẽ làm thay đổi phác đồ của người bệnh. Nhưng chính báo cáo đó có thể dựa trên độ phủ thấp, đồng nhiễm nhiều chủng, hoặc một đột biến chưa rõ ý nghĩa. Cần đọc nó như một kết quả xét nghiệm, không phải một phán quyết.
 
 ## Khái niệm
 
@@ -47,7 +47,7 @@ Báo cáo ví dụ (giả định):
 | Độ phủ trung vị | 74x |
 | Đoạn đọc gióng vào MTBC | 98,2% |
 | Dòng | lineage2.2.1 (Bắc Kinh) |
-| Phân loại kháng thuốc | Pre-XDR-TB |
+| Phân loại kháng thuốc | Lao tiền siêu kháng (XDR-TB) |
 
 | Thuốc | Gen | Thay đổi | Tần suất | Mức WHO |
 | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ Báo cáo ví dụ (giả định):
  "s3": {"text": "Kháng dị thể có thể trở thành kháng hoàn toàn khi điều trị, nên được xử trí như kháng. Còn đoạn chèn Rv0678 ở 12%, mức 3 thì sao?", "choices": [
   {"label": "Báo cáo là kháng bedaquiline đã xác nhận", "feedback": "Mức 3 là chưa rõ ý nghĩa, và 12% là quần thể thiểu số. Cần ghi chú, không kết luận kháng.", "correct": false},
   {"label": "Ghi chú là chưa chắc chắn và đề nghị kháng sinh đồ kiểu hình với bedaquiline", "next": "s4"}]},
- "s4": {"text": "Tóm tắt cho bác sĩ: pre-XDR-TB (kháng rifampicin, isoniazid và fluoroquinolone, kháng fluoroquinolone ở dạng quần thể hỗn hợp). Có một thay đổi liên quan đến bedaquiline chưa rõ ý nghĩa; đã đề nghị kháng sinh đồ kiểu hình. Dòng 2 (Bắc Kinh).", "end": "Chất lượng → dòng → đột biến có phân loại → tần suất → tóm tắt kèm độ tin cậy."}}}
+ "s4": {"text": "Tóm tắt cho bác sĩ: lao tiền siêu kháng (kháng rifampicin, isoniazid và fluoroquinolone, kháng fluoroquinolone ở dạng quần thể hỗn hợp). Có một thay đổi liên quan đến bedaquiline chưa rõ ý nghĩa; đã đề nghị kháng sinh đồ kiểu hình. Dòng 2 (Bắc Kinh).", "end": "Chất lượng → dòng → đột biến có phân loại → tần suất → tóm tắt kèm độ tin cậy."}}}
 ```
 
 ## Ý chính

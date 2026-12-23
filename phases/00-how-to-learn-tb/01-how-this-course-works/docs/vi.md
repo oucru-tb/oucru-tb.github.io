@@ -8,13 +8,13 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu từ những điểm rất khác nhau. Một cuốn sách duy nhất hoặc làm một nửa người đọc thấy nhàm, hoặc khiến nửa còn lại bị lạc. Khóa học này có phần lõi chung cho mọi người, sau đó là lộ trình riêng, với bài ngắn và phần kiểm tra tương tác để bạn biết mình đã thực sự học được gì.
+Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu từ những điểm rất khác nhau. Một tài liệu viết chung cho cả ba nhóm thường quá sơ lược với nhóm này và quá khó với nhóm kia. Khóa học này có phần lõi chung cho mọi người, sau đó là lộ trình riêng, với các bài ngắn và phần tự kiểm tra tương tác giúp người học đánh giá mức độ tiếp thu.
 
 ## Khái niệm
 
-**Cấu trúc.** 14 giai đoạn, khoảng 150 bài. Mọi người học Giai đoạn 00 đến 03, sau đó theo một lộ trình, và tất cả gặp nhau ở các dự án tổng hợp trong Giai đoạn 13. Chọn lộ trình ở trang [Lộ trình](#/tracks).
+**Cấu trúc.** 16 giai đoạn, 177 bài. Mọi người học Giai đoạn 00 đến 03, sau đó theo một lộ trình, và tất cả gặp nhau ở các dự án tổng hợp trong Giai đoạn 15. Chọn lộ trình ở trang [Lộ trình](#/tracks).
 
 **Loại bài.**
 
@@ -25,9 +25,9 @@ Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu t�
 | Hệ gen | Diễn giải báo cáo hệ gen, không cần lập trình |
 | Ca bệnh | Xử trí một người bệnh từng bước |
 
-**Mọi bài đều có cùng các phần**: Vấn đề, Khái niệm, Trong thực tế, Ý chính, Tự kiểm tra, Thuật ngữ chính và Đọc thêm. Thuật ngữ chính tự động trở thành thẻ ghi nhớ.
+**Mọi bài đều có cùng các phần**: Đặt vấn đề, Khái niệm, Trong thực tế, Ý chính, Tự kiểm tra, Thuật ngữ chính và Đọc thêm. Thuật ngữ chính tự động trở thành thẻ ghi nhớ.
 
-**Nhãn trạng thái.** "Bản nháp, chờ duyệt" nghĩa là bài đã viết nhưng chưa được người duyệt ký duyệt. Hãy đọc bản nháp một cách thận trọng và báo lỗi nếu có.
+**Nhãn trạng thái.** Nhãn "Bản nháp, chờ duyệt" nghĩa là bài đã được viết nhưng chưa có người duyệt ký duyệt. Cần đọc các bài này một cách thận trọng và báo lại nếu phát hiện sai sót.
 
 ## Trong thực tế
 

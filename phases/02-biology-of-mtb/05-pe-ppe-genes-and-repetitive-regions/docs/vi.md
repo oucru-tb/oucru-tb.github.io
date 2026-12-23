@@ -1,6 +1,6 @@
 # Gene PE/PPE và các vùng lặp
 
-> Một phần mười bộ gen mà phần lớn pipeline lặng lẽ bỏ đi.
+> Một phần mười bộ gen mà phần lớn quy trình phân tích âm thầm loại bỏ.
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Hệ gen
@@ -9,18 +9,18 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Bạn mở một phiếu giải trình tự toàn bộ hệ gen và thấy dòng cảnh báo: "đã loại trừ vùng PE/PPE". Khoảng một phần mười bộ gen vừa bị bỏ đi. Có đáng lo không?
+Một phiếu kết quả giải trình tự toàn bộ hệ gen ghi dòng cảnh báo: "đã loại trừ vùng PE/PPE". Như vậy khoảng một phần mười bộ gen đã bị loại khỏi phân tích. Bài học này trả lời câu hỏi: việc loại bỏ đó ảnh hưởng đến kết quả nào và không ảnh hưởng đến kết quả nào.
 
 ## Khái niệm
 
 **PE** và **PPE** là hai họ protein của vi khuẩn lao, đặt tên theo motif bảo tồn gần đầu chuỗi: Pro-Glu và Pro-Pro-Glu. Ở *M. tuberculosis* có khoảng 170 protein như vậy, chiếm chừng 10% khả năng mã hóa. Chúng đã được chú ý ngay trong bài báo bộ gen đầu tiên, mô tả là "hai họ protein giàu glycine mới, có cấu trúc lặp lại".
 
-Hai đặc điểm khiến chúng khó chịu:
+Hai đặc điểm làm cho nhóm gene này khó phân tích:
 
-- **Chúng lặp lại.** Phân họ PE_PGRS đầy các đoạn giàu GC đa hình; phân họ PPE-MPTR chứa các đoạn lặp song song đa hình lớn. Read ngắn không thể đặt vào một vị trí duy nhất trong vùng lặp, nên việc map trở nên mơ hồ.
-- **Chúng khác nhau giữa các chủng.** Vừa thú vị về mặt sinh học, vừa phiền phức về mặt kỹ thuật.
+- **Chúng lặp lại.** Phân họ PE_PGRS đầy các đoạn giàu GC đa hình; phân họ PPE-MPTR chứa các đoạn lặp song song đa hình lớn. Các đoạn đọc ngắn không thể xác định được một vị trí duy nhất bên trong vùng lặp, nên việc gióng trở nên không rõ ràng.
+- **Chúng khác nhau giữa các chủng.** Đặc điểm này có giá trị về mặt sinh học nhưng gây khó khăn về mặt kỹ thuật.
 
 ### Chúng làm gì?
 
@@ -39,12 +39,24 @@ Những điều vững hơn:
 ]
 ```
 
+### Vì sao nhóm gene này khó phân tích, và vì sao vắc-xin vẫn cần đến chúng
+
+Một bài tổng quan năm 2025 về họ protein PE/PPE nêu hai điểm có ý nghĩa trái chiều nhau.
+
+**Cấu trúc giải thích khó khăn khi giải trình tự.** Họ protein này chia thành PE và PE_PGRS, PPE và PPE_MPTR. Vùng đầu N tương đối bảo tồn. Vùng đầu C của PE_PGRS và PPE_MPTR mới là nơi tập trung tính đa hình, được tạo nên từ các đoạn lặp giàu glycine như Gly-Gly-Ala và Gly-Gly-Asn. Các đoạn đọc ngắn không thể xác định được vị trí duy nhất bên trong một chuỗi lặp gần như giống hệt nhau. Đây chính là lý do các vùng này thường bị che khi phân tích.
+
+**Cũng chính những vùng đó có giá trị về miễn dịch.** Nhóm gene PE/PPE chiếm khoảng 10% bộ gen, nằm tập trung gần các locus tiết ESX-1 và ESX-5, và vùng đầu N bảo tồn chứa nhiều epitope cho tế bào T. Hai ứng viên vắc-xin xây dựng trên họ protein này, gồm M72/AS01E và ID93/GLA-SE, đã bước vào giai đoạn thử nghiệm lâm sàng.
+
+Như vậy, chuyên ngành đang phải chấp nhận đồng thời hai thực tế: phần bộ gen mà các quy trình phân tích thường loại bỏ lại chứa một số kháng nguyên vắc-xin triển vọng nhất. Hai trở ngại chính hiện nay là tính đa dạng của epitope và sự dư thừa chức năng trong nội bộ họ protein.
+
+*Nguồn: Zhang Z và cộng sự. The PE/PPE family proteins of Mycobacterium tuberculosis: evolution, function, and prospects. 2025. [PMID 40599786](https://pubmed.ncbi.nlm.nih.gov/40599786/)*
+
 ## Trong thực tế
 
 - **Dự đoán kháng thuốc thường quy không bị ảnh hưởng.** Không có yếu tố kháng thuốc hàng một hay hàng hai nào nằm trong gene PE/PPE, nên che các vùng này không làm hỏng phiếu TB-Profiler.
-- **Phân tích lây truyền bị ảnh hưởng chút ít.** Loại bỏ vùng lặp làm mất một số vị trí biến đổi, giảm nhẹ khả năng phân biệt giữa các chủng rất gần nhau. Các ngưỡng SNP-distance chuẩn vốn đã giả định các vùng này được che.
-- **Nghiên cứu kháng nguyên và vắc-xin bị ảnh hưởng rất nhiều.** Nếu câu hỏi của bạn là về kháng nguyên, che PE/PPE là xóa mất câu trả lời. Cần giải trình tự read dài hoặc ráp có chủ đích.
-- **Coi chừng SNP giả.** Read từ gene PE_PGRS này có thể map nhầm sang gene khác. Nếu pipeline không che chúng, bạn sẽ thấy từng cụm biến thể giả, soi kỹ lại thì biến mất.
+- **Phân tích lây truyền bị ảnh hưởng chút ít.** Loại bỏ vùng lặp làm mất một số vị trí biến đổi, giảm nhẹ khả năng phân biệt giữa các chủng rất gần nhau. Các ngưỡng khoảng cách SNP (SNP distance) chuẩn vốn đã được xây dựng với giả định các vùng này bị che.
+- **Nghiên cứu kháng nguyên và vắc-xin bị ảnh hưởng rất nhiều.** Nếu câu hỏi nghiên cứu liên quan đến kháng nguyên, việc che vùng PE/PPE đồng nghĩa với loại bỏ chính dữ liệu cần tìm. Trường hợp này cần giải trình tự đoạn đọc dài hoặc lắp ráp có chủ đích.
+- **Coi chừng SNP giả.** Các đoạn đọc từ gene PE_PGRS này có thể gióng nhầm sang gene khác. Nếu quy trình phân tích không che các vùng đó, kết quả sẽ xuất hiện từng cụm biến thể giả, và các biến thể này biến mất khi kiểm tra lại kỹ.
 
 ```match
 {"prompt": "Ghép mỗi tình huống với mức độ quan trọng của việc che vùng PE/PPE.", "pairs": [["Dự đoán kháng rifampicin", "Không quan trọng"], ["Xác định hai chủng có liên quan khi cách nhau 5 SNP", "Quan trọng chút ít"], ["Chọn kháng nguyên cho vắc-xin mới", "Rất quan trọng"], ["Giải thích vì sao BCG khác M. tuberculosis", "Rất quan trọng"], ["Đếm số read map được vào bộ gen", "Quan trọng chút ít"]]}
@@ -53,7 +65,7 @@ Những điều vững hơn:
 ## Ý chính
 
 - PE và PPE là khoảng 170 protein lặp lại của vi khuẩn lao, chiếm chừng một phần mười bộ gen.
-- Pipeline read ngắn che chúng đi vì vùng lặp làm việc map trở nên mơ hồ.
+- Các quy trình phân tích dùng đoạn đọc ngắn che các vùng này, vì vùng lặp làm việc gióng trở nên không rõ ràng.
 - Chúng không đơn thuần là kháng nguyên biến đổi; một số thành viên có vai trò trong độc lực và quá trình tiết.
 - Che vùng này an toàn cho dự đoán kháng thuốc, tốn kém chút ít cho phân tích lây truyền, và là tai họa cho nghiên cứu kháng nguyên.
 
@@ -62,7 +74,7 @@ Những điều vững hơn:
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
 | PE/PPE | Đoạn lặp vô dụng | Hai họ lớn đặt tên theo motif Pro-Glu và Pro-Pro-Glu, nhiều protein được tiết ra bề mặt |
-| Masking (che vùng) | Xóa dữ liệu | Loại vùng đó khỏi bước gọi biến thể vì map không đáng tin ở đó |
+| Che vùng (masking) | Xóa dữ liệu | Loại vùng đó khỏi bước gọi biến thể vì map không đáng tin ở đó |
 | PE_PGRS | Một gene | Một phân họ giàu các đoạn GC đa hình |
 
 ## Đọc thêm

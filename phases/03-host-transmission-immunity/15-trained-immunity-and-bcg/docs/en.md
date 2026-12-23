@@ -34,6 +34,20 @@ BCG is given to most newborns in high-burden countries, including Viet Nam. It c
 ]
 ```
 
+### What the systematic review of BCG's non-specific effects found
+
+A 2025 systematic review searched MEDLINE and Scopus for the immune mechanisms behind BCG's heterologous or non-specific effects, meaning protection against pathogens other than *M. tuberculosis*. It screened 1,032 records and included 67.
+
+Three findings are worth carrying:
+
+- **Trained immunity is the leading explanation but not the only one.** Innate cells, and the haematopoietic stem and progenitor cells they come from, undergo epigenetic and metabolic reprogramming that lets them respond more strongly to later, unrelated stimuli.
+- **Other mechanisms are in play.** Granulopoiesis and cross-reactive adaptive immunity may also contribute. A finding attributed to trained immunity may have another explanation.
+- **The mechanism may differ by pathogen,** and the effects are influenced by several endogenous and exogenous variables.
+
+The last point is the one that matters for interpreting BCG trials. If the mechanism varies by pathogen, and if host and environmental factors modify it, then a non-specific effect measured in one population should not be assumed to appear in another. The review discusses the quality of the available data explicitly, which is a signal to read individual claims about BCG's non-specific benefits with the same caution.
+
+*Source: Torracinta L et al. Immune mechanisms mediating the heterologous effects of BCG vaccination: a systematic review. 2025. [PMID 40458396](https://pubmed.ncbi.nlm.nih.gov/40458396/)*
+
 ## See it in practice
 
 ```media

@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mọi kết quả trong giai đoạn này đều đến từ một mô hình, và không mô hình nào là một người bệnh. Câu hỏi không bao giờ là "mô hình này có thực tế không" mà là "mô hình này có đủ cho câu hỏi này không". Một mô hình sai theo cách không liên quan tới câu hỏi của bạn vẫn là một mô hình tốt.
 
@@ -22,18 +22,18 @@ Mọi kết quả trong giai đoạn này đều đến từ một mô hình, v�
 | Dòng tế bào đại thực bào (THP-1, RAW) | Rẻ, mở rộng được, dễ thao tác di truyền; là nền cho sàng lọc CRISPR | Kiến trúc mô, miễn dịch thích ứng, khác biệt giữa người hiến |
 | Đại thực bào người nguyên phát từ bạch cầu đơn nhân | Sinh học người, biến dị di truyền giữa người hiến | Chuẩn hóa, sàng lọc quy mô lớn |
 | Đại thực bào biệt hóa từ iPSC | Của người, chỉnh sửa gene được, tái tạo được | Mức trưởng thành khác đại thực bào ở mô |
-| Nuôi cấy 3D giống granuloma | Có phần cấu trúc, dùng tế bào người | Mạch máu, toàn bộ phổ miễn dịch |
-| Ấu trùng cá ngựa vằn, *M. marinum* | Quan sát trực tiếp granuloma hình thành trong cơ thể sống; di truyền thuận | Không có phổi; miễn dịch thích ứng chưa trưởng thành ở giai đoạn ấu trùng |
-| Chuột, C57BL/6 và tương tự | Trong cơ thể sống, rẻ, bộ công cụ di truyền khổng lồ | Không tạo granuloma hoại tử bã đậu, thiếu oxy |
+| Nuôi cấy 3D giống u hạt (granuloma) | Có phần cấu trúc, dùng tế bào người | Mạch máu, toàn bộ phổ miễn dịch |
+| Ấu trùng cá ngựa vằn, *M. marinum* | Quan sát trực tiếp u hạt hình thành trong cơ thể sống; di truyền thuận | Không có phổi; miễn dịch thích ứng chưa trưởng thành ở giai đoạn ấu trùng |
+| Chuột, C57BL/6 và tương tự | Trong cơ thể sống, rẻ, bộ công cụ di truyền khổng lồ | Không tạo u hạt hoại tử bã đậu, thiếu oxy |
 | Chuột, C3HeB/FeJ | Tổn thương hoại tử, thiếu oxy, nên nghiên cứu được mức thấm thuốc | Vẫn là chuột; tổn thương biến thiên rất nhiều |
 | Thỏ, chuột lang | Hoại tử bã đậu, tạo hang ở thỏ | Hạn chế về hóa chất và công cụ di truyền |
-| Khỉ | Toàn bộ phổ bệnh của người: tiềm ẩn, tái hoạt, granuloma đa dạng | Chi phí, đạo đức, số lượng ít |
+| Khỉ | Toàn bộ phổ bệnh của người: tiềm ẩn, tái hoạt, u hạt đa dạng | Chi phí, đạo đức, số lượng ít |
 
 ### Hai điểm cụ thể đáng biết
 
-**Locus sst1.** Kramnik và cộng sự lập bản đồ một locus trên nhiễm sắc thể 1 của chuột điều khiển tính dễ mắc lao, khác với Nramp1 và tác động theo cách đặc hiệu cho phổi. Chuột dễ mắc có hoại tử lan rộng với vi khuẩn nhân lên ngoại bào không bị kìm hãm, còn chuột đề kháng tạo granuloma kẽ và kiểm soát được vi khuẩn. Đó là lý do **chuột C3HeB/FeJ tạo tổn thương hoại tử giống người** còn các dòng phòng thí nghiệm chuẩn thì không, và là lý do nghiên cứu thuốc trên hai dòng có thể cho kết quả trái nhau.
+**Locus sst1.** Kramnik và cộng sự lập bản đồ một locus trên nhiễm sắc thể 1 của chuột điều khiển tính dễ mắc lao, khác với Nramp1 và tác động theo cách đặc hiệu cho phổi. Chuột dễ mắc có hoại tử lan rộng với vi khuẩn nhân lên ngoại bào không bị kìm hãm, còn chuột đề kháng tạo u hạt kẽ và kiểm soát được vi khuẩn. Đó là lý do **chuột C3HeB/FeJ tạo tổn thương hoại tử giống người** còn các dòng phòng thí nghiệm chuẩn thì không, và là lý do nghiên cứu thuốc trên hai dòng có thể cho kết quả trái nhau.
 
-**Khỉ.** Scanga và Flynn trình bày vì sao linh trưởng không phải người đã trở thành mô hình tham chiếu: chúng tái hiện toàn bộ phổ kết cục nhiễm trùng và bệnh lý thấy ở người, kể cả tình trạng tiềm ẩn. Công trình granuloma đơn tế bào ở bài 09-04 phụ thuộc vào điều này: khả năng đếm vi khuẩn trong từng granuloma riêng lẻ trong cùng một con vật, và chụp hình chúng theo thời gian, không mô hình nào khác có.
+**Khỉ.** Scanga và Flynn trình bày vì sao linh trưởng không phải người đã trở thành mô hình tham chiếu: chúng tái hiện toàn bộ phổ kết cục nhiễm trùng và bệnh lý thấy ở người, kể cả tình trạng tiềm ẩn. Công trình u hạt đơn tế bào ở bài 09-04 phụ thuộc vào điều này: khả năng đếm vi khuẩn trong từng u hạt riêng lẻ trong cùng một con vật, và chụp hình chúng theo thời gian, không mô hình nào khác có.
 
 ### Cách chọn
 
@@ -44,7 +44,7 @@ Hãy hỏi ba câu, theo thứ tự:
 3. **Điểm không khớp đã biết là gì?** Hãy nêu trong phần hạn chế trước khi người phản biện nêu.
 
 ```order
-{"prompt": "Sắp xếp các mô hình theo mức tương đồng cấu trúc tăng dần so với tổn thương lao ở người", "items": ["Dòng tế bào đại thực bào", "Đại thực bào người nguyên phát nuôi 2D", "Granuloma ở ấu trùng cá ngựa vằn", "Phổi chuột C57BL/6", "Tổn thương hoại tử ở chuột C3HeB/FeJ", "Granuloma ở khỉ"]}
+{"prompt": "Sắp xếp các mô hình theo mức tương đồng cấu trúc tăng dần so với tổn thương lao ở người", "items": ["Dòng tế bào đại thực bào", "Đại thực bào người nguyên phát nuôi 2D", "U hạt ở ấu trùng cá ngựa vằn", "Phổi chuột C57BL/6", "Tổn thương hoại tử ở chuột C3HeB/FeJ", "U hạt ở khỉ"]}
 ```
 
 ## Trong thực tế
@@ -58,7 +58,7 @@ Hãy hỏi ba câu, theo thứ tự:
 
 - Câu hỏi là tính đầy đủ cho một tuyên bố cụ thể, không phải tính thực tế nói chung.
 - Locus sst1 giải thích vì sao chuột C3HeB/FeJ tạo tổn thương hoại tử, thiếu oxy, giống người còn các dòng phòng thí nghiệm phổ biến thì không.
-- Khỉ tái hiện toàn bộ phổ bệnh ở người, kể cả tiềm ẩn, nên các nghiên cứu theo từng granuloma được làm trên khỉ.
+- Khỉ tái hiện toàn bộ phổ bệnh ở người, kể cả tiềm ẩn, nên các nghiên cứu theo từng u hạt được làm trên khỉ.
 - Hãy chọn mô hình có thể bác bỏ được tuyên bố, và tự nêu ra điểm không khớp đã biết.
 - Đường gây nhiễm, liều và thời điểm là một phần của mô hình và phải được báo cáo.
 
@@ -66,9 +66,9 @@ Hãy hỏi ba câu, theo thứ tự:
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Model (mô hình) | Một thí nghiệm trên động vật | Một hệ thống xác định được chọn để trả lời một câu hỏi cụ thể, với các điểm không khớp đã biết và được nêu rõ |
-| Caseation (hoại tử bã đậu) | Hoại tử | Một dạng hoại tử riêng trông như phô mai, đặc trưng của lao ở người và không có ở các dòng chuột phổ biến |
-| Forward genetics (di truyền thuận) | Chỉnh sửa gene | Đi từ kiểu hình để tìm ra gene chịu trách nhiệm, như trong việc lập bản đồ sst1 |
+| Mô hình (model) | Một thí nghiệm trên động vật | Một hệ thống xác định được chọn để trả lời một câu hỏi cụ thể, với các điểm không khớp đã biết và được nêu rõ |
+| Hoại tử bã đậu (caseation) | Hoại tử | Một dạng hoại tử riêng trông như phô mai, đặc trưng của lao ở người và không có ở các dòng chuột phổ biến |
+| Di truyền thuận (Forward genetics) | Chỉnh sửa gene | Đi từ kiểu hình để tìm ra gene chịu trách nhiệm, như trong việc lập bản đồ sst1 |
 
 ## Đọc thêm
 

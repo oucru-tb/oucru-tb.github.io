@@ -29,6 +29,18 @@ New staff often see TB care as a fixed set of rules: four drugs, six months, spu
 
 The **24 March 1882** lecture in which Robert Koch announced the bacillus is remembered each year as World TB Day.
 
+### Why the regimen has not got much shorter
+
+A 2026 review of the evolution of TB treatment frames the history as a paradox. TB chemotherapy was once a triumph of modern medicine. Yet **the frontline regimen is largely unchanged from its introduction more than fifty years ago** and still needs a minimum of six months of multidrug treatment for durable cure. New drugs active against drug-resistant disease are appearing, but **building them into shorter, more effective regimens has proved difficult**.
+
+The review's central argument explains why. Combination chemotherapy was developed empirically, driven by two goals: prevent resistance-based treatment failure, and keep toxicity tolerable. Pursuing those goals uncovered something the developers had not set out to find. **What determines treatment duration is not antimicrobial potency alone.** Other properties of a drug matter: how it distributes into a lesion, what the physiology of that lesion does to it, and whether the bacterial populations present are replicating or persistent.
+
+This reframes a question that recurs throughout this course. "Why six months?" is not answered by how well a drug kills bacteria in a test tube. It is answered by where the drug goes, what state the bacteria are in when it arrives, and which subpopulation survives.
+
+It also explains why a new drug with excellent laboratory activity does not automatically shorten treatment, and why regimen trials, not single-drug trials, are the only way to find out.
+
+*Source: Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. Cold Spring Harb Perspect Med 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/)*
+
 ## See it in practice
 
 - The rule "never add a single drug to a failing regimen" comes straight from the streptomycin era.

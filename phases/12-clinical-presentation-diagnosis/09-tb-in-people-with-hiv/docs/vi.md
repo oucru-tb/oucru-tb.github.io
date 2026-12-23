@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 HIV làm thay đổi bệnh lao ở mọi khía cạnh có ý nghĩa lâm sàng: ai mắc, bệnh trông thế nào, xét nghiệm nào còn chạy được, khi nào bắt đầu thuốc nào, và chuyện gì xảy ra sau khi bắt đầu điều trị. Một bác sĩ xử trí lao y hệt nhau ở người nhiễm HIV giai đoạn tiến triển sẽ bỏ sót chẩn đoán, chọn sai thời điểm bắt đầu thuốc kháng virus, và bị bất ngờ bởi một đợt nặng lên vốn hoàn toàn có thể đoán trước.
 
@@ -17,7 +17,7 @@ HIV làm thay đổi bệnh lao ở mọi khía cạnh có ý nghĩa lâm sàng:
 
 ### Vì sao nguy cơ cao đến vậy
 
-HIV làm cạn kiệt tế bào T CD4, chính những tế bào mà granuloma (u hạt) phụ thuộc vào. Sự kìm giữ thất bại, nên cả nhiễm mới lẫn nhiễm đã được kìm giữ lâu năm đều tiến triển. Nguy cơ tăng khi số CD4 giảm, và vẫn còn cao ngay cả khi đang điều trị kháng virus hiệu quả, dù đã giảm nhiều.
+HIV làm cạn kiệt tế bào T CD4, chính những tế bào mà u hạt (granuloma) phụ thuộc vào. Sự kìm giữ thất bại, nên cả nhiễm mới lẫn nhiễm đã được kìm giữ lâu năm đều tiến triển. Nguy cơ tăng khi số CD4 giảm, và vẫn còn cao ngay cả khi đang điều trị kháng virus hiệu quả, dù đã giảm nhiều.
 
 ### Bệnh trông khác thế nào
 

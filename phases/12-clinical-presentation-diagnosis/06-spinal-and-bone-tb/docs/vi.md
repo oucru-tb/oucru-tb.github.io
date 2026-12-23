@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Đau lưng là một trong những lý do đi khám phổ biến nhất, và gần như không có ca nào là lao. Thế nhưng lao cột sống lại là thể lao xương khớp làm người bệnh tàn phế, và nó làm điều đó một cách chậm rãi, qua một khoảng thời gian mà nếu điều trị thì đã ngăn được tất cả.
 

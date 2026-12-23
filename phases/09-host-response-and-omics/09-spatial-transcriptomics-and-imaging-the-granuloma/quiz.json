@@ -24,14 +24,14 @@
    "answer": 1,
    "explain": {
     "en": "Dissociation gives you the cells but loses the map, and in a granuloma the map is the biology.",
-    "vi": "Tách rời cho bạn các tế bào nhưng mất tấm bản đồ, mà trong granuloma thì bản đồ chính là sinh học."
+    "vi": "Tách rời cho bạn các tế bào nhưng mất tấm bản đồ, mà trong u hạt (granuloma) thì bản đồ chính là sinh học."
    }
   },
   {
    "stage": "check",
    "q": {
     "en": "An IFN-gamma-depleted, TGF-beta-rich, regulatory T cell-rich zone was found inside human granulomas. What does this show?",
-    "vi": "Người ta tìm thấy một vùng cạn kiệt IFN-gamma, giàu TGF-beta và giàu T cell điều hòa bên trong granuloma người. Điều đó cho thấy gì?"
+    "vi": "Người ta tìm thấy một vùng cạn kiệt IFN-gamma, giàu TGF-beta và giàu T cell điều hòa bên trong u hạt (granuloma) người. Điều đó cho thấy gì?"
    },
    "options": {
     "en": [
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "This fits the single-cell granuloma work showing that some lesions permit bacterial survival while others control it.",
-    "vi": "Điều này khớp với nghiên cứu granuloma đơn tế bào cho thấy có tổn thương dung túng cho vi khuẩn sống sót trong khi tổn thương khác kiểm soát được."
+    "vi": "Điều này khớp với nghiên cứu u hạt đơn tế bào cho thấy có tổn thương dung túng cho vi khuẩn sống sót trong khi tổn thương khác kiểm soát được."
    }
   },
   {

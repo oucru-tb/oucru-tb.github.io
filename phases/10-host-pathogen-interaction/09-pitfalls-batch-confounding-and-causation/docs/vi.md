@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 "Nhiễm Mtb cảm ứng đường phân ở đại thực bào." Một câu khẳng định nhân quả được chống đỡ bằng một mối tương quan. Vi khuẩn đã thúc đẩy sự chuyển đổi đó, hay đại thực bào chuyển đổi để chiến đấu, hay một yếu tố thứ ba làm cả hai cùng dịch chuyển? Thí nghiệm theo cách làm thông thường không trả lời được.
 
@@ -73,9 +73,9 @@ Rescue là bước hay bị bỏ qua nhất và là bước người phản bi�
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Multiplicity of infection (tỷ lệ gây nhiễm) | Liều | Tỷ số vi khuẩn trên tế bào lúc bắt đầu, vốn kéo theo gần như mọi phép đo về sau |
-| Rescue, complementation (bổ trợ gene) | Một đối chứng | Khôi phục gene đã xóa và chứng minh kiểu hình quay lại, loại trừ tác dụng ngoài đích |
-| Reverse causation (nhân quả ngược) | Một yếu tố gây nhiễu | Kết cục gây ra phơi nhiễm được đo, chứ không phải ngược lại |
+| Tỷ lệ gây nhiễm (Multiplicity of infection) | Liều | Tỷ số vi khuẩn trên tế bào lúc bắt đầu, vốn kéo theo gần như mọi phép đo về sau |
+| Rescue, bổ trợ gene (complementation) | Một đối chứng | Khôi phục gene đã xóa và chứng minh kiểu hình quay lại, loại trừ tác dụng ngoài đích |
+| Nhân quả ngược (Reverse causation) | Một yếu tố gây nhiễu | Kết cục gây ra phơi nhiễm được đo, chứ không phải ngược lại |
 
 ## Đọc thêm
 

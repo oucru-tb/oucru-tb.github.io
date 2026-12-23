@@ -9,31 +9,44 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Phần lớn nghiên cứu miễn dịch lao ở người dùng máu, vì dễ lấy. Nhưng vi khuẩn sống trong phổi, bên trong các granuloma (u hạt) có "khu phố tế bào" khác nhau giữa các tổn thương. Để hiểu cơ chế bảo vệ và tổn thương, cần các mô hình và phương pháp nhìn vào bên trong mô. Mỗi cách có điểm mạnh và điểm mù riêng.
+Phần lớn nghiên cứu miễn dịch học bệnh lao ở người được thực hiện trên mẫu máu, vì mẫu máu dễ thu thập. Tuy nhiên vi khuẩn khu trú trong phổi, bên trong các u hạt (granuloma), và thành phần tế bào của các u hạt khác nhau giữa các tổn thương. Để hiểu cơ chế bảo vệ và cơ chế gây tổn thương, cần các mô hình và kỹ thuật quan sát được bên trong mô. Mỗi phương pháp có ưu điểm và hạn chế riêng.
 
 ## Khái niệm
 
 | Mô hình | Điểm mạnh | Hạn chế |
 | --- | --- | --- |
-| Ấu trùng cá ngựa vằn nhiễm *M. marinum* | Trong suốt; quan sát granuloma hình thành trực tiếp; công cụ di truyền ([Pagán & Ramakrishnan 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)) | Tác nhân và vật chủ khác; không có phổi |
-| Chuột | Rẻ, nhiều công cụ di truyền và thuốc thử | Các dòng phổ biến không tạo granuloma hoại tử giống người |
-| Linh trưởng (khỉ macaque) | Phổ bệnh và granuloma giống người; theo dõi được từng tổn thương ([Lin 2014](https://doi.org/10.1038/nm.3412); [Darrah 2020](https://doi.org/10.1038/s41586-019-1817-8)) | Đắt, ít con, giới hạn đạo đức |
-| Mô người (phẫu thuật, tử thiết, sinh thiết) | Bệnh thật ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)) | Thiên lệch về bệnh nhân cần mổ; chỉ một thời điểm |
+| Ấu trùng cá ngựa vằn nhiễm *M. marinum* | Trong suốt; quan sát u hạt hình thành trực tiếp; công cụ di truyền ([Pagán & Ramakrishnan 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)) | Tác nhân và vật chủ khác; không có phổi |
+| Chuột | Rẻ, nhiều công cụ di truyền và thuốc thử | Các dòng phổ biến không tạo u hạt hoại tử giống người |
+| Linh trưởng (khỉ macaque) | Phổ bệnh và u hạt giống người; theo dõi được từng tổn thương ([Lin 2014](https://doi.org/10.1038/nm.3412); [Darrah 2020](https://doi.org/10.1038/s41586-019-1817-8)) | Đắt, ít con, giới hạn đạo đức |
+| Mô người (phẫu thuật, tử thiết, sinh thiết) | Bệnh thật ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)) | Thiên lệch về người bệnh cần mổ; chỉ một thời điểm |
 
 **Phương pháp hình ảnh.**
 
 - **Mô bệnh học** (H&E, Ziehl–Neelsen) cho thấy cấu trúc và trực khuẩn kháng acid.
-- **Multiplexed imaging (hình ảnh đa kênh)** nhuộm một lát cắt cho hàng chục protein, như miễn dịch huỳnh quang chu kỳ (CyCIF) hoặc hình ảnh dựa trên khối phổ (MIBI). Cho thấy loại tế bào nào nằm cạnh nhau.
-- **Spatial transcriptomics (phiên mã không gian)** đo RNA tại chỗ.
-- **PET-CT** ở bệnh nhân và khỉ theo dõi hoạt động của từng tổn thương theo thời gian.
+- **Hình ảnh đa kênh (multiplexed imaging)** nhuộm một lát cắt cho hàng chục protein, như miễn dịch huỳnh quang chu kỳ (CyCIF) hoặc hình ảnh dựa trên khối phổ (MIBI). Cho thấy loại tế bào nào nằm cạnh nhau.
+- **Phiên mã không gian (spatial transcriptomics)** đo RNA tại chỗ.
+- **PET-CT** ở người bệnh và khỉ theo dõi hoạt động của từng tổn thương theo thời gian.
 
-**Dữ liệu không gian bổ sung điều gì.** Trong granuloma người, multiplexed imaging cho thấy tế bào dòng tủy điều hòa gần lõi và ít tế bào T hoạt hóa hơn, gợi ý vì sao tế bào T có thể không tiếp cận được tế bào bị nhiễm ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)).
+**Dữ liệu không gian bổ sung điều gì.** Trong u hạt người, hình ảnh đa kênh cho thấy tế bào dòng tủy điều hòa gần lõi và ít tế bào T hoạt hóa hơn, gợi ý vì sao tế bào T có thể không tiếp cận được tế bào bị nhiễm ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)).
+
+### Không mô hình nào cho bức tranh đầy đủ, và đó chính là điều cần nắm
+
+Một bài tổng quan năm 2025 về các hệ mô hình trong nghiên cứu lao trình bày khả năng và giới hạn của từng mô hình. Kết luận trung tâm cần được phát biểu rõ: **không mô hình nào hiện có tái hiện được đầy đủ quá trình nhiễm, bệnh và tiến triển bệnh ở người.**
+
+- **Mô hình gây nhiễm đại thực bào in vitro và ex vivo** được dùng rộng rãi để nghiên cứu sinh lý vi khuẩn. Các mô hình này tách riêng được một tương tác một cách rõ ràng, nhưng phải bỏ qua mọi yếu tố khác.
+- **Mô hình động vật** đã tạo ra phần lớn hiểu biết hiện nay về cơ chế bệnh sinh và đáp ứng ký chủ, đồng thời vẫn là cơ sở để đánh giá phác đồ thuốc và ứng viên vắc-xin. Mỗi loài tái hiện được một số đặc điểm của bệnh ở người và bỏ sót những đặc điểm khác.
+- **Các hướng tiếp cận omics** làm sâu thêm hiểu biết về giao diện giữa ký chủ và mầm bệnh, và có thể áp dụng trên bất kỳ hệ mô hình nào ở trên.
+- **Mô hình mô ba chiều** là hướng mới hơn, nằm giữa nuôi cấy tế bào và mô hình động vật.
+
+Cách vận dụng khi đọc một bài báo. Một kết quả vừa là phát biểu về bệnh vừa là phát biểu về mô hình đã tạo ra nó. Trước khi chấp nhận một cơ chế, cần hỏi mô hình nào đã tạo ra kết quả đó, mô hình đó tái hiện được những đặc điểm nào của bệnh lao ở người, và cơ chế đó đã được xác nhận trên một hệ thống thứ hai khác về bản chất hay chưa. Một cơ chế được khẳng định cả trên mô hình nuôi cấy một lớp đại thực bào lẫn trên mô hình u hạt có giá trị cao hơn một cơ chế được chứng minh hai lần trên cùng một loại thí nghiệm.
+
+*Nguồn: Nangpal P và cộng sự. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential. 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/)*
 
 ## Trong thực tế
 
-**Khám phá hình ảnh thật.** [Atlas granuloma lao CyCIF (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) cho phép phóng to multiplexed imaging của granuloma lao ngay trên trình duyệt. Hãy thử:
+**Khám phá hình ảnh thật.** [Atlas u hạt lao CyCIF (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) cho phép phóng to hình ảnh đa kênh của u hạt lao ngay trên trình duyệt. Hãy thử:
 
 1. Mở atlas và tìm lõi hoại tử.
 2. Bật các dấu ấn đại thực bào và tế bào T. Tế bào T nằm ở đâu so với lõi?
@@ -42,14 +55,14 @@ Phần lớn nghiên cứu miễn dịch lao ở người dùng máu, vì dễ l
 Trích dẫn atlas là "CyCIF.org, RRID:SCR_016267".
 
 ```match
-{"prompt": "Ghép câu hỏi với phương pháp phù hợp nhất.", "pairs": [["Quan sát đại thực bào tập trung về granuloma sớm theo thời gian thực", "Hình ảnh ấu trùng cá ngựa vằn"], ["Tế bào nào nằm cạnh tế bào T trong granuloma người", "Hình ảnh mô đa kênh"], ["Một tổn thương lớn lên trong khi tổn thương khác lành trong cùng vật chủ", "PET-CT nhiều lần ở khỉ"], ["Biểu hiện gen tại chỗ trên một tổn thương", "Spatial transcriptomics"]]}
+{"prompt": "Ghép câu hỏi với phương pháp phù hợp nhất.", "pairs": [["Quan sát đại thực bào tập trung về u hạt sớm theo thời gian thực", "Hình ảnh ấu trùng cá ngựa vằn"], ["Tế bào nào nằm cạnh tế bào T trong u hạt người", "Hình ảnh mô đa kênh"], ["Một tổn thương lớn lên trong khi tổn thương khác lành trong cùng vật chủ", "PET-CT nhiều lần ở khỉ"], ["Biểu hiện gen tại chỗ trên một tổn thương", "Spatial transcriptomics"]]}
 ```
 
 ## Ý chính
 
 - Máu dễ lấy nhưng không cho thấy điều xảy ra trong tổn thương.
 - Mỗi mô hình trả lời được một số câu hỏi và gây hiểu lầm ở câu hỏi khác.
-- Multiplexed imaging cho thấy "khu phố tế bào" bên trong granuloma.
+- Multiplexed imaging cho thấy "khu phố tế bào" bên trong u hạt.
 - Các tổn thương khác nhau, ngay trong cùng một người.
 - Các atlas công khai cho phép mọi người khám phá hình ảnh mô lao thật.
 
@@ -57,8 +70,8 @@ Trích dẫn atlas là "CyCIF.org, RRID:SCR_016267".
 
 ```reveal
 [
- {"q": "Vì sao khỉ macaque có giá trị dù tốn kém?", "a": "Chúng phát triển phổ bệnh lao và các loại granuloma giống người, và có thể theo dõi từng tổn thương."},
- {"q": "Một thiên lệch của nghiên cứu dùng mô phổi người phẫu thuật là gì?", "a": "Bệnh nhân cần phẫu thuật có thể không đại diện cho bệnh lao điển hình, và mô chỉ cho thấy một thời điểm."}
+ {"q": "Vì sao khỉ macaque có giá trị dù tốn kém?", "a": "Chúng phát triển phổ bệnh lao và các loại u hạt giống người, và có thể theo dõi từng tổn thương."},
+ {"q": "Một thiên lệch của nghiên cứu dùng mô phổi người phẫu thuật là gì?", "a": "Người bệnh cần phẫu thuật có thể không đại diện cho bệnh lao điển hình, và mô chỉ cho thấy một thời điểm."}
 ]
 ```
 
@@ -68,7 +81,7 @@ Trích dẫn atlas là "CyCIF.org, RRID:SCR_016267".
 | --- | --- | --- |
 | Multiplexed imaging | Nhuộm màu | Nhuộm một lát cắt mô cho nhiều dấu ấn cùng lúc để định vị các loại tế bào tại chỗ |
 | Spatial transcriptomics | Biểu hiện gen | Đo RNA trong khi giữ vị trí của nó trong mô |
-| Lõi hoại tử | Trung tâm chết | Trung tâm bã đậu của granuloma, gồm tế bào chết và lipid |
+| Lõi hoại tử | Trung tâm chết | Trung tâm bã đậu của u hạt, gồm tế bào chết và lipid |
 
 ## Đọc thêm
 

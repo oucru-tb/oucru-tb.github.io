@@ -39,6 +39,36 @@ Three ideas help read these numbers:
 ]
 ```
 
+### The 2024 figures, and the gaps inside them
+
+A 2026 Lancet Microbe review, drawing on the WHO Global Tuberculosis Report 2025, gives the most recent picture.
+
+| Measure, 2024 | Figure |
+| --- | --- |
+| People who developed TB | 10.7 million, including about 620,000 people living with HIV |
+| Deaths | 1.23 million, including about 150,000 among people living with HIV |
+| Diagnosed and notified to national programmes | 8.3 million |
+| Undiagnosed or unreported | 2.4 million |
+| Started treatment | about 7.5 million |
+| Completed treatment | about 6.8 million |
+| Given preventive treatment | about 5.3 million |
+
+**The care cascade loses people at every step.** From 10.7 million who developed TB, 8.3 million were notified, 7.5 million started treatment and 6.8 million completed it. The 2.4 million never diagnosed or never reported are the single largest gap, and they are the reason active case finding exists.
+
+**Notifications are recovering from the pandemic but the recovery is incomplete:** 5.8 million in 2020, 6.4 million in 2021, 7.5 million in 2022, 8.2 million in 2023, 8.3 million in 2024.
+
+**Drug-resistant TB is where the cascade is worst.** Of an estimated 390,000 multidrug-resistant or rifampicin-resistant cases in 2024, **only 42% started treatment**, though treatment success among those treated improved to 71%.
+
+**Preventive treatment reached 5.3 million people**, including 58% of people living with HIV but only **25% of eligible household contacts**, both well below global targets.
+
+**Two numbers about money.** Funding for prevention, diagnosis and treatment reached US$5.9 billion in 2024, about **27% of the US$22 billion annual target for 2027**. Research funding was US$1.2 billion in 2023, against a US$5 billion annual target.
+
+**And one about households:** nearly half of households affected by TB face catastrophic health expenditure.
+
+The eight highest-burden countries together accounted for about two-thirds of global incidence.
+
+*Source: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+
 ## See it in practice
 
 ```media

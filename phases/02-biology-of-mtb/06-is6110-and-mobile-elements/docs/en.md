@@ -40,6 +40,18 @@ It is tempting to treat IS6110 as inert tape measure. A review of its role argue
 
 So IS6110 is a mutagen that we also use as a ruler.
 
+### Where IS6110 typing breaks down
+
+A 2025 review of molecular typing is blunt about the limits of the method, and the limits matter most in this region.
+
+IS6110-RFLP has high discriminatory power when a strain carries many copies, because both copy number and chromosomal position vary. It has **low discriminatory power when a strain carries five copies or fewer**, and such low-copy strains make up **47% to 72% of circulating bacilli in parts of Asia**. In those settings the method can place unrelated strains in the same pattern and so invent an outbreak that does not exist.
+
+Two further practical points. IS6110-RFLP needs a large amount of DNA from a pure culture, the protocol is laborious and reproducibility between laboratories is poor; this is why PCR-based methods and then whole-genome sequencing replaced it rather than complemented it. And spoligotyping targets the CRISPR spacers of the direct repeat locus, which is a different kind of marker: 36-bp repeats separated by 35 to 41-bp spacers.
+
+The review also points to the scale of the reference data now available: the SITVIT family of databases holds information on more than 128,000 MTBC strains from 160 countries.
+
+*Source: Couvin D et al. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, software and analytical tools. 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/)*
+
 ## See it in practice
 
 - **Older cluster studies.** A reported cluster from the 1990s used RFLP. Strains with few copies cluster spuriously, so transmission may have been over-called in those settings.

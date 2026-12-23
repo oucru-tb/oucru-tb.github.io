@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Phác đồ chuẩn được thiết kế cho trường hợp thường gặp. Một số người không thuộc trường hợp thường gặp: kháng cả fluoroquinolone lẫn bedaquiline, từng thất bại với phác đồ rút ngắn, tổn thương hang lan rộng, hoặc có thuốc không dùng được vì thai kỳ, bệnh gan hay tương tác thuốc. Với họ, bạn phải **xây dựng phác đồ**, không phải chọn phác đồ.
 
@@ -27,7 +27,7 @@ WHO phân nhóm các thuốc dùng trong phác đồ dài cho MDR/RR-TB theo m�
 | B — thêm một hoặc cả hai | clofazimine, cycloserine hoặc terizidone | Thuốc đồng hành đáng tin |
 | C — thêm cho đủ | delamanid, pyrazinamide, imipenem-cilastatin hoặc meropenem, amikacin, ethionamide hoặc prothionamide, p-aminosalicylic acid, ethambutol | Dùng khi không dùng được thuốc nhóm A hoặc B |
 
-Phác đồ dài thường bắt đầu với **ít nhất bốn thuốc nhiều khả năng còn tác dụng**, và giữ ít nhất ba thuốc sau khi ngừng bedaquiline (hoặc một thuốc khác).
+Phác đồ dài thường bắt đầu với **ít nhất bốn thuốc nhiều khả năng còn tác dụng**, và giữ ít nhất ba thuốc sau khi ngừng hoặc một thuốc khác (bedaquiline).
 
 ### "Nhiều khả năng còn tác dụng" nghĩa là gì
 

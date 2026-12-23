@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mở bất kỳ pipeline phân tích *M. tuberculosis* nào, bạn sẽ thấy một file liệt kê các tọa độ bộ gen cần bỏ qua. Thường là 150 đến 300 kilobase, khoảng 3 đến 7% bộ gen, bị vứt đi trước khi phân tích bất cứ thứ gì.
 
@@ -52,20 +52,20 @@ Vậy nên các mặt nạ tiêu chuẩn thô hơn mức cần thiết rất nhi
 
 ### Che vùng là một lựa chọn phải được công bố
 
-Hai phòng xét nghiệm với cùng dữ liệu, cùng bộ gen tham chiếu và mặt nạ khác nhau sẽ cho ra số SNP khác nhau. Không bên nào sai. Nhưng một SNP distance (khoảng cách SNP) là vô nghĩa trừ khi cả hai bên dùng cùng mặt nạ, và đó là lý do WHO và các chuẩn đồng thuận yêu cầu pipeline phải công bố danh sách vùng che của mình.
+Hai phòng xét nghiệm với cùng dữ liệu, cùng bộ gen tham chiếu và mặt nạ khác nhau sẽ cho ra số SNP khác nhau. Không bên nào sai. Nhưng một khoảng cách SNP (SNP distance) là vô nghĩa trừ khi cả hai bên dùng cùng mặt nạ, và đó là lý do WHO và các chuẩn đồng thuận yêu cầu pipeline phải công bố danh sách vùng che của mình.
 
 Nếu bạn so chủng của mình với một bộ dữ liệu công khai, bạn phải áp cùng một mặt nạ cho cả hai, nếu không thì phép so sánh không còn là phép so sánh.
 
 ## Trong thực tế
 
 - **Hãy tìm xem pipeline của bạn che những gì.** Đó là một file; hãy đọc nó. Nếu không tìm được, bạn không diễn giải được chính kết quả của mình.
-- **Không bao giờ so SNP distance giữa các pipeline mà không kiểm tra mặt nạ có khớp không.** Đây là lỗi vô hình phổ biến nhất trong phân tích lây truyền.
+- **Không bao giờ so khoảng cách SNP giữa các pipeline mà không kiểm tra mặt nạ có khớp không.** Đây là lỗi vô hình phổ biến nhất trong phân tích lây truyền.
 - **Chọn mặt nạ hợp với câu hỏi.** Mặt nạ thận trọng cho lây truyền, mặt nạ tối thiểu cho khám phá.
 - **Đừng coi một mặt nạ vẽ theo họ gene là chung cuộc.** Hai phần ba số vị trí thường bị loại vẫn gọi được; nếu câu hỏi của bạn phụ thuộc vào chúng, hãy dùng mặt nạ theo từng vị trí.
 - **Dùng long read khi câu hỏi nằm trong vùng bị che.** Long read sinh ra để làm việc đó.
 
 ```reveal
-{"prompt": "Một phản biện hỏi vì sao bài báo của bạn ghi 7 SNP giữa hai chủng trong khi một cơ sở dữ liệu công khai ghi 23 cho cùng cặp đó. Cả hai đều dùng H37Rv. Giải thích thế nào và bạn trả lời ra sao?", "answer": "Gần như chắc chắn là do danh sách vùng che khác nhau, và có thể cả ngưỡng chất lượng gióng khác nhau. Hãy chạy lại cả hai chủng qua một pipeline duy nhất với một mặt nạ được công bố, báo con số đó, và nêu rõ mặt nạ cùng ngưỡng trong phần phương pháp. SNP distance chỉ so sánh được trong cùng một cấu hình pipeline."}
+{"prompt": "Một phản biện hỏi vì sao bài báo của bạn ghi 7 SNP giữa hai chủng trong khi một cơ sở dữ liệu công khai ghi 23 cho cùng cặp đó. Cả hai đều dùng H37Rv. Giải thích thế nào và bạn trả lời ra sao?", "answer": "Gần như chắc chắn là do danh sách vùng che khác nhau, và có thể cả ngưỡng chất lượng gióng khác nhau. Hãy chạy lại cả hai chủng qua một pipeline duy nhất với một mặt nạ được công bố, báo con số đó, và nêu rõ mặt nạ cùng ngưỡng trong phần phương pháp. Khoảng cách SNP chỉ so sánh được trong cùng một cấu hình pipeline."}
 ```
 
 ## Ý chính
@@ -73,15 +73,15 @@ Nếu bạn so chủng của mình với một bộ dữ liệu công khai, bạ
 - Các pipeline thường loại bỏ 3 đến 7% bộ gen, chủ yếu là họ PE/PPE, các bản sao IS*6110* và vùng lặp khác, vì read ở đó không đặt được vào một vị trí duy nhất.
 - Che vùng mua độ chính xác với cái giá lớn về độ nhạy: 70,2% so với 85,8% độ nhạy trong dữ liệu chuẩn, đổi lấy 99,6% so với 99,1% độ chính xác.
 - Khoảng 68% số vị trí thường bị loại, kể cả 52 trong 168 gene PE/PPE, thật ra được short read gọi chính xác.
-- SNP distance chỉ so sánh được giữa các phân tích dùng cùng mặt nạ và cùng ngưỡng chất lượng gióng.
+- Khoảng cách SNP chỉ so sánh được giữa các phân tích dùng cùng mặt nạ và cùng ngưỡng chất lượng gióng.
 - Hãy chọn mặt nạ theo câu hỏi: thận trọng cho lây truyền, tối thiểu cho khám phá, dùng long read khi câu trả lời nằm trong vùng bị che.
 
 ## Thuật ngữ chính
 
-- **Masking (che vùng)** — loại các tọa độ bộ gen đã định ra khỏi phân tích trước khi gọi biến thể.
+- **Che vùng (masking)** — loại các tọa độ bộ gen đã định ra khỏi phân tích trước khi gọi biến thể.
 - **PE/PPE** — hai họ gene lớn, lặp nhiều, giàu GC, liên quan bề mặt, chỉ có ở mycobacteria.
-- **Sequence uniqueness (tính duy nhất của trình tự)** — một đoạn trình tự ngắn chỉ xuất hiện một lần trong bộ gen hay không.
-- **Truth set (bộ dữ liệu chuẩn)** — tập biến thể đã biết là đúng, dùng để đo độ chính xác của một phương pháp.
+- **Tính duy nhất của trình tự (Sequence uniqueness)** — một đoạn trình tự ngắn chỉ xuất hiện một lần trong bộ gen hay không.
+- **Bộ dữ liệu chuẩn (Truth set)** — tập biến thể đã biết là đúng, dùng để đo độ chính xác của một phương pháp.
 
 ## Đọc thêm
 

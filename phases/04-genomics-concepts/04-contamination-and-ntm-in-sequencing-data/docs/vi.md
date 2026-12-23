@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một lần chạy giải trình tự chứa mọi thứ có trong ống: sinh vật bạn cần, bất cứ thứ gì khác trong bệnh phẩm, bất cứ thứ gì trong hóa chất, và bất cứ thứ gì trôi sang từ giếng bên cạnh trên flow cell. Pipeline không biết phân biệt. Nó gióng những gì được đưa cho.
 
@@ -84,10 +84,10 @@ mono
 
 ## Thuật ngữ chính
 
-- **Taxonomic classifier (bộ phân loại học)** — phần mềm gán mỗi read cho một sinh vật bằng cách so với nhiều bộ gen tham chiếu.
+- **Bộ phân loại học (Taxonomic classifier)** — phần mềm gán mỗi read cho một sinh vật bằng cách so với nhiều bộ gen tham chiếu.
 - **Kitome** — nền DNA vi sinh vật có sẵn trong hóa chất tách chiết và dựng thư viện.
 - **Index hopping** — read bị gán nhầm cho mẫu khác do lỗi ở mã vạch mẫu.
-- **Alternate allele fraction (tỷ lệ allele thay thế)** — tỷ lệ read tại một vị trí mang base khác bộ gen tham chiếu.
+- **Tỷ lệ allele thay thế (Alternate allele fraction)** — tỷ lệ read tại một vị trí mang base khác bộ gen tham chiếu.
 
 ## Đọc thêm
 

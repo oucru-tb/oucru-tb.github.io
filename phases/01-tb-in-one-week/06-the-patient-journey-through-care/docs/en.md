@@ -34,6 +34,34 @@ A bioinformatician designs a faster resistance test; a clinician sees patients o
 
 Treatment success = cured + treatment completed.
 
+### What actually delays a patient, measured
+
+A 2026 meta-analysis of 42 studies and **492,448 patients** quantified which factors are associated with patient delay, meaning the interval between symptom onset and first contact with health services.
+
+**Associated with delay:**
+
+| Factor | Odds ratio (95% CI) |
+| --- | --- |
+| Poor TB knowledge | 2.09 (1.61 to 2.71) |
+| Stigma | 1.87 (1.48 to 2.36) |
+| Place of residence | 1.66 (1.44 to 1.92) |
+| Alcohol use | 1.43 (1.29 to 1.59) |
+| Educational level | 1.37 (1.007 to 1.76) |
+| TB classification | 1.31 (1.15 to 1.49) |
+| Occupation | 1.20 (1.10 to 1.30) |
+
+**Not associated with delay:** age, sex, marital status, body mass index, insurance status, smoking, knowing someone with TB, and **distance to health services**.
+
+Two results deserve attention because they overturn common assumptions.
+
+First, **distance did not predict delay**, and neither did insurance. Programmes often treat physical access as the main barrier. In this evidence it is not. The two strongest predictors, poor knowledge and stigma, are both about what the person believes rather than what they can reach.
+
+Second, **diabetes (OR 0.62) and HIV infection (OR 0.80) were associated with less delay**, not more. The most plausible explanation is that these patients are already in regular contact with health services, so symptoms are noticed sooner.
+
+The authors' conclusion follows directly: delay is reduced by health education, a functioning service pathway and early screening, not by moving clinics closer.
+
+*Source: Liu Y et al. Factors associated with tuberculosis patient delay: a meta-analysis. 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/)*
+
 ## See it in practice
 
 ```case

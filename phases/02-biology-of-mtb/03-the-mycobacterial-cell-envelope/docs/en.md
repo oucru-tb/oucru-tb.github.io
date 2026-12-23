@@ -44,6 +44,26 @@ This is a chemistry-heavy organism. Of the roughly 4,000 genes in the genome, an
 {"prompt": "Match each drug or stain to the envelope component it acts on or reveals.", "pairs": [["Isoniazid", "Mycolic acid synthesis (InhA)"], ["Ethambutol", "Arabinogalactan synthesis (Emb)"], ["Ziehl-Neelsen stain", "The mycolate barrier that holds carbolfuchsin"], ["Trehalose dimycolate", "Cord formation on microscopy"], ["Pyrazinamide", "Not an envelope drug; it acts after conversion to pyrazinoic acid"]]}
 ```
 
+### The envelope is not a fixed wall
+
+Textbook diagrams make the envelope look like a finished building. It behaves more like a building under constant renovation. A 2026 review of membrane remodelling in mycobacteria pulls the evidence together.
+
+Two numbers set the scale. Phosphatidylinositol mannosides make up more than half the lipid mass of the plasma membrane. Triacylglycerides, usually described as storage lipids, account for roughly 2.5% of mycomembrane lipids and sit in the space between the two leaflets.
+
+Under the conditions a bacillus meets inside a granuloma, which are low oxygen, nutrient limitation and acid pH, the envelope changes in a recurring pattern:
+
+- **Synthesis is throttled.** The fatty acid synthase systems FAS-I and FAS-II, which supply mycolic acid precursors, are repressed under starvation and gradual hypoxia.
+- **Existing lipids are redistributed rather than replaced.** Free mycolic acids accumulate while trehalose monomycolate and trehalose dimycolate fall, consistent with the bacterium cannibalising its own surface lipids for carbon.
+- **What remains is packed tighter.** The cyclopropane synthases *pcaA* and *cmaA2* are upregulated even while most mycolate genes are switched off. Cyclopropanation lowers cell wall fluidity and raises resistance to oxidative stress.
+- **Neutral lipids build up.** Triacylglycerides and wax esters accumulate in dormancy models and inside macrophages. This is not incidental: mutants that cannot make triacylglycerides, or cannot accumulate wax esters, are measurably less drug tolerant.
+- **Where new material goes changes.** In growing bacilli, mycolates are inserted mainly at the poles. Under glucose starvation, insertion shifts to the sidewalls, and the cells take up less propidium iodide, which means the envelope has become less permeable.
+
+Two surface lipids deserve separate mention. Losing phthiocerol dimycocerosate makes the bacillus take up hydrophobic probes more readily, more sensitive to detergent and to vancomycin, unable to develop starvation-induced drug tolerance, and attenuated in animals. Sulfolipid-1 has a role that is easy to overlook in a laboratory: it induces cough, and therefore acts on transmission.
+
+One practical boundary for the laboratory: glycopeptidolipids are made by many nontuberculous mycobacteria, including *M. abscessus* and *M. smegmatis*. Members of the *M. tuberculosis* complex do not make them at all.
+
+*Source: Sakarin I, Maceren JP, Seeliger JC. Adapting Architecture: Lipid Membrane Remodeling in Mycobacteria. Annu Rev Microbiol 2026;80:331-353. [PMID 42552248](https://pubmed.ncbi.nlm.nih.gov/42552248/)*
+
 ## See it in practice
 
 - When a smear is reported as "no AFB seen" but the clinical picture is strong, remember that staining depends on an intact mycolate layer: partly treated bacilli and some NTM stain weakly.

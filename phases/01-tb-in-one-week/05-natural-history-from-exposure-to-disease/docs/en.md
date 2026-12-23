@@ -34,6 +34,20 @@ Useful numbers, all approximate:
 
 Risk of progression is much higher in young children, people with HIV, undernutrition, diabetes, silicosis, or on immunosuppressive drugs.
 
+### What drives the cycle, from the bacterium's side
+
+A 2025 review covering what has been learnt since the first *M. tuberculosis* genome in 1998 describes the natural history as a **cycle of transmission, infection and disease** in an obligate human host, and asks what the bacterium does to keep that cycle turning.
+
+Two themes from it belong in this lesson.
+
+**Survival, evasion and subversion are separate strategies.** Surviving means withstanding what the host does; evading means not being detected; subverting means using host machinery for the bacterium's own purposes. The review groups the bacterium's adaptations against specific innate effectors: granulocytes, damage to the phagosome and its repair, autophagy, and the several forms of host cell death. Which form of cell death occurs is itself part of the outcome, not a side effect.
+
+**Asymptomatic infection and transmission are now recognised as central, not marginal.** This is why the lesson's spectrum has no sharp line at "disease". The review argues that laboratory and clinical research must intersect far more than they do, and that the environmental context in which natural infection occurs has to be part of the analysis rather than controlled away.
+
+The authors are explicit about what is not known, which is useful for a course: the field still cannot integrate host, bacterium and environment into one account, and that integration is what intervention strategies will require.
+
+*Source: Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
+
 ## See it in practice
 
 ```media

@@ -1,6 +1,6 @@
 # Kháng sinh đồ kiểu hình: hỏi thẳng vi khuẩn
 
-> Critical concentration (nồng độ tới hạn) phân tách chủng hoang dại khỏi chủng đột biến. Nó không dự đoán điều gì xảy ra trong cơ thể người bệnh.
+> Nồng độ tới hạn (critical concentration) phân tách chủng hoang dại khỏi chủng đột biến. Nó không dự đoán điều gì xảy ra trong cơ thể người bệnh.
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một báo cáo giải trình tự cho biết chủng mang *rpoB* L430P. Danh mục của WHO xếp nó là có liên quan với kháng thuốc, nhưng chỉ ở mức tin cậy thấp. Kết quả MGIT lại báo nhạy cảm. Bạn tin cái nào, và bạn cho người bệnh dùng gì?
 
@@ -19,17 +19,17 @@ Những câu hỏi như vậy là lý do kháng sinh đồ kiểu hình vẫn t�
 
 ### Critical concentration
 
-Kháng sinh đồ kiểu hình không đo mức độ kháng của một chủng. Nó áp dụng **một nồng độ thuốc cố định**, gọi là **critical concentration (critical concentration, CC)**, rồi hỏi xem vi khuẩn có mọc hay không.
+Kháng sinh đồ kiểu hình không đo mức độ kháng của một chủng. Nó áp dụng **một nồng độ thuốc cố định**, gọi là **nồng độ tới hạn (nồng độ tới hạn, CC)**, rồi hỏi xem vi khuẩn có mọc hay không.
 
 Critical concentration được chọn để tách các chủng hoang dại, vốn chưa từng tiếp xúc với thuốc, khỏi các chủng mang đột biến kháng thuốc. Nó được đặt dựa trên phân bố MIC trong quần thể hoang dại, không dựa trên nồng độ thuốc trong máu người bệnh. Vì vậy kết quả "kháng" nghĩa là "mọc được trên nồng độ phân tách nó khỏi hoang dại", chứ không phải "thuốc này sẽ thất bại".
 
-Báo cáo kỹ thuật của WHO về critical concentration đặt ra các giá trị này cho từng thuốc và từng môi trường, và chúng được sửa đổi khi có thêm dữ liệu. Dùng sai nồng độ, hoặc dùng đúng nồng độ nhưng sai môi trường, sẽ làm kết quả mất giá trị.
+Báo cáo kỹ thuật của WHO về nồng độ tới hạn đặt ra các giá trị này cho từng thuốc và từng môi trường, và chúng được sửa đổi khi có thêm dữ liệu. Dùng sai nồng độ, hoặc dùng đúng nồng độ nhưng sai môi trường, sẽ làm kết quả mất giá trị.
 
 ### Các phương pháp
 
 | Phương pháp | Nguyên lý | Ghi chú |
 | --- | --- | --- |
-| Phương pháp tỷ lệ trên môi trường đặc (LJ, 7H10/7H11) | Kháng nếu ≥1% quần thể mọc được ở critical concentration | Mốc tham chiếu lịch sử; mất 3 đến 4 tuần sau khi có nuôi cấy (nuôi cấy) |
+| Phương pháp tỷ lệ trên môi trường đặc (LJ, 7H10/7H11) | Kháng nếu ≥1% quần thể mọc được ở nồng độ tới hạn | Mốc tham chiếu lịch sử; mất 3 đến 4 tuần sau khi có nuôi cấy (nuôi cấy) |
 | Kháng sinh đồ lỏng MGIT 960 | So sánh mọc trong ống có thuốc với ống chứng pha loãng 1:100 | 1 đến 2 tuần; là phương pháp thường quy |
 | MIC vi pha loãng trong canh thang (phương pháp tham chiếu EUCAST) | Xác định MIC đầy đủ trong canh thang 7H9 | Cho toàn bộ phân bố MIC thay vì câu trả lời nhị phân; là phương pháp tham chiếu của EUCAST cho MTBC |
 
@@ -41,7 +41,7 @@ Tiểu ban EUCAST đã xác lập vi pha loãng trong canh thang Middlebrook 7H9
 | --- | --- |
 | Rifampicin, isoniazid | Đáng tin và lặp lại tốt |
 | Fluoroquinolone | Đáng tin |
-| Bedaquiline, linezolid, clofazimine | Làm được nhưng ít chuẩn hóa hơn; critical concentration nằm sát phân bố MIC hoang dại nên khả năng lặp lại thấp hơn |
+| Bedaquiline, linezolid, clofazimine | Làm được nhưng ít chuẩn hóa hơn; nồng độ tới hạn nằm sát phân bố MIC hoang dại nên khả năng lặp lại thấp hơn |
 | Pyrazinamide | Nổi tiếng là khó: chỉ tác dụng ở pH acid, mà pH đó cũng ức chế vi khuẩn mọc; tỷ lệ kháng giả cao |
 | Ethambutol | Khả năng lặp lại ở mức ranh giới |
 
@@ -49,20 +49,20 @@ Pyrazinamide là ví dụ kinh điển cho một thuốc mà kết quả phân t
 
 ### Các đột biến "gây tranh cãi": khi kiểu gen đúng hơn kiểu hình
 
-Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe) chỉ làm tăng MIC ở mức vừa phải, nên chúng thường cho kết quả **nhạy cảm** ở critical concentration. Van Deun và cộng sự đã chứng minh rằng người bệnh mang những chủng này có kết cục điều trị lại dựa trên rifampicin kém không khác gì người mang đột biến kinh điển. Kiểu gen đã đúng và kiểu hình đã sai.
+Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe) chỉ làm tăng MIC ở mức vừa phải, nên chúng thường cho kết quả **nhạy cảm** ở nồng độ tới hạn. Van Deun và cộng sự đã chứng minh rằng người bệnh mang những chủng này có kết cục điều trị lại dựa trên rifampicin kém không khác gì người mang đột biến kinh điển. Kiểu gen đã đúng và kiểu hình đã sai.
 
 Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **kết quả không khớp nhau là một thông tin, không phải một lỗi.** Hãy đọc nó cùng với thuốc, đột biến và người bệnh, và khi một thuốc cốt lõi đang bị đặt dấu hỏi, hãy chọn kết quả nghiêng về phía an toàn cho người bệnh.
 
 ## Trong thực tế
 
 ```match
-{"prompt": "Ghép mỗi thuốc với lưu ý chính về kháng sinh đồ kiểu hình của nó.", "pairs": [["Rifampicin", "Đáng tin, nhưng các đột biến rpoB gây tranh cãi có thể cho kết quả nhạy cảm"], ["Pyrazinamide", "Cần pH acid, mà pH đó lại ức chế vi khuẩn mọc; hay có kháng giả"], ["Bedaquiline", "Critical concentration sát phân bố MIC hoang dại; khả năng lặp lại thấp hơn"], ["Isoniazid", "Đáng tin và lặp lại tốt ở critical concentration"], ["Ethambutol", "Khả năng lặp lại ở mức ranh giới giữa các phòng xét nghiệm"]]}
+{"prompt": "Ghép mỗi thuốc với lưu ý chính về kháng sinh đồ kiểu hình của nó.", "pairs": [["Rifampicin", "Đáng tin, nhưng các đột biến rpoB gây tranh cãi có thể cho kết quả nhạy cảm"], ["Pyrazinamide", "Cần pH acid, mà pH đó lại ức chế vi khuẩn mọc; hay có kháng giả"], ["Bedaquiline", "Critical concentration sát phân bố MIC hoang dại; khả năng lặp lại thấp hơn"], ["Isoniazid", "Đáng tin và lặp lại tốt ở nồng độ tới hạn"], ["Ethambutol", "Khả năng lặp lại ở mức ranh giới giữa các phòng xét nghiệm"]]}
 ```
 
 ```case
 {"title": "Kiểu gen nói kháng, kiểu hình nói nhạy", "start": "s1", "steps": {
  "s1": {"text": "Một người bệnh đã từng điều trị có Xpert: phát hiện kháng rifampicin. Kháng sinh đồ MGIT báo nhạy rifampicin. Giải trình tự cho thấy rpoB L511P. Giải thích nào hợp lý nhất?", "choices": [
-  {"label": "Một đột biến gây tranh cãi chỉ làm tăng MIC ở mức vừa phải, nên cho kết quả nhạy ở critical concentration", "next": "s2"},
+  {"label": "Một đột biến gây tranh cãi chỉ làm tăng MIC ở mức vừa phải, nên cho kết quả nhạy ở nồng độ tới hạn", "next": "s2"},
   {"label": "Kết quả Xpert là dương tính giả", "feedback": "Về nguyên tắc có thể, nhưng giải trình tự đã khẳng định có đột biến rpoB thật. Đây đúng là kiểu hình kinh điển của đột biến gây tranh cãi.", "correct": false},
   {"label": "Ống MGIT bị nhiễm bẩn trong phòng xét nghiệm", "feedback": "Nhiễm bẩn sẽ không tạo ra một kết quả nhạy cảm rõ ràng, trái ngược với hai xét nghiệm phân tử theo đúng một kiểu đã được mô tả kỹ.", "correct": false}]},
  "s2": {"text": "Nên xử trí người bệnh này thế nào?", "choices": [
@@ -77,7 +77,7 @@ Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **k
 
 ## Ý chính
 
-- Kháng sinh đồ kiểu hình là một xét nghiệm nhị phân ở một critical concentration duy nhất, không đo mức độ kháng của chủng.
+- Kháng sinh đồ kiểu hình là một xét nghiệm nhị phân ở một nồng độ tới hạn duy nhất, không đo mức độ kháng của chủng.
 - Critical concentration được suy ra từ phân bố MIC của chủng hoang dại, không từ nồng độ thuốc trong máu.
 - Nó đáng tin với rifampicin, isoniazid và fluoroquinolone; kém hơn nhiều với pyrazinamide, ethambutol và các thuốc mới.
 - Các đột biến *rpoB* gây tranh cãi cho kết quả nhạy cảm nhưng trên lâm sàng là kháng.
@@ -87,7 +87,7 @@ Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **k
 
 ```reveal
 [
- {"q": "'Kháng ở critical concentration' thực sự nghĩa là gì?", "a": "Nghĩa là chủng mọc được ở một nồng độ được chọn để tách quần thể hoang dại khỏi quần thể đột biến. Đó là phát biểu về phân bố MIC, không phải dự đoán về nồng độ thuốc trong máu."},
+ {"q": "'Kháng ở nồng độ tới hạn' thực sự nghĩa là gì?", "a": "Nghĩa là chủng mọc được ở một nồng độ được chọn để tách quần thể hoang dại khỏi quần thể đột biến. Đó là phát biểu về phân bố MIC, không phải dự đoán về nồng độ thuốc trong máu."},
  {"q": "Vì sao kháng sinh đồ pyrazinamide lại kém tin cậy đến vậy?", "a": "Thuốc chỉ có tác dụng ở pH acid, mà chính pH acid đó lại ức chế mycobacteria mọc, nên xét nghiệm chạy sát ranh giới sống còn của vi khuẩn. Xét nghiệm phân tử pncA thường được ưu tiên hơn."},
  {"q": "Vì sao đột biến rpoB gây tranh cãi lại quan trọng trên lâm sàng?", "a": "Nó chỉ làm tăng MIC ở mức vừa phải nên kháng sinh đồ kiểu hình gọi là nhạy, trong khi người bệnh thất bại với điều trị dựa trên rifampicin với tỷ lệ tương đương người mang đột biến kinh điển."}
 ]
@@ -98,7 +98,7 @@ Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **k
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | Critical concentration | Nồng độ đạt được trong máu | Nồng độ phân tách quần thể hoang dại khỏi quần thể đột biến |
-| Phương pháp tỷ lệ | Tỷ lệ phần trăm kháng thuốc | Kháng nếu ít nhất 1% quần thể mọc được ở critical concentration |
+| Phương pháp tỷ lệ | Tỷ lệ phần trăm kháng thuốc | Kháng nếu ít nhất 1% quần thể mọc được ở nồng độ tới hạn |
 | Đột biến gây tranh cãi | Một phát hiện đáng ngờ | Một đột biến kháng thuốc thật mà xét nghiệm kiểu hình thường bỏ sót |
 | Không khớp kết quả | Lỗi phòng xét nghiệm | Một kết quả cần được diễn giải, thường nghiêng về phía kết quả phân tử trên lâm sàng |
 

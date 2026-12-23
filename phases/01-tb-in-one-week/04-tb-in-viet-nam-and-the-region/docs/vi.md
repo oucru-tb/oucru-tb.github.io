@@ -8,18 +8,30 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Số liệu toàn cầu che khuất đặc điểm tại chỗ. Dòng vi khuẩn nào lưu hành, bao nhiêu người không có triệu chứng, hệ thống chăm sóc tổ chức thế nào và những thử nghiệm nào đã thực hiện ở đây đều ảnh hưởng đến những gì bạn gặp trong thực tế tại Việt Nam và khu vực Tây Thái Bình Dương.
+Số liệu toàn cầu che khuất đặc điểm của từng nơi. Dòng vi khuẩn đang lưu hành, tỷ lệ người bệnh không có triệu chứng, cách tổ chức hệ thống chăm sóc và những thử nghiệm đã thực hiện tại chỗ đều quyết định thực tế mà nhân viên y tế gặp ở Việt Nam và khu vực Tây Thái Bình Dương.
 
 ## Khái niệm
 
 Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ quốc gia của WHO](https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2025) mới nhất để có số liệu hiện hành):
 
-- **Gánh nặng cao.** Việt Nam nằm trong danh sách các nước có gánh nặng cao của WHO về cả lao và MDR-TB (lao đa kháng)/kháng rifampicin.
-- **Nhiều người không có triệu chứng.** Các điều tra tỷ lệ hiện mắc quốc gia (2006 đến 2007 và 2017 đến 2018) cho thấy một tỷ lệ lớn người có lao được xác nhận vi khuẩn học không báo cáo triệu chứng điển hình như ho trên hai tuần. Sàng lọc chỉ dựa vào triệu chứng sẽ bỏ sót họ.
-- **Phân bố dòng vi khuẩn.** Dòng 2 (họ Bắc Kinh) rất phổ biến và liên quan đến kháng thuốc trong nhiều nghiên cứu; Dòng 1 (Đông Phi - Ấn Độ) cũng thường gặp, đặc biệt ở miền Nam.
-- **Chương trình có tổ chức.** Chương trình Chống lao Quốc gia vận hành mạng lưới từ trung ương đến xã, với các bệnh viện phổi và phòng xét nghiệm tuyến tỉnh.
+- **Gánh nặng cao.** Việt Nam nằm trong danh sách các nước có gánh nặng cao của WHO về cả lao và lao đa kháng (MDR-TB)/kháng rifampicin.
+- **Nhiều người không có triệu chứng.** Hai cuộc điều tra tỷ lệ hiện mắc toàn quốc, năm 2006 đến 2007 và năm 2017 đến 2018, cho thấy một tỷ lệ lớn người mắc lao có bằng chứng vi khuẩn học nhưng không có triệu chứng điển hình như ho trên hai tuần. Sàng lọc chỉ dựa vào triệu chứng sẽ bỏ sót nhóm này.
+- **Phân bố dòng vi khuẩn.** Dòng 2, tức họ Bắc Kinh, rất phổ biến và trong nhiều nghiên cứu có liên quan đến kháng thuốc. Dòng 1, tức dòng Đông Phi - Ấn Độ, cũng thường gặp, đặc biệt ở miền Nam.
+- **Chương trình có tổ chức.** Chương trình Chống lao quốc gia vận hành mạng lưới từ tuyến trung ương đến tuyến xã, với hệ thống bệnh viện phổi và phòng xét nghiệm tuyến tỉnh.
+
+### Việt Nam trong khu vực: ba đánh giá của WHO
+
+Từ năm 2022 đến năm 2025, Văn phòng WHO khu vực Tây Thái Bình Dương đã đánh giá ba lĩnh vực tại các quốc gia có gánh nặng lao cao trong khu vực: xét nghiệm chẩn đoán, điều trị lao tiềm ẩn và an sinh xã hội. Việt Nam có mặt trong cả ba đánh giá. Các so sánh này đặt thực hành trong nước vào bối cảnh khu vực.
+
+**Dịch vụ chẩn đoán (đánh giá năm 2024, bảy quốc gia: Campuchia, Trung Quốc, Lào, Mông Cổ, Papua New Guinea, Philippines và Việt Nam).** Hướng dẫn quốc gia của tất cả các nước đều đặt Xpert là xét nghiệm ban đầu cho mọi người nghi mắc lao, **trừ Việt Nam**, nơi hướng dẫn quy định khác ở điểm này. Truenat MTB Plus có sẵn tại Campuchia, Philippines, Papua New Guinea và Việt Nam, thường thông qua nhà tài trợ như USAID hoặc thông qua các hoạt động nghiên cứu với đối tác, chứ không nằm trong mua sắm thường quy. Việc phụ thuộc nguồn tài trợ là một điểm dễ tổn thương cụ thể: một xét nghiệm có sẵn trong năm nay nhờ một dự án có thể không còn vào năm sau.
+
+**Điều trị lao tiềm ẩn (số liệu chương trình giai đoạn 2015 đến 2023, cùng bảy quốc gia).** Sáu trên bảy nước đã ban hành hướng dẫn quốc gia và năm nước hiện cung cấp các phác đồ ngắn dựa trên rifapentine hoặc rifampicin. Cả bảy nước đều đưa trẻ dưới 5 tuổi tiếp xúc hộ gia đình với ca lao phổi được khẳng định về vi sinh vào diện chỉ định. Năm nước, trong đó có Việt Nam, mở rộng chỉ định cho người tiếp xúc từ 5 tuổi trở lên, gồm cả vị thành niên và người lớn. Chụp X-quang ngực để loại trừ bệnh lao được dùng chủ yếu cho người tiếp xúc từ 5 tuổi trở lên tại Philippines và Việt Nam. Test Mantoux có ở bốn nước, trong đó có Việt Nam, còn IGRA chỉ có ở Trung Quốc và Mông Cổ.
+
+**An sinh xã hội (đánh giá ban đầu giai đoạn 2022 đến 2023 tại Mông Cổ, Lào, Philippines, Campuchia và Việt Nam).** Đây là đánh giá đầu tiên thuộc loại này trong khu vực. Tại Việt Nam, Chương trình Chống lao Quốc gia đã lập **Quỹ hỗ trợ người bệnh chiến thắng bệnh lao, PASTB, từ năm 2018** nhằm giảm rào cản tài chính trong tiếp cận dịch vụ và hỗ trợ tuân thủ điều trị. Đánh giá cũng chỉ ra những vướng mắc lặp lại khi triển khai, gồm khó khăn trong xác định điều kiện hưởng trợ cấp khuyết tật tại Lào, Campuchia và Việt Nam, cùng yêu cầu phải đăng ký và thường phải đóng phí mới tiếp cận được các chế độ hiện có, như với bảo hiểm y tế xã hội tại Việt Nam.
+
+*Nguồn: MacLean EL và cộng sự. Progress in tuberculosis diagnosis and laboratory services in the Western Pacific Region. 2026. [PMID 42152159](https://pubmed.ncbi.nlm.nih.gov/42152159/) · Oh KH và cộng sự. Progress and challenges in tuberculosis preventive treatment in the Western Pacific Region. 2025. [PMID 40890887](https://pubmed.ncbi.nlm.nih.gov/40890887/) · Boccia D và cộng sự. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region. 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/)*
 
 ## Trong thực tế
 
@@ -27,32 +39,32 @@ Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ qu�
 
 ```case
 {"title": "Lập kế hoạch sàng lọc tại một xã", "start": "s1", "steps": {
- "s1": {"text": "Bạn hỗ trợ một huyện lập kế hoạch sàng lọc lao tại một xã có 10.000 người lớn. Số liệu điều tra cho thấy nhiều người bệnh lao không báo cáo ho. Cách sàng lọc ban đầu nào phát hiện được nhiều người nhất?", "choices": [
-  {"label": "Chỉ hỏi về ho từ 2 tuần trở lên", "feedback": "Cách này bỏ sót người bệnh subclinical TB (lao cận lâm sàng), vốn chiếm tỷ lệ lớn trong các điều tra tại Việt Nam.", "correct": false},
+ "s1": {"text": "Một huyện đề nghị hỗ trợ lập kế hoạch sàng lọc lao tại xã có 10.000 người lớn. Số liệu điều tra cho thấy nhiều người mắc lao không có triệu chứng ho. Cách sàng lọc ban đầu nào phát hiện được nhiều người bệnh nhất?", "choices": [
+  {"label": "Chỉ hỏi về ho từ 2 tuần trở lên", "feedback": "Cách này bỏ sót người bệnh lao cận lâm sàng (subclinical TB), vốn chiếm tỷ lệ lớn trong các điều tra tại Việt Nam.", "correct": false},
   {"label": "Chụp X-quang ngực cho mọi người, dù có hay không có triệu chứng", "next": "s2"},
-  {"label": "Chờ người dân tự đến phòng khám", "feedback": "Phát hiện thụ động là lý do phần lớn ca bệnh bị bỏ sót hiện nay.", "correct": false}]},
- "s2": {"text": "X-quang ngực, đọc bằng phần mềm hỗ trợ (CAD), đánh dấu 6% số người. Bước tiếp theo là gì?", "choices": [
-  {"label": "Điều trị lao cho tất cả người được đánh dấu", "feedback": "X-quang là xét nghiệm sàng lọc. Nhiều X-quang bất thường không phải do lao.", "correct": false},
+  {"label": "Chờ người dân tự đến phòng khám", "feedback": "Phát hiện thụ động chính là lý do phần lớn ca bệnh hiện nay bị bỏ sót.", "correct": false}]},
+ "s2": {"text": "Phim X-quang ngực được đọc với sự hỗ trợ của phần mềm chẩn đoán, đánh dấu 6% số người được sàng lọc. Bước tiếp theo là gì?", "choices": [
+  {"label": "Điều trị lao cho tất cả người được đánh dấu", "feedback": "X-quang ngực chỉ là xét nghiệm sàng lọc. Nhiều hình ảnh bất thường trên phim không phải do lao.", "correct": false},
   {"label": "Lấy đờm làm xét nghiệm phân tử nhanh cho người được đánh dấu", "next": "s3"}]},
  "s3": {"text": "Xpert xác nhận lao ở 1 trong 10 người được xét nghiệm. Họ được điều trị, và người tiếp xúc trong gia đình được khám và điều trị dự phòng.", "end": "Sàng lọc rộng, xác nhận bằng xét nghiệm nhanh, rồi điều trị và bảo vệ người tiếp xúc."}}}
 ```
 
 ```vn
-{"en": "**The national guideline is the document that governs practice here.** Viet Nam's current standard is *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, issued with Decision 162/QĐ-BYT on 19 January 2024. It binds every health worker in public and private facilities alike, and it is the document a reviewer will hold your work against.\n\nTwo numbers from it are worth carrying in your head, both from the second national TB prevalence survey of 2017. Prevalence was highest in people aged 65 and over, at 665 per 100,000. Among men it was 514 per 100,000, **4.2 times** the rate in women. Those two findings are why the guideline names older people and men in a TB-affected household as high-risk groups in their own right, and why a screening programme that ignores them will miss most of the disease it is looking for.", "vi": "**Hướng dẫn quốc gia là văn bản chi phối thực hành tại Việt Nam.** Chuẩn hiện hành là *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định 162/QĐ-BYT ngày 19/01/2024. Văn bản này ràng buộc mọi nhân viên y tế ở cả cơ sở công lập và tư nhân, và cũng là văn bản mà người thẩm định sẽ dùng để đối chiếu công việc của bạn.\n\nCó hai con số nên nhớ, đều lấy từ điều tra dịch tễ lao toàn quốc lần thứ hai năm 2017. Tỷ lệ hiện mắc cao nhất ở nhóm từ 65 tuổi trở lên, 665/100.000 dân. Ở nam giới là 514/100.000 dân, gấp **4,2 lần** nữ giới. Hai phát hiện này lý giải vì sao hướng dẫn xếp người cao tuổi và nam giới trong hộ gia đình có người mắc lao thành nhóm nguy cơ cao riêng, và vì sao một chương trình sàng lọc bỏ qua hai nhóm đó sẽ bỏ sót phần lớn số ca bệnh cần tìm."}
+{"en": "**The national guideline is the document that governs practice here.** Viet Nam's current standard is *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, issued with Decision 162/QĐ-BYT on 19 January 2024. It binds every health worker in public and private facilities alike, and it is the document a reviewer will hold your work against.\n\nTwo numbers from it are worth carrying in your head, both from the second national TB prevalence survey of 2017. Prevalence was highest in people aged 65 and over, at 665 per 100,000. Among men it was 514 per 100,000, **4.2 times** the rate in women. Those two findings are why the guideline names older people and men in a TB-affected household as high-risk groups in their own right, and why a screening programme that ignores them will miss most of the disease it is looking for.", "vi": "**Hướng dẫn quốc gia là văn bản chi phối thực hành tại Việt Nam.** Chuẩn hiện hành là *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định 162/QĐ-BYT ngày 19/01/2024. Văn bản này ràng buộc mọi nhân viên y tế ở cả cơ sở công lập và tư nhân, và cũng là văn bản mà người thẩm định dùng để đối chiếu công việc chuyên môn.\n\nCó hai con số nên nhớ, đều lấy từ điều tra dịch tễ lao toàn quốc lần thứ hai năm 2017. Tỷ lệ hiện mắc cao nhất ở nhóm từ 65 tuổi trở lên, 665/100.000 dân. Ở nam giới là 514/100.000 dân, gấp **4,2 lần** nữ giới. Hai phát hiện này lý giải vì sao hướng dẫn xếp người cao tuổi và nam giới trong hộ gia đình có người mắc lao thành nhóm nguy cơ cao riêng, và vì sao một chương trình sàng lọc bỏ qua hai nhóm đó sẽ bỏ sót phần lớn số ca bệnh cần tìm."}
 ```
 
 ## Ý chính
 
-- Việt Nam là nước có gánh nặng cao về lao và MDR-TB/kháng rifampicin.
-- Nhiều người bệnh lao ở đây không báo cáo triệu chứng, nên sàng lọc bằng X-quang và xét nghiệm phân tử rất quan trọng.
-- Dòng 2 (Bắc Kinh) và Dòng 1 đều phổ biến.
-- ACT3 cho thấy sàng lọc Xpert toàn cộng đồng có thể giảm tỷ lệ hiện mắc.
+- Việt Nam là nước có gánh nặng cao về lao và lao đa kháng/kháng rifampicin.
+- Nhiều người mắc lao tại Việt Nam không có triệu chứng, vì vậy sàng lọc bằng X-quang ngực và xét nghiệm sinh học phân tử giữ vai trò quan trọng.
+- Dòng 2, tức họ Bắc Kinh, và Dòng 1 đều phổ biến tại Việt Nam.
+- Thử nghiệm ACT3 cho thấy sàng lọc bằng Xpert cho toàn cộng đồng có thể làm giảm tỷ lệ hiện mắc.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao sàng lọc bằng triệu chứng bỏ sót nhiều người ở Việt Nam?", "a": "Điều tra cho thấy một tỷ lệ lớn người có lao được xác nhận không có hoặc chỉ có triệu chứng nhẹ (subclinical TB). Họ vẫn có thể lây bệnh."},
+ {"q": "Vì sao sàng lọc bằng triệu chứng bỏ sót nhiều người ở Việt Nam?", "a": "Điều tra cho thấy một tỷ lệ lớn người có lao được xác nhận không có hoặc chỉ có triệu chứng nhẹ (lao cận lâm sàng). Họ vẫn có thể lây bệnh."},
  {"q": "ACT3 đánh giá gì và kết quả ra sao?", "a": "Xét nghiệm Xpert đờm hằng năm cho người lớn toàn cộng đồng, bất kể triệu chứng. Sau 4 năm, tỷ lệ hiện mắc giảm khoảng 44% so với vùng đối chứng."}
 ]
 ```
@@ -61,9 +73,9 @@ Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ qu�
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Điều tra tỷ lệ hiện mắc | Đếm số ca được báo cáo | Điều tra sàng lọc và xét nghiệm một mẫu ngẫu nhiên để đo số người mắc lao tại một thời điểm |
-| Subclinical TB | Không phải lao thật | Lao được xác nhận vi khuẩn học nhưng không báo cáo triệu chứng |
-| phát hiện ca bệnh chủ động | Điều trị hàng loạt | Chủ động tìm người bệnh lao thay vì chờ họ đến khám |
+| Điều tra tỷ lệ hiện mắc | Đếm số ca được báo cáo | Sàng lọc và xét nghiệm một mẫu dân số chọn ngẫu nhiên để đo số người đang mắc lao tại một thời điểm |
+| Lao cận lâm sàng (subclinical TB) | Không phải lao thật | Lao có bằng chứng vi khuẩn học nhưng người bệnh không có triệu chứng |
+| Phát hiện ca bệnh chủ động | Điều trị hàng loạt | Chủ động đi tìm người mắc lao thay vì chờ người bệnh đến khám |
 
 ## Đọc thêm
 

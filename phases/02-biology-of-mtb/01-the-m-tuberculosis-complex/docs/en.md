@@ -36,6 +36,35 @@ Members are separated by **regions of difference (RDs)**: chunks of DNA deleted 
 {"en": "Viet Nam carries two large lineage groups side by side: **Lineage 2 (East-Asian, which includes the Beijing family)** and **Lineage 1 (Indo-Oceanic)**, with Lineage 4 (Euro-American) present but less common. This is not a curiosity of classification. A study of 187 Vietnamese adults with TB meningitis and 237 with uncomplicated pulmonary TB found the Euro-American lineage significantly **less likely to cause meningitis** than other lineages in that population, and reported an interaction between host TLR-2 genotype and the East-Asian/Beijing lineage.\n\nSo in this country the question \"which lineage?\" is not only a typing exercise. It is connected to where the disease goes in the body.", "vi": "Việt Nam cùng lúc mang hai nhóm lineage (dòng) lớn: **Lineage 2 (East-Asian, bao gồm họ Beijing)** và **Lineage 1 (Indo-Oceanic)**, còn Lineage 4 (Euro-American) có mặt nhưng ít gặp hơn. Đây không phải chuyện phân loại cho vui. Một nghiên cứu trên 187 người lớn Việt Nam mắc lao màng não và 237 người mắc lao phổi không biến chứng cho thấy lineage Euro-American **ít gây lao màng não hơn** một cách có ý nghĩa so với các lineage khác trong quần thể đó, và ghi nhận có tương tác giữa kiểu gen TLR-2 của ký chủ với lineage East-Asian/Beijing.\n\nVì vậy ở nước ta, câu hỏi \"lineage nào?\" không chỉ là một bài tập định type. Nó gắn với việc bệnh sẽ đi tới đâu trong cơ thể."}
 ```
 
+### How much zoonotic TB is there, really?
+
+Textbooks mention *M. bovis* in humans and move on. A 2026 systematic review and meta-analysis of 75 studies published between 2002 and 2026 put numbers on it.
+
+| Question | Pooled estimate (95% CI) |
+| --- | --- |
+| *M. bovis* among humans tested | 3.1% (2.1 to 4.3%) |
+| *M. caprae* among humans tested | 6.9% (0.6 to 24.9%) |
+| *M. tuberculosis* found in animals | 4.4% (2.1 to 7.4%) |
+| TB risk with occupational exposure | 17.1% (10.7 to 24.7%) |
+| TB risk with behavioural exposure, such as drinking raw milk | 39.7% (29.0 to 50.8%) |
+
+Two points matter for practice. First, the estimates were comparable across income levels and regions, so a laboratory cannot assume zoonotic TB is only a problem elsewhere. Second, the review assembled molecular evidence of genetically identical MTBC isolates in humans and in animals, which is the strongest evidence that transmission crosses the species boundary rather than two populations being infected separately.
+
+The very wide confidence interval for *M. caprae* reflects few studies, not a precise finding. Read it as "we do not yet know".
+
+*Source: Shah T et al. Cross-species infection of the *Mycobacterium tuberculosis* complex at the human-animal interface: a systematic review and meta-analysis. 2026. [PMID 43143552](https://pubmed.ncbi.nlm.nih.gov/43143552/)*
+
+### Ten human lineages, and where each one sits
+
+The complex now counts ten human-adapted lineages, and their geography is not random ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
+
+- **L4** occurs worldwide. **L1** and **L3** cluster around the Indian Ocean. **L2** dominates East Asia and is also common in regions with a heavy multidrug-resistant burden: Eastern Europe, Central Asia and South Africa.
+- **The other six are African.** L5 and L6, historically called *M. africanum*, occur mainly in West Africa. L7 is almost confined to Ethiopia. L8, L9 and L10, all described recently, come from the Great Lakes region, the Horn of Africa and Central Africa.
+- **Africa is the likely origin.** It is the only continent where all ten lineages occur, it holds the widest *M. bovis* diversity, and the nearest known relatives of the complex, *M. canettii* and the other smooth mycobacteria, are tied to the Horn of Africa. The globally common lineages L1 to L4 were then reintroduced into Africa, L1 to L3 mostly from Asia and L4 from Europe.
+- **The age of the complex is still contested.** Ancient DNA from samples 250 to about 1,000 years old supports an origin under 6,000 years ago. Comparisons with human mitochondrial and Y-chromosome phylogeography support a much longer coevolution. The uncertainty in the molecular clock means the question will stay open until much older samples are recovered.
+
+For Viet Nam this matters because the country sits where L1, L2 and L4 all circulate, so lineage is a variable in local studies rather than a constant.
+
 ## See it in practice
 
 - Molecular tests such as Xpert detect MTBC, not *M. tuberculosis* specifically. Species identification (for example by WGS or specific PCR) matters when *M. bovis* is suspected, because pyrazinamide will not work.

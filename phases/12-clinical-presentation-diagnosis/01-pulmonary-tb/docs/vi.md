@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 "Ho trên hai tuần" là câu mà hầu hết chúng ta đã học. Đó là một câu hỏi sàng lọc hữu ích nhưng là một mô tả bệnh rất kém. Người mắc lao phổi đến khám sau ba ngày ho hoặc sau ba năm ho; có người ho ra máu, có người không ho chút nào; có người gầy và sốt, có người vẫn đi làm bình thường và thấy khỏe. Trong các điều tra tỷ lệ hiện mắc, một tỷ lệ lớn người được phát hiện lao có bằng chứng vi khuẩn học lại trả lời là không có triệu chứng nào khi được hỏi.
 
@@ -97,7 +97,7 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | Ho kéo dài | Định nghĩa của bệnh lao | Một trong nhiều tín hiệu để chỉ định xét nghiệm |
-| Subclinical TB (lao cận lâm sàng) | Nhiễm lao tiềm ẩn | Bệnh có vi khuẩn phát hiện được nhưng người bệnh không kể triệu chứng |
+| Lao cận lâm sàng (subclinical TB) | Nhiễm lao tiềm ẩn | Bệnh có vi khuẩn phát hiện được nhưng người bệnh không kể triệu chứng |
 | Yếu tố nguy cơ | Một ô trong hồ sơ | Một thay đổi xác suất tiền nghiệm, làm đổi cách bạn đọc kết quả |
 | Khám bình thường | Đã loại trừ lao | Một phát hiện thường gặp trong lao phổi đã khẳng định |
 

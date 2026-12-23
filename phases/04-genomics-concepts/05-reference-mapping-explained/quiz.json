@@ -42,7 +42,7 @@
     ],
     "vi": [
      "Không thể lắp ráp bộ gen vi khuẩn",
-     "Mapping cho mọi mẫu cùng hệ tọa độ, nên danh mục đột biến và SNP distance (khoảng cách SNP) mới dùng được",
+     "Mapping cho mọi mẫu cùng hệ tọa độ, nên danh mục đột biến và Khoảng cách SNP (SNP distance) mới dùng được",
      "Assembly chỉ cần long read",
      "Mapping chính xác hơn ở vùng lặp"
     ]

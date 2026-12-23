@@ -1,6 +1,8 @@
-"""Apply the terminology rule to Vietnamese text:
-key scientific terms are kept in English, with the Vietnamese term in parentheses
-at first mention in each file (or each quiz string); later mentions use English only."""
+"""Apply the terminology rule to Vietnamese text: Vietnamese first.
+A familiar term is written in Vietnamese alone. A difficult term is written in
+Vietnamese with the English in parentheses at first mention in each file (or each
+quiz string); later mentions use the Vietnamese alone. The list below holds only
+the difficult terms."""
 import re, glob, json
 
 T = [
@@ -46,13 +48,11 @@ def convert(text, seen):
     for pat, vi, en in PATS:
         def rep(m, vi=vi, en=en):
             orig = m.group(1)
-            upper = orig[0].isupper() and not vi[0].isupper()
-            out_en = cap(en) if upper else en
             if vi not in seen:
                 seen.add(vi)
-                out = f"{out_en} ({orig.lower() if upper else orig})"
+                out = f"{orig} ({en})"
             else:
-                out = out_en
+                out = orig
             holders.append(out)
             return f"\x00{len(holders)-1}\x00"
         text = pat.sub(rep, text)

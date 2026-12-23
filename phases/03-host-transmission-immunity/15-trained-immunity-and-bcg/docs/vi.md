@@ -1,6 +1,6 @@
 # Miễn dịch huấn luyện và BCG
 
-> BCG đã có hàng trăm năm, và chúng ta vẫn đang tìm hiểu cách nó hoạt động.
+> BCG đã được sử dụng hơn một trăm năm, nhưng cơ chế tác dụng của vắc-xin này vẫn đang được nghiên cứu.
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
@@ -9,15 +9,15 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng cao, trong đó có Việt Nam. Vắc-xin này rõ ràng bảo vệ trẻ nhỏ khỏi các thể lao nặng nhất, nhưng thanh thiếu niên và người lớn vẫn mắc lao phổi với tỷ lệ cao. Vì sao mức bảo vệ khác nhau nhiều như vậy, và làm sao để tốt hơn?
+BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng cao, trong đó có Việt Nam. Vắc-xin này bảo vệ rõ rệt trẻ nhỏ khỏi các thể lao nặng, nhưng thanh thiếu niên và người lớn vẫn mắc lao phổi với tỷ lệ cao. Bài học này trình bày vì sao mức bảo vệ khác nhau nhiều như vậy và các hướng cải thiện đang được nghiên cứu.
 
 ## Khái niệm
 
 **BCG bảo vệ chống lại gì.** Một tổng quan hệ thống các thử nghiệm ngẫu nhiên cho thấy BCG bảo vệ mạnh nhất ở trẻ sơ sinh và ở trẻ được xét nghiệm để loại trừ nhiễm hoặc mẫn cảm trước đó, với mức bảo vệ cao chống lao kê và Lao màng não. Mức bảo vệ chống lao phổi khác nhau nhiều giữa các thử nghiệm và thấp hơn ở vĩ độ gần xích đạo và ở người đã mẫn cảm ([Mangtani 2014](https://doi.org/10.1093/cid/cit790)).
 
-**Trained immunity (miễn dịch huấn luyện).** Tế bào miễn dịch bẩm sinh có thể giữ "trí nhớ" lâu dài sau một số kích thích như BCG. Trí nhớ này được lưu dưới dạng epigenetic reprogramming (tái lập trình biểu sinh) và chuyển hóa, không phải thụ thể đặc hiệu kháng nguyên, và khiến tế bào đáp ứng mạnh hơn với lần tiếp xúc sau ([Netea 2020](https://doi.org/10.1038/s41577-020-0285-6)). Ở chuột, BCG đến được tủy xương đã tái lập trình tế bào gốc tạo máu để sinh ra đại thực bào bảo vệ tốt hơn chống vi khuẩn lao ([Kaufmann 2018](https://doi.org/10.1016/j.cell.2017.12.031)).
+**Miễn dịch huấn luyện (trained immunity).** Tế bào miễn dịch bẩm sinh có thể giữ "trí nhớ" lâu dài sau một số kích thích như BCG. Trí nhớ này được lưu dưới dạng tái lập trình biểu sinh (epigenetic reprogramming) và chuyển hóa, không phải thụ thể đặc hiệu kháng nguyên, và khiến tế bào đáp ứng mạnh hơn với lần tiếp xúc sau ([Netea 2020](https://doi.org/10.1038/s41577-020-0285-6)). Ở chuột, BCG đến được tủy xương đã tái lập trình tế bào gốc tạo máu để sinh ra đại thực bào bảo vệ tốt hơn chống vi khuẩn lao ([Kaufmann 2018](https://doi.org/10.1016/j.cell.2017.12.031)).
 
 **Đường tiêm quan trọng.** Ở khỉ rhesus, tiêm BCG tĩnh mạch thay vì trong da tạo ra nhiều tế bào T đặc hiệu kháng nguyên hơn hẳn trong mô phổi, và phần lớn con vật được bảo vệ cao khi bị gây nhiễm sau đó ([Darrah 2020](https://doi.org/10.1038/s41586-019-1817-8)). Đây là phát hiện nghiên cứu về cách đạt được bảo vệ, không phải khuyến cáo tiêm BCG tĩnh mạch cho người.
 
@@ -30,14 +30,28 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 
 ```reveal
 [
- {"q": "Vì sao BCG có thể kém hiệu quả hơn chống lao phổi ở các nước nhiệt đới?", "a": "Một giải thích từ các thử nghiệm là phơi nhiễm trước với environmental mycobacteria (vi khuẩn lao môi trường), có thể che lấp hoặc chặn tác dụng của BCG. Mangtani 2014 thấy hiệu quả thấp hơn ở vĩ độ thấp và ở người đã mẫn cảm."}
+ {"q": "Vì sao BCG có thể kém hiệu quả hơn chống lao phổi ở các nước nhiệt đới?", "a": "Một giải thích từ các thử nghiệm là phơi nhiễm trước với vi khuẩn lao môi trường (environmental mycobacteria), có thể che lấp hoặc chặn tác dụng của BCG. Mangtani 2014 thấy hiệu quả thấp hơn ở vĩ độ thấp và ở người đã mẫn cảm."}
 ]
 ```
+
+### Kết quả của tổng quan hệ thống về tác dụng không đặc hiệu của BCG
+
+Một tổng quan hệ thống năm 2025 tìm kiếm trên MEDLINE và Scopus các cơ chế miễn dịch đứng sau tác dụng dị loại hay tác dụng không đặc hiệu của BCG, tức là khả năng bảo vệ chống lại các tác nhân gây bệnh khác ngoài *M. tuberculosis*. Nghiên cứu sàng lọc 1.032 bản ghi và đưa vào phân tích 67 bản ghi.
+
+Ba kết quả đáng ghi nhớ:
+
+- **Miễn dịch huấn luyện là cách giải thích chính nhưng không phải cách duy nhất.** Các tế bào miễn dịch bẩm sinh, cùng các tế bào gốc và tế bào tiền thân tạo máu sinh ra chúng, trải qua quá trình tái lập trình biểu sinh và chuyển hóa, nhờ đó đáp ứng mạnh hơn với những kích thích về sau không liên quan đến kích thích ban đầu.
+- **Còn có các cơ chế khác tham gia.** Quá trình sinh bạch cầu hạt và miễn dịch thích ứng phản ứng chéo cũng có thể góp phần. Một kết quả được quy cho miễn dịch huấn luyện vẫn có thể có cách giải thích khác.
+- **Cơ chế có thể khác nhau tùy theo tác nhân gây bệnh**, và tác dụng chịu ảnh hưởng của nhiều yếu tố nội sinh lẫn ngoại sinh.
+
+Điểm cuối cùng có ý nghĩa khi diễn giải các thử nghiệm về BCG. Nếu cơ chế thay đổi theo tác nhân gây bệnh, và nếu các yếu tố ký chủ cùng yếu tố môi trường làm thay đổi tác dụng, thì không thể mặc định một tác dụng không đặc hiệu đo được ở quần thể này cũng sẽ xuất hiện ở quần thể khác. Bài tổng quan thảo luận rõ về chất lượng dữ liệu hiện có, và đó là lời nhắc đọc từng kết luận về lợi ích không đặc hiệu của BCG với cùng mức độ thận trọng.
+
+*Nguồn: Torracinta L và cộng sự. Immune mechanisms mediating the heterologous effects of BCG vaccination: a systematic review. 2025. [PMID 40458396](https://pubmed.ncbi.nlm.nih.gov/40458396/)*
 
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Khám phá một granuloma thật, từng tế bào", "note": "Bản đồ hình ảnh đa chỉ dấu của granuloma lao ở người. Bạn có thể di chuyển, phóng to và đổi chỉ dấu ngay trên trình duyệt.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
+{"items": [{"kind": "link", "href": "https://www.cycif.org/data/tuberculosis-granulomas-2022", "title": "Khám phá một u hạt (granuloma) thật, từng tế bào", "note": "Bản đồ hình ảnh đa chỉ dấu của u hạt lao ở người. Bạn có thể di chuyển, phóng to và đổi chỉ dấu ngay trên trình duyệt.", "credit": "CyCIF / Laboratory of Systems Pharmacology, Harvard Medical School"}]}
 ```
 
 - **Lâm sàng.** Có sẹo BCG không loại trừ lao. BCG có thể làm TST dương tính nhưng không ảnh hưởng IGRA (bài 03-07).
@@ -71,7 +85,7 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 | --- | --- | --- |
 | Trained immunity | Trí nhớ miễn dịch bẩm sinh | Tái lập trình chức năng lâu dài của tế bào bẩm sinh sau kích thích như BCG |
 | BCG | Vắc-xin lao | Chủng *M. bovis* sống giảm độc lực, thiếu vùng RD1 |
-| Mẫn cảm | Phơi nhiễm trước | Đáp ứng miễn dịch với environmental mycobacteria có thể làm giảm tác dụng của BCG |
+| Mẫn cảm | Phơi nhiễm trước | Đáp ứng miễn dịch với vi khuẩn lao môi trường có thể làm giảm tác dụng của BCG |
 
 ## Đọc thêm
 

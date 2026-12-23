@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Một người đàn ông nhiễm HIV và mắc lao bắt đầu điều trị kháng virus. CD4 tăng, tải lượng virus giảm, mọi thứ đang tiến triển tốt. Ba tuần sau, hạch của ông sưng to, sốt trở lại, và phim phổi xấu đi. Điều trị không thất bại. Chính hệ miễn dịch mới là thứ đang gây chuyện.
+Một người đàn ông nhiễm HIV và mắc lao bắt đầu điều trị kháng virus. Số lượng tế bào CD4 tăng, tải lượng virus giảm, diễn biến ban đầu thuận lợi. Ba tuần sau, hạch sưng to, sốt trở lại và tổn thương trên phim phổi nặng lên. Đây không phải thất bại điều trị, mà là biểu hiện của chính đáp ứng miễn dịch đang hồi phục.
 
 ## Khái niệm
 
@@ -21,7 +21,7 @@ Một người đàn ông nhiễm HIV và mắc lao bắt đầu điều trị k
 
 **IRIS lao thể lộ diện.** Người bệnh trước đó không biết mình mắc lao. Sau khi bắt đầu điều trị kháng virus, lao xuất hiện, và xuất hiện với mức độ viêm rầm rộ bất thường.
 
-Một tổng quan hệ thống và phân tích gộp trên nhiều loại bệnh tìm thấy IRIS lao ở khoảng 15% số người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus, với tỷ lệ tử vong trong nhóm IRIS vài phần trăm nói chung, nhưng cao hơn nhiều khi có tổn thương thần kinh trung ương.
+Một tổng quan hệ thống và phân tích gộp trên nhiều loại bệnh tìm thấy IRIS lao ở khoảng 15% số người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus, với tỷ lệ tử vong trong nhóm IRIS ở mức vài phần trăm, nhưng cao hơn nhiều khi có tổn thương thần kinh trung ương.
 
 ### Ai có nguy cơ
 
@@ -45,6 +45,30 @@ IRIS là một **chẩn đoán loại trừ**. Trước khi gọi là IRIS, ph�
 4. **Tuân thủ kém** với một trong hai phác đồ.
 
 Sai theo chiều nào cũng có hại: gọi thất bại điều trị là "IRIS" làm chậm điều trị hiệu quả; gọi IRIS là "thất bại" dẫn tới đổi phác đồ không cần thiết, thường là thêm một thuốc đơn lẻ, và như vậy là tạo ra kháng thuốc.
+
+### Phản ứng nghịch lý sau khi đã kết thúc điều trị
+
+Phần lớn tài liệu giảng dạy về phản ứng nghịch lý dừng lại ở thời điểm kết thúc điều trị. Một bài tổng hợp năm 2024 từ 30 nghiên cứu, với **112 ca xác định và 42 ca có thể**, mô tả những gì xảy ra sau đó.
+
+| Nội dung | Số liệu |
+| --- | --- |
+| Tỷ lệ mới mắc trong lao hạch | 3 đến 14% |
+| Tỷ lệ mới mắc trên toàn bộ bệnh lao | 0 đến 2% |
+| Vị trí thường gặp nhất | Lao hạch, sau đó là lao hệ thần kinh trung ương |
+| Thời điểm thường gặp | Trong 6 tháng đầu sau khi kết thúc điều trị |
+| Khoảng thời gian dài nhất đã ghi nhận | 10 năm |
+
+Ba điểm làm thay đổi cách xử trí:
+
+- **Trong lao hạch, phản ứng nghịch lý sau điều trị gặp nhiều hơn tái phát về mặt vi sinh.** Vì vậy, hạch sưng trở lại sau một đợt điều trị đã hoàn thành nhiều khả năng là phản ứng viêm hơn là thất bại của phác đồ.
+- **Tỷ lệ mới mắc không khác nhau theo thời gian điều trị.** Kéo dài phác đồ không phải cách phòng ngừa tình trạng này.
+- **Hai yếu tố nguy cơ nổi bật:** tuổi trẻ hơn tại thời điểm chẩn đoán ban đầu, và tiền sử đã có phản ứng nghịch lý trong quá trình điều trị.
+
+Căn cứ phân biệt là nuôi cấy vi khuẩn lao: kết quả âm tính ủng hộ chẩn đoán phản ứng nghịch lý, và hướng xử trí là thuốc kháng viêm chứ không phải điều trị lao lại từ đầu. Chỉ có bốn báo cáo mô tả phản ứng nghịch lý sau điều trị ở lao phổi hoặc lao màng phổi, nên đây vẫn chủ yếu là vấn đề của lao hạch và lao hệ thần kinh trung ương.
+
+Nội dung này liên quan trực tiếp đến công việc về lao màng não: hệ thần kinh trung ương là vị trí được báo cáo nhiều thứ hai, và cũng là nơi mà việc nhầm phản ứng nghịch lý thành tái phát, hoặc ngược lại, gây hậu quả nặng nề nhất.
+
+*Nguồn: Hermans SM và cộng sự. Post-tuberculosis treatment paradoxical reactions. 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/)*
 
 ## Trong thực tế
 
@@ -73,7 +97,7 @@ Sai theo chiều nào cũng có hại: gọi thất bại điều trị là "IRI
 | --- | --- | --- |
 | Paradoxical IRIS (IRIS thể nghịch lý) | Thất bại điều trị | Lao đã biết xấu đi khi miễn dịch hồi phục, không có vi khuẩn kháng thuốc mới |
 | Unmasking IRIS (IRIS thể lộ diện) | Một nhiễm trùng mới | Lao vốn đã có nhưng chưa được nhận ra, bộc lộ khi viêm quay trở lại |
-| Diagnosis of exclusion (chẩn đoán loại trừ) | Một phỏng đoán | Chẩn đoán chỉ đặt ra sau khi đã chủ động loại trừ những khả năng được nêu rõ |
+| Chẩn đoán loại trừ (Diagnosis of exclusion) | Một phỏng đoán | Chẩn đoán chỉ đặt ra sau khi đã chủ động loại trừ những khả năng được nêu rõ |
 
 ## Đọc thêm
 
@@ -84,6 +108,6 @@ Sai theo chiều nào cũng có hại: gọi thất bại điều trị là "IRI
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Bruchfeld J và cộng sự. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Mave V và cộng sự. Tuberculosis disease among people with HIV: therapeutic advances. *Lancet HIV* 2025. [PMID 40147460](https://pubmed.ncbi.nlm.nih.gov/40147460/) · [DOI](https://doi.org/10.1016/S2352-3018%2825%2900040-2)
 - Sasi S và cộng sự. Adjunctive infliximab for paradoxical reactions and immune reconstitution inflammatory syndrome in central nervous system tuberculosis: a scoping review. *Expert Rev Anti Infect Ther* 2026. [PMID 42961299](https://pubmed.ncbi.nlm.nih.gov/42961299/) · [DOI](https://doi.org/10.1080/14787210.2026.2758349)
 - Hermans SM và cộng sự. Post-tuberculosis treatment paradoxical reactions. *Infection* 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/) · [DOI](https://doi.org/10.1007/s15010-024-02310-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499416/)

@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Miễn dịch bẩm sinh lẽ ra không có trí nhớ. Sách giáo khoa chia rạch ròi như vậy: lympho bào thì nhớ, bạch cầu đơn nhân và đại thực bào thì không. Thế nhưng BCG, một vắc-xin phòng lao, hàng chục năm nay vẫn được ghi nhận gắn với giảm tử vong do mọi nguyên nhân ở trẻ nhỏ, vượt xa mức mà riêng việc phòng lao giải thích được.
 
@@ -17,7 +17,7 @@ Hoặc dịch tễ học sai, hoặc sách giáo khoa sai.
 
 ## Khái niệm
 
-### Trained immunity (miễn dịch huấn luyện)
+### Miễn dịch huấn luyện (trained immunity)
 
 Kleinnijenhuis và cộng sự tiêm BCG cho người lớn khỏe mạnh tình nguyện rồi kích thích tế bào của họ bằng vi khuẩn và nấm không liên quan. Kết quả:
 
@@ -31,7 +31,7 @@ Thí nghiệm cuối cùng mới là thí nghiệm quyết định. Bảo vệ m
 
 ### Đo nó bằng cách nào
 
-Epigenome (hệ ngoại di truyền) là lớp khiến điều này đo được. Các kỹ thuật liên quan:
+Hệ ngoại di truyền (epigenome) là lớp khiến điều này đo được. Các kỹ thuật liên quan:
 
 | Kỹ thuật | Đọc cái gì |
 | --- | --- |
@@ -40,7 +40,7 @@ Epigenome (hệ ngoại di truyền) là lớp khiến điều này đo được
 | Giải trình tự bisulfite, mảng methyl hóa | Methyl hóa DNA, một dấu ổn định hơn |
 | Kích thích lại theo chức năng | Lượng cytokine tạo ra sau một kích thích thứ hai không liên quan: chính là định nghĩa của trạng thái được huấn luyện |
 
-Dòng cuối không phải tùy chọn. Một dấu ngoại di truyền là một giả thuyết; trained immunity là một tuyên bố về **chức năng** nên cần phép đo chức năng.
+Dòng cuối không phải tùy chọn. Một dấu ngoại di truyền là một giả thuyết; miễn dịch huấn luyện là một tuyên bố về **chức năng** nên cần phép đo chức năng.
 
 ### Thí nghiệm thử thách trên người
 
@@ -57,16 +57,16 @@ Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông 
 ```reveal
 [
  {"q": "Vì sao thí nghiệm trên chuột SCID có tính quyết định?", "a": "Chuột SCID không có T cell lẫn B cell, nên mọi bảo vệ do BCG tạo ra chống Candida đều phải đến từ tế bào bẩm sinh. Điều đó loại trừ trí nhớ thích ứng kinh điển làm lời giải thích."},
- {"q": "Vì sao một dấu chromatin chưa đủ làm bằng chứng cho trained immunity?", "a": "Vì trained immunity được định nghĩa theo chức năng, là đáp ứng tăng cường với một kích thích thứ hai không liên quan. Dấu ngoại di truyền là cơ chế đề xuất; không có dữ liệu kích thích lại thì nó chỉ là một tương quan."}
+ {"q": "Vì sao một dấu chromatin chưa đủ làm bằng chứng cho miễn dịch huấn luyện?", "a": "Vì miễn dịch huấn luyện được định nghĩa theo chức năng, là đáp ứng tăng cường với một kích thích thứ hai không liên quan. Dấu ngoại di truyền là cơ chế đề xuất; không có dữ liệu kích thích lại thì nó chỉ là một tương quan."}
 ]
 ```
 
 ## Trong thực tế
 
-- **Phải nêu rõ kích thích thứ hai.** Thí nghiệm trained immunity được định nghĩa bằng một cặp: tác nhân huấn luyện và kích thích lại không liên quan. Bài báo chỉ báo cáo vế đầu là chưa đầy đủ.
+- **Phải nêu rõ kích thích thứ hai.** Thí nghiệm miễn dịch huấn luyện được định nghĩa bằng một cặp: tác nhân huấn luyện và kích thích lại không liên quan. Bài báo chỉ báo cáo vế đầu là chưa đầy đủ.
 - **Chú ý mốc thời gian.** Hiệu ứng đo ở 2 tuần, 3 tháng và 1 năm là những tuyên bố khác nhau. Kleinnijenhuis cho thấy duy trì ít nhất 3 tháng.
-- **Phân biệt trained immunity với dung nạp.** Cùng bộ máy đó có thể tạo ra đáp ứng giảm đi, như trong dung nạp nội độc tố. Hướng của hiệu ứng phụ thuộc vào kích thích và liều.
-- **Vẫn là câu hỏi mở rằng điều này có lợi hay có hại trong chính bệnh lao.** Viêm mạnh hơn không tự động là bảo vệ, như các bài về granuloma và câu chuyện LTA4H ở bài 10-06 đều cho thấy.
+- **Phân biệt miễn dịch huấn luyện với dung nạp.** Cùng bộ máy đó có thể tạo ra đáp ứng giảm đi, như trong dung nạp nội độc tố. Hướng của hiệu ứng phụ thuộc vào kích thích và liều.
+- **Vẫn là câu hỏi mở rằng điều này có lợi hay có hại trong chính bệnh lao.** Viêm mạnh hơn không tự động là bảo vệ, như các bài về u hạt (granuloma) và câu chuyện LTA4H ở bài 10-06 đều cho thấy.
 
 ## Ý chính
 
@@ -80,9 +80,9 @@ Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông 
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Trained immunity (miễn dịch huấn luyện) | Trí nhớ bẩm sinh | Đáp ứng bẩm sinh tăng cường về chức năng với kích thích thứ hai không liên quan, mã hóa bằng ngoại di truyền và chuyển hóa |
+| Miễn dịch huấn luyện (trained immunity) | Trí nhớ bẩm sinh | Đáp ứng bẩm sinh tăng cường về chức năng với kích thích thứ hai không liên quan, mã hóa bằng ngoại di truyền và chuyển hóa |
 | H3K4me3 | Một công tắc ngoại di truyền | Trimethyl hóa histone 3 lysine 4, dấu gắn với promoter đang hoạt động hoặc sẵn sàng hoạt động |
-| Non-specific effects (hiệu ứng không đặc hiệu) | Tác dụng phụ của vắc-xin | Ảnh hưởng của vắc-xin lên các bệnh khác với bệnh nó nhắm tới, ở đây là có lợi |
+| Hiệu ứng không đặc hiệu (Non-specific effects) | Tác dụng phụ của vắc-xin | Ảnh hưởng của vắc-xin lên các bệnh khác với bệnh nó nhắm tới, ở đây là có lợi |
 
 ## Đọc thêm
 

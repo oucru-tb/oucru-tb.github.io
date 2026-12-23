@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Trong một hộ gia đình đông người, nơi ai cũng phơi nhiễm suốt nhiều năm, khoảng một phần năm số người không bao giờ chuyển dương phản ứng tuberculin. Không phải "chưa chuyển". Là không bao giờ. Có điều gì đó khác biệt ở những người này, và một phần được viết trong ADN của họ.
+Trong các hộ gia đình đông người, nơi mọi thành viên đều phơi nhiễm liên tục nhiều năm, khoảng một phần năm số người không bao giờ chuyển dương phản ứng tuberculin. Đây không phải là chuyển dương muộn mà là không chuyển dương. Những người này có đặc điểm sinh học khác biệt, và một phần khác biệt đó nằm trong hệ gen của họ.
 
 ## Khái niệm
 
@@ -21,7 +21,7 @@ Di truyền ký chủ trong bệnh lao hoạt động ở hai quy mô rất khá
 
 **MSMD (Mendelian susceptibility to mycobacterial disease, mẫn cảm kiểu Mendel với bệnh do mycobacteria)** là một nhóm rối loạn bẩm sinh hiếm, trong đó những đứa trẻ vốn khỏe mạnh lại mắc bệnh nặng do các mycobacteria độc lực yếu, kể cả chính BCG và NTM trong môi trường. Các gene liên quan nằm trên cùng một con đường: **tín hiệu IL-12 và interferon-gamma**, gồm *IFNGR1*, *IFNGR2*, *IL12B*, *IL12RB1*, *STAT1*, *IRF8*, *ISG15*, *NEMO* và *CYBB*.
 
-Những đứa trẻ này hiếm, nhưng chúng là bằng chứng mạnh nhất ta có rằng trục IL-12 / IFN-gamma là **thiết yếu** ở người, chứ không chỉ ở chuột. Một đứa trẻ thiếu hoàn toàn IFNGR1 dạy ta về cơ chế nhiều hơn một nghìn nghiên cứu kết hợp.
+Những đứa trẻ này hiếm, nhưng đây là bằng chứng mạnh nhất hiện có cho thấy trục IL-12 và IFN-gamma là **thiết yếu** ở người, chứ không chỉ ở chuột. Một trẻ thiếu hoàn toàn IFNGR1 cung cấp hiểu biết về cơ chế nhiều hơn hàng nghìn nghiên cứu liên kết di truyền cộng lại.
 
 **Hệ quả thực tế:** một trẻ mắc bệnh BCG lan tỏa sau tiêm chủng, hoặc mắc NTM tái đi tái lại mà không nhiễm HIV, cần được tìm MSMD. Và khi đã chẩn đoán, vắc-xin sống là chống chỉ định, với chính trẻ đó và với anh chị em ruột cho đến khi được xét nghiệm.
 
@@ -36,6 +36,23 @@ Các nghiên cứu genome-wide association study (GWAS, nghiên cứu kết hợ
 ```match
 {"prompt": "Ghép mỗi quan sát với mức độ tác động di truyền của nó.", "pairs": [["Bệnh BCG lan tỏa ở một trẻ trông có vẻ khỏe mạnh", "Biến thể hiếm, tác động rất lớn (MSMD)"], ["Một kết quả GWAS với tỷ số chênh 1,2 không lặp lại được", "Biến thể phổ biến, tác động nhỏ"], ["Luôn âm tính với TST dù phơi nhiễm nhiều năm", "Một kiểu hình riêng với các locus riêng"], ["Thiếu hoàn toàn IFNGR1", "Bằng chứng rằng trục IFN-gamma là thiết yếu ở người"], ["Bệnh phổi do NTM tụ lại trong gia đình", "Gợi ý mẫn cảm di truyền, cơ chế chưa rõ"]]}
 ```
+
+### Vì sao đến nay vẫn chưa có thang điểm nguy cơ di truyền cho bệnh lao
+
+Thang điểm nguy cơ đa gene đã được dùng thường quy trong bệnh tim mạch và bệnh chuyển hóa. Một bài tổng quan năm 2025 giải thích vì sao chưa có thang điểm nào như vậy cho bệnh lao.
+
+Cấu trúc di truyền của tính nhạy cảm gồm hai phần. **Các biến thể hiếm có độ thấm cao** gây tính nhạy cảm đơn gene, rõ nhất là biến thể *TYK2* P1104A. Tuy nhiên, phần lớn nguy cơ di truyền đến từ **tác động cộng dồn của nhiều biến thể phổ biến**, mỗi biến thể có ảnh hưởng nhỏ. Đây đúng là tình huống mà thang điểm nguy cơ đa gene được thiết kế để xử lý. Dù vậy, **chưa có thang điểm nguy cơ đa gene nào cho tính nhạy cảm với bệnh lao được thẩm định một cách nhất quán**.
+
+Các trở ngại rất đáng lưu ý, vì đó cũng là những trở ngại của mọi nghiên cứu di truyền về bệnh này:
+
+- **Kiểu hình không đồng nhất.** Khái niệm "bệnh lao" bao gồm cả lao phổi và lao ngoài phổi, cả một phổ mức độ nặng, và những kết cục phụ thuộc vào điều trị. Các ca bệnh được định nghĩa khác nhau không phải cùng một kiểu hình.
+- **Cách định nghĩa nhóm chứng.** Một người có kết quả xét nghiệm âm tính có thể thuộc nhóm resister, cũng có thể chỉ đơn giản là chưa từng phơi nhiễm. Đó là hai bản chất sinh học khác nhau bị gộp vào cùng một nhãn.
+- **Tính đặc thù theo quần thể.** Ký chủ và mầm bệnh đã đồng tiến hóa theo từng khu vực, nên một biến thể có ý nghĩa ở quần thể này có thể không có ý nghĩa ở quần thể khác. Không nên mặc định một thang điểm xây dựng ở nơi khác sẽ áp dụng được cho quần thể người Việt Nam.
+- **Các nghiên cứu liên kết toàn hệ gen trước đây còn thưa và không thống nhất**, với kết quả không lặp lại được.
+
+Cách đọc có ý nghĩa thực hành: khi một bài báo công bố mối liên quan di truyền với bệnh lao, cần xem cách định nghĩa nhóm bệnh, nhóm chứng và quần thể nghiên cứu trước khi xem trị số p.
+
+*Nguồn: Dashian MA và cộng sự. Genetic Susceptibility to Tuberculosis and the Utility of Polygenic Scores in Population Stratification. 2025. [PMID 41096810](https://pubmed.ncbi.nlm.nih.gov/41096810/)*
 
 ## Trong thực tế
 
@@ -63,7 +80,7 @@ Các nghiên cứu genome-wide association study (GWAS, nghiên cứu kết hợ
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
 | MSMD | Một dạng suy giảm miễn dịch | Mẫn cảm kiểu Mendel với bệnh do mycobacteria, các khiếm khuyết đặc hiệu trong tín hiệu IL-12 / IFN-gamma |
-| Resister (người đề kháng) | Người không đổ bệnh | Người vẫn âm tính TST và IGRA dù có bằng chứng phơi nhiễm nặng |
+| Người đề kháng (resister) | Người không đổ bệnh | Người vẫn âm tính TST và IGRA dù có bằng chứng phơi nhiễm nặng |
 | GWAS | Một xét nghiệm di truyền | Nghiên cứu kết hợp toàn hệ gen, tìm các biến thể phổ biến tác động nhỏ |
 
 ## Đọc thêm

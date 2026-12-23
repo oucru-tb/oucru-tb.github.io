@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mười lăm năm nghiên cứu đáp ứng ký chủ đã cho ra hàng trăm dấu ấn ứng viên và không có xét nghiệm lao dựa trên ký chủ nào được dùng thường quy ở bệnh viện tuyến huyện. Khoảng cách giữa một chữ ký trong bài báo và một cartridge ở phòng khám là nơi phần lớn công việc này dừng lại.
 
@@ -71,9 +71,9 @@ pre-test-probability
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Triage test (xét nghiệm phân loại) | Xét nghiệm sàng lọc | Xét nghiệm dùng trước xét nghiệm khẳng định để quyết định ai cần làm tiếp, ưu tiên độ nhạy |
-| Model lock (khóa mô hình) | Chốt phần phân tích | Cố định mọi tham số và ngưỡng trước khi nhìn thấy dữ liệu thẩm định |
-| Platform transfer (chuyển nền tảng) | Chạy trên máy mới | Thiết lập lại thang đo và ngưỡng trên công nghệ sẽ triển khai |
+| Xét nghiệm phân loại (Triage test) | Xét nghiệm sàng lọc | Xét nghiệm dùng trước xét nghiệm khẳng định để quyết định ai cần làm tiếp, ưu tiên độ nhạy |
+| Khóa mô hình (Model lock) | Chốt phần phân tích | Cố định mọi tham số và ngưỡng trước khi nhìn thấy dữ liệu thẩm định |
+| Chuyển nền tảng (Platform transfer) | Chạy trên máy mới | Thiết lập lại thang đo và ngưỡng trên công nghệ sẽ triển khai |
 
 ## Đọc thêm
 

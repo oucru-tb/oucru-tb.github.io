@@ -1,6 +1,6 @@
 # Giải trình tự RNA đơn tế bào trong đáp ứng miễn dịch với lao
 
-> Các granuloma trong cùng một con vật không giống nhau. Chỉ độ phân giải đơn tế bào mới thấy được.
+> Các u hạt (granuloma) trong cùng một con vật không giống nhau. Chỉ độ phân giải đơn tế bào mới thấy được.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức
@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 RNA máu toàn phần cho bạn một giá trị trung bình trên hàng triệu tế bào. Nếu bạch cầu đơn nhân bật một gene lên trong khi T cell tắt chính gene đó đi, giá trị trung bình không thấy gì cả. Và nếu bệnh làm thay đổi tế bào nào có mặt trong máu, giá trị trung bình cũng thay đổi ngay cả khi không tế bào nào đổi cách hoạt động.
 
@@ -30,15 +30,15 @@ Hai hệ quả xuất hiện ngay lập tức:
 
 **Ở phổi, không phải ở máu.** Esaulova và cộng sự phân tích phổi khỉ mắc bệnh hoạt động và nhiễm tiềm ẩn. Bệnh hoạt động có đặc trưng là dòng plasmacytoid tế bào đuôi gai tràn vào, một quần thể đại thực bào đáp ứng interferon và các đáp ứng T cell hoạt hóa. Nhiễm tiềm ẩn có đặc trưng là một **phân nhóm natural killer cell CD27 dương** tích tụ trong phổi, và chính quần thể đó cũng phát hiện được trong máu người nhiễm lao tiềm ẩn. Đó là một cây cầu từ phổi động vật sang xét nghiệm máu ở người.
 
-**Từng granuloma một.** Gideon và cộng sự đi xa hơn và hỏi: cái gì phân biệt một granuloma diệt được vi khuẩn với một granuloma không diệt được, trong cùng một con vật. Họ kết hợp chụp PET-CT, giải trình tự RNA đơn tế bào và đếm vi khuẩn cho từng granuloma riêng lẻ.
+**Từng u hạt một.** Gideon và cộng sự đi xa hơn và hỏi: cái gì phân biệt một u hạt diệt được vi khuẩn với một u hạt không diệt được, trong cùng một con vật. Họ kết hợp chụp PET-CT, giải trình tự RNA đơn tế bào và đếm vi khuẩn cho từng u hạt riêng lẻ.
 
-| Granuloma nơi vi khuẩn tồn tại dai dẳng | Granuloma kiểm soát được vi khuẩn |
+| U hạt nơi vi khuẩn tồn tại dai dẳng | U hạt kiểm soát được vi khuẩn |
 | --- | --- |
 | Mast cell, tế bào nội mô, nguyên bào sợi, tương bào | T cell type 1 và type 17, T cell dạng gốc, T cell gây độc |
 | Miễn dịch type 2 và tín hiệu liền vết thương | Tín hiệu tiền viêm trên nhiều loại tế bào |
 | | Hình thành muộn hơn trong quá trình nhiễm và diệt Mtb hiệu quả hơn |
 
-Đây là kết quả khái niệm quan trọng nhất của lĩnh vực này trong những năm gần đây, và chỉ nhìn thấy được ở độ phân giải đơn tế bào: **các granuloma trong cùng một con vật khác nhau**, nên lấy trung bình trên các granuloma, hay trên cả lá phổi, sẽ che mất đúng thứ bạn muốn hiểu.
+Đây là kết quả khái niệm quan trọng nhất của lĩnh vực này trong những năm gần đây, và chỉ nhìn thấy được ở độ phân giải đơn tế bào: **các u hạt trong cùng một con vật khác nhau**, nên lấy trung bình trên các u hạt, hay trên cả lá phổi, sẽ che mất đúng thứ bạn muốn hiểu.
 
 ```case
 {"title": "Đọc một kết quả đơn tế bào", "steps": [{"text": "Một đồng nghiệp đưa bạn xem UMAP của tế bào máu từ người mắc lao và nhóm chứng, có một cụm lớn hơn hẳn ở nhóm bệnh. Họ kết luận loại tế bào này được lao hoạt hóa. Bạn hỏi gì trước tiên?", "options": [{"label": "Cụm lớn hơn là do có nhiều tế bào loại đó hơn, hay do mỗi tế bào biểu hiện nhiều hơn", "next": 1, "ok": true}, {"label": "Họ có dùng mười nghìn tế bào không", "next": 2}, {"label": "UMAP có dùng đủ số chiều không", "next": 2}]}, {"text": "Đúng. Kích thước cụm trên UMAP phản ánh số lượng tế bào, không phải mức hoạt hóa. Họ kiểm tra công thức máu và thấy nhóm bệnh có số bạch cầu đơn nhân gấp đôi. Điều đó thay đổi gì?", "options": [{"label": "Phát hiện giờ là về thành phần tế bào, và muốn nói hoạt hóa trên từng tế bào thì phải chứng minh trong nội bộ cụm", "next": 3, "ok": true}, {"label": "Không thay đổi gì, kết luận vẫn đứng vững", "next": 2}]}, {"text": "Chưa phải câu hỏi đầu tiên. Số lượng tế bào và biểu hiện trên mỗi tế bào là hai tuyên bố khác nhau, và kích thước cụm UMAP nói về số lượng.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Thành phần và hoạt hóa là hai phát hiện riêng, cả hai đều thú vị, nhưng hàm ý sinh học khác nhau và dẫn tới thí nghiệm tiếp theo khác nhau.", "options": []}]}
@@ -55,7 +55,7 @@ Hai hệ quả xuất hiện ngay lập tức:
 
 - Giải trình tự đơn tế bào thay một giá trị trung bình quần thể bằng hàng nghìn phép đo trên từng tế bào, tách được thành phần tế bào khỏi mức hoạt hóa của mỗi tế bào.
 - Ở phổi khỉ, bệnh hoạt động có plasmacytoid tế bào đuôi gai và đại thực bào đáp ứng interferon; nhiễm tiềm ẩn có phân nhóm NK CD27 dương, cũng tìm thấy trong máu người.
-- Gideon và cộng sự cho thấy các granuloma trong cùng một con vật khác nhau: kiểm soát gắn với T cell type 1, type 17 và T cell gây độc, còn tồn tại dai dẳng gắn với mast cell, nguyên bào sợi và chương trình liền vết thương type 2.
+- Gideon và cộng sự cho thấy các u hạt trong cùng một con vật khác nhau: kiểm soát gắn với T cell type 1, type 17 và T cell gây độc, còn tồn tại dai dẳng gắn với mast cell, nguyên bào sợi và chương trình liền vết thương type 2.
 - Thống kê phải làm giữa các cá thể, không phải giữa các tế bào, và bạch cầu trung tính bị thiếu hụt trong phần lớn dữ liệu đơn tế bào.
 
 ## Thuật ngữ chính
@@ -63,7 +63,7 @@ Hai hệ quả xuất hiện ngay lập tức:
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
 | UMAP | Bản đồ các tế bào | Một phép chiếu hai chiều để nhìn; khoảng cách giữa các cụm ở xa nhau ít mang ý nghĩa |
-| Cluster (cụm) | Một loại tế bào | Một nhóm tế bào có biểu hiện giống nhau, sau đó được con người gán nhãn |
+| Cụm (cluster) | Một loại tế bào | Một nhóm tế bào có biểu hiện giống nhau, sau đó được con người gán nhãn |
 | Pseudobulk | Lấy trung bình làm mất ý nghĩa | Cộng dồn count theo từng loại tế bào và từng người, để đơn vị phân tích là người |
 
 ## Đọc thêm

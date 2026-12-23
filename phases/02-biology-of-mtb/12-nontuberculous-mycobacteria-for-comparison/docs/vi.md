@@ -9,15 +9,15 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Nuôi cấy mọc trực khuẩn kháng acid. Xpert trên cùng bệnh phẩm lại âm tính. Bác sĩ hỏi đây là lao đã điều trị một phần hay là thứ gì khác hẳn. Giải quyết nhanh câu hỏi này sẽ thay đổi toàn bộ những gì xảy ra tiếp theo.
+Nuôi cấy mọc trực khuẩn kháng acid, nhưng Xpert trên cùng bệnh phẩm lại âm tính. Câu hỏi đặt ra là người bệnh mắc lao đã điều trị một phần hay mắc một bệnh khác. Trả lời nhanh câu hỏi này quyết định toàn bộ hướng xử trí tiếp theo.
 
 ## Khái niệm
 
-**Nontuberculous mycobacteria (NTM, vi khuẩn lao không điển hình)**, còn gọi là mycobacteria môi trường, là mọi mycobacterium nằm ngoài MTBC và ngoài *M. leprae*. Đã có hơn 190 loài được mô tả. Chúng sống trong đất, nước tự nhiên, và hệ thống ống nước của bệnh viện lẫn nhà ở.
+**Nontuberculous mycobacteria (NTM, vi khuẩn lao không điển hình)**, còn gọi là mycobacteria môi trường, là mọi mycobacterium nằm ngoài MTBC và ngoài *M. leprae*. Đã có hơn 190 loài được mô tả. Các loài này sống trong đất, nước tự nhiên và hệ thống cấp nước của bệnh viện cũng như nhà ở.
 
-Chúng đáng học trong một khóa về lao vì hai lý do: chúng là thứ hay bị nhầm với lao nhất, và so sánh chúng với *M. tuberculosis* cho thấy đặc điểm nào của bệnh lao thực chất là do "làm một mycobacterium" và đặc điểm nào là do "làm một tác nhân gây bệnh".
+Nhóm vi khuẩn này cần được trình bày trong một khóa học về lao vì hai lý do. Thứ nhất, đây là nhóm hay bị chẩn đoán nhầm với lao nhất. Thứ hai, so sánh chúng với *M. tuberculosis* cho thấy đặc điểm nào của bệnh lao là đặc điểm chung của mycobacteria và đặc điểm nào thuộc về khả năng gây bệnh riêng.
 
 | | MTBC | NTM |
 | --- | --- | --- |
@@ -40,11 +40,25 @@ Một lần cấy NTM dương tính có thể là định cư, có mặt thoáng
 {"prompt": "Ghép mỗi kết quả với cách diễn giải hợp lý nhất.", "pairs": [["Soi AFB dương, Xpert MTB dương", "Lao; bắt đầu điều trị"], ["Cấy AFB dương, Xpert âm, định danh là M. avium", "Có thể là bệnh do NTM; áp dụng đầy đủ tiêu chuẩn"], ["Một lần cấy NTM, không triệu chứng, hình ảnh bình thường", "Nhiều khả năng là định cư hoặc tạp nhiễm"], ["Mọc nhanh trong 3 ngày trên môi trường đặc", "Một NTM mọc nhanh như M. abscessus"], ["Người sống cùng nhà cũng có cùng loài NTM", "Chung nguồn môi trường, không phải lây truyền"]]}
 ```
 
+### NTM trong nguồn nước, kể cả nước của bệnh viện
+
+Một bài tổng quan đa chuyên ngành năm 2025 về mycobacteria không điển hình nêu ba điểm thuộc kiến thức thực hành của phòng xét nghiệm.
+
+**Có khoảng 200 loài.** NTM không phải một nhóm nhỏ. Thuật ngữ này bao gồm mọi loài mycobacteria ngoài phức hợp *M. tuberculosis* và *M. leprae*, và còn được gọi bằng nhiều tên cũ vẫn xuất hiện trong y văn: mycobacteria không điển hình, mycobacteria vô danh, mycobacteria ngoài lao, và mycobacteria môi trường.
+
+**Chúng sống trong nước, kể cả nước máy.** NTM có mặt trong nguồn nước sinh hoạt, trong môi trường nước tự nhiên và trong đất. Các loài được báo cáo nhiều nhất từ nước uống và từ **hệ thống phân phối nước của bệnh viện** là *M. avium*, *M. chelonae*, *M. fortuitum*, *M. gordonae*, *M. kansasii* và *M. xenopi*. Đây chính là lời giải thích trực tiếp cho một vấn đề của phòng xét nghiệm: một chủng NTM mọc từ bệnh phẩm có thể đến từ người bệnh, nhưng cũng có thể đến từ nước dùng trong quá trình xử lý mẫu.
+
+**Bệnh không chỉ xảy ra ở người suy giảm miễn dịch.** NTM được xếp vào nhóm tác nhân gây bệnh cơ hội, nhưng cũng được phát hiện ở người có hệ miễn dịch bình thường. Cả số ca bệnh ở phổi lẫn ngoài phổi đều đang tăng trên toàn cầu.
+
+Về định danh, các đầu dò ADN và kỹ thuật giải trình tự gene cho phép xác định đến loài. Điều này quan trọng vì phác đồ điều trị khác nhau theo loài, và vì riêng *M. gordonae* thường là tạp nhiễm hơn là tác nhân gây bệnh.
+
+*Nguồn: Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: a multidisciplinary review. 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/)*
+
 ## Trong thực tế
 
-- **Đừng bắt đầu điều trị lao chỉ dựa trên soi AFB** ở nơi NTM phổ biến. Hãy khẳng định MTBC bằng một xét nghiệm phân tử nhanh.
-- **Hãy báo cáo loài.** "Phân lập được NTM" không phải câu trả lời để bác sĩ hành động. *M. avium*, *M. kansasii* và *M. abscessus* cần thuốc khác nhau và thời gian điều trị khác nhau.
-- **Coi chừng nước.** Rửa ống soi phế quản bằng nước máy đã gây ra những vụ dịch giả NTM. Nếu nhiều người bệnh cùng mọc một loài NTM, hãy nghĩ tới dụng cụ trước khi nghĩ tới người bệnh.
+- **Không bắt đầu điều trị lao chỉ dựa trên kết quả soi trực khuẩn kháng acid** ở những nơi NTM phổ biến. Cần khẳng định MTBC bằng một xét nghiệm phân tử nhanh.
+- **Cần trả kết quả đến mức loài.** Kết quả "phân lập được NTM" không đủ để bác sĩ ra quyết định điều trị. *M. avium*, *M. kansasii* và *M. abscessus* cần thuốc khác nhau và thời gian điều trị khác nhau.
+- **Chú ý nguồn nước.** Rửa ống soi phế quản bằng nước máy đã gây ra nhiều vụ dịch giả do NTM. Nếu nhiều người bệnh cùng phân lập được một loài NTM, cần nghĩ đến dụng cụ trước khi nghĩ đến người bệnh.
 - **IGRA có thể dương tính với *M. kansasii*, *M. marinum* và *M. szulgai*,** vì các loài này mang gene tương đồng với ESAT-6 và CFP-10.
 
 ## Ý chính
@@ -68,8 +82,8 @@ Một lần cấy NTM dương tính có thể là định cư, có mặt thoáng
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
 | NTM | Lao không điển hình | Mycobacteria môi trường nằm ngoài MTBC, không lây từ người sang người |
-| Rapid grower (loài mọc nhanh) | Lao thể nhanh | NTM tạo khuẩn lạc trong vòng bảy ngày, như *M. abscessus* |
-| Colonisation (định cư) | Nhiễm trùng nhẹ | Có mặt nhưng không gây bệnh; cần đủ tiêu chuẩn trước khi điều trị |
+| Loài mọc nhanh (Rapid grower) | Lao thể nhanh | NTM tạo khuẩn lạc trong vòng bảy ngày, như *M. abscessus* |
+| Định cư (colonisation) | Nhiễm trùng nhẹ | Có mặt nhưng không gây bệnh; cần đủ tiêu chuẩn trước khi điều trị |
 
 ## Đọc thêm
 

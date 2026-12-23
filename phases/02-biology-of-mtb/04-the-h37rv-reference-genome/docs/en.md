@@ -37,6 +37,18 @@ snp-distance
 
 This last point matters at the bench. A deletion in a clinical strain shows up as a region with no coverage. An insertion that H37Rv does not have shows up as nothing at all, unless the pipeline assembles unmapped reads.
 
+### Beyond one reference: the pangenome
+
+If H37Rv is one genome, the **pangenome** is the whole gene repertoire of every sequenced strain of the species. A 2025 review sets out what is known and, just as usefully, what is still argued about.
+
+The core genome, meaning genes present in essentially every strain, has been estimated at anywhere from **1,166 to 3,767 genes**. That is a threefold spread for the same organism. The review traces the spread not to biology but to method: different pipelines (Roary, BPGA, Panaroo), different thresholds for calling a gene core (present in 95% of strains, or in 100%), and different sets of strains.
+
+The same methodological split drives the argument over whether the pangenome is open, meaning new genes keep appearing as more strains are sequenced, or closed. Treat a published core-genome number as a statement about a pipeline and a dataset, not a property of *M. tuberculosis*.
+
+Why this matters at the bench. A pipeline that maps everything to H37Rv and discards the rest can only ever see the part of a clinical strain that H37Rv also has. Pangenome methods are the systematic version of the advice above: find out where the unmapped reads went.
+
+*Source: Negrete-Paz AM et al. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/)*
+
 ## See it in practice
 
 - When a report says "position 761155, C to T", that position is in H37Rv coordinates. Different reference, different number.

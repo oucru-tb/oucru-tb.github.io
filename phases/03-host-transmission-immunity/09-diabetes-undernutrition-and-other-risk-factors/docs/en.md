@@ -44,6 +44,22 @@ Smoking, indoor air pollution from biomass fuel, silica dust, and alcohol all ra
 pre-test-probability
 ```
 
+### Two Cochrane reviews, two numbers, and how certain they are
+
+Risk factors are often quoted as bare multiples. Two 2024 Cochrane prognosis reviews give the numbers together with how much weight each one bears.
+
+**Undernutrition.** 51 cohort studies, over 27 million participants, median follow-up 3.5 years. Undernutrition may increase the risk of TB disease, hazard ratio **2.23** (95% CI 1.83 to 2.72; 23 studies, 2,883,266 participants). Certainty of evidence: **low**, because of moderate risk of bias and inconsistency. Restricted to follow-up under 10 years the estimate is more consistent, hazard ratio 2.02 (95% CI 1.74 to 2.34), certainty **moderate**.
+
+**Diabetes.** 48 cohort studies, over 61 million participants, median follow-up 5 years. Diabetes may increase the risk of TB disease, hazard ratio **1.90** (95% CI 1.51 to 2.40; 10 studies, 11,713,023 participants), certainty **low**. Under 10 years of follow-up, hazard ratio 1.52 (95% CI 1.47 to 1.57), certainty **moderate**. In absolute terms, against a baseline of 129 cases per 100,000, that is **102 more cases per 100,000** (59 to 153 more).
+
+Three things to take from this:
+
+- **Read the prediction interval, not only the confidence interval.** For undernutrition the prediction interval runs from 0.98 to 5.05; for diabetes from 0.83 to 4.39. Both cross 1. A new study in a new population could find no association at all. The pooled estimate describes the studies done so far, not what your district will show.
+- **Absolute numbers change the conversation.** A hazard ratio of 1.90 sounds dramatic; 102 extra cases per 100,000 per year tells a programme manager what screening would actually yield.
+- **Evidence quality is uneven by design.** In the diabetes review only 12 of 48 studies confirmed TB by culture or a WHO-recommended rapid molecular test, and only one study came from the African region, while 19 came from China and 8 from South Korea with overlapping periods.
+
+*Sources: Franco JV et al. Undernutrition as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 38860538](https://pubmed.ncbi.nlm.nih.gov/38860538/) · Franco JV et al. Diabetes as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 39177079](https://pubmed.ncbi.nlm.nih.gov/39177079/)*
+
 ## See it in practice
 
 - **Screen in both directions.** People with TB should be screened for diabetes and HIV; people with diabetes in high-burden settings should be screened for TB symptoms.

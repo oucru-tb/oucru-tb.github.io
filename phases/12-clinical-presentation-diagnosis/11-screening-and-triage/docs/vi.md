@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Chờ người bệnh tự đến với triệu chứng là tìm ra lao muộn. Đến lúc một người đến khám vì ho nhiều tuần, họ đã có khả năng lây trong nhiều tháng rồi.
 
@@ -100,7 +100,7 @@ Phần điều kiện kèm theo rất quan trọng: đây là bối cảnh tỷ 
 | --- | --- | --- |
 | Sàng lọc | Chẩn đoán | Một bước quyết định ai sẽ được xét nghiệm |
 | Xét nghiệm phân loại | Một xét nghiệm chẩn đoán rẻ hơn | Một xét nghiệm sắp xếp hàng chờ cho xét nghiệm khẳng định |
-| Subclinical TB (lao cận lâm sàng) | Lao sớm hoặc lao nhẹ | Bệnh không có triệu chứng được khai báo, nhưng vẫn có thể lây |
+| Lao cận lâm sàng (subclinical TB) | Lao sớm hoặc lao nhẹ | Bệnh không có triệu chứng được khai báo, nhưng vẫn có thể lây |
 | Ngưỡng CAD | Một thuộc tính cố định của phần mềm | Một lựa chọn bạn đưa ra, và phải kiểm tra lại tại chỗ |
 
 ## Đọc thêm

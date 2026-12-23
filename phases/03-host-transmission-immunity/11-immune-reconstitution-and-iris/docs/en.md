@@ -46,6 +46,30 @@ IRIS is a **diagnosis of exclusion**. Before calling it IRIS, rule out:
 
 Getting this wrong in either direction is harmful: calling failure "IRIS" delays effective treatment; calling IRIS "failure" leads to an unnecessary regimen change, often with a single drug added, which creates resistance.
 
+### Paradoxical reactions after treatment has finished
+
+Most teaching about paradoxical reactions stops at the end of treatment. A 2024 synthesis of 30 studies, covering **112 confirmed and 42 possible cases**, describes what happens afterwards.
+
+| Finding | Figure |
+| --- | --- |
+| Incidence in lymph node TB | 3 to 14% |
+| Incidence across all TB | 0 to 2% |
+| Most common site | Lymph node TB, then central nervous system TB |
+| Usual timing | Within the first 6 months after treatment ends |
+| Longest reported interval | 10 years |
+
+Three points change management:
+
+- **In lymph node TB, a post-treatment paradoxical reaction is more common than microbiological relapse.** Recurrent swelling after a completed course is therefore more likely to be inflammation than a failure of the regimen.
+- **Incidence did not differ by length of treatment.** Extending the regimen is not a way to prevent this.
+- **Two risk factors stood out:** younger age at initial diagnosis, and having had a paradoxical reaction during treatment.
+
+The diagnostic pivot is mycobacterial culture: a negative culture supports paradoxical reaction, and management is anti-inflammatory rather than a restart of anti-tuberculosis treatment. Only four reports described pulmonary or pleural post-treatment reactions, so this remains mainly a lymph node and central nervous system problem.
+
+Because this is directly relevant to work on TB meningitis, note that the central nervous system is the second most reported site, where the consequences of treating a paradoxical reaction as relapse, or the reverse, are most serious.
+
+*Source: Hermans SM et al. Post-tuberculosis treatment paradoxical reactions. 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/)*
+
 ## See it in practice
 
 - **Do not stop TB treatment.** Paradoxical IRIS is treated by continuing both regimens.
@@ -84,6 +108,6 @@ Getting this wrong in either direction is harmful: calling failure "IRIS" delays
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Bruchfeld J et al. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Mave V et al. Tuberculosis disease among people with HIV: therapeutic advances. *Lancet HIV* 2025. [PMID 40147460](https://pubmed.ncbi.nlm.nih.gov/40147460/) · [DOI](https://doi.org/10.1016/S2352-3018%2825%2900040-2)
 - Sasi S et al. Adjunctive infliximab for paradoxical reactions and immune reconstitution inflammatory syndrome in central nervous system tuberculosis: a scoping review. *Expert Rev Anti Infect Ther* 2026. [PMID 42961299](https://pubmed.ncbi.nlm.nih.gov/42961299/) · [DOI](https://doi.org/10.1080/14787210.2026.2758349)
 - Hermans SM et al. Post-tuberculosis treatment paradoxical reactions. *Infection* 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/) · [DOI](https://doi.org/10.1007/s15010-024-02310-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11499416/)

@@ -53,14 +53,14 @@ Dùng khối mã có tên `quiz`, `reveal`, `flashcards`, `order`, `match`, `cas
 
 ## Quy tắc thuật ngữ cho phần tiếng Việt
 
-Trong bản tiếng Việt, các thuật ngữ khoa học quan trọng luôn giữ bằng **tiếng Anh**, kèm thuật ngữ tiếng Việt trong ngoặc nếu có.
+Bản tiếng Việt viết **tiếng Việt trước**. Chỉ thêm tiếng Anh trong ngoặc khi thuật ngữ khó hoặc người học sẽ gặp lại nó trong y văn tiếng Anh.
 
-- Lần đầu xuất hiện trong bài: `granuloma (u hạt)`, `alveolar macrophage (đại thực bào phế nang)`, `sensitivity (độ nhạy)`.
-- Các lần sau: chỉ dùng tiếng Anh, ví dụ `granuloma`.
-- Nếu chưa có thuật ngữ tiếng Việt được chấp nhận, chỉ viết tiếng Anh, ví dụ `phagosome`, `cytokine`.
-- Từ viết tắt giữ nguyên: IGRA, MDR-TB, WGS.
-- Từ thông dụng giữ tiếng Việt (bệnh lao, phổi, người bệnh).
-- Câu hỏi trắc nghiệm theo cùng quy tắc, để người học gặp thuật ngữ tiếng Anh ngay cả trước khi đọc bài.
+- Thuật ngữ quen thuộc chỉ viết tiếng Việt: `đột biến`, `nuôi cấy`, `độ nhạy`, `độ đặc hiệu`, `kháng sinh đồ`, `đại thực bào`, `lao màng não`.
+- Thuật ngữ khó, lần đầu xuất hiện trong bài: `lao đa kháng (MDR-TB)`, `u hạt (granuloma)`, `miễn dịch huấn luyện (trained immunity)`, `thử nghiệm không thua kém (non-inferiority trial)`. Các lần sau chỉ viết tiếng Việt.
+- Nếu chưa có thuật ngữ tiếng Việt được chấp nhận, viết tiếng Anh, ví dụ `phagosome`, `cytokine`.
+- Tên thuốc, tên phác đồ và tên tổ chức giữ nguyên: rifampicin, BPaLM, WHO.
+- Ưu tiên thuật ngữ đã có trong hướng dẫn của Bộ Y tế, Chương trình Chống lao quốc gia hoặc giáo trình đại học y.
+- Câu hỏi trắc nghiệm theo cùng quy tắc.
 
 ## Hình minh họa
 

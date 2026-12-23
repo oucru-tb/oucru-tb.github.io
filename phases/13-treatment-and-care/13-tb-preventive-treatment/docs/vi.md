@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Khoảng một phần tư dân số thế giới đã từng nhiễm *M. tuberculosis*. Phần lớn sẽ không bao giờ phát bệnh. Điều trị tất cả là bất khả thi và không cần thiết. Không điều trị ai nghĩa là chấp nhận một ổ chứa vĩnh viễn, từ đó ca bệnh mới xuất hiện trong nhiều thập kỷ.
 
@@ -47,7 +47,7 @@ TST và IGRA xác định tình trạng mẫn cảm miễn dịch, không phải
 
 Người tiếp xúc với ca MDR/RR-TB không thể dùng phác đồ dự phòng nền rifamycin và mong nó hiệu quả. Levofloxacin là lựa chọn, nhưng hãy đọc kỹ các thử nghiệm.
 
-**VQUIN**, thử nghiệm mù đôi có đối chứng giả dược tại Việt Nam, phân ngẫu nhiên 2.041 người tiếp xúc hộ gia đình của ca kháng rifampicin hoặc MDR-TB vào nhóm uống levofloxacin hàng ngày trong sáu tháng hoặc giả dược. Lao được khẳng định xảy ra ở 6 người (0,6%) nhóm levofloxacin và 11 người (1,1%) nhóm giả dược (tỷ số tỷ lệ mới mắc 0,55; KTC 95% 0,19 đến 1,62). **Khác biệt không có ý nghĩa thống kê.** Biến cố bất lợi ở bất kỳ mức độ nào gặp nhiều hơn hẳn ở nhóm levofloxacin (31,9% so với 13,0%), dù biến cố độ 3 hoặc 4 thì tương đương, và không ghi nhận kháng fluoroquinolone mắc phải.
+**VQUIN**, thử nghiệm mù đôi có đối chứng giả dược tại Việt Nam, phân ngẫu nhiên 2.041 người tiếp xúc hộ gia đình của ca kháng rifampicin hoặc lao đa kháng (MDR-TB) vào nhóm uống levofloxacin hàng ngày trong sáu tháng hoặc giả dược. Lao được khẳng định xảy ra ở 6 người (0,6%) nhóm levofloxacin và 11 người (1,1%) nhóm giả dược (tỷ số tỷ lệ mới mắc 0,55; KTC 95% 0,19 đến 1,62). **Khác biệt không có ý nghĩa thống kê.** Biến cố bất lợi ở bất kỳ mức độ nào gặp nhiều hơn hẳn ở nhóm levofloxacin (31,9% so với 13,0%), dù biến cố độ 3 hoặc 4 thì tương đương, và không ghi nhận kháng fluoroquinolone mắc phải.
 
 **TB-CHAMP**, thực hiện ở trẻ em tại khu vực Nam Phi, cũng không đạt ý nghĩa thống kê khi đứng riêng.
 
@@ -60,7 +60,7 @@ Nó không bảo vệ khỏi tái nhiễm. Ở nơi lây truyền mạnh, ngư�
 ## Trong thực tế
 
 ```vn
-{"en": "**VQUIN was run in Viet Nam**, by the National Lung Hospital in Ha Noi, Pham Ngoc Thach Hospital in Ho Chi Minh City and partners, with 2,041 household contacts enrolled. Two things follow for work here. First, the evidence base for preventing MDR-TB in this country was generated in this country, in households like the ones your patients live in. Second, 61 of the 3,948 people screened (1.5%) turned out to have active TB that nobody had diagnosed. Screening the household of an MDR-TB patient finds disease, not only infection: that yield is a reason to do it even leaving preventive treatment aside.", "vi": "**VQUIN được thực hiện tại Việt Nam**, do Bệnh viện Phổi Trung ương ở Hà Nội, Bệnh viện Phạm Ngọc Thạch ở TP. Hồ Chí Minh và các đối tác tiến hành, với 2.041 người tiếp xúc hộ gia đình tham gia. Hai điều rút ra cho công việc ở đây. Thứ nhất, nền bằng chứng về dự phòng MDR-TB cho nước ta được tạo ra ngay tại nước ta, trong những hộ gia đình giống hệt nơi người bệnh của bạn đang sống. Thứ hai, 61 trong 3.948 người được sàng lọc (1,5%) hóa ra đang mắc lao hoạt động mà chưa ai chẩn đoán. Sàng lọc hộ gia đình của một ca MDR-TB tìm ra bệnh chứ không chỉ tìm ra nhiễm: riêng tỷ lệ phát hiện đó đã là lý do để làm, kể cả khi chưa nói tới điều trị dự phòng."}
+{"en": "**VQUIN was run in Viet Nam**, by the National Lung Hospital in Ha Noi, Pham Ngoc Thach Hospital in Ho Chi Minh City and partners, with 2,041 household contacts enrolled. Two things follow for work here. First, the evidence base for preventing MDR-TB in this country was generated in this country, in households like the ones your patients live in. Second, 61 of the 3,948 people screened (1.5%) turned out to have active TB that nobody had diagnosed. Screening the household of an MDR-TB patient finds disease, not only infection: that yield is a reason to do it even leaving preventive treatment aside.", "vi": "**VQUIN được thực hiện tại Việt Nam**, do Bệnh viện Phổi Trung ương ở Hà Nội, Bệnh viện Phạm Ngọc Thạch ở TP. Hồ Chí Minh và các đối tác tiến hành, với 2.041 người tiếp xúc hộ gia đình tham gia. Hai điều rút ra cho công việc ở đây. Thứ nhất, nền bằng chứng về dự phòng lao đa kháng cho nước ta được tạo ra ngay tại nước ta, trong những hộ gia đình giống hệt nơi người bệnh của bạn đang sống. Thứ hai, 61 trong 3.948 người được sàng lọc (1,5%) hóa ra đang mắc lao hoạt động mà chưa ai chẩn đoán. Sàng lọc hộ gia đình của một ca lao đa kháng tìm ra bệnh chứ không chỉ tìm ra nhiễm: riêng tỷ lệ phát hiện đó đã là lý do để làm, kể cả khi chưa nói tới điều trị dự phòng."}
 ```
 
 Một bé trai 3 tuổi sống cùng bà, người đang bị lao phổi AFB dương tính, không kháng rifampicin. Bé khỏe, tăng cân, X-quang ngực bình thường, không triệu chứng.

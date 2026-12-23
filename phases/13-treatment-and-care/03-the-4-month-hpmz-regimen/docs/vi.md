@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Sáu tháng là quãng thời gian dài để uống bốn loại thuốc cho một bệnh mà sau ba tuần người bệnh đã thấy khỏe. Mỗi tháng rút ngắn được an toàn là bớt một tháng tác dụng phụ, bớt lần tái khám, bớt chi phí, và bớt người bỏ dở. Từ những năm 1980 người ta đã tìm cách rút ngắn phác đồ sáu tháng, và suốt ba mươi năm mọi nỗ lực đều thất bại: tỷ lệ tái phát tăng lên.
 
@@ -24,7 +24,7 @@ Phác đồ là **HPMZ**: isoniazid, rifapentine, moxifloxacin và pyrazinamide 
 Hai điểm khác phác đồ chuẩn:
 
 - **Rifapentine thay cho rifampicin.** Rifapentine là một rifamycin có thời gian bán thải dài hơn nhiều và nồng độ phơi nhiễm cao hơn ở liều dùng ở đây. Thuốc uống cùng bữa ăn, nhờ đó hấp thu tăng đáng kể.
-- **Moxifloxacin thay cho ethambutol.** Fluoroquinolone là thuốc thực sự có tác dụng sterilising (diệt khuẩn tồn dư) trong lao, khác với ethambutol vốn chủ yếu để bảo vệ phác đồ khỏi tình huống kháng isoniazid chưa được phát hiện.
+- **Moxifloxacin thay cho ethambutol.** Fluoroquinolone là thuốc thực sự có tác dụng diệt khuẩn tồn dư (sterilising) trong lao, khác với ethambutol vốn chủ yếu để bảo vệ phác đồ khỏi tình huống kháng isoniazid chưa được phát hiện.
 
 ### Thử nghiệm cho thấy gì
 
@@ -49,11 +49,11 @@ Phác đồ được khuyến cáo cho người từ 12 tuổi trở lên bị l
 - lao ngoài phổi, đặc biệt không dùng cho lao hệ thần kinh trung ương, lao xương hoặc khớp;
 - phụ nữ mang thai, vì dữ liệu về rifapentine và moxifloxacin chưa đủ;
 - trẻ dưới 12 tuổi;
-- người bị silicosis (bệnh bụi phổi silic), hoặc kháng bất kỳ thuốc nào trong phác đồ.
+- người bị bệnh bụi phổi silic (silicosis), hoặc kháng bất kỳ thuốc nào trong phác đồ.
 
 ### Trở ngại thực tế
 
-Rào cản không phải là bằng chứng mà là nguồn cung. Rifapentine lâu nay khan hiếm và đắt ngoài một số chương trình, còn moxifloxacin phải được giữ gìn cẩn thận: dùng fluoroquinolone rộng rãi ở hàng một trong bối cảnh kháng sinh đồ chưa phủ tốt sẽ làm tăng nguy cơ kháng fluoroquinolone, một tổn thất nặng cho điều trị MDR-TB.
+Rào cản không phải là bằng chứng mà là nguồn cung. Rifapentine lâu nay khan hiếm và đắt ngoài một số chương trình, còn moxifloxacin phải được giữ gìn cẩn thận: dùng fluoroquinolone rộng rãi ở hàng một trong bối cảnh kháng sinh đồ chưa phủ tốt sẽ làm tăng nguy cơ kháng fluoroquinolone, một tổn thất nặng cho điều trị lao đa kháng (MDR-TB).
 
 ## Trong thực tế
 

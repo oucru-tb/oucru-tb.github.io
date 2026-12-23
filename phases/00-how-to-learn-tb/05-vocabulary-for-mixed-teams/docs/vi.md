@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Trong một buổi họp về lao, chuyên gia tin sinh nói "chúng tôi tìm thấy kháng thuốc", nhà vi sinh nói "chủng này kháng thuốc", còn bác sĩ nói "người bệnh bị lao kháng thuốc". Đó là ba tuyên bố khác nhau, và khoảng cách giữa chúng chính là chỗ người bệnh bị điều trị sai.
+Trong một buổi hội chẩn về lao, chuyên gia tin sinh học nói "chúng tôi phát hiện kháng thuốc", nhà vi sinh nói "chủng này kháng thuốc", còn bác sĩ lâm sàng nói "người bệnh mắc lao kháng thuốc". Đây là ba phát biểu khác nhau về mặt nội dung, và khoảng cách giữa chúng là nơi phát sinh các quyết định điều trị sai.
 
-Cùng một từ nhưng mang nghĩa khác nhau ở ba chuyên ngành. Bài này là một bảng đối chiếu.
+Cùng một thuật ngữ mang nghĩa khác nhau ở ba chuyên ngành. Bài học này trình bày bảng đối chiếu các thuật ngữ đó.
 
 ## Khái niệm
 
@@ -21,7 +21,7 @@ Cùng một từ nhưng mang nghĩa khác nhau ở ba chuyên ngành. Bài này 
 
 | Từ | Với chuyên gia tin sinh | Với nhà vi sinh | Với bác sĩ lâm sàng |
 | --- | --- | --- | --- |
-| **Resistance** (kháng thuốc) | Một biến thể trong gen có liên quan kháng thuốc theo danh mục | Mọc trên critical concentration (nồng độ tới hạn) trong một xét nghiệm đã thẩm định | Người bệnh mà phác đồ sẽ thất bại nếu không đổi |
+| **Resistance** (kháng thuốc) | Một biến thể trong gen có liên quan kháng thuốc theo danh mục | Mọc trên nồng độ tới hạn (critical concentration) trong một xét nghiệm đã thẩm định | Người bệnh mà phác đồ sẽ thất bại nếu không đổi |
 | **Độ nhạy** | Của bộ gọi biến thể: tỷ lệ biến thể thật được tìm thấy | Của xét nghiệm: tỷ lệ ca bệnh thật được phát hiện | Của người bệnh: vi khuẩn còn nhạy, cũng hay bị gọi là "sensitive" |
 | **Coverage** | Độ sâu đọc tại một vị trí | Phương pháp khảo sát được bao nhiêu phần bệnh phẩm | Tỷ lệ quần thể đủ tiêu chuẩn được nhận dịch vụ |
 | **Positive** (dương tính) | Một biến thể được gọi và qua bộ lọc | Mọc, hoặc có tín hiệu được phát hiện | Một chẩn đoán, kèm hệ quả cho một con người |
@@ -33,7 +33,7 @@ Cùng một từ nhưng mang nghĩa khác nhau ở ba chuyên ngành. Bài này 
 
 ### Những từ trông có vẻ kỹ thuật nhưng chưa được chuẩn hóa
 
-- **Mixed infection** (đồng nhiễm nhiều chủng), **heteroresistance** và **within-host diversity** (đa dạng trong cơ thể vật chủ) chồng lấn nhau và được dùng khá tùy tiện. Hãy nói rõ bạn đo được gì: hai lineage trong một bệnh phẩm, hay một biến thể thiểu số ở tần số allele 12%.
+- **Đồng nhiễm nhiều chủng (mixed infection)**, **kháng thuốc hỗn hợp (heteroresistance)** và **đa dạng trong cơ thể vật chủ (within-host diversity)** chồng lấn nhau và được dùng khá tùy tiện. Hãy nói rõ bạn đo được gì: hai lineage trong một bệnh phẩm, hay một biến thể thiểu số ở tần số allele 12%.
 - **Failure** (thất bại) có định nghĩa chương trình của WHO. Đừng dùng tùy tiện cho nghĩa "không khá lên".
 - **Cluster** nghĩa là liên hệ về mặt thống kê trong hệ gen, liên hệ dịch tễ trong điều tra thực địa, và gần nhau về địa lý trong báo cáo giám sát.
 
@@ -42,7 +42,7 @@ Cùng một từ nhưng mang nghĩa khác nhau ở ba chuyên ngành. Bài này 
 Ba thói quen giúp tránh phần lớn sự nhầm lẫn:
 
 1. **Nêu bằng chứng, đừng nêu kết luận.** "Phát hiện đột biến *katG* S315T" thay vì "kháng isoniazid". Vế sau là một diễn giải; hãy nói riêng, kèm cơ sở của nó.
-2. **Nêu phương pháp kèm kết quả.** "Kháng theo MGIT ở critical concentration" và "dự đoán kháng theo danh mục WHO, phiên bản 2" là hai tuyên bố khác nhau với tỷ lệ sai khác nhau.
+2. **Nêu phương pháp kèm kết quả.** "Kháng theo MGIT ở nồng độ tới hạn" và "dự đoán kháng theo danh mục WHO, phiên bản 2" là hai tuyên bố khác nhau với tỷ lệ sai khác nhau.
 3. **Nói ra bạn sẽ làm gì, và để người khác sửa.** "Vậy tôi sẽ coi đây là kháng rifampicin và bắt đầu phác đồ ngắn" sẽ mời nhà vi sinh lên tiếng rằng kết quả cần được khẳng định lại.
 
 ### Sự bất đối xứng đáng nhớ
@@ -53,7 +53,7 @@ Dự đoán **kháng thuốc** từ hệ gen thường đáng tin hơn dự đo�
 
 Một báo cáo giải trình tự ghi: phát hiện *rpoB* L430P; dự đoán kháng rifampicin. Kết quả kiểu hình MGIT ghi rifampicin còn nhạy.
 
-Cả hai đều đúng, và không bên nào là lỗi phòng xét nghiệm. L430P là một trong những đột biến *rpoB* ranh giới, gây kháng mức thấp, thường bị bỏ sót ở critical concentration. Cuộc trao đổi hữu ích không phải là "xét nghiệm nào sai" mà là "người bệnh cần gì", và câu trả lời thường là điều trị như kháng rifampicin. Bài 05-11 bàn sâu về tình huống này.
+Cả hai kết quả đều đúng và không kết quả nào là lỗi phòng xét nghiệm. L430P thuộc nhóm đột biến *rpoB* ranh giới, gây kháng mức thấp và thường bị bỏ sót khi thử ở nồng độ tới hạn. Câu hỏi cần đặt ra không phải là xét nghiệm nào sai, mà là người bệnh cần được điều trị như thế nào. Câu trả lời trong phần lớn trường hợp là điều trị như lao kháng rifampicin. Bài 05-11 bàn sâu về tình huống này.
 
 ## Ý chính
 
@@ -65,7 +65,7 @@ Cả hai đều đúng, và không bên nào là lỗi phòng xét nghiệm. L43
 
 ## Thuật ngữ chính
 
-**Susceptible versus sensitive**, **critical concentration** (nồng độ tới hạn), **allele frequency** (tần số allele), **cluster**, **predicted resistance** (kháng thuốc dự đoán).
+**Phân biệt susceptible và sensitive**, **nồng độ tới hạn**, **tần số allele (allele frequency)**, **cụm (cluster)**, **predicted resistance** (kháng thuốc dự đoán).
 
 
 ## Tự kiểm tra

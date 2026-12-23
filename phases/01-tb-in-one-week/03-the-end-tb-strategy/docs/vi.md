@@ -8,9 +8,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Đề xuất tài trợ, kế hoạch chiến lược quốc gia và đề cương nghiên cứu đều trích dẫn "Chiến lược chấm dứt bệnh lao". Không nắm các mục tiêu và trụ cột của nó, bạn khó đánh giá một dự án có góp phần đạt mục tiêu hay không, hay công việc của mình nằm ở đâu.
+Đề xuất tài trợ, kế hoạch chiến lược quốc gia và đề cương nghiên cứu đều trích dẫn "Chiến lược chấm dứt bệnh lao". Nếu không nắm được mục tiêu và ba trụ cột của chiến lược, người học khó đánh giá một dự án có đóng góp vào mục tiêu chung hay không, và khó xác định vị trí công việc của mình trong chiến lược.
 
 ## Khái niệm
 
@@ -24,7 +24,7 @@
 
 Chiến lược có ba trụ cột:
 
-1. **Chăm sóc và dự phòng lồng ghép, lấy người bệnh làm trung tâm**: chẩn đoán sớm kèm kháng sinh đồ cho mọi người, điều trị cho mọi người bệnh, chăm sóc bệnh đồng mắc như HIV và điều trị dự phòng cho nhóm nguy cơ cao.
+1. **Chăm sóc và dự phòng lồng ghép, lấy người bệnh làm trung tâm**: chẩn đoán sớm kèm kháng sinh đồ cho mọi người bệnh, điều trị cho mọi thể lao, quản lý bệnh đồng mắc như nhiễm HIV, và điều trị dự phòng cho nhóm nguy cơ cao.
 2. **Chính sách mạnh mẽ và hệ thống hỗ trợ**: cam kết chính trị và tài chính, sự tham gia của cộng đồng và y tế tư nhân, bao phủ y tế toàn dân và bảo trợ xã hội.
 3. **Đẩy mạnh nghiên cứu và đổi mới**: chẩn đoán, thuốc, phác đồ và vắc-xin mới.
 
@@ -32,24 +32,40 @@ Chiến lược có ba trụ cột:
 {"prompt": "Ghép mỗi hoạt động với trụ cột tương ứng.", "pairs": [["Điều trị dự phòng cho người tiếp xúc trong gia đình", "Trụ cột 1: chăm sóc và dự phòng"], ["Bảo trợ xã hội để người bệnh không mất thu nhập", "Trụ cột 2: chính sách và hệ thống"], ["Thử nghiệm vắc-xin giai đoạn 3", "Trụ cột 3: nghiên cứu và đổi mới"], ["Xét nghiệm kháng rifampicin cho mọi người bệnh", "Trụ cột 1: chăm sóc và dự phòng"], ["Bắt buộc phòng khám tư báo cáo ca bệnh", "Trụ cột 2: chính sách và hệ thống"]]}
 ```
 
+### Khoảng cách so với mục tiêu, tính bằng con số
+
+Cũng bài tổng quan năm 2026 nói trên đã đối chiếu Chiến lược chấm dứt bệnh lao với kết quả thực tế của năm 2024. Ba khoảng trống xác định khoảng cách đó.
+
+**Khoảng trống phát hiện ca bệnh.** 2,4 triệu trong số 10,7 triệu người mắc lao chưa từng được chẩn đoán hoặc không được báo cáo. Không một chiến lược nào dựa trên việc điều trị người bệnh có thể lấp được khoảng trống gồm những người mà hệ thống y tế chưa từng gặp.
+
+**Khoảng trống điều trị dự phòng.** Điều trị dự phòng tiếp cận được 5,3 triệu người: 58% số người nhiễm HIV thuộc diện chỉ định, nhưng **chỉ 25% số người tiếp xúc hộ gia đình thuộc diện chỉ định**. Người tiếp xúc hộ gia đình lại chính là nhóm dễ xác định nhất, vì ca chỉ điểm cho biết họ là ai.
+
+**Khoảng trống tài chính.** Năm 2024 có 5,9 tỷ đô la Mỹ so với mục tiêu 22 tỷ đô la Mỹ mỗi năm vào năm 2027, tức khoảng 27%. Kinh phí nghiên cứu năm 2023 là 1,2 tỷ đô la Mỹ so với mục tiêu 5 tỷ đô la Mỹ.
+
+Kết luận của nhóm tác giả cần được trình bày thận trọng, vì đó không phải lời kêu gọi quen thuộc về việc cần thêm nghiên cứu khoa học. Các tác giả cho rằng **những công cụ chính sách cần thiết đã có sẵn**: mở rộng điều trị dự phòng, phân cấp chăm sóc về tuyến dưới, củng cố mạng lưới phòng xét nghiệm, bảo vệ hộ gia đình khỏi chi phí y tế thảm họa, và lồng ghép dịch vụ lao vào chăm sóc sức khỏe ban đầu. Điều còn thiếu là quy mô và tính nhất quán của cam kết chính trị để triển khai các công cụ đó trên diện rộng. Vắc-xin và kỹ thuật chẩn đoán mới chỉ tạo ra tác động bền vững ở cấp quần thể **khi được lồng ghép vào một hệ thống y tế vững vàng với nguồn tài chính ổn định**.
+
+Đối với bài học này, đó là cách đọc trung thực về các mục tiêu: chúng không chậm tiến độ chủ yếu vì thiếu công cụ.
+
+*Nguồn: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+
 ## Trong thực tế
 
-- Đến 2025, tỷ suất mới mắc giảm 14% so với 2015, còn xa mốc 50% ([Báo cáo Lao toàn cầu 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
-- **Chi phí thảm họa** là tổng chi phí (y tế, đi lại, mất thu nhập) vượt 20% thu nhập hộ gia đình. Điều tra quốc gia ở nhiều nước cho thấy khoảng một nửa hộ có người bệnh lao vượt ngưỡng này.
+- Đến năm 2025, tỷ suất mới mắc mới giảm 14% so với năm 2015, còn cách xa mốc 50% ([Báo cáo Lao toàn cầu 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
+- **Chi phí thảm họa** là tổng chi phí (y tế, đi lại, mất thu nhập) vượt 20% thu nhập hộ gia đình. Điều tra quốc gia tại nhiều nước cho thấy khoảng một nửa số hộ gia đình có người mắc lao vượt ngưỡng này.
 - Các Hội nghị cấp cao Liên Hợp Quốc về lao năm 2018 và 2023 đặt thêm cam kết về điều trị, dự phòng và tài chính.
 
 ## Ý chính
 
-- Mục tiêu so với 2015: giảm 90% tử vong và 80% tỷ suất mới mắc vào 2030, theo SDG.
-- Không có hộ gia đình chịu chi phí thảm họa là một mục tiêu chính thức: bệnh lao làm nghèo các gia đình.
-- Tiến độ còn rất chậm, vì vậy nghiên cứu (trụ cột 3) là một phần của chiến lược.
+- So với năm 2015, mục tiêu đến năm 2030 là giảm 90% số tử vong và 80% tỷ suất mới mắc, theo Mục tiêu phát triển bền vững của Liên Hợp Quốc.
+- Không hộ gia đình nào phải chịu chi phí thảm họa là một mục tiêu chính thức, vì bệnh lao làm nghèo các gia đình.
+- Tiến độ hiện còn rất chậm. Vì vậy nghiên cứu và đổi mới, tức trụ cột 3, là một phần bắt buộc của chiến lược.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao chiến lược chống lao bao gồm bảo trợ xã hội?", "a": "Chi phí và mất thu nhập làm chậm việc đi khám và khiến người bệnh bỏ điều trị. Bảo vệ hộ gia đình cải thiện kết quả và tự nó là một mục tiêu."},
- {"q": "Chỉ dùng công cụ hiện có có đạt được mục tiêu 2035 không?", "a": "Mô hình của WHO cho thấy là không. Cần vắc-xin mới, chẩn đoán tốt hơn và điều trị ngắn hơn, cùng với bao phủ y tế toàn dân."}
+ {"q": "Vì sao chiến lược chống lao bao gồm bảo trợ xã hội?", "a": "Chi phí điều trị và mất thu nhập làm người bệnh đi khám muộn và bỏ dở điều trị. Bảo vệ hộ gia đình vừa cải thiện kết quả điều trị, vừa là một mục tiêu của chiến lược."},
+ {"q": "Chỉ dùng công cụ hiện có có đạt được mục tiêu 2035 không?", "a": "Mô hình của WHO cho thấy là không đạt được. Cần có vắc-xin mới, kỹ thuật chẩn đoán tốt hơn và phác đồ ngắn hơn, cùng với bao phủ y tế toàn dân."}
 ]
 ```
 
@@ -58,8 +74,8 @@ Chiến lược có ba trụ cột:
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | Chiến lược chấm dứt bệnh lao | Một khẩu hiệu | Chiến lược của WHO (2016 đến 2035) với mục tiêu đo lường được và ba trụ cột |
-| Chi phí thảm họa | Hóa đơn viện phí | Chi phí liên quan đến lao vượt 20% thu nhập hằng năm của hộ |
-| Kháng sinh đồ toàn dân | Chỉ làm cho người nghi MDR-TB (lao đa kháng) | Xét nghiệm tính nhạy cảm thuốc cho mọi người được chẩn đoán lao |
+| Chi phí thảm họa | Hóa đơn viện phí | Tổng chi phí liên quan đến bệnh lao vượt 20% thu nhập hằng năm của hộ gia đình |
+| Kháng sinh đồ toàn dân | Chỉ làm cho người nghi mắc lao đa kháng (MDR-TB) | Làm kháng sinh đồ cho mọi người bệnh được chẩn đoán lao |
 
 ## Đọc thêm
 

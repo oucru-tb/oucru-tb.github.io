@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "Which model lets you watch granuloma formation live?",
-    "vi": "Mô hình nào cho phép quan sát granuloma (u hạt) hình thành trực tiếp?"
+    "vi": "Mô hình nào cho phép quan sát u hạt (granuloma) hình thành trực tiếp?"
    },
    "options": {
     "en": [
@@ -31,7 +31,7 @@
    "stage": "check",
    "q": {
     "en": "What does multiplexed imaging add over standard histology?",
-    "vi": "Multiplexed imaging (hình ảnh đa kênh) bổ sung gì so với mô bệnh học thông thường?"
+    "vi": "Hình ảnh đa kênh (multiplexed imaging) bổ sung gì so với mô bệnh học thông thường?"
    },
    "options": {
     "en": [
@@ -69,14 +69,14 @@
     "vi": [
      "Không phải bệnh thật",
      "Thiên lệch chọn mẫu và chỉ một thời điểm",
-     "Không có granuloma (u hạt)",
+     "Không có u hạt (granuloma)",
      "Không nhuộm được"
     ]
    },
    "answer": 1,
    "explain": {
     "en": "Surgery is done for selected patients.",
-    "vi": "Phẫu thuật chỉ thực hiện ở bệnh nhân chọn lọc."
+    "vi": "Phẫu thuật chỉ thực hiện ở người bệnh chọn lọc."
    }
   },
   {
@@ -93,8 +93,8 @@
      "Are immune to TB"
     ],
     "vi": [
-     "Tạo granuloma hoại tử giống người",
-     "Không tạo granuloma hoại tử giống người",
+     "Tạo u hạt hoại tử giống người",
+     "Không tạo u hạt hoại tử giống người",
      "Không nhiễm được",
      "Miễn dịch với lao"
     ]
@@ -102,7 +102,7 @@
    "answer": 1,
    "explain": {
     "en": "This is why other models are used for granuloma studies.",
-    "vi": "Vì vậy cần các mô hình khác để nghiên cứu granuloma (u hạt)."
+    "vi": "Vì vậy cần các mô hình khác để nghiên cứu u hạt (granuloma)."
    }
   }
  ]

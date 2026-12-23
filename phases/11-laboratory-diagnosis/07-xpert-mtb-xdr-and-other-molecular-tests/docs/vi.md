@@ -9,11 +9,11 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Xpert MTB/RIF Ultra xét nghiệm một thuốc: rifampicin. Với người bệnh được phát hiện lao kháng rifampicin, các câu hỏi tiếp theo đến ngay lập tức. Isoniazid có kháng không? Fluoroquinolone còn dùng được không, khi đó là xương sống của mọi phác đồ hiện đại? Nếu chờ kháng sinh đồ kiểu hình trên nuôi cấy (nuôi cấy), câu trả lời đến sau sáu đến mười tuần, và người bệnh đã dùng một phác đồ chọn trong mù mờ.
 
-Còn một vấn đề âm thầm hơn. **Lao kháng isoniazid nhưng còn nhạy rifampicin** phổ biến trên toàn cầu hơn cả MDR-TB (lao đa kháng), và một test chỉ xét rifampicin thì hoàn toàn không thấy nó.
+Còn một vấn đề âm thầm hơn. **Lao kháng isoniazid nhưng còn nhạy rifampicin** phổ biến trên toàn cầu hơn cả lao đa kháng (MDR-TB), và một test chỉ xét rifampicin thì hoàn toàn không thấy nó.
 
 ## Khái niệm
 
@@ -34,7 +34,7 @@ Hãy chú ý sự ghép đôi trong bảng: vùng promoter *inhA* xuất hiện 
 
 ### Vị trí của nó trong chuỗi xét nghiệm
 
-1. Xpert Ultra (hoặc test nhanh khác) cho mọi người nghi lao: có phải lao không, và rifampicin có kháng không?
+1. Hoặc test nhanh khác (Xpert Ultra) cho mọi người nghi lao: có phải lao không, và rifampicin có kháng không?
 2. Xpert MTB/XDR, tốt nhất là làm phản xạ tự động, khi đã khẳng định lao: tình trạng isoniazid và fluoroquinolone.
 3. Nuôi cấy kèm kháng sinh đồ kiểu hình hoặc giải trình tự cho các thuốc mà hộp test chưa bao phủ, nhất là bedaquiline, linezolid và clofazimine.
 
@@ -97,7 +97,7 @@ Ba thói quen ngăn được hầu hết sai lầm:
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Xpert MTB/XDR | Test xác định có phải XDR-TB hay không | Hộp test báo cáo kháng isoniazid, fluoroquinolone, ethionamide và amikacin |
+| Xpert MTB/XDR | Test xác định có phải lao siêu kháng (XDR-TB) hay không | Hộp test báo cáo kháng isoniazid, fluoroquinolone, ethionamide và amikacin |
 | Xét nghiệm phản xạ | Một xét nghiệm chỉ định thêm sau đó | Xét nghiệm được kích hoạt tự động bởi kết quả đầu tiên, không cần chỉ định lần hai |
 | Kháng chéo | Kháng cả một nhóm thuốc | Kháng một thuốc khác có chung đích tác động hoặc chung con đường hoạt hóa |
 | Không phát hiện đột biến | Nhạy cảm | Không tìm thấy đột biến trong bảng xét; bảng xét có giới hạn |

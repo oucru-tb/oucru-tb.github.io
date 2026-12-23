@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một bệnh viện báo cáo rằng độ nhạy Xpert của họ "đáng thất vọng". Hộp test không có vấn đề, máy đạt mọi kiểm tra, nhân viên được đào tạo. Vấn đề nằm ở khâu trước: một nửa số bệnh phẩm đến phòng xét nghiệm là nước bọt loãng và trong, do người bệnh khạc vào cốc ngay ở hành lang.
 
@@ -24,7 +24,7 @@ Mọi xét nghiệm lao, từ nhuộm soi lâu đời nhất đến máy giải 
 Những quy tắc thực hành làm thay đổi tỷ lệ phát hiện:
 
 - **Hướng dẫn người bệnh.** Một lần làm mẫu ngắn, hai nhịp thở sâu rồi ho từ ngực, cải thiện chất lượng hơn bất kỳ bước đơn lẻ nào khác.
-- **Lấy mẫu ngoài trời hoặc trong không gian riêng có thông khí**, không bao giờ ở khu chờ đông người hay nhà vệ sinh kín. Việc lấy mẫu sinh aerosol (hạt khí dung).
+- **Lấy mẫu ngoài trời hoặc trong không gian riêng có thông khí**, không bao giờ ở khu chờ đông người hay nhà vệ sinh kín. Việc lấy mẫu sinh hạt khí dung.
 - **Mẫu buổi sáng sớm** cho tỷ lệ phát hiện cao hơn, vì dịch tiết đọng lại qua đêm.
 - **Hai mẫu** thường là đủ. Mẫu thứ ba thêm rất ít khi đã dùng xét nghiệm phân tử.
 - **Thể tích**: hướng tới 3 đến 5 mL. Dưới 1 mL, kết quả có ý nghĩa thấp hơn nhiều.

@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một phụ nữ 62 tuổi bị giãn phế quản có ba mẫu đờm mọc trực khuẩn kháng acid. Bà được bắt đầu điều trị lao chuẩn. Sáu tuần sau bà không đỡ, và phòng xét nghiệm tham chiếu báo *Mycobacterium avium* complex. Bà đã uống bốn thuốc lao cho một bệnh mà chúng không điều trị, còn phác đồ bà thực sự cần thì khác, dài hơn và khó hơn.
 
@@ -24,7 +24,7 @@ Khi nuôi cấy mọc, câu hỏi đầu tiên không phải "loài nào" mà l�
 | Phương pháp | Dựa vào | Thời gian | Ghi chú |
 | --- | --- | --- | --- |
 | Test sắc ký miễn dịch MPT64 | Một protein do MTBC tiết ra | 15 phút | Rẻ, đơn giản, dùng rất rộng rãi |
-| Probe phân tử hoặc PCR (kể cả line probe assay) | Các đích ADN đặc hiệu MTBC | Vài giờ | Cũng cho biết một số loài NTM |
+| Probe phân tử hoặc Kể cả line probe assay (PCR) | Các đích ADN đặc hiệu MTBC | Vài giờ | Cũng cho biết một số loài NTM |
 | Đặc điểm mọc và sinh hóa | Tốc độ, sắc tố, tạo thừng, nitrate, niacin | Vài tuần | Phần lớn mang tính lịch sử; quá chậm và dễ sai |
 
 Phân tích gộp các test thương mại dựa trên MPT64 cho thấy độ nhạy và độ đặc hiệu cao khi định danh MTBC từ nuôi cấy, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.

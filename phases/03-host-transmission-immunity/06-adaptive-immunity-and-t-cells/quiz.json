@@ -43,7 +43,7 @@
     "vi": [
      "Kiểm soát bình thường",
      "Bệnh nhanh, tử vong",
-     "Không có granuloma (u hạt) nhưng sống",
+     "Không có u hạt (granuloma) nhưng sống",
      "Loại trừ nhanh hơn"
     ]
    },
@@ -83,7 +83,7 @@
    "stage": "post",
    "q": {
     "en": "Why is blood IFN-γ level not a correlate of protection?",
-    "vi": "Vì sao nồng độ IFN-γ trong máu không phải correlate of protection (chỉ dấu bảo vệ)?"
+    "vi": "Vì sao nồng độ IFN-γ trong máu không phải chỉ dấu bảo vệ (correlate of protection)?"
    },
    "options": {
     "en": [

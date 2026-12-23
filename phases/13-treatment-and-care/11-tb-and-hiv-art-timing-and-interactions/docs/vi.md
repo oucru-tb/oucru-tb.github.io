@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một người vừa có HIV vừa có lao. Bạn có hai phương pháp điều trị hiệu quả và ba vấn đề: chúng tương tác dược lý với nhau, bắt đầu cả hai cùng lúc có thể gây ra hội chứng viêm nguy hiểm, và người bệnh thường đã rất yếu. Câu hỏi là **khi nào bắt đầu thuốc kháng virus (ART)**, và **dùng thuốc kháng virus nào** bên cạnh một rifamycin.
 
@@ -35,7 +35,7 @@ Lao màng não là ngoại lệ có chủ ý, và là ngoại lệ lớn. Đừn
 
 ### IRIS
 
-IRIS (hội chứng viêm phục hồi miễn dịch) là tình trạng nặng lên nghịch thường khi hệ miễn dịch hồi phục: sốt, hạch to lên, thâm nhiễm nặng thêm, tràn dịch mới, thường trong vài tuần đến vài tháng đầu dùng ART. Hay gặp nhất khi CD4 nền thấp và tải lượng lao cao.
+Hội chứng viêm phục hồi miễn dịch (IRIS) là tình trạng nặng lên nghịch thường khi hệ miễn dịch hồi phục: sốt, hạch to lên, thâm nhiễm nặng thêm, tràn dịch mới, thường trong vài tuần đến vài tháng đầu dùng ART. Hay gặp nhất khi CD4 nền thấp và tải lượng lao cao.
 
 Hai quy tắc giúp xử trí được:
 
@@ -87,5 +87,5 @@ Hãy bắt đầu điều trị lao ngay. Bắt đầu ART trong vòng hai tuầ
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Mave V và cộng sự. Tuberculosis disease among people with HIV: therapeutic advances. *Lancet HIV* 2025. [PMID 40147460](https://pubmed.ncbi.nlm.nih.gov/40147460/) · [DOI](https://doi.org/10.1016/S2352-3018%2825%2900040-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316657/)
-- Bruchfeld J và cộng sự. Tuberculosis and HIV Coinfection: Advances and Remaining Concerns. *Cold Spring Harb Perspect Med* 2026. [PMID 41912290](https://pubmed.ncbi.nlm.nih.gov/41912290/) · [DOI](https://doi.org/10.1101/cshperspect.a041807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629468/)
+- Sossen B và cộng sự. Tuberculosis and HIV coinfection: Progress and challenges towards reducing incidence and mortality. *Int J Infect Dis* 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/) · [DOI](https://doi.org/10.1016/j.ijid.2025.107876)
 - Abadie M, Kay A. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/COH.0000000000001003)

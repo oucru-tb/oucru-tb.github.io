@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Phần lớn nghiên cứu đáp ứng ký chủ thất bại là thất bại từ trước khi chạy mẫu đầu tiên. Chúng hỏng ở khâu thiết kế: nhóm bệnh lấy ở một phòng khám còn nhóm chứng lấy ở nơi khác, mẫu để trên bàn những khoảng thời gian khác nhau, hoặc nhóm so sánh là người tình nguyện khỏe mạnh trong khi câu hỏi lâm sàng là về người đang ho.
 
@@ -36,7 +36,7 @@ Dòng thứ ba hàm chứa một lựa chọn thiết kế: với đáp ứng đ
 
 ### Vấn đề lô
 
-Leek và cộng sự cho thấy batch effect (hiệu ứng lô) rất phổ biến trong dữ liệu thông lượng cao và có thể lớn tới mức tạo ra phát hiện hoàn toàn giả khi lô tương quan với kết cục. Kiểu hỏng rất đơn giản: chạy toàn bộ nhóm bệnh vào tháng Ba và toàn bộ nhóm chứng vào tháng Sáu, thì "chữ ký bệnh" một phần chính là chữ ký của tháng Ba.
+Leek và cộng sự cho thấy hiệu ứng lô (batch effect) rất phổ biến trong dữ liệu thông lượng cao và có thể lớn tới mức tạo ra phát hiện hoàn toàn giả khi lô tương quan với kết cục. Kiểu hỏng rất đơn giản: chạy toàn bộ nhóm bệnh vào tháng Ba và toàn bộ nhóm chứng vào tháng Sáu, thì "chữ ký bệnh" một phần chính là chữ ký của tháng Ba.
 
 Các lớp phòng vệ, theo thứ tự mạnh dần:
 
@@ -49,7 +49,7 @@ Hiệu chỉnh bằng tính toán không lấy lại được thông tin mà nhi
 
 ### Cỡ mẫu
 
-Lực thống kê cho nghiên cứu transcriptomics phụ thuộc vào cỡ hiệu ứng và số lượng phép kiểm, chứ không phụ thuộc cảm giác "bao nhiêu bệnh nhân là đủ". Để khám phá, vài chục mẫu mỗi nhóm có thể tìm ra hiệu ứng interferon lớn; để có mô hình dự báo khái quát hóa được thì cần hàng trăm mẫu, ở hơn một điểm nghiên cứu. Mọi chữ ký thất bại khi thẩm định ngoại đều từng có thẩm định nội trông rất ổn.
+Lực thống kê cho nghiên cứu transcriptomics phụ thuộc vào cỡ hiệu ứng và số lượng phép kiểm, chứ không phụ thuộc cảm giác "bao nhiêu người bệnh là đủ". Để khám phá, vài chục mẫu mỗi nhóm có thể tìm ra hiệu ứng interferon lớn; để có mô hình dự báo khái quát hóa được thì cần hàng trăm mẫu, ở hơn một điểm nghiên cứu. Mọi chữ ký thất bại khi thẩm định ngoại đều từng có thẩm định nội trông rất ổn.
 
 ```match
 {"prompt": "Ghép lỗi thiết kế với hậu quả của nó", "pairs": [["Nhóm bệnh và nhóm chứng xử lý ở các tháng khác nhau", "Hiệu ứng lô bị hiểu nhầm thành tín hiệu bệnh"], ["Lấy người khỏe làm nhóm so sánh", "Độ chính xác sụp đổ ở phòng khám thật"], ["Không ghi công thức máu", "Không phân biệt được thành phần tế bào với hoạt hóa tế bào"], ["Chỉ xây dựng từ một điểm nghiên cứu", "Mô hình thất bại khi thẩm định ngoại"]]}
@@ -82,9 +82,9 @@ Lực thống kê cho nghiên cứu transcriptomics phụ thuộc vào cỡ hi�
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Batch effect (hiệu ứng lô) | Nhiễu | Khác biệt hệ thống, không do sinh học, giữa các nhóm mẫu được xử lý cùng nhau |
-| Confounding (gây nhiễu) | Một sai lệch | Một biến liên quan tới cả phơi nhiễm lẫn kết cục, khiến không tách được hai thứ đó |
-| External validation (thẩm định ngoại) | Kiểm tra lại | Kiểm tra mô hình đã cố định, không thay đổi, trên dữ liệu từ điểm nghiên cứu và quần thể khác |
+| Hiệu ứng lô (Batch effect) | Nhiễu | Khác biệt hệ thống, không do sinh học, giữa các nhóm mẫu được xử lý cùng nhau |
+| Gây nhiễu (confounding) | Một sai lệch | Một biến liên quan tới cả phơi nhiễm lẫn kết cục, khiến không tách được hai thứ đó |
+| Thẩm định ngoại (External validation) | Kiểm tra lại | Kiểm tra mô hình đã cố định, không thay đổi, trên dữ liệu từ điểm nghiên cứu và quần thể khác |
 
 ## Đọc thêm
 

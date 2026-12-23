@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Điều trị lao yêu cầu một người đã thấy khỏe sau ba tuần phải tiếp tục uống thuốc nhiều tháng, và một số thuốc sẽ làm họ thấy mệt hơn. biến cố bất lợi là lý do chính khiến người bệnh bỏ điều trị, và bỏ điều trị chính là cách tạo ra kháng thuốc. Vì vậy xử trí tác dụng phụ tốt không phải chuyện dễ chịu hay không; nó là một phần của việc chữa khỏi bệnh.
 
@@ -19,11 +19,11 @@
 
 | Thuốc | Biến cố bất lợi chính | Làm gì |
 | --- | --- | --- |
-| Isoniazid | Viêm gan; peripheral neuropathy (bệnh thần kinh ngoại biên) | Pyridoxine phòng bệnh thần kinh; làm xét nghiệm gan khi có triệu chứng |
+| Isoniazid | Viêm gan; bệnh thần kinh ngoại biên (peripheral neuropathy) | Pyridoxine phòng bệnh thần kinh; làm xét nghiệm gan khi có triệu chứng |
 | Rifampicin | Viêm gan; dịch tiết màu cam; nhiều tương tác thuốc | Dặn trước về màu sắc; rà lại mọi thuốc khác |
 | Pyrazinamide | Viêm gan; đau khớp; tăng acid uric | Đau khớp thường gặp và thường xử trí được; tăng acid uric không triệu chứng thì không cần điều trị |
-| Ethambutol | Optic neuritis (viêm thần kinh thị) | Kiểm tra thị lực và sắc giác lúc ban đầu và khi có triệu chứng; ngừng ngay nếu bị |
-| Linezolid | Myelosuppression (ức chế tủy: thiếu máu, giảm tiểu cầu); bệnh thần kinh ngoại biên và thị giác | Công thức máu hàng tháng; bệnh thần kinh có thể không hồi phục hoàn toàn |
+| Ethambutol | Viêm thần kinh thị (Optic neuritis) | Kiểm tra thị lực và sắc giác lúc ban đầu và khi có triệu chứng; ngừng ngay nếu bị |
+| Linezolid | Ức chế tủy: thiếu máu, giảm tiểu cầu (myelosuppression); bệnh thần kinh ngoại biên và thị giác | Công thức máu hàng tháng; bệnh thần kinh có thể không hồi phục hoàn toàn |
 | Bedaquiline | Kéo dài QT | Điện tâm đồ lúc ban đầu và trong điều trị; chú ý phối hợp thuốc |
 | Delamanid, clofazimine, moxifloxacin | Kéo dài QT | Tác dụng cộng hợp; hãy đếm xem phác đồ có mấy thuốc kéo dài QT |
 | Clofazimine | Sạm da và kết mạc | Hồi phục được nhưng chậm; phải dặn trước, vì điều này gây tổn thương tâm lý thật sự |
@@ -47,7 +47,7 @@ Bedaquiline, delamanid, clofazimine và các fluoroquinolone đều kéo dài kh
 
 ### aDSM: vì sao báo cáo lại quan trọng
 
-aDSM (giám sát và xử trí chủ động an toàn thuốc lao) là khung của WHO để phát hiện, xử trí và báo cáo có hệ thống các biến cố bất lợi nghiêm trọng ở người dùng thuốc và phác đồ lao mới. Khung này tồn tại vì các phác đồ đó được phê duyệt trên dữ liệu an toàn hạn chế, và cách duy nhất để cả ngành biết hồ sơ an toàn thật của chúng là các chương trình phải báo cáo. Một biến cố nghiêm trọng mà bạn xử trí nhưng không báo cáo là một bài học không ai khác nhận được.
+giám sát và xử trí chủ động an toàn thuốc lao (aDSM) là khung của WHO để phát hiện, xử trí và báo cáo có hệ thống các biến cố bất lợi nghiêm trọng ở người dùng thuốc và phác đồ lao mới. Khung này tồn tại vì các phác đồ đó được phê duyệt trên dữ liệu an toàn hạn chế, và cách duy nhất để cả ngành biết hồ sơ an toàn thật của chúng là các chương trình phải báo cáo. Một biến cố nghiêm trọng mà bạn xử trí nhưng không báo cáo là một bài học không ai khác nhận được.
 
 ## Trong thực tế
 

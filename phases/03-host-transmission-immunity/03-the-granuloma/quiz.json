@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "What is a granuloma mainly made of?",
-    "vi": "Granuloma (u hạt) chủ yếu được cấu tạo từ gì?"
+    "vi": "U hạt (granuloma) chủ yếu được cấu tạo từ gì?"
    },
    "options": {
     "en": [
@@ -43,7 +43,7 @@
     "vi": [
      "Ổ Ghon vôi hóa",
      "Hang",
-     "Granuloma (u hạt) không bã đậu",
+     "U hạt (granuloma) không bã đậu",
      "Hạch to"
     ]
    },
@@ -57,7 +57,7 @@
    "stage": "check",
    "q": {
     "en": "Granulomas in the same lung usually…",
-    "vi": "Các granuloma (u hạt) trong cùng một lá phổi thường…"
+    "vi": "Các u hạt (granuloma) trong cùng một lá phổi thường…"
    },
    "options": {
     "en": [
@@ -83,7 +83,7 @@
    "stage": "check",
    "q": {
     "en": "Where in a granuloma are pro-inflammatory signals concentrated?",
-    "vi": "Tín hiệu tiền viêm tập trung ở vùng nào của granuloma (u hạt)?"
+    "vi": "Tín hiệu tiền viêm tập trung ở vùng nào của u hạt (granuloma)?"
    },
    "options": {
     "en": [
@@ -154,7 +154,7 @@
    "answer": 1,
    "explain": {
     "en": "Blocking TNF can reactivate latent infection, often extrapulmonary or disseminated (Keane 2001). In macaques, reactivation happened even though granuloma structure looked like that of controls (Lin 2010).",
-    "vi": "Ức chế TNF có thể làm nhiễm lao tiềm ẩn tái hoạt, thường ngoài phổi hoặc lan tràn (Keane 2001). Trên khỉ, tái hoạt xảy ra dù cấu trúc granuloma vẫn tương tự nhóm chứng (Lin 2010)."
+    "vi": "Ức chế TNF có thể làm nhiễm lao tiềm ẩn tái hoạt, thường ngoài phổi hoặc lan tràn (Keane 2001). Trên khỉ, tái hoạt xảy ra dù cấu trúc u hạt (granuloma) vẫn tương tự nhóm chứng (Lin 2010)."
    }
   }
  ]

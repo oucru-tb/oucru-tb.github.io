@@ -32,6 +32,20 @@ TB is **not** spread by sharing dishes, clothes, bedding or by touching surfaces
 {"prompt": "Which measure works mainly by which mechanism?", "pairs": [["Opening windows or mechanical ventilation", "Dilutes and removes droplet nuclei"], ["Starting effective treatment quickly", "Reduces bacilli released by the source"], ["N95 / FFP2 respirator on a health worker", "Filters inhaled particles"], ["Surgical mask on the coughing patient", "Catches droplets at the source"], ["Upper-room germicidal UV light", "Kills airborne bacilli"]]}
 ```
 
+### How infectious is this patient, and for how long?
+
+A 2025 review gathers the evidence behind isolation decisions, and it splits cleanly into before and after treatment starts.
+
+**Before treatment, bacillary burden predicts transmission.** Sputum smear microscopy, time to positivity in culture and the Xpert MTB/RIF cycle threshold all predict the risk of infecting contacts. Patients with smear-negative disease pose a lower risk than smear-positive patients, and household contacts are more likely to be infected when the index patient has a **lower Xpert cycle threshold**, which means a higher bacterial load. Clinical features help too: cough strength and frequency, and cavitation on chest imaging.
+
+Newer methods may predict better than any of these. **Cough aerosol sampling** and **face mask sampling** detect the bacterium in what the patient actually expels, which is closer to the quantity that matters than what can be scraped onto a slide.
+
+**After treatment starts, smear and culture status are poor predictors of infectiousness.** This is the part that most often surprises. Human-to-guinea-pig transmission studies and clinical studies both suggest that effective treatment produces a **rapid decline in infectiousness regardless of whether the smear or culture has converted**. Early bactericidal activity studies, transcriptomic studies and cough aerosol sampling support the same conclusion.
+
+The practical consequence: a persistently smear-positive result in a patient on an effective regimen is a reason to check adherence and drug susceptibility, but it is weak evidence that the patient is still infecting people. The exact duration of infectiousness after treatment begins is still not settled.
+
+*Source: Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/)*
+
 ## See it in practice
 
 - WHO infection prevention and control guidance combines **administrative controls** (triage, fast-tracking coughing patients, rapid diagnosis), **environmental controls** (ventilation, UV) and **respiratory protection** (respirators for staff, masks for patients).

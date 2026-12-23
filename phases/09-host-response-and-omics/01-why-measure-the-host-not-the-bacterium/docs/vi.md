@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Mọi xét nghiệm trong Giai đoạn 09 đều đi tìm vi khuẩn. Soi tìm nó, nuôi cấy mọc nó, Xpert khuếch đại DNA của nó. Tất cả đều thất bại trong cùng những tình huống: người bệnh không khạc được đờm, vi khuẩn quá ít, bệnh ở ngoài phổi, hoặc người bệnh là trẻ em. Và không xét nghiệm nào nói được rằng một người đang hoàn toàn khỏe mạnh sẽ phát bệnh sau sáu tháng.
 
@@ -23,11 +23,11 @@ Nhiễm trùng là một cuộc đối thoại. Vi khuẩn là một bên nói, 
 
 | Lớp | Đo cái gì | Bệnh phẩm thường dùng |
 | --- | --- | --- |
-| Transcriptome (hệ phiên mã) | Lượng mRNA của hàng nghìn gene | 2,5 mL máu toàn phần trong ống có chất ổn định |
-| Proteome (hệ protein) | Protein lưu hành, từ hàng chục tới hàng nghìn | Huyết thanh hoặc huyết tương |
-| Metabolome (hệ chuyển hóa) | Phân tử nhỏ: lipid, acid amin, đường | Huyết thanh hoặc huyết tương |
+| Hệ phiên mã (transcriptome) | Lượng mRNA của hàng nghìn gene | 2,5 mL máu toàn phần trong ống có chất ổn định |
+| Hệ protein (proteome) | Protein lưu hành, từ hàng chục tới hàng nghìn | Huyết thanh hoặc huyết tương |
+| Hệ chuyển hóa (metabolome) | Phân tử nhỏ: lipid, acid amin, đường | Huyết thanh hoặc huyết tương |
 | Tế bào | Có những tế bào nào, và chúng biểu hiện gì | Máu toàn phần, PBMC, mô |
-| Epigenome (hệ ngoại di truyền) | Dấu chromatin và methyl hóa DNA | Tế bào đã phân lập |
+| Hệ ngoại di truyền (epigenome) | Dấu chromatin và methyl hóa DNA | Tế bào đã phân lập |
 
 ### Ba câu hỏi mà đáp ứng ký chủ trả lời được còn vi khuẩn thì không
 
@@ -53,7 +53,7 @@ Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạn
 ```reveal
 [
  {"q": "Vì sao xét nghiệm đáp ứng ký chủ vẫn chạy được ở người đờm soi âm, cấy âm?", "a": "Vì nó hoàn toàn không đo vi khuẩn. Một lượng nhỏ vi khuẩn vẫn có thể tạo ra đáp ứng miễn dịch lớn và đo được, nên tín hiệu không phụ thuộc vào tải lượng vi khuẩn trong bệnh phẩm."},
- {"q": "Chữ ký của Berry do bạch cầu trung tính dẫn dắt. Vì sao điều đó gây bất ngờ?", "a": "Miễn dịch học lao vốn tập trung vào T cell và đại thực bào. Việc tín hiệu trong máu chủ yếu là các gene cảm ứng interferon biểu hiện ở bạch cầu trung tính cho thấy tín hiệu lưu hành phản ánh một ngăn khác với granuloma."}
+ {"q": "Chữ ký của Berry do bạch cầu trung tính dẫn dắt. Vì sao điều đó gây bất ngờ?", "a": "Miễn dịch học lao vốn tập trung vào T cell và đại thực bào. Việc tín hiệu trong máu chủ yếu là các gene cảm ứng interferon biểu hiện ở bạch cầu trung tính cho thấy tín hiệu lưu hành phản ánh một ngăn khác với u hạt (granuloma)."}
 ]
 ```
 
@@ -68,9 +68,9 @@ Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạn
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Host response (đáp ứng ký chủ) | Hệ miễn dịch chống trả | Mọi thay đổi đo được ở phân tử hoặc tế bào của ký chủ do nhiễm trùng gây ra |
-| Signature (chữ ký) | Một danh sách gene | Một tập phép đo xác định, cộng với quy tắc gộp chúng thành một điểm số |
-| Transcriptome (hệ phiên mã) | Gene nào đang bật | Lượng RNA transcript tại một thời điểm trong một mẫu |
+| Đáp ứng ký chủ (Host response) | Hệ miễn dịch chống trả | Mọi thay đổi đo được ở phân tử hoặc tế bào của ký chủ do nhiễm trùng gây ra |
+| Chữ ký (signature) | Một danh sách gene | Một tập phép đo xác định, cộng với quy tắc gộp chúng thành một điểm số |
+| Hệ phiên mã (transcriptome) | Gene nào đang bật | Lượng RNA transcript tại một thời điểm trong một mẫu |
 
 ## Đọc thêm
 

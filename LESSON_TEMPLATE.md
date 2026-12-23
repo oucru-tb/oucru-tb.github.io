@@ -85,14 +85,14 @@ In a `case`, a choice with `next` moves on. A choice with only `feedback` shows 
 
 ## Terminology rule for Vietnamese text
 
-In the Vietnamese version, key scientific terms always stay in **English**, followed by the Vietnamese term in brackets when one exists.
+Vietnamese text leads with **Vietnamese**. English goes in brackets only for a difficult term, or one the learner will meet again in the English literature.
 
-- First mention in a lesson: `granuloma (u hạt)`, `alveolar macrophage (đại thực bào phế nang)`, `sensitivity (độ nhạy)`.
-- Later mentions: the English term only, e.g. `granuloma`.
-- If there is no accepted Vietnamese term, write the English term alone, e.g. `phagosome`, `cytokine`.
-- Abbreviations stay as they are: IGRA, MDR-TB, WGS.
-- Everyday words stay in Vietnamese (bệnh lao, phổi, người bệnh).
-- Quiz questions follow the same rule, so a learner meets the English term even before reading the lesson.
+- A familiar term is written in Vietnamese alone: `đột biến`, `nuôi cấy`, `độ nhạy`, `độ đặc hiệu`, `kháng sinh đồ`, `đại thực bào`.
+- A difficult term carries the English in brackets at first mention: `lao đa kháng (MDR-TB)`, `u hạt (granuloma)`, `miễn dịch huấn luyện (trained immunity)`. Later mentions use the Vietnamese alone.
+- If there is no accepted Vietnamese term, write the English alone, e.g. `phagosome`, `cytokine`.
+- Drug names, regimen names and organisation names stay as they are: rifampicin, BPaLM, WHO.
+- Prefer the wording used by the Ministry of Health, the National TB Programme or Vietnamese medical textbooks.
+- Quiz questions follow the same rule.
 
 ## Figures
 

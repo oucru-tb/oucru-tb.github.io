@@ -20,7 +20,7 @@ Một người vào quy trình chẩn đoán qua **bất kỳ** cửa nào sau �
 | Nuôi cấy | Ưu tiên môi trường lỏng (MGIT) hơn LJ. Tiêu chuẩn vàng. Làm được với mọi bệnh phẩm trừ máu |
 | Xpert Ultra "trace" | Tính là bằng chứng vi khuẩn ở **trẻ em, người nhiễm HIV, bệnh phẩm ngoài phổi** |
 | TB-LAMP, TRC Ready | Chỉ phát hiện vi khuẩn lao, **không** cho biết kháng rifampicin |
-| Kháng thuốc hàng hai | Xpert MTB/XDR, LPA hàng một và hàng hai, NAAT độ phức tạp cao (gồm PZA), giải trình tự có chủ đích, giải trình tự toàn bộ hệ gen |
+| Kháng thuốc hàng hai | Xpert MTB/XDR, LPA hàng một và hàng hai, NAAT độ phức tạp gồm PZA (cao), giải trình tự có chủ đích, giải trình tự toàn bộ hệ gen |
 | Kháng sinh đồ kiểu hình | Hàng một, hàng hai, INH liều cao, PZA, và Bdq, Lzd, Cfz, Dlm, Pa trên môi trường lỏng. Kết quả với **ethambutol có độ tin cậy thấp** |
 | LF-LAM nước tiểu | Cho người nhiễm HIV, chỉ định riêng cho nội trú và ngoại trú |
 | CRP ở người nhiễm HIV | Trên 5 mg/L tính là sàng lọc triệu chứng lao dương tính |

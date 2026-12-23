@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Chương trình ghi một người là "khỏi" và đóng hồ sơ. Nhưng một tổng quan hệ thống về theo dõi dài hạn cho thấy người từng điều trị lao có tỷ lệ tử vong do mọi nguyên nhân cao hơn đáng kể trong nhiều năm sau đó so với người tương đồng chưa từng mắc lao. Nhiều người trong số họ khó thở, nhiều người bị giãn phế quản, và một số sẽ nhập viện lặp đi lặp lại.
 
@@ -24,7 +24,7 @@ Nó không phải một bệnh duy nhất. Các kiểu thường gặp:
 - **Tắc nghẽn**, giống COPD, do viêm và tái cấu trúc đường thở; gặp ở một tỷ lệ đáng kể người sống sót.
 - **Hạn chế**, do xơ hóa và mất thể tích phổi, đôi khi nặng sau tổn thương lan rộng.
 - **Giãn phế quản**, với khạc đờm mạn tính và nhiễm trùng tái diễn.
-- **Hang tồn dư**, có thể bị *Aspergillus* cư trú, gây chronic pulmonary aspergillosis (nấm phổi mạn tính) — một nguyên nhân ho ra máu ở người "đã khỏi" và thường bị nhầm là lao tái phát.
+- **Hang tồn dư**, có thể bị *Aspergillus* cư trú, gây nấm phổi mạn tính (chronic pulmonary aspergillosis) — một nguyên nhân ho ra máu ở người "đã khỏi" và thường bị nhầm là lao tái phát.
 - **Tăng áp phổi và tâm phế mạn** ở những lá phổi tổn thương nặng nhất.
 
 ### Phổ biến và nghiêm trọng đến đâu
@@ -39,7 +39,7 @@ Chưa có gói chăm sóc sau lao nào được chứng minh bằng thử nghi�
 
 - **Đánh giá vào cuối đợt điều trị**: triệu chứng, khả năng gắng sức, độ bão hòa oxy, và hô hấp ký nơi có điều kiện.
 - **Điều trị những gì điều trị được**: thuốc giãn phế quản cho tắc nghẽn có hồi phục, phục hồi chức năng hô hấp nơi có, dẫn lưu đờm cho giãn phế quản, tiêm chủng, cai thuốc lá.
-- **Khảo sát ho ra máu cho đúng.** Ở người đã điều trị, hãy nghĩ tới aspergilloma (u nấm), giãn phế quản và lao tái phát, theo thứ tự tần suất tùy bối cảnh. Đừng chỉ dựa vào một xét nghiệm phân tử dương tính để điều trị lại: DNA tồn tại rất lâu.
+- **Khảo sát ho ra máu cho đúng.** Ở người đã điều trị, hãy nghĩ tới u nấm (aspergilloma), giãn phế quản và lao tái phát, theo thứ tự tần suất tùy bối cảnh. Đừng chỉ dựa vào một xét nghiệm phân tử dương tính để điều trị lại: DNA tồn tại rất lâu.
 - **Nói trước với người bệnh điều gì sẽ xảy ra.** Nhiều người nghĩ rằng đã khỏi thì phải thấy bình thường, và tự trách mình khi không được như vậy.
 
 ### Điều này có ý nghĩa gì với cả ngành

@@ -9,9 +9,9 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
-Trước thời Xpert, một phòng xét nghiệm tham chiếu muốn có kết quả kháng thuốc trong vài ngày thay vì vài tháng chỉ có một lựa chọn thực tế: line probe assay (xét nghiệm lai đầu dò trên thanh). Nhiều phòng xét nghiệm vẫn còn dùng, và có lý do chính đáng. Một LPA báo cáo nhiều gen cùng lúc trên một thanh bạn nhìn thấy được, bao phủ cả isoniazid và rifampicin, còn bản hàng hai bao phủ fluoroquinolone và thuốc tiêm. Nhưng LPA cũng là test hay bị đọc sai nhất, vì câu trả lời là một kiểu hình các vạch và việc đọc một phần dựa vào mắt.
+Trước thời Xpert, một phòng xét nghiệm tham chiếu muốn có kết quả kháng thuốc trong vài ngày thay vì vài tháng chỉ có một lựa chọn thực tế: xét nghiệm lai đầu dò trên thanh (line probe assay). Nhiều phòng xét nghiệm vẫn còn dùng, và có lý do chính đáng. Một LPA báo cáo nhiều gen cùng lúc trên một thanh bạn nhìn thấy được, bao phủ cả isoniazid và rifampicin, còn bản hàng hai bao phủ fluoroquinolone và thuốc tiêm. Nhưng LPA cũng là test hay bị đọc sai nhất, vì câu trả lời là một kiểu hình các vạch và việc đọc một phần dựa vào mắt.
 
 ## Khái niệm
 
@@ -19,7 +19,7 @@ Trước thời Xpert, một phòng xét nghiệm tham chiếu muốn có kết 
 
 1. Tách ADN từ bệnh phẩm nhuộm soi dương tính hoặc từ chủng đã nuôi cấy.
 2. PCR đa mồi khuếch đại các vùng đích, với mồi gắn biotin.
-3. Sản phẩm khuếch đại được lai với một thanh nitrocellulose mang các probe (đầu dò) cố định.
+3. Sản phẩm khuếch đại được lai với một thanh nitrocellulose mang các đầu dò (probe) cố định.
 4. Phản ứng tạo màu biến các probe đã gắn thành những vạch nhìn thấy được.
 
 Mỗi thanh có hai loại probe:

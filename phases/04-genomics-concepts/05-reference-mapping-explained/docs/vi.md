@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Giải trình tự tạo ra hàng triệu mảnh ngắn theo thứ tự ngẫu nhiên, từ một bộ gen đã bị phá vỡ. Muốn dựng lại một câu trả lời dùng được thì phải quyết định, với từng mảnh, nó đến từ chỗ nào trong bộ gen.
 
@@ -21,13 +21,13 @@ Có hai cách: so từng read với một bộ gen đã biết (**mapping**, gi�
 
 Bộ gen tham chiếu H37Rv dài 4.411.532 base đã biết trình tự. Mapping lấy từng read và tìm chỗ trong trình tự đó mà nó khớp nhất, cho phép vài điểm lệch và khoảng trống nhỏ.
 
-Mỗi lần gióng đi kèm một điểm **mapping quality (chất lượng gióng)**, trả lời một câu hỏi khác với chất lượng khớp. Chất lượng khớp hỏi "read này khớp ở đây tốt đến đâu?". Chất lượng gióng hỏi "tôi chắc đến đâu rằng *chỗ này* mới là chỗ đúng, chứ không phải chỗ khác?".
+Mỗi lần gióng đi kèm một điểm **chất lượng gióng (mapping quality)**, trả lời một câu hỏi khác với chất lượng khớp. Chất lượng khớp hỏi "read này khớp ở đây tốt đến đâu?". Chất lượng gióng hỏi "tôi chắc đến đâu rằng *chỗ này* mới là chỗ đúng, chứ không phải chỗ khác?".
 
 Một read khớp hoàn hảo ở ba chỗ khác nhau có chất lượng khớp xuất sắc và chất lượng gióng rất tệ. Phân biệt này làm phần lớn công việc trong phân tích *M. tuberculosis*, vì các vùng lặp.
 
 ### Vì sao dùng mapping mà không dùng assembly
 
-| | **Mapping (gióng)** | **De novo assembly (lắp ráp từ đầu)** |
+| | **Gióng (mapping)** | **Lắp ráp từ đầu (De novo assembly)** |
 | --- | --- | --- |
 | Cần bộ gen tham chiếu | có | không |
 | Tìm được trình tự mới | không | có |
@@ -35,13 +35,13 @@ Một read khớp hoàn hảo ở ba chỗ khác nhau có chất lượng khớp
 | Tọa độ | so sánh trực tiếp được giữa các mẫu | phải thêm bước mới so sánh được |
 | Chuẩn cho lao lâm sàng | có | không |
 
-Ưu thế quyết định nằm ở dòng cuối. Vì mọi chủng đều được gióng vào cùng một bộ gen tham chiếu, vị trí 761.155 mang cùng một ý nghĩa ở mọi mẫu, và đó là điều làm cho một danh mục đột biến dùng chung và việc so SNP distance (khoảng cách SNP) trở nên khả thi.
+Ưu thế quyết định nằm ở dòng cuối. Vì mọi chủng đều được gióng vào cùng một bộ gen tham chiếu, vị trí 761.155 mang cùng một ý nghĩa ở mọi mẫu, và đó là điều làm cho một danh mục đột biến dùng chung và việc so khoảng cách SNP (SNP distance) trở nên khả thi.
 
 ### Bộ gen tham chiếu không phải một cái thước trung lập
 
 H37Rv là chủng phòng thí nghiệm thuộc lineage 4, phân lập năm 1905 và được giải trình tự năm 1998. Mọi chủng trên thế giới đều được so với nó.
 
-Điều này tạo ra **reference bias (thiên lệch tham chiếu)**: read mang biến thể khớp với bộ gen tham chiếu kém hơn read mang allele tham chiếu, nên tại một vị trí biến thể, read mang biến thể dễ bị loại hơn một chút. Hiệu ứng này nhỏ với thay thế đơn base và đáng kể với thêm/mất base.
+Điều này tạo ra **thiên lệch tham chiếu (reference bias)**: read mang biến thể khớp với bộ gen tham chiếu kém hơn read mang allele tham chiếu, nên tại một vị trí biến thể, read mang biến thể dễ bị loại hơn một chút. Hiệu ứng này nhỏ với thay thế đơn base và đáng kể với thêm/mất base.
 
 Đó cũng là lý do chủng lineage 4 gióng tốt hơn một chút so với lineage 1 hay lineage 5 và 6, vốn xa H37Rv hơn. Marin và cộng sự đã ghi nhận việc xa bộ gen tham chiếu làm giảm độ nhạy như thế nào.
 
@@ -92,8 +92,8 @@ Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột nh
 ## Thuật ngữ chính
 
 - **Hệ gen tham chiếu (bộ gen tham chiếu)** — trình tự đã biết để đặt read lên; với *M. tuberculosis* là H37Rv.
-- **Mapping quality (chất lượng gióng)** — mức tin cậy rằng read được đặt đúng vị trí.
-- **Reference bias (thiên lệch tham chiếu)** — xu hướng gọi thiếu biến thể vì read mang biến thể gióng kém hơn.
+- **Chất lượng gióng (Mapping quality)** — mức tin cậy rằng read được đặt đúng vị trí.
+- **Thiên lệch tham chiếu (Reference bias)** — xu hướng gọi thiếu biến thể vì read mang biến thể gióng kém hơn.
 - **Pile-up** — cột base quan sát được tại một vị trí bộ gen trên tất cả các read.
 
 ## Đọc thêm

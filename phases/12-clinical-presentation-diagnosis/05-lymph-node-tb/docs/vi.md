@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một phụ nữ trẻ đến khám vì một khối ở cổ không đau, đã có hai tháng nay. Cô không sốt, không ho, không sụt cân. Cô thấy khỏe.
 
@@ -36,13 +36,13 @@ Nguyên tắc quan trọng nhất: **lấy cho được mô hoặc dịch chọc
 
 Có ba điều liên tục bị làm sai:
 
-1. **Bệnh phẩm chỉ gửi giải phẫu bệnh.** Granuloma (u hạt) không phải là một loài vi khuẩn. Không có nuôi cấy hay xét nghiệm phân tử thì bạn không phân biệt được lao với nontuberculous mycobacteria (vi khuẩn mycobacteria không lao), và cũng không có kháng sinh đồ.
+1. **Bệnh phẩm chỉ gửi giải phẫu bệnh.** U hạt (granuloma) không phải là một loài vi khuẩn. Không có nuôi cấy hay xét nghiệm phân tử thì bạn không phân biệt được lao với vi khuẩn lao không điển hình (nontuberculous mycobacteria) (vi khuẩn mycobacteria không lao), và cũng không có kháng sinh đồ.
 2. **Bệnh phẩm chỉ cho vào formalin.** Formalin phá hủy bệnh phẩm, không nuôi cấy được nữa. Luôn chia bệnh phẩm: phần tươi hoặc trong nước muối cho vi sinh, phần trong formalin cho giải phẫu bệnh.
 3. **Không ai chỉ định Xpert.** WHO khuyến cáo dùng Xpert MTB/RIF hoặc Ultra làm xét nghiệm chẩn đoán ban đầu trên dịch chọc hút và mô sinh thiết hạch.
 
 ### Nhà giải phẫu bệnh nhìn thấy gì
 
-Granuloma hoại tử bã đậu kèm tế bào khổng lồ Langhans rất gợi ý ở nơi gánh nặng lao cao, nhưng granuloma không hoại tử cũng gặp, và sarcoidosis, bệnh do NTM, nhiễm nấm, bệnh mèo cào và lymphoma đều nằm trong chẩn đoán phân biệt. Chỉ một tỷ lệ nhỏ thấy được trực khuẩn kháng acid (trực khuẩn kháng cồn kháng toan).
+U hạt hoại tử bã đậu kèm tế bào khổng lồ Langhans rất gợi ý ở nơi gánh nặng lao cao, nhưng u hạt không hoại tử cũng gặp, và sarcoidosis, bệnh do NTM, nhiễm nấm, bệnh mèo cào và lymphoma đều nằm trong chẩn đoán phân biệt. Chỉ một tỷ lệ nhỏ thấy được trực khuẩn kháng trực khuẩn kháng cồn kháng toan (acid).
 
 ### Điều trị và chuyện xảy ra trong lúc điều trị
 
@@ -61,14 +61,14 @@ Cả hai điều đó là lý do vì sao đáp ứng được đánh giá trên 
   {"label": "Chọc hút kim nhỏ, chia bệnh phẩm cho Xpert, nuôi cấy và tế bào học", "next": "s2"},
   {"label": "Cho amoxicillin hai tuần rồi hẹn tái khám", "feedback": "Một hạch không đau kéo dài hai tháng ở vùng gánh nặng lao cao không phải nhiễm khuẩn sinh mủ. Kháng sinh chỉ làm chậm chẩn đoán.", "correct": false},
   {"label": "Sinh thiết trọn hạch, chỉ cho vào formalin", "feedback": "Formalin phá hủy bệnh phẩm nuôi cấy, nên bạn mất định danh loài và mất kháng sinh đồ.", "correct": false}]},
- "s2": {"text": "Xpert Ultra trên dịch chọc hút: phát hiện MTB, không phát hiện kháng rifampicin. Tế bào học: granuloma hoại tử bã đậu. Bắt đầu điều trị. Tuần thứ 8, hạch to hơn và có hạch mới. Đây là gì?", "choices": [
+ "s2": {"text": "Xpert Ultra trên dịch chọc hút: phát hiện MTB, không phát hiện kháng rifampicin. Tế bào học: u hạt hoại tử bã đậu. Bắt đầu điều trị. Tuần thứ 8, hạch to hơn và có hạch mới. Đây là gì?", "choices": [
   {"label": "Phản ứng nghịch thường: giữ nguyên phác đồ và đánh giá lại", "next": "s3"},
   {"label": "Thất bại điều trị: chuyển sang phác đồ hàng hai", "feedback": "Không phát hiện kháng rifampicin và người bệnh tuân thủ tốt. Hạch to lên trong lúc điều trị hiệu quả là chuyện thường gặp, không phải thất bại.", "correct": false}]},
  "s3": {"text": "Đến tháng thứ 6, các hạch đã nhỏ lại thành một khối chắc nhỏ còn sót. Người bệnh khỏe.", "end": "Một hạch tồn dư khi kết thúc điều trị không phải là thất bại. Đáp ứng được đánh giá trên lâm sàng theo thời gian."}}}
 ```
 
 ```match
-{"prompt": "Ghép mỗi nơi gửi bệnh phẩm với thứ nó cho được.", "pairs": [["Phần tươi hoặc trong nước muối, gửi vi sinh", "Xpert, nuôi cấy và kháng sinh đồ"], ["Trong formalin, gửi giải phẫu bệnh", "Granuloma và cấu trúc mô"], ["Chỉ có formalin", "Không có loài, không có kháng sinh đồ"], ["Không gửi gì", "Không có chẩn đoán"]]}
+{"prompt": "Ghép mỗi nơi gửi bệnh phẩm với thứ nó cho được.", "pairs": [["Phần tươi hoặc trong nước muối, gửi vi sinh", "Xpert, nuôi cấy và kháng sinh đồ"], ["Trong formalin, gửi giải phẫu bệnh", "U hạt và cấu trúc mô"], ["Chỉ có formalin", "Không có loài, không có kháng sinh đồ"], ["Không gửi gì", "Không có chẩn đoán"]]}
 ```
 
 ## Ý chính
@@ -76,7 +76,7 @@ Cả hai điều đó là lý do vì sao đáp ứng được đánh giá trên 
 - Lao hạch ngoại biên diễn tiến chậm, không đau và thường không có triệu chứng toàn thân. Việc không có các triệu chứng đó không có nghĩa là yên tâm được.
 - Luôn chia bệnh phẩm: phần tươi hoặc trong nước muối cho vi sinh, phần trong formalin cho giải phẫu bệnh.
 - Xpert MTB/RIF hoặc Ultra được khuyến cáo làm xét nghiệm ban đầu trên dịch chọc hút và mô sinh thiết hạch.
-- Chỉ có granuloma thì không định danh được loài và không cho kháng sinh đồ.
+- Chỉ có u hạt thì không định danh được loài và không cho kháng sinh đồ.
 - Hạch có thể to lên trong lúc điều trị hiệu quả. Đó là phản ứng nghịch thường, không phải thất bại.
 
 ## Tự kiểm tra

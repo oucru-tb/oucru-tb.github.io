@@ -5,7 +5,7 @@
 | Thuốc | Gen chính | Đột biến điển hình | Ghi chú |
 | --- | --- | --- | --- |
 | Rifampicin | *rpoB* | S450L, H445Y, D435V (vùng RRDR 81 bp) | Một số đột biến "ranh giới" (ví dụ L430P, H445N) gây kháng mức thấp, MGIT có thể bỏ sót |
-| Isoniazid | *katG*, vùng khởi động *inhA*, *fabG1* | *katG* S315T; *inhA* c.-777C>T (c.-15C>T) | Đột biến *inhA* gây kháng chéo ethionamide |
+| Isoniazid | *katG*, vùng khởi động *inhA*, *fabG1* | *katG* S315T; *inhA* c.-777C>C.-15C>T (T) | Đột biến *inhA* gây kháng chéo ethionamide |
 | Ethambutol | *embB* | M306V/I, G406, Q497 | Kháng sinh đồ kiểu hình với ethambutol kém tin cậy |
 | Pyrazinamide | *pncA* | Nhiều, rải rác khắp gen | Đột biến mất chức năng ở bất kỳ vị trí nào của *pncA* |
 | Fluoroquinolone | *gyrA*, *gyrB* | *gyrA* A90V, S91P, D94G/N/Y | D94G gây kháng moxifloxacin mức cao |

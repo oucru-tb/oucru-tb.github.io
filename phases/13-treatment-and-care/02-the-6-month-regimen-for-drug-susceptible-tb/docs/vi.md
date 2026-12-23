@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Phác đồ sáu tháng là điều trị thành công nhất trong lĩnh vực bệnh nhiễm trùng. Nó chữa khỏi đại đa số lao nhạy thuốc, chi phí thấp, và được dùng ở khắp nơi.
 
@@ -33,7 +33,7 @@ Liều tính theo cân nặng và không được nêu ở đây. Hãy dùng b�
 ### Vì sao từng thuốc có mặt trong đó
 
 - **Isoniazid (H)**: thuốc diệt khuẩn sớm mạnh nhất. Chính nó làm người bệnh nhanh chóng hết khả năng lây.
-- **Rifampicin (R)**: xương sống của khả năng tiệt khuẩn. Mất rifampicin thì phác đồ thay đổi hoàn toàn, và đó là lý do kháng rifampicin định nghĩa MDR-TB (lao đa kháng) và lao kháng rifampicin.
+- **Rifampicin (R)**: xương sống của khả năng tiệt khuẩn. Mất rifampicin thì phác đồ thay đổi hoàn toàn, và đó là lý do kháng rifampicin định nghĩa lao đa kháng (MDR-TB) và lao kháng rifampicin.
 - **Pyrazinamide (Z)**: hoạt động trong môi trường acid nội bào, và việc rút ngắn điều trị từ chín tháng xuống sáu tháng phụ thuộc vào nó.
 - **Ethambutol (E)**: thuốc đi kèm. Nhiệm vụ chính là bảo vệ các thuốc kia trước tình trạng kháng isoniazid chưa được phát hiện.
 

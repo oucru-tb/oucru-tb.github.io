@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một báo cáo kháng thuốc nói có hoặc không. Vi khuẩn trong người bệnh thì không như vậy.
 
@@ -21,7 +21,7 @@ Quyết định xem điều đó có nghĩa gì là một trong số ít chỗ m
 
 ### Ba tình huống sinh học khác nhau
 
-| | **Heteroresistance (kháng thuốc dị hợp)** | **Nhiễm trùng hỗn hợp** | **Vi tiến hóa trong ký chủ** |
+| | **Kháng thuốc dị hợp (heteroresistance)** | **Nhiễm trùng hỗn hợp** | **Vi tiến hóa trong ký chủ** |
 | --- | --- | --- | --- |
 | Là gì | một chủng, một phần vi khuẩn mang đột biến kháng | hai chủng khác biệt trở lên trong một người | một chủng đa dạng hóa trong ký chủ |
 | Dấu hiệu hệ gen | gọi hỗn hợp chỉ ở vị trí kháng thuốc | gọi hỗn hợp ở nhiều vị trí định danh lineage khắp bộ gen | vài lần gọi hỗn hợp, thường thoáng qua |
@@ -85,9 +85,9 @@ snp-distance
 
 ## Thuật ngữ chính
 
-- **Heteroresistance (kháng thuốc dị hợp)** — sự cùng tồn tại của vi khuẩn nhạy cảm và vi khuẩn kháng thuộc cùng một chủng trong một người bệnh.
+- **Kháng thuốc dị hợp (heteroresistance)** — sự cùng tồn tại của vi khuẩn nhạy cảm và vi khuẩn kháng thuộc cùng một chủng trong một người bệnh.
 - **Nhiễm trùng hỗn hợp** — nhiễm hai chủng khác biệt về di truyền trở lên.
-- **Microevolution (vi tiến hóa)** — những thay đổi di truyền nhỏ tích lũy trong một ký chủ theo thời gian.
+- **Vi tiến hóa (microevolution)** — những thay đổi di truyền nhỏ tích lũy trong một ký chủ theo thời gian.
 - **Vị trí định danh lineage** — vị trí trên bộ gen mà allele ở đó đánh dấu chủng thuộc lineage nào.
 
 ## Đọc thêm

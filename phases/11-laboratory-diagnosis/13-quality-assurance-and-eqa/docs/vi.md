@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một phòng xét nghiệm tuyến huyện báo tỷ lệ nhuộm soi dương tính là 2%, trong khi các huyện tương đương báo 8%. Không ai phàn nàn. Kính hiển vi vẫn chạy, nhân viên vẫn có mặt, sổ sách vẫn đầy đủ. Ở đâu đó trong phòng xét nghiệm đó, những ca dương tính thật đang bị đọc thành âm tính, và chỉ nhìn vào kết quả thì không ai phát hiện ra.
 

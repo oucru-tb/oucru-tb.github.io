@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Trình gọi biến thể nhìn vào một cột base và quyết định xem chủng này có khác bộ gen tham chiếu ở vị trí đó không. Đó là một quyết định trong điều kiện không chắc chắn, lặp lại hàng triệu lần, không có ai xem từng trường hợp cụ thể.
 
@@ -35,14 +35,14 @@ Hai trường hợp đầu thì dễ. Mọi chuyện thú vị nằm ở trườ
 | Con số | Là gì | Yêu cầu điển hình |
 | --- | --- | --- |
 | **Độ sâu** | số read phủ lên vị trí đó | ít nhất 10, thường là 20 |
-| **Alternate allele fraction (tỷ lệ allele thay thế)** | tỷ lệ read mang base khác tham chiếu | ≥ 75% để gọi là cố định; 10 đến 75% thì đánh dấu là hỗn hợp |
+| **Tỷ lệ allele thay thế (Alternate allele fraction)** | tỷ lệ read mang base khác tham chiếu | ≥ 75% để gọi là cố định; 10 đến 75% thì đánh dấu là hỗn hợp |
 | **Chất lượng base và chất lượng gióng** | mức tin cậy vào chữ cái và vào vị trí | chất lượng base ≥ 20 đến 30, chất lượng gióng ≥ 30 đến 40 |
 
 Một trình gọi báo biến thể ở độ sâu 5 lần đang đưa ra khẳng định mà nó không chống đỡ nổi: năm read, một read sai, đã cho tỷ lệ allele thay thế 20% chỉ do lỗi giải trình tự.
 
 ### Thay thế, thêm và mất base không đáng tin như nhau
 
-- **SNP (đa hình đơn nucleotide)** là loại gọi đáng tin nhất từ short read.
+- **Đa hình đơn nucleotide (SNP)** là loại gọi đáng tin nhất từ short read.
 - **Indel nhỏ (thêm hoặc mất base)** khó hơn, vì aligner phải quyết định đặt khoảng trống ở đâu, và hai aligner đều đúng vẫn có thể đặt khác nhau.
 - **Mất đoạn lớn** thường được phát hiện qua việc mất độ phủ chứ không phải qua trình gọi biến thể.
 - **Biến thể cấu trúc** (đảo đoạn, nhân đôi, chèn lớn như một bản sao IS*6110* mới) gần như vô hình với mapping short read.
@@ -87,8 +87,8 @@ snp
 
 ## Thuật ngữ chính
 
-- **Variant caller (trình gọi biến thể)** — phần mềm quyết định, theo từng vị trí, mẫu có khác bộ gen tham chiếu hay không.
-- **Alternate allele fraction (tỷ lệ allele thay thế)** — tỷ lệ read mang base khác tham chiếu.
+- **Trình gọi biến thể (Variant caller)** — phần mềm quyết định, theo từng vị trí, mẫu có khác bộ gen tham chiếu hay không.
+- **Tỷ lệ allele thay thế (Alternate allele fraction)** — tỷ lệ read mang base khác tham chiếu.
 - **Fixed và mixed (cố định và hỗn hợp)** — biến thể có ở gần như toàn bộ vi khuẩn, hay chỉ ở một phần.
 - **Indel** — một đoạn thêm hoặc mất nhỏ.
 

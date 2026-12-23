@@ -9,7 +9,7 @@
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
-## Vấn đề
+## Đặt vấn đề
 
 Một lần chạy giải trình tự luôn cho ra file. File lúc nào trông cũng hợp lý. Pipeline lúc nào cũng chạy đến hết và lúc nào cũng in ra hồ sơ kháng thuốc và lineage. Không có khâu nào trong chuỗi đó dừng lại khi đầu vào xấu.
 
@@ -21,11 +21,11 @@ Kiểm soát chất lượng là khâu duy nhất làm được việc đó. Nó
 
 | Chỉ số | Đo cái gì | Giá trị dùng được với *M. tuberculosis* |
 | --- | --- | --- |
-| **Mean depth (độ sâu trung bình)** | trung bình số read trên mỗi base | từ 30 đến 50 lần trở lên |
-| **Breadth of coverage (độ rộng bao phủ)** | tỷ lệ bộ gen được phủ ở một ngưỡng | trên 95% bộ gen ở mức ≥10 lần |
-| **Mapping rate (tỷ lệ gióng)** | tỷ lệ read gióng được vào bộ gen tham chiếu | cao; tỷ lệ thấp nghĩa là nhiễm tạp hoặc sai loài |
+| **Độ sâu trung bình (Mean depth)** | trung bình số read trên mỗi base | từ 30 đến 50 lần trở lên |
+| **Độ rộng bao phủ (Breadth of coverage)** | tỷ lệ bộ gen được phủ ở một ngưỡng | trên 95% bộ gen ở mức ≥10 lần |
+| **Tỷ lệ gióng (Mapping rate)** | tỷ lệ read gióng được vào bộ gen tham chiếu | cao; tỷ lệ thấp nghĩa là nhiễm tạp hoặc sai loài |
 | **Tỷ lệ đúng loài** | tỷ lệ read được phân loại là MTBC | trên 90%, càng cao càng tốt |
-| **Duplicate rate (tỷ lệ trùng lặp)** | số read là bản sao của cùng một đoạn gốc | thấp; cao nghĩa là thư viện bị khuếch đại quá mức |
+| **Tỷ lệ trùng lặp (Duplicate rate)** | số read là bản sao của cùng một đoạn gốc | thấp; cao nghĩa là thư viện bị khuếch đại quá mức |
 
 Không chỉ số nào có ngưỡng phổ quát. Mỗi phòng xét nghiệm tự đặt ngưỡng và thẩm định, nhưng một báo cáo không có chỉ số nào thì không diễn giải được.
 
@@ -81,10 +81,10 @@ Có ba kiểu đáng gọi tên:
 
 ## Thuật ngữ chính
 
-- **Breadth of coverage (độ rộng bao phủ)** — tỷ lệ bộ gen được phủ ở hoặc trên một độ sâu đã chọn.
-- **Mapping rate (tỷ lệ gióng)** — tỷ lệ read gióng được vào bộ gen tham chiếu.
+- **Độ rộng bao phủ (Breadth of coverage)** — tỷ lệ bộ gen được phủ ở hoặc trên một độ sâu đã chọn.
+- **Tỷ lệ gióng (Mapping rate)** — tỷ lệ read gióng được vào bộ gen tham chiếu.
 - **Read trùng lặp** — nhiều bản sao của cùng một đoạn DNA gốc, do khuếch đại tạo ra.
-- **Trimming (cắt tỉa)** — loại bỏ trình tự adapter và base chất lượng kém ở đầu read.
+- **Cắt tỉa (trimming)** — loại bỏ trình tự adapter và base chất lượng kém ở đầu read.
 
 ## Đọc thêm
 
