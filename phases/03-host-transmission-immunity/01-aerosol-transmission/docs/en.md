@@ -46,6 +46,15 @@ The practical consequence: a persistently smear-positive result in a patient on 
 
 *Source: Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/)*
 
+### Superspreading: most transmission comes from few people
+
+Transmission is not spread evenly across people with TB. A small minority account for most secondary infections ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
+
+- **The distributions are strongly skewed.** In one contact study roughly 75% of infections were attributed to about 10% of source cases. Across several outbreaks analysed with whole-genome sequencing, an estimated 2% to 31% of source cases drove 80% of transmission.
+- **What drives it.** Individual infectiousness varies, and so does contact structure, so the two multiply. Someone who produces more viable bacilli *and* spends time in crowded, poorly ventilated settings contributes far more than the sum of either factor alone.
+- **Read the evidence with its limits.** Cluster sizes derived from whole-genome sequencing reflect both transmission from the source case and the susceptibility of contacts to progression, so they are not a pure measure of infectiousness. Studies based on the tuberculin skin test or IGRA cannot separate recent from remote infection. Sequencing coverage in high-burden settings is still too thin to generalise confidently.
+- **Why it matters for practice.** If most transmission comes from few people, finding those people early has an effect out of proportion to the number of cases involved. That is the argument for active case finding in congregate settings rather than untargeted screening.
+
 ## See it in practice
 
 - WHO infection prevention and control guidance combines **administrative controls** (triage, fast-tracking coughing patients, rapid diagnosis), **environmental controls** (ventilation, UV) and **respiratory protection** (respirators for staff, masks for patients).
@@ -85,6 +94,5 @@ The practical consequence: a persistently smear-positive result in a patient on 
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Patterson B et al. Aerobiology and Transmission of Mycobacterium tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 42527302](https://pubmed.ncbi.nlm.nih.gov/42527302/) · [DOI](https://doi.org/10.1101/cshperspect.a041890) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13637634/)
 - Brown TS et al. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
 - Nathavitharana RR et al. Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. *J Infect Dis* 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/) · [DOI](https://doi.org/10.1093/infdis/jiae482) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054730/)

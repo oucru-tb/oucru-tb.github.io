@@ -48,6 +48,15 @@ The authors are explicit about what is not known, which is useful for a course: 
 
 *Source: Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
+### What the prospective cohorts can now predict
+
+Large contact cohorts have begun to turn the spectrum from a description into a risk estimate ([Araújo-Pereira 2026](https://doi.org/10.1093/cid/ciag125)).
+
+- **Exposure is not the whole story.** In a RePORT-Brazil study of 592 pulmonary TB cases and 1,784 contacts, smoking and older age in the index case, and close contact, were each independently associated with a positive IGRA in the contact. In RePORT-India the prevalence of infection among contacts rose with age, from 47% in children under 6 to 78% in those aged 15 to 45.
+- **Nutrition and metabolic state matter.** A body mass index below 18.5 was associated with a 1.88 to 3-fold higher risk of progression to incident TB in a cohort of 857 contacts. Diabetes in the contact and in the index case was associated with higher infection prevalence and with IGRA conversion, which argues for screening contacts for diabetes as part of the investigation.
+- **Resisters are measurable.** RePORT-India identified roughly 6% to 8% of contacts who stayed test-negative despite sustained exposure.
+- **Prognostic tests are close to the target.** The WHO target product profile for a TB prognostic test asks for at least 75% sensitivity and specificity. Cytokine combinations measured in IGRA supernatants, such as IP-10 with CCL19, or IL-8 with IL-10 and CCL3, have exceeded 80% for both. Metabolomic signatures perform less well. None of this has yet been made practical in a low-resource setting.
+
 ## See it in practice
 
 ```media

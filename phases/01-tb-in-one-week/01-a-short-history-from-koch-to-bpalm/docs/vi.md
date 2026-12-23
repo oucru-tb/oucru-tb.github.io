@@ -41,6 +41,16 @@ Lập luận trung tâm của bài tổng quan giải thích nguyên nhân. Hóa
 
 *Nguồn: Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. Cold Spring Harb Perspect Med 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/)*
 
+### Thời kỳ điều trị ngoại khoa và lý do cần nhớ giai đoạn này
+
+Từ khi Koch phát hiện vi khuẩn năm 1882 đến khi có streptomycin năm 1944, không có thuốc nào điều trị được bệnh lao, và điều trị lao chủ yếu bằng biện pháp cơ học ([Mousavi-Sagharchi 2025](https://doi.org/10.1016/j.jiph.2024.102649)).
+
+- **Viện điều dưỡng.** Hermann Brehmer, bản thân mắc lao, đề xuất mô hình viện điều dưỡng dựa trên nghỉ ngơi, độ cao và vận động tăng dần từ năm 1854, trước khi vi khuẩn được phát hiện.
+- **Liệu pháp làm xẹp phổi.** Carlo Forlanini đề xuất gây tràn khí màng phổi nhân tạo năm 1882, cùng năm Koch phát hiện trực khuẩn: chủ động làm xẹp phổi bệnh để đóng các hang lao. Phẫu thuật tạo hình lồng ngực ra đời năm 1885, phẫu thuật bóc tách đỉnh phổi năm 1891, phẫu thuật tạo hình lồng ngực cạnh cột sống năm 1912. Các kỹ thuật chèn ép khoang màng phổi và mở hang lao cũng dựa trên cùng nguyên lý.
+- **Vì sao làm xẹp phổi có cơ sở.** Hang lao giàu oxy và là nơi vi khuẩn nhân lên nhanh. Đóng hang là loại bỏ môi trường đó. Lập luận này hợp lý ngay cả khi chưa có thuốc, nhưng cái giá phải trả là một phẫu thuật xâm lấn, bệnh phổi hạn chế suốt đời và tỷ lệ tử vong của chính thủ thuật.
+
+Hai điểm còn giá trị đến nay. Thứ nhất, những người bệnh được điều trị trong giai đoạn này là lý do bệnh phổi sau lao được mô tả từ rất lâu trước khi có tên gọi chính thức. Thứ hai, lập luận rằng hang lao là nơi trú ẩn thuận lợi cho vi khuẩn chính là lập luận đang được dùng khi bàn về khả năng thấm của thuốc vào thành hang.
+
 ## Trong thực tế
 
 - Quy tắc "không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại" có từ thời streptomycin.

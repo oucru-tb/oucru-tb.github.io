@@ -53,6 +53,23 @@ The useful way to hold this: the phagosome is not simply breached. Damage and re
 
 *Source: Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
+### ESX-1 and PDIM work as a pair
+
+The two best-known virulence factors are usually taught separately. They act on the same problem from two directions: getting out of the phagosome, and stopping the cell from repairing the damage ([Shariq 2025](https://doi.org/10.1080/08830185.2025.2531828)).
+
+**Breaking out.** The ESX-1 type VII secretion system releases EsxA (ESAT-6), EspA and EspB, which rupture the phagosomal membrane and give the bacillus access to the cytosol. Rupture is not silent: it exposes host glycans, galectins are recruited to the damaged membrane, and stress granules form.
+
+**Stopping the repair.** This is where the lipids come in.
+
+- **PDIM** inhibits autophagy and LC3-associated phagocytosis by suppressing recruitment of NADPH oxidase (NOX2) and the production of reactive oxygen species.
+- **CspA** blocks LC3 lipidation, which impairs LC3-associated phagocytosis and phagosome maturation.
+- **EsxG and EsxH** interfere with ESCRT-mediated repair of the damaged phagosomal membrane.
+- Cytosolic bacilli are ubiquitinated by host E3 ligases and marked for selective autophagy, but the organism manipulates autophagic flux and escapes degradation.
+
+**The consequences for the cell.** Bacterial DNA in the cytosol activates the cGAS–STING axis, which drives type I interferon signalling and inflammasome activation, hence IL-1β and IL-18 release, necrosis and pyroptosis. Each of these favours spread. Exosomes released during infection carry bacterial components to distant cells and shape the systemic immune response.
+
+This is why a strain lacking RD1 or lacking PDIM looks avirulent in a model: the two factors must act together for the sequence to work.
+
 ## See it in practice
 
 - **Reading an IGRA result.** A positive IGRA in a BCG-vaccinated person reflects infection, not vaccination, because BCG lacks the antigens. A positive result in someone with *M. kansasii* disease may not.

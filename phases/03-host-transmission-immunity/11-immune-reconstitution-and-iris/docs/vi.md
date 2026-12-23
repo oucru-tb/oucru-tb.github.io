@@ -70,6 +70,19 @@ Nội dung này liên quan trực tiếp đến công việc về lao màng não
 
 *Nguồn: Hermans SM và cộng sự. Post-tuberculosis treatment paradoxical reactions. 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/)*
 
+### Infliximab trong phản ứng nghịch thường ở lao hệ thần kinh trung ương
+
+Lao màng não là thể lao gây tử vong cao nhất: khoảng một trong bốn người lớn tử vong trong vòng sáu tháng, khoảng một trong ba người sống sót để lại di chứng tàn tật, và tỷ lệ tử vong vượt 50% ở người nhiễm HIV. Phần lớn tổn thương là do cơ chế miễn dịch chứ không phải do bản thân vi khuẩn, và TNF-α là yếu tố chính gây ra tổn thương đó. Một số người bệnh diễn biến xấu đi theo kiểu nghịch thường dù đã điều trị lao hiệu quả và dùng corticosteroid ([Sasi 2026](https://doi.org/10.1080/14787210.2026.2758349)).
+
+Một tổng quan phạm vi đã rà soát 22 nghiên cứu: hai nghiên cứu thuần tập hồi cứu, ba loạt ca bệnh, 13 báo cáo ca bệnh và bốn nghiên cứu có nhóm so sánh. **Chưa có thử nghiệm ngẫu nhiên có đối chứng nào.**
+
+- Trong nghiên cứu thuần tập có đối chứng duy nhất, infliximab liên quan đến tỷ lệ sống không tàn tật ở thời điểm sáu tháng cao hơn: **63,3% so với 31,7%** (nguy cơ tương đối 2,3, khoảng tin cậy 95%: 1,28–4,36). Tỷ lệ tử vong thấp hơn, 6,7% so với 21,7%, nhưng khác biệt không có ý nghĩa thống kê.
+- Một nghiên cứu thuần tập dùng liều thấp **5 mg/kg** ghi nhận 60% sống không tàn tật ở thời điểm ba tháng, tương đương kết quả với liều 10 mg/kg nhưng chi phí thấp hơn.
+- **Đáp ứng với liều đầu tiên dự báo được kết cục chung.**
+- Tác dụng bất lợi nghiêm trọng liên quan đến thuốc hiếm gặp. Số người nhiễm HIV trong các nghiên cứu rất ít, nên chưa thể kết luận cho nhóm này.
+
+Kết luận của các tác giả và giới hạn họ đặt ra: bằng chứng là bằng chứng quan sát, độ chắc chắn thấp, nhưng đều theo một hướng. Infliximab là lựa chọn bổ trợ hợp lý cho phản ứng nghịch thường nặng, không đáp ứng corticosteroid. Thuốc này **không** thay thế corticosteroid. Liều khởi đầu 5 mg/kg có vẻ đủ. Các bước tiếp theo là dùng sớm hơn, chọn người bệnh tốt hơn, và tiến hành một thử nghiệm ngẫu nhiên có đối chứng.
+
 ## Trong thực tế
 
 - **Không dừng điều trị lao.** IRIS thể nghịch lý được xử trí bằng cách tiếp tục cả hai phác đồ.

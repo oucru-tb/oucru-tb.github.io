@@ -41,6 +41,16 @@ It also explains why a new drug with excellent laboratory activity does not auto
 
 *Source: Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. Cold Spring Harb Perspect Med 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/)*
 
+### The surgical era, and why it is worth remembering
+
+Between Koch's discovery in 1882 and streptomycin in 1944 there was no drug that worked, and the treatment of TB was mechanical ([Mousavi-Sagharchi 2025](https://doi.org/10.1016/j.jiph.2024.102649)).
+
+- **Sanatoria.** Hermann Brehmer, himself ill with TB, proposed sanatorium care based on rest, altitude and graded exercise in 1854, before the organism was known.
+- **Collapse therapy.** Carlo Forlanini proposed artificial pneumothorax in 1882, the same year Koch identified the bacillus: deliberately collapsing the affected lung to close cavities. Thoracoplasty followed in 1885, apicolysis in 1891, paravertebral thoracoplasty in 1912. Plombage and cavernostomy were used in the same spirit.
+- **Why collapse made sense.** Cavities are oxygen-rich and support rapid bacterial growth. Closing them removes that niche. The reasoning was sound even without a drug; the cost was an invasive operation, lifelong restrictive lung disease and a mortality of its own.
+
+Two things carry forward. First, patients treated in that era are the reason post-TB lung disease was described long before it had a name. Second, the logic that a cavity is a privileged site for the bacillus is the same logic behind modern discussions of drug penetration into cavity walls.
+
 ## See it in practice
 
 - The rule "never add a single drug to a failing regimen" comes straight from the streptomycin era.

@@ -46,6 +46,15 @@ Hệ quả thực hành: kết quả nhuộm soi vẫn dương tính kéo dài �
 
 *Nguồn: Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/)*
 
+### Siêu lây lan: phần lớn lây truyền bắt nguồn từ một số ít người bệnh
+
+Lây truyền không phân bố đều giữa những người mắc lao. Một tỷ lệ nhỏ người bệnh chịu trách nhiệm cho phần lớn số ca nhiễm thứ phát ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
+
+- **Phân bố rất lệch.** Trong một nghiên cứu trên người tiếp xúc, khoảng 75% số ca nhiễm được quy cho khoảng 10% ca nguồn. Qua nhiều ổ dịch được phân tích bằng giải trình tự toàn bộ hệ gen, ước tính 2% đến 31% ca nguồn gây ra 80% số ca lây truyền.
+- **Nguyên nhân.** Khả năng lây của từng người khác nhau, và cấu trúc tiếp xúc cũng khác nhau, nên hai yếu tố này nhân lên với nhau. Một người vừa thải nhiều vi khuẩn sống vừa thường xuyên ở nơi đông người, thông khí kém sẽ góp phần lây truyền lớn hơn nhiều so với tổng của từng yếu tố riêng lẻ.
+- **Cần đọc bằng chứng cùng với giới hạn của nó.** Kích thước cụm xác định bằng giải trình tự toàn bộ hệ gen phản ánh cả khả năng lây của ca nguồn lẫn mức độ dễ tiến triển bệnh của người tiếp xúc, nên không phải thước đo thuần túy của khả năng lây. Các nghiên cứu dựa trên phản ứng tuberculin hoặc IGRA không phân biệt được nhiễm gần đây với nhiễm từ lâu. Mức độ bao phủ của giải trình tự tại các nước gánh nặng cao vẫn còn thấp, nên chưa đủ cơ sở để khái quát hóa.
+- **Ý nghĩa thực hành.** Nếu phần lớn lây truyền xuất phát từ một số ít người, việc phát hiện sớm nhóm này mang lại hiệu quả lớn hơn nhiều so với số ca được phát hiện. Đây là cơ sở cho chủ trương phát hiện chủ động tại các môi trường tập trung đông người, thay vì sàng lọc đại trà không có trọng tâm.
+
 ## Trong thực tế
 
 - Hướng dẫn kiểm soát nhiễm khuẩn của WHO kết hợp **biện pháp hành chính** (phân loại, ưu tiên người ho, chẩn đoán nhanh), **biện pháp môi trường** (thông khí, UV) và **bảo vệ hô hấp** (khẩu trang N95 cho nhân viên, khẩu trang y tế cho người bệnh).
@@ -85,6 +94,5 @@ Hệ quả thực hành: kết quả nhuộm soi vẫn dương tính kéo dài �
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Patterson B và cộng sự. Aerobiology and Transmission of Mycobacterium tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 42527302](https://pubmed.ncbi.nlm.nih.gov/42527302/) · [DOI](https://doi.org/10.1101/cshperspect.a041890) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13637634/)
 - Brown TS và cộng sự. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
 - Nathavitharana RR và cộng sự. Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. *J Infect Dis* 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/) · [DOI](https://doi.org/10.1093/infdis/jiae482) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054730/)

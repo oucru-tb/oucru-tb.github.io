@@ -19,7 +19,7 @@
 | **LPA** | Xét nghiệm lai đầu dò phát hiện đột biến kháng thuốc trên que thử. |
 | **lao đa kháng (lao đa kháng)** | Kháng ít nhất isoniazid và rifampicin. |
 | **MGIT** | Hệ thống nuôi cấy lỏng tự động. |
-| **MIC** | Nồng độ ức chế tối thiểu (minimum inhibitory concentration) (minimum inhibitory concentration) (minimum inhibitory concentration) (minimum inhibitory concentration) (minimum inhibitory concentration): nồng độ thuốc thấp nhất ngăn vi khuẩn mọc. |
+| **MIC** | Nồng độ ức chế tối thiểu (minimum inhibitory concentration) (minimum inhibitory concentration) (minimum inhibitory concentration) (minimum inhibitory concentration) (minimum inhibitory concentration) (minimum inhibitory concentration): nồng độ thuốc thấp nhất ngăn vi khuẩn mọc. |
 | **MTBC** | Phức hợp *Mycobacterium tuberculosis*. |
 | **NTM** | Vi khuẩn lao không điển hình (nontuberculous mycobacteria), như phức hợp *M. avium* và *M. abscessus*. |
 | **Lao tiền siêu kháng (pre-XDR-TB)** | Lao đa kháng/kháng rifampicin kèm kháng fluoroquinolone. |

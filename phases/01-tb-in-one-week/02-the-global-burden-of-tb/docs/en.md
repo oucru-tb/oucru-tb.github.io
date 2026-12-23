@@ -113,4 +113,3 @@ The eight highest-burden countries together accounted for about two-thirds of gl
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
-- Walzl G et al. The Global Epidemiology of Tuberculosis: Burden, Trends, and Determinants. *Cold Spring Harb Perspect Med* 2026. [PMID 42045066](https://pubmed.ncbi.nlm.nih.gov/42045066/) · [DOI](https://doi.org/10.1101/cshperspect.a041982) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13726594/)

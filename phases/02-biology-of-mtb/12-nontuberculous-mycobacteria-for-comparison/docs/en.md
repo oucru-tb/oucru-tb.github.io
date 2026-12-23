@@ -54,6 +54,16 @@ For identification, DNA probes and gene sequencing allow species-level identific
 
 *Source: Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: a multidisciplinary review. 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/)*
 
+### Why nontuberculous mycobacteria are becoming a bigger problem
+
+Reported disease due to these organisms is rising worldwide, in both pulmonary and extrapulmonary forms ([Maleki 2025](https://doi.org/10.1016/j.imj.2025.100203)). Three drivers run together and are hard to separate.
+
+- **More susceptible hosts.** Bronchiectasis, chronic obstructive pulmonary disease, cystic fibrosis, immunosuppressive therapy and an ageing population all expand the group at risk.
+- **Better detection.** DNA probes and gene sequencing now identify species precisely where older laboratories reported only "mycobacteria other than tuberculosis". Part of the rise is a reporting artefact, and the two parts cannot be cleanly separated from surveillance data.
+- **The environment itself.** Transmission is through water systems and inhalation of aerosols. Showers, hot tubs, humidifiers and hospital plumbing all generate aerosols from water that carries these organisms, and they form biofilms that survive standard disinfection.
+
+The practical consequence for a laboratory in a high-TB-burden country is that the rise in nontuberculous mycobacteria raises the proportion of acid-fast smears that are not TB. That makes rapid molecular confirmation of the complex more important, not less, as TB incidence falls.
+
 ## See it in practice
 
 - **Do not start TB treatment on an AFB smear alone** where NTM are common. Confirm MTBC with a rapid molecular test.
@@ -94,6 +104,5 @@ For identification, DNA probes and gene sequencing allow species-level identific
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Mohapatra PR, Mishra B. Nontuberculous Mycobacteria: An update. *Indian J Tuberc* 2026. [PMID 42457303](https://pubmed.ncbi.nlm.nih.gov/42457303/) · [DOI](https://doi.org/10.1016/j.ijtb.2025.12.001)
 - Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: A multidisciplinary review of ecology, pathogenesis, diagnosis, and treatment. *Infect Med (Beijing)* 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/) · [DOI](https://doi.org/10.1016/j.imj.2025.100203) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12464587/)
 - Nguyen MH et al. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)

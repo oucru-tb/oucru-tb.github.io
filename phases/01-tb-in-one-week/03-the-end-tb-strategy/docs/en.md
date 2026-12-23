@@ -48,6 +48,22 @@ For this lesson, that is the honest reading of the targets: they are not failing
 
 *Source: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
 
+### Where patients are lost, step by step
+
+The Lancet Seminar frames TB care as a cascade, and each step has its own failure modes ([Trajman 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). The numbers below are from the Seminar's own reporting year, so read them alongside the current WHO figures given earlier in this lesson rather than mixing the two.
+
+| Step | What goes wrong |
+| --- | --- |
+| Disease present → symptoms | No symptoms at all, or mild and insidious ones |
+| Symptoms → first visit | Poor access to care, financial barriers |
+| Visit → diagnosis | Low clinical suspicion, no access to diagnostics, wrong diagnosis, laboratory delay |
+| Diagnosis → treatment | Pretreatment loss to follow-up, drug stock-outs, late recognition of drug resistance |
+
+Two points the Seminar stresses:
+
+- **The detection gap is large and is not evenly spread.** In its reporting year about 10.6 million people developed TB while 7.5 million were reported, and more than half of children with TB were missed. Over 275,000 people with drug-resistant TB were part of that gap.
+- **Care does not end when treatment ends.** Long-term sequelae are common, so follow-up after cure is part of the cascade, not an optional extra. The Seminar also makes nutrition, smoking, alcohol and the management of diabetes and HIV central to treatment rather than peripheral to it.
+
 ## See it in practice
 
 - By 2025 incidence had fallen 14% from 2015, far from the 50% milestone ([WHO Global TB Report 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).

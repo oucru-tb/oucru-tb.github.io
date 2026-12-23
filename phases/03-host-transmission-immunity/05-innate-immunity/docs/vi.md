@@ -109,6 +109,5 @@ Bạch cầu trung tính là loại bạch cầu lưu hành nhiều nhất và c
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Nathan C, MacMicking J. Cell-Autonomous Defense against Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41997730](https://pubmed.ncbi.nlm.nih.gov/41997730/) · [DOI](https://doi.org/10.1101/cshperspect.a041818) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847527/)
 - Mvubu NE. Innate immune recognition of Mycobacterium tuberculosis: receptor engagement and inflammatory outcomes at the site of infection. *Cell Surf* 2025. [PMID 40893408](https://pubmed.ncbi.nlm.nih.gov/40893408/) · [DOI](https://doi.org/10.1016/j.tcsw.2025.100150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12396584/)
 - Raza M và cộng sự. Neutrophils and tuberculosis - insights into immunobiology and pathogenesis. *Mol Biol Rep* 2026. [PMID 42517976](https://pubmed.ncbi.nlm.nih.gov/42517976/) · [DOI](https://doi.org/10.1007/s11033-026-12453-y)

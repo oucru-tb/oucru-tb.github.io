@@ -44,6 +44,26 @@ Một lưu ý khi đọc các con số này. Tỷ lệ hiện mắc được bá
 
 *Nguồn: Sossen B và cộng sự. Tuberculosis and HIV coinfection: progress and challenges towards reducing incidence and mortality. Int J Infect Dis 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/)*
 
+### Các con số cần nhớ từ bài tổng quan của NEJM
+
+Một bài tổng quan hiện hành đưa ra các con số mà bác sĩ lâm sàng cần nắm ([Meintjes 2024](https://doi.org/10.1056/NEJMra2308181)).
+
+**Nguy cơ tăng theo cấp số nhân khi CD4 giảm.** Khi số lượng tế bào CD4 dưới 200 tế bào/µL, nguy cơ tương đối mắc lao cao hơn hơn 25 lần so với khi CD4 ở mức 1.000 tế bào/µL.
+
+**Xét nghiệm LAM nước tiểu có độ nhạy cao nhất đúng ở nhóm cần nó nhất.** Độ nhạy của xét nghiệm này thay đổi theo CD4 theo chiều ngược với mọi xét nghiệm khác:
+
+| Số lượng CD4 (tế bào/µL) | Độ nhạy của LAM nước tiểu | Tỷ lệ nuôi cấy lao dương tính |
+| --- | --- | --- |
+| > 200 | 16% | 13% |
+| 101–199 | 24% | 20% |
+| ≤ 100 | 54% | 46% |
+
+**Hội chứng viêm phục hồi miễn dịch nghịch thường gặp và phần lớn qua khỏi.** Trong một phân tích gộp, hội chứng này xảy ra ở 18% người bệnh lao đồng nhiễm HIV khi bắt đầu điều trị kháng retrovirus, thường trong vòng một đến hai tuần sau khi bắt đầu hoặc bắt đầu lại thuốc. 25% phải nhập viện và 2% tử vong do hội chứng này. Thể tổn thương hệ thần kinh trung ương là thể nguy hiểm nhất. Prednisone rút ngắn thời gian nằm viện và giảm nhu cầu can thiệp thủ thuật.
+
+**Sự đánh đổi về thời điểm là rõ ràng.** Bắt đầu điều trị kháng retrovirus ở khoảng tuần thứ hai thay vì tuần thứ tám sau khi bắt đầu điều trị lao làm tăng gấp đôi nguy cơ hội chứng viêm phục hồi miễn dịch, nhưng tỷ lệ tử vong lại thấp hơn khi bắt đầu sớm ở người có CD4 thấp. Các yếu tố nguy cơ khác của hội chứng này gồm CD4 thấp, tải lượng virus cao và lao ngoài phổi.
+
+**Tương tác thuốc.** Mọi phác đồ kháng retrovirus được ưu tiên hiện nay đều chứa ít nhất một thuốc có tương tác đáng kể trên lâm sàng với rifampicin và rifapentine. Dolutegravir có thể dùng liều 50 mg hai lần mỗi ngày để bù lại tác dụng cảm ứng enzyme của rifampicin. Rifabutin không gây vấn đề này nhưng khó tiếp cận ở các nước gánh nặng cao. Efavirenz không có tương tác đáng kể nhưng không còn được ưu tiên, do độc tính và hàng rào di truyền kháng thuốc thấp.
+
 ## Trong thực tế
 
 - Mọi người bệnh lao nên được đề nghị xét nghiệm HIV, và mọi người nhiễm HIV nên được sàng lọc lao ở mỗi lần khám.

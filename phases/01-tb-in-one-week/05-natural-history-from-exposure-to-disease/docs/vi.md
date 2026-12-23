@@ -48,6 +48,15 @@ Nhóm tác giả nói rõ những điều còn chưa biết, và đây là thôn
 
 *Nguồn: Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
+### Các nghiên cứu thuần tập tiến cứu hiện dự báo được những gì
+
+Các nghiên cứu thuần tập lớn trên người tiếp xúc đã bắt đầu chuyển phổ bệnh từ một mô tả thành một ước tính nguy cơ ([Araújo-Pereira 2026](https://doi.org/10.1093/cid/ciag125)).
+
+- **Phơi nhiễm không phải yếu tố duy nhất.** Trong một nghiên cứu RePORT-Brazil trên 592 ca lao phổi và 1.784 người tiếp xúc, hút thuốc và tuổi cao ở ca chỉ điểm, cùng với mức độ tiếp xúc gần, đều là các yếu tố độc lập liên quan đến IGRA dương tính ở người tiếp xúc. Trong RePORT-India, tỷ lệ nhiễm ở người tiếp xúc tăng theo tuổi, từ 47% ở trẻ dưới 6 tuổi lên 78% ở nhóm 15 đến 45 tuổi.
+- **Dinh dưỡng và tình trạng chuyển hóa có vai trò rõ.** Chỉ số khối cơ thể dưới 18,5 liên quan đến nguy cơ tiến triển thành lao mới mắc cao hơn từ 1,88 đến 3 lần, trong một nghiên cứu thuần tập 857 người tiếp xúc. Đái tháo đường ở người tiếp xúc và ở ca chỉ điểm đều liên quan đến tỷ lệ nhiễm cao hơn và đến tình trạng chuyển dương IGRA. Đây là cơ sở để sàng lọc đái tháo đường cho người tiếp xúc trong quá trình điều tra.
+- **Nhóm không chuyển dương là nhóm đo lường được.** RePORT-India xác định khoảng 6% đến 8% người tiếp xúc vẫn âm tính với xét nghiệm dù phơi nhiễm kéo dài.
+- **Các xét nghiệm tiên lượng đã gần đạt mục tiêu.** Hồ sơ sản phẩm mục tiêu của WHO cho một xét nghiệm tiên lượng lao yêu cầu độ nhạy và độ đặc hiệu tối thiểu 75%. Các tổ hợp cytokine đo trong dịch nổi của xét nghiệm IGRA, như IP-10 kết hợp CCL19, hoặc IL-8 kết hợp IL-10 và CCL3, đã vượt 80% ở cả hai chỉ số. Các dấu ấn chuyển hóa cho kết quả thấp hơn. Tuy nhiên chưa có phương pháp nào được triển khai thực tế ở nơi hạn chế nguồn lực.
+
 ## Trong thực tế
 
 ```media

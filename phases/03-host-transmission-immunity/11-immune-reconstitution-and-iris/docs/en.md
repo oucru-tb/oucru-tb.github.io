@@ -70,6 +70,19 @@ Because this is directly relevant to work on TB meningitis, note that the centra
 
 *Source: Hermans SM et al. Post-tuberculosis treatment paradoxical reactions. 2024. [PMID 38955990](https://pubmed.ncbi.nlm.nih.gov/38955990/)*
 
+### Infliximab for paradoxical reactions in central nervous system TB
+
+Tuberculous meningitis is the most lethal form of TB: about one adult in four dies within six months, about one survivor in three is left disabled, and mortality exceeds 50% in people with HIV. Much of that harm is immune-mediated rather than microbial, and TNF-α drives it. Some patients worsen paradoxically despite effective treatment and corticosteroids ([Sasi 2026](https://doi.org/10.1080/14787210.2026.2758349)).
+
+A scoping review mapped 22 studies: two retrospective cohorts, three case series, 13 case reports and four comparator studies. **There is no randomised trial.**
+
+- In the only controlled cohort, infliximab was associated with higher six-month disability-free survival: **63.3% versus 31.7%** (relative risk 2.3, 95% CI 1.28–4.36). Mortality was lower, 6.7% versus 21.7%, but the difference was not statistically significant.
+- A low-dose cohort using **5 mg/kg** reported 60% disability-free survival at three months, similar to results reported with 10 mg/kg at lower cost.
+- **Response to the first dose predicted the overall outcome.**
+- Serious drug-related harm was rare. Few participants were HIV-positive, which limits what can be said about that group.
+
+What the authors conclude, and the limits they put on it: the evidence is observational and of low certainty, but points one way. Infliximab is a reasonable add-on for severe, steroid-refractory paradoxical reactions. It does **not** replace corticosteroids. A 5 mg/kg induction appears adequate. Earlier use, better patient selection and a randomised trial are the next steps.
+
 ## See it in practice
 
 - **Do not stop TB treatment.** Paradoxical IRIS is treated by continuing both regimens.

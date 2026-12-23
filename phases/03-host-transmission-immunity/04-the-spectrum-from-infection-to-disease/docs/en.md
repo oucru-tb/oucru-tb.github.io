@@ -48,6 +48,17 @@ The same review makes a second point that belongs in this lesson: outcome is sha
 
 *Source: Saraiva M et al. The host immune response to Mycobacterium tuberculosis determining protection or disease progression. 2026. [PMID 42151479](https://pubmed.ncbi.nlm.nih.gov/42151479/)*
 
+### How large the asymptomatic part of the spectrum actually is
+
+A scoping review puts numbers on the part of the spectrum that symptom screening cannot see ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+- **Up to 30% to 50% of bacteriologically confirmed TB cases are asymptomatic at diagnosis** in prevalence surveys. Most of these people are not found by symptom-based screening, which is the basis of most national case-finding.
+- **A substantial fraction are smear positive**, so clinical silence does not mean the person is not infectious. This is the point that changes how the spectrum should be read: asymptomatic does not mean early, mild or harmless.
+- **The lung is not quiet.** Radiographic and molecular studies show ongoing lung pathology and immune activation in these people, and **20% to 30% progress to symptomatic disease within two years.**
+- **Why they are hard to diagnose.** Bacillary burden is low, and many cannot produce sputum. Three approaches are advancing detection: computer-aided reading of chest radiographs, sputum pooling, and host transcriptomic biomarkers.
+
+The conclusion the authors draw is a programmatic one. As long as asymptomatic TB sits outside the control framework, burden estimates are wrong, treatment is late, and a share of transmission is invisible. This is the practical reason the spectrum model matters, and not only a conceptual refinement.
+
 ## See it in practice
 
 ```media

@@ -64,6 +64,22 @@ Một ranh giới có ý nghĩa thực hành cho phòng xét nghiệm: glycopept
 
 *Nguồn: Sakarin I, Maceren JP, Seeliger JC. Adapting Architecture: Lipid Membrane Remodeling in Mycobacteria. Annu Rev Microbiol 2026;80:331-353. [PMID 42552248](https://pubmed.ncbi.nlm.nih.gov/42552248/)*
 
+### Các lipid của vỏ tế bào làm gì, theo từng giai đoạn
+
+Lipid chiếm gần 40% trọng lượng khô của trực khuẩn lao, và mỗi nhóm lipid đảm nhận một vai trò xác định ở một giai đoạn xác định của quá trình nhiễm ([Radhakrishnan 2026](https://doi.org/10.1128/mbio.03959-25)).
+
+| Giai đoạn | Lipid | Tác dụng |
+| --- | --- | --- |
+| Khi hít vào | Lipid bề mặt | Ức chế hoạt động của chất hoạt diện phế nang và che các mẫu phân tử liên quan tác nhân gây bệnh, nhờ đó vi khuẩn được thực bào bởi các nhóm đại thực bào thuận lợi cho nó |
+| Trong tế bào | Lipoarabinomannan gắn mannose | Chặn quá trình hòa màng giữa thể thực bào và tiêu thể |
+| Trong tế bào | PDIM và trehalose dimycolate | Thúc đẩy thoát khỏi thể thực bào và phá vỡ quá trình vận chuyển túi nội bào |
+| Trong tế bào | Nhiều nhóm lipid | Điều chỉnh quá trình tự thực bào theo hướng có lợi cho vi khuẩn |
+| Trong tổn thương | Nhiều nhóm lipid | Thúc đẩy hình thành u hạt, hình thành tế bào bọt và hoại tử bã đậu |
+| Lây truyền | Glycolipid phenolic và sulfolipid | Kích thích các đường dẫn truyền thần kinh gây ho, qua đó phát tán hạt khí dung |
+| Điều trị | Toàn bộ lớp vỏ | Là hàng rào thấm đối với kháng sinh; các chủng kháng thuốc có thành phần và cấu trúc lipid thay đổi |
+
+Điểm về phản xạ ho đáng được chú ý. Nó đặt một lipid của vi khuẩn vào vị trí trực tiếp gây ra hành vi làm lây bệnh. Vì vậy, quá trình tổng hợp và vận chuyển lipid là đích tác động không chỉ để điều trị cho người bệnh mà còn để cắt đứt lây truyền.
+
 ## Trong thực tế
 
 - Khi phiếu nhuộm soi ghi "không thấy vi khuẩn kháng acid" mà bệnh cảnh lâm sàng rất gợi ý bệnh lao, cần nhớ rằng khả năng bắt màu phụ thuộc vào lớp mycolate còn nguyên vẹn. Trực khuẩn đã chịu tác động của thuốc và một số loài NTM bắt màu yếu.

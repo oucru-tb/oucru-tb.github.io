@@ -60,6 +60,18 @@ Three things to take from this:
 
 *Sources: Franco JV et al. Undernutrition as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 38860538](https://pubmed.ncbi.nlm.nih.gov/38860538/) · Franco JV et al. Diabetes as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 39177079](https://pubmed.ncbi.nlm.nih.gov/39177079/)*
 
+### The tuberculogenic environment
+
+Infection with *M. tuberculosis* is necessary but not sufficient for disease. The term "tuberculogenic environment" names the sum of conditions that keep the epidemic going in vulnerable communities ([Coleman 2026](https://doi.org/10.1016/S2214-109X%2825%2900478-4)).
+
+The argument has two parts.
+
+**First, the determinants sit upstream of the health system.** Trade, taxation, finance, agriculture, employment, social services and education all shape TB risk. What links them to the patient is the availability, affordability, accessibility and acceptability of four things: safe infrastructure including housing; nutritious food; protection from harmful consumption such as tobacco, alcohol and sugar; and adequately resourced health services.
+
+**Second, responsibility is misallocated.** People affected by TB and national TB programmes carry almost the entire burden of a problem whose causes lie largely outside their control. A national programme can treat a patient with undernutrition; it cannot change the price of food.
+
+Framing TB through complex-systems science makes visible the full set of decision makers whose action or inaction sustains the epidemic. For a clinician this does not change what to do for the patient in front of them, but it does explain why individual risk factors such as undernutrition, diabetes, smoking and alcohol cluster in the same communities rather than appearing at random.
+
 ## See it in practice
 
 - **Screen in both directions.** People with TB should be screened for diabetes and HIV; people with diabetes in high-burden settings should be screened for TB symptoms.

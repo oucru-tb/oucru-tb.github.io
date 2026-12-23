@@ -60,6 +60,18 @@ Ba điểm cần rút ra:
 
 *Nguồn: Franco JV và cộng sự. Undernutrition as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 38860538](https://pubmed.ncbi.nlm.nih.gov/38860538/) · Franco JV và cộng sự. Diabetes as a risk factor for tuberculosis disease. Cochrane Database Syst Rev 2024. [PMID 39177079](https://pubmed.ncbi.nlm.nih.gov/39177079/)*
 
+### Môi trường sinh lao
+
+Nhiễm *M. tuberculosis* là điều kiện cần nhưng chưa đủ để mắc bệnh lao. Khái niệm "môi trường sinh lao" chỉ tập hợp các điều kiện duy trì dịch lao trong các cộng đồng dễ tổn thương ([Coleman 2026](https://doi.org/10.1016/S2214-109X%2825%2900478-4)).
+
+Lập luận gồm hai phần.
+
+**Thứ nhất, các yếu tố quyết định nằm ở thượng nguồn của hệ thống y tế.** Thương mại, thuế, tài chính, nông nghiệp, việc làm, an sinh xã hội và giáo dục đều ảnh hưởng đến nguy cơ mắc lao. Cái nối các lĩnh vực này với người bệnh là mức độ sẵn có, khả năng chi trả, khả năng tiếp cận và mức độ chấp nhận của bốn thứ: hạ tầng an toàn, trong đó có nhà ở; thực phẩm đủ dinh dưỡng; biện pháp bảo vệ trước các sản phẩm có hại như thuốc lá, rượu bia và đường; và dịch vụ y tế đủ nguồn lực.
+
+**Thứ hai, trách nhiệm đang bị đặt sai chỗ.** Người mắc lao và chương trình chống lao quốc gia gánh gần như toàn bộ một vấn đề mà nguyên nhân phần lớn nằm ngoài tầm kiểm soát của họ. Một chương trình chống lao có thể điều trị cho người bệnh suy dinh dưỡng, nhưng không thể thay đổi giá lương thực.
+
+Nhìn bệnh lao qua lăng kính khoa học hệ thống phức hợp cho thấy đầy đủ các bên ra quyết định mà hành động hoặc sự thiếu hành động của họ đang duy trì dịch bệnh. Với bác sĩ lâm sàng, điều này không thay đổi cách xử trí một người bệnh cụ thể, nhưng giải thích vì sao các yếu tố nguy cơ cá nhân như suy dinh dưỡng, đái tháo đường, hút thuốc và rượu bia lại tập trung trong cùng một cộng đồng chứ không phân bố ngẫu nhiên.
+
 ## Trong thực tế
 
 - **Sàng lọc theo cả hai chiều.** Người mắc lao nên được sàng lọc đái tháo đường và HIV; người mắc đái tháo đường ở vùng gánh nặng lao cao nên được sàng lọc triệu chứng lao.

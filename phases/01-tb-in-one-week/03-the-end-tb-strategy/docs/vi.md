@@ -48,6 +48,22 @@ Kết luận của nhóm tác giả cần được trình bày thận trọng, v
 
 *Nguồn: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
 
+### Người bệnh bị mất ở những bước nào
+
+Bài tổng quan của Lancet mô tả chăm sóc bệnh lao như một chuỗi liên tục, trong đó mỗi bước có kiểu thất bại riêng ([Trajman 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). Các con số dưới đây là của năm báo cáo trong bài tổng quan, nên cần đọc song song với số liệu WHO hiện hành đã nêu ở phần trên của bài học, không trộn lẫn hai nguồn.
+
+| Bước | Vấn đề thường gặp |
+| --- | --- |
+| Có bệnh → có triệu chứng | Không có triệu chứng, hoặc triệu chứng nhẹ và âm thầm |
+| Có triệu chứng → lần khám đầu tiên | Khó tiếp cận dịch vụ y tế, rào cản tài chính |
+| Khám → chẩn đoán | Bác sĩ ít nghĩ đến lao, không có xét nghiệm, chẩn đoán nhầm, chậm trả kết quả |
+| Chẩn đoán → điều trị | Mất dấu trước khi điều trị, thiếu thuốc, phát hiện muộn tình trạng kháng thuốc |
+
+Hai điểm bài tổng quan nhấn mạnh:
+
+- **Khoảng trống phát hiện rất lớn và không phân bố đều.** Trong năm báo cáo của bài, khoảng 10,6 triệu người mắc lao nhưng chỉ 7,5 triệu ca được báo cáo, và hơn một nửa số trẻ em mắc lao bị bỏ sót. Trên 275.000 người mắc lao kháng thuốc nằm trong khoảng trống này.
+- **Chăm sóc không kết thúc khi hết phác đồ.** Di chứng lâu dài rất thường gặp, nên theo dõi sau khỏi bệnh là một phần của chuỗi chăm sóc chứ không phải việc làm thêm. Bài tổng quan cũng đặt dinh dưỡng, hút thuốc, rượu bia và việc kiểm soát đái tháo đường cùng HIV vào trung tâm của điều trị, thay vì coi đó là vấn đề phụ.
+
 ## Trong thực tế
 
 - Đến năm 2025, tỷ suất mới mắc mới giảm 14% so với năm 2015, còn cách xa mốc 50% ([Báo cáo Lao toàn cầu 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).

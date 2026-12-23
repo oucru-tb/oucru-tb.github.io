@@ -51,6 +51,18 @@ Mức kappa khoảng 0,80 đến 0,85 nghĩa là đồng thuận tốt nhưng ch
 
 *Nguồn: Apriani L và cộng sự. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays: An Updated Systematic Review and Meta-analysis. 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/)*
 
+### Điều gì xảy ra khi làm lại xét nghiệm IGRA
+
+Làm lại IGRA là việc thường gặp khi điều tra người tiếp xúc và khi khám sức khỏe nghề nghiệp, và kết quả thường thay đổi. Một phân tích gộp từ 244 nghiên cứu định lượng tần suất thay đổi và các yếu tố dự báo ([Wang 2025](https://doi.org/10.1093/cid/ciae357)).
+
+- **Chuyển âm phổ biến gấp ba lần chuyển dương.** Tần suất gộp của chuyển dương là 7,3% (khoảng tin cậy 95%: 6,1–8,5%), của chuyển âm là 22,8% (20,1–25,7%).
+- **Gần một nửa số ca chuyển dương chỉ là tạm thời.** 46,0% số ca chuyển dương (khoảng tin cậy 95%: 35,7–56,4%) lại chuyển âm khi xét nghiệm tiếp, và 19,6% số ca chuyển âm cũng diễn biến tương tự.
+- **Kết quả ở vùng ranh giới không ổn định.** Kết quả nằm trong vùng dương tính ranh giới hoặc âm tính ranh giới có tỷ số chênh cao gấp khoảng bốn lần cho cả chuyển dương (OR 4,15) và chuyển âm (OR 4,06). Đây là yếu tố dự báo hữu ích nhất trên lâm sàng: một giá trị chỉ vừa vượt ngưỡng không nên được diễn giải như một giá trị vượt ngưỡng rất xa.
+- **Các liên quan khác.** Tiêm BCG liên quan đến tỷ số chênh chuyển dương thấp hơn (OR 0,70); hút thuốc liên quan đến tỷ số chênh chuyển âm thấp hơn (OR 0,44); giới nữ liên quan đến tỷ số chênh thấp hơn ở cả hai chiều (OR 0,66 và 0,46).
+- **Kết quả không xác định gần như không bao giờ chuyển thành dương tính.** Chỉ 1,2% (khoảng tin cậy 95%: 0,1–3,5%) chuyển từ không xác định sang dương tính, trong khi tỷ lệ chuyển sang âm tính tăng theo khoảng thời gian, đạt 72,6% sau hơn sáu tháng. Các tác giả kết luận rằng việc làm lại xét nghiệm cho người có kết quả không xác định nhiều khả năng không cần thiết.
+
+Một câu hỏi các tác giả để ngỏ: người có IGRA chuyển âm liệu có còn hưởng lợi từ điều trị lao tiềm ẩn hay không. Hiện chưa có bằng chứng theo cả hai hướng.
+
 ## Trong thực tế
 
 ```media
@@ -99,6 +111,5 @@ Mức kappa khoảng 0,80 đến 0,85 nghĩa là đồng thuận tốt nhưng ch
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Goletti D và cộng sự. Diagnosing Tuberculosis Infection: From the Host to the Pathogen. *Cold Spring Harb Perspect Med* 2026. [PMID 41558830](https://pubmed.ncbi.nlm.nih.gov/41558830/) · [DOI](https://doi.org/10.1101/cshperspect.a041955) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224861/)
 - Apriani L và cộng sự. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays for Mycobacterium tuberculosis Infection: An Updated Systematic Review and Meta-analysis. *Clin Infect Dis* 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/) · [DOI](https://doi.org/10.1093/cid/ciag102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13341243/)
 - Wang MS và cộng sự. Conversion or Reversion of Interferon γ Release Assays for Mycobacterium tuberculosis Infection: A Systematic Review and Meta-analysis. *Clin Infect Dis* 2025. [PMID 38954503](https://pubmed.ncbi.nlm.nih.gov/38954503/) · [DOI](https://doi.org/10.1093/cid/ciae357)

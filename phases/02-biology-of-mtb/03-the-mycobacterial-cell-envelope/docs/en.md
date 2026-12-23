@@ -64,6 +64,22 @@ One practical boundary for the laboratory: glycopeptidolipids are made by many n
 
 *Source: Sakarin I, Maceren JP, Seeliger JC. Adapting Architecture: Lipid Membrane Remodeling in Mycobacteria. Annu Rev Microbiol 2026;80:331-353. [PMID 42552248](https://pubmed.ncbi.nlm.nih.gov/42552248/)*
 
+### What the envelope lipids actually do, step by step
+
+Lipids make up close to 40% of the dry weight of the bacillus, and each class has a defined job at a defined stage of infection ([Radhakrishnan 2026](https://doi.org/10.1128/mbio.03959-25)).
+
+| Stage | Lipid | Effect |
+| --- | --- | --- |
+| On inhalation | Surface lipids | Inhibit pulmonary surfactant function and mask pathogen-associated molecular patterns, so uptake happens into permissive macrophage subsets |
+| Inside the cell | Mannose-capped lipoarabinomannan | Blocks phagolysosome fusion |
+| Inside the cell | PDIM and trehalose dimycolate | Promote phagosomal escape and subvert vesicular trafficking |
+| Inside the cell | Several classes | Modulate autophagy to the bacterium's advantage |
+| In the lesion | Several classes | Drive granuloma development, foam cell formation and caseation |
+| Transmission | Phenolic glycolipids and sulfolipids | Stimulate neuronal pathways and trigger cough, which spreads aerosol |
+| Treatment | The envelope as a whole | Acts as a permeability barrier to antibiotics; resistant strains show altered lipid composition and architecture |
+
+The cough point deserves attention. It places a bacterial lipid directly upstream of the act that transmits the disease, which makes lipid biosynthesis and transport a target not only for treating a patient but for interrupting transmission.
+
 ## See it in practice
 
 - When a smear is reported as "no AFB seen" but the clinical picture is strong, remember that staining depends on an intact mycolate layer: partly treated bacilli and some NTM stain weakly.

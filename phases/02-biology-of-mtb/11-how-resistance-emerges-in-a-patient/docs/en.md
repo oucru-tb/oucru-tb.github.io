@@ -97,6 +97,5 @@ The practical question for a laboratory is what proportion its methods can detec
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Gopalaswamy R, Subbian S. The power of resistance: mechanisms of antimicrobial resistance in Mycobacterium tuberculosis and its impact on tuberculosis management. *Clin Microbiol Rev* 2026 (correction: Clin Microbiol Rev. 2026 Jun 11;39(2):e0009326). [PMID 41498549](https://pubmed.ncbi.nlm.nih.gov/41498549/) · [DOI](https://doi.org/10.1128/cmr.00194-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12981108/)
 - Zhang H et al. In Host Mutational Adaptation of Mycobacterium Tuberculosis Complex Strains During Tuberculosis Infection. *J Infect Dis* 2026. [PMID 42047497](https://pubmed.ncbi.nlm.nih.gov/42047497/) · [DOI](https://doi.org/10.1093/infdis/jiag209) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600426/)
 - Liu S et al. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms and advanced detection to clinical implications. *Front Cell Infect Microbiol* 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/) · [DOI](https://doi.org/10.3389/fcimb.2026.1894646) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13437350/)

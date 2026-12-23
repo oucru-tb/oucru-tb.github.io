@@ -51,6 +51,18 @@ Kappa around 0.80 to 0.85 means good but not perfect agreement. In practice a pr
 
 *Source: Apriani L et al. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays: An Updated Systematic Review and Meta-analysis. 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/)*
 
+### What happens when you repeat an IGRA
+
+Repeat testing is common in contact investigation and in occupational screening, and the result often changes. A meta-analysis of 244 studies quantifies how often, and what predicts it ([Wang 2025](https://doi.org/10.1093/cid/ciae357)).
+
+- **Reversion is three times as common as conversion.** Pooled frequency of conversion 7.3% (95% CI 6.1–8.5%), of reversion 22.8% (20.1–25.7%).
+- **Almost half of conversions are transient.** 46.0% of conversion events (95% CI 35.7–56.4%) reverted again on further testing, as did 19.6% of reversion events.
+- **Borderline results are unstable.** A result in the borderline-positive or borderline-negative range carried about a fourfold higher odds of both conversion (OR 4.15) and reversion (OR 4.06). This is the single most useful predictor at the bedside: a value just over the cut-off should not be treated like a value far above it.
+- **Other associations.** BCG vaccination was associated with lower odds of conversion (OR 0.70); smoking with lower odds of reversion (OR 0.44); female sex with lower odds of both (OR 0.66 and 0.46).
+- **Indeterminate results almost never become positive.** Only 1.2% (95% CI 0.1–3.5%) changed from indeterminate to positive, and the proportion changing to negative rose with the interval, reaching 72.6% beyond six months. The authors conclude that retesting people with an indeterminate result is probably not indicated.
+
+One open question the authors leave explicitly open: whether people whose IGRA reverts would still benefit from TB preventive treatment. There is no evidence yet either way.
+
 ## See it in practice
 
 ```media
@@ -99,6 +111,5 @@ Kappa around 0.80 to 0.85 means good but not perfect agreement. In practice a pr
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Goletti D et al. Diagnosing Tuberculosis Infection: From the Host to the Pathogen. *Cold Spring Harb Perspect Med* 2026. [PMID 41558830](https://pubmed.ncbi.nlm.nih.gov/41558830/) · [DOI](https://doi.org/10.1101/cshperspect.a041955) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224861/)
 - Apriani L et al. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays for Mycobacterium tuberculosis Infection: An Updated Systematic Review and Meta-analysis. *Clin Infect Dis* 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/) · [DOI](https://doi.org/10.1093/cid/ciag102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13341243/)
 - Wang MS et al. Conversion or Reversion of Interferon γ Release Assays for Mycobacterium tuberculosis Infection: A Systematic Review and Meta-analysis. *Clin Infect Dis* 2025. [PMID 38954503](https://pubmed.ncbi.nlm.nih.gov/38954503/) · [DOI](https://doi.org/10.1093/cid/ciae357)

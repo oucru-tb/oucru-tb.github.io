@@ -93,6 +93,5 @@ The practical consequence is that a host-directed therapy is not one interventio
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Dupuy P et al. From Phagosomes to Niches: Macrophage Biology in Tuberculosis Revisited. *Cold Spring Harb Perspect Med* 2026. [PMID 41184126](https://pubmed.ncbi.nlm.nih.gov/41184126/) · [DOI](https://doi.org/10.1101/cshperspect.a041819) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13065343/)
 - Russell DG et al. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 - Lösslein AK, Henneke P. Macrophage Differentiation and Metabolic Adaptation in Mycobacterial Infections. *Annu Rev Immunol* 2025. [PMID 40014665](https://pubmed.ncbi.nlm.nih.gov/40014665/) · [DOI](https://doi.org/10.1146/annurev-immunol-082323-120757)

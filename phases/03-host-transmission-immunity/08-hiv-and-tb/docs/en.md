@@ -44,6 +44,26 @@ A caution about reading those numbers. Reported prevalence depends heavily on th
 
 *Source: Sossen B et al. Tuberculosis and HIV coinfection: progress and challenges towards reducing incidence and mortality. Int J Infect Dis 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/)*
 
+### Numbers to carry from the NEJM review
+
+A current review sets out the figures a clinician needs at the bedside ([Meintjes 2024](https://doi.org/10.1056/NEJMra2308181)).
+
+**Risk rises exponentially as CD4 falls.** At a CD4 count below 200 per µL the relative risk of TB is more than 25 times that at a count of 1,000 per µL.
+
+**Urine LAM works best exactly where it is needed most.** Its sensitivity tracks the CD4 count in the opposite direction to everything else:
+
+| CD4 count (per µL) | Urine LAM sensitivity | Prevalence of positive TB culture |
+| --- | --- | --- |
+| > 200 | 16% | 13% |
+| 101–199 | 24% | 20% |
+| ≤ 100 | 54% | 46% |
+
+**Paradoxical IRIS is common and mostly survivable.** In a meta-analysis it occurred in 18% of people with HIV-associated TB starting antiretroviral therapy, typically one to two weeks after starting or restarting it. 25% were hospitalised and 2% died of it. Central nervous system involvement is the most life-threatening form. Prednisone shortens hospital stay and reduces the need for therapeutic procedures.
+
+**The timing trade-off is explicit.** Starting antiretroviral therapy at about two weeks rather than eight weeks after TB treatment doubles the risk of IRIS, but mortality favours the earlier start in people with low CD4 counts. Other risk factors for IRIS are a low CD4 count, high viral load and extrapulmonary TB.
+
+**Drug interactions.** Every currently preferred antiretroviral regimen contains at least one drug with a clinically significant interaction with rifampicin and rifapentine. Dolutegravir can be given at 50 mg twice daily to overcome rifampicin induction. Rifabutin avoids the problem but is hard to obtain in high-burden countries. Efavirenz has no significant interaction but is no longer preferred, because of toxicity and a low genetic barrier to resistance.
+
 ## See it in practice
 
 - Every person with TB should be offered an HIV test, and every person with HIV should be screened for TB at each visit.

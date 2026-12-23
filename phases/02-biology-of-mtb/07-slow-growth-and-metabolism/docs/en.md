@@ -59,6 +59,15 @@ Discussions of mycobacterial metabolism stay on carbon. Nitrogen and sulfur expl
 
 The pattern across all three elements is the same one seen with carbon: several sources used at once, and pathways that can be rerouted rather than switched off.
 
+### Redundancy is the point, not an accident
+
+A genome that has been shrinking for millennia still keeps duplicate functions. That looks wasteful until you look at where the bacillus has to live ([Silva 2025](https://doi.org/10.1371/journal.ppat.1013749)).
+
+- **Pure redundancy does not survive evolution.** If two gene products did exactly the same thing, one would accumulate loss-of-function mutations. What is conserved instead is *partial* overlap: two enzymes share a core function but differ in a secondary one, or in the conditions under which each works best.
+- **The advantage is phenotypic plasticity.** An essential cellular function keeps working when the environment changes, because a different member of the pair takes over.
+- **Energy metabolism is the clearest case.** The host niches the bacillus occupies differ sharply in oxygen, pH, nutrients and redox state, from the airway to the inside of an activated macrophage to the centre of a caseous lesion. Redundant energy-generating routes let one genome cover all of them.
+- **The consequence for drug development is uncomfortable.** A target with a redundant partner can be inhibited without killing the organism, because the alternative route carries the load. This is one reason compounds that look potent against a purified enzyme fail in a macrophage or a mouse. It also argues for inhibiting both members of a redundant pair, or for picking targets where no partner exists.
+
 ## See it in practice
 
 - **Culture time.** Solid media take 3 to 8 weeks; liquid MGIT shortens this but cannot beat the organism's doubling time. Time to positivity is a crude measure of bacterial load.

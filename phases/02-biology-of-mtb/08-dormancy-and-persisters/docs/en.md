@@ -48,6 +48,23 @@ What follows for therapy is a different kind of strategy: combinations and pepti
 
 *Source: Garcia LS et al. Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments. 2026. [PMID 41806111](https://pubmed.ncbi.nlm.nih.gov/41806111/)*
 
+### Reactivation as a threshold, not an event
+
+A recent framework proposes reading reactivation as the point where bacterial resuscitation potential exceeds local containment capacity, rather than as a single moment of bacterial "awakening" or a simple consequence of immunosuppression ([Zhang 2025](https://doi.org/10.3390/antibiotics15111048)).
+
+**On the bacterial side**, resuscitation potential is built from metabolic remodelling, resuscitation-promoting factors, cell-wall turnover and metal acquisition.
+
+**On the host side**, containment capacity depends on adaptive and innate immunity, immunometabolic control, cytokine networks, ageing, comorbid disease and epigenetic regulation.
+
+**In between sits the lesion**, which is not uniform: hypoxia, necrosis, vascular dysfunction, fibrosis, extracellular-vesicle communication and crosstalk between cells all vary from one granuloma to the next in the same person.
+
+Two cautions from the authors, which matter for how this is used:
+
+- The balance they describe has **not been validated prospectively in humans** and there is **no numerical clinical cut-off**. It is a way of organising the evidence, not a test.
+- The pathogen-, host- and lesion-directed approaches they discuss are **research priorities, not alternatives** to TB preventive treatment for eligible people or to antimicrobial treatment of TB disease.
+
+Used that way, the framework explains something the two-state model cannot: why reactivation happens in one granuloma while the others in the same lung stay contained.
+
 ## See it in practice
 
 - **Culture-negative does not mean bacteria-free.** A negative culture at month two is a good prognostic marker, not proof of sterilisation.

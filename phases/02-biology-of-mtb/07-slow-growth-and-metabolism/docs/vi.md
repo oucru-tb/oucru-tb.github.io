@@ -59,6 +59,15 @@ Phần lớn tài liệu về chuyển hóa của mycobacteria chỉ tập trung
 
 Cả ba nguyên tố đều theo cùng một kiểu thích nghi đã thấy với carbon: sử dụng nhiều nguồn cùng lúc, và các con đường chuyển hóa được chuyển hướng thay vì bị tắt hẳn.
 
+### Tính dư thừa chức năng là một đặc điểm thích nghi, không phải ngẫu nhiên
+
+Một bộ gen đã thu nhỏ dần qua hàng nghìn năm vẫn giữ lại các chức năng trùng lặp. Điều này có vẻ lãng phí, cho đến khi xét đến các môi trường mà trực khuẩn phải sống ([Silva 2025](https://doi.org/10.1371/journal.ppat.1013749)).
+
+- **Dư thừa hoàn toàn không tồn tại được qua tiến hóa.** Nếu hai sản phẩm gene làm đúng một việc như nhau, một trong hai sẽ tích lũy đột biến mất chức năng. Cái được giữ lại là *dư thừa một phần*: hai enzyme chung một chức năng cốt lõi nhưng khác nhau ở chức năng phụ, hoặc khác nhau về điều kiện hoạt động tối ưu.
+- **Lợi thế là tính mềm dẻo kiểu hình.** Một chức năng thiết yếu của tế bào vẫn duy trì được khi môi trường thay đổi, vì enzyme còn lại trong cặp sẽ đảm nhận.
+- **Chuyển hóa năng lượng là ví dụ rõ nhất.** Các môi trường vi khuẩn cư trú trong cơ thể người khác nhau rõ rệt về oxy, pH, dinh dưỡng và trạng thái oxy hóa khử: từ đường thở, đến bên trong đại thực bào đã hoạt hóa, đến vùng trung tâm của tổn thương bã đậu. Các con đường sinh năng lượng dư thừa cho phép một bộ gen duy nhất thích ứng với tất cả các môi trường đó.
+- **Hệ quả đối với phát triển thuốc là một khó khăn thực sự.** Một đích tác động có enzyme dự phòng có thể bị ức chế mà vi khuẩn vẫn sống, vì con đường thay thế gánh phần việc đó. Đây là một lý do các hợp chất có hiệu lực mạnh trên enzyme tinh chế lại thất bại trong mô hình đại thực bào hoặc trên chuột. Điều này cũng là cơ sở cho hướng ức chế đồng thời cả hai enzyme trong một cặp dư thừa, hoặc chọn các đích không có enzyme thay thế.
+
 ## Trong thực tế
 
 - **Thời gian nuôi cấy.** Môi trường đặc mất 3 đến 8 tuần; MGIT lỏng rút ngắn được nhưng không thể nhanh hơn thời gian nhân đôi của vi khuẩn. Thời gian đến khi nuôi cấy dương tính là một thước đo gián tiếp của tải lượng vi khuẩn.

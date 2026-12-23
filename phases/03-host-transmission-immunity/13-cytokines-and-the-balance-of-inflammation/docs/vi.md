@@ -43,6 +43,15 @@ Một người bệnh viêm khớp dạng thấp bắt đầu dùng thuốc khá
 
 *Nguồn: Maseeme M và cộng sự. Context-specific roles for IL-17 in tuberculosis. 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/)*
 
+### Bệnh lao như một bệnh lý interferon không điển hình
+
+Các bệnh lý interferon điển hình là nhóm bệnh tự viêm do interferon type I gây ra. Hiện đã đủ bằng chứng để trình bày cách hiểu tương tự với bệnh lao như một khung lý thuyết ([Vance 2025](https://doi.org/10.1016/j.coi.2024.102508)).
+
+- **Nội dung chính của giả thuyết.** Interferon type I tạo điều kiện cho vi khuẩn nhân lên, thông qua làm suy giảm các đáp ứng kháng khuẩn có vai trò quyết định, đặc biệt là các đáp ứng do interleukin-1 và interferon γ điều phối. Tổn thương không đến từ bản thân interferon mà đến từ những đáp ứng bị nó ức chế.
+- **Vì sao gọi là không điển hình.** Một bệnh lý interferon điển hình là tình trạng tự viêm vô khuẩn. Bệnh lao là một bệnh nhiễm khuẩn, nên đáp ứng interferon là đáp ứng với một tác nhân có thật. Nghịch lý nằm ở chỗ tình trạng suy giảm miễn dịch kháng khuẩn tồn tại song song với một phản ứng viêm rõ rệt nhưng không hiệu quả. Người bệnh có biểu hiện viêm nhưng vẫn không kiểm soát được vi khuẩn.
+- **Điều còn chưa rõ.** Cơ chế cụ thể interferon type I làm bệnh lao nặng lên vẫn chưa được hiểu đầy đủ. Khung lý thuyết này là một cách sắp xếp các quan sát, và tác giả trình bày nó như một giả thuyết cần kiểm chứng, không phải một kết luận đã được xác lập.
+- **Ý nghĩa trên lâm sàng.** Nếu tổn thương bắt nguồn từ việc ức chế các đáp ứng interleukin-1 và interferon γ, thì chặn tín hiệu interferon type I, hoặc phục hồi hai nhánh đáp ứng đó, là hướng điều trị nhắm vào vật chủ đáng xem xét. Đây là một đích tác động khác với các can thiệp nhắm vào TNF đang dùng trong phản ứng nghịch thường.
+
 ## Trong thực tế
 
 - **Trước thuốc sinh học.** Sàng lọc nhiễm lao (IGRA hoặc TST cùng triệu chứng và X-quang) trước khi dùng thuốc kháng TNF và các thuốc sinh học khác, và điều trị dự phòng nếu dương tính.

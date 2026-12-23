@@ -100,6 +100,5 @@ The last point is the one that matters for interpreting BCG trials. If the mecha
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Ahmed N et al. The dual legacy of BCG: a century of tuberculosis prevention and the evolving pursuit of trained immunity-based therapies. *Immunotherapy* 2026. [PMID 42427259](https://pubmed.ncbi.nlm.nih.gov/42427259/) · [DOI](https://doi.org/10.1080/1750743X.2026.2698221) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13592111/)
 - Torracinta L et al. Immune mechanisms mediating the heterologous effects of BCG vaccination: a systematic review. *Front Immunol* 2025. [PMID 40458396](https://pubmed.ncbi.nlm.nih.gov/40458396/) · [DOI](https://doi.org/10.3389/fimmu.2025.1567111) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12127298/)
 - Hilligan KL et al. Deconvoluting the interplay of innate and adaptive immunity in BCG-induced nonspecific and TB-specific host resistance. *J Exp Med* 2025. [PMID 40100096](https://pubmed.ncbi.nlm.nih.gov/40100096/) · [DOI](https://doi.org/10.1084/jem.20240496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11917170/)

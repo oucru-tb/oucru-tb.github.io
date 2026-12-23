@@ -48,6 +48,17 @@ Bài tổng quan còn nêu một điểm thuộc về nội dung bài học này
 
 *Nguồn: Saraiva M và cộng sự. The host immune response to Mycobacterium tuberculosis determining protection or disease progression. 2026. [PMID 42151479](https://pubmed.ncbi.nlm.nih.gov/42151479/)*
 
+### Phần không triệu chứng của phổ bệnh thực sự lớn đến mức nào
+
+Một tổng quan phạm vi đưa ra con số cho phần của phổ bệnh mà sàng lọc theo triệu chứng không phát hiện được ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+- **Tới 30% đến 50% số ca lao có xác nhận vi khuẩn học không có triệu chứng tại thời điểm chẩn đoán**, theo các điều tra hiện mắc. Phần lớn những người này không được phát hiện bằng sàng lọc dựa trên triệu chứng, vốn là nền tảng của hoạt động phát hiện ca bệnh ở hầu hết các chương trình quốc gia.
+- **Một tỷ lệ đáng kể trong số đó có kết quả soi đờm dương tính**, nên không có triệu chứng không đồng nghĩa với không lây. Đây là điểm làm thay đổi cách hiểu phổ bệnh: không triệu chứng không có nghĩa là giai đoạn sớm, nhẹ hoặc vô hại.
+- **Phổi không yên tĩnh.** Các nghiên cứu hình ảnh và sinh học phân tử cho thấy tổn thương phổi và hoạt hóa miễn dịch vẫn đang diễn ra ở nhóm này, và **20% đến 30% tiến triển thành bệnh có triệu chứng trong vòng hai năm.**
+- **Vì sao khó chẩn đoán.** Tải lượng vi khuẩn thấp, và nhiều người không khạc được đờm. Ba hướng đang cải thiện khả năng phát hiện: đọc X-quang ngực có hỗ trợ của máy tính, gộp mẫu đờm, và các chỉ dấu sinh học (biomarker) phiên mã của ký chủ.
+
+Kết luận của các tác giả mang tính chương trình. Chừng nào lao không triệu chứng còn nằm ngoài khung kiểm soát bệnh lao, ước tính gánh nặng sẽ sai, điều trị sẽ muộn, và một phần lây truyền sẽ không được nhìn thấy. Đây là lý do thực tiễn khiến mô hình phổ bệnh quan trọng, chứ không chỉ là một chỉnh sửa về mặt khái niệm.
+
 ## Trong thực tế
 
 ```media

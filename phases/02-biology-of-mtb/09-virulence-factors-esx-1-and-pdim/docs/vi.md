@@ -53,6 +53,23 @@ Cách hiểu hữu ích: phagosome không đơn giản bị chọc thủng. Tổ
 
 *Nguồn: Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
+### ESX-1 và PDIM hoạt động như một cặp
+
+Hai yếu tố độc lực nổi tiếng nhất thường được trình bày riêng rẽ. Trên thực tế, chúng cùng giải quyết một vấn đề theo hai hướng: thoát khỏi thể thực bào, và ngăn tế bào sửa chữa tổn thương ([Shariq 2025](https://doi.org/10.1080/08830185.2025.2531828)).
+
+**Phá màng để thoát ra.** Hệ tiết type VII ESX-1 giải phóng EsxA (ESAT-6), EspA và EspB. Các protein này làm rách màng thể thực bào, mở đường cho trực khuẩn vào bào tương. Quá trình phá màng không diễn ra âm thầm: các glycan của tế bào ký chủ bị phơi bày, galectin được huy động đến vùng màng tổn thương, và các hạt stress được hình thành.
+
+**Ngăn tế bào sửa chữa.** Đây là vai trò của các lipid.
+
+- **PDIM** ức chế quá trình tự thực bào và thực bào liên quan LC3, thông qua ức chế huy động NADPH oxidase (NOX2) và ức chế sinh các gốc oxy phản ứng.
+- **CspA** chặn quá trình gắn lipid vào LC3, qua đó làm suy giảm thực bào liên quan LC3 và làm chậm quá trình trưởng thành của thể thực bào.
+- **EsxG và EsxH** can thiệp vào quá trình sửa chữa màng thể thực bào qua hệ ESCRT.
+- Trực khuẩn trong bào tương bị các enzyme E3 ligase của tế bào ký chủ gắn ubiquitin và đánh dấu để tự thực bào chọn lọc, nhưng vi khuẩn điều chỉnh dòng tự thực bào và thoát khỏi quá trình phân hủy.
+
+**Hệ quả đối với tế bào ký chủ.** ADN vi khuẩn trong bào tương hoạt hóa trục cGAS–STING, dẫn đến tín hiệu interferon type I và hoạt hóa thể viêm, từ đó giải phóng IL-1β và IL-18, gây hoại tử và chết tế bào theo kiểu pyroptosis. Tất cả các quá trình này đều tạo điều kiện cho vi khuẩn phát tán. Các túi ngoại bào giải phóng trong quá trình nhiễm mang thành phần vi khuẩn đến các tế bào ở xa và định hình đáp ứng miễn dịch toàn thân.
+
+Đây là lý do một chủng mất vùng RD1 hoặc mất PDIM biểu hiện như chủng không độc lực trong mô hình thực nghiệm: cả hai yếu tố phải phối hợp thì chuỗi sự kiện mới diễn ra được.
+
 ## Trong thực tế
 
 - **Khi đọc kết quả IGRA.** IGRA dương tính ở người đã tiêm BCG phản ánh tình trạng nhiễm lao chứ không phải phản ứng với vắc-xin, vì BCG không mang các kháng nguyên này. Tuy nhiên, kết quả dương tính ở người mắc bệnh do *M. kansasii* có thể không phải do lao.

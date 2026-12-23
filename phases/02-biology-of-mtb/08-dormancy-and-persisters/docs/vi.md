@@ -48,6 +48,23 @@ Hệ quả đối với điều trị là một hướng tiếp cận khác: ph�
 
 *Nguồn: Garcia LS và cộng sự. Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments. 2026. [PMID 41806111](https://pubmed.ncbi.nlm.nih.gov/41806111/)*
 
+### Tái hoạt là một ngưỡng, không phải một sự kiện
+
+Một khung lý thuyết gần đây đề xuất hiểu tái hoạt là thời điểm khả năng hồi sinh của vi khuẩn vượt quá năng lực kiềm chế tại chỗ, thay vì coi đó là một khoảnh khắc vi khuẩn "thức dậy" hoặc đơn thuần là hệ quả của suy giảm miễn dịch ([Zhang 2025](https://doi.org/10.3390/antibiotics15111048)).
+
+**Về phía vi khuẩn**, khả năng hồi sinh được tạo nên từ tái cấu trúc chuyển hóa, các yếu tố thúc đẩy hồi sinh, quá trình thay mới vách tế bào và khả năng thu nhận kim loại.
+
+**Về phía ký chủ**, năng lực kiềm chế phụ thuộc vào miễn dịch thích ứng và miễn dịch bẩm sinh, kiểm soát chuyển hóa miễn dịch, mạng lưới cytokine, tuổi, bệnh đồng mắc và điều hòa biểu sinh.
+
+**Ở giữa là tổn thương**, và tổn thương không đồng nhất: tình trạng thiếu oxy, hoại tử, rối loạn chức năng mạch máu, xơ hóa, trao đổi thông tin qua túi ngoại bào và tương tác giữa các tế bào đều khác nhau giữa các u hạt (granuloma) trên cùng một người bệnh.
+
+Hai điểm thận trọng từ chính các tác giả, cần lưu ý khi sử dụng khung này:
+
+- Cán cân mà họ mô tả **chưa được kiểm chứng tiến cứu trên người** và **chưa có ngưỡng số liệu lâm sàng**. Đây là một cách sắp xếp bằng chứng, không phải một xét nghiệm.
+- Các hướng can thiệp nhắm vào vi khuẩn, vào ký chủ và vào tổn thương mà bài báo bàn đến là **ưu tiên nghiên cứu, không phải lựa chọn thay thế** cho điều trị lao tiềm ẩn ở người có chỉ định, hoặc cho điều trị kháng sinh khi đã mắc bệnh lao.
+
+Hiểu theo cách đó, khung này giải thích được điều mà mô hình hai trạng thái không giải thích được: vì sao tái hoạt xảy ra ở một u hạt trong khi các u hạt khác trong cùng một phổi vẫn được kiềm chế.
+
 ## Trong thực tế
 
 - **Nuôi cấy âm tính không có nghĩa là hết vi khuẩn.** Nuôi cấy âm ở tháng thứ hai là chỉ dấu tiên lượng tốt, không phải bằng chứng đã tiệt khuẩn.

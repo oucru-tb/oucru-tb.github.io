@@ -54,6 +54,16 @@ Về định danh, các đầu dò ADN và kỹ thuật giải trình tự gene 
 
 *Nguồn: Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: a multidisciplinary review. 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/)*
 
+### Vì sao vi khuẩn lao không điển hình (nontuberculous mycobacteria) ngày càng trở thành vấn đề lớn
+
+Số ca bệnh do nhóm vi khuẩn này được báo cáo đang tăng trên toàn thế giới, ở cả thể phổi và thể ngoài phổi ([Maleki 2025](https://doi.org/10.1016/j.imj.2025.100203)). Có ba nguyên nhân diễn ra đồng thời và khó tách bạch.
+
+- **Số người bệnh dễ mắc tăng lên.** Giãn phế quản, bệnh phổi tắc nghẽn mạn tính, xơ nang, điều trị ức chế miễn dịch và tình trạng già hóa dân số đều làm mở rộng nhóm nguy cơ.
+- **Khả năng phát hiện tốt hơn.** Các kỹ thuật đầu dò ADN và giải trình tự gene hiện xác định chính xác đến mức loài, trong khi các phòng xét nghiệm trước đây chỉ báo cáo chung là "mycobacteria không phải lao". Một phần mức tăng là do thay đổi cách báo cáo, và không thể tách riêng hai phần này từ dữ liệu giám sát.
+- **Bản thân môi trường.** Lây truyền qua hệ thống nước và qua hít phải hạt khí dung. Vòi sen, bồn tắm nước nóng, máy tạo ẩm và hệ thống cấp nước bệnh viện đều tạo ra hạt khí dung từ nguồn nước mang vi khuẩn. Nhóm vi khuẩn này tạo màng sinh học và tồn tại được qua các quy trình khử khuẩn thông thường.
+
+Hệ quả thực tiễn đối với phòng xét nghiệm tại nước có gánh nặng lao cao là: khi vi khuẩn lao không điển hình gia tăng, tỷ lệ tiêu bản soi dương tính với trực khuẩn kháng acid nhưng không phải lao cũng tăng theo. Vì vậy, khi tỷ lệ mắc lao giảm, việc khẳng định phức hợp MTBC bằng xét nghiệm phân tử nhanh càng trở nên quan trọng hơn.
+
 ## Trong thực tế
 
 - **Không bắt đầu điều trị lao chỉ dựa trên kết quả soi trực khuẩn kháng acid** ở những nơi NTM phổ biến. Cần khẳng định MTBC bằng một xét nghiệm phân tử nhanh.
@@ -94,6 +104,5 @@ Về định danh, các đầu dò ADN và kỹ thuật giải trình tự gene 
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Mohapatra PR, Mishra B. Nontuberculous Mycobacteria: An update. *Indian J Tuberc* 2026. [PMID 42457303](https://pubmed.ncbi.nlm.nih.gov/42457303/) · [DOI](https://doi.org/10.1016/j.ijtb.2025.12.001)
 - Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: A multidisciplinary review of ecology, pathogenesis, diagnosis, and treatment. *Infect Med (Beijing)* 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/) · [DOI](https://doi.org/10.1016/j.imj.2025.100203) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12464587/)
 - Nguyen MH và cộng sự. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)

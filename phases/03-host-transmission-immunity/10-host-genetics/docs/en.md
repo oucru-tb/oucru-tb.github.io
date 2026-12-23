@@ -54,6 +54,17 @@ The practical reading: when a paper reports a genetic association with TB, check
 
 *Source: Dashian MA et al. Genetic Susceptibility to Tuberculosis and the Utility of Polygenic Scores in Population Stratification. 2025. [PMID 41096810](https://pubmed.ncbi.nlm.nih.gov/41096810/)*
 
+### Polygenic risk scores, and why there is not one yet
+
+Up to about 36% of the population in some regions carries latent infection, yet only around one in ten of those will develop disease. Host genetics explains part of that, but turning it into a usable score has not worked so far ([Dashian 2025](https://doi.org/10.3390/ijms26199544)).
+
+- **Two kinds of genetic risk.** Rare variants with high penetrance, such as TYK2 P1104A, produce monogenic susceptibility in a small number of people. Most heritable risk comes from the cumulative effect of many common variants, each of small effect, which is what a polygenic risk score is meant to summarise.
+- **Polygenic scores work elsewhere but not here.** They are established for non-communicable diseases. No score for TB susceptibility has been consistently validated.
+- **Why not.** Phenotypic heterogeneity, since "TB" covers infection, subclinical disease and several clinical forms. Population structure, since risk alleles differ between populations. Host-pathogen coadaptation, since a variant's effect may depend on the lineage of the infecting strain. And above all the weight of environmental factors, which polygenic models have no good way to include.
+- **The genome-wide association studies so far have been sparse and inconsistent**, which is itself a consequence of the first three problems.
+
+The realistic outlook the authors offer: a polygenic model could still improve individual risk stratification compared with testing single variants, and so support earlier targeted preventive treatment, provided the caveats above are taken seriously. It is not clinically usable today.
+
 ## See it in practice
 
 - **Do not order genetic testing routinely.** For ordinary TB in an adult, host genotype changes nothing you would do.

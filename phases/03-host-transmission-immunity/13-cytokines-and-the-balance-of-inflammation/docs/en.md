@@ -44,6 +44,15 @@ What both reviews share is a lesson about reading immunology papers: a cytokine 
 
 *Sources: Maseeme M et al. Context-specific roles for IL-17 in tuberculosis. 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/)*
 
+### TB as an unconventional interferonopathy
+
+Conventional interferonopathies are autoinflammatory diseases driven by type I interferons. The case for reading TB the same way is now strong enough to be worth stating as a framework ([Vance 2025](https://doi.org/10.1016/j.coi.2024.102508)).
+
+- **The core proposal.** Type I interferons promote bacterial replication by impairing the antibacterial responses that matter, in particular those orchestrated by interleukin-1 and by interferon γ. The damage is done not by the interferon itself but by what it suppresses.
+- **What makes TB unconventional.** A conventional interferonopathy is sterile autoinflammation. TB is an infection, so the interferon response is a response to something real. The paradox is that a state of impaired antibacterial immunity coexists with obvious but ineffective inflammation. The patient looks inflamed and is nonetheless failing to control the organism.
+- **What remains unclear.** How type I interferons exacerbate TB mechanistically is still poorly understood. The framework is a way of organising the observations, and the author presents it as a hypothesis worth testing rather than a settled account.
+- **Why it is worth knowing clinically.** If the harm comes from suppression of interleukin-1 and interferon γ responses, then blocking type I interferon signalling, or restoring those two arms, becomes a candidate host-directed therapy. That is a different target from the TNF-directed interventions used in paradoxical reactions.
+
 ## See it in practice
 
 - **Before biologics.** Screen for TB infection (IGRA or TST plus symptoms and X-ray) before anti-TNF drugs and other biologics, and offer preventive treatment if positive.

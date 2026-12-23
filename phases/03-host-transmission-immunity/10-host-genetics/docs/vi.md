@@ -54,6 +54,17 @@ Cách đọc có ý nghĩa thực hành: khi một bài báo công bố mối li
 
 *Nguồn: Dashian MA và cộng sự. Genetic Susceptibility to Tuberculosis and the Utility of Polygenic Scores in Population Stratification. 2025. [PMID 41096810](https://pubmed.ncbi.nlm.nih.gov/41096810/)*
 
+### Điểm nguy cơ đa gen và lý do chưa có điểm nào dùng được
+
+Ở một số khu vực, có tới khoảng 36% dân số mang nhiễm lao tiềm ẩn, nhưng chỉ khoảng một trong mười người trong số đó sẽ phát bệnh. Yếu tố di truyền của ký chủ giải thích một phần khác biệt này, nhưng việc chuyển hiểu biết đó thành một điểm số dùng được vẫn chưa thành công ([Dashian 2025](https://doi.org/10.3390/ijms26199544)).
+
+- **Hai dạng nguy cơ di truyền.** Các biến thể hiếm có độ thấm cao, như TYK2 P1104A, gây tăng nhạy cảm theo kiểu đơn gen ở một số ít người. Phần lớn nguy cơ di truyền còn lại là tác dụng cộng gộp của rất nhiều biến thể phổ biến, mỗi biến thể có ảnh hưởng nhỏ. Đây chính là phần mà điểm nguy cơ đa gen nhằm tóm tắt.
+- **Điểm đa gen dùng được ở bệnh khác nhưng chưa dùng được cho lao.** Phương pháp này đã được khẳng định với các bệnh không lây nhiễm. Chưa có điểm nguy cơ đa gen nào cho tính nhạy cảm với lao được kiểm chứng một cách nhất quán.
+- **Lý do.** Tính không đồng nhất về kiểu hình, vì khái niệm "lao" bao gồm cả nhiễm lao, bệnh cận lâm sàng và nhiều thể lâm sàng khác nhau. Cấu trúc quần thể, vì các alen nguy cơ khác nhau giữa các quần thể. Sự đồng thích nghi giữa ký chủ và vi khuẩn, vì ảnh hưởng của một biến thể có thể phụ thuộc vào dòng vi khuẩn gây nhiễm. Và trên hết là trọng số của các yếu tố môi trường, điều mà các mô hình đa gen chưa có cách đưa vào thỏa đáng.
+- **Các nghiên cứu liên kết toàn hệ gen đến nay còn thưa và không nhất quán**, và bản thân điều này là hệ quả của ba vấn đề nêu trên.
+
+Triển vọng thực tế mà các tác giả đưa ra: một mô hình đa gen vẫn có thể cải thiện phân tầng nguy cơ cá thể so với việc xét từng biến thể đơn lẻ, qua đó hỗ trợ chỉ định điều trị dự phòng sớm và có trọng tâm, với điều kiện các hạn chế nêu trên được xem xét nghiêm túc. Hiện tại phương pháp này chưa dùng được trên lâm sàng.
+
 ## Trong thực tế
 
 - **Đừng chỉ định xét nghiệm di truyền thường quy.** Với một ca lao thông thường ở người lớn, kiểu gen ký chủ không làm đổi bất cứ việc gì bạn sẽ làm.

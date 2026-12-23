@@ -63,6 +63,15 @@ Two practical consequences: new lineages are still being found wherever genomic 
 
 *Sources: Valencia-Trujillo D et al. Lineage Diversity in the Mycobacterium tuberculosis Complex. 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · Sweeney MI et al. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/)*
 
+### How common is the Beijing lineage, really
+
+A systematic review and meta-analysis of 356 genotyping studies gives the clearest numbers so far, and also shows how much the answer depends on the method used ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)).
+
+- **Global pooled prevalence: 41%** (95% CI 38–43%) of genotyped isolates. Heterogeneity was extreme (I² = 99.8%) and publication bias was present, so this figure is a summary of a very uneven literature rather than a reliable global constant.
+- **The Western Pacific has the highest share, 63%**, and the Eastern Mediterranean the lowest, 6%. WHO region was the main source of heterogeneity. Viet Nam sits in the region with the highest share, which is consistent with the local studies cited earlier in this lesson.
+- **The method changes the answer.** Whole-genome sequencing reported 47% prevalence, low-resolution typing methods 31%. The older spoligotyping and MIRU-VNTR literature therefore understates Beijing. When comparing two papers on Beijing prevalence, the typing method is the first thing to check.
+- **A temporal peak of 48% in 2014–2018 fell to 42% in 2019–2024**, which the authors link tentatively to disruption of TB services during COVID-19 rather than to a real change in the organism.
+
 ## See it in practice
 
 - A lineage call on a sequencing report tells you where the strain sits on the tree. It does not by itself change the regimen. The resistance prediction in the same report does.

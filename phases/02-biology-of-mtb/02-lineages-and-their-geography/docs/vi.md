@@ -35,7 +35,7 @@ Vì sao các dòng lại phân bố ở những khu vực đó? Một nghiên c�
 {"prompt": "Sắp xếp theo thứ tự thường gặp trên cây MTBC, từ nhánh tách sớm nhất đến nhánh tách muộn nhất.", "items": ["M. africanum (L5, L6)", "Lineage 1 (Indo-Oceanic)", "Lineage 3 (East-African-Indian)", "Lineage 2 (East-Asian)", "Lineage 4 (Euro-American)"]}
 ```
 
-### Lineage có làm vi khuẩn hành xử khác đi không?
+### Dòng vi khuẩn có làm bệnh biểu hiện khác đi không?
 
 Phần này cần đọc kỹ. Một số khác biệt đã được đo lường với bằng chứng khá vững; một số khác biệt khác chỉ có bằng chứng yếu hoặc còn tranh cãi.
 
@@ -62,6 +62,15 @@ Hai hệ quả thực hành: các dòng mới vẫn tiếp tục được phát 
 **Danh pháp chưa được thống nhất.** Các từ dòng, dòng phụ, họ, kiểu gen và nhánh chưa được dùng nhất quán cho cùng một cấp phân loại phả hệ. Vì vậy, khi đọc một kết luận về dòng vi khuẩn, cần đọc kèm phương pháp đã tạo ra kết luận đó.
 
 *Nguồn: Valencia-Trujillo D và cộng sự. Lineage Diversity in the Mycobacterium tuberculosis Complex. 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · Sweeney MI và cộng sự. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/)*
+
+### Dòng Beijing thực sự phổ biến đến mức nào
+
+Một tổng quan hệ thống và phân tích gộp từ 356 nghiên cứu định kiểu gen cung cấp số liệu rõ nhất hiện có, đồng thời cho thấy kết quả phụ thuộc nhiều vào phương pháp định kiểu ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)).
+
+- **Tỷ lệ gộp toàn cầu là 41%** (khoảng tin cậy 95%: 38–43%) trong số các chủng được định kiểu gen. Mức không đồng nhất rất cao (I² = 99,8%) và có sai lệch do xuất bản, nên con số này là một tóm tắt của một y văn rất không đồng đều, chứ không phải một hằng số toàn cầu đáng tin cậy.
+- **Khu vực Tây Thái Bình Dương có tỷ lệ cao nhất, 63%**, và khu vực Đông Địa Trung Hải thấp nhất, 6%. Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính. Việt Nam thuộc khu vực có tỷ lệ cao nhất, phù hợp với các nghiên cứu trong nước đã nêu ở phần trên của bài học.
+- **Phương pháp định kiểu làm thay đổi kết quả.** Giải trình tự toàn bộ hệ gen cho tỷ lệ 47%, trong khi các phương pháp định kiểu độ phân giải thấp cho 31%. Vì vậy các nghiên cứu cũ dùng spoligotyping và MIRU-VNTR ước tính thấp hơn tỷ lệ Beijing thực tế. Khi so sánh hai bài báo về tỷ lệ Beijing, điều cần kiểm tra đầu tiên là phương pháp định kiểu.
+- **Đỉnh theo thời gian là 48% trong giai đoạn 2014–2018, giảm còn 42% trong giai đoạn 2019–2024.** Các tác giả cho rằng thay đổi này nhiều khả năng do gián đoạn dịch vụ chống lao trong đại dịch COVID-19, chứ không phải do thay đổi thực sự của vi khuẩn.
 
 ## Trong thực tế
 
