@@ -1,4 +1,109 @@
 {
-  "lesson": "05-05",
-  "questions": []
+ "lesson": "05-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does M. tuberculosis have only one fluoroquinolone target?",
+    "vi": "Vì sao M. tuberculosis chỉ có một đích tác động của fluoroquinolone?"
+   },
+   "options": {
+    "en": [
+     "It lacks DNA replication",
+     "It has gyrase but no topoisomerase IV",
+     "The drug only enters one compartment",
+     "Topoisomerase IV is not essential"
+    ],
+    "vi": [
+     "Vì vi khuẩn này không có quá trình sao chép ADN",
+     "Vì có gyrase nhưng không có topoisomerase IV",
+     "Vì thuốc chỉ vào được một khoang tế bào",
+     "Vì topoisomerase IV không thiết yếu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Most bacteria have both. The single target is why resistance concentrates in so few codons of gyrA.",
+    "vi": "Phần lớn vi khuẩn có cả hai. Việc chỉ có một đích tác động là lý do kháng thuốc tập trung ở rất ít codon của gyrA."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A report gives gyrA D94G. What should be assumed about the class?",
+    "vi": "Một phiếu kết quả ghi gyrA D94G. Cần giả định gì về cả nhóm thuốc?"
+   },
+   "options": {
+    "en": [
+     "Only levofloxacin is affected",
+     "High-level resistance with broad cross-resistance, so both levofloxacin and moxifloxacin are compromised",
+     "Only moxifloxacin is affected",
+     "No clinical effect"
+    ],
+    "vi": [
+     "Chỉ levofloxacin bị ảnh hưởng",
+     "Kháng mức cao kèm kháng chéo rộng, nên cả levofloxacin và moxifloxacin đều bị ảnh hưởng",
+     "Chỉ moxifloxacin bị ảnh hưởng",
+     "Không có ý nghĩa lâm sàng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Lower-level substitutions such as A90V can leave moxifloxacin with some activity; D94G does not.",
+    "vi": "Các thay thế gây kháng mức thấp hơn như A90V có thể để moxifloxacin còn hoạt tính; D94G thì không."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why can phenotypic testing report susceptible when sequencing shows a resistance mutation at 20% allele fraction?",
+    "vi": "Vì sao xét nghiệm kiểu hình có thể báo nhạy thuốc trong khi giải trình tự cho thấy đột biến kháng thuốc với tỷ lệ alen 20%?"
+   },
+   "options": {
+    "en": [
+     "The sequencing is wrong",
+     "Phenotypic testing reports the dominant population, so a minority resistant subpopulation is invisible",
+     "The mutation is silent",
+     "The drug concentration was too high"
+    ],
+    "vi": [
+     "Vì kết quả giải trình tự sai",
+     "Vì xét nghiệm kiểu hình phản ánh quần thể chiếm ưu thế, nên quần thể kháng thuốc thiểu số không nhìn thấy được",
+     "Vì đột biến là đột biến câm",
+     "Vì nồng độ thuốc quá cao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is heteroresistance. The minority population is what expands under treatment.",
+    "vi": "Đây là kháng thuốc không đồng nhất. Chính quần thể thiểu số này sẽ nhân lên dưới áp lực điều trị."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What distinguishes tolerance from resistance?",
+    "vi": "Điều gì phân biệt dung nạp thuốc với kháng thuốc?"
+   },
+   "options": {
+    "en": [
+     "Tolerance is inherited, resistance is not",
+     "In tolerance the minimum inhibitory concentration is unchanged; the bacteria simply are not killed",
+     "Tolerance only affects fluoroquinolones",
+     "They are the same thing"
+    ],
+    "vi": [
+     "Dung nạp thuốc di truyền được, kháng thuốc thì không",
+     "Trong dung nạp thuốc, nồng độ ức chế tối thiểu (minimum inhibitory concentration) không thay đổi; vi khuẩn chỉ đơn giản là không bị giết",
+     "Dung nạp thuốc chỉ xảy ra với fluoroquinolone",
+     "Hai khái niệm này giống nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Susceptibility testing measures growth inhibition, so a tolerant population is not detected at all.",
+    "vi": "Kháng sinh đồ đo khả năng ức chế phát triển, nên quần thể dung nạp thuốc hoàn toàn không được phát hiện."
+   }
+  }
+ ]
 }

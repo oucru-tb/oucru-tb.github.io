@@ -1,31 +1,91 @@
 # Combining genomic and contact data
 
-> [One-line idea that sticks]
+> Two datasets answering different halves of the question, usually filed in different buildings.
 
 **Phase:** 06 Molecular epidemiology and transmission
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 06-06
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+The laboratory sends a cluster. The field team sends a contact list. The two arrive separately, often weeks apart, and nobody is responsible for putting them together.
+
+Genomic data and contact data answer different halves of the same question. Used separately, each misleads in a predictable way.
+
 ## The concept
+
+### What each source contributes
+
+| Source | Strength | Characteristic failure |
+| --- | --- | --- |
+| Genomic | shows which infections are related, excludes unrelated ones | silent on who met whom, and on direction |
+| Contact | shows who met whom, and when | assumes that contact implies transmission |
+
+A **genetic link with no contact** means either an unsampled intermediate, a contact nobody disclosed, or a shared setting neither patient thought to mention. A **contact with no genetic link** means the contact did not result in transmission, which is equally useful: it stops an investigation going further down that path.
+
+### The four combinations, and what each one means
+
+| | Genetic link | No genetic link |
+| --- | --- | --- |
+| **Contact known** | strongest evidence of transmission | contact did not transmit; look elsewhere |
+| **No contact known** | missing link: unsampled case or undisclosed setting | unrelated infections |
+
+Only the top-left cell supports a transmission claim, and even there direction remains open.
+
+### Testing the household assumption
+
+The Lima cohort described in lesson 06-06 is the clearest worked example of combining the two. Index patients and their household contacts were followed for a year and their isolates sequenced; **109 of 175 pairs (62%) were genetically linked** at 12 SNPs or fewer. The accompanying systematic review of 22 studies spanned settings with incidence from 6.7 to 845 per 100,000 person-years and found linkage of 61% or more wherever incidence was at or below 250 per 100,000, with high-burden settings much more variable ([Huang 2026](https://doi.org/10.1093/ije/dyag042)).
+
+The methodological point generalises: where contacts can also be infected in the community, assuming household transmission introduces misclassification, and that misclassification biases studies of preventive interventions toward the null, making real effects look smaller.
+
+### Adding place
+
+Location is the third data source, and it has been used increasingly. A scoping review found 142 studies between 1994 and 2024 combining pathogen genetics with location data, with genome sequencing largely replacing lower-resolution genotyping from 2020 ([Lan 2025](https://doi.org/10.1016/j.lanmic.2025.101094)). The questions those studies asked, listed in lesson 06-05, are a template for an investigation: where are the cases, are clusters spatially concentrated, what explains the concentration, and does spatial proximity track genetic similarity.
+
+Where proximity and genetic similarity move together, a neighbourhood explanation is plausible. Where a cluster is genetically tight but spatially dispersed, the connection is more likely to be a social network, a workplace, a transport route or a health facility, and the contact investigation should be directed accordingly.
+
+### Making it work in practice
+
+- **Agree a protocol before the cluster appears.** Who is told, who interviews, what the thresholds are, and who holds the combined dataset.
+- **Interview with the genomic result in hand.** A contact investigator told "these three are genetically linked" asks different questions than one working blind.
+- **Record the settings, not only the names.** A shared bar, clinic waiting room or minibus route will not appear in a household contact list.
+- **Protect identity.** Combined genomic, contact and location data on a rare strain can identify an individual, which is the privacy issue discussed in lesson 04-12.
 
 ## See it in practice
 
+A cluster of five isolates, all within 4 SNPs, spans three districts. Contact investigation finds no links between the patients.
+
+Spatial dispersal with genetic tightness points away from neighbourhood transmission. Ask what the five patients have in common that a household contact list would not record: the same employer, the same dialysis unit, the same prison at different times, the same commuting route. The genomic result has told you a connection exists; its job now is to tell the field team that it is worth looking for.
+
 ## Take it away
+
+- Genomic data show which infections are related; contact data show who met whom. Neither answers the other's question.
+- Four combinations of genetic link and known contact exist, and only one supports a transmission claim.
+- In the Lima cohort, 62% of index-household contact pairs were genetically linked; assuming all of them were biases intervention studies toward the null.
+- Linkage was 61% or more where incidence was at or below 250 per 100,000, and much more variable in high-burden settings.
+- A genetically tight but spatially dispersed cluster points to a shared setting rather than a neighbourhood.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Genetic link without contact", "back": "Related isolates in patients with no known contact. Indicates an unsampled case, an undisclosed contact, or a shared setting neither patient mentioned."},
+ {"front": "Contact without genetic link", "back": "A known contact whose isolates are unrelated. Useful evidence that this contact did not transmit."},
+ {"front": "Non-differential misclassification", "back": "Assuming transmission where it did not occur, in a way unrelated to exposure status. It biases intervention studies toward the null."},
+ {"front": "Spatially dispersed cluster", "back": "A genetically tight cluster whose patients live far apart, pointing to a shared setting or social network rather than a neighbourhood."},
+ {"front": "Combined dataset", "back": "Genomic, contact and location data held together. Powerful for investigation and capable of identifying individuals, so it needs a governance protocol."}
+]
+```
 
 ## Further reading
+
+- Lan Y et al. Integrating genomic and spatial analyses to describe tuberculosis transmission: a scoping review. *Lancet Microbe* 2025. [PMID 40228509](https://pubmed.ncbi.nlm.nih.gov/40228509/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101094)
+- Huang CC et al. Quantifying within-household tuberculosis transmission: a systematic review and prospective cohort study. *Int J Epidemiol* 2026. [PMID 41964650](https://pubmed.ncbi.nlm.nih.gov/41964650/) · [DOI](https://doi.org/10.1093/ije/dyag042)

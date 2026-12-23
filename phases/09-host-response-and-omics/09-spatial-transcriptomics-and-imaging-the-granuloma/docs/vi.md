@@ -34,7 +34,7 @@ Phát hiện trung tâm là một **vi môi trường cạn kiệt IFN-gamma**, 
 - T cell điều hòa
 - tế bào dòng tủy IDO1 dương, PD-L1 dương
 
-Nói cách khác, một vùng đang tích cực ức chế miễn dịch, nằm ngay trong một tổn thương mà sách giáo khoa mô tả là nơi miễn dịch bảo vệ do IFN-gamma dẫn dắt. Sau đó tác giả cho thấy chính các xu hướng điều hòa miễn dịch đó cũng xuất hiện trong phân tích gộp transcriptomics máu ngoại vi, và **biểu hiện PD-L1 gắn với tiến triển thành lao hoạt động và với đáp ứng điều trị**.
+Nói cách khác, một vùng đang tích cực ức chế miễn dịch, nằm ngay trong một tổn thương mà sách giáo khoa mô tả là nơi miễn dịch bảo vệ do IFN-gamma dẫn dắt. Sau đó tác giả cho thấy chính các xu hướng điều hòa miễn dịch đó cũng xuất hiện trong phân tích gộp (meta-analysis) transcriptomics máu ngoại vi, và **biểu hiện PD-L1 gắn với tiến triển thành lao hoạt động và với đáp ứng điều trị**.
 
 Đó là mô thức đáng chú ý: một phát hiện không gian trong mô, được khẳng định thành tín hiệu đo được trong máu. Mô cho biết cần tìm gì; máu mới là thứ lấy mẫu được.
 

@@ -1,4 +1,109 @@
 {
-  "lesson": "08-06",
-  "questions": []
+ "lesson": "08-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the principle behind scaffold hopping?",
+    "vi": "Nguyên lý đứng sau việc thay đổi bộ khung phân tử là gì?"
+   },
+   "options": {
+    "en": [
+     "Any change to a molecule improves it",
+     "Structurally distinct compounds can keep activity for the same target if they preserve the key ligand-target interactions",
+     "Larger molecules bind better",
+     "Changing the backbone always reduces toxicity"
+    ],
+    "vi": [
+     "Mọi thay đổi với một phân tử đều làm nó tốt hơn",
+     "Các hợp chất khác nhau về cấu trúc vẫn giữ được hoạt tính với cùng một đích nếu bảo tồn các tương tác chính giữa phối tử và đích",
+     "Phân tử càng lớn càng gắn tốt",
+     "Thay bộ khung luôn làm giảm độc tính"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "What matters is the pattern of contacts with the protein, not the skeleton holding them in place.",
+    "vi": "Điều quan trọng là mô hình các điểm tiếp xúc với protein, không phải bộ khung giữ chúng ở đúng vị trí."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which degree of scaffold hopping has the highest success rate, and why?",
+    "vi": "Mức độ thay đổi bộ khung nào có tỷ lệ thành công cao nhất, và vì sao?"
+   },
+   "options": {
+    "en": [
+     "Topology overhaul, because it changes the most",
+     "Heterocyclic replacement, because it retains the spatial arrangement of the original",
+     "Peptidomimetics, because peptides bind well",
+     "All are equally successful"
+    ],
+    "vi": [
+     "Thay đổi toàn diện về topo, vì thay đổi nhiều nhất",
+     "Thay thế dị vòng, vì giữ nguyên cách sắp xếp trong không gian của phân tử gốc",
+     "Chất mô phỏng peptide, vì peptide gắn tốt",
+     "Các mức thành công như nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The later degrees change more of the molecule and carry more risk.",
+    "vi": "Các mức sau thay đổi nhiều hơn ở phân tử và mang nhiều rủi ro hơn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How can a new scaffold circumvent resistance to the original compound?",
+    "vi": "Vì sao một bộ khung mới có thể né được kháng thuốc với hợp chất ban đầu?"
+   },
+   "options": {
+    "en": [
+     "It binds a different target",
+     "Resistance is a property of the specific compound-target interaction, so different contacts may be unaffected by the mutation",
+     "It is given at a higher dose",
+     "It is not metabolised"
+    ],
+    "vi": [
+     "Vì gắn vào một đích khác",
+     "Vì kháng thuốc là đặc tính của chính mối tương tác cụ thể giữa hợp chất và đích, nên các điểm tiếp xúc khác có thể không bị đột biến ảnh hưởng",
+     "Vì được dùng liều cao hơn",
+     "Vì không bị chuyển hóa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The compound still binds the same pocket, but through contacts the mutation does not disrupt.",
+    "vi": "Hợp chất vẫn gắn vào cùng túi, nhưng qua những điểm tiếp xúc mà đột biến không phá vỡ."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A compound works in broth but not in infected macrophages. Which explanation can chemistry not fix?",
+    "vi": "Một hợp chất có tác dụng trong môi trường lỏng nhưng không có tác dụng trong đại thực bào nhiễm khuẩn. Cách giải thích nào mà hóa học không khắc phục được?"
+   },
+   "options": {
+    "en": [
+     "Failure to enter the host cell",
+     "Inactivation inside the cell",
+     "The target is not essential under intracellular conditions",
+     "Poor solubility"
+    ],
+    "vi": [
+     "Không vào được tế bào vật chủ",
+     "Bị bất hoạt bên trong tế bào",
+     "Đích tác dụng không thiết yếu trong điều kiện nội bào",
+     "Độ tan kém"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Entry and stability are physicochemical problems; a target that is dispensable in the host is not.",
+    "vi": "Khả năng vào tế bào và độ bền là vấn đề lý hóa; một đích không cần thiết trong vật chủ thì không phải vậy."
+   }
+  }
+ ]
 }

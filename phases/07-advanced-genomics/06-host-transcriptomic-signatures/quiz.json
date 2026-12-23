@@ -1,4 +1,109 @@
 {
-  "lesson": "07-06",
-  "questions": []
+ "lesson": "07-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does WHO require of a triage test compared with a non-sputum diagnostic test?",
+    "vi": "WHO yêu cầu gì ở xét nghiệm sàng lọc phân loại so với xét nghiệm chẩn đoán không dùng đờm?"
+   },
+   "options": {
+    "en": [
+     "The same performance for both",
+     "Triage: 90% sensitivity and 70% specificity; diagnostic: 80% sensitivity and 98% specificity",
+     "Triage needs higher specificity",
+     "Only sensitivity matters"
+    ],
+    "vi": [
+     "Hiệu năng như nhau cho cả hai",
+     "Sàng lọc phân loại: độ nhạy 90% và độ đặc hiệu 70%; chẩn đoán: độ nhạy 80% và độ đặc hiệu 98%",
+     "Sàng lọc phân loại cần độ đặc hiệu cao hơn",
+     "Chỉ độ nhạy mới quan trọng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A triage positive leads to a confirmatory test; a diagnostic positive leads to treatment.",
+    "vi": "Kết quả dương của sàng lọc phân loại dẫn tới xét nghiệm khẳng định; kết quả dương của chẩn đoán dẫn thẳng tới điều trị."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "In the prospective comparison of 27 signatures, what happened at 90% specificity?",
+    "vi": "Trong nghiên cứu tiến cứu so sánh 27 chỉ dấu, ở mức độ đặc hiệu 90% đã xảy ra điều gì?"
+   },
+   "options": {
+    "en": [
+     "All four leading signatures met the diagnostic benchmark",
+     "Four signatures separated TB from other conditions, but their sensitivities were well below the 80% diagnostic benchmark",
+     "The signatures performed better in HIV-positive patients",
+     "No signature distinguished TB at all"
+    ],
+    "vi": [
+     "Cả bốn chỉ dấu dẫn đầu đều đạt mốc chẩn đoán",
+     "Bốn chỉ dấu phân biệt được lao với bệnh khác, nhưng độ nhạy thấp hơn hẳn mốc chẩn đoán 80%",
+     "Các chỉ dấu tốt hơn ở người nhiễm HIV",
+     "Không chỉ dấu nào phân biệt được lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sweeney3, Kaforou25, Roe3 and BATF2 worked regardless of HIV status but did not reach the confirmatory standard.",
+    "vi": "Sweeney3, Kaforou25, Roe3 và BATF2 hoạt động được bất kể tình trạng HIV nhưng không đạt chuẩn khẳng định."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the review's verdict on using RISK6 alone?",
+    "vi": "Bài tổng quan nhận định thế nào về việc dùng RISK6 đơn độc?"
+   },
+   "options": {
+    "en": [
+     "It works well as a standalone test",
+     "It is unlikely to function optimally alone; its value is greater within a framework combining transcriptomic, microbiological and clinical data",
+     "It should not be used at all",
+     "It is proven in multidrug-resistant TB"
+    ],
+    "vi": [
+     "Dùng đơn độc vẫn tốt",
+     "Khó phát huy tốt nhất nếu dùng đơn độc; giá trị cao hơn khi đặt trong khung kết hợp dữ liệu phiên mã, vi sinh và lâm sàng",
+     "Hoàn toàn không nên dùng",
+     "Đã được chứng minh ở lao đa kháng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Performance is context-dependent, varies across populations, and evidence in multidrug-resistant disease is limited.",
+    "vi": "Hiệu năng phụ thuộc bối cảnh, dao động giữa các quần thể, và bằng chứng ở lao đa kháng (MDR-TB) còn hạn chế."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why are signatures derived from non-pregnant cohorts less reliable in pregnancy?",
+    "vi": "Vì sao các chỉ dấu xây dựng từ nhóm không mang thai lại kém tin cậy trong thai kỳ?"
+   },
+   "options": {
+    "en": [
+     "Blood volume changes",
+     "Altered immune responses in pregnancy and the postpartum period change the transcriptional baseline",
+     "The assay cannot be run",
+     "Pregnant women rarely have TB"
+    ],
+    "vi": [
+     "Vì thể tích máu thay đổi",
+     "Vì đáp ứng miễn dịch thay đổi trong thai kỳ và sau sinh làm thay đổi nền phiên mã",
+     "Vì không chạy được xét nghiệm",
+     "Vì phụ nữ mang thai hiếm khi mắc lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A model built for pregnant and postpartum women reached an area under the curve of 0.97, outperforming existing signatures.",
+    "vi": "Một mô hình xây riêng cho phụ nữ mang thai và sau sinh đạt diện tích dưới đường cong 0,97, vượt các chỉ dấu hiện có."
+   }
+  }
+ ]
 }

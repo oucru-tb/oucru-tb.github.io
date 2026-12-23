@@ -1,4 +1,109 @@
 {
-  "lesson": "08-08",
-  "questions": []
+ "lesson": "08-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What do the targets of the clinical pipeline show about the target analysis of lesson 08-05?",
+    "vi": "Các đích tác dụng trong danh mục thuốc lâm sàng cho thấy điều gì về phân tích đích ở bài 08-05?"
+   },
+   "options": {
+    "en": [
+     "They disagree completely",
+     "They agree: DprE1, MmpL3, ATP synthase and the cytochrome bc1 complex all appear in compounds in development",
+     "The pipeline uses only old targets",
+     "No compound in development has a known target"
+    ],
+    "vi": [
+     "Hoàn toàn không khớp nhau",
+     "Khớp nhau: DprE1, MmpL3, ATP synthase và phức hợp cytochrome bc1 đều có mặt trong các hợp chất đang phát triển",
+     "Danh mục thuốc chỉ dùng các đích cũ",
+     "Không hợp chất nào đang phát triển có đích đã biết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The pathway analysis and the pipeline describe the same set of targets.",
+    "vi": "Phân tích theo con đường chuyển hóa và danh mục thuốc mô tả cùng một tập hợp đích."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why was macozinone developed when BTZ-043 already existed?",
+    "vi": "Vì sao macozinone được phát triển khi đã có BTZ-043?"
+   },
+   "options": {
+    "en": [
+     "It has a different target",
+     "For better pharmacokinetics than BTZ-043",
+     "It is cheaper to make",
+     "BTZ-043 was withdrawn"
+    ],
+    "vi": [
+     "Vì có đích tác dụng khác",
+     "Vì có dược động học tốt hơn BTZ-043",
+     "Vì rẻ hơn để sản xuất",
+     "Vì BTZ-043 đã bị rút khỏi nghiên cứu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is hit-to-lead optimisation visible in the clinical pipeline.",
+    "vi": "Đây là quá trình tối ưu hóa từ chất có hoạt tính đến chất dẫn đường, nhìn thấy ngay trong danh mục thuốc lâm sàng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does a better drug not address a large part of tuberculosis mortality?",
+    "vi": "Vì sao một thuốc tốt hơn không giải quyết được phần lớn số tử vong do lao?"
+   },
+   "options": {
+    "en": [
+     "Drugs are always effective",
+     "Substantial mortality occurs before treatment starts, from delayed diagnosis and loss to follow-up",
+     "Mortality is caused only by resistance",
+     "All deaths occur after cure"
+    ],
+    "vi": [
+     "Vì thuốc luôn có hiệu lực",
+     "Vì một phần đáng kể tử vong xảy ra trước khi bắt đầu điều trị, do chẩn đoán muộn và mất dấu trước điều trị",
+     "Vì tử vong chỉ do kháng thuốc",
+     "Vì mọi ca tử vong xảy ra sau khi khỏi bệnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Diagnosis and linkage to care are a separate problem from drug development.",
+    "vi": "Chẩn đoán và kết nối với điều trị là vấn đề riêng, tách khỏi việc phát triển thuốc."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What does SQ109's situation illustrate about assessing a compound?",
+    "vi": "Tình huống của SQ109 minh họa điều gì về cách đánh giá một hợp chất?"
+   },
+   "options": {
+    "en": [
+     "That a compound should be judged alone",
+     "That its value depends on its partner drugs, since its further development depends on them",
+     "That MmpL3 is not a valid target",
+     "That phase 2 means approval"
+    ],
+    "vi": [
+     "Rằng nên đánh giá một hợp chất một cách độc lập",
+     "Rằng giá trị của nó phụ thuộc vào thuốc phối hợp, vì việc phát triển tiếp phụ thuộc vào điều đó",
+     "Rằng MmpL3 không phải đích hợp lệ",
+     "Rằng giai đoạn 2 nghĩa là đã được phê duyệt"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Tuberculosis is treated with combinations, so trials test regimens, not drugs.",
+    "vi": "Bệnh lao được điều trị bằng phối hợp thuốc, nên các thử nghiệm thử nghiệm phác đồ chứ không phải từng thuốc."
+   }
+  }
+ ]
 }

@@ -1,4 +1,109 @@
 {
-  "lesson": "04-09",
-  "questions": []
+ "lesson": "04-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A VCF file for a TB isolate has only 12 lines. What is the most likely explanation?",
+    "vi": "Một tệp VCF của một chủng lao chỉ có 12 dòng. Giải thích nào khả dĩ nhất?"
+   },
+   "options": {
+    "en": [
+     "The strain is nearly identical to H37Rv",
+     "The run failed or filtering was too strict",
+     "The strain is drug susceptible",
+     "The file is a different format"
+    ],
+    "vi": [
+     "Chủng này gần giống hệt H37Rv",
+     "Lần chạy thất bại hoặc lọc quá chặt",
+     "Chủng này nhạy cảm thuốc",
+     "Tệp này thuộc định dạng khác"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A typical TB isolate differs from H37Rv at 500 to 2,000 positions, even within the same lineage. Twelve lines points to a technical problem.",
+    "vi": "Một chủng lao điển hình khác H37Rv ở 500 đến 2.000 vị trí, ngay cả khi cùng dòng. Chỉ 12 dòng là dấu hiệu của sự cố kỹ thuật."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A variant in rpoB has DP=92 and AF=0.31, FILTER=PASS. What does this mean?",
+    "vi": "Một biến thể trong gene rpoB có DP=92, AF=0,31 và FILTER=PASS. Điều này có nghĩa gì?"
+   },
+   "options": {
+    "en": [
+     "A sequencing error",
+     "About a third of the bacterial population carries the mutation",
+     "The call failed quality control",
+     "The sample is contaminated with NTM"
+    ],
+    "vi": [
+     "Lỗi giải trình tự",
+     "Khoảng một phần ba quần thể vi khuẩn mang đột biến này",
+     "Kết quả gọi biến thể không đạt kiểm soát chất lượng",
+     "Mẫu bị tạp nhiễm vi khuẩn lao không điển hình (nontuberculous mycobacteria)"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Depth is high and the call passed every filter, so the intermediate allele fraction is biological: a minority resistant population.",
+    "vi": "Độ sâu cao và kết quả đạt mọi bộ lọc, nên tỷ lệ alen trung gian ở đây là hiện tượng sinh học: một quần thể kháng thuốc thiểu số."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does the ##reference= line matter more than any other header line?",
+    "vi": "Vì sao dòng ##reference= quan trọng hơn mọi dòng khác ở phần đầu tệp?"
+   },
+   "options": {
+    "en": [
+     "It sets the file version",
+     "Catalogue positions assume H37Rv, so a different reference silently shifts every coordinate",
+     "It names the sequencing platform",
+     "It controls which filters are applied"
+    ],
+    "vi": [
+     "Nó xác định phiên bản tệp",
+     "Các vị trí trong danh mục đột biến đều dựa trên H37Rv, nên một hệ gen tham chiếu khác sẽ làm lệch toàn bộ tọa độ một cách âm thầm",
+     "Nó cho biết nền tảng giải trình tự",
+     "Nó quyết định các bộ lọc được áp dụng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Positions in the WHO catalogue are coordinates on H37Rv NC_000962.3. Against another reference the same mutation appears at a different number, or an unrelated position matches by chance.",
+    "vi": "Các vị trí trong danh mục của WHO là tọa độ trên H37Rv NC_000962.3. Trên một hệ gen tham chiếu khác, cùng một đột biến sẽ nằm ở số khác, hoặc một vị trí không liên quan lại trùng khớp một cách ngẫu nhiên."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A position in katG produces no line at all in the VCF. What can you conclude?",
+    "vi": "Một vị trí trong gene katG hoàn toàn không xuất hiện dòng nào trong tệp VCF. Có thể kết luận gì?"
+   },
+   "options": {
+    "en": [
+     "It matches the reference",
+     "Either it matches the reference or there was no coverage there",
+     "It is masked",
+     "The variant was filtered out"
+    ],
+    "vi": [
+     "Vị trí đó giống hệ gen tham chiếu",
+     "Hoặc vị trí đó giống hệ gen tham chiếu, hoặc không có đoạn đọc nào bao phủ",
+     "Vị trí đó bị che",
+     "Biến thể tại đó đã bị lọc bỏ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Absence from a VCF is ambiguous. Coverage has to be checked separately before concluding that a position is wild type.",
+    "vi": "Việc một vị trí không có trong tệp VCF là thông tin không rõ ràng. Cần kiểm tra độ bao phủ riêng trước khi kết luận vị trí đó mang kiểu gen hoang dại."
+   }
+  }
+ ]
 }

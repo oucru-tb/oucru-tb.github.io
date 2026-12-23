@@ -1,31 +1,97 @@
-# Đọc cây phát sinh loài
+# Đọc cây phát sinh chủng loại
 
-> [Một câu ý chính dễ nhớ]
+> Cây phát sinh chủng loại là một giả thuyết được vẽ thành hình. Phần lớn các thành phần của nó rất dễ bị đọc sai.
 
 **Giai đoạn:** 06 Dịch tễ học phân tử và lây truyền
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 06-03
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Một bài báo trình bày cây phát sinh chủng loại có các chủng của nước bạn trong đó. Mọi người gật đầu. Ít người đọc nói được chiều dài nhánh nghĩa là gì, các con số ở nút là gì, hay vì sao cây sẽ trông khác đi nếu tác giả đặt gốc ở chỗ khác.
+
+Cây phát sinh chủng loại là một giả thuyết được vẽ thành hình. Bài này nói về cách đọc nó như một giả thuyết.
+
 ## Khái niệm
+
+### Các thành phần của cây
+
+- **Ngọn** là các chủng đã được giải trình tự.
+- **Nút trong** là tổ tiên chung được suy ra. Không ai giải trình tự chúng.
+- **Chiều dài nhánh** thường là **khoảng cách di truyền**, tức số thay thế trên mỗi vị trí, trừ khi trục được ghi là thời gian.
+- **Gốc** là nơi cây được neo, thường dùng nhóm ngoài như *M. canettii* hoặc một dòng xa.
+- **Hình thái phân nhánh** là thứ tự phân nhánh, và đây chính là phần mang nhận định tiến hóa.
+
+### Bốn quy tắc khi đọc cây
+
+**1. Trục dọc không có ý nghĩa.** Các ngọn có thể xoay quanh bất kỳ nút nào mà cây không đổi. Hai chủng vẽ cạnh nhau có thể rất xa nhau; chỉ đường đi dọc theo các nhánh mới có ý nghĩa.
+
+**2. Chiều dài nhánh không phải thời gian, trừ khi cây ghi rõ.** Một cây phát sinh chủng loại thông thường thể hiện số thay thế. **Cây theo thang thời gian**, tạo ra bằng một loại phân tích khác, thể hiện thời gian, và khác biệt này làm thay đổi mọi cách diễn giải.
+
+**3. Giá trị hỗ trợ không phải độ tin cậy của cả cây.** Giá trị bootstrap hoặc xác suất hậu nghiệm tại một nút cho biết tần suất phân tách đó xuất hiện khi dữ liệu được lấy mẫu lại. Giá trị 95 tại một nút không nói gì về nút khác, và giá trị hỗ trợ thấp nghĩa là thứ tự phân nhánh ở đó chưa được giải quyết.
+
+**4. Cây chỉ tốt bằng cách lấy mẫu của nó.** Một nhánh trông như ổ dịch có thể chỉ đơn giản là phần quần thể đã được giải trình tự. Tỷ lệ lấy mẫu là điều đầu tiên cần kiểm tra, và việc lấy mẫu ở vùng gánh nặng cao không đồng đều.
+
+### Vì sao cây của vi khuẩn lao có tính chất thuận lợi
+
+Hai đặc điểm khiến *M. tuberculosis* dễ phân tích một cách bất thường:
+
+- **Không tái tổ hợp.** Ở các loài có tái tổ hợp, các gen khác nhau cho ra cây khác nhau. Ở đây, toàn bộ hệ gen kể cùng một câu chuyện.
+- **Đồng hồ phân tử chậm và khá đều.** Các thay thế tích lũy với tốc độ thấp, nên các nhánh nông ngắn và dễ diễn giải.
+
+Đó là lý do một cây duy nhất có thể đồng thời mang thông tin về dòng vi khuẩn, cấu trúc ổ dịch và quá trình tiến hóa kháng thuốc ([Sweeney 2025](https://doi.org/10.1371/journal.ppat.1012956)).
+
+### Giải trình tự quy mô lớn đã bổ sung điều gì
+
+Giải trình tự hệ gen quy mô lớn đã bổ sung các dòng phát sinh chủng loại mới trong phức hợp, hiểu biết sâu hơn về tính hướng vật chủ của các dòng thích nghi với động vật, và bức tranh rõ hơn về động học tiến hóa của kháng thuốc và lây truyền ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Một cây vẽ cách đây mười năm có thể thiếu những nhánh nay đã được mô tả.
+
+### Cây dựng từ cái gì
+
+Cùng một bộ chủng sẽ cho ra những cây khác nhau tùy theo thứ được đem so sánh:
+
+| Dữ liệu đầu vào | Thể hiện |
+| --- | --- |
+| SNP của hệ gen lõi | lựa chọn chuẩn: các vị trí có mặt ở mọi chủng, đã che vùng lặp |
+| Toàn bộ hệ gen kể cả vùng phụ trợ | nhiều dữ liệu hơn, nhiều sai lệch khi gióng trình tự hơn |
+| Một gen đơn lẻ | thường quá ít tín hiệu, và dễ bị ảnh hưởng bởi chọn lọc |
+
+**Cần loại các gen kháng thuốc khỏi bộ trình tự dùng để dựng cây lây truyền.** Những gen này chịu chọn lọc mạnh, nên sự giống nhau ở các vị trí đó phản ánh áp lực thuốc chung chứ không phải tổ tiên chung, và việc giữ chúng lại sẽ kéo các chủng kháng thuốc không liên quan xích lại gần nhau.
 
 ## Trong thực tế
 
+Một bản thảo trình bày cây trong đó 12 chủng từ một huyện tạo thành một nhánh với giá trị bootstrap 100%, và kết luận rằng đang có một ổ dịch.
+
+Những câu hỏi cần đặt trước khi chấp nhận kết luận đó. Bao nhiêu phần trăm ca bệnh của huyện đã được giải trình tự; một nhánh 12 chủng trong số 20 chủng được giải trình tự từ 400 ca có ý nghĩa khác với 12 trong 400. Khoảng cách SNP (SNP distance) từng cặp trong nhánh là bao nhiêu; giá trị hỗ trợ cao cho một nhánh nghĩa là cách nhóm đó vững chắc, không có nghĩa là các chủng có quan hệ gần. Các gen kháng thuốc đã được che chưa. Và cây có theo thang thời gian không; nếu không thì không có gì trong cây xác định được thời điểm lây truyền.
+
 ## Ý chính
+
+- Cây phát sinh chủng loại là một giả thuyết: ngọn là các chủng, nút trong là tổ tiên được suy ra, hình thái phân nhánh mang nhận định.
+- Vị trí theo chiều dọc và thứ tự các ngọn không có ý nghĩa; chỉ đường đi dọc theo nhánh mới có.
+- Chiều dài nhánh là số thay thế, trừ khi cây được ghi rõ là theo thang thời gian.
+- Giá trị hỗ trợ áp dụng cho từng nút một và không nói gì về mức độ quan hệ gần gũi.
+- Loại các gen kháng thuốc khỏi cây lây truyền, và luôn hỏi bao nhiêu phần trăm ca bệnh đã được lấy mẫu.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Hình thái phân nhánh", "back": "Thứ tự phân nhánh của cây. Đây là phần mang nhận định tiến hóa; xoay các ngọn quanh một nút không làm thay đổi gì."},
+ {"front": "Chiều dài nhánh", "back": "Thường là khoảng cách di truyền tính bằng số thay thế trên mỗi vị trí. Chỉ có nghĩa là thời gian khi cây được ghi rõ là theo thang thời gian."},
+ {"front": "Giá trị bootstrap", "back": "Tần suất một phân tách cụ thể xuất hiện khi dữ liệu được lấy mẫu lại. Giá trị này áp dụng cho một nút và không đo mức độ quan hệ gần gũi."},
+ {"front": "Hệ gen lõi", "back": "Các vị trí có mặt ở mọi chủng được so sánh, đã che vùng lặp. Đây là dữ liệu đầu vào chuẩn cho cây phát sinh chủng loại của vi khuẩn lao."},
+ {"front": "Tỷ lệ lấy mẫu", "back": "Tỷ lệ ca bệnh trong một quần thể đã được giải trình tự. Chỉ có thể diễn giải một nhánh khi đối chiếu với tỷ lệ này."}
+]
+```
 
 ## Đọc thêm
+
+- Goig GA và cộng sự. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
+- Sweeney MI và cộng sự. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. *PLoS Pathog* 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/) · [DOI](https://doi.org/10.1371/journal.ppat.1012956)

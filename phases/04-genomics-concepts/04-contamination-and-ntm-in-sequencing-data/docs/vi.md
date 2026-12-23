@@ -100,5 +100,5 @@ mono
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Thwe PM và cộng sự. Current Trends in Identification and Susceptibility Testing of Mycobacteria. *Clin Lab Med* 2025. [PMID 39892940](https://pubmed.ncbi.nlm.nih.gov/39892940/) · [DOI](https://doi.org/10.1016/j.cll.2024.10.002)
-- Saminathan G và cộng sự. Revolutionizing non-tuberculous mycobacteria research: Advances in molecular diagnostics, phylogenetics, and clinical management. *J Microbiol Methods* 2025. [PMID 40812685](https://pubmed.ncbi.nlm.nih.gov/40812685/) · [DOI](https://doi.org/10.1016/j.mimet.2025.107226)
+- Murthy MK và cộng sự. Diagnosis of nontuberculous mycobacterial infections using genomics and artificial intelligence-machine learning approaches: scope, progress and challenges. *Front Microbiol* 2025. [PMID 40969435](https://pubmed.ncbi.nlm.nih.gov/40969435/) · [DOI](https://doi.org/10.3389/fmicb.2025.1665685)
+- Alshehri AA. Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting. *Front Microbiol* 2026. [PMID 42807760](https://pubmed.ncbi.nlm.nih.gov/42807760/) · [DOI](https://doi.org/10.3389/fmicb.2026.1849165)

@@ -66,7 +66,7 @@ Chúng không thay thế chính sách quốc gia. Chương trình chống lao qu
 
 ## Trong thực tế
 
-Một bài báo năm 2021 nêu phác đồ khuyến cáo cho lao đa kháng (MDR-TB) thuốc (MDR-TB) là phác đồ 9 đến 11 tháng hoàn toàn đường uống, trong khi bệnh viện đang dùng phác đồ 6 tháng.
+Một bài báo năm 2021 nêu phác đồ khuyến cáo cho lao đa kháng thuốc (MDR-TB) là phác đồ 9 đến 11 tháng hoàn toàn đường uống, trong khi bệnh viện đang dùng phác đồ 6 tháng.
 
 Cả hai đều đúng tại thời điểm công bố. Bài báo mô tả hướng dẫn năm 2020, còn khuyến cáo BPaLM 6 tháng được ban hành năm 2022. Cách xử lý đúng là mở hướng dẫn hợp nhất Mô-đun 4 hiện hành, tìm khuyến cáo tương ứng, đọc phần ghi chú kèm theo, rồi đối chiếu với hướng dẫn quốc gia.
 

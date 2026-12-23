@@ -19,7 +19,7 @@ Chữ "không tuân thủ" chỉ gọi tên kết cục và quy lỗi cho ngư�
 
 ### Bằng chứng thực sự ủng hộ điều gì
 
-Một tổng quan hệ thống và phân tích gộp về các can thiệp tuân thủ trong lao thấy nhiều cách tiếp cận cải thiện kết quả điều trị so với tự uống thuốc, trong đó có điều trị có giám sát trực tiếp ở một số hình thức, nhưng lợi ích rõ và nhất quán hơn đến từ **giáo dục và tư vấn người bệnh**, **hỗ trợ tâm lý và vật chất**, và **nhắc nhở cùng truy tìm khi bỏ liều**. Phối hợp nhiều biện pháp hiệu quả hơn bất kỳ biện pháp đơn lẻ nào.
+Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) về các can thiệp tuân thủ trong lao thấy nhiều cách tiếp cận cải thiện kết quả điều trị so với tự uống thuốc, trong đó có điều trị có giám sát trực tiếp ở một số hình thức, nhưng lợi ích rõ và nhất quán hơn đến từ **giáo dục và tư vấn người bệnh**, **hỗ trợ tâm lý và vật chất**, và **nhắc nhở cùng truy tìm khi bỏ liều**. Phối hợp nhiều biện pháp hiệu quả hơn bất kỳ biện pháp đơn lẻ nào.
 
 Hãy để ý điều này *không* nói gì. Điều trị có giám sát trực tiếp không mặc nhiên ưu việt; cách tổ chức, và việc nó tạo thêm gánh nặng hay tạo thêm hỗ trợ, mới quyết định nó có ích hay không.
 

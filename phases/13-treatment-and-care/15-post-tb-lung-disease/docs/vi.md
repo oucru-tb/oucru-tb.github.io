@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Chương trình ghi một người là "khỏi" và đóng hồ sơ. Nhưng một tổng quan hệ thống về theo dõi dài hạn cho thấy người từng điều trị lao có tỷ lệ tử vong do mọi nguyên nhân cao hơn đáng kể trong nhiều năm sau đó so với người tương đồng chưa từng mắc lao. Nhiều người trong số họ khó thở, nhiều người bị giãn phế quản, và một số sẽ nhập viện lặp đi lặp lại.
+Chương trình ghi một người là "khỏi" và đóng hồ sơ. Nhưng một tổng quan hệ thống (systematic review) về theo dõi dài hạn cho thấy người từng điều trị lao có tỷ lệ tử vong do mọi nguyên nhân cao hơn đáng kể trong nhiều năm sau đó so với người tương đồng chưa từng mắc lao. Nhiều người trong số họ khó thở, nhiều người bị giãn phế quản, và một số sẽ nhập viện lặp đi lặp lại.
 
 Khỏi về mặt vi sinh không đồng nghĩa với hồi phục. Bệnh phổi sau lao là phần của chăm sóc lao mà phần lớn chương trình chưa đo lường.
 

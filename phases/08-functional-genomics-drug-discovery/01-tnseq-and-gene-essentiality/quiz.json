@@ -1,4 +1,109 @@
 {
-  "lesson": "08-01",
-  "questions": []
+ "lesson": "08-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "In a transposon screen, what does it mean when no insertions are recovered in a gene?",
+    "vi": "Trong một sàng lọc transposon, không thu được thể chèn nào trong một gen nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "The gene does not exist",
+     "The gene is essential under the condition tested",
+     "The transposon avoids that region",
+     "The gene is dispensable"
+    ],
+    "vi": [
+     "Gen đó không tồn tại",
+     "Gen đó thiết yếu trong điều kiện đã thử nghiệm",
+     "Transposon tránh vùng đó",
+     "Gen đó không cần thiết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Mutants lacking an essential gene cannot grow, so they are absent from the pool after selection.",
+    "vi": "Thể đột biến mất gen thiết yếu không mọc được, nên vắng mặt trong quần thể sau chọn lọc."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is a list of essential genes from standard broth only a starting point for drug discovery?",
+    "vi": "Vì sao danh sách gen thiết yếu rút ra từ môi trường lỏng tiêu chuẩn chỉ là điểm khởi đầu cho nghiên cứu thuốc?"
+   },
+   "options": {
+    "en": [
+     "Broth experiments are unreliable",
+     "Essentiality is conditional: genes dispensable in broth may be required in a macrophage, and the reverse",
+     "Transposons are random",
+     "The genome is too large"
+    ],
+    "vi": [
+     "Vì thí nghiệm trong môi trường lỏng không đáng tin",
+     "Vì tính thiết yếu gắn với điều kiện: gen không cần trong môi trường lỏng có thể lại cần trong đại thực bào, và ngược lại",
+     "Vì transposon chèn ngẫu nhiên",
+     "Vì hệ gen quá lớn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Essentiality is also not the same as druggability, which is a separate question.",
+    "vi": "Tính thiết yếu cũng không đồng nghĩa với khả năng tác động bằng thuốc, đó là một câu hỏi riêng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What problem do conditional expression systems such as TetR-based promoters solve?",
+    "vi": "Các hệ biểu hiện có điều kiện như promoter dựa trên TetR giải quyết vấn đề gì?"
+   },
+   "options": {
+    "en": [
+     "They speed up growth",
+     "An essential gene cannot be deleted, so switching its expression down instead allows its function and target value to be assessed",
+     "They improve sequencing accuracy",
+     "They remove the need for transposons"
+    ],
+    "vi": [
+     "Làm vi khuẩn mọc nhanh hơn",
+     "Gen thiết yếu không thể xóa, nên giảm biểu hiện thay vì tắt hẳn cho phép đánh giá chức năng và giá trị đích tác dụng của gen",
+     "Cải thiện độ chính xác giải trình tự",
+     "Loại bỏ nhu cầu dùng transposon"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Essential genes are exactly the interesting drug targets, and for a long time they were the hardest to study.",
+    "vi": "Gen thiết yếu đúng là nhóm đích tác dụng đáng quan tâm nhất, và suốt một thời gian dài lại là nhóm khó nghiên cứu nhất."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What can an arrayed library measure that a pooled library cannot?",
+    "vi": "Thư viện sắp xếp theo ô đo được điều gì mà thư viện gộp không đo được?"
+   },
+   "options": {
+    "en": [
+     "Fitness in competition",
+     "Phenotypes of individual mutants, such as changes in morphology or drug susceptibility, that are invisible in a pooled competition",
+     "Gene essentiality",
+     "Insertion site location"
+    ],
+    "vi": [
+     "Khả năng sinh tồn trong cạnh tranh",
+     "Kiểu hình của từng thể đột biến riêng lẻ, như thay đổi hình thái hay mức nhạy cảm thuốc, vốn không thấy được khi nuôi cạnh tranh gộp",
+     "Tính thiết yếu của gen",
+     "Vị trí chèn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Each mutant occupies its own well, so any phenotype can be measured individually.",
+    "vi": "Mỗi thể đột biến nằm riêng một giếng, nên có thể đo riêng bất kỳ kiểu hình nào."
+   }
+  }
+ ]
 }

@@ -38,7 +38,7 @@ Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc m�
 
 ### Tám xét nghiệm IGRA mới, so với các xét nghiệm đã được công nhận
 
-Hiện có nhiều xét nghiệm IGRA thương mại trên thị trường, và một phòng xét nghiệm khi lựa chọn cần dữ liệu so sánh chứ không phải thông tin quảng cáo của nhà sản xuất. Một tổng quan hệ thống và phân tích gộp, tìm kiếm y văn đến tháng 12 năm 2025, đã sàng lọc 3.039 bản ghi và đưa vào 39 báo cáo về **tám xét nghiệm IGRA mới**: STANDARD E TB-Feron, LIAISON XL Analyzer, Ichroma IGRA-TB, STANDARD F TB-Feron, VIDAS TB-IGRA, ASACIR.TB, Wantai CLIA và AdvanSure I3 TB-IGRA.
+Hiện có nhiều xét nghiệm IGRA thương mại trên thị trường, và một phòng xét nghiệm khi lựa chọn cần dữ liệu so sánh chứ không phải thông tin quảng cáo của nhà sản xuất. Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis), tìm kiếm y văn đến tháng 12 năm 2025, đã sàng lọc 3.039 bản ghi và đưa vào 39 báo cáo về **tám xét nghiệm IGRA mới**: STANDARD E TB-Feron, LIAISON XL Analyzer, Ichroma IGRA-TB, STANDARD F TB-Feron, VIDAS TB-IGRA, ASACIR.TB, Wantai CLIA và AdvanSure I3 TB-IGRA.
 
 Hai kết quả đáng ghi nhớ:
 
@@ -47,7 +47,7 @@ Hai kết quả đáng ghi nhớ:
 
 Cách đọc các con số này. Khoảng tin cậy của cả hai đều bao trùm số không theo cả hai phía, nên kết luận trung thực là chưa chứng minh được hai xét nghiệm này khác biệt so với các xét nghiệm đã được công nhận, chứ không phải đã chứng minh được chúng tương đương. Khoảng tin cậy rộng phản ánh số nghiên cứu so sánh trực tiếp còn ít. Với sáu xét nghiệm còn lại, bằng chứng thậm chí còn mỏng hơn.
 
-Mức kappa khoảng 0,80 đến 0,85 nghĩa là đồng thuận tốt nhưng chưa hoàn toàn. Trên thực tế, sẽ có một tỷ lệ người bệnh cho kết quả dương tính trên hệ thống này nhưng âm tính trên hệ thống khác. Điều này có ý nghĩa khi phòng xét nghiệm đổi nhà cung cấp giữa chừng trong một nghiên cứu thuần tập.
+Mức kappa khoảng 0,80 đến 0,85 nghĩa là đồng thuận tốt nhưng chưa hoàn toàn. Trên thực tế, sẽ có một tỷ lệ người bệnh cho kết quả dương tính trên hệ thống này nhưng âm tính trên hệ thống khác. Điều này có ý nghĩa khi phòng xét nghiệm đổi nhà cung cấp giữa chừng trong một nghiên cứu thuần tập (cohort study).
 
 *Nguồn: Apriani L và cộng sự. Diagnostic Performance of New Commercial Interferon-Gamma Release Assays: An Updated Systematic Review and Meta-analysis. 2026. [PMID 41738388](https://pubmed.ncbi.nlm.nih.gov/41738388/)*
 
@@ -57,7 +57,7 @@ Làm lại IGRA là việc thường gặp khi điều tra người tiếp xúc 
 
 - **Chuyển âm phổ biến gấp ba lần chuyển dương.** Tần suất gộp của chuyển dương là 7,3% (khoảng tin cậy 95%: 6,1–8,5%), của chuyển âm là 22,8% (20,1–25,7%).
 - **Gần một nửa số ca chuyển dương chỉ là tạm thời.** 46,0% số ca chuyển dương (khoảng tin cậy 95%: 35,7–56,4%) lại chuyển âm khi xét nghiệm tiếp, và 19,6% số ca chuyển âm cũng diễn biến tương tự.
-- **Kết quả ở vùng ranh giới không ổn định.** Kết quả nằm trong vùng dương tính ranh giới hoặc âm tính ranh giới có tỷ số chênh cao gấp khoảng bốn lần cho cả chuyển dương (OR 4,15) và chuyển âm (OR 4,06). Đây là yếu tố dự báo hữu ích nhất trên lâm sàng: một giá trị chỉ vừa vượt ngưỡng không nên được diễn giải như một giá trị vượt ngưỡng rất xa.
+- **Kết quả ở vùng ranh giới không ổn định.** Kết quả nằm trong vùng dương tính ranh giới hoặc âm tính ranh giới có tỷ số chênh (odds ratio) cao gấp khoảng bốn lần cho cả chuyển dương (OR 4,15) và chuyển âm (OR 4,06). Đây là yếu tố dự báo hữu ích nhất trên lâm sàng: một giá trị chỉ vừa vượt ngưỡng không nên được diễn giải như một giá trị vượt ngưỡng rất xa.
 - **Các liên quan khác.** Tiêm BCG liên quan đến tỷ số chênh chuyển dương thấp hơn (OR 0,70); hút thuốc liên quan đến tỷ số chênh chuyển âm thấp hơn (OR 0,44); giới nữ liên quan đến tỷ số chênh thấp hơn ở cả hai chiều (OR 0,66 và 0,46).
 - **Kết quả không xác định gần như không bao giờ chuyển thành dương tính.** Chỉ 1,2% (khoảng tin cậy 95%: 0,1–3,5%) chuyển từ không xác định sang dương tính, trong khi tỷ lệ chuyển sang âm tính tăng theo khoảng thời gian, đạt 72,6% sau hơn sáu tháng. Các tác giả kết luận rằng việc làm lại xét nghiệm cho người có kết quả không xác định nhiều khả năng không cần thiết.
 

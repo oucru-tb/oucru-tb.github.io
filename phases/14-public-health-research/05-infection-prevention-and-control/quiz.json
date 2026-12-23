@@ -1,4 +1,109 @@
 {
-  "lesson": "14-05",
-  "questions": []
+ "lesson": "14-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Where does personal protective equipment sit in the hierarchy of controls, and why?",
+    "vi": "Thiết bị bảo hộ cá nhân nằm ở đâu trong thứ bậc kiểm soát, và vì sao?"
+   },
+   "options": {
+    "en": [
+     "First, because it is most reliable",
+     "Last, after administrative and environmental measures, because it protects only the wearer and only when worn and fitted",
+     "It is not part of the hierarchy",
+     "Alongside ventilation"
+    ],
+    "vi": [
+     "Đầu tiên, vì đáng tin cậy nhất",
+     "Cuối cùng, sau biện pháp hành chính và môi trường, vì chỉ bảo vệ người đeo và chỉ khi được đeo đúng và vừa khít",
+     "Không thuộc thứ bậc này",
+     "Ngang hàng với thông khí"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Ventilation acts on everyone in the room at once.",
+    "vi": "Thông khí tác động lên mọi người trong phòng cùng lúc."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the one randomised comparison of isolation find?",
+    "vi": "Phép so sánh ngẫu nhiên duy nhất về cách ly cho kết quả gì?"
+   },
+   "options": {
+    "en": [
+     "Isolation halved transmission",
+     "Treatment in a sanatorium versus at home did not affect tuberculosis incidence among contacts",
+     "Isolation increased mortality",
+     "Home treatment doubled incidence in contacts"
+    ],
+    "vi": [
+     "Cách ly làm giảm một nửa lây truyền",
+     "Điều trị tại viện điều dưỡng so với tại nhà không ảnh hưởng đến số mới mắc lao ở người tiếp xúc",
+     "Cách ly làm tăng tử vong",
+     "Điều trị tại nhà làm tăng gấp đôi số mới mắc ở người tiếp xúc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It is the only direct comparison in a systematic review of 17 studies.",
+    "vi": "Đây là phép so sánh trực tiếp duy nhất trong một tổng quan hệ thống (systematic review) trên 17 nghiên cứu."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why are the modelling studies supporting isolation not conclusive?",
+    "vi": "Vì sao các nghiên cứu mô hình ủng hộ cách ly không có tính kết luận?"
+   },
+   "options": {
+    "en": [
+     "They used no data",
+     "They relied on various assumptions, and isolation was implemented alongside other interventions",
+     "They only studied children",
+     "They were never published"
+    ],
+    "vi": [
+     "Vì không dùng số liệu nào",
+     "Vì dựa trên nhiều giả định, và cách ly được triển khai cùng lúc với các can thiệp khác",
+     "Vì chỉ nghiên cứu ở trẻ em",
+     "Vì chưa bao giờ được công bố"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The separate contribution of isolation cannot be read off a co-implemented package.",
+    "vi": "Không thể tách riêng phần đóng góp của cách ly từ một gói can thiệp triển khai đồng thời."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What harms of isolation did the review document?",
+    "vi": "Tổng quan ghi nhận những tác hại nào của cách ly?"
+   },
+   "options": {
+    "en": [
+     "None were found",
+     "Effects on employment, education, food and housing security and mental health, compounded in marginalised groups",
+     "Only financial costs",
+     "Only increased mortality"
+    ],
+    "vi": [
+     "Không tìm thấy tác hại nào",
+     "Ảnh hưởng đến việc làm, học hành, an ninh lương thực và nhà ở, và sức khỏe tâm thần, nặng hơn ở các nhóm yếu thế",
+     "Chỉ có chi phí tài chính",
+     "Chỉ có tăng tử vong"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Guidance should weigh these against the reduction in community transmission.",
+    "vi": "Hướng dẫn cần cân nhắc những điều này so với mức giảm lây truyền trong cộng đồng."
+   }
+  }
+ ]
 }

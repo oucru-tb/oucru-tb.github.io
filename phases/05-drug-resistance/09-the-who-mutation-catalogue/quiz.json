@@ -1,4 +1,109 @@
 {
-  "lesson": "05-09",
-  "questions": []
+ "lesson": "05-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A mutation is graded 3 in the catalogue. How should the report read it?",
+    "vi": "Một đột biến được xếp mức 3 trong danh mục. Phiếu kết quả nên đọc thế nào?"
+   },
+   "options": {
+    "en": [
+     "As susceptible",
+     "As resistant",
+     "As uncertain: the evidence is insufficient, so susceptibility is undetermined by sequencing",
+     "As a sequencing error"
+    ],
+    "vi": [
+     "Là nhạy thuốc",
+     "Là kháng thuốc",
+     "Là chưa rõ: bằng chứng chưa đủ, nên giải trình tự chưa xác định được tính nhạy cảm",
+     "Là lỗi giải trình tự"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Treating grade 3 as susceptible makes a clinical decision the catalogue declined to make.",
+    "vi": "Coi mức 3 là nhạy thuốc tức là đưa ra một quyết định lâm sàng mà chính danh mục đã từ chối đưa ra."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Pooled sensitivity across tools was 0.96 for rifampicin and 0.86 for pyrazinamide. What follows?",
+    "vi": "Độ nhạy gộp giữa các công cụ là 0,96 với rifampicin và 0,86 với pyrazinamide. Điều gì rút ra?"
+   },
+   "options": {
+    "en": [
+     "Both can be acted on equally",
+     "Rifampicin prediction is good enough to act on; pyrazinamide needs more caution and often phenotypic confirmation",
+     "Neither should be used",
+     "The difference is not meaningful"
+    ],
+    "vi": [
+     "Có thể hành động theo cả hai như nhau",
+     "Dự đoán rifampicin đủ tốt để hành động theo; pyrazinamide cần thận trọng hơn và thường phải khẳng định bằng kiểu hình",
+     "Không nên dùng cả hai",
+     "Khác biệt này không có ý nghĩa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This pattern is consistent across both meta-analyses and reflects how mutations are distributed in rpoB and pncA.",
+    "vi": "Quy luật này nhất quán ở cả hai phân tích gộp (meta-analysis) và phản ánh cách các đột biến phân bố trong rpoB và pncA."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why should the catalogue edition be recorded with every report?",
+    "vi": "Vì sao cần ghi phiên bản danh mục kèm mọi phiếu kết quả?"
+   },
+   "options": {
+    "en": [
+     "For audit paperwork only",
+     "Because mutations move between grades across editions, so the same reads can give a different call",
+     "Because editions change the sequencing method",
+     "It is not necessary"
+    ],
+    "vi": [
+     "Chỉ để phục vụ hồ sơ kiểm tra",
+     "Vì các đột biến chuyển mức giữa các phiên bản, nên cùng một dữ liệu đọc có thể cho kết luận khác",
+     "Vì phiên bản khác nhau làm thay đổi phương pháp giải trình tự",
+     "Không cần thiết"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is also why stored reads are valuable: re-analysis under a newer edition is cheap.",
+    "vi": "Đây cũng là lý do dữ liệu đọc được lưu lại có giá trị: phân tích lại theo phiên bản mới hơn rất rẻ."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What is epistasis, and why does it limit the catalogue?",
+    "vi": "Tương tác gen (epistasis) là gì, và vì sao nó giới hạn danh mục?"
+   },
+   "options": {
+    "en": [
+     "Two mutations in the same codon; the catalogue cannot read them",
+     "Two mutations together behaving differently from either alone; the catalogue grades mutations individually",
+     "A mutation in a non-coding region",
+     "A sequencing artefact"
+    ],
+    "vi": [
+     "Hai đột biến trong cùng một codon; danh mục không đọc được",
+     "Hai đột biến cùng tồn tại cho tác dụng khác với từng đột biến riêng; danh mục xếp loại từng đột biến một",
+     "Đột biến ở vùng không mã hóa",
+     "Một sai lệch kỹ thuật khi giải trình tự"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Compensatory mutations are the clearest TB example, and they are the subject of lesson 05-12.",
+    "vi": "Đột biến bù trừ là ví dụ rõ nhất trong bệnh lao, và đó là nội dung của bài 05-12."
+   }
+  }
+ ]
 }

@@ -28,7 +28,7 @@ Các yếu tố nguy cơ tiến triển từ nhiễm sang bệnh không phải m
 
 ### 2. Chuyển hóa và dinh dưỡng
 
-**Đái tháo đường.** Một tổng quan hệ thống 13 nghiên cứu quan sát, trên hơn 1,7 triệu người tham gia và 17.698 ca lao, tìm thấy nguy cơ tương đối là **3,11** (KTC 95% 2,27 đến 4,26) trong các nghiên cứu thuần tập. Các nghiên cứu bệnh chứng không đồng nhất, tỷ số chênh từ 1,16 đến 7,83. Đây là một nguy cơ tương đối vừa phải gắn với một bệnh rất phổ biến, nên tác động ở mức quần thể là lớn.
+**Đái tháo đường.** Một tổng quan hệ thống (systematic review) 13 nghiên cứu quan sát, trên hơn 1,7 triệu người tham gia và 17.698 ca lao, tìm thấy nguy cơ tương đối (relative risk) là **3,11** (KTC 95% 2,27 đến 4,26) trong các nghiên cứu thuần tập (cohort study). Các nghiên cứu bệnh chứng (case-control study) không đồng nhất, tỷ số chênh (odds ratio) từ 1,16 đến 7,83. Đây là một nguy cơ tương đối vừa phải gắn với một bệnh rất phổ biến, nên tác động ở mức quần thể là lớn.
 
 **Thiếu dinh dưỡng.** Mối liên hệ với chỉ số khối cơ thể (BMI) sạch sẽ đến bất ngờ. Qua sáu nghiên cứu thuần tập ở các bối cảnh khác nhau, tỷ lệ mới mắc lao giảm theo **log tuyến tính** với BMI trong khoảng 18,5 đến 30 kg/m², trung bình **giảm 13,8% số ca mới mắc cho mỗi đơn vị BMI** (KTC 95% 13,4 đến 14,2). Dưới 18,5 và trên 30 thì mối liên hệ kém chắc chắn hơn.
 

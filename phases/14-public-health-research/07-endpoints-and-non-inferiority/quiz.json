@@ -1,4 +1,109 @@
 {
-  "lesson": "14-07",
-  "questions": []
+ "lesson": "14-07",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does poor trial conduct favour the new arm in a non-inferiority trial?",
+    "vi": "Vì sao việc thực hiện thử nghiệm cẩu thả lại có lợi cho nhánh mới trong thử nghiệm không thua kém?"
+   },
+   "options": {
+    "en": [
+     "It does not; the effect is the same as in superiority trials",
+     "Loss to follow-up and misclassification blur the difference between arms, which is the direction supporting non-inferiority",
+     "It increases the margin",
+     "It raises the cure rate"
+    ],
+    "vi": [
+     "Không có chuyện đó; tác động giống như trong thử nghiệm chứng minh ưu thế",
+     "Mất dấu theo dõi và phân loại sai làm mờ khác biệt giữa hai nhánh, và đó là hướng ủng hộ kết luận không thua kém",
+     "Vì làm tăng biên",
+     "Vì làm tăng tỷ lệ khỏi bệnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In a superiority trial the same sloppiness is conservative; here it is not.",
+    "vi": "Trong thử nghiệm chứng minh ưu thế, cùng sự cẩu thả đó lại thận trọng; ở đây thì không."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why might including asymptomatic tuberculosis in the primary endpoint help vaccine trials?",
+    "vi": "Vì sao đưa lao không triệu chứng vào tiêu chí đánh giá chính có thể giúp ích cho thử nghiệm vắc xin?"
+   },
+   "options": {
+    "en": [
+     "It is easier to diagnose",
+     "It may occur more frequently than symptomatic disease, so trials could be smaller or shorter",
+     "It removes the need for a control arm",
+     "Regulators already accept it"
+    ],
+    "vi": [
+     "Vì dễ chẩn đoán hơn",
+     "Vì có thể xảy ra thường xuyên hơn lao có triệu chứng, nên thử nghiệm có thể nhỏ hơn hoặc ngắn hơn",
+     "Vì không cần nhánh đối chứng nữa",
+     "Vì cơ quan quản lý đã chấp nhận"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Research is still needed, and regulators must agree that preventing it is a benefit worth licensing for.",
+    "vi": "Vẫn cần thêm nghiên cứu, và cơ quan quản lý phải đồng ý rằng phòng được dạng bệnh này là lợi ích đủ để cấp phép."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the cost of symptom-agnostic screening in a trial?",
+    "vi": "Cái giá của sàng lọc không phụ thuộc triệu chứng trong một thử nghiệm là gì?"
+   },
+   "options": {
+    "en": [
+     "Lower statistical power",
+     "A higher case-verification burden, since more candidate cases must each be verified",
+     "Loss of blinding",
+     "Fewer participants"
+    ],
+    "vi": [
+     "Lực thống kê thấp hơn",
+     "Khối lượng công việc xác minh ca bệnh cao hơn, vì nhiều ca nghi ngờ hơn và mỗi ca đều phải được xác minh",
+     "Mất tính mù",
+     "Ít người tham gia hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The trial trades statistical power against laboratory and clinical workload.",
+    "vi": "Thử nghiệm đánh đổi lực thống kê lấy khối lượng công việc xét nghiệm và lâm sàng."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What did the systematic review of 678 biomarkers conclude?",
+    "vi": "Tổng quan hệ thống (systematic review) trên 678 dấu ấn sinh học kết luận gì?"
+   },
+   "options": {
+    "en": [
+     "Most are ready for use",
+     "9 met the WHO threshold for baseline stratification, and none met it for on-treatment prediction of long-term outcome",
+     "All failed",
+     "Only culture works"
+    ],
+    "vi": [
+     "Phần lớn đã sẵn sàng để sử dụng",
+     "9 dấu ấn đạt ngưỡng WHO cho phân tầng ban đầu, và không dấu ấn nào đạt ngưỡng dự đoán kết cục dài hạn trong quá trình điều trị",
+     "Tất cả đều thất bại",
+     "Chỉ có nuôi cấy là dùng được"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The failure of on-treatment markers was attributed mainly to biases in sampling strategies.",
+    "vi": "Thất bại của các dấu ấn trong quá trình điều trị chủ yếu được quy cho sai lệch trong cách lấy mẫu."
+   }
+  }
+ ]
 }

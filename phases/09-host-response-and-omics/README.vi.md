@@ -1,4 +1,4 @@
-# Giai đoạn 13: Đáp ứng ký chủ và omics
+# Giai đoạn 09: Đáp ứng ký chủ và omics
 
 [English](README.md)
 

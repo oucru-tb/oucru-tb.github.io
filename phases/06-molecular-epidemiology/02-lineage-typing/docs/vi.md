@@ -1,31 +1,95 @@
-# Định dòng vi khuẩn
+# Xác định dòng vi khuẩn
 
-> [Một câu ý chính dễ nhớ]
+> Bốn cái tên cho cùng một chủng, ba hệ thống đặt tên, và không tên nào làm thay đổi phác đồ.
 
 **Giai đoạn:** 06 Dịch tễ học phân tử và lây truyền
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 06-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Một phiếu kết quả ghi "dòng 2.2.1". Phiếu khác ghi "Beijing". Phiếu thứ ba ghi "Đông Á". Phiếu thứ tư ghi "SIT1". Cả bốn có thể cùng mô tả một chủng, và không cách gọi nào tự nó cho biết chủng đó sẽ gây bệnh ra sao trên người bệnh.
+
 ## Khái niệm
+
+### Dòng vi khuẩn là gì
+
+Phức hợp *M. tuberculosis* **bảo tồn cao về di truyền**: hai chủng bất kỳ chỉ khác nhau ở một phần rất nhỏ của hệ gen, và về cơ bản không có chuyển gen ngang. Vì vậy, phức hợp này tách thành một số ít nhánh sâu đã tách riêng từ hàng nghìn năm. Đó là các **dòng**.
+
+| Dòng | Tên thường gọi | Phân bố chính |
+| --- | --- | --- |
+| L1 | Ấn Độ Dương | Nam và Đông Nam Á, Đông Phi |
+| L2 | Đông Á (bao gồm Beijing) | Đông và Đông Nam Á, các nước thuộc Liên Xô cũ |
+| L3 | Trung Á | Nam Á, Đông Phi |
+| L4 | Âu Mỹ | toàn cầu, phân bố rộng nhất |
+| L5, L6 | *M. africanum* | Tây Phi |
+| L7 đến L10 | mới được mô tả gần đây | phân bố địa lý hạn chế |
+
+Các thành viên thích nghi với động vật, trong đó có *M. bovis*, nằm trên những nhánh riêng của cùng phức hợp. Các dòng khác nhau về phân bố địa lý phát sinh chủng loại, vật chủ liên quan, khả năng lây truyền, kiểu kháng thuốc, đặc điểm kiểu hình và ý nghĩa chẩn đoán ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)).
+
+### Cách xác định dòng
+
+Vì không có tái tổ hợp, một thay đổi nucleotide đơn xảy ra một lần trên một nhánh sẽ được mọi nhánh con kế thừa và không bao giờ được chuyển ngang. Thay đổi như vậy là **SNP phát sinh chủng loại**, và một bộ nhỏ các SNP này, gọi là **mã vạch SNP**, đặt một chủng lên cây phát sinh chủng loại với độ tin cậy cao.
+
+Đây là lý do thông tin về dòng có sẵn khi giải trình tự: sau khi dữ liệu đọc được gióng lên hệ gen tham chiếu, các vị trí mã vạch được đọc trực tiếp. Xác định dòng bằng spoligotype hay MIRU là cách tiếp cận gần đúng cho cùng việc đó nhưng với ít thông tin hơn nhiều ([Couvin 2025](https://doi.org/10.1093/femsre/fuaf017)).
+
+### Vì sao các tên gọi không khớp nhau
+
+Ba hệ thống đặt tên hình thành riêng rẽ và đến nay vẫn được dùng song song:
+
+- **Họ spoligotype** như Beijing, Haarlem, LAM, kèm số SIT từ cơ sở dữ liệu SITVIT.
+- **Số hiệu dòng** từ L1 đến L10, theo hệ gen học phát sinh chủng loại, với các dòng phụ như 2.2.1 và 4.3.3.
+- **Tên theo vùng** như Đông Á và Âu Mỹ.
+
+Sự tương ứng là gần đúng chứ không chính xác. Beijing tương ứng đại thể với dòng 2 nhưng không khớp một đối một, và đây là một trong những điểm chưa thống nhất giữa danh pháp lịch sử và danh pháp hệ gen mà y văn vẫn đang hài hòa hóa ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)). Khi một phiếu kết quả nêu một tên, cần ghi nhận nó dùng hệ thống nào.
+
+### Dòng vi khuẩn dự đoán được gì và không dự đoán được gì
+
+Sự khác biệt theo dòng đã được mô tả ở khả năng lây truyền, kháng thuốc, thành phần vỏ tế bào, cách diễn giải chẩn đoán và giám sát hệ gen ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)). Một số ví dụ cụ thể đáng biết:
+
+- **Dòng 2** liên quan đến khả năng lây truyền cao hơn và sự lan rộng của các chủng lao đa kháng (MDR-TB) ở nhiều bối cảnh.
+- **Dòng 1** ở một số loạt nghiên cứu có liên quan đến tỷ lệ lao ngoài phổi cao hơn.
+- **Dòng 4** phân bố địa lý rộng nhất, và chính điều đó là một đặc điểm: dòng này đi theo quá trình bành trướng của người châu Âu.
+
+Hai điểm thận trọng áp dụng cho tất cả những nhận định trên. Thứ nhất, **đây là các mối liên quan ở cấp quần thể**, đo trên hàng nghìn người bệnh, và không dự đoán được điều gì sẽ xảy ra với một cá nhân. Thứ hai, dòng vi khuẩn **bị nhiễu bởi yếu tố địa lý, quần thể vật chủ và hệ thống y tế**, vì các dòng không phân bố ngẫu nhiên. Một nghiên cứu tìm thấy kết cục xấu hơn với dòng 2 ở một quốc gia thì chưa tách được bản thân chủng vi khuẩn khỏi mọi yếu tố khác biệt khác ở nơi dòng 2 lưu hành.
+
+Một ứng dụng thực tế không bị nhiễu: dòng vi khuẩn ảnh hưởng đến hiệu năng của một số phương pháp chẩn đoán và định type, vì khả năng phân biệt của spoligotyping và MIRU-VNTR khác nhau giữa các dòng ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)).
 
 ## Trong thực tế
 
+Một phiếu kết quả ghi "dòng 4.3.3 (LAM)". Một đồng nghiệp hỏi chủng này có nguy hiểm hơn không.
+
+Câu trả lời trung thực là dòng vi khuẩn cho biết chủng nằm ở đâu trên cây phát sinh chủng loại và giúp so sánh được với các chủng khác, nhưng không làm thay đổi xử trí người bệnh này. Kết quả kháng sinh đồ mới làm thay đổi. Thông tin về dòng trở nên hữu ích khi so sánh các chủng trong một cụm, khi diễn giải kết quả định type, hoặc khi mô tả những gì đang lưu hành tại chỗ.
+
 ## Ý chính
+
+- Phức hợp *M. tuberculosis* bảo tồn cao và không tái tổ hợp, nên các SNP phát sinh chủng loại xác định được những dòng ổn định.
+- Một bộ mã vạch SNP nhỏ xác định dòng một cách đáng tin cậy từ dữ liệu giải trình tự mà không tốn thêm chi phí.
+- Ba hệ thống đặt tên cùng tồn tại gồm họ spoligotype, số hiệu dòng và tên theo vùng, và chúng chỉ tương ứng với nhau một cách gần đúng.
+- Dòng vi khuẩn có liên quan đến lây truyền, kiểu kháng thuốc và hiệu năng chẩn đoán ở cấp quần thể, nhưng bị nhiễu bởi yếu tố địa lý và quần thể vật chủ.
+- Dòng vi khuẩn không làm thay đổi xử trí một người bệnh cụ thể; kết quả kháng sinh đồ thì có.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Dòng vi khuẩn", "back": "Một nhánh sâu của phức hợp M. tuberculosis, đã tách riêng từ hàng nghìn năm. Ở người có L1 đến L10, trong đó L5 và L6 là M. africanum."},
+ {"front": "SNP phát sinh chủng loại", "back": "Thay đổi nucleotide đơn xảy ra một lần trên một nhánh và được mọi nhánh con kế thừa. Ổn định vì phức hợp này không tái tổ hợp."},
+ {"front": "Mã vạch SNP", "back": "Một bộ nhỏ các SNP phát sinh chủng loại, dùng để xác định dòng và dòng phụ của một chủng trực tiếp từ dữ liệu giải trình tự."},
+ {"front": "Beijing", "back": "Một họ spoligotype tương ứng đại thể với dòng 2. Sự tương ứng không phải một đối một, đây là điểm chưa thống nhất đã biết giữa danh pháp lịch sử và danh pháp hệ gen."},
+ {"front": "Nhiễu do yếu tố địa lý", "back": "Các dòng không phân bố ngẫu nhiên, nên một khác biệt quy cho dòng vi khuẩn có thể phản ánh quần thể, bối cảnh hoặc hệ thống y tế nơi dòng đó lưu hành."}
+]
+```
 
 ## Đọc thêm
+
+- Valencia-Trujillo D và cộng sự. Lineage Diversity in the Mycobacterium tuberculosis Complex: Implications for Transmission, Diagnosis, Drug Resistance, and Genomic Surveillance. *Pathogens* 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · [DOI](https://doi.org/10.3390/pathogens15111168)
+- Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)

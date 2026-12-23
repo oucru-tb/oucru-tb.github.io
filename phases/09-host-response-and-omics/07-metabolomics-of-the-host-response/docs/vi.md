@@ -34,7 +34,7 @@ Họ rút ra một **chữ ký chuyển hóa xuyên châu Phi** nhận diện đ
 
 Cách tác giả diễn giải còn quan trọng hơn các con số: những thay đổi này phù hợp với **bệnh dưới lâm sàng đang hình thành trước khi lao hoạt động biểu hiện ra**. Metabolome không dự báo một sự kiện tương lai từ hư không; nó phát hiện một quá trình đã đang diễn ra.
 
-Đó cũng chính là kết luận mà phân tích gộp transcriptomics đạt tới bằng con đường khác, và sự đồng thuận giữa hai lớp phân tử độc lập mới là điều khiến nó thuyết phục.
+Đó cũng chính là kết luận mà phân tích gộp (meta-analysis) transcriptomics đạt tới bằng con đường khác, và sự đồng thuận giữa hai lớp phân tử độc lập mới là điều khiến nó thuyết phục.
 
 ### Những chất chuyển hóa nào
 

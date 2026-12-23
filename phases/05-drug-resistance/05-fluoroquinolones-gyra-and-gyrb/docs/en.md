@@ -1,31 +1,89 @@
-# Fluoroquinolones: gyrA and gyrB
+# Fluoroquinolones, gyrA and gyrB
 
-> [One-line idea that sticks]
+> The drug that matters most in a resistant regimen, and the one most easily lost to a hidden subpopulation.
 
 **Phase:** 05 Drug resistance: mechanisms to prediction
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 05-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Levofloxacin and moxifloxacin are group A drugs: without one of them, a regimen for multidrug-resistant TB loses much of its strength. Fluoroquinolone resistance is therefore the single genotype result that most often changes a regimen, and it is also the one where a small resistant subpopulation can hide behind a susceptible result.
+
 ## The concept
+
+### What fluoroquinolones do
+
+Fluoroquinolones target the bacterial **type II topoisomerases**. They do not simply block the enzyme: they **stabilise the DNA strand breaks the enzyme generates**, converting a normal catalytic intermediate into a permanent lesion, and at the same time deprive the cell of the enzyme's activity ([Collins 2024](https://doi.org/10.1021/acsinfecdis.4c00128)). The bacterium is killed by its own topoisomerase.
+
+Most bacteria have two type II topoisomerases, gyrase and topoisomerase IV. ***M. tuberculosis* has only gyrase**, encoded by *gyrA* and *gyrB*. That is why there is a single target, and why resistance in TB is concentrated in so few codons.
+
+### Where the mutations are
+
+Resistance substitutions cluster in the **quinolone resistance determining region** of *gyrA*, chiefly at **codons 90, 91 and 94**:
+
+| Substitution | Typical level |
+| --- | --- |
+| **D94G** | high; the commonest and the one with most cross-resistance |
+| D94N, D94Y, D94H, D94A | moderate to high |
+| A90V | low to moderate |
+| S91P | low to moderate |
+
+*gyrB* mutations occur (N538D, E540V among others) but are much less common.
+
+**Cross-resistance is the rule, not the exception.** A *gyrA* mutation affects levofloxacin and moxifloxacin together. The level differs: some low-level substitutions leave moxifloxacin with activity at a higher dose while levofloxacin is lost. This is the main reason that a report should name the substitution.
+
+### Heteroresistance: the subpopulation problem
+
+**Heteroresistance** means resistant and susceptible bacteria coexist in the same patient. Fluoroquinolone resistance is the setting where this matters most, because a small resistant subpopulation can expand under treatment and turn a multidrug-resistant infection into an extensively drug-resistant one ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)).
+
+Detection depends on the method:
+
+- **Phenotypic testing** reports the dominant population; a 5% resistant minority is invisible.
+- **Line probe assays** can show both a wild-type and a mutant band, which is a visible signal of heteroresistance.
+- **Sequencing** reports the fraction of reads carrying the mutation, so a 15% allele fraction is a number you can act on. This is why the allele fraction belongs in the report.
+
+Fluoroquinolone-resistant substitutions occur in a few codons of gyrase, which is what makes rapid DNA-based detection of these minority populations feasible ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)).
+
+### Tolerance is not resistance
+
+The same review draws a distinction worth keeping. **Tolerance** is a state in which bacteria are not killed even though their growth is blocked. Fluoroquinolone killing, as opposed to growth inhibition, involves accumulation of reactive oxygen species. In *M. tuberculosis* that stress-induced reactive oxygen comes from NADH-mediated reductive stress rather than from a surge in respiration as in *E. coli* ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)). A tolerant population is not detected by susceptibility testing at all, because its minimum inhibitory concentration is unchanged.
 
 ## See it in practice
 
+A sequencing report on a rifampicin-resistant isolate gives *gyrA* A90V at an allele fraction of 22%.
+
+Three things follow. The substitution is a low-to-moderate one, so moxifloxacin may retain some activity where levofloxacin does not; the regimen choice should take the specific substitution into account rather than writing off the class. The allele fraction of 22% says a resistant subpopulation is already expanding, so phenotypic testing may well return susceptible and should not override this. And the finding should trigger a review of adherence and of drug exposure, because that is how the subpopulation was selected.
+
 ## Take it away
+
+- Fluoroquinolones kill by stabilising the DNA breaks that gyrase itself generates; *M. tuberculosis* has gyrase only, so there is one target.
+- Resistance concentrates in *gyrA* codons 90, 91 and 94, with D94G the commonest and highest level.
+- Cross-resistance within the class is the rule, but the level varies, so the substitution matters for the choice between levofloxacin and moxifloxacin.
+- Heteroresistance matters most here: a minority resistant population expands under treatment, and only sequencing with reported allele fractions reliably shows it.
+- Tolerance is a separate phenomenon: bacteria survive without any change in minimum inhibitory concentration, so susceptibility testing cannot see it.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Gyrase", "back": "The type II topoisomerase of M. tuberculosis, encoded by gyrA and gyrB. The only target of fluoroquinolones in this organism, which lacks topoisomerase IV."},
+ {"front": "QRDR", "back": "Quinolone resistance determining region: the part of gyrA where almost all resistance substitutions occur, chiefly codons 90, 91 and 94."},
+ {"front": "gyrA D94G", "back": "The commonest fluoroquinolone-resistance substitution, giving high-level resistance and the broadest cross-resistance within the class."},
+ {"front": "Heteroresistance", "back": "Resistant and susceptible bacteria coexisting in one patient. Phenotypic testing reports the dominant population; sequencing reports the allele fraction."},
+ {"front": "Tolerance", "back": "Survival of bacteria that are not killed although their growth is blocked. The minimum inhibitory concentration is unchanged, so susceptibility testing cannot detect it."}
+]
+```
 
 ## Further reading
+
+- Collins JA, Osheroff N. Gyrase and Topoisomerase IV: Recycling Old Targets for New Antibacterials to Combat Fluoroquinolone Resistance. *ACS Infect Dis* 2024. [PMID 38564341](https://pubmed.ncbi.nlm.nih.gov/38564341/) · [DOI](https://doi.org/10.1021/acsinfecdis.4c00128)
+- Singh A et al. Fluoroquinolone heteroresistance, antimicrobial tolerance, and lethality enhancement. *Front Cell Infect Microbiol* 2022. [PMID 36250047](https://pubmed.ncbi.nlm.nih.gov/36250047/) · [DOI](https://doi.org/10.3389/fcimb.2022.938032)

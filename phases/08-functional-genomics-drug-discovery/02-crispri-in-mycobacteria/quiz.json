@@ -1,4 +1,109 @@
 {
-  "lesson": "08-02",
-  "questions": []
+ "lesson": "08-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does CRISPR interference work on essential genes when transposon mutagenesis does not?",
+    "vi": "Vì sao CRISPR can thiệp nghiên cứu được gen thiết yếu trong khi gây đột biến transposon thì không?"
+   },
+   "options": {
+    "en": [
+     "It cuts more precisely",
+     "Knockdown is partial and reversible, so the bacterium survives and the gene's function can be studied",
+     "It is faster",
+     "It targets only non-essential genes"
+    ],
+    "vi": [
+     "Vì cắt chính xác hơn",
+     "Vì giảm biểu hiện chỉ một phần và đảo ngược được, nên vi khuẩn sống sót và chức năng của gen nghiên cứu được",
+     "Vì nhanh hơn",
+     "Vì chỉ nhắm vào gen không thiết yếu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A mutant lacking an essential gene does not survive to be counted in a transposon pool.",
+    "vi": "Thể đột biến mất gen thiết yếu không sống sót để được đếm trong quần thể transposon."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Gene A needs 50% knockdown to stop growth; gene B needs 95%. Which is the better drug target?",
+    "vi": "Gen A cần giảm biểu hiện 50% là ngừng phát triển; gen B cần 95%. Gen nào là đích tác dụng tốt hơn?"
+   },
+   "options": {
+    "en": [
+     "Gene B, because it is more essential",
+     "Gene A, because a compound need only inhibit half its activity to be effective",
+     "Neither; both are equivalent",
+     "Gene B, because it is harder to disrupt"
+    ],
+    "vi": [
+     "Gen B, vì thiết yếu hơn",
+     "Gen A, vì một hợp chất chỉ cần ức chế một nửa hoạt tính là đã hiệu quả",
+     "Không gen nào; cả hai tương đương",
+     "Gen B, vì khó phá hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Near-total inhibition usually means higher concentrations, a narrower safety margin and a lower chance of a useful dose.",
+    "vi": "Ức chế gần như hoàn toàn thường đồng nghĩa với nồng độ cao hơn, biên an toàn hẹp hơn và khả năng đạt liều hữu ích thấp hơn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why has CRISPR activation progressed more slowly than CRISPR interference in mycobacteria?",
+    "vi": "Vì sao CRISPR hoạt hóa tiến triển chậm hơn CRISPR can thiệp ở mycobacteria?"
+   },
+   "options": {
+    "en": [
+     "Activation is not useful",
+     "Activation requires efficient recruitment of RNA polymerase by heterologous domains whose activity is highly context-dependent",
+     "dCas9 cannot be used",
+     "The guides are longer"
+    ],
+    "vi": [
+     "Vì hoạt hóa không hữu ích",
+     "Vì hoạt hóa đòi hỏi huy động hiệu quả RNA polymerase bằng các vùng ngoại lai mà hoạt tính phụ thuộc rất nhiều vào bối cảnh",
+     "Vì không dùng được dCas9",
+     "Vì RNA dẫn đường dài hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Interference only needs to obstruct polymerase, which is a simpler requirement than recruiting it.",
+    "vi": "Can thiệp chỉ cần cản trở polymerase, một yêu cầu đơn giản hơn so với việc huy động nó."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why are usable CRISPR target sites fewer than PAM frequency suggests?",
+    "vi": "Vì sao số vị trí đích CRISPR dùng được lại ít hơn so với tần suất xuất hiện của PAM?"
+   },
+   "options": {
+    "en": [
+     "PAMs are rare in GC-rich genomes",
+     "Effective regulation also requires precise positioning relative to the promoter or coding sequence",
+     "Cas9 cannot enter mycobacteria",
+     "Guides are hard to synthesise"
+    ],
+    "vi": [
+     "Vì PAM hiếm trong hệ gen giàu GC",
+     "Vì điều hòa hiệu quả còn đòi hỏi định vị chính xác so với promoter hoặc vùng mã hóa",
+     "Vì Cas9 không vào được mycobacteria",
+     "Vì RNA dẫn đường khó tổng hợp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Suboptimal guide selection also compromises specificity, especially when several loci are manipulated at once.",
+    "vi": "Chọn RNA dẫn đường chưa tối ưu cũng làm giảm tính đặc hiệu, nhất là khi thao tác nhiều locus cùng lúc."
+   }
+  }
+ ]
 }

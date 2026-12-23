@@ -1,31 +1,95 @@
 # Computer-aided detection for chest X-rays
 
-> [One-line idea that sticks]
+> A score on a film, a threshold set by the programme, and everything that follows from both.
 
 **Phase:** 07 Advanced genomics and data-driven tools
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 09-05
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Chest radiography is the oldest screening tool in tuberculosis and still one of the most useful. Its limitation has never been the image; it is that someone has to read it, and in most high-burden settings there are not enough people who can.
+
+Computer-aided detection reads the film and returns a number.
+
 ## The concept
+
+### What the software does
+
+A deep learning model trained on labelled radiographs returns an **abnormality score**, usually from 0 to 100, expressing how tuberculosis-like the image is. The programme chooses a **threshold**: above it, the patient goes for a confirmatory molecular test; below it, they do not.
+
+The threshold, not the model, determines what the tool does in practice. A low threshold catches more disease and sends more people for testing; a high one saves tests and misses more. This is the same triage logic as lesson 07-06, with the same consequence: the tool is calibrated to the programme's purpose, not shipped with a single correct setting.
+
+### Where WHO stands
+
+A state-of-the-art review drawing on WHO policy documents, independent validation initiatives and studies published between 2010 and 2026 summarises the position ([Nguyen 2026](https://doi.org/10.3390/diagnostics16081127)): computer-aided detection on chest radiographs is **the most mature artificial intelligence application in tuberculosis** and is recommended by WHO for screening and triage in people **aged 15 years and over**, in specific contexts.
+
+Across studies its sensitivity is **comparable to human readers**. But performance varies by product, by population and by imaging conditions, which is why **local threshold calibration is necessary** rather than optional. A threshold that worked in one country's prevalence survey is not transferable to another country's clinic.
+
+### Why vendor figures overstate performance
+
+The review is direct about the methodological problem: many studies use curated or enriched datasets that do not reflect the clinical spectrum of a routine screening population. Vendor-developed datasets may contain a higher proportion of radiographically obvious disease, or images taken under optimised conditions, which inflates reported accuracy. Spectrum bias and case-control design are the named culprits.
+
+This is why independent evaluation matters. An independent validation platform using real-world radiographs from several low- and middle-income countries can compare multiple products under identical conditions, support analysis by subgroup, and give reproducible evidence for procurement and version control.
+
+### What implementation actually delivers
+
+Experience from low- and middle-income countries is encouraging and specific ([Vijayan 2026](https://doi.org/10.1093/bjro/tzag007)). Chest radiography works as a triage tool, multiple models have increased the number of cases detected in high-burden settings, and adopting the software improved both diagnostic accuracy and turnaround time. A point worth noting: the software identifies radiological involvement **irrespective of clinical symptoms**, which is how subclinical disease (lesson 11-02) gets found.
+
+The broader opportunity is a unified pathway: one chest radiograph read for several chest disorders at once, with linkage to the right care for each, which is more defensible economically than a tuberculosis-only programme.
+
+### Governance
+
+The review adapts WHO principles into a checklist that any programme should be able to answer:
+
+- Define intended use, target population and the clinical role of the tool.
+- Ensure human oversight and accountability for decisions informed by it.
+- Use independently validated tools, and verify locally.
+- Monitor performance across subgroups, to promote equity.
+- Protect data privacy and define data ownership.
+- Plan for sustainability, version updates and post-market surveillance.
+
+Version updates deserve emphasis. A vendor can change the model, and a threshold calibrated against the old version may no longer mean what it meant.
+
+### Other modalities
+
+Computed tomography analysis, point-of-care ultrasound interpretation, cough and stethoscope sound analysis, clinical risk models and genomic resistance prediction are all being developed. The review's assessment is the same for all of them: promising but heterogeneous, and most require further independent validation and prospective evaluation.
 
 ## See it in practice
 
+A programme buys a product advertised at 95% sensitivity and deploys it at the vendor's default threshold.
+
+Two assumptions in that sentence are unsafe. The 95% probably comes from an enriched dataset with more obvious disease than a screening population will present, and the default threshold was calibrated for a different prevalence. The programme should calibrate the threshold on its own radiographs against its own confirmatory testing, monitor performance by age and sex, and recalibrate after any version update.
+
 ## Take it away
+
+- Computer-aided detection returns an abnormality score, and the threshold the programme chooses determines what the tool does.
+- WHO recommends it for screening and triage in people aged 15 and over in specific contexts; it is the most mature artificial intelligence application in tuberculosis.
+- Sensitivity is comparable to human readers, but varies by product, population and imaging conditions, so local calibration is necessary.
+- Vendor datasets enriched for obvious disease inflate reported accuracy; independent validation on real-world images is the corrective.
+- Implementation in low- and middle-income countries has increased case detection and shortened turnaround, and finds disease regardless of symptoms.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Abnormality score", "back": "The number a computer-aided detection system returns for a chest radiograph, expressing how tuberculosis-like the image is."},
+ {"front": "Threshold calibration", "back": "Choosing the score above which a patient is sent for confirmatory testing. Must be done locally, because performance varies by population and imaging conditions."},
+ {"front": "Spectrum bias", "back": "A dataset containing more obvious disease than the population the test will be used on, which inflates reported accuracy."},
+ {"front": "Independent validation", "back": "Evaluation of multiple products on real-world images under identical conditions, by someone other than the vendor. Supports procurement and version control."},
+ {"front": "Post-market surveillance", "back": "Monitoring a deployed tool over time, including after version updates, since a model change can alter what a calibrated threshold means."}
+]
+```
 
 ## Further reading
+
+- Nguyen HTT et al. Artificial Intelligence for Tuberculosis Screening and Detection: From Evidence to Policy and Implementation. *Diagnostics (Basel)* 2026. [PMID 42072753](https://pubmed.ncbi.nlm.nih.gov/42072753/) · [DOI](https://doi.org/10.3390/diagnostics16081127)
+- Vijayan S et al. Artificial intelligence-assisted chest X-ray for tuberculosis case finding in low- and middle-income countries: implementation experiences and impact. *BJR Open* 2026. [PMID 41908062](https://pubmed.ncbi.nlm.nih.gov/41908062/) · [DOI](https://doi.org/10.1093/bjro/tzag007)

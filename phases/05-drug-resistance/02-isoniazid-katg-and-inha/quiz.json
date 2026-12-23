@@ -1,4 +1,109 @@
 {
-  "lesson": "05-02",
-  "questions": []
+ "lesson": "05-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why is isoniazid called a prodrug?",
+    "vi": "Vì sao isoniazid được gọi là tiền thuốc?"
+   },
+   "options": {
+    "en": [
+     "It is given before other drugs",
+     "It is inactive until KatG activates it inside the bacterium",
+     "It is a precursor of rifampicin",
+     "It only works in children"
+    ],
+    "vi": [
+     "Vì được dùng trước các thuốc khác",
+     "Vì chưa có hoạt tính cho đến khi KatG hoạt hóa nó bên trong vi khuẩn",
+     "Vì là tiền chất của rifampicin",
+     "Vì chỉ có tác dụng ở trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The activated drug forms an adduct with NAD that inhibits InhA and blocks mycolic acid synthesis.",
+    "vi": "Dạng hoạt động gắn với NAD tạo phức hợp ức chế InhA và chặn tổng hợp acid mycolic."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "An isolate carries inhA C-15T only. Which drug should also be assumed compromised?",
+    "vi": "Một chủng chỉ mang đột biến inhA C-15T. Thuốc nào cũng cần được coi là đã bị ảnh hưởng?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin",
+     "Ethionamide",
+     "Bedaquiline",
+     "Amikacin"
+    ],
+    "vi": [
+     "Rifampicin",
+     "Ethionamide",
+     "Bedaquiline",
+     "Amikacin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Ethionamide and prothionamide act on InhA, the same target, so raising InhA production compromises them too.",
+    "vi": "Ethionamide và prothionamide tác động lên InhA, cùng một đích, nên việc tăng sản xuất InhA cũng làm giảm hiệu lực của hai thuốc này."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does katG S315T spread so successfully?",
+    "vi": "Vì sao đột biến katG S315T lan rộng đến vậy?"
+   },
+   "options": {
+    "en": [
+     "It makes the bacterium grow faster",
+     "It blocks drug activation while preserving catalase activity, so the fitness cost is small",
+     "It is transmitted on a plasmid",
+     "It only occurs in lineage 2"
+    ],
+    "vi": [
+     "Vì làm vi khuẩn phát triển nhanh hơn",
+     "Vì chặn bước hoạt hóa thuốc nhưng giữ hoạt tính catalase, nên ít thiệt hại cho khả năng sinh tồn",
+     "Vì được truyền qua plasmid",
+     "Vì chỉ xuất hiện ở dòng 2"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Losing KatG entirely would leave the bacterium defenceless against the oxidative burst; S315T avoids that trade-off.",
+    "vi": "Mất hoàn toàn KatG sẽ khiến vi khuẩn không chống đỡ được đợt bùng nổ oxy hóa; S315T tránh được sự đánh đổi đó."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A genotypic report finds no isoniazid resistance mutation. How should this be read?",
+    "vi": "Một phiếu kết quả kiểu gen không phát hiện đột biến kháng isoniazid. Cần đọc kết quả này thế nào?"
+   },
+   "options": {
+    "en": [
+     "Isoniazid susceptibility is certain",
+     "Reassuring but weaker than the same result for rifampicin, since 10 to 15% of resistance is unexplained by katG and inhA",
+     "The test failed",
+     "The isolate must be retested by sequencing"
+    ],
+    "vi": [
+     "Chắc chắn chủng còn nhạy isoniazid",
+     "Đáng tin nhưng kém chắc chắn hơn kết quả tương tự với rifampicin, vì 10 đến 15% trường hợp kháng thuốc không giải thích được bằng katG và inhA",
+     "Xét nghiệm đã thất bại",
+     "Phải giải trình tự lại chủng này"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Efflux and uncharacterised mechanisms account for part of the gap, so a negative isoniazid genotype carries less weight.",
+    "vi": "Bơm đẩy thuốc và các cơ chế chưa được mô tả giải thích một phần khoảng trống này, nên kết quả kiểu gen âm tính với isoniazid có giá trị thấp hơn."
+   }
+  }
+ ]
 }

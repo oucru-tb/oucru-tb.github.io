@@ -96,6 +96,5 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Zhang LL, Peng JP. High-throughput Sequencing for Tuberculosis Diagnosis and Antimicrobial Resistance Detection: Progress, Challenges, and Future Perspectives. *Biomed Environ Sci* 2026. [PMID 41821332](https://pubmed.ncbi.nlm.nih.gov/41821332/) · [DOI](https://doi.org/10.3967/bes2025.164)
-- Deb S và cộng sự. An overview of next generation sequencing strategies and genomics tools used for tuberculosis research. *J Appl Microbiol* 2024. [PMID 39003248](https://pubmed.ncbi.nlm.nih.gov/39003248/) · [DOI](https://doi.org/10.1093/jambio/lxae174)
-- Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13297816/)
+- Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850)
+- Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093)

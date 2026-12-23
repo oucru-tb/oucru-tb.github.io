@@ -1,4 +1,4 @@
-# Giai đoạn 10: Lao lâm sàng: biểu hiện và chẩn đoán
+# Giai đoạn 12: Lao lâm sàng: biểu hiện và chẩn đoán
 
 [English](README.md)
 

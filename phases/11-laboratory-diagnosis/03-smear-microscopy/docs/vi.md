@@ -28,7 +28,7 @@ Hai phương pháp nhuộm chiếm ưu thế:
 | Carbol fuchsin (Ziehl-Neelsen) | Trường sáng, vật kính dầu 1000× | Trực khuẩn đỏ trên nền xanh | Mốc so sánh |
 | Auramine O (huỳnh quang) | Huỳnh quang LED, 200 đến 400× | Trực khuẩn vàng lục phát sáng trên nền tối | Nhạy hơn khoảng 10%, và đọc nhanh hơn nhiều |
 
-Theo tổng quan hệ thống, soi huỳnh quang nhạy hơn Ziehl-Neelsen thường khoảng 10% với độ đặc hiệu tương đương, và độ phóng đại thấp hơn cho phép đọc một tiêu bản trong một phần tư thời gian. Chính các bộ đèn LED huỳnh quang giá rẻ đã làm cho cách này khả thi ngoài phạm vi phòng xét nghiệm tham chiếu, và WHO nay khuyến cáo dùng huỳnh quang LED thay cho soi kính thường.
+Theo tổng quan hệ thống (systematic review), soi huỳnh quang nhạy hơn Ziehl-Neelsen thường khoảng 10% với độ đặc hiệu tương đương, và độ phóng đại thấp hơn cho phép đọc một tiêu bản trong một phần tư thời gian. Chính các bộ đèn LED huỳnh quang giá rẻ đã làm cho cách này khả thi ngoài phạm vi phòng xét nghiệm tham chiếu, và WHO nay khuyến cáo dùng huỳnh quang LED thay cho soi kính thường.
 
 ### Smear trực tiếp và smear cô đặc
 
@@ -46,7 +46,7 @@ Thang phân độ của WHO/IUATLD cho huỳnh quang và cho ZN khác nhau về 
 | 2+ | Lượng vi khuẩn trung bình |
 | 3+ | Lượng vi khuẩn cao; thường có hang, khả năng lây cao |
 
-Mức độ có ý nghĩa lâm sàng. Người bệnh 3+ lây nhiều hơn, thường chậm chuyển nuôi cấy (nuôi cấy) âm hơn, và là ưu tiên cao hơn trong điều tra người tiếp xúc. Kết quả rải rác trên một tiêu bản nên được làm lại.
+Mức độ có ý nghĩa lâm sàng. Người bệnh 3+ lây nhiều hơn, thường chậm chuyển nuôi cấy âm hơn, và là ưu tiên cao hơn trong điều tra người tiếp xúc. Kết quả rải rác trên một tiêu bản nên được làm lại.
 
 ### Những điều nhuộm soi không làm được
 

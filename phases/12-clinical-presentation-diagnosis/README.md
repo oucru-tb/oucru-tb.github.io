@@ -1,4 +1,4 @@
-# Phase 10: Clinical TB: presentation and diagnosis
+# Phase 12: Clinical TB: presentation and diagnosis
 
 [Tiếng Việt](README.vi.md)
 

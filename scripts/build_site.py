@@ -90,6 +90,17 @@ def write_roadmap(phases):
     total = sum(len(p["lessons"]) for p in phases)
     written = sum(1 for p in phases for l in p["lessons"] if l["status"]["en"] != "planned")
     out += [f"**Progress / Tiến độ:** {written} of {total} lessons drafted or reviewed.", ""]
+    out += [
+        "**Work order / Thứ tự công việc.** Phases 00 to 03 have had the Vietnamese prose pass and "
+        "have been enriched from the review full texts. Phases 09 to 13 are drafted but still await "
+        "that pass. Writing the missing lessons comes first; the prose pass over phases 04 to 13 "
+        "follows.",
+        "",
+        "Giai đoạn 00 đến 03 đã chỉnh văn phong tiếng Việt và bổ sung từ toàn văn các bài tổng quan. "
+        "Giai đoạn 09 đến 13 đã có bản nháp nhưng chờ chỉnh. Việc viết các bài còn thiếu được làm "
+        "trước, sau đó mới chỉnh văn phong cho Giai đoạn 04 đến 13.",
+        "",
+    ]
     for p in phases:
         out += [f"## Phase {p['num']}: {p['title']['en']} / {p['title']['vi']}", "",
                 "| # | Lesson | Bài học | EN | VI | Est. |", "| --- | --- | --- | --- | --- | --- |"]

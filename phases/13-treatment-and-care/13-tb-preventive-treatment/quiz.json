@@ -4,7 +4,7 @@
   {
    "stage": "pre",
    "q": {
-    "en": "What must be done before starting điều trị dự phòng?",
+    "en": "What must be done before starting preventive treatment?",
     "vi": "Phải làm gì trước khi bắt đầu điều trị dự phòng?"
    },
    "options": {
@@ -23,7 +23,7 @@
    },
    "answer": 1,
    "explain": {
-    "en": "Điều trị dự phòng given to active disease is effectively monotherapy.",
+    "en": "Preventive treatment given to active disease is effectively monotherapy.",
     "vi": "Dự phòng cho người đang có bệnh hoạt động thực chất là đơn trị liệu."
    }
   },
@@ -90,7 +90,7 @@
      "Isoniazid",
      "Rifampicin",
      "Levofloxacin",
-     "No điều trị dự phòng is possible"
+     "No preventive treatment is possible"
     ],
     "vi": [
      "Isoniazid",
@@ -108,7 +108,7 @@
   {
    "stage": "post",
    "q": {
-    "en": "What can điều trị dự phòng not do?",
+    "en": "What can preventive treatment not do?",
     "vi": "điều trị dự phòng không làm được gì?"
    },
    "options": {

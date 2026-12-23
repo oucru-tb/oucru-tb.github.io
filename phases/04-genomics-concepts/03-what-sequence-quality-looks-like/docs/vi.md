@@ -97,5 +97,4 @@ Có ba kiểu đáng gọi tên:
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Deb S và cộng sự. An overview of next generation sequencing strategies and genomics tools used for tuberculosis research. *J Appl Microbiol* 2024. [PMID 39003248](https://pubmed.ncbi.nlm.nih.gov/39003248/) · [DOI](https://doi.org/10.1093/jambio/lxae174)
-- Alshehri AA. Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting. *Front Microbiol* 2026. [PMID 42807760](https://pubmed.ncbi.nlm.nih.gov/42807760/) · [DOI](https://doi.org/10.3389/fmicb.2026.1849165) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13617433/)
+- Alshehri AA. Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting. *Front Microbiol* 2026. [PMID 42807760](https://pubmed.ncbi.nlm.nih.gov/42807760/) · [DOI](https://doi.org/10.3389/fmicb.2026.1849165)

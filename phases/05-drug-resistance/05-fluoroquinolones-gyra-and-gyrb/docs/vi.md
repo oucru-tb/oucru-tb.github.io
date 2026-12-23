@@ -1,31 +1,89 @@
-# Fluoroquinolone: gyrA và gyrB
+# Fluoroquinolone, gyrA và gyrB
 
-> [Một câu ý chính dễ nhớ]
+> Thuốc quan trọng nhất trong phác đồ lao kháng thuốc, và cũng là thuốc dễ mất nhất vì một quần thể vi khuẩn ẩn.
 
 **Giai đoạn:** 05 Kháng thuốc: từ cơ chế đến dự đoán
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 05-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Levofloxacin và moxifloxacin là thuốc nhóm A: thiếu một trong hai, phác đồ điều trị lao đa kháng (MDR-TB) mất phần lớn sức mạnh. Vì vậy, kháng fluoroquinolone là kết quả kiểu gen hay làm thay đổi phác đồ nhất, và cũng là nơi một quần thể kháng thuốc nhỏ có thể ẩn sau một kết quả nhạy thuốc.
+
 ## Khái niệm
+
+### Fluoroquinolone làm gì
+
+Fluoroquinolone tác động lên các **topoisomerase loại II** của vi khuẩn. Thuốc không chỉ ức chế enzyme: thuốc **cố định các chỗ đứt sợi ADN do chính enzyme tạo ra**, biến một sản phẩm trung gian bình thường của phản ứng thành tổn thương vĩnh viễn, đồng thời tước đi hoạt tính xúc tác của enzyme ([Collins 2024](https://doi.org/10.1021/acsinfecdis.4c00128)). Vi khuẩn bị giết bởi chính topoisomerase của nó.
+
+Phần lớn vi khuẩn có hai topoisomerase loại II là gyrase và topoisomerase IV. ***M. tuberculosis* chỉ có gyrase**, do *gyrA* và *gyrB* mã hóa. Đó là lý do chỉ có một đích tác động, và là lý do kháng thuốc trong bệnh lao tập trung ở rất ít codon.
+
+### Các đột biến nằm ở đâu
+
+Các thay thế gây kháng thuốc tập trung ở **vùng quyết định kháng quinolone** của *gyrA*, chủ yếu tại **codon 90, 91 và 94**:
+
+| Thay thế | Mức kháng thường gặp |
+| --- | --- |
+| **D94G** | cao; phổ biến nhất và gây kháng chéo rộng nhất |
+| D94N, D94Y, D94H, D94A | trung bình đến cao |
+| A90V | thấp đến trung bình |
+| S91P | thấp đến trung bình |
+
+Đột biến *gyrB* vẫn xảy ra (N538D, E540V và một số khác) nhưng ít gặp hơn nhiều.
+
+**Kháng chéo là quy luật, không phải ngoại lệ.** Một đột biến *gyrA* ảnh hưởng đến cả levofloxacin và moxifloxacin. Mức độ thì khác nhau: một số thay thế gây kháng mức thấp vẫn để moxifloxacin còn hoạt tính ở liều cao hơn, trong khi levofloxacin đã mất tác dụng. Đây là lý do chính khiến phiếu kết quả cần nêu rõ tên thay thế.
+
+### Kháng thuốc không đồng nhất: vấn đề của quần thể nhỏ
+
+**Kháng thuốc không đồng nhất** nghĩa là vi khuẩn kháng thuốc và nhạy thuốc cùng tồn tại trên một người bệnh. Kháng fluoroquinolone là tình huống mà điều này quan trọng nhất, vì một quần thể kháng thuốc nhỏ có thể nhân lên dưới áp lực điều trị và biến lao đa kháng thành lao siêu kháng (XDR-TB) ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)).
+
+Khả năng phát hiện phụ thuộc vào phương pháp:
+
+- **Xét nghiệm kiểu hình** phản ánh quần thể chiếm ưu thế; một nhóm kháng thuốc chiếm 5% sẽ không thấy được.
+- **Xét nghiệm đầu dò đường thẳng** có thể hiện cả vạch hoang dại lẫn vạch đột biến, đây là dấu hiệu nhìn thấy được của kháng thuốc không đồng nhất.
+- **Giải trình tự** cho biết tỷ lệ dữ liệu đọc mang đột biến, nên tỷ lệ alen 15% là một con số có thể hành động theo. Đây là lý do tỷ lệ alen cần có trong phiếu kết quả.
+
+Các thay thế gây kháng fluoroquinolone chỉ nằm ở vài codon của gyrase, và chính điều đó khiến việc phát hiện nhanh các quần thể thiểu số này bằng kỹ thuật dựa trên ADN trở nên khả thi ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)).
+
+### Dung nạp thuốc không phải là kháng thuốc
+
+Cũng bài tổng quan đó nêu một phân biệt đáng ghi nhớ. **Dung nạp thuốc** là trạng thái vi khuẩn không bị giết dù sự phát triển đã bị chặn. Khả năng diệt khuẩn của fluoroquinolone, khác với khả năng ức chế phát triển, liên quan đến tích tụ các gốc oxy hoạt động. Ở *M. tuberculosis*, lượng oxy hoạt động sinh ra do stress này đến từ stress khử qua trung gian NADH, chứ không từ việc tăng vọt hô hấp như ở *E. coli* ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)). Một quần thể dung nạp thuốc hoàn toàn không được phát hiện bằng kháng sinh đồ, vì nồng độ ức chế tối thiểu (minimum inhibitory concentration) của nó không thay đổi.
 
 ## Trong thực tế
 
+Một phiếu kết quả giải trình tự trên chủng kháng rifampicin ghi *gyrA* A90V với tỷ lệ alen 22%.
+
+Có ba điều rút ra. Đây là thay thế gây kháng mức thấp đến trung bình, nên moxifloxacin có thể còn hoạt tính trong khi levofloxacin thì không; việc chọn phác đồ cần tính đến thay thế cụ thể thay vì loại bỏ cả nhóm thuốc. Tỷ lệ alen 22% cho thấy một quần thể kháng thuốc đang nhân lên, nên xét nghiệm kiểu hình rất có thể trả về nhạy thuốc và không nên dùng kết quả đó để bác bỏ kết quả này. Và phát hiện này cần dẫn đến việc rà soát lại tuân thủ điều trị cùng mức phơi nhiễm thuốc, vì đó là cách quần thể kháng thuốc được chọn lọc.
+
 ## Ý chính
+
+- Fluoroquinolone diệt khuẩn bằng cách cố định các chỗ đứt ADN do chính gyrase tạo ra; *M. tuberculosis* chỉ có gyrase nên chỉ có một đích tác động.
+- Kháng thuốc tập trung ở codon 90, 91 và 94 của *gyrA*, trong đó D94G phổ biến nhất và gây kháng mức cao nhất.
+- Kháng chéo trong nhóm là quy luật, nhưng mức độ khác nhau, nên thay thế cụ thể có ý nghĩa khi chọn giữa levofloxacin và moxifloxacin.
+- Kháng thuốc không đồng nhất quan trọng nhất ở đây: một quần thể kháng thuốc thiểu số nhân lên dưới áp lực điều trị, và chỉ giải trình tự có báo cáo tỷ lệ alen mới phát hiện được một cách đáng tin cậy.
+- Dung nạp thuốc là hiện tượng riêng: vi khuẩn sống sót mà nồng độ ức chế tối thiểu không thay đổi, nên kháng sinh đồ không thể phát hiện.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Gyrase", "back": "Topoisomerase loại II của M. tuberculosis, do gyrA và gyrB mã hóa. Đây là đích tác động duy nhất của fluoroquinolone ở loài này, vì vi khuẩn lao không có topoisomerase IV."},
+ {"front": "QRDR", "back": "Vùng quyết định kháng quinolone: phần của gyrA chứa gần như toàn bộ các thay thế gây kháng thuốc, chủ yếu ở codon 90, 91 và 94."},
+ {"front": "gyrA D94G", "back": "Thay thế gây kháng fluoroquinolone phổ biến nhất, gây kháng mức cao và kháng chéo rộng nhất trong nhóm."},
+ {"front": "Kháng thuốc không đồng nhất", "back": "Vi khuẩn kháng thuốc và nhạy thuốc cùng tồn tại trên một người bệnh. Xét nghiệm kiểu hình phản ánh quần thể chiếm ưu thế; giải trình tự cho biết tỷ lệ alen."},
+ {"front": "Dung nạp thuốc", "back": "Vi khuẩn sống sót dù sự phát triển đã bị chặn. Nồng độ ức chế tối thiểu không thay đổi, nên kháng sinh đồ không phát hiện được."}
+]
+```
 
 ## Đọc thêm
+
+- Collins JA, Osheroff N. Gyrase and Topoisomerase IV: Recycling Old Targets for New Antibacterials to Combat Fluoroquinolone Resistance. *ACS Infect Dis* 2024. [PMID 38564341](https://pubmed.ncbi.nlm.nih.gov/38564341/) · [DOI](https://doi.org/10.1021/acsinfecdis.4c00128)
+- Singh A và cộng sự. Fluoroquinolone heteroresistance, antimicrobial tolerance, and lethality enhancement. *Front Cell Infect Microbiol* 2022. [PMID 36250047](https://pubmed.ncbi.nlm.nih.gov/36250047/) · [DOI](https://doi.org/10.3389/fcimb.2022.938032)

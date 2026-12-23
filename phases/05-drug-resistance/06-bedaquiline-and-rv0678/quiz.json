@@ -1,4 +1,109 @@
 {
-  "lesson": "05-06",
-  "questions": []
+ "lesson": "05-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Where does most clinical bedaquiline resistance arise?",
+    "vi": "Phần lớn kháng bedaquiline trên lâm sàng phát sinh ở đâu?"
+   },
+   "options": {
+    "en": [
+     "In atpE, the target gene",
+     "In Rv0678, a repressor whose loss switches on an efflux pump",
+     "In rpoB",
+     "In pncA"
+    ],
+    "vi": [
+     "Ở atpE, gen mã hóa đích tác động",
+     "Ở Rv0678, gen mã hóa protein ức chế mà khi mất chức năng sẽ bật bơm đẩy thuốc",
+     "Ở rpoB",
+     "Ở pncA"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Target-gene mutations in atpE are rare in clinical isolates; efflux regulation dominates.",
+    "vi": "Đột biến ở gen đích atpE hiếm gặp ở chủng lâm sàng; cơ chế điều hòa bơm đẩy chiếm ưu thế."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which other drug does an Rv0678 mutation compromise?",
+    "vi": "Đột biến Rv0678 còn làm giảm hiệu lực của thuốc nào?"
+   },
+   "options": {
+    "en": [
+     "Linezolid",
+     "Clofazimine",
+     "Levofloxacin",
+     "Pyrazinamide"
+    ],
+    "vi": [
+     "Linezolid",
+     "Clofazimine",
+     "Levofloxacin",
+     "Pyrazinamide"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The MmpS5-MmpL5 pump exports both bedaquiline and clofazimine.",
+    "vi": "Bơm đẩy MmpS5-MmpL5 đưa cả bedaquiline và clofazimine ra ngoài."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A patient fails a bedaquiline regimen and sequencing finds no candidate gene mutation. What does this mean?",
+    "vi": "Một người bệnh thất bại với phác đồ có bedaquiline và giải trình tự không tìm thấy đột biến ở gen ứng viên nào. Điều này có nghĩa gì?"
+   },
+   "options": {
+    "en": [
+     "Bedaquiline resistance is excluded",
+     "Resistance is still possible: 29.5% of phenotypically resistant isolates carry no candidate mutation",
+     "The sequencing failed",
+     "The patient is not adherent"
+    ],
+    "vi": [
+     "Đã loại trừ kháng bedaquiline",
+     "Vẫn có thể kháng thuốc: 29,5% chủng kháng thuốc trên kiểu hình không mang đột biến ứng viên nào",
+     "Việc giải trình tự đã thất bại",
+     "Người bệnh không tuân thủ điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why phenotypic testing remains necessary for bedaquiline in a way it does not for rifampicin.",
+    "vi": "Đây là lý do xét nghiệm kiểu hình vẫn cần thiết với bedaquiline, theo cách không cần thiết với rifampicin."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Treating any candidate mutation as resistance gives a positive predictive value of about 14%. What follows?",
+    "vi": "Coi mọi đột biến ứng viên là kháng thuốc cho giá trị dự báo dương tính khoảng 14%. Điều gì rút ra từ đó?"
+   },
+   "options": {
+    "en": [
+     "Sequencing should not be done",
+     "Most mutations found are not associated with resistance, so the specific mutation must be checked against the catalogue",
+     "The assay is faulty",
+     "All mutations should trigger a regimen change"
+    ],
+    "vi": [
+     "Không nên giải trình tự",
+     "Phần lớn đột biến tìm thấy không liên quan đến kháng thuốc, nên phải đối chiếu đột biến cụ thể với danh mục",
+     "Xét nghiệm bị lỗi",
+     "Mọi đột biến đều phải dẫn đến đổi phác đồ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Thirteen specific mmpR5 mutations were significantly associated with resistance. The rest were not.",
+    "vi": "Mười ba đột biến cụ thể ở mmpR5 có liên quan có ý nghĩa với kháng thuốc. Các đột biến còn lại thì không."
+   }
+  }
+ ]
 }

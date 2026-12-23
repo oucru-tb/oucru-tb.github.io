@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Xpert MTB/RIF Ultra xét nghiệm một thuốc: rifampicin. Với người bệnh được phát hiện lao kháng rifampicin, các câu hỏi tiếp theo đến ngay lập tức. Isoniazid có kháng không? Fluoroquinolone còn dùng được không, khi đó là xương sống của mọi phác đồ hiện đại? Nếu chờ kháng sinh đồ kiểu hình trên nuôi cấy (nuôi cấy), câu trả lời đến sau sáu đến mười tuần, và người bệnh đã dùng một phác đồ chọn trong mù mờ.
+Xpert MTB/RIF Ultra xét nghiệm một thuốc: rifampicin. Với người bệnh được phát hiện lao kháng rifampicin, các câu hỏi tiếp theo đến ngay lập tức. Isoniazid có kháng không? Fluoroquinolone còn dùng được không, khi đó là xương sống của mọi phác đồ hiện đại? Nếu chờ kháng sinh đồ kiểu hình trên nuôi cấy, câu trả lời đến sau sáu đến mười tuần, và người bệnh đã dùng một phác đồ chọn trong mù mờ.
 
 Còn một vấn đề âm thầm hơn. **Lao kháng isoniazid nhưng còn nhạy rifampicin** phổ biến trên toàn cầu hơn cả lao đa kháng (MDR-TB), và một test chỉ xét rifampicin thì hoàn toàn không thấy nó.
 

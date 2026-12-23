@@ -17,7 +17,7 @@
       lead: 'A free, bilingual course on TB for clinicians, microbiologists, cell biologists, immunologists and bioinformaticians. Start with the bacterium, see how the body fights it, follow it through the lab and the clinic, and finish with the population.',
       start: 'Start learning', choose: 'Choose a track', roadmap: 'Roadmap',
       lessons: 'lessons', phases: 'phases', hours: 'hours', langs: 'languages',
-      loopTitle: 'Every lesson runs the same loop',
+      loopTitle: 'Every lesson follows the same structure',
       loop: [['The problem', 'A real situation where not knowing this hurts a patient, a lab or a programme.'], ['The concept', 'The mechanism, with diagrams, before any guideline.'], ['In practice', 'How the lab, the clinic and WHO guidance actually handle it.'], ['Take it away', 'A one-page summary, checklist or decision aid you keep.']],
       tracksTitle: 'Tracks by job role', tracksLead: 'Everyone starts with the same 12-lesson core, then follows the lessons chosen for their job, and ends with a capstone.',
       curriculum: 'Curriculum', all: 'View all phases',
@@ -47,7 +47,7 @@
       lead: 'Khóa học song ngữ miễn phí về bệnh lao cho bác sĩ lâm sàng, nhà vi sinh, nhà sinh học tế bào, nhà miễn dịch học và chuyên gia tin sinh học. Bắt đầu từ vi khuẩn, xem cơ thể chống lại nó thế nào, theo nó qua phòng xét nghiệm và lâm sàng, và kết thúc ở cộng đồng.',
       start: 'Bắt đầu học', choose: 'Chọn lộ trình', roadmap: 'Tiến độ',
       lessons: 'bài học', phases: 'giai đoạn', hours: 'giờ', langs: 'ngôn ngữ',
-      loopTitle: 'Mọi bài học đều theo cùng một vòng',
+      loopTitle: 'Mọi bài học đều theo cùng một cấu trúc',
       loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Ý chính', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
       tracksTitle: 'Lộ trình theo vị trí công việc', tracksLead: 'Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình, và kết thúc bằng một dự án tổng hợp.',
       curriculum: 'Chương trình học', all: 'Xem tất cả giai đoạn',
@@ -465,19 +465,18 @@
 
   function heroArt() {
     var vi = lang === 'vi';
-    var lab = vi ? ['Vi khuẩn', 'Miễn dịch', 'Xét nghiệm & hệ gen', 'Người bệnh & cộng đồng'] : ['Bacterium', 'Immunity', 'Lab & genome', 'Patient & community'];
-    function tile(x, y, fill, label, icon) {
-      return '<g transform="translate(' + x + ',' + y + ')"><rect width="170" height="120" rx="22" fill="' + fill + '"/>' + icon + '<text x="85" y="104" text-anchor="middle" font-family="Be Vietnam Pro, Inter, sans-serif" font-size="13" font-weight="600" fill="#1d2a35">' + label + '</text></g>';
+    var lab = vi ? ['Vi khu\u1ea9n', 'Mi\u1ec5n d\u1ecbch', 'X\u00e9t nghi\u1ec7m & h\u1ec7 gen', 'Ng\u01b0\u1eddi b\u1ec7nh & c\u1ed9ng \u0111\u1ed3ng'] : ['Bacterium', 'Immunity', 'Lab & genome', 'Patient & community'];
+    var art = ['bacteria', 'macrophage', 'genome', 'community'];
+    var h = '<div class="hero-loop">';
+    for (var k = 0; k < 4; k++) {
+      h += '<figure class="hero-tile t' + k + '"><picture>' +
+        '<source srcset="media/bioart/' + art[k] + '.webp" type="image/webp">' +
+        '<img src="media/bioart/' + art[k] + '.png" alt="' + esc(lab[k]) + '" loading="lazy" decoding="async">' +
+        '</picture><figcaption>' + esc(lab[k]) + '</figcaption></figure>';
     }
-    var bact = '<g transform="translate(85,50)"><rect x="-40" y="-14" width="80" height="28" rx="14" fill="#0b7a83"/><circle cx="-18" cy="0" r="4" fill="#bfe6e8"/><circle cx="2" cy="-3" r="3" fill="#bfe6e8"/><circle cx="20" cy="2" r="4" fill="#bfe6e8"/><path d="M-40 -6l-10 -8M-40 6l-10 8M40 -6l10 -8M40 6l10 8" stroke="#0b7a83" stroke-width="3" stroke-linecap="round"/></g>';
-    var imm = '<g transform="translate(85,50)"><path d="M-30 -8c4-22 34-30 50-14 18 4 22 30 6 40-6 18-38 20-50 6-20-2-24-24-6-32z" fill="#e0703f"/><circle cx="-2" cy="2" r="11" fill="#fbd3bf"/><rect x="10" y="-14" width="14" height="7" rx="3.5" fill="#0b7a83"/><circle cx="-20" cy="-8" r="3" fill="#fbd3bf"/></g>';
-    var labI = '<g transform="translate(85,50)" fill="none" stroke="#2f5fa8" stroke-width="4" stroke-linecap="round"><path d="M-30 -22c20 10 40 34 60 44M-30 22c20 -10 40 -34 60 -44"/><path d="M-20 -14v28M-6 -6v12M8 -6v12M22 -14v28" stroke-width="3" stroke="#8fb0e3"/></g>';
-    var pat = '<g transform="translate(85,48)"><circle cx="-16" cy="-14" r="11" fill="#2f8f5b"/><path d="M-36 24c2-20 38-20 40 0z" fill="#2f8f5b"/><circle cx="22" cy="-8" r="8" fill="#8cc9a6"/><path d="M8 22c1-15 27-15 28 0z" fill="#8cc9a6"/></g>';
-    return '<svg viewBox="0 0 400 300" role="img" aria-label="' + lab.join(', ') + '"><defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aacb6"/></marker></defs>' +
-      tile(10, 20, '#dff1f2', lab[0], bact) + tile(220, 20, '#fde6da', lab[1], imm) + tile(220, 165, '#e3ecfa', lab[2], labI) + tile(10, 165, '#e2f3e8', lab[3], pat) +
-      '<g fill="none" stroke="#9aacb6" stroke-width="2" stroke-dasharray="5 5"><path d="M184 80h30" marker-end="url(#ar)"/><path d="M305 144v16" marker-end="url(#ar)"/><path d="M216 225h-30" marker-end="url(#ar)"/></g></svg>';
+    h += '</div><p class="hero-credit">' + (vi ? 'H\u00ecnh minh h\u1ecda: NIAID BioArt, thu\u1ed9c ph\u1ea1m vi c\u00f4ng c\u1ed9ng' : 'Artwork: NIAID BioArt, public domain') + '</p>';
+    return h;
   }
-
   var TRACK_ICONS = {
     bioinformatician: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3c5 4 5 14 10 18M17 3C12 7 12 17 7 21M8 7h8M8 17h8M9.5 12h5"/></svg>',
     microbiologist: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3h4M11 3v6M8 9h6l-1 6H9zM6 21h12M12 15v6M15 12a5 5 0 0 1 4 5"/></svg>',
@@ -502,7 +501,7 @@
   function pageHome() {
     var n = lessonsFlat.length;
     var h = '<section class="hero"><div><p class="eyebrow">OUCRU · ' + (lang === 'vi' ? 'Khóa học về bệnh lao' : 'Tuberculosis course') + ' · EN / VI</p><h1>' + esc(t('heroA')) + '<br><em>' + esc(t('heroB')) + '</em></h1><p class="lead">' + esc(t('lead')) + '</p>' +
-      '<div class="hero-actions"><a class="btn primary" href="#/lesson/' + (lessonsFlat.filter(anyWritten)[0] || lessonsFlat[0]).id + '">' + esc(t('start')) + ' →</a><a class="btn" href="#/tracks">' + esc(t('choose')) + '</a><a class="btn" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>' +
+      '<div class="hero-actions"><a class="btn primary" href="#/lesson/' + (lessonsFlat.filter(anyWritten)[0] || lessonsFlat[0]).id + '">' + esc(t('start')) + ' →</a><a class="btn" href="#/tracks">' + esc(t('choose')) + '</a><a class="btn" href="#/phases">' + esc(t('curriculum')) + '</a></div>' +
       '<div class="stats"><div><b>' + n + '</b><span>' + t('lessons') + '</span></div><div><b>' + D.phases.length + '</b><span>' + t('phases') + '</span></div><div><b>~' + Math.round(totalMins / 60) + '</b><span>' + t('hours') + '</span></div><div><b>2</b><span>' + t('langs') + '</span></div></div></div>' +
       '<div class="hero-art">' + heroArt() + '</div></section>';
     h += '<section class="block"><h2>' + esc(t('loopTitle')) + '</h2><div class="loop">' + t('loop').map(function (x, i) { return '<div><div class="n">0' + (i + 1) + '</div><h4>' + esc(x[0]) + '</h4><p>' + esc(x[1]) + '</p></div>'; }).join('') + '</div></section>';

@@ -1,31 +1,101 @@
 # Các nhóm thuốc mới
 
-> [Một câu ý chính dễ nhớ]
+> Một nhóm thuốc phát triển như thế nào, kể qua cuộc tìm kiếm một linezolid tốt hơn.
 
 **Giai đoạn:** 08 Hệ gen chức năng và phát triển thuốc
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 08-08
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Linezolid nằm trong phác đồ điều trị khỏi lao siêu kháng thuốc (XDR-TB). Thuốc này cũng gây **ức chế tủy xương và độc tính trên ty thể**, nặng đến mức phải giảm liều hoặc ngừng thuốc ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818), bài 11-06).
+
+Cách đáp ứng hiển nhiên là tìm một oxazolidinone tốt hơn. Bài này theo dõi cuộc tìm kiếm đó, như một ví dụ về cách một nhóm thuốc mới phát triển.
+
 ## Khái niệm
+
+### Vì sao là một nhóm thuốc, không phải một thuốc
+
+Linezolid là một **oxazolidinone tái định hướng**, được phát triển cho vi khuẩn khác rồi đưa vào điều trị lao ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). Khi đã biết một bộ khung có tác dụng, hóa học ở bài 08-06 có thể tạo ra các chất cùng họ, mỗi chất là một điểm khác nhau trong sự đánh đổi giữa hiệu lực và độc tính.
+
+Một tìm kiếm có hệ thống trong y văn xác định được tám oxazolidinone ngoài linezolid: **sutezolid, tedizolid, delpazolid, eperezolid, radezolid, contezolid, posizolid và TBI-223**, với tổng cộng 32 nghiên cứu tiền lâm sàng và 21 nghiên cứu lâm sàng ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
+
+### Mỗi thuốc đang ở đâu
+
+| Hợp chất | Tình trạng |
+| --- | --- |
+| Linezolid | Đang dùng; dự kiến vẫn là thuốc chủ lực |
+| Sutezolid | Hoàn thành giai đoạn 2 sớm, an toàn hơn, hiệu lực tương đương hoặc tốt hơn |
+| Delpazolid | Hoàn thành giai đoạn 2 sớm, an toàn hơn, hiệu lực tương đương hoặc tốt hơn |
+| Tedizolid | Kết quả ban đầu hứa hẹn |
+| TBI-223 | Kết quả ban đầu hứa hẹn |
+| Contezolid, radezolid | Kết quả tiền lâm sàng tích cực |
+| Eperezolid, posizolid | **Không** cho kết quả tiền lâm sàng tích cực |
+
+**Tất cả các oxazolidinone mới trừ posizolid và eperezolid đều cho kết quả tiền lâm sàng tích cực** ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). Hai trong tám chất thất bại trước khi đến được người bệnh, và sáu chất còn lại trải trên các giai đoạn tiền lâm sàng và lâm sàng sớm. Đó là hình dạng bình thường của một nhóm thuốc.
+
+Kết luận của bài tổng quan đáng nêu thẳng: **linezolid dự kiến vẫn là thuốc chủ lực**, với sự quan tâm trở lại dành cho việc theo dõi nồng độ thuốc ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). Một nhóm thuốc có sáu chất cùng họ còn khả thi vẫn chưa thay thế được chất đầu tiên.
+
+### Theo dõi nồng độ thuốc trong điều trị như một lời giải khác
+
+Linezolid có **dược động học phức tạp và khác nhau giữa các người bệnh**, nên là ứng viên tốt cho việc theo dõi nồng độ thuốc và tối ưu hóa liều ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
+
+Hiện nay việc theo dõi được dùng để đo **nồng độ đáy** nhằm phát hiện độc tính. Bài tổng quan đề xuất chuyển sang **theo dõi chủ động để tối ưu hóa liều chứ không chỉ để phát hiện độc tính**, cách này sẽ hướng dẫn việc dùng liều đồng thời tránh được độc tính ngay từ đầu ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
+
+Đây là một điểm có tính tổng quát. Khi vấn đề của một thuốc là cùng một liều tạo ra mức phơi nhiễm khác nhau ở những người khác nhau, thì đo mức phơi nhiễm có thể là lời giải thay cho việc thay thuốc.
+
+### Các nhóm thuốc mới khác
+
+Ngoài oxazolidinone ([Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)):
+
+- **Diarylquinoline.** Bedaquiline, và các chất tương tự thế hệ mới ở bài 08-08. Kháng thuốc được cho là do đột biến ở **Rv0678**, một gen điều hòa hệ thống bơm đẩy MmpL5-MmpS5 (bài 05-06). Kháng bedaquiline **dự kiến tăng lên khi thuốc được dùng rộng rãi hơn trên toàn cầu**, kết cục điều trị lao kháng bedaquiline kém, và điều này nhấn mạnh sự cần thiết của việc quản lý sử dụng thuốc cẩn trọng và tiếp tục phát triển các nhóm thuốc mới ([Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)).
+- **Nitroimidazole.** Delamanid và pretomanid, được phát triển sau khi phát hiện một số dẫn xuất nitroimidazole có hoạt tính. Pretomanid là thành phần cốt lõi của BPaL và BPaLM (bài 11-06).
+- **Rifamycin liều cao hơn**, một chiến lược khác: dùng tốt hơn một thuốc đã có thay vì tìm thuốc mới.
+
+### Thế nào là thành công
+
+Các thử nghiệm định hình thực hành hiện nay đo những thứ khác nhau ([Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)):
+
+- **SHINE** cho thấy bốn tháng điều trị chuẩn có hiệu quả tương đương sáu tháng với lao nhạy cảm thuốc, soi đờm âm tính, không nặng ở trẻ em, nhờ đó cải thiện tuân thủ điều trị và giảm gánh nặng điều trị, và làm cơ sở cho khuyến cáo rút ngắn điều trị của WHO.
+- Phối hợp **bedaquiline, linezolid, một fluoroquinolone và pyrazinamide**, có hoặc không có thuốc thứ năm, có hiệu quả cao với lao đa kháng thuốc (MDR-TB).
+
+Rút ngắn điều trị là một dạng thành công khác với tăng tỷ lệ khỏi bệnh. Một phác đồ chữa khỏi cùng một tỷ lệ trong bốn tháng thay vì sáu tháng là đã cải thiện điều trị.
 
 ## Trong thực tế
 
+Một chương trình đặt câu hỏi có nên thay linezolid bằng sutezolid trong phác đồ lao đa kháng thuốc hay không.
+
+Sutezolid đã hoàn thành giai đoạn 2 sớm với độ an toàn tốt hơn và hiệu lực tương đương hoặc tốt hơn, điều này đáng khích lệ nhưng chưa phải kết quả giai đoạn 3, và phác đồ mà thuốc sẽ tham gia vốn được xây dựng quanh linezolid. Các bài tổng quan dự kiến linezolid vẫn là thuốc chủ lực. Cải thiện thực tế có thể làm ngay là theo dõi nồng độ thuốc một cách chủ động để tối ưu hóa liều linezolid chứ không chỉ để phát hiện độc tính.
+
 ## Ý chính
+
+- Linezolid gây ức chế tủy xương và độc tính trên ty thể, điều này thúc đẩy việc tìm các oxazolidinone tốt hơn.
+- Có tám chất được xác định; posizolid và eperezolid thất bại ở giai đoạn tiền lâm sàng, còn sutezolid và delpazolid hoàn thành giai đoạn 2 sớm với độ an toàn tốt hơn và hiệu lực tương đương hoặc tốt hơn.
+- Linezolid vẫn được dự kiến là thuốc chủ lực, với sự quan tâm trở lại dành cho theo dõi nồng độ thuốc.
+- Dược động học của thuốc khác nhau giữa các người bệnh, nên có đề xuất theo dõi chủ động để tối ưu hóa liều chứ không chỉ phát hiện độc tính.
+- Kháng bedaquiline, do đột biến Rv0678, dự kiến tăng lên khi thuốc được dùng rộng rãi hơn, và kết cục điều trị kém, nên vẫn cần các nhóm thuốc mới.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Thuốc tái định hướng", "back": "Thuốc được phát triển cho chỉ định khác rồi đưa vào điều trị lao. Linezolid là ví dụ chính."},
+ {"front": "Độc tính của linezolid", "back": "Ức chế tủy xương và độc tính trên ty thể, nặng đến mức phải giảm liều hoặc ngừng thuốc, điều này thúc đẩy việc tìm các oxazolidinone thay thế."},
+ {"front": "Theo dõi nồng độ thuốc trong điều trị", "back": "Đo nồng độ thuốc ở người bệnh. Hiện dùng để đo nồng độ đáy của linezolid nhằm phát hiện độc tính; có đề xuất chuyển sang tối ưu hóa liều một cách chủ động."},
+ {"front": "Rv0678", "back": "Gen điều hòa hệ thống bơm đẩy MmpL5-MmpS5. Đột biến ở gen này được cho là trung gian gây kháng bedaquiline."},
+ {"front": "Rút ngắn điều trị", "back": "Một dạng thành công khác với tăng tỷ lệ khỏi bệnh. Thử nghiệm SHINE cho thấy bốn tháng hiệu quả tương đương sáu tháng ở trẻ em mắc lao không nặng, soi đờm âm tính."}
+]
+```
 
 ## Đọc thêm
+
+- Chen RH và cộng sự. New Oxazolidinones for Tuberculosis: Are Novel Treatments on the Horizon? *Pharmaceutics* 2024. [PMID 38931939](https://pubmed.ncbi.nlm.nih.gov/38931939/) · [DOI](https://doi.org/10.3390/pharmaceutics16060818)
+- Cross GB. New drugs for the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 40990707](https://pubmed.ncbi.nlm.nih.gov/40990707/) · [DOI](https://doi.org/10.1097/QCO.0000000000001156)

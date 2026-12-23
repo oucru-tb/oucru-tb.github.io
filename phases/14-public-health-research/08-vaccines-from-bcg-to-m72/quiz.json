@@ -1,4 +1,109 @@
 {
-  "lesson": "14-08",
-  "questions": []
+ "lesson": "14-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does \"54.0% efficacy (2.9 to 78.2)\" tell you?",
+    "vi": "Con số \"hiệu lực 54,0% (2,9 đến 78,2)\" cho biết điều gì?"
+   },
+   "options": {
+    "en": [
+     "Half of vaccinated people are protected",
+     "The disease rate was about half that of controls, and the wide interval means the true value is poorly pinned down",
+     "The vaccine failed",
+     "54% of participants seroconverted"
+    ],
+    "vi": [
+     "Một nửa số người được tiêm là đã được bảo vệ",
+     "Tỷ lệ mắc bệnh bằng khoảng một nửa nhóm chứng, và khoảng rộng nghĩa là giá trị thật chưa được xác định chặt",
+     "Vắc xin thất bại",
+     "54% người tham gia chuyển đổi huyết thanh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A lower bound of 2.9% establishes that the vaccine does something, not how much.",
+    "vi": "Giới hạn dưới 2,9% xác lập rằng vắc xin có tác dụng, chứ không phải tác dụng bao nhiêu."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why must tuberculosis vaccine efficacy be shown by counting disease over years?",
+    "vi": "Vì sao hiệu lực vắc xin phòng lao phải được chứng minh bằng cách đếm số ca bệnh qua nhiều năm?"
+   },
+   "options": {
+    "en": [
+     "Regulators insist on it for all vaccines",
+     "There is no correlate of protection: no measurement shows that a vaccinated person is protected",
+     "Antibody tests are too expensive",
+     "Disease appears within weeks"
+    ],
+    "vi": [
+     "Vì cơ quan quản lý yêu cầu như vậy với mọi vắc xin",
+     "Vì không có chỉ dấu bảo vệ (correlate of protection): không phép đo nào cho thấy một người đã tiêm là đã được bảo vệ",
+     "Vì xét nghiệm kháng thể quá đắt",
+     "Vì bệnh xuất hiện trong vài tuần"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is the same gap as the biomarker problem in lesson 07-08.",
+    "vi": "Đây cũng chính là khoảng trống của vấn đề dấu ấn sinh học ở bài 07-08."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did M72/AS01E establish conceptually?",
+    "vi": "Về mặt khái niệm, M72/AS01E xác lập được điều gì?"
+   },
+   "options": {
+    "en": [
+     "That BCG should be withdrawn",
+     "That vaccinating adults with immunological evidence of previous infection can reduce progression to disease",
+     "That infection cannot be prevented",
+     "That mRNA platforms work best"
+    ],
+    "vi": [
+     "Rằng nên ngừng dùng BCG",
+     "Rằng tiêm vắc xin cho người lớn có bằng chứng miễn dịch của nhiễm lao trước đó có thể giảm tiến triển thành bệnh",
+     "Rằng không thể phòng được nhiễm lao",
+     "Rằng nền tảng mRNA là tốt nhất"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Before this result, that was an assumption rather than a demonstrated fact.",
+    "vi": "Trước kết quả này, đó mới chỉ là một giả định chứ chưa phải sự thật đã được chứng minh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why do shorter preventive treatment regimens have more programmatic effect?",
+    "vi": "Vì sao các phác đồ điều trị dự phòng ngắn hơn có tác động chương trình lớn hơn?"
+   },
+   "options": {
+    "en": [
+     "They are more efficacious per dose",
+     "Completion and hepatotoxicity constrained the longer isoniazid regimens, and 3HP has similar efficacy with better completion",
+     "They cost more",
+     "They need no monitoring"
+    ],
+    "vi": [
+     "Vì hiệu lực trên mỗi liều cao hơn",
+     "Vì tỷ lệ hoàn thành và độc tính trên gan hạn chế các phác đồ isoniazid dài hơn, còn 3HP có hiệu lực tương tự với tỷ lệ hoàn thành tốt hơn",
+     "Vì chi phí cao hơn",
+     "Vì không cần theo dõi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Completion matters more than efficacy per dose when the problem is that people stop.",
+    "vi": "Tỷ lệ hoàn thành quan trọng hơn hiệu lực trên mỗi liều khi vấn đề là người bệnh bỏ dở."
+   }
+  }
+ ]
 }

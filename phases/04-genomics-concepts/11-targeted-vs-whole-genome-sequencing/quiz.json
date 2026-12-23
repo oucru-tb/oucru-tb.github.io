@@ -1,4 +1,109 @@
 {
-  "lesson": "04-11",
-  "questions": []
+ "lesson": "04-11",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A targeted panel reports a susceptible result for bedaquiline. What has it actually shown?",
+    "vi": "Một bộ đích trả kết quả còn nhạy cảm với bedaquiline. Thực chất kết quả này cho biết điều gì?"
+   },
+   "options": {
+    "en": [
+     "The strain is susceptible to bedaquiline",
+     "No resistance variant was found in the loci the panel covers",
+     "The run failed",
+     "Phenotypic testing is unnecessary"
+    ],
+    "vi": [
+     "Chủng này nhạy cảm với bedaquiline",
+     "Không tìm thấy biến thể kháng thuốc trong các vị trí mà bộ đích bao phủ",
+     "Lần chạy thất bại",
+     "Không cần làm xét nghiệm kiểu hình"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A panel reports only on what it covers. Resistance through an uncovered gene or an unknown mechanism returns as susceptible, which is why bedaquiline results in particular still need confirmation.",
+    "vi": "Bộ đích chỉ trả lời về phần nó bao phủ. Kháng thuốc qua một gene không có trong bộ đích hoặc qua cơ chế chưa biết sẽ hiện ra là còn nhạy cảm. Đây là lý do kết quả với bedaquiline vẫn cần được khẳng định."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Six TB cases in one district are suspected to be an outbreak. Which approach answers the question?",
+    "vi": "Sáu ca lao trong một huyện nghi ngờ là một ổ dịch. Phương pháp nào trả lời được câu hỏi này?"
+   },
+   "options": {
+    "en": [
+     "Targeted sequencing",
+     "Whole-genome sequencing",
+     "Either, equally well",
+     "Phenotypic drug susceptibility testing"
+    ],
+    "vi": [
+     "Giải trình tự có đích",
+     "Giải trình tự toàn bộ hệ gen",
+     "Cả hai đều tương đương",
+     "Kháng sinh đồ kiểu hình"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Deciding whether isolates are linked needs genome-wide variation. A panel of resistance loci does not carry enough information to measure relatedness.",
+    "vi": "Xác định các chủng có liên quan với nhau hay không cần biến thể trên toàn hệ gen. Một bộ đích chỉ gồm các vị trí kháng thuốc không đủ thông tin để đo mức độ gần gũi di truyền."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why must a panel cover the whole of pncA rather than a hotspot?",
+    "vi": "Vì sao bộ đích phải bao phủ toàn bộ gene pncA thay vì chỉ một điểm nóng?"
+   },
+   "options": {
+    "en": [
+     "pncA is unusually long",
+     "Pyrazinamide resistance mutations are scattered across the gene",
+     "pncA has many repeats",
+     "The catalogue requires it"
+    ],
+    "vi": [
+     "Gene pncA dài bất thường",
+     "Các đột biến kháng pyrazinamide rải rác khắp gene",
+     "Gene pncA có nhiều đoạn lặp",
+     "Danh mục đột biến yêu cầu như vậy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Unlike rpoB, where mutations cluster in a short region, pncA mutations occur throughout the gene, so hotspot coverage would miss most of them.",
+    "vi": "Khác với rpoB, nơi đột biến tập trung trong một đoạn ngắn, đột biến của pncA xuất hiện khắp gene, nên nếu chỉ bao phủ điểm nóng sẽ bỏ sót phần lớn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Where does targeted sequencing sit in the WHO 2025 pathway?",
+    "vi": "Giải trình tự có đích nằm ở đâu trong quy trình của WHO năm 2025?"
+   },
+   "options": {
+    "en": [
+     "Before any other test",
+     "After a rapid amplification test, before whole-genome sequencing or phenotypic testing",
+     "Only for surveillance",
+     "As a replacement for phenotypic testing in all cases"
+    ],
+    "vi": [
+     "Trước mọi xét nghiệm khác",
+     "Sau xét nghiệm khuếch đại nhanh, trước giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình",
+     "Chỉ dùng để giám sát dịch tễ",
+     "Thay thế hoàn toàn xét nghiệm kiểu hình trong mọi trường hợp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The pathway is staged: rapid amplification test, then targeted sequencing for a broad profile, then whole-genome sequencing or phenotypic testing for discordance, confirmation and surveillance.",
+    "vi": "Quy trình được sắp theo bậc: xét nghiệm khuếch đại nhanh, rồi giải trình tự có đích để có hồ sơ kháng thuốc rộng, rồi giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình để xử lý kết quả không phù hợp, để khẳng định và để giám sát."
+   }
+  }
+ ]
 }

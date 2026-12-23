@@ -1,4 +1,109 @@
 {
-  "lesson": "06-06",
-  "questions": []
+ "lesson": "06-06",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Two isolates are 0 SNPs apart. What can be concluded?",
+    "vi": "Hai chủng cách nhau 0 SNP. Có thể kết luận gì?"
+   },
+   "options": {
+    "en": [
+     "Patient A infected patient B",
+     "The isolates are indistinguishable, consistent with a link, but direction, timing and intermediates remain open",
+     "The infections are unrelated",
+     "Both patients relapsed"
+    ],
+    "vi": [
+     "Người bệnh A đã lây cho người bệnh B",
+     "Hai chủng không phân biệt được với nhau, phù hợp với một mối liên hệ, nhưng chiều lây truyền, thời điểm và trung gian đều chưa rõ",
+     "Hai ca nhiễm không liên quan",
+     "Cả hai người bệnh đều tái phát"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Check laboratory processing dates too: cross-contamination produces this exact result.",
+    "vi": "Cũng cần kiểm tra ngày xử lý tại phòng xét nghiệm: tạp nhiễm chéo tạo ra đúng kết quả này."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is the strongest thing sequencing contributes to a transmission investigation?",
+    "vi": "Điều mạnh nhất mà giải trình tự đóng góp cho một cuộc điều tra lây truyền là gì?"
+   },
+   "options": {
+    "en": [
+     "Proving who infected whom",
+     "Excluding transmission between distant isolates",
+     "Dating the infection",
+     "Replacing contact tracing"
+    ],
+    "vi": [
+     "Chứng minh ai lây cho ai",
+     "Loại trừ lây truyền giữa các chủng cách xa nhau",
+     "Xác định thời điểm nhiễm",
+     "Thay thế việc điều tra người tiếp xúc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A negative is reliable; a positive ranks hypotheses rather than settling them.",
+    "vi": "Kết luận phủ định thì đáng tin; kết luận khẳng định chỉ xếp hạng các giả thuyết chứ không giải quyết dứt điểm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Pooled reinfection in recurrent TB was 22% with under 2 years of follow-up and 34% with 2 years or more. What does this show?",
+    "vi": "Tỷ lệ tái nhiễm gộp trong lao tái diễn là 22% khi theo dõi dưới 2 năm và 34% khi theo dõi từ 2 năm trở lên. Điều này cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Reinfection is rare",
+     "Short follow-up systematically underestimates reinfection",
+     "Relapse is more common than thought",
+     "The studies were poorly done"
+    ],
+    "vi": [
+     "Tái nhiễm hiếm gặp",
+     "Theo dõi ngắn làm ước tính thấp tái nhiễm một cách có hệ thống",
+     "Tái phát phổ biến hơn người ta nghĩ",
+     "Các nghiên cứu được thực hiện kém"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Reinfection accumulates over time, so a 1-year study sees fewer events. The adjusted odds ratio was 1.94.",
+    "vi": "Tái nhiễm tích lũy theo thời gian, nên một nghiên cứu theo dõi 1 năm ghi nhận ít biến cố hơn. Tỷ số chênh (odds ratio) hiệu chỉnh là 1,94."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In the Lima cohort, 62% of index-household contact pairs were genetically linked. What follows?",
+    "vi": "Trong thuần tập Lima, 62% cặp ca chỉ điểm và người tiếp xúc trong hộ có liên hệ di truyền. Điều gì rút ra?"
+   },
+   "options": {
+    "en": [
+     "All household contacts were infected at home",
+     "Roughly four in ten were infected in the community, so the household assumption misclassifies some outcomes",
+     "Household transmission does not occur",
+     "The sequencing was unreliable"
+    ],
+    "vi": [
+     "Mọi người tiếp xúc trong hộ đều nhiễm tại nhà",
+     "Khoảng bốn trong mười người nhiễm từ cộng đồng, nên giả định về hộ gia đình phân loại sai một số kết cục",
+     "Lây truyền trong hộ gia đình không xảy ra",
+     "Việc giải trình tự không đáng tin cậy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In settings with incidence at or below 250 per 100,000 linkage was consistently 61% or more; high-burden settings varied widely.",
+    "vi": "Ở nơi tỷ lệ mắc từ 250 trên 100.000 trở xuống, tỷ lệ liên hệ luôn từ 61% trở lên; vùng gánh nặng cao thì dao động nhiều."
+   }
+  }
+ ]
 }

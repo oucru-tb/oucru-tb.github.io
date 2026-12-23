@@ -34,7 +34,7 @@ Mỗi thanh có hai loại probe:
 | Đủ các vạch WT, không có vạch MUT | Không phát hiện đột biến kháng thuốc ở vùng đó |
 | **Thiếu** một vạch WT, không có vạch MUT | Suy ra có kháng: trình tự khác với hoang dại, nhưng thay đổi cụ thể không nằm trong các probe MUT |
 | Thiếu một vạch WT **và** có một vạch MUT | Kháng thuốc, kèm xác định được đột biến cụ thể |
-| Có vạch MUT trong khi vẫn đủ các vạch WT | Thường là quần thể hỗn hợp (heteroresistance), hoặc là nhiễu: nên làm lại |
+| Có vạch MUT trong khi vẫn đủ các vạch WT | Thường là kháng thuốc dị thể (heteroresistance), hoặc là nhiễu: nên làm lại |
 
 Dòng thứ hai là dòng người ta hay đọc sai. **Một vạch bị thiếu là một phát hiện dương tính.** Nó nghĩa là probe không gắn được vì trình tự đã thay đổi. Người mới học thường đọc vạch thiếu thành "không có gì".
 
@@ -42,10 +42,10 @@ Dòng thứ hai là dòng người ta hay đọc sai. **Một vạch bị thiế
 
 | Bộ xét nghiệm | Bao phủ | Bệnh phẩm |
 | --- | --- | --- |
-| LPA hàng một (ví dụ GenoType MTBDRplus, Nipro NTM+MDRTB) | *rpoB* (rifampicin), *katG* và *inhA* (isoniazid) | Đờm nhuộm soi dương hoặc nuôi cấy (nuôi cấy) |
+| LPA hàng một (ví dụ GenoType MTBDRplus, Nipro NTM+MDRTB) | *rpoB* (rifampicin), *katG* và *inhA* (isoniazid) | Đờm nhuộm soi dương hoặc nuôi cấy |
 | LPA hàng hai (GenoType MTBDRsl) | *gyrA*, *gyrB* (fluoroquinolone), *rrs*, *eis* (thuốc tiêm) | Đờm nhuộm soi dương hoặc nuôi cấy |
 
-Phân tích gộp cho thấy LPA hàng một rất chính xác với rifampicin và kém nhạy hơn một chút với isoniazid, còn tổng quan Cochrane về MTBDRsl cho thấy độ chính xác tốt với kháng fluoroquinolone và độ nhạy thấp hơn với thuốc tiêm.
+Phân tích gộp (meta-analysis) cho thấy LPA hàng một rất chính xác với rifampicin và kém nhạy hơn một chút với isoniazid, còn tổng quan Cochrane về MTBDRsl cho thấy độ chính xác tốt với kháng fluoroquinolone và độ nhạy thấp hơn với thuốc tiêm.
 
 ### LPA vẫn giữ chỗ đứng ở đâu
 

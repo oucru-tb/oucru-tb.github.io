@@ -1,31 +1,103 @@
 # How machine learning predicts resistance
 
-> [One-line idea that sticks]
+> Learning the rules from data instead of a curator, and whether that is actually better.
 
 **Phase:** 07 Advanced genomics and data-driven tools
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 05-09
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A mutation catalogue is a lookup table: this variant means resistance, that one does not, and anything not listed is uncertain. It works because somebody curated it, and it fails exactly where curation has not reached, which is rare variants, combinations of variants, and drugs with little phenotypic data.
+
+Machine learning is an attempt to learn the genotype-to-phenotype mapping from data instead of from a curator.
+
 ## The concept
+
+### What the models do
+
+A model is trained on genomes paired with phenotypic susceptibility results, learns which patterns predict resistance, and is then applied to new genomes. Two families dominate:
+
+| Family | How it works |
+| --- | --- |
+| Gradient boosting (such as XGBoost) | Builds many small decision trees in sequence, each correcting the previous one's errors |
+| Attention-based neural networks | Learn which parts of the input matter for each prediction, and can share information between drugs |
+
+A systematic review of 15 studies covering 20 distinct models found both families performing strongly ([Areeya 2026](https://doi.org/10.1186/s12879-026-14318-y)):
+
+- **Isoniazid**: 13 of 18 models reporting sensitivity reached 90% or more.
+- **Rifampicin**: 16 of 17 models reached 90% or more.
+- A hierarchical attention network with task transfer reached an area under the curve of **97.9% for isoniazid and 99.1% for rifampicin**.
+- **Pyrazinamide** was the hardest, with sensitivity ranging from **56% to 98%** across models; one whole-genome gradient boosting approach reached 95% sensitivity and 99% specificity on one dataset.
+
+### Does learning beat a catalogue?
+
+Not clearly, which is the finding that matters most. A systematic review and meta-analysis of tool performance (PROSPERO CRD420261342739) compiled 28 drug-level evaluations from seven tools and compared the approaches ([Peng 2026](https://doi.org/10.3390/microorganisms14081824)):
+
+| Approach | Pooled sensitivity |
+| --- | --- |
+| Rule-based tools | 0.920 |
+| Machine learning tools | 0.899 |
+| Hybrid tools | 0.951 |
+
+Overall pooled sensitivity was 0.930 (95% CI 0.907 to 0.948) and specificity 0.962 (0.929 to 0.981), with sensitivity highest for rifampicin (0.960) and isoniazid (0.933) and lowest for pyrazinamide (0.860). The authors note that these tool-level comparisons rest on only seven analyses, so the ranking is exploratory rather than settled.
+
+The honest summary: **machine learning has not yet clearly beaten curated rules for first-line drugs, and the hybrid approach, which uses both, looks the most promising.**
+
+### Where performance actually varies
+
+A third meta-analysis, of 39 studies and 144,623 genomes across six maintained open-access tools, asked what drives the variation ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)). Its meta-regression found that **rifampicin resistance prevalence was the dominant predictor of decreased specificity** across first-line drugs (β −1.5 to −3.6 on the logit scale, false discovery rate q < 0.05).
+
+That is a statement about where a tool is used, not about the tool. The same software performs differently in a high-resistance referral centre and in a low-resistance community setting, which is the reason a published accuracy figure cannot be assumed to transfer.
+
+### What the reviews ask for before clinical use
+
+The machine learning review is explicit about what is missing, and the list is a checklist for judging any such paper:
+
+- **Formal risk-of-bias assessment**, which most studies did not carry out.
+- **Pre-registered protocols.**
+- **External validation** on data from a different source than the training set.
+- **Comparative benchmarking** against the clinical tools already in use.
+- **Prospective clinical validation** before deployment.
+
+A model reporting excellent accuracy on a held-out split of its own training data has demonstrated almost nothing about clinical use.
 
 ## See it in practice
 
+A new model reports 99% accuracy for predicting pyrazinamide resistance.
+
+Three questions settle whether this matters. Was it validated on an independent dataset from a different setting, or on a split of the training data? Was it benchmarked against TBProfiler or Mykrobe on the same samples? And what was the resistance prevalence in the validation set, given that prevalence drives specificity? Without answers, 99% is a number about one dataset, not about pyrazinamide.
+
 ## Take it away
+
+- Machine learning learns the genotype-to-phenotype mapping from data rather than from a curated catalogue, and is strongest where catalogues are weakest.
+- Gradient boosting and attention networks both perform well; one attention model reached an area under the curve of 97.9% for isoniazid and 99.1% for rifampicin.
+- Pyrazinamide remains the hardest drug, with sensitivity ranging from 56% to 98% across models.
+- Pooled sensitivity was 0.920 for rule-based, 0.899 for machine learning and 0.951 for hybrid tools, so learning has not clearly beaten curated rules.
+- Rifampicin resistance prevalence was the dominant predictor of reduced specificity, so published accuracy does not transfer between settings.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Gradient boosting", "back": "An ensemble method that builds many small decision trees in sequence, each correcting the previous one's errors. One of the two strongest families for resistance prediction."},
+ {"front": "Attention-based neural network", "back": "A model that learns which parts of the input matter for each prediction and can share information between drugs. One reached an area under the curve of 99.1% for rifampicin."},
+ {"front": "Hybrid tool", "back": "A tool combining curated rules with a learned model. Pooled sensitivity 0.951, the highest of the three approaches in an exploratory comparison."},
+ {"front": "External validation", "back": "Testing a model on data from a different source than the training set. A split of the training data is not external validation."},
+ {"front": "Prevalence effect on specificity", "back": "Rifampicin resistance prevalence was the dominant predictor of decreased specificity, so the same tool performs differently in a referral centre and a community setting."}
+]
+```
 
 ## Further reading
+
+- Areeya HB et al. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)
+- Peng B et al. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)
+- Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)

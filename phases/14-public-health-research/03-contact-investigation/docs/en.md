@@ -1,31 +1,109 @@
 # Contact investigation
 
-> [One-line idea that sticks]
+> The case-finding activity every programme already does, and whose contacts it misses.
 
 **Phase:** 14 Public health and research
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 14-01
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+When someone is diagnosed with tuberculosis, the people around them have been exposed. **Contact investigation** finds those people and checks them for disease and infection.
+
+It is the one case-finding activity every programme already does. The questions are whose contacts get investigated, and what the yield is.
+
 ## The concept
+
+### How it is usually done
+
+Contact investigation systematically identifies people exposed to a patient with tuberculosis, called the **index patient**. Close and household contacts have a **pooled prevalence of tuberculosis of 3.6%** ([Madan 2025](https://doi.org/10.5588/pha.24.0052)).
+
+That figure justifies the activity on its own. A screening method finding disease in roughly one in twenty-eight people tested is far more productive than screening the general population.
+
+Investigation typically focuses on contacts of ([Madan 2025](https://doi.org/10.5588/pha.24.0052)):
+
+- adults with bacteriologically confirmed pulmonary tuberculosis,
+- people with multidrug-resistant tuberculosis,
+- people living with HIV,
+- children under five years old.
+
+This allocates resources efficiently, but it **excludes the contacts of many people with tuberculosis**: children, people diagnosed clinically without bacteriological confirmation, and people with extrapulmonary disease ([Madan 2025](https://doi.org/10.5588/pha.24.0052)).
+
+### What the excluded groups would yield
+
+A targeted review of 13 studies reporting yields from these usually excluded index patients found ([Madan 2025](https://doi.org/10.5588/pha.24.0052)):
+
+| Index patient group | Yield of active disease | Yield of infection |
+| --- | --- | --- |
+| Paediatric | up to 8.1% | up to 17.9% |
+| Clinically diagnosed | up to 3.0% | up to 12.6% |
+| Extrapulmonary | up to 2.1% | up to 11.1% |
+
+The paediatric figure is the striking one. A child with tuberculosis was infected by an adult, usually a household adult, so investigating a child's contacts is a way of finding the undiagnosed source case. **Up to 8.1% yield for active disease is higher than the 3.6% pooled prevalence among close and household contacts generally.**
+
+The conclusion drawn is that expanding contact tracing to these index patients can improve case detection, and that programmes should refine protocols and adopt more inclusive strategies ([Madan 2025](https://doi.org/10.5588/pha.24.0052)).
+
+Note the wording: these are "up to" figures across studies, not pooled estimates, so they set an upper bound rather than an expected value.
+
+### Who does the work
+
+In most high-burden settings contact investigation is carried out by **community health workers**, who visit households, list contacts, screen them and refer those who need testing.
+
+A scoping review of nine studies of **mobile health tools** supporting community health worker-led contact investigation found most used hybrid tools for communication, case registration, health records and decision support ([Izhar 2026](https://doi.org/10.1080/16549716.2026.2684132)).
+
+| | What the review found |
+| --- | --- |
+| Barriers | Related to the community health workers themselves, the digital systems, service implementation, and the people affected by tuberculosis |
+| Facilitators | Stakeholder support, training of community health workers, the design of the tool, community engagement, and patient-centred approaches |
+
+The pattern is worth noticing: the facilitators are mostly about people and process, and only one is about the technology. A tool that community health workers were not trained on, or that the community does not accept, does not work regardless of its design.
+
+The review also notes the implementation strategies specified **actors, actions, targets, temporality, dose and justification**, which is the vocabulary of implementation science and a useful checklist when describing any intervention of this kind.
+
+### What contact investigation delivers besides case finding
+
+Two outputs follow from finding infected contacts:
+
+- **Preventive treatment** for those with infection and no disease (lesson 13-14), which is why the infection yields in the table matter as much as the disease yields.
+- **Transmission information.** Which contacts are infected, and the genomic comparison of lesson 06-03, tell you whether transmission happened in that household at all.
+
+The second point is where the molecular epidemiology of phase 06 meets programme practice. Contact investigation assumes the index patient infected the contacts, and whole genome sequencing can test that assumption.
 
 ## See it in practice
 
+A programme investigates the contacts of bacteriologically confirmed adults only, and asks whether to extend investigation to children with tuberculosis.
+
+The yield data support it: up to 8.1% of contacts of paediatric index patients had active disease, higher than the 3.6% pooled prevalence among close contacts in general. The reason is that a child with tuberculosis points back to an undiagnosed adult source. The extension costs more visits per index patient, so the decision depends on the programme's capacity, but the epidemiological case is clear.
+
 ## Take it away
+
+- Close and household contacts have a pooled tuberculosis prevalence of 3.6%, which makes contact investigation far more productive than general population screening.
+- Investigation usually covers contacts of bacteriologically confirmed adults, drug-resistant cases, people with HIV and children under five, and excludes contacts of paediatric, clinically diagnosed and extrapulmonary index patients.
+- Those excluded groups yield up to 8.1%, 3.0% and 2.1% active disease respectively, and up to 17.9%, 12.6% and 11.1% infection.
+- Investigating a child's contacts finds the undiagnosed adult source case.
+- Mobile health tools help community health workers, but the facilitators found were mostly about training, community engagement and patient-centred design, not the technology.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Index patient", "back": "The diagnosed patient whose contacts are investigated. Close and household contacts have a pooled tuberculosis prevalence of 3.6%."},
+ {"front": "Usual scope of contact investigation", "back": "Contacts of bacteriologically confirmed pulmonary adults, drug-resistant cases, people with HIV, and children under five. Efficient, but excludes many index patients."},
+ {"front": "Paediatric index patient", "back": "A child with tuberculosis points back to an undiagnosed adult source. Contacts yield up to 8.1% active disease and up to 17.9% infection."},
+ {"front": "Community health worker", "back": "Who carries out contact investigation in most high-burden settings: visiting households, listing and screening contacts, and referring for testing."},
+ {"front": "Implementation strategy description", "back": "Specifying actors, actions, targets, temporality, dose and justification. A useful checklist for describing any programmatic intervention."}
+]
+```
 
 ## Further reading
+
+- Madan A et al. TB yields from expanded contact tracing investigations. *Public Health Action* 2025. [PMID 40028636](https://pubmed.ncbi.nlm.nih.gov/40028636/) · [DOI](https://doi.org/10.5588/pha.24.0052)
+- Izhar MD et al. mHealth-supported tuberculosis contact investigation by community health workers in high-burden countries: a scoping review. *Glob Health Action* 2026. [PMID 42261846](https://pubmed.ncbi.nlm.nih.gov/42261846/) · [DOI](https://doi.org/10.1080/16549716.2026.2684132)

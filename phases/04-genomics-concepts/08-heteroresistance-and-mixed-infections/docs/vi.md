@@ -101,6 +101,5 @@ snp-distance
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Liu S và cộng sự. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms and advanced detection to clinical implications. *Front Cell Infect Microbiol* 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/) · [DOI](https://doi.org/10.3389/fcimb.2026.1894646) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13437350/)
-- Zhang G và cộng sự. Heteroresistance of tuberculosis: Mechanism, detection, and clinical treatment. *Int J Antimicrob Agents* 2026. [PMID 42309267](https://pubmed.ncbi.nlm.nih.gov/42309267/) · [DOI](https://doi.org/10.1016/j.ijantimicag.2026.107889)
-- Du X và cộng sự. Screening for heterogeneous drug resistance in tuberculosis and its impact on clinical prognosis: A comprehensive review. *iScience* 2026. [PMID 41797898](https://pubmed.ncbi.nlm.nih.gov/41797898/) · [DOI](https://doi.org/10.1016/j.isci.2026.115049) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12962120/)
+- Liu S và cộng sự. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms and advanced detection to clinical implications. *Front Cell Infect Microbiol* 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/) · [DOI](https://doi.org/10.3389/fcimb.2026.1894646)
+- Du X và cộng sự. Screening for heterogeneous drug resistance in tuberculosis and its impact on clinical prognosis: A comprehensive review. *iScience* 2026. [PMID 41797898](https://pubmed.ncbi.nlm.nih.gov/41797898/) · [DOI](https://doi.org/10.1016/j.isci.2026.115049)

@@ -1,31 +1,101 @@
 # Reproducibility and validated pipelines
 
-> [One-line idea that sticks]
+> The machine is not the analysis. Four versioned components decide what the report says.
 
 **Phase:** 04 Genomics concepts for TB
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-06
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Two laboratories sequence the same isolate and report different resistance predictions. Neither made a mistake at the bench. One used a tool version from eighteen months ago, the other masked a different set of repetitive regions, and the mutation catalogue has been revised since.
+
+A sequencing result is not produced by a machine. It is produced by a machine and a pipeline, and only one of those is easy to audit.
+
 ## The concept
+
+### A pipeline has a version, and so does everything it uses
+
+Four things decide the output and all four change over time:
+
+1. **The reference genome and its version.** H37Rv NC_000962.3.
+2. **The masking scheme.** Which repetitive regions are excluded (lesson 04-07).
+3. **The variant calling parameters.** Minimum depth, minimum allele fraction, quality thresholds.
+4. **The mutation catalogue.** The WHO catalogue is revised; a variant graded uncertain in one edition may be graded resistance-associated in the next.
+
+A result is reproducible only if all four are recorded with it. A report that says "TB-Profiler" without a version number cannot be reproduced, and cannot be defended if a treatment decision is later questioned.
+
+### How much do tools actually differ
+
+A systematic review and meta-analysis covering 39 studies and 144,623 genomes compared six maintained open-access prediction tools: TB-Profiler, Mykrobe, PhyResSE, MTBseq, GenTB and SAM-TB ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)).
+
+For the two most extensively validated tools, TB-Profiler and Mykrobe:
+
+| Drug | TB-Profiler sensitivity | Mykrobe sensitivity |
+| --- | --- | --- |
+| Rifampicin | 95.4% (93.5–96.7) | 93.7% (92.0–95.1) |
+| Isoniazid | 92.0% (90.4–93.3) | 88.2% (85.5–90.4) |
+
+Specificity for both was about 97% for both drugs. Three findings matter more than the headline numbers:
+
+- **Ethambutol specificity varied across tools from 86.5% to 95.4%**, and **pyrazinamide sensitivity from 49.9% to 80.6%**. For these two drugs the choice of tool changes the answer.
+- **For the newer agents, data were too scarce to assess at all.**
+- **The dominant predictor of reduced specificity was the prevalence of rifampicin resistance in the study population**, not the lineage composition. A tool validated in a high-resistance setting does not carry its specificity into a low-resistance one.
+
+The authors are explicit about methodological limits: lineage bias, data leakage between training and test sets, and selective sampling may all limit how far these results generalise.
+
+### Validation is not the same as implementation
+
+A scoping review of genomic use for multidrug-resistant TB across thirteen Central and Eastern European countries classified each country on a five-level maturity scale ([Baiceanu 2026](https://doi.org/10.3390/diseases14050172)). Of 28 studies, whole-genome sequencing was used in 23, mostly for resistance prediction; transmission analysis appeared in 19, with inconsistent SNP thresholds and clustering methods between them.
+
+**No country reached the top level, formally integrated genomic surveillance.** Four reached level 3 and nine level 2. The gap is not technological adoption; it is the absence of a defined place for the result inside the national programme.
+
+### What a mature programme looks like
+
+Eight low-incidence jurisdictions running routine real-time sequencing were surveyed ([Denholm 2026](https://doi.org/10.1186/s12889-026-26979-0)). All used it both for genotypic drug susceptibility testing and for assessing transmission. Common features:
+
+- A **multidisciplinary team** interprets results, rather than the laboratory reporting alone.
+- Defined systems for **sharing data between jurisdictions**.
+- Results used for clinical decisions, outbreak management, targeted active case finding, contact management, **detection of laboratory cross-contamination**, and monitoring of long-term trends.
+- Evaluation that is mostly **process-driven**: programmes measure whether the pipeline ran, not whether public health improved. Impact measures are still being proposed.
 
 ## See it in practice
 
+- **Record four things with every result:** pipeline name and version, reference accession, masking scheme, and catalogue edition. Without them the result cannot be reproduced.
+- **Re-analyse, do not re-sequence.** When the catalogue is revised, stored reads can be re-run against the new edition. This is one of the strongest arguments for keeping raw data (lesson 04-12).
+- **Treat pyrazinamide and ethambutol predictions with more caution** than rifampicin and isoniazid, because tools disagree most there.
+- **Validate locally.** A tool's published specificity came from a population with a particular resistance prevalence. Check performance against local phenotypic results before trusting it on local samples.
+- **Decide in advance what a result triggers.** A pipeline with no defined action attached to its output is an expensive way to generate files.
+
 ## Take it away
+
+- Four versioned components decide a sequencing result: reference, masking, calling parameters and mutation catalogue. All four belong in the report.
+- Pooled sensitivity for rifampicin and isoniazid is about 88–95% depending on the tool, but tools disagree substantially on pyrazinamide and ethambutol and have too little data for newer drugs.
+- Specificity falls as the resistance prevalence of the validation population rises, so published figures do not transfer unchanged to a different setting.
+- Adopting sequencing is not the same as integrating it; in one regional review no country had formally integrated genomic surveillance into its national programme.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Pipeline version", "back": "The recorded version of every component that produced a result: software, reference genome, masking scheme, calling parameters and mutation catalogue."},
+ {"front": "Re-analysis", "back": "Running stored sequencing reads again against a revised catalogue or pipeline, which gives an updated result without re-sequencing the isolate."},
+ {"front": "Local validation", "back": "Checking a prediction tool against local phenotypic results before relying on it, because published accuracy depends on the resistance prevalence of the population it was validated in."},
+ {"front": "Implementation maturity", "back": "How far genomic results are embedded in a national programme, from occasional research use to formally integrated surveillance with a defined action for each result."},
+ {"front": "Process evaluation", "back": "Measuring whether a system ran as intended rather than whether it improved outcomes. Most sequencing programmes are still evaluated this way."}
+]
+```
 
 ## Further reading
+
+- Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Denholm JT et al. Whole genome sequencing for Mycobacterium tuberculosis in public health responses: a review of current practice and enablers in select low-incidence jurisdictions. *BMC Public Health* 2026. [PMID 41840620](https://pubmed.ncbi.nlm.nih.gov/41840620/) · [DOI](https://doi.org/10.1186/s12889-026-26979-0)
+- Baiceanu D et al. Multidrug-Resistant Tuberculosis in Central and Eastern Europe: Implementation and Maturity of Whole-Genome Sequencing for Surveillance. *Diseases* 2026. [PMID 42187884](https://pubmed.ncbi.nlm.nih.gov/42187884/) · [DOI](https://doi.org/10.3390/diseases14050172)

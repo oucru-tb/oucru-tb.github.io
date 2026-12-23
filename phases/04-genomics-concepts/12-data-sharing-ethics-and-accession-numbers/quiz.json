@@ -1,4 +1,109 @@
 {
-  "lesson": "04-12",
-  "questions": []
+ "lesson": "04-12",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A paper reports 280 TB genomes with no accession number. What is lost?",
+    "vi": "Một bài báo công bố 280 hệ gen lao mà không ghi mã truy cập nào. Điều gì bị mất?"
+   },
+   "options": {
+    "en": [
+     "Nothing, the conclusions still stand",
+     "The conclusions cannot be checked and the data cannot be reused",
+     "Only the ability to cite it",
+     "The sequencing was wasted money"
+    ],
+    "vi": [
+     "Không mất gì, kết luận vẫn giữ nguyên giá trị",
+     "Kết luận không kiểm chứng được và dữ liệu không dùng lại được",
+     "Chỉ mất khả năng trích dẫn bài báo",
+     "Toàn bộ chi phí giải trình tự bị lãng phí"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Without an accession, nobody can reanalyse the data or combine it with their own. The isolates still exist, but the published genomes are effectively unavailable.",
+    "vi": "Không có mã truy cập thì không ai phân tích lại được dữ liệu hoặc gộp với dữ liệu của mình. Các chủng vẫn còn, nhưng các hệ gen đã công bố thì trên thực tế không dùng được."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why deposit raw reads rather than only the variant calls?",
+    "vi": "Vì sao nên nộp dữ liệu đọc thô thay vì chỉ nộp danh sách biến thể?"
+   },
+   "options": {
+    "en": [
+     "Reads take less space",
+     "Reads can be re-analysed when the pipeline or catalogue changes",
+     "Journals require it",
+     "Variant calls are harder to read"
+    ],
+    "vi": [
+     "Dữ liệu đọc chiếm ít dung lượng hơn",
+     "Dữ liệu đọc có thể phân tích lại khi quy trình phân tích hoặc danh mục đột biến thay đổi",
+     "Tạp chí yêu cầu như vậy",
+     "Danh sách biến thể khó đọc hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A VCF is the output of one pipeline version against one catalogue edition. Reads can be re-run against a later edition; a VCF is frozen.",
+    "vi": "Tệp VCF là sản phẩm của một phiên bản quy trình phân tích với một phiên bản danh mục đột biến. Dữ liệu đọc có thể chạy lại với phiên bản sau; tệp VCF thì cố định."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Bacterial sequence contains no human genome. Why is metadata still a privacy concern?",
+    "vi": "Trình tự vi khuẩn không chứa hệ gen người. Vì sao siêu dữ liệu vẫn là mối lo về quyền riêng tư?"
+   },
+   "options": {
+    "en": [
+     "It is not a concern",
+     "A rare resistance pattern plus a precise location and date can identify one patient",
+     "The reads can be linked to human DNA",
+     "Archives publish patient names"
+    ],
+    "vi": [
+     "Đây không phải mối lo",
+     "Một kiểu kháng thuốc hiếm gặp, kèm địa điểm cụ thể và mốc thời gian, có thể chỉ đích danh một người bệnh",
+     "Dữ liệu đọc có thể nối với ADN người",
+     "Các kho dữ liệu công bố tên người bệnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Identification comes from the combination, not from the sequence. This is why location is normally reported at province or country level.",
+    "vi": "Khả năng nhận diện đến từ sự kết hợp các thông tin, không đến từ bản thân trình tự. Đây là lý do địa điểm thường chỉ được báo cáo ở mức tỉnh hoặc quốc gia."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which accession is most useful to report for each isolate in a paper?",
+    "vi": "Với mỗi chủng trong một bài báo, loại mã truy cập nào hữu ích nhất để báo cáo?"
+   },
+   "options": {
+    "en": [
+     "The project accession (PRJEB/PRJNA)",
+     "The run accession (ERR/SRR)",
+     "The experiment accession",
+     "None, a repository name is enough"
+    ],
+    "vi": [
+     "Mã dự án (PRJEB/PRJNA)",
+     "Mã lần chạy (ERR/SRR)",
+     "Mã thí nghiệm",
+     "Không cần, chỉ ghi tên kho dữ liệu là đủ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The run accession points to the actual read file and links each genome to the isolate it came from. A project accession alone leaves the reader to work out which reads belong to which isolate.",
+    "vi": "Mã lần chạy trỏ đến đúng tệp dữ liệu đọc và nối mỗi hệ gen với chủng đã tạo ra nó. Nếu chỉ có mã dự án, người đọc phải tự xác định bộ dữ liệu nào thuộc chủng nào."
+   }
+  }
+ ]
 }

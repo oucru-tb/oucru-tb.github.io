@@ -44,7 +44,7 @@ Dòng cuối không phải tùy chọn. Một dấu ngoại di truyền là mộ
 
 ### Thí nghiệm thử thách trên người
 
-Arts và cộng sự đi xa hơn trong một nghiên cứu ngẫu nhiên có đối chứng giả dược trên người. Tiêm BCG gây tái lập trình ngoại di truyền trên toàn hệ gen của bạch cầu đơn nhân và **bảo vệ chống nhiễm thực nghiệm bằng chủng vắc-xin sốt vàng giảm độc lực**. Mức giảm virus trong máu tương quan với tăng **IL-1beta**, chứ không tương quan với đáp ứng IFN-gamma đặc hiệu.
+Arts và cộng sự đi xa hơn trong một nghiên cứu ngẫu nhiên có đối chứng (randomised controlled trial) giả dược trên người. Tiêm BCG gây tái lập trình ngoại di truyền trên toàn hệ gen của bạch cầu đơn nhân và **bảo vệ chống nhiễm thực nghiệm bằng chủng vắc-xin sốt vàng giảm độc lực**. Mức giảm virus trong máu tương quan với tăng **IL-1beta**, chứ không tương quan với đáp ứng IFN-gamma đặc hiệu.
 
 Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông qua bạch cầu đơn nhân, là minh chứng sạch sẽ nhất mà lĩnh vực này có được cho khái niệm này.
 

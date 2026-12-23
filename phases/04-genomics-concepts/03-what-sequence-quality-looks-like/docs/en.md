@@ -97,5 +97,4 @@ Three patterns are worth recognising by name:
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Deb S et al. An overview of next generation sequencing strategies and genomics tools used for tuberculosis research. *J Appl Microbiol* 2024. [PMID 39003248](https://pubmed.ncbi.nlm.nih.gov/39003248/) · [DOI](https://doi.org/10.1093/jambio/lxae174)
-- Alshehri AA. Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting. *Front Microbiol* 2026. [PMID 42807760](https://pubmed.ncbi.nlm.nih.gov/42807760/) · [DOI](https://doi.org/10.3389/fmicb.2026.1849165) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13617433/)
+- Alshehri AA. Interpreting antimicrobial resistance from bacterial whole-genome sequencing: prediction tools, database fragmentation, analytical trade-offs, and harmonized reporting. *Front Microbiol* 2026. [PMID 42807760](https://pubmed.ncbi.nlm.nih.gov/42807760/) · [DOI](https://doi.org/10.3389/fmicb.2026.1849165)

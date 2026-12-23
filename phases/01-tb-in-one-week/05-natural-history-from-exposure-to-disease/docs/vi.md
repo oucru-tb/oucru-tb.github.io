@@ -48,7 +48,7 @@ Nhóm tác giả nói rõ những điều còn chưa biết, và đây là thôn
 
 *Nguồn: Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
-### Các nghiên cứu thuần tập tiến cứu hiện dự báo được những gì
+### Các nghiên cứu thuần tập (cohort study) tiến cứu hiện dự báo được những gì
 
 Các nghiên cứu thuần tập lớn trên người tiếp xúc đã bắt đầu chuyển phổ bệnh từ một mô tả thành một ước tính nguy cơ ([Araújo-Pereira 2026](https://doi.org/10.1093/cid/ciag125)).
 

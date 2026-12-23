@@ -107,5 +107,4 @@ Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột nh
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/)
-- Deb S và cộng sự. An overview of next generation sequencing strategies and genomics tools used for tuberculosis research. *J Appl Microbiol* 2024. [PMID 39003248](https://pubmed.ncbi.nlm.nih.gov/39003248/) · [DOI](https://doi.org/10.1093/jambio/lxae174)
+- Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567)

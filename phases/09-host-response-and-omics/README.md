@@ -1,4 +1,4 @@
-# Phase 13: Host response and omics
+# Phase 09: Host response and omics
 
 [Tiếng Việt](README.vi.md)
 

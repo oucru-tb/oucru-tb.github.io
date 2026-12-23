@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Khi được hỏi về phác đồ lao đa kháng (MDR-TB) thuốc (MDR-TB) hiện hành, một mô hình ngôn ngữ có thể trả lời trôi chảy, kèm một tài liệu tham khảo nghe hợp lý và một liều thuốc cụ thể. Trên thực tế, phác đồ được nêu đã bị thay thế từ ba năm trước, tài liệu tham khảo không tồn tại và liều dùng sai đối với trẻ em.
+Khi được hỏi về phác đồ lao đa kháng thuốc (MDR-TB) hiện hành, một mô hình ngôn ngữ có thể trả lời trôi chảy, kèm một tài liệu tham khảo nghe hợp lý và một liều thuốc cụ thể. Trên thực tế, phác đồ được nêu đã bị thay thế từ ba năm trước, tài liệu tham khảo không tồn tại và liều dùng sai đối với trẻ em.
 
 Mô hình ngôn ngữ đã trở thành một phần của việc học trong y khoa, kể cả trong khóa học này. Nếu dùng thiếu thận trọng, chúng tạo ra những câu trả lời sai nhưng được trình bày rất thuyết phục. Nếu dùng đúng cách, đây là công cụ hỗ trợ học tập hiệu quả. Khác biệt nằm ở cách sử dụng.
 
@@ -74,7 +74,7 @@ Khi được hỏi về điều trị lao đa kháng thuốc ở phụ nữ mang
 
 ## Thuật ngữ chính
 
-**Trích dẫn bịa (hallucinated citation)**, **mốc cắt dữ liệu huấn luyện (training cutoff)**, **chấp nhận tiền đề), **information governance** (quản trị thông tin), **verification** (kiểm chứng).
+**Trích dẫn bịa (hallucinated citation)**, **mốc cắt dữ liệu huấn luyện (training cutoff)**, **chấp nhận tiền đề (premise acceptance)**, **information governance** (quản trị thông tin), **verification** (kiểm chứng).
 
 
 ## Tự kiểm tra

@@ -1,31 +1,98 @@
-# Sự lan truyền của chủng kháng thuốc
+# Sự lan rộng của các chủng kháng thuốc
 
-> [Một câu ý chính dễ nhớ]
+> Kháng thuốc được tạo ra hay bị lây quyết định chương trình nên dồn nguồn lực vào đâu.
 
 **Giai đoạn:** 06 Dịch tễ học phân tử và lây truyền
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 06-05
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Nếu kháng thuốc chủ yếu phát sinh trong quá trình điều trị thì cải thiện tuân thủ sẽ giải quyết được vấn đề. Nếu các chủng kháng thuốc lây giữa người với người thì kiểm soát nhiễm khuẩn và chẩn đoán nhanh mới quan trọng hơn.
+
+Câu trả lời khác nhau theo từng nơi, và hệ gen học là cách duy nhất để phân biệt hai tình huống.
+
 ## Khái niệm
+
+### Kháng thuốc mắc phải và kháng thuốc tiên phát
+
+**Kháng thuốc mắc phải** phát sinh ở một người bệnh trong quá trình điều trị, do chọn lọc các dòng đột biến kháng thuốc khi phơi nhiễm thuốc không đủ. **Kháng thuốc tiên phát** đã có sẵn ở chủng gây bệnh cho người đó.
+
+Hệ gen học phân biệt được hai tình huống. Một người bệnh chưa từng điều trị mà mang đột biến kháng thuốc thì theo định nghĩa là kháng thuốc tiên phát. Trong một cụm, các đột biến kháng thuốc mà mọi thành viên đều mang và nằm trên nhánh tổ tiên là đột biến đã phát sinh một lần, trước khi cụm lan rộng; đột biến chỉ xuất hiện ở một ngọn đơn lẻ là đột biến phát sinh ở chính người bệnh đó.
+
+Hệ quả thực tiễn là hai hướng xử trí khác nhau:
+
+| Phát hiện | Hướng xử trí |
+| --- | --- |
+| Kháng thuốc mắc phải | rà soát phác đồ, liều dùng, tuân thủ và chất lượng thuốc |
+| Kháng thuốc tiên phát | tìm nguồn lây, điều tra người tiếp xúc, rà soát kiểm soát nhiễm khuẩn |
+
+Như các đột biến bù trừ cho thấy (bài 05-12), chủng kháng thuốc không nhất thiết kém khả năng sinh tồn, nên kháng thuốc tiên phát có thể chiếm ưu thế.
+
+### Dòng Beijing như một nghiên cứu tình huống
+
+Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên 356 nghiên cứu định type công bố trước cuối năm 2024 ước tính **tỷ lệ dòng Beijing gộp toàn cầu là 41% (KTC 95% 38 đến 43)** ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)). Chính nhóm tác giả khuyến cáo thận trọng: mức không đồng nhất I² = 99,8% và có sai lệch công bố, nên con số toàn cầu đơn lẻ gần như không mang ý nghĩa gì nếu đứng riêng. Thông tin nằm ở kết quả phân nhóm:
+
+| Phân nhóm | Tỷ lệ |
+| --- | --- |
+| Khu vực Tây Thái Bình Dương | 63% |
+| Khu vực Đông Địa Trung Hải | 6% |
+| Giải trình tự toàn bộ hệ gen | 47% |
+| Phương pháp định type độ phân giải thấp | 31% |
+| Giai đoạn 2014 đến 2018 | 48% |
+| Giai đoạn 2019 đến 2024 | 42% |
+
+Hai dòng trong bảng quan trọng hơn con số chính. **Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính**, nên tỷ lệ Beijing là một nhận định về địa điểm. Và **định type độ phân giải cao cho 47% so với 31% của các phương pháp độ phân giải thấp**, nghĩa là phần lớn y văn cũ đã ước tính thấp tỷ lệ Beijing do cách đo chứ không phải vì Beijing thực sự hiếm hơn. Nhóm tác giả kết luận rằng giải trình tự toàn bộ hệ gen nên là phương pháp tham chiếu.
+
+Mức giảm từ 48% xuống 42% sau năm 2018 được nhóm tác giả cho là có thể liên quan đến gián đoạn do COVID-19, và đó là giả thuyết về việc thu thập dữ liệu không kém gì về sinh học.
+
+Với Việt Nam và khu vực, con số 63% của Tây Thái Bình Dương mới là con số liên quan: Beijing chiếm đa số những gì đang lưu hành, nên phát hiện dòng này ở một người bệnh tự nó không nói lên nhiều điều.
+
+### Vì sao các chủng kháng thuốc lan rộng
+
+Ba yếu tố, khi kết hợp với nhau:
+
+- **Khả năng sinh tồn được bù trừ khôi phục.** Bất lợi về lây truyền đã được trả xong (bài 05-12).
+- **Chậm trễ chẩn đoán.** Ở nơi kháng sinh đồ chậm hoặc không được làm, một người bệnh kháng thuốc sẽ dùng nhiều tháng một phác đồ không hiệu quả trong khi vẫn còn khả năng lây.
+- **Những khoảng hở trong chuỗi chăm sóc.** Một bài tổng quan về lao kháng thuốc như một tác nhân gây bệnh ưu tiên đã xác định các khoảng hở còn tồn tại trong chẩn đoán, kháng sinh đồ và điều trị; ghi nhận tiến độ hướng tới mục tiêu Chấm dứt bệnh lao bị lùi lại do phát hiện ca bệnh giảm trong đại dịch COVID-19; và nhấn mạnh gánh nặng đáng kể sau khi khỏi bệnh mà lao kháng thuốc để lại ([Yapa 2025](https://doi.org/10.1128/cmr.00064-25)).
+
+Mỗi khoảng hở làm kéo dài thời gian lây nhiễm, và thời gian lây nhiễm chính là yếu tố thúc đẩy lây truyền.
 
 ## Trong thực tế
 
+Một điều tra quốc gia cho thấy 70% ca lao đa kháng (MDR-TB) là ở những người chưa từng điều trị lao.
+
+Đó là phép đo kháng thuốc tiên phát, và nó cho thấy dịch bệnh được thúc đẩy bởi lây truyền chứ không phải bởi thất bại điều trị. Các ưu tiên kéo theo là làm kháng sinh đồ nhanh cho mọi ca ngay khi chẩn đoán, kiểm soát nhiễm khuẩn tại cơ sở y tế và nơi tập trung đông người, và điều tra người tiếp xúc quanh các ca kháng thuốc. Hỗ trợ tuân thủ vẫn cần thiết cho những người đang điều trị, nhưng đó không phải điều sẽ làm thay đổi diễn tiến của dịch này.
+
 ## Ý chính
+
+- Kháng thuốc mắc phải phát sinh trong quá trình điều trị của người bệnh; kháng thuốc tiên phát đã có ở chủng gây bệnh cho họ, và hệ gen học phân biệt được hai tình huống.
+- Sự phân biệt này quyết định hướng xử trí: phác đồ và tuân thủ, hay kiểm soát nhiễm khuẩn và điều tra người tiếp xúc.
+- Tỷ lệ Beijing gộp toàn cầu là 41%, nhưng với I² = 99,8% và có sai lệch công bố thì các con số theo khu vực quan trọng hơn: 63% ở Tây Thái Bình Dương so với 6% ở Đông Địa Trung Hải.
+- Giải trình tự toàn bộ hệ gen cho tỷ lệ Beijing 47% so với 31% của các phương pháp độ phân giải thấp, nên các ước tính cũ bị kéo xuống do phương pháp.
+- Chủng kháng thuốc lan rộng vì bù trừ khôi phục khả năng sinh tồn, vì chẩn đoán chậm và vì chuỗi chăm sóc có khoảng hở, cả ba đều kéo dài thời gian lây nhiễm.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Kháng thuốc mắc phải", "back": "Kháng thuốc phát sinh ở người bệnh trong quá trình điều trị, do chọn lọc các dòng đột biến kháng thuốc khi phơi nhiễm thuốc không đủ."},
+ {"front": "Kháng thuốc tiên phát", "back": "Kháng thuốc đã có sẵn ở chủng gây bệnh cho người bệnh. Một người chưa từng điều trị mà mang đột biến kháng thuốc thì theo định nghĩa là kháng thuốc tiên phát."},
+ {"front": "Nhánh tổ tiên", "back": "Phần cây phát sinh chủng loại của một cụm trước khi cụm lan rộng. Đột biến kháng thuốc ở đó đã phát sinh một lần rồi được lây truyền; đột biến ở một ngọn đơn lẻ phát sinh ở chính người bệnh đó."},
+ {"front": "I²", "back": "Chỉ số đo mức không đồng nhất giữa các nghiên cứu trong một phân tích gộp. Ở mức 99,8%, con số gộp gần như không mang thông tin nếu đứng riêng."},
+ {"front": "Thời gian lây nhiễm", "back": "Khoảng thời gian một người bệnh còn khả năng lây truyền. Bị kéo dài bởi chậm trễ chẩn đoán và các khoảng hở trong chuỗi chăm sóc, và là yếu tố thúc đẩy lây truyền chính."}
+]
+```
 
 ## Đọc thêm
+
+- Yang R và cộng sự. Global emergence and expansion of the Beijing lineage of Mycobacterium tuberculosis: A systematic review and meta-analysis. *J Glob Antimicrob Resist* 2026. [PMID 42815830](https://pubmed.ncbi.nlm.nih.gov/42815830/) · [DOI](https://doi.org/10.1016/j.jgar.2026.09.010)
+- Yapa HM và cộng sự. Drug-resistant tuberculosis: a priority pathogen for enhanced public health research and practice. *Clin Microbiol Rev* 2025. [PMID 41186421](https://pubmed.ncbi.nlm.nih.gov/41186421/) · [DOI](https://doi.org/10.1128/cmr.00064-25)

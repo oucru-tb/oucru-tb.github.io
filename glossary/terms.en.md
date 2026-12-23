@@ -32,6 +32,13 @@
 | **WGS** | Whole-genome sequencing. |
 | **XDR-TB** | Extensively drug-resistant TB: pre-XDR-TB plus resistance to bedaquiline or linezolid. |
 | **Xpert MTB/RIF Ultra** | Cartridge-based PCR test that detects MTBC and rifampicin resistance in about 80 minutes. |
+| **Cohort study** | A study following a group of people over time to see who develops the outcome. Gives risk, but without randomisation it can be confounded. |
+| **Case-control study** | A study comparing people with the outcome to people without it, looking back at earlier exposures. Fast and cheap, but prone to recall bias. |
+| **Randomised controlled trial** | A study allocating participants to interventions at random. The only design that removes confounding by unknown factors. |
+| **Systematic review** | A review that searches the literature by a pre-specified protocol with stated inclusion and exclusion criteria, to limit selective citation. |
+| **Meta-analysis** | A statistical method pooling results from several studies into one estimate. Usually accompanies a systematic review. |
+| **Relative risk** | The ratio of the risk of an outcome in an exposed group to that in an unexposed group. A value of 1 means no difference. |
+| **Odds ratio** | The ratio of the odds of an outcome between two groups. Common in case-control studies; approximates relative risk when the outcome is rare. |
 
 ## Sources
 

@@ -13,7 +13,7 @@
 
 Một phụ nữ 62 tuổi bị giãn phế quản có ba mẫu đờm mọc trực khuẩn kháng acid. Bà được bắt đầu điều trị lao chuẩn. Sáu tuần sau bà không đỡ, và phòng xét nghiệm tham chiếu báo *Mycobacterium avium* complex. Bà đã uống bốn thuốc lao cho một bệnh mà chúng không điều trị, còn phác đồ bà thực sự cần thì khác, dài hơn và khó hơn.
 
-Chuyện này không hiếm. Ở nhiều nơi, một tỷ lệ đáng kể chủng kháng acid hoàn toàn không phải *M. tuberculosis* complex. Định danh chính là ranh giới giữa một nuôi cấy (nuôi cấy) dương tính và một chẩn đoán sai.
+Chuyện này không hiếm. Ở nhiều nơi, một tỷ lệ đáng kể chủng kháng acid hoàn toàn không phải *M. tuberculosis* complex. Định danh chính là ranh giới giữa một nuôi cấy dương tính và một chẩn đoán sai.
 
 ## Khái niệm
 
@@ -27,7 +27,7 @@ Khi nuôi cấy mọc, câu hỏi đầu tiên không phải "loài nào" mà l�
 | Probe phân tử hoặc Kể cả line probe assay (PCR) | Các đích ADN đặc hiệu MTBC | Vài giờ | Cũng cho biết một số loài NTM |
 | Đặc điểm mọc và sinh hóa | Tốc độ, sắc tố, tạo thừng, nitrate, niacin | Vài tuần | Phần lớn mang tính lịch sử; quá chậm và dễ sai |
 
-Phân tích gộp các test thương mại dựa trên MPT64 cho thấy độ nhạy và độ đặc hiệu cao khi định danh MTBC từ nuôi cấy, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.
+Phân tích gộp (meta-analysis) các test thương mại dựa trên MPT64 cho thấy độ nhạy và độ đặc hiệu cao khi định danh MTBC từ nuôi cấy, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.
 
 Hai lưu ý về MPT64:
 

@@ -1,31 +1,98 @@
 # Danh mục đột biến của WHO
 
-> [Một câu ý chính dễ nhớ]
+> Bước biến một đột biến thành nhận định lâm sàng, và cũng là bước không ai nhắc tên.
 
 **Giai đoạn:** 05 Kháng thuốc: từ cơ chế đến dự đoán
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 05-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Một quy trình giải trình tự báo cáo một đột biến. Phải có thứ gì đó quyết định xem đột biến ấy có nghĩa là người bệnh cần đổi điều trị hay không. Thứ đó là **danh mục đột biến của WHO**, và đây là mắt xích mà người ta hay quên nêu tên nhất.
+
 ## Khái niệm
+
+### Danh mục là gì
+
+Danh mục là danh sách các đột biến trong những gen liên quan kháng thuốc, mỗi đột biến được xếp loại theo mức độ bằng chứng liên hệ nó với kháng thuốc trên kiểu hình. Việc xếp loại dựa trên đối chiếu kiểu gen với kiểu hình trên hàng chục nghìn chủng, dùng ngưỡng thống kê, không chỉ dựa vào ý kiến chuyên gia.
+
+Có năm mức:
+
+| Mức | Ý nghĩa |
+| --- | --- |
+| 1 | Liên quan kháng thuốc |
+| 2 | Liên quan kháng thuốc, tạm thời |
+| 3 | Chưa rõ ý nghĩa |
+| 4 | Không liên quan kháng thuốc, tạm thời |
+| 5 | Không liên quan kháng thuốc |
+
+**Mức 3 là nhóm lớn nhất với phần lớn thuốc**, và cũng là nhóm gây rắc rối. "Chưa rõ" không có nghĩa là nhạy thuốc, cũng không có nghĩa là kháng thuốc; nghĩa là bằng chứng chưa đủ. Một phiếu kết quả lặng lẽ coi mức 3 là nhạy thuốc tức là đang đưa ra một quyết định lâm sàng mà chính danh mục đã từ chối đưa ra.
+
+### Vì sao phiên bản danh mục quan trọng
+
+Danh mục được cập nhật. Các đột biến chuyển mức khi dữ liệu tích lũy thêm, và phần lớn chuyển từ mức 3 đi lên khi những biến thể hiếm cuối cùng cũng đạt ngưỡng bằng chứng. Một kết quả tạo ra theo phiên bản này không thể dùng thay cho kết quả tạo ra theo phiên bản sau.
+
+Đây là lý do bài 04-10 nhấn mạnh phải ghi phiên bản danh mục kèm mọi phiếu kết quả, và là lý do giữ lại dữ liệu đọc có giá trị: khi danh mục được cập nhật, phân tích lại cho câu trả lời mới mà không phải giải trình tự lại.
+
+### Dự đoán dựa trên danh mục hoạt động tốt đến đâu
+
+Hai phân tích gộp (meta-analysis) gần đây cho biết vị thế hiện tại.
+
+Một tổng quan hệ thống (systematic review) và phân tích gộp trên sáu công cụ mã nguồn mở đang được duy trì cho thấy TB-Profiler đạt độ nhạy gộp 95,4% và độ đặc hiệu khoảng 97% với rifampicin, và độ nhạy 92,0% với isoniazid; độ nhạy với pyrazinamide dao động từ 49,9% đến 80,6% giữa các công cụ, còn dữ liệu về các thuốc mới quá ít để đánh giá ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)).
+
+Một phân tích gộp thứ hai, trên 28 đánh giá theo từng thuốc từ bảy công cụ, cho độ nhạy gộp **0,930 (KTC 95% 0,907 đến 0,948)** và độ đặc hiệu **0,962 (KTC 95% 0,929 đến 0,981)** ([Peng 2026](https://doi.org/10.3390/microorganisms14081824)). Theo từng thuốc:
+
+| Thuốc | Độ nhạy gộp |
+| --- | --- |
+| Rifampicin | 0,960 (KTC 95% 0,934 đến 0,976) |
+| Isoniazid | 0,933 (KTC 95% 0,906 đến 0,953) |
+| Pyrazinamide | 0,860 (KTC 95% 0,800 đến 0,904) |
+
+Cũng phân tích đó so sánh các loại thuật toán và cho thấy độ nhạy gộp là 0,920 với công cụ dựa trên quy tắc so với 0,899 với công cụ học máy. Khác biệt nhỏ và phép so sánh mang tính thăm dò, nên chưa khẳng định được cách tiếp cận nào vượt trội.
+
+Quy luật chung từ cả hai tổng quan nhất quán và đáng ghi nhớ: **dự đoán rifampicin và isoniazid đủ tốt để hành động theo; pyrazinamide thì không; các thuốc mới còn quá ít dữ liệu để đánh giá.**
+
+### Danh mục không làm được gì
+
+- Danh mục xếp loại từng đột biến riêng lẻ. **Tương tác gen (epistasis)**, khi hai đột biến cùng tồn tại cho tác dụng khác với từng đột biến riêng, nằm ngoài thiết kế của nó.
+- Danh mục không xếp loại được một đột biến chưa ai từng thấy. Biến thể mới mặc định rơi vào mức 3.
+- Danh mục không cho biết nồng độ ức chế tối thiểu (minimum inhibitory concentration) cao hơn ngưỡng phân định bao nhiêu, vốn là nội dung của bài 05-08.
 
 ## Trong thực tế
 
+Một phiếu kết quả ghi *katG* S315T (mức 1), *gyrA* A90V (mức 1) và *pncA* V139A (mức 3), kèm phiên bản danh mục và phiên bản quy trình phân tích.
+
+Hành động theo hai kết quả mức 1. Với kết quả mức 3, cần ghi rõ trong phiếu rằng ý nghĩa chưa xác định và tính nhạy cảm với pyrazinamide chưa được xác định bằng giải trình tự; nếu phác đồ phụ thuộc vào pyrazinamide thì đề nghị làm kháng sinh đồ kiểu hình. Giữ lại dữ liệu đọc, vì một phiên bản danh mục sau này có thể xếp lại V139A, và phân tích lại thì rẻ.
+
 ## Ý chính
+
+- Danh mục của WHO là thứ biến một đột biến thành một nhận định lâm sàng, và phiên bản của nó cần có trong mọi phiếu kết quả.
+- Các mức từ 1 đến 5; mức 3, chưa rõ ý nghĩa, là nhóm lớn nhất với phần lớn thuốc và không được đọc như là nhạy thuốc.
+- Độ nhạy gộp giữa các công cụ khoảng 0,93 nói chung, 0,96 với rifampicin, 0,93 với isoniazid và 0,86 với pyrazinamide.
+- Công cụ dựa trên quy tắc và công cụ học máy cho kết quả tương đương (0,920 so với 0,899) trong một so sánh mang tính thăm dò.
+- Danh mục xếp loại từng đột biến riêng lẻ, nên tương tác gen và biến thể mới nằm ngoài phạm vi của nó.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Danh mục đột biến của WHO", "back": "Danh sách đột biến trong các gen liên quan kháng thuốc, có xếp loại, dùng để chuyển một kết quả giải trình tự thành kết luận nhạy hay kháng."},
+ {"front": "Mức 3", "back": "Chưa rõ ý nghĩa. Bằng chứng chưa đủ để kết luận. Không đồng nghĩa với nhạy thuốc, và là nhóm lớn nhất với phần lớn thuốc."},
+ {"front": "Phiên bản danh mục", "back": "Phiên bản danh mục dùng để diễn giải một kết quả. Các đột biến chuyển mức giữa các phiên bản, nên phiên bản cần có trong phiếu kết quả."},
+ {"front": "Tương tác gen (epistasis)", "back": "Hai đột biến cùng tồn tại tạo ra tác dụng khác với từng đột biến riêng lẻ. Danh mục xếp loại từng đột biến một, nên hiện tượng này nằm ngoài phạm vi."},
+ {"front": "Phân tích lại", "back": "Chạy lại dữ liệu đọc đã lưu với phiên bản danh mục mới hơn. Cho kết quả diễn giải cập nhật mà không phải giải trình tự lại chủng."}
+]
+```
 
 ## Đọc thêm
+
+- Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Peng B và cộng sự. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)

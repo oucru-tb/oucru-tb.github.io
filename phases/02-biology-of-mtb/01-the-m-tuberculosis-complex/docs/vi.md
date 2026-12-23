@@ -38,7 +38,7 @@ Các thành viên của phức hợp được phân biệt bằng **vùng khác 
 
 ### Bệnh lao lây từ động vật sang người phổ biến đến mức nào?
 
-Sách giáo khoa thường chỉ nhắc đến *M. bovis* ở người rồi chuyển sang nội dung khác. Một tổng quan hệ thống và phân tích gộp năm 2026, trên 75 nghiên cứu công bố từ năm 2002 đến năm 2026, đã đưa ra con số cụ thể.
+Sách giáo khoa thường chỉ nhắc đến *M. bovis* ở người rồi chuyển sang nội dung khác. Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) năm 2026, trên 75 nghiên cứu công bố từ năm 2002 đến năm 2026, đã đưa ra con số cụ thể.
 
 | Câu hỏi | Ước tính gộp (khoảng tin cậy 95%) |
 | --- | --- |
@@ -58,7 +58,7 @@ Khoảng tin cậy rất rộng của *M. caprae* phản ánh số nghiên cứu
 
 Phức hợp MTBC hiện được chia thành mười dòng thích nghi với người, và sự phân bố địa lý của các dòng này không ngẫu nhiên ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
 
-- **L4** có mặt trên toàn thế giới. **L1** và **L3** tập trung quanh vùng Ấn Độ Dương. **L2** chiếm ưu thế ở Đông Á, đồng thời phổ biến tại các vùng có gánh nặng lao đa kháng (MDR-TB) thuốc cao như Đông Âu, Trung Á và Nam Phi.
+- **L4** có mặt trên toàn thế giới. **L1** và **L3** tập trung quanh vùng Ấn Độ Dương. **L2** chiếm ưu thế ở Đông Á, đồng thời phổ biến tại các vùng có gánh nặng lao đa kháng thuốc (MDR-TB) cao như Đông Âu, Trung Á và Nam Phi.
 - **Sáu dòng còn lại giới hạn ở châu Phi.** L5 và L6, trước đây gọi là *M. africanum*, chủ yếu gặp ở Tây Phi. L7 gần như chỉ gặp ở Ethiopia. L8, L9 và L10 mới được mô tả gần đây, lần lượt ở vùng Hồ Lớn, vùng Sừng châu Phi và Trung Phi.
 - **Châu Phi nhiều khả năng là nơi phát sinh.** Đây là châu lục duy nhất có mặt cả mười dòng, đồng thời có mức đa dạng *M. bovis* cao nhất. Các loài có quan hệ gần nhất với phức hợp MTBC là *M. canettii* và nhóm mycobacteria khuẩn lạc trơn, đều gắn với vùng Sừng châu Phi. Các dòng phổ biến toàn cầu L1 đến L4 sau đó được đưa trở lại châu Phi, trong đó L1 đến L3 chủ yếu từ châu Á và L4 từ châu Âu.
 - **Tuổi của phức hợp vẫn còn tranh luận.** Dữ liệu ADN cổ từ các mẫu có niên đại 250 đến khoảng 1.000 năm ủng hộ giả thuyết phức hợp mới phát sinh dưới 6.000 năm. Các so sánh với phân bố phát sinh loài của ADN ty thể và nhiễm sắc thể Y ở người lại ủng hộ giả thuyết đồng tiến hóa kéo dài hơn nhiều. Do độ không chắc chắn của đồng hồ phân tử, câu hỏi này chỉ được giải quyết khi có các mẫu ADN cổ hơn.

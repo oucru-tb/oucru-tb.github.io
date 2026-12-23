@@ -1,4 +1,109 @@
 {
-  "lesson": "06-04",
-  "questions": []
+ "lesson": "06-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Two isolates are drawn next to each other at the tips of a tree. What does that tell you?",
+    "vi": "Hai chủng được vẽ cạnh nhau ở phần ngọn của cây. Điều đó cho biết gì?"
+   },
+   "options": {
+    "en": [
+     "They are closely related",
+     "Nothing by itself; tips can be rotated around any node, so only the path along branches counts",
+     "They came from the same patient",
+     "They share a resistance mutation"
+    ],
+    "vi": [
+     "Hai chủng có quan hệ gần",
+     "Tự nó không cho biết gì; các ngọn có thể xoay quanh bất kỳ nút nào, nên chỉ đường đi dọc theo nhánh mới có ý nghĩa",
+     "Hai chủng lấy từ cùng một người bệnh",
+     "Hai chủng cùng mang một đột biến kháng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Vertical position carries no information in a phylogeny.",
+    "vi": "Vị trí theo chiều dọc không mang thông tin nào trong cây phát sinh chủng loại."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why should resistance genes be excluded when building a transmission tree?",
+    "vi": "Vì sao cần loại các gen kháng thuốc khi dựng cây lây truyền?"
+   },
+   "options": {
+    "en": [
+     "They sequence poorly",
+     "They are under strong selection, so similarity there reflects shared drug pressure rather than shared ancestry",
+     "They are too short",
+     "They are in repetitive regions"
+    ],
+    "vi": [
+     "Vì chúng khó giải trình tự",
+     "Vì chúng chịu chọn lọc mạnh, nên sự giống nhau ở đó phản ánh áp lực thuốc chung chứ không phải tổ tiên chung",
+     "Vì chúng quá ngắn",
+     "Vì chúng nằm ở vùng lặp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Keeping them pulls unrelated resistant strains together and invents clusters.",
+    "vi": "Giữ chúng lại sẽ kéo các chủng kháng thuốc không liên quan xích lại gần nhau và tạo ra các cụm giả."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A node has 100% bootstrap support. What does that mean?",
+    "vi": "Một nút có giá trị bootstrap 100%. Điều đó nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "The isolates below it are closely related",
+     "That particular split appeared in every resampling of the data; it says nothing about relatedness",
+     "The whole tree is correct",
+     "The tree is time-scaled"
+    ],
+    "vi": [
+     "Các chủng bên dưới nút đó có quan hệ gần",
+     "Phân tách đó xuất hiện trong mọi lần lấy mẫu lại dữ liệu; điều này không nói gì về mức độ quan hệ gần gũi",
+     "Toàn bộ cây là chính xác",
+     "Cây được dựng theo thang thời gian"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Support is about the robustness of a grouping, not about genetic distance. Pairwise SNP distances answer the relatedness question.",
+    "vi": "Giá trị hỗ trợ nói về độ vững chắc của cách nhóm, không nói về khoảng cách di truyền. Khoảng cách SNP (SNP distance) từng cặp mới trả lời câu hỏi về quan hệ gần gũi."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What makes M. tuberculosis phylogenies unusually reliable?",
+    "vi": "Điều gì khiến cây phát sinh chủng loại của M. tuberculosis đáng tin cậy một cách bất thường?"
+   },
+   "options": {
+    "en": [
+     "Its genome is small",
+     "It does not recombine and its clock is slow and fairly regular, so the whole genome tells one story",
+     "It has many plasmids",
+     "It mutates rapidly"
+    ],
+    "vi": [
+     "Vì hệ gen nhỏ",
+     "Vì vi khuẩn này không tái tổ hợp và đồng hồ phân tử chậm, khá đều, nên toàn bộ hệ gen kể cùng một câu chuyện",
+     "Vì có nhiều plasmid",
+     "Vì đột biến nhanh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In recombining organisms different genes give different trees; that problem does not arise here.",
+    "vi": "Ở các loài có tái tổ hợp, các gen khác nhau cho ra cây khác nhau; vấn đề đó không xảy ra ở đây."
+   }
+  }
+ ]
 }

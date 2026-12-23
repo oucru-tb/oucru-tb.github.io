@@ -1,31 +1,95 @@
 # Lineage typing
 
-> [One-line idea that sticks]
+> Four names for the same strain, three naming systems, and none of them changes the regimen.
 
 **Phase:** 06 Molecular epidemiology and transmission
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 06-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A report says "lineage 2.2.1". Another says "Beijing". A third says "East Asian". A fourth says "SIT1". These may all describe the same isolate, and none of them tells you by itself what the strain will do in a patient.
+
 ## The concept
+
+### What a lineage is
+
+The *M. tuberculosis* complex is **genetically conserved**: any two strains differ at a tiny fraction of the genome, and there is essentially no horizontal gene transfer. Because of that, the complex splits into a small number of deep branches that have been separate for thousands of years. These are the **lineages**.
+
+| Lineage | Common name | Broad distribution |
+| --- | --- | --- |
+| L1 | Indo-Oceanic | South and Southeast Asia, East Africa |
+| L2 | East Asian (includes Beijing) | East and Southeast Asia, former Soviet Union |
+| L3 | Central Asian | South Asia, East Africa |
+| L4 | Euro-American | global, the most widespread |
+| L5, L6 | *M. africanum* | West Africa |
+| L7 to L10 | more recently described | geographically restricted |
+
+Animal-adapted members, including *M. bovis*, sit on their own branches of the same complex. Lineages differ in phylogeographic distribution, host association, transmission, drug-resistance patterns, phenotypic traits and diagnostic relevance ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)).
+
+### How lineage is assigned
+
+Because there is no recombination, a single nucleotide change that happens once on a branch is inherited by everything below it and is never transferred sideways. Such a change is a **phylogenetic SNP**, and a small panel of them, a **SNP barcode**, places an isolate on the tree with high confidence.
+
+This is why lineage comes free with sequencing: once reads are mapped, the barcode positions are read directly. Assignment by spoligotype or MIRU is an approximation of the same thing with much less information ([Couvin 2025](https://doi.org/10.1093/femsre/fuaf017)).
+
+### Why the names disagree
+
+Three naming systems grew up separately and are still used side by side:
+
+- **Spoligotype families** such as Beijing, Haarlem, LAM, with SIT numbers from the SITVIT database.
+- **Lineage numbers** L1 to L10, from phylogenomics, with sublineages such as 2.2.1 and 4.3.3.
+- **Regional names** such as East Asian and Euro-American.
+
+The mapping is close but not exact. Beijing corresponds broadly to lineage 2 but the match is not one-to-one, which is one of the inconsistencies between historical and genomic nomenclature that the literature is still working to harmonise ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)). When a report gives one name, note which system it is using.
+
+### What lineage does and does not predict
+
+Lineage-associated variation has been described in transmission, drug resistance, cell envelope composition, diagnostic interpretation and genomic surveillance ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)). Specific examples worth knowing:
+
+- **Lineage 2** is associated with higher transmissibility and with the spread of multidrug-resistant strains in several settings.
+- **Lineage 1** has been associated with a higher proportion of extrapulmonary disease in some series.
+- **Lineage 4** is the most geographically widespread, which is itself a feature: it travelled with European expansion.
+
+Two cautions apply to all of these. First, **these are population-level associations**, measured across thousands of patients, and they do not predict what will happen to one person. Second, lineage is **confounded with geography, host population and health system**, because lineages are not randomly distributed. A study finding worse outcomes with lineage 2 in one country has not separated the strain from everything else that differs in the places where lineage 2 circulates.
+
+A practical use that is not confounded: lineage affects how well some diagnostic and typing methods perform, since discriminatory power of spoligotyping and MIRU-VNTR differs by lineage ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)).
 
 ## See it in practice
 
+A report gives "lineage 4.3.3 (LAM)". A colleague asks whether this strain is more dangerous.
+
+The honest answer is that the lineage tells you where the strain sits on the tree and makes it comparable with other isolates, but it does not change the management of this patient. Drug susceptibility does. The lineage becomes useful when you are comparing isolates in a cluster, interpreting a typing result, or describing what circulates locally.
+
 ## Take it away
+
+- The *M. tuberculosis* complex is conserved and does not recombine, so phylogenetic SNPs define stable lineages.
+- A small SNP barcode assigns lineage reliably from sequencing data at no extra cost.
+- Three naming systems coexist, spoligotype families, lineage numbers and regional names, and they map onto each other only approximately.
+- Lineage is associated with transmission, resistance patterns and diagnostic performance at population level, but is confounded with geography and host population.
+- Lineage does not change the management of an individual patient; drug susceptibility does.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Lineage", "back": "A deep branch of the M. tuberculosis complex, separated for thousands of years. L1 to L10 in humans, with L5 and L6 being M. africanum."},
+ {"front": "Phylogenetic SNP", "back": "A single nucleotide change that arose once on a branch and is inherited by everything below it. Stable because the complex does not recombine."},
+ {"front": "SNP barcode", "back": "A small panel of phylogenetic SNPs that assigns an isolate to its lineage and sublineage directly from sequencing data."},
+ {"front": "Beijing", "back": "A spoligotype family corresponding broadly to lineage 2. The match is not one-to-one, which is a known inconsistency between historical and genomic nomenclature."},
+ {"front": "Confounding by geography", "back": "Lineages are not randomly distributed, so a difference attributed to lineage may reflect the population, setting or health system where that lineage circulates."}
+]
+```
 
 ## Further reading
+
+- Valencia-Trujillo D et al. Lineage Diversity in the Mycobacterium tuberculosis Complex: Implications for Transmission, Diagnosis, Drug Resistance, and Genomic Surveillance. *Pathogens* 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · [DOI](https://doi.org/10.3390/pathogens15111168)
+- Couvin D et al. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)

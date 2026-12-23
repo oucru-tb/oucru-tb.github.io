@@ -29,11 +29,11 @@ Cùng một thuật ngữ mang nghĩa khác nhau ở ba chuyên ngành. Bài h�
 | **Strain** (chủng) | Một bộ gen hoặc một assembly | Một chủng phân lập từ nuôi cấy | Thường là toàn bộ tình trạng nhiễm |
 | **Clone** | Các trình tự giống hệt nhau | Khuẩn lạc từ một cá thể vi khuẩn | Hiếm khi dùng |
 
-"Sensitive" là từ gây hiểu lầm nhất. Trong phòng xét nghiệm và lâm sàng, nó nghĩa là vi khuẩn bị thuốc diệt. Trong chẩn đoán, nó nghĩa là xét nghiệm phát hiện được bệnh. Hai nghĩa này không liên quan gì nhau. Khi phân vân, hãy nói **susceptible** (còn nhạy) cho vi khuẩn và **độ nhạy of the test** (độ nhạy của xét nghiệm) cho xét nghiệm.
+"Sensitive" là từ gây hiểu lầm nhất. Trong phòng xét nghiệm và lâm sàng, nó nghĩa là vi khuẩn bị thuốc diệt. Trong chẩn đoán, nó nghĩa là xét nghiệm phát hiện được bệnh. Hai nghĩa này không liên quan gì nhau. Khi phân vân, hãy nói **susceptible** (còn nhạy) cho vi khuẩn và **sensitivity of the test** (độ nhạy của xét nghiệm) cho xét nghiệm.
 
 ### Những từ trông có vẻ kỹ thuật nhưng chưa được chuẩn hóa
 
-- **Đồng nhiễm nhiều chủng (mixed infection)**, **kháng thuốc hỗn hợp (heteroresistance)** và **đa dạng trong cơ thể vật chủ (within-host diversity)** chồng lấn nhau và được dùng khá tùy tiện. Hãy nói rõ bạn đo được gì: hai lineage trong một bệnh phẩm, hay một biến thể thiểu số ở tần số allele 12%.
+- **Đồng nhiễm nhiều chủng (mixed infection)**, **kháng thuốc dị thể (heteroresistance)** và **đa dạng trong cơ thể vật chủ (within-host diversity)** chồng lấn nhau và được dùng khá tùy tiện. Hãy nói rõ bạn đo được gì: hai lineage trong một bệnh phẩm, hay một biến thể thiểu số ở tần số allele 12%.
 - **Failure** (thất bại) có định nghĩa chương trình của WHO. Đừng dùng tùy tiện cho nghĩa "không khá lên".
 - **Cluster** nghĩa là liên hệ về mặt thống kê trong hệ gen, liên hệ dịch tễ trong điều tra thực địa, và gần nhau về địa lý trong báo cáo giám sát.
 

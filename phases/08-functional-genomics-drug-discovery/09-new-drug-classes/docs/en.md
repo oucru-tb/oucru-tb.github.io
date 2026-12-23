@@ -1,31 +1,101 @@
 # New drug classes
 
-> [One-line idea that sticks]
+> How a class develops, told through the search for a better linezolid.
 
 **Phase:** 08 Functional genomics and drug discovery
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 08-08
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Linezolid is part of the regimen that cures extensively drug-resistant tuberculosis. It also causes **myelosuppression and mitochondrial toxicity**, serious enough that doses are reduced or the drug is stopped ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818), lesson 11-06).
+
+The obvious response is to find a better oxazolidinone. This lesson follows that search, as a case study in how a new drug class develops.
+
 ## The concept
+
+### Why a class, not a drug
+
+Linezolid is a **repurposed oxazolidinone**, developed for other bacteria and brought into tuberculosis treatment ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). Once a scaffold is known to work, the chemistry of lesson 08-06 can produce relatives, each a different point in the trade-off between efficacy and toxicity.
+
+A systematic search of the literature identified eight oxazolidinones besides linezolid: **sutezolid, tedizolid, delpazolid, eperezolid, radezolid, contezolid, posizolid and TBI-223**, with 32 preclinical and 21 clinical studies between them ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
+
+### Where each one stands
+
+| Compound | Status |
+| --- | --- |
+| Linezolid | In use; expected to remain the mainstay |
+| Sutezolid | Completed early phase 2, better safety, equal or superior efficacy |
+| Delpazolid | Completed early phase 2, better safety, equal or superior efficacy |
+| Tedizolid | Promising preliminary results |
+| TBI-223 | Promising preliminary results |
+| Contezolid, radezolid | Positive preclinical outcomes |
+| Eperezolid, posizolid | **Did not** give positive preclinical outcomes |
+
+**All the novel oxazolidinones except posizolid and eperezolid gave positive preclinical results** ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). Two of eight failed before reaching people, and the remaining six are spread across preclinical and early clinical stages. That is the normal shape of a drug class.
+
+The review's conclusion is worth stating plainly: **linezolid is expected to continue as the mainstay**, with renewed interest in drug monitoring ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). A class with six viable relatives has not yet replaced its first member.
+
+### Therapeutic drug monitoring as the alternative answer
+
+Linezolid has **complex pharmacokinetics that differ between patients**, which makes it a good candidate for drug monitoring and dose optimisation ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
+
+Monitoring is currently used to measure **trough concentrations** as a way of detecting toxicity. The review argues for a shift to **proactive monitoring for dose optimisation rather than toxicity detection**, which would guide dosing while avoiding toxicity in the first place ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
+
+This is a general point. When a drug's problem is that the same dose produces different exposures in different people, measuring the exposure can be an alternative to replacing the drug.
+
+### The other new classes
+
+Beyond oxazolidinones ([Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)):
+
+- **Diarylquinolines.** Bedaquiline, and the next-generation analogues of lesson 08-08. Resistance is thought to be mediated by mutations in **Rv0678**, a regulator of the MmpL5-MmpS5 efflux pump system (lesson 05-06). Bedaquiline resistance is **expected to increase with expanded global use**, outcomes of bedaquiline-resistant tuberculosis are poor, and this underlines the need for careful stewardship and continued development of new classes ([Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)).
+- **Nitroimidazoles.** Delamanid and pretomanid, developed after certain nitroimidazole derivatives were found active. Pretomanid is the core of BPaL and BPaLM (lesson 11-06).
+- **Higher-dose rifamycins**, a different strategy: using an existing drug better rather than finding a new one.
+
+### What counts as success
+
+The trials that defined current practice measured different things ([Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)):
+
+- **SHINE** showed four months of standard treatment was as effective as six for non-severe, smear-negative, drug-susceptible tuberculosis in children, which improved adherence and reduced treatment burden, and informed WHO recommendations.
+- Combinations of **bedaquiline, linezolid, a fluoroquinolone and pyrazinamide**, with or without a fifth drug, are highly effective for multidrug-resistant tuberculosis.
+
+Shortening is a form of success distinct from higher cure rates. A regimen that cures the same proportion in four months rather than six has improved treatment.
 
 ## See it in practice
 
+A programme asks whether to replace linezolid with sutezolid in its multidrug-resistant tuberculosis regimen.
+
+Sutezolid completed early phase 2 with better safety and equal or superior efficacy, which is encouraging but is not a phase 3 result, and the regimen it would enter was built around linezolid. The reviews expect linezolid to remain the mainstay. The practical improvement available now is proactive therapeutic drug monitoring to optimise the linezolid dose rather than only to detect toxicity.
+
 ## Take it away
+
+- Linezolid causes myelosuppression and mitochondrial toxicity, which motivated a search for better oxazolidinones.
+- Eight were identified; posizolid and eperezolid failed preclinically, and sutezolid and delpazolid completed early phase 2 with better safety and equal or superior efficacy.
+- Linezolid is still expected to remain the mainstay, with renewed interest in drug monitoring.
+- Its pharmacokinetics differ between patients, so proactive monitoring for dose optimisation, not only toxicity detection, is proposed.
+- Bedaquiline resistance, mediated by Rv0678 mutations, is expected to increase with expanded use, and outcomes are poor, which is why new classes are still needed.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Repurposed drug", "back": "A drug developed for another indication and brought into tuberculosis treatment. Linezolid is the main example."},
+ {"front": "Linezolid toxicity", "back": "Myelosuppression and mitochondrial toxicity, serious enough to force dose reduction or stopping, which drives the search for alternative oxazolidinones."},
+ {"front": "Therapeutic drug monitoring", "back": "Measuring drug concentrations in a patient. Currently used for linezolid trough levels to detect toxicity; proposed as proactive dose optimisation instead."},
+ {"front": "Rv0678", "back": "A regulator of the MmpL5-MmpS5 efflux pump system. Mutations in it are thought to mediate bedaquiline resistance."},
+ {"front": "Treatment shortening", "back": "A form of success distinct from higher cure rates. SHINE showed four months was as effective as six in children with non-severe, smear-negative disease."}
+]
+```
 
 ## Further reading
+
+- Chen RH et al. New Oxazolidinones for Tuberculosis: Are Novel Treatments on the Horizon? *Pharmaceutics* 2024. [PMID 38931939](https://pubmed.ncbi.nlm.nih.gov/38931939/) · [DOI](https://doi.org/10.3390/pharmaceutics16060818)
+- Cross GB. New drugs for the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 40990707](https://pubmed.ncbi.nlm.nih.gov/40990707/) · [DOI](https://doi.org/10.1097/QCO.0000000000001156)

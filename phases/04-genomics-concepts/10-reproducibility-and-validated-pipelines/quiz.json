@@ -1,4 +1,109 @@
 {
-  "lesson": "04-10",
-  "questions": []
+ "lesson": "04-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Two laboratories report different resistance predictions for the same isolate. What is the most likely explanation?",
+    "vi": "Hai phòng xét nghiệm trả hai dự đoán kháng thuốc khác nhau cho cùng một chủng. Giải thích nào khả dĩ nhất?"
+   },
+   "options": {
+    "en": [
+     "One laboratory contaminated the sample",
+     "They used different pipeline versions, masking schemes or catalogue editions",
+     "One sequenced at lower depth",
+     "The strain changed between tests"
+    ],
+    "vi": [
+     "Một phòng xét nghiệm làm nhiễm mẫu",
+     "Hai bên dùng phiên bản quy trình phân tích, sơ đồ che vùng lặp hoặc phiên bản danh mục đột biến khác nhau",
+     "Một bên giải trình tự ở độ sâu thấp hơn",
+     "Chủng vi khuẩn đã thay đổi giữa hai lần xét nghiệm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The same reads analysed with different versioned components give different calls. This is why all four components belong in the report.",
+    "vi": "Cùng một bộ dữ liệu đọc, nếu phân tích bằng các thành phần phiên bản khác nhau, sẽ cho kết quả khác nhau. Đây là lý do cả bốn thành phần cần có trong phiếu kết quả."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A tool was validated in a setting with high rifampicin resistance. What should you expect when using it where resistance is rare?",
+    "vi": "Một công cụ được thẩm định ở nơi có tỷ lệ kháng rifampicin cao. Khi dùng ở nơi kháng thuốc hiếm gặp, cần dự kiến điều gì?"
+   },
+   "options": {
+    "en": [
+     "Identical performance",
+     "Lower specificity than published, so more false resistance calls relative to true ones",
+     "Higher sensitivity",
+     "The tool will not run"
+    ],
+    "vi": [
+     "Hiệu năng y hệt",
+     "Độ đặc hiệu thấp hơn số công bố, nên tỷ lệ kết quả kháng giả so với kháng thật sẽ cao hơn",
+     "Độ nhạy cao hơn",
+     "Công cụ sẽ không chạy được"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Resistance prevalence in the validation population was the dominant predictor of specificity, so published figures do not transfer unchanged between settings.",
+    "vi": "Tỷ lệ kháng thuốc của quần thể dùng để thẩm định là yếu tố dự báo chính của độ đặc hiệu, nên các con số công bố không chuyển nguyên vẹn giữa các bối cảnh."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "The WHO mutation catalogue is revised. What is the right response for isolates already sequenced?",
+    "vi": "Danh mục đột biến của WHO được cập nhật. Cách xử lý đúng với các chủng đã giải trình tự là gì?"
+   },
+   "options": {
+    "en": [
+     "Re-sequence them",
+     "Re-analyse the stored reads against the new edition",
+     "Nothing, old results stand",
+     "Discard the old results"
+    ],
+    "vi": [
+     "Giải trình tự lại các chủng đó",
+     "Phân tích lại dữ liệu đọc đã lưu với phiên bản danh mục mới",
+     "Không làm gì, kết quả cũ vẫn giữ nguyên giá trị",
+     "Hủy bỏ các kết quả cũ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Stored reads can be re-run at negligible cost. This is one of the main practical reasons to keep raw sequencing data rather than only the final report.",
+    "vi": "Dữ liệu đọc đã lưu có thể chạy lại với chi phí không đáng kể. Đây là một trong những lý do thực tiễn chính để giữ dữ liệu giải trình tự thô thay vì chỉ giữ phiếu kết quả cuối."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In the Central and Eastern Europe review, what was the main gap identified?",
+    "vi": "Trong tổng quan về Trung và Đông Âu, khoảng trống chính được xác định là gì?"
+   },
+   "options": {
+    "en": [
+     "Lack of sequencing equipment",
+     "Adoption of sequencing without formal integration into national surveillance",
+     "Absence of trained laboratory staff",
+     "Shortage of reference genomes"
+    ],
+    "vi": [
+     "Thiếu thiết bị giải trình tự",
+     "Đã tiếp nhận công nghệ giải trình tự nhưng chưa tích hợp chính thức vào hệ thống giám sát quốc gia",
+     "Thiếu nhân lực phòng xét nghiệm được đào tạo",
+     "Thiếu hệ gen tham chiếu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sequencing was used in 23 of 28 studies, yet no country had reached formally integrated genomic surveillance. The barrier was programmatic, not technical.",
+    "vi": "Giải trình tự được dùng ở 23 trong 28 nghiên cứu, nhưng không nước nào đạt mức giám sát hệ gen tích hợp chính thức. Rào cản nằm ở khâu chương trình, không phải ở kỹ thuật."
+   }
+  }
+ ]
 }

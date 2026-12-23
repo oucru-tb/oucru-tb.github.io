@@ -1,4 +1,109 @@
 {
-  "lesson": "07-03",
-  "questions": []
+ "lesson": "07-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why do long reads matter for PE/PPE genes and insertion sequences?",
+    "vi": "Vì sao đoạn đọc dài quan trọng với các gen PE/PPE và trình tự chèn?"
+   },
+   "options": {
+    "en": [
+     "They are more accurate per base",
+     "They span repeats that short reads cannot, allowing de novo assembly and direct structural variant calling",
+     "They are cheaper",
+     "They avoid the need for a catalogue"
+    ],
+    "vi": [
+     "Vì chính xác hơn trên mỗi base",
+     "Vì vượt qua được vùng lặp mà đoạn đọc ngắn không vượt được, cho phép lắp ráp từ đầu và xác định trực tiếp biến thể cấu trúc",
+     "Vì rẻ hơn",
+     "Vì không cần danh mục đột biến"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Short-read pipelines mask these regions, which is why they are invisible in a standard analysis.",
+    "vi": "Quy trình đoạn đọc ngắn che các vùng này, nên chúng vô hình trong một phân tích tiêu chuẩn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Core genome estimates range from 1,166 to 3,767 genes. What explains the range?",
+    "vi": "Ước tính hệ gen lõi dao động từ 1.166 đến 3.767 gen. Điều gì giải thích khoảng dao động này?"
+   },
+   "options": {
+    "en": [
+     "Real biological differences between collections",
+     "Differences in pipeline, core inclusion threshold and dataset composition",
+     "Sequencing errors",
+     "Different species being included"
+    ],
+    "vi": [
+     "Khác biệt sinh học thật giữa các bộ sưu tập",
+     "Khác biệt về quy trình phân tích, ngưỡng xếp vào lõi và thành phần bộ dữ liệu",
+     "Lỗi giải trình tự",
+     "Do đưa nhầm loài khác vào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The review attributes the open-or-closed controversy primarily to methodology rather than biology.",
+    "vi": "Bài tổng quan quy tranh luận mở hay đóng chủ yếu cho phương pháp chứ không phải sinh học."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which pipeline bias is most serious for a clonal organism like M. tuberculosis?",
+    "vi": "Thiên lệch của quy trình nào nghiêm trọng nhất với một tác nhân dòng vô tính như M. tuberculosis?"
+   },
+   "options": {
+    "en": [
+     "Roary fragmenting repetitive families",
+     "Panaroo's stringent error correction excluding genuine rare variants",
+     "BPGA merging PE/PPE members",
+     "All are equally harmless"
+    ],
+    "vi": [
+     "Roary làm phân mảnh các họ gen lặp",
+     "Hiệu chỉnh lỗi nghiêm ngặt của Panaroo loại bỏ cả biến thể hiếm có thật",
+     "BPGA gộp nhầm các thành viên PE/PPE",
+     "Cả ba đều vô hại như nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The correction designed to clean noisy pangenomes can delete the real rare variation a clonal species carries.",
+    "vi": "Thao tác hiệu chỉnh nhằm làm sạch hệ gen toàn loài nhiễu có thể xóa đi phần biến dị hiếm có thật của một loài dòng vô tính."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Two papers report different core genome sizes. What is the first thing to check?",
+    "vi": "Hai bài báo đưa ra kích thước hệ gen lõi khác nhau. Việc đầu tiên cần kiểm tra là gì?"
+   },
+   "options": {
+    "en": [
+     "Which journal is more reputable",
+     "The pipeline, presence threshold, strain number and lineages used",
+     "Which was published more recently",
+     "Whether the authors disagree in the discussion"
+    ],
+    "vi": [
+     "Tạp chí nào uy tín hơn",
+     "Quy trình phân tích, ngưỡng có mặt, số chủng và các dòng được dùng",
+     "Bài nào công bố gần đây hơn",
+     "Các tác giả có bất đồng trong phần bàn luận không"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Until protocols are standardised, pangenome sizes from different studies are not comparable, and neither number need be wrong.",
+    "vi": "Chừng nào quy trình chưa chuẩn hóa, kích thước hệ gen toàn loài giữa các nghiên cứu không so sánh được, và không con số nào nhất thiết sai."
+   }
+  }
+ ]
 }

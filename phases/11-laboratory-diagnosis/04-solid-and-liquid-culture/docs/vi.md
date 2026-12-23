@@ -33,7 +33,7 @@ Sự đánh đổi rất thẳng thừng: **NaOH cũng giết mycobacteria.** C�
 | Hình thái khuẩn lạc | Nhìn thấy được: sần, màu nâu nhạt, tạo thừng | Không nhìn thấy |
 | Chi phí và an toàn | Rẻ, cần ít thiết bị | Cần máy; ống dương tính là nguồn hạt khí dung (aerosol) nguy cơ cao |
 
-Phân tích gộp so sánh MGIT 960 với môi trường đặc cho thấy nuôi cấy lỏng phát hiện được nhiều hơn và nhanh hơn, vì vậy WHO khuyến cáo nuôi cấy lỏng kèm định danh loài nhanh làm tiêu chuẩn tham chiếu ở nơi có thể vận hành an toàn.
+Phân tích gộp (meta-analysis) so sánh MGIT 960 với môi trường đặc cho thấy nuôi cấy lỏng phát hiện được nhiều hơn và nhanh hơn, vì vậy WHO khuyến cáo nuôi cấy lỏng kèm định danh loài nhanh làm tiêu chuẩn tham chiếu ở nơi có thể vận hành an toàn.
 
 Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu là **dùng cả hai**: một ống lỏng cho tốc độ và độ nhạy, một ống thạch nghiêng làm dự phòng khi nhiễm tạp và để xem hình thái.
 

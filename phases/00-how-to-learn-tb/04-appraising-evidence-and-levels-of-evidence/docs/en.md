@@ -28,7 +28,7 @@ Ask about the design first, then ask whether it was done well, then ask whether 
 1. **Who was in it?** A diagnostic study in adults with cough attending a referral hospital tells you little about screening asymptomatic contacts in the community. TB studies are especially sensitive to spectrum: prevalence and disease severity in the study population drive the numbers.
 2. **What was the comparator?** Against culture, against a composite reference standard, against clinical diagnosis, or against another test? The reference standard sets the ceiling.
 3. **What exactly was measured?** "Treatment success" is a programme definition that includes "completed" without bacteriological proof. "Cure" is narrower. "Relapse-free survival at 18 months" is narrower still.
-4. **How large is the uncertainty?** A sensitivity of 90% with a confidence interval of 70 to 97% in 30 patients is not the same claim as 90% (88 to 92%) in 3,000.
+4. **How large is the uncertainty?** A sensitivity of 90% with a confidence interval of 74 to 97% in 30 patients is not the same claim as 90% (89 to 91%) in 3,000.
 
 ### GRADE in one paragraph
 

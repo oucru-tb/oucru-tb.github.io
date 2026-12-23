@@ -40,7 +40,7 @@ Bài này không nêu liều thuốc. Hãy dùng hướng dẫn liều quốc gi
 
 ### Trẻ sơ sinh
 
-Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào việc mẹ có khả năng lây tại thời điểm sinh hay không và trẻ có dấu hiệu bệnh hay không. Đã có một tổng quan hệ thống kèm hướng dẫn thực hành đồng thuận cho đúng câu hỏi này, vì thực hành trước đó rất khác nhau giữa các nơi. Cấu trúc của quyết định là:
+Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào việc mẹ có khả năng lây tại thời điểm sinh hay không và trẻ có dấu hiệu bệnh hay không. Đã có một tổng quan hệ thống (systematic review) kèm hướng dẫn thực hành đồng thuận cho đúng câu hỏi này, vì thực hành trước đó rất khác nhau giữa các nơi. Cấu trúc của quyết định là:
 
 1. Mẹ có khả năng lây tại thời điểm sinh hoặc gần đó không?
 2. Trẻ có dấu hiệu nào của lao bẩm sinh hay lao chu sinh không?

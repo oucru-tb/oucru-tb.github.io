@@ -45,7 +45,7 @@ Phác đồ dài thường kéo dài tổng cộng 18 đến 20 tháng, và nhi�
 
 ### Nền bằng chứng thực sự là gì
 
-Không có thử nghiệm ngẫu nhiên so sánh các phác đồ dài cá thể hóa với nhau. Bằng chứng là phân tích gộp dữ liệu từng người bệnh (individual patient data meta-analysis) năm 2018 trên khoảng 12.000 người từ 25 quốc gia, và đó là nghiên cứu quan sát. Phân tích này thấy kết quả tốt hơn với fluoroquinolone thế hệ sau, linezolid, bedaquiline và clofazimine, và kết quả xấu hơn với thuốc tiêm kanamycin và capreomycin. Chính phân tích đó là lý do thuốc tiêm bị loại bỏ và nhóm A có hình dạng như hiện nay.
+Không có thử nghiệm ngẫu nhiên so sánh các phác đồ dài cá thể hóa với nhau. Bằng chứng là phân tích gộp (meta-analysis) dữ liệu từng người bệnh (individual patient data meta-analysis) năm 2018 trên khoảng 12.000 người từ 25 quốc gia, và đó là nghiên cứu quan sát. Phân tích này thấy kết quả tốt hơn với fluoroquinolone thế hệ sau, linezolid, bedaquiline và clofazimine, và kết quả xấu hơn với thuốc tiêm kanamycin và capreomycin. Chính phân tích đó là lý do thuốc tiêm bị loại bỏ và nhóm A có hình dạng như hiện nay.
 
 Dữ liệu quan sát không thể quyết định liều hay thời gian. Vì vậy các phác đồ này do hội đồng xây dựng và được theo dõi sát, và vì vậy việc đưa những người bệnh này vào thử nghiệm là quan trọng.
 

@@ -1,31 +1,100 @@
 # Endpoints and non-inferiority
 
-> [One-line idea that sticks]
+> The single most consequential design choice, and how it is misread.
 
 **Phase:** 14 Public health and research
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 14-06
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A trial's conclusion is only as good as what it counted. **The endpoint is the single most consequential design choice**, and in tuberculosis it is unusually difficult, for two reasons.
+
+The outcome takes months to years to appear, and the disease has no sharp boundary between present and absent.
+
 ## The concept
+
+### Non-inferiority, and why tuberculosis trials use it
+
+A **superiority** trial asks whether a new treatment is better. A **non-inferiority** trial asks whether it is not worse by more than a pre-specified amount, the **non-inferiority margin**.
+
+Most new tuberculosis regimens are tested for non-inferiority because the existing regimen already cures most patients. The gain being sought is shorter duration, better safety or fewer pills, not a higher cure rate (lesson 13-04).
+
+Three consequences follow, and they are where such trials are misread:
+
+- **The margin is a judgement, not a statistic.** A margin of 6.6 percentage points says that losing up to 6.6 points of efficacy is an acceptable price for whatever the new regimen offers. Whether it is acceptable is a value judgement that the confidence interval cannot settle.
+- **"Non-inferior" does not mean "equal".** The point estimate may be worse; the claim is only that the confidence interval excludes a difference larger than the margin.
+- **Sloppiness favours the new regimen.** In a superiority trial, poor follow-up and misclassification push the result towards no difference, which is conservative. In a non-inferiority trial, the same sloppiness pushes towards the conclusion the trial wants. This is why the laboratory quality clause of lesson 14-06 matters so much.
+
+### What counts as a case
+
+Vaccine efficacy trials traditionally use **bacteriologically confirmed symptomatic tuberculosis** as the primary endpoint, detected by symptom-triggered case finding ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X), [Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
+
+That creates a problem of scale. **The incidence of symptomatic tuberculosis is relatively low, which makes licensure trials large, long and expensive** ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X)). Symptom-triggered detection also **captures only a subset of bacteriologically confirmed disease and can miss cases occurring between scheduled visits or outside trial procedures**, which slows endpoint accrual and complicates interpretation ([Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
+
+New data suggest **bacteriologically confirmed asymptomatic tuberculosis may occur more frequently than symptomatic disease** ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X)). This is the subclinical disease of lesson 14-04 seen from inside a trial.
+
+If vaccines have efficacy against asymptomatic disease, then **including it in the primary endpoint would make licensure trials smaller or shorter** ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X)). The authors simulate endpoint accrual, summarise anonymous feedback from regulators and policymakers on what they would need to know to consider the proposal, and conclude that **research studies are needed before asymptomatic disease can be included**; if that work succeeds, vaccine development could become cheaper and faster ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X)).
+
+The careful framing is the point. Changing an endpoint changes what a licence means. A regulator has to be satisfied that preventing asymptomatic disease is a benefit worth licensing a vaccine for.
+
+### Symptom-agnostic screening
+
+The second route to the same problem is to keep the endpoint but change how cases are found. **Symptom-agnostic screening** detects cases regardless of symptoms, and is now feasible because of **near point-of-care molecular assays using sputum and non-sputum specimens, portable chest radiography with computer-aided detection, and digital tools for decentralised monitoring** ([Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)). A 2026 WHO policy recommending near point-of-care molecular diagnostics makes these approaches more relevant still ([Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
+
+A proposed framework integrates symptom-agnostic screening into vaccine efficacy trials, with a worked example using parameters from the placebo arm of the **M72/AS01E** phase 2b trial, illustrating the effect on endpoint detection and on the **case-verification burden** ([Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
+
+That last term names the cost. Screening everyone regardless of symptoms finds more candidate cases, each of which must be verified, so the trial trades statistical power against laboratory and clinical workload.
+
+### Biomarkers as endpoints, and why they are not ready
+
+The ideal would be a biomarker that predicts outcome in weeks instead of culture results at 18 months. A systematic review of **41 studies, 5,884 trial participants and 678 novel biomarkers** evaluated candidates against **WHO Target Product Profile** standards ([McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306)).
+
+| Finding | Detail |
+| --- | --- |
+| Biomarkers meeting the minimum WHO threshold for a **baseline patient stratification tool** (sensitivity 90%, specificity 70%) | **9**, including one for disease recurrence |
+| **On-treatment** biomarkers reaching WHO standards for long-term treatment outcomes | **None**, mainly because of biases in sampling strategies |
+
+Nine out of 678 reach a baseline stratification threshold, and nothing reaches the on-treatment standard. The review's conclusion is that evaluating and disseminating promising biomarkers is a priority, and that using the Target Product Profile standards lets researchers run effective validation studies and design better trials ([McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306)).
+
+The failure mode named, **biases in sampling strategies**, is worth remembering: the markers may be fine, and the studies measuring them at the wrong times in the wrong patients.
 
 ## See it in practice
 
+A regimen trial reports non-inferiority with a margin of 6.6 percentage points, and 12% of participants were lost to follow-up.
+
+The loss to follow-up is the problem, not the margin. In a non-inferiority trial, missing outcomes blur the difference between arms, which is exactly the direction that supports the non-inferiority claim. The analysis should show that the conclusion holds under plausible assumptions about the missing participants, and if it does not, the trial has not established non-inferiority.
+
 ## Take it away
+
+- Non-inferiority margins are value judgements, "non-inferior" does not mean "equal", and poor conduct biases such trials towards their desired conclusion.
+- Vaccine licensure trials use bacteriologically confirmed symptomatic disease, which is uncommon enough to make trials large, long and expensive.
+- Asymptomatic bacteriologically confirmed disease may be more frequent, and including it in the endpoint could shrink trials, but research and regulator agreement are needed first.
+- Symptom-agnostic screening, using near point-of-care molecular tests and computer-aided chest radiography, speeds endpoint accrual at the cost of case-verification burden.
+- Of 678 biomarkers in 41 studies, 9 met the WHO threshold for baseline stratification and none met it for on-treatment prediction of long-term outcome.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Non-inferiority margin", "back": "The pre-specified amount by which a new treatment may be worse and still be accepted. A value judgement, not a statistical quantity."},
+ {"front": "Why sloppiness favours the new arm", "back": "In a non-inferiority trial, loss to follow-up and misclassification blur the difference between arms, which is the direction supporting the non-inferiority claim."},
+ {"front": "Asymptomatic tuberculosis as an endpoint", "back": "Bacteriologically confirmed disease without symptoms, possibly more frequent than symptomatic disease. Including it could shrink licensure trials, pending research and regulator acceptance."},
+ {"front": "Symptom-agnostic screening", "back": "Finding cases regardless of symptoms, using near point-of-care molecular assays and portable chest radiography with computer-aided detection. Costs case-verification burden."},
+ {"front": "WHO Target Product Profile", "back": "Minimum performance standards for a tool. For baseline stratification, sensitivity 90% and specificity 70%: 9 of 678 biomarkers met it, and none met the on-treatment standard."}
+]
+```
 
 ## Further reading
+
+- White RG et al. Evidence required to evaluate the use of bacteriologically confirmed asymptomatic tuberculosis disease as a primary endpoint in prevention of tuberculosis disease vaccine licensure trials. *Lancet Respir Med* 2025. [PMID 40618773](https://pubmed.ncbi.nlm.nih.gov/40618773/) · [DOI](https://doi.org/10.1016/S2213-2600%2825%2900164-X)
+- Ruhwald M et al. Symptom-agnostic endpoints in tuberculosis vaccine efficacy trials. *Lancet Glob Health* 2026. [PMID 42822494](https://pubmed.ncbi.nlm.nih.gov/42822494/) · [DOI](https://doi.org/10.1016/j.langlo.2026.104079)
+- McClean MCW et al. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)

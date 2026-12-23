@@ -1,31 +1,97 @@
 # Reading a phylogenetic tree
 
-> [One-line idea that sticks]
+> A tree is a hypothesis drawn as a picture. Most of its parts are easy to misread.
 
 **Phase:** 06 Molecular epidemiology and transmission
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 06-03
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A paper shows a phylogenetic tree with your country's isolates in it. Everyone nods. Few readers could say what the branch lengths mean, what the numbers at the nodes are, or why the tree would look different if the authors had rooted it elsewhere.
+
+A tree is a hypothesis drawn as a picture. This lesson is about reading it as a hypothesis.
+
 ## The concept
+
+### The parts of a tree
+
+- **Tips** are the sequenced isolates.
+- **Internal nodes** are inferred common ancestors. Nobody sequenced them.
+- **Branch length** usually means **genetic distance**, the number of substitutions per site, unless the axis says time.
+- **The root** is where the tree is anchored, often using an outgroup such as *M. canettii* or a distant lineage.
+- **Topology** is the branching order, which is the part that carries the evolutionary claim.
+
+### Four rules for reading one
+
+**1. The vertical axis means nothing.** Tips can be rotated around any node without changing the tree. Two isolates drawn next to each other may be distant; only the path along branches counts.
+
+**2. Branch length is not time unless the tree says so.** A standard phylogram shows substitutions. A **time-scaled tree**, produced by a different kind of analysis, shows time, and the difference changes every interpretation.
+
+**3. Support values are not confidence in the whole tree.** Bootstrap values or posterior probabilities at a node say how often that split appeared when the data were resampled. A value of 95 at one node says nothing about a node elsewhere, and low support means the branching order there is not resolved.
+
+**4. Trees are only as good as their sampling.** A clade that looks like an outbreak may simply be the part of the population that was sequenced. Sampling fraction is the first thing to check, and sampling in high-burden settings is uneven.
+
+### Why TB trees behave well
+
+Two properties make *M. tuberculosis* unusually tractable:
+
+- **No recombination.** In organisms that recombine, different genes give different trees. Here the whole genome tells one story.
+- **A slow, fairly regular clock.** Substitutions accumulate at a low rate, which makes shallow branches short and interpretable.
+
+That is why a single tree can carry lineage assignment, outbreak structure and resistance evolution at once ([Sweeney 2025](https://doi.org/10.1371/journal.ppat.1012956)).
+
+### What recent sequencing has added
+
+Large-scale genome sequencing has added new phylogenetic lineages within the complex, a deeper understanding of host tropism among the animal-adapted lineages, and a clearer picture of the evolutionary dynamics of antimicrobial resistance and transmission ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). A tree drawn ten years ago may be missing branches that are now described.
+
+### Trees of what
+
+The same isolates give different trees depending on what is compared:
+
+| Input | Shows |
+| --- | --- |
+| Core genome SNPs | the standard choice: positions present in all isolates, repetitive regions masked |
+| Whole genome including accessory regions | more data, more alignment artefacts |
+| A single gene | usually too little signal, and prone to selection |
+
+**Resistance genes should be excluded from the alignment used to build a transmission tree.** They are under strong selection, so similarity at those positions reflects shared drug pressure rather than shared ancestry, and including them pulls unrelated resistant strains together.
 
 ## See it in practice
 
+A manuscript shows a tree in which 12 isolates from one district form a clade with 100% bootstrap support, and concludes there is an ongoing outbreak.
+
+Questions to ask before accepting that. What fraction of district cases were sequenced; a clade of 12 out of 20 sequenced from 400 cases means something different from 12 out of 400. What are the pairwise SNP distances within the clade; high support for a clade says the grouping is robust, not that the isolates are closely related. Were resistance genes masked. And is the tree time-scaled; if not, nothing in it dates the transmission.
+
 ## Take it away
+
+- A tree is a hypothesis: tips are isolates, internal nodes are inferred ancestors, topology carries the claim.
+- Vertical position and tip order mean nothing; only paths along branches do.
+- Branch length is substitutions unless the tree is explicitly time-scaled.
+- Support values apply to one node at a time and say nothing about relatedness.
+- Exclude resistance genes from transmission trees, and always ask what fraction of cases was sampled.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Topology", "back": "The branching order of a tree. This is the part that carries the evolutionary claim; rotating tips around a node changes nothing."},
+ {"front": "Branch length", "back": "Usually genetic distance in substitutions per site. It means time only in a tree explicitly described as time-scaled."},
+ {"front": "Bootstrap support", "back": "How often a particular split appeared when the data were resampled. It applies to one node and is not a measure of relatedness."},
+ {"front": "Core genome", "back": "The positions present in all isolates compared, with repetitive regions masked. The standard input for a TB phylogeny."},
+ {"front": "Sampling fraction", "back": "The proportion of cases in a population that were sequenced. A clade can only be interpreted against it."}
+]
+```
 
 ## Further reading
+
+- Goig GA et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
+- Sweeney MI et al. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. *PLoS Pathog* 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/) · [DOI](https://doi.org/10.1371/journal.ppat.1012956)

@@ -1,4 +1,109 @@
 {
-  "lesson": "06-01",
-  "questions": []
+ "lesson": "06-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does spoligotyping measure?",
+    "vi": "Spoligotyping đo điều gì?"
+   },
+   "options": {
+    "en": [
+     "Copy number of IS6110",
+     "Presence or absence of 43 spacers in the direct repeat locus",
+     "Repeat counts at 24 loci",
+     "Whole-genome SNPs"
+    ],
+    "vi": [
+     "Số bản sao của IS6110",
+     "Sự có mặt hay vắng mặt của 43 đoạn đệm trong vùng lặp trực tiếp",
+     "Số đoạn lặp tại 24 locus",
+     "SNP trên toàn bộ hệ gen"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The result is a 43-bit pattern, easy to share but low resolution: it identifies families such as Beijing.",
+    "vi": "Kết quả là một chuỗi 43 bit, dễ chia sẻ nhưng độ phân giải thấp: chỉ xác định các họ chủng như Beijing."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Fourteen patients share an identical 24-locus MIRU-VNTR pattern. What can be concluded?",
+    "vi": "Mười bốn người bệnh có cùng kiểu MIRU-VNTR ở 24 locus. Có thể kết luận gì?"
+   },
+   "options": {
+    "en": [
+     "This proves an outbreak",
+     "It is consistent with an outbreak but convergence means it is not proof",
+     "The strains are definitely unrelated",
+     "The typing failed"
+    ],
+    "vi": [
+     "Điều này chứng minh có một ổ dịch",
+     "Kết quả phù hợp với một ổ dịch nhưng hiện tượng hội tụ khiến nó không phải bằng chứng",
+     "Các chủng chắc chắn không liên quan",
+     "Việc định type đã thất bại"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sequencing the stored isolates would settle it. Without that, the finding is a hypothesis.",
+    "vi": "Giải trình tự các chủng đã lưu sẽ giải quyết được. Nếu không, phát hiện này chỉ là một giả thuyết."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is IS6110 RFLP little used now?",
+    "vi": "Vì sao IS6110 RFLP hiện ít được dùng?"
+   },
+   "options": {
+    "en": [
+     "It is too sensitive",
+     "It needs much DNA from pure culture, takes weeks, and the patterns are hard to compare between laboratories",
+     "It cannot distinguish lineages",
+     "It requires sequencing"
+    ],
+    "vi": [
+     "Vì quá nhạy",
+     "Vì cần nhiều ADN từ mẫu nuôi cấy thuần, mất nhiều tuần, và kiểu vạch khó so sánh giữa các phòng xét nghiệm",
+     "Vì không phân biệt được các dòng",
+     "Vì đòi hỏi phải giải trình tự"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It also discriminates poorly among strains with few IS6110 copies.",
+    "vi": "Phương pháp này cũng phân biệt kém giữa các chủng có ít bản sao IS6110."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why do names such as Beijing and Haarlem persist?",
+    "vi": "Vì sao những tên như Beijing và Haarlem vẫn tồn tại?"
+   },
+   "options": {
+    "en": [
+     "They are genomic lineage names",
+     "They come from spoligotype databases and remain in use even where genomic classification differs",
+     "They describe drug resistance patterns",
+     "They are WHO designations"
+    ],
+    "vi": [
+     "Vì đó là tên các dòng theo hệ gen",
+     "Vì chúng đến từ cơ sở dữ liệu spoligotype và vẫn được dùng kể cả khi cách phân loại theo hệ gen khác đi",
+     "Vì chúng mô tả kiểu kháng thuốc",
+     "Vì đó là tên gọi do WHO quy định"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Beijing is a spoligotype family first. Mapping it onto lineage 2 is a later, separate step.",
+    "vi": "Beijing trước hết là tên một họ spoligotype. Việc đối chiếu nó với dòng 2 là một bước riêng, xuất hiện sau."
+   }
+  }
+ ]
 }

@@ -29,7 +29,7 @@ Một xét nghiệm sàng lọc được phép thiếu chính xác, vì sau nó 
 
 ### Bệnh cận lâm sàng là lý do sàng lọc triệu chứng bỏ sót người bệnh
 
-Sàng lọc triệu chứng dựa trên giả định rằng người mắc lao có khả năng lây thì sẽ ho. Một phân tích gộp dữ liệu từng người bệnh từ các điều tra tỷ lệ hiện mắc ước tính rằng **một phần đáng kể sự lây truyền đến từ những người không khai báo triệu chứng**. Vì vậy sàng lọc chỉ bằng triệu chứng có một trần mà nó không vượt qua được.
+Sàng lọc triệu chứng dựa trên giả định rằng người mắc lao có khả năng lây thì sẽ ho. Một phân tích gộp (meta-analysis) dữ liệu từng người bệnh từ các điều tra tỷ lệ hiện mắc ước tính rằng **một phần đáng kể sự lây truyền đến từ những người không khai báo triệu chứng**. Vì vậy sàng lọc chỉ bằng triệu chứng có một trần mà nó không vượt qua được.
 
 Đây là thay đổi quan trọng nhất gần đây trong cách người ta nghĩ về sàng lọc: bệnh và triệu chứng không phải là một.
 

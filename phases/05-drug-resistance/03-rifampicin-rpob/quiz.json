@@ -1,4 +1,109 @@
 {
-  "lesson": "05-03",
-  "questions": []
+ "lesson": "05-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Where do almost all rifampicin-resistance mutations lie?",
+    "vi": "Gần như toàn bộ đột biến kháng rifampicin nằm ở đâu?"
+   },
+   "options": {
+    "en": [
+     "Throughout rpoB",
+     "In an 81 base-pair region of rpoB called the RRDR",
+     "In katG",
+     "In the promoter of rpoB"
+    ],
+    "vi": [
+     "Rải khắp gen rpoB",
+     "Trong vùng 81 cặp base của rpoB gọi là RRDR",
+     "Trong gen katG",
+     "Trong vùng khởi động của rpoB"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Codons 426 to 452 in M. tuberculosis numbering, with S450L the commonest.",
+    "vi": "Các codon 426 đến 452 theo cách đánh số của M. tuberculosis, trong đó S450L phổ biến nhất."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "An isolate carries rpoB I491F. What will Xpert MTB/RIF report?",
+    "vi": "Một chủng mang đột biến rpoB I491F. Xpert MTB/RIF sẽ báo kết quả gì?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin resistant",
+     "Rifampicin susceptible, because I491F lies outside the region the assay examines",
+     "Invalid result",
+     "Indeterminate"
+    ],
+    "vi": [
+     "Kháng rifampicin",
+     "Nhạy rifampicin, vì I491F nằm ngoài vùng mà xét nghiệm khảo sát",
+     "Kết quả không hợp lệ",
+     "Kết quả không xác định"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This false-susceptible result has driven documented outbreaks in parts of southern Africa. Sequencing the whole gene avoids it.",
+    "vi": "Kết quả nhạy thuốc giả này đã gây ra những ổ dịch được ghi nhận ở một số vùng Nam Phi. Giải trình tự toàn bộ gen giúp tránh tình huống này."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "S450L and S531L refer to…",
+    "vi": "S450L và S531L chỉ…"
+   },
+   "options": {
+    "en": [
+     "Two different mutations",
+     "The same mutation in M. tuberculosis and E. coli numbering",
+     "A mutation in rpoB and one in katG",
+     "Two codons of the same gene"
+    ],
+    "vi": [
+     "Hai đột biến khác nhau",
+     "Cùng một đột biến theo cách đánh số của M. tuberculosis và của E. coli",
+     "Một đột biến ở rpoB và một ở katG",
+     "Hai codon của cùng một gen"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Older literature uses E. coli numbering. Check which system a paper or report is using before comparing.",
+    "vi": "Y văn cũ dùng cách đánh số của E. coli. Cần kiểm tra bài báo hoặc phiếu kết quả dùng hệ nào trước khi so sánh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why is rifampicin resistance used as a proxy for multidrug resistance?",
+    "vi": "Vì sao kháng rifampicin được dùng làm chỉ dấu thay cho lao đa kháng (MDR-TB)?"
+   },
+   "options": {
+    "en": [
+     "rpoB mutations also cause isoniazid resistance",
+     "Rifampicin resistance almost always arises after isoniazid resistance is already present",
+     "Rifampicin and isoniazid share a target",
+     "WHO has no test for isoniazid"
+    ],
+    "vi": [
+     "Đột biến rpoB cũng gây kháng isoniazid",
+     "Kháng rifampicin gần như luôn xuất hiện khi đã có sẵn kháng isoniazid",
+     "Rifampicin và isoniazid có chung đích tác động",
+     "WHO không có xét nghiệm cho isoniazid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It is an epidemiological observation, not a genetic link. The two genes are unrelated.",
+    "vi": "Đây là một quan sát dịch tễ học, không phải mối liên hệ di truyền. Hai gen này không liên quan đến nhau."
+   }
+  }
+ ]
 }

@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Một người trẻ có tràn dịch màng phổi một bên, sốt và sụt cân. Ở nơi tỷ lệ mắc cao, đây là lao cho đến khi chứng minh được điều ngược lại, vậy mà dịch màng phổi lại âm tính với nuôi cấy (nuôi cấy) trong đa số trường hợp, và Xpert riêng trên dịch bỏ sót phần lớn ca bệnh. Người bệnh được điều trị dựa trên lâm sàng, và một số trong đó thực ra bị lymphoma hoặc mủ màng phổi.
+Một người trẻ có tràn dịch màng phổi một bên, sốt và sụt cân. Ở nơi tỷ lệ mắc cao, đây là lao cho đến khi chứng minh được điều ngược lại, vậy mà dịch màng phổi lại âm tính với nuôi cấy trong đa số trường hợp, và Xpert riêng trên dịch bỏ sót phần lớn ca bệnh. Người bệnh được điều trị dựa trên lâm sàng, và một số trong đó thực ra bị lymphoma hoặc mủ màng phổi.
 
 Lao màng ngoài tim có cùng vấn đề nhưng gay gắt hơn: dịch cũng ít giá trị như vậy, mà người bệnh có thể tử vong vì chèn ép tim hoặc tàn tật vì co thắt màng ngoài tim.
 
@@ -34,7 +34,7 @@ Chỉ một sự thật đó đã giải thích mọi điều tiếp theo: **hã
 | Adenosine deaminase (ADA) trong dịch | Công cụ hỗ trợ khẳng định hoặc loại trừ hữu ích với dịch tiết ưu thế lympho ở vùng tỷ lệ mắc cao |
 | Đờm (kể cả khi không ho) | Vẫn nên gửi; một tỷ lệ cho kết quả dương tính |
 
-Dịch điển hình: **dịch tiết ưu thế lympho**, protein cao, glucose thay đổi, và ADA tăng. ADA đã được nghiên cứu trong nhiều phân tích gộp, với độ nhạy và độ đặc hiệu tốt ở những quần thể mà lao là nguyên nhân chính của dịch tiết tăng lympho; hiệu năng của nó giảm ở nơi mủ màng phổi, bệnh thấp khớp hay lymphoma phổ biến, vì các bệnh này cũng làm tăng ADA.
+Dịch điển hình: **dịch tiết ưu thế lympho**, protein cao, glucose thay đổi, và ADA tăng. ADA đã được nghiên cứu trong nhiều phân tích gộp (meta-analysis), với độ nhạy và độ đặc hiệu tốt ở những quần thể mà lao là nguyên nhân chính của dịch tiết tăng lympho; hiệu năng của nó giảm ở nơi mủ màng phổi, bệnh thấp khớp hay lymphoma phổ biến, vì các bệnh này cũng làm tăng ADA.
 
 Một trình tự thực hành: lấy dịch để đếm tế bào, định lượng protein, ADA, Xpert và nuôi cấy; **sinh thiết màng phổi ngay trong cùng lần thủ thuật** ở nơi làm được; gửi đờm ngay cả khi người bệnh không ho.
 

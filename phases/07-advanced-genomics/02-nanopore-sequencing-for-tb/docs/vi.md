@@ -1,31 +1,104 @@
-# Giải trình tự nanopore cho lao
+# Giải trình tự nanopore trong bệnh lao
 
-> [Một câu ý chính dễ nhớ]
+> Một máy giải trình tự nhỏ, rẻ, rất tốt cho một số câu hỏi và chưa đủ cho những câu hỏi khác.
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 07-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Máy giải trình tự nanopore nhỏ gọn, giá mua rẻ, và cho dữ liệu ngay trong lúc chạy mẫu thay vì phải chờ hết mẻ. Điều đó khiến nó hấp dẫn với một phòng xét nghiệm lao quốc gia chưa đủ cơ sở để đầu tư một máy Illumina.
+
+Câu hỏi là kỹ thuật này đủ tốt cho việc gì.
+
 ## Khái niệm
+
+### Nanopore khác ở chỗ nào
+
+Phân tử DNA đi qua một lỗ protein và thay đổi dòng ion được đọc thành trình tự. Có ba hệ quả:
+
+| Đặc điểm | Hệ quả |
+| --- | --- |
+| Đoạn đọc dài | Vượt qua được vùng lặp và biến thể cấu trúc mà đoạn đọc ngắn không giải được |
+| Dữ liệu ra theo thời gian thực | Có thể dừng mẻ chạy khi đã đủ độ phủ |
+| Sai số trên mỗi base cao hơn | Ảnh hưởng nhiều nhất ở vùng đồng trùng hợp và với biến thể tần suất thấp |
+
+Các thiết bị khác nhau về quy mô: MinION là loại xách tay, GridION đặt bàn, PromethION là nền tảng công suất cao, Flongle là ô chạy nhỏ dùng một lần.
+
+### Hai công dụng rất khác nhau
+
+Một bài tổng quan về nanopore trong chẩn đoán mycobacteria, dựa trên 35 tài liệu với tìm kiếm cập nhật đến tháng 4 năm 2026, phân biệt rõ hai công dụng ([Wang 2026](https://doi.org/10.3390/diagnostics16121850)):
+
+- **Giải trình tự hệ gen quần thể** đọc mọi thứ có trong mẫu. Công dụng rõ nhất là phát hiện tác nhân trên diện rộng và gỡ bí chẩn đoán trong những bệnh cảnh tại phổi và ngoài phổi chưa rõ, nhất là khi xét nghiệm hàng đầu âm tính, bất đồng kết quả, hiệu suất thấp, hoặc khi nghi đồng nhiễm.
+- **Giải trình tự có đích** đọc một bộ panel đã xác định. Kỹ thuật này phù hợp hơn với quy trình khẳng định lao và xác định kháng thuốc đã định sẵn, vì các vùng cố định cho phép diễn giải thống nhất hơn.
+
+Mức phù hợp với phương pháp tham chiếu **cao nhất ở các đích rifampicin và isoniazid**. Với mycobacteria không lao, bằng chứng mạnh hơn ở khâu phát hiện và định danh loài so với khâu quyết định vi khuẩn đó có đang gây bệnh hay không, mà đó mới là câu hỏi lâm sàng quan trọng trong tình huống này.
+
+### Chính xác đến đâu, theo từng thiết bị
+
+Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) khác đưa vào 32 nghiên cứu: 13 chỉ về phát hiện, 15 chỉ về nhạy cảm thuốc, 4 về cả hai. Không nghiên cứu nào dùng Flongle hay PromethION. Các nghiên cứu về phát hiện đều dùng GridION, các nghiên cứu về nhạy cảm thuốc đều dùng MinION ([Carandang 2025](https://doi.org/10.1038/s41598-025-90089-x)).
+
+| Chỉ số | GridION, phát hiện M. tuberculosis |
+| --- | --- |
+| Độ nhạy | 88,61% (KTC 95% 83,81 đến 92,12) |
+| Độ đặc hiệu | 93,18% (85,32 đến 96,98) |
+| Giá trị tiên đoán dương | 94,71% (89,99 đến 97,27) |
+| Giá trị tiên đoán âm | 84,33% (72,02 đến 91,84) |
+| Diện tích dưới đường cong | 0,932 |
+
+Về nhạy cảm thuốc, MinION cho kết quả tốt với **pyrazinamide và rifampicin** và **kém hơn với isoniazid và ethambutol**. Nghiên cứu về bedaquiline, pretomanid và linezolid còn thiếu, cũng là khoảng trống chung của giải trình tự có đích.
+
+Hai lưu ý của nhóm tác giả đáng mang theo: các phân tích phân nhóm và phân tích độ nhạy cần được diễn giải thận trọng vì số nghiên cứu ít và phân bố không đều, và giá trị tiên đoán âm 84% nghĩa là một kết quả nanopore âm tính không loại trừ được lao ở người bệnh có bệnh cảnh lâm sàng thuyết phục.
+
+### Những hạn chế mà phòng xét nghiệm gặp phải
+
+Bài tổng quan về chẩn đoán liệt kê những gì thực sự trục trặc khi triển khai: dao động ở khâu trước phân tích, kiểm soát ngoại nhiễm, nền DNA của người gây nhiễu tín hiệu, tin sinh học không thống nhất, và nhân lực hạn chế. Nền DNA của người là vấn đề riêng của hướng giải trình tự hệ gen quần thể trên đờm, nơi DNA người có thể nhiều hơn DNA vi khuẩn lao hàng nghìn lần.
+
+### Chọn hướng nào
+
+| Câu hỏi | Hướng xử lý |
+| --- | --- |
+| Có phải lao không, và có kháng thuốc không? | Có đích, báo cáo theo danh mục đột biến |
+| Xét nghiệm hàng đầu âm tính, người bệnh vẫn nặng | Hệ gen quần thể, để gỡ bí chẩn đoán |
+| Mycobacteria này là loài nào? | Cả hai đều được; bằng chứng tốt cho định danh |
+| Mycobacteria không lao này có gây bệnh không? | Giải trình tự không trả lời được câu này |
 
 ## Trong thực tế
 
+Một phòng xét nghiệm mua MinION để thay thế kháng sinh đồ nuôi cấy cho mọi loại thuốc.
+
+Như vậy là đi xa hơn những gì bằng chứng cho phép. Thiết bị cho kết quả tốt với rifampicin và pyrazinamide, kém hơn với isoniazid và ethambutol, và gần như chưa có dữ liệu với bedaquiline, pretomanid hay linezolid. Một kế hoạch có cơ sở là trả kết quả cho những thuốc có mức phù hợp tốt, đánh dấu phần còn lại là cần khẳng định, và giữ một đường kháng sinh đồ kiểu hình cho những thuốc mà phác đồ thực sự dựa vào.
+
 ## Ý chính
+
+- Nanopore cho đoạn đọc dài và dữ liệu theo thời gian thực với giá mua thấp, đổi lại sai số trên mỗi base cao hơn các nền tảng đoạn đọc ngắn.
+- Nanopore hệ gen quần thể dùng để gỡ bí chẩn đoán khi xét nghiệm hàng đầu thất bại; nanopore có đích dùng để khẳng định lao và xác định kháng thuốc, nơi vùng gen cố định cho phép diễn giải thống nhất.
+- Mức phù hợp cao nhất ở các đích rifampicin và isoniazid; với mycobacteria không lao, kỹ thuật hỗ trợ định danh chứ không khẳng định được là có bệnh.
+- GridION phát hiện M. tuberculosis với độ nhạy 88,61% và độ đặc hiệu 93,18%; MinION tốt với pyrazinamide và rifampicin, kém hơn với isoniazid và ethambutol.
+- Việc triển khai thất bại ở khâu trước phân tích, ngoại nhiễm, nền DNA của người, tin sinh học không thống nhất và nhân lực, chứ không phải ở máy giải trình tự.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Giải trình tự nanopore", "back": "Đọc DNA từ thay đổi dòng ion khi phân tử đi qua một lỗ protein. Cho đoạn đọc dài và dữ liệu theo thời gian thực với sai số trên mỗi base cao hơn."},
+ {"front": "Giải trình tự hệ gen quần thể", "back": "Giải trình tự mọi thứ có trong mẫu. Dùng để gỡ bí chẩn đoán khi xét nghiệm hàng đầu âm tính, bất đồng, hiệu suất thấp, hoặc khi nghi đồng nhiễm."},
+ {"front": "Nền DNA của người", "back": "DNA người lấn át tín hiệu của tác nhân gây bệnh trong mẫu lâm sàng. Là trở ngại chính khi giải trình tự hệ gen quần thể từ đờm."},
+ {"front": "Giá trị tiên đoán âm", "back": "Xác suất một kết quả âm tính là âm thật. Ở mức 84% với phát hiện bằng nanopore, kết quả âm không loại trừ được lao khi bệnh cảnh lâm sàng thuyết phục."},
+ {"front": "Quy mô ô chạy", "back": "Flongle, MinION, GridION và PromethION khác nhau về công suất. Bằng chứng đã công bố về lao chỉ đến từ MinION và GridION."}
+]
+```
 
 ## Đọc thêm
+
+- Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850)
+- Carandang THDC và cộng sự. Diagnostic accuracy of nanopore sequencing for detecting Mycobacterium tuberculosis and drug-resistant strains: a systematic review and meta-analysis. *Sci Rep* 2025 (đính chính: Sci Rep. 2025 May 26;15(1):18418). [PMID 40185766](https://pubmed.ncbi.nlm.nih.gov/40185766/) · [DOI](https://doi.org/10.1038/s41598-025-90089-x)

@@ -1,31 +1,97 @@
 # MICs and critical concentrations
 
-> [One-line idea that sticks]
+> Resistance is a comparison between two numbers, and the report usually shows neither.
 
 **Phase:** 05 Drug resistance: mechanisms to prediction
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Bench
+**Prerequisites:** 05-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A laboratory reports "rifampicin resistant" and another reports "minimum inhibitory concentration 0.5 µg/mL". The second is more informative, and both come from the same bacteria.
+
+Resistance is not a property an organism has or lacks. It is a comparison between how much drug it takes to stop the organism and how much drug the patient can safely receive. The numbers behind that comparison are what this lesson is about.
+
 ## The concept
+
+### Minimum inhibitory concentration
+
+The **minimum inhibitory concentration (MIC)** is the lowest drug concentration that prevents visible growth under defined conditions. It is a continuous measurement, usually reported on a doubling dilution series: 0.125, 0.25, 0.5, 1, 2, 4 µg/mL.
+
+Two consequences follow from the doubling series. There is no such thing as an MIC of 0.3 µg/mL; the value is whichever tested concentration first prevented growth. And a one-step difference between two runs is within normal measurement variation, which is why single MIC values are read with care.
+
+### Three cut-off values that are often confused
+
+| Term | What it is based on | What it answers |
+| --- | --- | --- |
+| **Epidemiological cut-off (ECOFF)** | the MIC distribution of wild-type strains | is this strain wild type, or has it changed? |
+| **Critical concentration** | the concentration used in the standard test to separate susceptible from resistant | what does the routine assay call it? |
+| **Clinical breakpoint** | the MIC above which treatment at the usual dose is likely to fail | will this drug work in this patient? |
+
+The three can coincide, and often do, but they answer different questions. A strain just above the ECOFF has a genuine change from wild type, which may or may not matter clinically. **Borderline resistance** means exactly this: above wild type, below or around the critical concentration.
+
+For new drugs, ECOFFs are often all that exist, because there are not yet enough treated patients to define a clinical breakpoint.
+
+### Why categorical reporting loses information
+
+"Resistant" collapses a continuous measurement into one of two labels. Three things are lost:
+
+- **How far above the cut-off.** An MIC one dilution above is a different proposition from one eight dilutions above.
+- **Whether a higher dose might work.** High-dose isoniazid for *inhA* promoter mutants, and high-dose moxifloxacin for low-level *gyrA* substitutions, both depend on knowing the MIC.
+- **Trend within a patient.** A rise from 0.25 to 2 µg/mL over months is a signal even if both values are called susceptible.
+
+### How well do MIC methods perform
+
+A diagnostic accuracy meta-analysis of the Sensititre MYCOTB plate, which measures MICs for many drugs at once, pooled 14 studies and 1,728 isolates ([Daniel Raj 2026](https://doi.org/10.1128/jcm.00813-26)):
+
+| Drug | Sensitivity | Specificity |
+| --- | --- | --- |
+| Rifampicin | 0.976 (95% CI 0.94 to 0.99) | 0.958 (95% CI 0.84 to 0.98) |
+| Isoniazid | 0.977 (95% CI 0.95 to 0.99) | 0.957 (95% CI 0.83 to 0.99) |
+
+Amikacin, kanamycin and ofloxacin showed good accuracy with specificity above 0.98. Ethambutol, streptomycin, ethionamide and rifabutin were moderate. **Cycloserine, moxifloxacin and para-aminosalicylic acid performed inconsistently** despite excellent specificity above 0.97; after sensitivity analysis, pooled sensitivity was 0.801 for moxifloxacin and 0.76 for para-aminosalicylic acid, while **cycloserine remained at 0.436** (95% CI 0.190 to 0.725). Heterogeneity persisted.
+
+Read that last row carefully. A test that detects fewer than half of truly resistant isolates is not a test you can rely on to exclude cycloserine resistance.
+
+### Why new drugs have no test
+
+Drug susceptibility testing has historically been developed years after a drug reaches patients. A framework paper argues for building susceptibility testing into drug development itself, with early-stage resistance profiling and ECOFFs defined before wide rollout, and for structured partnerships between drug developers, diagnostic manufacturers, regulators, funders and policymakers ([Saluzzo 2026](https://doi.org/10.1016/S1473-3099%2825%2900547-X)). The gap this closes is the one seen with bedaquiline: resistance emerging in programmes before any routine test existed to detect it.
 
 ## See it in practice
 
+Two isolates are both reported "moxifloxacin resistant" by a critical-concentration method. Sequencing shows one carries *gyrA* A90V and the other D94G. MIC testing gives 1 µg/mL and 8 µg/mL.
+
+The first may still respond to high-dose moxifloxacin; the second will not. The categorical report made them look identical. This is the practical case for reporting the number alongside the label, and for reading the pooled sensitivity of 0.801 for moxifloxacin on the MIC plate as a reason to interpret a susceptible result there with caution.
+
 ## Take it away
+
+- MIC is a continuous measurement on a doubling series; one dilution of difference is within normal variation.
+- ECOFF, critical concentration and clinical breakpoint answer different questions and should not be used interchangeably.
+- Borderline resistance means above wild type but near the critical concentration, which is where phenotypic and genotypic results disagree most.
+- The Sensititre MYCOTB plate performs well for rifampicin and isoniazid (sensitivity about 0.98) but poorly for cycloserine (pooled sensitivity 0.436).
+- New drugs reach patients before susceptibility tests exist; building test development into drug development is the proposed fix.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Minimum inhibitory concentration", "back": "The lowest drug concentration preventing visible growth under defined conditions. Measured on a doubling dilution series, so one step of difference is within normal variation."},
+ {"front": "ECOFF", "back": "Epidemiological cut-off: the upper limit of the wild-type MIC distribution. It says whether a strain has changed from wild type, not whether treatment will fail."},
+ {"front": "Critical concentration", "back": "The single drug concentration used in a standard susceptibility test to separate susceptible from resistant."},
+ {"front": "Clinical breakpoint", "back": "The MIC above which treatment at the usual dose is likely to fail. Requires outcome data, which new drugs do not yet have."},
+ {"front": "Borderline resistance", "back": "An MIC above wild type but at or near the critical concentration. The zone where phenotypic and genotypic results disagree most often."}
+]
+```
 
 ## Further reading
+
+- D DR et al. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26)
+- Saluzzo F et al. Future-proofing tuberculosis therapy: framework for concurrent drug and resistance testing development. *Lancet Infect Dis* 2026. [PMID 42223242](https://pubmed.ncbi.nlm.nih.gov/42223242/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900547-X)

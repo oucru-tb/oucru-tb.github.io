@@ -1,4 +1,109 @@
 {
-  "lesson": "07-04",
-  "questions": []
+ "lesson": "07-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Pooled sensitivity was 0.920 for rule-based, 0.899 for machine learning and 0.951 for hybrid tools. What follows?",
+    "vi": "Độ nhạy gộp là 0,920 với công cụ dựa trên quy tắc, 0,899 với học máy và 0,951 với công cụ lai. Điều gì rút ra?"
+   },
+   "options": {
+    "en": [
+     "Machine learning clearly outperforms catalogues",
+     "Machine learning has not clearly beaten curated rules for first-line drugs, and hybrids look most promising",
+     "Rule-based tools should be abandoned",
+     "The comparison proves hybrids are best"
+    ],
+    "vi": [
+     "Học máy rõ ràng vượt trội so với danh mục đột biến",
+     "Học máy chưa rõ ràng vượt qua quy tắc biên soạn với thuốc hàng một, và công cụ lai có vẻ hứa hẹn nhất",
+     "Nên bỏ hẳn công cụ dựa trên quy tắc",
+     "So sánh này chứng minh công cụ lai là tốt nhất"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The comparison rested on only seven tool-level analyses, so it is exploratory rather than settled.",
+    "vi": "So sánh chỉ dựa trên bảy phân tích ở cấp công cụ, nên mang tính thăm dò chứ chưa phải kết luận."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which drug remains hardest to predict from the genome?",
+    "vi": "Thuốc nào vẫn khó dự đoán nhất từ hệ gen?"
+   },
+   "options": {
+    "en": [
+     "Rifampicin",
+     "Isoniazid",
+     "Pyrazinamide, with sensitivity ranging from 56% to 98% across models",
+     "Ethambutol"
+    ],
+    "vi": [
+     "Rifampicin",
+     "Isoniazid",
+     "Pyrazinamide, với độ nhạy dao động từ 56% đến 98% giữa các mô hình",
+     "Ethambutol"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Pooled sensitivity for pyrazinamide across tools was also the lowest, at 0.860.",
+    "vi": "Độ nhạy gộp cho pyrazinamide qua các công cụ cũng thấp nhất, ở mức 0,860."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Meta-regression found rifampicin resistance prevalence was the dominant predictor of decreased specificity. What does that mean?",
+    "vi": "Hồi quy gộp cho thấy tỷ lệ kháng rifampicin là yếu tố dự báo chính của việc giảm độ đặc hiệu. Điều đó nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "The tools are faulty",
+     "The same tool performs differently depending on the setting it is used in, so published accuracy does not automatically transfer",
+     "Rifampicin should not be tested",
+     "Specificity does not matter"
+    ],
+    "vi": [
+     "Các công cụ bị lỗi",
+     "Cùng một công cụ cho kết quả khác nhau tùy bối cảnh sử dụng, nên độ chính xác đã công bố không tự động chuyển sang được",
+     "Không nên xét nghiệm rifampicin",
+     "Độ đặc hiệu không quan trọng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A referral centre with high resistance prevalence and a low-prevalence community setting are not the same validation environment.",
+    "vi": "Một cơ sở tuyến cuối có tỷ lệ kháng thuốc cao và một cơ sở cộng đồng tỷ lệ thấp không phải cùng một môi trường thẩm định."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A model reports 99% accuracy on a held-out split of its own training data. What has it shown about clinical use?",
+    "vi": "Một mô hình báo cáo độ chính xác 99% trên phần dữ liệu tách ra từ chính bộ huấn luyện của nó. Nó đã chứng minh được gì về khả năng dùng trên lâm sàng?"
+   },
+   "options": {
+    "en": [
+     "That it is ready for deployment",
+     "Almost nothing; external validation, benchmarking against clinical tools and prospective validation are still required",
+     "That the catalogue is obsolete",
+     "That the drug is easy to predict"
+    ],
+    "vi": [
+     "Rằng mô hình đã sẵn sàng triển khai",
+     "Gần như chưa chứng minh được gì; vẫn cần thẩm định ngoại, so sánh với công cụ lâm sàng và thẩm định tiến cứu",
+     "Rằng danh mục đột biến đã lỗi thời",
+     "Rằng thuốc đó dễ dự đoán"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The review also calls for formal risk-of-bias assessment and pre-registered protocols, which most studies lacked.",
+    "vi": "Bài tổng quan còn yêu cầu đánh giá nguy cơ sai lệch chính thức và đề cương đăng ký trước, mà phần lớn nghiên cứu không có."
+   }
+  }
+ ]
 }

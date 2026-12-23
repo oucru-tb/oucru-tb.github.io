@@ -1,4 +1,109 @@
 {
-  "lesson": "14-09",
-  "questions": []
+ "lesson": "14-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does the compartmental versus agent-based distinction matter especially for tuberculosis?",
+    "vi": "Vì sao sự phân biệt giữa mô hình ngăn và mô hình tác nhân lại đặc biệt quan trọng với bệnh lao?"
+   },
+   "options": {
+    "en": [
+     "Tuberculosis spreads randomly",
+     "Transmission is concentrated in households, workplaces, prisons and specific neighbourhoods, so random mixing misestimates targeted interventions",
+     "Agent-based models are always wrong",
+     "Compartmental models cannot include treatment"
+    ],
+    "vi": [
+     "Vì bệnh lao lây một cách ngẫu nhiên",
+     "Vì lây truyền tập trung ở hộ gia đình, nơi làm việc, trại giam và một số khu dân cư, nên giả định tiếp xúc ngẫu nhiên sẽ ước tính sai các can thiệp có nhắm mục tiêu",
+     "Vì mô hình tác nhân luôn sai",
+     "Vì mô hình ngăn không đưa được điều trị vào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The structure of mixing is what determines the effect of a targeted intervention.",
+    "vi": "Cấu trúc tiếp xúc chính là thứ quyết định tác động của một can thiệp có nhắm mục tiêu."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What was the most striking gap in the review of 26 agent-based models?",
+    "vi": "Khoảng trống đáng chú ý nhất trong tổng quan 26 mô hình tác nhân là gì?"
+   },
+   "options": {
+    "en": [
+     "None used household structure",
+     "Only one reported validating tuned parameters against an independent dataset",
+     "None were published",
+     "All lacked code"
+    ],
+    "vi": [
+     "Không mô hình nào dùng cấu trúc hộ gia đình",
+     "Chỉ một mô hình báo cáo có thẩm định các tham số đã hiệu chỉnh trên bộ số liệu độc lập",
+     "Không mô hình nào được công bố",
+     "Tất cả đều thiếu mã nguồn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A model calibrated to data and never tested on other data has been fitted, not validated.",
+    "vi": "Một mô hình được hiệu chỉnh theo số liệu mà chưa kiểm tra trên số liệu khác thì mới chỉ được khớp, chưa được thẩm định."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is modelling resistance as discrete compartments a simplification?",
+    "vi": "Vì sao mô hình hóa kháng thuốc bằng các ngăn rời rạc là một sự đơn giản hóa?"
+   },
+   "options": {
+    "en": [
+     "Resistance does not exist",
+     "Resistance exists on a spectrum of minimum inhibitory concentrations; the discrete classification comes from diagnosis and treatment, not biology",
+     "Discrete compartments are more accurate",
+     "Resistance is always complete"
+    ],
+    "vi": [
+     "Vì kháng thuốc không tồn tại",
+     "Vì kháng thuốc tồn tại trên một phổ nồng độ ức chế tối thiểu (minimum inhibitory concentration); cách phân loại rời rạc đến từ chẩn đoán và điều trị, không phải từ sinh học",
+     "Vì ngăn rời rạc chính xác hơn",
+     "Vì kháng thuốc luôn là hoàn toàn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Models inherit the binary from the critical concentration of lesson 05-02.",
+    "vi": "Các mô hình kế thừa ranh giới nhị phân từ nồng độ tới hạn (critical concentration) ở bài 05-02."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Under what condition do subnational models become more accurate over time?",
+    "vi": "Với điều kiện nào thì các mô hình cấp dưới quốc gia trở nên chính xác hơn theo thời gian?"
+   },
+   "options": {
+    "en": [
+     "Automatically, as computing improves",
+     "If their estimates are systematically compared against programmatic data",
+     "If they are used less",
+     "Only with national surveys"
+    ],
+    "vi": [
+     "Tự động, khi khả năng tính toán tốt lên",
+     "Nếu các ước tính của chúng được so sánh một cách có hệ thống với số liệu của chương trình",
+     "Nếu được dùng ít hơn",
+     "Chỉ khi có điều tra quốc gia"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A model used and never checked does not improve.",
+    "vi": "Một mô hình được dùng mà không bao giờ được kiểm chứng thì không tốt lên."
+   }
+  }
+ ]
 }

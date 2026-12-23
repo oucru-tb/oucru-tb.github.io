@@ -1,31 +1,107 @@
-# Đánh giá một công cụ hoặc bài báo mới
+# Đánh giá một công cụ hay một bài báo mới
 
-> [Một câu ý chính dễ nhớ]
+> Sáu câu hỏi giải quyết được phần lớn các khẳng định, rút ra từ những gì chín bài trước liên tục gặp phải.
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 07-08
+**Thời gian:** ~45 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Một nhân viên bán hàng, một báo cáo hội nghị và một bản thảo tiền công bố đều khẳng định một công cụ mới vượt trội hơn thứ bạn đang dùng. Khẳng định đó có thể đúng. Nhưng để quyết định thì cần một phương pháp, không phải một ý kiến.
+
+Bài này chính là phương pháp đó, tập hợp từ những điều mà chín bài trước liên tục gặp lại.
+
 ## Khái niệm
+
+### Bắt đầu từ tình huống sử dụng
+
+Mọi con số hiệu năng đều là con số cho một mục đích. Hãy hỏi công cụ tuyên bố làm việc nào trong số sau, rồi kiểm tra phần thẩm định có khớp không:
+
+| Tình huống sử dụng | Mốc chuẩn phù hợp |
+| --- | --- |
+| Sàng lọc phân loại | Độ nhạy 90%, độ đặc hiệu 70% |
+| Chẩn đoán không dùng đờm | Độ nhạy 80%, độ đặc hiệu 98% |
+| Loại trừ kháng thuốc | Độ nhạy cao với thuốc đang xét |
+| Phân tầng ban đầu hoặc dự đoán kết cục | Dữ liệu kết cục tiến cứu, không phải độ chính xác cắt ngang |
+
+Lấy con số của sàng lọc phân loại rồi trình bày như một khẳng định chẩn đoán là kiểu nói quá phổ biến nhất trong lĩnh vực này.
+
+### Sau đó hỏi về quần thể
+
+Ba câu hỏi, mỗi câu đều từng làm đổ một con số đã công bố trong các bài trên:
+
+- **Có phải thiết kế bệnh chứng không?** Ca bệnh rõ ràng đối chiếu với người khỏe mạnh sẽ làm đẹp cho mọi dấu ấn và mọi mô hình. Tổng quan bao trùm ghi nhận phần lớn nghiên cứu gốc có nguy cơ sai lệch chọn mẫu cao, với các ước tính độ chính xác dao động rộng ([Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580)).
+- **Bộ dữ liệu có bị làm giàu không?** Bộ dữ liệu của nhà sản xuất công cụ chẩn đoán hình ảnh chứa nhiều ca bệnh rõ trên phim hơn; bộ sưu tập tuyến cuối chứa nhiều chủng kháng thuốc hơn.
+- **Tỷ lệ mắc là bao nhiêu?** Tỷ lệ kháng rifampicin là yếu tố dự báo chính của việc giảm độ đặc hiệu ở các công cụ dự đoán từ hệ gen ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)). Cùng một phần mềm cho độ đặc hiệu khác nhau ở những nơi khác nhau.
+
+### Sau đó hỏi về thẩm định
+
+- **Nội bộ hay bên ngoài?** Phần tách ra từ dữ liệu huấn luyện không phải là thẩm định ngoại.
+- **Có độc lập với nhà phát triển không?** Đánh giá độc lập trên dữ liệu thực tế tránh được thiên lệch của bộ dữ liệu do nhà sản xuất xây dựng.
+- **Có so sánh trực tiếp không?** Đối chiếu các con số đã công bố là so sánh quần thể không kém gì so sánh công cụ.
+- **Có tiến cứu không?** Độ chính xác hồi cứu trên mẫu lưu trữ là một khẳng định yếu hơn hiệu năng tại phòng khám.
+
+### Sau đó hỏi đối chứng là gì
+
+Một công cụ vượt trội so với không gì cả thì chưa chứng minh được gì. Đối chứng hữu ích là xét nghiệm đang dùng: Xpert, kháng sinh đồ kiểu hình, người đọc phim X quang, TBProfiler hay Mykrobe. Nếu bài báo không nêu đối chứng, chính sự vắng mặt đó là kết quả cần ghi nhận.
+
+### Sau đó tìm phần không chắc chắn
+
+Khoảng tin cậy, chỉ số không đồng nhất, khoảng dự đoán. Một ước tính gộp với I² trên 90% nghĩa là các nghiên cứu không thống nhất với nhau, và nêu con số điểm mà bỏ phần đó là một bản tóm tắt gây hiểu sai chứ không phải một kết quả.
+
+### Cuối cùng, hỏi điều gì sẽ thay đổi
+
+Giả sử khẳng định đó hoàn toàn đúng. Chương trình của bạn sẽ làm khác đi điều gì? Một công cụ chính xác hơn nhưng không làm thay đổi quyết định nào, hoặc trả kết quả sau khi quyết định đã được đưa ra, thì không có giá trị lâm sàng dù con số có đẹp đến đâu (bài 06-10).
+
+### Bảng kiểm
+
+1. Tình huống sử dụng nào, và phần thẩm định có khớp không?
+2. Quần thể nào, và có phải thiết kế bệnh chứng không?
+3. Thẩm định nội bộ hay bên ngoài, và có độc lập với nhà phát triển không?
+4. Đối chứng là gì?
+5. Khoảng tin cậy và mức không đồng nhất ra sao?
+6. Quyết định nào sẽ thay đổi?
+
+### Một bài báo tốt trông thế nào
+
+Để đối chiếu, hãy xem những bài báo tốt hơn trong giai đoạn này đã làm gì: đăng ký trước trên PROSPERO, báo cáo theo PRISMA, đánh giá nguy cơ sai lệch chính thức bằng QUADAS-2 hoặc AMSTAR-2, hồi quy gộp để xác định nguồn gây dao động, và nêu rõ những gì dữ liệu không đủ để khẳng định. Chính kết luận của tổng quan bao trùm, rằng không dấu ấn sinh học nào đạt ổn định ngưỡng của WHO, là một ví dụ về bài báo trình bày rõ ràng một kết quả âm tính.
 
 ## Trong thực tế
 
+Một đồng nghiệp chuyển cho bạn một bản thảo tiền công bố: mô hình mới dự đoán kháng bedaquiline với độ chính xác 96%.
+
+Hãy chạy bảng kiểm. Tình huống sử dụng: đây là dự đoán kháng thuốc, nên câu hỏi liên quan là độ nhạy để loại trừ. Quần thể: kháng bedaquiline hiếm, vậy có bao nhiêu chủng kháng, và bộ dữ liệu có bị làm giàu không? Thẩm định: tách từ dữ liệu huấn luyện hay trên một bộ sưu tập độc lập? Đối chứng: có so với danh mục của WHO trên cùng các chủng không? Độ không chắc chắn: khoảng tin cậy quanh con số 96% là bao nhiêu khi nhóm kháng thuốc nhỏ? Và cuối cùng, bạn có dám hành động theo nó không, khi một kết quả dự đoán kháng sẽ loại một thuốc khỏi phác đồ vốn dựa vào thuốc đó.
+
 ## Ý chính
+
+- Mọi con số hiệu năng đều thuộc về một tình huống sử dụng; lấy con số sàng lọc phân loại trình bày như khẳng định chẩn đoán là kiểu nói quá phổ biến nhất.
+- Thiết kế bệnh chứng và bộ dữ liệu làm giàu đều làm đẹp cho mọi công cụ, và phần lớn nghiên cứu gốc về dấu ấn sinh học có nguy cơ sai lệch chọn mẫu cao.
+- Tỷ lệ kháng thuốc chi phối độ đặc hiệu, nên độ chính xác đã công bố không chuyển sang bối cảnh khác được.
+- Công cụ không nêu đối chứng thì chưa chứng minh được gì; đối chứng phải là xét nghiệm đang được dùng.
+- Câu hỏi cuối cùng là quyết định nào sẽ thay đổi, vì độ chính xác không làm thay đổi quyết định nào thì không có giá trị lâm sàng.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Đối chiếu tình huống sử dụng", "back": "Kiểm tra phần thẩm định của một công cụ có khớp với mục đích mà nó được chào bán hay không. Mốc chuẩn cho sàng lọc phân loại và cho chẩn đoán là khác nhau."},
+ {"front": "Thiết kế bệnh chứng", "back": "So sánh ca bệnh rõ ràng với người chứng khỏe mạnh. Làm đẹp cho mọi dấu ấn và mô hình, và không phản ánh cách xét nghiệm sẽ được dùng."},
+ {"front": "Thẩm định ngoại", "back": "Kiểm tra trên dữ liệu từ nguồn khác với bộ huấn luyện, tốt nhất là do bên khác ngoài nhà phát triển thực hiện."},
+ {"front": "Đối chứng", "back": "Xét nghiệm đang được dùng, là cái mà công cụ mới phải được đo so với nó. Bài báo không có đối chứng thì chưa cho thấy điều gì hữu ích."},
+ {"front": "Tính liên quan đến quyết định", "back": "Kết quả có làm thay đổi việc phải làm hay không. Độ chính xác không làm thay đổi quyết định nào, hoặc đến sau khi đã quyết định, thì không có giá trị lâm sàng."}
+]
+```
 
 ## Đọc thêm
+
+- Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)

@@ -1,31 +1,94 @@
 # Lessons from CRyPTIC
 
-> [One-line idea that sticks]
+> What it takes to build the dataset that every catalogue and model depends on.
 
 **Phase:** 07 Advanced genomics and data-driven tools
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 07-04
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Every mutation catalogue and every prediction model needs the same raw material: large numbers of isolates with both a genome and a carefully measured phenotype. Until recently that material did not exist at scale, because phenotypic susceptibility testing is slow, expensive and difficult to standardise between laboratories.
+
+CRyPTIC was the project that built it, and what it taught applies well beyond itself.
+
 ## The concept
+
+### What CRyPTIC did
+
+The Comprehensive Resistance Prediction for Tuberculosis consortium collected clinical isolates from **23 countries** and measured minimum inhibitory concentrations for a panel of drugs using a **single broth microdilution plate**, alongside whole-genome sequencing. Its delamanid analysis alone covered **15,211 clinical strains** ([Islam 2026](https://doi.org/10.1002/hsr2.72481)), and it contributed more than 100 bedaquiline-resistant isolates to the global evidence base ([Nimmo 2024](https://doi.org/10.1016/S2666-5247%2823%2900317-8)).
+
+Three design choices account for most of its value:
+
+| Choice | Why it mattered |
+| --- | --- |
+| One standardised plate, one method | Minimum inhibitory concentrations comparable across countries, not just resistant-or-susceptible calls |
+| Quantitative phenotype | Variants can be associated with a shift in concentration, not only with crossing a threshold |
+| Open data | Anyone can re-analyse, and later catalogues and models were built on it |
+
+The 2023 WHO mutation catalogue rests substantially on this kind of paired data. Without it, there is nothing to curate.
+
+### Lesson one: a threshold throws information away
+
+Phenotypic testing usually reports resistant or susceptible against a critical concentration. CRyPTIC reported the concentration itself. That distinction is what allows a variant to be recognised as causing a small shift in minimum inhibitory concentration, which matters for drugs where the critical concentration sits close to the wild-type distribution, and it is the basis for the epidemiological cut-off idea of lesson 05-03.
+
+### Lesson two: heteroresistance is common and easily hidden
+
+In the bedaquiline analysis, eligibility for earlier work had been limited by **excluding heteroresistant mutations present at a frequency below 75%**, which are common in *mmpR5* ([Nimmo 2024](https://doi.org/10.1016/S2666-5247%2823%2900317-8)). Mixed populations are not a rare curiosity; they are a routine feature of clinical samples, and a cut-off chosen for bioinformatic tidiness can remove exactly the isolates that would explain emerging resistance.
+
+### Lesson three: the limits that remain
+
+Even with data of this quality, the meta-analysis of open-access prediction tools names three methodological problems that persist ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)):
+
+- **Lineage bias.** Training sets are not representative of global lineage diversity, and specificity was lower in L1- and L2-dominant datasets than in L3- and L4-dominant ones, though the authors showed this effect was small and largely confounded by rifampicin resistance prevalence.
+- **Data leakage.** Related isolates appearing in both training and test sets, which inflates apparent accuracy.
+- **Selective sampling.** Collections enriched for resistance do not represent the patients a tool will be used on.
+
+Its overall verdict is worth quoting carefully: current open-access tools achieve **clinically useful accuracy as rule-out tests** for rifampicin, isoniazid and fluoroquinolone resistance, while performance for second-line drugs is limited by data scarcity. "Rule-out" is the operative phrase: a predicted-susceptible result is trustworthy; a predicted-resistant result in a low-prevalence setting needs confirmation.
+
+The machine learning review reaches the same place from the other direction, asking for external validation and prospective testing before deployment ([Areeya 2026](https://doi.org/10.1186/s12879-026-14318-y)).
+
+### What this means for a new drug
+
+For bedaquiline, pretomanid, linezolid and delamanid, the paired data simply do not exist at CRyPTIC scale yet. In the delamanid work, resistance in the CRyPTIC collection was found in 0.56% of isolates ([Islam 2026](https://doi.org/10.1002/hsr2.72481)), which is the other half of the problem: when resistance is rare, even 15,000 isolates yield few resistant ones to learn from.
+
+That is why catalogues mark so many new-drug variants as uncertain, and why the honest answer for these drugs is still a phenotypic test.
 
 ## See it in practice
 
+A catalogue lists a bedaquiline *mmpR5* variant as uncertain. A colleague suggests treating it as susceptible because it is not graded as resistant.
+
+That reverses what uncertain means. The variant may be absent from the catalogue because it was filtered out as heteroresistant below the frequency cut-off, or because too few isolates carried it to reach a grading. Neither is evidence of susceptibility. The correct course is to report it as uncertain and request phenotypic testing.
+
 ## Take it away
+
+- CRyPTIC paired whole genomes with standardised minimum inhibitory concentrations from 23 countries, 15,211 strains in its delamanid analysis, and released the data openly.
+- Reporting the concentration rather than a resistant-or-susceptible call lets small shifts in minimum inhibitory concentration be attributed to variants.
+- Heteroresistance below a 75% frequency cut-off was excluded from earlier bedaquiline analyses, and such mutations are common in *mmpR5*.
+- Lineage bias, data leakage and selective sampling still limit how far prediction tools generalise.
+- Current open-access tools are clinically useful as rule-out tests for rifampicin, isoniazid and fluoroquinolones, and limited by data scarcity for second-line drugs.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Broth microdilution plate", "back": "A standardised plate measuring minimum inhibitory concentrations for a panel of drugs at once. CRyPTIC used one method across 23 countries, making results comparable."},
+ {"front": "Quantitative phenotype", "back": "Reporting the minimum inhibitory concentration itself rather than a resistant-or-susceptible call. Allows variants causing small shifts to be recognised."},
+ {"front": "Heteroresistance cut-off", "back": "A frequency threshold below which mixed-population variants are discarded. Earlier bedaquiline analyses excluded variants below 75%, which are common in mmpR5."},
+ {"front": "Data leakage", "back": "Related isolates appearing in both training and test sets, which inflates a model's apparent accuracy."},
+ {"front": "Rule-out test", "back": "A test whose negative result can be trusted. Current genomic prediction tools are rule-out tests for rifampicin, isoniazid and fluoroquinolone resistance."}
+]
+```
 
 ## Further reading
+
+- Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Areeya HB et al. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)

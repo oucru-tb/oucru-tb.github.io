@@ -1,4 +1,109 @@
 {
-  "lesson": "06-10",
-  "questions": []
+ "lesson": "06-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What two purposes did all eight surveyed jurisdictions use routine sequencing for?",
+    "vi": "Cả tám địa bàn được khảo sát dùng giải trình tự thường quy cho hai mục đích nào?"
+   },
+   "options": {
+    "en": [
+     "Research and teaching",
+     "Genotypic drug susceptibility testing and assessment of local transmission",
+     "Vaccine development and diagnosis",
+     "Outbreak reporting only"
+    ],
+    "vi": [
+     "Nghiên cứu và giảng dạy",
+     "Kháng sinh đồ theo kiểu gen và đánh giá lây truyền tại chỗ",
+     "Phát triển vắc xin và chẩn đoán",
+     "Chỉ để báo cáo vụ dịch"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "They also used it to detect possible laboratory cross-contamination and to monitor long-term trends.",
+    "vi": "Họ còn dùng để phát hiện khả năng nhiễm chéo trong phòng xét nghiệm và theo dõi xu hướng dài hạn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "The review found evaluation was mostly process-driven. What was missing?",
+    "vi": "Tổng quan ghi nhận việc đánh giá chủ yếu dựa trên quy trình. Điều gì còn thiếu?"
+   },
+   "options": {
+    "en": [
+     "Turnaround time measurement",
+     "Established outcome metrics for public health impact, such as previously unrecognised contacts identified",
+     "Sequencing quality control",
+     "Multidisciplinary meetings"
+    ],
+    "vi": [
+     "Đo thời gian trả kết quả",
+     "Các chỉ số đầu ra đã xác lập về tác động y tế công cộng, như số người tiếp xúc trước đó chưa được nhận diện",
+     "Kiểm soát chất lượng giải trình tự",
+     "Các cuộc họp đa chuyên ngành"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Showing that sequencing is fast is easy; showing that it prevented a case is not, and programmes are eventually asked for the latter.",
+    "vi": "Chứng minh giải trình tự nhanh thì dễ; chứng minh nó ngăn được một ca bệnh thì không, và các chương trình sớm muộn sẽ bị hỏi điều thứ hai."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A national laboratory returns multidrug-resistant sequencing results in eight weeks, into an annual report. What is the main problem?",
+    "vi": "Một phòng xét nghiệm quốc gia trả kết quả giải trình tự ca đa kháng sau tám tuần, đưa vào báo cáo thường niên. Vấn đề chính là gì?"
+   },
+   "options": {
+    "en": [
+     "Sequencing quality is too low",
+     "There is no reporting pathway that reaches a clinician or a cluster response team in time to act",
+     "Too few isolates are sequenced",
+     "The mutation catalogue is outdated"
+    ],
+    "vi": [
+     "Chất lượng giải trình tự quá thấp",
+     "Không có đường báo cáo đến được bác sĩ hay nhóm ứng phó cụm kịp thời để hành động",
+     "Giải trình tự quá ít chủng",
+     "Danh mục đột biến đã lỗi thời"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The data are valid and the public health benefit is zero. The fix is organisational, not technical.",
+    "vi": "Dữ liệu hợp lệ nhưng lợi ích y tế công cộng bằng không. Cách khắc phục nằm ở tổ chức, không phải kỹ thuật."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why is the case for sequencing different in a high-burden setting?",
+    "vi": "Vì sao lập luận về giải trình tự khác đi ở nơi gánh nặng cao?"
+   },
+   "options": {
+    "en": [
+     "Sequencing does not work there",
+     "Cluster membership is a weaker signal where incidence is high, so the transmission use is harder, while the drug-resistance use remains immediate",
+     "Resistance is rarer there",
+     "Data sharing is not possible"
+    ],
+    "vi": [
+     "Vì giải trình tự không chạy được ở đó",
+     "Vì việc thuộc cùng một cụm là tín hiệu yếu hơn ở nơi tỷ lệ mắc cao, nên công dụng về lây truyền khó khai thác hơn, trong khi công dụng về kháng thuốc vẫn trực tiếp",
+     "Vì kháng thuốc hiếm hơn ở đó",
+     "Vì không thể chia sẻ dữ liệu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Capacity built for COVID-19 in low- and middle-income countries is the opportunity to extend experience beyond low-incidence settings.",
+    "vi": "Năng lực xây dựng cho COVID-19 ở các nước thu nhập thấp và trung bình là cơ hội mở rộng kinh nghiệm ra ngoài những nơi tỷ lệ mắc thấp."
+   }
+  }
+ ]
 }

@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Một người bệnh lao đa kháng (MDR-TB) cần phác đồ ngay hôm nay. Các hộp test bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Giải trình tự toàn bộ hệ gen sẽ bao phủ tất cả, nhưng nó cần nuôi cấy (nuôi cấy), nên câu trả lời đến sau nhiều tuần.
+Một người bệnh lao đa kháng (MDR-TB) cần phác đồ ngay hôm nay. Các hộp test bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Giải trình tự toàn bộ hệ gen sẽ bao phủ tất cả, nhưng nó cần nuôi cấy, nên câu trả lời đến sau nhiều tuần.
 
 Targeted next-generation giải trình tự (giải trình tự thế hệ mới có chủ đích, tNGS) là nỗ lực đạt được độ rộng gần như toàn hệ gen ngay từ bệnh phẩm, mà không phải chờ nuôi cấy.
 
@@ -35,7 +35,7 @@ Toàn bộ quá trình chạy từ bệnh phẩm đã khử tạp trong khoảng
 | Thời gian trả kết quả | Khoảng 90 phút | 1 đến 2 ngày |
 | Hạ tầng | Tối thiểu | Máy giải trình tự, tin sinh học, nhân sự được đào tạo |
 
-Một tổng quan hệ thống và phân tích gộp về tNGS cho lao kháng thuốc cho thấy độ chính xác cao với rifampicin và isoniazid, độ chính xác tốt với fluoroquinolone, và dữ liệu ít dần với các thuốc mới hơn, phản ánh việc kháng các thuốc đó mới được lập danh mục gần đây. WHO sau đó đã ban hành khuyến cáo về việc dùng tNGS để phát hiện kháng thuốc.
+Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) về tNGS cho lao kháng thuốc cho thấy độ chính xác cao với rifampicin và isoniazid, độ chính xác tốt với fluoroquinolone, và dữ liệu ít dần với các thuốc mới hơn, phản ánh việc kháng các thuốc đó mới được lập danh mục gần đây. WHO sau đó đã ban hành khuyến cáo về việc dùng tNGS để phát hiện kháng thuốc.
 
 ### Độ sâu bao phủ và heteroresistance
 

@@ -1,4 +1,109 @@
 {
-  "lesson": "06-08",
-  "questions": []
+ "lesson": "06-08",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A treatment-naive patient has a rifampicin resistance mutation. What does this show?",
+    "vi": "Một người bệnh chưa từng điều trị mang đột biến kháng rifampicin. Điều này cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "Acquired resistance",
+     "Primary resistance, by definition",
+     "A laboratory error",
+     "Poor adherence"
+    ],
+    "vi": [
+     "Kháng thuốc mắc phải",
+     "Kháng thuốc tiên phát, theo định nghĩa",
+     "Lỗi xét nghiệm",
+     "Tuân thủ điều trị kém"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "They were infected with a resistant strain. The response is contact investigation and infection control, not adherence support.",
+    "vi": "Người bệnh đã nhiễm một chủng kháng thuốc. Hướng xử trí là điều tra người tiếp xúc và kiểm soát nhiễm khuẩn, không phải hỗ trợ tuân thủ."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Pooled global Beijing prevalence was 41% with I² = 99.8%. How should the figure be used?",
+    "vi": "Tỷ lệ Beijing gộp toàn cầu là 41% với I² = 99,8%. Nên sử dụng con số này thế nào?"
+   },
+   "options": {
+    "en": [
+     "As the expected prevalence anywhere",
+     "With caution: the regional figures, 63% in the Western Pacific against 6% in the Eastern Mediterranean, carry the information",
+     "As proof that Beijing is declining",
+     "It should be ignored entirely"
+    ],
+    "vi": [
+     "Như tỷ lệ dự kiến ở bất kỳ đâu",
+     "Một cách thận trọng: các con số theo khu vực, 63% ở Tây Thái Bình Dương so với 6% ở Đông Địa Trung Hải, mới mang thông tin",
+     "Như bằng chứng rằng Beijing đang giảm",
+     "Nên bỏ qua hoàn toàn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "WHO region was the primary source of heterogeneity, and publication bias was present.",
+    "vi": "Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính, và có sai lệch công bố."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Whole-genome sequencing reported 47% Beijing against 31% for low-resolution methods. What follows?",
+    "vi": "Giải trình tự toàn bộ hệ gen cho tỷ lệ Beijing 47% so với 31% của các phương pháp độ phân giải thấp. Điều gì rút ra?"
+   },
+   "options": {
+    "en": [
+     "Beijing is becoming more common",
+     "Older estimates were biased downward by the method used, not by real change",
+     "Sequencing overcalls Beijing",
+     "The two methods measure different lineages"
+    ],
+    "vi": [
+     "Beijing đang trở nên phổ biến hơn",
+     "Các ước tính cũ bị kéo xuống do phương pháp đo, không phải do thay đổi thật",
+     "Giải trình tự báo thừa dòng Beijing",
+     "Hai phương pháp đo những dòng khác nhau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The authors conclude that whole-genome sequencing should be treated as the reference method.",
+    "vi": "Nhóm tác giả kết luận rằng giải trình tự toàn bộ hệ gen nên được coi là phương pháp tham chiếu."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A survey finds 70% of multidrug-resistant cases are in treatment-naive patients. What are the implied priorities?",
+    "vi": "Một điều tra cho thấy 70% ca lao đa kháng (MDR-TB) là ở người chưa từng điều trị. Các ưu tiên kéo theo là gì?"
+   },
+   "options": {
+    "en": [
+     "Adherence support above all",
+     "Rapid universal drug susceptibility testing, infection control and contact investigation",
+     "Longer regimens",
+     "More second-line drugs in stock"
+    ],
+    "vi": [
+     "Trước hết là hỗ trợ tuân thủ",
+     "Kháng sinh đồ nhanh cho mọi ca, kiểm soát nhiễm khuẩn và điều tra người tiếp xúc",
+     "Phác đồ dài hơn",
+     "Dự trữ nhiều thuốc hàng hai hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The epidemic is driven by transmission. Adherence support still matters for patients on treatment, but it will not change the trajectory.",
+    "vi": "Dịch bệnh được thúc đẩy bởi lây truyền. Hỗ trợ tuân thủ vẫn quan trọng với người đang điều trị, nhưng sẽ không làm thay đổi diễn tiến."
+   }
+  }
+ ]
 }

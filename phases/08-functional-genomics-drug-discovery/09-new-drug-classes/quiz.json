@@ -1,4 +1,109 @@
 {
-  "lesson": "08-09",
-  "questions": []
+ "lesson": "08-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Eight oxazolidinones besides linezolid were identified. What happened to them?",
+    "vi": "Có tám oxazolidinone ngoài linezolid được xác định. Chúng ra sao?"
+   },
+   "options": {
+    "en": [
+     "All reached phase 3",
+     "All except posizolid and eperezolid gave positive preclinical outcomes; sutezolid and delpazolid completed early phase 2",
+     "None gave positive results",
+     "All replaced linezolid"
+    ],
+    "vi": [
+     "Tất cả đều đến giai đoạn 3",
+     "Tất cả trừ posizolid và eperezolid đều cho kết quả tiền lâm sàng tích cực; sutezolid và delpazolid hoàn thành giai đoạn 2 sớm",
+     "Không chất nào cho kết quả tích cực",
+     "Tất cả đều thay thế được linezolid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Two of eight failed before reaching people; the rest are spread across preclinical and early clinical stages.",
+    "vi": "Hai trong tám chất thất bại trước khi đến được người bệnh; số còn lại trải trên các giai đoạn tiền lâm sàng và lâm sàng sớm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What change in therapeutic drug monitoring of linezolid do the reviews propose?",
+    "vi": "Các bài tổng quan đề xuất thay đổi gì trong theo dõi nồng độ linezolid?"
+   },
+   "options": {
+    "en": [
+     "Stopping monitoring altogether",
+     "Moving from measuring trough concentrations to detect toxicity, to proactive monitoring for dose optimisation",
+     "Monitoring only in children",
+     "Measuring peak rather than trough levels"
+    ],
+    "vi": [
+     "Ngừng theo dõi hoàn toàn",
+     "Chuyển từ đo nồng độ đáy để phát hiện độc tính sang theo dõi chủ động nhằm tối ưu hóa liều",
+     "Chỉ theo dõi ở trẻ em",
+     "Đo nồng độ đỉnh thay vì nồng độ đáy"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Optimising the dose avoids toxicity rather than detecting it after it occurs.",
+    "vi": "Tối ưu hóa liều giúp tránh độc tính thay vì phát hiện độc tính sau khi đã xảy ra."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is bedaquiline resistance a concern despite the drug's effectiveness?",
+    "vi": "Vì sao kháng bedaquiline là mối lo dù thuốc có hiệu quả?"
+   },
+   "options": {
+    "en": [
+     "The drug is no longer made",
+     "Resistance via Rv0678 mutations is expected to increase with expanded use, and outcomes of bedaquiline-resistant disease are poor",
+     "It only affects children",
+     "Resistance is reversible"
+    ],
+    "vi": [
+     "Vì thuốc không còn được sản xuất",
+     "Vì kháng thuốc qua đột biến Rv0678 dự kiến tăng khi thuốc được dùng rộng rãi hơn, và kết cục của bệnh kháng bedaquiline kém",
+     "Vì chỉ ảnh hưởng đến trẻ em",
+     "Vì kháng thuốc có thể đảo ngược"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is why stewardship and continued development of new classes are both needed.",
+    "vi": "Đó là lý do cần cả quản lý sử dụng thuốc lẫn tiếp tục phát triển các nhóm thuốc mới."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What did the SHINE trial establish, and why does it count as success?",
+    "vi": "Thử nghiệm SHINE xác lập điều gì, và vì sao đó là thành công?"
+   },
+   "options": {
+    "en": [
+     "A higher cure rate with a new drug",
+     "That four months of standard treatment was as effective as six in children with non-severe, smear-negative, drug-susceptible disease, improving adherence",
+     "That children need longer treatment",
+     "That linezolid can be removed"
+    ],
+    "vi": [
+     "Tỷ lệ khỏi bệnh cao hơn nhờ một thuốc mới",
+     "Rằng bốn tháng điều trị chuẩn có hiệu quả tương đương sáu tháng ở trẻ em mắc lao không nặng, soi đờm âm tính, nhạy cảm thuốc, nhờ đó cải thiện tuân thủ điều trị",
+     "Rằng trẻ em cần điều trị dài hơn",
+     "Rằng có thể bỏ linezolid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Shortening is a form of success distinct from raising the cure rate.",
+    "vi": "Rút ngắn điều trị là một dạng thành công khác với việc tăng tỷ lệ khỏi bệnh."
+   }
+  }
+ ]
 }

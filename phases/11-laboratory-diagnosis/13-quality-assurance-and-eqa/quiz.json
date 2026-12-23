@@ -61,8 +61,8 @@
    },
    "options": {
     "en": [
-     "Low âm tính giả",
-     "High dương tính giả",
+     "Low false-negative rate",
+     "High false-positive rate",
      "Quantification error",
      "A broken slide"
     ],
@@ -75,7 +75,7 @@
    },
    "answer": 1,
    "explain": {
-    "en": "A high dương tính giả means a person without TB is given months of treatment.",
+    "en": "A high false-positive rate means a person without TB is given months of treatment.",
     "vi": "dương tính giả mức cao nghĩa là một người không mắc lao phải điều trị nhiều tháng."
    }
   },

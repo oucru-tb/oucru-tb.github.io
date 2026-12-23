@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Khi cần bằng chứng về việc xét nghiệm Xpert trên mẫu phân có dùng được cho trẻ em hay không, một tìm kiếm web thông thường thường trả về trang của một bệnh viện, hai thông cáo báo chí và một bài báo phải trả tiền. Bài tổng quan hệ thống đúng với câu hỏi, công bố năm trước và truy cập miễn phí, lại không xuất hiện.
+Khi cần bằng chứng về việc xét nghiệm Xpert trên mẫu phân có dùng được cho trẻ em hay không, một tìm kiếm web thông thường thường trả về trang của một bệnh viện, hai thông cáo báo chí và một bài báo phải trả tiền. Bài tổng quan hệ thống (systematic review) đúng với câu hỏi, công bố năm trước và truy cập miễn phí, lại không xuất hiện.
 
 Tra cứu tài liệu về bệnh lao là một kỹ năng dựa trên vài quy tắc đơn giản. Nắm được các quy tắc này sẽ tiết kiệm nhiều thời gian về sau.
 
@@ -33,14 +33,14 @@ Tra cứu tài liệu về bệnh lao là một kỹ năng dựa trên vài quy 
 PubMed nối các từ của bạn bằng AND, nên mỗi từ thêm vào đều thu hẹp kết quả. Ba quy tắc:
 
 1. **Dùng ít từ.** Ba hoặc bốn khái niệm, không phải một câu. `stool Xpert children tuberculosis` thì được; "xét nghiệm Xpert trên phân có tốt để chẩn đoán lao ở trẻ nhỏ không?" thì không.
-2. **Dùng field tag khi đã biết mình muốn gì.** `Marks GB[Author]`, `Lancet[Journal]`, `tuberculosis[MeSH Terms]`, `tổng quan hệ thống[Publication Type]`.
+2. **Dùng field tag khi đã biết mình muốn gì.** `Marks GB[Author]`, `Lancet[Journal]`, `tuberculosis[MeSH Terms]`, `systematic review[Publication Type]`.
 3. **Dùng OR cho các lựa chọn thay thế, đặt trong ngoặc.** `(Xpert OR "nucleic acid amplification") AND stool AND tuberculosis`.
 
 Để tìm một bài cụ thể, hãy tìm theo DOI, hoặc tác giả đầu cộng năm cộng tạp chí. Cách đó nhanh và chắc chắn hơn gõ tiêu đề.
 
 ### Những bộ lọc thay đổi mọi thứ
 
-- **Publication type**: `tổng quan hệ thống[Publication Type]`, `randomized controlled trial[Publication Type]`, `guideline[Publication Type]`.
+- **Publication type**: `systematic review[Publication Type]`, `randomized controlled trial[Publication Type]`, `guideline[Publication Type]`.
 - **Thời gian**: giới hạn 5 năm gần nhất với bất cứ điều gì về phác đồ hay chẩn đoán, vì lĩnh vực này thay đổi nhanh.
 - **Free full text**: hữu ích, nhưng nhớ rằng nó làm lệch những gì bạn nhìn thấy.
 
@@ -79,7 +79,7 @@ Một chiến lược tìm kiếm phù hợp: `lipoarabinomannan HIV mortality t
 
 ## Thuật ngữ chính
 
-**MeSH terms**, **publication type filter** (bộ lọc loại ấn phẩm), **tổng quan hệ thống** (tổng quan hệ thống), **preprint**, **open access** (truy cập mở).
+**MeSH terms**, **publication type filter** (bộ lọc loại ấn phẩm), **tổng quan hệ thống** (systematic review), **preprint**, **open access** (truy cập mở).
 
 
 ## Tự kiểm tra

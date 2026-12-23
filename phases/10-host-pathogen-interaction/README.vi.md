@@ -1,4 +1,4 @@
-# Giai đoạn 14: Tương tác ký chủ và mầm bệnh
+# Giai đoạn 10: Tương tác ký chủ và mầm bệnh
 
 [English](README.md)
 

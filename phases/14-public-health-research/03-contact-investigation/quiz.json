@@ -1,4 +1,109 @@
 {
-  "lesson": "14-03",
-  "questions": []
+ "lesson": "14-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why is contact investigation more productive than general population screening?",
+    "vi": "Vì sao điều tra người tiếp xúc hiệu quả hơn sàng lọc dân số chung?"
+   },
+   "options": {
+    "en": [
+     "It uses better tests",
+     "Close and household contacts have a pooled tuberculosis prevalence of 3.6%, far above the general population",
+     "It is cheaper per person",
+     "It needs no laboratory"
+    ],
+    "vi": [
+     "Vì dùng xét nghiệm tốt hơn",
+     "Vì người tiếp xúc gần và người cùng hộ có tỷ lệ hiện mắc lao gộp 3,6%, cao hơn nhiều so với dân số chung",
+     "Vì chi phí trên mỗi người thấp hơn",
+     "Vì không cần phòng xét nghiệm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "That is roughly one case for every twenty-eight contacts tested.",
+    "vi": "Tức là khoảng một ca bệnh trên mỗi hai mươi tám người tiếp xúc được xét nghiệm."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does investigating the contacts of a child with tuberculosis have a high yield?",
+    "vi": "Vì sao điều tra người tiếp xúc của một trẻ mắc lao có hiệu suất cao?"
+   },
+   "options": {
+    "en": [
+     "Children transmit more",
+     "A child was infected by an adult, usually in the household, so the investigation finds the undiagnosed source case",
+     "Children have more contacts",
+     "Tests work better in children"
+    ],
+    "vi": [
+     "Vì trẻ em lây nhiều hơn",
+     "Vì trẻ bị lây từ một người lớn, thường trong cùng hộ gia đình, nên việc điều tra tìm ra ca nguồn chưa được chẩn đoán",
+     "Vì trẻ em có nhiều người tiếp xúc hơn",
+     "Vì xét nghiệm hoạt động tốt hơn ở trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Yield for active disease reaches up to 8.1%, above the 3.6% pooled prevalence among close contacts generally.",
+    "vi": "Hiệu suất phát hiện bệnh hoạt động lên tới 8,1%, cao hơn tỷ lệ hiện mắc gộp 3,6% ở người tiếp xúc gần nói chung."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How should the figures \"up to 8.1%, 3.0% and 2.1%\" be read?",
+    "vi": "Nên đọc các con số \"lên tới 8,1%, 3,0% và 2,1%\" như thế nào?"
+   },
+   "options": {
+    "en": [
+     "As pooled estimates",
+     "As upper bounds across studies, not expected values",
+     "As the only values reported",
+     "As national averages"
+    ],
+    "vi": [
+     "Như các ước lượng gộp",
+     "Như giới hạn trên trên nhiều nghiên cứu, không phải giá trị kỳ vọng",
+     "Như những giá trị duy nhất được báo cáo",
+     "Như số trung bình quốc gia"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The review reported yields across 13 studies without pooling them.",
+    "vi": "Bài tổng quan báo cáo hiệu suất từ 13 nghiên cứu mà không gộp lại."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What did the review of mobile health tools find about facilitators?",
+    "vi": "Tổng quan về công cụ y tế di động tìm thấy gì về các yếu tố thuận lợi?"
+   },
+   "options": {
+    "en": [
+     "They were all technological",
+     "Mostly about people and process: stakeholder support, training, community engagement and patient-centred approaches, with only tool design about technology",
+     "There were no facilitators",
+     "Only funding mattered"
+    ],
+    "vi": [
+     "Tất cả đều thuộc về công nghệ",
+     "Chủ yếu về con người và quy trình: sự ủng hộ của các bên liên quan, đào tạo, sự tham gia của cộng đồng và cách tiếp cận lấy người bệnh làm trung tâm, chỉ có thiết kế công cụ là về công nghệ",
+     "Không có yếu tố thuận lợi nào",
+     "Chỉ có kinh phí là quan trọng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A tool nobody was trained on, or that the community does not accept, does not work.",
+    "vi": "Một công cụ mà không ai được đào tạo, hoặc cộng đồng không chấp nhận, thì không hoạt động được."
+   }
+  }
+ ]
 }

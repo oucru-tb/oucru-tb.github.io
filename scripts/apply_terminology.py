@@ -12,6 +12,9 @@ T = [
  ("u hạt", "granuloma"),
  ("lao cận lâm sàng", "subclinical TB"),
  ("lao khởi phát", "incipient TB"),
+ ("lao tiền siêu kháng thuốc", "pre-XDR-TB"),
+ ("lao siêu kháng thuốc", "XDR-TB"),
+ ("lao đa kháng thuốc", "MDR-TB"),
  ("lao tiền siêu kháng", "pre-XDR-TB"),
  ("lao siêu kháng", "XDR-TB"),
  ("lao đa kháng", "MDR-TB"),
@@ -27,6 +30,13 @@ T = [
  ("hệ tiết", "secretion system"),
  ("vi khuẩn lao không điển hình", "nontuberculous mycobacteria"),
  ("vi khuẩn lao môi trường", "environmental mycobacteria"),
+ ("nghiên cứu ngẫu nhiên có đối chứng", "randomised controlled trial"),
+ ("nghiên cứu thuần tập", "cohort study"),
+ ("nghiên cứu bệnh chứng", "case-control study"),
+ ("tổng quan hệ thống", "systematic review"),
+ ("phân tích gộp", "meta-analysis"),
+ ("nguy cơ tương đối", "relative risk"),
+ ("tỷ số chênh", "odds ratio"),
 ]
 T.sort(key=lambda x: -len(x[0]))
 WORD = r"[0-9A-Za-zÀ-ỹđĐ]"
@@ -48,6 +58,12 @@ def convert(text, seen):
     for pat, vi, en in PATS:
         def rep(m, vi=vi, en=en):
             orig = m.group(1)
+            # already annotated: the next token is the placeholder of "(en)"
+            nxt = re.match(r"\s*\x00(\d+)\x00", text[m.end():])
+            if nxt and holders[int(nxt.group(1))] == "(%s)" % en:
+                seen.add(vi)
+                holders.append(orig)
+                return f"\x00{len(holders)-1}\x00"
             if vi not in seen:
                 seen.add(vi)
                 out = f"{orig} ({en})"

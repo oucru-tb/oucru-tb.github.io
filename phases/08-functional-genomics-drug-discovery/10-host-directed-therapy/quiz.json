@@ -1,4 +1,109 @@
 {
-  "lesson": "08-10",
-  "questions": []
+ "lesson": "08-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What determines whether a patient should receive anti-inflammatory or immune-stimulating host-directed therapy?",
+    "vi": "Điều gì quyết định người bệnh nên dùng điều trị hướng vật chủ (host-directed therapy) chống viêm hay kích thích miễn dịch?"
+   },
+   "options": {
+    "en": [
+     "The drug resistance pattern",
+     "Whether the problem is excessive inflammation causing tissue damage or insufficient immunity with poor clearance",
+     "The patient's age",
+     "The duration of treatment"
+    ],
+    "vi": [
+     "Kiểu kháng thuốc",
+     "Vấn đề là viêm quá mức gây tổn thương mô hay miễn dịch không đủ với khả năng loại trừ vi khuẩn kém",
+     "Tuổi của người bệnh",
+     "Thời gian điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Giving the wrong one is harmful, and distinguishing the two is difficult.",
+    "vi": "Cho nhầm loại sẽ gây hại, và phân biệt hai tình trạng này là việc khó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is PD-1 blockade a cautionary case in tuberculosis?",
+    "vi": "Vì sao ức chế PD-1 là ví dụ cảnh báo trong bệnh lao?"
+   },
+   "options": {
+    "en": [
+     "It is too expensive",
+     "It can trigger reactivation, through TNF-alpha dysregulation, matrix metalloproteinase activation and granuloma disintegration",
+     "It has no effect at all",
+     "It only works in cancer patients"
+    ],
+    "vi": [
+     "Vì quá đắt",
+     "Vì có thể gây tái hoạt động bệnh, qua rối loạn điều hòa TNF-alpha, hoạt hóa matrix metalloproteinase và làm tan rã u hạt (granuloma)",
+     "Vì hoàn toàn không có tác dụng",
+     "Vì chỉ có tác dụng ở người bệnh ung thư"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "More immune response is not better; the right response in the right place is.",
+    "vi": "Đáp ứng miễn dịch nhiều hơn không có nghĩa là tốt hơn; đáp ứng đúng ở đúng chỗ mới là điều cần."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the LTA4H genotype finding show about selecting patients for dexamethasone?",
+    "vi": "Kết quả về kiểu gen LTA4H cho thấy điều gì về việc chọn người bệnh dùng dexamethasone?"
+   },
+   "options": {
+    "en": [
+     "Genotype reliably identifies who benefits",
+     "Omitting dexamethasone in the presumptively low-inflammation CC and CT genotypes was not beneficial",
+     "All genotypes should avoid steroids",
+     "Genotype was never tested"
+    ],
+    "vi": [
+     "Kiểu gen xác định đáng tin cậy ai được lợi",
+     "Bỏ dexamethasone ở các kiểu gen CC và CT, vốn được cho là đáp ứng viêm thấp, không mang lại lợi ích",
+     "Mọi kiểu gen đều nên tránh corticosteroid",
+     "Kiểu gen chưa bao giờ được thử nghiệm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The attractive idea of genotype-guided steroid use did not hold up in that trial.",
+    "vi": "Ý tưởng hấp dẫn là dùng kiểu gen để hướng dẫn chỉ định corticosteroid đã không được khẳng định trong thử nghiệm đó."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which host-directed intervention has the largest population-level importance?",
+    "vi": "Can thiệp hướng vật chủ nào quan trọng nhất ở cấp quần thể?"
+   },
+   "options": {
+    "en": [
+     "Metformin",
+     "Addressing undernutrition, the largest population-attributable risk factor, exceeding HIV and diabetes in most high-burden settings",
+     "Checkpoint blockade",
+     "Vitamin D supplementation"
+    ],
+    "vi": [
+     "Metformin",
+     "Giải quyết suy dinh dưỡng, yếu tố nguy cơ quy thuộc quần thể lớn nhất, vượt cả HIV và đái tháo đường ở hầu hết các nơi có gánh nặng bệnh cao",
+     "Ức chế điểm kiểm soát miễn dịch",
+     "Bổ sung vitamin D"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It has received far less attention than pharmacological host-directed therapy.",
+    "vi": "Vấn đề này được quan tâm ít hơn nhiều so với điều trị hướng vật chủ (host-directed therapy) bằng thuốc."
+   }
+  }
+ ]
 }

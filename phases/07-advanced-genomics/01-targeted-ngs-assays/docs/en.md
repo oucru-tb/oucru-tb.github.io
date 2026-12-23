@@ -1,31 +1,92 @@
 # Targeted NGS assays
 
-> [One-line idea that sticks]
+> Ten drugs from the sputum already in the laboratory, in days rather than weeks.
 
 **Phase:** 07 Advanced genomics and data-driven tools
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-11
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Xpert tests a handful of positions in one gene. Whole-genome sequencing reads everything but needs culture, time and a laboratory that can handle it. Between them sits a gap: a patient who needs susceptibility results for ten drugs, this week, from the sputum already in the laboratory.
+
+Targeted next-generation sequencing fills that gap.
+
 ## The concept
+
+### What it is
+
+Targeted next-generation sequencing amplifies a defined panel of resistance-associated regions from the sample and sequences those amplicons deeply. It reads less than whole-genome sequencing and far more than a rapid molecular test, and because it amplifies, it can work **directly on sputum without culture**.
+
+WHO's 2025 consolidated guidelines and operational handbook place it in a specific position: **after** an initial automated nucleic acid amplification test, delivering catalogue-linked molecular susceptibility testing across a broad drug panel, with whole-genome sequencing and phenotypic testing reserved for resolving discordance, confirmation and surveillance ([Jung 2026](https://doi.org/10.3390/biomedicines14010093)).
+
+That is the sentence to remember. Targeted sequencing does not replace Xpert at the front, and it does not replace whole-genome sequencing at the back. It replaces the long wait in the middle.
+
+### How well it works
+
+A systematic review and test-accuracy meta-analysis (PROSPERO CRD42022368707) screened 2,920 reports, selected 124 for review and included 24 accuracy studies, mostly against phenotypic susceptibility testing ([Schwab 2024](https://doi.org/10.1016/S1473-3099%2824%2900263-9)):
+
+| Measure | Value (95% credible interval) |
+| --- | --- |
+| Sensitivity, all drugs | 94.1% (90.9 to 96.3) |
+| Specificity, all drugs | 98.1% (97.0 to 98.9) |
+| Sensitivity, rifampicin | 99.1% (98.3 to 99.7) |
+| Sensitivity, capreomycin | 76.5% (52.5 to 92.3) |
+
+Specificity was at least 93% for every drug analysed. Accuracy was **similar on primary samples and culture isolates** overall, which is the finding that makes culture-free use defensible, and the figures held after excluding high-risk-of-bias studies (sensitivity 95.2%, specificity 98.6%).
+
+The spread between rifampicin and capreomycin is the practical point: a single headline figure hides the fact that performance is excellent for some drugs and uncertain for others. The review states plainly that there are **limited data for bedaquiline, pretomanid and linezolid**, which are precisely the drugs that current regimens depend on (lesson 13-05).
+
+### Interpretation depends on the catalogue
+
+A targeted panel returns variants; the catalogue turns variants into a susceptibility report. Interpretation is against the 2023 WHO mutation catalogue, and the review of WHO guidance highlights bedaquiline and clofazimine resistance and the handling of uncertain variants as the areas needing most care ([Jung 2026](https://doi.org/10.3390/biomedicines14010093)). A variant graded "uncertain significance" is not evidence of susceptibility and not evidence of resistance; reporting it as either is a clinical error.
+
+### What a programme must put in place
+
+The same review lists the practical requirements, and none of them is the sequencer:
+
+- **Bioinformatics capacity**, including a reproducible pipeline and someone who can run it.
+- **Quality assurance and external quality assessment.**
+- **Standardised reporting**, so that a clinician receives the same format every time.
+- **Network design**: throughput, batching and where samples go, since batching trades turnaround time against cost per sample.
+
+Both platforms are in use. Illumina and Nanopore workflows differ in turnaround and in direct-from-sample performance, which is the subject of lesson 07-02.
 
 ## See it in practice
 
+A patient with rifampicin resistance on Xpert needs a regimen chosen now. Targeted sequencing on the same sputum returns, in days, a panel covering isoniazid, fluoroquinolones, bedaquiline, linezolid and clofazimine.
+
+The fluoroquinolone and isoniazid results can be acted on with confidence. A bedaquiline variant of uncertain significance cannot: it should be reported as uncertain, the regimen built on the drugs with interpretable results, and phenotypic testing requested for confirmation. The sequencing has shortened the decision from weeks to days for most of the panel, which is its purpose, without pretending to certainty it does not have.
+
 ## Take it away
+
+- Targeted sequencing amplifies and deeply sequences a panel of resistance regions, and works directly on sputum without culture.
+- WHO places it after an initial rapid molecular test, with whole-genome sequencing and phenotypic testing kept for discordance, confirmation and surveillance.
+- Pooled sensitivity was 94.1% and specificity 98.1%, with accuracy similar on primary samples and culture isolates.
+- Per-drug performance varies widely, from 99.1% sensitivity for rifampicin to 76.5% for capreomycin, and data are limited for bedaquiline, pretomanid and linezolid.
+- The hard requirements are bioinformatics, quality assurance, standardised reporting and network design, not the sequencer.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Targeted next-generation sequencing", "back": "Deep sequencing of an amplified panel of resistance-associated regions. Reads less than whole-genome sequencing, works directly on sputum, and covers many drugs at once."},
+ {"front": "Catalogue-linked reporting", "back": "Interpreting panel variants against the WHO mutation catalogue to produce a susceptibility report, rather than listing raw variants."},
+ {"front": "Variant of uncertain significance", "back": "A mutation the catalogue does not grade as resistance or susceptibility. It must be reported as uncertain, not converted into either."},
+ {"front": "Direct-from-sample", "back": "Running the assay on sputum without culture. Accuracy was similar to culture isolates overall, which is what makes it defensible."},
+ {"front": "External quality assessment", "back": "Independent checking of a laboratory's results against a reference. A requirement for any programme reporting sequencing-based susceptibility clinically."}
+]
+```
 
 ## Further reading
+
+- Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093)
+- Schwab TC et al. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099%2824%2900263-9)

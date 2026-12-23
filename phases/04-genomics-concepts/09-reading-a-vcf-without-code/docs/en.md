@@ -1,31 +1,104 @@
 # Reading a VCF without code
 
-> [One-line idea that sticks]
+> The file does not say "resistant". It says where the sample differs, and how sure the pipeline is.
 
 **Phase:** 04 Genomics concepts for TB
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-06
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A colleague sends you a file called `isolate_4471.vcf` and asks whether the strain is resistant. You open it and find a header of forty lines beginning with `##`, then a table whose columns are named CHROM, POS, ID, REF, ALT, QUAL, FILTER, INFO, FORMAT.
+
+Nothing in that file says "resistant". But everything needed to answer the question is in it, and you can read it without writing a line of code.
+
 ## The concept
+
+A VCF file (Variant Call Format) lists the positions where the sample differs from the reference genome, and nothing else. Positions that match the reference are absent. A VCF for one *M. tuberculosis* isolate typically holds between 500 and 2,000 lines.
+
+### The header
+
+Every line starting with `##` is metadata. Three of them matter:
+
+- `##reference=` names the reference genome. For *M. tuberculosis* this should be H37Rv, accession NC_000962.3. If it names anything else, coordinates will not match the published mutation catalogue and nothing downstream can be trusted.
+- `##contig=<ID=...,length=4411532>` confirms the chromosome and its length. H37Rv is 4,411,532 base pairs.
+- `##FILTER=<ID=...>` lines define the filter labels used in the table below.
+
+The single line starting with `#CHROM` is the column header of the table.
+
+### The eight fixed columns
+
+| Column | What it holds | What to check |
+| --- | --- | --- |
+| CHROM | chromosome name | one value only for TB |
+| POS | position on the reference, counting from 1 | compare with the catalogue |
+| ID | an identifier, usually `.` | ignore |
+| REF | the base or bases in the reference | |
+| ALT | the base or bases in this sample | |
+| QUAL | confidence that a variant exists here | higher is better |
+| FILTER | `PASS`, or the name of a failed filter | anything but `PASS` needs a reason |
+| INFO | key=value pairs about the site | depth and allele fraction live here |
+
+After these come FORMAT and one column per sample, which hold the genotype and the per-sample depths.
+
+### The three fields that answer most questions
+
+- **DP, depth.** How many sequencing reads covered this position. Below about 10 a call is unreliable; typical TB sequencing gives 50 to 100.
+- **AF or AD, allele fraction or allele depth.** What proportion of those reads carried the alternative base. Close to 1.0 means the whole population carries it. A value around 0.3 means a mixed population: this is where heteroresistance and mixed infection appear (lesson 04-08).
+- **FILTER.** A call marked anything other than `PASS` was flagged by the pipeline. Common labels are low depth, low quality, strand bias, or a position inside a masked repetitive region (lesson 04-07).
+
+### Reading a line
+
+```
+NC_000962.3  761155  .  C  T  4821  PASS  DP=87;AF=1.00
+```
+
+Position 761,155, reference C, this sample T, 87 reads, all of them carrying T, passed every filter. Position 761,155 is in *rpoB*, and this change is the codon 450 substitution associated with rifampicin resistance. The same information presented as a sentence by TB-Profiler comes from exactly this line.
+
+Now a different line:
+
+```
+NC_000962.3  2155168  .  C  G  310  PASS  DP=64;AF=0.28
+```
+
+Position 2,155,168 is in *katG*. 28% of 64 reads carry the alternative base. This is a minority resistant population, and a phenotypic test on a single colony may well report susceptible.
 
 ## See it in practice
 
+- **Always check the reference first.** A VCF built against a different reference, or against a different version of H37Rv, gives positions that look plausible and are wrong. This is the most common silent error.
+- **An empty ALT column means no variant.** A VCF with very few lines usually means a failed run or heavy filtering, not a sample identical to H37Rv.
+- **Do not read indels the way you read substitutions.** An insertion or deletion is written with the base before it included in both REF and ALT, so the position given is one before the change itself.
+- **A variant absent from the file is not the same as a reference base.** It may also be a position with no coverage. Coverage is reported separately, and a region with zero depth produces no lines at all.
+
 ## Take it away
+
+- A VCF lists only the differences from the reference, so what is absent carries no information by itself.
+- Check `##reference=` before anything else; the catalogue positions assume H37Rv NC_000962.3.
+- DP tells you how much evidence there is, allele fraction tells you what proportion of the population carries the variant, and FILTER tells you whether the pipeline trusted the call.
+- An allele fraction well below 1.0 at a resistance position is a finding, not noise.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "VCF", "back": "Variant Call Format: a text file listing the positions where a sample differs from the reference genome, with evidence for each."},
+ {"front": "DP", "back": "Depth: the number of sequencing reads covering a position. Below about 10, a variant call is unreliable."},
+ {"front": "Allele fraction", "back": "The proportion of reads at a position that carry the alternative allele. Near 1.0 means the whole population; an intermediate value means a mixed population."},
+ {"front": "FILTER column", "back": "PASS, or the name of the filter the call failed. Non-PASS calls were flagged by the pipeline and need a reason before use."},
+ {"front": "NC_000962.3", "back": "The accession of the H37Rv reference genome, 4,411,532 base pairs. Catalogue positions assume it."}
+]
+```
 
 ## Further reading
+
+- Marin M et al. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)

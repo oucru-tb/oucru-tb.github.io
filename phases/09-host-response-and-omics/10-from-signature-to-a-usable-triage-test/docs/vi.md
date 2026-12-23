@@ -21,7 +21,7 @@ Bài này nói về khoảng cách đó, vốn là vấn đề về đặc tả 
 
 WHO công bố các hồ sơ sản phẩm mục tiêu nêu rõ một xét nghiệm phải đạt gì thì mới đáng triển khai. Với **xét nghiệm phân loại (triage)**, dùng trước xét nghiệm khẳng định, ưu tiên là độ nhạy cao và độ đặc hiệu chấp nhận được ở người có triệu chứng. Với **xét nghiệm lao incipient (sắp phát bệnh)**, câu hỏi là dự báo tiến triển. Đó là hai xét nghiệm khác nhau cho hai nhóm người khác nhau, và chữ ký tối ưu cho cái này thường thất bại ở cái kia.
 
-Phân tích gộp của Gupta và Turner đo trực tiếp các chữ ký hiện có so với mốc cho lao incipient và thấy không chữ ký nào đạt mốc trong hai năm, trong khi một số tiệm cận được trong cửa sổ 3 đến 6 tháng. Đó là kết quả về đặc tả, không phải về sinh học: nó cho biết tình huống sử dụng nào là trong tầm với.
+Phân tích gộp (meta-analysis) của Gupta và Turner đo trực tiếp các chữ ký hiện có so với mốc cho lao incipient và thấy không chữ ký nào đạt mốc trong hai năm, trong khi một số tiệm cận được trong cửa sổ 3 đến 6 tháng. Đó là kết quả về đặc tả, không phải về sinh học: nó cho biết tình huống sử dụng nào là trong tầm với.
 
 ### Bốn bước, và mỗi bước hỏng ở đâu
 

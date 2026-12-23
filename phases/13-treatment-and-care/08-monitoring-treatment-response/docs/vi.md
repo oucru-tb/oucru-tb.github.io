@@ -31,7 +31,7 @@ Hàng cuối là sai lầm thường gặp và tốn kém. **Không dùng Xpert 
 
 Nuôi cấy conversion được định nghĩa là hai lần nuôi cấy âm tính liên tiếp, cách nhau ít nhất 30 ngày, và lấy mốc là lần đầu tiên. Đây là chỉ dấu trung gian chuẩn trong chương trình lao kháng thuốc và trong thử nghiệm.
 
-Lưu ý quan trọng đến từ một tổng quan hệ thống về theo dõi đờm: **chuyển âm ở tháng 2 chỉ dự báo tái phát ở mức vừa phải**. Độ nhạy gộp để dự báo tái phát khoảng 40% và độ đặc hiệu khoảng 80%. Nói cách khác, phần lớn người tái phát đều đã chuyển âm ở tháng 2.
+Lưu ý quan trọng đến từ một tổng quan hệ thống (systematic review) về theo dõi đờm: **chuyển âm ở tháng 2 chỉ dự báo tái phát ở mức vừa phải**. Độ nhạy gộp để dự báo tái phát khoảng 40% và độ đặc hiệu khoảng 80%. Nói cách khác, phần lớn người tái phát đều đã chuyển âm ở tháng 2.
 
 Vì vậy, chuyển âm nuôi cấy có ích để trấn an người bệnh và làm chỉ số theo dõi cho chương trình, nhưng không dùng để kết luận một cá nhân đã khỏi, cũng không dùng để rút ngắn điều trị cho họ.
 

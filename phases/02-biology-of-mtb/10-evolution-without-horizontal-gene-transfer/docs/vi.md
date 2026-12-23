@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-*Staphylococcus aureus* nhận một gene kháng thuốc từ loài khác và trở thành MRSA. *Klebsiella* trao đổi gene carbapenemase qua plasmid. *M. tuberculosis* không có các cơ chế này, nhưng lao siêu kháng (XDR-TB) thuốc (XDR-TB) vẫn tồn tại. Bài học này giải thích vì sao một vi khuẩn không nhận gene từ bên ngoài vẫn có thể kháng gần như mọi thuốc.
+*Staphylococcus aureus* nhận một gene kháng thuốc từ loài khác và trở thành MRSA. *Klebsiella* trao đổi gene carbapenemase qua plasmid. *M. tuberculosis* không có các cơ chế này, nhưng lao siêu kháng thuốc (XDR-TB) vẫn tồn tại. Bài học này giải thích vì sao một vi khuẩn không nhận gene từ bên ngoài vẫn có thể kháng gần như mọi thuốc.
 
 ## Khái niệm
 
@@ -45,20 +45,20 @@ Tính clonal không có nghĩa là đứng yên. Có ba lực tác động:
 
 ### Vi khuẩn thật sự thay đổi những gì trên một người bệnh
 
-Một phân tích gộp năm 2026 cho đến nay là bức tranh rõ nhất về tiến hóa trong vật chủ. Nhóm tác giả tập hợp **5.882 bộ gen chất lượng cao từ 1.044 người bệnh**, mỗi người có nhiều hơn một chủng phân lập được giải trình tự, rồi tìm các gene bị đột biến với tần suất cao hơn nhiều so với mức ngẫu nhiên, lặp lại ở những người bệnh không liên quan với nhau. Kiểu tiến hóa hội tụ như vậy là bằng chứng mạnh của chọn lọc, không phải của trôi dạt di truyền.
+Một phân tích gộp (meta-analysis) năm 2026 cho đến nay là bức tranh rõ nhất về tiến hóa trong vật chủ. Nhóm tác giả tập hợp **5.882 bộ gen chất lượng cao từ 1.044 người bệnh**, mỗi người có nhiều hơn một chủng phân lập được giải trình tự, rồi tìm các gene bị đột biến với tần suất cao hơn nhiều so với mức ngẫu nhiên, lặp lại ở những người bệnh không liên quan với nhau. Kiểu tiến hóa hội tụ như vậy là bằng chứng mạnh của chọn lọc, không phải của trôi dạt di truyền.
 
 Nhóm nghiên cứu xác định được **21 gene, 25 operon và 27 vùng khởi động** có mật độ đột biến cao bất thường. Danh sách này chia thành hai nhóm:
 
 - **Kháng thuốc**, gồm các locus liên quan đến thuốc hàng một, hàng hai và các thuốc cuối cùng còn lại, cùng những gene nghi ngờ liên quan đến dung nạp thuốc như *prpR*, *fadD11*, *ndhA*, *fadE5* và operon *mce1*.
 - **Độc lực**, cụ thể là các gene điều hòa (*phoR*, *whiB6*, *mycP1*) và các gene hiệu ứng (*espK*, *eccE1*) của locus ESX-1. Như vậy, vi khuẩn không chỉ né tránh thuốc mà còn điều chỉnh cách tương tác với hệ miễn dịch ngay trong một lần nhiễm.
 
-Một kết quả có ý nghĩa lâm sàng trực tiếp: **kháng fluoroquinolone được thu nhận trong quá trình điều trị thường xuyên hơn kháng các thuốc khác**. Nhóm tác giả nêu hai cách giải thích, cả hai đều phù hợp với bối cảnh Việt Nam. Thứ nhất, fluoroquinolone được dùng theo kinh nghiệm cho nhiễm khuẩn cộng đồng, nên vi khuẩn thường tiếp xúc với thuốc trước khi có ai nghĩ đến bệnh lao. Thứ hai, tình trạng kháng thuốc hỗn hợp với fluoroquinolone phổ biến hơn, tạo sẵn một quần thể nhỏ mang đột biến kháng để chọn lọc tác động lên.
+Một kết quả có ý nghĩa lâm sàng trực tiếp: **kháng fluoroquinolone được thu nhận trong quá trình điều trị thường xuyên hơn kháng các thuốc khác**. Nhóm tác giả nêu hai cách giải thích, cả hai đều phù hợp với bối cảnh Việt Nam. Thứ nhất, fluoroquinolone được dùng theo kinh nghiệm cho nhiễm khuẩn cộng đồng, nên vi khuẩn thường tiếp xúc với thuốc trước khi có ai nghĩ đến bệnh lao. Thứ hai, tình trạng kháng thuốc dị thể với fluoroquinolone phổ biến hơn, tạo sẵn một quần thể nhỏ mang đột biến kháng để chọn lọc tác động lên.
 
 Nghiên cứu chỉ tính các biến thể đã cố định và loại các biến thể dị hợp, nên những đột biến còn đang trên đường cố định không được đưa vào. Vì vậy, mức độ thích nghi thực tế có thể cao hơn con số đã báo cáo.
 
 *Nguồn: Zhang H và cộng sự. In-host mutational adaptation of Mycobacterium tuberculosis complex strains during tuberculosis. 2026. [PMID 42047497](https://pubmed.ncbi.nlm.nih.gov/42047497/)*
 
-### Vì sao dòng 2 thường xuất hiện trong các ổ dịch lao đa kháng (MDR-TB) thuốc
+### Vì sao dòng 2 thường xuất hiện trong các ổ dịch lao đa kháng thuốc (MDR-TB)
 
 Tính dòng vô tính giải thích cơ chế phát sinh kháng thuốc, nhưng không giải thích vì sao một số kiểu gen lan rộng hơn các kiểu gen khác ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
 

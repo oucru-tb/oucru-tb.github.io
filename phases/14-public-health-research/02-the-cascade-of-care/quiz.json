@@ -1,4 +1,109 @@
 {
-  "lesson": "14-02",
-  "questions": []
+ "lesson": "14-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "In the Zambian all-forms cascade, where was the largest single loss?",
+    "vi": "Trong chuỗi chăm sóc tất cả thể bệnh ở Zambia, mất mát lớn nhất ở bước nào?"
+   },
+   "options": {
+    "en": [
+     "Between starting and completing treatment",
+     "Before diagnosis: a third never reached a diagnostic centre",
+     "After treatment completion",
+     "At registration"
+    ],
+    "vi": [
+     "Giữa bắt đầu và hoàn thành điều trị",
+     "Trước khi chẩn đoán: một phần ba chưa bao giờ đến được cơ sở chẩn đoán",
+     "Sau khi hoàn thành điều trị",
+     "Ở bước đăng ký"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "66% reached a diagnostic centre, so a third were lost before that step.",
+    "vi": "66% đến được cơ sở chẩn đoán, nên một phần ba mất đi trước bước đó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why can a treatment success rate of 85% be misleading?",
+    "vi": "Vì sao tỷ lệ điều trị thành công 85% có thể gây hiểu nhầm?"
+   },
+   "options": {
+    "en": [
+     "It is always wrong",
+     "It is calculated on people who started treatment, so it excludes everyone lost before that step",
+     "It includes people never diagnosed",
+     "It measures recurrence"
+    ],
+    "vi": [
+     "Vì luôn sai",
+     "Vì được tính trên những người đã bắt đầu điều trị, nên loại bỏ tất cả những người mất đi trước bước đó",
+     "Vì bao gồm cả người chưa được chẩn đoán",
+     "Vì đo tỷ lệ tái phát"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The cascade puts the undiagnosed and unregistered back into the denominator.",
+    "vi": "Chuỗi chăm sóc đưa những người chưa được chẩn đoán và chưa được đăng ký trở lại mẫu số."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is the last cascade step largely unmeasured?",
+    "vi": "Vì sao bước cuối của chuỗi chăm sóc gần như không đo được?"
+   },
+   "options": {
+    "en": [
+     "It is not important",
+     "There is no post-treatment follow-up, so recurrence-free survival is rarely captured",
+     "It duplicates step 5",
+     "Laboratories do not report it"
+    ],
+    "vi": [
+     "Vì không quan trọng",
+     "Vì không có theo dõi sau điều trị, nên sống không tái phát hiếm khi được ghi nhận",
+     "Vì trùng với bước 5",
+     "Vì phòng xét nghiệm không báo cáo"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Follow-up after treatment ends is one of the named measurement gaps.",
+    "vi": "Theo dõi sau khi kết thúc điều trị là một trong những khoảng trống đo lường được nêu tên."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What does the Madagascar multidrug-resistant cascade show?",
+    "vi": "Chuỗi chăm sóc lao đa kháng thuốc (MDR-TB) ở Madagascar cho thấy điều gì?"
+   },
+   "options": {
+    "en": [
+     "Resistant and susceptible cascades are similar",
+     "Losses compound: 36.0%, then 29.3%, then 22.8% completing treatment",
+     "Everyone diagnosed completes treatment",
+     "Diagnosis is the only problem"
+    ],
+    "vi": [
+     "Chuỗi của bệnh kháng thuốc và nhạy cảm thuốc tương tự nhau",
+     "Mất mát cộng dồn: 36,0%, rồi 29,3%, rồi 22,8% hoàn thành điều trị",
+     "Mọi người được chẩn đoán đều hoàn thành điều trị",
+     "Chẩn đoán là vấn đề duy nhất"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Drug-resistant cascades are shorter at every step, so fewer than a quarter complete.",
+    "vi": "Chuỗi của bệnh kháng thuốc ngắn hơn ở mọi bước, nên chưa tới một phần tư hoàn thành điều trị."
+   }
+  }
+ ]
 }

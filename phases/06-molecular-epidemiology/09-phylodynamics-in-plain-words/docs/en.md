@@ -1,31 +1,90 @@
 # Phylodynamics in plain words
 
-> [One-line idea that sticks]
+> Turning genetic distance into dates, and reporting the uncertainty that comes with them.
 
 **Phase:** 06 Molecular epidemiology and transmission
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 06-04
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A phylogeny shows which isolates are related, and a cluster definition shows which are close. Neither tells you when the common ancestor lived, how long an epidemic has been growing, or whether a cluster is expanding or dying out.
+
+Those are questions about time, and answering them requires one extra assumption: that mutations accumulate at a roughly known rate.
+
 ## The concept
+
+### The molecular clock
+
+If mutations accumulate steadily, then the number of differences between two genomes is a measure of the time since they diverged. Calibrating that measure is the whole of phylodynamics.
+
+A systematic review and meta-analysis of 27 studies, registered as PROSPERO CRD42024595161, estimated the pooled rate at **0.63 SNPs per genome per year (95% CI 0.51 to 0.75)**, with substantial heterogeneity (I² = 92.7%, p < 0.001) and a 95% prediction interval of 0.04 to 1.22 ([Wang 2025](https://doi.org/10.3389/fmicb.2025.1591792)). Three findings from that review matter in practice:
+
+| Finding | Value |
+| --- | --- |
+| Clinical strains | 0.55 SNPs per year (95% CI 0.45 to 0.65) |
+| Model strains | 1.14 SNPs per year (95% CI 0.68 to 1.60) |
+| Transmission against reactivation | no significant difference (p = 0.497) |
+
+The difference between clinical and model strains was significant on meta-regression (p = 0.006), so laboratory passage and macaque or mouse work give higher rates than clinical isolates do. **Use the clinical figure for clinical questions.**
+
+The authors' conclusion is the usable one: the rate in clinical strains is **below 1 SNP per genome per year**. That is the number behind the 12-SNP and 5-SNP thresholds of lesson 06-05: at roughly half a SNP a year, 12 SNPs is on the order of two decades of divergence and 5 SNPs on the order of a decade, including the time spent latent in both patients.
+
+### What the prediction interval means
+
+The 95% prediction interval of 0.04 to 1.22 is wider than the confidence interval, and it is the one to quote when applying the rate to a new outbreak. The confidence interval says where the average rate lies; the prediction interval says what rate the next study might find. With heterogeneity at I² = 92.7%, a single cluster can plausibly be evolving two or three times faster or slower than the pooled estimate.
+
+The practical consequence: **a date estimated from a molecular clock carries wide uncertainty, and reporting it without that uncertainty is misleading.**
+
+### What phylodynamics adds
+
+With a calibrated clock, a dated phylogeny supports inferences the tree alone does not:
+
+- **Time of the most recent common ancestor.** When did this cluster begin? A cluster whose ancestor dates to the 1990s is a long-established lineage; one dating to three years ago is an active outbreak.
+- **Population size over time.** Whether the number of infections carrying this lineage has been growing, flat or shrinking.
+- **Effective reproduction number.** Estimated from how the tree branches, which can be compared with the number from case notifications.
+- **Importation against local transmission.** Whether the lineage arrived recently from elsewhere or has been circulating locally for decades.
+
+### The main limitation
+
+Reactivation. If mutations accumulate at the same rate in latent as in active infection, which the review found no evidence against (the reactivation comparison gave p = 0.497), then a long latent period adds SNPs without any transmission occurring. A patient who reactivates after fifteen years will differ from their original source by roughly 8 SNPs, enough to fall outside a 5-SNP cluster definition despite being a genuine, if old, transmission link. This is the same bias that makes clusters look smaller in low-incidence settings.
+
+Sampling is the other limitation: a phylogeny of 30% of cases dates the ancestor of what was sampled, not of the epidemic.
 
 ## See it in practice
 
+A dated phylogeny puts the common ancestor of a 20-isolate cluster at 2009, with a 95% credible interval from 2004 to 2014.
+
+The width of that interval is the honest part of the answer. Reported as "this cluster began in 2009", the estimate implies a precision the data do not support. Reported with its interval, it still answers the operational question: the cluster is at least a decade old, so it is not a recent introduction and the control question is why local transmission has continued for that long.
+
 ## Take it away
+
+- A molecular clock converts genetic distance into time, and is what lets a phylogeny answer questions about dates and growth.
+- The pooled rate across 27 studies was 0.63 SNPs per genome per year, but clinical strains gave 0.55 and model strains 1.14, so use the clinical figure.
+- The clinical rate is below 1 SNP per genome per year, which is the basis for the 12-SNP and 5-SNP cluster thresholds.
+- Heterogeneity was I² = 92.7% and the prediction interval ran from 0.04 to 1.22, so clock-based dates carry wide uncertainty that must be reported.
+- Long latency adds SNPs without transmission, so reactivated cases fall outside tight cluster definitions despite being genuine links.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Molecular clock", "back": "The assumption that mutations accumulate at a roughly steady rate, which converts genetic distance into elapsed time. In clinical M. tuberculosis the rate is below 1 SNP per genome per year."},
+ {"front": "Prediction interval", "back": "The range in which the next study's estimate is expected to fall. Wider than the confidence interval, and the one to quote when applying a pooled rate to a new outbreak."},
+ {"front": "Time of the most recent common ancestor", "back": "The estimated date at which the sampled isolates last shared an ancestor. Distinguishes a long-established lineage from an active outbreak."},
+ {"front": "Effective reproduction number from a tree", "back": "The average number of secondary infections, estimated from the branching pattern of a dated phylogeny rather than from case notifications."},
+ {"front": "Latency bias", "back": "SNPs accumulating during latent infection without transmission, so a reactivated case falls outside a tight cluster definition despite a genuine link to its source."}
+]
+```
 
 ## Further reading
+
+- Wang JL et al. Clinical Mycobacterium tuberculosis isolates exhibit a molecular clock rate below 1 SNP per genome per year. *Front Microbiol* 2025. [PMID 40584032](https://pubmed.ncbi.nlm.nih.gov/40584032/) · [DOI](https://doi.org/10.3389/fmicb.2025.1591792)

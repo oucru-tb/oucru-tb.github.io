@@ -1,31 +1,94 @@
 # Bài học từ CRyPTIC
 
-> [Một câu ý chính dễ nhớ]
+> Cần những gì để xây bộ dữ liệu mà mọi danh mục và mọi mô hình đều dựa vào.
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 07-04
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Mọi danh mục đột biến và mọi mô hình dự đoán đều cần cùng một nguyên liệu: số lượng lớn chủng có cả hệ gen lẫn kiểu hình được đo cẩn thận. Cho đến gần đây nguyên liệu đó chưa có ở quy mô lớn, vì kháng sinh đồ kiểu hình chậm, tốn kém và khó chuẩn hóa giữa các phòng xét nghiệm.
+
+CRyPTIC là dự án đã xây dựng nên nguyên liệu đó, và những bài học từ nó vượt xa phạm vi của chính nó.
+
 ## Khái niệm
+
+### CRyPTIC đã làm gì
+
+Nhóm hợp tác Dự đoán Toàn diện Kháng thuốc trong Bệnh lao thu thập chủng lâm sàng từ **23 quốc gia** và đo nồng độ ức chế tối thiểu (minimum inhibitory concentration) cho một bộ thuốc bằng **một loại khay vi pha loãng trong môi trường lỏng duy nhất**, song song với giải trình tự toàn bộ hệ gen. Riêng phân tích về delamanid đã bao phủ **15.211 chủng lâm sàng** ([Islam 2026](https://doi.org/10.1002/hsr2.72481)), và dự án đóng góp hơn 100 chủng kháng bedaquiline vào kho bằng chứng toàn cầu ([Nimmo 2024](https://doi.org/10.1016/S2666-5247%2823%2900317-8)).
+
+Ba lựa chọn thiết kế tạo nên phần lớn giá trị của dự án:
+
+| Lựa chọn | Vì sao quan trọng |
+| --- | --- |
+| Một loại khay chuẩn, một phương pháp | Nồng độ ức chế tối thiểu so sánh được giữa các nước, không chỉ là kết luận kháng hay nhạy |
+| Kiểu hình định lượng | Biến thể có thể được gắn với mức dịch chuyển nồng độ, không chỉ với việc vượt ngưỡng |
+| Dữ liệu mở | Ai cũng phân tích lại được, và các danh mục cùng mô hình về sau đều dựng trên đó |
+
+Danh mục đột biến WHO năm 2023 dựa đáng kể vào loại dữ liệu ghép cặp này. Không có nó thì không có gì để biên soạn.
+
+### Bài học thứ nhất: một ngưỡng làm mất thông tin
+
+Kháng sinh đồ kiểu hình thường chỉ báo kháng hay nhạy so với một nồng độ tới hạn (critical concentration). CRyPTIC báo chính nồng độ đó. Khác biệt này cho phép nhận ra một biến thể gây dịch chuyển nhỏ về nồng độ ức chế tối thiểu, điều quan trọng với những thuốc có nồng độ tới hạn nằm sát phân bố của chủng hoang dại, và đây là cơ sở của khái niệm ngưỡng cắt dịch tễ học trong bài 05-03.
+
+### Bài học thứ hai: kháng thuốc dị thể phổ biến và dễ bị che mất
+
+Trong phân tích về bedaquiline, tiêu chuẩn chọn mẫu của các nghiên cứu trước bị giới hạn do **loại bỏ các đột biến kháng thuốc dị thể có tần suất dưới 75%**, trong khi loại đột biến này phổ biến ở gen *mmpR5* ([Nimmo 2024](https://doi.org/10.1016/S2666-5247%2823%2900317-8)). Quần thể hỗn hợp không phải hiện tượng hiếm gặp; đó là đặc điểm thường gặp của mẫu lâm sàng, và một ngưỡng cắt chọn vì gọn gàng về mặt tin sinh học có thể loại đi đúng những chủng lẽ ra giải thích được kháng thuốc mới nổi.
+
+### Bài học thứ ba: những giới hạn còn lại
+
+Ngay cả với dữ liệu chất lượng như vậy, phân tích gộp (meta-analysis) về các công cụ dự đoán mã nguồn mở vẫn nêu ba vấn đề phương pháp còn tồn tại ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)):
+
+- **Thiên lệch theo dòng.** Bộ dữ liệu huấn luyện không đại diện cho sự đa dạng dòng toàn cầu, và độ đặc hiệu thấp hơn ở bộ dữ liệu ưu thế L1 và L2 so với bộ ưu thế L3 và L4, dù nhóm tác giả chỉ ra ảnh hưởng này nhỏ và phần lớn bị nhiễu bởi tỷ lệ kháng rifampicin.
+- **Rò rỉ dữ liệu.** Các chủng có họ hàng xuất hiện ở cả tập huấn luyện lẫn tập kiểm tra, làm độ chính xác bề ngoài bị thổi phồng.
+- **Lấy mẫu chọn lọc.** Các bộ sưu tập được làm giàu chủng kháng thuốc không đại diện cho nhóm người bệnh mà công cụ sẽ được dùng.
+
+Kết luận chung của nghiên cứu đáng được trích dẫn cẩn thận: các công cụ mã nguồn mở hiện nay đạt **độ chính xác hữu ích trên lâm sàng với vai trò xét nghiệm loại trừ** cho kháng rifampicin, isoniazid và fluoroquinolone, còn hiệu năng với thuốc hàng hai bị giới hạn vì thiếu dữ liệu. "Loại trừ" là từ mấu chốt: kết quả dự đoán còn nhạy cảm thì đáng tin; kết quả dự đoán kháng ở nơi tỷ lệ kháng thấp thì cần khẳng định.
+
+Bài tổng quan về học máy đi tới cùng kết luận từ hướng khác, khi yêu cầu thẩm định ngoại và thử nghiệm tiến cứu trước khi triển khai ([Areeya 2026](https://doi.org/10.1186/s12879-026-14318-y)).
+
+### Điều này có nghĩa gì với một thuốc mới
+
+Với bedaquiline, pretomanid, linezolid và delamanid, dữ liệu ghép cặp đơn giản là chưa có ở quy mô như CRyPTIC. Trong nghiên cứu về delamanid, kháng thuốc trong bộ sưu tập CRyPTIC chỉ gặp ở 0,56% số chủng ([Islam 2026](https://doi.org/10.1002/hsr2.72481)), và đây là nửa còn lại của vấn đề: khi kháng thuốc hiếm, ngay cả 15.000 chủng cũng chỉ cho rất ít chủng kháng để học.
+
+Đó là lý do các danh mục đánh dấu rất nhiều biến thể của thuốc mới là chưa rõ ý nghĩa, và vì sao câu trả lời trung thực cho những thuốc này vẫn là một xét nghiệm kiểu hình.
 
 ## Trong thực tế
 
+Một danh mục xếp một biến thể *mmpR5* của bedaquiline là chưa rõ ý nghĩa. Một đồng nghiệp đề nghị coi như còn nhạy cảm vì nó không được xếp là kháng thuốc.
+
+Cách hiểu đó làm đảo ngược ý nghĩa của "chưa rõ". Biến thể có thể vắng mặt trong danh mục vì đã bị lọc ra do kháng thuốc dị thể dưới ngưỡng tần suất, hoặc vì quá ít chủng mang nó để xếp loại được. Không điều nào là bằng chứng còn nhạy cảm. Cách làm đúng là báo cáo là chưa rõ và yêu cầu kháng sinh đồ kiểu hình.
+
 ## Ý chính
+
+- CRyPTIC ghép hệ gen với nồng độ ức chế tối thiểu đo theo chuẩn từ 23 quốc gia, 15.211 chủng trong phân tích về delamanid, và công bố dữ liệu mở.
+- Báo chính nồng độ thay vì chỉ kết luận kháng hay nhạy cho phép gắn những dịch chuyển nhỏ của nồng độ ức chế tối thiểu với từng biến thể.
+- Kháng thuốc dị thể dưới ngưỡng tần suất 75% bị loại khỏi các phân tích bedaquiline trước đây, trong khi loại đột biến này phổ biến ở gen *mmpR5*.
+- Thiên lệch theo dòng, rò rỉ dữ liệu và lấy mẫu chọn lọc vẫn giới hạn mức độ khái quát của các công cụ dự đoán.
+- Các công cụ mã nguồn mở hiện nay hữu ích trên lâm sàng với vai trò xét nghiệm loại trừ cho rifampicin, isoniazid và fluoroquinolone, và bị giới hạn vì thiếu dữ liệu với thuốc hàng hai.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Khay vi pha loãng trong môi trường lỏng", "back": "Khay chuẩn đo nồng độ ức chế tối thiểu cho cả một bộ thuốc cùng lúc. CRyPTIC dùng một phương pháp duy nhất trên 23 quốc gia, nhờ đó kết quả so sánh được."},
+ {"front": "Kiểu hình định lượng", "back": "Báo chính nồng độ ức chế tối thiểu thay vì kết luận kháng hay nhạy. Cho phép nhận ra các biến thể gây dịch chuyển nhỏ."},
+ {"front": "Ngưỡng cắt kháng thuốc dị thể", "back": "Ngưỡng tần suất mà dưới đó các biến thể của quần thể hỗn hợp bị loại bỏ. Các phân tích bedaquiline trước đây loại biến thể dưới 75%, trong khi loại này phổ biến ở mmpR5."},
+ {"front": "Rò rỉ dữ liệu", "back": "Các chủng có họ hàng xuất hiện ở cả tập huấn luyện lẫn tập kiểm tra, làm độ chính xác bề ngoài của mô hình bị thổi phồng."},
+ {"front": "Xét nghiệm loại trừ", "back": "Xét nghiệm mà kết quả âm tính đáng tin. Các công cụ dự đoán từ hệ gen hiện nay là xét nghiệm loại trừ cho kháng rifampicin, isoniazid và fluoroquinolone."}
+]
+```
 
 ## Đọc thêm
+
+- Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Areeya HB và cộng sự. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)

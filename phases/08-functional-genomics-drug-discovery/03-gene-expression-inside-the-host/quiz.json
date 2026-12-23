@@ -1,4 +1,109 @@
 {
-  "lesson": "08-03",
-  "questions": []
+ "lesson": "08-03",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why does extensive sigma factor use matter for adaptation?",
+    "vi": "Vì sao việc sử dụng nhiều yếu tố sigma lại quan trọng với khả năng thích nghi?"
+   },
+   "options": {
+    "en": [
+     "It speeds up replication",
+     "A sigma factor acts on many genes, so whole programmes of expression can be switched at once",
+     "It increases GC content",
+     "It stabilises the ribosome"
+    ],
+    "vi": [
+     "Vì làm vi khuẩn nhân lên nhanh hơn",
+     "Vì một yếu tố sigma tác động lên nhiều gen, nên có thể chuyển cả một chương trình biểu hiện cùng lúc",
+     "Vì làm tăng hàm lượng GC",
+     "Vì làm ổn định ribosome"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "That is what adaptation to a changing host environment requires.",
+    "vi": "Đó đúng là điều cần thiết để thích nghi với môi trường vật chủ luôn thay đổi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does complete functional redundancy not survive evolution?",
+    "vi": "Vì sao dư thừa chức năng hoàn toàn không tồn tại được qua tiến hóa?"
+   },
+   "options": {
+    "en": [
+     "It is too costly in energy",
+     "One of two fully overlapping genes would accumulate mutations until it was lost; what persists is partial overlap",
+     "Bacteria have small genomes",
+     "Redundant genes are always deleted"
+    ],
+    "vi": [
+     "Vì quá tốn năng lượng",
+     "Vì trong hai gen trùng lặp hoàn toàn, một gen sẽ tích lũy đột biến cho đến khi mất chức năng; thứ tồn tại được là trùng lặp một phần",
+     "Vì hệ gen vi khuẩn nhỏ",
+     "Vì gen dư thừa luôn bị xóa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Partial overlap, with divergent secondary functions, is what provides phenotypic plasticity.",
+    "vi": "Trùng lặp một phần, với các chức năng phụ khác nhau, mới là thứ mang lại tính mềm dẻo kiểu hình."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A compound fully inhibits its purified target but does not stop bacterial growth. What should be checked first?",
+    "vi": "Một hợp chất ức chế hoàn toàn đích đã tinh sạch nhưng không làm ngừng sự phát triển của vi khuẩn. Cần kiểm tra điều gì trước?"
+   },
+   "options": {
+    "en": [
+     "The assay was wrong",
+     "Whether the target is redundant, with a second enzyme covering the same step",
+     "Whether the strain is resistant",
+     "Whether the compound degraded"
+    ],
+    "vi": [
+     "Xét nghiệm bị sai",
+     "Đích đó có dự phòng chức năng không, tức có enzyme thứ hai đảm nhiệm cùng bước đó không",
+     "Chủng có kháng thuốc không",
+     "Hợp chất có bị phân hủy không"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Failure to enter the cell is the other common explanation, given the impermeable envelope.",
+    "vi": "Thuốc không vào được tế bào là cách giải thích thường gặp còn lại, do vỏ tế bào khó thấm."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why can a gene look dispensable in a transposon screen when its function is essential?",
+    "vi": "Vì sao một gen có thể tỏ ra không cần thiết trong sàng lọc transposon dù chức năng của nó là thiết yếu?"
+   },
+   "options": {
+    "en": [
+     "The transposon avoids it",
+     "A redundant partner covers for it, so only a double disruption reveals the essentiality",
+     "Sequencing depth was too low",
+     "The gene is too short"
+    ],
+    "vi": [
+     "Vì transposon tránh gen đó",
+     "Vì gen đối tác có chức năng dự phòng gánh thay, nên chỉ khi phá cả hai mới lộ ra tính thiết yếu",
+     "Vì độ sâu giải trình tự quá thấp",
+     "Vì gen quá ngắn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is the same redundancy that makes a fully inhibited target have no effect on growth.",
+    "vi": "Đây cũng chính là dự phòng chức năng khiến một đích bị ức chế hoàn toàn mà không ảnh hưởng đến sự phát triển."
+   }
+  }
+ ]
 }

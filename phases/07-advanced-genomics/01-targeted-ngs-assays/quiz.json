@@ -1,4 +1,109 @@
 {
-  "lesson": "07-01",
-  "questions": []
+ "lesson": "07-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Where do the 2025 WHO guidelines place targeted next-generation sequencing?",
+    "vi": "Hướng dẫn WHO năm 2025 đặt giải trình tự thế hệ mới có đích ở vị trí nào?"
+   },
+   "options": {
+    "en": [
+     "Before any rapid molecular test",
+     "After an initial automated nucleic acid amplification test, with whole-genome sequencing and phenotypic testing kept for discordance and confirmation",
+     "As a replacement for whole-genome sequencing in surveillance",
+     "Only for research"
+    ],
+    "vi": [
+     "Trước mọi xét nghiệm phân tử nhanh",
+     "Sau xét nghiệm khuếch đại acid nucleic tự động ban đầu, còn giải trình tự toàn bộ hệ gen và kháng sinh đồ kiểu hình dành cho bất đồng kết quả và khẳng định",
+     "Thay thế giải trình tự toàn bộ hệ gen trong giám sát",
+     "Chỉ dùng cho nghiên cứu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It replaces the long wait in the middle, not the test at either end.",
+    "vi": "Nó thay thế khoảng chờ dài ở giữa, không thay thế xét nghiệm ở hai đầu."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Pooled sensitivity was 94.1% but ranged from 99.1% for rifampicin to 76.5% for capreomycin. What does that mean in practice?",
+    "vi": "Độ nhạy gộp là 94,1% nhưng dao động từ 99,1% với rifampicin xuống 76,5% với capreomycin. Điều đó nghĩa là gì trong thực tế?"
+   },
+   "options": {
+    "en": [
+     "The pooled figure is what matters",
+     "Performance must be judged drug by drug; a single headline figure hides which results can be trusted",
+     "The assay is unreliable",
+     "Capreomycin should never be tested"
+    ],
+    "vi": [
+     "Con số gộp mới là điều quan trọng",
+     "Phải đánh giá hiệu năng theo từng thuốc; một con số chung che mất kết quả nào đáng tin",
+     "Xét nghiệm này không đáng tin cậy",
+     "Không bao giờ nên xét nghiệm capreomycin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Data are also limited for bedaquiline, pretomanid and linezolid, the drugs current regimens depend on.",
+    "vi": "Dữ liệu cũng còn hạn chế với bedaquiline, pretomanid và linezolid, những thuốc mà phác đồ hiện nay dựa vào."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A bedaquiline variant is graded of uncertain significance. How should it be reported?",
+    "vi": "Một biến thể bedaquiline được xếp loại chưa rõ ý nghĩa. Nên báo cáo thế nào?"
+   },
+   "options": {
+    "en": [
+     "As susceptible",
+     "As resistant",
+     "As uncertain, with the regimen built on drugs that have interpretable results and phenotypic testing requested",
+     "It should be omitted from the report"
+    ],
+    "vi": [
+     "Là còn nhạy cảm",
+     "Là kháng thuốc",
+     "Là chưa rõ, xây phác đồ trên những thuốc có kết quả diễn giải được và yêu cầu kháng sinh đồ kiểu hình",
+     "Nên bỏ khỏi phiếu kết quả"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Converting an uncertain variant into either a susceptible or a resistant call is a clinical error.",
+    "vi": "Quy một biến thể chưa rõ ý nghĩa thành còn nhạy cảm hay kháng thuốc đều là sai sót lâm sàng."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which is the hardest requirement when setting up a targeted sequencing service?",
+    "vi": "Yêu cầu nào là khó nhất khi thiết lập dịch vụ giải trình tự có đích?"
+   },
+   "options": {
+    "en": [
+     "Buying the sequencer",
+     "Bioinformatics capacity, quality assurance, standardised reporting and network design",
+     "Finding patients",
+     "Choosing a panel manufacturer"
+    ],
+    "vi": [
+     "Mua máy giải trình tự",
+     "Năng lực tin sinh học, bảo đảm chất lượng, báo cáo theo mẫu thống nhất và thiết kế mạng lưới",
+     "Tìm người bệnh",
+     "Chọn nhà sản xuất bộ panel"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Batching also trades turnaround time against cost per sample, which is a network design decision.",
+    "vi": "Việc gộp mẻ cũng là đánh đổi giữa thời gian trả kết quả và chi phí trên mỗi mẫu, đó là quyết định về thiết kế mạng lưới."
+   }
+  }
+ ]
 }

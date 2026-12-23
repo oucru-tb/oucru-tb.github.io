@@ -27,7 +27,7 @@ Hãy đọc lại câu đó. Càng nhiều tế bào T hoạt hóa thì càng **
 
 ### Vậy cái gì dự báo được bệnh
 
-Một nghiên cứu thuần tập tiến cứu trên thiếu niên Nam Phi tìm ra một **chữ ký RNA máu gồm 16 gene** dự báo được sự tiến triển từ nhiễm sang bệnh, với hiệu năng khá trong vòng 12 tháng trước chẩn đoán và kém hơn khi xa hơn. Đây là chỉ dấu tương quan với **nguy cơ**, không phải với bảo vệ. Nó cho biết ai đang đi về phía bệnh; nó không cho biết ai đang an toàn.
+Một nghiên cứu thuần tập (cohort study) tiến cứu trên thiếu niên Nam Phi tìm ra một **chữ ký RNA máu gồm 16 gene** dự báo được sự tiến triển từ nhiễm sang bệnh, với hiệu năng khá trong vòng 12 tháng trước chẩn đoán và kém hơn khi xa hơn. Đây là chỉ dấu tương quan với **nguy cơ**, không phải với bảo vệ. Nó cho biết ai đang đi về phía bệnh; nó không cho biết ai đang an toàn.
 
 ### Những thử nghiệm đã định hình vấn đề
 
@@ -42,9 +42,9 @@ Một nghiên cứu thuần tập tiến cứu trên thiếu niên Nam Phi tìm 
 
 ### Giả thuyết Th1, cuối cùng đã được đo lường
 
-Suốt ba mươi năm, giả định làm việc của chuyên ngành là các cytokine Th1 đặc hiệu kháng nguyên, gồm interferon gamma, interleukin-2 và yếu tố hoại tử u alpha, đặc biệt là các tế bào T đa chức năng sản xuất đồng thời nhiều cytokine, sẽ trở thành chỉ dấu tương quan với bảo vệ. Một tổng quan hệ thống và phân tích gộp năm 2026 đã kiểm định giả định này trên dữ liệu theo dõi dọc ở người.
+Suốt ba mươi năm, giả định làm việc của chuyên ngành là các cytokine Th1 đặc hiệu kháng nguyên, gồm interferon gamma, interleukin-2 và yếu tố hoại tử u alpha, đặc biệt là các tế bào T đa chức năng sản xuất đồng thời nhiều cytokine, sẽ trở thành chỉ dấu tương quan với bảo vệ. Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) năm 2026 đã kiểm định giả định này trên dữ liệu theo dõi dọc ở người.
 
-Từ 1.268 bản ghi, 10 nghiên cứu đạt tiêu chuẩn. Trong phân tích chính về tiến triển thành bệnh lao hoạt động trên 6 nghiên cứu, tỷ số chênh gộp của interferon gamma, interleukin-2, yếu tố hoại tử u alpha và đáp ứng đa chức năng **đều xấp xỉ 1,0, trong khoảng từ 0,97 đến 1,11**, với khoảng tin cậy bao trùm giá trị không và mức không đồng nhất **I² bằng 0%**.
+Từ 1.268 bản ghi, 10 nghiên cứu đạt tiêu chuẩn. Trong phân tích chính về tiến triển thành bệnh lao hoạt động trên 6 nghiên cứu, tỷ số chênh (odds ratio) gộp của interferon gamma, interleukin-2, yếu tố hoại tử u alpha và đáp ứng đa chức năng **đều xấp xỉ 1,0, trong khoảng từ 0,97 đến 1,11**, với khoảng tin cậy bao trùm giá trị không và mức không đồng nhất **I² bằng 0%**.
 
 Con số cuối cùng cần được chú ý. Mức không đồng nhất thấp đi kèm kết quả âm tính không phải là trường hợp nhiễu che lấp một tác động có thật. Các nghiên cứu thống nhất với nhau, và điều chúng thống nhất là không có mối liên quan.
 

@@ -55,7 +55,7 @@ Hai bài tổng quan gần đây làm rõ thêm một số nội dung của bài
 
 Hai hệ quả thực hành: các dòng mới vẫn tiếp tục được phát hiện ở những nơi trước đây ít được giải trình tự, và phòng xét nghiệm không cập nhật cơ sở dữ liệu định type sẽ phân loại sai các dòng này mà không nhận ra.
 
-**Dòng Beijing và khả năng lây truyền, kèm con số cụ thể.** Một phân tích gộp trên 46 nghiên cứu với 42.700 người bệnh tại 27 quốc gia cho thấy chủng Beijing có khả năng nằm trong các cụm liên quan đến lây truyền cao hơn chủng không thuộc Beijing, với tỷ số chênh 1,81 (khoảng tin cậy 95% từ 1,5 đến 2,2). Đây là khác biệt có thật nhưng ở mức trung bình. Ngoài ra, việc nằm trong cùng một cụm chỉ là chỉ số gián tiếp của lây truyền gần đây, không phải phép đo trực tiếp.
+**Dòng Beijing và khả năng lây truyền, kèm con số cụ thể.** Một phân tích gộp (meta-analysis) trên 46 nghiên cứu với 42.700 người bệnh tại 27 quốc gia cho thấy chủng Beijing có khả năng nằm trong các cụm liên quan đến lây truyền cao hơn chủng không thuộc Beijing, với tỷ số chênh (odds ratio) 1,81 (khoảng tin cậy 95% từ 1,5 đến 2,2). Đây là khác biệt có thật nhưng ở mức trung bình. Ngoài ra, việc nằm trong cùng một cụm chỉ là chỉ số gián tiếp của lây truyền gần đây, không phải phép đo trực tiếp.
 
 **Một đoạn mất có ý nghĩa chức năng.** Ranh giới giữa nhóm dòng vẫn được gọi là cổ và nhóm được gọi là hiện đại được đánh dấu bằng vùng TbD1, vùng đã mất ở dòng 2, dòng 3 và dòng 4. Chính việc mất vùng này có thể góp phần vào sự thành công của các dòng đó, thông qua thay đổi cách vi khuẩn đáp ứng với tình trạng thiếu oxy bên trong u hạt (granuloma).
 
@@ -65,7 +65,7 @@ Hai hệ quả thực hành: các dòng mới vẫn tiếp tục được phát 
 
 ### Dòng Beijing thực sự phổ biến đến mức nào
 
-Một tổng quan hệ thống và phân tích gộp từ 356 nghiên cứu định kiểu gen cung cấp số liệu rõ nhất hiện có, đồng thời cho thấy kết quả phụ thuộc nhiều vào phương pháp định kiểu ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)).
+Một tổng quan hệ thống (systematic review) và phân tích gộp từ 356 nghiên cứu định kiểu gen cung cấp số liệu rõ nhất hiện có, đồng thời cho thấy kết quả phụ thuộc nhiều vào phương pháp định kiểu ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)).
 
 - **Tỷ lệ gộp toàn cầu là 41%** (khoảng tin cậy 95%: 38–43%) trong số các chủng được định kiểu gen. Mức không đồng nhất rất cao (I² = 99,8%) và có sai lệch do xuất bản, nên con số này là một tóm tắt của một y văn rất không đồng đều, chứ không phải một hằng số toàn cầu đáng tin cậy.
 - **Khu vực Tây Thái Bình Dương có tỷ lệ cao nhất, 63%**, và khu vực Đông Địa Trung Hải thấp nhất, 6%. Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính. Việt Nam thuộc khu vực có tỷ lệ cao nhất, phù hợp với các nghiên cứu trong nước đã nêu ở phần trên của bài học.

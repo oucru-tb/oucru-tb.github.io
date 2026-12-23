@@ -29,7 +29,7 @@ Những quy tắc thực hành làm thay đổi tỷ lệ phát hiện:
 - **Hai mẫu** thường là đủ. Mẫu thứ ba thêm rất ít khi đã dùng xét nghiệm phân tử.
 - **Thể tích**: hướng tới 3 đến 5 mL. Dưới 1 mL, kết quả có ý nghĩa thấp hơn nhiều.
 
-Cách lấy trong ngày ("tại chỗ - tại chỗ"), hai mẫu cách nhau một giờ, cho kết quả tương đương lịch cũ (tại chỗ - sáng - tại chỗ) và mất ít người bệnh không quay lại hơn nhiều. Điều này đã được chứng minh trong một phân tích gộp so sánh nhuộm soi trong ngày với lịch chuẩn.
+Cách lấy trong ngày ("tại chỗ - tại chỗ"), hai mẫu cách nhau một giờ, cho kết quả tương đương lịch cũ (tại chỗ - sáng - tại chỗ) và mất ít người bệnh không quay lại hơn nhiều. Điều này đã được chứng minh trong một phân tích gộp (meta-analysis) so sánh nhuộm soi trong ngày với lịch chuẩn.
 
 ### Vận chuyển và bảo quản
 
@@ -37,7 +37,7 @@ Cách lấy trong ngày ("tại chỗ - tại chỗ"), hai mẫu cách nhau mộ
 
 | Điều kiện | Hậu quả |
 | --- | --- |
-| Để nhiệt độ phòng nhiều ngày | Vi khuẩn khác mọc lấn; tỷ lệ nhiễm tạp nuôi cấy (nuôi cấy) tăng, tỷ lệ dương tính giảm |
+| Để nhiệt độ phòng nhiều ngày | Vi khuẩn khác mọc lấn; tỷ lệ nhiễm tạp nuôi cấy tăng, tỷ lệ dương tính giảm |
 | Bảo quản lạnh 2 đến 8 °C | Chấp nhận được trong vài ngày; là chuẩn khi phải chờ |
 | Nắng trực tiếp hoặc nóng | Giết vi khuẩn; giảm tỷ lệ mọc và có thể giảm cả kết quả phân tử |
 | Cốc rò rỉ | Nguy cơ sinh học và mất bệnh phẩm |

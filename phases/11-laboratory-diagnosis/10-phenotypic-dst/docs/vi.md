@@ -29,7 +29,7 @@ Báo cáo kỹ thuật của WHO về nồng độ tới hạn đặt ra các gi
 
 | Phương pháp | Nguyên lý | Ghi chú |
 | --- | --- | --- |
-| Phương pháp tỷ lệ trên môi trường đặc (LJ, 7H10/7H11) | Kháng nếu ≥1% quần thể mọc được ở nồng độ tới hạn | Mốc tham chiếu lịch sử; mất 3 đến 4 tuần sau khi có nuôi cấy (nuôi cấy) |
+| Phương pháp tỷ lệ trên môi trường đặc (LJ, 7H10/7H11) | Kháng nếu ≥1% quần thể mọc được ở nồng độ tới hạn | Mốc tham chiếu lịch sử; mất 3 đến 4 tuần sau khi có nuôi cấy |
 | Kháng sinh đồ lỏng MGIT 960 | So sánh mọc trong ống có thuốc với ống chứng pha loãng 1:100 | 1 đến 2 tuần; là phương pháp thường quy |
 | MIC vi pha loãng trong canh thang (phương pháp tham chiếu EUCAST) | Xác định MIC đầy đủ trong canh thang 7H9 | Cho toàn bộ phân bố MIC thay vì câu trả lời nhị phân; là phương pháp tham chiếu của EUCAST cho MTBC |
 

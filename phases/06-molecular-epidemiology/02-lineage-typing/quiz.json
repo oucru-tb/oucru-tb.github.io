@@ -1,4 +1,109 @@
 {
-  "lesson": "06-02",
-  "questions": []
+ "lesson": "06-02",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why are phylogenetic SNPs reliable markers of lineage?",
+    "vi": "Vì sao các SNP phát sinh chủng loại là chỉ dấu đáng tin cậy của dòng vi khuẩn?"
+   },
+   "options": {
+    "en": [
+     "They occur frequently",
+     "The complex does not recombine, so a change arising once on a branch stays within that branch",
+     "They are under drug selection",
+     "They are in repetitive regions"
+    ],
+    "vi": [
+     "Vì chúng xuất hiện thường xuyên",
+     "Vì phức hợp này không tái tổ hợp, nên một thay đổi xảy ra một lần trên một nhánh sẽ chỉ nằm trong nhánh đó",
+     "Vì chúng chịu áp lực chọn lọc của thuốc",
+     "Vì chúng nằm ở vùng lặp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "No horizontal transfer means no sideways movement of the marker, so the barcode is stable.",
+    "vi": "Không có chuyển gen ngang nghĩa là chỉ dấu không di chuyển ngang, nên mã vạch ổn định."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Does 'Beijing' mean exactly the same as 'lineage 2'?",
+    "vi": "'Beijing' có nghĩa hoàn toàn giống 'dòng 2' không?"
+   },
+   "options": {
+    "en": [
+     "Yes, they are identical",
+     "They correspond broadly but not one-to-one; one is a spoligotype family and the other a genomic lineage",
+     "They are unrelated terms",
+     "Beijing is a sublineage of lineage 4"
+    ],
+    "vi": [
+     "Có, hai tên hoàn toàn giống nhau",
+     "Hai tên tương ứng đại thể nhưng không một đối một; một là họ spoligotype, một là dòng theo hệ gen",
+     "Hai thuật ngữ không liên quan đến nhau",
+     "Beijing là dòng phụ của dòng 4"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This mismatch between historical and genomic nomenclature is still being harmonised.",
+    "vi": "Sự chưa khớp giữa danh pháp lịch sử và danh pháp hệ gen này vẫn đang được hài hòa hóa."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A study reports worse outcomes with lineage 2 in one country. What is the main limitation?",
+    "vi": "Một nghiên cứu báo cáo kết cục xấu hơn với dòng 2 ở một quốc gia. Hạn chế chính là gì?"
+   },
+   "options": {
+    "en": [
+     "The sample was too small",
+     "Lineage is confounded with geography, host population and health system",
+     "Lineage cannot be measured accurately",
+     "Outcomes were not defined"
+    ],
+    "vi": [
+     "Cỡ mẫu quá nhỏ",
+     "Dòng vi khuẩn bị nhiễu bởi yếu tố địa lý, quần thể vật chủ và hệ thống y tế",
+     "Không thể xác định dòng một cách chính xác",
+     "Kết cục chưa được định nghĩa"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Lineages are not randomly distributed, so the strain cannot be separated from everything else that differs where it circulates.",
+    "vi": "Các dòng không phân bố ngẫu nhiên, nên không tách được bản thân chủng khỏi mọi yếu tố khác biệt khác ở nơi nó lưu hành."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Does the lineage on a report change management of this patient?",
+    "vi": "Thông tin về dòng trên phiếu kết quả có làm thay đổi xử trí người bệnh này không?"
+   },
+   "options": {
+    "en": [
+     "Yes, lineage 2 needs a longer regimen",
+     "No; drug susceptibility changes management, lineage is useful for comparison and surveillance",
+     "Yes, lineage 1 needs extrapulmonary screening",
+     "Only in children"
+    ],
+    "vi": [
+     "Có, dòng 2 cần phác đồ dài hơn",
+     "Không; kết quả kháng sinh đồ mới làm thay đổi xử trí, còn dòng vi khuẩn hữu ích cho việc so sánh và giám sát",
+     "Có, dòng 1 cần sàng lọc lao ngoài phổi",
+     "Chỉ ở trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Population-level associations do not predict the course of one person's illness.",
+    "vi": "Các mối liên quan ở cấp quần thể không dự đoán được diễn tiến bệnh của một cá nhân."
+   }
+  }
+ ]
 }

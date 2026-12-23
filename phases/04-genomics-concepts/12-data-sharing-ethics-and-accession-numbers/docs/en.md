@@ -1,31 +1,108 @@
 # Data sharing, ethics and accession numbers
 
-> [One-line idea that sticks]
+> Two papers, the same cost. One can be built on; the other cannot.
 
 **Phase:** 04 Genomics concepts for TB
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 04-01
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A paper reports 340 *M. tuberculosis* genomes from a national survey. You want to compare your 60 local isolates against them. The methods section gives a project accession. You download the reads, and your analysis starts where theirs ended.
+
+A different paper from the same year reports 280 genomes and gives no accession at all. Its conclusions cannot be checked and its data cannot be reused. The two papers cost about the same to produce.
+
 ## The concept
+
+### Accession numbers, and what each one points to
+
+Sequencing data goes into one of two mirrored archives: the **European Nucleotide Archive (ENA)** in Europe, or the **Sequence Read Archive (SRA)** at NCBI. Submitting to one makes the data available through the other.
+
+The identifiers nest:
+
+| Prefix | Level | What it is |
+| --- | --- | --- |
+| PRJEB / PRJNA | Project (BioProject) | the whole study |
+| SAMEA / SAMN | Sample (BioSample) | one isolate, with its metadata |
+| ERX / SRX | Experiment | one library preparation |
+| ERR / SRR | Run | one set of reads, the file you download |
+
+A paper that gives only a project accession is usable. One that gives run accessions for each isolate is better, because it links each genome to the isolate it came from.
+
+### Metadata is what makes the data reusable
+
+Reads without context answer almost nothing. The minimum useful metadata for a TB genome: country and, where it does not identify anyone, region; year of collection; whether the isolate came from a new or previously treated episode; drug susceptibility results if available; and the sequencing platform and library preparation.
+
+Sequencing data from an isolate is **not** human genomic data, which is the usual reason a dataset is restricted. But the metadata can still identify a person: a rare resistance pattern, a precise location and a date together can single out one patient in a district. This is why location is usually reported at province or country level, not finer.
+
+### The FAIR principles in one line each
+
+- **Findable:** the data has a persistent identifier and is indexed.
+- **Accessible:** it can be retrieved with an open, free protocol.
+- **Interoperable:** it uses formats and vocabularies others already use.
+- **Reusable:** it carries enough metadata and a clear licence for someone else to use it.
+
+Depositing reads in ENA with complete BioSample metadata satisfies all four with no extra work. The common failure is the last one: data deposited but with metadata so thin nobody can use it.
+
+### Who benefits, and who has historically not
+
+A review of data sharing in collaborative human genomic research in low- and middle-income countries screened 2,061 articles and included 11 ([Ekusai-Sebatta 2026](https://doi.org/10.1371/journal.pone.0354471)). The study concerns human genomic data rather than bacterial data, so the specific consent issues do not transfer directly. What does transfer is the pattern of concerns it documents:
+
+- **Ethical:** informed consent, data misuse, mistrust.
+- **Social:** stigma and discrimination.
+- **Legal:** data ownership and data protection.
+- **Barriers:** mistrust and inequity within collaborations, and over-regulation.
+
+"Inequity within collaborations" is the one most often met in TB genomics. Samples are collected in a high-burden country, sequenced elsewhere, analysed elsewhere, and published with the collecting site in the middle of the author list. The data is shared; the capacity is not.
+
+### The opportunity that already exists
+
+The COVID-19 pandemic expanded sequencing capacity in many low- and middle-income countries: public health institutions acquired platforms and local people learned to run real-time pathogen surveillance ([Mboowa 2026](https://doi.org/10.3390/pathogens14100975)). That capacity now exists and is under-used for TB. Where it is used, genomics supports rapid detection of resistant strains and high-resolution mapping of transmission.
+
+The barriers named are concrete: sequencing cost, laboratory infrastructure, shortage of bioinformatics staff, and fragmented or absent policy frameworks for data governance.
+
+Economic evidence is more encouraging than it used to be. A multi-country analysis of targeted sequencing for drug resistance found it cost-saving and health-improving in India, cost-effective in South Africa at an incremental cost-effectiveness ratio of about USD 15,619 per disability-adjusted life year averted against a willingness-to-pay threshold of USD 21,165, and less favourable in Georgia under the conditions studied. Halving the per-test cost made it cost-effective in all three.
 
 ## See it in practice
 
+- **Register the project before you sequence.** An accession obtained at submission time, not at manuscript time, means the identifiers are in the paper from the first draft.
+- **Deposit raw reads, not only the consensus or the variant calls.** Reads can be re-analysed when the catalogue changes (lesson 04-10); a VCF cannot.
+- **Fill in the BioSample fields.** Country, year, new or retreatment, and drug susceptibility results, as far as they can be given without identifying anyone.
+- **Agree authorship and data use at the start of a collaboration**, not when the manuscript is drafted. This is the single practical step that addresses the inequity the review describes.
+- **Check the national framework.** Some countries require approval before exporting pathogen sequence data, even though it carries no human genome.
+
 ## Take it away
+
+- ENA and SRA mirror each other; accessions nest from project to sample to experiment to run, and run accessions are the most useful to report.
+- Bacterial sequence is not human genomic data, but metadata that is too precise can still identify a patient.
+- FAIR is usually satisfied by depositing reads with complete BioSample metadata; thin metadata is the common failure.
+- The reported barriers to genomic surveillance are cost, infrastructure, bioinformatics staffing and absent data governance policy, not the technology itself.
+- Capacity built for COVID-19 sequencing exists in many high-burden countries and is under-used for TB.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "ENA and SRA", "back": "The European Nucleotide Archive and the NCBI Sequence Read Archive. They mirror each other, so data submitted to one is retrievable from the other."},
+ {"front": "Run accession (ERR/SRR)", "back": "The identifier of one set of sequencing reads, the file that can actually be downloaded. The most useful accession to report per isolate."},
+ {"front": "BioSample", "back": "The record describing one isolate and its metadata: country, year, treatment history, drug susceptibility, platform. What makes deposited reads reusable."},
+ {"front": "FAIR principles", "back": "Findable, Accessible, Interoperable, Reusable. Depositing reads with complete metadata satisfies all four."},
+ {"front": "Inequity within collaborations", "back": "A documented barrier to data sharing: samples collected in one country, sequenced, analysed and published elsewhere, so data moves but capacity does not."}
+]
+```
 
 ## Further reading
+
+- Mboowa G. Reimagining Tuberculosis Control in the Era of Genomics: The Case for Global Investment in Mycobacterium tuberculosis Genomic Surveillance. *Pathogens* 2025. [PMID 41156587](https://pubmed.ncbi.nlm.nih.gov/41156587/) · [DOI](https://doi.org/10.3390/pathogens14100975)
+- Ekusai-Sebatta D et al. Context of data sharing practices in collaborative human genomic research in low and middle income countries: A systematic review. *PLoS One* 2026. [PMID 42566494](https://pubmed.ncbi.nlm.nih.gov/42566494/) · [DOI](https://doi.org/10.1371/journal.pone.0354471)
+- European Nucleotide Archive. How to submit raw reads. [link](https://ena-docs.readthedocs.io/en/latest/submit/reads.html)
+- NCBI Sequence Read Archive. Submission quick start. [link](https://www.ncbi.nlm.nih.gov/sra/docs/submit/)
+- Wilkinson MD et al. The FAIR Guiding Principles for scientific data management and stewardship. *Sci Data* 2016. DOI 10.1038/sdata.2016.18. [link](https://doi.org/10.1038/sdata.2016.18)

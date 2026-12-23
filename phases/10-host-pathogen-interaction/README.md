@@ -1,4 +1,4 @@
-# Phase 14: Host-pathogen interaction
+# Phase 10: Host-pathogen interaction
 
 [Tiếng Việt](README.vi.md)
 

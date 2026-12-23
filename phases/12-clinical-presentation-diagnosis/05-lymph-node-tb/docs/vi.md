@@ -30,7 +30,7 @@ Nguyên tắc quan trọng nhất: **lấy cho được mô hoặc dịch chọc
 
 | Cách lấy | Cho được gì | Hạn chế |
 | --- | --- | --- |
-| Chọc hút kim nhỏ (FNA) | Nhanh, rẻ, làm ngoại trú. Có bệnh phẩm cho Xpert, nuôi cấy (nuôi cấy) và tế bào học | Cần đủ bệnh phẩm; vẫn có khi chọc không ra |
+| Chọc hút kim nhỏ (FNA) | Nhanh, rẻ, làm ngoại trú. Có bệnh phẩm cho Xpert, nuôi cấy và tế bào học | Cần đủ bệnh phẩm; vẫn có khi chọc không ra |
 | Sinh thiết lõi | Có cấu trúc mô kèm nhiều bệnh phẩm | Xâm lấn hơn một chút |
 | Sinh thiết trọn hạch | Nhiều bệnh phẩm nhất; đôi khi có tính điều trị | Nguy cơ rò vết mổ nếu không nghĩ đến lao mà khâu kín |
 

@@ -36,17 +36,18 @@ Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn.
 
 ### Điều gì thật sự làm người bệnh đi khám muộn
 
-Một phân tích gộp năm 2026 trên 42 nghiên cứu với **492.448 người bệnh** đã lượng hóa các yếu tố liên quan đến việc người bệnh đi khám muộn, tức khoảng thời gian từ khi xuất hiện triệu chứng đến lần tiếp xúc đầu tiên với cơ sở y tế.
+Một phân tích gộp (meta-analysis) năm 2026 trên 42 nghiên cứu với **492.448 người bệnh** đã lượng hóa các yếu tố liên quan đến việc người bệnh đi khám muộn, tức khoảng thời gian từ khi xuất hiện triệu chứng đến lần tiếp xúc đầu tiên với cơ sở y tế.
 
 **Các yếu tố liên quan đến đi khám muộn:**
 
-| Yếu tố | Tỷ số chênh (khoảng tin cậy 95%) |
+| Yếu tố | Tỷ số chênh (odds ratio) (khoảng tin cậy 95%) |
 | --- | --- |
 | Hiểu biết kém về bệnh lao | 2,09 (1,61 đến 2,71) |
 | Kỳ thị | 1,87 (1,48 đến 2,36) |
 | Nơi cư trú | 1,66 (1,44 đến 1,92) |
 | Sử dụng rượu bia | 1,43 (1,29 đến 1,59) |
 | Trình độ học vấn | 1,37 (1,007 đến 1,76) |
+| Thời điểm đến cơ sở y tế | 1,34 (1,03 đến 1,74) |
 | Phân loại bệnh lao | 1,31 (1,15 đến 1,49) |
 | Nghề nghiệp | 1,20 (1,10 đến 1,30) |
 
@@ -61,29 +62,6 @@ Thứ hai, **đái tháo đường (tỷ số chênh 0,62) và nhiễm HIV (tỷ
 Kết luận của nhóm tác giả đi thẳng từ các kết quả trên: muốn giảm tình trạng đi khám muộn thì cần truyền thông giáo dục sức khỏe, một hệ thống dịch vụ vận hành thông suốt và sàng lọc sớm, chứ không phải đưa cơ sở y tế đến gần hơn.
 
 *Nguồn: Liu Y và cộng sự. Factors associated with tuberculosis patient delay: a meta-analysis. 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/)*
-
-### Yếu tố nào dự báo chậm trễ, qua phân tích gộp 42 nghiên cứu
-
-Chậm trễ từ phía người bệnh, định nghĩa là khoảng thời gian trên hai tuần từ khi có triệu chứng đầu tiên đến lần khám đầu tiên, đã được định lượng trong một phân tích gộp gồm 42 nghiên cứu trên 492.448 người bệnh ([Liu 2026](https://doi.org/10.3389/fpubh.2026.1832410)).
-
-Các yếu tố liên quan đến chậm trễ kéo dài hơn:
-
-| Yếu tố | Tỷ số chênh (khoảng tin cậy 95%) |
-| --- | --- |
-| Thiếu kiến thức về bệnh lao | 2,09 (1,61–2,71) |
-| Kỳ thị | 1,87 (1,48–2,36) |
-| Nơi cư trú (nông thôn) | 1,66 (1,44–1,92) |
-| Sử dụng rượu bia | 1,43 (1,29–1,59) |
-| Trình độ học vấn | 1,37 (1,007–1,76) |
-| Thời điểm đến cơ sở y tế | 1,34 (1,03–1,74) |
-| Phân loại thể lao | 1,31 (1,15–1,49) |
-| Nghề nghiệp | 1,20 (1,10–1,30) |
-
-Đái tháo đường (0,62) và nhiễm HIV (0,80) liên quan đến chậm trễ *ngắn hơn*. Điều này phù hợp vì những người bệnh này vốn đã tiếp xúc thường xuyên với hệ thống y tế.
-
-**Không liên quan:** tuổi, giới, tình trạng hôn nhân, chỉ số khối cơ thể, bảo hiểm y tế, hút thuốc, có người quen mắc lao, và khoảng cách đến cơ sở y tế.
-
-Yếu tố cuối cùng là điều bất ngờ. Khoảng cách địa lý là yếu tố các chương trình chống lao thường tập trung giải quyết nhất, nhưng trên 42 nghiên cứu này, khoảng cách không dự báo được chậm trễ. Hai yếu tố mạnh nhất là kiến thức và kỳ thị, và cả hai đều được giải quyết bằng truyền thông giáo dục sức khỏe chứ không phải bằng hậu cần.
 
 ## Trong thực tế
 

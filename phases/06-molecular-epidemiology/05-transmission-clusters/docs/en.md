@@ -1,31 +1,96 @@
 # Transmission clusters
 
-> [One-line idea that sticks]
+> A cluster is a threshold, a time window and a catchment. None of them is in the bacteria.
 
 **Phase:** 06 Molecular epidemiology and transmission
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 06-03
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Two isolates are 3 SNPs apart. The surveillance system calls them a cluster. A cluster is then treated as evidence of recent transmission, and the number of clusters becomes a programme indicator.
+
+Each step in that chain is a choice, and the choices are usually invisible in the final report.
+
 ## The concept
+
+### What a cluster is, and what it is not
+
+A **transmission cluster** is a group of isolates within a defined genetic distance of each other. Clustering is a property of a dataset and a threshold, not of the bacteria. Change the threshold, the sampling window or the geographical catchment, and the clusters change.
+
+Three decisions define every cluster:
+
+| Decision | Typical choice | Effect of changing it |
+| --- | --- | --- |
+| Threshold | 5 or 12 SNPs | lower is more specific, higher is more sensitive |
+| Time window | 2 to 5 years | longer finds more clusters, including older links |
+| Catchment | district, country | wider finds more links but dilutes local meaning |
+
+The **clustered proportion**, the share of cases falling in any cluster, is often used as a proxy for recent transmission. It is heavily dependent on the sampling fraction: sequence half the cases and you miss half the links, so the clustered proportion falls even though transmission has not changed.
+
+### Clusters in space
+
+Sequencing alone gives relatedness but not location. A scoping review identified **142 studies published between 1994 and 2024** that combined pathogen genetics with location data, and found that genome sequencing has largely replaced lower-resolution genotyping since 2020 ([Lan 2025](https://doi.org/10.1016/j.lanmic.2025.101094)). The studies addressed four questions, which are a useful checklist for reading any such analysis:
+
+1. How are cases and transmission clusters geographically distributed?
+2. Do spatially concentrated clusters exist, and where?
+3. Where concentration occurs, which host, pathogen or environmental factors contribute?
+4. Is there a relationship between spatial proximity of cases and genetic similarity of their isolates?
+
+Question 4 is the one that validates the whole approach. Where proximity and genetic similarity track each other, local transmission is the likely explanation; where they do not, the cluster may reflect a social network rather than a neighbourhood.
+
+### Superspreading: why clusters are uneven
+
+Transmission is not evenly distributed between people. Most secondary infections are attributable to a small proportion of individuals, a pattern known as **superspreading** ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
+
+The historical evidence is striking. Studies in a purpose-built ward at the Baltimore Veterans Administration Hospital in the 1950s and 1960s exposed guinea pigs to air from patients' rooms and found that a small subset of patients caused the overwhelming majority of infections, while **most patients caused none**. One "remarkably infectious" patient with laryngeal tuberculosis infected 15 guinea pigs in a single month ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
+
+The drivers are multifactorial: variation in individual infectiousness, differences in contact behaviour and networks, and the susceptibility of the people exposed. The authors propose the idea of **superspreading niches**, where an infectious individual meets a network of unusually susceptible contacts, as a focus for intervention.
+
+Two consequences for reading cluster data:
+
+- **A large cluster does not mean a long chain.** It may be one superspreading event, which is an entirely different problem for control.
+- **Most cases generate no onward transmission**, so an isolate that sits alone on the tree is the common outcome, not a failure of surveillance.
+
+### Why a cluster is a hypothesis
+
+Two isolates close together are consistent with direct transmission, with transmission through an unsampled intermediate, or with both patients having been infected from the same source years earlier. Genomics ranks these possibilities; it does not choose between them. That is the subject of lesson 06-06.
 
 ## See it in practice
 
+A programme reports that its clustered proportion fell from 42% to 28% after a new intervention.
+
+Before crediting the intervention, ask what changed in the method. Did the sampling fraction fall, perhaps because fewer cultures were available? Did the time window shorten? Did the threshold change? Any of the three produces that drop with no change in transmission at all. If none did, the finding is worth taking seriously, and the spatial analyses in the review give a way to check whether the remaining clusters are where the intervention was not delivered.
+
 ## Take it away
+
+- A cluster is defined by a threshold, a time window and a catchment, all of which are choices.
+- The clustered proportion depends strongly on the sampling fraction, so it is not comparable between programmes that sequence different shares of cases.
+- 142 studies between 1994 and 2024 combined genetics with location, and sequencing replaced lower-resolution genotyping from 2020.
+- Superspreading means most secondary infections come from few people, and most people infect nobody; a large cluster may be one event, not a chain.
+- A cluster is a hypothesis about transmission, not a demonstration of it.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Transmission cluster", "back": "A group of isolates within a defined genetic distance. A property of the dataset and the threshold, not of the bacteria."},
+ {"front": "Clustered proportion", "back": "The share of cases falling in any cluster, used as a proxy for recent transmission. Strongly dependent on the sampling fraction."},
+ {"front": "Sampling fraction", "back": "The proportion of cases sequenced. Sequence half the cases and you miss half the links, which lowers the clustered proportion without any change in transmission."},
+ {"front": "Superspreading", "back": "Most secondary infections being attributable to a small proportion of infectious individuals, while most individuals infect nobody."},
+ {"front": "Superspreading niche", "back": "A setting where an infectious individual meets a network of unusually susceptible contacts; proposed as a focus for targeted intervention."}
+]
+```
 
 ## Further reading
+
+- Lan Y et al. Integrating genomic and spatial analyses to describe tuberculosis transmission: a scoping review. *Lancet Microbe* 2025. [PMID 40228509](https://pubmed.ncbi.nlm.nih.gov/40228509/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101094)
+- Brown TS et al. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)

@@ -515,3 +515,16 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .fb-review .fb-done { color: var(--accent, #0f8b8d); font-weight: 600; }
 .fb-note { font-size: .85rem; color: var(--muted); margin: 0 0 12px; }
 @media print { .fb-review { display: none; } }
+
+/* hero illustrations (NIAID BioArt, public domain) */
+.hero-loop { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.hero-tile { margin: 0; padding: 16px 12px 12px; border-radius: 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.hero-tile.t0 { background: #dff1f2; }
+.hero-tile.t1 { background: #fde6da; }
+.hero-tile.t2 { background: #e3ecfa; }
+.hero-tile.t3 { background: #e2f3e8; }
+.hero-tile picture { display: block; width: 100%; }
+.hero-tile img { display: block; width: auto; max-width: 100%; height: 92px; margin: 0 auto; object-fit: contain; }
+.hero-tile figcaption { font-size: 13.5px; font-weight: 600; text-align: center; color: var(--ink); line-height: 1.3; }
+.hero-credit { margin: 10px 0 0; font-size: 11.5px; color: var(--ink-soft); text-align: right; }
+@media (max-width: 420px) { .hero-tile img { height: 72px; } .hero-tile figcaption { font-size: 12.5px; } }

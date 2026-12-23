@@ -1,31 +1,99 @@
-# Kiểm soát và phòng ngừa lây nhiễm
+# Kiểm soát nhiễm khuẩn
 
-> [Một câu ý chính dễ nhớ]
+> Thông khí hiệu quả hơn khẩu trang, và cách ly có ít bằng chứng hơn ta tưởng.
 
 **Giai đoạn:** 14 Y tế công cộng và nghiên cứu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 14-01
+**Thời gian:** ~45 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Bệnh lao lây qua không khí (bài 09-01). Bất cứ nơi nào người mắc lao chưa được chẩn đoán tụ tập trong nhà đều là một nơi lây truyền, và bệnh viện là một trong những nơi đó.
+
+**Kiểm soát nhiễm khuẩn** là biện pháp chặn lây truyền ở những nơi như vậy. Đây cũng là nơi mà một can thiệp có thiện chí, cách ly hô hấp, lại có ít bằng chứng hơn nhiều người vẫn nghĩ.
+
 ## Khái niệm
+
+### Ba cấp dự phòng, áp dụng cho nhân viên y tế
+
+Bệnh lao vẫn là nguy cơ nghề nghiệp lớn với nhân viên y tế thường xuyên tiếp xúc với người bệnh có thể đang lây ([Daradkeh 2025](https://doi.org/10.3390/tropicalmed10110316)). Các can thiệp dự phòng được xếp theo ba cấp chuẩn ([Daradkeh 2025](https://doi.org/10.3390/tropicalmed10110316)):
+
+| Cấp | Làm gì | Ví dụ |
+| --- | --- | --- |
+| Dự phòng cấp một | Giảm phơi nhiễm | Khẩu trang lọc hạt, cải thiện hệ thống thông khí, đào tạo về quy trình kiểm soát nhiễm khuẩn |
+| Dự phòng cấp hai | Phát hiện sớm | Sàng lọc định kỳ cho nhân viên để phát hiện bệnh và nhiễm lao trước khi tiến triển |
+| Dự phòng cấp ba | Hạn chế hậu quả | Hỗ trợ tuân thủ quy trình điều trị, xử trí biến chứng, kiểm soát chủng kháng thuốc |
+
+Tiến bộ của công nghệ chẩn đoán đã giúp phát hiện nhanh hơn và chính xác hơn, qua đó hỗ trợ kiểm soát lây truyền trong cơ sở y tế ([Daradkeh 2025](https://doi.org/10.3390/tropicalmed10110316)).
+
+Thứ tự này có ý nghĩa. **Dự phòng cấp một là nơi có đòn bẩy lớn nhất**, vì một người không bao giờ bị phơi nhiễm thì không cần sàng lọc hay điều trị. Thông khí nghe không hấp dẫn nhưng tác động lên tất cả mọi người trong tòa nhà cùng lúc.
+
+### Thiết bị bảo hộ cá nhân nằm ở đâu trong thứ bậc kiểm soát
+
+Trong thứ bậc kiểm soát chuẩn, biện pháp hành chính và biện pháp môi trường đứng trước thiết bị bảo hộ cá nhân:
+
+- **Hành chính**: phân loại người bệnh, tách riêng người ho, cho họ đi nhanh qua các khâu, chẩn đoán và bắt đầu điều trị sớm. Giảm số giờ có người đang lây ở trong tòa nhà.
+- **Môi trường**: thông khí, số lần trao đổi không khí mỗi giờ, hướng luồng khí, chiếu tia cực tím diệt khuẩn ở phần trên của phòng.
+- **Bảo hộ cá nhân**: khẩu trang lọc hạt cho nhân viên, chỉ bảo vệ người đang đeo, và chỉ khi khẩu trang vừa khít và được đeo đúng.
+
+Một chương trình mua khẩu trang nhưng để phòng chờ không thông khí là đã chỉ làm ở cấp yếu nhất.
+
+### Cách ly hô hấp, và phần bằng chứng còn thiếu
+
+Cách ly hô hấp người mắc lao phổi, **kể cả sau khi đã bắt đầu điều trị**, được dùng để phòng lây truyền trong cộng đồng, nhưng hướng dẫn về thời gian cách ly còn hạn chế và thực hành rất khác nhau ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)).
+
+Một tổng quan hệ thống (systematic review) trên 17 nghiên cứu cho thấy ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)):
+
+- **Ít số liệu so sánh trực tiếp giữa có cách ly và không cách ly**, kể cả về tác dụng của cách ly sau khi bắt đầu điều trị.
+- **Một nghiên cứu ngẫu nhiên có đối chứng (randomised controlled trial) gợi ý rằng điều trị tại viện điều dưỡng, so với điều trị tại nhà, không ảnh hưởng đến số mới mắc lao ở người tiếp xúc.**
+- Các nghiên cứu mô hình gợi ý cách ly có thể giảm lây truyền, nhưng **dựa trên nhiều giả định**, và cách ly được triển khai cùng lúc với các can thiệp khác, nên không rõ phần đóng góp riêng của nó.
+- Các nghiên cứu mô tả, hỗn hợp và định tính mô tả **tác động bất lợi lên việc làm, học hành, an ninh lương thực và nhà ở, và sức khỏe tâm thần**, do lo sợ lây truyền, kỳ thị và cô lập xã hội. Những tác động này **nặng hơn ở các nhóm yếu thế, gồm người bản địa và người đang bị giam giữ**.
+
+Một nghiên cứu định tính tại Lima mô tả các thanh thiếu niên được yêu cầu cách ly tại nhà hai tháng, với việc chậm trễ học tập ảnh hưởng đến học hành và con đường nghề nghiệp, kể cả phải học lại học kỳ và mất cơ hội học bổng, cùng nguy cơ mất việc làm ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)).
+
+Kết luận được nêu thận trọng: **số liệu ủng hộ thực hành cách ly hiện nay, nhất là sau khi đã bắt đầu điều trị hiệu quả, còn hạn chế**, và hướng dẫn y tế công cộng nên cân nhắc tác hại với người bệnh so với mức giảm lây truyền trong cộng đồng ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)).
+
+### Vì sao điều này quan trọng ngoài chuyện cách ly
+
+Bằng chứng về cách ly là ví dụ cho một vấn đề chung. Một can thiệp hợp lý về mặt sinh học, được thực hành ở khắp nơi, và chưa bao giờ được kiểm chứng trực tiếp, có thể tồn tại hàng chục năm. Nghiên cứu về viện điều dưỡng là phép so sánh trực tiếp duy nhất, và nó không cho thấy khác biệt về số mới mắc ở người tiếp xúc.
+
+Phần sinh học liên quan nằm ở bài 13-01: khả năng lây giảm nhanh khi bắt đầu điều trị hiệu quả. Câu hỏi không phải là cách ly trước điều trị có hợp lý hay không, mà là nên tiếp tục cách ly bao lâu sau khi bắt đầu điều trị, và đó chính là điều mà bằng chứng chưa trả lời được.
 
 ## Trong thực tế
 
+Một bệnh viện yêu cầu cách ly nội trú hai tuần với mọi người bệnh bắt đầu điều trị lao nhạy cảm thuốc.
+
+Chính sách này có cơ sở sinh học nhưng không dựa trên bằng chứng trực tiếp cho giai đoạn sau khi bắt đầu điều trị. Cái giá người bệnh phải trả là có thật và đã được ghi nhận: mất việc làm, gián đoạn học hành, mất an ninh lương thực và nhà ở, và ảnh hưởng sức khỏe tâm thần. Một chương trình hợp lý sẽ cân nhắc rõ ràng những điều đó, xem xét cách ly tại nhà khi hộ gia đình không có người dễ tổn thương, và nêu rõ thời gian cách ly dựa trên cơ sở nào thay vì coi đó là chuyện đã ngã ngũ.
+
 ## Ý chính
+
+- Dự phòng cấp một, tức thông khí, khẩu trang lọc hạt và quy trình, có đòn bẩy lớn nhất, và biện pháp hành chính cùng biện pháp môi trường đứng trên thiết bị bảo hộ cá nhân.
+- Bệnh lao vẫn là nguy cơ nghề nghiệp lớn với nhân viên y tế, và sàng lọc nhân viên thuộc dự phòng cấp hai.
+- Cách ly hô hấp sau khi bắt đầu điều trị có ít số liệu ủng hộ; phép so sánh ngẫu nhiên duy nhất, viện điều dưỡng so với tại nhà, không thấy khác biệt về số mới mắc ở người tiếp xúc.
+- Các nghiên cứu mô hình ủng hộ cách ly đều dựa trên giả định và bị nhiễu bởi các can thiệp triển khai đồng thời.
+- Cách ly gây hại cho việc làm, học hành, an ninh lương thực và nhà ở, và sức khỏe tâm thần, nặng hơn ở các nhóm yếu thế, nên hướng dẫn cần cân nhắc tác hại so với mức giảm lây truyền.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Thứ bậc kiểm soát", "back": "Biện pháp hành chính, rồi biện pháp môi trường, rồi thiết bị bảo hộ cá nhân. Khẩu trang chỉ bảo vệ người đeo; thông khí bảo vệ mọi người trong phòng."},
+ {"front": "Dự phòng cấp một, cấp hai, cấp ba", "back": "Giảm phơi nhiễm; phát hiện sớm bệnh và nhiễm lao; hạn chế hậu quả của bệnh đã xác lập."},
+ {"front": "Cách ly hô hấp", "back": "Tách riêng người mắc lao phổi để phòng lây truyền. Số liệu ủng hộ thực hành hiện nay, nhất là sau khi bắt đầu điều trị, còn hạn chế."},
+ {"front": "Nghiên cứu về viện điều dưỡng", "back": "Phép so sánh ngẫu nhiên duy nhất: điều trị tại viện điều dưỡng so với tại nhà không ảnh hưởng đến số mới mắc lao ở người tiếp xúc."},
+ {"front": "Tác hại của cách ly", "back": "Mất việc làm, gián đoạn học hành, mất an ninh lương thực và nhà ở, và ảnh hưởng sức khỏe tâm thần do lo sợ, kỳ thị và cô lập xã hội, nặng hơn ở nhóm yếu thế."}
+]
+```
 
 ## Đọc thêm
+
+- Daradkeh AF và cộng sự. Strategies for Tuberculosis Prevention in Healthcare Settings: A Narrative Review. *Trop Med Infect Dis* 2025. [PMID 41295580](https://pubmed.ncbi.nlm.nih.gov/41295580/) · [DOI](https://doi.org/10.3390/tropicalmed10110316)
+- Nathavitharana RR và cộng sự. Effects of Respiratory Isolation for Tuberculosis to Reduce Community-based Transmission: A Systematic Review. *Clin Infect Dis* 2025. [PMID 39401315](https://pubmed.ncbi.nlm.nih.gov/39401315/) · [DOI](https://doi.org/10.1093/cid/ciae496)

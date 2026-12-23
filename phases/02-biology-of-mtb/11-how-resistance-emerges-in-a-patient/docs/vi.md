@@ -44,7 +44,7 @@ Chủng dòng 2 thu nhận kháng thuốc nhanh hơn chủng dòng 4 trong ống
 
 ### Kháng thuốc hỗn hợp là giai đoạn trước khi kháng thuốc hoàn toàn
 
-Một bài tổng quan năm 2026 cho rằng kháng thuốc hỗn hợp cần được xem là một giai đoạn riêng biệt, chứ không phải một hiện tượng bất thường trong phòng xét nghiệm. **Kháng thuốc hỗn hợp nghĩa là quần thể vi khuẩn nhạy cảm và quần thể kháng thuốc cùng tồn tại trong một quần thể vi khuẩn trên một người bệnh.**
+Một bài tổng quan năm 2026 cho rằng kháng thuốc dị thể cần được xem là một giai đoạn riêng biệt, chứ không phải một hiện tượng bất thường trong phòng xét nghiệm. **Kháng thuốc hỗn hợp nghĩa là quần thể vi khuẩn nhạy cảm và quần thể kháng thuốc cùng tồn tại trong một quần thể vi khuẩn trên một người bệnh.**
 
 Đặc tính quan trọng về mặt lâm sàng đi thẳng từ định nghĩa này. Vì quần thể kháng thuốc chỉ chiếm một tỷ lệ nhỏ, nó **rất dễ bị bỏ sót trong chẩn đoán thường quy**. Kháng sinh đồ kiểu hình phản ánh hành vi của quần thể chiếm đa số. Xét nghiệm phân tử chỉ phát hiện được biến thể khi tỷ lệ của nó vượt ngưỡng phát hiện của chính xét nghiệm đó. Cả hai đều có thể trả về kết quả "nhạy cảm" trong khi một quần thể kháng thuốc thiểu số đã hiện diện.
 
@@ -60,7 +60,7 @@ Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp c�
 
 - **Đơn trị liệu không chỉ là kê một thuốc.** Đơn trị liệu về mặt chức năng xảy ra khi phác đồ chỉ còn một thuốc mà chủng vẫn nhạy cảm, hoặc khi chỉ một thuốc đạt được nồng độ đủ tại tổn thương.
 - **Một khuẩn lạc không đại diện cho toàn bộ quần thể vi khuẩn ở người bệnh.** Khi cần trả lời câu hỏi về kháng thuốc, nên xét nghiệm trên nhiều khuẩn lạc, trên một mảng quét, hoặc dùng phương pháp đánh giá được cả quần thể.
-- **Tín hiệu hỗn hợp khi giải trình tự.** Hiện tượng kháng thuốc hỗn hợp, khi một đột biến chỉ xuất hiện ở một phần số đoạn đọc, không phải là nhiễu kỹ thuật. Đó là dấu hiệu của một quần thể đang trong quá trình chọn lọc.
+- **Tín hiệu hỗn hợp khi giải trình tự.** Hiện tượng kháng thuốc dị thể, khi một đột biến chỉ xuất hiện ở một phần số đoạn đọc, không phải là nhiễu kỹ thuật. Đó là dấu hiệu của một quần thể đang trong quá trình chọn lọc.
 - **Xử trí theo kết quả hiện có.** Kết quả kiểu hình hoặc kiểu gen cho thấy kháng thuốc là kết quả cần hành động ngay. Kết quả cho thấy còn nhạy cảm, lấy ở giai đoạn sớm của một đợt điều trị đang thất bại, cần được làm lại.
 
 ## Ý chính
@@ -75,7 +75,7 @@ Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp c�
 ```reveal
 [
  {"q": "Vì sao thêm một thuốc mới đơn lẻ vào phác đồ bốn thuốc đang thất bại lại gây kháng chính thuốc mới đó?", "a": "Vì quần thể đã kháng ba thuốc kia. Thuốc mới do đó trở thành đơn trị liệu về mặt chức năng, và những thể đột biến hiếm kháng nó sẽ được chọn lọc."},
- {"q": "Phiếu giải trình tự cho thấy katG S315T ở 23% số đoạn đọc. Điều đó nghĩa là gì?", "a": "Đây là kháng thuốc hỗn hợp: một quần thể con kháng thuốc đã có mặt nhưng chưa chiếm ưu thế. Hãy xử trí như kháng thuốc, và dự kiến tỷ lệ đó sẽ tăng nếu áp lực thuốc tiếp tục."}
+ {"q": "Phiếu giải trình tự cho thấy katG S315T ở 23% số đoạn đọc. Điều đó nghĩa là gì?", "a": "Đây là kháng thuốc dị thể: một quần thể con kháng thuốc đã có mặt nhưng chưa chiếm ưu thế. Hãy xử trí như kháng thuốc, và dự kiến tỷ lệ đó sẽ tăng nếu áp lực thuốc tiếp tục."}
 ]
 ```
 

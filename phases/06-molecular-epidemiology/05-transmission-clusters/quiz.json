@@ -1,4 +1,109 @@
 {
-  "lesson": "06-05",
-  "questions": []
+ "lesson": "06-05",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A programme's clustered proportion falls from 42% to 28%. What should be checked first?",
+    "vi": "Tỷ lệ tạo cụm của một chương trình giảm từ 42% xuống 28%. Cần kiểm tra điều gì trước tiên?"
+   },
+   "options": {
+    "en": [
+     "Whether transmission really fell",
+     "Whether the sampling fraction, time window or threshold changed",
+     "Whether the laboratory changed supplier",
+     "Whether more patients were cured"
+    ],
+    "vi": [
+     "Lây truyền có thực sự giảm không",
+     "Tỷ lệ lấy mẫu, khung thời gian hay ngưỡng có thay đổi không",
+     "Phòng xét nghiệm có đổi nhà cung cấp không",
+     "Có nhiều người bệnh được chữa khỏi hơn không"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Any of the three produces that drop with no change in transmission.",
+    "vi": "Bất kỳ thay đổi nào trong ba yếu tố đó đều tạo ra mức giảm như vậy mà lây truyền không thay đổi."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the Baltimore guinea pig studies show?",
+    "vi": "Các nghiên cứu trên chuột lang ở Baltimore cho thấy gì?"
+   },
+   "options": {
+    "en": [
+     "All patients were equally infectious",
+     "A small subset of patients caused the overwhelming majority of infections while most caused none",
+     "Air filtration prevented all transmission",
+     "Guinea pigs do not acquire TB"
+    ],
+    "vi": [
+     "Mọi người bệnh đều có khả năng lây nhiễm như nhau",
+     "Một nhóm nhỏ người bệnh gây ra đại đa số ca nhiễm trong khi phần lớn không gây ca nhiễm nào",
+     "Lọc không khí ngăn được mọi lây truyền",
+     "Chuột lang không mắc lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "One patient with laryngeal tuberculosis infected 15 guinea pigs in a single month.",
+    "vi": "Một người bệnh lao thanh quản đã làm nhiễm 15 con chuột lang chỉ trong một tháng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A cluster of 20 isolates is found. What does superspreading imply about interpreting it?",
+    "vi": "Phát hiện một cụm gồm 20 chủng. Hiện tượng siêu lây lan gợi ý gì về cách diễn giải cụm này?"
+   },
+   "options": {
+    "en": [
+     "It must be a long transmission chain",
+     "It may be a single superspreading event rather than a chain, which is a different control problem",
+     "It is a sampling artefact",
+     "It proves poor treatment"
+    ],
+    "vi": [
+     "Chắc chắn là một chuỗi lây truyền dài",
+     "Có thể là một sự kiện siêu lây lan duy nhất chứ không phải một chuỗi, và đây là vấn đề kiểm soát khác hẳn",
+     "Đó là sai lệch do lấy mẫu",
+     "Điều đó chứng minh điều trị kém"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Chain and single event call for different interventions: contact tracing of one index case against sustained local transmission.",
+    "vi": "Chuỗi lây truyền và sự kiện đơn lẻ đòi hỏi can thiệp khác nhau: điều tra người tiếp xúc của một ca chỉ điểm so với xử lý lây truyền kéo dài tại chỗ."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which question validates combining genetics with location data?",
+    "vi": "Câu hỏi nào kiểm chứng việc kết hợp dữ liệu di truyền với dữ liệu vị trí?"
+   },
+   "options": {
+    "en": [
+     "How many cases occurred",
+     "Whether spatial proximity of cases relates to genetic similarity of their isolates",
+     "How many clusters were found",
+     "Which lineage predominates"
+    ],
+    "vi": [
+     "Có bao nhiêu ca bệnh",
+     "Khoảng cách không gian giữa các ca bệnh có liên hệ với mức giống nhau về di truyền của các chủng hay không",
+     "Tìm được bao nhiêu cụm",
+     "Dòng nào chiếm ưu thế"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Where the two track each other, local transmission is likely; where they do not, the cluster may follow a social network.",
+    "vi": "Ở nơi hai yếu tố đi cùng nhau, lây truyền tại chỗ là khả dĩ; ở nơi không, cụm có thể đi theo một mạng lưới xã hội."
+   }
+  }
+ ]
 }

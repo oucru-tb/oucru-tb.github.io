@@ -71,6 +71,5 @@ Vì sao điều trị lao cần nhiều thuốc trong nhiều tháng, trong khi 
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Centis R và cộng sự. Update on Tuberculosis Treatment and Drug Regimens. *Cold Spring Harb Perspect Med* 2026. [PMID 41912288](https://pubmed.ncbi.nlm.nih.gov/41912288/) · [DOI](https://doi.org/10.1101/cshperspect.a041826) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138320/)
-- Gopalaswamy R, Subbian S. The power of resistance: mechanisms of antimicrobial resistance in Mycobacterium tuberculosis and its impact on tuberculosis management. *Clin Microbiol Rev* 2026 (đính chính: Clin Microbiol Rev. 2026 Jun 11;39(2):e0009326). [PMID 41498549](https://pubmed.ncbi.nlm.nih.gov/41498549/) · [DOI](https://doi.org/10.1128/cmr.00194-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12981108/)
-- Kufa M và cộng sự. Revolutionizing tuberculosis treatment: Breakthroughs, challenges, and hope on the horizon. *Acta Pharm Sin B* 2025. [PMID 40370552](https://pubmed.ncbi.nlm.nih.gov/40370552/) · [DOI](https://doi.org/10.1016/j.apsb.2025.01.023) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12069392/)
+- Zhang Y và cộng sự. Progress of anti-tuberculosis drug targets and novel therapeutic strategies. *Front Microbiol* 2025. [PMID 40980328](https://pubmed.ncbi.nlm.nih.gov/40980328/) · [DOI](https://doi.org/10.3389/fmicb.2025.1637254)
+- Kufa M và cộng sự. Revolutionizing tuberculosis treatment: Breakthroughs, challenges, and hope on the horizon. *Acta Pharm Sin B* 2025. [PMID 40370552](https://pubmed.ncbi.nlm.nih.gov/40370552/) · [DOI](https://doi.org/10.1016/j.apsb.2025.01.023)

@@ -1,4 +1,109 @@
 {
-  "lesson": "14-04",
-  "questions": []
+ "lesson": "14-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why can a symptom-triggered health system not stop transmission?",
+    "vi": "Vì sao một hệ thống y tế khởi động bằng triệu chứng không chặn được lây truyền?"
+   },
+   "options": {
+    "en": [
+     "Symptoms are hard to describe",
+     "An estimated 80% of transmission occurs before symptoms appear, and subclinical disease may be half of prevalent cases",
+     "Patients hide symptoms",
+     "Symptoms appear too early"
+    ],
+    "vi": [
+     "Vì triệu chứng khó mô tả",
+     "Vì ước tính 80% lây truyền xảy ra trước khi có triệu chứng, và lao cận lâm sàng có thể chiếm một nửa số ca hiện mắc",
+     "Vì người bệnh giấu triệu chứng",
+     "Vì triệu chứng xuất hiện quá sớm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "People with subclinical disease do not feel ill, so they do not seek care, but they are infectious.",
+    "vi": "Người mắc lao cận lâm sàng (subclinical TB) không thấy mình ốm nên không đi khám, nhưng vẫn có khả năng lây."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the four-year community-wide intervention in rural Viet Nam achieve?",
+    "vi": "Can thiệp toàn cộng đồng kéo dài bốn năm ở nông thôn Việt Nam đạt được gì?"
+   },
+   "options": {
+    "en": [
+     "No measurable effect",
+     "A 44% reduction in prevalence, prevalence ratio 0.56 (95% confidence interval 0.40 to 0.78)",
+     "A 10% reduction in mortality only",
+     "An increase in notifications with no prevalence change"
+    ],
+    "vi": [
+     "Không có hiệu quả đo được",
+     "Giảm 44% tỷ lệ hiện mắc, tỷ số hiện mắc 0,56 (khoảng tin cậy 95% từ 0,40 đến 0,78)",
+     "Chỉ giảm 10% tử vong",
+     "Tăng số thông báo mà tỷ lệ hiện mắc không đổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It demonstrated that population-wide active case finding reduces transmission in the modern era.",
+    "vi": "Nghiên cứu chứng minh rằng phát hiện ca bệnh chủ động trên toàn dân làm giảm lây truyền trong thời hiện đại."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why did ZAMSTAR show no difference between intervention and comparison communities?",
+    "vi": "Vì sao ZAMSTAR không thấy khác biệt giữa cộng đồng can thiệp và cộng đồng so sánh?"
+   },
+   "options": {
+    "en": [
+     "The communities were identical",
+     "It used mobile clinics rather than door-to-door screening, and smear microscopy, which excluded the majority of cases",
+     "It ran for too long",
+     "It screened children only"
+    ],
+    "vi": [
+     "Vì hai cộng đồng giống hệt nhau",
+     "Vì dùng phòng khám lưu động thay vì đến từng nhà, và dùng soi đờm trực tiếp, vốn loại trừ phần lớn số ca bệnh",
+     "Vì kéo dài quá lâu",
+     "Vì chỉ sàng lọc trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "An active case finding programme is only as good as the test it uses.",
+    "vi": "Một chương trình phát hiện ca bệnh chủ động chỉ tốt bằng xét nghiệm mà nó sử dụng."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does screening benefit sit more in transmission averted than in deaths averted?",
+    "vi": "Vì sao lợi ích của sàng lọc nằm ở lây truyền tránh được nhiều hơn là ở số tử vong tránh được?"
+   },
+   "options": {
+    "en": [
+     "Screening cannot detect severe disease",
+     "Screening preferentially finds people with longer disease courses, who have lower mortality but cause more transmission",
+     "Deaths are not counted",
+     "Transmission is easier to measure"
+    ],
+    "vi": [
+     "Vì sàng lọc không phát hiện được bệnh nặng",
+     "Vì sàng lọc chủ yếu tìm ra người có diễn tiến bệnh kéo dài hơn, nhóm có tử vong thấp hơn nhưng lây truyền nhiều hơn",
+     "Vì số tử vong không được tính",
+     "Vì lây truyền dễ đo hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is a length-biased sampling effect built into any screening programme.",
+    "vi": "Đây là hiệu ứng chọn mẫu thiên lệch theo thời gian mắc bệnh, vốn có trong mọi chương trình sàng lọc."
+   }
+  }
+ ]
 }

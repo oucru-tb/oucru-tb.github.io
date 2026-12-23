@@ -1,31 +1,99 @@
 # Infection prevention and control
 
-> [One-line idea that sticks]
+> Ventilation beats respirators, and isolation has less evidence than you would expect.
 
 **Phase:** 14 Public health and research
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 14-01
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Tuberculosis spreads through the air (lesson 09-01). Anywhere people with undiagnosed tuberculosis gather indoors is a transmission site, and a hospital is one of those places.
+
+**Infection prevention and control** is what stops transmission in such settings. It is also where a well-meaning intervention, respiratory isolation, has less evidence behind it than most people assume.
+
 ## The concept
+
+### The three levels, applied to healthcare workers
+
+Tuberculosis remains a major occupational risk for healthcare workers with persistent contact with potentially infectious patients ([Daradkeh 2025](https://doi.org/10.3390/tropicalmed10110316)). The preventive interventions sort into the standard three levels ([Daradkeh 2025](https://doi.org/10.3390/tropicalmed10110316)):
+
+| Level | What it does | Examples |
+| --- | --- | --- |
+| Primary | Reduce exposure | Respirators, improved ventilation, education on infection control protocols |
+| Secondary | Detect early | Routine screening of staff for disease and infection, before progression |
+| Tertiary | Limit consequences | Supporting adherence to treatment protocols, managing complications, controlling resistant strains |
+
+Improvements in diagnostic technology have made detection faster and more accurate, which helps control transmission within healthcare facilities ([Daradkeh 2025](https://doi.org/10.3390/tropicalmed10110316)).
+
+The order matters. **Primary prevention is where the leverage is**, because a person who is never exposed does not need to be screened or treated. Ventilation is unglamorous and acts on everyone in the building at once.
+
+### Where the hierarchy puts personal protective equipment
+
+In the standard hierarchy of controls, administrative and environmental measures come before personal protective equipment:
+
+- **Administrative**: triage, separating people who cough, fast-tracking them through the system, diagnosing and starting treatment quickly. Fewer infectious person-hours in the building.
+- **Environmental**: ventilation, air changes per hour, directional airflow, upper-room ultraviolet germicidal irradiation.
+- **Personal protective**: respirators for staff, which protect only the person wearing one, only when it fits and is worn.
+
+A programme that buys respirators and leaves a waiting room unventilated has worked on the weakest level.
+
+### Respiratory isolation, and the evidence that is missing
+
+Respiratory isolation of people with pulmonary tuberculosis, **including after treatment has started**, is used to prevent community transmission, but guidance on duration is limited and practice varies widely ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)).
+
+A systematic review of 17 studies found ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)):
+
+- **Limited data directly comparing isolation with no isolation**, including on the effects of isolation after treatment starts.
+- **One randomised controlled trial suggested that treatment in a sanatorium, compared with treatment at home, did not affect tuberculosis incidence among contacts.**
+- Modelling studies suggest isolation may reduce transmission, but they **relied on various assumptions**, and isolation was implemented alongside other interventions, so its separate contribution is unclear.
+- Descriptive, mixed-methods and qualitative studies described **adverse effects on employment, education, food and housing security, and mental health**, caused by fear of transmission, stigma and social isolation. These effects were **compounded in marginalised groups, including Indigenous and incarcerated people**.
+
+One qualitative study in Lima described adolescents instructed to isolate at home for two months, with academic delays that affected education and career paths, including repeating semesters and losing scholarship chances, and loss of employment as a further risk ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)).
+
+The conclusion is stated carefully: **data supporting current isolation practices, particularly after effective treatment has started, are limited**, and public health guidance should weigh the harms to the person against the reduction in community transmission ([Nathavitharana 2025](https://doi.org/10.1093/cid/ciae496)).
+
+### Why this matters beyond isolation
+
+The isolation evidence is a case study in a general problem. An intervention that is biologically plausible, universally practised, and never directly tested can persist for decades. The sanatorium trial is the one direct comparison, and it did not show a difference in contact incidence.
+
+The relevant biology is in lesson 13-01: infectiousness falls quickly once effective treatment starts. The question is not whether isolation before treatment is sensible, but how long it should continue after treatment begins, and that is what the evidence does not answer.
 
 ## See it in practice
 
+A hospital requires two weeks of inpatient isolation for every patient starting treatment for drug-susceptible tuberculosis.
+
+The policy is biologically motivated but not directly evidence-based for the period after treatment starts. Its costs to the patient are real and documented: lost employment, interrupted education, food and housing insecurity, and mental health effects. A reasonable programme would weigh those explicitly, consider home isolation where the household has no vulnerable members, and state what the duration is based on rather than treating it as settled.
+
 ## Take it away
+
+- Primary prevention, meaning ventilation, respirators and protocols, has the most leverage, and administrative and environmental controls rank above personal protective equipment.
+- Tuberculosis remains a major occupational risk for healthcare workers, and staff screening is secondary prevention.
+- Respiratory isolation after treatment starts has limited supporting data; the one randomised comparison, sanatorium versus home, found no difference in contact incidence.
+- Modelling studies supporting isolation relied on assumptions and were confounded by co-implemented interventions.
+- Isolation harms employment, education, food and housing security and mental health, with effects compounded in marginalised groups, so guidance should weigh harms against transmission reduction.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Hierarchy of controls", "back": "Administrative measures, then environmental measures, then personal protective equipment. A respirator protects only its wearer; ventilation protects everyone in the room."},
+ {"front": "Primary, secondary, tertiary prevention", "back": "Reducing exposure; detecting disease and infection early; limiting the consequences of established disease."},
+ {"front": "Respiratory isolation", "back": "Separating a person with pulmonary tuberculosis to prevent transmission. Data supporting current practice, especially after treatment starts, are limited."},
+ {"front": "The sanatorium trial", "back": "The one randomised comparison: treatment in a sanatorium versus at home did not affect tuberculosis incidence among contacts."},
+ {"front": "Harms of isolation", "back": "Lost employment, interrupted education, food and housing insecurity, and mental health effects from fear, stigma and social isolation, compounded in marginalised groups."}
+]
+```
 
 ## Further reading
+
+- Daradkeh AF et al. Strategies for Tuberculosis Prevention in Healthcare Settings: A Narrative Review. *Trop Med Infect Dis* 2025. [PMID 41295580](https://pubmed.ncbi.nlm.nih.gov/41295580/) · [DOI](https://doi.org/10.3390/tropicalmed10110316)
+- Nathavitharana RR et al. Effects of Respiratory Isolation for Tuberculosis to Reduce Community-based Transmission: A Systematic Review. *Clin Infect Dis* 2025. [PMID 39401315](https://pubmed.ncbi.nlm.nih.gov/39401315/) · [DOI](https://doi.org/10.1093/cid/ciae496)

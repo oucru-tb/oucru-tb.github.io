@@ -1,31 +1,107 @@
 # Chi phí và chi phí thảm họa
 
-> [Một câu ý chính dễ nhớ]
+> Điều trị miễn phí; việc mắc bệnh thì không, và phần chênh lệch đó đẩy người bệnh rời khỏi chăm sóc.
 
 **Giai đoạn:** 14 Y tế công cộng và nghiên cứu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Kiến thức
+**Bài cần học trước:** 14-02
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Điều trị lao miễn phí ở hầu hết các nước. Việc mắc bệnh thì không miễn phí.
+
+Chi phí đi lại đến cơ sở y tế, thu nhập bị mất, ăn uống, các xét nghiệm không được chi trả, và thu nhập của người nhà phải nghỉ việc để chăm sóc, tất cả đều đổ lên hộ gia đình. Mục tiêu **không hộ gia đình nào phải chịu chi phí thảm họa** của Chiến lược Chấm dứt bệnh lao của WHO nói về điều này, và mục tiêu còn rất xa.
+
 ## Khái niệm
+
+### "Thảm họa" nghĩa là gì
+
+Một hộ gia đình chịu **chi phí thảm họa** khi chi **từ 20% thu nhập năm trở lên** cho việc chẩn đoán và chăm sóc bệnh lao ([Akalu 2023](https://doi.org/10.1038/s41598-023-47094-9)). Ngưỡng này tính cả chi phí y tế trực tiếp, chi phí trực tiếp ngoài y tế như đi lại và ăn uống, và chi phí gián tiếp, chủ yếu là thu nhập bị mất.
+
+Trên toàn cầu, **gần một nửa số hộ gia đình có người mắc lao phải chịu chi phí y tế thảm họa**, phản ánh mức bảo trợ xã hội chưa đủ và tiến trình chưa trọn vẹn hướng tới bao phủ chăm sóc sức khỏe toàn dân ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
+
+### Bệnh kháng thuốc thì nặng hơn nhiều
+
+Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên 11 nghiên cứu với 817 người bệnh lao đa kháng thuốc (MDR-TB) cho thấy ([Akalu 2023](https://doi.org/10.1038/s41598-023-47094-9)):
+
+| Chỉ số | Giá trị |
+| --- | --- |
+| Chi phí trực tiếp trung bình | **1.936,25 đô la Mỹ** (độ lệch chuẩn 1.897,03) |
+| Chi phí gián tiếp trung bình | **1.200,35 đô la Mỹ** (độ lệch chuẩn 489,76) |
+| Hộ gia đình chịu chi phí thảm họa | **81,58% (khoảng tin cậy 95% từ 74,13 đến 89,04)** |
+| Mức không đồng nhất | I² = 90,0% |
+| Sau khi loại các nghiên cứu chất lượng thấp | 77,45% (66,28 đến 88,62), không khác biệt đáng kể |
+
+Bốn trong năm hộ gia đình có người mắc lao đa kháng thuốc phải chi từ một phần năm thu nhập năm trở lên cho bệnh này. Bài tổng quan ghi nhận **chi phí trực tiếp cao hơn chi phí gián tiếp** ở nhóm người bệnh này, và kết luận rằng **cần có bảo trợ xã hội và hỗ trợ tài chính cho người bệnh và gia đình bị ảnh hưởng** ([Akalu 2023](https://doi.org/10.1038/s41598-023-47094-9)).
+
+Mức không đồng nhất cao, như dự kiến khi gộp số liệu từ các nước có hệ thống y tế khác nhau, nên con số gộp mô tả một quy luật chung chứ không phải một giá trị toàn cầu chính xác.
+
+### Chi phí của chương trình
+
+Nhìn từ phía hệ thống, một tổng quan trên 11 đánh giá kinh tế công bố giai đoạn 2013 đến 2024 báo cáo ([Lestyoningrum 2026](https://doi.org/10.21315/mjms-05-2025-377)):
+
+- Chiến lược phối hợp của chương trình ở mức **9.050,00 đô la Mỹ cho mỗi năm sống hiệu chỉnh theo mức độ tàn tật tránh được** và **443,62 đô la Mỹ cho mỗi ca lao**.
+- Thành phần chi phí cao nhất của chương trình được báo cáo là **phát hiện ca bệnh thụ động ở mức 226,13 đô la Mỹ cho người lớn**.
+- Khoảng thiếu hụt kinh phí được báo cáo là **301,62 triệu đô la Mỹ trong giai đoạn 2018 đến 2022**.
+
+Các khuyến nghị là kết hợp phát hiện ca bệnh thụ động và chủ động, cải thiện khả năng tiếp cận điều trị, và hỗ trợ tuân thủ điều trị, với các cơ chế tài chính đổi mới như **chuyển tiền mặt có điều kiện gắn với tuân thủ điều trị** hoặc trợ cấp có mục tiêu cho chi phí chẩn đoán và điều trị ([Lestyoningrum 2026](https://doi.org/10.21315/mjms-05-2025-377)).
+
+Kết luận của bài tổng quan nêu rõ cơ chế: lao đa kháng thuốc kéo theo chi phí **khiến người bệnh ngần ngại đi khám, điều này duy trì lây truyền và làm xấu kết cục** ([Lestyoningrum 2026](https://doi.org/10.21315/mjms-05-2025-377)). Chi phí không chỉ là hậu quả của bệnh; nó còn là nguyên nhân khiến bệnh lan rộng.
+
+### Bảo trợ xã hội ở khu vực Tây Thái Bình Dương
+
+Từ năm 2022 đến 2023, Văn phòng khu vực Tây Thái Bình Dương của WHO đã tiến hành đánh giá ban đầu đầu tiên về bảo trợ xã hội cho người bị ảnh hưởng bởi bệnh lao tại **Mông Cổ, Cộng hòa Dân chủ Nhân dân Lào, Philippines, Campuchia và Việt Nam** ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
+
+Kết quả cho thấy các chương trình hiện có **chưa đủ dễ tiếp cận và chưa đáp ứng được** nhu cầu của người bị ảnh hưởng bởi bệnh lao, và **phần lớn các nước chỉ cung cấp quyền lợi riêng cho bệnh lao đối với người mắc lao đa kháng thuốc, bỏ lại phần lớn người mắc lao không được hỗ trợ** ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
+
+Các con số về độ bao phủ rất đáng chú ý ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)):
+
+- Tại Cộng hòa Dân chủ Nhân dân Lào, **chỉ 0,4%** người mắc lao cho biết tiếp cận được bất kỳ hình thức trợ giúp xã hội nào.
+- Tại Philippines, **chỉ 1,3%** hộ gia đình bị ảnh hưởng nhận được quyền lợi từ chương trình chuyển tiền mặt quốc gia, dù hơn ba phần tư số hộ được khảo sát sống dưới chuẩn nghèo và lẽ ra đủ điều kiện.
+- Tại Campuchia, **dưới 15%** người mắc lao trong một nghiên cứu được đăng ký vào Quỹ Công bằng Y tế; trong số đó, 55% được miễn phí dịch vụ tại trạm y tế nhà nước, nhưng **không ai được trợ cấp hay hoàn trả chi phí ngoài y tế**.
+
+Các rào cản được báo cáo nhiều nhất là **thiếu hiểu biết về chính sách và kỳ thị**, cùng một số rào cản khác ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)). Các hành động được khuyến nghị là nâng cao nhận thức về bảo trợ xã hội, mở rộng quyền lợi riêng cho bệnh lao đến mọi người mắc lao có nhu cầu, vận động để người mắc lao được đưa vào các chương trình sẵn có của nhà nước tốt hơn, và **củng cố hệ thống chuyển gửi giữa ngành y tế và ngành bảo trợ xã hội** ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
+
+Con số của Philippines là ví dụ đáng học. Quyền lợi đã có, các hộ gia đình đủ điều kiện, và chỉ 1,3% nhận được. Khoảng trống không nằm ở chính sách mà nằm ở mối liên kết giữa phòng khám và quyền lợi, và đó chính là điều mà khuyến nghị về chuyển gửi hướng tới.
+
+Đánh giá này được mô tả là nền tảng để lồng ghép bảo trợ xã hội vào hoạt động phòng chống lao quốc gia ở năm nước này, và các tác giả đề xuất nhân rộng cách làm sang các nước có gánh nặng bệnh cao khác ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
 
 ## Trong thực tế
 
+Một chương trình cấp thuốc miễn phí và xét nghiệm miễn phí, mà người bệnh vẫn bỏ điều trị ở tháng thứ ba.
+
+Thuốc miễn phí không chi trả tiền đi lại đến cơ sở y tế hằng tháng, tiền công bị mất cho mỗi lần đi khám, hay tiền ăn trong thời gian không làm việc được. Đó mới là những chi phí tạo ra con số 81,58% ở bệnh kháng thuốc. Các can thiệp xử lý những chi phí này là chuyển tiền mặt, hỗ trợ đi lại và hỗ trợ dinh dưỡng, và chúng thuộc về kế hoạch điều trị chứ không phải là thứ đứng bên cạnh kế hoạch đó.
+
 ## Ý chính
+
+- Chi phí là thảm họa khi chiếm từ 20% thu nhập năm của hộ gia đình trở lên; gần một nửa số hộ bị ảnh hưởng trên thế giới phải chịu mức này.
+- Ở bệnh đa kháng thuốc, con số gộp là 81,58% (74,13 đến 89,04), với chi phí trực tiếp trung bình 1.936,25 đô la Mỹ, cao hơn chi phí gián tiếp 1.200,35 đô la Mỹ.
+- Chi phí khiến người bệnh ngần ngại đi khám, điều này duy trì lây truyền, nên chi tiêu vừa là nguyên nhân vừa là hậu quả.
+- Ở năm nước khu vực Tây Thái Bình Dương, quyền lợi riêng cho bệnh lao thường chỉ đến được người mắc lao đa kháng thuốc, và mức tiếp cận ở nơi khác là 0,4% tại Lào và 1,3% tại Philippines.
+- Giải pháp được khuyến nghị chủ yếu là kết nối ngành y tế với ngành bảo trợ xã hội, vì ở Philippines quyền lợi đã có mà các hộ đủ điều kiện lại không nhận được.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Chi phí thảm họa", "back": "Chi từ 20% thu nhập năm của hộ gia đình trở lên cho chẩn đoán và chăm sóc bệnh lao, tính cả chi phí y tế trực tiếp, chi phí trực tiếp ngoài y tế và chi phí gián tiếp."},
+ {"front": "Con số ở bệnh kháng thuốc", "back": "81,58% hộ gia đình (khoảng tin cậy 95% từ 74,13 đến 89,04) chịu chi phí thảm họa, với chi phí trực tiếp trung bình 1.936,25 đô la Mỹ, cao hơn chi phí gián tiếp."},
+ {"front": "Chi phí như một nguyên nhân", "back": "Chi phí khiến người bệnh ngần ngại đi khám, điều này duy trì lây truyền và làm xấu kết cục. Chi tiêu thúc đẩy dịch chứ không chỉ đi sau dịch."},
+ {"front": "Chuyển tiền mặt có điều kiện", "back": "Khoản chi trả gắn với việc tuân thủ điều trị, được đề xuất như cơ chế tài chính đổi mới bên cạnh trợ cấp có mục tiêu cho chi phí chẩn đoán và điều trị."},
+ {"front": "Khoảng trống chuyển gửi", "back": "Ở Philippines, 1,3% hộ bị ảnh hưởng nhận được khoản chuyển tiền mà phần lớn trong số họ đủ điều kiện. Mắt xích thiếu nằm giữa phòng khám và quyền lợi, không phải ở chính sách."}
+]
+```
 
 ## Đọc thêm
+
+- Akalu TY và cộng sự. Economic burden of multidrug-resistant tuberculosis on patients and households: a global systematic review and meta-analysis. *Sci Rep* 2023. [PMID 38102144](https://pubmed.ncbi.nlm.nih.gov/38102144/) · [DOI](https://doi.org/10.1038/s41598-023-47094-9)
+- Lestyoningrum SD và cộng sự. The Cost Dynamics of Tuberculosis Comprehensive Programme: A Systematic Review. *Malays J Med Sci* 2026. [PMID 42953559](https://pubmed.ncbi.nlm.nih.gov/42953559/) · [DOI](https://doi.org/10.21315/mjms-05-2025-377)
+- Boccia D và cộng sự. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region: a social protection baseline assessment and policy entry points. *Trop Med Health* 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/) · [DOI](https://doi.org/10.1186/s41182-025-00887-2)

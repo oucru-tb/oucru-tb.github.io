@@ -1,31 +1,103 @@
-# Proteomics và metabolomics
+# Hệ protein học và hệ chuyển hóa học
 
-> [Một câu ý chính dễ nhớ]
+> Đo những gì thực sự có mặt, và nhận ra rằng con đường chuyển hóa chuyển được giữa các loài còn phân tử thì không.
 
 **Giai đoạn:** 08 Hệ gen chức năng và phát triển thuốc
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Xét nghiệm
+**Bài cần học trước:** 08-03
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Hệ gen cho biết điều gì là có thể, hệ phiên mã cho biết điều gì đang được phiên mã. Không hệ nào cho biết protein nào thực sự có mặt và đang hoạt động, hay quá trình chuyển hóa đang tạo ra những gì.
+
+Hệ protein học và hệ chuyển hóa học đo trực tiếp những thứ đó, và đã trở thành con đường chính để tìm dấu ấn sinh học không dùng đờm.
+
 ## Khái niệm
+
+### Mỗi hướng đo gì
+
+| Hướng tiếp cận | Đo gì | Thiết bị thường dùng |
+| --- | --- | --- |
+| Hệ protein học | Protein nào có mặt, với lượng bao nhiêu | Khối phổ |
+| Hệ chuyển hóa học | Các phân tử nhỏ: acid amin, đường, nucleotide | Khối phổ hoặc cộng hưởng từ hạt nhân |
+| Hệ lipid học | Riêng về lipid, là một nhánh của hệ chuyển hóa học | Sắc ký lỏng ghép khối phổ hai lần |
+
+Lipid đáng được tách riêng trong bệnh lao vì hai lý do: vỏ vi khuẩn được tạo phần lớn từ các lipid đặc biệt, và chuyển hóa lipid của vật chủ thay đổi rõ rệt khi nhiễm khuẩn.
+
+### Hiện trạng hệ lipid học của vật chủ
+
+Một tổng quan phạm vi đăng ký trên Open Science Framework, theo PRISMA-ScR và khung của Viện Joanna Briggs, đã lập bản đồ 48 nghiên cứu gốc công bố từ 2014 đến 2026 ([Gombe 2026](https://doi.org/10.3389/fcimb.2026.1918433)). Kết quả mô tả thực trạng lĩnh vực này một cách trung thực:
+
+| Kết quả | Giá trị |
+| --- | --- |
+| Nghiên cứu đặt tại các nước thu nhập thấp và trung bình | 85,4%, với Trung Quốc, Ấn Độ và Nam Phi là các trung tâm chính |
+| Mẫu từ máu (huyết tương hoặc huyết thanh) | 64,6% |
+| Mẫu thực sự không xâm lấn (nước tiểu, khí thở ra) | 14,6% |
+| Sắc ký lỏng ghép khối phổ hai lần | 77,1% |
+| Nhóm lipid được nêu nhiều nhất | Glycerophospholipid 68,8%, sphingolipid 43,8% |
+
+Hai điều nổi bật. Nghiên cứu tập trung ở chính nơi có bệnh, đây là điều hiếm và đáng mừng. Và dù mục tiêu là một xét nghiệm không dùng đờm, **chỉ một trong bảy nghiên cứu dùng mẫu thực sự không xâm lấn**, nên phần lớn công việc vẫn đòi hỏi lấy máu.
+
+### Vấn đề của mô hình động vật
+
+Bài tổng quan thứ hai đặt câu hỏi liệu mô hình động vật có tái hiện được đáp ứng chuyển hóa của người hay không, và câu trả lời nên làm thay đổi cách đọc những nghiên cứu như vậy ([Caudron 2025](https://doi.org/10.3389/fmolb.2025.1688882)). Trong 80 nghiên cứu hệ chuyển hóa học đủ tiêu chuẩn, chín nghiên cứu dùng mô hình động vật, chủ yếu là chuột nhắt. Chất lượng được đánh giá bằng QUDOMICS và STAIR, và các chất chuyển hóa khác biệt được so sánh giữa các loài trong MetaboAnalyst.
+
+Con số đáng chú ý nhất: mô hình động vật chỉ tái hiện được **4,7% số chất chuyển hóa khác biệt liên quan đến bệnh lao ở người**, với mức trùng khớp cao nhất là **3,8%, ở mô phổi chuột nhắt**.
+
+Đó là mức rất thấp, và kéo theo một hệ quả trực tiếp: **một dấu ấn sinh học tìm ra trên chuột khó có khả năng cũng là phân tử đó ở người.**
+
+Nhưng kết quả thứ hai của bài tổng quan mới là phần hữu ích hơn. Dù mức trùng khớp ở cấp độ từng chất chuyển hóa rất thấp, **những rối loạn bảo tồn lại xuất hiện ở cùng các con đường chuyển hóa**: chuyển hóa acid amin, chuyển hóa glutathione và chuyển hóa một carbon. Khác biệt giữa các loài chịu ảnh hưởng của loài vật chủ, loại mẫu, phác đồ gây nhiễm và phương pháp phân tích.
+
+Bài học này áp dụng rộng hơn: **trong nghiên cứu liên loài, con đường chuyển hóa thì chuyển sang được, còn từng phân tử thì không.** Một thí nghiệm trên chuột có thể cho biết quá trình nào bị rối loạn; nó không trao cho bạn một dấu ấn sinh học dùng được ở người.
+
+### Vì sao các nghiên cứu này khó so sánh
+
+Cả hai bài tổng quan đều chỉ ra cùng những trở ngại:
+
+- **Loại mẫu.** Huyết tương, huyết thanh, nước tiểu, khí thở ra và mô cho câu trả lời khác nhau, và cách xử lý mẫu làm thay đổi hệ chuyển hóa rất nhanh.
+- **Thiết bị.** Các phương pháp khối phổ khác nhau ở chỗ phát hiện được những phân tử nào.
+- **Thiết kế.** Bệnh chứng với người chứng khỏe mạnh làm đẹp cho mọi dấu ấn, đúng như bài 07-10.
+- **Nền bằng chứng phân mảnh**, và đó là lý do không bài tổng quan nào gộp được kết quả về mặt định lượng.
+
+### Liên hệ với lâm sàng
+
+Các hồ sơ đặc tính sản phẩm mục tiêu ở bài 07-06 áp dụng nguyên vẹn ở đây: độ nhạy 90% và độ đặc hiệu 70% cho sàng lọc phân loại, 80% và 98% cho chẩn đoán không dùng đờm. Một chỉ dấu lipid hay protein được đánh giá bằng cùng mốc chuẩn với chỉ dấu phiên mã, và tổng quan bao trùm ở bài 07-08 xếp protein của vật chủ vào nhóm có bằng chứng phát hiện bệnh mạnh nhất.
 
 ## Trong thực tế
 
+Một nghiên cứu trên chuột báo cáo một chất chuyển hóa phân biệt gần như hoàn hảo giữa con vật nhiễm và không nhiễm, và đề xuất dùng làm dấu ấn sinh học chẩn đoán.
+
+Mức phân biệt đó nhiều khả năng là thật trên chuột và khó chuyển sang người: chỉ khoảng một trong hai mươi chất chuyển hóa khác biệt ở người xuất hiện trong mô hình động vật. Khẳng định có cơ sở là khẳng định về con đường chuyển hóa, nên câu cần hỏi là chất đó có nằm trong chuyển hóa acid amin, glutathione hay một carbon không, những nơi có rối loạn bảo tồn. Thẩm định trên mẫu người, với đúng loại mẫu mà xét nghiệm sẽ dùng, mới là thứ biến điều này thành một dấu ấn sinh học.
+
 ## Ý chính
+
+- Hệ protein học và hệ chuyển hóa học đo những gì đang có mặt và đang hoạt động, điều mà cả hệ gen lẫn hệ phiên mã đều không cho biết.
+- Trong hệ lipid học của vật chủ, 85,4% nghiên cứu đến từ các nước thu nhập thấp và trung bình, nhưng chỉ 14,6% dùng mẫu thực sự không xâm lấn.
+- Glycerophospholipid và sphingolipid là hai nhóm lipid được nêu nhiều nhất.
+- Mô hình động vật chỉ tái hiện được 4,7% số chất chuyển hóa khác biệt liên quan đến bệnh lao ở người, cao nhất là 3,8% ở mô phổi chuột nhắt.
+- Rối loạn bảo tồn xuất hiện ở chuyển hóa acid amin, glutathione và một carbon, nên con đường chuyển hóa chuyển được giữa các loài còn từng phân tử thì không.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Hệ chuyển hóa học", "back": "Đo các phân tử nhỏ như acid amin, đường và nucleotide, thường bằng khối phổ hoặc cộng hưởng từ hạt nhân."},
+ {"front": "Hệ lipid học", "back": "Phần tập trung vào lipid của hệ chuyển hóa học. Liên quan đến bệnh lao vì vỏ vi khuẩn giàu lipid và chuyển hóa lipid của vật chủ thay đổi khi nhiễm khuẩn."},
+ {"front": "Loại mẫu", "back": "Dạng bệnh phẩm: huyết tương, huyết thanh, nước tiểu, khí thở ra hay mô. Mỗi loại cho câu trả lời khác nhau, và cách xử lý làm hệ chuyển hóa thay đổi nhanh."},
+ {"front": "Mức trùng khớp giữa các loài", "back": "Kết quả ở loài này tái hiện được đến đâu ở loài khác. Chỉ 4,7% chất chuyển hóa khác biệt ở người xuất hiện trong mô hình động vật."},
+ {"front": "Rối loạn bảo tồn theo con đường chuyển hóa", "back": "Cùng một con đường chuyển hóa bị rối loạn ở các loài khác nhau dù từng chất chuyển hóa thì khác. Trong bệnh lao là chuyển hóa acid amin, glutathione và một carbon."}
+]
+```
 
 ## Đọc thêm
+
+- Gombe JO và cộng sự. Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence. *Front Cell Infect Microbiol* 2026. [PMID 43207702](https://pubmed.ncbi.nlm.nih.gov/43207702/) · [DOI](https://doi.org/10.3389/fcimb.2026.1918433)
+- Caudron R và cộng sự. Animal models in tuberculosis metabolomics: a systematic review of current evidence and the road to translational relevance. *Front Mol Biosci* 2025. [PMID 41169614](https://pubmed.ncbi.nlm.nih.gov/41169614/) · [DOI](https://doi.org/10.3389/fmolb.2025.1688882)

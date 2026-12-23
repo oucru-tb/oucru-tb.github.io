@@ -1,4 +1,109 @@
 {
-  "lesson": "07-09",
-  "questions": []
+ "lesson": "07-09",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Which resource links genomes to clinical information?",
+    "vi": "Nguồn dữ liệu nào kết nối hệ gen với thông tin lâm sàng?"
+   },
+   "options": {
+    "en": [
+     "SITVIT",
+     "TB Portals",
+     "SpoTyping",
+     "A sequence read archive"
+    ],
+    "vi": [
+     "SITVIT",
+     "TB Portals",
+     "SpoTyping",
+     "Một kho lưu trữ dữ liệu đọc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Most sequence archives hold reads without treatment or outcome data.",
+    "vi": "Phần lớn kho lưu trữ trình tự chỉ chứa dữ liệu đọc mà không có dữ liệu điều trị hay kết cục."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What does a strain database with 128,000 strains from 160 countries let you answer?",
+    "vi": "Một cơ sở dữ liệu chủng với 128.000 chủng từ 160 quốc gia cho phép trả lời điều gì?"
+   },
+   "options": {
+    "en": [
+     "Whether a patient is infectious",
+     "Whether the type you are looking at is locally novel or globally common",
+     "Which drug to use",
+     "The patient's outcome"
+    ],
+    "vi": [
+     "Người bệnh có khả năng lây không",
+     "Kiểu bạn đang nhìn là mới ở địa phương hay phổ biến trên toàn cầu",
+     "Nên dùng thuốc nào",
+     "Kết cục của người bệnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "That is the question a single study cannot answer from its own data.",
+    "vi": "Đó là câu hỏi mà một nghiên cứu đơn lẻ không trả lời được từ dữ liệu của chính nó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why must you check what a public collection is before reusing it?",
+    "vi": "Vì sao phải kiểm tra một bộ sưu tập công khai là gì trước khi dùng lại?"
+   },
+   "options": {
+    "en": [
+     "To cite it correctly",
+     "Because a referral-laboratory collection is enriched for resistance and unusual strains, and reuse inherits that bias",
+     "Because of copyright",
+     "Because the files may be corrupted"
+    ],
+    "vi": [
+     "Để trích dẫn cho đúng",
+     "Vì bộ sưu tập của phòng xét nghiệm tuyến cuối giàu chủng kháng thuốc và chủng bất thường, và dùng lại là thừa hưởng luôn sai lệch đó",
+     "Vì vấn đề bản quyền",
+     "Vì tệp có thể bị hỏng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Surveillance, referral, outbreak and research collections have different sampling frames.",
+    "vi": "Bộ sưu tập từ giám sát, tuyến cuối, vụ dịch và nghiên cứu có khung lấy mẫu khác nhau."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A variant is absent from every resistance catalogue. What does that mean?",
+    "vi": "Một biến thể không có trong bất kỳ danh mục kháng thuốc nào. Điều đó nghĩa là gì?"
+   },
+   "options": {
+    "en": [
+     "It confers susceptibility",
+     "It may be genuinely rare, merely uncurated, or an artefact; the report says uncertain and a phenotypic test follows",
+     "It confers resistance",
+     "The catalogue is wrong"
+    ],
+    "vi": [
+     "Nghĩa là còn nhạy cảm",
+     "Có thể thực sự hiếm, có thể chỉ là chưa được biên soạn, hoặc là sai sót kỹ thuật; phiếu kết quả ghi là chưa rõ và tiếp theo làm xét nghiệm kiểu hình",
+     "Nghĩa là kháng thuốc",
+     "Nghĩa là danh mục sai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Absence from a database is not absence from the world; it may never have been sequenced in that setting.",
+    "vi": "Không có trong cơ sở dữ liệu không có nghĩa là không tồn tại; có thể nó chưa từng được giải trình tự ở nơi đó."
+   }
+  }
+ ]
 }

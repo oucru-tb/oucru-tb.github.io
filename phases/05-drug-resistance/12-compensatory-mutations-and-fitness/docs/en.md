@@ -1,31 +1,93 @@
 # Compensatory mutations and fitness
 
-> [One-line idea that sticks]
+> Resistance costs the bacterium something, until a second mutation pays the bill.
 
 **Phase:** 05 Drug resistance: mechanisms to prediction
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 05-03
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+Resistance mutations usually damage something the bacterium needs. *rpoB* S450L sits in RNA polymerase, the enzyme that transcribes every gene. A strain carrying it should grow more slowly and transmit less well than its drug-susceptible neighbours.
+
+For a while that was the hope: drug-resistant TB would be self-limiting, because resistance costs fitness. It has not worked out that way, and the reason is the subject of this lesson.
+
 ## The concept
+
+### Fitness cost, and how it is paid off
+
+A **fitness cost** is the reduction in growth rate, survival or transmissibility that a mutation imposes. Early work showed that resistance mutations in *M. tuberculosis* do carry such costs ([Atavliyeva 2024](https://doi.org/10.3389/fmicb.2024.1384791)).
+
+A **compensatory mutation** is a second mutation, elsewhere in the genome, that restores function without reversing the resistance. The classic pair:
+
+| Mutation | Where | Effect |
+| --- | --- | --- |
+| *rpoB* S450L | beta subunit of RNA polymerase | rifampicin resistance, impaired transcription |
+| *rpoC* or *rpoA* substitutions | other subunits of the same enzyme | restore polymerase function, resistance unchanged |
+
+The resistant strain is then nearly as fit as a susceptible one, and the selective disadvantage that was supposed to contain it disappears. Compensation is a form of **epistasis**: the effect of the second mutation depends entirely on the presence of the first.
+
+### Why this matters for transmission
+
+Compensated resistant strains transmit. Acquisition of compensatory mutations following resistance-conferring mutations such as *rpoB* S450L has been linked to higher transmission rates, and compensatory mutations are thought to act through structural changes in the polymerase complex ([Atavliyeva 2024](https://doi.org/10.3389/fmicb.2024.1384791)).
+
+Two consequences follow for how drug-resistant TB behaves as an epidemic:
+
+- **Primary, not acquired, resistance dominates where compensation is common.** Most patients with multidrug-resistant TB in high-burden settings were infected with a resistant strain; they did not generate it during their own treatment.
+- **Controlling drug-resistant TB is an infection-control problem as much as a treatment-adherence problem.** Blaming resistance on poor adherence misreads the epidemiology where compensated strains circulate.
+
+The *rpoC* mutations Lys71Asn and Glu49Gly were present in the discordant Beijing-lineage isolates described in lesson 05-11, alongside their *rpoB* resistance mutations ([Chen 2026](https://doi.org/10.1128/spectrum.03261-25)). Compensation is visible in routine sequencing data, if the pipeline reports it.
+
+### Lineage 2 and the fitness question
+
+Lineage 2, the East Asian or Beijing lineage, is associated with high virulence, increased transmissibility and the spread of multidrug-resistant strains ([Atavliyeva 2024](https://doi.org/10.3389/fmicb.2024.1384791)). Whether lineage 2 acquires compensatory mutations more readily, or simply has more opportunity because it circulates where resistance is common, is not settled. Association in observational data does not separate the two, and sampling in high-burden settings is uneven.
+
+The broader evolutionary picture is that lineage-level differences in the *M. tuberculosis* complex reflect long-standing ecological and demographic history as much as any single genetic property ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Treat "lineage 2 is more transmissible" as a statistical association reported across several settings, not as a mechanism established for an individual strain.
+
+### What to do with a compensatory mutation in a report
+
+It does not change the regimen. It changes the interpretation:
+
+- It indicates the resistance is **established and stable**, not a recent laboratory artefact.
+- It raises the prior that the strain is **transmitted rather than acquired**, which makes contact investigation more important.
+- It argues against expecting the resistant population to be outcompeted if drug pressure is removed.
 
 ## See it in practice
 
+A sequencing report on a new patient, never treated before, shows *rpoB* S450L with *rpoC* G594E, lineage 2.
+
+Read it this way. The patient has primary multidrug-resistant TB: they were infected with a resistant strain rather than generating it. The compensatory mutation means the strain is fit and transmits, so contact investigation is a priority and should not be deferred. And no part of this result should be read as a failure of adherence by this patient, who has not yet been treated.
+
 ## Take it away
+
+- Resistance mutations usually impose a fitness cost, which should limit the spread of resistant strains.
+- Compensatory mutations, typically in *rpoC* or *rpoA* for *rpoB* resistance, restore function without reversing resistance.
+- Compensated strains transmit, so primary resistance dominates in settings where compensation is common.
+- Compensation is epistasis: the second mutation's effect depends on the first, which is why mutation-by-mutation catalogues cannot capture it.
+- A compensatory mutation does not change the regimen; it changes the priority given to contact investigation.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Fitness cost", "back": "The reduction in growth, survival or transmissibility imposed by a mutation. Most resistance mutations carry one."},
+ {"front": "Compensatory mutation", "back": "A second mutation elsewhere in the genome that restores function without reversing resistance. For rpoB resistance these are usually in rpoC or rpoA."},
+ {"front": "Epistasis", "back": "The effect of one mutation depending on the presence of another. Compensation is the clearest example in TB, and it lies outside mutation-by-mutation catalogues."},
+ {"front": "Primary resistance", "back": "Resistance present in the strain that infected the patient, as opposed to resistance acquired during that patient's own treatment."},
+ {"front": "Lineage 2", "back": "The East Asian or Beijing lineage, associated in several settings with higher transmissibility and with the spread of multidrug-resistant strains."}
+]
+```
 
 ## Further reading
+
+- Atavliyeva S et al. Genetic diversity, evolution and drug resistance of Mycobacterium tuberculosis lineage 2. *Front Microbiol* 2024. [PMID 38827149](https://pubmed.ncbi.nlm.nih.gov/38827149/) · [DOI](https://doi.org/10.3389/fmicb.2024.1384791)
+- Chen Y-L et al. Phenotypic discordance in rifampicin resistance detection among Mycobacterium tuberculosis isolates from China: insights from whole-genome sequencing and a structured literature review. *Microbiol Spectr* 2026. [PMID 42405793](https://pubmed.ncbi.nlm.nih.gov/42405793/) · [DOI](https://doi.org/10.1128/spectrum.03261-25)
+- Goig GA et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)

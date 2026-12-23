@@ -90,7 +90,7 @@ Tám quốc gia có gánh nặng lao cao nhất chiếm khoảng hai phần ba s
 
 ```reveal
 [
- {"q": "Một nước báo cáo 80.000 ca với tỷ suất mới mắc ước tính 110.000. Khoảng chênh có ý nghĩa gì?", "a": "Khoảng 30.000 người bệnh lao chưa được chẩn đoán hoặc báo cáo. Chương trình cần rà soát khả năng tiếp cận chẩn đoán, việc báo cáo từ khu vực y tế tư nhân và hoạt động phát hiện ca bệnh."},
+ {"q": "Một nước báo cáo 80.000 ca với số ca mới mắc ước tính 110.000. Khoảng chênh có ý nghĩa gì?", "a": "Khoảng 30.000 người bệnh lao chưa được chẩn đoán hoặc báo cáo. Chương trình cần rà soát khả năng tiếp cận chẩn đoán, việc báo cáo từ khu vực y tế tư nhân và hoạt động phát hiện ca bệnh."},
  {"q": "Vì sao so sánh các nước bằng tỷ suất thay vì số tuyệt đối?", "a": "Một nước đông dân sẽ có nhiều ca bệnh hơn ngay cả khi nguy cơ của mỗi người dân thấp hơn. Tỷ suất trên 100.000 dân phản ánh nguy cơ; số tuyệt đối cho thấy nơi có nhiều người bệnh."}
 ]
 ```

@@ -19,7 +19,7 @@ Mỗi bệnh kèm đều làm thay đổi phác đồ, cách theo dõi, hoặc c
 
 ### Đái tháo đường
 
-Một tổng quan hệ thống gồm 33 nghiên cứu thấy đái tháo đường liên quan tới nguy cơ thất bại điều trị, tử vong và tái phát cao hơn ở người điều trị lao. Cơ chế có nhiều: chức năng bạch cầu trung tính và đại thực bào suy giảm, dược động học thuốc thay đổi với phơi nhiễm rifampicin thấp hơn trong một số nghiên cứu, chuyển âm nuôi cấy chậm hơn, và tổn thương lan rộng hơn lúc chẩn đoán.
+Một tổng quan hệ thống (systematic review) gồm 33 nghiên cứu thấy đái tháo đường liên quan tới nguy cơ thất bại điều trị, tử vong và tái phát cao hơn ở người điều trị lao. Cơ chế có nhiều: chức năng bạch cầu trung tính và đại thực bào suy giảm, dược động học thuốc thay đổi với phơi nhiễm rifampicin thấp hơn trong một số nghiên cứu, chuyển âm nuôi cấy chậm hơn, và tổn thương lan rộng hơn lúc chẩn đoán.
 
 Hệ quả thực hành:
 

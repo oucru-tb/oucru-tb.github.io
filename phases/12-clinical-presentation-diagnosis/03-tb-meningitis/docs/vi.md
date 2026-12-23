@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Lao màng não gây tử vong hoặc tàn tật cho một tỷ lệ lớn người mắc, và yếu tố dự báo kết cục mạnh nhất là bệnh đã tiến xa đến đâu khi bắt đầu điều trị. Vậy mà đây lại là thể lao khó khẳng định nhất: lượng vi khuẩn trong dịch não tủy rất nhỏ, nuôi cấy (nuôi cấy) mất nhiều tuần, và mọi test nhanh đều kém nhạy.
+Lao màng não gây tử vong hoặc tàn tật cho một tỷ lệ lớn người mắc, và yếu tố dự báo kết cục mạnh nhất là bệnh đã tiến xa đến đâu khi bắt đầu điều trị. Vậy mà đây lại là thể lao khó khẳng định nhất: lượng vi khuẩn trong dịch não tủy rất nhỏ, nuôi cấy mất nhiều tuần, và mọi test nhanh đều kém nhạy.
 
 Điều này tạo ra một cạm bẫy lâm sàng rất cụ thể. Bác sĩ chờ kết quả khẳng định, và người bệnh xấu đi trong lúc chờ. Trong Lao màng não, **quyết định điều trị thường phải được đưa ra trước khi có chẩn đoán khẳng định.**
 

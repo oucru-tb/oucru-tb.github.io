@@ -47,6 +47,7 @@ A 2026 meta-analysis of 42 studies and **492,448 patients** quantified which fac
 | Place of residence | 1.66 (1.44 to 1.92) |
 | Alcohol use | 1.43 (1.29 to 1.59) |
 | Educational level | 1.37 (1.007 to 1.76) |
+| Time of presentation to a health facility | 1.34 (1.03 to 1.74) |
 | TB classification | 1.31 (1.15 to 1.49) |
 | Occupation | 1.20 (1.10 to 1.30) |
 
@@ -61,29 +62,6 @@ Second, **diabetes (OR 0.62) and HIV infection (OR 0.80) were associated with le
 The authors' conclusion follows directly: delay is reduced by health education, a functioning service pathway and early screening, not by moving clinics closer.
 
 *Source: Liu Y et al. Factors associated with tuberculosis patient delay: a meta-analysis. 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/)*
-
-### Which factors predict delay, in a meta-analysis of 42 studies
-
-Patient delay, defined as more than two weeks from the first symptom to the first medical visit, has been quantified in a meta-analysis of 42 studies covering 492,448 patients ([Liu 2026](https://doi.org/10.3389/fpubh.2026.1832410)).
-
-Associated with longer delay:
-
-| Factor | Odds ratio (95% CI) |
-| --- | --- |
-| Lack of TB knowledge | 2.09 (1.61–2.71) |
-| Stigma | 1.87 (1.48–2.36) |
-| Place of residence (rural) | 1.66 (1.44–1.92) |
-| Alcohol use | 1.43 (1.29–1.59) |
-| Educational level | 1.37 (1.007–1.76) |
-| Time of arrival at health services | 1.34 (1.03–1.74) |
-| TB classification | 1.31 (1.15–1.49) |
-| Occupation | 1.20 (1.10–1.30) |
-
-Diabetes (0.62) and HIV infection (0.80) were associated with *shorter* delay, which fits: these patients are already in regular contact with the health system.
-
-**Not associated:** age, sex, marital status, body mass index, insurance, smoking, knowing someone with TB, and distance to health services.
-
-The last of these is the surprising one. Distance is the factor programmes most often try to fix, and across these 42 studies it did not predict delay. The two strongest factors, knowledge and stigma, are both addressed by health education rather than by logistics.
 
 ## See it in practice
 

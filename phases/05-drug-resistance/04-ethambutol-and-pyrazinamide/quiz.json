@@ -1,4 +1,109 @@
 {
-  "lesson": "05-04",
-  "questions": []
+ "lesson": "05-04",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Why is genotypic prediction harder for pyrazinamide than for rifampicin?",
+    "vi": "Vì sao dự đoán kiểu gen với pyrazinamide khó hơn với rifampicin?"
+   },
+   "options": {
+    "en": [
+     "pncA is longer than rpoB",
+     "Resistance mutations are scattered across the whole of pncA rather than concentrated in one short region",
+     "pncA is on a plasmid",
+     "Pyrazinamide has no genetic resistance mechanism"
+    ],
+    "vi": [
+     "Gen pncA dài hơn rpoB",
+     "Đột biến kháng thuốc nằm rải rác khắp gen pncA thay vì tập trung trong một vùng ngắn",
+     "Gen pncA nằm trên plasmid",
+     "Pyrazinamide không có cơ chế kháng thuốc về di truyền"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Any loss-of-function change will do, so catalogues fill with variants of uncertain significance.",
+    "vi": "Bất kỳ thay đổi nào làm mất chức năng đều đủ gây kháng thuốc, nên danh mục đầy các biến thể chưa rõ ý nghĩa."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What did the meta-analysis find about pyrazinamide resistance and outcome?",
+    "vi": "Phân tích gộp (meta-analysis) tìm thấy gì về kháng pyrazinamide và kết cục điều trị?"
+   },
+   "options": {
+    "en": [
+     "Worse overall outcome and faster conversion",
+     "No significant difference in overall outcome, but roughly halved rates of culture conversion",
+     "Better outcome",
+     "No effect on either"
+    ],
+    "vi": [
+     "Kết cục chung xấu hơn và chuyển âm nhanh hơn",
+     "Không khác biệt có ý nghĩa về kết cục chung, nhưng tốc độ chuyển âm nuôi cấy giảm khoảng một nửa",
+     "Kết cục tốt hơn",
+     "Không ảnh hưởng đến cả hai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Seven cohorts, five in the meta-analysis. The adjusted hazard ratio for conversion was 0.44.",
+    "vi": "Bảy thuần tập, trong đó năm nghiên cứu vào phân tích gộp. Tỷ số nguy cơ hiệu chỉnh cho chuyển âm là 0,44."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why do laboratories disagree about ethambutol susceptibility?",
+    "vi": "Vì sao các phòng xét nghiệm bất đồng về tính nhạy cảm với ethambutol?"
+   },
+   "options": {
+    "en": [
+     "The drug is unstable",
+     "embB306 substitutions raise the minimum inhibitory concentration to around the critical concentration, so results sit at the boundary",
+     "Ethambutol has no genetic target",
+     "Media differ in pH"
+    ],
+    "vi": [
+     "Thuốc không bền",
+     "Thay thế tại embB306 nâng nồng độ ức chế tối thiểu (minimum inhibitory concentration) lên quanh nồng độ tới hạn (critical concentration), nên kết quả nằm ở ranh giới",
+     "Ethambutol không có đích tác động về di truyền",
+     "Môi trường nuôi cấy khác nhau về pH"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Resistance is graded rather than binary, so a borderline strain falls on either side depending on the run.",
+    "vi": "Kháng thuốc có mức độ chứ không nhị phân, nên một chủng ở ranh giới có thể rơi về bên này hoặc bên kia tùy từng lần xét nghiệm."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why does pyrazinamide shorten treatment despite looking weak in standard culture?",
+    "vi": "Vì sao pyrazinamide rút ngắn thời gian điều trị dù trông yếu khi nuôi cấy ở điều kiện chuẩn?"
+   },
+   "options": {
+    "en": [
+     "It is given at high dose",
+     "Its active form works in acidic conditions on semi-dormant bacilli that other drugs reach poorly",
+     "It blocks rifampicin efflux",
+     "It kills faster than isoniazid"
+    ],
+    "vi": [
+     "Vì được dùng liều cao",
+     "Vì dạng hoạt động của nó tác động trong điều kiện acid lên trực khuẩn bán ngủ mà các thuốc khác khó tiếp cận",
+     "Vì chặn bơm đẩy rifampicin",
+     "Vì diệt khuẩn nhanh hơn isoniazid"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Standard culture is not acidic, so the assay underestimates what the drug does inside lesions.",
+    "vi": "Nuôi cấy ở điều kiện chuẩn không có môi trường acid, nên xét nghiệm đánh giá thấp tác dụng thực của thuốc bên trong tổn thương."
+   }
+  }
+ ]
 }

@@ -12,7 +12,7 @@
 
 ## Đặt vấn đề
 
-Một kỹ thuật viên ở phòng xét nghiệm bệnh viện tuyến huyện mắc lao. Không ai chỉ ra được một sự cố đổ vỡ hay tai nạn nào. Đây là câu chuyện thường gặp: lao mắc phải trong phòng xét nghiệm hiếm khi đến từ một sự cố lớn, mà đến từ nhiều tháng mở cốc đờm trên bàn hở, vortex một ống nuôi cấy (nuôi cấy) rồi mở ngay, hoặc dùng máy ly tâm không có cốc kín.
+Một kỹ thuật viên ở phòng xét nghiệm bệnh viện tuyến huyện mắc lao. Không ai chỉ ra được một sự cố đổ vỡ hay tai nạn nào. Đây là câu chuyện thường gặp: lao mắc phải trong phòng xét nghiệm hiếm khi đến từ một sự cố lớn, mà đến từ nhiều tháng mở cốc đờm trên bàn hở, vortex một ống nuôi cấy rồi mở ngay, hoặc dùng máy ly tâm không có cốc kín.
 
 An toàn sinh học không phải là tập tài liệu để trên giá. Đó là thói quen dựa trên một sự thật: *M. tuberculosis* lây qua hít phải hạt khí dung (aerosol), và công việc thường ngày trong phòng xét nghiệm sinh ra aerosol.
 

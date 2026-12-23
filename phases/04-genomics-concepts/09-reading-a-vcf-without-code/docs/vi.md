@@ -1,31 +1,104 @@
-# Đọc tệp VCF không cần lập trình
+# Đọc tệp VCF mà không cần lập trình
 
-> [Một câu ý chính dễ nhớ]
+> Tệp VCF không ghi chữ "kháng thuốc". Nó ghi mẫu khác hệ gen tham chiếu ở đâu, và quy trình phân tích tin kết quả đó đến mức nào.
 
 **Giai đoạn:** 04 Khái niệm hệ gen học cho lao
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 04-06
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Một đồng nghiệp gửi tệp `isolate_4471.vcf` và hỏi chủng này có kháng thuốc hay không. Mở tệp ra thấy phần đầu gồm bốn mươi dòng bắt đầu bằng `##`, tiếp theo là một bảng với các cột CHROM, POS, ID, REF, ALT, QUAL, FILTER, INFO, FORMAT.
+
+Trong tệp không có chỗ nào ghi "kháng thuốc". Nhưng mọi thông tin cần để trả lời câu hỏi đều nằm trong đó, và có thể đọc được mà không cần viết một dòng lệnh nào.
+
 ## Khái niệm
+
+Tệp VCF (Variant Call Format, định dạng ghi biến thể) liệt kê các vị trí mà mẫu khác với hệ gen tham chiếu, và chỉ liệt kê những vị trí đó. Các vị trí giống hệ gen tham chiếu không xuất hiện trong tệp. Một tệp VCF của một chủng *M. tuberculosis* thường có từ 500 đến 2.000 dòng.
+
+### Phần đầu tệp
+
+Mọi dòng bắt đầu bằng `##` là siêu dữ liệu. Ba dòng cần chú ý:
+
+- `##reference=` cho biết hệ gen tham chiếu. Với *M. tuberculosis*, giá trị này phải là H37Rv, mã số NC_000962.3. Nếu là hệ gen khác, các tọa độ sẽ không khớp với danh mục đột biến đã công bố và toàn bộ phân tích phía sau không còn đáng tin.
+- `##contig=<ID=...,length=4411532>` xác nhận nhiễm sắc thể và chiều dài. Hệ gen H37Rv dài 4.411.532 cặp base.
+- Các dòng `##FILTER=<ID=...>` định nghĩa các nhãn lọc được dùng trong bảng bên dưới.
+
+Dòng duy nhất bắt đầu bằng `#CHROM` là dòng tiêu đề cột của bảng.
+
+### Tám cột cố định
+
+| Cột | Nội dung | Điều cần kiểm tra |
+| --- | --- | --- |
+| CHROM | tên nhiễm sắc thể | với lao chỉ có một giá trị |
+| POS | vị trí trên hệ gen tham chiếu, đánh số từ 1 | đối chiếu với danh mục đột biến |
+| ID | mã định danh, thường là `.` | bỏ qua |
+| REF | base hoặc chuỗi base trong hệ gen tham chiếu | |
+| ALT | base hoặc chuỗi base trong mẫu này | |
+| QUAL | mức tin cậy rằng có biến thể tại vị trí này | giá trị càng cao càng tốt |
+| FILTER | `PASS`, hoặc tên bộ lọc mà vị trí này không đạt | mọi giá trị khác `PASS` đều cần tìm nguyên nhân |
+| INFO | các cặp khóa=giá trị mô tả vị trí | độ sâu và tỷ lệ alen nằm ở đây |
+
+Sau các cột này là cột FORMAT và một cột cho mỗi mẫu, chứa kiểu gen và độ sâu của từng mẫu.
+
+### Ba trường trả lời phần lớn câu hỏi
+
+- **DP, độ sâu.** Số đoạn đọc bao phủ vị trí này. Dưới khoảng 10 thì kết quả gọi biến thể không đáng tin; giải trình tự lao thông thường cho 50 đến 100.
+- **AF hoặc AD, tỷ lệ alen hoặc độ sâu từng alen.** Tỷ lệ các đoạn đọc mang base thay thế. Giá trị gần 1,0 nghĩa là toàn bộ quần thể mang biến thể đó. Giá trị khoảng 0,3 nghĩa là quần thể hỗn hợp, và đây chính là nơi kháng thuốc dị hợp và nhiễm hỗn hợp xuất hiện (bài 04-08).
+- **FILTER.** Một kết quả gọi biến thể mang nhãn khác `PASS` đã bị quy trình phân tích đánh dấu. Các nhãn thường gặp là độ sâu thấp, chất lượng thấp, lệch mạch, hoặc vị trí nằm trong vùng lặp bị che (bài 04-07).
+
+### Đọc một dòng cụ thể
+
+```
+NC_000962.3  761155  .  C  T  4821  PASS  DP=87;AF=1.00
+```
+
+Vị trí 761.155, hệ gen tham chiếu là C, mẫu này là T, có 87 đoạn đọc và tất cả đều mang T, đạt mọi bộ lọc. Vị trí 761.155 nằm trong gene *rpoB*, và thay đổi này chính là đột biến tại codon 450 liên quan đến kháng rifampicin. Câu kết luận mà TB-Profiler hiển thị chính là được tạo ra từ dòng này.
+
+Một dòng khác:
+
+```
+NC_000962.3  2155168  .  C  G  310  PASS  DP=64;AF=0.28
+```
+
+Vị trí 2.155.168 nằm trong gene *katG*. 28% trong số 64 đoạn đọc mang base thay thế. Đây là một quần thể kháng thuốc thiểu số, và xét nghiệm kiểu hình trên một khuẩn lạc đơn lẻ rất có thể vẫn báo còn nhạy cảm.
 
 ## Trong thực tế
 
+- **Luôn kiểm tra hệ gen tham chiếu trước tiên.** Một tệp VCF dựng trên hệ gen tham chiếu khác, hoặc trên một phiên bản H37Rv khác, cho ra các vị trí trông vẫn hợp lý nhưng sai. Đây là lỗi âm thầm thường gặp nhất.
+- **Cột ALT trống nghĩa là không có biến thể.** Một tệp VCF có rất ít dòng thường phản ánh một lần chạy thất bại hoặc lọc quá chặt, chứ không phải một mẫu giống hệt H37Rv.
+- **Không đọc biến thể thêm hoặc mất base theo cách đọc biến thể thay thế base.** Với biến thể thêm hoặc mất base, base đứng trước được viết kèm trong cả REF và ALT, nên vị trí ghi trong tệp đứng trước vị trí thay đổi thực sự một base.
+- **Một biến thể không có trong tệp không đồng nghĩa với vị trí đó giống hệ gen tham chiếu.** Đó cũng có thể là vị trí không có đoạn đọc nào bao phủ. Độ bao phủ được báo cáo riêng, và một vùng có độ sâu bằng không sẽ không tạo ra dòng nào trong tệp.
+
 ## Ý chính
+
+- Tệp VCF chỉ liệt kê các khác biệt so với hệ gen tham chiếu, nên những gì không xuất hiện trong tệp tự nó không mang thông tin.
+- Kiểm tra dòng `##reference=` trước mọi việc khác; các vị trí trong danh mục đột biến đều dựa trên H37Rv NC_000962.3.
+- DP cho biết lượng bằng chứng, tỷ lệ alen cho biết phần quần thể mang biến thể, và FILTER cho biết quy trình phân tích có tin kết quả này hay không.
+- Tỷ lệ alen thấp hơn hẳn 1,0 tại một vị trí kháng thuốc là một phát hiện cần xử trí, không phải nhiễu kỹ thuật.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "VCF", "back": "Variant Call Format, định dạng ghi biến thể: tệp văn bản liệt kê các vị trí mà mẫu khác với hệ gen tham chiếu, kèm bằng chứng cho từng vị trí."},
+ {"front": "DP", "back": "Độ sâu: số đoạn đọc bao phủ một vị trí. Dưới khoảng 10, kết quả gọi biến thể không đáng tin."},
+ {"front": "Tỷ lệ alen", "back": "Tỷ lệ các đoạn đọc tại một vị trí mang alen thay thế. Gần 1,0 nghĩa là toàn bộ quần thể; giá trị trung gian nghĩa là quần thể hỗn hợp."},
+ {"front": "Cột FILTER", "back": "Giá trị PASS, hoặc tên bộ lọc mà vị trí đó không đạt. Kết quả khác PASS đã bị quy trình phân tích đánh dấu và cần tìm nguyên nhân trước khi sử dụng."},
+ {"front": "NC_000962.3", "back": "Mã số của hệ gen tham chiếu H37Rv, dài 4.411.532 cặp base. Các vị trí trong danh mục đột biến đều dựa trên hệ gen này."}
+]
+```
 
 ## Đọc thêm
+
+- Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
+- Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)

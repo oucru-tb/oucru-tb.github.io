@@ -1,4 +1,109 @@
 {
-  "lesson": "14-01",
-  "questions": []
+ "lesson": "14-01",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Notifications in a district rise by 20%. What are the two broad explanations?",
+    "vi": "Số ca thông báo ở một huyện tăng 20%. Hai nhóm giải thích chính là gì?"
+   },
+   "options": {
+    "en": [
+     "Only more transmission",
+     "More transmission, or better case detection and reporting, including private-sector notification",
+     "Only laboratory error",
+     "Only population growth"
+    ],
+    "vi": [
+     "Chỉ có thể là lây truyền nhiều hơn",
+     "Lây truyền nhiều hơn, hoặc phát hiện và báo cáo ca bệnh tốt hơn, kể cả thông báo từ khu vực tư nhân",
+     "Chỉ có thể là sai sót xét nghiệm",
+     "Chỉ có thể là dân số tăng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Notifications measure the health system as much as the epidemic.",
+    "vi": "Số thông báo phản ánh hệ thống y tế không kém gì phản ánh dịch tễ."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What problem did India's Ni-kshay platform address?",
+    "vi": "Nền tảng Ni-kshay của Ấn Độ giải quyết vấn đề gì?"
+   },
+   "options": {
+    "en": [
+     "Drug supply shortages",
+     "Incomplete notification from the private sector, where much tuberculosis care historically took place",
+     "Laboratory quality",
+     "Treatment adherence"
+    ],
+    "vi": [
+     "Thiếu hụt cung ứng thuốc",
+     "Thông báo không đầy đủ từ khu vực tư nhân, nơi phần lớn hoạt động khám chữa lao vốn diễn ra",
+     "Chất lượng phòng xét nghiệm",
+     "Tuân thủ điều trị"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It improved real-time reporting and integrated private-sector notifications into national surveillance.",
+    "vi": "Nền tảng này cải thiện báo cáo theo thời gian thực và tích hợp thông báo từ khu vực tư nhân vào giám sát quốc gia."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "How does tuberculosis funding compare with its targets?",
+    "vi": "Kinh phí cho bệnh lao so với mục tiêu ra sao?"
+   },
+   "options": {
+    "en": [
+     "It exceeds the targets",
+     "US$5.9 billion in 2024 against a US$22 billion annual target, and US$1.2 billion for research in 2023 against US$5 billion",
+     "Funding is not measured",
+     "Research funding meets its target"
+    ],
+    "vi": [
+     "Vượt mục tiêu",
+     "5,9 tỷ đô la Mỹ năm 2024 so với mục tiêu 22 tỷ mỗi năm, và 1,2 tỷ cho nghiên cứu năm 2023 so với mục tiêu 5 tỷ",
+     "Kinh phí không được đo lường",
+     "Kinh phí nghiên cứu đạt mục tiêu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both prevention and research are funded at roughly a quarter of the stated need.",
+    "vi": "Cả dự phòng lẫn nghiên cứu đều được tài trợ ở mức khoảng một phần tư nhu cầu đã nêu."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why are care cascades described as a lost opportunity?",
+    "vi": "Vì sao chuỗi chăm sóc được mô tả là một cơ hội bị bỏ lỡ?"
+   },
+   "options": {
+    "en": [
+     "They cannot be estimated",
+     "They can be estimated but are not routinely applied at national and subnational level",
+     "They duplicate notification data",
+     "They are only useful for HIV"
+    ],
+    "vi": [
+     "Vì không thể ước tính được",
+     "Vì có thể ước tính nhưng chưa được áp dụng thường quy ở cấp quốc gia và cấp dưới quốc gia",
+     "Vì trùng lặp với số liệu thông báo",
+     "Vì chỉ hữu ích với HIV"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The gaps between milestones show exactly where people are lost, which is actionable information.",
+    "vi": "Khoảng cách giữa các mốc cho thấy chính xác người bệnh mất đi ở đâu, đó là thông tin có thể hành động được."
+   }
+  }
+ ]
 }

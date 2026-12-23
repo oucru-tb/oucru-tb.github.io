@@ -32,13 +32,13 @@ Dòng cuối cùng là dòng gây hại. Rất nhiều người mang sẹo của
 
 ### X-quang yếu nhất ở đâu
 
-- **Người nhiễm HIV**, nhất là khi CD4 thấp, thường có phim không điển hình: tổn thương vùng thấp, hạch to, hoặc phim bình thường trong khi nuôi cấy (nuôi cấy) dương tính.
+- **Người nhiễm HIV**, nhất là khi CD4 thấp, thường có phim không điển hình: tổn thương vùng thấp, hạch to, hoặc phim bình thường trong khi nuôi cấy dương tính.
 - **Trẻ em**, phim khó đọc, mức đồng thuận giữa những người đọc thấp và hạch to rất kín đáo.
 - **Bệnh giai đoạn sớm hoặc ít vi khuẩn**, phim có thể bình thường.
 
 ### Phát hiện có hỗ trợ máy tính
 
-Phần mềm đọc X-quang ngực và trả về điểm số bất thường nay được WHO khuyến cáo dùng để sàng lọc và phân loại ở người từ 15 tuổi trở lên, thay cho người đọc ở nơi thiếu người đọc có chuyên môn. Một phân tích gộp dữ liệu từng người bệnh cho thấy phần mềm học sâu có hiệu năng tương đương người đọc được đào tạo khi dùng làm test phân loại cho lao phổi, với độ chính xác thay đổi giữa các sản phẩm và giữa các bối cảnh.
+Phần mềm đọc X-quang ngực và trả về điểm số bất thường nay được WHO khuyến cáo dùng để sàng lọc và phân loại ở người từ 15 tuổi trở lên, thay cho người đọc ở nơi thiếu người đọc có chuyên môn. Một phân tích gộp (meta-analysis) dữ liệu từng người bệnh cho thấy phần mềm học sâu có hiệu năng tương đương người đọc được đào tạo khi dùng làm test phân loại cho lao phổi, với độ chính xác thay đổi giữa các sản phẩm và giữa các bối cảnh.
 
 Hai điểm thực hành rút ra từ đó:
 

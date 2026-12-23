@@ -19,7 +19,7 @@ Thẩm định bằng chứng không nhằm kết luận một bài báo tốt h
 
 ### Tháp bằng chứng, và vì sao nó chỉ là điểm xuất phát
 
-Tháp quen thuộc — tổng quan hệ thống trên thử nghiệm ngẫu nhiên, trên nghiên cứu thuần tập, trên loạt ca bệnh, trên ý kiến chuyên gia — là một chỉ dẫn thô về việc một thiết kế kiểm soát sai lệch tốt tới đâu. Nó không phải bảng xếp hạng sự thật. Một thử nghiệm ngẫu nhiên tiến hành tồi là bằng chứng kém hơn một nghiên cứu thuần tập cẩn thận, và tổng quan hệ thống của các nghiên cứu yếu chỉ là bản tóm tắt gọn gàng của các nghiên cứu yếu.
+Tháp quen thuộc — tổng quan hệ thống (systematic review) trên thử nghiệm ngẫu nhiên, trên nghiên cứu thuần tập (cohort study), trên loạt ca bệnh, trên ý kiến chuyên gia — là một chỉ dẫn thô về việc một thiết kế kiểm soát sai lệch tốt tới đâu. Nó không phải bảng xếp hạng sự thật. Một thử nghiệm ngẫu nhiên tiến hành tồi là bằng chứng kém hơn một nghiên cứu thuần tập cẩn thận, và tổng quan hệ thống của các nghiên cứu yếu chỉ là bản tóm tắt gọn gàng của các nghiên cứu yếu.
 
 Hãy hỏi về thiết kế trước, rồi hỏi nó được làm có tốt không, rồi hỏi nó có áp dụng được cho người bệnh của bạn không.
 
@@ -28,7 +28,7 @@ Hãy hỏi về thiết kế trước, rồi hỏi nó được làm có tốt k
 1. **Ai nằm trong nghiên cứu?** Một nghiên cứu chẩn đoán trên người lớn ho đến khám ở bệnh viện tuyến cuối nói rất ít về việc sàng lọc người tiếp xúc không triệu chứng trong cộng đồng. Nghiên cứu về lao đặc biệt nhạy với phổ bệnh: tỷ lệ hiện mắc và mức độ nặng trong quần thể nghiên cứu chi phối các con số.
 2. **So sánh với cái gì?** Với nuôi cấy, với tiêu chuẩn tham chiếu tổng hợp, với chẩn đoán lâm sàng, hay với một xét nghiệm khác? Tiêu chuẩn tham chiếu đặt ra trần của kết quả.
 3. **Đo chính xác cái gì?** "Điều trị thành công" là định nghĩa của chương trình, bao gồm cả "hoàn thành" mà không có bằng chứng vi sinh. "Khỏi" thì hẹp hơn. "Sống không tái phát ở 18 tháng" còn hẹp hơn nữa.
-4. **Độ không chắc chắn lớn tới đâu?** Độ nhạy 90% với khoảng tin cậy 70 đến 97% trên 30 người bệnh không phải cùng một tuyên bố với 90% (88 đến 92%) trên 3.000 người.
+4. **Độ không chắc chắn lớn tới đâu?** Độ nhạy 90% với khoảng tin cậy 74 đến 97% trên 30 người bệnh không phải cùng một tuyên bố với 90% (89 đến 91%) trên 3.000 người.
 
 ### GRADE trong một đoạn
 

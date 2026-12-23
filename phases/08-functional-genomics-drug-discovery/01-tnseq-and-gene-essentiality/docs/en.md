@@ -1,31 +1,98 @@
-# TnSeq and gene essentiality
+# Tn-seq and gene essentiality
 
-> [One-line idea that sticks]
+> Breaking every gene on purpose to find out which ones the bacterium cannot do without.
 
 **Phase:** 08 Functional genomics and drug discovery
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Bench
+**Prerequisites:** 02-03
+**Time:** ~55 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+The *M. tuberculosis* genome was published more than two decades ago, and **many of its genes still have no known function** ([Winkler 2023](https://doi.org/10.1111/mmi.15103)). Sequencing produces gene lists far faster than experiments confirm what the genes do, and that gap is the reason a drug target cannot simply be read off a genome.
+
+Functional genomics closes the gap by breaking genes on purpose and seeing what happens.
+
 ## The concept
+
+### Why mycobacteria are difficult
+
+Two properties have held the field back ([Stamilla 2025](https://doi.org/10.1002/mbo3.70206)): a **slow replication rate**, so every experiment takes weeks rather than hours, and an **impermeable cell envelope**, which limits how efficiently DNA can be introduced. Techniques that are routine in *E. coli* needed to be rebuilt for this organism.
+
+### Transposon insertion sequencing
+
+A transposon inserts itself at random positions in the genome, disrupting whatever gene it lands in. Make a library of hundreds of thousands of such mutants, grow them together under a chosen condition, then sequence across the insertion sites and count how often each one appears.
+
+The logic is comparative ([Nolan 2025](https://doi.org/10.1016/j.jbc.2025.110231)): **the abundance of each mutant, relative to the starting library, estimates how much that gene contributed to fitness under that condition.**
+
+| Observation | Interpretation |
+| --- | --- |
+| No insertions recovered in a gene | Essential under this condition |
+| Insertions depleted | Contributes to fitness |
+| Insertions unchanged | Dispensable here |
+| Insertions enriched | Disruption is advantageous here |
+
+Four variants were published in 2009, named TraDIS, Tn-seq, INSeq and HITS. They differ only in the transposon used and in how the sequencing library is prepared; the underlying idea is the same ([Nolan 2025](https://doi.org/10.1016/j.jbc.2025.110231)).
+
+The approach has reshaped understanding of pathogenesis, biofilm development, polymicrobial interactions and antimicrobial resistance across bacteria.
+
+### "Essential" is conditional
+
+This is the point that is most often lost. A gene called essential is essential **under the condition tested**. A gene dispensable in rich broth may be required in a macrophage, in a mouse, or under acid or hypoxic stress. Likewise a gene essential in the laboratory may be dispensable in the host, where metabolites are available that the medium does not supply.
+
+The practical consequence for drug discovery: a target list from standard culture conditions is a starting point, not a conclusion, and the interesting experiment is usually the comparison between conditions.
+
+### The genetic toolkit around it
+
+The review of genetic tools traces the progression ([Stamilla 2025](https://doi.org/10.1002/mbo3.70206)):
+
+- **Homologous recombination approaches**, allelic exchange and specialised transduction, which established targeted mutagenesis but were inefficient.
+- **Phage-derived recombineering**, such as the Che9c RecET system, which substantially improved precision and throughput.
+- **Hybrid systems such as ORBIT**, combining oligonucleotide-mediated recombineering with Bxb1 integrase, enabling rapid and versatile genome engineering across mycobacterial species.
+- **Conditional expression systems**, such as TetR and Pip-based promoters, which allow an essential gene to be switched down rather than deleted, so its function and its value as a drug target can be assessed.
+- **CRISPR-Cas technologies**, the subject of lesson 08-02.
+
+Conditional expression deserves emphasis. An essential gene cannot be deleted, so for a long time essential genes, which are exactly the interesting drug targets, were the hardest to study. Turning expression down instead of off solved that.
+
+### Arrayed libraries
+
+Pooled libraries measure fitness in competition. **Arrayed libraries**, where each mutant is kept in its own well, allow any phenotype to be measured individually, including ones invisible in a pooled competition such as changes in morphology or in drug susceptibility ([Winkler 2023](https://doi.org/10.1111/mmi.15103)).
 
 ## See it in practice
 
+A transposon screen in standard broth reports 600 essential genes. A colleague proposes taking all 600 as drug targets.
+
+Essential in broth is not the same as essential in a patient, and essentiality is not the same as druggability. The useful next steps are to repeat the screen under host-relevant conditions, compare the gene sets, and then ask of the survivors which have a structure that a small molecule could bind (lesson 08-05). The screen has narrowed 4,000 genes to 600, which is what it is for.
+
 ## Take it away
+
+- Many *M. tuberculosis* genes still have no known function, and functional genomics closes the gap between sequence and function.
+- Slow growth and an impermeable envelope made mycobacterial genetics harder than in model organisms.
+- Transposon insertion sequencing estimates each gene's fitness contribution by comparing mutant abundance before and after selection.
+- TraDIS, Tn-seq, INSeq and HITS share one idea and differ only in transposon and library preparation.
+- Essentiality is always conditional, and conditional expression systems made essential genes, the most interesting drug targets, studiable at last.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Transposon insertion sequencing", "back": "Making a library of random transposon mutants, growing them under a condition, and sequencing across insertion sites to estimate each gene's contribution to fitness."},
+ {"front": "Conditional essentiality", "back": "A gene is essential only under the condition tested. Genes dispensable in broth may be required in a macrophage, and the reverse."},
+ {"front": "ORBIT", "back": "A hybrid genome engineering system combining oligonucleotide-mediated recombineering with Bxb1 integrase, enabling rapid work across mycobacterial species."},
+ {"front": "Conditional expression system", "back": "A promoter, such as TetR or Pip-based, that allows an essential gene to be switched down rather than deleted, so its function and target value can be assessed."},
+ {"front": "Arrayed library", "back": "A mutant library in which each mutant occupies its own well, so phenotypes invisible in a pooled competition can be measured individually."}
+]
+```
 
 ## Further reading
+
+- Stamilla A et al. Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools. *Microbiologyopen* 2025. [PMID 41423823](https://pubmed.ncbi.nlm.nih.gov/41423823/) · [DOI](https://doi.org/10.1002/mbo3.70206)
+- Nolan LM et al. Throwing a spotlight on genomic dark matter: The power and potential of transposon-insertion sequencing. *J Biol Chem* 2025. [PMID 40378959](https://pubmed.ncbi.nlm.nih.gov/40378959/) · [DOI](https://doi.org/10.1016/j.jbc.2025.110231)
+- Winkler KR et al. High-throughput functional genomics: A (myco)bacterial perspective. *Mol Microbiol* 2023. [PMID 37278255](https://pubmed.ncbi.nlm.nih.gov/37278255/) · [DOI](https://doi.org/10.1111/mmi.15103)

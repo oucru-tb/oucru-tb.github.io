@@ -34,7 +34,7 @@ Các nghiên cứu genome-wide association study (GWAS, nghiên cứu kết hợ
 Đây là lời nhắc rằng trong bệnh lao, "đề kháng với nhiễm" và "đề kháng với bệnh" có thể là hai tính trạng khác nhau với nền di truyền khác nhau.
 
 ```match
-{"prompt": "Ghép mỗi quan sát với mức độ tác động di truyền của nó.", "pairs": [["Bệnh BCG lan tỏa ở một trẻ trông có vẻ khỏe mạnh", "Biến thể hiếm, tác động rất lớn (MSMD)"], ["Một kết quả GWAS với tỷ số chênh 1,2 không lặp lại được", "Biến thể phổ biến, tác động nhỏ"], ["Luôn âm tính với TST dù phơi nhiễm nhiều năm", "Một kiểu hình riêng với các locus riêng"], ["Thiếu hoàn toàn IFNGR1", "Bằng chứng rằng trục IFN-gamma là thiết yếu ở người"], ["Bệnh phổi do NTM tụ lại trong gia đình", "Gợi ý mẫn cảm di truyền, cơ chế chưa rõ"]]}
+{"prompt": "Ghép mỗi quan sát với mức độ tác động di truyền của nó.", "pairs": [["Bệnh BCG lan tỏa ở một trẻ trông có vẻ khỏe mạnh", "Biến thể hiếm, tác động rất lớn (MSMD)"], ["Một kết quả GWAS với tỷ số chênh (odds ratio) 1,2 không lặp lại được", "Biến thể phổ biến, tác động nhỏ"], ["Luôn âm tính với TST dù phơi nhiễm nhiều năm", "Một kiểu hình riêng với các locus riêng"], ["Thiếu hoàn toàn IFNGR1", "Bằng chứng rằng trục IFN-gamma là thiết yếu ở người"], ["Bệnh phổi do NTM tụ lại trong gia đình", "Gợi ý mẫn cảm di truyền, cơ chế chưa rõ"]]}
 ```
 
 ### Vì sao đến nay vẫn chưa có thang điểm nguy cơ di truyền cho bệnh lao

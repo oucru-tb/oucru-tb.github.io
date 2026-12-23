@@ -1,31 +1,97 @@
-# CRISPRi ở vi khuẩn lao
+# CRISPR can thiệp ở mycobacteria
 
-> [Một câu ý chính dễ nhớ]
+> Một núm vặn thay cho công tắc, và đó là thứ giúp nghiên cứu được gen thiết yếu.
 
 **Giai đoạn:** 08 Hệ gen chức năng và phát triển thuốc
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Xét nghiệm
+**Bài cần học trước:** 08-01
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Sàng lọc transposon phá gen một cách ngẫu nhiên, nghĩa là không nghiên cứu được chính những gen quan trọng nhất. Thể đột biến mất một gen thiết yếu không sống sót để được đếm, nên tính thiết yếu được đo bằng sự vắng mặt và không học được gì về chức năng của gen đó.
+
+Thứ cần có là một núm vặn, không phải một công tắc.
+
 ## Khái niệm
+
+### CRISPR can thiệp hoạt động thế nào
+
+CRISPR thông thường dùng Cas9 để cắt DNA. CRISPR can thiệp dùng **Cas9 bất hoạt xúc tác (dCas9)**, vẫn gắn vào vị trí mà RNA dẫn đường chỉ tới nhưng không cắt được. Khi gắn tại hoặc gần promoter, nó cản trở về mặt vật lý enzyme RNA polymerase, nên quá trình phiên mã của gen đó giảm xuống.
+
+Các hệ quả đúng là những gì di truyền học mycobacteria cần ([Wei 2026](https://doi.org/10.1016/j.engmic.2026.100309)):
+
+- **Không tạo đứt gãy sợi đôi**, nên cách này đi vòng qua các con đường sửa chữa DNA của tế bào và tránh được độc tính đi kèm việc cắt.
+- **Đảo ngược được**, vì rút chất cảm ứng ra thì biểu hiện trở lại.
+- **Điều chỉnh được mức độ**, vì mức giảm biểu hiện có thể chỉnh được.
+- Nhờ vậy cho phép nghiên cứu **các gen thiết yếu vốn rất khó thao tác về mặt di truyền**.
+
+Bài tổng quan nói rõ rằng trong các ứng dụng dẫn xuất từ Cas9, CRISPR can thiệp đạt tác động lớn nhất trên mycobacteria. Phiên bản đối ứng của nó, **CRISPR hoạt hóa**, tiến triển chậm hơn nhiều: muốn hoạt hóa phiên mã thì phải huy động hiệu quả RNA polymerase bằng các vùng hoạt hóa ngoại lai, mà hoạt tính của những vùng này thường phụ thuộc rất nhiều vào bối cảnh ở mycobacteria.
+
+### Mức dễ tổn thương, không chỉ là tính thiết yếu
+
+Giảm biểu hiện có điều chỉnh đo được một thứ mà xóa gen không đo được: **hoạt tính của một gen phải giảm đến mức nào thì vi khuẩn mới chịu ảnh hưởng**. Một số gen thiết yếu chịu được mức giảm biểu hiện khá lớn; số khác lại suy sụp chỉ với một mức giảm nhỏ.
+
+Khác biệt này liên quan trực tiếp đến nghiên cứu thuốc. Một đích tác dụng mà hoạt tính phải bị triệt tiêu gần như hoàn toàn mới ảnh hưởng tới sự phát triển sẽ đòi hỏi thuốc ức chế gần như tuyệt đối, và đó là một yêu cầu dược lý khó. Một đích nhạy với mức giảm một phần thì triển vọng hơn nhiều. Vì vậy các sàng lọc CRISPR can thiệp được dùng để xếp thứ tự ưu tiên đích tác dụng, không chỉ để tìm ra chúng.
+
+### Những giới hạn còn lại của công nghệ
+
+Bài tổng quan nêu tên các rào cản ([Wei 2026](https://doi.org/10.1016/j.engmic.2026.100309)):
+
+| Rào cản | Chi tiết |
+| --- | --- |
+| Khả năng tiếp cận PAM | Cas9 chỉ gắn được cạnh một motif kề protospacer. Ngay cả khi PAM tương thích với hệ gen giàu GC của mycobacteria, muốn điều hòa hiệu quả vẫn cần định vị chính xác so với promoter, nên số vị trí dùng được ít hơn nhiều so với tần suất xuất hiện của PAM |
+| Tính đặc hiệu của RNA dẫn đường | RNA dẫn đường chọn chưa tối ưu làm giảm tính đặc hiệu, nhất là khi thao tác nhiều locus cùng lúc |
+| Tương thích vật chủ và cách đưa vào | Đưa hệ thống vào vi khuẩn một cách hiệu quả |
+| Độc tính khi chỉnh sửa | Với Cas9 còn hoạt tính cắt, cân bằng giữa hiệu suất chỉnh sửa và ổn định hệ gen vẫn là trở ngại cho chỉnh sửa quy mô lớn |
+
+Hướng ứng phó của lĩnh vực này là mở rộng bộ công cụ: **các hệ thuộc họ Cas12** mở rộng khả năng chỉnh sửa lập trình được trên mycobacteria, và **các enzyme Cas12 thu nhỏ kết hợp kỹ thuật protein** cải thiện tính linh hoạt khi điều hòa. Xu hướng đang đi tới điều hòa đa đích và theo thời gian, tức kiểm soát nhiều gen cùng lúc và theo diễn tiến.
+
+### Vị trí của công nghệ này giữa các công cụ khác
+
+| Công cụ | Cho ta điều gì |
+| --- | --- |
+| Giải trình tự vị trí chèn transposon | Toàn hệ gen, ngẫu nhiên, đo mức đóng góp vào khả năng sinh tồn |
+| CRISPR can thiệp | Có đích hoặc toàn hệ gen, điều chỉnh được mức, làm việc được với gen thiết yếu |
+| ORBIT và tái tổ hợp | Chỉnh sửa chính xác, gồm cả đột biến điểm và gắn thẻ đánh dấu ([Stamilla 2025](https://doi.org/10.1002/mbo3.70206)) |
+| Promoter có điều kiện | Giảm biểu hiện một gen riêng lẻ mà không cần hệ CRISPR |
+
+Các công cụ này bổ sung cho nhau. Sàng lọc transposon tạo ra một danh sách; CRISPR can thiệp xếp thứ tự danh sách đó theo mức dễ tổn thương; tái tổ hợp tạo ra thể đột biến chính xác cần có để kiểm chứng một cơ chế.
 
 ## Trong thực tế
 
+Một sàng lọc CRISPR can thiệp cho thấy giảm biểu hiện gen A đi 50% là vi khuẩn ngừng phát triển, trong khi gen B phải giảm tới 95% mới thấy ảnh hưởng.
+
+Cả hai gen đều thiết yếu, và gen A là đích tác dụng tốt hơn. Một hợp chất tác động lên gen A chỉ cần ức chế một nửa hoạt tính là đã hiệu quả, còn hợp chất tác động lên gen B phải ức chế gần như hoàn toàn, mà điều đó thường đồng nghĩa với nồng độ cao hơn, biên an toàn hẹp hơn, và khả năng đạt được liều hữu ích trên người bệnh thấp hơn.
+
 ## Ý chính
+
+- CRISPR can thiệp dùng Cas9 bất hoạt xúc tác để chặn phiên mã mà không cắt DNA, cho mức giảm biểu hiện đảo ngược được và điều chỉnh được.
+- Vì không tạo đứt gãy sợi đôi, cách này đi vòng qua các con đường sửa chữa DNA và cho phép nghiên cứu gen thiết yếu.
+- Nó đo mức dễ tổn thương, tức hoạt tính phải giảm đến đâu thì vi khuẩn mới chịu ảnh hưởng, nhờ đó xếp thứ tự đích tác dụng chứ không chỉ liệt kê.
+- CRISPR hoạt hóa tiến triển chậm hơn nhiều, vì các vùng hoạt hóa phụ thuộc bối cảnh ở mycobacteria.
+- Khả năng tiếp cận PAM, tính đặc hiệu của RNA dẫn đường, cách đưa vào và độc tính khi chỉnh sửa vẫn là rào cản, và họ Cas12 cùng các enzyme thu nhỏ là hướng ứng phó.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "dCas9", "back": "Cas9 bất hoạt xúc tác. Gắn vào vị trí mà RNA dẫn đường chỉ tới nhưng không cắt được, nên chặn phiên mã mà không tạo đứt gãy sợi đôi."},
+ {"front": "CRISPR can thiệp", "back": "Dùng dCas9 để giảm phiên mã của một gen đã chọn. Đảo ngược được, điều chỉnh được mức, và là cách tiếp cận có tác động lớn nhất trên mycobacteria."},
+ {"front": "Mức dễ tổn thương", "back": "Hoạt tính của một gen phải giảm đến mức nào thì vi khuẩn mới chịu ảnh hưởng. Gen nhạy với mức giảm một phần là đích tác dụng tốt hơn gen đòi hỏi ức chế gần như hoàn toàn."},
+ {"front": "PAM", "back": "Motif kề protospacer mà Cas9 phải gắn cạnh đó. Phân bố của nó, cộng với yêu cầu định vị chính xác so với promoter, làm hạn chế số vị trí đích dùng được."},
+ {"front": "CRISPR hoạt hóa", "back": "Tăng phiên mã của gen đích. Phát triển chậm hơn ở mycobacteria vì các vùng hoạt hóa ngoại lai phụ thuộc rất nhiều vào bối cảnh."}
+]
+```
 
 ## Đọc thêm
+
+- Wei W và cộng sự. CRISPR-Cas gene regulation in mycobacteria: From single-gene targeting to dynamic network rewiring. *Eng Microbiol* 2026. [PMID 43068270](https://pubmed.ncbi.nlm.nih.gov/43068270/) · [DOI](https://doi.org/10.1016/j.engmic.2026.100309)
+- Stamilla A và cộng sự. Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools. *Microbiologyopen* 2025. [PMID 41423823](https://pubmed.ncbi.nlm.nih.gov/41423823/) · [DOI](https://doi.org/10.1002/mbo3.70206)

@@ -1,31 +1,103 @@
 # Học máy dự đoán kháng thuốc như thế nào
 
-> [Một câu ý chính dễ nhớ]
+> Học quy tắc từ dữ liệu thay vì từ người biên soạn, và liệu điều đó có thực sự tốt hơn.
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 05-09
+**Thời gian:** ~55 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Danh mục đột biến là một bảng tra: biến thể này nghĩa là kháng thuốc, biến thể kia thì không, và mọi thứ không có trong bảng đều là chưa rõ. Nó hoạt động được vì có người biên soạn, và nó thất bại đúng ở chỗ công việc biên soạn chưa vươn tới, tức là các biến thể hiếm, các tổ hợp biến thể, và những thuốc có ít dữ liệu kiểu hình.
+
+Học máy là nỗ lực học mối liên hệ từ kiểu gen sang kiểu hình từ dữ liệu thay vì từ người biên soạn.
+
 ## Khái niệm
+
+### Các mô hình làm gì
+
+Một mô hình được huấn luyện trên các hệ gen có kèm kết quả nhạy cảm thuốc kiểu hình, học xem mẫu hình nào dự đoán kháng thuốc, rồi áp dụng cho hệ gen mới. Có hai nhóm chiếm ưu thế:
+
+| Nhóm | Cách hoạt động |
+| --- | --- |
+| Tăng cường độ dốc (như XGBoost) | Dựng nhiều cây quyết định nhỏ nối tiếp nhau, cây sau sửa lỗi của cây trước |
+| Mạng nơ ron dựa trên cơ chế chú ý | Học xem phần nào của dữ liệu đầu vào quan trọng cho từng dự đoán, và có thể chia sẻ thông tin giữa các thuốc |
+
+Một tổng quan hệ thống (systematic review) trên 15 nghiên cứu bao gồm 20 mô hình khác nhau ghi nhận cả hai nhóm đều cho kết quả tốt ([Areeya 2026](https://doi.org/10.1186/s12879-026-14318-y)):
+
+- **Isoniazid**: 13 trong 18 mô hình có báo cáo độ nhạy đạt từ 90% trở lên.
+- **Rifampicin**: 16 trong 17 mô hình đạt từ 90% trở lên.
+- Một mạng chú ý phân cấp có chuyển giao nhiệm vụ đạt diện tích dưới đường cong **97,9% với isoniazid và 99,1% với rifampicin**.
+- **Pyrazinamide** là thuốc khó nhất, với độ nhạy dao động từ **56% đến 98%** giữa các mô hình; một phương pháp tăng cường độ dốc trên toàn hệ gen đạt độ nhạy 95% và độ đặc hiệu 99% trên một bộ dữ liệu.
+
+### Học máy có hơn danh mục đột biến không?
+
+Chưa rõ ràng, và đây mới là kết quả quan trọng nhất. Một tổng quan hệ thống và phân tích gộp (meta-analysis) về hiệu năng các công cụ (PROSPERO CRD420261342739) tổng hợp 28 đánh giá theo từng thuốc từ bảy công cụ và so sánh các cách tiếp cận ([Peng 2026](https://doi.org/10.3390/microorganisms14081824)):
+
+| Cách tiếp cận | Độ nhạy gộp |
+| --- | --- |
+| Công cụ dựa trên quy tắc | 0,920 |
+| Công cụ học máy | 0,899 |
+| Công cụ lai | 0,951 |
+
+Độ nhạy gộp chung là 0,930 (KTC 95% 0,907 đến 0,948) và độ đặc hiệu 0,962 (0,929 đến 0,981), với độ nhạy cao nhất ở rifampicin (0,960) và isoniazid (0,933), thấp nhất ở pyrazinamide (0,860). Nhóm tác giả lưu ý các so sánh ở cấp công cụ này chỉ dựa trên bảy phân tích, nên thứ hạng mang tính thăm dò chứ chưa phải kết luận.
+
+Tóm lại một cách trung thực: **học máy chưa rõ ràng vượt qua được các quy tắc biên soạn với thuốc hàng một, và cách tiếp cận lai, dùng cả hai, có vẻ hứa hẹn nhất.**
+
+### Hiệu năng thực sự thay đổi ở đâu
+
+Một phân tích gộp thứ ba, trên 39 nghiên cứu và 144.623 hệ gen qua sáu công cụ mã nguồn mở đang được duy trì, đặt câu hỏi điều gì gây ra sự dao động ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)). Hồi quy gộp của nghiên cứu này cho thấy **tỷ lệ kháng rifampicin là yếu tố dự báo chính của việc giảm độ đặc hiệu** trên các thuốc hàng một (β từ −1,5 đến −3,6 trên thang logit, tỷ lệ phát hiện sai q < 0,05).
+
+Đó là nhận định về nơi công cụ được dùng, không phải về bản thân công cụ. Cùng một phần mềm sẽ cho kết quả khác nhau ở một cơ sở tuyến cuối có tỷ lệ kháng thuốc cao và ở một cơ sở cộng đồng có tỷ lệ thấp, và đó là lý do không thể mặc định rằng một con số độ chính xác đã công bố sẽ chuyển sang được.
+
+### Các tổng quan đòi hỏi gì trước khi dùng trên lâm sàng
+
+Bài tổng quan về học máy nói rõ những gì còn thiếu, và danh sách này là bảng kiểm để đánh giá bất kỳ bài báo cùng loại nào:
+
+- **Đánh giá nguy cơ sai lệch chính thức**, mà phần lớn nghiên cứu không thực hiện.
+- **Đề cương được đăng ký trước.**
+- **Thẩm định ngoại**, trên dữ liệu từ nguồn khác với bộ huấn luyện.
+- **So sánh đối chiếu** với các công cụ lâm sàng đang dùng.
+- **Thẩm định lâm sàng tiến cứu** trước khi triển khai.
+
+Một mô hình báo cáo độ chính xác xuất sắc trên phần dữ liệu tách ra từ chính bộ huấn luyện của nó gần như chưa chứng minh được gì về khả năng dùng trên lâm sàng.
 
 ## Trong thực tế
 
+Một mô hình mới báo cáo độ chính xác 99% khi dự đoán kháng pyrazinamide.
+
+Ba câu hỏi quyết định điều này có ý nghĩa hay không. Mô hình được thẩm định trên bộ dữ liệu độc lập từ một bối cảnh khác, hay trên phần tách ra từ dữ liệu huấn luyện? Mô hình có được so sánh với TBProfiler hay Mykrobe trên cùng các mẫu không? Và tỷ lệ kháng thuốc trong bộ thẩm định là bao nhiêu, khi mà tỷ lệ này chi phối độ đặc hiệu? Nếu không có câu trả lời, 99% là con số về một bộ dữ liệu, không phải về pyrazinamide.
+
 ## Ý chính
+
+- Học máy học mối liên hệ từ kiểu gen sang kiểu hình từ dữ liệu thay vì từ danh mục biên soạn, và mạnh nhất ở đúng chỗ danh mục yếu nhất.
+- Tăng cường độ dốc và mạng chú ý đều cho kết quả tốt; một mô hình chú ý đạt diện tích dưới đường cong 97,9% với isoniazid và 99,1% với rifampicin.
+- Pyrazinamide vẫn là thuốc khó nhất, với độ nhạy dao động từ 56% đến 98% giữa các mô hình.
+- Độ nhạy gộp là 0,920 với công cụ dựa trên quy tắc, 0,899 với công cụ học máy và 0,951 với công cụ lai, nên học máy chưa rõ ràng vượt qua quy tắc biên soạn.
+- Tỷ lệ kháng rifampicin là yếu tố dự báo chính của việc giảm độ đặc hiệu, nên độ chính xác đã công bố không chuyển sang bối cảnh khác được.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Tăng cường độ dốc", "back": "Phương pháp tổ hợp dựng nhiều cây quyết định nhỏ nối tiếp nhau, cây sau sửa lỗi của cây trước. Một trong hai nhóm mạnh nhất cho dự đoán kháng thuốc."},
+ {"front": "Mạng nơ ron dựa trên cơ chế chú ý", "back": "Mô hình học xem phần nào của dữ liệu đầu vào quan trọng cho từng dự đoán và có thể chia sẻ thông tin giữa các thuốc. Một mô hình đạt diện tích dưới đường cong 99,1% với rifampicin."},
+ {"front": "Công cụ lai", "back": "Công cụ kết hợp quy tắc biên soạn với mô hình học được. Độ nhạy gộp 0,951, cao nhất trong ba cách tiếp cận ở một so sánh thăm dò."},
+ {"front": "Thẩm định ngoại", "back": "Kiểm tra mô hình trên dữ liệu từ nguồn khác với bộ huấn luyện. Phần tách ra từ chính bộ huấn luyện không phải là thẩm định ngoại."},
+ {"front": "Ảnh hưởng của tỷ lệ kháng thuốc lên độ đặc hiệu", "back": "Tỷ lệ kháng rifampicin là yếu tố dự báo chính của việc giảm độ đặc hiệu, nên cùng một công cụ cho kết quả khác nhau ở tuyến cuối và ở cơ sở cộng đồng."}
+]
+```
 
 ## Đọc thêm
+
+- Areeya HB và cộng sự. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)
+- Peng B và cộng sự. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)
+- Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)

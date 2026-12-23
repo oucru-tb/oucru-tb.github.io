@@ -1,4 +1,109 @@
 {
-  "lesson": "05-12",
-  "questions": []
+ "lesson": "05-12",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What does a compensatory mutation do?",
+    "vi": "Đột biến bù trừ làm gì?"
+   },
+   "options": {
+    "en": [
+     "Reverses the resistance mutation",
+     "Restores the function damaged by the resistance mutation while leaving resistance intact",
+     "Causes resistance to a second drug",
+     "Repairs the DNA"
+    ],
+    "vi": [
+     "Đảo ngược đột biến kháng thuốc",
+     "Khôi phục chức năng bị đột biến kháng thuốc làm hỏng trong khi vẫn giữ tính kháng thuốc",
+     "Gây kháng thêm một thuốc thứ hai",
+     "Sửa chữa ADN"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "For rpoB resistance these are usually in rpoC or rpoA, other subunits of the same polymerase.",
+    "vi": "Với kháng thuốc do rpoB, đột biến bù trừ thường nằm ở rpoC hoặc rpoA, các tiểu đơn vị khác của cùng enzyme polymerase."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does compensation change how drug-resistant TB spreads?",
+    "vi": "Vì sao bù trừ làm thay đổi cách lao kháng thuốc lan rộng?"
+   },
+   "options": {
+    "en": [
+     "It makes the bacteria resistant to more drugs",
+     "It removes the fitness disadvantage, so resistant strains transmit as well as susceptible ones",
+     "It makes the disease milder",
+     "It shortens the incubation period"
+    ],
+    "vi": [
+     "Vì làm vi khuẩn kháng thêm nhiều thuốc",
+     "Vì loại bỏ bất lợi về khả năng sinh tồn, nên chủng kháng thuốc lây truyền tốt như chủng nhạy thuốc",
+     "Vì làm bệnh nhẹ hơn",
+     "Vì rút ngắn thời gian ủ bệnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Primary resistance then dominates: most patients are infected with a resistant strain rather than generating one.",
+    "vi": "Khi đó kháng thuốc tiên phát chiếm ưu thế: phần lớn người bệnh nhiễm sẵn chủng kháng thuốc chứ không tự tạo ra nó."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A treatment-naive patient has rpoB S450L with rpoC G594E. What follows?",
+    "vi": "Một người bệnh chưa từng điều trị có rpoB S450L kèm rpoC G594E. Điều gì rút ra?"
+   },
+   "options": {
+    "en": [
+     "Poor adherence caused the resistance",
+     "This is primary resistance in a fit, transmissible strain, so contact investigation is a priority",
+     "The result is a laboratory error",
+     "The regimen should include rifampicin"
+    ],
+    "vi": [
+     "Tuân thủ điều trị kém đã gây ra kháng thuốc",
+     "Đây là kháng thuốc tiên phát ở một chủng có khả năng sinh tồn tốt và lây truyền được, nên điều tra người tiếp xúc là ưu tiên",
+     "Kết quả là lỗi xét nghiệm",
+     "Phác đồ nên có rifampicin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The patient has not been treated, so resistance cannot have been acquired during their own treatment.",
+    "vi": "Người bệnh chưa từng được điều trị, nên kháng thuốc không thể mắc phải trong quá trình điều trị của chính họ."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why can a mutation-by-mutation catalogue not capture compensation?",
+    "vi": "Vì sao danh mục xếp loại từng đột biến không nắm bắt được hiện tượng bù trừ?"
+   },
+   "options": {
+    "en": [
+     "Compensatory mutations are too rare",
+     "The effect of the second mutation depends on the first, which is epistasis",
+     "They occur outside coding regions",
+     "They are not detected by sequencing"
+    ],
+    "vi": [
+     "Vì đột biến bù trừ quá hiếm",
+     "Vì tác dụng của đột biến thứ hai phụ thuộc vào đột biến thứ nhất, tức là tương tác gen",
+     "Vì chúng nằm ngoài vùng mã hóa",
+     "Vì giải trình tự không phát hiện được chúng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "An rpoC substitution alone means little; alongside rpoB S450L it means a fit, transmissible resistant strain.",
+    "vi": "Một thay thế ở rpoC đứng riêng thì ít ý nghĩa; đi cùng rpoB S450L thì có nghĩa là một chủng kháng thuốc có khả năng sinh tồn tốt và lây truyền được."
+   }
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 # Transcriptomics máu: từ chữ ký đến điểm số
 
-> Mười bảy chữ ký, một phân tích gộp, và một câu trả lời tỉnh táo về thứ chúng thật sự đo.
+> Mười bảy chữ ký, một phân tích gộp (meta-analysis), và một câu trả lời tỉnh táo về thứ chúng thật sự đo.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức

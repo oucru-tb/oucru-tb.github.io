@@ -7,3 +7,5 @@ Các bài do nhóm biên soạn và được trưởng nhóm duyệt trước kh
 Khóa học chỉ nhằm mục đích giáo dục, không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng.
 
 Cấu trúc khóa học và giao diện trang web lấy cảm hứng từ [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) (giấy phép MIT). Nội dung được cấp phép CC BY 4.0.
+
+Hình minh họa ở trang chủ lấy từ [NIAID BioArt Source](https://bioart.niaid.nih.gov/), thuộc phạm vi công cộng. Hình trong các bài học lấy từ bài báo truy cập mở theo giấy phép CC BY hoặc CC BY-NC, có ghi nguồn tại chỗ.

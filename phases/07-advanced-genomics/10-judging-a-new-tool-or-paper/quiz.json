@@ -1,4 +1,109 @@
 {
-  "lesson": "07-10",
-  "questions": []
+ "lesson": "07-10",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What is the commonest overstatement in this field?",
+    "vi": "Kiểu nói quá phổ biến nhất trong lĩnh vực này là gì?"
+   },
+   "options": {
+    "en": [
+     "Reporting confidence intervals",
+     "Presenting a triage performance figure as a diagnostic claim",
+     "Using a comparator",
+     "Pre-registering a protocol"
+    ],
+    "vi": [
+     "Nêu khoảng tin cậy",
+     "Trình bày con số hiệu năng của sàng lọc phân loại như một khẳng định chẩn đoán",
+     "Dùng đối chứng",
+     "Đăng ký đề cương trước"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Triage requires 90% sensitivity and 70% specificity; a non-sputum diagnostic requires 80% and 98%.",
+    "vi": "Sàng lọc phân loại cần độ nhạy 90% và độ đặc hiệu 70%; chẩn đoán không dùng đờm cần 80% và 98%."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "A paper reports accuracy with no named comparator. What does that tell you?",
+    "vi": "Một bài báo báo cáo độ chính xác mà không nêu đối chứng. Điều đó cho bạn biết gì?"
+   },
+   "options": {
+    "en": [
+     "The tool is excellent",
+     "The absence is itself the finding; a tool that outperforms nothing has demonstrated nothing",
+     "The comparator was implied",
+     "Accuracy alone is sufficient"
+    ],
+    "vi": [
+     "Công cụ rất tốt",
+     "Chính sự vắng mặt đó là kết quả cần ghi nhận; công cụ vượt trội so với không gì cả thì chưa chứng minh được gì",
+     "Đối chứng đã được ngầm hiểu",
+     "Chỉ cần độ chính xác là đủ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The useful comparator is the test already in use: Xpert, phenotypic testing, a human reader, TBProfiler or Mykrobe.",
+    "vi": "Đối chứng hữu ích là xét nghiệm đang dùng: Xpert, kháng sinh đồ kiểu hình, người đọc phim, TBProfiler hay Mykrobe."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why does a pooled estimate with I² above 90% need care?",
+    "vi": "Vì sao một ước tính gộp với I² trên 90% cần được xử lý thận trọng?"
+   },
+   "options": {
+    "en": [
+     "The sample size is too small",
+     "The studies disagree substantially, so a point estimate quoted alone is a misleading summary",
+     "The analysis is invalid",
+     "It means the tool is poor"
+    ],
+    "vi": [
+     "Vì cỡ mẫu quá nhỏ",
+     "Vì các nghiên cứu không thống nhất đáng kể, nên nêu con số điểm một mình là bản tóm tắt gây hiểu sai",
+     "Vì phân tích không hợp lệ",
+     "Vì công cụ kém"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Confidence intervals, heterogeneity statistics and prediction intervals all belong in the summary.",
+    "vi": "Khoảng tin cậy, chỉ số không đồng nhất và khoảng dự đoán đều phải nằm trong bản tóm tắt."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What is the last question on the checklist?",
+    "vi": "Câu hỏi cuối cùng trong bảng kiểm là gì?"
+   },
+   "options": {
+    "en": [
+     "How much does it cost?",
+     "What decision would change if the claim is true?",
+     "Who published it?",
+     "How large was the sample?"
+    ],
+    "vi": [
+     "Giá bao nhiêu?",
+     "Nếu khẳng định đó đúng thì quyết định nào sẽ thay đổi?",
+     "Ai công bố?",
+     "Cỡ mẫu bao nhiêu?"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A tool that is more accurate but changes no decision, or reports after the decision, has no clinical value.",
+    "vi": "Một công cụ chính xác hơn nhưng không làm thay đổi quyết định nào, hoặc trả kết quả sau khi đã quyết định, thì không có giá trị lâm sàng."
+   }
+  }
+ ]
 }

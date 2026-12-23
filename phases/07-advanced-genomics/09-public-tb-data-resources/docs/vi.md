@@ -1,31 +1,95 @@
-# Nguồn dữ liệu lao công khai
+# Các nguồn dữ liệu lao công khai
 
-> [Một câu ý chính dễ nhớ]
+> Cơ sở dữ liệu nào trả lời câu hỏi nào, và mỗi nguồn âm thầm bỏ sót điều gì.
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 06-10
+**Thời gian:** ~45 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Những câu hỏi như "dòng này đã được ghi nhận ở Việt Nam chưa?" hay "biến thể *katG* này đã được mô tả là kháng thuốc chưa?" thường đã có lời giải trong một cơ sở dữ liệu công khai. Biết cơ sở dữ liệu nào chứa loại câu trả lời nào giúp tiết kiệm nhiều tuần.
+
 ## Khái niệm
+
+### Loại nguồn dữ liệu nào trả lời câu hỏi nào
+
+| Loại nguồn | Trả lời |
+| --- | --- |
+| Kho lưu trữ trình tự | Cho tôi dữ liệu đọc thô của nghiên cứu đã công bố đó |
+| Cơ sở dữ liệu chủng và định type | Kiểu spoligotype hoặc dòng này đã gặp chưa, và ở đâu |
+| Danh mục và công cụ kháng thuốc | Biến thể này có gây kháng thuốc không |
+| Nền tảng dữ liệu lâm sàng | Kết nối hệ gen với điều trị và kết cục |
+
+### Cơ sở dữ liệu chủng và định type
+
+Một bài tổng quan về các phương pháp định type phân tử, cơ sở dữ liệu và phần mềm mô tả bộ SpolDB và SITVIT phát triển lâu năm tại Viện Pasteur Guadeloupe, nay chứa dữ liệu của **hơn 128.000 chủng thuộc phức hợp *M. tuberculosis* từ 160 quốc gia**, với SITVITEXTEND và SITVITGeno đang được xây dựng ([Couvin 2025](https://doi.org/10.1093/femsre/fuaf017)). Những nguồn dữ liệu loại này trả lời được câu hỏi mà một nghiên cứu đơn lẻ không trả lời nổi: thứ bạn đang nhìn là mới ở địa phương hay phổ biến trên toàn cầu.
+
+Cũng bài tổng quan đó liệt kê các phần mềm đi kèm, và danh sách này là bản đồ của cả lĩnh vực:
+
+- **SpolPred và SpolPred2**, dự đoán kiểu spoligotype từ trình tự; SpolPred2 đã được tích hợp vào TB-Profiler.
+- **SpoTyping**, định type spoligo trên máy tính từ dữ liệu đọc; **Galru**, định type spoligo từ đoạn đọc dài; **Miru-Hero** cho các đơn vị lặp.
+- **TBDB**, kho chứa các mã lệnh và dữ liệu nền của TB-Profiler.
+- **TB-Annotator**, để tái dựng lịch sử bệnh lao toàn cầu.
+- **tbvar**, nguồn dữ liệu về toàn bộ biến thể.
+- **TB Portals**, nền tảng chia sẻ và phân tích dữ liệu lao kháng thuốc toàn cầu.
+
+TB Portals đáng được nhắc riêng vì nền tảng này kết nối hệ gen với dữ liệu lâm sàng, điều mà phần lớn kho lưu trữ trình tự không làm.
+
+### Kho lưu trữ trình tự
+
+Dữ liệu đọc thô của các nghiên cứu đã công bố được nộp vào các kho lưu trữ công khai, và một bài báo không nêu mã truy cập là bài báo mà không ai lặp lại được phân tích. Kiểm tra mã truy cập là một phần của việc đọc bài báo hệ gen học (bài 07-10).
+
+Dữ liệu trong kho lưu trữ có một lưu ý đáng nêu: bộ sưu tập do một phòng xét nghiệm tuyến cuối nộp lên sẽ giàu chủng kháng thuốc và chủng bất thường, và đó chính là vấn đề lấy mẫu chọn lọc của bài 07-05. Dùng lại dữ liệu công khai là thừa hưởng luôn sai lệch vốn có trong bộ sưu tập gốc.
+
+### Điều còn thiếu
+
+Bài tổng quan ủng hộ đầu tư vào giám sát hệ gen nhận định rằng việc đưa giải trình tự vào giám sát **thường quy** vẫn còn hạn chế, ngay cả ở nơi đã có năng lực ([Mboowa 2025](https://doi.org/10.3390/pathogens14100975)). Khoảng trống không nằm ở chỗ thiếu cơ sở dữ liệu; nó nằm ở chỗ phần lớn việc giải trình tự diễn ra trong khuôn khổ dự án, và dữ liệu dự án đến các kho công khai muộn, theo từng đợt, không kèm bối cảnh lâm sàng.
+
+Với một chương trình, điều đó gợi ý hai thói quen: nộp dữ liệu sớm, và ghi lại phần siêu dữ liệu làm cho trình tự dùng được, nghĩa là tối thiểu gồm năm, nguồn gốc địa lý, loại bệnh phẩm và người bệnh đã từng điều trị hay chưa.
+
+### Dùng một nguồn dữ liệu công khai cho đúng
+
+- **Kiểm tra bộ sưu tập đó là gì.** Giám sát, tuyến cuối, vụ dịch hay nghiên cứu, vì mỗi loại có khung lấy mẫu khác nhau.
+- **Kiểm tra phiên bản.** Danh mục và định nghĩa dòng được cập nhật; kết quả từ phiên bản cũ có thể không lặp lại được.
+- **Trích dẫn nguồn**, cả cơ sở dữ liệu lẫn bài báo mô tả nó.
+- **Đừng cho rằng không thấy nghĩa là không có.** Một biến thể không có trong cơ sở dữ liệu có thể chỉ đơn giản là chưa từng được giải trình tự ở nơi đó.
 
 ## Trong thực tế
 
+Một chủng mới mang biến thể không có trong bất kỳ danh mục kháng thuốc nào.
+
+Việc cần kiểm tra đầu tiên là biến thể đó có xuất hiện trong một cơ sở dữ liệu chủng hay dữ liệu biến thể nào không, vì điều này cho biết nó thực sự hiếm hay chỉ là chưa được biên soạn. Nếu biến thể đã gặp nhiều lần mà chưa có kiểu hình đi kèm thì nghĩa là chưa ai làm phần xét nghiệm kiểu hình; nếu chưa từng gặp thì có thể là mới ở nơi này hoặc có thể là sai sót của quy trình phân tích. Dù theo hướng nào, phiếu kết quả vẫn ghi là chưa rõ, và bước tiếp theo là một xét nghiệm kiểu hình chứ không phải đi tìm một cơ sở dữ liệu khác cho câu trả lời dễ chịu hơn.
+
 ## Ý chính
+
+- Mỗi loại nguồn dữ liệu trả lời một loại câu hỏi: kho lưu trữ trình tự, cơ sở dữ liệu định type, danh mục kháng thuốc và nền tảng dữ liệu lâm sàng.
+- Bộ SpolDB và SITVIT chứa dữ liệu của hơn 128.000 chủng từ 160 quốc gia, trả lời được một kiểu là mới ở địa phương hay phổ biến toàn cầu.
+- Hệ sinh thái phần mềm đi kèm gồm SpolPred2, SpoTyping, Galru, TBDB, TB-Annotator, tbvar và TB Portals.
+- Dữ liệu công khai mang theo sai lệch lấy mẫu của bộ sưu tập gốc, nên phải kiểm tra bộ sưu tập đó là gì trước khi dùng lại.
+- Việc đưa giải trình tự vào giám sát thường quy vẫn còn hạn chế, và nộp dữ liệu sớm kèm siêu dữ liệu dùng được là điều làm thay đổi tình hình đó.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "SITVIT", "back": "Bộ cơ sở dữ liệu chủng và định type phát triển lâu năm tại Viện Pasteur Guadeloupe, chứa dữ liệu hơn 128.000 chủng thuộc phức hợp M. tuberculosis từ 160 quốc gia."},
+ {"front": "TBDB", "back": "Kho chứa các mã lệnh và dữ liệu dùng để tạo ra những tệp mà TB-Profiler vận hành trên đó."},
+ {"front": "TB Portals", "back": "Nền tảng chia sẻ và phân tích dữ liệu lao kháng thuốc toàn cầu, có kết nối hệ gen với thông tin lâm sàng."},
+ {"front": "Mã truy cập", "back": "Mã định danh dùng để nộp dữ liệu đọc thô vào kho lưu trữ công khai. Bài báo không có mã này thì không lặp lại được."},
+ {"front": "Khung lấy mẫu của một bộ sưu tập", "back": "Bộ sưu tập được nộp đến từ giám sát, tuyến cuối, vụ dịch hay nghiên cứu. Dùng lại dữ liệu công khai là thừa hưởng luôn sai lệch của bộ sưu tập gốc."}
+]
+```
 
 ## Đọc thêm
+
+- Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)
+- Mboowa G. Reimagining Tuberculosis Control in the Era of Genomics: The Case for Global Investment in Mycobacterium tuberculosis Genomic Surveillance. *Pathogens* 2025. [PMID 41156587](https://pubmed.ncbi.nlm.nih.gov/41156587/) · [DOI](https://doi.org/10.3390/pathogens14100975)

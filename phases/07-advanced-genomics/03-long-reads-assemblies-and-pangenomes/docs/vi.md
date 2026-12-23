@@ -1,31 +1,94 @@
-# Đoạn đọc dài, lắp ráp và pangenome
+# Đoạn đọc dài, lắp ráp và hệ gen toàn loài
 
-> [Một câu ý chính dễ nhớ]
+> Tất cả những gì một hệ gen tham chiếu không cho bạn thấy, và vì sao các con số không khớp nhau.
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 04-07
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Mọi phân tích ở giai đoạn 04 đều ánh xạ đoạn đọc lên H37Rv, một chủng phòng xét nghiệm phân lập từ năm 1905. Bất cứ thứ gì một chủng lâm sàng mang mà H37Rv không có đều vô hình với cách làm đó, và bất cứ thứ gì H37Rv có mà chủng đó thiếu lại hiện ra như vùng không có độ phủ chứ không như một đoạn mất thật.
+
+Đoạn đọc dài và hệ gen toàn loài là hai lối ra.
+
 ## Khái niệm
+
+### Đoạn đọc dài bổ sung được gì
+
+Đoạn đọc ngắn không vượt qua được một vùng lặp dài hơn chính nó. Đó là lý do các gen PE/PPE, trình tự chèn và các sắp xếp lại cấu trúc là những phần hệ gen mà quy trình đoạn đọc ngắn phải che đi (bài 04-07). Đoạn đọc dài vượt qua được chúng, và điều đó mở ra hai khả năng:
+
+- **Lắp ráp từ đầu**: dựng hệ gen từ chính các đoạn đọc thay vì đặt chúng lên một trình tự tham chiếu, nhờ vậy thu lại được trình tự không có trong H37Rv.
+- **Xác định biến thể cấu trúc**: thấy trực tiếp các đoạn mất, đoạn chèn và đoạn đảo lớn thay vì suy ra từ độ phủ.
+
+### Hệ gen toàn loài là gì
+
+Hệ gen toàn loài là toàn bộ vốn gen của tất cả các thành viên đã được giải trình tự của một loài, chia theo mức độ phổ biến của từng gen:
+
+| Phần | Định nghĩa |
+| --- | --- |
+| Lõi | Có ở gần như mọi chủng; là các chức năng thiết yếu |
+| Lõi mở rộng | Có ở ít nhất 95% số chủng |
+| Phụ trợ | Chỉ có ở một phần số chủng, thường đặc trưng cho dòng, giới hạn theo địa lý, hoặc liên quan đến kháng thuốc và độc lực |
+
+Một bài tổng quan về hệ gen toàn loài của *M. tuberculosis* mô tả **cấu trúc rất bảo tồn**, với ước tính hệ gen lõi dao động từ **1.166 đến 3.767 gen** tùy ngưỡng và phương pháp ([Negrete-Paz 2025](https://doi.org/10.3389/fmicb.2025.1695567)). Khoảng dao động đó hơn ba lần, và lý do mới là điều đáng chú ý.
+
+### Vì sao các ước tính không thống nhất
+
+Bài tổng quan quy sự bất đồng về việc hệ gen toàn loài là mở hay đóng chủ yếu cho **phương pháp chứ không phải sinh học**: khác nhau về quy trình phân tích (Roary, BPGA, Panaroo), về tiêu chí xếp vào lõi (có mặt ở 95% đến 100%), và về thành phần bộ dữ liệu.
+
+Các thiên lệch của từng quy trình rất cụ thể và đáng học:
+
+| Quy trình | Thiên lệch đặc trưng |
+| --- | --- |
+| Roary | Ngưỡng tương đồng chặt làm phân mảnh các họ gen lặp, khiến phần phụ trợ bị phóng đại |
+| BPGA | Thuật toán gom nhóm có thể gộp nhầm các thành viên PE/PPE vốn khác biệt |
+| Panaroo | Hiệu chỉnh lỗi nghiêm ngặt giảm dương tính giả nhưng có thể loại bỏ cả biến thể hiếm có thật ở một quần thể dòng vô tính cao |
+
+Với một tác nhân dòng vô tính như *M. tuberculosis*, điểm cuối cùng mới là điều nghiêm trọng: chính thao tác hiệu chỉnh được thiết kế để làm sạch những hệ gen toàn loài nhiễu lại có thể xóa đi phần biến dị hiếm có thật mà một loài dòng vô tính sở hữu.
+
+Bài học này áp dụng rộng hơn phạm vi hệ gen toàn loài. **Khi hai bài báo đưa ra hai con số khác nhau cho cùng một đại lượng, hãy kiểm tra xem họ có dùng cùng quy trình và cùng ngưỡng hay không trước khi kết luận rằng họ bất đồng về sinh học.**
+
+### Hệ gen toàn loài được dùng vào việc gì
+
+Bài tổng quan nêu ba hướng ứng dụng đã cho thấy giá trị thật: dịch tễ học phân tử, dự đoán kháng thuốc, và lập hồ sơ độc lực. Điểm chung là mỗi hướng đều phụ thuộc vào trình tự mà một chủng tham chiếu đơn lẻ không chứa. Nhóm tác giả mô tả xu hướng chuyển sang các cách tiếp cận bao hàm tính đa dạng, và nêu việc tích hợp học máy cùng chuẩn hóa quy trình phân tích là các ưu tiên.
+
+Chuẩn hóa là điều đáng theo dõi. Chừng nào quy trình và ngưỡng chưa thống nhất, kích thước hệ gen toàn loài từ các nghiên cứu khác nhau vẫn không so sánh được với nhau.
 
 ## Trong thực tế
 
+Một bài báo cho rằng hệ gen lõi của *M. tuberculosis* có 1.200 gen. Một bài khác cho rằng 3.700.
+
+Trước khi coi đây là một tranh luận khoa học, hãy xem phần phương pháp: quy trình nào, ngưỡng có mặt bao nhiêu, bao nhiêu chủng và thuộc những dòng nào. Ngưỡng 95% trên một bộ sưu tập toàn cầu đa dạng và ngưỡng 100% trên một bộ sưu tập trong một vùng sẽ không cho cùng câu trả lời, và không con số nào sai. Câu hỏi hữu ích là định nghĩa nào phù hợp với phân tích của chính mình, không phải bài nào đúng.
+
 ## Ý chính
+
+- Ánh xạ lên H37Rv che mất mọi thứ một chủng lâm sàng mang mà chủng tham chiếu không có; đoạn đọc dài và hệ gen toàn loài là hai lối đi vòng qua điều đó.
+- Đoạn đọc dài vượt qua vùng lặp, cho phép lắp ráp từ đầu và xác định trực tiếp biến thể cấu trúc.
+- Hệ gen toàn loài chia gen thành phần lõi, lõi mở rộng (ít nhất 95% số chủng) và phụ trợ.
+- Ước tính hệ gen lõi của *M. tuberculosis* dao động từ 1.166 đến 3.767 gen, và bất đồng đó thuộc về phương pháp, không phải sinh học.
+- Roary, BPGA và Panaroo đều có thiên lệch đặc trưng, nên kích thước hệ gen toàn loài không so sánh được giữa các nghiên cứu cho tới khi quy trình được chuẩn hóa.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Lắp ráp từ đầu", "back": "Dựng hệ gen từ chính các đoạn đọc thay vì đặt chúng lên một trình tự tham chiếu. Thu lại được trình tự không có trong chủng tham chiếu."},
+ {"front": "Hệ gen toàn loài", "back": "Toàn bộ vốn gen của tất cả các thành viên đã giải trình tự của một loài, chia thành phần lõi, lõi mở rộng và phụ trợ."},
+ {"front": "Hệ gen lõi mở rộng", "back": "Các gen có ở ít nhất 95% số chủng. Đặt ngưỡng ở đâu sẽ làm thay đổi đáng kể kích thước phần lõi."},
+ {"front": "Hệ gen phụ trợ", "back": "Các gen chỉ có ở một phần số chủng, thường đặc trưng cho dòng, giới hạn theo địa lý, hoặc liên quan đến kháng thuốc và độc lực."},
+ {"front": "Thiên lệch của quy trình phân tích", "back": "Ảnh hưởng có hệ thống của công cụ phân tích lên kết quả. Roary làm phân mảnh các họ gen lặp, BPGA có thể gộp nhầm các thành viên PE/PPE khác biệt, Panaroo có thể loại bỏ biến thể hiếm có thật."}
+]
+```
 
 ## Đọc thêm
+
+- Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567)

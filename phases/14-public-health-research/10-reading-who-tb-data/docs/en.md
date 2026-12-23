@@ -1,31 +1,115 @@
 # Reading WHO TB data
 
-> [One-line idea that sticks]
+> Which figures are counts, which are model outputs, and how comparisons break.
 
 **Phase:** 14 Public health and research
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Learn
+**Prerequisites:** 14-01
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+The WHO Global Tuberculosis Report is where almost every tuberculosis number in a talk, a grant application or a news article comes from.
+
+Most of those numbers are **estimates**, not counts, and the two are used interchangeably by people who should know better. This lesson is about telling them apart.
+
 ## The concept
+
+### Counts and estimates
+
+| Figure | What it is |
+| --- | --- |
+| **Notifications** | A count: diagnosed cases reported to the national programme. 8.3 million in 2024 ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)) |
+| **Estimated incidence** | A model output: how many people the model thinks fell ill. 10.7 million in 2024 |
+| **Treatment coverage** | Notifications divided by estimated incidence: about 78% in 2024 |
+| **Estimated mortality** | A model output, usually from vital registration where available and modelled elsewhere. 1.23 million in 2024 |
+| **Prevalence** | Measured directly only where a prevalence survey was done |
+
+The uncertainty intervals published alongside the estimates are part of the figure. A country whose estimate rests on a 15-year-old prevalence survey has a wide interval, and quoting the point estimate alone throws away that information.
+
+### Why definitions decide what the numbers mean
+
+Interpreting tuberculosis epidemiology correctly requires consistent use of the **conceptual and operational definitions** for infection and disease states, for burden, and for programmatic indicators, and **these have changed over the years** ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
+
+Concretely, a comparison across years or countries can be broken by:
+
+- a change in what counts as a case, such as bacteriologically confirmed versus clinically diagnosed;
+- a change in the treatment outcome definitions, since "treatment success" includes "completed" without bacteriological proof (lesson 00-04);
+- a change in how infection states are named, since "latent tuberculosis infection" became "tuberculosis infection" and subclinical disease was carved out (lesson 01-04);
+- a change in the diagnostic in use, since a programme that adopts a molecular test will notify more cases without any change in the epidemic.
+
+The last point is the one that most often produces a false trend.
+
+### Reading a country profile
+
+A workable order:
+
+1. **Notifications**, and how they changed. A count.
+2. **Estimated incidence with its uncertainty interval.** A model output.
+3. **Treatment coverage**, the ratio of the two, which says how much of the epidemic the programme is reaching.
+4. **The source of the estimate.** A recent prevalence survey, a notification-based model, or expert opinion.
+5. **Drug resistance**, and what it rests on. A routine surveillance system, or a periodic survey.
+6. **Outcomes**, and the denominator they use.
+7. **Funding and catastrophic costs**, which say what the programme is working with (lessons 14-01 and 14-12).
+
+### Subnational numbers, and the honest case for them
+
+Programmes plan at district level, and that is where the data are weakest. **Reliable subnational estimates are hard to obtain, especially at district, community or ward level**, and establishing their accuracy and getting them used in planning remains a challenge, which raises reasonable questions about their usefulness ([Alba 2024](https://doi.org/10.1186/s44263-024-00110-0)).
+
+The authors, modellers and technical advisers to programmes in high-burden countries, answer with George Box's aphorism that essentially **all models are wrong, but some are useful**: models cannot capture the complexity of reality but can still be useful **if users take their limitations into account** ([Alba 2024](https://doi.org/10.1186/s44263-024-00110-0)).
+
+Their argument is that despite accuracy concerns, subnational models help with two things ([Alba 2024](https://doi.org/10.1186/s44263-024-00110-0)):
+
+- **Spatial targeting**: pinpointing areas that deserve more programmatic attention.
+- **Programmatic learning**: understanding how effective interventions are.
+
+And that greater use improves both accuracy and usefulness over time, **if estimates are systematically compared against programmatic data and models are improved to capture reality on the ground**. On that basis subnational models are described as an essential evidence-based learning tool for finding the missing people with tuberculosis ([Alba 2024](https://doi.org/10.1186/s44263-024-00110-0)).
+
+The standard being proposed is not accuracy but usefulness under stated limitations, and it comes with an obligation: compare the estimate with what the programme finds, and fix the model when they disagree.
+
+### Common mistakes
+
+- **Treating notifications as incidence.** They differ by whatever the health system misses.
+- **Comparing years across a definition change.**
+- **Quoting a point estimate without its interval.**
+- **Reading a notification rise as an epidemic rise**, when it may be better detection (lesson 14-01).
+- **Comparing treatment success rates between programmes** without the cascade behind them (lesson 14-02).
+- **Treating a subnational estimate as a measurement.** It is a model output, useful for targeting, not a count.
 
 ## See it in practice
 
+A district's estimated incidence is higher than its notifications, and the programme concludes the estimate is wrong.
+
+It may be. But the gap between estimated incidence and notifications is the definition of the missing people with tuberculosis, so a gap is expected rather than an error. The productive response is the one the subnational modelling argument asks for: compare the estimate with what active case finding actually yields in that district, and use the disagreement to improve the model and to target the search.
+
 ## Take it away
+
+- Notifications are a count, incidence and mortality are model outputs, and treatment coverage is the ratio of the first to the second.
+- Uncertainty intervals are part of the figure; a point estimate alone hides how weak the underlying data may be.
+- Definitions of infection states, case definitions and outcome definitions have changed over the years, which breaks naive comparisons across time and place.
+- A change of diagnostic raises notifications without any change in the epidemic, which is the commonest false trend.
+- Subnational estimates are wrong but useful for spatial targeting and programmatic learning, provided they are systematically compared against programmatic data.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Notification", "back": "A count of diagnosed cases reported to the national programme: 8.3 million in 2024. Not the same as incidence."},
+ {"front": "Estimated incidence", "back": "A model output for how many people fell ill: 10.7 million in 2024. Always quoted with an uncertainty interval."},
+ {"front": "Treatment coverage", "back": "Notifications divided by estimated incidence, about 78% in 2024. It says how much of the epidemic the programme reaches."},
+ {"front": "Definition changes", "back": "Case, outcome and infection-state definitions have changed over the years, which breaks comparisons across time and place unless they are used consistently."},
+ {"front": "Wrong but useful", "back": "Subnational models cannot capture reality but help with spatial targeting and programmatic learning, if their limitations are taken into account and estimates are checked against programmatic data."}
+]
+```
 
 ## Further reading
+
+- Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
+- Alba S et al. Subnational burden estimates to find missing people with tuberculosis: wrong but useful? *BMC Glob Public Health* 2024. [PMID 39681955](https://pubmed.ncbi.nlm.nih.gov/39681955/) · [DOI](https://doi.org/10.1186/s44263-024-00110-0)

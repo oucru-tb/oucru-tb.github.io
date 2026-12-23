@@ -34,7 +34,7 @@ Một bài tổng quan năm 2025 về lao ở người lớn nhiễm HIV nêu nh
 
 **Khoảng một nửa số ca lao được khẳng định về vi sinh ở người không nhiễm HIV là không có triệu chứng**, và tỷ lệ này ở người nhiễm HIV tương đương hoặc thấp hơn một chút. Trong nhóm nhiễm HIV, tỷ lệ phụ thuộc vào tình trạng miễn dịch: người duy trì được số lượng tế bào CD4 có tỷ lệ không triệu chứng gần với người không nhiễm HIV, còn tỷ lệ có triệu chứng tăng lên khi số lượng CD4 giảm.
 
-Một lưu ý khi đọc các con số này. Tỷ lệ hiện mắc được báo cáo phụ thuộc rất nhiều vào định nghĩa được sử dụng, cụ thể là "không triệu chứng" nghĩa là hoàn toàn không có triệu chứng nào hay chỉ là không ho. Khác biệt này quan trọng nhất ở người nhiễm HIV, vì nhóm này thường mắc lao ngoài phổi, có hoặc không kèm tổn thương phổi. Một nghiên cứu thuần tập trên người nhiễm HIV cho thấy chẩn đoán lao không triệu chứng, so với lao có triệu chứng được khẳng định về vi sinh, liên quan với **tỷ lệ tử vong thấp hơn**.
+Một lưu ý khi đọc các con số này. Tỷ lệ hiện mắc được báo cáo phụ thuộc rất nhiều vào định nghĩa được sử dụng, cụ thể là "không triệu chứng" nghĩa là hoàn toàn không có triệu chứng nào hay chỉ là không ho. Khác biệt này quan trọng nhất ở người nhiễm HIV, vì nhóm này thường mắc lao ngoài phổi, có hoặc không kèm tổn thương phổi. Một nghiên cứu thuần tập (cohort study) trên người nhiễm HIV cho thấy chẩn đoán lao không triệu chứng, so với lao có triệu chứng được khẳng định về vi sinh, liên quan với **tỷ lệ tử vong thấp hơn**.
 
 **Gánh nặng bệnh không kết thúc khi người bệnh khỏi.** Tổng gánh nặng tàn tật và tử vong sớm do lao, tính cả giai đoạn bệnh hoạt động lẫn giai đoạn sau đó, được ước tính là **122 triệu năm sống hiệu chỉnh theo mức độ tàn tật trong năm 2019 (khoảng không chắc chắn 95% từ 98 đến 151), trong đó 47% đến từ di chứng sau lao**. Trọng số tàn tật cao hơn ở nhóm đồng nhiễm lao và HIV, và cao hơn nữa khi HIV chưa được điều trị.
 
@@ -48,7 +48,7 @@ Một lưu ý khi đọc các con số này. Tỷ lệ hiện mắc được bá
 
 Một bài tổng quan hiện hành đưa ra các con số mà bác sĩ lâm sàng cần nắm ([Meintjes 2024](https://doi.org/10.1056/NEJMra2308181)).
 
-**Nguy cơ tăng theo cấp số nhân khi CD4 giảm.** Khi số lượng tế bào CD4 dưới 200 tế bào/µL, nguy cơ tương đối mắc lao cao hơn hơn 25 lần so với khi CD4 ở mức 1.000 tế bào/µL.
+**Nguy cơ tăng theo cấp số nhân khi CD4 giảm.** Khi số lượng tế bào CD4 dưới 200 tế bào/µL, nguy cơ tương đối (relative risk) mắc lao cao hơn hơn 25 lần so với khi CD4 ở mức 1.000 tế bào/µL.
 
 **Xét nghiệm LAM nước tiểu có độ nhạy cao nhất đúng ở nhóm cần nó nhất.** Độ nhạy của xét nghiệm này thay đổi theo CD4 theo chiều ngược với mọi xét nghiệm khác:
 
@@ -58,7 +58,7 @@ Một bài tổng quan hiện hành đưa ra các con số mà bác sĩ lâm sà
 | 101–199 | 24% | 20% |
 | ≤ 100 | 54% | 46% |
 
-**Hội chứng viêm phục hồi miễn dịch nghịch thường gặp và phần lớn qua khỏi.** Trong một phân tích gộp, hội chứng này xảy ra ở 18% người bệnh lao đồng nhiễm HIV khi bắt đầu điều trị kháng retrovirus, thường trong vòng một đến hai tuần sau khi bắt đầu hoặc bắt đầu lại thuốc. 25% phải nhập viện và 2% tử vong do hội chứng này. Thể tổn thương hệ thần kinh trung ương là thể nguy hiểm nhất. Prednisone rút ngắn thời gian nằm viện và giảm nhu cầu can thiệp thủ thuật.
+**Hội chứng viêm phục hồi miễn dịch nghịch thường gặp và phần lớn qua khỏi.** Trong một phân tích gộp (meta-analysis), hội chứng này xảy ra ở 18% người bệnh lao đồng nhiễm HIV khi bắt đầu điều trị kháng retrovirus, thường trong vòng một đến hai tuần sau khi bắt đầu hoặc bắt đầu lại thuốc. 25% phải nhập viện và 2% tử vong do hội chứng này. Thể tổn thương hệ thần kinh trung ương là thể nguy hiểm nhất. Prednisone rút ngắn thời gian nằm viện và giảm nhu cầu can thiệp thủ thuật.
 
 **Sự đánh đổi về thời điểm là rõ ràng.** Bắt đầu điều trị kháng retrovirus ở khoảng tuần thứ hai thay vì tuần thứ tám sau khi bắt đầu điều trị lao làm tăng gấp đôi nguy cơ hội chứng viêm phục hồi miễn dịch, nhưng tỷ lệ tử vong lại thấp hơn khi bắt đầu sớm ở người có CD4 thấp. Các yếu tố nguy cơ khác của hội chứng này gồm CD4 thấp, tải lượng virus cao và lao ngoài phổi.
 

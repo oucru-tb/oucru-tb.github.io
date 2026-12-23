@@ -5,7 +5,7 @@
    "stage": "pre",
    "q": {
     "en": "What relative risk of active TB is associated with diabetes in cohort studies?",
-    "vi": "Nguy cơ tương đối mắc lao hoạt động ở người đái tháo đường trong các nghiên cứu thuần tập là bao nhiêu?"
+    "vi": "Nguy cơ tương đối (relative risk) mắc lao hoạt động ở người đái tháo đường trong các nghiên cứu thuần tập (cohort study) là bao nhiêu?"
    },
    "options": {
     "en": [
@@ -50,7 +50,7 @@
    "answer": 0,
    "explain": {
     "en": "An average 13.8% reduction per unit (95% CI 13.4 to 14.2) across six cohorts.",
-    "vi": "Trung bình giảm 13,8% mỗi đơn vị (KTC 95% 13,4 đến 14,2) qua sáu nghiên cứu thuần tập."
+    "vi": "Trung bình giảm 13,8% mỗi đơn vị (KTC 95% 13,4 đến 14,2) qua sáu nghiên cứu thuần tập (cohort study)."
    }
   },
   {

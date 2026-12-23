@@ -1,31 +1,107 @@
 # Judging a new tool or paper
 
-> [One-line idea that sticks]
+> Six questions that settle most claims, assembled from everything the last nine lessons kept hitting.
 
 **Phase:** 07 Advanced genomics and data-driven tools
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 07-08
+**Time:** ~45 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+A sales representative, a conference talk and a preprint all claim that a new tool outperforms what you use now. The claim may be true. Deciding takes a method, not an opinion.
+
+This lesson is that method, assembled from what the preceding nine lessons kept running into.
+
 ## The concept
+
+### Start with the use case
+
+Every performance figure is a figure for one purpose. Ask which of these the tool claims to do, then check that the validation matches:
+
+| Use case | The right benchmark |
+| --- | --- |
+| Triage | 90% sensitivity, 70% specificity |
+| Non-sputum diagnosis | 80% sensitivity, 98% specificity |
+| Rule-out of resistance | High sensitivity for the drug in question |
+| Baseline stratification or outcome prediction | Prospective outcome data, not cross-sectional accuracy |
+
+A triage figure presented as a diagnostic claim is the single most common overstatement in this field.
+
+### Then ask about the population
+
+Three questions, each of which has sunk a published figure in the lessons above:
+
+- **Was it a case-control design?** Clear-cut cases against healthy controls flatter every marker and every model. The umbrella review found most primary studies at high risk of selection bias, with accuracy estimates varying widely ([Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580)).
+- **Was the dataset enriched?** Vendor datasets for imaging tools contain more radiographically obvious disease; referral collections contain more resistance.
+- **What was the prevalence?** Rifampicin resistance prevalence was the dominant predictor of decreased specificity for genomic prediction tools ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)). The same software gives different specificity in different places.
+
+### Then ask about validation
+
+- **Internal or external?** A split of the training data is not external validation.
+- **Independent of the developer?** Independent evaluation on real-world data avoids the bias of vendor-developed datasets.
+- **Head-to-head?** Comparing published numbers compares populations as much as tools.
+- **Prospective?** Retrospective accuracy on stored samples is a weaker claim than performance in the clinic.
+
+### Then ask what the comparator was
+
+A tool that outperforms nothing has demonstrated nothing. The useful comparator is the test already in use: Xpert, phenotypic susceptibility testing, a human radiograph reader, TBProfiler or Mykrobe. If the paper does not name a comparator, that absence is the finding.
+
+### Then look for the uncertainty
+
+Confidence intervals, heterogeneity statistics, prediction intervals. A pooled estimate with I² above 90% says the studies disagree, and a point estimate quoted without that is a misleading summary rather than a result.
+
+### Finally, ask what would change
+
+Suppose the claim is entirely true. What would your programme do differently? A tool that is more accurate but does not change a decision, or that reports after the decision has been made, has no clinical value however good its numbers (lesson 06-10).
+
+### A checklist
+
+1. Which use case, and does the validation match it?
+2. Which population, and was the design case-control?
+3. Internal or external validation, and independent of the developer?
+4. Which comparator?
+5. What are the confidence intervals and the heterogeneity?
+6. What decision would change?
+
+### What good looks like
+
+For contrast, note what the better papers in this phase did: pre-registration on PROSPERO, PRISMA-compliant reporting, formal risk-of-bias assessment with QUADAS-2 or AMSTAR-2, meta-regression to identify the sources of variation, and explicit statements of what the data could not support. The umbrella review's own conclusion, that no biomarker consistently met WHO thresholds, is an example of a paper reporting a negative finding clearly.
 
 ## See it in practice
 
+A colleague forwards a preprint: a new model predicts bedaquiline resistance with 96% accuracy.
+
+Run the checklist. Which use case: it is a resistance prediction, so the relevant question is sensitivity for ruling out. Which population: bedaquiline resistance is rare, so how many resistant isolates were there, and were they enriched? Validation: internal split or an independent collection? Comparator: was it compared against the WHO catalogue on the same isolates? Uncertainty: what is the confidence interval around 96% when the resistant group is small? And finally, would you act on it, given that a predicted-resistant result would remove a drug from a regimen that depends on it.
+
 ## Take it away
+
+- Every performance figure belongs to one use case; a triage figure presented as a diagnostic claim is the commonest overstatement.
+- Case-control designs and enriched datasets flatter every tool, and most primary biomarker studies were at high risk of selection bias.
+- Resistance prevalence drives specificity, so published accuracy does not transfer between settings.
+- A tool with no named comparator has demonstrated nothing; the comparator should be the test already in use.
+- The last question is what decision would change, because accuracy that changes no decision has no clinical value.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Use-case matching", "back": "Checking that a tool's validation matches the purpose it is being sold for. Triage and diagnostic benchmarks differ."},
+ {"front": "Case-control design", "back": "Comparing clear-cut cases with healthy controls. Flatters every marker and model, and is not how the test will be used."},
+ {"front": "External validation", "back": "Testing on data from a different source than the training set, ideally by someone other than the developer."},
+ {"front": "Comparator", "back": "The test already in use, against which a new tool must be measured. A paper without one has shown nothing useful."},
+ {"front": "Decision relevance", "back": "Whether a result would change what is done. Accuracy that changes no decision, or arrives after the decision, has no clinical value."}
+]
+```
 
 ## Further reading
+
+- Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)

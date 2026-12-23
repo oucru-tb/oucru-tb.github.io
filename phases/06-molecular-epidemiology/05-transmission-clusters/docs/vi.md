@@ -1,31 +1,96 @@
 # Cụm lây truyền
 
-> [Một câu ý chính dễ nhớ]
+> Một cụm là ngưỡng, khung thời gian và phạm vi. Không yếu tố nào nằm trong bản thân vi khuẩn.
 
 **Giai đoạn:** 06 Dịch tễ học phân tử và lây truyền
-**Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** [các bài trước]
-**Thời gian:** ~60 phút
-**Phiên bản hướng dẫn:** [ví dụ: Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025]
-**Trạng thái:** Đang lên kế hoạch · **Người duyệt:** [chưa phân công]
+**Loại bài:** Hệ gen
+**Bài cần học trước:** 06-03
+**Thời gian:** ~50 phút
+**Trạng thái:** Bản nháp
+**Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
+Hai chủng cách nhau 3 SNP. Hệ thống giám sát xếp chúng vào một cụm. Cụm sau đó được coi là bằng chứng lây truyền gần đây, và số cụm trở thành một chỉ số của chương trình.
+
+Mỗi bước trong chuỗi đó là một lựa chọn, và các lựa chọn thường không hiện ra trong báo cáo cuối cùng.
+
 ## Khái niệm
+
+### Cụm là gì và không phải là gì
+
+**Cụm lây truyền** là nhóm các chủng nằm trong một khoảng cách di truyền xác định với nhau. Việc tạo cụm là đặc tính của bộ dữ liệu và của ngưỡng, không phải đặc tính của vi khuẩn. Thay đổi ngưỡng, khung thời gian lấy mẫu hoặc phạm vi địa lý thì các cụm sẽ thay đổi.
+
+Ba quyết định xác định mọi cụm:
+
+| Quyết định | Lựa chọn thường dùng | Hệ quả khi thay đổi |
+| --- | --- | --- |
+| Ngưỡng | 5 hoặc 12 SNP | thấp hơn thì đặc hiệu hơn, cao hơn thì nhạy hơn |
+| Khung thời gian | 2 đến 5 năm | dài hơn thì tìm được nhiều cụm hơn, kể cả liên hệ cũ |
+| Phạm vi | huyện, quốc gia | rộng hơn thì tìm được nhiều liên hệ hơn nhưng làm loãng ý nghĩa tại chỗ |
+
+**Tỷ lệ tạo cụm**, tức phần ca bệnh nằm trong bất kỳ cụm nào, thường được dùng làm chỉ dấu thay thế cho lây truyền gần đây. Chỉ số này phụ thuộc nặng vào tỷ lệ lấy mẫu: nếu chỉ giải trình tự một nửa số ca thì sẽ bỏ sót một nửa số liên hệ, nên tỷ lệ tạo cụm giảm dù lây truyền không hề thay đổi.
+
+### Cụm trong không gian
+
+Chỉ riêng giải trình tự cho biết mức độ quan hệ gần gũi chứ không cho biết vị trí. Một tổng quan phạm vi đã xác định **142 nghiên cứu công bố từ 1994 đến 2024** kết hợp di truyền học tác nhân gây bệnh với dữ liệu vị trí, và ghi nhận rằng giải trình tự hệ gen đã thay thế phần lớn các phương pháp định type độ phân giải thấp kể từ năm 2020 ([Lan 2025](https://doi.org/10.1016/j.lanmic.2025.101094)). Các nghiên cứu này trả lời bốn câu hỏi, và đây là danh sách kiểm tra hữu ích khi đọc bất kỳ phân tích nào loại này:
+
+1. Các ca bệnh và cụm lây truyền phân bố địa lý thế nào?
+2. Có tồn tại các cụm tập trung về mặt không gian không, và ở đâu?
+3. Ở nơi có tập trung, yếu tố nào thuộc về vật chủ, tác nhân gây bệnh hay môi trường góp phần tạo nên?
+4. Có mối liên hệ giữa khoảng cách không gian của các ca bệnh và mức độ giống nhau về di truyền của các chủng gây bệnh không?
+
+Câu hỏi 4 là câu kiểm chứng toàn bộ cách tiếp cận. Ở nơi khoảng cách không gian và mức giống nhau về di truyền đi cùng nhau, lây truyền tại chỗ là lời giải thích khả dĩ; ở nơi không đi cùng nhau, cụm có thể phản ánh một mạng lưới xã hội chứ không phải một khu dân cư.
+
+### Siêu lây lan: vì sao các cụm không đồng đều
+
+Lây truyền không phân bố đều giữa mọi người. Phần lớn ca nhiễm thứ phát đến từ một tỷ lệ nhỏ cá nhân, hiện tượng gọi là **siêu lây lan** ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
+
+Bằng chứng lịch sử rất đáng chú ý. Các nghiên cứu tại một khu điều trị được xây riêng ở Bệnh viện Cựu chiến binh Baltimore trong thập niên 1950 và 1960 đã cho chuột lang tiếp xúc với không khí từ buồng bệnh và nhận thấy một nhóm nhỏ người bệnh gây ra đại đa số ca nhiễm, trong khi **phần lớn người bệnh không gây ca nhiễm nào**. Một người bệnh lao thanh quản "lây nhiễm đặc biệt mạnh" đã làm nhiễm 15 con chuột lang chỉ trong một tháng ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
+
+Các yếu tố thúc đẩy mang tính đa yếu tố: khác biệt về khả năng lây nhiễm của từng cá nhân, khác biệt về hành vi và mạng lưới tiếp xúc, và tính cảm nhiễm của những người bị phơi nhiễm. Nhóm tác giả đề xuất khái niệm **ổ siêu lây lan**, nơi một người có khả năng lây nhiễm cao gặp một mạng lưới người tiếp xúc có tính cảm nhiễm cao bất thường, như một trọng tâm can thiệp.
+
+Hai hệ quả khi đọc dữ liệu cụm:
+
+- **Một cụm lớn không có nghĩa là một chuỗi lây truyền dài.** Nó có thể là một sự kiện siêu lây lan duy nhất, và đây là vấn đề hoàn toàn khác đối với công tác kiểm soát.
+- **Phần lớn ca bệnh không tạo ra lây truyền tiếp theo**, nên một chủng đứng riêng trên cây là kết quả thường gặp, không phải thất bại của hệ thống giám sát.
+
+### Vì sao một cụm chỉ là giả thuyết
+
+Hai chủng gần nhau phù hợp với lây truyền trực tiếp, với lây truyền qua một trung gian chưa được lấy mẫu, hoặc với việc cả hai người bệnh đã nhiễm từ cùng một nguồn nhiều năm trước. Hệ gen học xếp hạng các khả năng này; nó không chọn giữa chúng. Đó là nội dung của bài 06-06.
 
 ## Trong thực tế
 
+Một chương trình báo cáo tỷ lệ tạo cụm giảm từ 42% xuống 28% sau một can thiệp mới.
+
+Trước khi ghi công cho can thiệp, cần hỏi phương pháp đã thay đổi gì. Tỷ lệ lấy mẫu có giảm không, chẳng hạn vì ít mẫu nuôi cấy hơn? Khung thời gian có rút ngắn không? Ngưỡng có thay đổi không? Bất kỳ thay đổi nào trong ba yếu tố đó đều tạo ra mức giảm như vậy mà lây truyền không hề thay đổi. Nếu không có thay đổi nào, phát hiện này đáng được xem xét nghiêm túc, và các phân tích không gian trong bài tổng quan cho cách kiểm tra xem các cụm còn lại có nằm ở nơi can thiệp chưa được triển khai hay không.
+
 ## Ý chính
+
+- Một cụm được xác định bởi ngưỡng, khung thời gian và phạm vi, cả ba đều là lựa chọn.
+- Tỷ lệ tạo cụm phụ thuộc mạnh vào tỷ lệ lấy mẫu, nên không so sánh được giữa các chương trình giải trình tự những tỷ lệ ca bệnh khác nhau.
+- 142 nghiên cứu từ 1994 đến 2024 kết hợp di truyền học với vị trí, và giải trình tự đã thay thế các phương pháp định type độ phân giải thấp từ năm 2020.
+- Siêu lây lan nghĩa là phần lớn ca nhiễm thứ phát đến từ ít người, còn phần lớn người bệnh không lây cho ai; một cụm lớn có thể là một sự kiện chứ không phải một chuỗi.
+- Một cụm là giả thuyết về lây truyền, không phải bằng chứng của lây truyền.
 
 ## Tự kiểm tra
 
-1. [Dễ]
-2. [Trung bình]
-3. [Khó]
+```quiz
+```
 
 ## Thuật ngữ chính
 
-| Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Cụm lây truyền", "back": "Nhóm các chủng nằm trong một khoảng cách di truyền xác định. Đây là đặc tính của bộ dữ liệu và của ngưỡng, không phải của vi khuẩn."},
+ {"front": "Tỷ lệ tạo cụm", "back": "Phần ca bệnh nằm trong bất kỳ cụm nào, dùng làm chỉ dấu thay thế cho lây truyền gần đây. Phụ thuộc mạnh vào tỷ lệ lấy mẫu."},
+ {"front": "Tỷ lệ lấy mẫu", "back": "Tỷ lệ ca bệnh được giải trình tự. Chỉ giải trình tự một nửa số ca thì bỏ sót một nửa số liên hệ, làm giảm tỷ lệ tạo cụm mà lây truyền không thay đổi."},
+ {"front": "Siêu lây lan", "back": "Phần lớn ca nhiễm thứ phát đến từ một tỷ lệ nhỏ người có khả năng lây nhiễm, trong khi phần lớn người bệnh không lây cho ai."},
+ {"front": "Ổ siêu lây lan", "back": "Bối cảnh trong đó một người có khả năng lây nhiễm cao gặp một mạng lưới người tiếp xúc có tính cảm nhiễm cao bất thường; được đề xuất là trọng tâm can thiệp."}
+]
+```
 
 ## Đọc thêm
+
+- Lan Y và cộng sự. Integrating genomic and spatial analyses to describe tuberculosis transmission: a scoping review. *Lancet Microbe* 2025. [PMID 40228509](https://pubmed.ncbi.nlm.nih.gov/40228509/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101094)
+- Brown TS và cộng sự. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)

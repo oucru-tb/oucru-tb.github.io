@@ -1,4 +1,109 @@
 {
-  "lesson": "07-07",
-  "questions": []
+ "lesson": "07-07",
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "What determines what computer-aided detection does in a programme?",
+    "vi": "Điều gì quyết định phần mềm phát hiện có máy tính hỗ trợ làm được gì trong một chương trình?"
+   },
+   "options": {
+    "en": [
+     "The model architecture",
+     "The threshold chosen for the abnormality score",
+     "The radiographer",
+     "The vendor's accuracy claim"
+    ],
+    "vi": [
+     "Kiến trúc của mô hình",
+     "Ngưỡng được chọn cho điểm bất thường",
+     "Kỹ thuật viên chụp phim",
+     "Con số độ chính xác nhà sản xuất công bố"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A low threshold catches more disease and sends more people for testing; a high one saves tests and misses more.",
+    "vi": "Ngưỡng thấp bắt được nhiều ca hơn và gửi nhiều người đi xét nghiệm hơn; ngưỡng cao tiết kiệm xét nghiệm và bỏ sót nhiều hơn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Who does WHO recommend computer-aided detection for?",
+    "vi": "WHO khuyến cáo dùng phát hiện có máy tính hỗ trợ cho đối tượng nào?"
+   },
+   "options": {
+    "en": [
+     "Everyone, including children",
+     "People aged 15 years and over, for screening and triage in specific contexts",
+     "Only people with symptoms",
+     "Only in low-incidence settings"
+    ],
+    "vi": [
+     "Mọi đối tượng, kể cả trẻ em",
+     "Người từ 15 tuổi trở lên, để sàng lọc và phân loại trong những bối cảnh cụ thể",
+     "Chỉ người có triệu chứng",
+     "Chỉ ở nơi tỷ lệ mắc thấp"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It is the most mature artificial intelligence application in tuberculosis, with sensitivity comparable to human readers.",
+    "vi": "Đây là ứng dụng trí tuệ nhân tạo trưởng thành nhất trong bệnh lao, với độ nhạy tương đương người đọc phim."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why do vendor-reported accuracy figures tend to overstate real-world performance?",
+    "vi": "Vì sao các con số độ chính xác do nhà sản xuất công bố thường cao hơn thực tế?"
+   },
+   "options": {
+    "en": [
+     "The software is poorly built",
+     "Curated or enriched datasets contain more radiographically obvious disease and better imaging conditions than a routine screening population",
+     "Radiologists disagree",
+     "The images are too small"
+    ],
+    "vi": [
+     "Vì phần mềm được xây dựng kém",
+     "Vì bộ dữ liệu được tuyển chọn hoặc làm giàu chứa nhiều ca bệnh rõ trên phim và điều kiện chụp tốt hơn so với quần thể sàng lọc thường quy",
+     "Vì các bác sĩ chẩn đoán hình ảnh bất đồng",
+     "Vì ảnh quá nhỏ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Spectrum bias and case-control design are the named problems; independent validation on real-world images is the corrective.",
+    "vi": "Thiên lệch phổ bệnh và thiết kế bệnh chứng là hai vấn đề được nêu tên; thẩm định độc lập trên ảnh thực tế là cách khắc phục."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why must a threshold be recalibrated after a vendor version update?",
+    "vi": "Vì sao phải hiệu chỉnh lại ngưỡng sau khi nhà sản xuất cập nhật phiên bản?"
+   },
+   "options": {
+    "en": [
+     "Regulations require it",
+     "The model has changed, so a threshold calibrated against the old version may no longer mean what it meant",
+     "The images change",
+     "It does not need recalibration"
+    ],
+    "vi": [
+     "Vì quy định bắt buộc",
+     "Vì mô hình đã thay đổi, nên ngưỡng hiệu chỉnh theo phiên bản cũ có thể không còn mang ý nghĩa như trước",
+     "Vì ảnh thay đổi",
+     "Không cần hiệu chỉnh lại"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Post-market surveillance and version control are part of the WHO-derived governance checklist.",
+    "vi": "Giám sát sau khi đưa vào sử dụng và quản lý phiên bản nằm trong bảng kiểm quản trị dựa trên nguyên tắc của WHO."
+   }
+  }
+ ]
 }

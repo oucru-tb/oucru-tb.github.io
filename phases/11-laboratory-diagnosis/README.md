@@ -1,4 +1,4 @@
-# Phase 09: Laboratory diagnosis
+# Phase 11: Laboratory diagnosis
 
 [Tiếng Việt](README.vi.md)
 

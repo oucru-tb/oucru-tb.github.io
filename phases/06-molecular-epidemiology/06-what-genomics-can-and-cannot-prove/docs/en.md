@@ -1,31 +1,84 @@
 # What genomics can and cannot prove
 
-> [One-line idea that sticks]
+> Strong at excluding a link, weak at establishing one, and silent about direction.
 
 **Phase:** 06 Molecular epidemiology and transmission
-**Type:** Learn | Bench | Genome | Case
-**Prerequisites:** [prior lessons]
-**Time:** ~60 minutes
-**Guideline version:** [e.g. WHO consolidated guidelines, Module 4, 2025]
-**Status:** Planned · **Reviewer:** [to be assigned]
+**Type:** Genome
+**Prerequisites:** 06-05
+**Time:** ~50 minutes
+**Status:** Draft
+**Reviewer:** To be assigned
 
 ## The problem
 
+"Whole-genome sequencing proved that patient A infected patient B." That sentence appears in papers, in press releases and occasionally in court. It is almost always stronger than the data allow.
+
+Genomics is very good at excluding links and only moderately good at establishing them. This lesson is about where the line sits.
+
 ## The concept
+
+### What genomics can do well
+
+- **Exclude transmission.** Two isolates 300 SNPs apart were not part of the same recent chain. This is a strong negative, and it is the most reliable thing sequencing provides.
+- **Rank hypotheses.** Given several candidate sources, the genetically closest is the most likely, other things being equal.
+- **Distinguish relapse from reinfection.** Isolates from the same patient at two time points that differ by many SNPs indicate a new infection, not a return of the old one.
+- **Detect laboratory cross-contamination.** An unexpected identical match between isolates processed on the same day is a laboratory event until proved otherwise.
+- **Show that a cluster exists at all**, which is the starting point for an investigation.
+
+### What genomics cannot do
+
+- **Prove direction.** If A and B carry identical isolates, A may have infected B, B may have infected A, or both may have been infected by C.
+- **Exclude an unsampled intermediate.** In a setting where a minority of cases are sequenced, an apparently direct link usually has unsampled people in between.
+- **Date an infection precisely.** The molecular clock is slow and variable, so SNP distances give wide intervals, not dates.
+- **Replace epidemiology.** A genetic link with no plausible contact is a hypothesis in need of an explanation, not a finding.
+
+A comparative review of transmission inference in tuberculous and non-tuberculous mycobacteria makes the methodological point directly: much of the field has relied on what the authors call canonical fact, assumptions carried forward without testing, rather than explicit hypothesis testing, and ecological and evolutionary concepts have not been widely applied to these organisms in their natural habitats ([Guégan 2025](https://doi.org/10.1128/cmr.00228-24)). Read "WGS proved transmission" as a claim that has usually not been tested against alternatives.
+
+### The household assumption, tested
+
+Household contact studies assume that a contact who develops TB was infected by the household index patient. A prospective cohort in Lima, Peru sequenced isolates from index patients and their household contacts and found that **109 of 175 index-contact pairs (62%) were within-household transmission** at a threshold of 12 SNPs or fewer ([Huang 2026](https://doi.org/10.1093/ije/dyag042)). The accompanying systematic review of 22 studies, in settings with TB incidence from 6.7 to 845 per 100,000 person-years, found that settings with incidence at or below 250 per 100,000 consistently reported linkage proportions of 61% or more, while high-burden settings were much more variable.
+
+So roughly four in ten household pairs in that Lima cohort were not linked: those contacts were infected in the community. In lower-burden settings the household assumption holds reasonably well; in high-burden settings its contribution is unclear. Studies that assume household transmission without checking will misclassify outcomes, and that misclassification biases results.
+
+### Relapse against reinfection, and the effect of follow-up
+
+Recurrent TB may be relapse of the original strain or reinfection with a new one. Genotyping separates them, but the answer depends on how long patients are followed. A systematic review and meta-analysis found that with **less than 2 years of follow-up the pooled reinfection proportion was 22%, rising to 34% (95% CI 26 to 42) when follow-up was at least 2 years**, with an adjusted odds ratio of 1.94 ([Zhou 2026](https://doi.org/10.3390/pathogens15111115)). Shorter follow-up was associated with an observed reinfection proportion nearly 12 percentage points lower.
+
+The same review notes that current sequencing-based research is concentrated in Asia (50%, with China alone 36%) and lacks data from the Americas, so the pooled figures carry the geography of the studies that produced them.
 
 ## See it in practice
 
+Two patients in one ward have isolates 0 SNPs apart. The infection control team asks for confirmation that transmission occurred on the ward.
+
+What can be said: the isolates are indistinguishable, which is consistent with a direct epidemiological link, and inconsistent with the two infections being unrelated. What cannot be said: who infected whom, whether it happened on this ward or before admission, or whether a third person was the source. Before anything else, check the dates the two specimens were processed in the laboratory; cross-contamination produces exactly this result and is the one alternative that sequencing itself can help exclude.
+
 ## Take it away
+
+- Genomics excludes transmission strongly and establishes it only weakly.
+- It cannot give direction, cannot exclude unsampled intermediates and cannot date an infection precisely.
+- In a Lima cohort, 62% of index-household contact pairs were genetically linked; in settings with incidence at or below 250 per 100,000 linkage was consistently 61% or more, while high-burden settings varied widely.
+- Pooled reinfection in recurrent TB was 22% with under 2 years of follow-up and 34% with 2 years or more.
+- Sequencing-based transmission research is concentrated in Asia and thin in the Americas, so pooled estimates carry that geography.
 
 ## Check yourself
 
-1. [Easy]
-2. [Medium]
-3. [Hard]
+```quiz
+```
 
 ## Key terms
 
-| Term | What people often say | What it actually means |
-| --- | --- | --- |
+```flashcards
+[
+ {"front": "Unsampled intermediate", "back": "A person in a transmission chain whose isolate was not sequenced. Where sampling is incomplete, an apparently direct link usually has people in between."},
+ {"front": "Relapse against reinfection", "back": "Recurrent TB caused by the original strain or by a new one. Sequencing distinguishes them, and the measured proportion depends on how long patients are followed."},
+ {"front": "Household transmission assumption", "back": "The assumption that a household contact who develops TB was infected by the index patient. It held for 62% of pairs in a Lima cohort."},
+ {"front": "Cross-contamination", "back": "Laboratory transfer of bacteria between specimens, which produces identical isolates with no epidemiological link. Always check processing dates for an unexpected perfect match."},
+ {"front": "Canonical fact", "back": "An assumption carried forward in a field without being tested against alternatives. Transmission inference in mycobacteria has relied on several."}
+]
+```
 
 ## Further reading
+
+- Zhou S et al. Impact of Follow-Up Duration and Geographical Distribution of Whole-Genome Sequencing Studies on Estimates of Exogenous Reinfection in Recurrent Tuberculosis: A Systematic Review and Meta-Analysis. *Pathogens* 2026. [PMID 43093020](https://pubmed.ncbi.nlm.nih.gov/43093020/) · [DOI](https://doi.org/10.3390/pathogens15111115)
+- Guégan J-F et al. Canonical fact versus hypothesis testing to decipher transmission of non-tuberculous and tuberculous mycobacteria: a comparative review. *Clin Microbiol Rev* 2025. [PMID 41051210](https://pubmed.ncbi.nlm.nih.gov/41051210/) · [DOI](https://doi.org/10.1128/cmr.00228-24)
+- Huang CC et al. Quantifying within-household tuberculosis transmission: a systematic review and prospective cohort study. *Int J Epidemiol* 2026. [PMID 41964650](https://pubmed.ncbi.nlm.nih.gov/41964650/) · [DOI](https://doi.org/10.1093/ije/dyag042)
