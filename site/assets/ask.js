@@ -11,10 +11,11 @@
     vi: {
       open: 'Hỏi kho tài liệu', title: 'Hỏi kho tài liệu', close: 'Đóng',
       intro: 'Câu trả lời do Claude Haiku viết, chỉ dựa trên các bài trong kho và có kèm đoạn gốc để đối chiếu. Mỗi câu hỏi được trả lời riêng, không nối tiếp câu trước.',
-      ph: 'Ví dụ: Vì sao cần phối hợp nhiều thuốc khi điều trị lao?',
-      warn: 'Không nhập thông tin người bệnh (họ tên, ngày sinh, số hồ sơ, kết quả xét nghiệm của một người cụ thể). Câu hỏi được gửi tới dịch vụ Claude ở ngoài đơn vị.',
+      safe: 'Không nhập họ tên, ngày sinh, số hồ sơ hay kết quả xét nghiệm của một người cụ thể. Câu hỏi được gửi tới dịch vụ Claude ở ngoài đơn vị.',
+      ph: 'Nhập câu hỏi về bệnh lao…',
+      warn: 'Không nhập thông tin người bệnh. Câu hỏi được gửi ra ngoài đơn vị.',
       send: 'Gửi câu hỏi', wait: 'Đang tìm trong kho và viết câu trả lời…',
-      codeLbl: 'Mã truy cập', codeHelp: 'Nhập mã do người quản lý kho tài liệu cung cấp. Mã được lưu trên thiết bị này.', codeBtn: 'Lưu mã', codeChange: 'Đổi mã truy cập',
+      codeLbl: 'Mã truy cập', codeHelp: 'Nhập mã do người quản lý kho tài liệu cung cấp. Mã được lưu trên thiết bị này.', codeBtn: 'Lưu mã', codeChange: 'Đổi mã',
       quotes: 'Đoạn gốc trong kho', related: 'Bài có thể liên quan', openR: 'Mở bài đọc', draft: 'Bản nháp, chờ duyệt',
       foot: 'Công cụ có thể sai. Hãy đối chiếu với đoạn gốc và hướng dẫn hiện hành trước khi sử dụng.',
       not_found: 'Không tìm thấy câu trả lời trong kho tài liệu.',
@@ -34,10 +35,11 @@
     en: {
       open: 'Ask the library', title: 'Ask the library', close: 'Close',
       intro: 'Answers are written by Claude Haiku from the readings in this library only, with the original passages shown for checking. Each question is answered on its own and does not follow from the one before.',
-      ph: 'For example: Why does TB treatment combine several drugs?',
-      warn: 'Do not enter patient information (name, date of birth, record number, or one person\'s test results). The question is sent to the Claude service, outside your institution.',
+      safe: 'Do not enter the name, date of birth, record number or test results of any one person. The question is sent to the Claude service, outside your institution.',
+      ph: 'Type a question about TB…',
+      warn: 'No patient information. Questions are sent outside your institution.',
       send: 'Send question', wait: 'Searching the library and writing an answer…',
-      codeLbl: 'Access code', codeHelp: 'Enter the code given to you by the person who runs this library. It is stored on this device.', codeBtn: 'Save code', codeChange: 'Change access code',
+      codeLbl: 'Access code', codeHelp: 'Enter the code given to you by the person who runs this library. It is stored on this device.', codeBtn: 'Save code', codeChange: 'Change code',
       quotes: 'Original passages', related: 'Readings that may be related', openR: 'Open the reading', draft: 'Draft, awaiting review',
       foot: 'This tool can be wrong. Check the original passage and current guidelines before use.',
       not_found: 'No answer to this was found in the library.',
@@ -70,11 +72,11 @@
   var fab = el('button', 'ask-fab'); fab.type = 'button'; fab.setAttribute('aria-haspopup', 'dialog');
   var box = el('section', 'ask-box'); box.hidden = true; box.setAttribute('role', 'dialog');
   document.body.appendChild(fab); document.body.appendChild(box);
-  var log, form, busy = false, draft = '', nAns = 0;
+  var log, form, intro, scroll, busy = false, draft = '', nAns = 0;
 
   function show(on) {
     box.hidden = !on; fab.hidden = on;
-    if (on) { var f = box.querySelector('textarea, input'); if (f) f.focus(); } else fab.focus();
+    if (on) { var f = form.querySelector('textarea, input'); if (f) { if (f.id === 'ask-q') grow(f); f.focus(); } } else fab.focus();
   }
 
   /* The frame is redrawn on a language change; the answers so far are kept. */
@@ -83,9 +85,15 @@
     fab.textContent = L.open; box.setAttribute('aria-label', L.title);
     box.textContent = '';
     var head = el('header', 'ask-head'); head.appendChild(el('h2', '', L.title));
+    var ch = el('button', 'ask-link', L.codeChange); ch.type = 'button'; ch.hidden = !get();
+    ch.onclick = function () { if (form.querySelector('#ask-code')) questionForm(t()); else codeForm(t()); form.querySelector('textarea, input').focus(); };
+    head.appendChild(ch);
     var x = el('button', 'ask-x', '×'); x.type = 'button'; x.setAttribute('aria-label', L.close); x.onclick = function () { show(false); };
     head.appendChild(x); box.appendChild(head);
-    var scroll = el('div', 'ask-scroll'); scroll.appendChild(el('p', 'ask-intro', L.intro));
+    /* The introduction gives way to the answers once a question is asked. */
+    scroll = el('div', 'ask-scroll'); intro = el('div', 'ask-intro');
+    intro.appendChild(el('p', '', L.intro)); intro.appendChild(el('p', 'ask-safe', L.safe));
+    intro.hidden = !!(old && old.childNodes.length); scroll.appendChild(intro);
     log = old || el('div', 'ask-log'); log.setAttribute('aria-live', 'polite'); scroll.appendChild(log); box.appendChild(scroll);
     form = el('form', 'ask-form'); box.appendChild(form);
     if (get()) questionForm(L); else codeForm(L);
@@ -97,39 +105,44 @@
     var b = el('button', 'btn small primary', L.codeBtn); b.type = 'submit';
     if (msg) form.appendChild(el('p', 'ask-err', msg));
     form.appendChild(lb); form.appendChild(i); form.appendChild(el('p', 'ask-warn-soft', L.codeHelp)); form.appendChild(b);
-    form.onsubmit = function (e) { e.preventDefault(); var v = i.value.trim(); if (!v) return; set(v); questionForm(t()); form.querySelector('textarea').focus(); };
+    form.onsubmit = function (e) { e.preventDefault(); var v = i.value.trim(); if (!v) return; set(v); box.querySelector('.ask-link').hidden = false; questionForm(t()); form.querySelector('textarea').focus(); };
   }
 
   function questionForm(L) {
     form.textContent = '';
-    var ta = el('textarea'); ta.id = 'ask-q'; ta.rows = 3; ta.maxLength = MAX; ta.placeholder = L.ph; ta.value = draft; ta.setAttribute('aria-label', L.title); ta.setAttribute('aria-describedby', 'ask-warn');
+    var ta = el('textarea'); ta.id = 'ask-q'; ta.rows = 1; ta.maxLength = MAX; ta.placeholder = L.ph; ta.value = draft; ta.setAttribute('aria-label', L.title); ta.setAttribute('aria-describedby', 'ask-warn');
     var w = el('p', 'ask-warn', L.warn); w.id = 'ask-warn';
-    var row = el('div', 'ask-row'), ch = el('button', 'ask-link', L.codeChange), b = el('button', 'btn small primary', L.send);
-    ch.type = 'button'; b.type = 'submit'; b.disabled = busy;
-    ch.onclick = function () { codeForm(t()); form.querySelector('input').focus(); };
-    row.appendChild(ch); row.appendChild(b);
-    form.appendChild(w); form.appendChild(ta); form.appendChild(row);
-    ta.oninput = function () { draft = ta.value; };
+    var row = el('div', 'ask-row'), b = el('button', 'ask-send');
+    b.type = 'submit'; b.disabled = busy; b.title = L.send; b.setAttribute('aria-label', L.send);
+    b.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
+    row.appendChild(ta); row.appendChild(b); form.appendChild(row); form.appendChild(w);
+    ta.oninput = function () { draft = ta.value; grow(ta); };
+    grow(ta);
     ta.onkeydown = function (e) { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); form.requestSubmit(); } };
     form.onsubmit = function (e) { e.preventDefault(); ask(ta.value.replace(/\s+/g, ' ').trim()); };
   }
 
+  /* One line at rest, up to about five while typing. */
+  function grow(ta) { ta.style.height = 'auto'; if (ta.scrollHeight) ta.style.height = Math.min(ta.scrollHeight + 2, 130) + 'px'; }
+
+  function toTop(item) { scroll.scrollTop += item.getBoundingClientRect().top - scroll.getBoundingClientRect().top - 12; }
+
   function ask(q) {
     if (busy || q.length < 3) return;
     var L = t(), item = el('article', 'ask-item'), out = el('div', 'ask-out');
-    item.appendChild(el('p', 'ask-q', q)); item.appendChild(out); log.appendChild(item);
+    item.appendChild(el('p', 'ask-q', q)); item.appendChild(out); log.appendChild(item); intro.hidden = true;
     if (/\d(?:[ .-]?\d){8,}/.test(q)) return note(out, L.e.personal, true);
     var ids = LIB.pick(q, 5, 1);
     if (!ids.length) return note(out, L.none);
     busy = true; draft = ''; questionForm(L); note(out, L.wait); out.firstChild.classList.add('ask-wait');
-    item.scrollIntoView({ block: 'start' });
+    toTop(item);
     fetch(URL_ + '/ask', { method: 'POST', headers: { 'content-type': 'application/json', 'x-access-code': encodeURIComponent(get()) }, body: JSON.stringify({ question: q, ids: ids, lang: LIB.lang() }) })
       .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
       .then(function (r) { if (r.ok) answer(out, r.d); else failed(out, r.d.error, q); }, function () { failed(out, 'network', q); })
       .then(function () {
         busy = false;
-        var b = form.querySelector('.ask-row .btn'); if (b) b.disabled = false;
-        item.scrollIntoView({ block: 'start' });
+        var b = form.querySelector('.ask-send'); if (b) b.disabled = false;
+        toTop(item);
       });
   }
 
@@ -138,13 +151,15 @@
   function failed(out, code, q) {
     var L = t(), msg = L.e.hasOwnProperty(code) && code !== 'other' ? L.e[code] : L.e.other + code;
     note(out, msg, true); draft = draft || q;
-    if (code === 'code') { set(''); codeForm(L, msg); } else { var ta = form.querySelector('textarea'); if (ta) ta.value = draft; }
+    if (code === 'code') { set(''); codeForm(L, msg); } else { var ta = form.querySelector('textarea'); if (ta) { ta.value = draft; grow(ta); } }
   }
 
   /* Model text is only ever added as text nodes. Handles paragraphs, short
      lists, bold and the ⟦n⟧ marks that point at a passage. */
   function rich(parent, text, aid) {
     var list = null;
+    /* A table row that the model copied as it stands. */
+    text = text.replace(/ *\| */g, '; ');
     text.split(/\n+/).forEach(function (ln) {
       if (!ln.trim()) return;
       var m = /^\s*(?:[-*•]|\d+[.)])\s+(.*)$/.exec(ln), host;
@@ -166,17 +181,30 @@
     });
   }
 
+  /* A table row is shown as heading and value pairs, word for word. */
+  function passage(bq, q) {
+    var h = (q.head || '').split(' | '), c = q.text.split(' | ');
+    if (q.head && h.length === c.length) {
+      var dl = el('dl');
+      c.forEach(function (v, i) { if (v) { dl.appendChild(el('dt', '', h[i] || '')); dl.appendChild(el('dd', '', v)); } });
+      bq.appendChild(dl);
+    } else {
+      if (q.head) bq.appendChild(el('span', 'ask-th', h.join(' · ')));
+      bq.appendChild(document.createTextNode(c.join(' · ')));
+    }
+  }
+
   function answer(out, d) {
     var L = t(), aid = 'ask-a' + (++nAns);
     out.textContent = '';
     if (d.status === 'ok') { rich(out, d.answer, aid); if (d.truncated) out.appendChild(el('p', 'ask-note', L.truncated)); }
     else out.appendChild(el('p', 'ask-note', L[d.status] || L.not_found));
     if (d.quotes) {
-      var det = el('details', 'ask-quotes'); det.open = d.status === 'dose' || d.quotes.length < 3;
+      var det = el('details', 'ask-quotes'); det.open = d.status === 'dose';
       det.appendChild(el('summary', '', L.quotes + ' (' + d.quotes.length + ')'));
       d.quotes.forEach(function (q) {
         var f = el('figure', 'ask-quote'); f.id = aid + '-' + q.n; f.tabIndex = -1;
-        var bq = el('blockquote'); if (q.head) bq.appendChild(el('span', 'ask-th', q.head)); bq.appendChild(document.createTextNode(q.text)); f.appendChild(bq);
+        var bq = el('blockquote'); passage(bq, q); f.appendChild(bq);
         var c = el('figcaption', '', '[' + q.n + '] '), a = el('a', '', q.title); a.href = href(q.id); a.title = L.openR; c.appendChild(a);
         if (q.section) c.appendChild(document.createTextNode(' · ' + q.section));
         if (q.status !== 'reviewed') c.appendChild(document.createTextNode(' · ' + L.draft));
