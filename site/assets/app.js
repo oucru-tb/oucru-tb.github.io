@@ -690,7 +690,7 @@
     ['hoc may', 'machine learning', 'tri tue nhan tao', 'deep learning'],
     ['dau an sinh hoc', 'biomarker', 'chi dau', 'phien ma', 'rna signature', 'transcriptomic'],
     ['phac do', 'regimen', 'bpalm', 'hrze', 'dieu tri'],
-    ['tuan thu', 'adherence', 'dot', 'vot', 'bo tri dieu tri'],
+    ['tuan thu', 'adherence', 'directly observed', 'vot', 'bo tri dieu tri'],
     ['tac dung phu', 'adverse event', 'doc tinh', 'toxicity', 'doc gan', 'hepatotoxicity'],
     ['tai phat', 'relapse', 'that bai dieu tri', 'treatment failure', 'tai nhiem'],
     ['ket cuc', 'outcome', 'tu vong', 'mortality'],
@@ -728,6 +728,56 @@
     return out;
   }
 
+  /* Abbreviations and other names (search-terms.js). A whole group stands for
+     one idea, so "TBM" finds what "lao màng não" finds. Letters keep their
+     Vietnamese marks here: DOT must not match "đột", nor LAM "làm". */
+  function words(s) {
+    s = String(s || '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ');
+    s = s.replace(/uỷ/g, 'ủy').replace(/oá/g, 'óa').replace(/oà/g, 'òa').replace(/oả/g, 'ỏa');
+    return ' ' + s.trim() + ' ';
+  }
+  var ALIAS = (window.TB_ALIASES || []).map(function (g) { return { names: g.map(words), hits: {} }; });
+  var ALIAS_KEYS = [];
+  ALIAS.forEach(function (g) { g.names.forEach(function (n) { ALIAS_KEYS.push({ g: g, full: n, bare: ' ' + norm(n).trim() + ' ' }); }); });
+  ALIAS_KEYS.sort(function (a, b) { return b.full.length - a.full.length; });
+  /* Typed without marks, these are also common Vietnamese words (đợt, làm, vọt). */
+  var UNSURE = { dot: 1, lam: 1, vot: 1 };
+
+  /* The groups named in a query, longest name first, and the query without them. */
+  function findAliases(raw) {
+    var q = words(raw), marked = norm(q) !== q.normalize('NFD'), found = [];
+    ALIAS_KEYS.forEach(function (k) {
+      var n = marked ? k.full : k.bare, w = n.trim();
+      if (q.indexOf(n) < 0) return;
+      if (UNSURE[w] && !marked && q !== n && !new RegExp('\\b' + w.toUpperCase() + '\\b').test(raw)) return;
+      if (found.indexOf(k.g) < 0) found.push(k.g);
+      q = q.split(n).join(' | ');
+    });
+    return { groups: found, rest: q.replace(/\|/g, ' ') };
+  }
+
+  function countIn(text, names) {
+    var n = 0;
+    names.forEach(function (w) { for (var p = text.indexOf(w); p > -1; p = text.indexOf(w, p + w.length - 1)) n++; });
+    return n;
+  }
+
+  /* How much one text is about one group: in the title, in a heading, in the body. */
+  function aliasWeight(g, d) {
+    var id = d.l.id;
+    if (g.hits[id] === undefined) {
+      var n = countIn(d.text, g.names);
+      g.hits[id] = (countIn(d.head, g.names) ? 12 : 0) + (countIn(d.subs, g.names) ? 1 : 0) + (n ? 1 + 1.5 * Math.log(n) : 0);
+    }
+    return g.hits[id];
+  }
+
+  /* What aliasWeight reads. The reading list is left out: author initials look like abbreviations. */
+  function aliasText(l, bodies) {
+    var body = bodies.map(function (b) { return String(b || '').replace(/\n## (Đọc thêm|Further reading|Nguồn tham khảo|References|Tài liệu tham khảo)[\s\S]*$/, '').replace(/https?:\/\/[^\s)"]+/g, ' '); }).join('\n');
+    return { head: words(l.title.en) + '|' + words(l.title.vi), subs: words((body.match(/^#{2,4} .+$/gm) || []).join(' | ')), text: words(body) };
+  }
+
   /* The index is built from data.js, which the page already holds, so the
      search costs no extra download. It is built once, after the first paint. */
   var IDX = null;
@@ -748,7 +798,8 @@
       add(l.phase.title.en + ' ' + l.phase.title.vi, 2);
       add((body.match(/^#{1,4} .+$/gm) || []).join(' '), 3, true);
       add(body, 1, true);
-      docs.push({ l: l, w: w });
+      var at = aliasText(l, [l.md.en, l.md.vi]);
+      docs.push({ l: l, w: w, head: at.head, subs: at.subs, text: at.text });
       for (var k in w) df[k] = (df[k] || 0) + 1;
     });
     IDX = { docs: docs, df: df, n: docs.length, terms: Object.keys(df) };
@@ -778,15 +829,20 @@
   /* Score a set of indexed texts against a query, best first. */
   function rank(raw, docs) {
     var qn = norm(String(raw).trim());
-    var qt = toks(raw), seen = {}, query = [];
+    var al = findAliases(raw), qt = toks(al.rest), units = qt.length + al.groups.length, seen = {}, query = [];
+    al.groups.forEach(function (g) {
+      if (g.idf === undefined) g.idf = Math.log(1 + IDX.n / (1 + IDX.docs.filter(function (d) { return aliasWeight(g, d) > 0; }).length));
+    });
     qt.forEach(function (w) { if (!seen[w]) { seen[w] = 1; query.push({ t: w, b: 1 }); } });
     /* A word pulled in by a synonym group only counts when it is specific:
        a word that already sits in half the readings adds nothing. */
-    expand(qn, qt).forEach(function (w) {
+    var known = qt.slice();
+    al.groups.forEach(function (g) { g.names.forEach(function (n) { n = norm(n).trim(); if (n.indexOf(' ') < 0) known.push(n); }); });
+    expand(qn, known).forEach(function (w) {
       if (seen[w] || (IDX.df[w] || 0) > IDX.n * 0.35) return;
       seen[w] = 1; query.push({ t: w, b: 0.7 });
     });
-    if (!query.length) return [];
+    if (!query.length && !al.groups.length) return [];
     /* A word nobody wrote exactly: stand in for it with the words that start
        the same way, so "khang" also finds "khangsinh" and "rifamp" finds
        "rifampicin". The dictionary is scanned once, not once per reading. */
@@ -812,9 +868,13 @@
           if (q.b === 1) hits++;
         }
       }
+      al.groups.forEach(function (g) {
+        var w = aliasWeight(g, d);
+        if (w) { s += w * g.idf * 1.5; hits++; }
+      });
       if (s > 0) {
-        if (qt.length > 1 && hits === qt.length) s *= 2.2;
-        else if (qt.length > 2 && hits >= qt.length - 1) s *= 1.4;
+        if (units > 1 && hits === units) s *= 2.2;
+        else if (units > 2 && hits >= units - 1) s *= 1.4;
         var ti = norm(d.l.title.en) + ' | ' + norm(d.l.title.vi);
         if (ti === qn || ti.indexOf(' | ' + qn) === ti.length - qn.length - 3 || ti.indexOf(qn + ' | ') === 0) s *= 4;
         else if (ti.indexOf(qn) > -1) s *= 2.5;
@@ -834,7 +894,8 @@
       var pg = D.pages[k], w = {}, h1 = function (s) { return ((s || '').match(/^# (.+)$/m) || ['', k])[1]; };
       toks((pg.en || '') + '\n' + (pg.vi || '')).forEach(function (x) { w[x] = 1; });
       toks(h1(pg.en) + ' ' + h1(pg.vi)).forEach(function (x) { w[x] = 9; });
-      return { l: { id: 'page-' + k, title: { en: h1(pg.en), vi: h1(pg.vi) } }, w: w };
+      var l = { id: 'page-' + k, title: { en: h1(pg.en), vi: h1(pg.vi) } }, at = aliasText(l, [pg.en, pg.vi]);
+      return { l: l, w: w, head: at.head, subs: at.subs, text: at.text };
     });
     return PAGE_IDX;
   }
@@ -847,8 +908,16 @@
     }
   };
 
-  function snippet(l, qt) {
+  function snippet(l, qt, names) {
     var body = String(L(l.md) || '').replace(/```[\s\S]*?```/g, ' '), nb = norm(body);
+    /* An abbreviation may appear in the reading only under its full name. */
+    var lower = body.toLowerCase(), at = -1, first = '';
+    (names || []).forEach(function (n) {
+      n = n.trim();
+      var p = n.length > 3 ? lower.indexOf(n) : -1;
+      if (p > -1 && (at < 0 || p < at)) { at = p; first = n; }
+    });
+    if (first) qt = [norm(first)].concat(qt);
     for (var i = 0; i < qt.length; i++) {
       var p = nb.indexOf(qt[i]);
       if (p < 0) continue;
@@ -860,11 +929,12 @@
   }
 
   function runSearch() {
-    var raw = sIn.value.trim(), res = searchLessons(raw), qt = toks(raw);
+    var raw = sIn.value.trim(), res = searchLessons(raw), al = findAliases(raw), qt = toks(al.rest), names = [];
+    al.groups.forEach(function (g) { names = names.concat(g.names); });
     sel = 0;
     if (!res.length) { sRes.innerHTML = '<li class="no-hit">' + esc(lang === 'vi' ? 'Không tìm thấy bài nào.' : 'Nothing found.') + '</li>'; return; }
     sRes.innerHTML = res.slice(0, 30).map(function (l, i) {
-      var sn = raw ? snippet(l, qt) : '';
+      var sn = raw ? snippet(l, qt, names) : '';
       return '<li><a href="#/lesson/' + l.id + '"' + (i === 0 ? ' class="sel"' : '') + '><small>' + l.id + ' · ' + esc(L(l.phase.title)) + '</small>' + esc(L(l.title)) +
         (sn ? '<em class="snip">' + esc(sn) + '</em>' : '') + '</a></li>';
     }).join('');
