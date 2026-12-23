@@ -29,8 +29,14 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
+      # A re-run reuses the same workflow run, so a fixed artifact name would
+      # leave two artifacts called "github-pages" and deploy-pages would fail.
+      # Naming the artifact after the attempt keeps each attempt separate.
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
