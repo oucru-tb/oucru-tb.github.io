@@ -23,6 +23,10 @@ Một người đàn ông nhiễm HIV và mắc lao bắt đầu điều trị k
 
 Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên nhiều loại bệnh tìm thấy IRIS lao ở khoảng 15% số người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus, với tỷ lệ tử vong trong nhóm IRIS ở mức vài phần trăm, nhưng cao hơn nhiều khi có tổn thương thần kinh trung ương.
 
+```media
+{"items": [{"kind": "image", "src": "media/paradoxical-iris-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393886/", "title": "Cắt lớp vi tính trước (a) và sau 28 ngày điều trị kháng virus (b) ở một người bệnh có hội chứng viêm phục hồi miễn dịch thể nghịch lý", "note": "Người bệnh được chẩn đoán lao hạch cùng lúc với nhiễm HIV và bắt đầu điều trị kháng virus sau 14 ngày điều trị lao. Trước đó phổi không có bất thường rõ. Sau 28 ngày, hạch to hơn và phổi có thâm nhiễm dạng kê.", "credit": "Xue M et al., BMC Infect Dis 2020;20:554, Figure 2. CC BY 4.0.", "w": 787, "h": 394}]}
+```
+
 ### Ai có nguy cơ
 
 - **CD4 thấp** tại thời điểm bắt đầu điều trị kháng virus, nhất là dưới 50 tế bào/µL.

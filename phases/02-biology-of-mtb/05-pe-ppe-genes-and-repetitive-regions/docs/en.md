@@ -51,6 +51,10 @@ So the field is holding two facts at once: the part of the genome that routine p
 
 *Source: Zhang Z et al. The PE/PPE family proteins of Mycobacterium tuberculosis: evolution, function, and prospects. 2025. [PMID 40599786](https://pubmed.ncbi.nlm.nih.gov/40599786/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/repeats-pangenome.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/", "title": "Repetitive sequence distorts reconstruction of the M. tuberculosis pangenome", "note": "Without repeats (top), clustering identifies homologous genes correctly. With repeats such as PE/PPE and IS6110 (bottom), homologous genes are split by mistake, so the accessory genome looks larger than it is.", "credit": "Negrete-Paz AM et al., Front Microbiol 2025;16:1695567, Figure 1. CC BY 4.0.", "w": 1400, "h": 1318}]}
+```
+
 ## See it in practice
 
 - **Routine resistance calling is unaffected.** No first-line or second-line resistance determinant sits in a PE/PPE gene, so masking them does not hurt a TB-Profiler report.

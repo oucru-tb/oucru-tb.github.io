@@ -48,6 +48,10 @@ For this lesson, that is the honest reading of the targets: they are not failing
 
 *Source: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/gbd-change-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187709/", "title": "Change in TB incidence rate (A) and deaths (B) from 2015 to 2020, by country", "note": "The 2020 milestones were a 20% fall in incidence rate and a 35% fall in deaths. The maps show how unevenly countries progressed, which a global average cannot show.", "credit": "GBD 2021 Tuberculosis Collaborators, Lancet Infect Dis 2024;24:698-725, Figure 2. CC BY 4.0.", "w": 725, "h": 816}]}
+```
+
 ### Where patients are lost, step by step
 
 The Lancet Seminar frames TB care as a cascade, and each step has its own failure modes ([Trajman 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). The numbers below are from the Seminar's own reporting year, so read them alongside the current WHO figures given earlier in this lesson rather than mixing the two.

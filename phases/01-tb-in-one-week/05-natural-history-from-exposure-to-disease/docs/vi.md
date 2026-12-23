@@ -34,6 +34,10 @@ Một số con số tham khảo, đều là ước tính:
 
 Nguy cơ tiến triển thành bệnh cao hơn nhiều ở trẻ nhỏ, người nhiễm HIV, người suy dinh dưỡng, người mắc đái tháo đường hoặc bụi phổi silic, và người đang dùng thuốc ức chế miễn dịch.
 
+```media
+{"items": [{"kind": "image", "src": "media/tb-spectrum-states.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619501/", "title": "Phổ của bệnh lao, từ phơi nhiễm đến lao có triệu chứng", "note": "Hình đối chiếu từng trạng thái với kết quả nuôi cấy, chẩn đoán hình ảnh, TST hoặc IGRA và triệu chứng. Đa số người phơi nhiễm kiểm soát được vi khuẩn; khoảng 5 đến 10% tiến triển thành bệnh. Ranh giới giữa các trạng thái là quy ước, không phải các mốc sinh học rõ ràng.", "credit": "Saraiva M et al., Nat Immunol 2026;27:1104-1118, Figure 1. CC BY 4.0.", "w": 1400, "h": 1062}]}
+```
+
 ### Điều gì duy trì vòng lây truyền, nhìn từ phía vi khuẩn
 
 Một bài tổng quan năm 2025 tổng kết những hiểu biết tích lũy kể từ khi bộ gen *M. tuberculosis* đầu tiên được công bố năm 1998 đã mô tả diễn tiến tự nhiên của bệnh như một **vòng gồm lây truyền, nhiễm và bệnh** trên một vật chủ bắt buộc là người, rồi đặt câu hỏi vi khuẩn làm gì để duy trì vòng đó.

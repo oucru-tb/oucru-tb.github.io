@@ -43,6 +43,10 @@ Một người bệnh viêm khớp dạng thấp bắt đầu dùng thuốc khá
 
 *Nguồn: Maseeme M và cộng sự. Context-specific roles for IL-17 in tuberculosis. 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/il17-dual-role.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13098958/", "title": "Hai mặt của interleukin-17: bảo vệ ở giai đoạn sớm (xanh, trái) và gây tổn thương mô khi bệnh đã hoạt động (đỏ, phải)", "note": "Ở giai đoạn sớm, interleukin-17 giúp huy động tế bào miễn dịch đến nơi nhiễm. Khi bệnh đã hình thành, bạch cầu trung tính được huy động kéo dài góp phần làm tăng men phá hủy chất nền và tổn thương mô.", "credit": "Maseeme M et al., PLoS Pathog 2026;22:e1014054, Figure 1. CC BY 4.0.", "w": 1337, "h": 1500}]}
+```
+
 ### Bệnh lao như một bệnh lý interferon không điển hình
 
 Các bệnh lý interferon điển hình là nhóm bệnh tự viêm do interferon type I gây ra. Hiện đã đủ bằng chứng để trình bày cách hiểu tương tự với bệnh lao như một khung lý thuyết ([Vance 2025](https://doi.org/10.1016/j.coi.2024.102508)).

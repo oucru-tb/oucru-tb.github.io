@@ -29,6 +29,10 @@ Nhân viên mới thường xem điều trị bệnh lao là một bộ quy đ�
 
 Ngày **24/3/1882**, Robert Koch công bố phát hiện trực khuẩn lao. Ngày này được kỷ niệm hằng năm là Ngày Thế giới phòng chống lao.
 
+```media
+{"items": [{"kind": "image", "src": "media/drug-timeline.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8154215/", "title": "Các mốc phát hiện thuốc lao (phía trên) và các mốc xuất hiện kháng thuốc (phía dưới)", "note": "Phần lớn thuốc lao ra đời trong giai đoạn từ thập niên 1940 đến đầu thập niên 1960, sau đó là một khoảng trống kéo dài nhiều thập niên. Năm ghi trong hình là năm công bố hoặc năm phê duyệt, nên có thể khác vài năm so với thời điểm thuốc được dùng rộng rãi.", "credit": "Singh V et al., Acc Chem Res 2021;54:2361-2376, Figure 1. CC BY 4.0.", "w": 697, "h": 220}]}
+```
+
 ### Vì sao phác đồ điều trị vẫn chưa ngắn lại được bao nhiêu
 
 Một bài tổng quan năm 2026 về quá trình phát triển điều trị lao mô tả lịch sử này như một nghịch lý. Hóa trị liệu lao từng là thành tựu lớn của y học hiện đại. Tuy nhiên, **phác đồ hàng một hiện nay về cơ bản không khác phác đồ được đưa vào sử dụng cách đây hơn năm mươi năm**, và vẫn cần tối thiểu sáu tháng điều trị phối hợp nhiều thuốc để đạt khỏi bệnh bền vững. Các thuốc mới có hiệu lực trên lao kháng thuốc đang xuất hiện, nhưng **việc đưa chúng vào những phác đồ ngắn hơn và hiệu quả hơn vẫn rất khó khăn**.

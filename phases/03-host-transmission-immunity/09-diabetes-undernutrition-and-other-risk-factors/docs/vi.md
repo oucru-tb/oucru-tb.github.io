@@ -36,6 +36,10 @@ Thử nghiệm RATIONS sau đó kiểm tra xem mối liên hệ này có phải 
 
 Đó là một trong những kết quả quan trọng nhất của lĩnh vực lao trong thập kỷ qua, và nó nói về cái ăn chứ không phải thuốc.
 
+```media
+{"items": [{"kind": "image", "src": "media/risk-attributable.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11218967/", "title": "Số ca lao trên toàn cầu quy cho năm yếu tố nguy cơ, năm 2022", "note": "Thiếu dinh dưỡng đứng đầu với khoảng 2,2 triệu ca, tiếp theo là nhiễm HIV, rối loạn sử dụng rượu, hút thuốc lá và đái tháo đường. Số ca quy cho một yếu tố phụ thuộc cả vào nguy cơ tương đối lẫn mức độ phổ biến của yếu tố đó. Thanh ngang là khoảng bất định của ước tính.", "credit": "Matteelli A et al., PLOS Glob Public Health 2024;4:e0003306, Figure 2. CC BY 4.0.", "w": 1400, "h": 491}]}
+```
+
 ### 3. Tổn thương phổi và phơi nhiễm
 
 Hút thuốc, ô nhiễm không khí trong nhà do đun nấu bằng nhiên liệu sinh khối, bụi silic và rượu đều làm tăng nguy cơ, qua cơ chế tổn thương thanh thải nhầy-lông chuyển, suy giảm chức năng đại thực bào, và riêng với rượu còn qua con đường xã hội và tuân thủ điều trị.

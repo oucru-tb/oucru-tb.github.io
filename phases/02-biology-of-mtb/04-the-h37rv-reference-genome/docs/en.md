@@ -37,6 +37,10 @@ snp-distance
 
 This last point matters at the bench. A deletion in a clinical strain shows up as a region with no coverage. An insertion that H37Rv does not have shows up as nothing at all, unless the pipeline assembles unmapped reads.
 
+```media
+{"items": [{"kind": "image", "src": "media/h37rv-new-reference.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673877/", "title": "Ten regions that differ between the H37Rv reference and a new assembly of the same strain", "note": "The authors resequenced H37Rv with long reads and found ten regions that differ from the reference in use. Even a reference genome can be missing sequence.", "credit": "Chitale P et al., Nat Commun 2022;13:7068, Figure 2. CC BY 4.0.", "w": 742, "h": 1020}]}
+```
+
 ### Beyond one reference: the pangenome
 
 If H37Rv is one genome, the **pangenome** is the whole gene repertoire of every sequenced strain of the species. A 2025 review sets out what is known and, just as usefully, what is still argued about.

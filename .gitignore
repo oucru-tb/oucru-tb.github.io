@@ -3,3 +3,8 @@ Thumbs.db
 __pycache__/
 *.pyc
 .vscode/
+site/assets/ask/
+node_modules/
+.wrangler/
+.dev.vars
+chatbot/eval/ket-qua.json

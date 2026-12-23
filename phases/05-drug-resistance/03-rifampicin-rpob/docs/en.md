@@ -42,6 +42,26 @@ The review by Soidah and colleagues makes the general point: hotspot-based detec
 
 Synonymous changes within the RRDR do not cause resistance; some molecular assays nonetheless flag them, because they disturb probe binding. A report that names the nucleotide change allows this to be resolved; a report that says only "rifampicin resistance detected" does not ([Roshdi Maleki 2025](https://doi.org/10.2147/IDR.S542287)).
 
+### Rifampicin resistance disrupts the rhythm of transcription, and NusG helps repair it
+
+Why does S450L weaken the bacterium? The mutant RNA polymerase **pauses and terminates transcription too often**. In *M. tuberculosis* the factor NusG promotes pausing, which makes the problem worse. In a genome-wide CRISPRi gene-silencing screen, rifampicin-resistant bacteria proved unusually dependent on NusG. In clinical isolates, mutations at the interface between NusG and RNA polymerase are under positive selection; they reduce pausing and restore growth ([Eckartt 2024](https://doi.org/10.1038/s41586-024-07206-5)).
+
+Compensatory mutations are therefore not limited to *rpoA* and *rpoC*. A pipeline that checks only those two genes will miss NusG. Reading 05-12 continues the story of compensation.
+
+### Rifampicin tolerance in strains that are still susceptible
+
+A group in Ho Chi Minh City measured how long rifampicin takes to kill 90% of a bacterial population, in 119 isoniazid-susceptible and 84 isoniazid-resistant isolates. Isoniazid resistance was associated with greater rifampicin tolerance: the odds ratio was 2.68 for medium versus low tolerance and 4.42 for high versus low ([Vijay 2024](https://doi.org/10.7554/elife.93243)).
+
+All these isolates would be reported as rifampicin-susceptible. The study suggests that isoniazid-resistant TB deserves closer attention for emerging rifampicin resistance. It does not show that measuring tolerance improves outcomes.
+
+### Susceptibility also comes in degrees
+
+In a study of pretreatment isolates, patients who later relapsed had a mean rifampicin minimum inhibitory concentration of 0.0695 µg/ml, against 0.0453 µg/ml in those who were cured. Both values are far below the standard resistance breakpoint of 1.0 µg/ml used in the study ([Colangeli 2018](https://doi.org/10.1056/nejmoa1715849)). "Susceptible" is therefore a range, not a uniform state.
+
+### When immunity is weak, unfit mutants can survive
+
+A 2026 systematic review of 21 studies found that low-fitness *rpoB* mutations other than S450L were more common in advanced HIV infection, especially at codons 430, 435, 441 and 445. The authors propose that weakened immunity relaxes the selection against these strains ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). This is a hypothesis explaining an association. In practice, borderline mutations deserve a closer search in people with HIV.
+
 ## See it in practice
 
 A rapid test reports rifampicin resistance with "probe E missing"; the laboratory sequences the gene and finds a synonymous change at codon 441.
@@ -57,6 +77,8 @@ The mirror case is worse: a true I491F strain reported as susceptible by Xpert, 
 - Rifampicin resistance stands in for multidrug resistance programmatically because the two almost always travel together, not because of anything in the gene.
 - Disputed mutations cover two distinct problems: borderline minimum inhibitory concentrations missed by phenotypic testing, and mutations such as I491F that lie outside the window hotspot assays examine.
 - A report that names the nucleotide change resolves ambiguities that "resistance detected" cannot.
+- S450L makes RNA polymerase pause too often; mutations in *nusG*, not only in *rpoA* and *rpoC*, can compensate.
+- Rifampicin-susceptible strains still differ in tolerance and in minimum inhibitory concentration, and the latter is associated with relapse.
 
 ## Check yourself
 
@@ -85,3 +107,7 @@ The mirror case is worse: a true I491F strain reported as susceptible by Xpert, 
 
 - Soidah S et al. Beyond Hotspot Mutations: Diagnostic Relevance of High Frequency, Low Frequency, and Disputed rpoB Variants in Rifampicin-Resistant Mycobacterium tuberculosis. *Pathogens* 2025. [PMID 41599000](https://pubmed.ncbi.nlm.nih.gov/41599000/) · [DOI](https://doi.org/10.3390/pathogens15010016)
 - Roshdi Maleki M. Genetic Analysis of Molecular Mechanisms of Drug Resistance in Mycobacterium tuberculosis Against Four Major First-Line Anti-Tuberculosis Drugs (Isoniazid, Rifampin, Ethambutol, and Pyrazinamide). *Infect Drug Resist* 2025. [PMID 40979939](https://pubmed.ncbi.nlm.nih.gov/40979939/) · [DOI](https://doi.org/10.2147/IDR.S542287)
+- Eckartt KA et al. Compensatory evolution in NusG improves fitness of drug-resistant M. tuberculosis. *Nature* 2024. [PMID 38509362](https://pubmed.ncbi.nlm.nih.gov/38509362/) · [DOI](https://doi.org/10.1038/s41586-024-07206-5)
+- Vijay S et al. Rifampicin tolerance and growth fitness among isoniazid-resistant clinical *Mycobacterium tuberculosis* isolates from a longitudinal study. *Elife* 2024. [PMID 39250422](https://pubmed.ncbi.nlm.nih.gov/39250422/) · [DOI](https://doi.org/10.7554/elife.93243)
+- Colangeli R et al. Bacterial Factors That Predict Relapse after Tuberculosis Therapy. *N Engl J Med* 2018. [PMID 30157391](https://pubmed.ncbi.nlm.nih.gov/30157391/) · [DOI](https://doi.org/10.1056/nejmoa1715849)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812) (abstract only read so far)

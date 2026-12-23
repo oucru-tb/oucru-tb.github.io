@@ -55,6 +55,10 @@ For a clinical or laboratory question, go in this order:
 
 Going straight to a single primary study is how people end up believing something that one small study found and nobody replicated.
 
+```media
+{"items": [{"kind": "image", "src": "media/prisma-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839816/", "title": "PRISMA flow diagram of a systematic review: 10,936 records down to 75 studies", "note": "The diagram states how many records were found, how many were excluded, and why. In any systematic review, look at it first to judge how complete the search was.", "credit": "Shah T et al., Infect Dis Poverty 2026;15:120, Figure 1. CC BY 4.0.", "w": 1400, "h": 1040}]}
+```
+
 ### Preprints
 
 A preprint has not been peer reviewed. That does not make it wrong, and in a fast-moving field it may be the only source. Treat it as a claim with data attached, check whether it was later published, and never cite a preprint for a clinical recommendation without saying what it is.

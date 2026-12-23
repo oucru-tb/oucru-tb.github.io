@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "What did the Vietnamese Beijing-family isolate N0008 show?",
+    "vi": "Chủng N0008 thuộc họ Bắc Kinh, phân lập từ Việt Nam, cho thấy điều gì?"
+   },
+   "options": {
+    "en": [
+     "Resistance to both pretomanid and delamanid",
+     "Pretomanid resistance before exposure, with delamanid still active",
+     "Resistance to linezolid",
+     "No resistance"
+    ],
+    "vi": [
+     "Kháng cả pretomanid và delamanid",
+     "Kháng pretomanid trước khi tiếp xúc với thuốc, delamanid vẫn có tác dụng",
+     "Kháng linezolid",
+     "Không kháng thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The two drugs bind Ddn differently, so cross-resistance is not complete.",
+    "vi": "Hai thuốc gắn vào Ddn theo cách khác nhau, nên kháng chéo không hoàn toàn."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "A patient on BPaLM has rplC C154R at month 4. What else should be checked?",

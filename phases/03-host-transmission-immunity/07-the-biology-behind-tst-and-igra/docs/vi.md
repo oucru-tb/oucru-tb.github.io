@@ -29,6 +29,10 @@ Cả hai xét nghiệm đều phát hiện **trí nhớ tế bào T** với khá
 
 Cả hai có thể **âm tính giả** khi tế bào T bị suy giảm hoặc mất đáp ứng: HIV giai đoạn muộn, chính bệnh lao nặng, suy dinh dưỡng, corticoid, trẻ sơ sinh.
 
+```media
+{"items": [{"kind": "image", "src": "media/igra-principle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198655/", "title": "Nguyên lý của hai loại IGRA: đo nồng độ interferon-gamma bằng ELISA (A) và đếm tế bào tiết interferon-gamma bằng ELISPOT (B)", "note": "Cả hai đều ủ tế bào máu với kháng nguyên vi khuẩn lao. Loại A đo lượng interferon-gamma trong huyết tương. Loại B đếm số đốm, mỗi đốm ứng với một tế bào T đã đáp ứng.", "credit": "Albert-Vega C et al., Front Immunol 2018;9:2367, Figure 1. CC BY 4.0.", "w": 773, "h": 486}]}
+```
+
 ```reveal
 [
  {"q": "Vì sao sinh viên đã tiêm BCG có thể có TST dương tính nhưng IGRA âm tính?", "a": "PPD có kháng nguyên chung với BCG, còn ESAT-6 và CFP-10 không có trong BCG. Phản ứng TST có thể do BCG, không phải do nhiễm lao."},

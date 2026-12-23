@@ -31,6 +31,10 @@ Most human TB immunology uses blood, because it is easy to collect. But the bact
 
 **What spatial data adds.** In human granulomas, multiplexed imaging mapped regulatory myeloid cells near the core and fewer activated T cells, suggesting why T cells may not reach infected cells ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)).
 
+```media
+{"items": [{"kind": "image", "src": "media/macaque-petct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7015856/", "title": "PET-CT of rhesus macaque lungs after M. tuberculosis challenge, by route of BCG vaccination", "note": "Each row is a group: unvaccinated, low- and high-dose intradermal, intravenous (IV), aerosol (AE), and aerosol plus intradermal. Orange to yellow marks inflammation. Most animals in the intravenous group had almost no lesions. The primate model lets researchers follow individual lesions over time.", "credit": "Darrah PA et al., Nature 2020;577:95-102, Figure 2. CC BY 4.0. Panels ab only, cropped.", "w": 641, "h": 437}]}
+```
+
 ### No model gives the whole picture, and that is the point
 
 A 2025 overview of model systems for TB research sets out what each one can and cannot do. Its central conclusion is worth stating plainly: **none of the available models reproduces human infection, disease and progression completely.**

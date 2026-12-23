@@ -51,6 +51,10 @@ Mỗi loại nghiên cứu có một bảng kiểm mà tác giả lẽ ra phải
 
 Đối chiếu đăng ký thử nghiệm với tiêu chí chính đã công bố phát hiện ra nhiều vấn đề đến mức đáng ngạc nhiên.
 
+```media
+{"items": [{"kind": "image", "src": "media/stard-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4623764/", "title": "Sơ đồ STARD: đường đi của người tham gia trong một nghiên cứu độ chính xác chẩn đoán", "note": "Hãy tìm hai chỗ trong sơ đồ: số người không được làm xét nghiệm khảo sát hoặc tiêu chuẩn tham chiếu, và số kết quả không xác định được. Đây là những nơi sai lệch thường bị che khuất.", "credit": "Bossuyt PM et al., BMJ 2015;351:h5527, Figure 1. CC BY 4.0.", "w": 787, "h": 652}]}
+```
+
 ### Non-inferiority, nói ngắn gọn
 
 Phần lớn thử nghiệm phác đồ lao là thử nghiệm không thua kém (non-inferiority): chúng hỏi phác đồ mới có kém hơn phác đồ chuẩn quá một ngưỡng định trước hay không. Hai điều rút ra. "Không thua kém" không có nghĩa là "tốt bằng", và ngưỡng đó là một phán đoán được đưa ra trước khi thử nghiệm bắt đầu. Ngưỡng 6,6 điểm phần trăm là biện minh được cho một phác đồ ngắn hơn, an toàn hơn; cùng ngưỡng đó sẽ không biện minh được cho một phác đồ độc hơn.

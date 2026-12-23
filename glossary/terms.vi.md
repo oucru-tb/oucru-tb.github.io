@@ -39,6 +39,8 @@
 | **Phân tích gộp (meta-analysis)** | Phương pháp thống kê gộp số liệu từ nhiều nghiên cứu thành một ước lượng chung. Thường đi kèm tổng quan hệ thống. |
 | **Nguy cơ tương đối (relative risk)** | Tỷ số giữa nguy cơ mắc kết cục ở nhóm phơi nhiễm và nhóm không phơi nhiễm. Bằng 1 nghĩa là không khác biệt. |
 | **Tỷ số chênh (odds ratio)** | Tỷ số giữa odds của kết cục ở hai nhóm. Dùng nhiều trong nghiên cứu bệnh chứng; xấp xỉ nguy cơ tương đối khi bệnh hiếm gặp. |
+| **Nhạy cảm chéo (collateral sensitivity)** | Hiện tượng kháng một thuốc làm tăng nhạy cảm với thuốc khác. |
+| **Dung nạp thuốc** | Trạng thái vi khuẩn sống sót lâu hơn khi tiếp xúc với thuốc mà nồng độ ức chế tối thiểu không tăng. |
 
 ## Nguồn tham khảo
 

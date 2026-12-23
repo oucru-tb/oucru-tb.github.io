@@ -47,6 +47,10 @@ Về lý thuyết, dư thừa hoàn toàn không tồn tại lâu dài trong ti�
 
 *Nguồn: Silva M và cộng sự. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. 2026. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/energy-redundancy.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12680188/", "title": "Các con đường dư thừa trong chuyển hóa năng lượng của M. tuberculosis và các chất ức chế", "note": "Nhiều bước có từ hai enzyme trở lên cùng đảm nhiệm, ví dụ các NADH dehydrogenase và các oxidase cuối chuỗi hô hấp. Ngược lại, ATP synthase không có thành phần thay thế và là đích của bedaquiline.", "credit": "Silva M et al., PLoS Pathog 2025;21:e1013749, Figure 1. CC BY 4.0.", "w": 1400, "h": 910}]}
+```
+
 ### Nitơ và lưu huỳnh, hai nguyên tố thường bị bỏ qua
 
 Phần lớn tài liệu về chuyển hóa của mycobacteria chỉ tập trung vào carbon. Nitơ và lưu huỳnh giải thích hai điểm mà carbon không giải thích được: vi khuẩn tổng hợp acid amin bên trong tế bào ký chủ bằng cách nào, và vi khuẩn chống lại đợt bùng nổ oxy hóa ra sao ([Farnia 2026, chapter 6](https://doi.org/10.1007/978-3-031-96883-9_6)).

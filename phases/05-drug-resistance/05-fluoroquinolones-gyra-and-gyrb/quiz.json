@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "What tracked best with fluoroquinolone potency in the structural study?",
+    "vi": "Trong nghiên cứu cấu trúc, yếu tố nào tương ứng rõ nhất với hiệu lực của fluoroquinolone?"
+   },
+   "options": {
+    "en": [
+     "The position where the drug binds",
+     "The stability of the drug, gyrase and DNA complex",
+     "The size of the molecule",
+     "The number of gyrase genes"
+    ],
+    "vi": [
+     "Vị trí thuốc gắn vào",
+     "Độ bền của phức hợp thuốc, gyrase và ADN",
+     "Kích thước phân tử",
+     "Số lượng gen gyrase"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The drugs bound almost identically; stability of the complex differed.",
+    "vi": "Các thuốc gắn gần như giống nhau; khác biệt nằm ở độ bền của phức hợp."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "What distinguishes tolerance from resistance?",

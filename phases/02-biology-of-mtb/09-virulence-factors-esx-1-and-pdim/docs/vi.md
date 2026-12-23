@@ -53,6 +53,10 @@ Cách hiểu hữu ích: phagosome không đơn giản bị chọc thủng. Tổ
 
 *Nguồn: Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/phagosome-damage-repair.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "Tổn thương màng phagosome do M. tuberculosis và các cơ chế sửa chữa của đại thực bào", "note": "ESX-1 và PDIM gây tổn thương màng. Tế bào đáp ứng bằng hạt stress bịt chỗ rách và bằng các hệ sửa chữa như ESCRT-III. Nếu sửa chữa không thành công, vi khuẩn tiếp cận được bào tương.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 5. CC BY 4.0.", "w": 800, "h": 453}]}
+```
+
 ### ESX-1 và PDIM hoạt động như một cặp
 
 Hai yếu tố độc lực nổi tiếng nhất thường được trình bày riêng rẽ. Trên thực tế, chúng cùng giải quyết một vấn đề theo hai hướng: thoát khỏi thể thực bào, và ngăn tế bào sửa chữa tổn thương ([Shariq 2025](https://doi.org/10.1080/08830185.2025.2531828)).

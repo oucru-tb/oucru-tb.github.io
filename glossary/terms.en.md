@@ -39,6 +39,8 @@
 | **Meta-analysis** | A statistical method pooling results from several studies into one estimate. Usually accompanies a systematic review. |
 | **Relative risk** | The ratio of the risk of an outcome in an exposed group to that in an unexposed group. A value of 1 means no difference. |
 | **Odds ratio** | The ratio of the odds of an outcome between two groups. Common in case-control studies; approximates relative risk when the outcome is rare. |
+| **Collateral sensitivity** | Resistance to one drug that increases susceptibility to another. |
+| **Drug tolerance** | Bacteria survive drug exposure for longer without a rise in minimum inhibitory concentration. |
 
 ## Sources
 

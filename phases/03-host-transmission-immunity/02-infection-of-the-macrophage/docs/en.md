@@ -31,6 +31,10 @@ Key bacterial tricks:
 
 The macrophage fights back with **autophagy**, acidification, nitric oxide and help from T cells (IFN-γ activation). **Apoptosis** (tidy cell death) tends to help the host; **necrosis** tends to help the bacterium spread.
 
+```media
+{"items": [{"kind": "image", "src": "media/phagosome-maturation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13752722/", "title": "A phagosome that matures and kills the bacteria (A) versus one that the bacteria arrest (B)", "note": "In A, the phagosome swaps Rab5 for Rab7, acidifies and fuses with lysosomes. In B, bacterial factors block this switch and the bacteria survive. Panel C lists the readouts that separate the two.", "credit": "Shariq M et al., Front Tuberc 2026;4:1969123, Figure 2. CC BY 4.0.", "w": 1400, "h": 784}]}
+```
+
 ### The macrophage is shaped by the tissue it lives in
 
 A 2025 review makes a point that changes how to read any macrophage experiment: macrophages are the most common tissue-resident immune cells, and in health they differentiate **in a largely predictable, tissue-specific way**. An alveolar macrophage is not a peritoneal macrophage with a different address. The local metabolic environment of the organ shapes what the cell becomes.
@@ -61,6 +65,10 @@ The practical consequence is that a host-directed therapy is not one interventio
 - The ESX-1 region (RD1) is missing in BCG, one reason BCG is attenuated, and the source of the IGRA antigens (03-07).
 - Zebrafish larvae infected with *M. marinum* let researchers watch granuloma formation in real time.
 - Host-directed therapies aim to tip macrophages toward killing, but none is standard care yet (08-10).
+
+```media
+{"items": [{"kind": "image", "src": "media/mtb-in-macrophages.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10573496/", "title": "M. tuberculosis in alveolar macrophages and lung tissue from patients, Ziehl-Neelsen and immunofluorescence", "note": "Black arrows mark acid-fast bacilli; double arrows mark clumps growing in cords. Nuclei are blue in the fluorescence images. Scale bars are 10 µm. The samples come from patients treated before surgery.", "credit": "Ufimtseva EG and Eremeeva NI, Int J Mol Sci 2023;24:14942, Figure 1. CC BY 4.0. Panel a only, cropped.", "w": 731, "h": 334}]}
+```
 
 ## Take it away
 

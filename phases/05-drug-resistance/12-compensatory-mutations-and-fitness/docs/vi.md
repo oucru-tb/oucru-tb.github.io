@@ -55,6 +55,26 @@ Bức tranh tiến hóa rộng hơn cho thấy khác biệt giữa các dòng tr
 - Nó làm tăng khả năng chủng này là **chủng lây truyền chứ không phải mắc phải**, khiến việc điều tra người tiếp xúc quan trọng hơn.
 - Nó phản bác kỳ vọng rằng quần thể kháng thuốc sẽ bị lấn át nếu bỏ áp lực thuốc.
 
+### Bù trừ ngoài *rpoA* và *rpoC*
+
+Đột biến S450L khiến RNA polymerase tạm dừng và kết thúc phiên mã quá mức. Đột biến ở **NusG** làm giảm tạm dừng và khôi phục tốc độ phát triển của vi khuẩn mang S450L; các đột biến này đang được chọn lọc dương trên chủng lâm sàng ([Eckartt 2024](https://doi.org/10.1038/s41586-024-07206-5)). Phát hiện này cung cấp cơ chế cho khái niệm "thiệt hại về khả năng sinh tồn", vốn trước đây chủ yếu được đo bằng tốc độ mọc.
+
+Với isoniazid, một nghiên cứu nhỏ gợi ý đột biến ở vùng 5' của *sodA* có thể bù cho *katG* S315T ([Bastolla 2025](https://doi.org/10.1093/gbe/evaf120)); xem bài 05-02.
+
+### Dữ liệu tại Việt Nam
+
+Trên 173 chủng kháng rifampicin hoặc isoniazid thu thập năm 2009, trong đó 123 chủng đa kháng ([Nguyen 2025](https://doi.org/10.1111/tmi.14104)):
+
+- **19,5%** chủng đa kháng mang đột biến bù trừ ở *rpoA*, *rpoB* hoặc *rpoC*.
+- Tỷ lệ này là **21,1%** ở kiểu gen Bắc Kinh so với **3,3%** ở kiểu gen Đông Phi - Ấn Độ (tỷ số chênh 7,7; KTC 95% 1,0 đến 61,2). Khoảng tin cậy rất rộng.
+- Chủng mang S450L có đột biến *rpoA* hoặc *rpoC* nhiều hơn chủng mang đột biến *rpoB* khác (tỷ số chênh 5,4; KTC 95% 1,4 đến 21,1).
+
+Các chủng được thu thập từ năm 2009 và được chọn theo kiểu kháng thuốc, nên không dùng các con số này làm tỷ lệ hiện hành. Một phân tích hệ gen khác tại Việt Nam cũng ghi nhận dòng Bắc Kinh là động lực chính của tiến hóa và lây truyền kháng thuốc, và các dòng khác nhau đi theo những con đường đột biến đặc trưng ([Silcocks 2023](https://doi.org/10.1128/spectrum.02562-23)).
+
+### Miễn dịch của người bệnh là một phần của phép tính
+
+Khả năng sinh tồn luôn gắn với một môi trường cụ thể. Các đột biến *rpoB* kém thích nghi gặp nhiều hơn ở người nhiễm HIV giai đoạn tiến triển, có thể vì áp lực miễn dịch đã yếu đi ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Một đột biến "thua" trong ống nghiệm vẫn có thể gây bệnh ở người suy giảm miễn dịch.
+
 ## Trong thực tế
 
 Một phiếu kết quả giải trình tự trên người bệnh mới, chưa từng điều trị, cho thấy *rpoB* S450L kèm *rpoC* G594E, dòng 2.
@@ -68,6 +88,8 @@ Cách đọc như sau. Người bệnh mắc lao đa kháng tiên phát: họ đ
 - Các chủng đã được bù trừ vẫn lây truyền, nên kháng thuốc tiên phát chiếm ưu thế ở nơi bù trừ phổ biến.
 - Bù trừ là tương tác gen: tác dụng của đột biến thứ hai phụ thuộc vào đột biến thứ nhất, đó là lý do danh mục xếp loại từng đột biến không nắm bắt được hiện tượng này.
 - Đột biến bù trừ không làm thay đổi phác đồ; nó làm thay đổi mức ưu tiên dành cho điều tra người tiếp xúc.
+- Đột biến ở NusG cũng bù trừ cho kháng rifampicin; chỉ xét *rpoA* và *rpoC* là chưa đủ.
+- Trong một bộ chủng tại Việt Nam năm 2009, 19,5% chủng đa kháng mang đột biến bù trừ, nhiều hơn ở kiểu gen Bắc Kinh.
 
 ## Tự kiểm tra
 
@@ -88,7 +110,8 @@ Cách đọc như sau. Người bệnh mắc lao đa kháng tiên phát: họ đ
  {"front": "Đột biến bù trừ", "back": "Đột biến thứ hai ở vị trí khác trong hệ gen, khôi phục chức năng mà không làm mất tính kháng thuốc. Với kháng thuốc do rpoB, đột biến bù trừ thường nằm ở rpoC hoặc rpoA."},
  {"front": "Tương tác gen (epistasis)", "back": "Tác dụng của một đột biến phụ thuộc vào sự có mặt của đột biến khác. Bù trừ là ví dụ rõ nhất trong bệnh lao, và nằm ngoài phạm vi của danh mục xếp loại từng đột biến."},
  {"front": "Kháng thuốc tiên phát", "back": "Tình trạng kháng thuốc đã có sẵn ở chủng gây bệnh cho người bệnh, khác với kháng thuốc mắc phải trong quá trình điều trị của chính người đó."},
- {"front": "Dòng 2", "back": "Dòng Đông Á hay Beijing, ở nhiều bối cảnh có liên quan đến khả năng lây truyền cao hơn và sự lan rộng của các chủng lao đa kháng."}
+ {"front": "Dòng 2", "back": "Dòng Đông Á hay Beijing, ở nhiều bối cảnh có liên quan đến khả năng lây truyền cao hơn và sự lan rộng của các chủng lao đa kháng."},
+ {"front": "NusG", "back": "Yếu tố phiên mã. Đột biến tại mặt tiếp xúc với RNA polymerase làm giảm tạm dừng và bù trừ cho S450L."}
 ]
 ```
 
@@ -97,3 +120,8 @@ Cách đọc như sau. Người bệnh mắc lao đa kháng tiên phát: họ đ
 - Atavliyeva S và cộng sự. Genetic diversity, evolution and drug resistance of Mycobacterium tuberculosis lineage 2. *Front Microbiol* 2024. [PMID 38827149](https://pubmed.ncbi.nlm.nih.gov/38827149/) · [DOI](https://doi.org/10.3389/fmicb.2024.1384791)
 - Chen Y-L và cộng sự. Phenotypic discordance in rifampicin resistance detection among Mycobacterium tuberculosis isolates from China: insights from whole-genome sequencing and a structured literature review. *Microbiol Spectr* 2026. [PMID 42405793](https://pubmed.ncbi.nlm.nih.gov/42405793/) · [DOI](https://doi.org/10.1128/spectrum.03261-25)
 - Goig GA và cộng sự. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
+- Eckartt KA và cộng sự. Compensatory evolution in NusG improves fitness of drug-resistant M. tuberculosis. *Nature* 2024. [PMID 38509362](https://pubmed.ncbi.nlm.nih.gov/38509362/) · [DOI](https://doi.org/10.1038/s41586-024-07206-5)
+- Bastolla U và cộng sự. Fitness Effect of the Isoniazid Resistance Mutation S315T of the Catalase-Peroxidase Enzyme KatG of Mycobacterium tuberculosis. *Genome Biol Evol* 2025. [PMID 40580943](https://pubmed.ncbi.nlm.nih.gov/40580943/) · [DOI](https://doi.org/10.1093/gbe/evaf120)
+- Nguyen QH và cộng sự. Multi-drug resistance and compensatory mutations in Mycobacterium tuberculosis in Vietnam. *Trop Med Int Health* 2025. [PMID 40078052](https://pubmed.ncbi.nlm.nih.gov/40078052/) · [DOI](https://doi.org/10.1111/tmi.14104)
+- Silcocks M và cộng sự. Evolution and transmission of antibiotic resistance is driven by Beijing lineage *Mycobacterium tuberculosis* in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812) (mới đọc phần tóm tắt)

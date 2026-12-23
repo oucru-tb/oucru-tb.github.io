@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "In the phase 2 trial, against which strains was high-dose isoniazid active?",
+    "vi": "Trong thử nghiệm pha 2, isoniazid liều cao có hoạt tính với chủng nào?"
+   },
+   "options": {
+    "en": [
+     "Strains with katG mutations",
+     "Strains with inhA mutations",
+     "Both equally",
+     "Neither"
+    ],
+    "vi": [
+     "Chủng mang đột biến katG",
+     "Chủng mang đột biến inhA",
+     "Cả hai như nhau",
+     "Không chủng nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "At 10 to 15 mg/kg it was active against inhA-mutated strains; at 15 to 20 mg/kg activity against katG-mutated strains was negligible.",
+    "vi": "Liều 10 đến 15 mg/kg có hoạt tính với chủng mang đột biến inhA; liều 15 đến 20 mg/kg hầu như không có hoạt tính với chủng mang đột biến katG."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "A genotypic report finds no isoniazid resistance mutation. How should this be read?",

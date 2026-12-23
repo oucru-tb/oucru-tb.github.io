@@ -1,0 +1,17 @@
+{
+  "name": "tb-hoi-dap",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node test/run.mjs",
+    "eval": "node eval/run.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

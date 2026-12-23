@@ -29,6 +29,10 @@ Both tests detect **T-cell memory** of mycobacterial antigens. Neither detects b
 
 Both tests can be **falsely negative** when T cells are depleted or anergic: advanced HIV, severe TB itself, malnutrition, steroids, young infants.
 
+```media
+{"items": [{"kind": "image", "src": "media/igra-principle.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6198655/", "title": "How the two types of IGRA work: ELISA measures interferon-gamma (A), ELISPOT counts the cells that release it (B)", "note": "Both incubate blood cells with TB antigens. Type A measures the amount of interferon-gamma in plasma. Type B counts spots, each from one responding T cell.", "credit": "Albert-Vega C et al., Front Immunol 2018;9:2367, Figure 1. CC BY 4.0.", "w": 773, "h": 486}]}
+```
+
 ```reveal
 [
  {"q": "Why might a BCG-vaccinated student have a positive TST but negative IGRA?", "a": "PPD shares antigens with BCG, while ESAT-6 and CFP-10 are absent from BCG. The TST reaction may be from BCG, not TB infection."},

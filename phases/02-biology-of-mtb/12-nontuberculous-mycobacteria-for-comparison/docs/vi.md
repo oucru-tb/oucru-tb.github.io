@@ -36,6 +36,10 @@ Dữ liệu quần thể cho thấy tỷ lệ hiện mắc tăng trên toàn th�
 
 Một lần cấy NTM dương tính có thể là định cư, có mặt thoáng qua, hoặc tạp nhiễm từ nước máy. Hướng dẫn quốc tế đòi hỏi tiêu chuẩn lâm sàng, hình ảnh **và** vi sinh cùng lúc, thường gồm hơn một lần cấy đờm dương tính, trước khi chẩn đoán bệnh phổi do NTM.
 
+```media
+{"items": [{"kind": "image", "src": "media/ntm-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3715520/", "title": "Cắt lớp vi tính ngực của một người bệnh 69 tuổi mắc bệnh phổi do M. abscessus", "note": "Có hang ở thùy trên phổi phải, nốt trung tâm tiểu thùy, giãn phế quản và hình ảnh nụ trên cành. Các tổn thương này cũng gặp trong bệnh lao, vì vậy cần kết hợp vi sinh, lâm sàng và hình ảnh để phân biệt.", "credit": "Fusco da Costa AR et al., PLoS Negl Trop Dis 2013;7:e2340, Figure 2. CC BY 4.0.", "w": 1400, "h": 1067}]}
+```
+
 ```match
 {"prompt": "Ghép mỗi kết quả với cách diễn giải hợp lý nhất.", "pairs": [["Soi AFB dương, Xpert MTB dương", "Lao; bắt đầu điều trị"], ["Cấy AFB dương, Xpert âm, định danh là M. avium", "Có thể là bệnh do NTM; áp dụng đầy đủ tiêu chuẩn"], ["Một lần cấy NTM, không triệu chứng, hình ảnh bình thường", "Nhiều khả năng là định cư hoặc tạp nhiễm"], ["Mọc nhanh trong 3 ngày trên môi trường đặc", "Một NTM mọc nhanh như M. abscessus"], ["Người sống cùng nhà cũng có cùng loài NTM", "Chung nguồn môi trường, không phải lây truyền"]]}
 ```
@@ -53,6 +57,10 @@ Một bài tổng quan đa chuyên ngành năm 2025 về mycobacteria không đi
 Về định danh, các đầu dò ADN và kỹ thuật giải trình tự gen cho phép xác định đến loài. Điều này quan trọng vì phác đồ điều trị khác nhau theo loài, và vì riêng *M. gordonae* thường là tạp nhiễm hơn là tác nhân gây bệnh.
 
 *Nguồn: Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: a multidisciplinary review. 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/)*
+
+```media
+{"items": [{"kind": "image", "src": "media/ntm-environments.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12838349/", "title": "Tỷ lệ của chi Mycobacterium trong hệ vi khuẩn ở đường ống nước sinh hoạt, đất và nước mặt", "note": "Mỗi điểm là một mẫu. Màng sinh học trong đường ống nước sinh hoạt có thể chứa tỷ lệ mycobacteria rất cao, trong khi ở đất và nước mặt tỷ lệ này thấp. Phép đo dựa trên gen 16S rRNA nên chỉ cho biết mức độ chi, không xác định được loài.", "credit": "Gebert MJ et al., Appl Environ Microbiol 2026;92:e0155225, Figure 2. CC BY 4.0.", "w": 800, "h": 564}]}
+```
 
 ### Vì sao vi khuẩn lao không điển hình (nontuberculous mycobacteria) ngày càng trở thành vấn đề lớn
 

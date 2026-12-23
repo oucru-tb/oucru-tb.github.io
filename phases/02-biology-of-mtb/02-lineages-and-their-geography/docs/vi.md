@@ -31,6 +31,10 @@ Dòng 1, dòng 5, dòng 6 và dòng 7 thường được gọi là **dòng cổ 
 
 Vì sao các dòng lại phân bố ở những khu vực đó? Một nghiên cứu giải trình tự toàn bộ hệ gen trên 259 chủng MTBC ước tính tổ tiên chung có từ khoảng 70.000 năm trước, và thấy đường lan của vi khuẩn đi theo đợt di cư ra khỏi châu Phi của người hiện đại, rồi bùng lên cùng với mật độ dân số thời đồ đá mới. Như vậy, bản đồ phân bố các dòng phần lớn phản ánh các đợt di cư xa xưa của loài người.
 
+```media
+{"items": [{"kind": "image", "src": "media/mtbc-lineages-tree.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906988/", "title": "Mạng phát sinh loài của phức hợp M. tuberculosis với các dòng 1 đến 9 và các chủng thích nghi với động vật", "note": "Mỗi màu là một dòng. Các mũi tên chỉ vị trí mất đoạn: TbD1 mất ở nhánh chung của dòng 2, dòng 3 và dòng 4; RD9 mất ở nhánh gồm M. africanum và các chủng thích nghi với động vật. Dòng 10 được mô tả gần đây nên không có trong hình.", "credit": "Orgeur M et al., FEMS Microbiol Rev 2024;48:fuae006, Figure 3. CC BY 4.0. Đã cắt, chỉ lấy phần B.", "w": 699, "h": 581}]}
+```
+
 ```order
 {"prompt": "Sắp xếp theo thứ tự thường gặp trên cây MTBC, từ nhánh tách sớm nhất đến nhánh tách muộn nhất.", "items": ["M. africanum (L5, L6)", "Lineage 1 (Indo-Oceanic)", "Lineage 3 (East-African-Indian)", "Lineage 2 (East-Asian)", "Lineage 4 (Euro-American)"]}
 ```

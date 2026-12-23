@@ -24,6 +24,10 @@ People with HIV are far more likely to develop TB, their TB is harder to diagnos
 | Higher (e.g. above 350 cells/µL) | Like HIV-negative TB: upper-lobe disease, cavities, smear often positive |
 | Low (e.g. below 200 cells/µL) | Atypical X-ray (lower lobes, lymph nodes, effusions, even normal), extrapulmonary and disseminated TB, smear often negative |
 
+```media
+{"items": [{"kind": "image", "src": "media/granuloma-hiv.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845183/", "title": "A functional granuloma (left) and a dysfunctional one in HIV co-infection (right)", "note": "When CD4 T cells are lost, macrophages work poorly and the cell layers break down, so the granuloma no longer contains the bacteria. This is a drawing, not a histology image.", "credit": "Gunawan CK et al., Pathogens 2026;15:51, Figure 2. CC BY 4.0.", "w": 711, "h": 485}]}
+```
+
 ```match
 {"prompt": "Match the tool to its role in people with HIV.", "pairs": [["Urine LF-LAM", "Rapid test that performs best in advanced HIV and seriously ill patients"], ["Xpert MTB/RIF Ultra", "First-line molecular test; trace counts as positive"], ["C-reactive protein", "Screening test for TB in people with HIV"], ["TB preventive treatment", "Reduces TB risk in people with HIV on ART"], ["Early ART", "Restores immunity and lowers TB incidence and death"]]}
 ```

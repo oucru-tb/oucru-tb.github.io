@@ -34,6 +34,10 @@ A bioinformatician designs a faster resistance test; a clinician sees patients o
 
 Treatment success = cured + treatment completed.
 
+```media
+{"items": [{"kind": "image", "src": "media/india-care-cascade.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5079571/", "title": "The TB care cascade in India, 2013: from 2.70 million people with TB to 1.05 million with recurrence-free survival", "note": "Each bar is the number of people left after a step. Only 39% completed the cascade. The largest single loss is the first one: people who never reached a facility that could test for TB.", "credit": "Subbaraman R et al., PLoS Med 2016;13:e1002149, Figure 7. CC BY 4.0.", "w": 1400, "h": 789}]}
+```
+
 ### What actually delays a patient, measured
 
 A 2026 meta-analysis of 42 studies and **492,448 patients** quantified which factors are associated with patient delay, meaning the interval between symptom onset and first contact with health services.

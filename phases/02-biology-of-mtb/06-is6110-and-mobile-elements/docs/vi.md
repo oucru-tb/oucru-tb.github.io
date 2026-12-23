@@ -30,6 +30,10 @@ Phần lớn chủng *M. tuberculosis* mang **8 đến 15 bản sao**, nhưng kh
 
 Việc chuẩn hóa IS6110 RFLP năm 1993 là bước ngoặt: lần đầu tiên phòng xét nghiệm ở các nước khác nhau so sánh được mẫu hình với nhau. Việc chuẩn hóa MIRU-VNTR 24 locus năm 2006 làm điều tương tự cho một phương pháp dựa trên PCR, và một bộ con 15 locus giữ được 96% khả năng phân biệt đó.
 
+```media
+{"items": [{"kind": "image", "src": "media/typing-methods.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12065434/", "title": "Nguyên lý của ba phương pháp định kiểu gen: IS6110 RFLP (A), spoligotyping (B) và MIRU-VNTR (C)", "note": "Phương pháp A đọc số lượng và vị trí bản sao IS6110 qua mẫu băng. Phương pháp B đọc sự có mặt hay vắng mặt của 43 spacer. Phương pháp C đếm số lần lặp tại từng locus.", "credit": "Couvin D et al., FEMS Microbiol Rev 2025;49:fuaf017, Figure 2. CC BY 4.0.", "w": 764, "h": 539}]}
+```
+
 ```order
 {"prompt": "Sắp xếp các phương pháp định type theo khả năng phân biệt lây truyền gần đây tăng dần.", "items": ["Spoligotyping", "MIRU-VNTR, 12 locus", "MIRU-VNTR, 24 locus", "IS6110 RFLP", "Giải trình tự toàn bộ hệ gen"]}
 ```

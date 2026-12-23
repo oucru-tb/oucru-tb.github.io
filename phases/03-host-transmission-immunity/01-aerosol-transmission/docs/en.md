@@ -46,6 +46,10 @@ The practical consequence: a persistently smear-positive result in a patient on 
 
 *Source: Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/infectiousness-treatment.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675926/", "title": "Infectiousness by duration of treatment (A) and risk of transmission by exposure setting (B)", "note": "Chart A: infectiousness falls quickly once effective treatment starts. Chart B: for the same patient, risk is higher with prolonged close contact in poor ventilation. This is an illustrative schematic from a guideline, not a scoring tool for individual patients.", "credit": "Shah M et al., Clin Infect Dis 2024, ciae199, Figure 1. CC BY 4.0.", "w": 1400, "h": 984}]}
+```
+
 ### Superspreading: most transmission comes from few people
 
 Transmission is not spread evenly across people with TB. A small minority account for most secondary infections ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
@@ -60,6 +64,10 @@ Transmission is not spread evenly across people with TB. A small minority accoun
 - WHO infection prevention and control guidance combines **administrative controls** (triage, fast-tracking coughing patients, rapid diagnosis), **environmental controls** (ventilation, UV) and **respiratory protection** (respirators for staff, masks for patients).
 - Infectiousness falls fast once effective treatment begins. The bigger danger is people with undiagnosed TB or with undetected drug resistance on the wrong regimen.
 - Studies sampling exhaled air show that even people without much cough can release viable bacilli, which fits the role of subclinical TB.
+
+```media
+{"items": [{"kind": "image", "src": "media/clinic-quanta.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11856658/", "title": "Modelled concentration of infectious quanta by area of a South African clinic, morning and afternoon", "note": "The highest estimate is in the waiting room in the morning, not in the TB room. This is a model of one clinic, but it shows why early triage and waiting-room ventilation matter. A quantum is a notional infectious dose.", "credit": "Banholzer N et al., PLoS Comput Biol 2025;21:e1012823, Figure 5. CC BY 4.0.", "w": 1400, "h": 661}]}
+```
 
 ## Take it away
 

@@ -53,6 +53,10 @@ The useful way to hold this: the phagosome is not simply breached. Damage and re
 
 *Source: Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/phagosome-damage-repair.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "Phagosome membrane damage by M. tuberculosis and the repair responses of the macrophage", "note": "ESX-1 and PDIM damage the membrane. The cell responds with stress granules that plug the breach and with repair systems such as ESCRT-III. If repair fails, the bacteria reach the cytosol.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 5. CC BY 4.0.", "w": 800, "h": 453}]}
+```
+
 ### ESX-1 and PDIM work as a pair
 
 The two best-known virulence factors are usually taught separately. They act on the same problem from two directions: getting out of the phagosome, and stopping the cell from repairing the damage ([Shariq 2025](https://doi.org/10.1080/08830185.2025.2531828)).

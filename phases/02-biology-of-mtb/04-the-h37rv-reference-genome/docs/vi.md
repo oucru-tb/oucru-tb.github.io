@@ -37,6 +37,10 @@ snp-distance
 
 Điểm cuối này có ý nghĩa thực hành. Một đoạn mất ở chủng lâm sàng hiện ra thành vùng không có độ phủ (coverage). Ngược lại, một đoạn chèn thêm mà H37Rv không có sẽ không hiện ra ở đâu cả, trừ khi quy trình phân tích có bước lắp ráp các đoạn đọc không gióng được.
 
+```media
+{"items": [{"kind": "image", "src": "media/h37rv-new-reference.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673877/", "title": "Mười vùng khác nhau giữa trình tự tham chiếu H37Rv và trình tự mới giải lại của chính chủng này", "note": "Các tác giả giải trình tự lại H37Rv bằng công nghệ đoạn đọc dài và tìm thấy mười vùng khác với trình tự tham chiếu đang dùng. Ngay cả bộ gen tham chiếu cũng có thể thiếu trình tự.", "credit": "Chitale P et al., Nat Commun 2022;13:7068, Figure 2. CC BY 4.0.", "w": 742, "h": 1020}]}
+```
+
 ### Vượt ra ngoài một bản tham chiếu: hệ gen toàn phần
 
 Nếu H37Rv là một bộ gen đơn lẻ, thì **hệ gen toàn phần (pangenome)** là toàn bộ vốn gen của tất cả các chủng đã được giải trình tự trong loài. Một bài tổng quan năm 2025 trình bày những điều đã biết và cả những điều còn tranh luận.

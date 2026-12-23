@@ -44,6 +44,10 @@ What both reviews share is a lesson about reading immunology papers: a cytokine 
 
 *Sources: Maseeme M et al. Context-specific roles for IL-17 in tuberculosis. 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/il17-dual-role.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13098958/", "title": "Two sides of interleukin-17: protective early (blue, left), damaging in active disease (red, right)", "note": "Early on, interleukin-17 helps recruit immune cells to the site of infection. In established disease, sustained neutrophil recruitment contributes to matrix-degrading enzymes and tissue damage.", "credit": "Maseeme M et al., PLoS Pathog 2026;22:e1014054, Figure 1. CC BY 4.0.", "w": 1337, "h": 1500}]}
+```
+
 ### TB as an unconventional interferonopathy
 
 Conventional interferonopathies are autoinflammatory diseases driven by type I interferons. The case for reading TB the same way is now strong enough to be worth stating as a framework ([Vance 2025](https://doi.org/10.1016/j.coi.2024.102508)).

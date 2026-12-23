@@ -32,6 +32,10 @@ A patient finishes six months of fully supervised treatment, with negative cultu
 
 **Invisible to culture.** In sputum from untreated patients, 80 to 99.99% of the bacilli that could be grown were detectable **only** when resuscitation-promoting factors were added. These cells are invisible to a standard colony count, and their proportion rises during chemotherapy.
 
+```media
+{"items": [{"kind": "image", "src": "media/persistence-resuscitation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13799164/", "title": "Bacterial programmes during non-replicating persistence and resuscitation", "note": "Hypoxia, nutrient limitation and nitric oxide activate regulators such as DosR. When conditions change, resuscitation-promoting factors help remodel the cell wall so that growth resumes. The authors caution that several of these mechanisms are not fully validated in humans.", "credit": "Zhang L et al., Antibiotics (Basel) 2026;15:1048, Figure 2. CC BY 4.0.", "w": 1400, "h": 808}]}
+```
+
 ```order
 {"prompt": "Put these in order, from the easiest to the hardest population to kill with isoniazid.", "items": ["Actively replicating bacilli", "Slowly replicating bacilli", "Non-replicating but metabolically active bacilli", "Deeply quiescent, resuscitation-dependent bacilli"]}
 ```

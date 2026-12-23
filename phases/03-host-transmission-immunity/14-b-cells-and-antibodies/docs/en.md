@@ -31,6 +31,10 @@ A study comparing people with latent infection and people with active disease fo
 
 This reframes the question. Antibodies may contribute to control by arming innate cells, rather than by neutralising a free-floating organism.
 
+```media
+{"items": [{"kind": "image", "src": "media/antibody-functions.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586064/", "title": "Effector functions of antibodies in M. tuberculosis infection", "note": "Beyond direct neutralisation, antibodies can promote phagocytosis, activate complement, and trigger neutrophils and NK cells. The figure collects possible functions; how much each contributes in people with TB is not well established.", "credit": "Li H and Li H, Front Immunol 2025;16:1682934, Figure 3. CC BY 4.0.", "w": 1400, "h": 796}]}
+```
+
 ### What is still unknown
 
 - Whether these functional differences are a **cause** of control or a **consequence** of a different bacterial burden.
@@ -52,6 +56,10 @@ What determines function is **Fc characteristics and epitope specificity**, not 
 **B cells build structures, not just antibodies.** A second 2026 review describes **inducible bronchus-associated lymphoid tissue (iBALT)**, a tertiary lymphoid structure formed in the lung. It is a site where B cells and T cells meet and where high-affinity antibodies are generated, which means part of the adaptive response is organised locally in the lung rather than in distant lymph nodes. Recent work suggests **sex differences in iBALT formation** influence TB immunity, a finding worth watching because it offers one concrete mechanism behind epidemiological sex differences in TB.
 
 *Sources: van Meijgaarden KE et al. Antibodies in tuberculosis: functional capacity as key determinant. 2026. [PMID 41563251](https://pubmed.ncbi.nlm.nih.gov/41563251/) · Dutt TS et al. B cells and iBALT in TB immunity and pathogenesis. 2026. [PMID 41716389](https://pubmed.ncbi.nlm.nih.gov/41716389/)*
+
+```media
+{"items": [{"kind": "image", "src": "media/ibalt-formation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913489/", "title": "Proposed three stages in the formation of inducible bronchus-associated lymphoid tissue in TB", "note": "Persistent inflammation activates lung stromal cells (initiation). Chemokines draw in B and T cells (maturation). A positive feedback loop keeps the structure in place (maintenance). The authors present this as a putative mechanism.", "credit": "Dutt TS et al., Front Immunol 2026;17:1743572, Figure 1. CC BY 4.0.", "w": 1400, "h": 831}]}
+```
 
 ## See it in practice
 

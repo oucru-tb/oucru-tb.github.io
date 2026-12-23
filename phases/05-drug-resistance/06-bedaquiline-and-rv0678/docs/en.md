@@ -50,6 +50,30 @@ The authors' conclusion states the practical position plainly: sequencing candid
 
 The global review found marked regional variation: highest in the Eastern Mediterranean region and lowest in the Western Pacific, and across continents highest in Africa and lowest in the Americas ([Sakhi 2026](https://doi.org/10.1186/s12879-026-13171-3)). Reported rates were higher in Iran, Moldova and Armenia and lower in Italy and the Philippines among the countries analysed, though sample sizes varied widely between them.
 
+### How the drug binds ATP synthase
+
+Structures of *M. smegmatis* ATP synthase show bedaquiline held tightly in pockets at the **interface between subunits a and c**, causing large changes in the enzyme's shape ([Guo 2021](https://doi.org/10.1038/s41586-020-3004-3)). This fits the finding that target-level resistance concentrates in *atpE*, which encodes subunit c.
+
+### Bacteria respond by rerouting respiration
+
+Bedaquiline does not kill at once. When ATP synthase is blocked, the bacterium increases respiration and switches between its two terminal oxidases to hold its ATP level. That flexibility creates an opening for combinations: as the electron transport chain runs harder, clofazimine generates more reactive oxygen species and kills faster, both in the test tube and in macrophages ([Lamprecht 2016](https://doi.org/10.1038/ncomms12393)).
+
+After exposure to bedaquiline, bacteria also stimulate ATP synthesis and activate the transcription factors Rv0324 and Rv0880, which contribute to tolerance ([Goossens 2020](https://doi.org/10.1128/cmr.00141-20)).
+
+### Inside the MmpS5-MmpL5 pump
+
+The pump is built from **three MmpL5 molecules** in a ring, interleaved with MmpS5, and has a stalk about 130 Å long reaching outside the membrane ([Xiong 2025](https://doi.org/10.1038/s41467-025-60365-5)). Its native job is to export siderophores, the molecules that capture iron. Knowing the structure opens a route to pump inhibitors.
+
+### When one mutation cancels another
+
+Loss of Rv0678 causes resistance only if the pump still works. If the strain has also lost *mmpL5* or *mmpS5* function, an Rv0678 mutation may **no longer matter**, and the strain may even be more susceptible than usual. An analysis of more than 31,000 genomes raised this possibility, although minimum inhibitory concentrations were not measured in the double mutants ([Vargas 2021](https://doi.org/10.1128/aac.01164-21)).
+
+This matters for Vietnam. In that dataset just over half of the lineage 1.1.1.1 isolates carried a mutation that disables *mmpL5* ([Vargas 2021](https://doi.org/10.1128/aac.01164-21)), and a Vietnamese study identified lineage 1.1.1.1 as endemic to Vietnam ([Nguyen 2025](https://doi.org/10.1111/tmi.14104)). When reading an Rv0678 mutation, check *mmpL5* and *mmpS5* as well.
+
+### Bedaquiline resistance is often a modest shift
+
+In South Africa the median minimum inhibitory concentration was 0.25 mg/L in isolates with a disrupted MmpR5 protein, against 0.06 mg/L in wild type, and the two distributions overlapped. Truncated protein was present in 66% of bedaquiline-resistant isolates ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)). The authors recommend reporting the minimum inhibitory concentration rather than only "susceptible" or "resistant".
+
 ## See it in practice
 
 A patient on a bedaquiline-containing regimen is not converting. Sequencing finds an Rv0678 frameshift.
@@ -65,6 +89,7 @@ The mirror case: a patient failing a bedaquiline regimen with **no** mutation in
 - Sequencing has about 69% sensitivity and 14% positive predictive value when any mutation is treated as resistance, and 29.5% of resistant isolates carry no candidate mutation.
 - Thirteen specific mmpR5 mutations are significantly associated with resistance; these are the ones to act on.
 - Genotype and phenotype must be combined for bedaquiline. A clean genotype is not reassurance.
+- Read an Rv0678 mutation together with *mmpL5* and *mmpS5*: when the pump is already broken, the mutation may not cause resistance.
 
 ## Check yourself
 
@@ -94,3 +119,10 @@ The mirror case: a patient failing a bedaquiline regimen with **no** mutation in
 - Sakhi H et al. Global mapping of bedaquiline-resistant Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 42104268](https://pubmed.ncbi.nlm.nih.gov/42104268/) · [DOI](https://doi.org/10.1186/s12879-026-13171-3)
 - Nimmo C et al. Opportunities and limitations of genomics for diagnosing bedaquiline-resistant tuberculosis: a systematic review and individual isolate meta-analysis. *Lancet Microbe* 2024. [PMID 38215766](https://pubmed.ncbi.nlm.nih.gov/38215766/) · [DOI](https://doi.org/10.1016/S2666-5247(23)00317-8)
 - Islam MM et al. Molecular mechanisms of resistance and treatment efficacy of clofazimine and bedaquiline against Mycobacterium tuberculosis. *Front Med (Lausanne)* 2023. [PMID 38274444](https://pubmed.ncbi.nlm.nih.gov/38274444/) · [DOI](https://doi.org/10.3389/fmed.2023.1304857)
+- Guo H et al. Structure of mycobacterial ATP synthase bound to the tuberculosis drug bedaquiline. *Nature* 2021. [PMID 33299175](https://pubmed.ncbi.nlm.nih.gov/33299175/) · [DOI](https://doi.org/10.1038/s41586-020-3004-3) (abstract only read so far)
+- Lamprecht DA et al. Turning the respiratory flexibility of Mycobacterium tuberculosis against itself. *Nat Commun* 2016. [PMID 27506290](https://pubmed.ncbi.nlm.nih.gov/27506290/) · [DOI](https://doi.org/10.1038/ncomms12393)
+- Goossens SN et al. Mechanisms of Drug-Induced Tolerance in Mycobacterium tuberculosis. *Clin Microbiol Rev* 2020. [PMID 33055230](https://pubmed.ncbi.nlm.nih.gov/33055230/) · [DOI](https://doi.org/10.1128/cmr.00141-20)
+- Xiong Z et al. Structure and assembly of the MmpL5/MmpS5 efflux transporter from Mycobacterium tuberculosis. *Nat Commun* 2025. [PMID 40442140](https://pubmed.ncbi.nlm.nih.gov/40442140/) · [DOI](https://doi.org/10.1038/s41467-025-60365-5)
+- Vargas R et al. Role of Epistasis in Amikacin, Kanamycin, Bedaquiline, and Clofazimine Resistance in Mycobacterium tuberculosis Complex. *Antimicrob Agents Chemother* 2021. [PMID 34460306](https://pubmed.ncbi.nlm.nih.gov/34460306/) · [DOI](https://doi.org/10.1128/aac.01164-21)
+- Nguyen QH et al. Multi-drug resistance and compensatory mutations in Mycobacterium tuberculosis in Vietnam. *Trop Med Int Health* 2025. [PMID 40078052](https://pubmed.ncbi.nlm.nih.gov/40078052/) · [DOI](https://doi.org/10.1111/tmi.14104)
+- Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3) (abstract only read so far)

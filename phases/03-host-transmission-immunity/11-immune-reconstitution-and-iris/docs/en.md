@@ -23,6 +23,10 @@ A man with HIV and TB starts antiretroviral therapy. His CD4 count rises, his vi
 
 A systematic review and meta-analysis across disease types found TB-IRIS in roughly 15% of people with HIV and TB who start antiretroviral therapy, with mortality among IRIS cases of a few percent overall, but much higher where the central nervous system is involved.
 
+```media
+{"items": [{"kind": "image", "src": "media/paradoxical-iris-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393886/", "title": "CT before (a) and after 28 days of antiretroviral therapy (b) in a patient with paradoxical TB-IRIS", "note": "The patient was diagnosed with lymph node TB and HIV at the same time and started antiretroviral therapy after 14 days of TB treatment. The lungs had no obvious abnormality before. After 28 days the nodes were larger and the lungs showed miliary infiltrates.", "credit": "Xue M et al., BMC Infect Dis 2020;20:554, Figure 2. CC BY 4.0.", "w": 787, "h": 394}]}
+```
+
 ### Who is at risk
 
 - **Low CD4 count** at the time antiretroviral therapy starts, especially below 50 cells/µL.

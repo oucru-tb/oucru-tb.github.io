@@ -48,6 +48,10 @@ Kết luận của nhóm tác giả cần được trình bày thận trọng, v
 
 *Nguồn: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/gbd-change-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187709/", "title": "Thay đổi tỷ lệ mới mắc lao (A) và số ca tử vong do lao (B) từ năm 2015 đến năm 2020 theo quốc gia", "note": "Mốc cần đạt vào năm 2020 là giảm 20% tỷ lệ mới mắc và giảm 35% số ca tử vong. Bản đồ cho thấy tiến độ rất khác nhau giữa các nước, điều mà con số trung bình toàn cầu không thể hiện được.", "credit": "GBD 2021 Tuberculosis Collaborators, Lancet Infect Dis 2024;24:698-725, Figure 2. CC BY 4.0.", "w": 725, "h": 816}]}
+```
+
 ### Người bệnh bị mất ở những bước nào
 
 Bài tổng quan của Lancet mô tả chăm sóc bệnh lao như một chuỗi liên tục, trong đó mỗi bước có kiểu thất bại riêng ([Trajman 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). Các con số dưới đây là của năm báo cáo trong bài tổng quan, nên cần đọc song song với số liệu WHO hiện hành đã nêu ở phần trên của bài đọc, không trộn lẫn hai nguồn.

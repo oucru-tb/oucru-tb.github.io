@@ -21,6 +21,10 @@ Các đặc điểm chính của bệnh lao tại Việt Nam (xem [hồ sơ qu�
 - **Phân bố dòng vi khuẩn.** Dòng 2, tức họ Bắc Kinh, rất phổ biến và trong nhiều nghiên cứu có liên quan đến kháng thuốc. Dòng 1, tức dòng Đông Phi - Ấn Độ, cũng thường gặp, đặc biệt ở miền Nam.
 - **Chương trình có tổ chức.** Chương trình Chống lao quốc gia vận hành mạng lưới từ tuyến trung ương đến tuyến xã, với hệ thống bệnh viện phổi và phòng xét nghiệm tuyến tỉnh.
 
+```media
+{"items": [{"kind": "image", "src": "media/vn-prevalence-age-sex.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7179905/", "title": "Tỷ lệ hiện mắc lao có bằng chứng vi khuẩn học tại Việt Nam theo tuổi và giới, điều tra toàn quốc lần thứ hai", "note": "Tỷ lệ hiện mắc trên 100.000 dân tăng dần theo tuổi ở nam giới và cao hơn nữ giới ở mọi nhóm tuổi. Thanh màu cam là khoảng tin cậy; các khoảng này rộng, nhất là ở nhóm 15 đến 24 tuổi.", "credit": "Nguyen HV et al., PLoS One 2020;15:e0232142, Figure 3. CC0 1.0.", "w": 1246, "h": 808}]}
+```
+
 ### Việt Nam trong khu vực: ba đánh giá của WHO
 
 Từ năm 2022 đến năm 2025, Văn phòng WHO khu vực Tây Thái Bình Dương đã đánh giá ba lĩnh vực tại các quốc gia có gánh nặng lao cao trong khu vực: xét nghiệm chẩn đoán, điều trị lao tiềm ẩn và an sinh xã hội. Việt Nam có mặt trong cả ba đánh giá. Các so sánh này đặt thực hành trong nước vào bối cảnh khu vực.
@@ -32,6 +36,10 @@ Từ năm 2022 đến năm 2025, Văn phòng WHO khu vực Tây Thái Bình Dư�
 **An sinh xã hội (đánh giá ban đầu giai đoạn 2022 đến 2023 tại Mông Cổ, Lào, Philippines, Campuchia và Việt Nam).** Đây là đánh giá đầu tiên thuộc loại này trong khu vực. Tại Việt Nam, Chương trình Chống lao Quốc gia đã lập **Quỹ hỗ trợ người bệnh chiến thắng bệnh lao, PASTB, từ năm 2018** nhằm giảm rào cản tài chính trong tiếp cận dịch vụ và hỗ trợ tuân thủ điều trị. Đánh giá cũng chỉ ra những vướng mắc lặp lại khi triển khai, gồm khó khăn trong xác định điều kiện hưởng trợ cấp khuyết tật tại Lào, Campuchia và Việt Nam, cùng yêu cầu phải đăng ký và thường phải đóng phí mới tiếp cận được các chế độ hiện có, như với bảo hiểm y tế xã hội tại Việt Nam.
 
 *Nguồn: MacLean EL và cộng sự. Progress in tuberculosis diagnosis and laboratory services in the Western Pacific Region. 2026. [PMID 42152159](https://pubmed.ncbi.nlm.nih.gov/42152159/) · Oh KH và cộng sự. Progress and challenges in tuberculosis preventive treatment in the Western Pacific Region. 2025. [PMID 40890887](https://pubmed.ncbi.nlm.nih.gov/40890887/) · Boccia D và cộng sự. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region. 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/)*
+
+```media
+{"items": [{"kind": "image", "src": "media/wpro-trend.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827672/", "title": "Ước tính tỷ lệ mới mắc lao (trái) và số ca tử vong do lao (phải) tại khu vực Tây Thái Bình Dương, 2000 đến 2023", "note": "Đường xanh là tổng số, đường đỏ là phần ở người nhiễm HIV, đường xám là tỷ lệ báo cáo ca bệnh. Đường chấm ngang là mốc năm 2025 của Chiến lược chấm dứt bệnh lao. Khoảng cách giữa đường xanh và đường xám là số người mắc lao chưa được phát hiện hoặc chưa được báo cáo.", "credit": "Oh KH et al., IJTLD Open 2025;2:64-72, Figure 1. CC BY 4.0.", "w": 777, "h": 446}]}
+```
 
 ## Trong thực tế
 

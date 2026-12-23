@@ -29,6 +29,10 @@ New staff often see TB care as a fixed set of rules: four drugs, six months, spu
 
 The **24 March 1882** lecture in which Robert Koch announced the bacillus is remembered each year as World TB Day.
 
+```media
+{"items": [{"kind": "image", "src": "media/drug-timeline.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8154215/", "title": "Discovery of anti-TB drugs (above the line) and emergence of resistance (below)", "note": "Most TB drugs date from the 1940s to the early 1960s, followed by a gap of several decades. The years shown are those of publication or approval, so they may differ by a few years from the start of wide use.", "credit": "Singh V et al., Acc Chem Res 2021;54:2361-2376, Figure 1. CC BY 4.0.", "w": 697, "h": 220}]}
+```
+
 ### Why the regimen has not got much shorter
 
 A 2026 review of the evolution of TB treatment frames the history as a paradox. TB chemotherapy was once a triumph of modern medicine. Yet **the frontline regimen is largely unchanged from its introduction more than fifty years ago** and still needs a minimum of six months of multidrug treatment for durable cure. New drugs active against drug-resistant disease are appearing, but **building them into shorter, more effective regimens has proved difficult**.

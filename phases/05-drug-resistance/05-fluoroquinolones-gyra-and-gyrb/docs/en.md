@@ -52,6 +52,20 @@ Fluoroquinolone-resistant substitutions occur in a few codons of gyrase, which i
 
 The same review draws a distinction worth keeping. **Tolerance** is a state in which bacteria are not killed even though their growth is blocked. Fluoroquinolone killing, as opposed to growth inhibition, involves accumulation of reactive oxygen species. In *M. tuberculosis* that stress-induced reactive oxygen comes from NADH-mediated reductive stress rather than from a surge in respiration as in *E. coli* ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)). A tolerant population is not detected by susceptibility testing at all, because its minimum inhibitory concentration is unchanged.
 
+### Why *M. tuberculosis* is naturally less susceptible to fluoroquinolones
+
+Fluoroquinolones hold on to gyrase through a "bridge" made of a magnesium ion and its surrounding water molecules. Crystal structures of *M. tuberculosis* gyrase with five fluoroquinolones show **fewer contacts** in this bridge, consistent with the low intrinsic susceptibility of the bacterium ([Blower 2016](https://doi.org/10.1073/pnas.1525047113)).
+
+The same study found that the drugs bind in almost the same way despite very different potency. What tracked with potency was the **stability of the three-part complex** of drug, gyrase and DNA: the harder it is to come apart, the stronger the drug. These are data from purified protein, and offer one explanation of why moxifloxacin and levofloxacin differ in potency while sharing a target.
+
+### Mechanisms beyond gyrase
+
+The protein **MfpA** resembles a stretch of DNA in shape and charge. It binds gyrase directly and inhibits it, and is regarded as an intrinsic defence ([Roshdi Maleki 2026](https://doi.org/10.2147/idr.s568121)). It leaves no mutation in *gyrA* or *gyrB*. How much MfpA contributes to resistance in patients is unclear.
+
+### From blood level to lesion
+
+Moxifloxacin concentrates in cellular regions but diffuses poorly into caseum ([Prideaux 2015](https://doi.org/10.1038/nm.3937)). On the other hand, bacteria in rabbit caseum remain fairly susceptible to it: 2 µM kills 90% ([Sarathy 2018](https://doi.org/10.1128/aac.02266-17)). The net result depends on both.
+
 ## See it in practice
 
 A sequencing report on a rifampicin-resistant isolate gives *gyrA* A90V at an allele fraction of 22%.
@@ -65,6 +79,7 @@ Three things follow. The substitution is a low-to-moderate one, so moxifloxacin 
 - Cross-resistance within the class is the rule, but the level varies, so the substitution matters for the choice between levofloxacin and moxifloxacin.
 - Heteroresistance matters most here: a minority resistant population expands under treatment, and only sequencing with reported allele fractions reliably shows it.
 - Tolerance is a separate phenomenon: bacteria survive without any change in minimum inhibitory concentration, so susceptibility testing cannot see it.
+- Fluoroquinolone potency tracks with the stability of the drug, gyrase and DNA complex, not only with where the drug binds.
 
 ## Check yourself
 
@@ -93,3 +108,7 @@ Three things follow. The substitution is a low-to-moderate one, so moxifloxacin 
 
 - Collins JA, Osheroff N. Gyrase and Topoisomerase IV: Recycling Old Targets for New Antibacterials to Combat Fluoroquinolone Resistance. *ACS Infect Dis* 2024. [PMID 38564341](https://pubmed.ncbi.nlm.nih.gov/38564341/) · [DOI](https://doi.org/10.1021/acsinfecdis.4c00128)
 - Singh A et al. Fluoroquinolone heteroresistance, antimicrobial tolerance, and lethality enhancement. *Front Cell Infect Microbiol* 2022. [PMID 36250047](https://pubmed.ncbi.nlm.nih.gov/36250047/) · [DOI](https://doi.org/10.3389/fcimb.2022.938032)
+- Blower TR et al. Crystal structure and stability of gyrase-fluoroquinolone cleaved complexes from Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2016. [PMID 26792525](https://pubmed.ncbi.nlm.nih.gov/26792525/) · [DOI](https://doi.org/10.1073/pnas.1525047113)
+- Roshdi Maleki M. A Comprehensive Review of Genetic Mechanisms of *Mycobacterium tuberculosis* Resistance to Injectable Agents, Second-Line Drugs, and Novel Therapeutics. *Infect Drug Resist* 2026. [PMID 41877900](https://pubmed.ncbi.nlm.nih.gov/41877900/) · [DOI](https://doi.org/10.2147/idr.s568121)
+- Prideaux B et al. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
+- Sarathy JP et al. Extreme Drug Tolerance of Mycobacterium tuberculosis in Caseum. *Antimicrob Agents Chemother* 2018. [PMID 29203492](https://pubmed.ncbi.nlm.nih.gov/29203492/) · [DOI](https://doi.org/10.1128/aac.02266-17)

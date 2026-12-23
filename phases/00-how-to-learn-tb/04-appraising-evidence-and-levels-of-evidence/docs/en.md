@@ -51,6 +51,10 @@ Each study type has a checklist its authors should have followed. You can use th
 
 Checking the trial registration against the published primary outcome catches a surprising amount.
 
+```media
+{"items": [{"kind": "image", "src": "media/stard-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4623764/", "title": "STARD diagram: the flow of participants through a diagnostic accuracy study", "note": "Look for two places: participants who did not receive the index test or the reference standard, and inconclusive results. This is where bias often hides.", "credit": "Bossuyt PM et al., BMJ 2015;351:h5527, Figure 1. CC BY 4.0.", "w": 787, "h": 652}]}
+```
+
 ### Non-inferiority, briefly
 
 Most TB regimen trials are non-inferiority trials: they ask whether a new regimen is not worse than the standard by more than a specified margin. Two things follow. "Non-inferior" does not mean "as good as", and the margin is a judgement that was made before the trial. A 6.6 percentage point margin is defensible for a shorter, safer regimen; the same margin would not be defensible for a more toxic one.

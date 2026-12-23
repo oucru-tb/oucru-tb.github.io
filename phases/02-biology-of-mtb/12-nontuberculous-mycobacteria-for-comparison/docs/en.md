@@ -36,6 +36,10 @@ Population-based data show prevalence rising worldwide since 2000. *M. avium* co
 
 A single positive NTM culture may mean colonisation, transient presence, or contamination from tap water. International guidance requires clinical, radiological **and** microbiological criteria together, usually including more than one positive sputum culture, before diagnosing NTM lung disease.
 
+```media
+{"items": [{"kind": "image", "src": "media/ntm-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3715520/", "title": "Chest CT of a 69-year-old patient with M. abscessus lung disease", "note": "There are cavities in the right upper lobe, centrilobular nodules, bronchiectasis and a tree-in-bud pattern. TB can look the same, so microbiology, clinical findings and imaging must be read together.", "credit": "Fusco da Costa AR et al., PLoS Negl Trop Dis 2013;7:e2340, Figure 2. CC BY 4.0.", "w": 1400, "h": 1067}]}
+```
+
 ```match
 {"prompt": "Match each finding to the most likely interpretation.", "pairs": [["AFB-positive smear, Xpert MTB positive", "TB; start treatment"], ["AFB-positive culture, Xpert negative, identified as M. avium", "Possible NTM disease; apply full criteria"], ["One NTM culture, no symptoms, normal imaging", "Likely colonisation or contamination"], ["Rapid growth in 3 days on solid media", "A rapid-growing NTM such as M. abscessus"], ["Household contact with the same NTM species", "Shared environmental source, not transmission"]]}
 ```
@@ -53,6 +57,10 @@ A 2025 multidisciplinary review on nontuberculous mycobacteria makes three point
 For identification, DNA probes and gene sequencing allow species-level identification, which matters because treatment differs by species and because *M. gordonae* in particular is far more often a contaminant than a pathogen.
 
 *Source: Maleki MR, Moaddab SR. The growing impact of nontuberculous mycobacteria: a multidisciplinary review. 2025. [PMID 41020072](https://pubmed.ncbi.nlm.nih.gov/41020072/)*
+
+```media
+{"items": [{"kind": "image", "src": "media/ntm-environments.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12838349/", "title": "Share of the genus Mycobacterium among bacteria in household plumbing, soil and surface water", "note": "Each point is one sample. Biofilm in household plumbing can hold a very high share of mycobacteria, while the share in soil and surface water is low. The measurement uses 16S rRNA gene sequencing, so it identifies the genus, not the species.", "credit": "Gebert MJ et al., Appl Environ Microbiol 2026;92:e0155225, Figure 2. CC BY 4.0.", "w": 800, "h": 564}]}
+```
 
 ### Why nontuberculous mycobacteria are becoming a bigger problem
 

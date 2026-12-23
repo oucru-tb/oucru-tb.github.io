@@ -47,6 +47,10 @@ For drug development this cuts both ways. A target with a redundant backup will 
 
 *Source: Silva M et al. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. 2026. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/energy-redundancy.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12680188/", "title": "Redundant pathways in M. tuberculosis energy metabolism, and their inhibitors", "note": "Many steps are served by two or more enzymes, such as the NADH dehydrogenases and the terminal oxidases. ATP synthase, by contrast, has no substitute, and it is the target of bedaquiline.", "credit": "Silva M et al., PLoS Pathog 2025;21:e1013749, Figure 1. CC BY 4.0.", "w": 1400, "h": 910}]}
+```
+
 ### Nitrogen and sulfur, the two elements usually left out
 
 Discussions of mycobacterial metabolism stay on carbon. Nitrogen and sulfur explain two things carbon does not: how the bacterium builds amino acids inside a host cell, and how it survives the oxidative burst ([Farnia 2026, chapter 6](https://doi.org/10.1007/978-3-031-96883-9_6)).

@@ -34,6 +34,10 @@ Chuyên gia tin sinh học thiết kế xét nghiệm kháng thuốc nhanh hơn.
 
 Điều trị thành công = khỏi + hoàn thành điều trị.
 
+```media
+{"items": [{"kind": "image", "src": "media/india-care-cascade.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5079571/", "title": "Chuỗi chăm sóc bệnh lao tại Ấn Độ năm 2013: từ 2,70 triệu người mắc lao còn 1,05 triệu người khỏi bệnh và không tái phát", "note": "Mỗi cột là số người còn lại sau một bước. Chỉ 39% số người mắc lao đi hết chuỗi. Bước mất nhiều người nhất là bước đầu tiên: người bệnh chưa đến được cơ sở có xét nghiệm lao.", "credit": "Subbaraman R et al., PLoS Med 2016;13:e1002149, Figure 7. CC BY 4.0.", "w": 1400, "h": 789}]}
+```
+
 ### Điều gì thật sự làm người bệnh đi khám muộn
 
 Một phân tích gộp (meta-analysis) năm 2026 trên 42 nghiên cứu với **492.448 người bệnh** đã lượng hóa các yếu tố liên quan đến việc người bệnh đi khám muộn, tức khoảng thời gian từ khi xuất hiện triệu chứng đến lần tiếp xúc đầu tiên với cơ sở y tế.

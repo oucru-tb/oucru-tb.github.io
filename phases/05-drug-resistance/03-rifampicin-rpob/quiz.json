@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "How do NusG mutations help rifampicin-resistant bacteria?",
+    "vi": "Đột biến NusG giúp vi khuẩn kháng rifampicin như thế nào?"
+   },
+   "options": {
+    "en": [
+     "They pump rifampicin out",
+     "They reduce the excessive pausing of RNA polymerase",
+     "They destroy rifampicin",
+     "They restore susceptibility"
+    ],
+    "vi": [
+     "Bơm rifampicin ra ngoài",
+     "Làm giảm tình trạng RNA polymerase tạm dừng quá mức",
+     "Phá hủy rifampicin",
+     "Khôi phục tính nhạy thuốc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "S450L makes the polymerase pause too often; NusG mutations reduce pausing and restore growth.",
+    "vi": "S450L làm enzyme tạm dừng quá nhiều; đột biến NusG làm giảm tạm dừng và khôi phục tốc độ phát triển."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Why is rifampicin resistance used as a proxy for multidrug resistance?",

@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "In the 2009 strain collection from Vietnam, compensatory mutations were more frequent in which genotype?",
+    "vi": "Trong bộ chủng thu thập năm 2009 tại Việt Nam, đột biến bù trừ gặp nhiều hơn ở kiểu gen nào?"
+   },
+   "options": {
+    "en": [
+     "East African-Indian",
+     "Beijing",
+     "Equal in both",
+     "None carried them"
+    ],
+    "vi": [
+     "Đông Phi - Ấn Độ",
+     "Bắc Kinh",
+     "Như nhau ở cả hai",
+     "Không kiểu gen nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "21.1% against 3.3%, with a wide confidence interval.",
+    "vi": "21,1% so với 3,3%, với khoảng tin cậy rất rộng."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Why can a mutation-by-mutation catalogue not capture compensation?",

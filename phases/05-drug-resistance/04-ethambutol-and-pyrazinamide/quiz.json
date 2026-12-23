@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "What does pyrazinoic acid do to PanD?",
+    "vi": "Acid pyrazinoic tác động lên PanD như thế nào?"
+   },
+   "options": {
+    "en": [
+     "Increases its production",
+     "Binds it and triggers its degradation",
+     "Exports it from the cell",
+     "Has no effect on it"
+    ],
+    "vi": [
+     "Làm tăng sản xuất enzyme",
+     "Gắn vào enzyme và khiến enzyme bị phân hủy",
+     "Đưa enzyme ra khỏi tế bào",
+     "Không ảnh hưởng"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It is a weak inhibitor; its main effect is degradation of PanD by ClpC1-ClpP.",
+    "vi": "Chất này ức chế enzyme yếu; tác dụng chính là khiến PanD bị hệ thống ClpC1-ClpP phân hủy."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Why does pyrazinamide shorten treatment despite looking weak in standard culture?",
@@ -88,13 +114,13 @@
    "options": {
     "en": [
      "It is given at high dose",
-     "Its active form works in acidic conditions on semi-dormant bacilli that other drugs reach poorly",
+     "Its active form works in acidic conditions on slowly metabolising bacilli that other drugs reach poorly",
      "It blocks rifampicin efflux",
      "It kills faster than isoniazid"
     ],
     "vi": [
      "Vì được dùng liều cao",
-     "Vì dạng hoạt động của nó tác động trong điều kiện acid lên trực khuẩn bán ngủ mà các thuốc khác khó tiếp cận",
+     "Vì dạng hoạt động của nó tác động trong điều kiện acid lên trực khuẩn chuyển hóa chậm mà các thuốc khác khó tiếp cận",
      "Vì chặn bơm đẩy rifampicin",
      "Vì diệt khuẩn nhanh hơn isoniazid"
     ]

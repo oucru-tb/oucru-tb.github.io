@@ -32,6 +32,10 @@ Vì sao một tác nhân chỉ cần hít vào với số lượng rất nhỏ v
 
 **Viêm là con dao hai lưỡi.** Bạch cầu trung tính và interferon type I liên quan đến tổn thương mô và kết cục xấu hơn, trong khi IL-1 và TNF giúp kiểm soát nhiễm. Sự cân bằng quan trọng hơn bất kỳ tín hiệu đơn lẻ nào (bài 03-13).
 
+```media
+{"items": [{"kind": "image", "src": "media/macrophage-response.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "Đáp ứng của đại thực bào khi nhiễm M. tuberculosis", "note": "Chữ màu nâu là yếu tố của vi khuẩn, chữ màu xanh là yếu tố của tế bào ký chủ. Tổn thương màng do ESX-1 và PDIM dẫn đến tự thực bào, vốn chủ yếu có lợi cho ký chủ, hoặc dẫn đến các kiểu chết tế bào khác nhau.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 4. CC BY 4.0.", "w": 800, "h": 719}]}
+```
+
 ```match
 {"prompt": "Ghép thành phần bẩm sinh với vai trò chính trong bệnh lao.", "pairs": [["Đại thực bào phế nang", "Tế bào đầu tiên bắt vi khuẩn hít vào"], ["Tế bào đuôi gai", "Mang kháng nguyên đến hạch để hoạt hóa tế bào T"], ["TLR2", "Nhận biết lipoprotein vi khuẩn trên bề mặt tế bào"], ["cGAS–STING", "Nhận biết ADN vi khuẩn trong bào tương"], ["Bạch cầu trung tính", "Nhiều trong bệnh hoạt động và liên quan tổn thương mô"]]}
 ```

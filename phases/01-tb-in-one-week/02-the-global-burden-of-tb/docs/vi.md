@@ -32,6 +32,10 @@ Có ba điểm cần nắm khi đọc các con số này:
 2. **Tỷ suất và số tuyệt đối.** Tỷ suất trên 100.000 dân dùng để so sánh các nước có quy mô khác nhau. Số tuyệt đối cho thấy nơi có nhiều người bệnh nhất.
 3. **Ước tính có độ không chắc chắn.** WHO công bố ước tính kèm khoảng giá trị, dựa trên kết hợp giữa điều tra tỷ lệ hiện mắc, số liệu báo cáo và mô hình toán học.
 
+```media
+{"items": [{"kind": "image", "src": "media/gbd-incidence-deaths-age.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187709/", "title": "Tỷ lệ mới mắc lao (A) và số ca tử vong do lao (B) trên toàn cầu theo nhóm tuổi, 1990 đến 2021", "note": "Đường xám đứt nét là mốc năm 2020 của Chiến lược chấm dứt bệnh lao: giảm 20% tỷ lệ mới mắc và giảm 35% số ca tử vong so với năm 2015. Vùng tô màu là khoảng bất định 95%. Đây là ước tính của nghiên cứu Gánh nặng bệnh tật toàn cầu, không phải của WHO, nên số liệu có thể khác báo cáo của WHO.", "credit": "GBD 2021 Tuberculosis Collaborators, Lancet Infect Dis 2024;24:698-725, Figure 1. CC BY 4.0.", "w": 712, "h": 818}]}
+```
+
 ```quiz
 [
  {"q": "Khoảng bao nhiêu người mắc lao năm 2025?", "options": ["1 triệu", "4 triệu", "10,6 triệu", "25 triệu"], "answer": 2, "explain": "WHO ước tính 10,6 triệu người mắc lao năm 2025."},

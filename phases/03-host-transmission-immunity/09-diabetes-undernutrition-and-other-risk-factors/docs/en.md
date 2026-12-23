@@ -36,6 +36,10 @@ The RATIONS trial then tested whether this is causal. In Jharkhand, India, house
 
 That is one of the most important TB results of the last decade, and it is about food, not drugs.
 
+```media
+{"items": [{"kind": "image", "src": "media/risk-attributable.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11218967/", "title": "Global TB cases attributable to five risk factors, 2022", "note": "Undernourishment leads with about 2.2 million cases, followed by HIV infection, alcohol use disorders, smoking and diabetes. The number attributable to a factor depends on both its relative risk and how common it is. Horizontal bars show the uncertainty of the estimates.", "credit": "Matteelli A et al., PLOS Glob Public Health 2024;4:e0003306, Figure 2. CC BY 4.0.", "w": 1400, "h": 491}]}
+```
+
 ### 3. Lung injury and exposure
 
 Smoking, indoor air pollution from biomass fuel, silica dust, and alcohol all raise risk, through damaged mucociliary clearance, impaired macrophage function, and in the case of alcohol also through social and adherence pathways.

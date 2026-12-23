@@ -32,6 +32,10 @@ Three ideas help read these numbers:
 2. **Rates vs counts.** A rate per 100,000 population compares countries of different sizes. A count shows where the most people are.
 3. **Estimates have uncertainty.** WHO reports ranges. Prevalence surveys, notification data and modelling are combined.
 
+```media
+{"items": [{"kind": "image", "src": "media/gbd-incidence-deaths-age.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187709/", "title": "Global TB incidence rates (A) and deaths (B) by age group, 1990 to 2021", "note": "The dashed grey lines are the End TB Strategy milestones for 2020: a 20% fall in incidence rate and a 35% fall in deaths compared with 2015. Shaded areas are 95% uncertainty intervals. These are Global Burden of Disease estimates, not WHO estimates, so figures may differ from the WHO report.", "credit": "GBD 2021 Tuberculosis Collaborators, Lancet Infect Dis 2024;24:698-725, Figure 1. CC BY 4.0.", "w": 712, "h": 818}]}
+```
+
 ```quiz
 [
  {"q": "Roughly how many people fell ill with TB in 2025?", "options": ["1 million", "4 million", "10.6 million", "25 million"], "answer": 2, "explain": "WHO estimated 10.6 million people fell ill in 2025."},

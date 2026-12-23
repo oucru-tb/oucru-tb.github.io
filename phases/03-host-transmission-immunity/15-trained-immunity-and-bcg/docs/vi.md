@@ -28,6 +28,10 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 | Trí nhớ thích ứng | Tế bào T và B | Có, với một kháng nguyên | Dòng tế bào tăng sinh có thụ thể đặc hiệu |
 | Trained immunity | Bạch cầu đơn nhân, đại thực bào, tế bào NK và tiền thân | Không | Thay đổi biểu sinh và chuyển hóa |
 
+```media
+{"items": [{"kind": "image", "src": "media/bcg-trained-immunity.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227382/", "title": "BCG tạo miễn dịch đặc hiệu với vi khuẩn lao và miễn dịch huấn luyện không đặc hiệu", "note": "Sau tiêm BCG, bạch cầu đơn nhân và tế bào NK tiết nhiều cytokine hơn khi gặp các tác nhân khác, chẳng hạn S. aureus và C. albicans. Ở bạch cầu đơn nhân, hiện tượng này liên quan đến thay đổi biểu sinh tại các gen cytokine.", "credit": "Covián C et al., Front Immunol 2020;11:970, Figure 1. CC BY 4.0.", "w": 708, "h": 562}]}
+```
+
 ```reveal
 [
  {"q": "Vì sao BCG có thể kém hiệu quả hơn chống lao phổi ở các nước nhiệt đới?", "a": "Một giải thích từ các thử nghiệm là phơi nhiễm trước với vi khuẩn lao môi trường (environmental mycobacteria), có thể che lấp hoặc chặn tác dụng của BCG. Mangtani 2014 thấy hiệu quả thấp hơn ở vĩ độ thấp và ở người đã mẫn cảm."}

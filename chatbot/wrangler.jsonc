@@ -1,0 +1,20 @@
+{
+  "name": "tb-hoi-dap",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "durable_objects": { "bindings": [{ "name": "DESK", "class_name": "Desk" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Desk"] }],
+  // Ghi trạng thái và số token, không ghi câu hỏi hay địa chỉ người gọi.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } },
+  "vars": {
+    "SITE_URL": "https://oucru-tb.github.io",
+    "ALLOWED_ORIGINS": "https://oucru-tb.github.io",
+    "MODEL": "claude-haiku-5-5",
+    "EFFORT": "medium",
+    "MAX_PER_DAY": "200",
+    "MAX_PER_IP_HOUR": "40"
+  }
+  // Hai giá trị bí mật ANTHROPIC_API_KEY và ACCESS_CODE được nhập trong trang Cloudflare, không ghi ở đây.
+}

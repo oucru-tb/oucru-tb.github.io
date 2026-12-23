@@ -25,6 +25,10 @@ Những đứa trẻ này hiếm, nhưng đây là bằng chứng mạnh nhất 
 
 **Hệ quả thực tế:** một trẻ mắc bệnh BCG lan tỏa sau tiêm chủng, hoặc mắc NTM tái đi tái lại mà không nhiễm HIV, cần được tìm MSMD. Và khi đã chẩn đoán, vắc-xin sống là chống chỉ định, với chính trẻ đó và với anh chị em ruột cho đến khi được xét nghiệm.
 
+```media
+{"items": [{"kind": "image", "src": "media/msmd-pathway.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13193987/", "title": "Vòng tín hiệu IL-12/23 và interferon-gamma giữa tế bào lympho và tế bào dòng tủy", "note": "Tế bào dòng tủy tiết IL-12 và IL-23, tế bào lympho đáp lại bằng interferon-gamma, và interferon-gamma hoạt hóa đại thực bào qua STAT1. Khiếm khuyết ở bất kỳ mắt xích nào trong vòng này đều có thể gây mẫn cảm kiểu Mendel với bệnh do mycobacteria.", "credit": "Qian M et al., Front Immunol 2026;17:1781297, Figure 2. CC BY 4.0.", "w": 661, "h": 337}]}
+```
+
 ### Biến thể phổ biến, tác động nhỏ
 
 Các nghiên cứu genome-wide association study (GWAS, nghiên cứu kết hợp toàn hệ gen) về lao cho kết quả đáng thất vọng so với các bệnh khác. Rất ít locus lặp lại được giữa các quần thể. Lý do gồm tính không đồng nhất của kiểu hình (thế nào là một "ca bệnh"? thế nào là một "chứng" ở vùng gánh nặng cao?), vai trò của kiểu gen vi khuẩn, và cỡ mẫu vẫn còn nhỏ với một tính trạng phức tạp.

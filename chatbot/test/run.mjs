@@ -1,0 +1,96 @@
+/* Runs the real Worker locally against a stand-in for the Claude API.
+   Needs: python scripts/build_site.py first, then npm install && npm test. No key, no cost. */
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { readReply, validate, isDose, looksPersonal } from '../src/logic.js';
+
+const here = path.dirname(fileURLToPath(import.meta.url)), site = path.join(here, '../../site');
+let n = 0;
+const ok = async (name, f) => { await f(); n++; console.log('ok  ' + name); };
+
+/* ---- pure checks ---- */
+const docs = [{ id: '13-13', title: 'Bài A', status: 'draft', blocks: [{ t: 'Mục 1', h: 1 }, { t: 'Đoạn một.' }, { t: 'x | 300 mg', th: 'Thuốc | Liều' }] }];
+const cite = (i) => ({ type: 'content_block_location', document_index: 0, start_block_index: i, end_block_index: i + 1, cited_text: '' });
+const msg = (content, stop_reason = 'end_turn') => ({ stop_reason, content });
+const q = (question) => ({ question, ids: ['13-13'], lang: 'vi' });
+await ok('a reply with no citation counts as not found', () => assert.equal(readReply(msg([{ type: 'text', text: 'Theo hiểu biết của tôi…' }]), q('Lao là gì?'), docs).status, 'not_found'));
+await ok('thinking blocks are skipped, marks sit before line breaks', () => {
+  const r = readReply(msg([{ type: 'thinking', thinking: '' }, { type: 'text', text: 'Câu một.\n', citations: [cite(1)] }, { type: 'text', text: 'Câu hai.' }]), q('Lao là gì?'), docs);
+  assert.equal(r.answer, 'Câu một.⟦1⟧\nCâu hai.'); assert.equal(r.quotes[0].section, 'Mục 1'); assert.equal(r.quotes[0].text, 'Đoạn một.');
+});
+await ok('a dose in the reply removes the paraphrase and keeps the passage', () => {
+  const r = readReply(msg([{ type: 'text', text: 'Dùng 300 mg mỗi ngày.', citations: [cite(2)] }]), q('Isoniazid dùng thế nào?'), docs);
+  assert.equal(r.status, 'dose'); assert.equal(r.answer, undefined); assert.equal(r.quotes[0].head, 'Thuốc | Liều');
+});
+await ok('dose detection', () => {
+  for (const s of ['Liều isoniazid là bao nhiêu?', 'liều dùng linezolid', 'What is the dose of rifapentine?', 'lieu dung isoniazid']) assert.ok(isDose(s, ''), s);
+  for (const s of ['Trị liệu ngắn hạn là gì?', 'Tài liệu nào nói về lao?', 'Vật liệu nào?']) assert.ok(!isDose(s, 'CRP ngưỡng 5 mg/L; 1,0 µg/mL'), s);
+});
+await ok('markers and refusals', () => {
+  assert.equal(readReply(msg([{ type: 'text', text: 'PATIENT_ADVICE' }]), q('abc'), docs).status, 'patient');
+  assert.equal(readReply(msg([{ type: 'text', text: 'NOT_IN_LIBRARY' }]), q('abc'), docs).status, 'not_found');
+  assert.equal(readReply(msg([], 'refusal'), q('abc'), docs).status, 'declined');
+});
+await ok('input checks', () => {
+  assert.ok(looksPersonal('BN 0912 345 678')); assert.ok(!looksPersonal('Năm 2024 có 10,8 triệu ca, 2025 thì sao'));
+  assert.equal(validate({ question: 'abc', ids: ['../../x', 'http://a'] }).error, 'bad_request');
+  assert.equal(validate({ question: 'x'.repeat(501), ids: ['01-01'] }).error, 'too_long');
+});
+
+/* ---- whole Worker ---- */
+const seen = []; let mode = 'ok';
+const api = http.createServer((req, res) => {
+  let b = ''; req.on('data', (c) => (b += c)).on('end', () => {
+    const send = (code, o) => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(o)); };
+    const err = (code, type, message) => send(code, { type: 'error', error: { type, message } });
+    if (req.headers.authorization !== 'Bearer test-key') return err(401, 'authentication_error', 'invalid API key');
+    if (mode === 'forbidden') return err(403, 'permission_error', 'Request not allowed');
+    if (mode === 'credit') return err(400, 'invalid_request_error', 'Your credit balance is too low');
+    if (req.method === 'GET') return send(200, { type: 'model', id: 'claude-haiku-5-5' });
+    const r = JSON.parse(b); seen.push(r);
+    const d = r.messages[0].content[0].source.content, i = d.findIndex((x) => x.text.length > 80);
+    send(200, { id: 'msg_1', type: 'message', role: 'assistant', model: r.model, stop_reason: 'end_turn', usage: { input_tokens: 1, output_tokens: 1 },
+      content: [{ type: 'thinking', thinking: '', signature: 'x' }, { type: 'text', text: 'Trả lời **thử**.', citations: [{ type: 'content_block_location', document_index: 0, document_title: '', cited_text: d[i].text, start_block_index: i, end_block_index: i + 1 }] }] });
+  });
+}).listen(8791);
+const web = http.createServer((req, res) => {
+  const f = path.join(site, path.normalize(decodeURIComponent(req.url.split('?')[0])).replace(/\/$/, '/index.html'));
+  if (!fs.existsSync(f)) { res.writeHead(404); return res.end(); }
+  res.writeHead(200, { 'content-type': { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml' }[path.extname(f)] || 'application/octet-stream' });
+  fs.createReadStream(f).pipe(res);
+}).listen(8792);
+
+const vars = { SITE_URL: 'http://127.0.0.1:8792', ALLOWED_ORIGINS: 'http://127.0.0.1:8792', ANTHROPIC_BASE_URL: 'http://127.0.0.1:8791', ANTHROPIC_API_KEY: 'test-key', ACCESS_CODE: 'mã thử', MAX_PER_IP_HOUR: process.env.KEEP ? '1000' : '6' };
+fs.rmSync(path.join(here, '../.wrangler/test'), { recursive: true, force: true });
+const wr = spawn('npx', ['wrangler', 'dev', '--port', '8790', '--persist-to', '.wrangler/test', ...Object.entries(vars).flatMap(([k, v]) => ['--var', `${k}:${v}`])], { cwd: path.join(here, '..'), detached: true, env: { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1' } });
+let out = ''; wr.stdout.on('data', (d) => (out += d)); wr.stderr.on('data', (d) => (out += d));
+const stop = () => { try { process.kill(-wr.pid); } catch {} api.close(); web.close(); };
+const base = 'http://127.0.0.1:8790', O = 'http://127.0.0.1:8792';
+const ask = async (body, h = {}) => { const r = await fetch(base + '/ask', { method: 'POST', headers: { origin: O, 'content-type': 'application/json', 'x-access-code': encodeURIComponent('mã thử'), ...h }, body: JSON.stringify(body) }); return { s: r.status, b: await r.json(), h: r.headers }; };
+const good = { question: 'Vì sao phải phối hợp nhiều thuốc?', ids: ['13-01', 'page-regimens'], lang: 'vi' };
+try {
+  for (let i = 0; ; i++) { try { await fetch(base + '/x'); break; } catch (e) { if (i > 60) throw new Error(out); await new Promise((r) => setTimeout(r, 500)); } }
+  if (process.env.KEEP) { console.log('ready'); await new Promise(() => {}); }
+  await ok('health reports key, code, site and Claude', async () => { const h = await (await fetch(base + '/health')).json(); assert.equal(h.claude, 'ok'); assert.equal(h.site, 'ok'); assert.equal(h.api_key, 'ok'); });
+  await ok('another website is refused', async () => assert.equal((await ask(good, { origin: 'https://evil.example' })).s, 403));
+  await ok('a wrong code is refused', async () => assert.equal((await ask(good, { 'x-access-code': 'sai' })).b.error, 'code'));
+  await ok('a question comes back with the original passage', async () => {
+    const r = await ask({ ...good, text: 'văn bản chèn thêm' });
+    assert.equal(r.s, 200, JSON.stringify(r.b)); assert.equal(r.b.status, 'ok'); assert.match(r.b.answer, /⟦1⟧$/); assert.ok(r.b.quotes[0].text.length > 80);
+    assert.equal(r.h.get('access-control-allow-origin'), O);
+  });
+  await ok('Claude gets no tools and no text from the browser but the question', () => {
+    const r = seen.at(-1); assert.equal(r.tools, undefined); assert.equal(r.model, 'claude-haiku-5-5'); assert.ok(!JSON.stringify(r).includes('chèn thêm')); assert.equal(r.messages[0].content.length, 3);
+  });
+  await ok('Claude refusing the location or the key balance is named', async () => {
+    mode = 'forbidden'; assert.equal((await ask(good)).b.error, 'forbidden'); mode = 'credit'; assert.equal((await ask(good)).b.error, 'credit'); mode = 'ok';
+  });
+  await ok('the hourly limit holds', async () => { let last; for (let i = 0; i < 5; i++) last = await ask(good); assert.equal(last.s, 429); assert.equal(last.b.error, 'hour_limit'); });
+  await ok('guessing codes is stopped', async () => { let last; for (let i = 0; i < 11; i++) last = await ask(good, { 'x-access-code': 'sai' }); assert.equal(last.b.error, 'too_many_wrong_codes'); });
+  await ok('questions are not written to the log', () => assert.ok(!out.includes('phối hợp nhiều thuốc')));
+  console.log(n + ' checks passed');
+} catch (e) { console.error(e, '\n', out.slice(-3000)); process.exitCode = 1; } finally { stop(); }

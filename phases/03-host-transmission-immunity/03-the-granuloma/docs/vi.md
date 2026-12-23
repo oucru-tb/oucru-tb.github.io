@@ -42,7 +42,7 @@ U hạt là tập hợp có tổ chức của các tế bào miễn dịch, hìn
 | Vùng | Tế bào chính | Diễn biến |
 | --- | --- | --- |
 | Trung tâm | **Chất bã đậu (caseum)** không có tế bào, hình thành từ các đại thực bào nhiễm khuẩn đã chết | Vi khuẩn tồn tại ngoài tế bào, thường phát triển chậm và dung nạp thuốc |
-| Vòng trong (myeloid cuff, vòng tế bào dòng tủy) | Đại thực bào dạng biểu mô (epithelioid macrophage), foamy đại thực bào (đại thực bào bọt), tế bào khổng lồ nhiều nhân (multinucleated giant cell), cùng bạch cầu trung tính và tế bào đuôi gai (tế bào tua) | Các đại thực bào liên kết chặt chẽ bao quanh lõi; đại thực bào bọt góp phần gây hoại tử; bạch cầu trung tính tập trung sát vùng bã đậu |
+| Vòng trong (myeloid cuff, vòng tế bào dòng tủy) | Đại thực bào dạng biểu mô (epithelioid macrophage), đại thực bào bọt (foamy macrophage), tế bào khổng lồ nhiều nhân (multinucleated giant cell), cùng bạch cầu trung tính và tế bào đuôi gai (tế bào tua) | Các đại thực bào liên kết chặt chẽ bao quanh lõi; đại thực bào bọt góp phần gây hoại tử; bạch cầu trung tính tập trung sát vùng bã đậu |
 | Vòng ngoài (lymphoid cuff, vòng tế bào lympho) | Tế bào T CD4+ và CD8+, tế bào B, đôi khi có tế bào NK; ngoài cùng có thể có viền xơ | Tế bào lympho tiết các tín hiệu như IFN-γ và TNF; nguyên bào sợi (fibroblast) tạo collagen |
 
 Phản ứng viêm trong u hạt được **tổ chức theo không gian**. Tín hiệu tiền viêm (peptide kháng khuẩn, gốc oxy hóa hoạt động, eicosanoid tiền viêm) chiếm ưu thế ở trung tâm và ở lớp đại thực bào lót rìa hoại tử. Vùng mô quanh chất bã đậu và vòng tế bào lympho mang đặc điểm kháng viêm hơn. Số phận của u hạt phụ thuộc vào vị trí và sự cân bằng của các ranh giới này. Phản ứng tiền viêm quá mức làm chất bã đậu hóa lỏng và phá hủy nhu mô phổi; ngược lại, tình trạng viêm được giải quyết đi kèm kết cục tốt hơn.
@@ -52,6 +52,10 @@ Chỉ một tỉ lệ nhỏ tế bào T trong u hạt, dưới 10% ở khỉ, ti
 ### Không chỉ có một dạng u hạt
 
 Bên cạnh u hạt bã đậu kinh điển, các nghiên cứu tử thiết và bệnh phẩm phẫu thuật còn mô tả u hạt **không hoại tử**, **giàu bạch cầu trung tính**, **vôi hóa**, **xơ hóa hoàn toàn** và **dạng hang**. Nhiều dạng có thể cùng tồn tại trong một người bệnh.
+
+```media
+{"items": [{"kind": "image", "src": "media/non-necrotic-granuloma.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663721/", "title": "U hạt không hoại tử ở màng bụng (A) và hạch màng bụng (B) của một người bệnh lao, nhuộm H&E", "note": "Đường đứt nét khoanh vùng u hạt, mũi tên chỉ tế bào khổng lồ nhiều nhân kiểu Langhans. Cả hai mẫu nhuộm kháng acid đều âm tính, và người bệnh đáp ứng với điều trị lao. U hạt không hoại tử và nhuộm soi âm tính không loại trừ bệnh lao.", "credit": "Lyu J et al., Front Immunol 2024;15:1427559, Figure 2. CC BY 4.0.", "w": 1400, "h": 545}]}
+```
 
 ```match
 {"prompt": "Ghép mỗi dạng u hạt với đặc điểm nhận biết.", "pairs": [["Bã đậu", "Hoại tử trung tâm không có tế bào, bao quanh bởi đại thực bào và tế bào lympho"], ["Không hoại tử", "Đại thực bào và tế bào lympho có tổ chức, không có trung tâm hoại tử"], ["Giàu bạch cầu trung tính", "Nhiều bạch cầu trung tính, thường liên quan với bệnh hoạt động, kiểm soát kém"], ["Vôi hóa", "Lắng đọng calci, là sẹo đã lành như ổ Ghon"], ["Dạng hang", "Trung tâm hóa lỏng đã thoát vào phế quản, chứa rất nhiều vi khuẩn"]], "explain": "Một người bệnh có thể mang nhiều dạng cùng lúc, vì vậy các tổn thương trong cùng một lá phổi diễn tiến rất khác nhau."}
@@ -71,7 +75,7 @@ Kết cục của vật chủ phụ thuộc vào những tổn thương xấu nh
 
 ### U hạt kín, u hạt hở và lý do điều trị kéo dài
 
-Các nghiên cứu tử thiết kinh điển ở người bệnh lao hoạt động ghi nhận hai loại tổn thương. **Closed u hạt (u hạt kín)**, không thông với đường thở, chứa vi khuẩn quan sát được dưới kính hiển vi nhưng thường không nuôi cấy được. **Open u hạt (u hạt hở)** và hang, thông với đường thở, chứa rất nhiều vi khuẩn nuôi cấy được. Hang chứa nhiều vi khuẩn nhất và là nguồn lây chính.
+Các nghiên cứu tử thiết kinh điển ở người bệnh lao hoạt động ghi nhận hai loại tổn thương. **U hạt kín (closed granuloma)**, không thông với đường thở, chứa vi khuẩn quan sát được dưới kính hiển vi nhưng thường không nuôi cấy được. **U hạt hở (open granuloma)** và hang, thông với đường thở, chứa rất nhiều vi khuẩn nuôi cấy được. Hang chứa nhiều vi khuẩn nhất và là nguồn lây chính.
 
 Dưới tác động của stress, đặc biệt là **thiếu oxy (hypoxia)** trong chất bã đậu, vi khuẩn chuyển sang trạng thái **tồn lưu không nhân lên (non-replicating persistence)**: tái cấu trúc chuyển hóa, dung nạp nhiều thuốc và có thể giảm tính kháng acid. Các quần thể dung nạp thuốc này là lý do chính khiến phác đồ chuẩn kéo dài 6 tháng.
 
@@ -100,7 +104,7 @@ Một lưu ý khi đọc các nghiên cứu về u hạt. Các mô hình nuôi c
 ## Trong thực tế
 
 ```media
-{"items": [{"kind": "image", "src": "media/u hạt-microenv.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11973276/", "title": "Các vi môi trường trong u hạt (granuloma) lao", "note": "Hãy đi từ trong ra ngoài: lõi hoại tử chứa vi khuẩn, rồi lớp foamy đại thực bào và epithelioid đại thực bào cùng tế bào khổng lồ nhiều nhân (multinucleated giant cell), rồi vòng T cell và B cell, ngoài cùng là lớp nguyên bào sợi (fibroblast). Các ô bên cạnh cho thấy từng lớp khác nhau thế nào về oxy, dinh dưỡng và chất trung gian. Chú giải dưới cùng gọi tên mọi loại tế bào.", "credit": "Krueger G et al., Front Immunol 2025;16:1575133, Figure 1. CC BY 4.0.", "w": 900, "h": 813}]}
+{"items": [{"kind": "image", "src": "media/granuloma-microenv.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11973276/", "title": "Các vi môi trường trong u hạt (granuloma) lao", "note": "Hãy đi từ trong ra ngoài: lõi hoại tử chứa vi khuẩn, rồi lớp đại thực bào bọt và đại thực bào dạng biểu mô cùng tế bào khổng lồ nhiều nhân (multinucleated giant cell), rồi vòng T cell và B cell, ngoài cùng là lớp nguyên bào sợi (fibroblast). Các ô bên cạnh cho thấy từng lớp khác nhau thế nào về oxy, dinh dưỡng và chất trung gian. Chú giải dưới cùng gọi tên mọi loại tế bào.", "credit": "Krueger G et al., Front Immunol 2025;16:1575133, Figure 1. CC BY 4.0.", "w": 900, "h": 813}]}
 ```
 
 **Khám phá hình ảnh u hạt thật.** [Atlas u hạt lao (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) cho phép xem hình ảnh mô đa kênh của u hạt lao theo đặc điểm và theo giai đoạn. Hãy tìm lõi hoại tử, vòng tế bào dòng tủy và vòng tế bào lympho đã mô tả ở trên. Trích dẫn: "CyCIF.org, RRID:SCR_016267".
@@ -158,7 +162,7 @@ Một lưu ý khi đọc các nghiên cứu về u hạt. Các mô hình nuôi c
 - Marakalala MJ et al. Inflammatory signaling in human tuberculosis granulomas is spatially organized. *Nat Med* 2016;22:531–8. [PMID 27043495](https://pubmed.ncbi.nlm.nih.gov/27043495/) · [DOI](https://doi.org/10.1038/nm.4073)
 - Prideaux B et al. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015;21:1223–7. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
 - Keane J et al. Tuberculosis associated with infliximab, a tumor necrosis factor alpha-neutralizing agent. *N Engl J Med* 2001;345:1098–104. [PMID 11596589](https://pubmed.ncbi.nlm.nih.gov/11596589/) · [DOI](https://doi.org/10.1056/NEJMoa011110)
-- Clay H, Volkman HE, Ramakrishnan L. Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and đại thực bào death. *Immunity* 2008;29:283–94. [PMID 18691913](https://pubmed.ncbi.nlm.nih.gov/18691913/) · [DOI](https://doi.org/10.1016/j.immuni.2008.06.011)
+- Clay H, Volkman HE, Ramakrishnan L. Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and macrophage death. *Immunity* 2008;29:283–94. [PMID 18691913](https://pubmed.ncbi.nlm.nih.gov/18691913/) · [DOI](https://doi.org/10.1016/j.immuni.2008.06.011)
 - Lin PL et al. Tumor necrosis factor neutralization results in disseminated disease in acute and latent *Mycobacterium tuberculosis* infection with normal granuloma structure in a cynomolgus macaque model. *Arthritis Rheum* 2010;62:340–50. [PMID 20112395](https://pubmed.ncbi.nlm.nih.gov/20112395/) · [DOI](https://doi.org/10.1002/art.27271)
 - [Atlas granuloma (u hạt) lao, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022): hình ảnh mô đa kênh để khám phá.
 

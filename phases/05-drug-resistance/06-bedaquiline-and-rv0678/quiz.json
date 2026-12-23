@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "Why should mmpL5 be read together with Rv0678?",
+    "vi": "Vì sao cần đọc mmpL5 cùng với Rv0678?"
+   },
+   "options": {
+    "en": [
+     "mmpL5 is the target of bedaquiline",
+     "If the pump is broken, loss of Rv0678 may not cause resistance",
+     "mmpL5 activates bedaquiline",
+     "They are the same gene"
+    ],
+    "vi": [
+     "mmpL5 là đích của bedaquiline",
+     "Nếu bơm đã hỏng, mất Rv0678 có thể không gây kháng thuốc",
+     "mmpL5 hoạt hóa bedaquiline",
+     "Hai gen này là một"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Loss of the repressor raises pump expression, which matters only if the pump works.",
+    "vi": "Mất protein ức chế làm tăng biểu hiện bơm, điều chỉ có ý nghĩa khi bơm còn hoạt động."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Treating any candidate mutation as resistance gives a positive predictive value of about 14%. What follows?",

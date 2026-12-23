@@ -15,6 +15,10 @@ Một người đàn ông bắt đầu phác đồ chuẩn cho lao nhạy cảm 
 
 ## Khái niệm
 
+```media
+{"items": [{"kind": "image", "src": "media/treatment-kinetics.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8154215/", "title": "Ba diễn biến của quần thể vi khuẩn sau khi bắt đầu điều trị", "note": "Vi khuẩn nhạy cảm (xanh lá) giảm nhanh. Vi khuẩn tồn lưu (tím) giảm chậm, nên điều trị phải kéo dài. Nếu phác đồ không đủ hiệu lực, vi khuẩn kháng thuốc (đỏ) được chọn lọc và chiếm ưu thế. Đây là sơ đồ minh họa, không phải số liệu đo được.", "credit": "Singh V et al., Acc Chem Res 2021;54:2361-2376, Figure 3. CC BY 4.0.", "w": 780, "h": 454}]}
+```
+
 ### Số học của kháng thuốc
 
 Một hang lao có thể chứa khoảng 10^8 đến 10^9 trực khuẩn. Xác suất xuất hiện đột biến tự phát gây kháng tại một locus bất kỳ vào khoảng 10^-6 đến 10^-8 mỗi lần phân chia tế bào, tùy thuốc. Nhân hai con số đó với nhau sẽ ra một kết luận quan trọng: **trong một tổn thương hang lớn, trực khuẩn kháng bất kỳ một thuốc đơn lẻ nào gần như chắc chắn đã tồn tại trước cả liều thuốc đầu tiên.**
@@ -33,6 +37,10 @@ pre-test-probability
 Chín chủng phân lập liên tiếp từ một người bệnh trong 3,5 năm cho thấy sự thay thế liên tục giữa các dòng vô tính cạnh tranh bên trong người đó. Với phần lớn thuốc, kháng cùng một thuốc **xuất hiện độc lập ở nhiều clone khác nhau**, và cuối cùng chỉ một clone thắng thế, đẩy các clone kia ra. Gần như toàn bộ đột biến tìm thấy đều hoặc là đột biến kháng thuốc, hoặc là đột biến "đi nhờ" nằm trong nền di truyền của một đột biến kháng thuốc. Thêm vào đó, operon *iniBAC* liên quan đến bơm đẩy thuốc tăng biểu hiện dần theo thời gian, tức là một sự tăng độ khỏe từ từ dưới áp lực thuốc mà không phải do đột biến nào cả.
 
 Hai điều rút ra. Thứ nhất, tính đa dạng trong cùng một người bệnh là có thật: một khuẩn lạc nhặt từ đĩa có thể không đại diện cho cả quần thể. Thứ hai, sự thay thế liên tục của các đột biến và đột biến đi nhờ làm phức tạp việc suy luận lây truyền mỗi khi kháng thuốc đang tiến hóa ngay trong chuỗi lây.
+
+```media
+{"items": [{"kind": "image", "src": "media/within-patient-resistance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4223161/", "title": "Các đợt điều trị và thời điểm xuất hiện đột biến kháng thuốc ở một người bệnh", "note": "Thanh ngang là thời gian dùng từng thuốc. Đường đứt nét là thời điểm có chủng phân lập. Đột biến trong khung đen là đột biến cuối cùng chiếm ưu thế; đột biến không có khung chỉ xuất hiện tạm thời.", "credit": "Eldholm V et al., Genome Biol 2014;15:490, Figure 1. CC BY 4.0.", "w": 778, "h": 253}]}
+```
 
 ### Vì sao một số chủng tới đích nhanh hơn
 

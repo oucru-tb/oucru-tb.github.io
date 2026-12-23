@@ -34,6 +34,10 @@ Useful numbers, all approximate:
 
 Risk of progression is much higher in young children, people with HIV, undernutrition, diabetes, silicosis, or on immunosuppressive drugs.
 
+```media
+{"items": [{"kind": "image", "src": "media/tb-spectrum-states.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619501/", "title": "The TB spectrum, from exposure to symptomatic disease", "note": "The figure sets each state against culture, imaging, TST or IGRA, and symptoms. Most exposed people control the infection; about 5 to 10% progress to disease. The boundaries between states are conventions, not sharp biological steps.", "credit": "Saraiva M et al., Nat Immunol 2026;27:1104-1118, Figure 1. CC BY 4.0.", "w": 1400, "h": 1062}]}
+```
+
 ### What drives the cycle, from the bacterium's side
 
 A 2025 review covering what has been learnt since the first *M. tuberculosis* genome in 1998 describes the natural history as a **cycle of transmission, infection and disease** in an obligate human host, and asks what the bacterium does to keep that cycle turning.

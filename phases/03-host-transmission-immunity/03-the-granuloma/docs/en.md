@@ -53,6 +53,10 @@ Only a small fraction of granuloma T cells, under 10% in macaques, make cytokine
 
 Besides the classic caseous granuloma, autopsy and resection studies describe **non-necrotising**, **neutrophil-rich**, **mineralised**, **fully fibrotic** and **cavitary** granulomas. Several types can sit in the same person at the same time.
 
+```media
+{"items": [{"kind": "image", "src": "media/non-necrotic-granuloma.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663721/", "title": "Non-necrotizing granulomas in the peritoneum (A) and a peritoneal lymph node (B) of a patient with TB, H&E", "note": "Dashed lines outline the granulomas and arrows mark Langhans-type multinucleated giant cells. Acid-fast stains were negative in both samples, and the patient responded to TB treatment. A non-necrotizing granuloma with a negative stain does not exclude TB.", "credit": "Lyu J et al., Front Immunol 2024;15:1427559, Figure 2. CC BY 4.0.", "w": 1400, "h": 545}]}
+```
+
 ```match
 {"prompt": "Match each granuloma type to its defining feature.", "pairs": [["Caseous", "Central acellular necrosis surrounded by macrophages and lymphocytes"], ["Non-necrotising", "Organised macrophages and lymphocytes without a necrotic centre"], ["Neutrophil-rich", "Many neutrophils, often linked with active, poorly controlled disease"], ["Mineralised", "Calcium deposits, a healed scar such as a Ghon focus"], ["Cavitary", "Liquefied centre emptied into an airway, full of bacilli"]], "explain": "The same patient can carry several of these at once, which is why lesions in one lung behave so differently."}
 ```

@@ -19,7 +19,7 @@ This lesson is about why, and what to do with a result you only half believe.
 
 ### Pyrazinamide: a prodrug that only works in acid
 
-Pyrazinamide enters the bacterium and is converted to **pyrazinoic acid** by the enzyme **pyrazinamidase, encoded by *pncA***. The acid accumulates and acidifies the cytoplasm, which is why the drug works mainly on semi-dormant bacilli in acidic conditions, and why it shortens treatment so effectively even though it looks weak in a standard culture.
+Pyrazinamide enters the bacterium and is converted to **pyrazinoic acid** by the enzyme **pyrazinamidase, encoded by *pncA***. In the classic hypothesis the acid accumulates and acidifies the cytoplasm; the molecular target is described below. The drug works mainly on slowly metabolising bacilli in acidic conditions, which is thought to be why it shortens treatment so effectively even though it looks weak in a standard culture.
 
 Resistance is caused overwhelmingly by **loss-of-function mutations scattered across the whole of *pncA* and its promoter** ([Roshdi Maleki 2025](https://doi.org/10.2147/IDR.S542287)). This is the key difference from *rpoB*:
 
@@ -54,6 +54,31 @@ Two features make ethambutol awkward:
 - **Resistance is graded, not binary.** embB306 substitutions raise the minimum inhibitory concentration to around the critical concentration, so the same strain can test resistant in one laboratory and susceptible in another.
 - **embB306 mutations occur in strains that still test susceptible**, and they are associated with the development of further resistance. They are a marker of a strain under drug pressure as much as of ethambutol resistance itself.
 
+### Pyrazinoic acid makes the bacterium destroy the drug's own target
+
+The classic hypothesis held that pyrazinoic acid acidifies the cytoplasm. Recent work supports a more specific target: **PanD**, the enzyme that makes beta-alanine, needed for coenzyme A synthesis.
+
+- Pyrazinoic acid binds the active site of PanD, and resistance mutations in *panD* make it bind more weakly and leave sooner ([Sun 2020](https://doi.org/10.1038/s41467-019-14238-3)).
+- Pyrazinoic acid is itself only a weak enzyme inhibitor. Its main effect is to trigger degradation of PanD by the bacterium's own **ClpC1-ClpP** system ([Gopal 2020](https://doi.org/10.1038/s41467-020-15516-1)).
+
+In other words, pyrazinamide acts as a **target degrader**, a strategy now pursued across several disease areas. This also explains why *clpC1* mutations cause resistance to pyrazinoic acid: 8 of 9 sequenced resistant strains with wild-type *panD* carried one ([Yee 2017](https://doi.org/10.1128/aac.02342-16)). All of this is laboratory evidence.
+
+The clinical contribution of these genes is still small. In 296 isolates, mostly extensively drug-resistant, *pncA* alone gave 90% sensitivity and 65% specificity; adding *rpsA* and *panD* could raise sensitivity by about 2% ([Ramirez-Busby 2017](https://doi.org/10.1038/s41598-017-03452-y)).
+
+### Pyrazinamide depends on where the bacteria hide
+
+- **In human macrophages (in vitro):** pyrazinamide accumulates and works best against bacteria in acidified phagosomes. Bedaquiline increases pyrazinamide accumulation through an effect on the host cell ([Santucci 2021](https://doi.org/10.1038/s41467-021-24127-3)).
+- **In lesions of C3HeB/FeJ mice:** caseum has a pH of 7.5, a range where pyrazinamide is almost inactive in standard culture ([Irwin 2016](https://doi.org/10.1021/acsinfecdis.5b00127)).
+- **In rabbits:** the drug still kills bacteria in necrotic lesions, but slowly ([Blanc 2018](https://doi.org/10.1084/jem.20180518)).
+
+These findings do not fully agree. Human caseum pH also varies: one study of 10 patients taking pyrazinamide measured a median of 5.5, whereas most mature lesions are described as near neutral ([Sarathy 2020](https://doi.org/10.1128/cmr.00159-19)). "Pyrazinamide works in acid" is therefore true but incomplete.
+
+### Ethambutol occupies the place of both substrates
+
+Structures of the EmbA-EmbB and EmbC-EmbC complexes show ethambutol sitting exactly where both the sugar donor and the acceptor need to bind, with most resistance mutations close by ([Zhang 2020](https://doi.org/10.1126/science.aba9102)).
+
+A single mutation usually raises the minimum inhibitory concentration only modestly. Among 159 multidrug-resistant isolates from China, 109 of 114 ethambutol-resistant isolates had at least one mutation in the associated regions, and high-level resistance went with **several mutations together**. Sequencing embB300-500 plus the *embC*-*embA* intergenic region was 91.2% accurate ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)).
+
 ## See it in practice
 
 A sequencing report on a multidrug-resistant isolate gives: *pncA* W68R (uncertain significance), *embB* M306V.
@@ -66,11 +91,13 @@ What this supports:
 
 ## Take it away
 
-- Pyrazinamide is a prodrug activated by PncA; it works in acidic conditions on semi-dormant bacilli, which is why it shortens treatment.
+- Pyrazinamide is a prodrug activated by PncA; it works in acidic conditions on slowly metabolising bacilli, which is why it shortens treatment.
 - *pncA* mutations are scattered across the whole gene, so prediction needs full-gene sequencing and still produces many variants of uncertain significance.
 - Pooled evidence links pyrazinamide resistance to roughly halved rates of culture conversion but not to significantly worse overall outcome.
 - Ethambutol resistance centres on *embB* codon 306 and is graded rather than binary, which is why laboratories disagree.
 - embB306 substitutions also mark a strain under drug pressure, independent of ethambutol itself.
+- Pyrazinoic acid binds PanD and triggers its degradation; *panD* and *clpC1* mutations cause resistance but are far rarer than *pncA* mutations.
+- High-level ethambutol resistance usually takes several mutations together.
 
 ## Check yourself
 
@@ -79,7 +106,7 @@ What this supports:
  {"q": "Why is genotypic prediction harder for pyrazinamide than for rifampicin?", "options": ["pncA is longer than rpoB", "Resistance mutations are scattered across the whole of pncA rather than concentrated in one short region", "pncA is on a plasmid", "Pyrazinamide has no genetic resistance mechanism"], "answer": 1, "explain": "Any loss-of-function change will do, so catalogues fill with variants of uncertain significance."},
  {"q": "What did the meta-analysis find about pyrazinamide resistance and outcome?", "options": ["Worse overall outcome and faster conversion", "No significant difference in overall outcome, but roughly halved rates of culture conversion", "Better outcome", "No effect on either"], "answer": 1, "explain": "Seven cohorts, five in the meta-analysis. The adjusted hazard ratio for conversion was 0.44."},
  {"q": "Why do laboratories disagree about ethambutol susceptibility?", "options": ["The drug is unstable", "embB306 substitutions raise the minimum inhibitory concentration to around the critical concentration, so results sit at the boundary", "Ethambutol has no genetic target", "Media differ in pH"], "answer": 1, "explain": "Resistance is graded rather than binary, so a borderline strain falls on either side depending on the run."},
- {"q": "Why does pyrazinamide shorten treatment despite looking weak in standard culture?", "options": ["It is given at high dose", "Its active form works in acidic conditions on semi-dormant bacilli that other drugs reach poorly", "It blocks rifampicin efflux", "It kills faster than isoniazid"], "answer": 1, "explain": "Standard culture is not acidic, so the assay underestimates what the drug does inside lesions."}
+ {"q": "Why does pyrazinamide shorten treatment despite looking weak in standard culture?", "options": ["It is given at high dose", "Its active form works in acidic conditions on slowly metabolising bacilli that other drugs reach poorly", "It blocks rifampicin efflux", "It kills faster than isoniazid"], "answer": 1, "explain": "Standard culture is not acidic, so the assay underestimates what the drug does inside lesions."}
 ]
 ```
 
@@ -88,10 +115,11 @@ What this supports:
 ```flashcards
 [
  {"front": "pncA", "back": "The gene encoding pyrazinamidase, which converts pyrazinamide to pyrazinoic acid. Resistance comes from loss-of-function mutations scattered across the whole gene."},
- {"front": "Pyrazinoic acid", "back": "The active form of pyrazinamide. It acidifies the cytoplasm, which is why the drug acts on semi-dormant bacilli in acidic conditions."},
+ {"front": "Pyrazinoic acid", "back": "The active form of pyrazinamide. It binds PanD and triggers its degradation. The drug acts mainly on slowly metabolising bacilli in acidic conditions."},
  {"front": "embB M306V", "back": "The commonest ethambutol-resistance substitution. Raises the minimum inhibitory concentration to around the critical concentration, so results are borderline and laboratories disagree."},
  {"front": "Variant of uncertain significance", "back": "A mutation seen in a resistance gene whose effect on susceptibility has not been established. Common in pncA because so many different mutations occur."},
- {"front": "Sputum culture conversion", "back": "The point at which sputum cultures become negative on treatment. A measure of how fast a regimen clears bacteria, distinct from the final treatment outcome."}
+ {"front": "Sputum culture conversion", "back": "The point at which sputum cultures become negative on treatment. A measure of how fast a regimen clears bacteria, distinct from the final treatment outcome."},
+ {"front": "PanD", "back": "The enzyme that makes beta-alanine for coenzyme A. Pyrazinoic acid binds it and triggers its degradation."}
 ]
 ```
 
@@ -99,3 +127,13 @@ What this supports:
 
 - Roshdi Maleki M. Genetic Analysis of Molecular Mechanisms of Drug Resistance in Mycobacterium tuberculosis Against Four Major First-Line Anti-Tuberculosis Drugs (Isoniazid, Rifampin, Ethambutol, and Pyrazinamide). *Infect Drug Resist* 2025. [PMID 40979939](https://pubmed.ncbi.nlm.nih.gov/40979939/) · [DOI](https://doi.org/10.2147/IDR.S542287)
 - Edwar GT et al. Association of pyrazinamide resistance to treatment outcome in adult drug-resistant tuberculosis patients: a systematic review and meta-analysis. *J Clin Tuberc Other Mycobact Dis* 2026. [PMID 43068210](https://pubmed.ncbi.nlm.nih.gov/43068210/) · [DOI](https://doi.org/10.1016/j.jctube.2026.100649)
+- Sun Q et al. The molecular basis of pyrazinamide activity on Mycobacterium tuberculosis PanD. *Nat Commun* 2020. [PMID 31953389](https://pubmed.ncbi.nlm.nih.gov/31953389/) · [DOI](https://doi.org/10.1038/s41467-019-14238-3)
+- Gopal P et al. Pyrazinamide triggers degradation of its target aspartate decarboxylase. *Nat Commun* 2020. [PMID 32245967](https://pubmed.ncbi.nlm.nih.gov/32245967/) · [DOI](https://doi.org/10.1038/s41467-020-15516-1)
+- Yee M et al. Missense Mutations in the Unfoldase ClpC1 of the Caseinolytic Protease Complex Are Associated with Pyrazinamide Resistance in Mycobacterium tuberculosis. *Antimicrob Agents Chemother* 2017. [PMID 27872068](https://pubmed.ncbi.nlm.nih.gov/27872068/) · [DOI](https://doi.org/10.1128/aac.02342-16)
+- Ramirez-Busby SM et al. A Multinational Analysis of Mutations and Heterogeneity in PZase, RpsA, and PanD Associated with Pyrazinamide Resistance in M/XDR Mycobacterium tuberculosis. *Sci Rep* 2017. [PMID 28630430](https://pubmed.ncbi.nlm.nih.gov/28630430/) · [DOI](https://doi.org/10.1038/s41598-017-03452-y)
+- Santucci P et al. Intracellular localisation of Mycobacterium tuberculosis affects efficacy of the antibiotic pyrazinamide. *Nat Commun* 2021. [PMID 34155215](https://pubmed.ncbi.nlm.nih.gov/34155215/) · [DOI](https://doi.org/10.1038/s41467-021-24127-3)
+- Irwin SM et al. Bedaquiline and Pyrazinamide Treatment Responses Are Affected by Pulmonary Lesion Heterogeneity in *Mycobacterium tuberculosis* Infected C3HeB/FeJ Mice. *ACS Infect Dis* 2016. [PMID 27227164](https://pubmed.ncbi.nlm.nih.gov/27227164/) · [DOI](https://doi.org/10.1021/acsinfecdis.5b00127)
+- Blanc L et al. Impact of immunopathology on the antituberculous activity of pyrazinamide. *J Exp Med* 2018. [PMID 30018074](https://pubmed.ncbi.nlm.nih.gov/30018074/) · [DOI](https://doi.org/10.1084/jem.20180518)
+- Sarathy JP, Dartois V. Caseum: a Niche for Mycobacterium tuberculosis Drug-Tolerant Persisters. *Clin Microbiol Rev* 2020. [PMID 32238365](https://pubmed.ncbi.nlm.nih.gov/32238365/) · [DOI](https://doi.org/10.1128/cmr.00159-19)
+- Zhang L et al. Structures of cell wall arabinosyltransferases with the anti-tuberculosis drug ethambutol. *Science* 2020. [PMID 32327601](https://pubmed.ncbi.nlm.nih.gov/32327601/) · [DOI](https://doi.org/10.1126/science.aba9102) (abstract only read so far)
+- Li MC et al. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y) (abstract only read so far)

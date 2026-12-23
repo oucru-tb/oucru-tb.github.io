@@ -25,6 +25,10 @@ More striking was what went the other way: the frequency of **activated HLA-DR+ 
 
 Read that again. More activated T cells meant **more** disease, not less. Immune activation is a marker of what the bacterium is doing, not of how well you are fighting it.
 
+```media
+{"items": [{"kind": "image", "src": "media/correlates-hazard.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4832066/", "title": "Cumulative hazard of TB by baseline immune response in infants, MVA85A trial", "note": "Infants with many activated HLA-DR+ CD4+ T cells (top left, yellow line) tended to develop TB earlier. For the BCG ELISpot response (top right) the trend is reversed. The figure includes only infants who developed TB, so it shows when disease occurred, not how often.", "credit": "Fletcher HA et al., Nat Commun 2016;7:11290, Figure 5. CC BY 4.0.", "w": 788, "h": 654}]}
+```
+
 ### What does predict disease
 
 A prospective cohort of South African adolescents identified a **16-gene blood RNA signature** that predicted progression from infection to disease, with reasonable performance in the 12 months before diagnosis and poorer performance further out. This is a correlate of **risk**, not of protection. It tells you who is heading towards disease; it does not tell you who is safe.

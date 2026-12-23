@@ -31,6 +31,10 @@ Một nghiên cứu so sánh người nhiễm lao tiềm ẩn với người m�
 
 Điều này đặt lại câu hỏi. Kháng thể có thể góp phần kiểm soát bệnh bằng cách trang bị vũ khí cho tế bào miễn dịch bẩm sinh, chứ không phải bằng cách trung hòa một vi khuẩn trôi nổi tự do.
 
+```media
+{"items": [{"kind": "image", "src": "media/antibody-functions.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12586064/", "title": "Các chức năng hiệu ứng của kháng thể trong nhiễm M. tuberculosis", "note": "Ngoài trung hòa trực tiếp, kháng thể có thể thúc đẩy thực bào, hoạt hóa bổ thể, kích hoạt bạch cầu trung tính và tế bào NK. Hình tổng hợp các chức năng có thể có; mức đóng góp của từng chức năng ở người bệnh lao chưa được xác định rõ.", "credit": "Li H and Li H, Front Immunol 2025;16:1682934, Figure 3. CC BY 4.0.", "w": 1400, "h": 796}]}
+```
+
 ### Điều còn chưa biết
 
 - Những khác biệt chức năng này là **nguyên nhân** của việc kiểm soát được bệnh hay là **hệ quả** của tải lượng vi khuẩn khác nhau.
@@ -52,6 +56,10 @@ Yếu tố quyết định chức năng là **đặc điểm phần Fc và tính
 **Tế bào B không chỉ tạo kháng thể mà còn tạo cấu trúc.** Một bài tổng quan khác năm 2026 mô tả **mô lympho liên quan phế quản cảm ứng (inducible bronchus-associated lymphoid tissue, iBALT)**, một cấu trúc lympho bậc ba hình thành trong phổi. Đây là nơi tế bào B và tế bào T tương tác với nhau và là nơi tạo ra các kháng thể ái lực cao. Nói cách khác, một phần đáp ứng thích ứng được tổ chức ngay tại phổi chứ không phải ở hạch bạch huyết xa. Các nghiên cứu gần đây gợi ý **sự khác biệt theo giới trong hình thành iBALT** có ảnh hưởng đến miễn dịch chống lao. Đây là hướng đáng theo dõi, vì nó đưa ra một cơ chế cụ thể cho khác biệt theo giới vẫn được ghi nhận trong dịch tễ học bệnh lao.
 
 *Nguồn: van Meijgaarden KE và cộng sự. Antibodies in tuberculosis: functional capacity as key determinant. 2026. [PMID 41563251](https://pubmed.ncbi.nlm.nih.gov/41563251/) · Dutt TS và cộng sự. B cells and iBALT in TB immunity and pathogenesis. 2026. [PMID 41716389](https://pubmed.ncbi.nlm.nih.gov/41716389/)*
+
+```media
+{"items": [{"kind": "image", "src": "media/ibalt-formation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913489/", "title": "Giả thuyết về ba giai đoạn hình thành mô lympho cảm ứng quanh phế quản trong bệnh lao", "note": "Viêm kéo dài kích hoạt tế bào đệm ở phổi (khởi đầu). Các chemokine thu hút tế bào B và tế bào T (trưởng thành). Vòng phản hồi dương duy trì cấu trúc này (duy trì). Các tác giả trình bày đây là cơ chế giả định.", "credit": "Dutt TS et al., Front Immunol 2026;17:1743572, Figure 1. CC BY 4.0.", "w": 1400, "h": 831}]}
+```
 
 ## Trong thực tế
 

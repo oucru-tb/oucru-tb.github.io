@@ -25,6 +25,10 @@ Từ đặc điểm này có ba hệ quả, và cả ba chi phối toàn bộ l�
 
 **3. Mất đoạn là dấu ấn vĩnh viễn.** Một vùng gen đã mất không thể được phục hồi từ chủng khác. Vì vậy các vùng khác biệt (region of difference) đánh dấu được quan hệ phả hệ, và kỹ thuật spoligotyping hoạt động được.
 
+```media
+{"items": [{"kind": "image", "src": "media/clonal-vs-canettii.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906988/", "title": "Phức hợp M. tuberculosis là một cụm rất chặt so với M. canettii", "note": "Các dòng của phức hợp M. tuberculosis tập trung sát nhau vì chỉ khác nhau rất ít. Các chủng M. canettii cách xa nhau và có những đường nối đan chéo ở phần gốc, là dấu hiệu của trao đổi gen giữa các chủng.", "credit": "Orgeur M et al., FEMS Microbiol Rev 2024;48:fuae006, Figure 3. CC BY 4.0. Đã cắt, chỉ lấy phần A.", "w": 699, "h": 363}]}
+```
+
 ```reveal
 [
  {"q": "Vì sao mất đoạn dùng được làm dấu ấn phát sinh loài còn đột biến điểm tại vị trí kháng thuốc thì không?", "a": "Mất đoạn về cơ bản không đảo ngược và gần như không thể tái diễn y hệt, nên nó đánh dấu một sự kiện tổ tiên duy nhất. Đột biến kháng thuốc tại các điểm nóng như codon 450 của rpoB xuất hiện lặp đi lặp lại một cách độc lập, nên không nói gì về quan hệ tổ tiên."}

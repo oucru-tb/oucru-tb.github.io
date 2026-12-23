@@ -28,6 +28,10 @@ BCG is given to most newborns in high-burden countries, including Viet Nam. It c
 | Adaptive memory | T and B cells | Yes, to one antigen | Expanded clones with specific receptors |
 | Trained immunity | Monocytes, macrophages, NK cells, their progenitors | No | Epigenetic and metabolic changes |
 
+```media
+{"items": [{"kind": "image", "src": "media/bcg-trained-immunity.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7227382/", "title": "BCG induces TB-specific immunity and non-specific trained immunity", "note": "After BCG, monocytes and NK cells release more cytokines when they meet other microbes such as S. aureus and C. albicans. In monocytes this is linked to epigenetic changes at cytokine genes.", "credit": "Covián C et al., Front Immunol 2020;11:970, Figure 1. CC BY 4.0.", "w": 708, "h": 562}]}
+```
+
 ```reveal
 [
  {"q": "Why might BCG work less well against pulmonary TB in tropical countries?", "a": "One explanation from the trials is prior exposure to environmental mycobacteria, which may mask or block BCG's effect. Mangtani 2014 found lower efficacy at lower latitudes and in previously sensitised people."}

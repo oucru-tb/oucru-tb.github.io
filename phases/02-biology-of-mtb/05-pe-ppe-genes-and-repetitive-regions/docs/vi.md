@@ -51,6 +51,10 @@ Như vậy, chuyên ngành đang phải chấp nhận đồng thời hai thực 
 
 *Nguồn: Zhang Z và cộng sự. The PE/PPE family proteins of Mycobacterium tuberculosis: evolution, function, and prospects. 2025. [PMID 40599786](https://pubmed.ncbi.nlm.nih.gov/40599786/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/repeats-pangenome.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/", "title": "Trình tự lặp lại làm sai lệch việc dựng hệ gen toàn thể của M. tuberculosis", "note": "Khi không có trình tự lặp lại (phía trên), thuật toán nhận diện đúng các gen tương đồng. Khi có trình tự lặp lại như họ PE/PPE và IS6110 (phía dưới), thuật toán tách nhầm các gen tương đồng, khiến số gen không cốt lõi có vẻ nhiều hơn thực tế.", "credit": "Negrete-Paz AM et al., Front Microbiol 2025;16:1695567, Figure 1. CC BY 4.0.", "w": 1400, "h": 1318}]}
+```
+
 ## Trong thực tế
 
 - **Dự đoán kháng thuốc thường quy không bị ảnh hưởng.** Không có yếu tố kháng thuốc hàng một hay hàng hai nào nằm trong gen PE/PPE, nên che các vùng này không làm hỏng phiếu TB-Profiler.

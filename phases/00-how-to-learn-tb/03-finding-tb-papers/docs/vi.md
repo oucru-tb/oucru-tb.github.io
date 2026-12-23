@@ -55,6 +55,10 @@ Với một câu hỏi lâm sàng hoặc xét nghiệm, hãy đi theo thứ tự
 
 Đi thẳng tới một nghiên cứu gốc đơn lẻ chính là cách người ta đi đến chỗ tin vào điều mà một nghiên cứu nhỏ tìm ra và không ai lặp lại được.
 
+```media
+{"items": [{"kind": "image", "src": "media/prisma-flow.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13839816/", "title": "Sơ đồ PRISMA của một tổng quan hệ thống: từ 10.936 bản ghi còn 75 nghiên cứu", "note": "Sơ đồ cho biết bao nhiêu tài liệu được tìm thấy, bao nhiêu bị loại và loại vì lý do gì. Khi đọc một tổng quan hệ thống, hãy xem sơ đồ này trước để đánh giá việc tìm kiếm có đầy đủ hay không.", "credit": "Shah T et al., Infect Dis Poverty 2026;15:120, Figure 1. CC BY 4.0.", "w": 1400, "h": 1040}]}
+```
+
 ### Preprint
 
 Preprint chưa qua bình duyệt. Điều đó không làm nó sai, và trong lĩnh vực chuyển động nhanh nó có thể là nguồn duy nhất. Hãy coi nó là một tuyên bố có kèm dữ liệu, kiểm tra xem sau đó nó có được xuất bản chính thức không, và đừng bao giờ trích preprint cho một khuyến cáo lâm sàng mà không nói rõ đó là preprint.

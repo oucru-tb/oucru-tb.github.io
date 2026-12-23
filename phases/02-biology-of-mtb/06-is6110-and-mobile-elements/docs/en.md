@@ -30,6 +30,10 @@ Most *M. tuberculosis* strains carry **8 to 15 copies**, but the range runs from
 
 The 1993 standardisation of IS6110 RFLP was a turning point: for the first time, laboratories in different countries could compare patterns. The 2006 standardisation of 24-locus MIRU-VNTR did the same for a PCR-based method, and a 15-locus subset carried 96% of that resolution.
 
+```media
+{"items": [{"kind": "image", "src": "media/typing-methods.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12065434/", "title": "How three genotyping methods work: IS6110 RFLP (A), spoligotyping (B) and MIRU-VNTR (C)", "note": "Method A reads the number and position of IS6110 copies as a band pattern. Method B reads the presence or absence of 43 spacers. Method C counts repeats at each locus.", "credit": "Couvin D et al., FEMS Microbiol Rev 2025;49:fuaf017, Figure 2. CC BY 4.0.", "w": 764, "h": 539}]}
+```
+
 ```order
 {"prompt": "Put these genotyping methods in order of increasing resolution for recent transmission.", "items": ["Spoligotyping", "MIRU-VNTR, 12 loci", "MIRU-VNTR, 24 loci", "IS6110 RFLP", "Whole-genome sequencing"]}
 ```

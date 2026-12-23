@@ -25,6 +25,10 @@ Trẻ có khiếm khuyết trên trục IL-12 / IFN-gamma mắc bệnh do mycoba
 
 Hãy đọc lại câu đó. Càng nhiều tế bào T hoạt hóa thì càng **nhiều** bệnh, chứ không phải ít đi. Hoạt hóa miễn dịch là chỉ dấu cho biết vi khuẩn đang làm gì, không phải cho biết bạn đang chống đỡ tốt đến đâu.
 
+```media
+{"items": [{"kind": "image", "src": "media/correlates-hazard.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4832066/", "title": "Nguy cơ tích lũy mắc lao theo mức đáp ứng miễn dịch ban đầu ở trẻ nhũ nhi, thử nghiệm MVA85A", "note": "Trẻ có nhiều tế bào T CD4+ hoạt hóa mang HLA-DR (ô trên bên trái, đường vàng) có xu hướng mắc lao sớm hơn. Với đáp ứng BCG đo bằng ELISpot (ô trên bên phải), xu hướng ngược lại. Hình chỉ gồm những trẻ đã mắc lao, nên cho biết thời điểm mắc bệnh, không cho biết tỷ lệ mắc bệnh.", "credit": "Fletcher HA et al., Nat Commun 2016;7:11290, Figure 5. CC BY 4.0.", "w": 788, "h": 654}]}
+```
+
 ### Vậy cái gì dự báo được bệnh
 
 Một nghiên cứu thuần tập (cohort study) tiến cứu trên thiếu niên Nam Phi tìm ra một **chữ ký RNA máu gồm 16 gen** dự báo được sự tiến triển từ nhiễm sang bệnh, với hiệu năng khá trong vòng 12 tháng trước chẩn đoán và kém hơn khi xa hơn. Đây là chỉ dấu tương quan với **nguy cơ**, không phải với bảo vệ. Nó cho biết ai đang đi về phía bệnh; nó không cho biết ai đang an toàn.

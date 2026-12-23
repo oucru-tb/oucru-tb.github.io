@@ -32,6 +32,10 @@ Why does a pathogen that is inhaled in tiny numbers so often survive the lung's 
 
 **Inflammation as a double-edged sword.** Neutrophils and type I interferons are linked to tissue damage and worse outcomes, while IL-1 and TNF help control infection. The balance matters more than any single signal (lesson 03-13).
 
+```media
+{"items": [{"kind": "image", "src": "media/macrophage-response.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "How the macrophage responds to M. tuberculosis infection", "note": "Bacterial factors are in brown and host factors in blue. Membrane damage by ESX-1 and PDIM leads to autophagy, which mainly protects the host, or to different forms of cell death.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 4. CC BY 4.0.", "w": 800, "h": 719}]}
+```
+
 ```match
 {"prompt": "Match the innate component to its main role in TB.", "pairs": [["Alveolar macrophage", "First cell to take up inhaled bacilli"], ["Dendritic cell", "Carries antigen to the lymph node to prime T cells"], ["TLR2", "Senses mycobacterial lipoproteins at the cell surface"], ["cGAS–STING", "Senses bacterial DNA in the cytosol"], ["Neutrophil", "Abundant in active disease and linked to tissue damage"]]}
 ```

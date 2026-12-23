@@ -62,6 +62,10 @@ It is tempting to read a drug-resistant result as a failure of the patient in fr
 
 The practical reading: when a patient presents with resistant disease, ask where it came from, and check the people around them.
 
+```media
+{"items": [{"kind": "image", "src": "media/acquired-vs-transmitted.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9538507/", "title": "Two routes to drug-resistant TB: acquired during treatment (left) and transmitted (right)", "note": "On the left, a person is infected with a susceptible strain that becomes resistant during treatment. On the right, the infecting strain is already resistant, so a standard regimen fails even with good adherence.", "credit": "Liebenberg D et al., Front Cell Infect Microbiol 2022;12:943545, Figure 2. CC BY 4.0.", "w": 1272, "h": 1500}]}
+```
+
 ## See it in practice
 
 - In 2025 WHO estimated about 370,000 people developed RR-TB and about 140,000 died; only 42% started treatment ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).

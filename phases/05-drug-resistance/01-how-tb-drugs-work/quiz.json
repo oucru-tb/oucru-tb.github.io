@@ -54,6 +54,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "Which question does susceptibility testing NOT answer?",
+    "vi": "Kháng sinh đồ KHÔNG trả lời câu hỏi nào?"
+   },
+   "options": {
+    "en": [
+     "Whether the drug inhibits the strain in culture",
+     "Whether the drug reaches the lesion where bacteria hide",
+     "Whether the minimum inhibitory concentration is raised",
+     "Whether the strain is resistant at the critical concentration"
+    ],
+    "vi": [
+     "Thuốc có ức chế chủng vi khuẩn khi nuôi cấy không",
+     "Thuốc có tới được tổn thương nơi vi khuẩn trú ẩn không",
+     "Nồng độ ức chế tối thiểu có tăng không",
+     "Chủng có kháng thuốc ở nồng độ tới hạn không"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Testing is done in culture; penetration into lesions is a separate layer.",
+    "vi": "Xét nghiệm thực hiện trên môi trường nuôi cấy; khả năng thấm vào tổn thương là một lớp khác."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Drug-tolerant persisters are…",

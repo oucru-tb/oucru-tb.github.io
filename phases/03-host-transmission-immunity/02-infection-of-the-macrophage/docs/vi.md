@@ -31,6 +31,10 @@ Các cơ chế né tránh chính của vi khuẩn:
 
 Đại thực bào chống lại bằng **tự thực bào**, acid hóa, nitric oxide và sự hỗ trợ của tế bào T thông qua IFN-γ. **Chết theo chương trình** (apoptosis) thường có lợi cho vật chủ; **hoại tử** thường có lợi cho vi khuẩn lan rộng.
 
+```media
+{"items": [{"kind": "image", "src": "media/phagosome-maturation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13752722/", "title": "Phagosome trưởng thành và tiêu diệt vi khuẩn (A) so với phagosome bị vi khuẩn chặn lại (B)", "note": "Ở nhánh A, phagosome thay Rab5 bằng Rab7, acid hóa rồi hòa màng với lysosome. Ở nhánh B, các yếu tố của vi khuẩn chặn bước chuyển này nên vi khuẩn sống sót. Phần C liệt kê các dấu hiệu dùng để phân biệt hai tình huống.", "credit": "Shariq M et al., Front Tuberc 2026;4:1969123, Figure 2. CC BY 4.0.", "w": 1400, "h": 784}]}
+```
+
 ### Đại thực bào được định hình bởi chính mô mà nó cư trú
 
 Một bài tổng quan năm 2025 nêu một điểm làm thay đổi cách đọc mọi thí nghiệm về đại thực bào: đại thực bào là loại tế bào miễn dịch thường trú phổ biến nhất trong mô, và ở trạng thái khỏe mạnh, chúng biệt hóa **theo hướng đặc hiệu cho từng mô và tương đối dự đoán được**. Đại thực bào phế nang không phải là đại thực bào màng bụng đặt ở một vị trí khác. Chính môi trường chuyển hóa tại chỗ của từng cơ quan quyết định tế bào đó trở thành loại nào.
@@ -61,6 +65,10 @@ Hệ quả thực tiễn là liệu pháp nhắm vào vật chủ không phải 
 - Vùng ESX-1 (RD1) không có ở BCG, một lý do khiến BCG giảm độc lực, và là nguồn kháng nguyên của IGRA (03-07).
 - Ấu trùng cá ngựa vằn nhiễm *M. marinum* cho phép quan sát sự hình thành u hạt (granuloma) theo thời gian thực.
 - Liệu pháp nhắm vào vật chủ nhằm tăng khả năng tiêu diệt vi khuẩn của đại thực bào, nhưng chưa có liệu pháp nào trở thành điều trị chuẩn (08-10).
+
+```media
+{"items": [{"kind": "image", "src": "media/mtb-in-macrophages.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10573496/", "title": "M. tuberculosis trong đại thực bào phế nang và mô phổi của người bệnh, nhuộm Ziehl-Neelsen và miễn dịch huỳnh quang", "note": "Mũi tên đen chỉ trực khuẩn kháng acid; mũi tên đôi chỉ đám vi khuẩn xếp thành dạng thừng. Nhân tế bào có màu xanh dương trên ảnh huỳnh quang. Thước đo là 10 µm. Mẫu lấy từ người bệnh đã điều trị trước phẫu thuật.", "credit": "Ufimtseva EG and Eremeeva NI, Int J Mol Sci 2023;24:14942, Figure 1. CC BY 4.0. Đã cắt, chỉ lấy phần a.", "w": 731, "h": 334}]}
+```
 
 ## Ý chính
 

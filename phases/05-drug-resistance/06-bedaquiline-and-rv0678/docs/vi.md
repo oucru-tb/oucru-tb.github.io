@@ -50,6 +50,30 @@ Kết luận của nhóm tác giả nêu rõ vị thế thực tiễn: giải tr
 
 Tổng quan toàn cầu ghi nhận khác biệt rõ theo vùng: cao nhất ở khu vực Đông Địa Trung Hải và thấp nhất ở khu vực Tây Thái Bình Dương; xét theo châu lục thì cao nhất ở châu Phi và thấp nhất ở châu Mỹ ([Sakhi 2026](https://doi.org/10.1186/s12879-026-13171-3)). Trong các nước được phân tích, tỷ lệ báo cáo cao hơn ở Iran, Moldova và Armenia, thấp hơn ở Ý và Philippines, dù cỡ mẫu giữa các nước chênh lệch nhiều.
 
+### Thuốc gắn vào ATP synthase như thế nào
+
+Cấu trúc ATP synthase của *M. smegmatis* cho thấy bedaquiline gắn chặt vào các túi nằm ở **mặt tiếp giáp giữa tiểu đơn vị a và c**, và làm enzyme thay đổi hình dạng đáng kể ([Guo 2021](https://doi.org/10.1038/s41586-020-3004-3)). Vị trí gắn này phù hợp với việc đột biến gây kháng ở mức đích tập trung tại *atpE*, gen mã hóa tiểu đơn vị c.
+
+### Vi khuẩn chống đỡ bằng cách đổi đường hô hấp
+
+Bedaquiline không diệt vi khuẩn ngay. Khi ATP synthase bị ức chế, vi khuẩn tăng hô hấp và chuyển qua lại giữa hai enzyme oxidase cuối chuỗi để giữ mức ATP. Sự linh hoạt này lại tạo cơ hội phối hợp thuốc: khi chuỗi vận chuyển điện tử hoạt động mạnh hơn, clofazimine tạo ra nhiều gốc oxy hoạt động hơn và diệt vi khuẩn nhanh hơn, cả trong ống nghiệm lẫn trong đại thực bào ([Lamprecht 2016](https://doi.org/10.1038/ncomms12393)).
+
+Sau khi tiếp xúc với bedaquiline, vi khuẩn còn kích thích tổng hợp ATP và hoạt hóa hai yếu tố phiên mã Rv0324 và Rv0880, góp phần vào dung nạp thuốc ([Goossens 2020](https://doi.org/10.1128/cmr.00141-20)).
+
+### Bên trong bơm đẩy MmpS5-MmpL5
+
+Bơm này được tạo thành từ **ba phân tử MmpL5** xếp thành vòng, xen kẽ với MmpS5, và có một cuống dài khoảng 130 Å vươn ra ngoài màng ([Xiong 2025](https://doi.org/10.1038/s41467-025-60365-5)). Chức năng vốn có của bơm là đưa siderophore, chất thu nhận sắt, ra ngoài tế bào. Hiểu cấu trúc này mở đường cho việc tìm chất ức chế bơm.
+
+### Khi một đột biến xóa tác dụng của đột biến khác
+
+Mất Rv0678 chỉ gây kháng thuốc nếu bơm còn hoạt động. Nếu chủng vi khuẩn đồng thời mất chức năng *mmpL5* hoặc *mmpS5*, đột biến Rv0678 có thể **không còn ý nghĩa**, và chủng này thậm chí có thể nhạy hơn bình thường. Phân tích hơn 31.000 hệ gen nêu khả năng này, dù chưa đo trực tiếp nồng độ ức chế tối thiểu ở các chủng mang cả hai đột biến ([Vargas 2021](https://doi.org/10.1128/aac.01164-21)).
+
+Phát hiện này đáng chú ý với Việt Nam. Trong bộ dữ liệu trên, hơn một nửa số chủng thuộc phân dòng 1.1.1.1 mang đột biến làm mất chức năng *mmpL5* ([Vargas 2021](https://doi.org/10.1128/aac.01164-21)), và một nghiên cứu trong nước xác định phân dòng 1.1.1.1 là phân dòng lưu hành đặc hữu tại Việt Nam ([Nguyen 2025](https://doi.org/10.1111/tmi.14104)). Khi đọc một đột biến Rv0678, cần xem luôn *mmpL5* và *mmpS5*.
+
+### Kháng bedaquiline thường là dịch chuyển vừa phải
+
+Tại Nam Phi, trung vị nồng độ ức chế tối thiểu là 0,25 mg/L ở chủng có protein MmpR5 bị gián đoạn, so với 0,06 mg/L ở chủng hoang dại, và hai phân bố chồng lên nhau. Protein bị cắt cụt gặp ở 66% chủng kháng bedaquiline ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)). Các tác giả đề nghị báo cáo giá trị nồng độ ức chế tối thiểu thay vì chỉ ghi "nhạy" hoặc "kháng".
+
 ## Trong thực tế
 
 Một người bệnh đang dùng phác đồ có bedaquiline nhưng không chuyển âm. Giải trình tự tìm thấy một đột biến lệch khung ở Rv0678.
@@ -65,6 +89,7 @@ Tình huống ngược lại: một người bệnh thất bại với phác đ�
 - Giải trình tự chỉ đạt độ nhạy khoảng 69% và giá trị dự báo dương tính 14% khi coi mọi đột biến là kháng thuốc, và 29,5% chủng kháng thuốc không mang đột biến ứng viên nào.
 - Mười ba đột biến cụ thể ở mmpR5 có liên quan có ý nghĩa với kháng thuốc; đây là nhóm cần hành động theo.
 - Với bedaquiline, kiểu gen và kiểu hình phải được kết hợp. Kiểu gen sạch không phải là bằng chứng yên tâm.
+- Đột biến Rv0678 cần được đọc cùng *mmpL5* và *mmpS5*: khi bơm đã hỏng, đột biến này có thể không gây kháng thuốc.
 
 ## Tự kiểm tra
 
@@ -94,3 +119,10 @@ Tình huống ngược lại: một người bệnh thất bại với phác đ�
 - Sakhi H và cộng sự. Global mapping of bedaquiline-resistant Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 42104268](https://pubmed.ncbi.nlm.nih.gov/42104268/) · [DOI](https://doi.org/10.1186/s12879-026-13171-3)
 - Nimmo C và cộng sự. Opportunities and limitations of genomics for diagnosing bedaquiline-resistant tuberculosis: a systematic review and individual isolate meta-analysis. *Lancet Microbe* 2024. [PMID 38215766](https://pubmed.ncbi.nlm.nih.gov/38215766/) · [DOI](https://doi.org/10.1016/S2666-5247(23)00317-8)
 - Islam MM và cộng sự. Molecular mechanisms of resistance and treatment efficacy of clofazimine and bedaquiline against Mycobacterium tuberculosis. *Front Med (Lausanne)* 2023. [PMID 38274444](https://pubmed.ncbi.nlm.nih.gov/38274444/) · [DOI](https://doi.org/10.3389/fmed.2023.1304857)
+- Guo H và cộng sự. Structure of mycobacterial ATP synthase bound to the tuberculosis drug bedaquiline. *Nature* 2021. [PMID 33299175](https://pubmed.ncbi.nlm.nih.gov/33299175/) · [DOI](https://doi.org/10.1038/s41586-020-3004-3) (mới đọc phần tóm tắt)
+- Lamprecht DA và cộng sự. Turning the respiratory flexibility of Mycobacterium tuberculosis against itself. *Nat Commun* 2016. [PMID 27506290](https://pubmed.ncbi.nlm.nih.gov/27506290/) · [DOI](https://doi.org/10.1038/ncomms12393)
+- Goossens SN và cộng sự. Mechanisms of Drug-Induced Tolerance in Mycobacterium tuberculosis. *Clin Microbiol Rev* 2020. [PMID 33055230](https://pubmed.ncbi.nlm.nih.gov/33055230/) · [DOI](https://doi.org/10.1128/cmr.00141-20)
+- Xiong Z và cộng sự. Structure and assembly of the MmpL5/MmpS5 efflux transporter from Mycobacterium tuberculosis. *Nat Commun* 2025. [PMID 40442140](https://pubmed.ncbi.nlm.nih.gov/40442140/) · [DOI](https://doi.org/10.1038/s41467-025-60365-5)
+- Vargas R và cộng sự. Role of Epistasis in Amikacin, Kanamycin, Bedaquiline, and Clofazimine Resistance in Mycobacterium tuberculosis Complex. *Antimicrob Agents Chemother* 2021. [PMID 34460306](https://pubmed.ncbi.nlm.nih.gov/34460306/) · [DOI](https://doi.org/10.1128/aac.01164-21)
+- Nguyen QH và cộng sự. Multi-drug resistance and compensatory mutations in Mycobacterium tuberculosis in Vietnam. *Trop Med Int Health* 2025. [PMID 40078052](https://pubmed.ncbi.nlm.nih.gov/40078052/) · [DOI](https://doi.org/10.1111/tmi.14104)
+- Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3) (mới đọc phần tóm tắt)

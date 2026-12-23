@@ -62,6 +62,10 @@ Một kết quả kháng thuốc dễ bị quy cho việc người bệnh không
 
 Ý nghĩa thực hành: khi gặp một người bệnh lao kháng thuốc, cần đặt câu hỏi nguồn lây đến từ đâu và tiến hành điều tra những người tiếp xúc.
 
+```media
+{"items": [{"kind": "image", "src": "media/acquired-vs-transmitted.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9538507/", "title": "Hai con đường dẫn đến lao kháng thuốc: kháng thuốc phát sinh trong điều trị (trái) và kháng thuốc do lây truyền (phải)", "note": "Ở bên trái, người bệnh nhiễm chủng nhạy cảm và chủng này trở nên kháng thuốc trong quá trình điều trị. Ở bên phải, người bệnh nhiễm ngay từ đầu một chủng đã kháng thuốc, nên phác đồ chuẩn không hiệu quả dù tuân thủ tốt.", "credit": "Liebenberg D et al., Front Cell Infect Microbiol 2022;12:943545, Figure 2. CC BY 4.0.", "w": 1272, "h": 1500}]}
+```
+
 ## Trong thực tế
 
 - Năm 2025, WHO ước tính khoảng 370.000 người mắc lao kháng rifampicin và khoảng 140.000 người tử vong. Chỉ 42% số này được điều trị ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).

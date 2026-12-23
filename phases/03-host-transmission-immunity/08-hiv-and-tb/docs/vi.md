@@ -24,6 +24,10 @@ Người nhiễm HIV có nguy cơ mắc lao cao hơn nhiều, lao khó chẩn đ
 | Cao hơn (ví dụ trên 350 tế bào/µL) | Giống lao ở người không nhiễm HIV: tổn thương thùy trên, có hang, đờm thường dương tính |
 | Thấp (ví dụ dưới 200 tế bào/µL) | X-quang không điển hình (thùy dưới, hạch, tràn dịch, thậm chí bình thường), lao ngoài phổi và lao lan tỏa, đờm thường âm tính |
 
+```media
+{"items": [{"kind": "image", "src": "media/granuloma-hiv.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12845183/", "title": "U hạt còn chức năng (trái) và u hạt mất chức năng khi đồng nhiễm HIV (phải)", "note": "Khi mất tế bào T CD4, đại thực bào hoạt động kém và cấu trúc các lớp tế bào bị phá vỡ, nên u hạt không còn giữ được vi khuẩn. Đây là hình vẽ sơ đồ, không phải ảnh mô bệnh học.", "credit": "Gunawan CK et al., Pathogens 2026;15:51, Figure 2. CC BY 4.0.", "w": 711, "h": 485}]}
+```
+
 ```match
 {"prompt": "Ghép công cụ với vai trò của nó ở người nhiễm HIV.", "pairs": [["LF-LAM nước tiểu", "Xét nghiệm nhanh hiệu quả nhất ở HIV giai đoạn muộn và người bệnh nặng"], ["Xpert MTB/RIF Ultra", "Xét nghiệm phân tử đầu tay; trace được coi là dương tính"], ["Protein phản ứng C", "Xét nghiệm sàng lọc lao ở người nhiễm HIV"], ["điều trị dự phòng lao", "Giảm nguy cơ lao ở người nhiễm HIV đang dùng ARV"], ["ARV sớm", "Phục hồi miễn dịch, giảm mắc lao và tử vong"]]}
 ```

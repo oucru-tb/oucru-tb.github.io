@@ -52,6 +52,20 @@ Các thay thế gây kháng fluoroquinolone chỉ nằm ở vài codon của gyr
 
 Cũng bài tổng quan đó nêu một phân biệt đáng ghi nhớ. **Dung nạp thuốc** là trạng thái vi khuẩn không bị giết dù sự phát triển đã bị chặn. Khả năng diệt khuẩn của fluoroquinolone, khác với khả năng ức chế phát triển, liên quan đến tích tụ các gốc oxy hoạt động. Ở *M. tuberculosis*, lượng oxy hoạt động sinh ra do stress này đến từ stress khử qua trung gian NADH, chứ không từ việc tăng vọt hô hấp như ở *E. coli* ([Singh 2022](https://doi.org/10.3389/fcimb.2022.938032)). Một quần thể dung nạp thuốc hoàn toàn không được phát hiện bằng kháng sinh đồ, vì nồng độ ức chế tối thiểu (minimum inhibitory concentration) của nó không thay đổi.
 
+### Vì sao *M. tuberculosis* vốn ít nhạy với fluoroquinolone
+
+Fluoroquinolone bám vào gyrase qua một "cầu nối" gồm ion magnesi và các phân tử nước quanh ion này. Cấu trúc tinh thể của gyrase *M. tuberculosis* cùng với năm fluoroquinolone cho thấy cầu nối này có **ít điểm tiếp xúc hơn**, phù hợp với độ nhạy vốn thấp của vi khuẩn lao ([Blower 2016](https://doi.org/10.1073/pnas.1525047113)).
+
+Cùng nghiên cứu cho thấy các fluoroquinolone gắn vào enzyme gần như giống nhau, dù hiệu lực rất khác nhau. Yếu tố tương ứng với hiệu lực là **độ bền của phức hợp ba thành phần** gồm thuốc, gyrase và ADN: phức hợp càng khó tách ra thì thuốc càng mạnh. Đây là dữ liệu với protein tinh khiết, và là một cách giải thích vì sao moxifloxacin và levofloxacin có hiệu lực khác nhau dù cùng đích.
+
+### Các cơ chế ngoài gyrase
+
+Protein **MfpA** có hình dạng và điện tích giống một đoạn ADN. MfpA gắn trực tiếp vào gyrase và cản trở hoạt động của enzyme, nên được xem là một cơ chế bảo vệ vốn có của vi khuẩn ([Roshdi Maleki 2026](https://doi.org/10.2147/idr.s568121)). Cơ chế này không tạo ra đột biến trên *gyrA* hay *gyrB*. Đóng góp của MfpA vào kháng thuốc trên người bệnh chưa rõ.
+
+### Từ nồng độ trong máu đến tổn thương
+
+Moxifloxacin tập trung nhiều trong vùng giàu tế bào nhưng khuếch tán kém vào bã đậu ([Prideaux 2015](https://doi.org/10.1038/nm.3937)). Ngược lại, vi khuẩn trong bã đậu lấy từ thỏ vẫn khá nhạy với moxifloxacin: nồng độ 2 µM đủ diệt 90% ([Sarathy 2018](https://doi.org/10.1128/aac.02266-17)). Kết quả cuối cùng phụ thuộc vào cả hai yếu tố.
+
 ## Trong thực tế
 
 Một phiếu kết quả giải trình tự trên chủng kháng rifampicin ghi *gyrA* A90V với tỷ lệ alen 22%.
@@ -65,6 +79,7 @@ Có ba điều rút ra. Đây là thay thế gây kháng mức thấp đến tru
 - Kháng chéo trong nhóm là quy luật, nhưng mức độ khác nhau, nên thay thế cụ thể có ý nghĩa khi chọn giữa levofloxacin và moxifloxacin.
 - Kháng thuốc không đồng nhất quan trọng nhất ở đây: một quần thể kháng thuốc thiểu số nhân lên dưới áp lực điều trị, và chỉ giải trình tự có báo cáo tỷ lệ alen mới phát hiện được một cách đáng tin cậy.
 - Dung nạp thuốc là hiện tượng riêng: vi khuẩn sống sót mà nồng độ ức chế tối thiểu không thay đổi, nên kháng sinh đồ không thể phát hiện.
+- Hiệu lực của fluoroquinolone tương ứng với độ bền của phức hợp thuốc, gyrase và ADN, không chỉ với vị trí gắn.
 
 ## Tự kiểm tra
 
@@ -93,3 +108,7 @@ Có ba điều rút ra. Đây là thay thế gây kháng mức thấp đến tru
 
 - Collins JA, Osheroff N. Gyrase and Topoisomerase IV: Recycling Old Targets for New Antibacterials to Combat Fluoroquinolone Resistance. *ACS Infect Dis* 2024. [PMID 38564341](https://pubmed.ncbi.nlm.nih.gov/38564341/) · [DOI](https://doi.org/10.1021/acsinfecdis.4c00128)
 - Singh A và cộng sự. Fluoroquinolone heteroresistance, antimicrobial tolerance, and lethality enhancement. *Front Cell Infect Microbiol* 2022. [PMID 36250047](https://pubmed.ncbi.nlm.nih.gov/36250047/) · [DOI](https://doi.org/10.3389/fcimb.2022.938032)
+- Blower TR và cộng sự. Crystal structure and stability of gyrase-fluoroquinolone cleaved complexes from Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2016. [PMID 26792525](https://pubmed.ncbi.nlm.nih.gov/26792525/) · [DOI](https://doi.org/10.1073/pnas.1525047113)
+- Roshdi Maleki M. A Comprehensive Review of Genetic Mechanisms of *Mycobacterium tuberculosis* Resistance to Injectable Agents, Second-Line Drugs, and Novel Therapeutics. *Infect Drug Resist* 2026. [PMID 41877900](https://pubmed.ncbi.nlm.nih.gov/41877900/) · [DOI](https://doi.org/10.2147/idr.s568121)
+- Prideaux B và cộng sự. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
+- Sarathy JP và cộng sự. Extreme Drug Tolerance of Mycobacterium tuberculosis in Caseum. *Antimicrob Agents Chemother* 2018. [PMID 29203492](https://pubmed.ncbi.nlm.nih.gov/29203492/) · [DOI](https://doi.org/10.1128/aac.02266-17)

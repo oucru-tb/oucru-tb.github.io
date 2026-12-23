@@ -5,6 +5,8 @@ import re
 import sys
 from pathlib import Path
 
+import ask_files
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
 TRACK_KEYS = None  # all files in learning-paths/
@@ -204,6 +206,20 @@ def main():
         raise SystemExit("%d interactive block(s) would fail to load; data.js not written" % len(problems))
     out = SITE / "assets" / "data.js"
     out.write_text("window.TB_DATA=" + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
+    # Plain text for the question box. A reading missing in one language uses the other.
+    asks = []
+    for ph in phases:
+        for l in ph["lessons"]:
+            for lang, other in (("vi", "en"), ("en", "vi")):
+                use = lang if l["status"][lang] != "planned" else other
+                if l["status"][use] != "planned":
+                    raw = read(ROOT / l["path"] / "docs" / f"{use}.md")
+                    asks.append((l["id"], lang, l["title"][use], l["status"][use], raw))
+    for key, page in pages.items():
+        if key != "about":
+            for lang in ("vi", "en"):
+                asks.append((f"page-{key}", lang, title_of(page[lang], key), "draft", page[lang]))
+    print(f"wrote {ask_files.write(SITE / 'assets' / 'ask', asks)} text files for the question box")
     n = sum(len(p["lessons"]) for p in phases)
     w = sum(1 for p in phases for l in p["lessons"] if l["status"]["en"] != "planned")
     print(f"wrote {out.relative_to(ROOT)}: {len(phases)} phases, {n} lessons, {w} published, {hidden} written but hidden")

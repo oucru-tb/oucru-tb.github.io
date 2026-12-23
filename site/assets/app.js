@@ -770,9 +770,14 @@
   }
 
   function searchLessons(raw) {
-    var qn = norm(String(raw).trim());
-    if (!qn) return lessonsFlat.slice();
+    if (!norm(String(raw).trim())) return lessonsFlat.slice();
     buildIndex();
+    return rank(raw, IDX.docs).map(function (x) { return x.l; });
+  }
+
+  /* Score a set of indexed texts against a query, best first. */
+  function rank(raw, docs) {
+    var qn = norm(String(raw).trim());
     var qt = toks(raw), seen = {}, query = [];
     qt.forEach(function (w) { if (!seen[w]) { seen[w] = 1; query.push({ t: w, b: 1 }); } });
     /* A word pulled in by a synonym group only counts when it is specific:
@@ -798,7 +803,7 @@
       });
     }
     var out = [];
-    IDX.docs.forEach(function (d) {
+    docs.forEach(function (d) {
       var s = 0, hits = 0;
       for (var i = 0; i < query.length; i++) {
         var q = query[i], w = d.w[q.t] || 0;
@@ -817,8 +822,30 @@
       }
     });
     out.sort(function (a, b) { return b.s - a.s || (a.l.id < b.l.id ? -1 : 1); });
-    return out.map(function (x) { return x.l; });
+    return out;
   }
+
+  /* The question box (ask.js) picks its readings with the same search. The
+     summary pages are not in the search list, so they are indexed here. */
+  var PAGE_IDX = null;
+  function indexPages() {
+    if (PAGE_IDX) return PAGE_IDX;
+    PAGE_IDX = Object.keys(D.pages).filter(function (k) { return k !== 'about'; }).map(function (k) {
+      var pg = D.pages[k], w = {}, h1 = function (s) { return ((s || '').match(/^# (.+)$/m) || ['', k])[1]; };
+      toks((pg.en || '') + '\n' + (pg.vi || '')).forEach(function (x) { w[x] = 1; });
+      toks(h1(pg.en) + ' ' + h1(pg.vi)).forEach(function (x) { w[x] = 9; });
+      return { l: { id: 'page-' + k, title: { en: h1(pg.en), vi: h1(pg.vi) } }, w: w };
+    });
+    return PAGE_IDX;
+  }
+  window.TB_LIBRARY = {
+    lang: function () { return lang; },
+    pick: function (q, nLessons, nPages) {
+      buildIndex();
+      var a = rank(q, IDX.docs).filter(function (x) { return anyWritten(x.l); }).slice(0, nLessons);
+      return a.concat(rank(q, indexPages()).slice(0, nPages)).map(function (x) { return x.l.id; });
+    }
+  };
 
   function snippet(l, qt) {
     var body = String(L(l.md) || '').replace(/```[\s\S]*?```/g, ' '), nb = norm(body);
@@ -874,6 +901,7 @@
     var h = (location.hash || '#/').replace(/^#/, ''), seg = h.split('/').filter(Boolean);
     $('#nav').classList.remove('open');
     chrome();
+    document.dispatchEvent(new Event('tb-route'));
     if (!seg.length) pageHome();
     else if (seg[0] === 'phases') pagePhases();
     else if (seg[0] === 'phase') pagePhase(seg[1]);

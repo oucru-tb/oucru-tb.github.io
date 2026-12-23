@@ -18,20 +18,34 @@ Why does TB treatment need several drugs for months, when a urinary infection ne
 | Drug | Target | Main action |
 | --- | --- | --- |
 | Isoniazid (H) | Mycolic acid synthesis (InhA), after activation by KatG | Rapid killing of actively dividing bacilli (early bactericidal) |
-| Rifampicin (R) | RNA polymerase (RpoB) | Kills dividing and semi-dormant bacilli; key sterilising drug |
+| Rifampicin (R) | RNA polymerase (RpoB) | Kills dividing and slowly metabolising bacilli; key sterilising drug |
 | Pyrazinamide (Z) | Activated by PncA to pyrazinoic acid; acts best at acid pH | Sterilises bacilli in acidic, inflamed sites, mainly in the first 2 months |
 | Ethambutol (E) | Arabinogalactan synthesis (EmbB) | Mainly protects companion drugs from resistance |
 | Fluoroquinolones (Lfx, Mfx) | DNA gyrase (GyrA, GyrB) | Bactericidal; key in DR-TB |
 | Bedaquiline (B) | ATP synthase (AtpE) | Bactericidal and sterilising; backbone of DR-TB regimens |
 | Linezolid (L) | Ribosome (23S rRNA, RplC) | Protein synthesis inhibitor; strong but toxic |
 | Pretomanid, delamanid | Nitroimidazoles, activated by Ddn | Cell-wall synthesis and respiratory poisoning |
-| Clofazimine (C) | Uncertain; redox cycling, membrane | Slow-acting, sterilising; skin discolouration |
+| Clofazimine (C) | Not fully understood; redox cycling that generates reactive oxygen species, membrane | Slow-acting, sterilising; skin discolouration |
 
 **Populations inside a patient:** rapidly dividing bacilli in cavity walls (killed fast by isoniazid), slowly dividing bacilli in acidic or caseous environments (rifampicin, pyrazinamide, bedaquiline), and near-dormant **persisters** that tolerate drugs without genetic resistance. The long continuation phase targets these survivors.
 
 ```match
 {"prompt": "Match each drug to its target.", "pairs": [["Rifampicin", "RNA polymerase"], ["Isoniazid", "Mycolic acid synthesis (InhA)"], ["Bedaquiline", "ATP synthase"], ["Moxifloxacin", "DNA gyrase"], ["Linezolid", "Ribosome"]]}
 ```
+
+### Five layers to ask about any drug
+
+The table above answers only the first question: where the drug binds. A drug can bind its target perfectly in a test tube and still fail in a patient, because four further layers decide the result.
+
+| Layer | Question | Example | Reading |
+| --- | --- | --- | --- |
+| Target and activation | Is the drug activated, and does it bind? | KatG activates isoniazid; pyrazinoic acid binds PanD | 05-02 to 05-07 |
+| Concentration inside the bacterium | Is the drug pumped out or broken down? | The MmpS5-MmpL5 pump exports bedaquiline; CinA cleaves the isoniazid-NAD adduct ([Kreutzfeldt 2022](https://doi.org/10.1038/s41467-022-29832-1)) | 05-02, 05-06 |
+| State of the bacterium | Is it dividing or metabolising slowly? | Bacilli in caseum tolerate many first- and second-line drugs ([Sarathy 2018](https://doi.org/10.1128/aac.02266-17)) | 02-08 |
+| Concentration at the lesion | Does the drug reach where bacteria hide? | Rifampicin accumulates in caseum ([Prideaux 2015](https://doi.org/10.1038/nm.3937)); isoniazid penetrates lesions poorly ([Strydom 2019](https://doi.org/10.1371/journal.pmed.1002773)) | 03-03 |
+| The patient | How do host genes and immunity change the effect? | NAT2 genotype strongly affects isoniazid exposure; pyrazinamide dampens inflammation ([Krug 2023](https://doi.org/10.1038/s41467-023-43937-1)) | 13-10, 10-10 |
+
+Susceptibility testing measures only the first two layers. The other three help explain why a patient infected with a susceptible strain can take every dose and still relapse.
 
 ## See it in practice
 
@@ -45,6 +59,7 @@ Why does TB treatment need several drugs for months, when a urinary infection ne
 - Rifampicin and bedaquiline are sterilising backbones; isoniazid kills fast early.
 - Different bacterial populations explain multi-drug, multi-month treatment.
 - Tolerance and resistance are different.
+- Understanding a drug takes five layers: target, concentration inside the bacterium, bacterial state, concentration at the lesion, and the patient. Susceptibility testing measures only the first two.
 
 ## Check yourself
 
@@ -66,6 +81,11 @@ Why does TB treatment need several drugs for months, when a urinary infection ne
 ## Further reading
 
 - Dartois VA, Rubin EJ. Anti-tuberculosis treatment strategies and drug development. *Nat Rev Microbiol* 2022. [PMID 35478222](https://pubmed.ncbi.nlm.nih.gov/35478222/) · [DOI](https://doi.org/10.1038/s41579-022-00731-y)
+- Kreutzfeldt KM et al. CinA mediates multidrug tolerance in Mycobacterium tuberculosis. *Nat Commun* 2022. [PMID 35459278](https://pubmed.ncbi.nlm.nih.gov/35459278/) · [DOI](https://doi.org/10.1038/s41467-022-29832-1)
+- Sarathy JP et al. Extreme Drug Tolerance of Mycobacterium tuberculosis in Caseum. *Antimicrob Agents Chemother* 2018. [PMID 29203492](https://pubmed.ncbi.nlm.nih.gov/29203492/) · [DOI](https://doi.org/10.1128/aac.02266-17)
+- Prideaux B et al. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
+- Strydom N et al. Tuberculosis drugs' distribution and emergence of resistance in patient's lung lesions: A mechanistic model and tool for regimen and dose optimization. *PLoS Med* 2019. [PMID 30939136](https://pubmed.ncbi.nlm.nih.gov/30939136/) · [DOI](https://doi.org/10.1371/journal.pmed.1002773)
+- Krug S et al. Inhibition of host PARP1 contributes to the anti-inflammatory and antitubercular activity of pyrazinamide. *Nat Commun* 2023. [PMID 38071218](https://pubmed.ncbi.nlm.nih.gov/38071218/) · [DOI](https://doi.org/10.1038/s41467-023-43937-1)
 
 ### Recent reviews
 

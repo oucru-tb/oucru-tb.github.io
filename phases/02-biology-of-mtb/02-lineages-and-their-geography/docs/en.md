@@ -31,6 +31,10 @@ Lineages 1, 5, 6 and 7 are often called **ancient** or **early-branching**; line
 
 Why are lineages where they are? A whole-genome study of 259 MTBC strains dated the common ancestor to roughly 70,000 years ago and found the pathogen's spread tracking the out-of-Africa migration of modern humans, then expanding with population density in the Neolithic. The geography of lineages is largely the geography of old human movement.
 
+```media
+{"items": [{"kind": "image", "src": "media/mtbc-lineages-tree.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906988/", "title": "Phylogenetic network of the M. tuberculosis complex with lineages 1 to 9 and animal-adapted strains", "note": "Each colour is a lineage. Arrows mark deletions: TbD1 is lost on the branch shared by lineages 2, 3 and 4; RD9 is lost on the branch that holds M. africanum and the animal-adapted strains. Lineage 10 was described recently and is not shown.", "credit": "Orgeur M et al., FEMS Microbiol Rev 2024;48:fuae006, Figure 3. CC BY 4.0. Panel B only, cropped.", "w": 699, "h": 581}]}
+```
+
 ```order
 {"prompt": "Put these in the order they are usually placed on the MTBC tree, from the earliest branch to the most recently branching.", "items": ["M. africanum (L5, L6)", "Lineage 1 (Indo-Oceanic)", "Lineage 3 (East-African-Indian)", "Lineage 2 (East-Asian)", "Lineage 4 (Euro-American)"]}
 ```

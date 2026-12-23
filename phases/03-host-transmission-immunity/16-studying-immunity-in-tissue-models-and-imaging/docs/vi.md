@@ -31,6 +31,10 @@ Phần lớn nghiên cứu miễn dịch học bệnh lao ở người được 
 
 **Dữ liệu không gian bổ sung điều gì.** Trong u hạt người, hình ảnh đa kênh cho thấy tế bào dòng tủy điều hòa gần lõi và ít tế bào T hoạt hóa hơn, gợi ý vì sao tế bào T có thể không tiếp cận được tế bào bị nhiễm ([McCaffrey 2022](https://doi.org/10.1038/s41590-021-01121-x)).
 
+```media
+{"items": [{"kind": "image", "src": "media/macaque-petct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7015856/", "title": "Chụp PET-CT phổi khỉ rhesus sau khi gây nhiễm M. tuberculosis, theo đường tiêm BCG", "note": "Mỗi hàng là một nhóm: không tiêm, tiêm trong da liều thấp và liều cao, tiêm tĩnh mạch (IV), khí dung (AE), khí dung kết hợp tiêm trong da. Màu cam đến vàng là vùng viêm. Phần lớn khỉ trong nhóm tiêm tĩnh mạch gần như không có tổn thương. Mô hình linh trưởng cho phép theo dõi từng tổn thương theo thời gian.", "credit": "Darrah PA et al., Nature 2020;577:95-102, Figure 2. CC BY 4.0. Đã cắt, chỉ lấy phần ab.", "w": 641, "h": 437}]}
+```
+
 ### Không mô hình nào cho bức tranh đầy đủ, và đó chính là điều cần nắm
 
 Một bài tổng quan năm 2025 về các hệ mô hình trong nghiên cứu lao trình bày khả năng và giới hạn của từng mô hình. Kết luận trung tâm cần được phát biểu rõ: **không mô hình nào hiện có tái hiện được đầy đủ quá trình nhiễm, bệnh và tiến triển bệnh ở người.**

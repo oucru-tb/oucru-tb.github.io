@@ -15,6 +15,10 @@ A man starts standard treatment for drug-susceptible TB. Three and a half years 
 
 ## The concept
 
+```media
+{"items": [{"kind": "image", "src": "media/treatment-kinetics.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8154215/", "title": "Three courses of the bacterial population after treatment starts", "note": "Susceptible bacteria (green) fall quickly. Persisters (purple) fall slowly, which is why treatment is long. If the regimen is too weak, resistant bacteria (red) are selected and take over. This is a schematic, not measured data.", "credit": "Singh V et al., Acc Chem Res 2021;54:2361-2376, Figure 3. CC BY 4.0.", "w": 780, "h": 454}]}
+```
+
 ### The arithmetic of resistance
 
 A cavity can hold around 10^8 to 10^9 bacilli. The chance of a spontaneous mutation conferring resistance at any one locus is roughly 10^-6 to 10^-8 per cell division, depending on the drug. Multiply those and the conclusion is uncomfortable: **in a large cavitary lesion, bacilli resistant to any single drug almost certainly already exist before the first dose.**
@@ -33,6 +37,10 @@ pre-test-probability
 Nine serial isolates from one patient over 3.5 years showed a dramatic turnover of competing lineages inside that person. For most drugs, resistance to the same drug **arose independently in more than one clone**, and only one of those clones ultimately prevailed and displaced the others. Almost all the mutations found were either resistance mutations or hitchhikers sitting in the genetic background of one. On top of that, the efflux-associated *iniBAC* operon was progressively up-regulated, a gradual gain in fitness under drugs that is not a mutation at all.
 
 Two lessons follow. First, within-host diversity is real: a single colony picked from a plate may not represent the population. Second, this turnover of mutations and hitchhikers complicates transmission inference whenever resistance is evolving inside a transmission chain.
+
+```media
+{"items": [{"kind": "image", "src": "media/within-patient-resistance.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4223161/", "title": "Treatment courses and the appearance of resistance mutations in one patient", "note": "Horizontal bars show when each drug was given. Dashed lines mark available isolates. Boxed mutations are those that eventually became fixed; unboxed mutations were transient.", "credit": "Eldholm V et al., Genome Biol 2014;15:490, Figure 1. CC BY 4.0.", "w": 778, "h": 253}]}
+```
 
 ### Why some strains get there faster
 

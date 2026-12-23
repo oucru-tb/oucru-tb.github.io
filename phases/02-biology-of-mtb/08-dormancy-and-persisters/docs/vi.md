@@ -32,6 +32,10 @@ Thuật ngữ "ngủ đông (dormancy)" được dùng cho nhiều trạng thái
 
 **Không phát hiện được bằng nuôi cấy thường quy.** Trong đờm của người bệnh chưa điều trị, từ 80 đến 99,99% số trực khuẩn còn khả năng mọc **chỉ** phát hiện được khi bổ sung yếu tố thúc đẩy hồi sinh (resuscitation-promoting factor). Các tế bào này không xuất hiện khi đếm khuẩn lạc theo quy trình thường quy, và tỷ lệ của chúng tăng lên trong quá trình hóa trị liệu.
 
+```media
+{"items": [{"kind": "image", "src": "media/persistence-resuscitation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13799164/", "title": "Các chương trình của vi khuẩn khi tồn tại không nhân lên và khi hồi sinh", "note": "Thiếu oxy, thiếu dinh dưỡng và nitric oxide kích hoạt các hệ điều hòa như DosR. Khi môi trường thay đổi, các yếu tố hồi sinh tham gia tái cấu trúc vách để vi khuẩn nhân lên trở lại. Các tác giả lưu ý rằng nhiều cơ chế trong hình chưa được xác nhận đầy đủ ở người.", "credit": "Zhang L et al., Antibiotics (Basel) 2026;15:1048, Figure 2. CC BY 4.0.", "w": 1400, "h": 808}]}
+```
+
 ```order
 {"prompt": "Sắp xếp theo thứ tự từ quần thể dễ diệt nhất đến khó diệt nhất bằng isoniazid.", "items": ["Trực khuẩn đang nhân lên tích cực", "Trực khuẩn nhân lên chậm", "Trực khuẩn không nhân lên nhưng còn hoạt động chuyển hóa", "Trực khuẩn im lìm sâu, phụ thuộc yếu tố hồi sinh"]}
 ```

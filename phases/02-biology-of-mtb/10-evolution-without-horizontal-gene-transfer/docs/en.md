@@ -25,6 +25,10 @@ Three consequences follow, and they run through everything else in TB genomics.
 
 **3. Deletions are permanent markers.** A region once lost cannot be re-acquired from a neighbour. That is why regions of difference work as a family tree and why spoligotyping works at all.
 
+```media
+{"items": [{"kind": "image", "src": "media/clonal-vs-canettii.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10906988/", "title": "The M. tuberculosis complex is a very tight cluster compared with M. canettii", "note": "The lineages of the M. tuberculosis complex sit close together because they differ very little. M. canettii strains are far apart, with criss-crossing connections near the base that point to gene exchange between strains.", "credit": "Orgeur M et al., FEMS Microbiol Rev 2024;48:fuae006, Figure 3. CC BY 4.0. Panel A only, cropped.", "w": 699, "h": 363}]}
+```
+
 ```reveal
 [
  {"q": "Why can a deletion be used as a phylogenetic marker but a point mutation at a resistance site cannot?", "a": "Deletions are essentially irreversible and vanishingly unlikely to recur identically, so they mark a single ancestral event. Resistance mutations at hotspots such as rpoB codon 450 arise repeatedly and independently, so they say nothing about ancestry."}

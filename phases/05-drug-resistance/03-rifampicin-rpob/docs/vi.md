@@ -42,6 +42,26 @@ Bài tổng quan của Soidah và cộng sự nêu nhận định chung: phát h
 
 Các thay đổi đồng nghĩa trong vùng RRDR không gây kháng thuốc; dù vậy, một số xét nghiệm phân tử vẫn báo bất thường, vì các thay đổi này làm nhiễu việc gắn đầu dò. Phiếu kết quả nêu rõ thay đổi nucleotide cho phép xử lý tình huống này; phiếu chỉ ghi "phát hiện kháng rifampicin" thì không ([Roshdi Maleki 2025](https://doi.org/10.2147/IDR.S542287)).
 
+### Kháng rifampicin làm hỏng nhịp phiên mã, và NusG giúp sửa lại
+
+Vì sao S450L làm vi khuẩn yếu đi? Enzyme RNA polymerase mang đột biến này **tạm dừng và kết thúc phiên mã quá thường xuyên**. Ở *M. tuberculosis*, yếu tố NusG lại có tác dụng thúc đẩy việc tạm dừng, nên làm vấn đề nặng thêm. Khi sàng lọc toàn hệ gen bằng kỹ thuật ức chế gen CRISPRi, các tác giả thấy vi khuẩn kháng rifampicin phụ thuộc đặc biệt vào NusG. Ở chủng lâm sàng, các đột biến tại mặt tiếp xúc giữa NusG và RNA polymerase đang được chọn lọc dương; chúng làm giảm tạm dừng và khôi phục tốc độ phát triển ([Eckartt 2024](https://doi.org/10.1038/s41586-024-07206-5)).
+
+Như vậy đột biến bù trừ không chỉ nằm ở *rpoA* và *rpoC*. Quy trình phân tích chỉ xét hai gen này sẽ bỏ sót NusG. Bài 05-12 trình bày tiếp về bù trừ.
+
+### Dung nạp rifampicin ở chủng vẫn nhạy rifampicin
+
+Một nghiên cứu của nhóm nghiên cứu tại Thành phố Hồ Chí Minh đo thời gian cần để rifampicin diệt 90% quần thể vi khuẩn, trên 119 chủng nhạy isoniazid và 84 chủng kháng isoniazid. Chủng kháng isoniazid có liên quan với mức dung nạp rifampicin cao hơn: tỷ số chênh là 2,68 khi so nhóm dung nạp trung bình với nhóm thấp, và 4,42 khi so nhóm cao với nhóm thấp ([Vijay 2024](https://doi.org/10.7554/elife.93243)).
+
+Các chủng này đều cho kết quả "nhạy rifampicin" trên kháng sinh đồ. Nghiên cứu gợi ý rằng lao kháng isoniazid cần được chú ý hơn về nguy cơ phát sinh kháng rifampicin, nhưng chưa chứng minh rằng đo mức dung nạp sẽ cải thiện kết cục điều trị.
+
+### Nhạy thuốc cũng có mức độ
+
+Trong một nghiên cứu trên các chủng lấy trước điều trị, người bệnh về sau tái phát có nồng độ ức chế tối thiểu trung bình của rifampicin là 0,0695 µg/ml, so với 0,0453 µg/ml ở người khỏi bệnh. Cả hai giá trị đều thấp hơn nhiều so với ngưỡng kháng chuẩn 1,0 µg/ml dùng trong nghiên cứu ([Colangeli 2018](https://doi.org/10.1056/nejmoa1715849)). Kết quả "nhạy" vì vậy là một khoảng giá trị, không phải một trạng thái đồng nhất.
+
+### Khi miễn dịch suy giảm, đột biến kém thích nghi có thể tồn tại
+
+Một tổng quan hệ thống năm 2026 trên 21 nghiên cứu cho thấy các đột biến *rpoB* kém thích nghi, ngoài S450L, gặp nhiều hơn ở người nhiễm HIV giai đoạn tiến triển, nhất là tại codon 430, 435, 441 và 445. Các tác giả cho rằng miễn dịch suy giảm làm yếu áp lực loại bỏ những chủng này ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Đây là giả thuyết giải thích một mối liên quan. Hệ quả thực hành là các đột biến mức ranh giới cần được tìm kỹ hơn ở người nhiễm HIV.
+
 ## Trong thực tế
 
 Một xét nghiệm nhanh báo kháng rifampicin kèm ghi chú "thiếu đầu dò E"; phòng xét nghiệm giải trình tự gen và tìm thấy một thay đổi đồng nghĩa ở codon 441.
@@ -57,6 +77,8 @@ Tình huống ngược lại còn nặng hơn: một chủng mang I491F thật �
 - Kháng rifampicin được dùng thay cho lao đa kháng ở cấp chương trình vì hai tình trạng này gần như luôn đi cùng nhau, không phải vì điều gì nằm trong bản thân gen.
 - Đột biến còn tranh cãi bao gồm hai vấn đề khác nhau: nồng độ ức chế tối thiểu ở mức ranh giới mà xét nghiệm kiểu hình bỏ sót, và các đột biến như I491F nằm ngoài cửa sổ mà xét nghiệm điểm nóng khảo sát.
 - Phiếu kết quả nêu rõ thay đổi nucleotide giúp giải quyết những điểm chưa rõ mà câu "phát hiện kháng thuốc" không làm được.
+- Đột biến S450L làm RNA polymerase tạm dừng quá nhiều; đột biến ở *nusG*, không chỉ ở *rpoA* và *rpoC*, có thể bù lại.
+- Chủng nhạy rifampicin vẫn khác nhau về mức dung nạp và nồng độ ức chế tối thiểu, và khác biệt này liên quan với nguy cơ tái phát.
 
 ## Tự kiểm tra
 
@@ -85,3 +107,7 @@ Tình huống ngược lại còn nặng hơn: một chủng mang I491F thật �
 
 - Soidah S và cộng sự. Beyond Hotspot Mutations: Diagnostic Relevance of High Frequency, Low Frequency, and Disputed rpoB Variants in Rifampicin-Resistant Mycobacterium tuberculosis. *Pathogens* 2025. [PMID 41599000](https://pubmed.ncbi.nlm.nih.gov/41599000/) · [DOI](https://doi.org/10.3390/pathogens15010016)
 - Roshdi Maleki M. Genetic Analysis of Molecular Mechanisms of Drug Resistance in Mycobacterium tuberculosis Against Four Major First-Line Anti-Tuberculosis Drugs (Isoniazid, Rifampin, Ethambutol, and Pyrazinamide). *Infect Drug Resist* 2025. [PMID 40979939](https://pubmed.ncbi.nlm.nih.gov/40979939/) · [DOI](https://doi.org/10.2147/IDR.S542287)
+- Eckartt KA và cộng sự. Compensatory evolution in NusG improves fitness of drug-resistant M. tuberculosis. *Nature* 2024. [PMID 38509362](https://pubmed.ncbi.nlm.nih.gov/38509362/) · [DOI](https://doi.org/10.1038/s41586-024-07206-5)
+- Vijay S và cộng sự. Rifampicin tolerance and growth fitness among isoniazid-resistant clinical *Mycobacterium tuberculosis* isolates from a longitudinal study. *Elife* 2024. [PMID 39250422](https://pubmed.ncbi.nlm.nih.gov/39250422/) · [DOI](https://doi.org/10.7554/elife.93243)
+- Colangeli R và cộng sự. Bacterial Factors That Predict Relapse after Tuberculosis Therapy. *N Engl J Med* 2018. [PMID 30157391](https://pubmed.ncbi.nlm.nih.gov/30157391/) · [DOI](https://doi.org/10.1056/nejmoa1715849)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812) (mới đọc phần tóm tắt)

@@ -46,6 +46,10 @@ Hệ quả thực hành: kết quả nhuộm soi vẫn dương tính kéo dài �
 
 *Nguồn: Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/)*
 
+```media
+{"items": [{"kind": "image", "src": "media/infectiousness-treatment.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13675926/", "title": "Khả năng lây của người bệnh theo thời gian điều trị (A) và nguy cơ lây cho người khác theo hoàn cảnh tiếp xúc (B)", "note": "Biểu đồ A: khả năng lây giảm nhanh sau khi bắt đầu điều trị hiệu quả. Biểu đồ B: cùng một người bệnh, nguy cơ cao hơn khi tiếp xúc gần, kéo dài trong nơi thông khí kém. Đây là sơ đồ minh họa của hướng dẫn, không phải thang điểm để quyết định trên từng người bệnh.", "credit": "Shah M et al., Clin Infect Dis 2024, ciae199, Figure 1. CC BY 4.0.", "w": 1400, "h": 984}]}
+```
+
 ### Siêu lây lan: phần lớn lây truyền bắt nguồn từ một số ít người bệnh
 
 Lây truyền không phân bố đều giữa những người mắc lao. Một tỷ lệ nhỏ người bệnh chịu trách nhiệm cho phần lớn số ca nhiễm thứ phát ([Brown 2026](https://doi.org/10.1016/S1473-3099%2826%2900168-4)).
@@ -60,6 +64,10 @@ Lây truyền không phân bố đều giữa những người mắc lao. Một 
 - Hướng dẫn kiểm soát nhiễm khuẩn của WHO kết hợp **biện pháp hành chính** (phân loại, ưu tiên người ho, chẩn đoán nhanh), **biện pháp môi trường** (thông khí, UV) và **bảo vệ hô hấp** (khẩu trang N95 cho nhân viên, khẩu trang y tế cho người bệnh).
 - Khả năng lây truyền giảm nhanh sau khi bắt đầu phác đồ điều trị hiệu quả. Nguy cơ lớn hơn nằm ở người bệnh chưa được chẩn đoán, hoặc người bệnh kháng thuốc chưa được phát hiện và đang dùng phác đồ không phù hợp.
 - Nghiên cứu lấy mẫu hơi thở cho thấy cả người ít ho cũng có thể thải vi khuẩn sống, phù hợp với vai trò của lao cận lâm sàng (subclinical TB).
+
+```media
+{"items": [{"kind": "image", "src": "media/clinic-quanta.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11856658/", "title": "Nồng độ hạt lây nhiễm ước tính theo khu vực của một phòng khám tại Nam Phi, buổi sáng và buổi chiều", "note": "Nồng độ ước tính cao nhất ở phòng chờ vào buổi sáng, không phải ở phòng khám lao. Kết quả đến từ mô hình của một phòng khám, nhưng cho thấy vì sao phân loại sớm và thông khí ở phòng chờ quan trọng. Đơn vị là quanta, tức liều lây nhiễm quy ước.", "credit": "Banholzer N et al., PLoS Comput Biol 2025;21:e1012823, Figure 5. CC BY 4.0.", "w": 1400, "h": 661}]}
+```
 
 ## Ý chính
 

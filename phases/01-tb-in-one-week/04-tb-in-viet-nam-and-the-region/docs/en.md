@@ -21,6 +21,10 @@ Key features of TB in Viet Nam (check the latest [WHO country profile](https://w
 - **Lineage mix.** Lineage 2 (the Beijing family) is very common and associated with drug resistance in many studies; Lineage 1 (East-African-Indian) is also frequent, especially in the south.
 - **Organised programme.** The National TB Programme (Chương trình Chống lao Quốc gia) runs a network from national to commune level, with provincial lung hospitals and laboratories.
 
+```media
+{"items": [{"kind": "image", "src": "media/vn-prevalence-age-sex.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7179905/", "title": "Prevalence of bacteriologically confirmed TB in Viet Nam by age and sex, second national survey", "note": "Prevalence per 100,000 rises with age in men and is higher in men than in women in every age group. Orange bars are confidence intervals; they are wide, especially at ages 15 to 24.", "credit": "Nguyen HV et al., PLoS One 2020;15:e0232142, Figure 3. CC0 1.0.", "w": 1246, "h": 808}]}
+```
+
 ### Viet Nam in its region: three WHO assessments
 
 Between 2022 and 2025 the WHO Western Pacific Regional Office assessed diagnostics, preventive treatment and social protection across the region's high-burden countries. Viet Nam is in all three. The comparisons place national practice in context.
@@ -32,6 +36,10 @@ Between 2022 and 2025 the WHO Western Pacific Regional Office assessed diagnosti
 **Social protection (baseline assessment 2022 to 2023 in Mongolia, Lao PDR, the Philippines, Cambodia, Viet Nam).** This was the region's first such assessment. In Viet Nam the National Tuberculosis Programme established the **PASTB charity fund in 2018** to reduce financial barriers to care and support adherence. The assessment identified recurring implementation problems, including difficulty establishing eligibility for disability grants in Lao PDR, Cambodia and Viet Nam, and the need to register and often pay fees to access existing benefits, as with social health insurance in Viet Nam.
 
 *Sources: MacLean EL et al. Progress in tuberculosis diagnosis and laboratory services in the Western Pacific Region. 2026. [PMID 42152159](https://pubmed.ncbi.nlm.nih.gov/42152159/) · Oh KH et al. Progress and challenges in tuberculosis preventive treatment in the Western Pacific Region. 2025. [PMID 40890887](https://pubmed.ncbi.nlm.nih.gov/40890887/) · Boccia D et al. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region. 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/)*
+
+```media
+{"items": [{"kind": "image", "src": "media/wpro-trend.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827672/", "title": "Estimated TB incidence rate (left) and TB deaths (right), Western Pacific Region, 2000 to 2023", "note": "Blue is the total, red is the share among people with HIV, and grey is the case notification rate. The dotted horizontal lines are the 2025 End TB milestones. The gap between blue and grey is people with TB who were not diagnosed or not reported.", "credit": "Oh KH et al., IJTLD Open 2025;2:64-72, Figure 1. CC BY 4.0.", "w": 777, "h": 446}]}
+```
 
 ## See it in practice
 

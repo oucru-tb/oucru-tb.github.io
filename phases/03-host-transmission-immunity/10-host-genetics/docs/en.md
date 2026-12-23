@@ -25,6 +25,10 @@ These children are rare, but they are the strongest evidence we have that the IL
 
 **Practical consequence:** a child with disseminated BCG disease after vaccination, or recurrent NTM disease with no HIV, should be investigated for MSMD. And once the diagnosis is made, live vaccines are contraindicated, in that child and in siblings until tested.
 
+```media
+{"items": [{"kind": "image", "src": "media/msmd-pathway.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13193987/", "title": "The IL-12/23 and interferon-gamma loop between lymphocytes and myeloid cells", "note": "Myeloid cells release IL-12 and IL-23, lymphocytes answer with interferon-gamma, and interferon-gamma activates macrophages through STAT1. A defect at any link can cause Mendelian susceptibility to mycobacterial disease.", "credit": "Qian M et al., Front Immunol 2026;17:1781297, Figure 2. CC BY 4.0.", "w": 661, "h": 337}]}
+```
+
 ### Common variants with small effects
 
 Genome-wide association studies of TB have been disappointing compared with other diseases. Few loci replicate across populations. Reasons include the heterogeneity of the phenotype (what is a "case"? what is a "control" in a high-burden setting?), the role of the bacterial genotype, and sample sizes that remain small for a complex trait.
