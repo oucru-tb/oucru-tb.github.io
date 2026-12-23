@@ -17,7 +17,7 @@ Nuôi cấy mọc trực khuẩn kháng acid, nhưng Xpert trên cùng bệnh ph
 
 **Nontuberculous mycobacteria (NTM, vi khuẩn lao không điển hình)**, còn gọi là mycobacteria môi trường, là mọi mycobacterium nằm ngoài MTBC và ngoài *M. leprae*. Đã có hơn 190 loài được mô tả. Các loài này sống trong đất, nước tự nhiên và hệ thống cấp nước của bệnh viện cũng như nhà ở.
 
-Nhóm vi khuẩn này cần được trình bày trong một tài liệu tổng hợp về lao vì hai lý do. Thứ nhất, đây là nhóm hay bị chẩn đoán nhầm với lao nhất. Thứ hai, so sánh chúng với *M. tuberculosis* cho thấy đặc điểm nào của bệnh lao là đặc điểm chung của mycobacteria và đặc điểm nào thuộc về khả năng gây bệnh riêng.
+Nhóm vi khuẩn này cần được trình bày trong một kho tài liệu về lao vì hai lý do. Thứ nhất, đây là nhóm hay bị chẩn đoán nhầm với lao nhất. Thứ hai, so sánh chúng với *M. tuberculosis* cho thấy đặc điểm nào của bệnh lao là đặc điểm chung của mycobacteria và đặc điểm nào thuộc về khả năng gây bệnh riêng.
 
 | | MTBC | NTM |
 | --- | --- | --- |

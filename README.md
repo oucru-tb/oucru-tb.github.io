@@ -1,8 +1,8 @@
-# OUCRU TB Compendium: tuberculosis from biology to the bedside
+# OUCRU TB Knowledge Library: tuberculosis from biology to the bedside
 
 [Tiếng Việt](README.vi.md)
 
-A free, bilingual (English and Vietnamese) compendium on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
+A free, bilingual (English and Vietnamese) knowledge library on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
 
 > 171 lessons · 15 phases · about 150 hours · English and Vietnamese
 
@@ -16,7 +16,7 @@ To publish later on GitHub Pages, push to a repository and enable Pages with "Gi
 
 ## Choose a track for your role
 
-Everyone starts with the same 12-lesson core, then follows the lessons chosen for their job.
+Everyone starts with the same shared core, phases 00 to 03, then follows the lessons chosen for their job.
 
 | Role | Who it is for | Lessons | Path |
 | --- | --- | --- | --- |
@@ -53,10 +53,10 @@ Each lesson has the same sections: The problem, The concept, See it in practice,
 
 ## Important
 
-This compendium is for education. It does not replace national or local guidelines or clinical judgement. Every clinical lesson states the guideline version it follows. All patient cases are synthetic or from openly licensed published cases.
+This library is for education. It does not replace national or local guidelines or clinical judgement. Every clinical lesson states the guideline version it follows. All patient cases are synthetic or from openly licensed published cases.
 
 ## Contributing and review
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [REVIEWERS.md](REVIEWERS.md). Text is licensed under [CC BY 4.0](LICENSE).
 
-The structure of this compendium is inspired by [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).
+The structure of this library is inspired by [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).

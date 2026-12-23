@@ -13,7 +13,7 @@
 
 A colleague asks a chatbot for the current MDR-TB regimen. It answers fluently, with a confident paragraph, a plausible reference and a dose. The regimen it names was superseded three years ago, the reference does not exist, and the dose is wrong for a child.
 
-Language models are now part of how people learn medicine, including this compendium. Used carelessly they produce confident, well-written error. Used carefully they are the best study partner most of us will ever have. The difference is entirely in how you use them.
+Language models are now part of how people learn medicine, including this library. Used carelessly they produce confident, well-written error. Used carefully they are the best study partner most of us will ever have. The difference is entirely in how you use them.
 
 ## The concept
 
@@ -52,7 +52,7 @@ Use a model as a **tutor you check**, never as a source you quote.
 
 Do not put identifiable patient data into a general-purpose model. Names, dates of birth, record numbers, photographs and unusual combinations of details are all identifying. Describe the clinical problem without them. This is a rule of information governance, not a matter of personal judgement, and your institution almost certainly has a policy on it.
 
-### How to use it with this compendium
+### How to use it with this library
 
 Reasonable: ask it to quiz you on a lesson you have read; ask it to explain a figure in your own words; ask it to compare two regimens *and then check that comparison against lesson 13-06*.
 

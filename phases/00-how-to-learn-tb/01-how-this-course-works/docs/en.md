@@ -1,4 +1,4 @@
-# How to use this compendium
+# How to use this library
 
 > Read, try, check: every lesson asks you to do something, not just read.
 
@@ -31,7 +31,7 @@ Bioinformaticians, microbiologists and clinicians start from very different plac
 
 ## See it in practice
 
-Try each interactive component below. They appear throughout the compendium.
+Try each interactive component below. They appear throughout the library.
 
 ```quiz
 [{"q": "This is a quiz question. Which language versions does every lesson have?", "options": ["English only", "English and Vietnamese", "Vietnamese only"], "answer": 1, "explain": "Switch language with the EN / VI buttons at the top right."}]
@@ -63,7 +63,7 @@ Try each interactive component below. They appear throughout the compendium.
 - Four lesson types: Learn, Bench, Genome, Case.
 - Use the interactive checks; mark lessons complete to track progress.
 - Drafts are not yet reviewed: read critically and report errors.
-- This compendium is educational and does not replace guidelines or clinical judgement.
+- This library is educational and does not replace guidelines or clinical judgement.
 
 ## Check yourself
 
@@ -75,7 +75,7 @@ Try each interactive component below. They appear throughout the compendium.
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
-| Track | A separate compendium | A recommended order of phases for your role, on top of the shared core |
+| Track | A separate library | A recommended order of phases for your role, on top of the shared core |
 | Draft | Unfinished | Written lesson awaiting reviewer sign-off |
 
 ## Further reading

@@ -14,12 +14,12 @@
     en: {
       nav: [['#/', 'Home'], ['#/phases', 'Curriculum'], ['#/tracks', 'Tracks'], ['#/roadmap', 'Roadmap'], ['#/glossary', 'Glossary'], ['#/cheatsheets', 'Cheatsheets']],
       heroA: 'Tuberculosis', heroB: 'from scratch',
-      lead: 'A free, bilingual compendium on TB for clinicians, microbiologists, cell biologists, immunologists and bioinformaticians. Start with the bacterium, see how the body fights it, follow it through the lab and the clinic, and finish with the population.',
+      lead: 'A free, bilingual knowledge library on TB for clinicians, microbiologists, cell biologists, immunologists and bioinformaticians. Start with the bacterium, see how the body fights it, follow it through the lab and the clinic, and finish with the population.',
       start: 'Start learning', choose: 'Choose a track', roadmap: 'Roadmap',
       lessons: 'lessons', phases: 'phases', hours: 'hours', langs: 'languages',
       loopTitle: 'Every lesson follows the same structure',
       loop: [['The problem', 'A real situation where not knowing this hurts a patient, a lab or a programme.'], ['The concept', 'The mechanism, with diagrams, before any guideline.'], ['In practice', 'How the lab, the clinic and WHO guidance actually handle it.'], ['Take it away', 'A one-page summary, checklist or decision aid you keep.']],
-      tracksTitle: 'Tracks by job role', tracksLead: 'Everyone starts with the same 12-lesson core, then follows the lessons chosen for their job.',
+      tracksTitle: 'Tracks by job role', tracksLead: 'Everyone starts with the same shared core, phases 00 to 03, then follows the lessons chosen for their job.',
       curriculum: 'Curriculum', all: 'View all phases',
       written: 'written', yours: 'completed by you', phase: 'Phase', lesson: 'Lesson',
       planned: 'Planned', draft: 'Draft, awaiting review', reviewed: 'Reviewed',
@@ -37,19 +37,19 @@
       roadmapLead: 'Status of every lesson. A lesson is complete only when both languages are written and a reviewer has signed off.',
       glossary: 'Glossary', myths: 'Common myths', cheats: 'Cheatsheets', search: 'Search lessons…',
       minutes: 'min', type: { learn: 'Learn', bench: 'Bench', genome: 'Genome', 'case': 'Case' },
-      footer: 'OUCRU TB Compendium · text CC BY 4.0 · structure inspired by AI Engineering from Scratch',
+      footer: 'OUCRU TB Knowledge Library · text CC BY 4.0 · structure inspired by AI Engineering from Scratch',
       progress: 'Your progress', reset: 'Reset my progress', resetQ: 'Clear all completed lessons on this device?',
       empty: 'Nothing here yet.'
     },
     vi: {
       nav: [['#/', 'Trang chủ'], ['#/phases', 'Chương trình'], ['#/tracks', 'Lộ trình'], ['#/roadmap', 'Tiến độ'], ['#/glossary', 'Thuật ngữ'], ['#/cheatsheets', 'Tóm tắt']],
       heroA: 'Bệnh lao', heroB: 'từ cơ bản',
-      lead: 'Tài liệu tổng hợp song ngữ miễn phí về bệnh lao cho bác sĩ lâm sàng, nhà vi sinh, nhà sinh học tế bào, nhà miễn dịch học và chuyên gia tin sinh học. Bắt đầu từ vi khuẩn, xem cơ thể chống lại nó thế nào, theo nó qua phòng xét nghiệm và lâm sàng, và kết thúc ở cộng đồng.',
+      lead: 'Kho tổng hợp tài liệu kiến thức song ngữ miễn phí về bệnh lao cho bác sĩ lâm sàng, nhà vi sinh, nhà sinh học tế bào, nhà miễn dịch học và chuyên gia tin sinh học. Bắt đầu từ vi khuẩn, xem cơ thể chống lại nó thế nào, theo nó qua phòng xét nghiệm và lâm sàng, và kết thúc ở cộng đồng.',
       start: 'Bắt đầu học', choose: 'Chọn lộ trình', roadmap: 'Tiến độ',
       lessons: 'bài học', phases: 'giai đoạn', hours: 'giờ', langs: 'ngôn ngữ',
       loopTitle: 'Mọi bài học đều theo cùng một cấu trúc',
       loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Ý chính', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
-      tracksTitle: 'Lộ trình theo vị trí công việc', tracksLead: 'Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình.',
+      tracksTitle: 'Lộ trình theo vị trí công việc', tracksLead: 'Tất cả bắt đầu với phần lõi chung, Giai đoạn 00 đến 03, sau đó học các bài được chọn cho công việc của mình.',
       curriculum: 'Chương trình học', all: 'Xem tất cả giai đoạn',
       written: 'đã viết', yours: 'bạn đã hoàn thành', phase: 'Giai đoạn', lesson: 'Bài',
       planned: 'Kế hoạch', draft: 'Bản nháp, chờ duyệt', reviewed: 'Đã duyệt',
@@ -67,7 +67,7 @@
       roadmapLead: 'Trạng thái của từng bài. Một bài chỉ hoàn thành khi có đủ hai ngôn ngữ và đã được duyệt.',
       glossary: 'Thuật ngữ', myths: 'Những hiểu lầm thường gặp', cheats: 'Tóm tắt nhanh', search: 'Tìm bài học…',
       minutes: 'phút', type: { learn: 'Kiến thức', bench: 'Xét nghiệm', genome: 'Hệ gen', 'case': 'Ca bệnh' },
-      footer: 'Tài liệu tổng hợp Lao OUCRU · nội dung CC BY 4.0 · cấu trúc lấy cảm hứng từ AI Engineering from Scratch',
+      footer: 'Kho tài liệu bệnh lao OUCRU · nội dung CC BY 4.0 · cấu trúc lấy cảm hứng từ AI Engineering from Scratch',
       progress: 'Tiến độ của bạn', reset: 'Xóa tiến độ', resetQ: 'Xóa tất cả bài đã hoàn thành trên thiết bị này?',
       empty: 'Chưa có nội dung.'
     }
@@ -500,7 +500,7 @@
 
   function pageHome() {
     var n = lessonsFlat.length;
-    var h = '<section class="hero"><div><p class="eyebrow">OUCRU · ' + (lang === 'vi' ? 'Tài liệu tổng hợp về bệnh lao' : 'Tuberculosis compendium') + ' · EN / VI</p><h1>' + esc(t('heroA')) + '<br><em>' + esc(t('heroB')) + '</em></h1><p class="lead">' + esc(t('lead')) + '</p>' +
+    var h = '<section class="hero"><div><p class="eyebrow">OUCRU · ' + (lang === 'vi' ? 'Kho tài liệu kiến thức về bệnh lao' : 'Tuberculosis knowledge library') + ' · EN / VI</p><h1>' + esc(t('heroA')) + '<br><em>' + esc(t('heroB')) + '</em></h1><p class="lead">' + esc(t('lead')) + '</p>' +
       '<div class="hero-actions"><a class="btn primary" href="#/lesson/' + (lessonsFlat.filter(anyWritten)[0] || lessonsFlat[0]).id + '">' + esc(t('start')) + ' →</a><a class="btn" href="#/tracks">' + esc(t('choose')) + '</a><a class="btn" href="#/phases">' + esc(t('curriculum')) + '</a></div>' +
       '<div class="stats"><div><b>' + n + '</b><span>' + t('lessons') + '</span></div><div><b>' + D.phases.length + '</b><span>' + t('phases') + '</span></div><div><b>~' + Math.round(totalMins / 60) + '</b><span>' + t('hours') + '</span></div><div><b>2</b><span>' + t('langs') + '</span></div></div></div>' +
       '<div class="hero-art">' + heroArt() + '</div></section>';

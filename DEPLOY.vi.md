@@ -1,4 +1,4 @@
-# Đưa tài liệu tổng hợp lên GitHub Pages
+# Đưa kho tài liệu lên GitHub Pages
 
 [English](DEPLOY.md)
 

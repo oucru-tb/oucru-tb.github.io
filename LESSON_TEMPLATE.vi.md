@@ -46,7 +46,7 @@ Dùng khối mã có tên `quiz`, `reveal`, `flashcards`, `order`, `match`, `cas
 
 ## Quy tắc
 
-- Tài liệu tổng hợp kiến thức: không có bài tập lập trình.
+- Kho tài liệu kiến thức: không có bài tập lập trình.
 - Bài lâm sàng ghi rõ phiên bản hướng dẫn và không đưa liều thuốc nếu không có nguồn.
 - Ca bệnh là giả định hoặc từ ca đã công bố có giấy phép mở. Không dùng hồ sơ thật.
 - Chạy `python scripts/build_site.py` sau khi chỉnh sửa để cập nhật trang web.
@@ -64,4 +64,4 @@ Bản tiếng Việt viết **tiếng Việt trước**. Chỉ thêm tiếng Anh
 
 ## Hình minh họa
 
-Không tự vẽ sơ đồ. Hãy dùng hình đã công bố: chỉ lấy từ bài báo truy cập mở có giấy phép CC BY hoặc CC BY-NC, lưu file vào `site/media/`, rồi hiển thị bằng khối `media` có tiêu đề hình, phần ghi chú theo ngôn ngữ của bài, dòng `credit` (tác giả, tạp chí, năm, số hình, giấy phép, và ghi "cropped" nếu có cắt) và `href` trỏ tới bài báo. Hình từ tạp chí không truy cập mở chỉ được dẫn link, tuyệt đối không sao chép vào tài liệu tổng hợp.
+Không tự vẽ sơ đồ. Hãy dùng hình đã công bố: chỉ lấy từ bài báo truy cập mở có giấy phép CC BY hoặc CC BY-NC, lưu file vào `site/media/`, rồi hiển thị bằng khối `media` có tiêu đề hình, phần ghi chú theo ngôn ngữ của bài, dòng `credit` (tác giả, tạp chí, năm, số hình, giấy phép, và ghi "cropped" nếu có cắt) và `href` trỏ tới bài báo. Hình từ tạp chí không truy cập mở chỉ được dẫn link, tuyệt đối không sao chép vào kho tài liệu.

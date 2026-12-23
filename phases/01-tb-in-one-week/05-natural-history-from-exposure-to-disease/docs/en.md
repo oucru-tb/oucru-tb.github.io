@@ -44,7 +44,7 @@ Two themes from it belong in this lesson.
 
 **Asymptomatic infection and transmission are now recognised as central, not marginal.** This is why the lesson's spectrum has no sharp line at "disease". The review argues that laboratory and clinical research must intersect far more than they do, and that the environmental context in which natural infection occurs has to be part of the analysis rather than controlled away.
 
-The authors are explicit about what is not known, which is useful for a compendium: the field still cannot integrate host, bacterium and environment into one account, and that integration is what intervention strategies will require.
+The authors are explicit about what is not known, which is useful for a library: the field still cannot integrate host, bacterium and environment into one account, and that integration is what intervention strategies will require.
 
 *Source: Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 

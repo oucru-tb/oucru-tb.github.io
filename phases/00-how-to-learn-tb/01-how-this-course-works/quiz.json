@@ -4,27 +4,27 @@
   {
    "stage": "pre",
    "q": {
-    "en": "How many phases does the course have?",
-    "vi": "Khóa học có bao nhiêu giai đoạn?"
+    "en": "How many phases does this library have?",
+    "vi": "Kho tài liệu có bao nhiêu giai đoạn?"
    },
    "options": {
     "en": [
      "4",
-     "14",
-     "20",
-     "152"
+     "12",
+     "15",
+     "171"
     ],
     "vi": [
      "4",
-     "14",
-     "20",
-     "152"
+     "12",
+     "15",
+     "171"
     ]
    },
-   "answer": 1,
+   "answer": 2,
    "explain": {
-    "en": "14 phases, from 00 to 13.",
-    "vi": "14 giai đoạn, từ 00 đến 13."
+    "en": "15 phases, from 00 to 14, holding 171 lessons.",
+    "vi": "15 giai đoạn, từ 00 đến 14, gồm 171 bài."
    }
   },
   {
@@ -49,8 +49,8 @@
    },
    "answer": 0,
    "explain": {
-    "en": "The shared core.",
-    "vi": "Phần lõi chung."
+    "en": "The shared core: phases 00 to 03.",
+    "vi": "Phần lõi chung: Giai đoạn 00 đến 03."
    }
   },
   {

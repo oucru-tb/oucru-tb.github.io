@@ -1,8 +1,8 @@
-# Tài liệu tổng hợp Lao OUCRU: bệnh lao từ sinh học đến giường bệnh
+# Kho tổng hợp tài liệu kiến thức về bệnh lao của OUCRU: từ sinh học đến giường bệnh
 
 [English](README.md)
 
-Tài liệu tổng hợp miễn phí, song ngữ (tiếng Anh và tiếng Việt) về bệnh lao dành cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Nội dung đi từ sinh học của *M. tuberculosis*, qua phòng xét nghiệm và lâm sàng, đến y tế công cộng. Đây là tài liệu tổng hợp kiến thức: không cần lập trình.
+Kho tổng hợp tài liệu kiến thức miễn phí, song ngữ (tiếng Anh và tiếng Việt) về bệnh lao dành cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Nội dung đi từ sinh học của *M. tuberculosis*, qua phòng xét nghiệm và lâm sàng, đến y tế công cộng. Đây là kho tài liệu kiến thức: không cần lập trình.
 
 > 171 bài · 15 giai đoạn · khoảng 150 giờ · tiếng Anh và tiếng Việt
 
@@ -16,7 +16,7 @@ Không cần máy chủ. Mở tệp `site/index.html` bằng bất kỳ trình d
 
 ## Chọn lộ trình theo vị trí công việc
 
-Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình.
+Tất cả bắt đầu với phần lõi chung, Giai đoạn 00 đến 03, sau đó học các bài được chọn cho công việc của mình.
 
 | Vị trí công việc | Dành cho ai | Số bài | Lộ trình chi tiết |
 | --- | --- | --- | --- |
@@ -53,10 +53,10 @@ Mỗi bài có cùng các phần: Vấn đề, Khái niệm, Trong thực tế, 
 
 ## Lưu ý quan trọng
 
-Tài liệu tổng hợp chỉ nhằm mục đích giáo dục, không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng. Mỗi bài lâm sàng ghi rõ phiên bản hướng dẫn được sử dụng. Mọi ca bệnh đều là giả định hoặc lấy từ ca đã công bố có giấy phép mở.
+Kho tài liệu chỉ nhằm mục đích giáo dục, không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng. Mỗi bài lâm sàng ghi rõ phiên bản hướng dẫn được sử dụng. Mọi ca bệnh đều là giả định hoặc lấy từ ca đã công bố có giấy phép mở.
 
 ## Đóng góp và duyệt bài
 
 Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [REVIEWERS.md](REVIEWERS.md). Nội dung được cấp phép theo [CC BY 4.0](LICENSE).
 
-Cấu trúc tài liệu tổng hợp lấy cảm hứng từ [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).
+Cấu trúc kho tài liệu lấy cảm hứng từ [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).

@@ -1,4 +1,4 @@
-# Hosting the compendium on GitHub Pages
+# Hosting the library on GitHub Pages
 
 [Tiếng Việt](DEPLOY.vi.md)
 

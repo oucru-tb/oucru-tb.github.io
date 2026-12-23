@@ -1,4 +1,4 @@
-# Dùng tài liệu này thế nào
+# Cách sử dụng kho tài liệu
 
 > Đọc, thử, tự kiểm tra: mỗi bài yêu cầu bạn làm điều gì đó, không chỉ đọc.
 
@@ -31,7 +31,7 @@ Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu t�
 
 ## Trong thực tế
 
-Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện xuyên suốt tài liệu tổng hợp.
+Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện xuyên suốt kho tài liệu.
 
 ```quiz
 [{"q": "Đây là một câu hỏi trắc nghiệm. Mỗi bài có những phiên bản ngôn ngữ nào?", "options": ["Chỉ tiếng Anh", "Tiếng Anh và tiếng Việt", "Chỉ tiếng Việt"], "answer": 1, "explain": "Chuyển ngôn ngữ bằng nút EN / VI ở góc trên bên phải."}]
@@ -63,7 +63,7 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 - Bốn loại bài: Kiến thức, Xét nghiệm, Hệ gen, Ca bệnh.
 - Dùng các phần kiểm tra tương tác; đánh dấu hoàn thành để theo dõi tiến độ.
 - Bản nháp chưa được duyệt: đọc phản biện và báo lỗi.
-- Tài liệu tổng hợp mang tính giáo dục, không thay thế hướng dẫn hay đánh giá lâm sàng.
+- Kho tài liệu mang tính giáo dục, không thay thế hướng dẫn hay đánh giá lâm sàng.
 
 ## Tự kiểm tra
 
@@ -75,7 +75,7 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
-| Lộ trình | Một tài liệu tổng hợp riêng | Thứ tự giai đoạn khuyến nghị cho vai trò của bạn, bên cạnh phần lõi chung |
+| Lộ trình | Một kho tài liệu riêng | Thứ tự giai đoạn khuyến nghị cho vai trò của bạn, bên cạnh phần lõi chung |
 | Bản nháp | Chưa hoàn chỉnh | Bài đã viết, đang chờ người duyệt ký duyệt |
 
 ## Đọc thêm

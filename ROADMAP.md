@@ -14,7 +14,7 @@ Giai đoạn 00 đến 03 đã chỉnh văn phong tiếng Việt và bổ sung t
 
 | # | Lesson | Bài học | EN | VI | Est. |
 | --- | --- | --- | --- | --- | --- |
-| 01 | [How to use this compendium](phases/00-how-to-learn-tb/01-how-this-course-works/docs/en.md) | Dùng tài liệu này thế nào | 🚧 | 🚧 | ~20 min |
+| 01 | [How to use this library](phases/00-how-to-learn-tb/01-how-this-course-works/docs/en.md) | Cách sử dụng kho tài liệu | 🚧 | 🚧 | ~20 min |
 | 02 | [Reading WHO guidelines and the TB Knowledge Sharing Platform](phases/00-how-to-learn-tb/02-reading-who-guidelines-and-the-tb-knowledge-sharing-platform/docs/en.md) | Đọc hướng dẫn của WHO và Nền tảng chia sẻ kiến thức về lao | 🚧 | 🚧 | ~40 min |
 | 03 | [Finding TB papers](phases/00-how-to-learn-tb/03-finding-tb-papers/docs/en.md) | Tìm tài liệu nghiên cứu về lao | 🚧 | 🚧 | ~40 min |
 | 04 | [Appraising evidence and levels of evidence](phases/00-how-to-learn-tb/04-appraising-evidence-and-levels-of-evidence/docs/en.md) | Đánh giá bằng chứng và các mức độ bằng chứng | 🚧 | 🚧 | ~50 min |
