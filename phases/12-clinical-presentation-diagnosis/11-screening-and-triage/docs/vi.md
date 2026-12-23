@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 11-12
+**Bài cần đọc trước:** 11-12
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

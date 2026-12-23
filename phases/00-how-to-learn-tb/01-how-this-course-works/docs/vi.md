@@ -2,7 +2,7 @@
 
 > Đọc, thử, tự kiểm tra: mỗi bài yêu cầu bạn làm điều gì đó, không chỉ đọc.
 
-**Giai đoạn:** 00 Cách học về bệnh lao
+**Giai đoạn:** 00 Cách đọc về bệnh lao
 **Loại bài:** Kiến thức
 **Thời gian:** ~20 phút
 **Trạng thái:** Bản nháp
@@ -10,11 +10,11 @@
 
 ## Đặt vấn đề
 
-Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu từ những điểm rất khác nhau. Một tài liệu viết chung cho cả ba nhóm thường quá sơ lược với nhóm này và quá khó với nhóm kia. Tài liệu này có phần lõi chung cho mọi người, sau đó là lộ trình riêng, với các bài ngắn và phần tự kiểm tra tương tác giúp người học đánh giá mức độ tiếp thu.
+Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu từ những điểm rất khác nhau. Một tài liệu viết chung cho cả ba nhóm thường quá sơ lược với nhóm này và quá khó với nhóm kia. Tài liệu này có phần lõi chung cho mọi người, sau đó là lộ trình riêng, với các bài ngắn và phần tự kiểm tra tương tác giúp người đọc đánh giá mức độ tiếp thu.
 
 ## Khái niệm
 
-**Cấu trúc.** 15 giai đoạn, 171 bài. Mọi người học Giai đoạn 00 đến 03, sau đó theo một lộ trình. Chọn lộ trình ở trang [Lộ trình](#/tracks).
+**Cấu trúc.** 15 giai đoạn, 171 bài. Mọi người đọc Giai đoạn 00 đến 03, sau đó theo một lộ trình. Chọn lộ trình ở trang [Lộ trình](#/tracks).
 
 **Loại bài.**
 
@@ -38,7 +38,7 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 ```
 
 ```order
-{"prompt": "Sắp xếp các phần của một bài học.", "items": ["Vấn đề", "Khái niệm", "Trong thực tế", "Ý chính", "Tự kiểm tra"]}
+{"prompt": "Sắp xếp các phần của một bài đọc.", "items": ["Vấn đề", "Khái niệm", "Trong thực tế", "Ý chính", "Tự kiểm tra"]}
 ```
 
 ```match

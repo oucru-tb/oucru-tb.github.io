@@ -8,4 +8,4 @@ Kho tài liệu chỉ nhằm mục đích giáo dục, không thay thế hướn
 
 Cấu trúc kho tài liệu và giao diện trang web lấy cảm hứng từ [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) (giấy phép MIT). Nội dung được cấp phép CC BY 4.0.
 
-Hình minh họa ở trang chủ lấy từ [NIAID BioArt Source](https://bioart.niaid.nih.gov/), thuộc phạm vi công cộng. Hình trong các bài học lấy từ bài báo truy cập mở theo giấy phép CC BY hoặc CC BY-NC, có ghi nguồn tại chỗ.
+Hình minh họa ở trang chủ lấy từ [NIAID BioArt Source](https://bioart.niaid.nih.gov/), thuộc phạm vi công cộng. Hình trong các bài đọc lấy từ bài báo truy cập mở theo giấy phép CC BY hoặc CC BY-NC, có ghi nguồn tại chỗ.

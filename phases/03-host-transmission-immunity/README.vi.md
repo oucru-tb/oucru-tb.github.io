@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tất cả
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Lây truyền qua giọt bắn nhỏ trong không khí](01-aerosol-transmission/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Nhiễm trùng đại thực bào](02-infection-of-the-macrophage/docs/vi.md) | ⬚ | ~60 phút |

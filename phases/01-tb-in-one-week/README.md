@@ -4,7 +4,7 @@
 
 **Tracks:** All tracks
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [A short history from Koch to BPaLM](01-a-short-history-from-koch-to-bpalm/docs/en.md) | ⬚ | ~60 min |
 | 02 | [The global burden of TB](02-the-global-burden-of-tb/docs/en.md) | ⬚ | ~60 min |

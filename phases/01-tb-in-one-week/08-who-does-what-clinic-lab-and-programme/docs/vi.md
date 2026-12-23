@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 01 Bệnh lao trong một tuần
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 01-06
+**Bài cần đọc trước:** 01-06
 **Thời gian:** ~40 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

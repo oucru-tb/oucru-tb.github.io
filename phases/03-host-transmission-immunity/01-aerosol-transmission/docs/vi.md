@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 01-05
+**Bài cần đọc trước:** 01-05
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

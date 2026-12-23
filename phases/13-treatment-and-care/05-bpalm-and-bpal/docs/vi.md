@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
 **Loại bài:** Ca bệnh
-**Bài cần học trước:** 13-01
+**Bài cần đọc trước:** 13-01
 **Thời gian:** ~75 phút
 **Phiên bản hướng dẫn:** Hướng dẫn hợp nhất của WHO, Mô-đun 4: điều trị (từ 2022; kiểm tra ấn bản hiện hành)
 **Trạng thái:** Bản nháp

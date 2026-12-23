@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tin sinh học, Vi sinh
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [So sánh các công nghệ giải trình tự](01-sequencing-technologies-compared/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Từ mẫu nuôi cấy hay trực tiếp từ đờm](02-from-culture-or-straight-from-sputum/docs/vi.md) | ⬚ | ~60 phút |

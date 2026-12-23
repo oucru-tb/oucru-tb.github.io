@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tin sinh học
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [TnSeq và tính thiết yếu của gen](01-tnseq-and-gene-essentiality/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [CRISPRi ở vi khuẩn lao](02-crispri-in-mycobacteria/docs/vi.md) | ⬚ | ~60 phút |

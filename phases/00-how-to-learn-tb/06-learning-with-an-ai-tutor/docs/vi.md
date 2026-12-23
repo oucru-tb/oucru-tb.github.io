@@ -1,10 +1,10 @@
-# Học cùng trợ lý AI
+# Đọc cùng trợ lý trí tuệ nhân tạo
 
 > Một người dạy kèm mà bạn kiểm tra lại, không bao giờ là nguồn để trích dẫn.
 
-**Giai đoạn:** 00 Cách học về bệnh lao
+**Giai đoạn:** 00 Cách đọc về bệnh lao
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 00-05
+**Bài cần đọc trước:** 00-05
 **Thời gian:** ~35 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -13,7 +13,7 @@
 
 Khi được hỏi về phác đồ lao đa kháng thuốc (MDR-TB) hiện hành, một mô hình ngôn ngữ có thể trả lời trôi chảy, kèm một tài liệu tham khảo nghe hợp lý và một liều thuốc cụ thể. Trên thực tế, phác đồ được nêu đã bị thay thế từ ba năm trước, tài liệu tham khảo không tồn tại và liều dùng sai đối với trẻ em.
 
-Mô hình ngôn ngữ đã trở thành một phần của việc học trong y khoa, kể cả trong tài liệu này. Nếu dùng thiếu thận trọng, chúng tạo ra những câu trả lời sai nhưng được trình bày rất thuyết phục. Nếu dùng đúng cách, đây là công cụ hỗ trợ học tập hiệu quả. Khác biệt nằm ở cách sử dụng.
+Mô hình ngôn ngữ đã trở thành một phần của việc đọc tài liệu y khoa, kể cả trong tài liệu này. Nếu dùng thiếu thận trọng, chúng tạo ra những câu trả lời sai nhưng được trình bày rất thuyết phục. Nếu dùng đúng cách, đây là công cụ hỗ trợ việc đọc hiệu quả. Khác biệt nằm ở cách sử dụng.
 
 ## Khái niệm
 
@@ -21,7 +21,7 @@ Mô hình ngôn ngữ đã trở thành một phần của việc học trong y 
 
 Mô hình ngôn ngữ dự đoán văn bản. Điều đó làm chúng thực sự hữu ích với những việc mà **bạn kiểm chứng được câu trả lời**, và rủi ro với những việc bạn không kiểm chứng được.
 
-Những cách dùng tốt khi học về lao:
+Những cách dùng tốt khi đọc về lao:
 
 - **Giải thích một khái niệm ở mức bạn chọn.** "Giải thích vì sao kháng rifampicin gần như luôn nằm trong một vùng 81 bp, cho người biết di truyền cơ bản."
 - **Diễn đạt lại điều bạn hiểu lơ mơ**, rồi nói cho nó biết phần nào bạn chưa theo kịp.
@@ -46,7 +46,7 @@ Hãy dùng mô hình như một **người dạy kèm mà bạn kiểm tra lại
 2. Hỏi lập luận của nó, rồi tìm bước nào bạn có thể kiểm chứng.
 3. Kiểm chứng mọi khẳng định sự thật có thể làm thay đổi việc bạn làm: hướng dẫn thì tra hướng dẫn, bài báo thì tra PubMed, số liệu tại chỗ thì hỏi chương trình.
 4. Nói rõ tiền đề mà bạn chưa chắc: "Tôi nghĩ, nhưng không chắc, rằng Xpert của người bệnh này là bản Ultra. Điều đó có làm đổi câu trả lời không?"
-5. Yêu cầu nó lập luận cho phía ngược lại. Đây là câu nhắc hữu ích nhất khi học: "Lập luận mạnh nhất cho rằng kết luận này sai là gì?"
+5. Yêu cầu nó lập luận cho phía ngược lại. Đây là câu nhắc hữu ích nhất khi đọc: "Lập luận mạnh nhất cho rằng kết luận này sai là gì?"
 
 ### Dữ liệu người bệnh
 

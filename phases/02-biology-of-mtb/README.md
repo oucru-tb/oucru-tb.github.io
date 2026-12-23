@@ -4,7 +4,7 @@
 
 **Tracks:** All tracks
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [The M. tuberculosis complex](01-the-m-tuberculosis-complex/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Lineages and their geography](02-lineages-and-their-geography/docs/en.md) | ⬚ | ~60 min |

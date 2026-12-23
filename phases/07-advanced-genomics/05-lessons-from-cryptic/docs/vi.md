@@ -1,10 +1,10 @@
-# Bài học từ CRyPTIC
+# Những điều rút ra từ CRyPTIC
 
 > Cần những gì để xây bộ dữ liệu mà mọi danh mục và mọi mô hình đều dựa vào.
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 07-04
+**Bài cần đọc trước:** 07-04
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -13,7 +13,7 @@
 
 Mọi danh mục đột biến và mọi mô hình dự đoán đều cần cùng một nguyên liệu: số lượng lớn chủng có cả hệ gen lẫn kiểu hình được đo cẩn thận. Cho đến gần đây nguyên liệu đó chưa có ở quy mô lớn, vì kháng sinh đồ kiểu hình chậm, tốn kém và khó chuẩn hóa giữa các phòng xét nghiệm.
 
-CRyPTIC là dự án đã xây dựng nên nguyên liệu đó, và những bài học từ nó vượt xa phạm vi của chính nó.
+CRyPTIC là dự án đã xây dựng nên nguyên liệu đó, và những điều rút ra từ nó vượt xa phạm vi của chính nó.
 
 ## Khái niệm
 
@@ -31,15 +31,15 @@ Ba lựa chọn thiết kế tạo nên phần lớn giá trị của dự án:
 
 Danh mục đột biến WHO năm 2023 dựa đáng kể vào loại dữ liệu ghép cặp này. Không có nó thì không có gì để biên soạn.
 
-### Bài học thứ nhất: một ngưỡng làm mất thông tin
+### Điều rút ra thứ nhất: một ngưỡng làm mất thông tin
 
 Kháng sinh đồ kiểu hình thường chỉ báo kháng hay nhạy so với một nồng độ tới hạn (critical concentration). CRyPTIC báo chính nồng độ đó. Khác biệt này cho phép nhận ra một biến thể gây dịch chuyển nhỏ về nồng độ ức chế tối thiểu, điều quan trọng với những thuốc có nồng độ tới hạn nằm sát phân bố của chủng hoang dại, và đây là cơ sở của khái niệm ngưỡng cắt dịch tễ học trong bài 05-03.
 
-### Bài học thứ hai: kháng thuốc dị thể phổ biến và dễ bị che mất
+### Điều rút ra thứ hai: kháng thuốc dị thể phổ biến và dễ bị che mất
 
 Trong phân tích về bedaquiline, tiêu chuẩn chọn mẫu của các nghiên cứu trước bị giới hạn do **loại bỏ các đột biến kháng thuốc dị thể có tần suất dưới 75%**, trong khi loại đột biến này phổ biến ở gen *mmpR5* ([Nimmo 2024](https://doi.org/10.1016/S2666-5247%2823%2900317-8)). Quần thể hỗn hợp không phải hiện tượng hiếm gặp; đó là đặc điểm thường gặp của mẫu lâm sàng, và một ngưỡng cắt chọn vì gọn gàng về mặt tin sinh học có thể loại đi đúng những chủng lẽ ra giải thích được kháng thuốc mới nổi.
 
-### Bài học thứ ba: những giới hạn còn lại
+### Điều rút ra thứ ba: những giới hạn còn lại
 
 Ngay cả với dữ liệu chất lượng như vậy, phân tích gộp (meta-analysis) về các công cụ dự đoán mã nguồn mở vẫn nêu ba vấn đề phương pháp còn tồn tại ([Dewaele 2026](https://doi.org/10.1128/jcm.00321-26)):
 

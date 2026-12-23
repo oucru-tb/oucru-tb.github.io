@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 11-10
+**Bài cần đọc trước:** 11-10
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

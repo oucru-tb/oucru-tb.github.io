@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 02-01
+**Bài cần đọc trước:** 02-01
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -37,7 +37,7 @@ Một cảnh báo thực tế: **PDIM rất dễ mất khi cấy chuyền trong 
 
 ### ESX-1 và PDIM gây tổn thương màng phagosome như thế nào, và tế bào đáp trả ra sao
 
-Một bài tổng quan năm 2025 trình bày cơ chế này chi tiết hơn những gì bài học đã nêu.
+Một bài tổng quan năm 2025 trình bày cơ chế này chi tiết hơn những gì bài đọc đã nêu.
 
 **PDIM phát huy tác dụng một phần nhờ hình dạng phân tử.** Lipid kỵ nước này có **hình nón**, và chính hình dạng đó thúc đẩy quá trình thực bào trực khuẩn. Như vậy, một yếu tố độc lực không nhất thiết phải là độc tố hay enzyme; một đặc tính vật lý của phân tử cũng chính là một cơ chế.
 

@@ -10,7 +10,7 @@
 
 ## Đặt vấn đề
 
-Nhân viên mới thường xem điều trị bệnh lao là một bộ quy định cố định: bốn thuốc, sáu tháng, xét nghiệm đờm. Nếu không nắm được lịch sử, người học khó hiểu cơ sở của các quy định này, lý do một số quy định đang thay đổi nhanh và vì sao tình trạng kháng thuốc luôn xuất hiện sau mỗi thuốc mới. Tìm hiểu lịch sử là cách nhanh nhất để hiểu các hướng dẫn hiện hành.
+Nhân viên mới thường xem điều trị bệnh lao là một bộ quy định cố định: bốn thuốc, sáu tháng, xét nghiệm đờm. Nếu không nắm được lịch sử, người đọc khó hiểu cơ sở của các quy định này, lý do một số quy định đang thay đổi nhanh và vì sao tình trạng kháng thuốc luôn xuất hiện sau mỗi thuốc mới. Tìm hiểu lịch sử là cách nhanh nhất để hiểu các hướng dẫn hiện hành.
 
 ## Khái niệm
 
@@ -18,7 +18,7 @@ Nhân viên mới thường xem điều trị bệnh lao là một bộ quy đ�
 {"prompt": "Sắp xếp các mốc sau theo thời gian.", "items": ["Koch xác định trực khuẩn lao (1882)", "Lần đầu sử dụng vắc-xin BCG (1921)", "Streptomycin được thử trong thử nghiệm ngẫu nhiên có đối chứng đầu tiên (1948)", "Isoniazid được đưa vào sử dụng (1952)", "Điều trị ngắn hạn dựa trên rifampicin được chứng minh qua thử nghiệm (thập niên 1970)", "WHO tuyên bố lao là tình trạng khẩn cấp toàn cầu (1993)", "WHO khuyến cáo Xpert MTB/RIF (2010)", "WHO khuyến cáo phác đồ BPaLM 6 tháng cho lao đa kháng (MDR-TB) (2022)"], "explain": "Quy luật cần chú ý: mỗi thuốc mới khi dùng đơn độc đều dẫn đến kháng thuốc. Từ đó hình thành nguyên tắc điều trị phối hợp."}
 ```
 
-| Thời kỳ | Thay đổi chính | Bài học hôm nay |
+| Thời kỳ | Thay đổi chính | Điều rút ra hôm nay |
 | --- | --- | --- |
 | Trước thập niên 1940 | Viện điều dưỡng, nghỉ ngơi, liệu pháp xẹp phổi | Cách ly và dinh dưỡng có ích, nhưng khoảng một nửa số người mắc lao hoạt động vẫn tử vong |
 | 1944 đến 1952 | Streptomycin, PAS, isoniazid | Dùng thuốc đơn độc chọn lọc chủng kháng thuốc trong vài tháng. Phối hợp thuốc ngăn được hiện tượng này |

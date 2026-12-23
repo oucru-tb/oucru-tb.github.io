@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 11-02
+**Bài cần đọc trước:** 11-02
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

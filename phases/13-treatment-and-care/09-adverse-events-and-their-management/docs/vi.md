@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
 **Loại bài:** Ca bệnh
-**Bài cần học trước:** 13-02
+**Bài cần đọc trước:** 13-02
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -47,7 +47,7 @@ Bedaquiline, delamanid, clofazimine và các fluoroquinolone đều kéo dài kh
 
 ### aDSM: vì sao báo cáo lại quan trọng
 
-giám sát và xử trí chủ động an toàn thuốc lao (aDSM) là khung của WHO để phát hiện, xử trí và báo cáo có hệ thống các biến cố bất lợi nghiêm trọng ở người dùng thuốc và phác đồ lao mới. Khung này tồn tại vì các phác đồ đó được phê duyệt trên dữ liệu an toàn hạn chế, và cách duy nhất để cả ngành biết hồ sơ an toàn thật của chúng là các chương trình phải báo cáo. Một biến cố nghiêm trọng mà bạn xử trí nhưng không báo cáo là một bài học không ai khác nhận được.
+giám sát và xử trí chủ động an toàn thuốc lao (aDSM) là khung của WHO để phát hiện, xử trí và báo cáo có hệ thống các biến cố bất lợi nghiêm trọng ở người dùng thuốc và phác đồ lao mới. Khung này tồn tại vì các phác đồ đó được phê duyệt trên dữ liệu an toàn hạn chế, và cách duy nhất để cả ngành biết hồ sơ an toàn thật của chúng là các chương trình phải báo cáo. Một biến cố nghiêm trọng mà bạn xử trí nhưng không báo cáo là một điều không ai khác nhận được.
 
 ## Trong thực tế
 

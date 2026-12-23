@@ -4,7 +4,7 @@
 
 **Lộ trình:** Nghiên cứu viên miễn dịch và sinh học tế bào, Chuyên viên tin sinh học hệ gen, Nghiên cứu viên lâm sàng và thử nghiệm
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Vì sao đo ký chủ chứ không đo vi khuẩn](01-why-measure-the-host-not-the-bacterium/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Transcriptomics máu: chữ ký và điểm số](02-blood-transcriptomics-signatures-and-scores/docs/vi.md) | ⬚ | ~60 phút |

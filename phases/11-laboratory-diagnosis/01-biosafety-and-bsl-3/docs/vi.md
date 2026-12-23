@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 01-02
+**Bài cần đọc trước:** 01-02
 **Thời gian:** ~50 phút
 **Phiên bản hướng dẫn:** Sổ tay an toàn sinh học phòng xét nghiệm lao của WHO, 2012
 **Trạng thái:** Bản nháp

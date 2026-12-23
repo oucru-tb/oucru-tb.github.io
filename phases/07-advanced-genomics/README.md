@@ -4,7 +4,7 @@
 
 **Tracks:** Bioinformatician
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [Targeted NGS assays](01-targeted-ngs-assays/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Nanopore sequencing for TB](02-nanopore-sequencing-for-tb/docs/en.md) | ⬚ | ~60 min |

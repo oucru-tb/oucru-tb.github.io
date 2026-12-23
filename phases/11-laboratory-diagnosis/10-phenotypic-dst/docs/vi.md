@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 11-04
+**Bài cần đọc trước:** 11-04
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -51,7 +51,7 @@ Pyrazinamide là ví dụ kinh điển cho một thuốc mà kết quả phân t
 
 Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe) chỉ làm tăng MIC ở mức vừa phải, nên chúng thường cho kết quả **nhạy cảm** ở nồng độ tới hạn. Van Deun và cộng sự đã chứng minh rằng người bệnh mang những chủng này có kết cục điều trị lại dựa trên rifampicin kém không khác gì người mang đột biến kinh điển. Kiểu gen đã đúng và kiểu hình đã sai.
 
-Bài học thực tiễn không phải là "phân tử tốt hơn", mà là: **kết quả không khớp nhau là một thông tin, không phải một lỗi.** Hãy đọc nó cùng với thuốc, đột biến và người bệnh, và khi một thuốc cốt lõi đang bị đặt dấu hỏi, hãy chọn kết quả nghiêng về phía an toàn cho người bệnh.
+Điều rút ra trên thực tiễn không phải là "phân tử tốt hơn", mà là: **kết quả không khớp nhau là một thông tin, không phải một lỗi.** Hãy đọc nó cùng với thuốc, đột biến và người bệnh, và khi một thuốc cốt lõi đang bị đặt dấu hỏi, hãy chọn kết quả nghiêng về phía an toàn cho người bệnh.
 
 ## Trong thực tế
 

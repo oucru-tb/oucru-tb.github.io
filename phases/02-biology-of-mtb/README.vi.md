@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tất cả
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Phức hợp M. tuberculosis](01-the-m-tuberculosis-complex/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Các dòng (lineage) và phân bố địa lý](02-lineages-and-their-geography/docs/vi.md) | ⬚ | ~60 phút |

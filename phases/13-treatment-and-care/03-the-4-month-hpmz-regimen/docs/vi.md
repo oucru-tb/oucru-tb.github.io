@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
 **Loại bài:** Ca bệnh
-**Bài cần học trước:** 13-02
+**Bài cần đọc trước:** 13-02
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -38,7 +38,7 @@ Study 31/A5349 phân ngẫu nhiên 2.516 người lao phổi nhạy thuốc vào
 
 ### Vì sao các nỗ lực trước thất bại còn lần này thì không
 
-Ba thử nghiệm năm 2014 (REMoxTB, OFLOTUB, RIFAQUIN) đều thay bằng fluoroquinolone và cắt còn bốn tháng. Cả ba đều tái phát nhiều hơn. Điểm khác lần này là **mức phơi nhiễm rifamycin**: rifapentine liều cao uống hàng ngày cùng thức ăn, chứ không phải rifampicin. Bài học là trong lao, rifamycin là xương sống, và lượng thuốc tới được tổn thương quyết định có rút ngắn được hay không.
+Ba thử nghiệm năm 2014 (REMoxTB, OFLOTUB, RIFAQUIN) đều thay bằng fluoroquinolone và cắt còn bốn tháng. Cả ba đều tái phát nhiều hơn. Điểm khác lần này là **mức phơi nhiễm rifamycin**: rifapentine liều cao uống hàng ngày cùng thức ăn, chứ không phải rifampicin. Điều rút ra là trong lao, rifamycin là xương sống, và lượng thuốc tới được tổn thương quyết định có rút ngắn được hay không.
 
 ### Dùng cho ai, và không dùng cho ai
 

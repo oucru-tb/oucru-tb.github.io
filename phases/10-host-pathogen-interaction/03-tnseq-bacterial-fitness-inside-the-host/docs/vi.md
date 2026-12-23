@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 10-01
+**Bài cần đọc trước:** 10-01
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -35,7 +35,7 @@ DeJesus và cộng sự dựng một thư viện bão hòa hoàn toàn ở *M. t
 
 Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh giá được cả những đặc trưng chỉ có **2 vị trí TA**, cho ra danh mục tính thiết yếu bao gồm cả khung đọc mở nhỏ, RNA không mã hóa, vị trí methyl hóa và promoter, và xác định được những vùng thiết yếu không ứng với đặc trưng đã biết nào.
 
-Đây là ví dụ tốt cho một bài học chung: một giả định cài sẵn trong phương pháp sẽ trở nên vô hình, và hiệu chỉnh nó làm thay đổi kết luận về mọi đặc trưng nhỏ trước đây bị gọi là thiết yếu chỉ vì không có chèn.
+Đây là ví dụ tốt cho một điều rút ra chung: một giả định cài sẵn trong phương pháp sẽ trở nên vô hình, và hiệu chỉnh nó làm thay đổi kết luận về mọi đặc trưng nhỏ trước đây bị gọi là thiết yếu chỉ vì không có chèn.
 
 ```case
 {"title": "Diễn giải một kết quả TnSeq", "steps": [{"text": "Đột biến của một gen bị suy giảm mạnh trong phổi chuột ở tuần 4 nhưng không suy giảm trong canh thang. Bạn có thể kết luận gì?", "options": [{"label": "Gene này cần trong cơ thể sống nhưng không cần cho tăng trưởng in vitro", "next": 1, "ok": true}, {"label": "Gene này là thiết yếu", "next": 2}, {"label": "Gene này là một đích thuốc", "next": 2}]}, {"text": "Đúng. Giờ cũng những đột biến đó bị suy giảm ở tuần 4 nhưng vẫn còn ở tuần 1. Điều đó bổ sung gì?", "options": [{"label": "Nhu cầu với gen này xuất hiện khi môi trường thay đổi, có lẽ khi miễn dịch thích ứng khởi động", "next": 3, "ok": true}, {"label": "Các đột biến đã mọc trở lại", "next": 2}]}, {"text": "Quá mạnh. 'Thiết yếu' theo quy ước nghĩa là cần cho tăng trưởng trong môi trường chuẩn, còn một đích thuốc thì cần nhiều bằng chứng hơn hẳn một khiếm khuyết về độ khỏe.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Theo dõi theo thời gian là phần giàu thông tin nhất của một thí nghiệm TnSeq, vì nó lập bản đồ thời điểm từng áp lực được đặt lên.", "options": []}]}

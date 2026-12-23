@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 10-02
+**Bài cần đọc trước:** 10-02
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

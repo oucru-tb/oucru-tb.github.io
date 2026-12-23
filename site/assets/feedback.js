@@ -63,9 +63,9 @@
       queued: 'Saved in this browser. It could not reach the shared sheet, so it is kept here and you can export it.',
       mine: 'My feedback', export: 'Export as CSV', clear: 'Clear all', none: 'No feedback saved yet.',
       count: function (n) { return n + ' saved in this browser'; },
-      rvTitle: 'Review this lesson',
+      rvTitle: 'Review this reading',
       rvIntro: 'For the expert assigned to review. Your sign-off is sent to the editorial team with your name and affiliation.',
-      rvBtn: 'Review this lesson',
+      rvBtn: 'Review this reading',
       rvName: 'Reviewer name',
       rvRole: 'Role and affiliation',
       rvEmail: 'Email',
@@ -77,7 +77,7 @@
       rvNeedName: 'Please give your name and affiliation.',
       rvNeedMsg: 'Please add comments for this verdict.',
       rvOk: 'Sign-off sent. Thank you.',
-      rvDone: 'You have reviewed this lesson in this browser.' }
+      rvDone: 'You have reviewed this reading in this browser.' }
   };
   function t(k) { return T[lang()][k]; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }

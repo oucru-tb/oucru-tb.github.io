@@ -4,7 +4,7 @@
 
 **Tracks:** Immunology & cell biology researcher, Genomic bioinformatics specialist
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [What interaction means and how to study it](01-what-interaction-means-and-how-to-study-it/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Dual RNA-seq: reading both transcriptomes](02-dual-rna-seq-reading-both-transcriptomes/docs/en.md) | ⬚ | ~60 min |

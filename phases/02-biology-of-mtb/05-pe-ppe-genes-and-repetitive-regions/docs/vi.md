@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 02-04
+**Bài cần đọc trước:** 02-04
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-Một phiếu kết quả giải trình tự toàn bộ hệ gen ghi dòng cảnh báo: "đã loại trừ vùng PE/PPE". Như vậy khoảng một phần mười bộ gen đã bị loại khỏi phân tích. Bài học này trả lời câu hỏi: việc loại bỏ đó ảnh hưởng đến kết quả nào và không ảnh hưởng đến kết quả nào.
+Một phiếu kết quả giải trình tự toàn bộ hệ gen ghi dòng cảnh báo: "đã loại trừ vùng PE/PPE". Như vậy khoảng một phần mười bộ gen đã bị loại khỏi phân tích. Bài đọc này trả lời câu hỏi: việc loại bỏ đó ảnh hưởng đến kết quả nào và không ảnh hưởng đến kết quả nào.
 
 ## Khái niệm
 

@@ -16,7 +16,7 @@ Không cần máy chủ. Mở tệp `site/index.html` bằng bất kỳ trình d
 
 ## Chọn lộ trình theo vị trí công việc
 
-Tất cả bắt đầu với phần lõi chung, Giai đoạn 00 đến 03, sau đó học các bài được chọn cho công việc của mình.
+Tất cả bắt đầu với phần lõi chung, Giai đoạn 00 đến 03, sau đó đọc các bài được chọn cho công việc của mình.
 
 | Vị trí công việc | Dành cho ai | Số bài | Lộ trình chi tiết |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Tất cả bắt đầu với phần lõi chung, Giai đoạn 00 đến 03, sau 
 
 | # | Giai đoạn | Số bài | Lộ trình |
 | --- | --- | --- | --- |
-| 00 | [Cách học về bệnh lao](phases/00-how-to-learn-tb/README.vi.md) | 6 | Tất cả |
+| 00 | [Cách đọc về bệnh lao](phases/00-how-to-learn-tb/README.vi.md) | 6 | Tất cả |
 | 01 | [Bệnh lao trong một tuần](phases/01-tb-in-one-week/README.vi.md) | 8 | Tất cả |
 | 02 | [Sinh học của M. tuberculosis](phases/02-biology-of-mtb/README.vi.md) | 12 | Tất cả |
 | 03 | [Vật chủ, lây truyền và miễn dịch](phases/03-host-transmission-immunity/README.vi.md) | 16 | Tất cả |

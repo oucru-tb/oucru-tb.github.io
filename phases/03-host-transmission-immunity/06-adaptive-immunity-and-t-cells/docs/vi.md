@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-05
+**Bài cần đọc trước:** 03-05
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-Người nhiễm HIV giai đoạn muộn mắc lao nhiều hơn rất nhiều. Trẻ sinh ra với khiếm khuyết con đường IL-12/IFN-γ bị bệnh nặng ngay cả với BCG. Như vậy tế bào T giữ vai trò thiết yếu. Tuy nhiên, các vắc-xin làm tăng đáp ứng IFN-γ của tế bào T lại chưa cho hiệu quả bảo vệ ổn định. Bài học này giải thích vì sao cả hai nhận định đều đúng.
+Người nhiễm HIV giai đoạn muộn mắc lao nhiều hơn rất nhiều. Trẻ sinh ra với khiếm khuyết con đường IL-12/IFN-γ bị bệnh nặng ngay cả với BCG. Như vậy tế bào T giữ vai trò thiết yếu. Tuy nhiên, các vắc-xin làm tăng đáp ứng IFN-γ của tế bào T lại chưa cho hiệu quả bảo vệ ổn định. Bài đọc này giải thích vì sao cả hai nhận định đều đúng.
 
 ## Khái niệm
 
@@ -54,7 +54,7 @@ Bốn đặc tính này không đi kèm nhau. Nhóm Ag85A, Ag85B và Ag85C là c
 
 Hai yếu tố làm vấn đề phức tạp thêm. Thứ nhất, tính đa dạng HLA giữa các quần thể người khiến một kháng nguyên ưu thế ở quần thể này có thể không ưu thế ở quần thể khác, và đây là trở ngại thật sự với một vắc-xin dùng trên toàn cầu. Thứ hai, riêng với nhận diện của tế bào T CD8+, nhiều trường hợp vẫn chưa rõ tế bào nhiễm có thực sự trình diện kháng nguyên đó hay không.
 
-Cách đọc có ý nghĩa thực hành cho bài học này: một đáp ứng tế bào T mạnh với kháng nguyên cho biết hệ miễn dịch đã gặp vi khuẩn. Nó không cho biết đáp ứng đó có mang lại lợi ích hay không.
+Cách đọc có ý nghĩa thực hành cho bài đọc này: một đáp ứng tế bào T mạnh với kháng nguyên cho biết hệ miễn dịch đã gặp vi khuẩn. Nó không cho biết đáp ứng đó có mang lại lợi ích hay không.
 
 *Nguồn: Lewinsohn DA và cộng sự. Immunodominant Tuberculosis Antigens Recognized by Human CD4+ and CD8+ T Cells. 2026. [PMID 41997731](https://pubmed.ncbi.nlm.nih.gov/41997731/)*
 

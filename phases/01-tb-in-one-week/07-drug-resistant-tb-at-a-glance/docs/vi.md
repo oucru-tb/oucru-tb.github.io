@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 01 Bệnh lao trong một tuần
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 01-01
+**Bài cần đọc trước:** 01-01
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -42,7 +42,7 @@ Một bài tổng quan năm 2025 trên Clinical Microbiology Reviews cung cấp 
 | Tỷ lệ lao đa kháng hoặc kháng rifampicin trong số ca mới | 4,0% (3,1 đến 5,0) | 3,2% (2,5 đến 3,8) |
 | Tỷ lệ trong số ca đã điều trị trước đó | 20% (11 đến 30) | 16% (9 đến 24) |
 
-Cần đọc bảng này một cách thận trọng. Tổng số ca lao mắc mới trên toàn cầu năm 2023 đã trở lại mức trước đại dịch COVID-19, nên *tỷ lệ phần trăm* giảm không đồng nghĩa với số người bệnh giảm. Nhóm tác giả cho rằng tỷ lệ giảm là nhờ **độ bao phủ điều trị và tỷ lệ hoàn thành điều trị tốt hơn**, làm giảm tình trạng kháng thuốc mắc phải ở những người đã điều trị trước đó. Điều này phù hợp với luận điểm chính của bài học: khi kháng thuốc mắc phải giảm xuống thì phần kháng thuốc do lây truyền chiếm tỷ trọng lớn hơn.
+Cần đọc bảng này một cách thận trọng. Tổng số ca lao mắc mới trên toàn cầu năm 2023 đã trở lại mức trước đại dịch COVID-19, nên *tỷ lệ phần trăm* giảm không đồng nghĩa với số người bệnh giảm. Nhóm tác giả cho rằng tỷ lệ giảm là nhờ **độ bao phủ điều trị và tỷ lệ hoàn thành điều trị tốt hơn**, làm giảm tình trạng kháng thuốc mắc phải ở những người đã điều trị trước đó. Điều này phù hợp với luận điểm chính của bài đọc: khi kháng thuốc mắc phải giảm xuống thì phần kháng thuốc do lây truyền chiếm tỷ trọng lớn hơn.
 
 **Phân bố địa lý.** Tỷ lệ lao kháng rifampicin cao nhất, ở cả nhóm mới mắc lẫn nhóm đã điều trị trước đó, thuộc về khu vực châu Âu, trong đó có các nước thuộc Liên Xô cũ.
 

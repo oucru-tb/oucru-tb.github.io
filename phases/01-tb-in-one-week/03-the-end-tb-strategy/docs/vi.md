@@ -10,7 +10,7 @@
 
 ## Đặt vấn đề
 
-Đề xuất tài trợ, kế hoạch chiến lược quốc gia và đề cương nghiên cứu đều trích dẫn "Chiến lược chấm dứt bệnh lao". Nếu không nắm được mục tiêu và ba trụ cột của chiến lược, người học khó đánh giá một dự án có đóng góp vào mục tiêu chung hay không, và khó xác định vị trí công việc của mình trong chiến lược.
+Đề xuất tài trợ, kế hoạch chiến lược quốc gia và đề cương nghiên cứu đều trích dẫn "Chiến lược chấm dứt bệnh lao". Nếu không nắm được mục tiêu và ba trụ cột của chiến lược, người đọc khó đánh giá một dự án có đóng góp vào mục tiêu chung hay không, và khó xác định vị trí công việc của mình trong chiến lược.
 
 ## Khái niệm
 
@@ -44,13 +44,13 @@ Cũng bài tổng quan năm 2026 nói trên đã đối chiếu Chiến lược 
 
 Kết luận của nhóm tác giả cần được trình bày thận trọng, vì đó không phải lời kêu gọi quen thuộc về việc cần thêm nghiên cứu khoa học. Các tác giả cho rằng **những công cụ chính sách cần thiết đã có sẵn**: mở rộng điều trị dự phòng, phân cấp chăm sóc về tuyến dưới, củng cố mạng lưới phòng xét nghiệm, bảo vệ hộ gia đình khỏi chi phí y tế thảm họa, và lồng ghép dịch vụ lao vào chăm sóc sức khỏe ban đầu. Điều còn thiếu là quy mô và tính nhất quán của cam kết chính trị để triển khai các công cụ đó trên diện rộng. Vắc-xin và kỹ thuật chẩn đoán mới chỉ tạo ra tác động bền vững ở cấp quần thể **khi được lồng ghép vào một hệ thống y tế vững vàng với nguồn tài chính ổn định**.
 
-Đối với bài học này, đó là cách đọc trung thực về các mục tiêu: chúng không chậm tiến độ chủ yếu vì thiếu công cụ.
+Đối với bài đọc này, đó là cách đọc trung thực về các mục tiêu: chúng không chậm tiến độ chủ yếu vì thiếu công cụ.
 
 *Nguồn: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
 
 ### Người bệnh bị mất ở những bước nào
 
-Bài tổng quan của Lancet mô tả chăm sóc bệnh lao như một chuỗi liên tục, trong đó mỗi bước có kiểu thất bại riêng ([Trajman 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). Các con số dưới đây là của năm báo cáo trong bài tổng quan, nên cần đọc song song với số liệu WHO hiện hành đã nêu ở phần trên của bài học, không trộn lẫn hai nguồn.
+Bài tổng quan của Lancet mô tả chăm sóc bệnh lao như một chuỗi liên tục, trong đó mỗi bước có kiểu thất bại riêng ([Trajman 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). Các con số dưới đây là của năm báo cáo trong bài tổng quan, nên cần đọc song song với số liệu WHO hiện hành đã nêu ở phần trên của bài đọc, không trộn lẫn hai nguồn.
 
 | Bước | Vấn đề thường gặp |
 | --- | --- |

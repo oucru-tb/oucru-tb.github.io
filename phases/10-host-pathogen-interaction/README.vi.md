@@ -4,7 +4,7 @@
 
 **Lộ trình:** Nghiên cứu viên miễn dịch và sinh học tế bào, Chuyên viên tin sinh học hệ gen
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Tương tác nghĩa là gì và nghiên cứu thế nào](01-what-interaction-means-and-how-to-study-it/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Dual RNA-seq: đọc cả hai transcriptome](02-dual-rna-seq-reading-both-transcriptomes/docs/vi.md) | ⬚ | ~60 phút |

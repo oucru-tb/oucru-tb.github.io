@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tất cả
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Chương trình chống lao quốc gia hoạt động thế nào](01-how-a-national-tb-programme-works/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Chuỗi chăm sóc](02-the-cascade-of-care/docs/vi.md) | ⬚ | ~60 phút |

@@ -4,7 +4,7 @@
 
 **Lộ trình:** Vi sinh, Lâm sàng
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [An toàn sinh học và BSL-3](01-biosafety-and-bsl-3/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Thu thập và vận chuyển bệnh phẩm](02-specimen-collection-and-transport/docs/vi.md) | ⬚ | ~60 phút |

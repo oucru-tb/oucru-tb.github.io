@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 14 Y tế công cộng và nghiên cứu
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 14-02
+**Bài cần đọc trước:** 14-02
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -65,7 +65,7 @@ Các con số về độ bao phủ rất đáng chú ý ([Boccia 2026](https://d
 
 Các rào cản được báo cáo nhiều nhất là **thiếu hiểu biết về chính sách và kỳ thị**, cùng một số rào cản khác ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)). Các hành động được khuyến nghị là nâng cao nhận thức về bảo trợ xã hội, mở rộng quyền lợi riêng cho bệnh lao đến mọi người mắc lao có nhu cầu, vận động để người mắc lao được đưa vào các chương trình sẵn có của nhà nước tốt hơn, và **củng cố hệ thống chuyển gửi giữa ngành y tế và ngành bảo trợ xã hội** ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
 
-Con số của Philippines là ví dụ đáng học. Quyền lợi đã có, các hộ gia đình đủ điều kiện, và chỉ 1,3% nhận được. Khoảng trống không nằm ở chính sách mà nằm ở mối liên kết giữa phòng khám và quyền lợi, và đó chính là điều mà khuyến nghị về chuyển gửi hướng tới.
+Con số của Philippines là ví dụ đáng tham khảo. Quyền lợi đã có, các hộ gia đình đủ điều kiện, và chỉ 1,3% nhận được. Khoảng trống không nằm ở chính sách mà nằm ở mối liên kết giữa phòng khám và quyền lợi, và đó chính là điều mà khuyến nghị về chuyển gửi hướng tới.
 
 Đánh giá này được mô tả là nền tảng để lồng ghép bảo trợ xã hội vào hoạt động phòng chống lao quốc gia ở năm nước này, và các tác giả đề xuất nhân rộng cách làm sang các nước có gánh nặng bệnh cao khác ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
 

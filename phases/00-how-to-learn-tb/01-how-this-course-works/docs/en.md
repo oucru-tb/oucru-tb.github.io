@@ -2,7 +2,7 @@
 
 > Read, try, check: every lesson asks you to do something, not just read.
 
-**Phase:** 00 How to learn TB
+**Phase:** 00 How to read about TB
 **Type:** Learn
 **Time:** ~20 minutes
 **Status:** Draft

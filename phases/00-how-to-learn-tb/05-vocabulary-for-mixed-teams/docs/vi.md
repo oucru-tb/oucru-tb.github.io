@@ -2,9 +2,9 @@
 
 > Cùng một từ mang ba nghĩa khác nhau, và khoảng cách đó là nơi người bệnh chịu thiệt.
 
-**Giai đoạn:** 00 Cách học về bệnh lao
+**Giai đoạn:** 00 Cách đọc về bệnh lao
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 00-01
+**Bài cần đọc trước:** 00-01
 **Thời gian:** ~40 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -13,7 +13,7 @@
 
 Trong một buổi hội chẩn về lao, chuyên gia tin sinh học nói "chúng tôi phát hiện kháng thuốc", nhà vi sinh nói "chủng này kháng thuốc", còn bác sĩ lâm sàng nói "người bệnh mắc lao kháng thuốc". Đây là ba phát biểu khác nhau về mặt nội dung, và khoảng cách giữa chúng là nơi phát sinh các quyết định điều trị sai.
 
-Cùng một thuật ngữ mang nghĩa khác nhau ở ba chuyên ngành. Bài học này trình bày bảng đối chiếu các thuật ngữ đó.
+Cùng một thuật ngữ mang nghĩa khác nhau ở ba chuyên ngành. Bài đọc này trình bày bảng đối chiếu các thuật ngữ đó.
 
 ## Khái niệm
 

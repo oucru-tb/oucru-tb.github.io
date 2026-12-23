@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 04 Khái niệm hệ gen học cho lao
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 04-05
+**Bài cần đọc trước:** 04-05
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

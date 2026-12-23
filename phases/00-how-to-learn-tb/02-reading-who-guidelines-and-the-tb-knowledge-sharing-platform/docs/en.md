@@ -2,7 +2,7 @@
 
 > Name the module and the year, or you may be quoting a recommendation that was withdrawn.
 
-**Phase:** 00 How to learn TB
+**Phase:** 00 How to read about TB
 **Type:** Learn
 **Prerequisites:** 00-01
 **Time:** ~40 minutes

@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 13 Điều trị và chăm sóc
 **Loại bài:** Ca bệnh
-**Bài cần học trước:** 12-03
+**Bài cần đọc trước:** 12-03
 **Thời gian:** ~65 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

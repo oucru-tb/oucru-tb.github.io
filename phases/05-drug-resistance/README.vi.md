@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tất cả
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Thuốc lao hoạt động như thế nào](01-how-tb-drugs-work/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Isoniazid: katG và inhA](02-isoniazid-katg-and-inha/docs/vi.md) | ⬚ | ~60 phút |

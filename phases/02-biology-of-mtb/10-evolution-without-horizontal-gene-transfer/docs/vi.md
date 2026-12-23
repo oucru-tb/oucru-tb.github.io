@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 02-04
+**Bài cần đọc trước:** 02-04
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-*Staphylococcus aureus* nhận một gen kháng thuốc từ loài khác và trở thành MRSA. *Klebsiella* trao đổi gen carbapenemase qua plasmid. *M. tuberculosis* không có các cơ chế này, nhưng lao siêu kháng thuốc (XDR-TB) vẫn tồn tại. Bài học này giải thích vì sao một vi khuẩn không nhận gen từ bên ngoài vẫn có thể kháng gần như mọi thuốc.
+*Staphylococcus aureus* nhận một gen kháng thuốc từ loài khác và trở thành MRSA. *Klebsiella* trao đổi gen carbapenemase qua plasmid. *M. tuberculosis* không có các cơ chế này, nhưng lao siêu kháng thuốc (XDR-TB) vẫn tồn tại. Bài đọc này giải thích vì sao một vi khuẩn không nhận gen từ bên ngoài vẫn có thể kháng gần như mọi thuốc.
 
 ## Khái niệm
 

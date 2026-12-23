@@ -2,9 +2,9 @@
 
 > Không phải bài báo hay hay dở, mà nó trả lời câu hỏi gì và cho ai.
 
-**Giai đoạn:** 00 Cách học về bệnh lao
+**Giai đoạn:** 00 Cách đọc về bệnh lao
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 00-03
+**Bài cần đọc trước:** 00-03
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

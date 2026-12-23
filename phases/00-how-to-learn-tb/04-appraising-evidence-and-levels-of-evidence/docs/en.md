@@ -2,7 +2,7 @@
 
 > Not whether a paper is good, but what question it answered and for whom.
 
-**Phase:** 00 How to learn TB
+**Phase:** 00 How to read about TB
 **Type:** Learn
 **Prerequisites:** 00-03
 **Time:** ~50 minutes

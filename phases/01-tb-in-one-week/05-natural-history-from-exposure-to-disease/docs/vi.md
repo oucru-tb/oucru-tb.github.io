@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 01 Bệnh lao trong một tuần
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 01-01
+**Bài cần đọc trước:** 01-01
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -38,11 +38,11 @@ Nguy cơ tiến triển thành bệnh cao hơn nhiều ở trẻ nhỏ, người
 
 Một bài tổng quan năm 2025 tổng kết những hiểu biết tích lũy kể từ khi bộ gen *M. tuberculosis* đầu tiên được công bố năm 1998 đã mô tả diễn tiến tự nhiên của bệnh như một **vòng gồm lây truyền, nhiễm và bệnh** trên một vật chủ bắt buộc là người, rồi đặt câu hỏi vi khuẩn làm gì để duy trì vòng đó.
 
-Hai nội dung của bài tổng quan thuộc về bài học này.
+Hai nội dung của bài tổng quan thuộc về bài đọc này.
 
 **Sống sót, né tránh và lợi dụng là ba chiến lược riêng biệt.** Sống sót là chịu đựng được những gì ký chủ làm. Né tránh là không bị phát hiện. Lợi dụng là sử dụng chính bộ máy của tế bào ký chủ cho mục đích của vi khuẩn. Bài tổng quan nhóm các cơ chế thích nghi của vi khuẩn theo từng yếu tố miễn dịch bẩm sinh cụ thể: bạch cầu hạt, tổn thương màng phagosome và quá trình sửa chữa màng, quá trình tự thực, và các hình thức chết tế bào ký chủ. Bản thân việc tế bào chết theo hình thức nào cũng là một phần của kết cục, không phải hậu quả phụ.
 
-**Nhiễm lao không triệu chứng và lây truyền từ những người này hiện được xem là vấn đề trung tâm, không phải vấn đề bên lề.** Đây là lý do phổ bệnh trong bài học này không có ranh giới dứt khoát ở chỗ bắt đầu "mắc bệnh". Nhóm tác giả cho rằng nghiên cứu trong phòng thí nghiệm và nghiên cứu lâm sàng cần gắn kết chặt hơn nhiều so với hiện nay, và bối cảnh môi trường nơi quá trình nhiễm tự nhiên diễn ra phải được đưa vào phân tích thay vì bị loại bỏ như một yếu tố gây nhiễu.
+**Nhiễm lao không triệu chứng và lây truyền từ những người này hiện được xem là vấn đề trung tâm, không phải vấn đề bên lề.** Đây là lý do phổ bệnh trong bài đọc này không có ranh giới dứt khoát ở chỗ bắt đầu "mắc bệnh". Nhóm tác giả cho rằng nghiên cứu trong phòng thí nghiệm và nghiên cứu lâm sàng cần gắn kết chặt hơn nhiều so với hiện nay, và bối cảnh môi trường nơi quá trình nhiễm tự nhiên diễn ra phải được đưa vào phân tích thay vì bị loại bỏ như một yếu tố gây nhiễu.
 
 Nhóm tác giả nói rõ những điều còn chưa biết, và đây là thông tin hữu ích cho một kho tài liệu: chuyên ngành vẫn chưa tích hợp được ký chủ, vi khuẩn và môi trường vào một khung giải thích chung, trong khi đó chính là điều mà các chiến lược can thiệp cần đến.
 

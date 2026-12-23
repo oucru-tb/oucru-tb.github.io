@@ -4,7 +4,7 @@
 
 **Lộ trình:** Lâm sàng
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Lao phổi](01-pulmonary-tb/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Chẩn đoán hình ảnh ngực](02-chest-imaging/docs/vi.md) | ⬚ | ~60 phút |

@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 14 Y tế công cộng và nghiên cứu
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 14-02
+**Bài cần đọc trước:** 14-02
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

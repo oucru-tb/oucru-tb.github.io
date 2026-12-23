@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-03
+**Bài cần đọc trước:** 03-03
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -44,7 +44,7 @@ Phổ bệnh trình bày trong bài này còn một nhóm nữa ở đầu xa nh
 
 Một bài tổng quan năm 2026 tập hợp những hiểu biết hiện tại. Nhóm resister có một chương trình phiên mã chuyển hóa riêng ở tế bào mono, khác biệt với nhóm nhiễm lao tiềm ẩn, đặc trưng bởi các chương trình phiên mã liên quan đến acid béo tự do và bởi biến thể di truyền ở gen AMPK, một yếu tố điều hòa chuyển hóa trung tâm. Đã có nghiên cứu liên kết toàn hệ gen so sánh nhóm resister với nhóm đã nhiễm. Giả thuyết đang được kiểm chứng là các cơ chế miễn dịch bẩm sinh đã loại bỏ vi khuẩn trước khi đáp ứng thích ứng kịp hình thành, và điều đó giải thích kết quả xét nghiệm âm tính.
 
-Bài tổng quan còn nêu một điểm thuộc về nội dung bài học này: kết cục bệnh được quyết định bởi cả sự đa dạng của vi khuẩn lẫn đặc điểm ký chủ. Vị trí của một người trên phổ bệnh là đặc tính của cặp ký chủ và vi khuẩn, không phải của riêng người bệnh.
+Bài tổng quan còn nêu một điểm thuộc về nội dung bài đọc này: kết cục bệnh được quyết định bởi cả sự đa dạng của vi khuẩn lẫn đặc điểm ký chủ. Vị trí của một người trên phổ bệnh là đặc tính của cặp ký chủ và vi khuẩn, không phải của riêng người bệnh.
 
 *Nguồn: Saraiva M và cộng sự. The host immune response to Mycobacterium tuberculosis determining protection or disease progression. 2026. [PMID 42151479](https://pubmed.ncbi.nlm.nih.gov/42151479/)*
 

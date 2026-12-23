@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 11-07
+**Bài cần đọc trước:** 11-07
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -36,7 +36,7 @@ Mỗi thanh có hai loại probe:
 | Thiếu một vạch WT **và** có một vạch MUT | Kháng thuốc, kèm xác định được đột biến cụ thể |
 | Có vạch MUT trong khi vẫn đủ các vạch WT | Thường là kháng thuốc dị thể (heteroresistance), hoặc là nhiễu: nên làm lại |
 
-Dòng thứ hai là dòng người ta hay đọc sai. **Một vạch bị thiếu là một phát hiện dương tính.** Vạch thiếu nghĩa là đầu dò không gắn được vì trình tự đã thay đổi. Người mới học thường đọc vạch thiếu thành "không có gì".
+Dòng thứ hai là dòng người ta hay đọc sai. **Một vạch bị thiếu là một phát hiện dương tính.** Vạch thiếu nghĩa là đầu dò không gắn được vì trình tự đã thay đổi. Người mới làm thường đọc vạch thiếu thành "không có gì".
 
 ### Các bộ xét nghiệm chính
 

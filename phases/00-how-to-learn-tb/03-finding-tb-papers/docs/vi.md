@@ -2,9 +2,9 @@
 
 > Ít từ khóa, đúng bộ lọc, và đọc hướng dẫn trước khi đọc thử nghiệm.
 
-**Giai đoạn:** 00 Cách học về bệnh lao
+**Giai đoạn:** 00 Cách đọc về bệnh lao
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 00-01
+**Bài cần đọc trước:** 00-01
 **Thời gian:** ~40 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

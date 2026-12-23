@@ -4,7 +4,7 @@
 
 **Tracks:** All tracks
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [Aerosol transmission](01-aerosol-transmission/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Infection of the macrophage](02-infection-of-the-macrophage/docs/en.md) | ⬚ | ~60 min |

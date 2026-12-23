@@ -4,7 +4,7 @@
 
 **Tracks:** Bioinformatician, Microbiologist
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [Sequencing technologies compared](01-sequencing-technologies-compared/docs/en.md) | ⬚ | ~60 min |
 | 02 | [From culture or straight from sputum](02-from-culture-or-straight-from-sputum/docs/en.md) | ⬚ | ~60 min |

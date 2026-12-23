@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-06
+**Bài cần đọc trước:** 03-06
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng cao, trong đó có Việt Nam. Vắc-xin này bảo vệ rõ rệt trẻ nhỏ khỏi các thể lao nặng, nhưng thanh thiếu niên và người lớn vẫn mắc lao phổi với tỷ lệ cao. Bài học này trình bày vì sao mức bảo vệ khác nhau nhiều như vậy và các hướng cải thiện đang được nghiên cứu.
+BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng cao, trong đó có Việt Nam. Vắc-xin này bảo vệ rõ rệt trẻ nhỏ khỏi các thể lao nặng, nhưng thanh thiếu niên và người lớn vẫn mắc lao phổi với tỷ lệ cao. Bài đọc này trình bày vì sao mức bảo vệ khác nhau nhiều như vậy và các hướng cải thiện đang được nghiên cứu.
 
 ## Khái niệm
 

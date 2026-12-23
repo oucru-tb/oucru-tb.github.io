@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 02-01
+**Bài cần đọc trước:** 02-01
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-Kết quả giải trình tự trả về "dòng 2.2.1 (Beijing)". Một đồng nghiệp cho rằng kết quả này nghĩa là chủng vi khuẩn nguy hiểm hơn. Đồng nghiệp khác cho rằng dòng chỉ là một cái nhãn phân loại. Bài học này trả lời hai câu hỏi: ai đúng, và kết quả về dòng làm thay đổi điều gì trong thực hành.
+Kết quả giải trình tự trả về "dòng 2.2.1 (Beijing)". Một đồng nghiệp cho rằng kết quả này nghĩa là chủng vi khuẩn nguy hiểm hơn. Đồng nghiệp khác cho rằng dòng chỉ là một cái nhãn phân loại. Bài đọc này trả lời hai câu hỏi: ai đúng, và kết quả về dòng làm thay đổi điều gì trong thực hành.
 
 ## Khái niệm
 
@@ -49,7 +49,7 @@ Phần này cần đọc kỹ. Một số khác biệt đã được đo lườn
 
 ### Những điểm mới từ các tổng quan gần đây về dòng vi khuẩn
 
-Hai bài tổng quan gần đây làm rõ thêm một số nội dung của bài học này.
+Hai bài tổng quan gần đây làm rõ thêm một số nội dung của bài đọc này.
 
 **Cây phả hệ vẫn đang được bổ sung.** Hiện đã ghi nhận mười dòng thích nghi với người. Dòng 1 đến dòng 4 thuộc *M. tuberculosis* nghĩa hẹp, trong đó dòng 2 và dòng 4 phân bố rộng nhất. Dòng 5, dòng 6 và dòng 9 thuộc *M. africanum*. Dòng 10, được mô tả năm 2024 từ phân tích hơn 100.000 bộ gen MTBC, là một nhánh phân tách sâu ở Trung Phi; hai bộ gen thuộc dòng 10 có chung 375 biến thể SNP đặc trưng cho dòng, trong đó 243 biến thể không xuất hiện trong bộ dữ liệu tham chiếu gồm 102.001 bộ gen. Dòng 8, phát hiện năm 2020 trên các chủng phân lập tại Rwanda và Uganda, vẫn giữ nguyên vùng *cobF*, vùng mà *M. canettii* có còn mọi dòng chính khác đều đã mất. Nhờ vậy, dòng 8 cho phép quan sát giai đoạn chuyển tiếp từ trực khuẩn lao dạng khuẩn lạc nhẵn sang tác nhân gây bệnh bắt buộc.
 
@@ -68,7 +68,7 @@ Hai hệ quả thực hành: các dòng mới vẫn tiếp tục được phát 
 Một tổng quan hệ thống (systematic review) và phân tích gộp từ 356 nghiên cứu định kiểu gen cung cấp số liệu rõ nhất hiện có, đồng thời cho thấy kết quả phụ thuộc nhiều vào phương pháp định kiểu ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)).
 
 - **Tỷ lệ gộp toàn cầu là 41%** (khoảng tin cậy 95%: 38–43%) trong số các chủng được định kiểu gen. Mức không đồng nhất rất cao (I² = 99,8%) và có sai lệch do xuất bản, nên con số này là một tóm tắt của một y văn rất không đồng đều, chứ không phải một hằng số toàn cầu đáng tin cậy.
-- **Khu vực Tây Thái Bình Dương có tỷ lệ cao nhất, 63%**, và khu vực Đông Địa Trung Hải thấp nhất, 6%. Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính. Việt Nam thuộc khu vực có tỷ lệ cao nhất, phù hợp với các nghiên cứu trong nước đã nêu ở phần trên của bài học.
+- **Khu vực Tây Thái Bình Dương có tỷ lệ cao nhất, 63%**, và khu vực Đông Địa Trung Hải thấp nhất, 6%. Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính. Việt Nam thuộc khu vực có tỷ lệ cao nhất, phù hợp với các nghiên cứu trong nước đã nêu ở phần trên của bài đọc.
 - **Phương pháp định kiểu làm thay đổi kết quả.** Giải trình tự toàn bộ hệ gen cho tỷ lệ 47%, trong khi các phương pháp định kiểu độ phân giải thấp cho 31%. Vì vậy các nghiên cứu cũ dùng spoligotyping và MIRU-VNTR ước tính thấp hơn tỷ lệ Beijing thực tế. Khi so sánh hai bài báo về tỷ lệ Beijing, điều cần kiểm tra đầu tiên là phương pháp định kiểu.
 - **Đỉnh theo thời gian là 48% trong giai đoạn 2014–2018, giảm còn 42% trong giai đoạn 2019–2024.** Các tác giả cho rằng thay đổi này nhiều khả năng do gián đoạn dịch vụ chống lao trong đại dịch COVID-19, chứ không phải do thay đổi thực sự của vi khuẩn.
 

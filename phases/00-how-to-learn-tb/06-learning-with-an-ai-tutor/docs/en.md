@@ -1,8 +1,8 @@
-# Learning with an AI tutor
+# Reading with an AI tutor
 
 > A tutor you check, never a source you quote.
 
-**Phase:** 00 How to learn TB
+**Phase:** 00 How to read about TB
 **Type:** Learn
 **Prerequisites:** 00-05
 **Time:** ~35 minutes

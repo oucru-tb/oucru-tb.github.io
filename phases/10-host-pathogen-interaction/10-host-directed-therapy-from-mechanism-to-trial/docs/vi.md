@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
 **Loại bài:** Ca bệnh
-**Bài cần học trước:** 10-06
+**Bài cần đọc trước:** 10-06
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

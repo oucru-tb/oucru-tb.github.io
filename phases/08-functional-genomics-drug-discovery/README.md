@@ -4,7 +4,7 @@
 
 **Tracks:** Bioinformatician
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [TnSeq and gene essentiality](01-tnseq-and-gene-essentiality/docs/en.md) | ⬚ | ~60 min |
 | 02 | [CRISPRi in mycobacteria](02-crispri-in-mycobacteria/docs/en.md) | ⬚ | ~60 min |

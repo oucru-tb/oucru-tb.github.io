@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-02
+**Bài cần đọc trước:** 03-02
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -70,7 +70,7 @@ Bạch cầu trung tính là loại bạch cầu lưu hành nhiều nhất và c
 ```
 
 - **Loại trừ sớm.** Một số người phơi nhiễm nặng vẫn có TST và IGRA âm tính. Một giả thuyết đang được nghiên cứu là miễn dịch bẩm sinh loại trừ vi khuẩn rất sớm trước khi tế bào T được hoạt hóa.
-- **Bài học từ cá ngựa vằn.** Ấu trùng cá ngựa vằn trong suốt nhiễm *M. marinum* cho phép quan sát đại thực bào huy động thêm đại thực bào và hình thành u hạt sớm theo thời gian thực ([Pagán & Ramakrishnan 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)).
+- **Điều rút ra từ cá ngựa vằn.** Ấu trùng cá ngựa vằn trong suốt nhiễm *M. marinum* cho phép quan sát đại thực bào huy động thêm đại thực bào và hình thành u hạt sớm theo thời gian thực ([Pagán & Ramakrishnan 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)).
 - Các ý tưởng **điều trị hướng vật chủ (host-directed therapy)**, như điều chỉnh tín hiệu IL-1 hoặc interferon type I, xuất phát từ cơ chế này (bài 08-10).
 
 ## Ý chính

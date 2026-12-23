@@ -61,7 +61,7 @@ https://<TÊN-TÀI-KHOẢN>.github.io/oucru-tb-course/
 
 Mỗi lần bạn `git push` lên nhánh `main`, trang web tự động dựng lại và cập nhật. Bạn không cần làm gì thêm.
 
-Nếu sửa nội dung bài học trên máy, hãy chạy `python scripts/build_site.py` trước khi commit để kiểm tra tại chỗ, nhưng không bắt buộc: workflow sẽ tự chạy lại trên GitHub.
+Nếu sửa nội dung bài đọc trên máy, hãy chạy `python scripts/build_site.py` trước khi commit để kiểm tra tại chỗ, nhưng không bắt buộc: workflow sẽ tự chạy lại trên GitHub.
 
 ## Tạo repo trong organization
 

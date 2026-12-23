@@ -4,7 +4,7 @@
 
 **Tracks:** All tracks
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [How a national TB programme works](01-how-a-national-tb-programme-works/docs/en.md) | ⬚ | ~60 min |
 | 02 | [The cascade of care](02-the-cascade-of-care/docs/en.md) | ⬚ | ~60 min |

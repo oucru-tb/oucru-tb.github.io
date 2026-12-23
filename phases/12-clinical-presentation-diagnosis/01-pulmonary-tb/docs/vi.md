@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
 **Loại bài:** Ca bệnh
-**Bài cần học trước:** 01-03
+**Bài cần đọc trước:** 01-03
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-"Ho trên hai tuần" là câu mà hầu hết chúng ta đã học. Đó là một câu hỏi sàng lọc hữu ích nhưng là một mô tả bệnh rất kém. Người mắc lao phổi đến khám sau ba ngày ho hoặc sau ba năm ho; có người ho ra máu, có người không ho chút nào; có người gầy và sốt, có người vẫn đi làm bình thường và thấy khỏe. Trong các điều tra tỷ lệ hiện mắc, một tỷ lệ lớn người được phát hiện lao có bằng chứng vi khuẩn học lại trả lời là không có triệu chứng nào khi được hỏi.
+"Ho trên hai tuần" là câu mà hầu hết chúng ta từng được dạy. Đó là một câu hỏi sàng lọc hữu ích nhưng là một mô tả bệnh rất kém. Người mắc lao phổi đến khám sau ba ngày ho hoặc sau ba năm ho; có người ho ra máu, có người không ho chút nào; có người gầy và sốt, có người vẫn đi làm bình thường và thấy khỏe. Trong các điều tra tỷ lệ hiện mắc, một tỷ lệ lớn người được phát hiện lao có bằng chứng vi khuẩn học lại trả lời là không có triệu chứng nào khi được hỏi.
 
 Vậy nên kỹ năng lâm sàng không phải là nhận ra ca điển hình. Đó là biết biểu hiện có thể rộng đến đâu, và giữ ngưỡng chỉ định xét nghiệm thật thấp.
 

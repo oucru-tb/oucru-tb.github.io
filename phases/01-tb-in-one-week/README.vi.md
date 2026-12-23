@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tất cả
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Lịch sử ngắn từ Koch đến BPaLM](01-a-short-history-from-koch-to-bpalm/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Gánh nặng bệnh lao toàn cầu](02-the-global-burden-of-tb/docs/vi.md) | ⬚ | ~60 phút |

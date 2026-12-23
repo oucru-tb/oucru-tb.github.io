@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 08 Hệ gen chức năng và phát triển thuốc
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 08-03
+**Bài cần đọc trước:** 08-03
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -51,7 +51,7 @@ Con số đáng chú ý nhất: mô hình động vật chỉ tái hiện đư�
 
 Nhưng kết quả thứ hai của bài tổng quan mới là phần hữu ích hơn. Dù mức trùng khớp ở cấp độ từng chất chuyển hóa rất thấp, **những rối loạn bảo tồn lại xuất hiện ở cùng các con đường chuyển hóa**: chuyển hóa acid amin, chuyển hóa glutathione và chuyển hóa một carbon. Khác biệt giữa các loài chịu ảnh hưởng của loài vật chủ, loại mẫu, phác đồ gây nhiễm và phương pháp phân tích.
 
-Bài học này áp dụng rộng hơn: **trong nghiên cứu liên loài, con đường chuyển hóa thì chuyển sang được, còn từng phân tử thì không.** Một thí nghiệm trên chuột có thể cho biết quá trình nào bị rối loạn; nó không trao cho bạn một dấu ấn sinh học dùng được ở người.
+Bài đọc này áp dụng rộng hơn: **trong nghiên cứu liên loài, con đường chuyển hóa thì chuyển sang được, còn từng phân tử thì không.** Một thí nghiệm trên chuột có thể cho biết quá trình nào bị rối loạn; nó không trao cho bạn một dấu ấn sinh học dùng được ở người.
 
 ### Vì sao các nghiên cứu này khó so sánh
 

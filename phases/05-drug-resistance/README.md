@@ -4,7 +4,7 @@
 
 **Tracks:** All tracks
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [How TB drugs work](01-how-tb-drugs-work/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Isoniazid: katG and inhA](02-isoniazid-katg-and-inha/docs/en.md) | ⬚ | ~60 min |

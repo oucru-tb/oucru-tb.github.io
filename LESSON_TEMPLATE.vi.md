@@ -1,15 +1,15 @@
-# Mẫu bài học
+# Mẫu bài đọc
 
 [English](LESSON_TEMPLATE.md)
 
-Sao chép một thư mục bài học và điền nội dung. Mỗi bài phải có **cả tiếng Anh và tiếng Việt**.
+Sao chép một thư mục bài đọc và điền nội dung. Mỗi bài phải có **cả tiếng Anh và tiếng Việt**.
 
 ## Thư mục
 
 | Đường dẫn | Nội dung |
 | --- | --- |
-| `docs/en.md` | Bài học bằng tiếng Anh |
-| `docs/vi.md` | Bài học bằng tiếng Việt (bắt buộc) |
+| `docs/en.md` | Bài đọc bằng tiếng Anh |
+| `docs/vi.md` | Bài đọc bằng tiếng Việt (bắt buộc) |
 | `cases/` | Ca bệnh, ca xét nghiệm hoặc báo cáo hệ gen dài kèm đáp án mẫu |
 | `quiz.json` | 3 đến 6 câu hỏi: 1 `pre`, 1 đến 4 `check`, 1 `post`, mỗi câu có tiếng Anh và tiếng Việt |
 | `takeaways/` | Tóm tắt một trang, bảng kiểm hoặc công cụ ra quyết định |
@@ -23,7 +23,7 @@ Sao chép một thư mục bài học và điền nội dung. Mỗi bài phải 
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Kiến thức | Xét nghiệm | Hệ gen | Ca bệnh
-**Bài cần học trước:** 02-01
+**Bài cần đọc trước:** 02-01
 **Thời gian:** ~60 phút
 **Phiên bản hướng dẫn:** Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025 (chỉ bài lâm sàng)
 **Trạng thái:** Đang lên kế hoạch | Bản nháp | Đã duyệt
@@ -53,7 +53,7 @@ Dùng khối mã có tên `quiz`, `reveal`, `flashcards`, `order`, `match`, `cas
 
 ## Quy tắc thuật ngữ cho phần tiếng Việt
 
-Bản tiếng Việt viết **tiếng Việt trước**. Chỉ thêm tiếng Anh trong ngoặc khi thuật ngữ khó hoặc người học sẽ gặp lại nó trong y văn tiếng Anh.
+Bản tiếng Việt viết **tiếng Việt trước**. Chỉ thêm tiếng Anh trong ngoặc khi thuật ngữ khó hoặc người đọc sẽ gặp lại nó trong y văn tiếng Anh.
 
 - Thuật ngữ quen thuộc chỉ viết tiếng Việt: `đột biến`, `nuôi cấy`, `độ nhạy`, `độ đặc hiệu`, `kháng sinh đồ`, `đại thực bào`, `lao màng não`.
 - Thuật ngữ khó, lần đầu xuất hiện trong bài: `lao đa kháng (MDR-TB)`, `u hạt (granuloma)`, `miễn dịch huấn luyện (trained immunity)`, `thử nghiệm không thua kém (non-inferiority trial)`. Các lần sau chỉ viết tiếng Việt.

@@ -2,16 +2,16 @@
 
 > Hãy nêu rõ mô-đun và năm, nếu không bạn có thể đang trích một khuyến cáo đã bị rút.
 
-**Giai đoạn:** 00 Cách học về bệnh lao
+**Giai đoạn:** 00 Cách đọc về bệnh lao
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 00-01
+**Bài cần đọc trước:** 00-01
 **Thời gian:** ~40 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-Khi tra cứu phác đồ điều trị lao kháng thuốc hiện hành, kết quả tìm kiếm thường gồm một bài tổng quan năm 2019, một hướng dẫn quốc gia năm 2017, một bài blog và một trang của WHO với bốn tài liệu cùng bắt đầu bằng "WHO consolidated guidelines on tuberculosis". Ba trong số đó mâu thuẫn với nhau. Bài học này giúp xác định tài liệu nào còn hiệu lực.
+Khi tra cứu phác đồ điều trị lao kháng thuốc hiện hành, kết quả tìm kiếm thường gồm một bài tổng quan năm 2019, một hướng dẫn quốc gia năm 2017, một bài blog và một trang của WHO với bốn tài liệu cùng bắt đầu bằng "WHO consolidated guidelines on tuberculosis". Ba trong số đó mâu thuẫn với nhau. Bài đọc này giúp xác định tài liệu nào còn hiệu lực.
 
 Hướng dẫn về lao thay đổi nhanh hơn gần như mọi lĩnh vực khác của bệnh truyền nhiễm. Nắm được cách WHO xuất bản và trật tự các tài liệu sẽ tránh được việc trích dẫn một khuyến cáo đã bị thay thế từ nhiều năm trước.
 

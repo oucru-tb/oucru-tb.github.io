@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 04-07
+**Bài cần đọc trước:** 04-07
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -40,7 +40,7 @@ Một bài tổng quan về hệ gen toàn loài của *M. tuberculosis* mô t�
 
 Bài tổng quan quy sự bất đồng về việc hệ gen toàn loài là mở hay đóng chủ yếu cho **phương pháp chứ không phải sinh học**: khác nhau về quy trình phân tích (Roary, BPGA, Panaroo), về tiêu chí xếp vào lõi (có mặt ở 95% đến 100%), và về thành phần bộ dữ liệu.
 
-Các thiên lệch của từng quy trình rất cụ thể và đáng học:
+Các thiên lệch của từng quy trình rất cụ thể và đáng tham khảo:
 
 | Quy trình | Thiên lệch đặc trưng |
 | --- | --- |
@@ -50,7 +50,7 @@ Các thiên lệch của từng quy trình rất cụ thể và đáng học:
 
 Với một tác nhân dòng vô tính như *M. tuberculosis*, điểm cuối cùng mới là điều nghiêm trọng: chính thao tác hiệu chỉnh được thiết kế để làm sạch những hệ gen toàn loài nhiễu lại có thể xóa đi phần biến dị hiếm có thật mà một loài dòng vô tính sở hữu.
 
-Bài học này áp dụng rộng hơn phạm vi hệ gen toàn loài. **Khi hai bài báo đưa ra hai con số khác nhau cho cùng một đại lượng, hãy kiểm tra xem họ có dùng cùng quy trình và cùng ngưỡng hay không trước khi kết luận rằng họ bất đồng về sinh học.**
+Bài đọc này áp dụng rộng hơn phạm vi hệ gen toàn loài. **Khi hai bài báo đưa ra hai con số khác nhau cho cùng một đại lượng, hãy kiểm tra xem họ có dùng cùng quy trình và cùng ngưỡng hay không trước khi kết luận rằng họ bất đồng về sinh học.**
 
 ### Hệ gen toàn loài được dùng vào việc gì
 

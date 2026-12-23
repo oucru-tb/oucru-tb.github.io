@@ -1,15 +1,15 @@
-# Lesson template
+# Reading template
 
 [Tiếng Việt](LESSON_TEMPLATE.vi.md)
 
-Copy a lesson folder and fill it in. Every lesson ships in **English and Vietnamese together**.
+Copy a reading's folder and fill it in. Every reading ships in **English and Vietnamese together**.
 
 ## Folder
 
 | Path | What it holds |
 | --- | --- |
-| `docs/en.md` | The lesson in English |
-| `docs/vi.md` | The same lesson in Vietnamese (required) |
+| `docs/en.md` | The reading in English |
+| `docs/vi.md` | The same reading in Vietnamese (required) |
 | `cases/` | Longer patient, lab or genome-report vignettes with model answers |
 | `quiz.json` | 3 to 6 questions: 1 `pre`, 1 to 4 `check`, 1 `post`, each with English and Vietnamese text |
 | `takeaways/` | One-page summary, checklist or decision aid |
@@ -17,7 +17,7 @@ Copy a lesson folder and fill it in. Every lesson ships in **English and Vietnam
 ## Header block
 
 ```markdown
-# Lesson title
+# Reading title
 
 > One-line idea that sticks
 
@@ -25,12 +25,12 @@ Copy a lesson folder and fill it in. Every lesson ships in **English and Vietnam
 **Type:** Learn | Bench | Genome | Case
 **Prerequisites:** 02-01
 **Time:** ~60 minutes
-**Guideline version:** WHO consolidated guidelines, Module 4, 2025 (clinical lessons only)
+**Guideline version:** WHO consolidated guidelines, Module 4, 2025 (clinical readings only)
 **Status:** Planned | Draft | Reviewed
 **Reviewer:** name, once signed off
 ```
 
-`Status` drives the website and roadmap: `Planned` shows a placeholder, `Draft` shows the lesson with a "awaiting review" badge, `Reviewed` shows it as final.
+`Status` drives the website and roadmap: `Planned` shows a placeholder, `Draft` shows the reading with a "awaiting review" badge, `Reviewed` shows it as final.
 
 ## Sections, in order
 
@@ -78,7 +78,7 @@ In a `case`, a choice with `next` moves on. A choice with only `feedback` shows 
 ## Rules
 
 - Knowledge library: no programming exercises.
-- Clinical lessons state the guideline version and never give doses without the source.
+- Clinical readings state the guideline version and never give doses without the source.
 - Patient cases are synthetic or from openly licensed published cases. Never real records.
 - Images need a licence that allows reuse (CC BY or similar) and a credit line.
 - Run `python scripts/build_site.py` after editing to refresh the website.

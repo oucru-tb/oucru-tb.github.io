@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 06 Dịch tễ học phân tử và lây truyền
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 06-01
+**Bài cần đọc trước:** 06-01
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

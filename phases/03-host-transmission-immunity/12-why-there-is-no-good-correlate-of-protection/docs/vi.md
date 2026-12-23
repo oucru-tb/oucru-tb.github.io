@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-15
+**Bài cần đọc trước:** 03-15
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -50,7 +50,7 @@ Con số cuối cùng cần được chú ý. Mức không đồng nhất thấp
 
 Phân tích thứ cấp về chuyển đổi IGRA bền vững trên 5 nghiên cứu ghi nhận xu hướng nhất quán nhưng yếu: tỷ số chênh gộp 1,13 với interferon gamma và 1,07 với interleukin-2, khoảng tin cậy vẫn bao trùm giá trị 1,0.
 
-Kết luận của nhóm tác giả cũng là nội dung chính của bài học này: mức độ cytokine Th1 ở máu ngoại vi, dù xét riêng từng cytokine hay xét dưới dạng kiểu đáp ứng đa chức năng, **không phải chỉ dấu tương quan với bảo vệ đáng tin cậy khi dùng đơn độc**. Các đáp ứng này phản ánh trạng thái hoạt hóa miễn dịch do tiếp xúc kháng nguyên gần đây, tức là chỉ dấu của nguy cơ nhiễm chứ không phải của sự bảo vệ. Chuyên ngành cần tìm hướng khác ngoài việc đo nồng độ cytokine trong máu.
+Kết luận của nhóm tác giả cũng là nội dung chính của bài đọc này: mức độ cytokine Th1 ở máu ngoại vi, dù xét riêng từng cytokine hay xét dưới dạng kiểu đáp ứng đa chức năng, **không phải chỉ dấu tương quan với bảo vệ đáng tin cậy khi dùng đơn độc**. Các đáp ứng này phản ánh trạng thái hoạt hóa miễn dịch do tiếp xúc kháng nguyên gần đây, tức là chỉ dấu của nguy cơ nhiễm chứ không phải của sự bảo vệ. Chuyên ngành cần tìm hướng khác ngoài việc đo nồng độ cytokine trong máu.
 
 *Nguồn: Lin T và cộng sự. Antigen-specific Th1 cytokine markers and protection against tuberculosis: a systematic review and meta-analysis. 2026. [PMID 41798754](https://pubmed.ncbi.nlm.nih.gov/41798754/) · Wang J và cộng sự. Immune correlates of protection as a game changer in tuberculosis vaccine development. 2024. [PMID 39478007](https://pubmed.ncbi.nlm.nih.gov/39478007/)*
 

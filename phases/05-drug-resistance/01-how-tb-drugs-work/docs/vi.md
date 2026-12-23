@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 05 Kháng thuốc: từ cơ chế đến dự đoán
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 02-07
+**Bài cần đọc trước:** 02-07
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

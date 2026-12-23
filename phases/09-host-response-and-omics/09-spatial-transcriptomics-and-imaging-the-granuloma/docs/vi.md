@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-03
+**Bài cần đọc trước:** 03-03
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

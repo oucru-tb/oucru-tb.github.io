@@ -4,7 +4,7 @@
 
 **Tracks:** Microbiologist, Clinician
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [Biosafety and BSL-3](01-biosafety-and-bsl-3/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Specimen collection and transport](02-specimen-collection-and-transport/docs/en.md) | ⬚ | ~60 min |

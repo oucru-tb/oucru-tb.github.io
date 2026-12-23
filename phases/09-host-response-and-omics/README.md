@@ -4,7 +4,7 @@
 
 **Tracks:** Immunology & cell biology researcher, Genomic bioinformatics specialist, Clinical and trials researcher
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [Why measure the host, not the bacterium](01-why-measure-the-host-not-the-bacterium/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Blood transcriptomics: signatures and scores](02-blood-transcriptomics-signatures-and-scores/docs/en.md) | ⬚ | ~60 min |

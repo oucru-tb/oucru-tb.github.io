@@ -4,7 +4,7 @@
 
 **Lộ trình:** Tin sinh học, Vi sinh
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Từ spoligotyping và MIRU-VNTR đến WGS](01-from-spoligotyping-and-miru-vntr-to-wgs/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Định dòng vi khuẩn](02-lineage-typing/docs/vi.md) | ⬚ | ~60 phút |

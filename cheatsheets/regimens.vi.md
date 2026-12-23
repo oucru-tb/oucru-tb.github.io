@@ -1,6 +1,6 @@
 # Tóm tắt các phác đồ điều trị
 
-> Tóm tắt phục vụ học tập. Luôn kiểm tra Mô-đun 4 của WHO và hướng dẫn quốc gia hiện hành về đối tượng và liều. Tài liệu này cố ý không ghi liều.
+> Tóm tắt để tra cứu nhanh. Luôn kiểm tra Mô-đun 4 của WHO và hướng dẫn quốc gia hiện hành về đối tượng và liều. Tài liệu này cố ý không ghi liều.
 
 ## Lao nhạy cảm
 

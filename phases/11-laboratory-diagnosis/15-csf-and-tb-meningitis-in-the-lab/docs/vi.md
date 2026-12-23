@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 11-06
+**Bài cần đọc trước:** 11-06
 **Thời gian:** ~60 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -58,7 +58,7 @@ Khoảng cách giữa thứ bác sĩ cần trong ngày đầu tiên và thứ ph
 Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có khả năng lây nhiễm khác, và mọi thao tác sinh khí dung, kể cả ly tâm ống không nắp và vortex, đều phải nằm trong tủ an toàn sinh học. Bài 11-01 nói đầy đủ về việc này.
 
 ```vn
-{"en": "CSF work for TB meningitis in Viet Nam is done at scale, at Pham Ngoc Thach Hospital, the Hospital for Tropical Diseases and partner laboratories, and the clinical trials that shaped international practice relied on exactly this laboratory work.\n\nThe practical lesson from those studies is unglamorous and repeatable anywhere: the results came from large CSF volumes, careful concentration, and prolonged smear examination, not from a new instrument.", "vi": "Công việc xét nghiệm dịch não tủy cho lao màng não ở Việt Nam được làm ở quy mô lớn, tại Bệnh viện Phạm Ngọc Thạch, Bệnh viện Bệnh Nhiệt đới và các phòng xét nghiệm phối hợp, và chính những thử nghiệm lâm sàng định hình thực hành quốc tế đã dựa vào đúng công việc xét nghiệm này.\n\nBài học thực tế từ các nghiên cứu đó thì không hào nhoáng và có thể lặp lại ở bất cứ đâu: kết quả đến từ thể tích dịch não tủy lớn, cô đặc cẩn thận và soi tiêu bản kéo dài, chứ không phải từ một máy móc mới."}
+{"en": "CSF work for TB meningitis in Viet Nam is done at scale, at Pham Ngoc Thach Hospital, the Hospital for Tropical Diseases and partner laboratories, and the clinical trials that shaped international practice relied on exactly this laboratory work.\n\nThe practical lesson from those studies is unglamorous and repeatable anywhere: the results came from large CSF volumes, careful concentration, and prolonged smear examination, not from a new instrument.", "vi": "Công việc xét nghiệm dịch não tủy cho lao màng não ở Việt Nam được làm ở quy mô lớn, tại Bệnh viện Phạm Ngọc Thạch, Bệnh viện Bệnh Nhiệt đới và các phòng xét nghiệm phối hợp, và chính những thử nghiệm lâm sàng định hình thực hành quốc tế đã dựa vào đúng công việc xét nghiệm này.\n\nĐiều rút ra trên thực tế từ các nghiên cứu đó thì không hào nhoáng và có thể lặp lại ở bất cứ đâu: kết quả đến từ thể tích dịch não tủy lớn, cô đặc cẩn thận và soi tiêu bản kéo dài, chứ không phải từ một máy móc mới."}
 ```
 
 ## Trong thực tế

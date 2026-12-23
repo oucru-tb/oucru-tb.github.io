@@ -4,7 +4,7 @@
 
 **Tracks:** Bioinformatician, Microbiologist
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [From spoligotyping and MIRU-VNTR to WGS](01-from-spoligotyping-and-miru-vntr-to-wgs/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Lineage typing](02-lineage-typing/docs/en.md) | ⬚ | ~60 min |

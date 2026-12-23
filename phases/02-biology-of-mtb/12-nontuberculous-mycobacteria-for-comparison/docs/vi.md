@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 02-01
+**Bài cần đọc trước:** 02-01
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 02-07
+**Bài cần đọc trước:** 02-07
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-Một người bệnh hoàn thành sáu tháng điều trị có giám sát đầy đủ, nuôi cấy âm tính từ tháng thứ hai. Hai năm sau bệnh tái phát, và giải trình tự cho thấy vẫn là chủng cũ. Không có sai sót nào trong quá trình điều trị. Điều đó nghĩa là một phần quần thể vi khuẩn đã sống sót. Câu hỏi của bài học này là trong suốt thời gian đó, quần thể ấy ở trạng thái nào.
+Một người bệnh hoàn thành sáu tháng điều trị có giám sát đầy đủ, nuôi cấy âm tính từ tháng thứ hai. Hai năm sau bệnh tái phát, và giải trình tự cho thấy vẫn là chủng cũ. Không có sai sót nào trong quá trình điều trị. Điều đó nghĩa là một phần quần thể vi khuẩn đã sống sót. Câu hỏi của bài đọc này là trong suốt thời gian đó, quần thể ấy ở trạng thái nào.
 
 ## Khái niệm
 

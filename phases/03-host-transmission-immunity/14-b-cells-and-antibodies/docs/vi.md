@@ -4,14 +4,14 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-06
+**Bài cần đọc trước:** 03-06
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
 
 ## Đặt vấn đề
 
-Các sách giáo khoa đều trình bày lao là bệnh của miễn dịch qua trung gian tế bào, trong đó kháng thể không giữ vai trò đáng kể. Các xét nghiệm huyết thanh chẩn đoán lao có độ chính xác thấp đến mức WHO đã khuyến cáo không sử dụng. Bài học này giải thích vì sao hiện nay vẫn có một hướng nghiên cứu nghiêm túc về vai trò của kháng thể trong bệnh lao.
+Các sách giáo khoa đều trình bày lao là bệnh của miễn dịch qua trung gian tế bào, trong đó kháng thể không giữ vai trò đáng kể. Các xét nghiệm huyết thanh chẩn đoán lao có độ chính xác thấp đến mức WHO đã khuyến cáo không sử dụng. Bài đọc này giải thích vì sao hiện nay vẫn có một hướng nghiên cứu nghiêm túc về vai trò của kháng thể trong bệnh lao.
 
 ## Khái niệm
 
@@ -21,7 +21,7 @@ Cả hai điều đều đúng cùng lúc, và lời giải nằm ở chỗ **kh
 
 Các xét nghiệm kháng thể thương mại cho lao đo tổng lượng kháng thể với kháng nguyên mycobacteria thô. Chúng hoạt động kém: độ nhạy và độ đặc hiệu không ổn định, tỷ lệ dương tính giả cao ở người từng phơi nhiễm hoặc nhiễm NTM, và không phân biệt được nhiễm với bệnh. Năm 2011, WHO ra khuyến cáo chính sách phản đối việc dùng các xét nghiệm huyết thanh chẩn đoán thương mại này, lần đầu tiên WHO làm vậy với một xét nghiệm lao. Khuyến cáo đó đến nay vẫn còn hiệu lực.
 
-Thất bại này để lại nhiều bài học. Ở vùng gánh nặng cao, gần như ai cũng có kháng thể với kháng nguyên mycobacteria. Đo xem chúng có mặt hay không là trả lời một câu hỏi không ai đặt ra.
+Thất bại này để lại nhiều điều rút ra. Ở vùng gánh nặng cao, gần như ai cũng có kháng thể với kháng nguyên mycobacteria. Đo xem chúng có mặt hay không là trả lời một câu hỏi không ai đặt ra.
 
 ### Nghiên cứu mới hỏi điều gì thay vào đó
 

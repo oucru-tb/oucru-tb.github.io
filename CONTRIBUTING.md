@@ -1,11 +1,11 @@
 # Contributing / Đóng góp
 
-## Writing a lesson
+## Writing a reading
 
-1. Pick a lesson marked ⬚ in [ROADMAP.md](ROADMAP.md) and tell the team you are on it.
+1. Pick a reading marked ⬚ in [ROADMAP.md](ROADMAP.md) and tell the team you are on it.
 2. Follow [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md). Write `docs/en.md` and `docs/vi.md` together.
 3. Set `**Status:** Draft` in both files and fill `quiz.json`.
-4. Run `python scripts/build_site.py`, open `site/index.html` in a browser and check the lesson, its quiz and its interactive blocks.
+4. Run `python scripts/build_site.py`, open `site/index.html` in a browser and check the reading, its quiz and its interactive blocks.
 5. Ask a reviewer from [REVIEWERS.md](REVIEWERS.md) to check content. After sign-off, set `**Status:** Reviewed` and add their name.
 6. Update the EN, VI and Reviewed columns in `ROADMAP.md`.
 
@@ -28,9 +28,9 @@
 
 In the Vietnamese version, key scientific terms always stay in **English**, followed by the Vietnamese term in brackets when one exists.
 
-- First mention in a lesson: `granuloma (u hạt)`, `alveolar macrophage (đại thực bào phế nang)`, `sensitivity (độ nhạy)`.
+- First mention in a reading: `granuloma (u hạt)`, `alveolar macrophage (đại thực bào phế nang)`, `sensitivity (độ nhạy)`.
 - Later mentions: the English term only, e.g. `granuloma`.
 - If there is no accepted Vietnamese term, write the English term alone, e.g. `phagosome`, `cytokine`.
 - Abbreviations stay as they are: IGRA, MDR-TB, WGS.
 - Everyday words stay in Vietnamese (bệnh lao, phổi, người bệnh).
-- Quiz questions follow the same rule, so a learner meets the English term even before reading the lesson.
+- Quiz questions follow the same rule, so a reader meets the English term even before reading the text.

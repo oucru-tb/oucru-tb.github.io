@@ -4,7 +4,7 @@
 
 **Tracks:** Clinician
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [Principles of TB treatment](01-principles-of-tb-treatment/docs/en.md) | ⬚ | ~60 min |
 | 02 | [The 6-month regimen for drug-susceptible TB](02-the-6-month-regimen-for-drug-susceptible-tb/docs/en.md) | ⬚ | ~60 min |

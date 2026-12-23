@@ -4,21 +4,21 @@
 
 A free, bilingual (English and Vietnamese) knowledge library on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
 
-> 171 lessons · 15 phases · about 150 hours · English and Vietnamese
+> 171 readings · 15 phases · about 150 hours · English and Vietnamese
 
-**Status:** early draft. 27 lessons are written in both languages (all of Phase 01, the immunology core of Phase 03 and pilot lessons). Every written lesson cites PubMed-indexed papers or official WHO documents; the rest are planned. See [ROADMAP.md](ROADMAP.md).
+**Status:** early draft. 27 readings are written in both languages (all of Phase 01, the immunology core of Phase 03 and pilot readings). Every written lesson cites PubMed-indexed papers or official WHO documents; the rest are planned. See [ROADMAP.md](ROADMAP.md).
 
 ## Open the website
 
-No server is needed. Open `site/index.html` in any browser (double-click it). After editing lessons, run `python scripts/build_site.py` to refresh the site, then reload the page.
+No server is needed. Open `site/index.html` in any browser (double-click it). After editing a reading, run `python scripts/build_site.py` to refresh the site, then reload the page.
 
 To publish later on GitHub Pages, push to a repository and enable Pages with "GitHub Actions" as the source; `.github/workflows/pages.yml` builds and deploys the `site/` folder. On a free GitHub plan the repository must be public for Pages to work.
 
 ## Choose a track for your role
 
-Everyone starts with the same shared core, phases 00 to 03, then follows the lessons chosen for their job.
+Everyone starts with the same shared core, phases 00 to 03, then follows the readings chosen for their job.
 
-| Role | Who it is for | Lessons | Path |
+| Role | Who it is for | Readings | Path |
 | --- | --- | --- | --- |
 | TB physician | Doctors who diagnose and treat TB in TB, respiratory, infectious disease, HIV or paediatric clinics, from district to provincial level. | 59 | [tb-physician.json](learning-paths/tb-physician.json) |
 | TB laboratory scientist | Microbiologists and laboratory technicians working in TB culture, molecular or reference laboratories. | 52 | [lab-scientist.json](learning-paths/lab-scientist.json) |
@@ -29,9 +29,9 @@ Everyone starts with the same shared core, phases 00 to 03, then follows the les
 
 ## Contents
 
-| # | Phase | Lessons | Tracks |
+| # | Phase | Readings | Tracks |
 | --- | --- | --- | --- |
-| 00 | [How to learn TB](phases/00-how-to-learn-tb/README.md) | 6 | All tracks |
+| 00 | [How to read about TB](phases/00-how-to-learn-tb/README.md) | 6 | All tracks |
 | 01 | [TB in one week](phases/01-tb-in-one-week/README.md) | 8 | All tracks |
 | 02 | [Biology of M. tuberculosis](phases/02-biology-of-mtb/README.md) | 12 | All tracks |
 | 03 | [Host, transmission and immunity](phases/03-host-transmission-immunity/README.md) | 16 | All tracks |
@@ -47,13 +47,13 @@ Everyone starts with the same shared core, phases 00 to 03, then follows the les
 | 13 | [Treatment and care](phases/13-treatment-and-care/README.md) | 16 | Clinician |
 | 14 | [Public health and research](phases/14-public-health-research/README.md) | 12 | All tracks |
 
-## How each lesson works
+## How each reading works
 
-Each lesson has the same sections: The problem, The concept, See it in practice, Take it away, Check yourself, Key terms and Further reading. Lesson types are Learn (concepts), Bench (lab results), Genome (genomic reports) and Case (patient vignettes). See [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md).
+Each reading has the same sections: The problem, The concept, See it in practice, Take it away, Check yourself, Key terms and Further reading. Lesson types are Learn (concepts), Bench (lab results), Genome (genomic reports) and Case (patient vignettes). See [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md).
 
 ## Important
 
-This library is for education. It does not replace national or local guidelines or clinical judgement. Every clinical lesson states the guideline version it follows. All patient cases are synthetic or from openly licensed published cases.
+This library is for education. It does not replace national or local guidelines or clinical judgement. Every clinical reading states the guideline version it follows. All patient cases are synthetic or from openly licensed published cases.
 
 ## Contributing and review
 

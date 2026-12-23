@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 02-10
+**Bài cần đọc trước:** 02-10
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -32,7 +32,7 @@ pre-test-probability
 
 Chín chủng phân lập liên tiếp từ một người bệnh trong 3,5 năm cho thấy sự thay thế liên tục giữa các dòng vô tính cạnh tranh bên trong người đó. Với phần lớn thuốc, kháng cùng một thuốc **xuất hiện độc lập ở nhiều clone khác nhau**, và cuối cùng chỉ một clone thắng thế, đẩy các clone kia ra. Gần như toàn bộ đột biến tìm thấy đều hoặc là đột biến kháng thuốc, hoặc là đột biến "đi nhờ" nằm trong nền di truyền của một đột biến kháng thuốc. Thêm vào đó, operon *iniBAC* liên quan đến bơm đẩy thuốc tăng biểu hiện dần theo thời gian, tức là một sự tăng độ khỏe từ từ dưới áp lực thuốc mà không phải do đột biến nào cả.
 
-Hai bài học rút ra. Thứ nhất, tính đa dạng trong cùng một người bệnh là có thật: một khuẩn lạc nhặt từ đĩa có thể không đại diện cho cả quần thể. Thứ hai, sự thay thế liên tục của các đột biến và đột biến đi nhờ làm phức tạp việc suy luận lây truyền mỗi khi kháng thuốc đang tiến hóa ngay trong chuỗi lây.
+Hai điều rút ra. Thứ nhất, tính đa dạng trong cùng một người bệnh là có thật: một khuẩn lạc nhặt từ đĩa có thể không đại diện cho cả quần thể. Thứ hai, sự thay thế liên tục của các đột biến và đột biến đi nhờ làm phức tạp việc suy luận lây truyền mỗi khi kháng thuốc đang tiến hóa ngay trong chuỗi lây.
 
 ### Vì sao một số chủng tới đích nhanh hơn
 
@@ -50,7 +50,7 @@ Một bài tổng quan năm 2026 cho rằng kháng thuốc dị thể cần đư
 
 Bài tổng quan trình bày cả cơ chế di truyền lẫn cơ chế kiểu hình, nghĩa là một quần thể hỗn hợp có thể hình thành do đột biến dưới áp lực chọn lọc, và cũng có thể hình thành do khác biệt về trạng thái sinh lý mà không có đột biến nào. Hai con đường này có hệ quả khác nhau: con đường thứ nhất mang tính di truyền và sẽ cố định nếu áp lực chọn lọc tiếp tục, con đường thứ hai có thể đảo ngược.
 
-Vì sao nội dung này thuộc về bài học này. Kháng thuốc hỗn hợp chính là khoảnh khắc nằm giữa một quần thể còn nhạy cảm hoàn toàn và một quần thể đã kháng thuốc hoàn toàn. Đây là giai đoạn tiền đề của thất bại điều trị và tái phát, đồng thời là thời điểm mà việc điều chỉnh phác đồ vẫn còn ngăn được quần thể kháng thuốc chiếm ưu thế. Khi đột biến đã cố định thì cơ hội đó không còn.
+Vì sao nội dung này thuộc về bài đọc này. Kháng thuốc hỗn hợp chính là khoảnh khắc nằm giữa một quần thể còn nhạy cảm hoàn toàn và một quần thể đã kháng thuốc hoàn toàn. Đây là giai đoạn tiền đề của thất bại điều trị và tái phát, đồng thời là thời điểm mà việc điều chỉnh phác đồ vẫn còn ngăn được quần thể kháng thuốc chiếm ưu thế. Khi đột biến đã cố định thì cơ hội đó không còn.
 
 Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp của mình phát hiện được tỷ lệ bao nhiêu, bởi mọi kết quả "nhạy cảm" thực chất đều có nghĩa là "không có quần thể kháng thuốc nào vượt ngưỡng phát hiện của chúng tôi".
 

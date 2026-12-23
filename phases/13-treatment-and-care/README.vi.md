@@ -4,7 +4,7 @@
 
 **Lộ trình:** Lâm sàng
 
-| # | Bài học | Trạng thái | Thời lượng |
+| # | Bài đọc | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
 | 01 | [Nguyên tắc điều trị lao](01-principles-of-tb-treatment/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Phác đồ 6 tháng cho lao nhạy cảm](02-the-6-month-regimen-for-drug-susceptible-tb/docs/vi.md) | ⬚ | ~60 phút |

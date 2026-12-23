@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 07 Hệ gen học nâng cao và công cụ dựa trên dữ liệu
 **Loại bài:** Hệ gen
-**Bài cần học trước:** 06-10
+**Bài cần đọc trước:** 06-10
 **Thời gian:** ~45 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

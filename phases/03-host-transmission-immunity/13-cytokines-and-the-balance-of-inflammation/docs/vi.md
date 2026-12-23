@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-06
+**Bài cần đọc trước:** 03-06
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -39,7 +39,7 @@ Một người bệnh viêm khớp dạng thấp bắt đầu dùng thuốc khá
 
 **Interferon type I.** Nhóm cytokine này thường được giảng dạy như yếu tố gây bệnh trong lao, và chúng nằm trong số những dấu hiệu sớm nhất của nhiễm trùng đang tiến triển. Tuy vậy, cũng có bằng chứng về vai trò bảo vệ của chúng trong tiêm chủng và khi dùng hỗ trợ cho hóa trị liệu. Một bài tổng quan năm 2026 đề xuất **mô hình chuyển đổi loại interferon** để giải thích tính hai mặt này, trong đó sự tương tác giữa tín hiệu interferon type I và type II quyết định kết cục.
 
-Điểm chung của hai bài tổng quan là một bài học về cách đọc tài liệu miễn dịch học: một cytokine tự nó không tốt cũng không xấu. Thí nghiệm kết luận có hại và thí nghiệm kết luận có lợi đều có thể đúng, khác biệt nằm ở thời điểm, vị trí và liều lượng. Trước khi chấp nhận một kết luận rằng cytokine nào đó thúc đẩy bệnh, cần hỏi cytokine đó được đo ở giai đoạn nào của nhiễm trùng và trong mô nào.
+Điểm chung của hai bài tổng quan là một ví dụ về cách đọc tài liệu miễn dịch học: một cytokine tự nó không tốt cũng không xấu. Thí nghiệm kết luận có hại và thí nghiệm kết luận có lợi đều có thể đúng, khác biệt nằm ở thời điểm, vị trí và liều lượng. Trước khi chấp nhận một kết luận rằng cytokine nào đó thúc đẩy bệnh, cần hỏi cytokine đó được đo ở giai đoạn nào của nhiễm trùng và trong mô nào.
 
 *Nguồn: Maseeme M và cộng sự. Context-specific roles for IL-17 in tuberculosis. 2026. [PMID 42013127](https://pubmed.ncbi.nlm.nih.gov/42013127/) · Munson CW, Kaushal D. Type I interferons in tuberculosis pathogenesis and prevention. 2026. [PMID 41318266](https://pubmed.ncbi.nlm.nih.gov/41318266/)*
 

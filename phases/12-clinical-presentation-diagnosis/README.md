@@ -4,7 +4,7 @@
 
 **Tracks:** Clinician
 
-| # | Lesson | Status | Est. |
+| # | Reading | Status | Est. |
 | --- | --- | --- | --- |
 | 01 | [Pulmonary TB](01-pulmonary-tb/docs/en.md) | ⬚ | ~60 min |
 | 02 | [Chest imaging](02-chest-imaging/docs/en.md) | ⬚ | ~60 min |

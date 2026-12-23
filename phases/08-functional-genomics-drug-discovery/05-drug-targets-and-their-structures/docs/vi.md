@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 08 Hệ gen chức năng và phát triển thuốc
 **Loại bài:** Xét nghiệm
-**Bài cần học trước:** 08-02
+**Bài cần đọc trước:** 08-02
 **Thời gian:** ~55 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công

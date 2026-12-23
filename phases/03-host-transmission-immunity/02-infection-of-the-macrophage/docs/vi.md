@@ -4,7 +4,7 @@
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
-**Bài cần học trước:** 03-01
+**Bài cần đọc trước:** 03-01
 **Thời gian:** ~50 phút
 **Trạng thái:** Bản nháp
 **Người duyệt:** Chưa phân công
@@ -39,7 +39,7 @@ Nhiễm trùng mạn tính với một tác nhân đã thích nghi với ngườ
 
 Giả thuyết của bài tổng quan là tính hướng mô chỉ được giải thích một phần bởi đường lây và bởi đặc tính của bản thân vi khuẩn. **Sự hội tụ tiến hóa giữa mầm bệnh và đại thực bào của cơ quan đích, do đặc điểm chuyển hóa của cơ quan đó chi phối**, nhiều khả năng góp phần tạo nên cả khả năng kháng nhiễm lẫn tổn thương mô do miễn dịch.
 
-Hai hệ quả cho bài học này. Thứ nhất, kết quả thu được trên đại thực bào biệt hóa từ tế bào mono trong nuôi cấy có thể không áp dụng được cho đại thực bào phế nang trong phổi, vì thiếu các tín hiệu biệt hóa tại chỗ. Thứ hai, khi một loài mycobacteria có xu hướng gây bệnh ở một cơ quan nhất định, một phần lời giải thích có thể nằm ở chuyển hóa của đại thực bào thường trú tại cơ quan đó, chứ không chỉ ở bản thân vi khuẩn.
+Hai hệ quả cho bài đọc này. Thứ nhất, kết quả thu được trên đại thực bào biệt hóa từ tế bào mono trong nuôi cấy có thể không áp dụng được cho đại thực bào phế nang trong phổi, vì thiếu các tín hiệu biệt hóa tại chỗ. Thứ hai, khi một loài mycobacteria có xu hướng gây bệnh ở một cơ quan nhất định, một phần lời giải thích có thể nằm ở chuyển hóa của đại thực bào thường trú tại cơ quan đó, chứ không chỉ ở bản thân vi khuẩn.
 
 *Nguồn: Macrophage Differentiation and Metabolic Adaptation in Mycobacterial Infections. 2025. [PMID 40014665](https://pubmed.ncbi.nlm.nih.gov/40014665/)*
 
