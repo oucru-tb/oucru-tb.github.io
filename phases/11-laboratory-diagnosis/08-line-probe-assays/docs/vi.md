@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Trước thời Xpert, một phòng xét nghiệm tham chiếu muốn có kết quả kháng thuốc trong vài ngày thay vì vài tháng chỉ có một lựa chọn thực tế: xét nghiệm lai đầu dò trên thanh (line probe assay). Nhiều phòng xét nghiệm vẫn còn dùng, và có lý do chính đáng. Một LPA báo cáo nhiều gen cùng lúc trên một thanh bạn nhìn thấy được, bao phủ cả isoniazid và rifampicin, còn bản hàng hai bao phủ fluoroquinolone và thuốc tiêm. Nhưng LPA cũng là test hay bị đọc sai nhất, vì câu trả lời là một kiểu hình các vạch và việc đọc một phần dựa vào mắt.
+Trước thời Xpert, một phòng xét nghiệm tham chiếu muốn có kết quả kháng thuốc trong vài ngày thay vì vài tháng chỉ có một lựa chọn thực tế: xét nghiệm lai đầu dò trên thanh (line probe assay, LPA). Nhiều phòng xét nghiệm vẫn còn dùng, và có lý do chính đáng. Một LPA báo cáo nhiều gen cùng lúc trên một thanh bạn nhìn thấy được, bao phủ cả isoniazid và rifampicin, còn bộ hàng hai bao phủ fluoroquinolone và thuốc tiêm. Nhưng LPA cũng là test hay bị đọc sai nhất, vì câu trả lời là một kiểu hình các vạch và việc đọc một phần dựa vào mắt.
 
 ## Khái niệm
 
@@ -24,8 +24,8 @@ Trước thời Xpert, một phòng xét nghiệm tham chiếu muốn có kết 
 
 Mỗi thanh có hai loại probe:
 
-- **Probe hoang dại (WT)**, bao phủ trình tự bình thường theo các đoạn chồng lên nhau.
-- **Probe đột biến**, khớp với các đột biến thường gặp cụ thể.
+- **Đầu dò hoang dại (WT)**, bao phủ trình tự bình thường theo các đoạn chồng lên nhau.
+- **Đầu dò đột biến (MUT)**, khớp với các đột biến thường gặp cụ thể.
 
 ### Đọc thanh: hai kiểu hình nghĩa là kháng thuốc
 
@@ -36,7 +36,7 @@ Mỗi thanh có hai loại probe:
 | Thiếu một vạch WT **và** có một vạch MUT | Kháng thuốc, kèm xác định được đột biến cụ thể |
 | Có vạch MUT trong khi vẫn đủ các vạch WT | Thường là kháng thuốc dị thể (heteroresistance), hoặc là nhiễu: nên làm lại |
 
-Dòng thứ hai là dòng người ta hay đọc sai. **Một vạch bị thiếu là một phát hiện dương tính.** Nó nghĩa là probe không gắn được vì trình tự đã thay đổi. Người mới học thường đọc vạch thiếu thành "không có gì".
+Dòng thứ hai là dòng người ta hay đọc sai. **Một vạch bị thiếu là một phát hiện dương tính.** Vạch thiếu nghĩa là đầu dò không gắn được vì trình tự đã thay đổi. Người mới học thường đọc vạch thiếu thành "không có gì".
 
 ### Các bộ xét nghiệm chính
 
@@ -49,8 +49,8 @@ Phân tích gộp (meta-analysis) cho thấy LPA hàng một rất chính xác v
 
 ### LPA vẫn giữ chỗ đứng ở đâu
 
-- **Bệnh phẩm smear âm là hạn chế**: LPA được thẩm định trên bệnh phẩm nhuộm soi dương và trên nuôi cấy. Xpert làm được cả trên bệnh phẩm nhuộm soi âm.
-- **Độ rộng trong mỗi lần chạy**: một thanh cho kết quả nhiều gen, và kháng isoniazid được báo cáo trực tiếp, điều mà một hộp test chỉ xét rifampicin không làm được.
+- **Hạn chế ở bệnh phẩm nhuộm soi âm.** LPA được thẩm định trên bệnh phẩm nhuộm soi dương và trên nuôi cấy. Xpert làm được cả trên bệnh phẩm nhuộm soi âm.
+- **Độ rộng trong mỗi lần chạy**: một thanh cho kết quả nhiều gen, và kháng isoniazid được báo cáo trực tiếp, điều mà một bộ xét nghiệm đóng hộp chỉ xét rifampicin không làm được.
 - **Chạy theo lô**: với phòng xét nghiệm tham chiếu xử lý nhiều ca MDR mỗi tuần, chạy LPA theo lô rất hiệu quả.
 - **Hạ tầng**: LPA cần các phòng riêng cho tách chiết, khuếch đại và lai để tránh nhiễm sản phẩm khuếch đại, cùng với người đọc được đào tạo. Đây mới là chi phí thực.
 

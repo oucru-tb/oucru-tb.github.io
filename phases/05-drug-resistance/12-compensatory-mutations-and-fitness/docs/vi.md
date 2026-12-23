@@ -72,6 +72,12 @@ Cách đọc như sau. Người bệnh mắc lao đa kháng tiên phát: họ đ
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Đột biến bù trừ làm gì?", "options": ["Đảo ngược đột biến kháng thuốc", "Khôi phục chức năng bị đột biến kháng thuốc làm hỏng trong khi vẫn giữ tính kháng thuốc", "Gây kháng thêm một thuốc thứ hai", "Sửa chữa ADN"], "answer": 1, "explain": "Với kháng thuốc do rpoB, đột biến bù trừ thường nằm ở rpoC hoặc rpoA, các tiểu đơn vị khác của cùng enzyme polymerase."},
+ {"q": "Vì sao bù trừ làm thay đổi cách lao kháng thuốc lan rộng?", "options": ["Vì làm vi khuẩn kháng thêm nhiều thuốc", "Vì loại bỏ bất lợi về khả năng sinh tồn, nên chủng kháng thuốc lây truyền tốt như chủng nhạy thuốc", "Vì làm bệnh nhẹ hơn", "Vì rút ngắn thời gian ủ bệnh"], "answer": 1, "explain": "Khi đó kháng thuốc tiên phát chiếm ưu thế: phần lớn người bệnh nhiễm sẵn chủng kháng thuốc chứ không tự tạo ra nó."},
+ {"q": "Một người bệnh chưa từng điều trị có rpoB S450L kèm rpoC G594E. Điều gì rút ra?", "options": ["Tuân thủ điều trị kém đã gây ra kháng thuốc", "Đây là kháng thuốc tiên phát ở một chủng có khả năng sinh tồn tốt và lây truyền được, nên điều tra người tiếp xúc là ưu tiên", "Kết quả là lỗi xét nghiệm", "Phác đồ nên có rifampicin"], "answer": 1, "explain": "Người bệnh chưa từng được điều trị, nên kháng thuốc không thể mắc phải trong quá trình điều trị của chính họ."},
+ {"q": "Vì sao danh mục xếp loại từng đột biến không nắm bắt được hiện tượng bù trừ?", "options": ["Vì đột biến bù trừ quá hiếm", "Vì tác dụng của đột biến thứ hai phụ thuộc vào đột biến thứ nhất, tức là tương tác gen", "Vì chúng nằm ngoài vùng mã hóa", "Vì giải trình tự không phát hiện được chúng"], "answer": 1, "explain": "Một thay thế ở rpoC đứng riêng thì ít ý nghĩa; đi cùng rpoB S450L thì có nghĩa là một chủng kháng thuốc có khả năng sinh tồn tốt và lây truyền được."}
+]
 ```
 
 ## Thuật ngữ chính

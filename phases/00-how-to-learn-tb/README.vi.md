@@ -6,7 +6,7 @@
 
 | # | Bài học | Trạng thái | Thời lượng |
 | --- | --- | --- | --- |
-| 01 | [Khóa học này hoạt động thế nào](01-how-this-course-works/docs/vi.md) | ⬚ | ~60 phút |
+| 01 | [Dùng tài liệu này thế nào](01-how-this-course-works/docs/vi.md) | ⬚ | ~60 phút |
 | 02 | [Đọc hướng dẫn của WHO và Nền tảng chia sẻ kiến thức về lao](02-reading-who-guidelines-and-the-tb-knowledge-sharing-platform/docs/vi.md) | ⬚ | ~60 phút |
 | 03 | [Tìm tài liệu nghiên cứu về lao](03-finding-tb-papers/docs/vi.md) | ⬚ | ~60 phút |
 | 04 | [Đánh giá bằng chứng và các mức độ bằng chứng](04-appraising-evidence-and-levels-of-evidence/docs/vi.md) | ⬚ | ~60 phút |

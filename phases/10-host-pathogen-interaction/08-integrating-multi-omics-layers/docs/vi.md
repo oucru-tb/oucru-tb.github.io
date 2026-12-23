@@ -26,11 +26,11 @@ Tích hợp là một tập kỹ thuật cụ thể cho những câu hỏi cụ 
 | Cơ chế | Nối có định hướng, dẫn dắt bởi giả thuyết, giữa các phân tử cụ thể | Một chuỗi kiểm chứng được |
 | Ưu tiên hóa | Giao các lớp để xếp hạng ứng viên | Một danh sách ngắn để làm thí nghiệm |
 
-Mục thứ tư là cách dùng trung thực hằng ngày: một gene xuất hiện trong sàng lọc CRISPR, có transcript thay đổi trong dual RNA-seq, và có protein trong interactome là ứng viên tốt hơn một gene chỉ có một lớp ủng hộ. Nhưng nó vẫn chỉ là ứng viên.
+Mục thứ tư là cách dùng trung thực hằng ngày: một gen xuất hiện trong sàng lọc CRISPR, có transcript thay đổi trong dual RNA-seq, và có protein trong interactome là ứng viên tốt hơn một gen chỉ có một lớp ủng hộ. Nhưng nó vẫn chỉ là ứng viên.
 
 ### Ba kiểu hỏng cần tránh
 
-**Coi phần giao là suy luận.** Hai danh sách 500 gene rút từ 20.000 gene giao nhau khoảng 12 gene chỉ do ngẫu nhiên. Phần giao cần một mô hình null trước khi nó có ý nghĩa gì.
+**Coi phần giao là suy luận.** Hai danh sách 500 gen rút từ 20.000 gen giao nhau khoảng 12 gen chỉ do ngẫu nhiên. Phần giao cần một mô hình null trước khi nó có ý nghĩa gì.
 
 **Lệch thang đo.** Một transcript được đo trên mẫu gồm hàng triệu tế bào; một hit CRISPR được định nghĩa bằng phép chọn lọc trên từng tế bào; một protein huyết tương có thể đến từ một mô không ai lấy mẫu. Các lớp đo ở thang khác nhau không tự khớp lại chỉ vì được vẽ chung một hình.
 
@@ -40,7 +40,7 @@ Mục thứ tư là cách dùng trung thực hằng ngày: một gene xuất hi�
 
 Kết quả LpqN ở bài 10-01 là một khuôn mẫu: interactome cho ra một cặp ứng viên, một đột biến vi khuẩn cho ra kiểu hình, một knockout ký chủ đảo ngược kiểu hình đó, và một nguyên lý rộng hơn được rút ra. Mỗi lớp làm một việc khác nhau, và chuỗi đó có thể bị phá vỡ ở bất kỳ mắt xích nào bằng một thí nghiệm mới.
 
-So sánh với một hình cho thấy 37 gene được chia sẻ giữa danh sách proteomics và danh sách transcriptomics. Hình thứ hai gần như không nói gì, vì chẳng có gì bị đặt vào thế rủi ro.
+So sánh với một hình cho thấy 37 gen được chia sẻ giữa danh sách proteomics và danh sách transcriptomics. Hình thứ hai gần như không nói gì, vì chẳng có gì bị đặt vào thế rủi ro.
 
 ### Một quy tắc thực hành
 
@@ -60,7 +60,7 @@ Trước khi tích hợp, hãy viết ra câu kết luận bạn mong muốn. N�
 ## Ý chính
 
 - Tích hợp gồm nhiều kỹ thuật khác nhau cho các mục đích khác nhau: dự báo, cấu trúc chung, cơ chế, hoặc ưu tiên hóa.
-- Phần giao giữa các danh sách cần mô hình null; chỉ do ngẫu nhiên, hai danh sách 500 gene rút từ 20.000 đã chung khoảng 12 gene.
+- Phần giao giữa các danh sách cần mô hình null; chỉ do ngẫu nhiên, hai danh sách 500 gen rút từ 20.000 đã chung khoảng 12 gen.
 - Các lớp đo ở thang khác nhau, và cùng chịu nhiễu kỹ thuật chung, không tự khớp chỉ vì được phân tích cùng nhau.
 - Mô thức mạnh là một chuỗi thí nghiệm trong đó mỗi lớp làm một việc riêng và mắt xích nào cũng có thể bị bác bỏ.
 - Hãy viết kết luận dự kiến trước khi tích hợp; "các lớp đồng thuận" là kiểm tra chất lượng, không phải kết quả.

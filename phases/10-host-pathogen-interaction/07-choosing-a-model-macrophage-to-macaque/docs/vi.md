@@ -21,7 +21,7 @@ Mọi kết quả trong giai đoạn này đều đến từ một mô hình, v�
 | --- | --- | --- |
 | Dòng tế bào đại thực bào (THP-1, RAW) | Rẻ, mở rộng được, dễ thao tác di truyền; là nền cho sàng lọc CRISPR | Kiến trúc mô, miễn dịch thích ứng, khác biệt giữa người hiến |
 | Đại thực bào người nguyên phát từ bạch cầu đơn nhân | Sinh học người, biến dị di truyền giữa người hiến | Chuẩn hóa, sàng lọc quy mô lớn |
-| Đại thực bào biệt hóa từ iPSC | Của người, chỉnh sửa gene được, tái tạo được | Mức trưởng thành khác đại thực bào ở mô |
+| Đại thực bào biệt hóa từ iPSC | Của người, chỉnh sửa gen được, tái tạo được | Mức trưởng thành khác đại thực bào ở mô |
 | Nuôi cấy 3D giống u hạt (granuloma) | Có phần cấu trúc, dùng tế bào người | Mạch máu, toàn bộ phổ miễn dịch |
 | Ấu trùng cá ngựa vằn, *M. marinum* | Quan sát trực tiếp u hạt hình thành trong cơ thể sống; di truyền thuận | Không có phổi; miễn dịch thích ứng chưa trưởng thành ở giai đoạn ấu trùng |
 | Chuột, C57BL/6 và tương tự | Trong cơ thể sống, rẻ, bộ công cụ di truyền khổng lồ | Không tạo u hạt hoại tử bã đậu, thiếu oxy |
@@ -39,7 +39,7 @@ Mọi kết quả trong giai đoạn này đều đến từ một mô hình, v�
 
 Hãy hỏi ba câu, theo thứ tự:
 
-1. **Tuyên bố là gì?** "Gene vi khuẩn này cần trong tổn thương hoại tử" là tuyên bố khác với "gene này cần trong đại thực bào".
+1. **Tuyên bố là gì?** "Gene vi khuẩn này cần trong tổn thương hoại tử" là tuyên bố khác với "gen này cần trong đại thực bào".
 2. **Mô hình nào có thể bác bỏ nó?** Không phải mô hình nào ủng hộ nó.
 3. **Điểm không khớp đã biết là gì?** Hãy nêu trong phần hạn chế trước khi người phản biện nêu.
 
@@ -52,7 +52,7 @@ Hãy hỏi ba câu, theo thứ tự:
 - **Báo cáo dòng vật, đường gây nhiễm, liều và thời điểm.** Gây nhiễm khí dung liều thấp và tiêm tĩnh mạch liều cao là hai bệnh khác nhau trên cùng một con vật.
 - **Kết quả âm tính gắn với mô hình.** "Không có tác dụng" ở C57BL/6 không chuyển sang tổn thương hoại tử được.
 - **Dùng mô hình rẻ để tạo giả thuyết và mô hình đắt để kiểm chứng.** Sàng lọc trên dòng tế bào, khẳng định trên tế bào nguyên phát, câu hỏi quyết định thì làm trên động vật.
-- **Một kết quả in vitro có kèm kiểu gene người thường mạnh hơn một kết quả in vivo trên chuột cận huyết**, nếu câu hỏi là về biến dị ở người.
+- **Một kết quả in vitro có kèm kiểu gen người thường mạnh hơn một kết quả in vivo trên chuột cận huyết**, nếu câu hỏi là về biến dị ở người.
 
 ## Ý chính
 
@@ -68,7 +68,7 @@ Hãy hỏi ba câu, theo thứ tự:
 | --- | --- | --- |
 | Mô hình (model) | Một thí nghiệm trên động vật | Một hệ thống xác định được chọn để trả lời một câu hỏi cụ thể, với các điểm không khớp đã biết và được nêu rõ |
 | Hoại tử bã đậu (caseation) | Hoại tử | Một dạng hoại tử riêng trông như phô mai, đặc trưng của lao ở người và không có ở các dòng chuột phổ biến |
-| Di truyền thuận (Forward genetics) | Chỉnh sửa gene | Đi từ kiểu hình để tìm ra gene chịu trách nhiệm, như trong việc lập bản đồ sst1 |
+| Di truyền thuận (Forward genetics) | Chỉnh sửa gen | Đi từ kiểu hình để tìm ra gen chịu trách nhiệm, như trong việc lập bản đồ sst1 |
 
 ## Đọc thêm
 

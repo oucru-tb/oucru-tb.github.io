@@ -27,12 +27,12 @@ Khi nuôi cấy mọc, câu hỏi đầu tiên không phải "loài nào" mà l�
 | Probe phân tử hoặc Kể cả line probe assay (PCR) | Các đích ADN đặc hiệu MTBC | Vài giờ | Cũng cho biết một số loài NTM |
 | Đặc điểm mọc và sinh hóa | Tốc độ, sắc tố, tạo thừng, nitrate, niacin | Vài tuần | Phần lớn mang tính lịch sử; quá chậm và dễ sai |
 
-Phân tích gộp (meta-analysis) các test thương mại dựa trên MPT64 cho thấy độ nhạy và độ đặc hiệu cao khi định danh MTBC từ nuôi cấy, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.
+Phân tích gộp (meta-analysis) các xét nghiệm thương mại dựa trên MPT64 cho thấy độ nhạy và độ đặc hiệu cao khi định danh MTBC từ nuôi cấy, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.
 
 Hai lưu ý về MPT64:
 
 1. Một số chủng MTBC mang đột biến hoặc mất đoạn ở *mpt64* và cho **âm tính giả**. Chủng có biểu hiện lâm sàng và hình thái giống lao nhưng MPT64 âm cần được khẳng định bằng xét nghiệm phân tử.
-2. *M. bovis* BCG cũng tiết MPT64, nên test dương tính ở trẻ có tổn thương tại chỗ tiêm BCG tự nó không phân biệt được bệnh do BCG với lao.
+2. *M. bovis* BCG cũng tiết MPT64, nên xét nghiệm dương tính ở trẻ có tổn thương tại chỗ tiêm BCG tự nó không phân biệt được bệnh do BCG với lao.
 
 ### Những dấu hiệu trước khi có kết quả định danh
 
@@ -73,7 +73,7 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 ```
 
 ```match
-{"prompt": "Ghép mỗi phát hiện với việc cần làm tiếp theo.", "pairs": [["MPT64 âm, nhưng lâm sàng rất điển hình cho lao và mọc chậm", "Khẳng định bằng test phân tử MTBC trước khi bỏ chẩn đoán lao"], ["Mọc trong 3 ngày", "Nghĩ đến NTM mọc nhanh"], ["Đã khẳng định MTBC, người bệnh uống sữa chưa tiệt trùng", "Nghĩ đến M. bovis; nhớ tính kháng pyrazinamide tự nhiên"], ["Một chủng NTM đơn lẻ, không triệu chứng, CT bình thường", "Nhiều khả năng là cư trú hoặc nhiễm bẩn; không điều trị chỉ dựa vào đó"], ["Áp xe tại chỗ tiêm BCG ở trẻ nhỏ, MPT64 dương", "Có thể là bệnh do BCG; cần thăm dò chức năng miễn dịch"]]}
+{"prompt": "Ghép mỗi phát hiện với việc cần làm tiếp theo.", "pairs": [["MPT64 âm, nhưng lâm sàng rất điển hình cho lao và mọc chậm", "Khẳng định bằng xét nghiệm phân tử MTBC trước khi bỏ chẩn đoán lao"], ["Mọc trong 3 ngày", "Nghĩ đến NTM mọc nhanh"], ["Đã khẳng định MTBC, người bệnh uống sữa chưa tiệt trùng", "Nghĩ đến M. bovis; nhớ tính kháng pyrazinamide tự nhiên"], ["Một chủng NTM đơn lẻ, không triệu chứng, CT bình thường", "Nhiều khả năng là cư trú hoặc nhiễm bẩn; không điều trị chỉ dựa vào đó"], ["Áp xe tại chỗ tiêm BCG ở trẻ nhỏ, MPT64 dương", "Có thể là bệnh do BCG; cần thăm dò chức năng miễn dịch"]]}
 ```
 
 ## Ý chính

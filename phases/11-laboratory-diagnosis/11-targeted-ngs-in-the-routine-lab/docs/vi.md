@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Một người bệnh lao đa kháng (MDR-TB) cần phác đồ ngay hôm nay. Các hộp test bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Giải trình tự toàn bộ hệ gen sẽ bao phủ tất cả, nhưng nó cần nuôi cấy, nên câu trả lời đến sau nhiều tuần.
+Một người bệnh lao đa kháng (MDR-TB) cần phác đồ ngay hôm nay. Các bộ xét nghiệm đóng hộp bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Giải trình tự toàn bộ hệ gen sẽ bao phủ tất cả, nhưng nó cần nuôi cấy, nên câu trả lời đến sau nhiều tuần.
 
 Targeted next-generation giải trình tự (giải trình tự thế hệ mới có chủ đích, tNGS) là nỗ lực đạt được độ rộng gần như toàn hệ gen ngay từ bệnh phẩm, mà không phải chờ nuôi cấy.
 
@@ -25,9 +25,9 @@ Targeted next-generation giải trình tự (giải trình tự thế hệ mới
 
 Toàn bộ quá trình chạy từ bệnh phẩm đã khử tạp trong khoảng một đến hai ngày, tùy nền tảng và cách gộp lô.
 
-### tNGS thêm được gì so với hộp test
+### tNGS thêm được gì so với bộ xét nghiệm đóng hộp
 
-| | Hộp test (Xpert XDR) | tNGS |
+| | Bộ xét nghiệm đóng hộp (Xpert XDR) | tNGS |
 | --- | --- | --- |
 | Số thuốc bao phủ | 4 | Thường 10 đến 15, gồm cả bedaquiline, linezolid, clofazimine |
 | Chi tiết đột biến | Có hay không một kiểu hình do probe xác định | Biến thể chính xác, gọi được tên |
@@ -45,7 +45,7 @@ Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không
 
 ### Những giới hạn phải nêu rõ trong phiếu kết quả
 
-1. **Giới hạn bởi bảng xét.** Cơ chế kháng thuốc nằm ngoài bảng xét là vô hình, y hệt như với hộp test.
+1. **Giới hạn bởi bảng xét.** Cơ chế kháng thuốc nằm ngoài bảng xét là vô hình, y hệt như với bộ xét nghiệm đóng hộp.
 2. **Giới hạn bởi danh mục.** Một biến thể không có trong danh mục WHO được báo là "ý nghĩa chưa rõ", điều này trung thực nhưng không giúp được gì tại giường bệnh. Phần lớn biến thể hiếm rơi vào nhóm này.
 3. **Giới hạn bởi bệnh phẩm.** Mẫu ít vi khuẩn có thể không cho đủ ADN để đạt độ sâu cần thiết trên mọi đích. Phải báo cáo độ bao phủ theo từng gen, không phải một con số trung bình duy nhất.
 4. **Nó không thay thế nuôi cấy.** Khả năng sống, kiểu hình với các thuốc không có trong bảng, và việc lưu giữ chủng đều vẫn cần nuôi cấy.
@@ -71,7 +71,7 @@ Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không
 ## Ý chính
 
 - tNGS giải trình tự một bảng gen kháng thuốc trực tiếp từ bệnh phẩm, trong một đến hai ngày.
-- Nó bao phủ nhiều thuốc hơn hẳn mọi hộp test, gồm cả bedaquiline, linezolid và clofazimine.
+- Nó bao phủ nhiều thuốc hơn hẳn mọi bộ xét nghiệm đóng hộp, gồm cả bedaquiline, linezolid và clofazimine.
 - Độ sâu bao phủ lớn làm hiện ra các quần thể kháng thuốc thiểu số (heteroresistance).
 - Độ chính xác cao với rifampicin và isoniazid, mỏng hơn với các thuốc mới nhất, đúng như tình trạng danh mục.
 - Hãy báo cáo độ bao phủ theo từng gen, gọi tên các biến thể chưa rõ ý nghĩa, và vẫn tiếp tục gửi nuôi cấy.
@@ -80,7 +80,7 @@ Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không
 
 ```reveal
 [
- {"q": "tNGS cho được gì mà hộp test không cho được?", "a": "Độ rộng (10 đến 15 thuốc, kể cả thuốc mới), tên chính xác của biến thể, và khả năng phát hiện quần thể kháng thuốc thiểu số nhờ độ sâu bao phủ lớn."},
+ {"q": "tNGS cho được gì mà bộ xét nghiệm đóng hộp không cho được?", "a": "Độ rộng (10 đến 15 thuốc, kể cả thuốc mới), tên chính xác của biến thể, và khả năng phát hiện quần thể kháng thuốc thiểu số nhờ độ sâu bao phủ lớn."},
  {"q": "Vì sao phiếu kết quả cần độ bao phủ theo từng gen thay vì một số trung bình?", "a": "Mẫu ít vi khuẩn có thể cho độ sâu lớn ở một đích và gần như không có ở đích khác. Một con số trung bình che mất chính cái gen mà kết quả không đáng tin."},
  {"q": "tNGS có loại bỏ nhu cầu nuôi cấy không?", "a": "Không. Khả năng sống, kháng sinh đồ kiểu hình cho các thuốc ngoài bảng xét, và việc lưu chủng cho công việc sau này đều vẫn cần nuôi cấy."}
 ]

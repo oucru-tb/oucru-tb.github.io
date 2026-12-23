@@ -75,6 +75,12 @@ The honest answer is that the lineage tells you where the strain sits on the tre
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why are phylogenetic SNPs reliable markers of lineage?", "options": ["They occur frequently", "The complex does not recombine, so a change arising once on a branch stays within that branch", "They are under drug selection", "They are in repetitive regions"], "answer": 1, "explain": "No horizontal transfer means no sideways movement of the marker, so the barcode is stable."},
+ {"q": "Does 'Beijing' mean exactly the same as 'lineage 2'?", "options": ["Yes, they are identical", "They correspond broadly but not one-to-one; one is a spoligotype family and the other a genomic lineage", "They are unrelated terms", "Beijing is a sublineage of lineage 4"], "answer": 1, "explain": "This mismatch between historical and genomic nomenclature is still being harmonised."},
+ {"q": "A study reports worse outcomes with lineage 2 in one country. What is the main limitation?", "options": ["The sample was too small", "Lineage is confounded with geography, host population and health system", "Lineage cannot be measured accurately", "Outcomes were not defined"], "answer": 1, "explain": "Lineages are not randomly distributed, so the strain cannot be separated from everything else that differs where it circulates."},
+ {"q": "Does the lineage on a report change management of this patient?", "options": ["Yes, lineage 2 needs a longer regimen", "No; drug susceptibility changes management, lineage is useful for comparison and surveillance", "Yes, lineage 1 needs extrapulmonary screening", "Only in children"], "answer": 1, "explain": "Population-level associations do not predict the course of one person's illness."}
+]
 ```
 
 ## Key terms

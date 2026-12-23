@@ -69,6 +69,12 @@ The mirror case: a patient failing a bedaquiline regimen with **no** mutation in
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Where does most clinical bedaquiline resistance arise?", "options": ["In atpE, the target gene", "In Rv0678, a repressor whose loss switches on an efflux pump", "In rpoB", "In pncA"], "answer": 1, "explain": "Target-gene mutations in atpE are rare in clinical isolates; efflux regulation dominates."},
+ {"q": "Which other drug does an Rv0678 mutation compromise?", "options": ["Linezolid", "Clofazimine", "Levofloxacin", "Pyrazinamide"], "answer": 1, "explain": "The MmpS5-MmpL5 pump exports both bedaquiline and clofazimine."},
+ {"q": "A patient fails a bedaquiline regimen and sequencing finds no candidate gene mutation. What does this mean?", "options": ["Bedaquiline resistance is excluded", "Resistance is still possible: 29.5% of phenotypically resistant isolates carry no candidate mutation", "The sequencing failed", "The patient is not adherent"], "answer": 1, "explain": "This is why phenotypic testing remains necessary for bedaquiline in a way it does not for rifampicin."},
+ {"q": "Treating any candidate mutation as resistance gives a positive predictive value of about 14%. What follows?", "options": ["Sequencing should not be done", "Most mutations found are not associated with resistance, so the specific mutation must be checked against the catalogue", "The assay is faulty", "All mutations should trigger a regimen change"], "answer": 1, "explain": "Thirteen specific mmpR5 mutations were significantly associated with resistance. The rest were not."}
+]
 ```
 
 ## Key terms

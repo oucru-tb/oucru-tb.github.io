@@ -72,6 +72,12 @@ Answer honestly: it is consistent with one outbreak but does not prove it. A 24-
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What does spoligotyping measure?", "options": ["Copy number of IS6110", "Presence or absence of 43 spacers in the direct repeat locus", "Repeat counts at 24 loci", "Whole-genome SNPs"], "answer": 1, "explain": "The result is a 43-bit pattern, easy to share but low resolution: it identifies families such as Beijing."},
+ {"q": "Fourteen patients share an identical 24-locus MIRU-VNTR pattern. What can be concluded?", "options": ["This proves an outbreak", "It is consistent with an outbreak but convergence means it is not proof", "The strains are definitely unrelated", "The typing failed"], "answer": 1, "explain": "Sequencing the stored isolates would settle it. Without that, the finding is a hypothesis."},
+ {"q": "Why is IS6110 RFLP little used now?", "options": ["It is too sensitive", "It needs much DNA from pure culture, takes weeks, and the patterns are hard to compare between laboratories", "It cannot distinguish lineages", "It requires sequencing"], "answer": 1, "explain": "It also discriminates poorly among strains with few IS6110 copies."},
+ {"q": "Why do names such as Beijing and Haarlem persist?", "options": ["They are genomic lineage names", "They come from spoligotype databases and remain in use even where genomic classification differs", "They describe drug resistance patterns", "They are WHO designations"], "answer": 1, "explain": "Beijing is a spoligotype family first. Mapping it onto lineage 2 is a later, separate step."}
+]
 ```
 
 ## Key terms

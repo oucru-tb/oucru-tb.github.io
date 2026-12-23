@@ -1,6 +1,6 @@
 # Hình ảnh ngực: phim nói được gì và không nói được gì
 
-> X-quang ngực làm dịch chuyển mức nghi ngờ của bạn. Nó không bao giờ kết thúc câu hỏi.
+> X-quang ngực làm dịch chuyển mức nghi ngờ của bạn. X-quang không bao giờ kết thúc câu hỏi.
 
 **Giai đoạn:** 12 Lao lâm sàng: biểu hiện và chẩn đoán
 **Loại bài:** Ca bệnh
@@ -13,7 +13,7 @@
 
 X-quang ngực là xét nghiệm vừa bị đọc quá tay vừa bị dùng chưa đủ trong bệnh lao. Bị đọc quá tay, vì dòng chữ "tổn thương dạng lao" được viết trên những phiếu kết quả có thể mô tả năm bệnh khác, và người bệnh được bắt đầu điều trị chỉ dựa trên một đám mờ. Bị dùng chưa đủ, vì X-quang là một công cụ phân loại rất tốt: nhạy, nhanh, và tìm ra những người mà sàng lọc bằng triệu chứng bỏ sót.
 
-Cách sửa là nói rõ phim làm được gì và không làm được gì. **X-quang ngực có thể làm tăng hoặc giảm mức nghi ngờ của bạn. Nó không thể khẳng định lao.**
+Cách sửa là nói rõ phim làm được gì và không làm được gì. **X-quang ngực có thể làm tăng hoặc giảm mức nghi ngờ của bạn. X-quang không khẳng định được lao.**
 
 ## Khái niệm
 
@@ -43,22 +43,22 @@ Phần mềm đọc X-quang ngực và trả về điểm số bất thường n
 Hai điểm thực hành rút ra từ đó:
 
 1. **Ngưỡng là một lựa chọn, không phải thuộc tính của phần mềm.** Hạ ngưỡng xuống làm tăng độ nhạy và tăng số người được gửi làm test khẳng định. Ngưỡng đúng phụ thuộc vào tỷ lệ mắc và chi phí mỗi test khẳng định.
-2. Phần mềm này là test **phân loại**. Mọi người trên ngưỡng vẫn cần một test phân tử nhanh.
+2. Phần mềm này là test **phân loại**. Mọi người trên ngưỡng vẫn cần một xét nghiệm phân tử nhanh.
 
 ### CT, và khi nào nó xứng với chi phí
 
-CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất và biến chứng, và nó là cách thường dùng để mô tả tổn thương cột sống, ổ bụng và màng ngoài tim. Nó cũng không khẳng định được lao, và không nên thay cho việc lấy bệnh phẩm.
+CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất và biến chứng, và nó là cách thường dùng để mô tả tổn thương cột sống, ổ bụng và màng ngoài tim. Kết quả đó cũng không khẳng định được lao, và không nên thay cho việc lấy bệnh phẩm.
 
 ## Trong thực tế
 
 ```match
-{"prompt": "Ghép mỗi dạng tổn thương X-quang với bước tiếp theo hữu ích nhất.", "pairs": [["Hang thùy trên ở người lớn có ho", "Lấy đờm làm test phân tử nhanh và nuôi cấy"], ["Xơ hóa và co kéo thể tích ở người đã điều trị cách đây 10 năm", "Đừng cho rằng đã tái phát: hãy lấy bệnh phẩm và cân nhắc nguyên nhân ho khác"], ["Nốt kê kèm đau đầu", "Điều trị khẩn trương và chọc dò dịch não tủy"], ["Tràn dịch màng phổi một bên", "Lấy dịch màng phổi kèm sinh thiết màng phổi; riêng dịch cho tỷ lệ phát hiện thấp"], ["Phim bình thường ở người nhiễm HIV, CD4 70", "Phim bình thường không loại trừ lao: vẫn phải xét nghiệm"]]}
+{"prompt": "Ghép mỗi dạng tổn thương X-quang với bước tiếp theo hữu ích nhất.", "pairs": [["Hang thùy trên ở người lớn có ho", "Lấy đờm làm xét nghiệm phân tử nhanh và nuôi cấy"], ["Xơ hóa và co kéo thể tích ở người đã điều trị cách đây 10 năm", "Đừng cho rằng đã tái phát: hãy lấy bệnh phẩm và cân nhắc nguyên nhân ho khác"], ["Nốt kê kèm đau đầu", "Điều trị khẩn trương và chọc dò dịch não tủy"], ["Tràn dịch màng phổi một bên", "Lấy dịch màng phổi kèm sinh thiết màng phổi; riêng dịch cho tỷ lệ phát hiện thấp"], ["Phim bình thường ở người nhiễm HIV, CD4 70", "Phim bình thường không loại trừ lao: vẫn phải xét nghiệm"]]}
 ```
 
 ```case
 {"title": "Sẹo cũ hay bệnh mới?", "start": "s1", "steps": {
  "s1": {"text": "Phụ nữ 60 tuổi, điều trị lao cách đây 15 năm, nay ho 6 tuần. Phim cho thấy xơ hóa và co kéo thể tích vùng đỉnh, giống phim cách đây 5 năm. Bạn làm gì?", "choices": [
-  {"label": "Gửi đờm làm test phân tử nhanh và nuôi cấy, đồng thời so sánh với phim cũ", "next": "s2"},
+  {"label": "Gửi đờm làm xét nghiệm phân tử nhanh và nuôi cấy, đồng thời so sánh với phim cũ", "next": "s2"},
   {"label": "Bắt đầu điều trị lao: phim có tổn thương lao", "feedback": "Những tổn thương đó là sẹo của bệnh cũ. Bắt đầu điều trị mà không có bệnh phẩm là có nguy cơ dùng bốn thuốc lao để điều trị giãn phế quản, aspergillosis hay một nhiễm khuẩn thường.", "correct": false}]},
  "s2": {"text": "Xpert Ultra: không phát hiện MTB. Nuôi cấy đang chờ. Việc so sánh phim cũ đóng góp gì?", "choices": [
   {"label": "Hình ảnh không đổi trong 5 năm là lý lẽ phản đối bệnh mới đang hoạt động", "next": "s3"},
@@ -84,7 +84,7 @@ CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất v
 [
  {"q": "Vì sao một tấm phim X-quang cũ thường là thăm dò giá trị nhất?", "a": "Vì sẹo sau lao là vĩnh viễn và trông giống bệnh. Ổn định qua nhiều năm là lý lẽ phản đối bệnh đang hoạt động; một thay đổi mới thì ủng hộ."},
  {"q": "Phim X-quang 'bình thường' nghĩa là gì ở người có HIV tiến triển và nghi lao?", "a": "Rất ít. Phim thường không điển hình hoặc bình thường khi CD4 thấp, và lao có nuôi cấy dương tính vẫn xảy ra với phim bình thường."},
- {"q": "Nếu hạ ngưỡng của phần mềm phát hiện xuống thì điều gì xảy ra?", "a": "Độ nhạy tăng và nhiều người hơn được chuyển làm test phân tử khẳng định, nên chi phí mỗi ca tìm được sẽ cao hơn. Điểm đúng phụ thuộc vào tỷ lệ mắc và nguồn lực."}
+ {"q": "Nếu hạ ngưỡng của phần mềm phát hiện xuống thì điều gì xảy ra?", "a": "Độ nhạy tăng và nhiều người hơn được chuyển làm xét nghiệm phân tử khẳng định, nên chi phí mỗi ca tìm được sẽ cao hơn. Điểm đúng phụ thuộc vào tỷ lệ mắc và nguồn lực."}
 ]
 ```
 

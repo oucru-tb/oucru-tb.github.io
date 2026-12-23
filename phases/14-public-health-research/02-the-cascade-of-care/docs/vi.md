@@ -91,6 +91,12 @@ Nếu không có chuỗi chăm sóc thì phép so sánh này vô nghĩa. Nếu h
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Trong chuỗi chăm sóc tất cả thể bệnh ở Zambia, mất mát lớn nhất ở bước nào?", "options": ["Giữa bắt đầu và hoàn thành điều trị", "Trước khi chẩn đoán: một phần ba chưa bao giờ đến được cơ sở chẩn đoán", "Sau khi hoàn thành điều trị", "Ở bước đăng ký"], "answer": 1, "explain": "66% đến được cơ sở chẩn đoán, nên một phần ba mất đi trước bước đó."},
+ {"q": "Vì sao tỷ lệ điều trị thành công 85% có thể gây hiểu nhầm?", "options": ["Vì luôn sai", "Vì được tính trên những người đã bắt đầu điều trị, nên loại bỏ tất cả những người mất đi trước bước đó", "Vì bao gồm cả người chưa được chẩn đoán", "Vì đo tỷ lệ tái phát"], "answer": 1, "explain": "Chuỗi chăm sóc đưa những người chưa được chẩn đoán và chưa được đăng ký trở lại mẫu số."},
+ {"q": "Vì sao bước cuối của chuỗi chăm sóc gần như không đo được?", "options": ["Vì không quan trọng", "Vì không có theo dõi sau điều trị, nên sống không tái phát hiếm khi được ghi nhận", "Vì trùng với bước 5", "Vì phòng xét nghiệm không báo cáo"], "answer": 1, "explain": "Theo dõi sau khi kết thúc điều trị là một trong những khoảng trống đo lường được nêu tên."},
+ {"q": "Chuỗi chăm sóc lao đa kháng thuốc (MDR-TB) ở Madagascar cho thấy điều gì?", "options": ["Chuỗi của bệnh kháng thuốc và nhạy cảm thuốc tương tự nhau", "Mất mát cộng dồn: 36,0%, rồi 29,3%, rồi 22,8% hoàn thành điều trị", "Mọi người được chẩn đoán đều hoàn thành điều trị", "Chẩn đoán là vấn đề duy nhất"], "answer": 1, "explain": "Chuỗi của bệnh kháng thuốc ngắn hơn ở mọi bước, nên chưa tới một phần tư hoàn thành điều trị."}
+]
 ```
 
 ## Thuật ngữ chính

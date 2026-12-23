@@ -78,6 +78,12 @@ Hành động theo hai kết quả mức 1. Với kết quả mức 3, cần ghi
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Một đột biến được xếp mức 3 trong danh mục. Phiếu kết quả nên đọc thế nào?", "options": ["Là nhạy thuốc", "Là kháng thuốc", "Là chưa rõ: bằng chứng chưa đủ, nên giải trình tự chưa xác định được tính nhạy cảm", "Là lỗi giải trình tự"], "answer": 2, "explain": "Coi mức 3 là nhạy thuốc tức là đưa ra một quyết định lâm sàng mà chính danh mục đã từ chối đưa ra."},
+ {"q": "Độ nhạy gộp giữa các công cụ là 0,96 với rifampicin và 0,86 với pyrazinamide. Điều gì rút ra?", "options": ["Có thể hành động theo cả hai như nhau", "Dự đoán rifampicin đủ tốt để hành động theo; pyrazinamide cần thận trọng hơn và thường phải khẳng định bằng kiểu hình", "Không nên dùng cả hai", "Khác biệt này không có ý nghĩa"], "answer": 1, "explain": "Quy luật này nhất quán ở cả hai phân tích gộp (meta-analysis) và phản ánh cách các đột biến phân bố trong rpoB và pncA."},
+ {"q": "Vì sao cần ghi phiên bản danh mục kèm mọi phiếu kết quả?", "options": ["Chỉ để phục vụ hồ sơ kiểm tra", "Vì các đột biến chuyển mức giữa các phiên bản, nên cùng một dữ liệu đọc có thể cho kết luận khác", "Vì phiên bản khác nhau làm thay đổi phương pháp giải trình tự", "Không cần thiết"], "answer": 1, "explain": "Đây cũng là lý do dữ liệu đọc được lưu lại có giá trị: phân tích lại theo phiên bản mới hơn rất rẻ."},
+ {"q": "Tương tác gen (epistasis) là gì, và vì sao nó giới hạn danh mục?", "options": ["Hai đột biến trong cùng một codon; danh mục không đọc được", "Hai đột biến cùng tồn tại cho tác dụng khác với từng đột biến riêng; danh mục xếp loại từng đột biến một", "Đột biến ở vùng không mã hóa", "Một sai lệch kỹ thuật khi giải trình tự"], "answer": 1, "explain": "Đột biến bù trừ là ví dụ rõ nhất trong bệnh lao, và đó là nội dung của bài 05-12."}
+]
 ```
 
 ## Thuật ngữ chính

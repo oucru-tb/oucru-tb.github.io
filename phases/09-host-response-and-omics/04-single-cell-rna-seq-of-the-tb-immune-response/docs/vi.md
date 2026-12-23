@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-RNA máu toàn phần cho bạn một giá trị trung bình trên hàng triệu tế bào. Nếu bạch cầu đơn nhân bật một gene lên trong khi T cell tắt chính gene đó đi, giá trị trung bình không thấy gì cả. Và nếu bệnh làm thay đổi tế bào nào có mặt trong máu, giá trị trung bình cũng thay đổi ngay cả khi không tế bào nào đổi cách hoạt động.
+RNA máu toàn phần cho bạn một giá trị trung bình trên hàng triệu tế bào. Nếu bạch cầu đơn nhân bật một gen lên trong khi T cell tắt chính gen đó đi, giá trị trung bình không thấy gì cả. Và nếu bệnh làm thay đổi tế bào nào có mặt trong máu, giá trị trung bình cũng thay đổi ngay cả khi không tế bào nào đổi cách hoạt động.
 
 Giải trình tự đơn tế bào (single-cell) xóa bỏ việc lấy trung bình đó.
 
@@ -19,12 +19,12 @@ Giải trình tự đơn tế bào (single-cell) xóa bỏ việc lấy trung b�
 
 ### Phương pháp làm gì
 
-Mỗi tế bào được bắt vào một giọt hoặc một giếng riêng, RNA của nó được gắn mã vạch (barcode) riêng cho giọt đó, rồi tất cả được giải trình tự cùng nhau. Sau đó mã vạch phân loại các read về lại từng tế bào. Một thí nghiệm điển hình cho vài nghìn tới vài chục nghìn tế bào, mỗi tế bào có phép đo thưa của vài nghìn gene.
+Mỗi tế bào được bắt vào một giọt hoặc một giếng riêng, RNA của nó được gắn mã vạch (barcode) riêng cho giọt đó, rồi tất cả được giải trình tự cùng nhau. Sau đó mã vạch phân loại các read về lại từng tế bào. Một thí nghiệm điển hình cho vài nghìn tới vài chục nghìn tế bào, mỗi tế bào có phép đo thưa của vài nghìn gen.
 
 Hai hệ quả xuất hiện ngay lập tức:
 
-- **Bạn khám phá ra loại tế bào chứ không giả định trước.** Phân cụm (clustering) nhóm tế bào theo biểu hiện, rồi mới gán nhãn cụm bằng gene chỉ điểm (marker gene).
-- **Mọi phép đo đều nhiễu.** Một gene biểu hiện mức trung bình có thể phát hiện được ở tế bào này và bỏ sót ở tế bào bên cạnh. Kết luận đơn tế bào luôn là về quần thể tế bào, không bao giờ về một tế bào.
+- **Bạn khám phá ra loại tế bào chứ không giả định trước.** Phân cụm (clustering) nhóm tế bào theo biểu hiện, rồi mới gán nhãn cụm bằng gen chỉ điểm (marker gen).
+- **Mọi phép đo đều nhiễu.** Một gen biểu hiện mức trung bình có thể phát hiện được ở tế bào này và bỏ sót ở tế bào bên cạnh. Kết luận đơn tế bào luôn là về quần thể tế bào, không bao giờ về một tế bào.
 
 ### Nó đã tìm ra gì trong lao
 
@@ -47,7 +47,7 @@ Hai hệ quả xuất hiện ngay lập tức:
 ## Trong thực tế
 
 - **Hỏi mẫu số là gì.** Một loại tế bào chiếm 10% mẫu ở người bệnh và 5% ở người khỏe là đã tăng gấp đôi về tỷ lệ, điều đó có thể nghĩa là nó tăng lên hoặc thứ khác giảm đi.
-- **Coi nhãn cụm là giả thuyết.** Nhãn đến từ gene chỉ điểm do con người chọn. Một cụm được gán nhãn "đại thực bào" ở bài báo này có thể được gán "tế bào có nguồn gốc bạch cầu đơn nhân" ở bài khác.
+- **Coi nhãn cụm là giả thuyết.** Nhãn đến từ gen chỉ điểm do con người chọn. Một cụm được gán nhãn "đại thực bào" ở bài báo này có thể được gán "tế bào có nguồn gốc bạch cầu đơn nhân" ở bài khác.
 - **Dùng pseudobulk khi làm thống kê.** Muốn so sánh giữa các nhóm, hãy cộng dồn count trong từng loại tế bào cho từng người, rồi kiểm định giữa các người. Kiểm định trên hàng nghìn tế bào từ vài người sẽ thổi phồng ý nghĩa thống kê, vì các tế bào từ cùng một người không độc lập.
 - **Mẫu tươi hay mẫu đông lạnh rất quan trọng.** Quá trình phân tách mô giết chết một số loại tế bào nhiều hơn các loại khác; riêng bạch cầu trung tính sống sót rất kém, điều này khá bất tiện với một bệnh mà chữ ký máu lại do bạch cầu trung tính dẫn dắt.
 

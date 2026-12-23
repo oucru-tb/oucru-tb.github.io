@@ -11,19 +11,19 @@
 
 ## Đặt vấn đề
 
-Mỗi bài trước trong giai đoạn này mô tả một xét nghiệm. Người bệnh không đến với một xét nghiệm; họ đến với một cơn ho, một cơn sốt, hay một hạch cổ. Thuật toán chính là thứ biến một thực đơn xét nghiệm thành một chuỗi quyết định, và đó cũng là nơi các xét nghiệm tốt hay bị lãng phí nhất: một hộp test dùng cho sai người, một nuôi cấy không bao giờ được gửi, một kết quả kháng thuốc về đến nơi sau khi phác đồ đã chốt.
+Mỗi bài trước trong giai đoạn này mô tả một xét nghiệm. Người bệnh không đến với một xét nghiệm; họ đến với một cơn ho, một cơn sốt, hay một hạch cổ. Thuật toán chính là thứ biến một thực đơn xét nghiệm thành một chuỗi quyết định, và đó cũng là nơi các xét nghiệm tốt hay bị lãng phí nhất: một bộ xét nghiệm đóng hộp dùng cho sai người, một nuôi cấy không bao giờ được gửi, một kết quả kháng thuốc về đến nơi sau khi phác đồ đã chốt.
 
 ## Khái niệm
 
 ### Một quy tắc đã thay đổi tất cả
 
-**Một test phân tử nhanh, chứ không phải nhuộm soi, là xét nghiệm đầu tiên cho mọi người nghi lao.** WHO nêu điều này cho cả người lớn và trẻ em, cả lao phổi và ngoài phổi, có hay không nhiễm HIV. Mọi phần còn lại của thuật toán đều suy ra từ đó.
+**Một xét nghiệm phân tử nhanh, chứ không phải nhuộm soi, là xét nghiệm đầu tiên cho mọi người nghi lao.** WHO nêu điều này cho cả người lớn và trẻ em, cả lao phổi và ngoài phổi, có hay không nhiễm HIV. Mọi phần còn lại của thuật toán đều suy ra từ đó.
 
 Lý do là phép tính số học. Nhuộm soi bỏ sót khoảng một nửa số ca lao phổi và toàn bộ tình trạng kháng thuốc. Test phân tử tìm được nhiều ca hơn và báo luôn rifampicin trong cùng một lần chạy.
 
 ### Chuỗi cốt lõi
 
-1. **Nghi lao** → test phân tử nhanh (Xpert Ultra, Truenat, hoặc test được khuyến cáo khác) trên bệnh phẩm tốt nhất có được.
+1. **Nghi lao** → xét nghiệm phân tử nhanh (Xpert Ultra, Truenat, hoặc test được khuyến cáo khác) trên bệnh phẩm tốt nhất có được.
 2. **Phát hiện lao** → hành động ngay theo kết quả rifampicin, và gửi làm xét nghiệm kháng thuốc tiếp theo: Xpert MTB/XDR, LPA, tNGS hoặc kháng sinh đồ dựa trên nuôi cấy.
 3. **Phát hiện lao, phát hiện kháng rifampicin** → bắt đầu phác đồ phù hợp; khẳng định lại ở nơi xác suất tiền nghiệm thấp; xét nghiệm tình trạng fluoroquinolone khẩn trương.
 4. **Không phát hiện lao, nhưng nghi ngờ lâm sàng vẫn còn** → đừng dừng lại. Làm lại trên bệnh phẩm tốt hơn, gửi nuôi cấy, cân nhắc loại bệnh phẩm khác, và cân nhắc điều trị theo lâm sàng ở người bệnh nặng.
@@ -34,10 +34,10 @@ Lý do là phép tính số học. Nhuộm soi bỏ sót khoảng một nửa s�
 | Nhóm | Thay đổi trong chuỗi |
 | --- | --- |
 | Người nhiễm HIV, bệnh nặng hoặc CD4 thấp | Thêm LF-LAM nước tiểu; không chờ đờm; điều trị sớm |
-| Trẻ em | Chấp nhận bệnh phẩm không phải đờm (phân, dịch dạ dày, dịch hút mũi họng); coi kết quả trace là dương tính; test âm tính không loại trừ lao |
+| Trẻ em | Chấp nhận bệnh phẩm không phải đờm (phân, dịch dạ dày, dịch hút mũi họng); coi kết quả trace là dương tính; xét nghiệm âm tính không loại trừ lao |
 | Nghi lao ngoài phổi | Xpert Ultra được khuyến cáo trên dịch não tủy, hạch và một số bệnh phẩm khác; gửi thể tích lớn nhất có thể; luôn gửi nuôi cấy và mô bệnh học khi có mô |
 | Đã từng điều trị, tiếp xúc ca kháng thuốc, hoặc đang thất bại điều trị | Xét nghiệm kháng thuốc không phải tùy chọn; bắt đầu cùng lúc với chẩn đoán |
-| Sàng lọc (ví dụ người tiếp xúc, trại giam, người nhiễm HIV) | Công cụ sàng lọc khác công cụ chẩn đoán: triệu chứng, X-quang ngực, phát hiện có hỗ trợ máy tính và CRP để phân loại trước, rồi mới đến test phân tử khẳng định |
+| Sàng lọc (ví dụ người tiếp xúc, trại giam, người nhiễm HIV) | Công cụ sàng lọc khác công cụ chẩn đoán: triệu chứng, X-quang ngực, phát hiện có hỗ trợ máy tính và CRP để phân loại trước, rồi mới đến xét nghiệm phân tử khẳng định |
 
 ### Ba thất bại lặp đi lặp lại của thuật toán
 
@@ -52,19 +52,19 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 ## Trong thực tế
 
 ```order
-{"prompt": "Sắp xếp các bước chẩn đoán theo đúng thứ tự thuật toán của WHO.", "items": ["Xác định một người nghi lao", "Lấy bệnh phẩm tốt nhất có được", "Test phân tử nhanh làm xét nghiệm đầu tiên", "Hành động theo kết quả rifampicin và gửi xét nghiệm kháng thuốc tiếp theo", "Gửi nuôi cấy và kháng sinh đồ, nhất là khi test phân tử âm tính mà vẫn còn nghi ngờ"], "explain": "Bước hay bị bỏ qua nhất là bước cuối. Một test nhanh âm tính ở người bệnh mà bạn vẫn còn lo lắng không phải là điểm kết thúc."}
+{"prompt": "Sắp xếp các bước chẩn đoán theo đúng thứ tự thuật toán của WHO.", "items": ["Xác định một người nghi lao", "Lấy bệnh phẩm tốt nhất có được", "Test phân tử nhanh làm xét nghiệm đầu tiên", "Hành động theo kết quả rifampicin và gửi xét nghiệm kháng thuốc tiếp theo", "Gửi nuôi cấy và kháng sinh đồ, nhất là khi xét nghiệm phân tử âm tính mà vẫn còn nghi ngờ"], "explain": "Bước hay bị bỏ qua nhất là bước cuối. Một xét nghiệm nhanh âm tính ở người bệnh mà bạn vẫn còn lo lắng không phải là điểm kết thúc."}
 ```
 
 ```case
 {"title": "Vẫn ho sau khi xét nghiệm âm tính", "start": "s1", "steps": {
  "s1": {"text": "Phụ nữ 38 tuổi ho 6 tuần, sụt cân, X-quang ngực bất thường. Xpert Ultra trên một mẫu: không phát hiện MTB. Làm gì tiếp?", "choices": [
   {"label": "Làm lại trên một mẫu bệnh phẩm chất lượng tốt và gửi nuôi cấy", "next": "s2"},
-  {"label": "Trấn an rằng đã loại trừ lao", "feedback": "Một test nhanh âm tính đơn lẻ không loại trừ lao, nhất là khi triệu chứng và hình ảnh đều phù hợp. Thuật toán vẫn tiếp tục.", "correct": false},
+  {"label": "Trấn an rằng đã loại trừ lao", "feedback": "Một xét nghiệm nhanh âm tính đơn lẻ không loại trừ lao, nhất là khi triệu chứng và hình ảnh đều phù hợp. Thuật toán vẫn tiếp tục.", "correct": false},
   {"label": "Bắt đầu điều trị lao ngay", "feedback": "Người bệnh không nặng và vẫn có thể làm thêm xét nghiệm. Điều trị theo kinh nghiệm dành cho người không thể chờ.", "correct": false}]},
  "s2": {"text": "Xpert làm lại cũng âm tính. Nuôi cấy đang chờ. Người bệnh không nặng. Giờ làm gì?", "choices": [
   {"label": "Thăm dò các chẩn đoán khác trong khi chờ nuôi cấy, và hẹn khám lại", "next": "s3"},
-  {"label": "Kết luận không mắc lao và cho về", "feedback": "Nuôi cấy đang chờ và nó phát hiện thêm ca so với test phân tử. Khám lại là một phần của thuật toán.", "correct": false}]},
- "s3": {"text": "Nuôi cấy mọc M. tuberculosis sau 3 tuần; kháng sinh đồ cho thấy chủng nhạy cảm hoàn toàn.", "end": "Nuôi cấy tìm ra điều mà hai test phân tử đã bỏ sót. Đó đúng là lý do thuật toán vẫn giữ nó."}}}
+  {"label": "Kết luận không mắc lao và cho về", "feedback": "Nuôi cấy đang chờ và nó phát hiện thêm ca so với xét nghiệm phân tử. Khám lại là một phần của thuật toán.", "correct": false}]},
+ "s3": {"text": "Nuôi cấy mọc M. tuberculosis sau 3 tuần; kháng sinh đồ cho thấy chủng nhạy cảm hoàn toàn.", "end": "Nuôi cấy tìm ra điều mà hai xét nghiệm phân tử đã bỏ sót. Đó đúng là lý do thuật toán vẫn giữ nó."}}}
 ```
 
 ```vn
@@ -83,9 +83,9 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 
 ```reveal
 [
- {"q": "Vì sao WHO đặt test phân tử, chứ không phải nhuộm soi, ở vị trí đầu tiên?", "a": "Nhuộm soi bỏ sót khoảng một nửa số ca lao phổi và không nói gì về kháng thuốc. Test phân tử tìm được nhiều ca hơn và cho kết quả rifampicin trong cùng một lần chạy."},
+ {"q": "Vì sao WHO đặt xét nghiệm phân tử, chứ không phải nhuộm soi, ở vị trí đầu tiên?", "a": "Nhuộm soi bỏ sót khoảng một nửa số ca lao phổi và không nói gì về kháng thuốc. Test phân tử tìm được nhiều ca hơn và cho kết quả rifampicin trong cùng một lần chạy."},
  {"q": "Vì sao cùng một kết quả Xpert lại mang ý nghĩa khác nhau ở bước 1 và bước 4 của thuật toán?", "a": "Vì xác suất tiền nghiệm khác nhau. Quần thể đi đến bước 4 đã được lọc qua rồi, nên giá trị tiên đoán thay đổi."},
- {"q": "Thất bại thuật toán thường gặp nhất mà chính bạn có thể ngăn được là gì?", "a": "Dừng lại sau một test âm tính trên bệnh phẩm kém. Làm lại trên bệnh phẩm tốt và gửi nuôi cấy thường nằm trong tầm tay."}
+ {"q": "Thất bại thuật toán thường gặp nhất mà chính bạn có thể ngăn được là gì?", "a": "Dừng lại sau một xét nghiệm âm tính trên bệnh phẩm kém. Làm lại trên bệnh phẩm tốt và gửi nuôi cấy thường nằm trong tầm tay."}
 ]
 ```
 
@@ -94,8 +94,8 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | Thuật toán | Một sơ đồ hành chính | Cách mã hóa xác suất tiền nghiệm và trình tự các quyết định |
-| Xét nghiệm đầu tiên | Xét nghiệm nào sẵn có trước | Xét nghiệm mà WHO khuyến cáo làm trước, tức là test phân tử nhanh |
-| Xét nghiệm phản xạ | Xét nghiệm làm khi có chỉ định | Xét nghiệm được kích hoạt tự động bởi kết quả trước đó |
+| Xét nghiệm đầu tiên | Xét nghiệm nào sẵn có trước | Xét nghiệm mà WHO khuyến cáo làm trước, tức là xét nghiệm phân tử nhanh |
+| Xét nghiệm phản xạ | Xét nghiệm làm khi có chỉ định | Kết quả trước đó tự động kích hoạt xét nghiệm này |
 | Nghi lao | Đã khẳng định lao | Người có triệu chứng, dấu hiệu hoặc yếu tố nguy cơ đủ để chỉ định xét nghiệm |
 
 ## Đọc thêm

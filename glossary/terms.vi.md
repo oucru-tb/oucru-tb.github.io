@@ -9,7 +9,7 @@
 | **Nồng độ tới hạn (critical concentration)** | Nồng độ thuốc thấp nhất ức chế phần lớn chủng hoang dại; dùng để kết luận nhạy hay kháng trong kháng sinh đồ kiểu hình. |
 | **Lao nhạy cảm (DS-TB)** | Lao nhạy với các thuốc chống lao hàng một. |
 | **Kháng sinh đồ (DST)** | Xét nghiệm tính nhạy cảm với thuốc, kiểu hình (nuôi cấy có thuốc) hoặc kiểu gen (phát hiện đột biến kháng thuốc). |
-| **Lao ngoài phổi** | Lao ngoài nhu mô phổi, như lao hạch, lao màng phổi, Lao màng não. |
+| **Lao ngoài phổi** | Lao ngoài nhu mô phổi, như lao hạch, lao màng phổi, lao màng não. |
 | **U hạt (granuloma)** | Tập hợp có tổ chức của tế bào miễn dịch quanh vi khuẩn lao; tổn thương đặc trưng của bệnh lao. |
 | **H37Rv** | Chủng chuẩn phòng thí nghiệm của *M. tuberculosis*; bộ gen dùng làm tham chiếu. |
 | **Kháng thuốc dị thể (heteroresistance)** | Hỗn hợp vi khuẩn nhạy và kháng trong cùng một mẫu. |

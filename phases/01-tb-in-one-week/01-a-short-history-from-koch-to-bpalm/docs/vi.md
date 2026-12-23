@@ -35,7 +35,7 @@ Một bài tổng quan năm 2026 về quá trình phát triển điều trị la
 
 Lập luận trung tâm của bài tổng quan giải thích nguyên nhân. Hóa trị liệu phối hợp được xây dựng theo kinh nghiệm, với hai mục tiêu: ngăn thất bại điều trị do kháng thuốc và giữ độc tính ở mức chấp nhận được. Quá trình theo đuổi hai mục tiêu đó đã phát hiện ra một điều mà những người xây dựng phác đồ ban đầu không nhắm tới. **Yếu tố quyết định thời gian điều trị không phải chỉ là hiệu lực diệt khuẩn.** Các đặc tính khác của thuốc cũng quan trọng: thuốc phân bố vào tổn thương như thế nào, sinh lý của tổn thương tác động lên thuốc ra sao, và các quần thể vi khuẩn tại đó đang nhân lên hay đang ở trạng thái tồn lưu.
 
-Điều này đặt lại một câu hỏi xuyên suốt khóa học. Câu hỏi "vì sao phải sáu tháng?" không được trả lời bằng khả năng diệt khuẩn của thuốc trong ống nghiệm, mà bằng việc thuốc đi tới đâu, vi khuẩn đang ở trạng thái nào khi thuốc tới, và quần thể nào còn sống sót.
+Điều này đặt lại một câu hỏi xuyên suốt tài liệu tổng hợp. Câu hỏi "vì sao phải sáu tháng?" không được trả lời bằng khả năng diệt khuẩn của thuốc trong ống nghiệm, mà bằng việc thuốc đi tới đâu, vi khuẩn đang ở trạng thái nào khi thuốc tới, và quần thể nào còn sống sót.
 
 Điều này cũng giải thích vì sao một thuốc mới có hoạt tính rất tốt trong phòng thí nghiệm không tự động rút ngắn được thời gian điều trị, và vì sao chỉ có thử nghiệm trên cả phác đồ, chứ không phải thử nghiệm từng thuốc riêng lẻ, mới trả lời được câu hỏi đó.
 

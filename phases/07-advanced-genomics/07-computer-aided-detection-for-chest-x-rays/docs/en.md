@@ -75,6 +75,12 @@ Two assumptions in that sentence are unsafe. The 95% probably comes from an enri
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What determines what computer-aided detection does in a programme?", "options": ["The model architecture", "The threshold chosen for the abnormality score", "The radiographer", "The vendor's accuracy claim"], "answer": 1, "explain": "A low threshold catches more disease and sends more people for testing; a high one saves tests and misses more."},
+ {"q": "Who does WHO recommend computer-aided detection for?", "options": ["Everyone, including children", "People aged 15 years and over, for screening and triage in specific contexts", "Only people with symptoms", "Only in low-incidence settings"], "answer": 1, "explain": "It is the most mature artificial intelligence application in tuberculosis, with sensitivity comparable to human readers."},
+ {"q": "Why do vendor-reported accuracy figures tend to overstate real-world performance?", "options": ["The software is poorly built", "Curated or enriched datasets contain more radiographically obvious disease and better imaging conditions than a routine screening population", "Radiologists disagree", "The images are too small"], "answer": 1, "explain": "Spectrum bias and case-control design are the named problems; independent validation on real-world images is the corrective."},
+ {"q": "Why must a threshold be recalibrated after a vendor version update?", "options": ["Regulations require it", "The model has changed, so a threshold calibrated against the old version may no longer mean what it meant", "The images change", "It does not need recalibration"], "answer": 1, "explain": "Post-market surveillance and version control are part of the WHO-derived governance checklist."}
+]
 ```
 
 ## Key terms

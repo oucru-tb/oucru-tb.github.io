@@ -85,6 +85,12 @@ Số ca thông báo đếm những người được chẩn đoán và được 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Số ca thông báo ở một huyện tăng 20%. Hai nhóm giải thích chính là gì?", "options": ["Chỉ có thể là lây truyền nhiều hơn", "Lây truyền nhiều hơn, hoặc phát hiện và báo cáo ca bệnh tốt hơn, kể cả thông báo từ khu vực tư nhân", "Chỉ có thể là sai sót xét nghiệm", "Chỉ có thể là dân số tăng"], "answer": 1, "explain": "Số thông báo phản ánh hệ thống y tế không kém gì phản ánh dịch tễ."},
+ {"q": "Nền tảng Ni-kshay của Ấn Độ giải quyết vấn đề gì?", "options": ["Thiếu hụt cung ứng thuốc", "Thông báo không đầy đủ từ khu vực tư nhân, nơi phần lớn hoạt động khám chữa lao vốn diễn ra", "Chất lượng phòng xét nghiệm", "Tuân thủ điều trị"], "answer": 1, "explain": "Nền tảng này cải thiện báo cáo theo thời gian thực và tích hợp thông báo từ khu vực tư nhân vào giám sát quốc gia."},
+ {"q": "Kinh phí cho bệnh lao so với mục tiêu ra sao?", "options": ["Vượt mục tiêu", "5,9 tỷ đô la Mỹ năm 2024 so với mục tiêu 22 tỷ mỗi năm, và 1,2 tỷ cho nghiên cứu năm 2023 so với mục tiêu 5 tỷ", "Kinh phí không được đo lường", "Kinh phí nghiên cứu đạt mục tiêu"], "answer": 1, "explain": "Cả dự phòng lẫn nghiên cứu đều được tài trợ ở mức khoảng một phần tư nhu cầu đã nêu."},
+ {"q": "Vì sao chuỗi chăm sóc được mô tả là một cơ hội bị bỏ lỡ?", "options": ["Vì không thể ước tính được", "Vì có thể ước tính nhưng chưa được áp dụng thường quy ở cấp quốc gia và cấp dưới quốc gia", "Vì trùng lặp với số liệu thông báo", "Vì chỉ hữu ích với HIV"], "answer": 1, "explain": "Khoảng cách giữa các mốc cho thấy chính xác người bệnh mất đi ở đâu, đó là thông tin có thể hành động được."}
+]
 ```
 
 ## Thuật ngữ chính

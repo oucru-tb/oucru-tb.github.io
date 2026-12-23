@@ -75,6 +75,12 @@ Symptom screening will miss subclinical disease, which may be half of prevalent 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why can a symptom-triggered health system not stop transmission?", "options": ["Symptoms are hard to describe", "An estimated 80% of transmission occurs before symptoms appear, and subclinical disease may be half of prevalent cases", "Patients hide symptoms", "Symptoms appear too early"], "answer": 1, "explain": "People with subclinical disease do not feel ill, so they do not seek care, but they are infectious."},
+ {"q": "What did the four-year community-wide intervention in rural Viet Nam achieve?", "options": ["No measurable effect", "A 44% reduction in prevalence, prevalence ratio 0.56 (95% confidence interval 0.40 to 0.78)", "A 10% reduction in mortality only", "An increase in notifications with no prevalence change"], "answer": 1, "explain": "It demonstrated that population-wide active case finding reduces transmission in the modern era."},
+ {"q": "Why did ZAMSTAR show no difference between intervention and comparison communities?", "options": ["The communities were identical", "It used mobile clinics rather than door-to-door screening, and smear microscopy, which excluded the majority of cases", "It ran for too long", "It screened children only"], "answer": 1, "explain": "An active case finding programme is only as good as the test it uses."},
+ {"q": "Why does screening benefit sit more in transmission averted than in deaths averted?", "options": ["Screening cannot detect severe disease", "Screening preferentially finds people with longer disease courses, who have lower mortality but cause more transmission", "Deaths are not counted", "Transmission is easier to measure"], "answer": 1, "explain": "This is a length-biased sampling effect built into any screening programme."}
+]
 ```
 
 ## Key terms

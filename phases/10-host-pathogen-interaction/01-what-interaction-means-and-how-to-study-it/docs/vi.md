@@ -1,6 +1,6 @@
 # Tương tác nghĩa là gì và nghiên cứu nó thế nào
 
-> Nghiên cứu từng bên một là nghiên cứu một nửa cuộc đối thoại.
+> Nghiên cứu riêng từng bên chỉ cho một nửa câu trả lời.
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
 **Loại bài:** Kiến thức
@@ -11,9 +11,9 @@
 
 ## Đặt vấn đề
 
-Giai đoạn 09 đo ký chủ. Giai đoạn 02 và 04 đo vi khuẩn. Cả hai đều chưa đủ, vì thứ quyết định kết cục không phải riêng bên nào. Một gene vi khuẩn chỉ gây độc lực trong một loại tế bào ký chủ nhất định; một gene ký chủ chỉ bảo vệ được trước một chủng nhất định.
+Giai đoạn 09 đo ký chủ. Giai đoạn 02 và 04 đo vi khuẩn. Cả hai đều chưa đủ, vì thứ quyết định kết cục không phải riêng bên nào. Một gen vi khuẩn chỉ gây độc lực trong một loại tế bào ký chủ nhất định; một gen ký chủ chỉ bảo vệ được trước một chủng nhất định.
 
-Nghiên cứu từng bên một là nghiên cứu một nửa cuộc đối thoại.
+Nghiên cứu riêng từng bên chỉ cho một nửa câu trả lời.
 
 ## Khái niệm
 
@@ -24,10 +24,10 @@ Từ này được dùng rất lỏng lẻo. Có ba nghĩa riêng biệt, cần 
 | Nghĩa | Ví dụ | Thí nghiệm kiểm chứng |
 | --- | --- | --- |
 | Tiếp xúc vật lý | Một protein Mtb gắn vào một protein người | Tinh sạch ái lực, khối phổ, nghiên cứu cấu trúc |
-| Điều hòa qua lại | Mtb làm đổi biểu hiện gene của đại thực bào và ngược lại | Dual RNA-seq, theo dõi theo thời gian |
-| Tương tác thống kê | Kiểu gene vi khuẩn chỉ có ý nghĩa trong một kiểu gene ký chủ nhất định | Đo cả hai kiểu gene trên cùng một quần thể |
+| Điều hòa qua lại | Mtb làm đổi biểu hiện gen của đại thực bào và ngược lại | Dual RNA-seq, theo dõi theo thời gian |
+| Tương tác thống kê | Kiểu gen vi khuẩn chỉ có ý nghĩa trong một kiểu gen ký chủ nhất định | Đo cả hai kiểu gen trên cùng một quần thể |
 
-Nghĩa thứ ba là nghĩa thống kê chặt chẽ: ảnh hưởng của yếu tố này phụ thuộc vào mức của yếu tố kia. Nó cũng hiếm nhất, vì cần giải trình tự cả hai bên trên đủ nhiều người.
+Nghĩa thứ ba là nghĩa thống kê chặt chẽ: ảnh hưởng của yếu tố này phụ thuộc vào mức của yếu tố kia. Cách hiểu này cũng hiếm nhất, vì cần giải trình tự cả hai bên trên đủ nhiều người.
 
 ### Bản đồ vật lý
 
@@ -61,7 +61,7 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 
 ## Ý chính
 
-- Tương tác có ba nghĩa: gắn kết vật lý, điều hòa qua lại, và phụ thuộc thống kê giữa kiểu gene ký chủ và kiểu gene vi khuẩn.
+- Tương tác có ba nghĩa: gắn kết vật lý, điều hòa qua lại, và phụ thuộc thống kê giữa kiểu gen ký chủ và kiểu gen vi khuẩn.
 - Penn và cộng sự lập bản đồ 187 tương tác protein Mtb với người và cho thấy LpqN gắn CBL, vốn điều khiển công tắc giữa miễn dịch kháng khuẩn và kháng virus.
 - Mỗi mô hình trả lời một câu hỏi khác nhau; dòng tế bào cho quy mô, cá ngựa vằn cho quan sát trực tiếp, chuột C3HeB/FeJ cho tổn thương hoại tử, khỉ cho toàn bộ phổ bệnh.
 - Locus sst1 giải thích vì sao chỉ một số dòng chuột tạo tổn thương hoại tử giống người, nên phải báo cáo dòng chuột như một phần của kết quả.

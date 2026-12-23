@@ -11,7 +11,7 @@
 
 ## The problem
 
-Every test in Phase 09 looks for the bacterium. Smear looks for it, culture grows it, Xpert amplifies its DNA. All of them fail in the same situations: the person cannot produce sputum, the bacilli are too few, the disease is outside the lung, or the person is a child. And none of them can tell you that someone who feels perfectly well will fall ill in six months.
+Every test in Phase 11 looks for the bacterium. Smear looks for it, culture grows it, Xpert amplifies its DNA. All of them fail in the same situations: the person cannot produce sputum, the bacilli are too few, the disease is outside the lung, or the person is a child. And none of them can tell you that someone who feels perfectly well will fall ill in six months.
 
 The host leaves a different trace, and it is everywhere in the blood.
 
@@ -42,6 +42,12 @@ Berry and colleagues profiled whole blood in TB patients, people with latent inf
 That last observation reframed latent infection from a binary state into a spectrum, which is what Phase 03 lesson 04 describes.
 
 ```quiz
+[
+ {"q": "A person with HIV has a CD4 count of 60 and a negative sputum Xpert, but you still suspect TB. Why might a host-response signature help here?", "options": ["It detects bacterial DNA more sensitively than Xpert", "It measures the immune reaction, which does not depend on how many bacilli are in the sample", "It replaces the need for culture confirmation", "It is unaffected by HIV"], "answer": 1, "explain": "Host signatures are independent of bacillary load in the specimen. Note that HIV does change the signature, which is one reason signatures must be validated separately in people living with HIV."},
+ {"q": "The 393-transcript signature reverted towards the healthy profile after treatment. What does that make it potentially useful for?", "options": ["Diagnosing drug resistance", "Monitoring treatment response", "Identifying the lineage", "Screening contacts"], "answer": 1, "explain": "A measurement that falls as disease resolves is a candidate treatment-response marker, which is why these signatures are studied as endpoints in trials."},
+ {"q": "Some people with latent infection had signatures resembling active TB. What does this suggest?", "options": ["Their IGRA was falsely positive", "Latent infection is a spectrum, and some of these people have subclinical disease", "The signature is unreliable", "They were co-infected with a virus"], "answer": 1, "explain": "This observation was one of the main pieces of evidence that reframed latent infection as a continuum rather than a binary state."},
+ {"q": "Why is it not enough to show that a signature separates TB patients from healthy controls?", "options": ["Healthy controls are hard to recruit", "In a real clinic the comparison group is people with other illnesses causing the same symptoms, and interferon signatures are shared with many of them", "Healthy controls have no RNA", "Regulators do not accept case-control designs"], "answer": 1, "explain": "The clinically relevant question is discrimination against the differential diagnosis, not against health. The 86-transcript subset was derived precisely to address this."}
+]
 ```
 
 ## See it in practice

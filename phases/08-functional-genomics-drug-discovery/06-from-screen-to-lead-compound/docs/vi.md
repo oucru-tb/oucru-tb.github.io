@@ -88,6 +88,12 @@ Các cách giải thích có khả năng nhất là thuốc không vào được
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Nguyên lý đứng sau việc thay đổi bộ khung phân tử là gì?", "options": ["Mọi thay đổi với một phân tử đều làm nó tốt hơn", "Các hợp chất khác nhau về cấu trúc vẫn giữ được hoạt tính với cùng một đích nếu bảo tồn các tương tác chính giữa phối tử và đích", "Phân tử càng lớn càng gắn tốt", "Thay bộ khung luôn làm giảm độc tính"], "answer": 1, "explain": "Điều quan trọng là mô hình các điểm tiếp xúc với protein, không phải bộ khung giữ chúng ở đúng vị trí."},
+ {"q": "Mức độ thay đổi bộ khung nào có tỷ lệ thành công cao nhất, và vì sao?", "options": ["Thay đổi toàn diện về topo, vì thay đổi nhiều nhất", "Thay thế dị vòng, vì giữ nguyên cách sắp xếp trong không gian của phân tử gốc", "Chất mô phỏng peptide, vì peptide gắn tốt", "Các mức thành công như nhau"], "answer": 1, "explain": "Các mức sau thay đổi nhiều hơn ở phân tử và mang nhiều rủi ro hơn."},
+ {"q": "Vì sao một bộ khung mới có thể né được kháng thuốc với hợp chất ban đầu?", "options": ["Vì gắn vào một đích khác", "Vì kháng thuốc là đặc tính của chính mối tương tác cụ thể giữa hợp chất và đích, nên các điểm tiếp xúc khác có thể không bị đột biến ảnh hưởng", "Vì được dùng liều cao hơn", "Vì không bị chuyển hóa"], "answer": 1, "explain": "Hợp chất vẫn gắn vào cùng túi, nhưng qua những điểm tiếp xúc mà đột biến không phá vỡ."},
+ {"q": "Một hợp chất có tác dụng trong môi trường lỏng nhưng không có tác dụng trong đại thực bào nhiễm khuẩn. Cách giải thích nào mà hóa học không khắc phục được?", "options": ["Không vào được tế bào vật chủ", "Bị bất hoạt bên trong tế bào", "Đích tác dụng không thiết yếu trong điều kiện nội bào", "Độ tan kém"], "answer": 2, "explain": "Khả năng vào tế bào và độ bền là vấn đề lý hóa; một đích không cần thiết trong vật chủ thì không phải vậy."}
+]
 ```
 
 ## Thuật ngữ chính

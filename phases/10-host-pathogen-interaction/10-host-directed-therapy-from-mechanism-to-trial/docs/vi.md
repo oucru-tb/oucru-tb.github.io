@@ -26,7 +26,7 @@ Vậy đích nhắm không phải lúc nào cũng là giết vi khuẩn nhanh h�
 | Cơ chế | Ví dụ | Mức bằng chứng |
 | --- | --- | --- |
 | Tăng khả năng diệt khuẩn của đại thực bào | Metformin, qua AMPK, gốc oxy hoạt động ở ty thể và hợp nhất phagosome với lysosome | Tiền lâm sàng cộng dữ liệu quan sát ở người |
-| Khôi phục cán cân viêm | Thuốc chống viêm hoặc gây viêm chọn theo kiểu gene LTA4H | Cơ chế cộng kết cục gắn với kiểu gene |
+| Khôi phục cán cân viêm | Thuốc chống viêm hoặc gây viêm chọn theo kiểu gen LTA4H | Cơ chế cộng kết cục gắn với kiểu gen |
 | Hạn chế phá hủy mô | Thuốc ức chế phosphodiesterase, ức chế matrix metalloproteinase | Pha 2 |
 | Điều chỉnh chuyển hóa | Ức chế mTOR bằng everolimus | Pha 2 |
 
@@ -44,7 +44,7 @@ Kết quả, rất đáng đọc kỹ:
 
 Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện hồi phục chức năng phổi mà không ảnh hưởng tới việc làm sạch vi khuẩn. Đó đúng là điều một thuốc hướng ký chủ bảo vệ phổi nên làm, và nó hoàn toàn vô hình với một thử nghiệm chỉ lấy chuyển âm nuôi cấy làm tiêu chí. Một đính chính cho bài báo này được công bố năm 2021.
 
-### Điều này nghĩa là gì với cách bạn đọc lĩnh vực này
+### Cách đọc y văn của lĩnh vực này
 
 - **Chọn tiêu chí đánh giá quyết định câu trả lời.** Nếu chỉ lấy chuyển âm nuôi cấy thì thử nghiệm này sẽ bị coi là âm tính.
 - **Trị số p chỉ ở mức ranh giới và đây là thử nghiệm pha 2.** Đây là tín hiệu để đưa sang pha 3, không phải kết luận.
@@ -62,7 +62,7 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 
 - **Hãy hỏi một thuốc hỗ trợ được đề xuất nên làm thay đổi tiêu chí nào,** trước khi hỏi nó có hiệu quả hay không.
 - **Coi các mối liên quan từ thuốc tái định hướng là giả thuyết.** Chúng bị nhiễu bởi chỉ định, điều mà không phép hiệu chỉnh thống kê nào loại bỏ hoàn toàn.
-- **Hãy chờ đợi hiệu ứng phụ thuộc kiểu gene.** Công trình LTA4H ở bài 10-06 hàm ý rằng với thuốc chống viêm hỗ trợ, hiệu ứng trung bình có thể gần bằng không trong khi hiệu ứng trong từng nhóm kiểu gene lại lớn và ngược chiều nhau.
+- **Hãy chờ đợi hiệu ứng phụ thuộc kiểu gen.** Công trình LTA4H ở bài 10-06 hàm ý rằng với thuốc chống viêm hỗ trợ, hiệu ứng trung bình có thể gần bằng không trong khi hiệu ứng trong từng nhóm kiểu gen lại lớn và ngược chiều nhau.
 - **Đừng quên bệnh phổi sau lao.** Đó mới là kết cục mà phần lớn liệu pháp hướng ký chủ thực sự nhắm tới, và nó thường không được đo.
 
 ## Ý chính
@@ -71,7 +71,7 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 - Metformin tăng khả năng diệt khuẩn của đại thực bào qua AMPK và cải thiện kết cục trên chuột, nhưng dữ liệu ủng hộ ở người là dữ liệu quan sát.
 - Trong một thử nghiệm ngẫu nhiên pha 2, CC-11050 và everolimus đều an toàn và mỗi thuốc giúp hồi phục FEV1 thêm khoảng 6% ở ngày 180, không ảnh hưởng nuôi cấy đờm; auranofin và ergocalciferol gây biến cố bất lợi nghiêm trọng.
 - Việc chọn tiêu chí đánh giá quyết định một liệu pháp bảo vệ phổi có vẻ hiệu quả hay không.
-- Kiểu gene có thể quyết định ai hưởng lợi từ thuốc chống viêm hỗ trợ, điều mà hiệu quả điều trị trung bình có thể che giấu.
+- Kiểu gen có thể quyết định ai hưởng lợi từ thuốc chống viêm hỗ trợ, điều mà hiệu quả điều trị trung bình có thể che giấu.
 
 ## Thuật ngữ chính
 

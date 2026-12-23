@@ -6,7 +6,7 @@
 
 | Phác đồ | Thuốc | Thời gian | Đối tượng |
 | --- | --- | --- | --- |
-| 2HRZE/4HR | Isoniazid, rifampicin, pyrazinamide, ethambutol 2 tháng, sau đó isoniazid và rifampicin 4 tháng | 6 tháng | Chuẩn cho mọi lứa tuổi và thể bệnh, trừ Lao màng não và lao xương thường điều trị dài hơn |
+| 2HRZE/4HR | Isoniazid, rifampicin, pyrazinamide, ethambutol 2 tháng, sau đó isoniazid và rifampicin 4 tháng | 6 tháng | Chuẩn cho mọi lứa tuổi và thể bệnh, trừ lao màng não và lao xương thường điều trị dài hơn |
 | 2HPZM/2HPM | Isoniazid, rifapentine, pyrazinamide, moxifloxacin 2 tháng, sau đó isoniazid, rifapentine, moxifloxacin 2 tháng | 4 tháng | Người từ 12 tuổi trở lên bị lao phổi |
 | 2HRZ(E)/2HR | Như phác đồ chuẩn, rút ngắn | 4 tháng | Trẻ từ 3 tháng đến 16 tuổi bị lao không nặng |
 

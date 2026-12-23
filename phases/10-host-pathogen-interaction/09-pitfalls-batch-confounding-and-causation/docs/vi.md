@@ -29,9 +29,9 @@ Sinh học nhiễm trùng đặc biệt dễ rơi vào trường hợp thứ ba,
 
 ### Điều gì nâng một tương quan lên thành nhân quả
 
-1. **Can thiệp vào một phía.** Knockout gene ký chủ, xóa gene vi khuẩn, thêm chất ức chế. Công trình LpqN và CBL đã làm vậy; các sàng lọc VPS18 và MMGT1 cũng vậy.
+1. **Can thiệp vào một phía.** Knockout gen ký chủ, xóa gen vi khuẩn, thêm chất ức chế. Công trình LpqN và CBL đã làm vậy; các sàng lọc VPS18 và MMGT1 cũng vậy.
 2. **Quan hệ liều đáp ứng.** Một hiệu ứng tăng theo mức can thiệp thì khó giải thích đi hơn.
-3. **Bổ trợ gene (rescue).** Khôi phục gene thì kiểu hình trở lại, điều này loại trừ tác dụng ngoài đích.
+3. **Bổ trợ gen (rescue).** Khôi phục gen thì kiểu hình trở lại, điều này loại trừ tác dụng ngoài đích.
 4. **Thứ tự thời gian.** Trong dual RNA-seq, transcriptome nào dịch chuyển trước.
 5. **Một hệ thống thứ hai, độc lập.** Cùng kết quả trên tế bào nguyên phát và trên động vật.
 
@@ -50,7 +50,7 @@ Rescue là bước hay bị bỏ qua nhất và là bước người phản bi�
 **Chọn lọc do sort.** Đã bàn ở bài 10-02 và 10-04 và đáng nhắc lại: quần thể bạn phân tích là quần thể sống sót tới lúc được sort.
 
 ```case
-{"title": "Có phải nhân quả không?", "steps": [{"text": "Đại thực bào đã nhiễm có biểu hiện gene đường phân cao hơn tế bào chưa nhiễm trong cùng một giếng. Lời giải thích thay thế đầu tiên cần loại trừ là gì?", "options": [{"label": "Rằng tế bào đã nhiễm và chưa nhiễm vốn đã khác nhau theo những cách không liên quan tới nhiễm trùng, kể cả việc tế bào nào đã nuốt vi khuẩn ngay từ đầu", "next": 1, "ok": true}, {"label": "Lỗi giải trình tự", "next": 2}, {"label": "Các gene đường phân bị chú giải sai", "next": 2}]}, {"text": "Đúng. Bạn lặp lại thí nghiệm với vi khuẩn đã bất hoạt bằng nhiệt và vẫn thấy sự chuyển đổi đó. Điều này nói lên gì?", "options": [{"label": "Sự chuyển đổi có thể do thành phần của vi khuẩn gây ra mà không cần nhiễm trùng sống, nên nó không phải do vi khuẩn nhân lên trong tế bào", "next": 3, "ok": true}, {"label": "Thí nghiệm thất bại", "next": 2}]}, {"text": "Đó là những lo ngại kỹ thuật, không phải yếu tố gây nhiễu chính ở đây. Những tế bào dễ thực bào vốn đã có thể khác với những tế bào không thực bào.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng, và đó là một bước thu hẹp hữu ích. Bước tiếp theo sẽ là dùng đột biến vi khuẩn thiếu thành phần liên quan, kèm bổ trợ gene để khôi phục.", "options": []}]}
+{"title": "Có phải nhân quả không?", "steps": [{"text": "Đại thực bào đã nhiễm có biểu hiện gen đường phân cao hơn tế bào chưa nhiễm trong cùng một giếng. Lời giải thích thay thế đầu tiên cần loại trừ là gì?", "options": [{"label": "Rằng tế bào đã nhiễm và chưa nhiễm vốn đã khác nhau theo những cách không liên quan tới nhiễm trùng, kể cả việc tế bào nào đã nuốt vi khuẩn ngay từ đầu", "next": 1, "ok": true}, {"label": "Lỗi giải trình tự", "next": 2}, {"label": "Các gen đường phân bị chú giải sai", "next": 2}]}, {"text": "Đúng. Bạn lặp lại thí nghiệm với vi khuẩn đã bất hoạt bằng nhiệt và vẫn thấy sự chuyển đổi đó. Điều này nói lên gì?", "options": [{"label": "Sự chuyển đổi có thể do thành phần của vi khuẩn gây ra mà không cần nhiễm trùng sống, nên nó không phải do vi khuẩn nhân lên trong tế bào", "next": 3, "ok": true}, {"label": "Thí nghiệm thất bại", "next": 2}]}, {"text": "Đó là những lo ngại kỹ thuật, không phải yếu tố gây nhiễu chính ở đây. Những tế bào dễ thực bào vốn đã có thể khác với những tế bào không thực bào.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng, và đó là một bước thu hẹp hữu ích. Bước tiếp theo sẽ là dùng đột biến vi khuẩn thiếu thành phần liên quan, kèm bổ trợ gen để khôi phục.", "options": []}]}
 ```
 
 ## Trong thực tế
@@ -64,8 +64,8 @@ Rescue là bước hay bị bỏ qua nhất và là bước người phản bi�
 ## Ý chính
 
 - Một tương quan trong sinh học nhiễm trùng có ba cách giải thích, và cách thứ ba, một nguyên nhân chung như liều gây nhiễm, đặc biệt phổ biến.
-- Can thiệp, liều đáp ứng, bổ trợ gene, thứ tự thời gian và một hệ thống thứ hai là những thứ nâng tương quan về phía nhân quả.
-- Bổ trợ gene để khôi phục kiểu hình là đối chứng hay bị bỏ sót nhất.
+- Can thiệp, liều đáp ứng, bổ trợ gen, thứ tự thời gian và một hệ thống thứ hai là những thứ nâng tương quan về phía nhân quả.
+- Bổ trợ gen để khôi phục kiểu hình là đối chứng hay bị bỏ sót nhất.
 - Thiên lệch người sống sót, chọn lọc do sort và nhân quả ngược là những cái bẫy riêng của nghiên cứu ký chủ và mầm bệnh.
 - Dấu ấn ở người đo lúc chẩn đoán không tách được nguyên nhân khỏi hậu quả; chỉ lấy mẫu trước chẩn đoán mới làm được.
 
@@ -74,7 +74,7 @@ Rescue là bước hay bị bỏ qua nhất và là bước người phản bi�
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
 | Tỷ lệ gây nhiễm (Multiplicity of infection) | Liều | Tỷ số vi khuẩn trên tế bào lúc bắt đầu, vốn kéo theo gần như mọi phép đo về sau |
-| Rescue, bổ trợ gene (complementation) | Một đối chứng | Khôi phục gene đã xóa và chứng minh kiểu hình quay lại, loại trừ tác dụng ngoài đích |
+| Rescue, bổ trợ gen (complementation) | Một đối chứng | Khôi phục gen đã xóa và chứng minh kiểu hình quay lại, loại trừ tác dụng ngoài đích |
 | Nhân quả ngược (Reverse causation) | Một yếu tố gây nhiễu | Kết cục gây ra phơi nhiễm được đo, chứ không phải ngược lại |
 
 ## Đọc thêm

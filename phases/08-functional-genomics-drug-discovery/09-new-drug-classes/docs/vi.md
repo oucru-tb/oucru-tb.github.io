@@ -81,6 +81,12 @@ Sutezolid đã hoàn thành giai đoạn 2 sớm với độ an toàn tốt hơn
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Có tám oxazolidinone ngoài linezolid được xác định. Chúng ra sao?", "options": ["Tất cả đều đến giai đoạn 3", "Tất cả trừ posizolid và eperezolid đều cho kết quả tiền lâm sàng tích cực; sutezolid và delpazolid hoàn thành giai đoạn 2 sớm", "Không chất nào cho kết quả tích cực", "Tất cả đều thay thế được linezolid"], "answer": 1, "explain": "Hai trong tám chất thất bại trước khi đến được người bệnh; số còn lại trải trên các giai đoạn tiền lâm sàng và lâm sàng sớm."},
+ {"q": "Các bài tổng quan đề xuất thay đổi gì trong theo dõi nồng độ linezolid?", "options": ["Ngừng theo dõi hoàn toàn", "Chuyển từ đo nồng độ đáy để phát hiện độc tính sang theo dõi chủ động nhằm tối ưu hóa liều", "Chỉ theo dõi ở trẻ em", "Đo nồng độ đỉnh thay vì nồng độ đáy"], "answer": 1, "explain": "Tối ưu hóa liều giúp tránh độc tính thay vì phát hiện độc tính sau khi đã xảy ra."},
+ {"q": "Vì sao kháng bedaquiline là mối lo dù thuốc có hiệu quả?", "options": ["Vì thuốc không còn được sản xuất", "Vì kháng thuốc qua đột biến Rv0678 dự kiến tăng khi thuốc được dùng rộng rãi hơn, và kết cục của bệnh kháng bedaquiline kém", "Vì chỉ ảnh hưởng đến trẻ em", "Vì kháng thuốc có thể đảo ngược"], "answer": 1, "explain": "Đó là lý do cần cả quản lý sử dụng thuốc lẫn tiếp tục phát triển các nhóm thuốc mới."},
+ {"q": "Thử nghiệm SHINE xác lập điều gì, và vì sao đó là thành công?", "options": ["Tỷ lệ khỏi bệnh cao hơn nhờ một thuốc mới", "Rằng bốn tháng điều trị chuẩn có hiệu quả tương đương sáu tháng ở trẻ em mắc lao không nặng, soi đờm âm tính, nhạy cảm thuốc, nhờ đó cải thiện tuân thủ điều trị", "Rằng trẻ em cần điều trị dài hơn", "Rằng có thể bỏ linezolid"], "answer": 1, "explain": "Rút ngắn điều trị là một dạng thành công khác với việc tăng tỷ lệ khỏi bệnh."}
+]
 ```
 
 ## Thuật ngữ chính

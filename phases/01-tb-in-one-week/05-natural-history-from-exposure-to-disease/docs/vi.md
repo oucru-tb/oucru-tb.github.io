@@ -44,7 +44,7 @@ Hai nội dung của bài tổng quan thuộc về bài học này.
 
 **Nhiễm lao không triệu chứng và lây truyền từ những người này hiện được xem là vấn đề trung tâm, không phải vấn đề bên lề.** Đây là lý do phổ bệnh trong bài học này không có ranh giới dứt khoát ở chỗ bắt đầu "mắc bệnh". Nhóm tác giả cho rằng nghiên cứu trong phòng thí nghiệm và nghiên cứu lâm sàng cần gắn kết chặt hơn nhiều so với hiện nay, và bối cảnh môi trường nơi quá trình nhiễm tự nhiên diễn ra phải được đưa vào phân tích thay vì bị loại bỏ như một yếu tố gây nhiễu.
 
-Nhóm tác giả nói rõ những điều còn chưa biết, và đây là thông tin hữu ích cho một khóa học: chuyên ngành vẫn chưa tích hợp được ký chủ, vi khuẩn và môi trường vào một khung giải thích chung, trong khi đó chính là điều mà các chiến lược can thiệp cần đến.
+Nhóm tác giả nói rõ những điều còn chưa biết, và đây là thông tin hữu ích cho một tài liệu tổng hợp: chuyên ngành vẫn chưa tích hợp được ký chủ, vi khuẩn và môi trường vào một khung giải thích chung, trong khi đó chính là điều mà các chiến lược can thiệp cần đến.
 
 *Nguồn: Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/)*
 

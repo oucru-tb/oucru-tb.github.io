@@ -23,7 +23,7 @@ Goig và cộng sự lọc read nhiễm tạp từ hơn 4.000 mẫu vi khuẩn t
 
 Với *M. tuberculosis*, điều này quan trọng ở ba chỗ:
 
-- **Gọi kháng thuốc.** Một SNP giả trong gene kháng thuốc tạo ra báo cáo kháng thuốc sai. Một SNP thật bị pha loãng tạo ra báo cáo nhạy cảm sai.
+- **Gọi kháng thuốc.** Một SNP giả trong gen kháng thuốc tạo ra báo cáo kháng thuốc sai. Một SNP thật bị pha loãng tạo ra báo cáo nhạy cảm sai.
 - **Phân tích lây truyền.** Hàng trăm SNP giả đẩy một cặp thật sự có liên hệ vượt qua mọi ngưỡng hợp lý, và ổ dịch biến mất.
 - **Gọi lineage.** Lineage được gán từ các SNP đặc trưng, và SNP giả có thể đặt chủng lên nhánh sai.
 
@@ -45,7 +45,7 @@ Nguồn cuối cùng đáng được nhấn mạnh. Index hopping tạo ra read 
 Chuyện này thường gặp trên lâm sàng. Một người bệnh giãn phế quản có thể bị NTM cư trú đồng thời mắc lao. Chủng nuôi cấy có thể chứa cả hai. Trình tự khi đó cũng chứa cả hai.
 
 ```match
-{"prompt": "Ghép quan sát với nguyên nhân khả dĩ nhất", "pairs": [["Tỷ lệ gióng 55%, phần lớn read không gióng được là Streptococcus và Prevotella", "Vi hệ khoang miệng trong mẫu đờm trực tiếp"], ["Cùng một sinh vật ở mức thấp trong mọi mẫu của lần chạy, kể cả mẫu trắng", "Nhiễm tạp từ hóa chất"], ["Một biến thể chiếm 3% trùng với mẫu ở giếng bên cạnh", "Index hopping"], ["Gióng loang lổ với các điểm lệch cụm lại ở gene bảo tồn", "Mycobacteria không lao"]]}
+{"prompt": "Ghép quan sát với nguyên nhân khả dĩ nhất", "pairs": [["Tỷ lệ gióng 55%, phần lớn read không gióng được là Streptococcus và Prevotella", "Vi hệ khoang miệng trong mẫu đờm trực tiếp"], ["Cùng một sinh vật ở mức thấp trong mọi mẫu của lần chạy, kể cả mẫu trắng", "Nhiễm tạp từ hóa chất"], ["Một biến thể chiếm 3% trùng với mẫu ở giếng bên cạnh", "Index hopping"], ["Gióng loang lổ với các điểm lệch cụm lại ở gen bảo tồn", "Mycobacteria không lao"]]}
 ```
 
 ### Một pipeline biết đề phòng nhiễm tạp làm gì

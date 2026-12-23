@@ -15,7 +15,7 @@ Trước khi có giải trình tự toàn bộ hệ gen, toàn bộ dịch tễ 
 
 ## Khái niệm
 
-**IS6110** là một trình tự chèn (insertion sequence): một đoạn di động ngắn, khoảng 1.355 cặp base, mang gene transposase cho phép trình tự này tự cắt ra và chèn vào một vị trí khác trên nhiễm sắc thể. Trình tự này chỉ có ở phức hợp MTBC, nên đã trở thành đích của kỹ thuật lấy vân tay ADN đầu tiên được sử dụng rộng rãi.
+**IS6110** là một trình tự chèn (insertion sequence): một đoạn di động ngắn, khoảng 1.355 cặp base, mang gen transposase cho phép trình tự này tự cắt ra và chèn vào một vị trí khác trên nhiễm sắc thể. Trình tự này chỉ có ở phức hợp MTBC, nên đã trở thành đích của kỹ thuật lấy vân tay ADN đầu tiên được sử dụng rộng rãi.
 
 Phần lớn chủng *M. tuberculosis* mang **8 đến 15 bản sao**, nhưng khoảng dao động từ không bản nào đến hơn 25. Hai chủng có bản sao nằm ở các vị trí khác nhau là hai chủng khác nhau. Hai chủng có cùng mẫu hình thì nhiều khả năng có liên quan với nhau.
 
@@ -36,7 +36,7 @@ Việc chuẩn hóa IS6110 RFLP năm 1993 là bước ngoặt: lần đầu tiê
 
 ### Không chỉ là dấu ấn thụ động
 
-Dễ coi IS6110 như một cây thước trơ. Một bài tổng quan về vai trò của nó lập luận ngược lại: bằng cách chen vào trong hoặc gần các gene, nó tạo ra biến đổi kiểu gen dẫn tới biến đổi kiểu hình, và bản thân việc mang số bản sao vừa phải có thể là một lợi thế. Người ta đã tìm thấy các đoạn chèn ở vùng điều hòa, làm thay đổi mức biểu hiện của gene lân cận.
+Dễ coi IS6110 như một cây thước trơ. Một bài tổng quan về vai trò của nó lập luận ngược lại: bằng cách chen vào trong hoặc gần các gen, nó tạo ra biến đổi kiểu gen dẫn tới biến đổi kiểu hình, và bản thân việc mang số bản sao vừa phải có thể là một lợi thế. Người ta đã tìm thấy các đoạn chèn ở vùng điều hòa, làm thay đổi mức biểu hiện của gen lân cận.
 
 Như vậy IS6110 vừa là tác nhân gây đột biến, vừa là thước đo được dùng để theo dõi chính các đột biến đó.
 
@@ -55,7 +55,7 @@ Bài tổng quan cũng cho thấy quy mô dữ liệu tham chiếu hiện có: h
 ## Trong thực tế
 
 - **Các nghiên cứu về cụm lây truyền trước đây.** Các cụm được báo cáo trong thập niên 1990 đều dựa trên kỹ thuật RFLP. Chủng mang ít bản sao dễ tạo cụm giả, nên mức độ lây truyền tại những bối cảnh đó có thể đã bị ước tính cao hơn thực tế.
-- **Xpert và các test PCR khác** khuếch đại IS6110 hoặc một đích đặc hiệu MTBC khác. Chủng không có bản sao IS6110 nào sẽ bị bỏ sót nếu xét nghiệm chỉ dựa vào IS6110, đó là một lý do các xét nghiệm hiện đại dùng thêm đích khác.
+- **Xpert và các xét nghiệm PCR khác** khuếch đại IS6110 hoặc một đích đặc hiệu MTBC khác. Chủng không có bản sao IS6110 nào sẽ bị bỏ sót nếu xét nghiệm chỉ dựa vào IS6110, đó là một lý do các xét nghiệm hiện đại dùng thêm đích khác.
 - **Khi đọc các bài báo cũ.** Cần xác định nghiên cứu đã dùng phương pháp nào và các chủng mang bao nhiêu bản sao, trước khi chấp nhận một kết luận về lây truyền.
 
 ## Ý chính
@@ -63,7 +63,7 @@ Bài tổng quan cũng cho thấy quy mô dữ liệu tham chiếu hiện có: h
 - IS6110 là đoạn di động đặc hiệu MTBC, thường 8 đến 15 bản sao mỗi chủng.
 - Nó là nền của RFLP fingerprinting, chuẩn hóa năm 1993, và gián tiếp của spoligotyping.
 - MIRU-VNTR, chuẩn hóa ở 24 locus năm 2006, thay thế nó trước khi giải trình tự lên ngôi.
-- IS6110 không trơ: các đoạn chèn của nó làm thay đổi biểu hiện gene và có thể góp phần vào thích nghi.
+- IS6110 không trơ: các đoạn chèn của nó làm thay đổi biểu hiện gen và có thể góp phần vào thích nghi.
 
 ## Tự kiểm tra
 
@@ -78,7 +78,7 @@ Bài tổng quan cũng cho thấy quy mô dữ liệu tham chiếu hiện có: h
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
-| IS6110 | Một gene | Một insertion sequence di động khoảng 1.355 bp, chỉ có ở MTBC |
+| IS6110 | Một gen | Một insertion sequence di động khoảng 1.355 bp, chỉ có ở MTBC |
 | RFLP | Lấy vân tay | Restriction fragment length polymorphism, đọc dưới dạng mẫu băng |
 | Spoligotype | Tên chủng | Mẫu hình có và không có các spacer ở locus DR |
 

@@ -74,6 +74,12 @@ Cách hiểu đó làm đảo ngược ý nghĩa của "chưa rõ". Biến thể
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao việc báo nồng độ ức chế tối thiểu (minimum inhibitory concentration), thay vì chỉ kết luận kháng hay nhạy, lại có giá trị lớn như vậy?", "options": ["Vì nhanh hơn", "Vì cho phép gắn một biến thể với mức dịch chuyển nhỏ của nồng độ, không chỉ với việc vượt ngưỡng", "Vì không cần giải trình tự nữa", "Vì WHO bắt buộc"], "answer": 1, "explain": "Điều này quan trọng nhất ở những thuốc có nồng độ tới hạn (critical concentration) nằm sát phân bố của chủng hoang dại."},
+ {"q": "Việc loại bỏ các đột biến kháng thuốc dị thể có tần suất dưới 75% dẫn đến hệ quả gì?", "options": ["Dữ liệu sạch hơn mà không mất gì", "Loại đi các biến thể phổ biến ở mmpR5, mà đó đúng là những biến thể có thể giải thích kháng bedaquiline mới nổi", "Độ nhạy cao hơn", "Không ảnh hưởng gì đến kết quả"], "answer": 1, "explain": "Quần thể hỗn hợp là chuyện thường gặp trong mẫu lâm sàng, không phải hiện tượng hiếm."},
+ {"q": "Các công cụ dự đoán mã nguồn mở hiện nay được mô tả là xét nghiệm loại trừ hữu ích trên lâm sàng. Điều đó hàm ý gì?", "options": ["Cả kết quả dương và âm đều dùng để quyết định như nhau", "Kết quả dự đoán còn nhạy cảm thì đáng tin; kết quả dự đoán kháng ở nơi tỷ lệ kháng thấp thì cần khẳng định", "Chúng thay thế hoàn toàn kháng sinh đồ kiểu hình", "Không nên dùng trên lâm sàng"], "answer": 1, "explain": "Hiệu năng với thuốc hàng hai vẫn bị giới hạn vì thiếu dữ liệu."},
+ {"q": "Kháng delamanid chỉ gặp ở 0,56% số chủng trong CRyPTIC. Vì sao đó là vấn đề với việc dự đoán?", "options": ["Nghĩa là delamanid vô dụng", "Khi kháng thuốc hiếm, ngay cả 15.000 chủng cũng cho quá ít chủng kháng để học ra một quy tắc đáng tin", "Nghĩa là xét nghiệm thất bại", "Nghĩa là không thể có kháng thuốc"], "answer": 1, "explain": "Đó là lý do các danh mục đánh dấu rất nhiều biến thể của thuốc mới là chưa rõ, và vì sao xét nghiệm kiểu hình vẫn là câu trả lời trung thực."}
+]
 ```
 
 ## Thuật ngữ chính

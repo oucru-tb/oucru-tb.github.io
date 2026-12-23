@@ -169,16 +169,6 @@
     "10-08",
     "10-09"
    ]
-  },
-  {
-   "title": {
-    "en": "Capstone",
-    "vi": "Dự án tổng hợp"
-   },
-   "lessons": [
-    "15-01",
-    "15-02"
-   ]
   }
  ],
  "order": 2,
@@ -256,8 +246,6 @@
   "phases/07-advanced-genomics/09-public-tb-data-resources",
   "phases/07-advanced-genomics/10-judging-a-new-tool-or-paper",
   "phases/11-laboratory-diagnosis/10-phenotypic-dst",
-  "phases/11-laboratory-diagnosis/11-targeted-ngs-in-the-routine-lab",
-  "phases/13-capstones/01-outbreak-investigation",
-  "phases/13-capstones/02-genotype-vs-phenotype"
+  "phases/11-laboratory-diagnosis/11-targeted-ngs-in-the-routine-lab"
  ]
 }

@@ -68,6 +68,12 @@ L452P is a disputed mutation, and in the series above it was the commonest findi
 ## Check yourself
 
 ```quiz
+[
+ {"q": "In the 265-isolate series, what did sequencing show about the discordant isolates?", "options": ["None carried resistance mutations", "All 10 sequenced carried rpoB mutations associated with rifampicin resistance", "Half carried mutations", "Only those resistant on MGIT carried mutations"], "answer": 1, "explain": "Leu452Pro in 5 of 10. The discordance marked real resistance with an MIC near the breakpoint."},
+ {"q": "Genotype shows a resistance mutation at 12% allele fraction; phenotype is susceptible. What is the most likely explanation?", "options": ["Sequencing error", "Heteroresistance: a minority resistant population that phenotypic testing cannot see", "The mutation is silent", "The culture was contaminated"], "answer": 1, "explain": "Phenotypic testing reports the dominant population. The minority is what expands under treatment."},
+ {"q": "Two culture methods disagree and the discrepancy persists on retesting. What does that suggest?", "options": ["Random error", "A real property of the strain, usually an MIC near the critical concentration", "A labelling mistake", "Contamination"], "answer": 1, "explain": "In that series the discrepancy persisted in 59% of retested isolates, which rules out random error for most of them."},
+ {"q": "For rifampicin, which error is usually more serious?", "options": ["Treating a susceptible strain as resistant", "Treating a resistant strain as susceptible", "They are equal", "Neither matters if the patient improves"], "answer": 1, "explain": "It risks treatment failure, acquired resistance and ongoing transmission. The opposite error costs unnecessary second-line toxicity."}
+]
 ```
 
 ## Key terms

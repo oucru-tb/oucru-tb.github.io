@@ -1,6 +1,6 @@
 # Nhuộm soi: điều nó vẫn cho bạn biết
 
-> Nhuộm soi không chẩn đoán lao. Nó đo xem có bao nhiêu vi khuẩn.
+> Nhuộm soi không chẩn đoán lao. Nhuộm soi cho biết có bao nhiêu vi khuẩn.
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Nhuộm soi là xét nghiệm lao lâu đời nhất còn dùng hằng ngày, và cũng dễ bị coi nhẹ nhất. Nó bỏ sót khoảng một nửa số người mắc lao phổi. Vậy mà mỗi năm nó vẫn được làm hàng triệu lần, và có lý do chính đáng: rẻ, không cần máy móc ngốn điện, và nó trả lời một câu hỏi mà không xét nghiệm phân tử nào trả lời trực tiếp, đó là *người này đang lây đến mức nào*.
+Nhuộm soi là xét nghiệm lao lâu đời nhất còn dùng hằng ngày, và cũng dễ bị coi nhẹ nhất. Nhuộm soi bỏ sót khoảng một nửa số người mắc lao phổi. Vậy mà mỗi năm nó vẫn được làm hàng triệu lần, và có lý do chính đáng: rẻ, không cần máy móc ngốn điện, và nó trả lời một câu hỏi mà không xét nghiệm phân tử nào trả lời trực tiếp, đó là *người này đang lây đến mức nào*.
 
 Cái bẫy là đọc kết quả nhuộm soi như một chẩn đoán, thay vì như một phép đo lượng vi khuẩn.
 
@@ -50,12 +50,12 @@ Mức độ có ý nghĩa lâm sàng. Người bệnh 3+ lây nhiều hơn, thư
 
 ### Những điều nhuộm soi không làm được
 
-1. **Không phân biệt được loài.** NTM cũng kháng acid. Ở nơi tỷ lệ lao thấp mà NTM nhiều, kết quả smear dương tính có giá trị tiên đoán cho lao thấp hơn.
-2. **Không phân biệt được sống hay chết.** Người bệnh đang điều trị hiệu quả vẫn còn smear dương tính nhiều tuần trong khi nuôi cấy đã âm.
+1. **Không phân biệt được loài.** NTM cũng kháng acid. Ở nơi tỷ lệ lao thấp mà NTM nhiều, kết quả nhuộm soi dương tính có giá trị tiên đoán cho lao thấp hơn.
+2. **Không phân biệt được sống hay chết.** Người bệnh đang điều trị hiệu quả vẫn còn nhuộm soi dương tính nhiều tuần trong khi nuôi cấy đã âm.
 3. **Không nói gì về kháng thuốc.**
 4. **Kém nhạy ở trẻ em, người nhiễm HIV và bệnh lao ngoài phổi**, đúng ba nhóm cần chẩn đoán gấp nhất.
 
-Vì vậy WHO khuyến cáo dùng một test phân tử nhanh làm xét nghiệm **đầu tiên** cho mọi người nghi lao, và vì vậy nhuộm soi đã chuyển từ vai trò chẩn đoán sang vai trò đánh giá khả năng lây và theo dõi điều trị.
+Vì vậy WHO khuyến cáo dùng một xét nghiệm phân tử nhanh làm xét nghiệm **đầu tiên** cho mọi người nghi lao, và vì vậy nhuộm soi đã chuyển từ vai trò chẩn đoán sang vai trò đánh giá khả năng lây và theo dõi điều trị.
 
 ## Trong thực tế
 
@@ -64,22 +64,22 @@ Vì vậy WHO khuyến cáo dùng một test phân tử nhanh làm xét nghiệm
 ```
 
 ```match
-{"prompt": "Ghép mỗi câu hỏi lâm sàng với xét nghiệm trả lời tốt nhất.", "pairs": [["Người này có mắc lao không?", "Test phân tử nhanh như Xpert Ultra"], ["Hôm nay người này lây đến mức nào?", "Mức độ smear"], ["Điều trị có hiệu quả ở tháng thứ 2 không?", "Chuyển âm smear và nuôi cấy"], ["Chủng này có kháng rifampicin không?", "Xpert, line probe assay hoặc giải trình tự"], ["Đây là M. tuberculosis hay NTM?", "Nuôi cấy kèm định danh, hoặc test phân tử"]]}
+{"prompt": "Ghép mỗi câu hỏi lâm sàng với xét nghiệm trả lời tốt nhất.", "pairs": [["Người này có mắc lao không?", "Test phân tử nhanh như Xpert Ultra"], ["Hôm nay người này lây đến mức nào?", "Mức độ nhuộm soi"], ["Điều trị có hiệu quả ở tháng thứ 2 không?", "Chuyển âm nhuộm soi và nuôi cấy"], ["Chủng này có kháng rifampicin không?", "Xpert, line probe assay hoặc giải trình tự"], ["Đây là M. tuberculosis hay NTM?", "Nuôi cấy kèm định danh, hoặc xét nghiệm phân tử"]]}
 ```
 
 ```case
-{"title": "Vẫn còn smear dương tính", "start": "s1", "steps": {
- "s1": {"text": "Người đàn ông mắc lao phổi smear 3+ đã điều trị chuẩn 8 tuần. Ông thấy khỏe hơn nhiều và tăng 4 kg. Smear tháng 2 là 1+. Khoa hỏi liệu điều trị có thất bại không.", "choices": [
-  {"label": "Giải thích rằng smear cũng phát hiện vi khuẩn đã chết, và gửi nuôi cấy", "next": "s2"},
+{"title": "Vẫn còn nhuộm soi dương tính", "start": "s1", "steps": {
+ "s1": {"text": "Người đàn ông mắc lao phổi nhuộm soi 3+ đã điều trị chuẩn 8 tuần. Ông thấy khỏe hơn nhiều và tăng 4 kg. Smear tháng 2 là 1+. Khoa hỏi liệu điều trị có thất bại không.", "choices": [
+  {"label": "Giải thích rằng nhuộm soi cũng phát hiện vi khuẩn đã chết, và gửi nuôi cấy", "next": "s2"},
   {"label": "Đổi phác đồ vì thất bại điều trị", "feedback": "Smear giảm dần kèm cải thiện lâm sàng ở tháng 2 là thường gặp và không phải là thất bại. Vi khuẩn chết vẫn bắt màu như vi khuẩn sống.", "correct": false}]},
  "s2": {"text": "Nuôi cấy tháng 2 âm tính. Điều đó cho bạn biết gì?", "choices": [
-  {"label": "Không còn phát hiện vi khuẩn sống; smear đang thấy vi khuẩn không còn sống", "next": "s3"},
-  {"label": "Chắc ống nuôi cấy bị nhiễm tạp", "feedback": "Nuôi cấy âm trong khi smear dương ở tháng 2 đúng là hình ảnh mong đợi ở người bệnh đáp ứng tốt.", "correct": false}]},
+  {"label": "Không còn phát hiện vi khuẩn sống; nhuộm soi đang thấy vi khuẩn không còn sống", "next": "s3"},
+  {"label": "Chắc ống nuôi cấy bị nhiễm tạp", "feedback": "Nuôi cấy âm trong khi nhuộm soi dương ở tháng 2 đúng là hình ảnh mong đợi ở người bệnh đáp ứng tốt.", "correct": false}]},
  "s3": {"text": "Kháng sinh đồ từ chủng ban đầu cho thấy chủng nhạy cảm hoàn toàn.", "end": "Smear đo lượng vi khuẩn, không đo khả năng sống. Nuôi cấy mới trả lời câu hỏi về sự sống."}}}
 ```
 
 ```vn
-{"en": "**The national guideline has demoted smear from first test to monitoring tool.** Decision 162/QĐ-BYT states plainly that laboratories should prioritise rapid molecular testing **in place of** direct nhuộm soi AFB as the initial test, following WHO and the National TB Programme. Smear keeps two jobs: diagnosis where molecular testing is not available, and monitoring during treatment.\n\nThat second job is not optional. The guideline requires that when the diagnosis was made by a molecular test, **nhuộm soi AFB must still be added before and during treatment** so that response can be followed and the outcome classified.\n\nSampling rules are specified: for outpatients, two specimens taken **at least two hours apart**; for inpatients, two early-morning specimens on **two consecutive days**. Both Ziehl-Neelsen and LED fluorescence microscopy are recognised.", "vi": "**Hướng dẫn quốc gia đã chuyển nhuộm soi từ xét nghiệm đầu tay thành công cụ theo dõi.** Quyết định 162/QĐ-BYT nêu rõ ưu tiên dùng xét nghiệm sinh học phân tử phát hiện lao nhanh **thay thế** nhuộm soi trực tiếp AFB làm xét nghiệm ban đầu, theo định hướng của WHO và Chương trình Chống lao quốc gia. Nhuộm soi giữ hai vai trò: chẩn đoán ở nơi chưa có xét nghiệm sinh học phân tử, và theo dõi trong quá trình điều trị.\n\nVai trò thứ hai không phải tùy chọn. Hướng dẫn yêu cầu khi chẩn đoán ban đầu bằng xét nghiệm sinh học phân tử thì **vẫn cần bổ sung nhuộm soi trực tiếp tìm AFB trước và trong quá trình điều trị**, để theo dõi đáp ứng và đánh giá kết quả điều trị.\n\nQuy định lấy mẫu cũng cụ thể: người bệnh ngoại trú lấy 2 mẫu cách nhau **ít nhất 02 giờ**; người bệnh nội trú lấy 2 mẫu đờm sáng sớm vào **02 ngày liên tiếp**. Cả nhuộm Ziehl-Neelsen và nhuộm huỳnh quang trên kính hiển vi đèn LED đều được công nhận."}
+{"en": "**The national guideline has demoted smear from first test to monitoring tool.** Decision 162/QĐ-BYT states plainly that laboratories should prioritise rapid molecular testing **in place of** direct AFB smear as the initial test, following WHO and the National TB Programme. Smear keeps two jobs: diagnosis where molecular testing is not available, and monitoring during treatment.\n\nThat second job is not optional. The guideline requires that when the diagnosis was made by a molecular test, **AFB smear must still be added before and during treatment** so that response can be followed and the outcome classified.\n\nSampling rules are specified: for outpatients, two specimens taken **at least two hours apart**; for inpatients, two early-morning specimens on **two consecutive days**. Both Ziehl-Neelsen and LED fluorescence microscopy are recognised.", "vi": "**Hướng dẫn quốc gia đã chuyển nhuộm soi từ xét nghiệm đầu tay thành công cụ theo dõi.** Quyết định 162/QĐ-BYT nêu rõ ưu tiên dùng xét nghiệm sinh học phân tử phát hiện lao nhanh **thay thế** nhuộm soi trực tiếp AFB làm xét nghiệm ban đầu, theo định hướng của WHO và Chương trình Chống lao quốc gia. Nhuộm soi giữ hai vai trò: chẩn đoán ở nơi chưa có xét nghiệm sinh học phân tử, và theo dõi trong quá trình điều trị.\n\nVai trò thứ hai không phải tùy chọn. Hướng dẫn yêu cầu khi chẩn đoán ban đầu bằng xét nghiệm sinh học phân tử thì **vẫn cần bổ sung nhuộm soi trực tiếp tìm AFB trước và trong quá trình điều trị**, để theo dõi đáp ứng và đánh giá kết quả điều trị.\n\nQuy định lấy mẫu cũng cụ thể: người bệnh ngoại trú lấy 2 mẫu cách nhau **ít nhất 02 giờ**; người bệnh nội trú lấy 2 mẫu đờm sáng sớm vào **02 ngày liên tiếp**. Cả nhuộm Ziehl-Neelsen và nhuộm huỳnh quang trên kính hiển vi đèn LED đều được công nhận."}
 ```
 
 ## Ý chính
@@ -88,14 +88,14 @@ Vì vậy WHO khuyến cáo dùng một test phân tử nhanh làm xét nghiệm
 - Huỳnh quang LED nhạy hơn Ziehl-Neelsen khoảng 10% và đọc nhanh hơn nhiều; WHO khuyến cáo thay soi kính thường bằng phương pháp này.
 - Mức độ là thước đo lượng vi khuẩn và khả năng lây, và phải có trong phiếu kết quả.
 - Smear không cho biết loài, khả năng sống hay kháng thuốc, và yếu nhất ở trẻ em, người nhiễm HIV và lao ngoài phổi.
-- Ngày nay smear dùng để đánh giá khả năng lây và theo dõi; xét nghiệm chẩn đoán đầu tiên nên là test phân tử.
+- Ngày nay smear dùng để đánh giá khả năng lây và theo dõi; xét nghiệm chẩn đoán đầu tiên nên là xét nghiệm phân tử.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao người bệnh đang điều trị hiệu quả vẫn có thể smear dương trong khi nuôi cấy đã âm?", "a": "Thuốc nhuộm gắn vào vỏ tế bào của cả vi khuẩn chết lẫn sống. Phải mất nhiều tuần để đường hô hấp thải hết vi khuẩn đã chết."},
- {"q": "Ở nơi ít lao nhưng nhiều NTM, giá trị tiên đoán của smear dương thay đổi thế nào?", "a": "Giảm xuống, vì trực khuẩn kháng acid trên tiêu bản rất có thể là NTM. Khi đó định danh loài trở nên bắt buộc."},
+ {"q": "Vì sao người bệnh đang điều trị hiệu quả vẫn có thể nhuộm soi dương trong khi nuôi cấy đã âm?", "a": "Thuốc nhuộm gắn vào vỏ tế bào của cả vi khuẩn chết lẫn sống. Phải mất nhiều tuần để đường hô hấp thải hết vi khuẩn đã chết."},
+ {"q": "Ở nơi ít lao nhưng nhiều NTM, giá trị tiên đoán của nhuộm soi dương thay đổi thế nào?", "a": "Giảm xuống, vì trực khuẩn kháng acid trên tiêu bản rất có thể là NTM. Khi đó định danh loài trở nên bắt buộc."},
  {"q": "Lập luận thực tế để chọn huỳnh quang LED thay Ziehl-Neelsen ở phòng xét nghiệm bận rộn là gì?", "a": "Độ nhạy cao hơn một chút cộng với sàng lọc nhanh hơn nhiều ở độ phóng đại thấp, giúp giảm mỏi mắt người đọc và rút ngắn thời gian trả kết quả."}
 ]
 ```
@@ -107,7 +107,7 @@ Vì vậy WHO khuyến cáo dùng một test phân tử nhanh làm xét nghiệm
 | Acid-fast | Chỉ riêng M. tuberculosis mới có | Một đặc tính bắt màu của vỏ mycolic acid, có chung với NTM và vài chi khác |
 | Rải rác | Âm tính | Là dương tính thật với rất ít vi khuẩn; phải ghi rõ số đếm |
 | 3+ | Bệnh nặng | Lượng vi khuẩn cao, thường nhưng không phải luôn tương ứng với mức lan rộng của tổn thương |
-| Chuyển âm smear | Đã khỏi | Một mốc theo dõi, tự nó không phải tiêu chí kết thúc |
+| Chuyển âm nhuộm soi | Đã khỏi | Một mốc theo dõi, tự nó không phải tiêu chí kết thúc |
 
 ## Đọc thêm
 

@@ -21,7 +21,7 @@ Không ai giải thích điều này trong báo cáo. Bác sĩ chỉ thấy hồ
 
 | Vùng | Vì sao có vấn đề |
 | --- | --- |
-| **Họ gene PE và PPE** | khoảng 168 gene, chiếm khoảng 10% năng lực mã hóa, rất lặp và giàu GC; read gióng vào mập mờ |
+| **Họ gen PE và PPE** | khoảng 168 gen, chiếm khoảng 10% năng lực mã hóa, rất lặp và giàu GC; read gióng vào mập mờ |
 | **IS*6110* và các trình tự chèn khác** | Có nhiều bản sao gần như giống hệt; một read từ bản này gióng tốt ngang nhau vào mọi bản |
 | **Vùng lặp và vùng nhân đôi** | Cùng vấn đề, khác nguyên nhân |
 | **Yếu tố có nguồn gốc phage và yếu tố di động** | Có hoặc không tùy chủng |
@@ -42,9 +42,9 @@ Tức là mất khoảng 15 điểm phần trăm độ nhạy để đổi lấy
 
 ### Phát hiện quan trọng: phần lớn vị trí bị che thật ra vẫn tốt
 
-Cũng nghiên cứu đó cho thấy **68% số vị trí thường bị loại khỏi phân tích *M. tuberculosis* thật ra được short read Illumina gọi chính xác**, kể cả 52 trong 168 gene PE/PPE (34,5%).
+Cũng nghiên cứu đó cho thấy **68% số vị trí thường bị loại khỏi phân tích *M. tuberculosis* thật ra được short read Illumina gọi chính xác**, kể cả 52 trong 168 gen PE/PPE (34,5%).
 
-Vậy nên các mặt nạ tiêu chuẩn thô hơn mức cần thiết rất nhiều. Chúng được vẽ một cách thận trọng, theo từng họ gene, chứ không phải theo từng vị trí dựa trên một bộ dữ liệu chuẩn. Marin và cộng sự đã công bố một danh sách tinh chỉnh các vùng thật sự kém tin cậy, trùng khớp với vùng biến thể cấu trúc, tính duy nhất thấp và độ phủ thấp.
+Vậy nên các mặt nạ tiêu chuẩn thô hơn mức cần thiết rất nhiều. Chúng được vẽ một cách thận trọng, theo từng họ gen, chứ không phải theo từng vị trí dựa trên một bộ dữ liệu chuẩn. Marin và cộng sự đã công bố một danh sách tinh chỉnh các vùng thật sự kém tin cậy, trùng khớp với vùng biến thể cấu trúc, tính duy nhất thấp và độ phủ thấp.
 
 ```match
 {"prompt": "Ghép mục tiêu với chính sách che vùng hợp lý", "pairs": [["Phân tích cụm lây truyền, nơi một SNP giả làm đứt một mối liên hệ", "Che thận trọng; độ chính xác quan trọng nhất"], ["Tìm một cơ chế kháng thuốc mới", "Che tối thiểu; không thể tìm thấy thứ mình đã vứt đi"], ["Báo cáo kháng thuốc thường quy dùng danh mục cố định", "Che theo đúng định nghĩa của danh mục đó"], ["Nghiên cứu đa dạng kháng nguyên PE/PPE", "Không che; dùng long read"]]}
@@ -61,7 +61,7 @@ Nếu bạn so chủng của mình với một bộ dữ liệu công khai, bạ
 - **Hãy tìm xem pipeline của bạn che những gì.** Đó là một file; hãy đọc nó. Nếu không tìm được, bạn không diễn giải được chính kết quả của mình.
 - **Không bao giờ so khoảng cách SNP giữa các pipeline mà không kiểm tra mặt nạ có khớp không.** Đây là lỗi vô hình phổ biến nhất trong phân tích lây truyền.
 - **Chọn mặt nạ hợp với câu hỏi.** Mặt nạ thận trọng cho lây truyền, mặt nạ tối thiểu cho khám phá.
-- **Đừng coi một mặt nạ vẽ theo họ gene là chung cuộc.** Hai phần ba số vị trí thường bị loại vẫn gọi được; nếu câu hỏi của bạn phụ thuộc vào chúng, hãy dùng mặt nạ theo từng vị trí.
+- **Đừng coi một mặt nạ vẽ theo họ gen là chung cuộc.** Hai phần ba số vị trí thường bị loại vẫn gọi được; nếu câu hỏi của bạn phụ thuộc vào chúng, hãy dùng mặt nạ theo từng vị trí.
 - **Dùng long read khi câu hỏi nằm trong vùng bị che.** Long read sinh ra để làm việc đó.
 
 ```reveal
@@ -72,14 +72,14 @@ Nếu bạn so chủng của mình với một bộ dữ liệu công khai, bạ
 
 - Các pipeline thường loại bỏ 3 đến 7% bộ gen, chủ yếu là họ PE/PPE, các bản sao IS*6110* và vùng lặp khác, vì read ở đó không đặt được vào một vị trí duy nhất.
 - Che vùng mua độ chính xác với cái giá lớn về độ nhạy: 70,2% so với 85,8% độ nhạy trong dữ liệu chuẩn, đổi lấy 99,6% so với 99,1% độ chính xác.
-- Khoảng 68% số vị trí thường bị loại, kể cả 52 trong 168 gene PE/PPE, thật ra được short read gọi chính xác.
+- Khoảng 68% số vị trí thường bị loại, kể cả 52 trong 168 gen PE/PPE, thật ra được short read gọi chính xác.
 - Khoảng cách SNP chỉ so sánh được giữa các phân tích dùng cùng mặt nạ và cùng ngưỡng chất lượng gióng.
 - Hãy chọn mặt nạ theo câu hỏi: thận trọng cho lây truyền, tối thiểu cho khám phá, dùng long read khi câu trả lời nằm trong vùng bị che.
 
 ## Thuật ngữ chính
 
 - **Che vùng (masking)** — loại các tọa độ bộ gen đã định ra khỏi phân tích trước khi gọi biến thể.
-- **PE/PPE** — hai họ gene lớn, lặp nhiều, giàu GC, liên quan bề mặt, chỉ có ở mycobacteria.
+- **PE/PPE** — hai họ gen lớn, lặp nhiều, giàu GC, liên quan bề mặt, chỉ có ở mycobacteria.
 - **Tính duy nhất của trình tự (Sequence uniqueness)** — một đoạn trình tự ngắn chỉ xuất hiện một lần trong bộ gen hay không.
 - **Bộ dữ liệu chuẩn (Truth set)** — tập biến thể đã biết là đúng, dùng để đo độ chính xác của một phương pháp.
 

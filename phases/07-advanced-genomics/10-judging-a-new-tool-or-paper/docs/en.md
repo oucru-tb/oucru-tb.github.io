@@ -87,6 +87,12 @@ Run the checklist. Which use case: it is a resistance prediction, so the relevan
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What is the commonest overstatement in this field?", "options": ["Reporting confidence intervals", "Presenting a triage performance figure as a diagnostic claim", "Using a comparator", "Pre-registering a protocol"], "answer": 1, "explain": "Triage requires 90% sensitivity and 70% specificity; a non-sputum diagnostic requires 80% and 98%."},
+ {"q": "A paper reports accuracy with no named comparator. What does that tell you?", "options": ["The tool is excellent", "The absence is itself the finding; a tool that outperforms nothing has demonstrated nothing", "The comparator was implied", "Accuracy alone is sufficient"], "answer": 1, "explain": "The useful comparator is the test already in use: Xpert, phenotypic testing, a human reader, TBProfiler or Mykrobe."},
+ {"q": "Why does a pooled estimate with I² above 90% need care?", "options": ["The sample size is too small", "The studies disagree substantially, so a point estimate quoted alone is a misleading summary", "The analysis is invalid", "It means the tool is poor"], "answer": 1, "explain": "Confidence intervals, heterogeneity statistics and prediction intervals all belong in the summary."},
+ {"q": "What is the last question on the checklist?", "options": ["How much does it cost?", "What decision would change if the claim is true?", "Who published it?", "How large was the sample?"], "answer": 1, "explain": "A tool that is more accurate but changes no decision, or reports after the decision, has no clinical value."}
+]
 ```
 
 ## Key terms

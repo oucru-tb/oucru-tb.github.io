@@ -79,6 +79,12 @@ The policy is biologically motivated but not directly evidence-based for the per
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Where does personal protective equipment sit in the hierarchy of controls, and why?", "options": ["First, because it is most reliable", "Last, after administrative and environmental measures, because it protects only the wearer and only when worn and fitted", "It is not part of the hierarchy", "Alongside ventilation"], "answer": 1, "explain": "Ventilation acts on everyone in the room at once."},
+ {"q": "What did the one randomised comparison of isolation find?", "options": ["Isolation halved transmission", "Treatment in a sanatorium versus at home did not affect tuberculosis incidence among contacts", "Isolation increased mortality", "Home treatment doubled incidence in contacts"], "answer": 1, "explain": "It is the only direct comparison in a systematic review of 17 studies."},
+ {"q": "Why are the modelling studies supporting isolation not conclusive?", "options": ["They used no data", "They relied on various assumptions, and isolation was implemented alongside other interventions", "They only studied children", "They were never published"], "answer": 1, "explain": "The separate contribution of isolation cannot be read off a co-implemented package."},
+ {"q": "What harms of isolation did the review document?", "options": ["None were found", "Effects on employment, education, food and housing security and mental health, compounded in marginalised groups", "Only financial costs", "Only increased mortality"], "answer": 1, "explain": "Guidance should weigh these against the reduction in community transmission."}
+]
 ```
 
 ## Key terms

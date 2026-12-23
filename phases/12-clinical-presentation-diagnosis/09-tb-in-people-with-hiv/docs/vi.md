@@ -34,7 +34,7 @@ HIV làm cạn kiệt tế bào T CD4, chính những tế bào mà u hạt (gra
 ### Những xét nghiệm đặc biệt hữu ích
 
 - **Xpert MTB/RIF Ultra** trên đờm và trên bệnh phẩm ngoài phổi, làm xét nghiệm ban đầu.
-- **LF-LAM nước tiểu.** Một test sắc ký miễn dịch trên nước tiểu tìm kháng nguyên vách tế bào mycobacteria. Nhìn chung nó kém nhạy nhưng độ nhạy tăng lên khi CD4 giảm, nên được khuyến cáo ở người nhiễm HIV đang bệnh nặng và ở người có CD4 thấp. Một thử nghiệm điều trị dựa trên kết quả LAM báo cáo giảm tử vong ở người lớn nhiễm HIV nhập viện.
+- **LF-LAM nước tiểu.** Một xét nghiệm sắc ký miễn dịch trên nước tiểu tìm kháng nguyên vách tế bào mycobacteria. Nhìn chung nó kém nhạy nhưng độ nhạy tăng lên khi CD4 giảm, nên được khuyến cáo ở người nhiễm HIV đang bệnh nặng và ở người có CD4 thấp. Một thử nghiệm điều trị dựa trên kết quả LAM báo cáo giảm tử vong ở người lớn nhiễm HIV nhập viện.
 - **Cấy máu tìm mycobacteria** ở người rất mệt với bệnh giai đoạn tiến triển.
 
 ### Thời điểm bắt đầu thuốc kháng virus
@@ -45,7 +45,7 @@ Ngoại lệ là **Lao màng não**, nơi thuốc kháng virus sớm chưa cho t
 
 ### IRIS: đợt nặng lên không phải là thất bại
 
-Hội chứng viêm phục hồi miễn dịch là tình trạng nặng lên trên lâm sàng do đáp ứng miễn dịch đang hồi phục gây ra, chứ không phải do nhiễm trùng không kiểm soát được. Nó có hai thể:
+Hội chứng viêm phục hồi miễn dịch là tình trạng nặng lên trên lâm sàng do đáp ứng miễn dịch đang hồi phục gây ra, chứ không phải do nhiễm trùng không kiểm soát được. IRIS có hai thể:
 
 - **IRIS nghịch thường**: người đã đang điều trị lao thì nặng lên sau khi bắt đầu thuốc kháng virus, với sốt, hạch to lên, thâm nhiễm xấu đi hoặc tràn dịch mới.
 - **IRIS bộc lộ**: lao vốn đã có mà chưa được nhận ra thì lộ ra sau khi bắt đầu thuốc kháng virus.

@@ -91,6 +91,12 @@ Without the cascade, the comparison is meaningless. If the first district diagno
 ## Check yourself
 
 ```quiz
+[
+ {"q": "In the Zambian all-forms cascade, where was the largest single loss?", "options": ["Between starting and completing treatment", "Before diagnosis: a third never reached a diagnostic centre", "After treatment completion", "At registration"], "answer": 1, "explain": "66% reached a diagnostic centre, so a third were lost before that step."},
+ {"q": "Why can a treatment success rate of 85% be misleading?", "options": ["It is always wrong", "It is calculated on people who started treatment, so it excludes everyone lost before that step", "It includes people never diagnosed", "It measures recurrence"], "answer": 1, "explain": "The cascade puts the undiagnosed and unregistered back into the denominator."},
+ {"q": "Why is the last cascade step largely unmeasured?", "options": ["It is not important", "There is no post-treatment follow-up, so recurrence-free survival is rarely captured", "It duplicates step 5", "Laboratories do not report it"], "answer": 1, "explain": "Follow-up after treatment ends is one of the named measurement gaps."},
+ {"q": "What does the Madagascar multidrug-resistant cascade show?", "options": ["Resistant and susceptible cascades are similar", "Losses compound: 36.0%, then 29.3%, then 22.8% completing treatment", "Everyone diagnosed completes treatment", "Diagnosis is the only problem"], "answer": 1, "explain": "Drug-resistant cascades are shorter at every step, so fewer than a quarter complete."}
+]
 ```
 
 ## Key terms

@@ -86,6 +86,12 @@ Free drugs do not cover transport to the clinic every month, the day's wages los
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What proportion of households with multidrug-resistant tuberculosis face catastrophic costs?", "options": ["About a quarter", "81.58% (95% confidence interval 74.13 to 89.04)", "About half, as for drug-susceptible disease", "Fewer than 10%"], "answer": 1, "explain": "Mean direct costs were US$1,936.25 and exceeded indirect costs."},
+ {"q": "Why is cost a cause of transmission and not only a consequence of disease?", "options": ["It is not; cost follows disease", "Costs deter people from seeking care, which perpetuates transmission and worsens outcomes", "Costs make drugs less effective", "Costs increase resistance directly"], "answer": 1, "explain": "A person who does not reach care remains infectious."},
+ {"q": "What does the Philippine figure of 1.3% illustrate?", "options": ["That the benefit did not exist", "That the benefit existed and households were eligible, so the gap was the link between clinic and benefit", "That households refused support", "That poverty was rare"], "answer": 1, "explain": "More than three-quarters of surveyed households were below the poverty line."},
+ {"q": "Why can free drugs and free diagnostics still leave a household with catastrophic costs?", "options": ["Drugs are not really free", "Transport, lost wages and food are not covered, and these are what drive the figure", "Catastrophic costs only count medicines", "Households overspend by choice"], "answer": 1, "explain": "The threshold counts direct non-medical and indirect costs as well as medical ones."}
+]
 ```
 
 ## Key terms

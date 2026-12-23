@@ -79,6 +79,12 @@ The loss to follow-up is the problem, not the margin. In a non-inferiority trial
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why does poor trial conduct favour the new arm in a non-inferiority trial?", "options": ["It does not; the effect is the same as in superiority trials", "Loss to follow-up and misclassification blur the difference between arms, which is the direction supporting non-inferiority", "It increases the margin", "It raises the cure rate"], "answer": 1, "explain": "In a superiority trial the same sloppiness is conservative; here it is not."},
+ {"q": "Why might including asymptomatic tuberculosis in the primary endpoint help vaccine trials?", "options": ["It is easier to diagnose", "It may occur more frequently than symptomatic disease, so trials could be smaller or shorter", "It removes the need for a control arm", "Regulators already accept it"], "answer": 1, "explain": "Research is still needed, and regulators must agree that preventing it is a benefit worth licensing for."},
+ {"q": "What is the cost of symptom-agnostic screening in a trial?", "options": ["Lower statistical power", "A higher case-verification burden, since more candidate cases must each be verified", "Loss of blinding", "Fewer participants"], "answer": 1, "explain": "The trial trades statistical power against laboratory and clinical workload."},
+ {"q": "What did the systematic review of 678 biomarkers conclude?", "options": ["Most are ready for use", "9 met the WHO threshold for baseline stratification, and none met it for on-treatment prediction of long-term outcome", "All failed", "Only culture works"], "answer": 1, "explain": "The failure of on-treatment markers was attributed mainly to biases in sampling strategies."}
+]
 ```
 
 ## Key terms

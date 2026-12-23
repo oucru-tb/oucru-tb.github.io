@@ -80,6 +80,12 @@ Eight low-incidence jurisdictions running routine real-time sequencing were surv
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Two laboratories report different resistance predictions for the same isolate. What is the most likely explanation?", "options": ["One laboratory contaminated the sample", "They used different pipeline versions, masking schemes or catalogue editions", "One sequenced at lower depth", "The strain changed between tests"], "answer": 1, "explain": "The same reads analysed with different versioned components give different calls. This is why all four components belong in the report."},
+ {"q": "A tool was validated in a setting with high rifampicin resistance. What should you expect when using it where resistance is rare?", "options": ["Identical performance", "Lower specificity than published, so more false resistance calls relative to true ones", "Higher sensitivity", "The tool will not run"], "answer": 1, "explain": "Resistance prevalence in the validation population was the dominant predictor of specificity, so published figures do not transfer unchanged between settings."},
+ {"q": "The WHO mutation catalogue is revised. What is the right response for isolates already sequenced?", "options": ["Re-sequence them", "Re-analyse the stored reads against the new edition", "Nothing, old results stand", "Discard the old results"], "answer": 1, "explain": "Stored reads can be re-run at negligible cost. This is one of the main practical reasons to keep raw sequencing data rather than only the final report."},
+ {"q": "In the Central and Eastern Europe review, what was the main gap identified?", "options": ["Lack of sequencing equipment", "Adoption of sequencing without formal integration into national surveillance", "Absence of trained laboratory staff", "Shortage of reference genomes"], "answer": 1, "explain": "Sequencing was used in 23 of 28 studies, yet no country had reached formally integrated genomic surveillance. The barrier was programmatic, not technical."}
+]
 ```
 
 ## Key terms

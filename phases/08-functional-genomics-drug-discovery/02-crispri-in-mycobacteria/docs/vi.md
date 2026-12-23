@@ -77,6 +77,12 @@ Cả hai gen đều thiết yếu, và gen A là đích tác dụng tốt hơn. 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao CRISPR can thiệp nghiên cứu được gen thiết yếu trong khi gây đột biến transposon thì không?", "options": ["Vì cắt chính xác hơn", "Vì giảm biểu hiện chỉ một phần và đảo ngược được, nên vi khuẩn sống sót và chức năng của gen nghiên cứu được", "Vì nhanh hơn", "Vì chỉ nhắm vào gen không thiết yếu"], "answer": 1, "explain": "Thể đột biến mất gen thiết yếu không sống sót để được đếm trong quần thể transposon."},
+ {"q": "Gen A cần giảm biểu hiện 50% là ngừng phát triển; gen B cần 95%. Gen nào là đích tác dụng tốt hơn?", "options": ["Gen B, vì thiết yếu hơn", "Gen A, vì một hợp chất chỉ cần ức chế một nửa hoạt tính là đã hiệu quả", "Không gen nào; cả hai tương đương", "Gen B, vì khó phá hơn"], "answer": 1, "explain": "Ức chế gần như hoàn toàn thường đồng nghĩa với nồng độ cao hơn, biên an toàn hẹp hơn và khả năng đạt liều hữu ích thấp hơn."},
+ {"q": "Vì sao CRISPR hoạt hóa tiến triển chậm hơn CRISPR can thiệp ở mycobacteria?", "options": ["Vì hoạt hóa không hữu ích", "Vì hoạt hóa đòi hỏi huy động hiệu quả RNA polymerase bằng các vùng ngoại lai mà hoạt tính phụ thuộc rất nhiều vào bối cảnh", "Vì không dùng được dCas9", "Vì RNA dẫn đường dài hơn"], "answer": 1, "explain": "Can thiệp chỉ cần cản trở polymerase, một yêu cầu đơn giản hơn so với việc huy động nó."},
+ {"q": "Vì sao số vị trí đích CRISPR dùng được lại ít hơn so với tần suất xuất hiện của PAM?", "options": ["Vì PAM hiếm trong hệ gen giàu GC", "Vì điều hòa hiệu quả còn đòi hỏi định vị chính xác so với promoter hoặc vùng mã hóa", "Vì Cas9 không vào được mycobacteria", "Vì RNA dẫn đường khó tổng hợp"], "answer": 1, "explain": "Chọn RNA dẫn đường chưa tối ưu cũng làm giảm tính đặc hiệu, nhất là khi thao tác nhiều locus cùng lúc."}
+]
 ```
 
 ## Thuật ngữ chính
@@ -93,5 +99,5 @@ Cả hai gen đều thiết yếu, và gen A là đích tác dụng tốt hơn. 
 
 ## Đọc thêm
 
-- Wei W và cộng sự. CRISPR-Cas gene regulation in mycobacteria: From single-gene targeting to dynamic network rewiring. *Eng Microbiol* 2026. [PMID 43068270](https://pubmed.ncbi.nlm.nih.gov/43068270/) · [DOI](https://doi.org/10.1016/j.engmic.2026.100309)
+- Wei W và cộng sự. CRISPR-Cas gen regulation in mycobacteria: From single-gen targeting to dynamic network rewiring. *Eng Microbiol* 2026. [PMID 43068270](https://pubmed.ncbi.nlm.nih.gov/43068270/) · [DOI](https://doi.org/10.1016/j.engmic.2026.100309)
 - Stamilla A và cộng sự. Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools. *Microbiologyopen* 2025. [PMID 41423823](https://pubmed.ncbi.nlm.nih.gov/41423823/) · [DOI](https://doi.org/10.1002/mbo3.70206)

@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Một bệnh viện báo cáo rằng độ nhạy Xpert của họ "đáng thất vọng". Hộp test không có vấn đề, máy đạt mọi kiểm tra, nhân viên được đào tạo. Vấn đề nằm ở khâu trước: một nửa số bệnh phẩm đến phòng xét nghiệm là nước bọt loãng và trong, do người bệnh khạc vào cốc ngay ở hành lang.
+Một bệnh viện báo cáo rằng độ nhạy Xpert của họ "đáng thất vọng". Bộ xét nghiệm đóng hộp không có vấn đề, máy đạt mọi kiểm tra, nhân viên được đào tạo. Vấn đề nằm ở khâu trước: một nửa số bệnh phẩm đến phòng xét nghiệm là nước bọt loãng và trong, do người bệnh khạc vào cốc ngay ở hành lang.
 
 Mọi xét nghiệm lao, từ nhuộm soi lâu đời nhất đến máy giải trình tự mới nhất, chỉ có thể báo cáo về số vi khuẩn đến được tay nó. Bệnh phẩm là nơi đầu tiên và rẻ nhất để cải thiện độ nhạy.
 
@@ -19,7 +19,7 @@ Mọi xét nghiệm lao, từ nhuộm soi lâu đời nhất đến máy giải 
 
 ### Thế nào là mẫu đờm tốt
 
-Đờm đến từ đường hô hấp dưới. Nó được tạo ra bằng một cú ho sâu, không phải bằng cách hắng giọng. Mẫu tốt thường nhầy hoặc nhầy mủ, khoảng 3 đến 5 mL, và trông không đẹp mắt. Nước bọt trong và loãng không phải là đờm.
+Đờm đến từ đường hô hấp dưới. Đờm được tạo ra bằng một cú ho sâu, không phải bằng cách hắng giọng. Mẫu tốt thường nhầy hoặc nhầy mủ, khoảng 3 đến 5 mL, và trông không đẹp mắt. Nước bọt trong và loãng không phải là đờm.
 
 Những quy tắc thực hành làm thay đổi tỷ lệ phát hiện:
 
@@ -29,7 +29,7 @@ Những quy tắc thực hành làm thay đổi tỷ lệ phát hiện:
 - **Hai mẫu** thường là đủ. Mẫu thứ ba thêm rất ít khi đã dùng xét nghiệm phân tử.
 - **Thể tích**: hướng tới 3 đến 5 mL. Dưới 1 mL, kết quả có ý nghĩa thấp hơn nhiều.
 
-Cách lấy trong ngày ("tại chỗ - tại chỗ"), hai mẫu cách nhau một giờ, cho kết quả tương đương lịch cũ (tại chỗ - sáng - tại chỗ) và mất ít người bệnh không quay lại hơn nhiều. Điều này đã được chứng minh trong một phân tích gộp (meta-analysis) so sánh nhuộm soi trong ngày với lịch chuẩn.
+Cách lấy trong ngày ("tại chỗ - tại chỗ"), hai mẫu cách nhau một giờ, cho kết quả tương đương lịch cũ (tại chỗ - sáng - tại chỗ) và mất ít người bệnh không quay lại hơn nhiều. Một phân tích gộp (meta-analysis) so sánh nhuộm soi trong ngày với lịch chuẩn đã chứng minh điều đó.
 
 ### Vận chuyển và bảo quản
 
@@ -83,7 +83,7 @@ Một nguyên tắc xuyên suốt bảng trên: **gửi bệnh phẩm từ đún
 
 - Hướng dẫn người bệnh và nhìn mẫu bằng mắt là hai việc rẻ nhất làm tăng độ nhạy.
 - Hai mẫu là đủ trong hầu hết trường hợp; lấy trong ngày giúp giữ được người bệnh.
-- Giữ mát, tránh nắng, vận chuyển sớm. Nhiễm tạp là kẻ thù của nuôi cấy.
+- Giữ mát, tránh nắng, vận chuyển sớm. Nhiễm tạp làm hỏng nuôi cấy.
 - Với bệnh ngoài phổi, thể tích và đúng khoang bệnh quan trọng hơn chọn loại xét nghiệm nào.
 - Kết quả âm tính trên mẫu kém chất lượng không phải là kết quả âm tính.
 

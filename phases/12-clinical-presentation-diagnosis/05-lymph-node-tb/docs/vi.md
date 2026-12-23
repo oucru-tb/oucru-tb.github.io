@@ -48,7 +48,7 @@ U hạt hoại tử bã đậu kèm tế bào khổng lồ Langhans rất gợi 
 
 Phác đồ sáu tháng chuẩn chữa khỏi phần lớn lao hạch ngoại biên. Có hai hiện tượng làm bác sĩ chưa gặp bao giờ phải bất ngờ:
 
-- **Hạch có thể to lên, hạch mới có thể xuất hiện, hoặc áp xe có thể hình thành ngay trong lúc điều trị hiệu quả.** Đây là phản ứng nghịch thường, không phải thất bại, cũng không phải kháng thuốc. Nó thường gặp, sẽ tự ổn, và tự nó không phải là lý do để đổi phác đồ.
+- **Hạch có thể to lên, hạch mới có thể xuất hiện, hoặc áp xe có thể hình thành ngay trong lúc điều trị hiệu quả.** Đây là phản ứng nghịch thường, không phải thất bại, cũng không phải kháng thuốc. Phản ứng này thường gặp, sẽ tự ổn, và bản thân nó không phải là lý do để đổi phác đồ.
 - **Một hạch tồn dư có thể còn lại khi kết thúc điều trị.** Một hạch ổn định, đang nhỏ dần, không đau thì không phải bằng chứng thất bại.
 
 Cả hai điều đó là lý do vì sao đáp ứng được đánh giá trên lâm sàng theo thời gian, chứ không phải theo kích thước hạch của một ngày.

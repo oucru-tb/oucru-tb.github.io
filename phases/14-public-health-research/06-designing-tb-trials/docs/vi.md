@@ -86,6 +86,12 @@ Cách giải thích thường gặp không phải là thử nghiệm đã sai. T
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao các khuyến cáo có điều kiện của WHO làm chậm việc áp dụng phác đồ mới?", "options": ["Vì các phác đồ không có hiệu quả", "Vì các thử nghiệm giai đoạn 3 gần đây nghiêng về kiểu giải thích, khiến kết quả khó diễn giải cho bối cảnh thực tế", "Vì WHO không xem xét thuốc mới", "Vì không có sẵn thuốc"], "answer": 1, "explain": "Điều này tạo ra khoảng cách giữa kết quả thử nghiệm và cách chương trình triển khai."},
+ {"q": "Thiết kế thử nghiệm thực dụng phải tuân thủ ràng buộc nào?", "options": ["Không có; tính thực dụng loại bỏ các yêu cầu", "Vẫn phải giữ các chuẩn phù hợp về an toàn cho người tham gia, chất lượng xét nghiệm và độ tin cậy của số liệu", "Phải dùng tiêu chuẩn chọn hẹp", "Phải tránh phân nhóm theo cụm"], "answer": 1, "explain": "Một thử nghiệm có kết quả xét nghiệm không đáng tin cậy thì không trả lời được câu hỏi nào."},
+ {"q": "Khi nào phân nhóm ngẫu nhiên theo cụm là lựa chọn đúng?", "options": ["Luôn luôn, vì đơn giản hơn", "Khi can thiệp thay đổi cách một cơ sở hoặc cộng đồng vận hành và không tránh được ảnh hưởng lẫn nhau giữa các nhánh", "Chỉ với phác đồ thuốc", "Khi cỡ mẫu nhỏ"], "answer": 1, "explain": "Thử nghiệm phát hiện ca bệnh chủ động toàn cộng đồng ở bài 14-04 dùng thiết kế theo cụm chính vì lý do này."},
+ {"q": "Vì sao điều trị hiện nay điều trị quá mức cho phần lớn người bệnh?", "options": ["Vì bác sĩ thích phác đồ dài", "Vì chưa có cách phân tầng người bệnh hiệu quả, nên mọi người đều nhận thời gian điều trị đặt theo nhóm khó điều trị nhất", "Vì thuốc rẻ", "Vì hướng dẫn yêu cầu như vậy để bảo đảm an toàn"], "answer": 1, "explain": "Phân tầng theo yếu tố vật chủ và mầm bệnh là cách lĩnh vực này kỳ vọng sẽ rút ngắn được điều trị."}
+]
 ```
 
 ## Thuật ngữ chính

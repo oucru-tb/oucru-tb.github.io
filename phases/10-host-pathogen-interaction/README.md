@@ -10,7 +10,7 @@
 | 02 | [Dual RNA-seq: reading both transcriptomes](02-dual-rna-seq-reading-both-transcriptomes/docs/en.md) | ⬚ | ~60 min |
 | 03 | [TnSeq: bacterial fitness inside the host](03-tnseq-bacterial-fitness-inside-the-host/docs/en.md) | ⬚ | ~60 min |
 | 04 | [CRISPR screens in macrophages](04-crispr-screens-in-macrophages/docs/en.md) | ⬚ | ~60 min |
-| 05 | [The phagosome as a battleground](05-the-phagosome-as-a-battleground/docs/en.md) | ⬚ | ~60 min |
+| 05 | [The phagosome, where the bacterium's fate is decided](05-the-phagosome-as-a-battleground/docs/en.md) | ⬚ | ~60 min |
 | 06 | [Bacterial and host genotype together](06-bacterial-and-host-genotype-together/docs/en.md) | ⬚ | ~60 min |
 | 07 | [Choosing a model: macrophage to macaque](07-choosing-a-model-macrophage-to-macaque/docs/en.md) | ⬚ | ~60 min |
 | 08 | [Integrating multi-omics layers](08-integrating-multi-omics-layers/docs/en.md) | ⬚ | ~60 min |

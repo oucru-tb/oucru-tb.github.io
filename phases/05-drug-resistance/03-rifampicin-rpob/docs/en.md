@@ -61,6 +61,12 @@ The mirror case is worse: a true I491F strain reported as susceptible by Xpert, 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Where do almost all rifampicin-resistance mutations lie?", "options": ["Throughout rpoB", "In an 81 base-pair region of rpoB called the RRDR", "In katG", "In the promoter of rpoB"], "answer": 1, "explain": "Codons 426 to 452 in M. tuberculosis numbering, with S450L the commonest."},
+ {"q": "An isolate carries rpoB I491F. What will Xpert MTB/RIF report?", "options": ["Rifampicin resistant", "Rifampicin susceptible, because I491F lies outside the region the assay examines", "Invalid result", "Indeterminate"], "answer": 1, "explain": "This false-susceptible result has driven documented outbreaks in parts of southern Africa. Sequencing the whole gene avoids it."},
+ {"q": "S450L and S531L refer to…", "options": ["Two different mutations", "The same mutation in M. tuberculosis and E. coli numbering", "A mutation in rpoB and one in katG", "Two codons of the same gene"], "answer": 1, "explain": "Older literature uses E. coli numbering. Check which system a paper or report is using before comparing."},
+ {"q": "Why is rifampicin resistance used as a proxy for multidrug resistance?", "options": ["rpoB mutations also cause isoniazid resistance", "Rifampicin resistance almost always arises after isoniazid resistance is already present", "Rifampicin and isoniazid share a target", "WHO has no test for isoniazid"], "answer": 1, "explain": "It is an epidemiological observation, not a genetic link. The two genes are unrelated."}
+]
 ```
 
 ## Key terms

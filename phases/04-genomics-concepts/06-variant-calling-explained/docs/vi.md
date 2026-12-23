@@ -59,7 +59,7 @@ Các ngưỡng là quy ước, không phải sự thật tự nhiên. Một phò
 
 Đo lại bằng dữ liệu long read trên 36 chủng lâm sàng, gọi biến thể bằng short read đạt tối đa **89,0% độ nhạy và tối thiểu 98,5% độ chính xác** trên các tham số đã thử. Đặt chất lượng gióng ≥ 40 cho 85,8% độ nhạy ở 99,1% độ chính xác.
 
-Nghĩa là khoảng một trên bảy đến tám biến thể thật bị bỏ sót, kể cả khi làm cẩn thận. Với dự đoán kháng thuốc thì chấp nhận được, vì đột biến kháng thuốc tập trung ở những gene gióng tốt; với việc truy tìm toàn diện trên cả bộ gen thì không.
+Nghĩa là khoảng một trên bảy đến tám biến thể thật bị bỏ sót, kể cả khi làm cẩn thận. Với dự đoán kháng thuốc thì chấp nhận được, vì đột biến kháng thuốc tập trung ở những gen gióng tốt; với việc truy tìm toàn diện trên cả bộ gen thì không.
 
 ```calc
 snp
@@ -68,7 +68,7 @@ snp
 ## Trong thực tế
 
 - **Hãy đọc độ sâu và tỷ lệ allele, không chỉ đọc tên biến thể.** "Phát hiện *rpoB* S450L" mang ý nghĩa khác nhau khi 60 read và 95% so với khi 11 read và 38%.
-- **Hãy đặc biệt thận trọng với indel trong gene kháng thuốc,** và xác nhận bằng phương pháp độc lập với những indel quan trọng làm thay đổi điều trị.
+- **Hãy đặc biệt thận trọng với indel trong gen kháng thuốc,** và xác nhận bằng phương pháp độc lập với những indel quan trọng làm thay đổi điều trị.
 - **Cố định ngưỡng từ trước và ghi lại.** Chọn ngưỡng sau khi đã thấy kết quả là cách phòng xét nghiệm tạo ra những phát hiện không lặp lại được.
 - **Biến thể vắng mặt vì không có độ phủ không phải là biến thể vắng mặt.** Báo cáo phải phân biệt "kiểu hoang dại" với "không đánh giá được".
 - **Khi hai pipeline bất đồng, hãy so pile-up, đừng so danh sách biến thể.** Bất đồng hầu như luôn là chuyện ngưỡng, không phải chuyện sinh học.

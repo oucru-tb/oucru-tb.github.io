@@ -82,6 +82,12 @@ The resistance result is clinically useless at eight weeks, since treatment star
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What two purposes did all eight surveyed jurisdictions use routine sequencing for?", "options": ["Research and teaching", "Genotypic drug susceptibility testing and assessment of local transmission", "Vaccine development and diagnosis", "Outbreak reporting only"], "answer": 1, "explain": "They also used it to detect possible laboratory cross-contamination and to monitor long-term trends."},
+ {"q": "The review found evaluation was mostly process-driven. What was missing?", "options": ["Turnaround time measurement", "Established outcome metrics for public health impact, such as previously unrecognised contacts identified", "Sequencing quality control", "Multidisciplinary meetings"], "answer": 1, "explain": "Showing that sequencing is fast is easy; showing that it prevented a case is not, and programmes are eventually asked for the latter."},
+ {"q": "A national laboratory returns multidrug-resistant sequencing results in eight weeks, into an annual report. What is the main problem?", "options": ["Sequencing quality is too low", "There is no reporting pathway that reaches a clinician or a cluster response team in time to act", "Too few isolates are sequenced", "The mutation catalogue is outdated"], "answer": 1, "explain": "The data are valid and the public health benefit is zero. The fix is organisational, not technical."},
+ {"q": "Why is the case for sequencing different in a high-burden setting?", "options": ["Sequencing does not work there", "Cluster membership is a weaker signal where incidence is high, so the transmission use is harder, while the drug-resistance use remains immediate", "Resistance is rarer there", "Data sharing is not possible"], "answer": 1, "explain": "Capacity built for COVID-19 in low- and middle-income countries is the opportunity to extend experience beyond low-incidence settings."}
+]
 ```
 
 ## Key terms

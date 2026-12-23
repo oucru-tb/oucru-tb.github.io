@@ -19,7 +19,7 @@ Khoảng trống đó là chỗ của các phác đồ 9 tháng.
 
 ### Phác đồ 9 tháng hoàn toàn đường uống
 
-Trước BPaLM, WHO khuyến cáo một phác đồ 9 tháng hoàn toàn đường uống có bedaquiline cho người MDR/RR-TB không kháng fluoroquinolone và không có tổn thương lan rộng. Nó vẫn là lựa chọn ở nơi không dùng được BPaLM, ví dụ trong thai kỳ hoặc ở trẻ em, nơi dữ liệu bedaquiline-pretomanid còn mỏng.
+Trước BPaLM, WHO khuyến cáo một phác đồ 9 tháng hoàn toàn đường uống có bedaquiline cho người MDR/RR-TB không kháng fluoroquinolone và không có tổn thương lan rộng. Phác đồ này vẫn là lựa chọn ở nơi không dùng được BPaLM, ví dụ trong thai kỳ hoặc ở trẻ em, nơi dữ liệu bedaquiline-pretomanid còn mỏng.
 
 Thành phần đã thay đổi theo thời gian. Thực hành hiện nay xoay quanh **BDLLfxC**: bedaquiline, delamanid, linezolid, levofloxacin và clofazimine, được nghiên cứu trong thử nghiệm endTB.
 

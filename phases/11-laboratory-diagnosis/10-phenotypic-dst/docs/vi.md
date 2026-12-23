@@ -1,6 +1,6 @@
 # Kháng sinh đồ kiểu hình: hỏi thẳng vi khuẩn
 
-> Nồng độ tới hạn (critical concentration) phân tách chủng hoang dại khỏi chủng đột biến. Nó không dự đoán điều gì xảy ra trong cơ thể người bệnh.
+> Nồng độ tới hạn (critical concentration) phân tách chủng hoang dại khỏi chủng đột biến. Kết quả đó không dự đoán điều gì xảy ra trong cơ thể người bệnh.
 
 **Giai đoạn:** 11 Chẩn đoán xét nghiệm
 **Loại bài:** Xét nghiệm
@@ -13,15 +13,15 @@
 
 Một báo cáo giải trình tự cho biết chủng mang *rpoB* L430P. Danh mục của WHO xếp nó là có liên quan với kháng thuốc, nhưng chỉ ở mức tin cậy thấp. Kết quả MGIT lại báo nhạy cảm. Bạn tin cái nào, và bạn cho người bệnh dùng gì?
 
-Những câu hỏi như vậy là lý do kháng sinh đồ kiểu hình vẫn tồn tại. Đó là phương pháp duy nhất hỏi trực tiếp vi khuẩn xem nó có mọc được khi có mặt thuốc hay không. Nó cũng chậm, thay đổi giữa các phòng xét nghiệm, và với vài thuốc quan trọng thì gần như chưa được chuẩn hóa.
+Những câu hỏi như vậy là lý do kháng sinh đồ kiểu hình vẫn tồn tại. Đó là phương pháp duy nhất hỏi trực tiếp vi khuẩn xem nó có mọc được khi có mặt thuốc hay không. Xét nghiệm cũng chậm, thay đổi giữa các phòng xét nghiệm, và với vài thuốc quan trọng thì gần như chưa được chuẩn hóa.
 
 ## Khái niệm
 
 ### Critical concentration
 
-Kháng sinh đồ kiểu hình không đo mức độ kháng của một chủng. Nó áp dụng **một nồng độ thuốc cố định**, gọi là **nồng độ tới hạn (nồng độ tới hạn, CC)**, rồi hỏi xem vi khuẩn có mọc hay không.
+Kháng sinh đồ kiểu hình không đo mức độ kháng của một chủng. Xét nghiệm này áp dụng **một nồng độ thuốc cố định**, gọi là **nồng độ tới hạn (critical concentration, CC)**, rồi xem vi khuẩn có mọc hay không.
 
-Critical concentration được chọn để tách các chủng hoang dại, vốn chưa từng tiếp xúc với thuốc, khỏi các chủng mang đột biến kháng thuốc. Nó được đặt dựa trên phân bố MIC trong quần thể hoang dại, không dựa trên nồng độ thuốc trong máu người bệnh. Vì vậy kết quả "kháng" nghĩa là "mọc được trên nồng độ phân tách nó khỏi hoang dại", chứ không phải "thuốc này sẽ thất bại".
+Critical concentration được chọn để tách các chủng hoang dại, vốn chưa từng tiếp xúc với thuốc, khỏi các chủng mang đột biến kháng thuốc. Giá trị này được đặt theo phân bố MIC trong quần thể hoang dại, không theo nồng độ thuốc trong máu người bệnh. Vì vậy kết quả "kháng" nghĩa là "mọc được trên nồng độ phân tách nó khỏi hoang dại", chứ không phải "thuốc này sẽ thất bại".
 
 Báo cáo kỹ thuật của WHO về nồng độ tới hạn đặt ra các giá trị này cho từng thuốc và từng môi trường, và chúng được sửa đổi khi có thêm dữ liệu. Dùng sai nồng độ, hoặc dùng đúng nồng độ nhưng sai môi trường, sẽ làm kết quả mất giá trị.
 

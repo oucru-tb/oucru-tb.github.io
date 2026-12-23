@@ -141,15 +141,6 @@
     "10-09",
     "10-10"
    ]
-  },
-  {
-   "title": {
-    "en": "Capstone",
-    "vi": "Dự án tổng hợp"
-   },
-   "lessons": [
-    "15-06"
-   ]
   }
  ],
  "order": 3,
@@ -162,8 +153,7 @@
   "08",
   "12",
   "13",
-  "14",
-  "15"
+  "14"
  ],
  "lessons": [
   "phases/00-how-to-learn-tb/01-how-this-course-works",
@@ -201,7 +191,6 @@
   "phases/07-advanced-genomics/06-host-transcriptomic-signatures",
   "phases/07-advanced-genomics/08-biomarkers-for-treatment-response",
   "phases/08-functional-genomics-drug-discovery/10-host-directed-therapy",
-  "phases/14-public-health-research/08-vaccines-from-bcg-to-m72",
-  "phases/13-capstones/06-guideline-critique"
+  "phases/14-public-health-research/08-vaccines-from-bcg-to-m72"
  ]
 }

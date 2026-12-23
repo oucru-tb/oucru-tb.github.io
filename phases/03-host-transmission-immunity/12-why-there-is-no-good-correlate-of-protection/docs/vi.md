@@ -27,7 +27,7 @@ Hãy đọc lại câu đó. Càng nhiều tế bào T hoạt hóa thì càng **
 
 ### Vậy cái gì dự báo được bệnh
 
-Một nghiên cứu thuần tập (cohort study) tiến cứu trên thiếu niên Nam Phi tìm ra một **chữ ký RNA máu gồm 16 gene** dự báo được sự tiến triển từ nhiễm sang bệnh, với hiệu năng khá trong vòng 12 tháng trước chẩn đoán và kém hơn khi xa hơn. Đây là chỉ dấu tương quan với **nguy cơ**, không phải với bảo vệ. Nó cho biết ai đang đi về phía bệnh; nó không cho biết ai đang an toàn.
+Một nghiên cứu thuần tập (cohort study) tiến cứu trên thiếu niên Nam Phi tìm ra một **chữ ký RNA máu gồm 16 gen** dự báo được sự tiến triển từ nhiễm sang bệnh, với hiệu năng khá trong vòng 12 tháng trước chẩn đoán và kém hơn khi xa hơn. Đây là chỉ dấu tương quan với **nguy cơ**, không phải với bảo vệ. Nó cho biết ai đang đi về phía bệnh; nó không cho biết ai đang an toàn.
 
 ### Những thử nghiệm đã định hình vấn đề
 
@@ -73,7 +73,7 @@ Kết luận của nhóm tác giả cũng là nội dung chính của bài học
 - Bệnh lao không có chỉ dấu tương quan với bảo vệ được công nhận, nên thử nghiệm vắc-xin vẫn dài và tốn kém.
 - IFN-gamma là cần để kiểm soát nhưng mức độ của nó không dự báo được khả năng bảo vệ.
 - Tế bào T CD4+ hoạt hóa mang HLA-DR dự báo nguy cơ bệnh tăng lên, chứ không giảm đi.
-- Chữ ký RNA máu 16 gene là chỉ dấu nguy cơ, hữu ích để nhắm đối tượng dự phòng chứ không để cấp phép vắc-xin.
+- Chữ ký RNA máu 16 gen là chỉ dấu nguy cơ, hữu ích để nhắm đối tượng dự phòng chứ không để cấp phép vắc-xin.
 
 ## Thuật ngữ chính
 

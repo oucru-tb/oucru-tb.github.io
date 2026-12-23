@@ -67,6 +67,12 @@ Cách đọc: kháng isoniazid nhiều khả năng ở mức thấp, nên đây 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao isoniazid được gọi là tiền thuốc?", "options": ["Vì được dùng trước các thuốc khác", "Vì chưa có hoạt tính cho đến khi KatG hoạt hóa nó bên trong vi khuẩn", "Vì là tiền chất của rifampicin", "Vì chỉ có tác dụng ở trẻ em"], "answer": 1, "explain": "Dạng hoạt động gắn với NAD tạo phức hợp ức chế InhA và chặn tổng hợp acid mycolic."},
+ {"q": "Một chủng chỉ mang đột biến inhA C-15T. Thuốc nào cũng cần được coi là đã bị ảnh hưởng?", "options": ["Rifampicin", "Ethionamide", "Bedaquiline", "Amikacin"], "answer": 1, "explain": "Ethionamide và prothionamide tác động lên InhA, cùng một đích, nên việc tăng sản xuất InhA cũng làm giảm hiệu lực của hai thuốc này."},
+ {"q": "Vì sao đột biến katG S315T lan rộng đến vậy?", "options": ["Vì làm vi khuẩn phát triển nhanh hơn", "Vì chặn bước hoạt hóa thuốc nhưng giữ hoạt tính catalase, nên ít thiệt hại cho khả năng sinh tồn", "Vì được truyền qua plasmid", "Vì chỉ xuất hiện ở dòng 2"], "answer": 1, "explain": "Mất hoàn toàn KatG sẽ khiến vi khuẩn không chống đỡ được đợt bùng nổ oxy hóa; S315T tránh được sự đánh đổi đó."},
+ {"q": "Một phiếu kết quả kiểu gen không phát hiện đột biến kháng isoniazid. Cần đọc kết quả này thế nào?", "options": ["Chắc chắn chủng còn nhạy isoniazid", "Đáng tin nhưng kém chắc chắn hơn kết quả tương tự với rifampicin, vì 10 đến 15% trường hợp kháng thuốc không giải thích được bằng katG và inhA", "Xét nghiệm đã thất bại", "Phải giải trình tự lại chủng này"], "answer": 1, "explain": "Bơm đẩy thuốc và các cơ chế chưa được mô tả giải thích một phần khoảng trống này, nên kết quả kiểu gen âm tính với isoniazid có giá trị thấp hơn."}
+]
 ```
 
 ## Thuật ngữ chính

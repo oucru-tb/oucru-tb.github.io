@@ -72,6 +72,12 @@ Kết quả về fluoroquinolone và isoniazid có thể dùng để quyết đ�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Hướng dẫn WHO năm 2025 đặt giải trình tự thế hệ mới có đích ở vị trí nào?", "options": ["Trước mọi xét nghiệm phân tử nhanh", "Sau xét nghiệm khuếch đại acid nucleic tự động ban đầu, còn giải trình tự toàn bộ hệ gen và kháng sinh đồ kiểu hình dành cho bất đồng kết quả và khẳng định", "Thay thế giải trình tự toàn bộ hệ gen trong giám sát", "Chỉ dùng cho nghiên cứu"], "answer": 1, "explain": "Nó thay thế khoảng chờ dài ở giữa, không thay thế xét nghiệm ở hai đầu."},
+ {"q": "Độ nhạy gộp là 94,1% nhưng dao động từ 99,1% với rifampicin xuống 76,5% với capreomycin. Điều đó nghĩa là gì trong thực tế?", "options": ["Con số gộp mới là điều quan trọng", "Phải đánh giá hiệu năng theo từng thuốc; một con số chung che mất kết quả nào đáng tin", "Xét nghiệm này không đáng tin cậy", "Không bao giờ nên xét nghiệm capreomycin"], "answer": 1, "explain": "Dữ liệu cũng còn hạn chế với bedaquiline, pretomanid và linezolid, những thuốc mà phác đồ hiện nay dựa vào."},
+ {"q": "Một biến thể bedaquiline được xếp loại chưa rõ ý nghĩa. Nên báo cáo thế nào?", "options": ["Là còn nhạy cảm", "Là kháng thuốc", "Là chưa rõ, xây phác đồ trên những thuốc có kết quả diễn giải được và yêu cầu kháng sinh đồ kiểu hình", "Nên bỏ khỏi phiếu kết quả"], "answer": 2, "explain": "Quy một biến thể chưa rõ ý nghĩa thành còn nhạy cảm hay kháng thuốc đều là sai sót lâm sàng."},
+ {"q": "Yêu cầu nào là khó nhất khi thiết lập dịch vụ giải trình tự có đích?", "options": ["Mua máy giải trình tự", "Năng lực tin sinh học, bảo đảm chất lượng, báo cáo theo mẫu thống nhất và thiết kế mạng lưới", "Tìm người bệnh", "Chọn nhà sản xuất bộ panel"], "answer": 1, "explain": "Việc gộp mẻ cũng là đánh đổi giữa thời gian trả kết quả và chi phí trên mỗi mẫu, đó là quyết định về thiết kế mạng lưới."}
+]
 ```
 
 ## Thuật ngữ chính

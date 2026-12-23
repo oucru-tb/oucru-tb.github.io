@@ -1,10 +1,10 @@
-# OUCRU TB Course: tuberculosis from biology to the bedside
+# OUCRU TB Compendium: tuberculosis from biology to the bedside
 
 [Tiếng Việt](README.vi.md)
 
-A free, bilingual (English and Vietnamese) course on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
+A free, bilingual (English and Vietnamese) compendium on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
 
-> 177 lessons · 16 phases · about 180 hours · English and Vietnamese
+> 171 lessons · 15 phases · about 150 hours · English and Vietnamese
 
 **Status:** early draft. 27 lessons are written in both languages (all of Phase 01, the immunology core of Phase 03 and pilot lessons). Every written lesson cites PubMed-indexed papers or official WHO documents; the rest are planned. See [ROADMAP.md](ROADMAP.md).
 
@@ -16,7 +16,7 @@ To publish later on GitHub Pages, push to a repository and enable Pages with "Gi
 
 ## Choose a track for your role
 
-Everyone starts with the same 12-lesson core, then follows the lessons chosen for their job, and ends with a capstone.
+Everyone starts with the same 12-lesson core, then follows the lessons chosen for their job.
 
 | Role | Who it is for | Lessons | Path |
 | --- | --- | --- | --- |
@@ -46,7 +46,6 @@ Everyone starts with the same 12-lesson core, then follows the lessons chosen fo
 | 12 | [Clinical TB: presentation and diagnosis](phases/12-clinical-presentation-diagnosis/README.md) | 12 | Clinician |
 | 13 | [Treatment and care](phases/13-treatment-and-care/README.md) | 16 | Clinician |
 | 14 | [Public health and research](phases/14-public-health-research/README.md) | 12 | All tracks |
-| 15 | [Capstones](phases/15-capstones/README.md) | 6 | All tracks |
 
 ## How each lesson works
 
@@ -54,10 +53,10 @@ Each lesson has the same sections: The problem, The concept, See it in practice,
 
 ## Important
 
-This course is for education. It does not replace national or local guidelines or clinical judgement. Every clinical lesson states the guideline version it follows. All patient cases are synthetic or from openly licensed published cases.
+This compendium is for education. It does not replace national or local guidelines or clinical judgement. Every clinical lesson states the guideline version it follows. All patient cases are synthetic or from openly licensed published cases.
 
 ## Contributing and review
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [REVIEWERS.md](REVIEWERS.md). Text is licensed under [CC BY 4.0](LICENSE).
 
-The structure of this course is inspired by [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).
+The structure of this compendium is inspired by [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).

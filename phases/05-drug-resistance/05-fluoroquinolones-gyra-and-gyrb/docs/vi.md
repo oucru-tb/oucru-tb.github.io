@@ -69,6 +69,12 @@ Có ba điều rút ra. Đây là thay thế gây kháng mức thấp đến tru
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao M. tuberculosis chỉ có một đích tác động của fluoroquinolone?", "options": ["Vì vi khuẩn này không có quá trình sao chép ADN", "Vì có gyrase nhưng không có topoisomerase IV", "Vì thuốc chỉ vào được một khoang tế bào", "Vì topoisomerase IV không thiết yếu"], "answer": 1, "explain": "Phần lớn vi khuẩn có cả hai. Việc chỉ có một đích tác động là lý do kháng thuốc tập trung ở rất ít codon của gyrA."},
+ {"q": "Một phiếu kết quả ghi gyrA D94G. Cần giả định gì về cả nhóm thuốc?", "options": ["Chỉ levofloxacin bị ảnh hưởng", "Kháng mức cao kèm kháng chéo rộng, nên cả levofloxacin và moxifloxacin đều bị ảnh hưởng", "Chỉ moxifloxacin bị ảnh hưởng", "Không có ý nghĩa lâm sàng"], "answer": 1, "explain": "Các thay thế gây kháng mức thấp hơn như A90V có thể để moxifloxacin còn hoạt tính; D94G thì không."},
+ {"q": "Vì sao xét nghiệm kiểu hình có thể báo nhạy thuốc trong khi giải trình tự cho thấy đột biến kháng thuốc với tỷ lệ alen 20%?", "options": ["Vì kết quả giải trình tự sai", "Vì xét nghiệm kiểu hình phản ánh quần thể chiếm ưu thế, nên quần thể kháng thuốc thiểu số không nhìn thấy được", "Vì đột biến là đột biến câm", "Vì nồng độ thuốc quá cao"], "answer": 1, "explain": "Đây là kháng thuốc không đồng nhất. Chính quần thể thiểu số này sẽ nhân lên dưới áp lực điều trị."},
+ {"q": "Điều gì phân biệt dung nạp thuốc với kháng thuốc?", "options": ["Dung nạp thuốc di truyền được, kháng thuốc thì không", "Trong dung nạp thuốc, nồng độ ức chế tối thiểu (minimum inhibitory concentration) không thay đổi; vi khuẩn chỉ đơn giản là không bị giết", "Dung nạp thuốc chỉ xảy ra với fluoroquinolone", "Hai khái niệm này giống nhau"], "answer": 1, "explain": "Kháng sinh đồ đo khả năng ức chế phát triển, nên quần thể dung nạp thuốc hoàn toàn không được phát hiện."}
+]
 ```
 
 ## Thuật ngữ chính

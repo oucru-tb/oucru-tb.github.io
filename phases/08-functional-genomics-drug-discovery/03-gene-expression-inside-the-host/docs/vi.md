@@ -76,6 +76,12 @@ Dự phòng chức năng là điều cần kiểm tra đầu tiên: vi khuẩn c
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao việc sử dụng nhiều yếu tố sigma lại quan trọng với khả năng thích nghi?", "options": ["Vì làm vi khuẩn nhân lên nhanh hơn", "Vì một yếu tố sigma tác động lên nhiều gen, nên có thể chuyển cả một chương trình biểu hiện cùng lúc", "Vì làm tăng hàm lượng GC", "Vì làm ổn định ribosome"], "answer": 1, "explain": "Đó đúng là điều cần thiết để thích nghi với môi trường vật chủ luôn thay đổi."},
+ {"q": "Vì sao dư thừa chức năng hoàn toàn không tồn tại được qua tiến hóa?", "options": ["Vì quá tốn năng lượng", "Vì trong hai gen trùng lặp hoàn toàn, một gen sẽ tích lũy đột biến cho đến khi mất chức năng; thứ tồn tại được là trùng lặp một phần", "Vì hệ gen vi khuẩn nhỏ", "Vì gen dư thừa luôn bị xóa"], "answer": 1, "explain": "Trùng lặp một phần, với các chức năng phụ khác nhau, mới là thứ mang lại tính mềm dẻo kiểu hình."},
+ {"q": "Một hợp chất ức chế hoàn toàn đích đã tinh sạch nhưng không làm ngừng sự phát triển của vi khuẩn. Cần kiểm tra điều gì trước?", "options": ["Xét nghiệm bị sai", "Đích đó có dự phòng chức năng không, tức có enzyme thứ hai đảm nhiệm cùng bước đó không", "Chủng có kháng thuốc không", "Hợp chất có bị phân hủy không"], "answer": 1, "explain": "Thuốc không vào được tế bào là cách giải thích thường gặp còn lại, do vỏ tế bào khó thấm."},
+ {"q": "Vì sao một gen có thể tỏ ra không cần thiết trong sàng lọc transposon dù chức năng của nó là thiết yếu?", "options": ["Vì transposon tránh gen đó", "Vì gen đối tác có chức năng dự phòng gánh thay, nên chỉ khi phá cả hai mới lộ ra tính thiết yếu", "Vì độ sâu giải trình tự quá thấp", "Vì gen quá ngắn"], "answer": 1, "explain": "Đây cũng chính là dự phòng chức năng khiến một đích bị ức chế hoàn toàn mà không ảnh hưởng đến sự phát triển."}
+]
 ```
 
 ## Thuật ngữ chính

@@ -37,20 +37,20 @@ Bài tổng quan của Westermann, Barquist và Vogel đưa ra hướng dẫn c�
 
 **Thời gian.** Cả hai transcriptome trên cùng một đồng hồ, trong cùng những tế bào, nên hỏi được thay đổi nào đến trước.
 
-**Ghép cặp.** Biến thiên giữa các giếng, các người hiến hay các thời điểm ảnh hưởng tới cả hai bên cùng lúc, nên tương quan giữa một gene vi khuẩn và một gene ký chủ mới có ý nghĩa.
+**Ghép cặp.** Biến thiên giữa các giếng, các người hiến hay các thời điểm ảnh hưởng tới cả hai bên cùng lúc, nên tương quan giữa một gen vi khuẩn và một gen ký chủ mới có ý nghĩa.
 
-**Ngữ cảnh.** Một gene vi khuẩn được cảm ứng trong canh thang pH thấp chưa chắc được cảm ứng bên trong đại thực bào. Dual RNA-seq trả lời thẳng câu đó.
+**Ngữ cảnh.** Một gen vi khuẩn được cảm ứng trong canh thang pH thấp chưa chắc được cảm ứng bên trong đại thực bào. Dual RNA-seq trả lời thẳng câu đó.
 
 ### Những hạn chế cần nói thẳng
 
-- **Độ phủ vi khuẩn thấp nghĩa là lực thống kê thấp.** Các gene vi khuẩn biểu hiện yếu có thể không phát hiện được, nên việc "không thấy thay đổi" là bằng chứng yếu.
+- **Độ phủ vi khuẩn thấp nghĩa là lực thống kê thấp.** Các gen vi khuẩn biểu hiện yếu có thể không phát hiện được, nên việc "không thấy thay đổi" là bằng chứng yếu.
 - **Sort là một phép chọn lọc.** Tế bào nhiễm nặng sort khác tế bào nhiễm nhẹ, còn những tế bào đã chết thì hoàn toàn không có trong dữ liệu.
 - **Dual RNA-seq dạng bulk lấy trung bình trên các tế bào.** Tế bào có hai mươi vi khuẩn và tế bào có một vi khuẩn bị gộp trung bình với nhau, đúng vấn đề mà bài 09-04 đã mô tả.
 
 ```reveal
 [
  {"q": "Vì sao RNA-seq thông thường trên nuôi cấy đại thực bào đã nhiễm gần như không cho tín hiệu vi khuẩn?", "a": "Vì đại thực bào chứa lượng RNA lớn hơn nhiều so với vài vi khuẩn bên trong nó, và phần lớn RNA vi khuẩn bắt được là RNA ribosome. Không làm giàu và loại rRNA hai lần thì bản tin của vi khuẩn chiếm dưới 1% số read."},
- {"q": "Vì sao tương quan giữa một gene ký chủ và một gene vi khuẩn có ý nghĩa hơn trong dual RNA-seq so với hai thí nghiệm riêng?", "a": "Vì cả hai phép đo đến từ cùng một mẫu tại cùng một thời điểm, nên biến thiên chung là sinh học chứ không phải khác biệt về thao tác, thời gian hay lô."}
+ {"q": "Vì sao tương quan giữa một gen ký chủ và một gen vi khuẩn có ý nghĩa hơn trong dual RNA-seq so với hai thí nghiệm riêng?", "a": "Vì cả hai phép đo đến từ cùng một mẫu tại cùng một thời điểm, nên biến thiên chung là sinh học chứ không phải khác biệt về thao tác, thời gian hay lô."}
 ]
 ```
 
@@ -59,7 +59,7 @@ Bài tổng quan của Westermann, Barquist và Vogel đưa ra hướng dẫn c�
 - **Hãy báo cáo tỷ lệ read của vi khuẩn.** Nó quyết định nghiên cứu đó có khả năng phát hiện được gì, và người phản biện nên đòi con số này.
 - **Cố định sớm và ghi lại khoảng thời gian.** Cả hai transcriptome đều phản ứng với thao tác trong vài phút.
 - **Dùng bộ tham chiếu gộp và kiểm tra ánh xạ chéo.** Một số read ánh xạ mập mờ, đặc biệt ở vùng lặp và giàu GC, mà ở Mtb nghĩa là họ PE và PPE trong bài 02-05.
-- **Diễn giải "không thay đổi" ở vi khuẩn một cách thận trọng.** Với 1% số read, lực thống kê rất thấp.
+- **Thận trọng khi diễn giải "không thay đổi" ở vi khuẩn.** Với 1% số read, lực thống kê rất thấp.
 
 ## Ý chính
 

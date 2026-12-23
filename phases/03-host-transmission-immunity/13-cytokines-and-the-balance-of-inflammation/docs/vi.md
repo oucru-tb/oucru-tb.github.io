@@ -15,7 +15,7 @@ Một người bệnh viêm khớp dạng thấp bắt đầu dùng thuốc khá
 
 ## Khái niệm
 
-**TNF: cần thiết nhưng có hại khi quá mức.** TNF giúp đại thực bào tiêu diệt vi khuẩn và giữ u hạt (granuloma) bền vững. Ức chế TNF bằng infliximab dẫn đến nhiều báo cáo lao, thường ngoài phổi hoặc lan tỏa, thường sớm sau khi bắt đầu điều trị ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). Ở cá ngựa vằn, cả quá ít lẫn quá nhiều TNF đều làm nhiễm nặng hơn. Cùng nghiên cứu đó cho thấy một biến thể gen *LTA4H* ở người, làm lệch cân bằng viêm, liên quan đến sống còn trong Lao màng não và đến việc ai được lợi từ dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
+**TNF: cần thiết nhưng có hại khi quá mức.** TNF giúp đại thực bào tiêu diệt vi khuẩn và giữ u hạt (granuloma) bền vững. Ức chế TNF bằng infliximab dẫn đến nhiều báo cáo lao, thường ngoài phổi hoặc lan tỏa, thường sớm sau khi bắt đầu điều trị ([Keane 2001](https://doi.org/10.1056/NEJMoa011110)). Ở cá ngựa vằn, cả quá ít lẫn quá nhiều TNF đều làm nhiễm nặng hơn. Cùng nghiên cứu đó cho thấy một biến thể gen *LTA4H* ở người, làm lệch cân bằng viêm, liên quan đến sống còn trong lao màng não và đến việc ai được lợi từ dexamethasone ([Tobin 2012](https://doi.org/10.1016/j.cell.2011.12.023)).
 
 **IL-1 đối lập interferon type I.** IL-1 và chất trung gian lipid prostaglandin E2 giúp kiểm soát nhiễm, trong khi interferon type I đối kháng chúng và có lợi cho vi khuẩn. Ở chuột, tăng cường phía IL-1/PGE2 làm giảm bệnh ([Mayer-Barber 2014](https://doi.org/10.1038/nature13489)).
 
@@ -30,7 +30,7 @@ Một người bệnh viêm khớp dạng thấp bắt đầu dùng thuốc khá
 | IL-10, PD-L1, IDO1 | Hạn chế tổn thương mô | Có thể làm giảm khả năng tiêu diệt |
 
 ```match
-{"prompt": "Ghép mỗi tình huống lâm sàng với tín hiệu miễn dịch liên quan.", "pairs": [["Lao sau khi bắt đầu infliximab", "Mất TNF"], ["Corticoid trong Lao màng não", "Giảm viêm quá mức"], ["Nguy cơ lao khi dùng thuốc ức chế PD-1 trong ung thư", "Gỡ bỏ cơ chế điều hòa tế bào T"], ["Bệnh nặng hơn khi có dấu ấn interferon cao", "Interferon type I"]]}
+{"prompt": "Ghép mỗi tình huống lâm sàng với tín hiệu miễn dịch liên quan.", "pairs": [["Lao sau khi bắt đầu infliximab", "Mất TNF"], ["Corticoid trong lao màng não", "Giảm viêm quá mức"], ["Nguy cơ lao khi dùng thuốc ức chế PD-1 trong ung thư", "Gỡ bỏ cơ chế điều hòa tế bào T"], ["Bệnh nặng hơn khi có dấu ấn interferon cao", "Interferon type I"]]}
 ```
 
 ### Hai cytokine không hoàn toàn có lợi cũng không hoàn toàn có hại
@@ -55,7 +55,7 @@ Các bệnh lý interferon điển hình là nhóm bệnh tự viêm do interfer
 ## Trong thực tế
 
 - **Trước thuốc sinh học.** Sàng lọc nhiễm lao (IGRA hoặc TST cùng triệu chứng và X-quang) trước khi dùng thuốc kháng TNF và các thuốc sinh học khác, và điều trị dự phòng nếu dương tính.
-- **Corticoid hỗ trợ.** Corticoid được dùng trong Lao màng não và lao màng ngoài tim để hạn chế viêm gây hại. Theo hướng dẫn hiện hành của WHO và quốc gia.
+- **Corticoid hỗ trợ.** Corticoid được dùng trong lao màng não và lao màng ngoài tim để hạn chế viêm gây hại. Theo hướng dẫn hiện hành của WHO và quốc gia.
 - **Điều trị hướng vật chủ (host-directed therapy).** Các thuốc cân bằng lại phản ứng viêm đang được thử nghiệm phối hợp với kháng sinh (bài 08-10).
 - **IRIS.** Khi điều trị HIV phục hồi tế bào T, phản ứng viêm có thể bùng lên chống lại ổ lao sẵn có (bài 03-11).
 

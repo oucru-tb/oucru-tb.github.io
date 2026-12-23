@@ -76,6 +76,12 @@ Như vậy là bắt một xét nghiệm sàng lọc phân loại làm công vi�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "WHO yêu cầu gì ở xét nghiệm sàng lọc phân loại so với xét nghiệm chẩn đoán không dùng đờm?", "options": ["Hiệu năng như nhau cho cả hai", "Sàng lọc phân loại: độ nhạy 90% và độ đặc hiệu 70%; chẩn đoán: độ nhạy 80% và độ đặc hiệu 98%", "Sàng lọc phân loại cần độ đặc hiệu cao hơn", "Chỉ độ nhạy mới quan trọng"], "answer": 1, "explain": "Kết quả dương của sàng lọc phân loại dẫn tới xét nghiệm khẳng định; kết quả dương của chẩn đoán dẫn thẳng tới điều trị."},
+ {"q": "Trong nghiên cứu tiến cứu so sánh 27 chỉ dấu, ở mức độ đặc hiệu 90% đã xảy ra điều gì?", "options": ["Cả bốn chỉ dấu dẫn đầu đều đạt mốc chẩn đoán", "Bốn chỉ dấu phân biệt được lao với bệnh khác, nhưng độ nhạy thấp hơn hẳn mốc chẩn đoán 80%", "Các chỉ dấu tốt hơn ở người nhiễm HIV", "Không chỉ dấu nào phân biệt được lao"], "answer": 1, "explain": "Sweeney3, Kaforou25, Roe3 và BATF2 hoạt động được bất kể tình trạng HIV nhưng không đạt chuẩn khẳng định."},
+ {"q": "Bài tổng quan nhận định thế nào về việc dùng RISK6 đơn độc?", "options": ["Dùng đơn độc vẫn tốt", "Khó phát huy tốt nhất nếu dùng đơn độc; giá trị cao hơn khi đặt trong khung kết hợp dữ liệu phiên mã, vi sinh và lâm sàng", "Hoàn toàn không nên dùng", "Đã được chứng minh ở lao đa kháng"], "answer": 1, "explain": "Hiệu năng phụ thuộc bối cảnh, dao động giữa các quần thể, và bằng chứng ở lao đa kháng (MDR-TB) còn hạn chế."},
+ {"q": "Vì sao các chỉ dấu xây dựng từ nhóm không mang thai lại kém tin cậy trong thai kỳ?", "options": ["Vì thể tích máu thay đổi", "Vì đáp ứng miễn dịch thay đổi trong thai kỳ và sau sinh làm thay đổi nền phiên mã", "Vì không chạy được xét nghiệm", "Vì phụ nữ mang thai hiếm khi mắc lao"], "answer": 1, "explain": "Một mô hình xây riêng cho phụ nữ mang thai và sau sinh đạt diện tích dưới đường cong 0,97, vượt các chỉ dấu hiện có."}
+]
 ```
 
 ## Thuật ngữ chính

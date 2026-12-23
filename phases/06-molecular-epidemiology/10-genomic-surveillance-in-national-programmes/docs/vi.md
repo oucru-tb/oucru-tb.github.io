@@ -82,6 +82,12 @@ Kết quả kháng thuốc ở tuần thứ tám không còn giá trị lâm sà
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Cả tám địa bàn được khảo sát dùng giải trình tự thường quy cho hai mục đích nào?", "options": ["Nghiên cứu và giảng dạy", "Kháng sinh đồ theo kiểu gen và đánh giá lây truyền tại chỗ", "Phát triển vắc xin và chẩn đoán", "Chỉ để báo cáo vụ dịch"], "answer": 1, "explain": "Họ còn dùng để phát hiện khả năng nhiễm chéo trong phòng xét nghiệm và theo dõi xu hướng dài hạn."},
+ {"q": "Tổng quan ghi nhận việc đánh giá chủ yếu dựa trên quy trình. Điều gì còn thiếu?", "options": ["Đo thời gian trả kết quả", "Các chỉ số đầu ra đã xác lập về tác động y tế công cộng, như số người tiếp xúc trước đó chưa được nhận diện", "Kiểm soát chất lượng giải trình tự", "Các cuộc họp đa chuyên ngành"], "answer": 1, "explain": "Chứng minh giải trình tự nhanh thì dễ; chứng minh nó ngăn được một ca bệnh thì không, và các chương trình sớm muộn sẽ bị hỏi điều thứ hai."},
+ {"q": "Một phòng xét nghiệm quốc gia trả kết quả giải trình tự ca đa kháng sau tám tuần, đưa vào báo cáo thường niên. Vấn đề chính là gì?", "options": ["Chất lượng giải trình tự quá thấp", "Không có đường báo cáo đến được bác sĩ hay nhóm ứng phó cụm kịp thời để hành động", "Giải trình tự quá ít chủng", "Danh mục đột biến đã lỗi thời"], "answer": 1, "explain": "Dữ liệu hợp lệ nhưng lợi ích y tế công cộng bằng không. Cách khắc phục nằm ở tổ chức, không phải kỹ thuật."},
+ {"q": "Vì sao lập luận về giải trình tự khác đi ở nơi gánh nặng cao?", "options": ["Vì giải trình tự không chạy được ở đó", "Vì việc thuộc cùng một cụm là tín hiệu yếu hơn ở nơi tỷ lệ mắc cao, nên công dụng về lây truyền khó khai thác hơn, trong khi công dụng về kháng thuốc vẫn trực tiếp", "Vì kháng thuốc hiếm hơn ở đó", "Vì không thể chia sẻ dữ liệu"], "answer": 1, "explain": "Năng lực xây dựng cho COVID-19 ở các nước thu nhập thấp và trung bình là cơ hội mở rộng kinh nghiệm ra ngoài những nơi tỷ lệ mắc thấp."}
+]
 ```
 
 ## Thuật ngữ chính

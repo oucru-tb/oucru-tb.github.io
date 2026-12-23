@@ -80,6 +80,12 @@ Tám vùng có tỷ lệ mắc lao thấp đang giải trình tự thường quy
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Hai phòng xét nghiệm trả hai dự đoán kháng thuốc khác nhau cho cùng một chủng. Giải thích nào khả dĩ nhất?", "options": ["Một phòng xét nghiệm làm nhiễm mẫu", "Hai bên dùng phiên bản quy trình phân tích, sơ đồ che vùng lặp hoặc phiên bản danh mục đột biến khác nhau", "Một bên giải trình tự ở độ sâu thấp hơn", "Chủng vi khuẩn đã thay đổi giữa hai lần xét nghiệm"], "answer": 1, "explain": "Cùng một bộ dữ liệu đọc, nếu phân tích bằng các thành phần phiên bản khác nhau, sẽ cho kết quả khác nhau. Đây là lý do cả bốn thành phần cần có trong phiếu kết quả."},
+ {"q": "Một công cụ được thẩm định ở nơi có tỷ lệ kháng rifampicin cao. Khi dùng ở nơi kháng thuốc hiếm gặp, cần dự kiến điều gì?", "options": ["Hiệu năng y hệt", "Độ đặc hiệu thấp hơn số công bố, nên tỷ lệ kết quả kháng giả so với kháng thật sẽ cao hơn", "Độ nhạy cao hơn", "Công cụ sẽ không chạy được"], "answer": 1, "explain": "Tỷ lệ kháng thuốc của quần thể dùng để thẩm định là yếu tố dự báo chính của độ đặc hiệu, nên các con số công bố không chuyển nguyên vẹn giữa các bối cảnh."},
+ {"q": "Danh mục đột biến của WHO được cập nhật. Cách xử lý đúng với các chủng đã giải trình tự là gì?", "options": ["Giải trình tự lại các chủng đó", "Phân tích lại dữ liệu đọc đã lưu với phiên bản danh mục mới", "Không làm gì, kết quả cũ vẫn giữ nguyên giá trị", "Hủy bỏ các kết quả cũ"], "answer": 1, "explain": "Dữ liệu đọc đã lưu có thể chạy lại với chi phí không đáng kể. Đây là một trong những lý do thực tiễn chính để giữ dữ liệu giải trình tự thô thay vì chỉ giữ phiếu kết quả cuối."},
+ {"q": "Trong tổng quan về Trung và Đông Âu, khoảng trống chính được xác định là gì?", "options": ["Thiếu thiết bị giải trình tự", "Đã tiếp nhận công nghệ giải trình tự nhưng chưa tích hợp chính thức vào hệ thống giám sát quốc gia", "Thiếu nhân lực phòng xét nghiệm được đào tạo", "Thiếu hệ gen tham chiếu"], "answer": 1, "explain": "Giải trình tự được dùng ở 23 trong 28 nghiên cứu, nhưng không nước nào đạt mức giám sát hệ gen tích hợp chính thức. Rào cản nằm ở khâu chương trình, không phải ở kỹ thuật."}
+]
 ```
 
 ## Thuật ngữ chính

@@ -79,6 +79,12 @@ Chính sách này có cơ sở sinh học nhưng không dựa trên bằng chứ
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Thiết bị bảo hộ cá nhân nằm ở đâu trong thứ bậc kiểm soát, và vì sao?", "options": ["Đầu tiên, vì đáng tin cậy nhất", "Cuối cùng, sau biện pháp hành chính và môi trường, vì chỉ bảo vệ người đeo và chỉ khi được đeo đúng và vừa khít", "Không thuộc thứ bậc này", "Ngang hàng với thông khí"], "answer": 1, "explain": "Thông khí tác động lên mọi người trong phòng cùng lúc."},
+ {"q": "Phép so sánh ngẫu nhiên duy nhất về cách ly cho kết quả gì?", "options": ["Cách ly làm giảm một nửa lây truyền", "Điều trị tại viện điều dưỡng so với tại nhà không ảnh hưởng đến số mới mắc lao ở người tiếp xúc", "Cách ly làm tăng tử vong", "Điều trị tại nhà làm tăng gấp đôi số mới mắc ở người tiếp xúc"], "answer": 1, "explain": "Đây là phép so sánh trực tiếp duy nhất trong một tổng quan hệ thống (systematic review) trên 17 nghiên cứu."},
+ {"q": "Vì sao các nghiên cứu mô hình ủng hộ cách ly không có tính kết luận?", "options": ["Vì không dùng số liệu nào", "Vì dựa trên nhiều giả định, và cách ly được triển khai cùng lúc với các can thiệp khác", "Vì chỉ nghiên cứu ở trẻ em", "Vì chưa bao giờ được công bố"], "answer": 1, "explain": "Không thể tách riêng phần đóng góp của cách ly từ một gói can thiệp triển khai đồng thời."},
+ {"q": "Tổng quan ghi nhận những tác hại nào của cách ly?", "options": ["Không tìm thấy tác hại nào", "Ảnh hưởng đến việc làm, học hành, an ninh lương thực và nhà ở, và sức khỏe tâm thần, nặng hơn ở các nhóm yếu thế", "Chỉ có chi phí tài chính", "Chỉ có tăng tử vong"], "answer": 1, "explain": "Hướng dẫn cần cân nhắc những điều này so với mức giảm lây truyền trong cộng đồng."}
+]
 ```
 
 ## Thuật ngữ chính

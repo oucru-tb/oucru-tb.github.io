@@ -71,6 +71,12 @@ Phân tán về không gian nhưng chặt về di truyền thì hướng ra kh�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Có liên hệ di truyền nhưng điều tra người tiếp xúc không tìm thấy mối tiếp xúc nào. Điều đó nghĩa là gì?", "options": ["Kết quả di truyền sai", "Có một ca chưa được lấy mẫu, một tiếp xúc chưa khai báo, hoặc một bối cảnh chung mà cả hai người bệnh đều không nhắc tới", "Hai người bệnh không liên quan", "Lây truyền đã được chứng minh"], "answer": 1, "explain": "Kết quả hệ gen cho nhóm hiện trường biết rằng có một mối liên hệ đáng để tìm."},
+ {"q": "Tổ hợp nào ủng hộ một khẳng định về lây truyền?", "options": ["Có tiếp xúc đã biết, không có liên hệ di truyền", "Có liên hệ di truyền kèm một tiếp xúc đã biết", "Không tiếp xúc, không liên hệ di truyền", "Bất kỳ liên hệ di truyền nào"], "answer": 1, "explain": "Ngay cả khi đó, chiều lây truyền vẫn chưa rõ: không nguồn dữ liệu nào cho biết ai lây cho ai."},
+ {"q": "Một cụm chặt về di truyền nhưng trải trên ba quận và không có liên hệ hộ gia đình. Cần tìm điều gì?", "options": ["Không cần tìm gì; đây là trùng hợp", "Một bối cảnh chung như nơi làm việc, cơ sở y tế, tuyến đi lại hay một cơ sở tập trung", "Lỗi phòng xét nghiệm", "Giải trình tự thêm chính các chủng đó"], "answer": 1, "explain": "Những bối cảnh loại này không bao giờ xuất hiện trong danh sách người tiếp xúc trong hộ, nên phải hỏi trực tiếp."},
+ {"q": "Vì sao việc mặc định lây truyền trong hộ gia đình gây sai lệch cho các nghiên cứu về can thiệp dự phòng?", "options": ["Vì làm phóng đại độ lớn của hiệu quả", "Vì phân loại nhầm ca nhiễm từ cộng đồng thành lây truyền trong hộ, kéo kết quả về phía không có tác dụng", "Vì loại quá nhiều người tham gia", "Vì làm thay đổi kết quả giải trình tự"], "answer": 1, "explain": "Khi đó những hiệu quả thật trông nhỏ hơn thực tế. Trong thuần tập Lima, khoảng bốn trong mười cặp không có liên hệ di truyền."}
+]
 ```
 
 ## Thuật ngữ chính

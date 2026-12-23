@@ -1,4 +1,4 @@
-# The phagosome as a battleground
+# The phagosome, where the bacterium's fate is decided
 
 > What happens in that compartment decides the infection, and decides whether your drugs work.
 

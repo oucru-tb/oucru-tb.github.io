@@ -82,6 +82,12 @@ Ba câu hỏi quyết định điều này có ý nghĩa hay không. Mô hình �
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Độ nhạy gộp là 0,920 với công cụ dựa trên quy tắc, 0,899 với học máy và 0,951 với công cụ lai. Điều gì rút ra?", "options": ["Học máy rõ ràng vượt trội so với danh mục đột biến", "Học máy chưa rõ ràng vượt qua quy tắc biên soạn với thuốc hàng một, và công cụ lai có vẻ hứa hẹn nhất", "Nên bỏ hẳn công cụ dựa trên quy tắc", "So sánh này chứng minh công cụ lai là tốt nhất"], "answer": 1, "explain": "So sánh chỉ dựa trên bảy phân tích ở cấp công cụ, nên mang tính thăm dò chứ chưa phải kết luận."},
+ {"q": "Thuốc nào vẫn khó dự đoán nhất từ hệ gen?", "options": ["Rifampicin", "Isoniazid", "Pyrazinamide, với độ nhạy dao động từ 56% đến 98% giữa các mô hình", "Ethambutol"], "answer": 2, "explain": "Độ nhạy gộp cho pyrazinamide qua các công cụ cũng thấp nhất, ở mức 0,860."},
+ {"q": "Hồi quy gộp cho thấy tỷ lệ kháng rifampicin là yếu tố dự báo chính của việc giảm độ đặc hiệu. Điều đó nghĩa là gì?", "options": ["Các công cụ bị lỗi", "Cùng một công cụ cho kết quả khác nhau tùy bối cảnh sử dụng, nên độ chính xác đã công bố không tự động chuyển sang được", "Không nên xét nghiệm rifampicin", "Độ đặc hiệu không quan trọng"], "answer": 1, "explain": "Một cơ sở tuyến cuối có tỷ lệ kháng thuốc cao và một cơ sở cộng đồng tỷ lệ thấp không phải cùng một môi trường thẩm định."},
+ {"q": "Một mô hình báo cáo độ chính xác 99% trên phần dữ liệu tách ra từ chính bộ huấn luyện của nó. Nó đã chứng minh được gì về khả năng dùng trên lâm sàng?", "options": ["Rằng mô hình đã sẵn sàng triển khai", "Gần như chưa chứng minh được gì; vẫn cần thẩm định ngoại, so sánh với công cụ lâm sàng và thẩm định tiến cứu", "Rằng danh mục đột biến đã lỗi thời", "Rằng thuốc đó dễ dự đoán"], "answer": 1, "explain": "Bài tổng quan còn yêu cầu đánh giá nguy cơ sai lệch chính thức và đề cương đăng ký trước, mà phần lớn nghiên cứu không có."}
+]
 ```
 
 ## Thuật ngữ chính

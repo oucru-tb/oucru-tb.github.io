@@ -28,7 +28,7 @@ Nếu mục tiêu là một xét nghiệm chạy được ở bệnh viện tuy�
 
 Nồng độ protein huyết tương trải khoảng mười bậc độ lớn. Albumin và globulin miễn dịch chiếm phần lớn khối lượng; các cytokine và protein rò rỉ từ mô mang tín hiệu bệnh thì nằm thấp hơn rất nhiều. Khối phổ có xu hướng nhìn thấy protein dồi dào và bỏ sót protein thú vị, nên các bước loại bỏ hoặc làm giàu, cùng với nền tảng ái lực, được dùng rất rộng rãi.
 
-Điều này có một hệ quả thực tế bạn nên mang theo khi đọc mọi bài proteomics: **những protein được báo cáo là những protein mà phương pháp đó nhìn thấy được**. Vắng mặt trong danh sách không phải bằng chứng là nó vắng mặt trong huyết tương.
+Hệ quả thực tế khi đọc một bài proteomics là: **những protein được báo cáo là những protein mà phương pháp đó nhìn thấy được**. Vắng mặt trong danh sách không phải bằng chứng là nó vắng mặt trong huyết tương.
 
 ### Đã tìm thấy gì trong lao
 
@@ -36,7 +36,7 @@ Các protein huyết tương ứng viên cho lao hoạt động và cho tiến t
 
 Hai nhận xét thẳng thắn:
 
-- **C-reactive protein rẻ, sẵn có, và đã có ích.** WHO khuyến cáo dùng CRP với ngưỡng 5 mg/L làm công cụ sàng lọc lao ở người nhiễm HIV. Nó không đặc hiệu, nhưng là một dấu ấn ký chủ dựa trên protein có thật, đã triển khai, và các ứng viên cầu kỳ hơn phải vượt được nó.
+- **C-reactive protein rẻ, sẵn có, và đã có ích.** WHO khuyến cáo dùng CRP với ngưỡng 5 mg/L làm công cụ sàng lọc lao ở người nhiễm HIV. Chỉ số này không đặc hiệu, nhưng là một dấu ấn ký chủ dựa trên protein có thật, đã triển khai, và các ứng viên cầu kỳ hơn phải vượt được nó.
 - **Nhiều panel nhiều protein không vượt CRP đủ nhiều để bù lại chi phí.** Đó là mốc so sánh cần hỏi khi đọc một panel mới.
 
 ### Protein và RNA không khớp nhau

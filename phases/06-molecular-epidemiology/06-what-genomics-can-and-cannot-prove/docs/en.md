@@ -63,6 +63,12 @@ What can be said: the isolates are indistinguishable, which is consistent with a
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Two isolates are 0 SNPs apart. What can be concluded?", "options": ["Patient A infected patient B", "The isolates are indistinguishable, consistent with a link, but direction, timing and intermediates remain open", "The infections are unrelated", "Both patients relapsed"], "answer": 1, "explain": "Check laboratory processing dates too: cross-contamination produces this exact result."},
+ {"q": "What is the strongest thing sequencing contributes to a transmission investigation?", "options": ["Proving who infected whom", "Excluding transmission between distant isolates", "Dating the infection", "Replacing contact tracing"], "answer": 1, "explain": "A negative is reliable; a positive ranks hypotheses rather than settling them."},
+ {"q": "Pooled reinfection in recurrent TB was 22% with under 2 years of follow-up and 34% with 2 years or more. What does this show?", "options": ["Reinfection is rare", "Short follow-up systematically underestimates reinfection", "Relapse is more common than thought", "The studies were poorly done"], "answer": 1, "explain": "Reinfection accumulates over time, so a 1-year study sees fewer events. The adjusted odds ratio was 1.94."},
+ {"q": "In the Lima cohort, 62% of index-household contact pairs were genetically linked. What follows?", "options": ["All household contacts were infected at home", "Roughly four in ten were infected in the community, so the household assumption misclassifies some outcomes", "Household transmission does not occur", "The sequencing was unreliable"], "answer": 1, "explain": "In settings with incidence at or below 250 per 100,000 linkage was consistently 61% or more; high-burden settings varied widely."}
+]
 ```
 
 ## Key terms

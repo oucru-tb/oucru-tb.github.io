@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Phác đồ sáu tháng là điều trị thành công nhất trong lĩnh vực bệnh nhiễm trùng. Nó chữa khỏi đại đa số lao nhạy thuốc, chi phí thấp, và được dùng ở khắp nơi.
+Phác đồ sáu tháng là điều trị thành công nhất trong lĩnh vực bệnh nhiễm trùng. Phác đồ này chữa khỏi đại đa số lao nhạy thuốc, chi phí thấp, và được dùng ở khắp nơi.
 
 Nó cũng có một điểm yếu chẳng liên quan gì tới thuốc: **sáu tháng là khoảng thời gian rất dài để uống bốn viên mỗi ngày khi mà sau ba tuần bạn đã thấy khỏe.**
 

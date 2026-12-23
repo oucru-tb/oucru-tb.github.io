@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Mọi xét nghiệm Lao màng não đều đang chiến đấu với cùng một kẻ thù: trong ống nghiệm gần như không có gì. Một mẫu dịch não tủy của người mắc Lao màng não có thể chứa ít vi khuẩn trong một mililít hơn số vi khuẩn mà một mẫu đờm chứa trong một microlít. Mọi việc phòng xét nghiệm làm, và mọi việc bác sĩ làm trước khi mẫu tới nơi, đều là nỗ lực xoay xở quanh đúng sự thật đó.
+Mọi xét nghiệm lao màng não đều vấp phải cùng một trở ngại: trong ống nghiệm gần như không có vi khuẩn. Một mẫu dịch não tủy của người mắc lao màng não có thể chứa ít vi khuẩn trong một mililít hơn số vi khuẩn mà một mẫu đờm chứa trong một microlít. Mọi việc phòng xét nghiệm làm, và mọi việc bác sĩ làm trước khi mẫu tới nơi, đều là nỗ lực xoay xở quanh đúng sự thật đó.
 
 Bài này nói về cách phòng xét nghiệm khai thác tối đa một mẫu ít vi khuẩn, và về việc mỗi kết quả chống đỡ được điều gì và không chống đỡ được điều gì.
 
@@ -19,9 +19,9 @@ Bài này nói về cách phòng xét nghiệm khai thác tối đa một mẫu 
 
 ### Số học của tải lượng vi khuẩn thấp
 
-Soi kính hiển vi cần khoảng 10.000 vi khuẩn trong một mililít mới dương tính một cách đáng tin. Nuôi cấy cần ít hơn nhiều, có lẽ vài chục đến vài trăm. Khuếch đại acid nucleic nằm ở khoảng giữa, và Xpert Ultra nằm thấp hơn Xpert MTB/RIF nhờ các đích khuếch đại lớn hơn và phân tích đường cong nóng chảy.
+Soi kính hiển vi cần khoảng 10.000 vi khuẩn trong một mililít mới cho kết quả dương tính đáng tin cậy. Nuôi cấy cần ít hơn nhiều, có lẽ vài chục đến vài trăm. Khuếch đại acid nucleic nằm ở khoảng giữa, và Xpert Ultra nằm thấp hơn Xpert MTB/RIF nhờ các đích khuếch đại lớn hơn và phân tích đường cong nóng chảy.
 
-Trong Lao màng não, tải lượng thường nằm dưới tất cả các mức đó. Chỉ còn hai đòn bẩy:
+Trong lao màng não, tải lượng thường nằm dưới tất cả các mức đó. Chỉ còn hai đòn bẩy:
 
 1. **Tăng thể tích lấy được.** Sáu đến mười mililít dịch não tủy, ở nơi lấy được an toàn, tốt hơn rất nhiều so với một mililít. Tỷ lệ phát hiện tăng mạnh theo thể tích.
 2. **Cô đặc thứ mình đang có.** Ly tâm tốc độ cao đủ lâu, rồi soi và xét nghiệm trên cặn, không phải trên phần dịch nổi.
@@ -49,16 +49,16 @@ Cả hai đều được quyết định trước khi mẫu tới bàn xét nghi
 - **Nuôi cấy vẫn là tiêu chuẩn tham chiếu**, và là con đường duy nhất tới một kết quả kháng sinh đồ kiểu hình đầy đủ, nhưng nó trả lời nhiều tuần sau khi quyết định đã phải được đưa ra. Nuôi cấy là để khẳng định, để có kháng sinh đồ và để lưu hồ sơ, chứ không phải để chọn lựa ban đầu.
 - **Sinh hóa hỗ trợ chứ không khẳng định.** Tăng tế bào ưu thế lympho kèm protein cao và tỷ lệ glucose dịch não tủy trên máu thấp là đặc trưng, chứ không phải chẩn đoán xác định.
 
-### Vì sao Lao màng não là ưu tiên nghiên cứu của các phòng xét nghiệm
+### Vì sao lao màng não là ưu tiên nghiên cứu của các phòng xét nghiệm
 
-Khoảng cách giữa thứ bác sĩ cần trong ngày đầu tiên và thứ phòng xét nghiệm trả được trong ngày đầu tiên ở Lao màng não rộng hơn bất kỳ chỗ nào khác trong bệnh lao. Chính khoảng cách đó là lý do người ta vẫn tiếp tục nghiên cứu về xử lý thể tích lớn, về khuếch đại nhạy hơn, về giải trình tự trực tiếp từ dịch não tủy, và về các dấu ấn đáp ứng của ký chủ. Bất kỳ phòng xét nghiệm nào xử lý dịch não tủy cho lao đều đang đứng đúng ở tuyến đầu này.
+Khoảng cách giữa thứ bác sĩ cần trong ngày đầu tiên và thứ phòng xét nghiệm trả được trong ngày đầu tiên ở lao màng não rộng hơn bất kỳ chỗ nào khác trong bệnh lao. Chính khoảng cách đó là lý do người ta vẫn tiếp tục nghiên cứu về xử lý thể tích lớn, về khuếch đại nhạy hơn, về giải trình tự trực tiếp từ dịch não tủy, và về các dấu ấn đáp ứng của ký chủ. Bất kỳ phòng xét nghiệm nào xử lý dịch não tủy cho lao đều đang đứng đúng ở tuyến đầu này.
 
 ### An toàn sinh học
 
 Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có khả năng lây nhiễm khác, và mọi thao tác sinh khí dung, kể cả ly tâm ống không nắp và vortex, đều phải nằm trong tủ an toàn sinh học. Bài 11-01 nói đầy đủ về việc này.
 
 ```vn
-{"en": "CSF work for TB meningitis in Viet Nam is done at scale, at Pham Ngoc Thach Hospital, the Hospital for Tropical Diseases and partner laboratories, and the clinical trials that shaped international practice relied on exactly this laboratory work.\n\nThe practical lesson from those studies is unglamorous and repeatable anywhere: the results came from large CSF volumes, careful concentration, and prolonged smear examination, not from a new instrument.", "vi": "Công việc xét nghiệm dịch não tủy cho Lao màng não ở Việt Nam được làm ở quy mô lớn, tại Bệnh viện Phạm Ngọc Thạch, Bệnh viện Bệnh Nhiệt đới và các phòng xét nghiệm phối hợp, và chính những thử nghiệm lâm sàng định hình thực hành quốc tế đã dựa vào đúng công việc xét nghiệm này.\n\nBài học thực tế từ các nghiên cứu đó thì không hào nhoáng và có thể lặp lại ở bất cứ đâu: kết quả đến từ thể tích dịch não tủy lớn, cô đặc cẩn thận và soi tiêu bản kéo dài, chứ không phải từ một máy móc mới."}
+{"en": "CSF work for TB meningitis in Viet Nam is done at scale, at Pham Ngoc Thach Hospital, the Hospital for Tropical Diseases and partner laboratories, and the clinical trials that shaped international practice relied on exactly this laboratory work.\n\nThe practical lesson from those studies is unglamorous and repeatable anywhere: the results came from large CSF volumes, careful concentration, and prolonged smear examination, not from a new instrument.", "vi": "Công việc xét nghiệm dịch não tủy cho lao màng não ở Việt Nam được làm ở quy mô lớn, tại Bệnh viện Phạm Ngọc Thạch, Bệnh viện Bệnh Nhiệt đới và các phòng xét nghiệm phối hợp, và chính những thử nghiệm lâm sàng định hình thực hành quốc tế đã dựa vào đúng công việc xét nghiệm này.\n\nBài học thực tế từ các nghiên cứu đó thì không hào nhoáng và có thể lặp lại ở bất cứ đâu: kết quả đến từ thể tích dịch não tủy lớn, cô đặc cẩn thận và soi tiêu bản kéo dài, chứ không phải từ một máy móc mới."}
 ```
 
 ## Trong thực tế
@@ -92,7 +92,7 @@ Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có kh
 ```reveal
 [
  {"q": "Vì sao phải xét nghiệm cặn chứ không phải dịch nổi?", "a": "Ly tâm cô đặc vi khuẩn xuống cặn. Xét nghiệm dịch nổi là vứt bỏ chính bước cô đặc bạn vừa làm."},
- {"q": "Xpert Ultra âm tính trên dịch não tủy cho phép bạn kết luận gì?", "a": "Rất ít. Độ nhạy trên dịch não tủy bị giới hạn bởi tải lượng vi khuẩn thấp, nên kết quả âm tính không loại trừ Lao màng não."},
+ {"q": "Xpert Ultra âm tính trên dịch não tủy cho phép bạn kết luận gì?", "a": "Rất ít. Độ nhạy trên dịch não tủy bị giới hạn bởi tải lượng vi khuẩn thấp, nên kết quả âm tính không loại trừ lao màng não."},
  {"q": "Nếu chỉ có 0,5 mL dịch não tủy thì phản ứng đúng là gì?", "a": "Trao đổi với bác sĩ, thống nhất một hoặc hai xét nghiệm sẽ thay đổi xử trí, và đề nghị lấy lại mẫu lớn hơn ở nơi an toàn. Chia một thể tích nhỏ cho nhiều xét nghiệm thì không thu được gì."}
 ]
 ```

@@ -77,6 +77,12 @@ Both genes are essential, and gene A is the better drug target. A compound again
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why does CRISPR interference work on essential genes when transposon mutagenesis does not?", "options": ["It cuts more precisely", "Knockdown is partial and reversible, so the bacterium survives and the gene's function can be studied", "It is faster", "It targets only non-essential genes"], "answer": 1, "explain": "A mutant lacking an essential gene does not survive to be counted in a transposon pool."},
+ {"q": "Gene A needs 50% knockdown to stop growth; gene B needs 95%. Which is the better drug target?", "options": ["Gene B, because it is more essential", "Gene A, because a compound need only inhibit half its activity to be effective", "Neither; both are equivalent", "Gene B, because it is harder to disrupt"], "answer": 1, "explain": "Near-total inhibition usually means higher concentrations, a narrower safety margin and a lower chance of a useful dose."},
+ {"q": "Why has CRISPR activation progressed more slowly than CRISPR interference in mycobacteria?", "options": ["Activation is not useful", "Activation requires efficient recruitment of RNA polymerase by heterologous domains whose activity is highly context-dependent", "dCas9 cannot be used", "The guides are longer"], "answer": 1, "explain": "Interference only needs to obstruct polymerase, which is a simpler requirement than recruiting it."},
+ {"q": "Why are usable CRISPR target sites fewer than PAM frequency suggests?", "options": ["PAMs are rare in GC-rich genomes", "Effective regulation also requires precise positioning relative to the promoter or coding sequence", "Cas9 cannot enter mycobacteria", "Guides are hard to synthesise"], "answer": 1, "explain": "Suboptimal guide selection also compromises specificity, especially when several loci are manipulated at once."}
+]
 ```
 
 ## Key terms

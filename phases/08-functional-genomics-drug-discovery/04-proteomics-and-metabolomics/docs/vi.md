@@ -83,6 +83,12 @@ Mức phân biệt đó nhiều khả năng là thật trên chuột và khó ch
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Mô hình động vật chỉ tái hiện được 4,7% chất chuyển hóa khác biệt liên quan đến bệnh lao ở người. Điều gì rút ra?", "options": ["Mô hình động vật vô dụng", "Dấu ấn sinh học tìm ra trên chuột khó là cùng phân tử đó ở người, dù con đường chuyển hóa có thể chuyển sang được", "Không cần nghiên cứu trên người", "Phân tích bị sai"], "answer": 1, "explain": "Rối loạn bảo tồn xuất hiện ở chuyển hóa acid amin, glutathione và một carbon."},
+ {"q": "Dù mục tiêu là xét nghiệm không dùng đờm, bao nhiêu phần trăm nghiên cứu hệ lipid học dùng mẫu thực sự không xâm lấn?", "options": ["64,6%", "14,6%", "77,1%", "85,4%"], "answer": 1, "explain": "Mẫu từ máu chiếm 64,6%, nên phần lớn công việc vẫn đòi hỏi lấy máu."},
+ {"q": "Những nhóm lipid nào được nêu nhiều nhất?", "options": ["Acid mycolic và ester trehalose", "Glycerophospholipid và sphingolipid", "Cholesterol và các ester của nó", "Chỉ riêng acid béo"], "answer": 1, "explain": "Glycerophospholipid xuất hiện trong 68,8% số nghiên cứu và sphingolipid trong 43,8%."},
+ {"q": "Vì sao không thể gộp định lượng các nghiên cứu này?", "options": ["Vì quá ít nghiên cứu", "Vì loại mẫu, thiết bị và thiết kế khác nhau quá nhiều nên nền bằng chứng bị phân mảnh", "Vì dữ liệu không công khai", "Vì hệ chuyển hóa học không đáng tin"], "answer": 1, "explain": "Cách xử lý mẫu cũng làm hệ chuyển hóa thay đổi nhanh, làm tăng thêm dao động giữa các nghiên cứu."}
+]
 ```
 
 ## Thuật ngữ chính

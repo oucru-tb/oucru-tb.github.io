@@ -92,7 +92,7 @@ Kết luận của các tác giả và giới hạn họ đặt ra: bằng chứ
 
 ```reveal
 [
- {"q": "Vì sao trì hoãn điều trị kháng virus trong Lao màng não, trong khi ở các thể khác bắt đầu sớm lại tốt hơn?", "a": "Vì viêm trong một khoang kín có thể làm tăng áp lực nội sọ và gây tổn thương không hồi phục. Các thử nghiệm ở Lao màng não không cho thấy lợi ích sống còn khi điều trị kháng virus sớm, mà lại cho thấy nhiều biến cố bất lợi nặng hơn."},
+ {"q": "Vì sao trì hoãn điều trị kháng virus trong lao màng não, trong khi ở các thể khác bắt đầu sớm lại tốt hơn?", "a": "Vì viêm trong một khoang kín có thể làm tăng áp lực nội sọ và gây tổn thương không hồi phục. Các thử nghiệm ở lao màng não không cho thấy lợi ích sống còn khi điều trị kháng virus sớm, mà lại cho thấy nhiều biến cố bất lợi nặng hơn."},
  {"q": "Một người bệnh xấu đi 4 tuần sau khi bắt đầu ART và nuôi cấy mới mọc M. tuberculosis kháng rifampicin. Đây có phải IRIS không?", "a": "Không. Vi khuẩn kháng thuốc cho thấy đây là thất bại điều trị. Hãy đổi phác đồ dựa trên kết quả kháng sinh đồ."}
 ]
 ```

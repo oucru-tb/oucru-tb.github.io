@@ -129,16 +129,6 @@
     "09-10",
     "10-10"
    ]
-  },
-  {
-   "title": {
-    "en": "Capstone",
-    "vi": "Dự án tổng hợp"
-   },
-   "lessons": [
-    "15-05",
-    "15-06"
-   ]
   }
  ],
  "order": 4,
@@ -193,8 +183,6 @@
   "phases/07-advanced-genomics/06-host-transcriptomic-signatures",
   "phases/07-advanced-genomics/08-biomarkers-for-treatment-response",
   "phases/04-genomics-concepts/12-data-sharing-ethics-and-accession-numbers",
-  "phases/14-public-health-research/11-stigma-ethics-and-rights",
-  "phases/13-capstones/05-diagnostic-accuracy-study",
-  "phases/13-capstones/06-guideline-critique"
+  "phases/14-public-health-research/11-stigma-ethics-and-rights"
  ]
 }

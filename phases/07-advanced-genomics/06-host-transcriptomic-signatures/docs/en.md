@@ -76,6 +76,12 @@ That is asking a triage test to do a diagnostic job. At 90% specificity the publ
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What does WHO require of a triage test compared with a non-sputum diagnostic test?", "options": ["The same performance for both", "Triage: 90% sensitivity and 70% specificity; diagnostic: 80% sensitivity and 98% specificity", "Triage needs higher specificity", "Only sensitivity matters"], "answer": 1, "explain": "A triage positive leads to a confirmatory test; a diagnostic positive leads to treatment."},
+ {"q": "In the prospective comparison of 27 signatures, what happened at 90% specificity?", "options": ["All four leading signatures met the diagnostic benchmark", "Four signatures separated TB from other conditions, but their sensitivities were well below the 80% diagnostic benchmark", "The signatures performed better in HIV-positive patients", "No signature distinguished TB at all"], "answer": 1, "explain": "Sweeney3, Kaforou25, Roe3 and BATF2 worked regardless of HIV status but did not reach the confirmatory standard."},
+ {"q": "What is the review's verdict on using RISK6 alone?", "options": ["It works well as a standalone test", "It is unlikely to function optimally alone; its value is greater within a framework combining transcriptomic, microbiological and clinical data", "It should not be used at all", "It is proven in multidrug-resistant TB"], "answer": 1, "explain": "Performance is context-dependent, varies across populations, and evidence in multidrug-resistant disease is limited."},
+ {"q": "Why are signatures derived from non-pregnant cohorts less reliable in pregnancy?", "options": ["Blood volume changes", "Altered immune responses in pregnancy and the postpartum period change the transcriptional baseline", "The assay cannot be run", "Pregnant women rarely have TB"], "answer": 1, "explain": "A model built for pregnant and postpartum women reached an area under the curve of 0.97, outperforming existing signatures."}
+]
 ```
 
 ## Key terms

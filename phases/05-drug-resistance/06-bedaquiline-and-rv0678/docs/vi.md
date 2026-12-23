@@ -69,6 +69,12 @@ Tình huống ngược lại: một người bệnh thất bại với phác đ�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Phần lớn kháng bedaquiline trên lâm sàng phát sinh ở đâu?", "options": ["Ở atpE, gen mã hóa đích tác động", "Ở Rv0678, gen mã hóa protein ức chế mà khi mất chức năng sẽ bật bơm đẩy thuốc", "Ở rpoB", "Ở pncA"], "answer": 1, "explain": "Đột biến ở gen đích atpE hiếm gặp ở chủng lâm sàng; cơ chế điều hòa bơm đẩy chiếm ưu thế."},
+ {"q": "Đột biến Rv0678 còn làm giảm hiệu lực của thuốc nào?", "options": ["Linezolid", "Clofazimine", "Levofloxacin", "Pyrazinamide"], "answer": 1, "explain": "Bơm đẩy MmpS5-MmpL5 đưa cả bedaquiline và clofazimine ra ngoài."},
+ {"q": "Một người bệnh thất bại với phác đồ có bedaquiline và giải trình tự không tìm thấy đột biến ở gen ứng viên nào. Điều này có nghĩa gì?", "options": ["Đã loại trừ kháng bedaquiline", "Vẫn có thể kháng thuốc: 29,5% chủng kháng thuốc trên kiểu hình không mang đột biến ứng viên nào", "Việc giải trình tự đã thất bại", "Người bệnh không tuân thủ điều trị"], "answer": 1, "explain": "Đây là lý do xét nghiệm kiểu hình vẫn cần thiết với bedaquiline, theo cách không cần thiết với rifampicin."},
+ {"q": "Coi mọi đột biến ứng viên là kháng thuốc cho giá trị dự báo dương tính khoảng 14%. Điều gì rút ra từ đó?", "options": ["Không nên giải trình tự", "Phần lớn đột biến tìm thấy không liên quan đến kháng thuốc, nên phải đối chiếu đột biến cụ thể với danh mục", "Xét nghiệm bị lỗi", "Mọi đột biến đều phải dẫn đến đổi phác đồ"], "answer": 1, "explain": "Mười ba đột biến cụ thể ở mmpR5 có liên quan có ý nghĩa với kháng thuốc. Các đột biến còn lại thì không."}
+]
 ```
 
 ## Thuật ngữ chính

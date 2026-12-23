@@ -13,7 +13,7 @@
 
 Test phân tử trả lời trong hai giờ. Nuôi cấy (nuôi cấy) mất hai đến sáu tuần. Vậy vì sao mọi chương trình chống lao quốc gia vẫn duy trì phòng nuôi cấy?
 
-Vì nuôi cấy là phương pháp thường quy duy nhất cho bạn một **vi khuẩn còn sống**. Từ chủng đó bạn có thể đo độ nhạy cảm với bất kỳ thuốc nào, kể cả thuốc không có hộp test nào bao phủ; bạn có thể định danh loài; bạn có thể giải trình tự toàn bộ hệ gen; và bạn có thể nói còn vi khuẩn sống hay không ở tháng thứ 5. Không test phân tử nào làm được những việc đó.
+Vì nuôi cấy là phương pháp thường quy duy nhất cho bạn một **vi khuẩn còn sống**. Từ chủng đó bạn có thể đo độ nhạy cảm với bất kỳ thuốc nào, kể cả thuốc không có bộ xét nghiệm đóng hộp nào bao phủ; bạn có thể định danh loài; bạn có thể giải trình tự toàn bộ hệ gen; và bạn có thể nói còn vi khuẩn sống hay không ở tháng thứ 5. Không xét nghiệm phân tử nào làm được những việc đó.
 
 ## Khái niệm
 
@@ -46,7 +46,7 @@ Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu 
 1. **Định danh loài** khi nhuộm soi dương nhưng bệnh cảnh bất thường, và trong mọi công việc về NTM.
 2. **Kháng sinh đồ kiểu hình**, nhất là với các thuốc chưa có chỉ điểm phân tử đáng tin cậy.
 3. **Theo dõi điều trị**: chuyển âm nuôi cấy ở tháng 2 và nhất là kết quả tháng 5 trở đi, vốn là định nghĩa của thất bại điều trị.
-4. **Bệnh khó hoặc ít vi khuẩn**: test phân tử âm tính không loại trừ lao, và nuôi cấy phát hiện thêm ca.
+4. **Bệnh khó hoặc ít vi khuẩn**: xét nghiệm phân tử âm tính không loại trừ lao, và nuôi cấy phát hiện thêm ca.
 5. **Giám sát và nghiên cứu**: lưu giữ chủng để giải trình tự và điều tra ổ dịch.
 
 ## Trong thực tế
@@ -77,7 +77,7 @@ Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu 
 [
  {"q": "Vì sao ống MGIT được máy báo vẫn chưa phải là kết quả lao dương tính?", "a": "Bất cứ thứ gì tiêu thụ oxy đều làm ống báo. Phải nhuộm tìm trực khuẩn kháng acid và định danh thì mới kết luận là lao."},
  {"q": "Một phòng xét nghiệm báo tỷ lệ nhiễm tạp gần bằng không. Vì sao điều đó đáng lo?", "a": "Thường nghĩa là khử tạp quá mạnh, nên mycobacteria bị giết cùng với vi khuẩn tạp, và độ nhạy nuôi cấy đang âm thầm giảm."},
- {"q": "Nêu một việc nuôi cấy làm được mà không test phân tử hiện nay nào làm được.", "a": "Cho biết còn vi khuẩn sống hay không, điều mà việc theo dõi điều trị ở tháng 5 phụ thuộc vào. Kháng sinh đồ kiểu hình với các thuốc chưa có chỉ điểm đáng tin cậy là một việc khác."}
+ {"q": "Nêu một việc nuôi cấy làm được mà không xét nghiệm phân tử hiện nay nào làm được.", "a": "Cho biết còn vi khuẩn sống hay không, điều mà việc theo dõi điều trị ở tháng 5 phụ thuộc vào. Kháng sinh đồ kiểu hình với các thuốc chưa có chỉ điểm đáng tin cậy là một việc khác."}
 ]
 ```
 

@@ -17,7 +17,7 @@ A culture grows acid-fast bacilli. The Xpert on the same specimen was negative. 
 
 **Nontuberculous mycobacteria (NTM)**, also called environmental mycobacteria, are every mycobacterium outside the MTBC and outside *M. leprae*. There are over 190 described species. They live in soil, natural water, and the plumbing of hospitals and homes.
 
-They are worth studying in a TB course for two reasons: they are the main thing TB gets confused with, and comparing them to *M. tuberculosis* shows which features of TB are really about being a mycobacterium and which are about being a pathogen.
+They are worth studying in a TB compendium for two reasons: they are the main thing TB gets confused with, and comparing them to *M. tuberculosis* shows which features of TB are really about being a mycobacterium and which are about being a pathogen.
 
 | | MTBC | NTM |
 | --- | --- | --- |

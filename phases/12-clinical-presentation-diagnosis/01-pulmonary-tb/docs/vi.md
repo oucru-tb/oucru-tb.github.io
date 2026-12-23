@@ -29,7 +29,7 @@ Vậy nên kỹ năng lâm sàng không phải là nhận ra ca điển hình. �
 | Đau ngực, khó thở | Thay đổi | Gợi ý tổn thương màng phổi hoặc bệnh lan rộng |
 | Hoàn toàn không triệu chứng | Một tỷ lệ đáng kể các ca hiện mắc | Lý do vì sao sàng lọc tìm ra những người mà phòng khám không tìm ra |
 
-Các phân tích từ điều tra tỷ lệ hiện mắc gợi ý rằng người mắc bệnh ở thể cận lâm sàng, tức là sẽ không kể triệu chứng gì khi đến phòng khám, đóng góp đáng kể vào lây truyền. Điều này có hai hệ quả. Thứ nhất, chỉ sàng lọc bằng triệu chứng sẽ bỏ sót người bệnh. Thứ hai, một người nói mình vẫn khỏe vẫn có thể đang lây bệnh.
+Các phân tích từ điều tra tỷ lệ hiện mắc gợi ý rằng người mắc bệnh ở thể cận lâm sàng, tức là sẽ không kể triệu chứng gì khi đến phòng khám, đóng góp đáng kể vào lây truyền. Thực tế đó có hai hệ quả. Thứ nhất, chỉ sàng lọc bằng triệu chứng sẽ bỏ sót người bệnh. Thứ hai, một người nói mình vẫn khỏe vẫn có thể đang lây bệnh.
 
 ### Ai có nguy cơ cao hơn, và vì sao điều đó quan trọng tại giường bệnh
 
@@ -49,7 +49,7 @@ Dấu hiệu tại phổi trong lao phổi thường bình thường hoặc rấ
 
 ### Từ nghi ngờ đến xét nghiệm
 
-Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* Nếu có, hãy gửi một test phân tử nhanh trên bệnh phẩm tốt nhất lấy được, đề nghị xét nghiệm HIV, và tìm tổn thương ngoài phổi. Thời gian ho là một tín hiệu kích hoạt, không phải một cánh cổng.
+Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* Nếu có, hãy gửi một xét nghiệm phân tử nhanh trên bệnh phẩm tốt nhất lấy được, đề nghị xét nghiệm HIV, và tìm tổn thương ngoài phổi. Thời gian ho là một tín hiệu kích hoạt, không phải một cánh cổng.
 
 ## Trong thực tế
 
@@ -86,7 +86,7 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 
 ```reveal
 [
- {"q": "Vì sao quy tắc 'ho hai tuần' nay yếu hơn trước?", "a": "Vì các điều tra tỷ lệ hiện mắc cho thấy nhiều người mắc lao có bằng chứng vi khuẩn học lại ho rất ít hoặc không ho, và vì test phân tử nhanh làm cho việc hạ ngưỡng xét nghiệm trở nên khả thi về chi phí."},
+ {"q": "Vì sao quy tắc 'ho hai tuần' nay yếu hơn trước?", "a": "Vì các điều tra tỷ lệ hiện mắc cho thấy nhiều người mắc lao có bằng chứng vi khuẩn học lại ho rất ít hoặc không ho, và vì xét nghiệm phân tử nhanh làm cho việc hạ ngưỡng xét nghiệm trở nên khả thi về chi phí."},
  {"q": "Người bệnh thấy hoàn toàn khỏe nhưng Xpert trên đờm dương tính. Họ có thể lây không?", "a": "Có. Thể cận lâm sàng là một trạng thái đã được công nhận, có vi khuẩn phát hiện được, và các phân tích dữ liệu điều tra tỷ lệ hiện mắc gợi ý nó góp phần đáng kể vào lây truyền."},
  {"q": "Vì sao phải ghi cân nặng và BMI thay vì chỉ ghi 'trông gầy'?", "a": "Cân nặng là mốc khách quan quyết định liều thuốc, hỗ trợ dinh dưỡng và theo dõi đáp ứng, và tăng cân là một trong những dấu hiệu đáp ứng sớm nhất."}
 ]

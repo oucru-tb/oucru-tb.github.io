@@ -84,6 +84,12 @@ Như vậy là đi xa hơn những gì bằng chứng cho phép. Thiết bị ch
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Khi nào giải trình tự nanopore hệ gen quần thể hữu ích nhất trong phòng xét nghiệm lao?", "options": ["Để trả kết quả kháng thuốc thường quy", "Để gỡ bí chẩn đoán khi xét nghiệm hàng đầu âm tính, bất đồng, hiệu suất thấp, hoặc khi nghi đồng nhiễm", "Để phân tích cụm", "Để khẳng định kháng rifampicin"], "answer": 1, "explain": "Giải trình tự có đích mới là hướng phù hợp với quy trình khẳng định và xác định kháng thuốc đã định sẵn."},
+ {"q": "Phát hiện M. tuberculosis bằng nanopore có giá trị tiên đoán âm 84,33%. Điều gì rút ra trên lâm sàng?", "options": ["Kết quả âm tính loại trừ được lao", "Kết quả âm tính không loại trừ được lao ở người bệnh có bệnh cảnh lâm sàng thuyết phục", "Không nên dùng xét nghiệm này", "Vấn đề nằm ở độ đặc hiệu"], "answer": 1, "explain": "Trong các quần thể được nghiên cứu, khoảng một trong sáu kết quả âm tính sẽ sai."},
+ {"q": "Trong phân tích gộp (meta-analysis), MinION cho kết quả kém hơn với những thuốc nào?", "options": ["Pyrazinamide và rifampicin", "Isoniazid và ethambutol", "Bedaquiline và linezolid", "Kém đều với mọi thuốc"], "answer": 1, "explain": "Bedaquiline, pretomanid và linezolid không phải là kém; đơn giản là còn thiếu nghiên cứu về chúng."},
+ {"q": "Trở ngại riêng của giải trình tự nanopore hệ gen quần thể từ đờm là gì?", "options": ["Chiều dài đoạn đọc", "Nền DNA người lấn át tín hiệu của vi khuẩn lao", "Giá ô chạy", "Thiếu danh mục đột biến"], "answer": 1, "explain": "Dao động ở khâu trước phân tích, kiểm soát ngoại nhiễm, tin sinh học không thống nhất và nhân lực là những ràng buộc triển khai còn lại."}
+]
 ```
 
 ## Thuật ngữ chính

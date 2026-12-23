@@ -77,6 +77,12 @@ Essential in broth is not the same as essential in a patient, and essentiality i
 ## Check yourself
 
 ```quiz
+[
+ {"q": "In a transposon screen, what does it mean when no insertions are recovered in a gene?", "options": ["The gene does not exist", "The gene is essential under the condition tested", "The transposon avoids that region", "The gene is dispensable"], "answer": 1, "explain": "Mutants lacking an essential gene cannot grow, so they are absent from the pool after selection."},
+ {"q": "Why is a list of essential genes from standard broth only a starting point for drug discovery?", "options": ["Broth experiments are unreliable", "Essentiality is conditional: genes dispensable in broth may be required in a macrophage, and the reverse", "Transposons are random", "The genome is too large"], "answer": 1, "explain": "Essentiality is also not the same as druggability, which is a separate question."},
+ {"q": "What problem do conditional expression systems such as TetR-based promoters solve?", "options": ["They speed up growth", "An essential gene cannot be deleted, so switching its expression down instead allows its function and target value to be assessed", "They improve sequencing accuracy", "They remove the need for transposons"], "answer": 1, "explain": "Essential genes are exactly the interesting drug targets, and for a long time they were the hardest to study."},
+ {"q": "What can an arrayed library measure that a pooled library cannot?", "options": ["Fitness in competition", "Phenotypes of individual mutants, such as changes in morphology or drug susceptibility, that are invisible in a pooled competition", "Gene essentiality", "Insertion site location"], "answer": 1, "explain": "Each mutant occupies its own well, so any phenotype can be measured individually."}
+]
 ```
 
 ## Key terms

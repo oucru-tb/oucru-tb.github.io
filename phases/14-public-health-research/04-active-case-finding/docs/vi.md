@@ -75,6 +75,12 @@ Sàng lọc theo triệu chứng sẽ bỏ sót lao cận lâm sàng, vốn có 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao một hệ thống y tế khởi động bằng triệu chứng không chặn được lây truyền?", "options": ["Vì triệu chứng khó mô tả", "Vì ước tính 80% lây truyền xảy ra trước khi có triệu chứng, và lao cận lâm sàng có thể chiếm một nửa số ca hiện mắc", "Vì người bệnh giấu triệu chứng", "Vì triệu chứng xuất hiện quá sớm"], "answer": 1, "explain": "Người mắc lao cận lâm sàng (subclinical TB) không thấy mình ốm nên không đi khám, nhưng vẫn có khả năng lây."},
+ {"q": "Can thiệp toàn cộng đồng kéo dài bốn năm ở nông thôn Việt Nam đạt được gì?", "options": ["Không có hiệu quả đo được", "Giảm 44% tỷ lệ hiện mắc, tỷ số hiện mắc 0,56 (khoảng tin cậy 95% từ 0,40 đến 0,78)", "Chỉ giảm 10% tử vong", "Tăng số thông báo mà tỷ lệ hiện mắc không đổi"], "answer": 1, "explain": "Nghiên cứu chứng minh rằng phát hiện ca bệnh chủ động trên toàn dân làm giảm lây truyền trong thời hiện đại."},
+ {"q": "Vì sao ZAMSTAR không thấy khác biệt giữa cộng đồng can thiệp và cộng đồng so sánh?", "options": ["Vì hai cộng đồng giống hệt nhau", "Vì dùng phòng khám lưu động thay vì đến từng nhà, và dùng soi đờm trực tiếp, vốn loại trừ phần lớn số ca bệnh", "Vì kéo dài quá lâu", "Vì chỉ sàng lọc trẻ em"], "answer": 1, "explain": "Một chương trình phát hiện ca bệnh chủ động chỉ tốt bằng xét nghiệm mà nó sử dụng."},
+ {"q": "Vì sao lợi ích của sàng lọc nằm ở lây truyền tránh được nhiều hơn là ở số tử vong tránh được?", "options": ["Vì sàng lọc không phát hiện được bệnh nặng", "Vì sàng lọc chủ yếu tìm ra người có diễn tiến bệnh kéo dài hơn, nhóm có tử vong thấp hơn nhưng lây truyền nhiều hơn", "Vì số tử vong không được tính", "Vì lây truyền dễ đo hơn"], "answer": 1, "explain": "Đây là hiệu ứng chọn mẫu thiên lệch theo thời gian mắc bệnh, vốn có trong mọi chương trình sàng lọc."}
+]
 ```
 
 ## Thuật ngữ chính

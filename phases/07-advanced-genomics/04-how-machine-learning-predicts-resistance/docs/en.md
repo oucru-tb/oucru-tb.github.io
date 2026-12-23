@@ -82,6 +82,12 @@ Three questions settle whether this matters. Was it validated on an independent 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Pooled sensitivity was 0.920 for rule-based, 0.899 for machine learning and 0.951 for hybrid tools. What follows?", "options": ["Machine learning clearly outperforms catalogues", "Machine learning has not clearly beaten curated rules for first-line drugs, and hybrids look most promising", "Rule-based tools should be abandoned", "The comparison proves hybrids are best"], "answer": 1, "explain": "The comparison rested on only seven tool-level analyses, so it is exploratory rather than settled."},
+ {"q": "Which drug remains hardest to predict from the genome?", "options": ["Rifampicin", "Isoniazid", "Pyrazinamide, with sensitivity ranging from 56% to 98% across models", "Ethambutol"], "answer": 2, "explain": "Pooled sensitivity for pyrazinamide across tools was also the lowest, at 0.860."},
+ {"q": "Meta-regression found rifampicin resistance prevalence was the dominant predictor of decreased specificity. What does that mean?", "options": ["The tools are faulty", "The same tool performs differently depending on the setting it is used in, so published accuracy does not automatically transfer", "Rifampicin should not be tested", "Specificity does not matter"], "answer": 1, "explain": "A referral centre with high resistance prevalence and a low-prevalence community setting are not the same validation environment."},
+ {"q": "A model reports 99% accuracy on a held-out split of its own training data. What has it shown about clinical use?", "options": ["That it is ready for deployment", "Almost nothing; external validation, benchmarking against clinical tools and prospective validation are still required", "That the catalogue is obsolete", "That the drug is easy to predict"], "answer": 1, "explain": "The review also calls for formal risk-of-bias assessment and pre-registered protocols, which most studies lacked."}
+]
 ```
 
 ## Key terms

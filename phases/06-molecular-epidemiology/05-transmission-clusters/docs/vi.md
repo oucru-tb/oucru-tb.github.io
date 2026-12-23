@@ -76,6 +76,12 @@ Trước khi ghi công cho can thiệp, cần hỏi phương pháp đã thay đ�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Tỷ lệ tạo cụm của một chương trình giảm từ 42% xuống 28%. Cần kiểm tra điều gì trước tiên?", "options": ["Lây truyền có thực sự giảm không", "Tỷ lệ lấy mẫu, khung thời gian hay ngưỡng có thay đổi không", "Phòng xét nghiệm có đổi nhà cung cấp không", "Có nhiều người bệnh được chữa khỏi hơn không"], "answer": 1, "explain": "Bất kỳ thay đổi nào trong ba yếu tố đó đều tạo ra mức giảm như vậy mà lây truyền không thay đổi."},
+ {"q": "Các nghiên cứu trên chuột lang ở Baltimore cho thấy gì?", "options": ["Mọi người bệnh đều có khả năng lây nhiễm như nhau", "Một nhóm nhỏ người bệnh gây ra đại đa số ca nhiễm trong khi phần lớn không gây ca nhiễm nào", "Lọc không khí ngăn được mọi lây truyền", "Chuột lang không mắc lao"], "answer": 1, "explain": "Một người bệnh lao thanh quản đã làm nhiễm 15 con chuột lang chỉ trong một tháng."},
+ {"q": "Phát hiện một cụm gồm 20 chủng. Hiện tượng siêu lây lan gợi ý gì về cách diễn giải cụm này?", "options": ["Chắc chắn là một chuỗi lây truyền dài", "Có thể là một sự kiện siêu lây lan duy nhất chứ không phải một chuỗi, và đây là vấn đề kiểm soát khác hẳn", "Đó là sai lệch do lấy mẫu", "Điều đó chứng minh điều trị kém"], "answer": 1, "explain": "Chuỗi lây truyền và sự kiện đơn lẻ đòi hỏi can thiệp khác nhau: điều tra người tiếp xúc của một ca chỉ điểm so với xử lý lây truyền kéo dài tại chỗ."},
+ {"q": "Câu hỏi nào kiểm chứng việc kết hợp dữ liệu di truyền với dữ liệu vị trí?", "options": ["Có bao nhiêu ca bệnh", "Khoảng cách không gian giữa các ca bệnh có liên hệ với mức giống nhau về di truyền của các chủng hay không", "Tìm được bao nhiêu cụm", "Dòng nào chiếm ưu thế"], "answer": 1, "explain": "Ở nơi hai yếu tố đi cùng nhau, lây truyền tại chỗ là khả dĩ; ở nơi không, cụm có thể đi theo một mạng lưới xã hội."}
+]
 ```
 
 ## Thuật ngữ chính

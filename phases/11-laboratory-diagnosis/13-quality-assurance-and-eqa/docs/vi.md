@@ -44,7 +44,7 @@ Mỗi phương pháp trả lời một câu hỏi khác nhau, và chỉ dùng b�
 | dương tính giả mức cao | Một tiêu bản âm bị đọc thành dương | Lây nhiễm qua dầu soi, giả ảnh do nhuộm, tiêu bản xước, tâm lý muốn tìm ra điều gì đó |
 | Sai mức độ | Kết luận đúng, phân độ sai | Thường lành tính, nhưng sai lặp lại là dấu hiệu kỹ thuật đang lệch dần |
 
-Tỷ lệ dương tính giả cao được xem xét đặc biệt nghiêm túc. Nó nghĩa là người không mắc lao có thể bị điều trị.
+Tỷ lệ dương tính giả cao được xem xét đặc biệt nghiêm túc. Hệ quả là người không mắc lao có thể bị điều trị.
 
 ### Ngoài soi kính
 
@@ -60,7 +60,7 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 ## Trong thực tế
 
 ```match
-{"prompt": "Ghép mỗi quan sát với vấn đề chất lượng mà nó có khả năng báo hiệu nhất.", "pairs": [["Tỷ lệ smear dương giảm từ 8% xuống 2% trong một quý", "Vấn đề khi đọc hoặc nhuộm: nhiều âm tính giả"], ["Tỷ lệ nhiễm tạp nuôi cấy giảm còn 0,2%", "Khử tạp quá mạnh; các ca dương thật đang bị giết"], ["Tỷ lệ kháng rifampicin tăng gấp đôi ở huyện có tỷ lệ kháng thấp", "Có thể nhiễm chéo hoặc lỗi hộp test/mô-đun: cần kiểm chứng"], ["Tỷ lệ lỗi Xpert tăng chỉ ở một mô-đun", "Một mô-đun đang hỏng, không phải vấn đề bệnh phẩm"], ["Khi đọc lại, phân độ khác nhau nhưng kết luận dương/âm thì giống", "Sai mức độ: kỹ thuật lệch dần, mức ưu tiên thấp hơn"]]}
+{"prompt": "Ghép mỗi quan sát với vấn đề chất lượng mà nó có khả năng báo hiệu nhất.", "pairs": [["Tỷ lệ nhuộm soi dương giảm từ 8% xuống 2% trong một quý", "Vấn đề khi đọc hoặc nhuộm: nhiều âm tính giả"], ["Tỷ lệ nhiễm tạp nuôi cấy giảm còn 0,2%", "Khử tạp quá mạnh; các ca dương thật đang bị giết"], ["Tỷ lệ kháng rifampicin tăng gấp đôi ở huyện có tỷ lệ kháng thấp", "Có thể nhiễm chéo hoặc lỗi bộ xét nghiệm đóng hộp/mô-đun: cần kiểm chứng"], ["Tỷ lệ lỗi Xpert tăng chỉ ở một mô-đun", "Một mô-đun đang hỏng, không phải vấn đề bệnh phẩm"], ["Khi đọc lại, phân độ khác nhau nhưng kết luận dương/âm thì giống", "Sai mức độ: kỹ thuật lệch dần, mức ưu tiên thấp hơn"]]}
 ```
 
 ```case

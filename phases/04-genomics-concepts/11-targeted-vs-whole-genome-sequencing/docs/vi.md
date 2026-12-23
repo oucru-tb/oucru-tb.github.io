@@ -30,9 +30,9 @@ Cả hai phương pháp đều đọc ADN. Khác biệt nằm ở phần hệ ge
 
 ### Một bộ đích gồm những gì
 
-Bộ đích được thiết kế đi ngược từ phác đồ điều trị. Thành phần điển hình gồm: *rpoB* cho nhóm rifamycin; *katG* và vùng khởi động *inhA* cho isoniazid và ethionamide; toàn bộ gene *pncA* cho pyrazinamide; *embB* cho ethambutol; vùng quyết định kháng quinolone của *gyrA* và *gyrB*; *rrs* và vùng khởi động *eis* cho amikacin và kanamycin; *rplC* và *rrl* cho linezolid; *ddn*, *fgd1* và nhóm gene *fbi* cho các thuốc nhóm nitroimidazole; và *Rv0678*, *atpE*, *pepQ* cho bedaquiline và clofazimine ([Jung 2026](https://doi.org/10.3390/biomedicines14010093)).
+Bộ đích được thiết kế đi ngược từ phác đồ điều trị. Thành phần điển hình gồm: *rpoB* cho nhóm rifamycin; *katG* và vùng khởi động *inhA* cho isoniazid và ethionamide; toàn bộ gen *pncA* cho pyrazinamide; *embB* cho ethambutol; vùng quyết định kháng quinolone của *gyrA* và *gyrB*; *rrs* và vùng khởi động *eis* cho amikacin và kanamycin; *rplC* và *rrl* cho linezolid; *ddn*, *fgd1* và nhóm gen *fbi* cho các thuốc nhóm nitroimidazole; và *Rv0678*, *atpE*, *pepQ* cho bedaquiline và clofazimine ([Jung 2026](https://doi.org/10.3390/biomedicines14010093)).
 
-Hai nguyên tắc thiết kế cần lưu ý. Với các gene mà đột biến kháng thuốc rải rác khắp gene chứ không tập trung ở một điểm nóng, như *pncA* và *Rv0678*, bộ đích phải bao phủ toàn bộ gene. Và vị trí gắn mồi phải tránh các đa hình đơn nucleotide đặc trưng cho dòng, nếu không phản ứng khuếch đại sẽ thất bại ở dòng này nhưng thành công ở dòng khác, tạo ra kết quả không đọc được cho một số thuốc, trông như một sự cố phòng xét nghiệm trong khi thực chất là lỗi thiết kế.
+Hai nguyên tắc thiết kế cần lưu ý. Với các gen mà đột biến kháng thuốc rải rác khắp gen chứ không tập trung ở một điểm nóng, như *pncA* và *Rv0678*, bộ đích phải bao phủ toàn bộ gen. Và vị trí gắn mồi phải tránh các đa hình đơn nucleotide đặc trưng cho dòng, nếu không phản ứng khuếch đại sẽ thất bại ở dòng này nhưng thành công ở dòng khác, tạo ra kết quả không đọc được cho một số thuốc, trông như một sự cố phòng xét nghiệm trong khi thực chất là lỗi thiết kế.
 
 ### Giải trình tự có đích chính xác đến mức nào
 
@@ -55,7 +55,7 @@ Xét nghiệm kiểu hình thường kéo dài thêm từ hai tuần trở lên,
 ## Trong thực tế
 
 - **Chọn công nghệ theo câu hỏi.** Nếu câu hỏi là "dùng phác đồ nào cho người bệnh này, trong tuần này", giải trình tự có đích trả lời được. Nếu câu hỏi là "sáu ca này có phải một ổ dịch không", chỉ giải trình tự toàn bộ hệ gen trả lời được.
-- **Bộ đích không thể phát hiện điều nó không bao phủ.** Một cơ chế kháng thuốc mới, hoặc kháng thuốc qua một gene không có trong bộ đích, sẽ cho kết quả còn nhạy cảm. Đây là giới hạn của thiết kế, không phải của lần chạy.
+- **Bộ đích không thể phát hiện điều nó không bao phủ.** Một cơ chế kháng thuốc mới, hoặc kháng thuốc qua một gen không có trong bộ đích, sẽ cho kết quả còn nhạy cảm. Đây là giới hạn của thiết kế, không phải của lần chạy.
 - **Kết quả không xác định nghĩa là phải làm tiếp, không phải bỏ qua.** Một biến thể mà danh mục không diễn giải được, hoặc một vị trí có quá ít đoạn đọc, cần dẫn đến xét nghiệm kiểu hình hoặc giải trình tự toàn bộ hệ gen, chứ không dẫn đến một phác đồ theo kinh nghiệm.
 - **Trả kết quả theo từng thuốc, kèm mức độ bằng chứng.** Một phiếu kết quả ghi dự đoán còn nhạy với fluoroquinolone và không có dấu hiệu kháng bedaquiline có thể giữ được chỉ định phác đồ ngắn hoàn toàn đường uống, nếu chính sách chương trình cho phép. Cũng phiếu đó nhưng không ghi mức độ bằng chứng thì không thể dùng để ra quyết định an toàn.
 - **Chi phí giảm theo quy mô.** Chi phí mỗi lần xét nghiệm, việc gộp mẫu theo lô và hạ tầng phòng xét nghiệm sẵn có quyết định hiệu quả kinh tế nhiều hơn bản thân nền tảng công nghệ.
@@ -65,11 +65,17 @@ Xét nghiệm kiểu hình thường kéo dài thêm từ hai tuần trở lên,
 - Giải trình tự có đích đọc các vị trí được chọn, nhanh và chi phí thấp; giải trình tự toàn bộ hệ gen đọc toàn bộ và trả lời được những câu hỏi mà bộ đích không trả lời được.
 - Độ chính xác gộp của giải trình tự có đích trên các thuốc là khoảng 94% độ nhạy và 98% độ đặc hiệu, nhưng dữ liệu với bedaquiline, pretomanid và linezolid còn ít.
 - Quy trình của WHO năm 2025 đi theo thứ tự: xét nghiệm khuếch đại nhanh, rồi giải trình tự có đích, rồi giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình khi kết quả không phù hợp và khi cần giám sát.
-- Thiết kế bộ đích quyết định những gì xét nghiệm nhìn thấy được: bao phủ toàn bộ gene ở nơi đột biến rải rác, và vị trí gắn mồi tránh các vị trí đặc trưng cho dòng.
+- Thiết kế bộ đích quyết định những gì xét nghiệm nhìn thấy được: bao phủ toàn bộ gen ở nơi đột biến rải rác, và vị trí gắn mồi tránh các vị trí đặc trưng cho dòng.
 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Một bộ đích trả kết quả còn nhạy cảm với bedaquiline. Thực chất kết quả này cho biết điều gì?", "options": ["Chủng này nhạy cảm với bedaquiline", "Không tìm thấy biến thể kháng thuốc trong các vị trí mà bộ đích bao phủ", "Lần chạy thất bại", "Không cần làm xét nghiệm kiểu hình"], "answer": 1, "explain": "Bộ đích chỉ trả lời về phần nó bao phủ. Kháng thuốc qua một gen không có trong bộ đích hoặc qua cơ chế chưa biết sẽ hiện ra là còn nhạy cảm. Đây là lý do kết quả với bedaquiline vẫn cần được khẳng định."},
+ {"q": "Sáu ca lao trong một huyện nghi ngờ là một ổ dịch. Phương pháp nào trả lời được câu hỏi này?", "options": ["Giải trình tự có đích", "Giải trình tự toàn bộ hệ gen", "Cả hai đều tương đương", "Kháng sinh đồ kiểu hình"], "answer": 1, "explain": "Xác định các chủng có liên quan với nhau hay không cần biến thể trên toàn hệ gen. Một bộ đích chỉ gồm các vị trí kháng thuốc không đủ thông tin để đo mức độ gần gũi di truyền."},
+ {"q": "Vì sao bộ đích phải bao phủ toàn bộ gen pncA thay vì chỉ một điểm nóng?", "options": ["Gene pncA dài bất thường", "Các đột biến kháng pyrazinamide rải rác khắp gen", "Gene pncA có nhiều đoạn lặp", "Danh mục đột biến yêu cầu như vậy"], "answer": 1, "explain": "Khác với rpoB, nơi đột biến tập trung trong một đoạn ngắn, đột biến của pncA xuất hiện khắp gen, nên nếu chỉ bao phủ điểm nóng sẽ bỏ sót phần lớn."},
+ {"q": "Giải trình tự có đích nằm ở đâu trong quy trình của WHO năm 2025?", "options": ["Trước mọi xét nghiệm khác", "Sau xét nghiệm khuếch đại nhanh, trước giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình", "Chỉ dùng để giám sát dịch tễ", "Thay thế hoàn toàn xét nghiệm kiểu hình trong mọi trường hợp"], "answer": 1, "explain": "Quy trình được sắp theo bậc: xét nghiệm khuếch đại nhanh, rồi giải trình tự có đích để có hồ sơ kháng thuốc rộng, rồi giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình để xử lý kết quả không phù hợp, để khẳng định và để giám sát."}
+]
 ```
 
 ## Thuật ngữ chính
@@ -77,7 +83,7 @@ Xét nghiệm kiểu hình thường kéo dài thêm từ hai tuần trở lên,
 ```flashcards
 [
  {"front": "Giải trình tự có đích (tNGS)", "back": "Giải trình tự một bộ các vị trí liên quan kháng thuốc đã được chọn và khuếch đại trước. Nhanh và dùng được trực tiếp trên bệnh phẩm, nhưng không thấy được những gì nằm ngoài bộ đích."},
- {"front": "Thiết kế bộ đích", "back": "Việc chọn các vị trí và mức độ bao phủ từng gene. Cần bao phủ toàn bộ gene ở nơi đột biến rải rác, như pncA và Rv0678."},
+ {"front": "Thiết kế bộ đích", "back": "Việc chọn các vị trí và mức độ bao phủ từng gen. Cần bao phủ toàn bộ gen ở nơi đột biến rải rác, như pncA và Rv0678."},
  {"front": "Mất khuếch đại do mồi", "back": "Phản ứng khuếch đại thất bại khi vị trí gắn mồi trùng với một biến thể đặc trưng cho dòng, tạo ra kết quả không đọc được cho một số thuốc và chỉ ở một số dòng."},
  {"front": "Xét nghiệm phản xạ", "back": "Chuyển một kết quả không phù hợp hoặc không xác định sang xét nghiệm kiểu hình hoặc giải trình tự toàn bộ hệ gen, thay vì coi đó là kết quả cuối cùng."},
  {"front": "Quy trình chẩn đoán WHO 2025", "back": "Xét nghiệm khuếch đại nhanh, rồi giải trình tự có đích để có kháng sinh đồ phân tử rộng, rồi giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình khi kết quả không phù hợp và khi cần giám sát."}

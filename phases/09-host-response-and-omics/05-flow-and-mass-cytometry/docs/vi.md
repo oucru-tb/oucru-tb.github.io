@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Transcriptomics cho biết RNA nào đang có. Nó không cho biết protein có được tạo ra không, nằm ở đâu trên tế bào, hay tế bào đó có phải loại bạn phân lập ra để nghiên cứu được không. Với miễn dịch học, đó thường là toàn bộ câu hỏi: không phải gene nào thay đổi, mà tế bào nào đang làm gì.
+Transcriptomics cho biết RNA nào đang có. Phép đo đó không cho biết protein có được tạo ra không, nằm ở đâu trên tế bào, hay tế bào đó có phải loại bạn phân lập ra để nghiên cứu được không. Với miễn dịch học, đó thường là toàn bộ câu hỏi: không phải gen nào thay đổi, mà tế bào nào đang làm gì.
 
 Đo dòng tế bào (cytometry) trả lời điều đó, từng tế bào một, bằng protein.
 

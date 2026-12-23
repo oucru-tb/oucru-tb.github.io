@@ -46,7 +46,7 @@ accuracy
 - Xpert MTB/RIF Ultra có độ nhạy cao ở lao AFB dương tính nhưng thấp hơn ở lao AFB âm tính, lao trẻ em và lao/HIV. Kết quả âm tính không loại trừ lao khi nghi ngờ lâm sàng cao.
 - Sàng lọc ở nơi tỷ lệ thấp (ví dụ X-quang cộng đồng) tạo ra nhiều dương tính giả, nên kết quả dương tính cần xác nhận bằng xét nghiệm thứ hai có độ đặc hiệu cao.
 - Ở nơi tỷ lệ rất thấp, kết quả kháng rifampicin có PPV thấp hơn, nên WHO đề nghị xét nghiệm xác nhận trong một số tình huống.
-- Nghiên cứu độ chính xác chẩn đoán được báo cáo theo bảng kiểm **STARD** (dự án tổng hợp Giai đoạn 13).
+- Nghiên cứu độ chính xác chẩn đoán được báo cáo theo bảng kiểm **STARD**.
 
 ## Ý chính
 

@@ -75,6 +75,12 @@ Những điều kết quả này hỗ trợ:
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao dự đoán kiểu gen với pyrazinamide khó hơn với rifampicin?", "options": ["Gen pncA dài hơn rpoB", "Đột biến kháng thuốc nằm rải rác khắp gen pncA thay vì tập trung trong một vùng ngắn", "Gen pncA nằm trên plasmid", "Pyrazinamide không có cơ chế kháng thuốc về di truyền"], "answer": 1, "explain": "Bất kỳ thay đổi nào làm mất chức năng đều đủ gây kháng thuốc, nên danh mục đầy các biến thể chưa rõ ý nghĩa."},
+ {"q": "Phân tích gộp (meta-analysis) tìm thấy gì về kháng pyrazinamide và kết cục điều trị?", "options": ["Kết cục chung xấu hơn và chuyển âm nhanh hơn", "Không khác biệt có ý nghĩa về kết cục chung, nhưng tốc độ chuyển âm nuôi cấy giảm khoảng một nửa", "Kết cục tốt hơn", "Không ảnh hưởng đến cả hai"], "answer": 1, "explain": "Bảy thuần tập, trong đó năm nghiên cứu vào phân tích gộp. Tỷ số nguy cơ hiệu chỉnh cho chuyển âm là 0,44."},
+ {"q": "Vì sao các phòng xét nghiệm bất đồng về tính nhạy cảm với ethambutol?", "options": ["Thuốc không bền", "Thay thế tại embB306 nâng nồng độ ức chế tối thiểu (minimum inhibitory concentration) lên quanh nồng độ tới hạn (critical concentration), nên kết quả nằm ở ranh giới", "Ethambutol không có đích tác động về di truyền", "Môi trường nuôi cấy khác nhau về pH"], "answer": 1, "explain": "Kháng thuốc có mức độ chứ không nhị phân, nên một chủng ở ranh giới có thể rơi về bên này hoặc bên kia tùy từng lần xét nghiệm."},
+ {"q": "Vì sao pyrazinamide rút ngắn thời gian điều trị dù trông yếu khi nuôi cấy ở điều kiện chuẩn?", "options": ["Vì được dùng liều cao", "Vì dạng hoạt động của nó tác động trong điều kiện acid lên trực khuẩn bán ngủ mà các thuốc khác khó tiếp cận", "Vì chặn bơm đẩy rifampicin", "Vì diệt khuẩn nhanh hơn isoniazid"], "answer": 1, "explain": "Nuôi cấy ở điều kiện chuẩn không có môi trường acid, nên xét nghiệm đánh giá thấp tác dụng thực của thuốc bên trong tổn thương."}
+]
 ```
 
 ## Thuật ngữ chính

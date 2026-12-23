@@ -39,7 +39,7 @@
 - Chờ hồi phục, rồi cho lại từng thuốc một, có theo dõi.
 - Trong lúc chờ, nếu người bệnh nặng, hãy dùng phác đồ gồm các thuốc không độc gan.
 
-Đừng cho lại tất cả cùng lúc, và đừng khởi động lại y nguyên phác đồ cũ một cách máy móc.
+Đừng cho lại tất cả cùng lúc, và đừng khởi động lại y nguyên phác đồ cũ.
 
 ### Kéo dài QT trong các phác đồ lao kháng thuốc hiện nay
 

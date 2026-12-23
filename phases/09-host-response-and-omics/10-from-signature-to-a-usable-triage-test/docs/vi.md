@@ -28,7 +28,7 @@ Phân tích gộp (meta-analysis) của Gupta và Turner đo trực tiếp các 
 | Bước | Kiểu hỏng thường gặp |
 | --- | --- |
 | 1. Khám phá | Nhóm so sánh là người khỏe mạnh, không phải chẩn đoán phân biệt |
-| 2. Rút gọn thành chữ ký nhỏ | Thu gọn danh sách gene trong khi vẫn khớp lại ngưỡng trên chính dữ liệu đó |
+| 2. Rút gọn thành chữ ký nhỏ | Thu gọn danh sách gen trong khi vẫn khớp lại ngưỡng trên chính dữ liệu đó |
 | 3. Chuyển nền tảng, từ RNA-seq sang cartridge PCR | Điểm số thay đổi khi công nghệ đo thay đổi; phải xác định lại ngưỡng |
 | 4. Đánh giá tiến cứu tại thực địa | Hiệu năng tụt xuống vì tỷ lệ lưu hành, nhóm so sánh và cách xử lý mẫu đều khác |
 
@@ -51,7 +51,7 @@ pre-test-probability
 
 - **Nêu tình huống sử dụng trong một câu, trước mọi thứ khác.** "Xét nghiệm phân loại cho người lớn bị ho đến khám tại phòng khám tuyến huyện, dùng trước Xpert." Mọi thứ còn lại suy ra từ câu đó.
 - **Khóa mô hình, rồi mới thẩm định.** Một mô hình bị chỉnh trong lúc thẩm định thì chưa được thẩm định.
-- **Tính tới nền tảng từ sớm.** Nếu đích đến là cartridge với bốn đích đo, thì khám phá ra chữ ký 25 gene không phải là tiến bộ.
+- **Tính tới nền tảng từ sớm.** Nếu đích đến là cartridge với bốn đích đo, thì khám phá ra chữ ký 25 gen không phải là tiến bộ.
 - **Báo cáo theo STARD.** Chuẩn báo cáo ở bài 11-12 cũng áp dụng, và người phản biện sẽ đòi.
 - **So với CRP và với sàng lọc triệu chứng.** Một xét nghiệm mới phải vượt được thứ phòng khám đang có, chứ không phải thứ họ có hồi 1990.
 

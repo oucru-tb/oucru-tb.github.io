@@ -33,13 +33,13 @@ Tốc độ mọc chậm không phản ánh sự kém hiệu quả về chuyển
 
 ### Transcriptome của vi khuẩn nói gì về nơi nó sống
 
-Đọc xem *M. tuberculosis* bật gene nào khi ở trong đại thực bào là một cách lấy mẫu môi trường phagosome mà không cần đầu dò. Thí nghiệm đó cho thấy một môi trường **nhiều nitơ oxy hóa, nhiều oxy hóa, thiếu oxy về mặt chức năng, nghèo carbohydrate và gây tổn thương vỏ tế bào**: gene thu gom sắt tăng, hô hấp chuyển từ hiếu khí sang kỵ khí, một regulon ngủ đông bật lên, gene hoạt hóa và beta-oxy hóa acid béo tăng, và gene sửa chữa vỏ cũng tăng.
+Đọc xem *M. tuberculosis* bật gen nào khi ở trong đại thực bào là một cách lấy mẫu môi trường phagosome mà không cần đầu dò. Thí nghiệm đó cho thấy một môi trường **nhiều nitơ oxy hóa, nhiều oxy hóa, thiếu oxy về mặt chức năng, nghèo carbohydrate và gây tổn thương vỏ tế bào**: gen thu gom sắt tăng, hô hấp chuyển từ hiếu khí sang kỵ khí, một regulon ngủ đông bật lên, gen hoạt hóa và beta-oxy hóa acid béo tăng, và gen sửa chữa vỏ cũng tăng.
 
 ### Sự dư thừa chức năng là lý do vi khuẩn lao khó bị bỏ đói
 
 Một bài tổng quan năm 2026 đặt ra câu hỏi đáng suy nghĩ: vì sao một tác nhân gây bệnh bắt buộc ở người, sau hàng nghìn năm đồng tiến hóa với một vật chủ duy nhất, vẫn giữ nhiều con đường khác nhau để thực hiện cùng một chức năng?
 
-Về lý thuyết, dư thừa hoàn toàn không tồn tại lâu dài trong tiến hóa. Nếu hai gene làm đúng một việc như nhau, một trong hai sẽ tích lũy đột biến và trở thành gene giả. Sự dư thừa chỉ được duy trì khi mức độ trùng lặp là một phần, tức là mỗi bản sao còn mang thêm một chức năng phụ khác nhau. Tính bất đối xứng này mang lại **tính mềm dẻo kiểu hình**: chức năng thiết yếu vẫn hoạt động trong khi môi trường xung quanh thay đổi.
+Về lý thuyết, dư thừa hoàn toàn không tồn tại lâu dài trong tiến hóa. Nếu hai gen làm đúng một việc như nhau, một trong hai sẽ tích lũy đột biến và trở thành gen giả. Sự dư thừa chỉ được duy trì khi mức độ trùng lặp là một phần, tức là mỗi bản sao còn mang thêm một chức năng phụ khác nhau. Tính bất đối xứng này mang lại **tính mềm dẻo kiểu hình**: chức năng thiết yếu vẫn hoạt động trong khi môi trường xung quanh thay đổi.
 
 *M. tuberculosis* duy trì sự dư thừa này ở nhiều cấp độ, trong đó chuyển hóa năng lượng là ví dụ rõ nhất. Vi khuẩn phải sống trong những vi môi trường rất khác nhau trên cùng một người bệnh: bên trong và bên ngoài đại thực bào, ở vùng trung tâm hoại tử bã đậu và ở rìa tổn thương còn được cấp oxy tốt. Các con đường dư thừa trong chuyển hóa năng lượng phản ánh trực tiếp sự khác biệt đó.
 
@@ -63,7 +63,7 @@ Cả ba nguyên tố đều theo cùng một kiểu thích nghi đã thấy vớ
 
 Một bộ gen đã thu nhỏ dần qua hàng nghìn năm vẫn giữ lại các chức năng trùng lặp. Điều này có vẻ lãng phí, cho đến khi xét đến các môi trường mà trực khuẩn phải sống ([Silva 2025](https://doi.org/10.1371/journal.ppat.1013749)).
 
-- **Dư thừa hoàn toàn không tồn tại được qua tiến hóa.** Nếu hai sản phẩm gene làm đúng một việc như nhau, một trong hai sẽ tích lũy đột biến mất chức năng. Cái được giữ lại là *dư thừa một phần*: hai enzyme chung một chức năng cốt lõi nhưng khác nhau ở chức năng phụ, hoặc khác nhau về điều kiện hoạt động tối ưu.
+- **Dư thừa hoàn toàn không tồn tại được qua tiến hóa.** Nếu hai sản phẩm gen làm đúng một việc như nhau, một trong hai sẽ tích lũy đột biến mất chức năng. Cái được giữ lại là *dư thừa một phần*: hai enzyme chung một chức năng cốt lõi nhưng khác nhau ở chức năng phụ, hoặc khác nhau về điều kiện hoạt động tối ưu.
 - **Lợi thế là tính mềm dẻo kiểu hình.** Một chức năng thiết yếu của tế bào vẫn duy trì được khi môi trường thay đổi, vì enzyme còn lại trong cặp sẽ đảm nhận.
 - **Chuyển hóa năng lượng là ví dụ rõ nhất.** Các môi trường vi khuẩn cư trú trong cơ thể người khác nhau rõ rệt về oxy, pH, dinh dưỡng và trạng thái oxy hóa khử: từ đường thở, đến bên trong đại thực bào đã hoạt hóa, đến vùng trung tâm của tổn thương bã đậu. Các con đường sinh năng lượng dư thừa cho phép một bộ gen duy nhất thích ứng với tất cả các môi trường đó.
 - **Hệ quả đối với phát triển thuốc là một khó khăn thực sự.** Một đích tác động có enzyme dự phòng có thể bị ức chế mà vi khuẩn vẫn sống, vì con đường thay thế gánh phần việc đó. Đây là một lý do các hợp chất có hiệu lực mạnh trên enzyme tinh chế lại thất bại trong mô hình đại thực bào hoặc trên chuột. Điều này cũng là cơ sở cho hướng ức chế đồng thời cả hai enzyme trong một cặp dư thừa, hoặc chọn các đích không có enzyme thay thế.
@@ -97,7 +97,7 @@ Một bộ gen đã thu nhỏ dần qua hàng nghìn năm vẫn giữ lại các
 | --- | --- | --- |
 | Vi khuẩn mọc chậm (Slow grower) | Vi khuẩn yếu | Thời gian nhân đôi 18 đến 24 giờ do vỏ, hóa học và nguồn ribosome quy định |
 | Đồng dị hóa (Co-catabolism) | Ăn gì cũng được | Dùng nhiều nguồn carbon cùng lúc, mỗi nguồn đi tới một số phận riêng |
-| mce4 | Một gene độc lực | Hệ vận chuyển nhập cholesterol của ký chủ |
+| mce4 | Một gen độc lực | Hệ vận chuyển nhập cholesterol của ký chủ |
 
 ## Đọc thêm
 

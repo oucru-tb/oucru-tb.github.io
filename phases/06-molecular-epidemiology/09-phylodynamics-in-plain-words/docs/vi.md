@@ -71,6 +71,12 @@ Một cây gắn mốc thời gian đặt tổ tiên chung của một cụm 20 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Nên dùng tốc độ đột biến nào khi xác định mốc thời gian cho một cụm chủng lâm sàng?", "options": ["Tốc độ gộp 0,63 SNP mỗi năm", "Tốc độ của chủng lâm sàng, 0,55 SNP mỗi năm", "Tốc độ của chủng mô hình, 1,14 SNP mỗi năm", "Dùng tốc độ nào cũng được; chúng không khác nhau"], "answer": 1, "explain": "Chủng lâm sàng và chủng mô hình khác nhau có ý nghĩa trên hồi quy gộp (p = 0,006). Dùng con số phù hợp với loại mẫu."},
+ {"q": "Mức không đồng nhất là I² = 92,7% và khoảng dự đoán từ 0,04 đến 1,22. Điều gì rút ra cho một vụ dịch mới?", "options": ["Tốc độ gộp áp dụng chính xác", "Một cụm đơn lẻ có thể tiến hóa nhanh hoặc chậm gấp vài lần, nên mốc thời gian từ đồng hồ phân tử mang độ không chắc chắn rộng", "Hoàn toàn không dùng được đồng hồ phân tử", "Các nghiên cứu được làm kém"], "answer": 1, "explain": "Phải nêu khoảng tin cậy kèm mốc thời gian; một con số năm trơ trọi hàm ý độ chính xác mà dữ liệu không ủng hộ."},
+ {"q": "Vì sao nhiễm tiềm ẩn kéo dài khiến một mối lây truyền thật rơi ra ngoài định nghĩa cụm 5 SNP?", "options": ["Vì nhiễm tiềm ẩn làm ngừng đột biến", "Vì đột biến vẫn tích lũy trong giai đoạn tiềm ẩn mà không có lây truyền, nên ca tái hoạt sau mười lăm năm khác khoảng 8 SNP", "Vì phòng xét nghiệm hay sai với chủng cũ", "Vì chủng tiềm ẩn thuộc dòng khác"], "answer": 1, "explain": "Tổng quan không tìm thấy khác biệt có ý nghĩa về tốc độ giữa lây truyền và tái hoạt (p = 0,497)."},
+ {"q": "Một cây dựng từ 30% số ca được báo cáo đặt tổ tiên của cụm vào năm 2009. Mốc đó mô tả điều gì?", "options": ["Thời điểm bắt đầu vụ dịch", "Tổ tiên của các chủng được lấy mẫu, có thể trẻ hơn chính vụ dịch", "Ngày có ca báo cáo đầu tiên", "Không mô tả điều gì hữu ích"], "answer": 1, "explain": "Việc lấy mẫu giới hạn mọi suy luận động học phát sinh chủng loại: cây chỉ biết những gì đã được giải trình tự."}
+]
 ```
 
 ## Thuật ngữ chính

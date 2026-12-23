@@ -39,7 +39,7 @@ Bàn giao tốt có ba thói quen:
 
 - Mỗi vai trò chỉ nhìn thấy một phần hành trình của người bệnh. Kết quả cuối cùng phụ thuộc vào chất lượng của các điểm bàn giao.
 - Phiếu kết quả cần nêu rõ cần làm gì tiếp theo và mức độ tin cậy của kết luận.
-- Khóa học này giúp mỗi nhóm chuyên môn hiểu đủ ngôn ngữ của các nhóm còn lại để phối hợp được với nhau.
+- Tài liệu này giúp mỗi nhóm chuyên môn hiểu đủ ngôn ngữ của các nhóm còn lại để phối hợp được với nhau.
 
 ## Tự kiểm tra
 

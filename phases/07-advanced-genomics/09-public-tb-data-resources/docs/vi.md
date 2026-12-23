@@ -75,6 +75,12 @@ Việc cần kiểm tra đầu tiên là biến thể đó có xuất hiện tro
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Nguồn dữ liệu nào kết nối hệ gen với thông tin lâm sàng?", "options": ["SITVIT", "TB Portals", "SpoTyping", "Một kho lưu trữ dữ liệu đọc"], "answer": 1, "explain": "Phần lớn kho lưu trữ trình tự chỉ chứa dữ liệu đọc mà không có dữ liệu điều trị hay kết cục."},
+ {"q": "Một cơ sở dữ liệu chủng với 128.000 chủng từ 160 quốc gia cho phép trả lời điều gì?", "options": ["Người bệnh có khả năng lây không", "Kiểu bạn đang nhìn là mới ở địa phương hay phổ biến trên toàn cầu", "Nên dùng thuốc nào", "Kết cục của người bệnh"], "answer": 1, "explain": "Đó là câu hỏi mà một nghiên cứu đơn lẻ không trả lời được từ dữ liệu của chính nó."},
+ {"q": "Vì sao phải kiểm tra một bộ sưu tập công khai là gì trước khi dùng lại?", "options": ["Để trích dẫn cho đúng", "Vì bộ sưu tập của phòng xét nghiệm tuyến cuối giàu chủng kháng thuốc và chủng bất thường, và dùng lại là thừa hưởng luôn sai lệch đó", "Vì vấn đề bản quyền", "Vì tệp có thể bị hỏng"], "answer": 1, "explain": "Bộ sưu tập từ giám sát, tuyến cuối, vụ dịch và nghiên cứu có khung lấy mẫu khác nhau."},
+ {"q": "Một biến thể không có trong bất kỳ danh mục kháng thuốc nào. Điều đó nghĩa là gì?", "options": ["Nghĩa là còn nhạy cảm", "Có thể thực sự hiếm, có thể chỉ là chưa được biên soạn, hoặc là sai sót kỹ thuật; phiếu kết quả ghi là chưa rõ và tiếp theo làm xét nghiệm kiểu hình", "Nghĩa là kháng thuốc", "Nghĩa là danh mục sai"], "answer": 1, "explain": "Không có trong cơ sở dữ liệu không có nghĩa là không tồn tại; có thể nó chưa từng được giải trình tự ở nơi đó."}
+]
 ```
 
 ## Thuật ngữ chính

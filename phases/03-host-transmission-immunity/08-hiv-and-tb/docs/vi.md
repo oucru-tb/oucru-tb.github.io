@@ -83,7 +83,7 @@ Một bài tổng quan hiện hành đưa ra các con số mà bác sĩ lâm sà
 ```reveal
 [
  {"q": "Vì sao X-quang ngực có thể bình thường ở người nhiễm HIV bị lao?", "a": "Khi CD4 rất thấp, u hạt và hang hình thành kém, nên bệnh có thể lan tỏa hoặc ngoài phổi mà không có tổn thương phổi điển hình."},
- {"q": "Vì sao không bắt đầu ARV ngay trong Lao màng não?", "a": "Thử nghiệm cho thấy ARV sớm làm tăng biến cố nặng, có lẽ do phản ứng viêm (IRIS) trong khoang kín của não."}
+ {"q": "Vì sao không bắt đầu ARV ngay trong lao màng não?", "a": "Thử nghiệm cho thấy ARV sớm làm tăng biến cố nặng, có lẽ do phản ứng viêm (IRIS) trong khoang kín của não."}
 ]
 ```
 

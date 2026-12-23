@@ -77,6 +77,12 @@ Những câu hỏi cần đặt trước khi chấp nhận kết luận đó. Ba
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Hai chủng được vẽ cạnh nhau ở phần ngọn của cây. Điều đó cho biết gì?", "options": ["Hai chủng có quan hệ gần", "Tự nó không cho biết gì; các ngọn có thể xoay quanh bất kỳ nút nào, nên chỉ đường đi dọc theo nhánh mới có ý nghĩa", "Hai chủng lấy từ cùng một người bệnh", "Hai chủng cùng mang một đột biến kháng thuốc"], "answer": 1, "explain": "Vị trí theo chiều dọc không mang thông tin nào trong cây phát sinh chủng loại."},
+ {"q": "Vì sao cần loại các gen kháng thuốc khi dựng cây lây truyền?", "options": ["Vì chúng khó giải trình tự", "Vì chúng chịu chọn lọc mạnh, nên sự giống nhau ở đó phản ánh áp lực thuốc chung chứ không phải tổ tiên chung", "Vì chúng quá ngắn", "Vì chúng nằm ở vùng lặp"], "answer": 1, "explain": "Giữ chúng lại sẽ kéo các chủng kháng thuốc không liên quan xích lại gần nhau và tạo ra các cụm giả."},
+ {"q": "Một nút có giá trị bootstrap 100%. Điều đó nghĩa là gì?", "options": ["Các chủng bên dưới nút đó có quan hệ gần", "Phân tách đó xuất hiện trong mọi lần lấy mẫu lại dữ liệu; điều này không nói gì về mức độ quan hệ gần gũi", "Toàn bộ cây là chính xác", "Cây được dựng theo thang thời gian"], "answer": 1, "explain": "Giá trị hỗ trợ nói về độ vững chắc của cách nhóm, không nói về khoảng cách di truyền. Khoảng cách SNP (SNP distance) từng cặp mới trả lời câu hỏi về quan hệ gần gũi."},
+ {"q": "Điều gì khiến cây phát sinh chủng loại của M. tuberculosis đáng tin cậy một cách bất thường?", "options": ["Vì hệ gen nhỏ", "Vì vi khuẩn này không tái tổ hợp và đồng hồ phân tử chậm, khá đều, nên toàn bộ hệ gen kể cùng một câu chuyện", "Vì có nhiều plasmid", "Vì đột biến nhanh"], "answer": 1, "explain": "Ở các loài có tái tổ hợp, các gen khác nhau cho ra cây khác nhau; vấn đề đó không xảy ra ở đây."}
+]
 ```
 
 ## Thuật ngữ chính

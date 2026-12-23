@@ -78,6 +78,12 @@ That is a measurement of primary resistance, and it says the epidemic is driven 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "A treatment-naive patient has a rifampicin resistance mutation. What does this show?", "options": ["Acquired resistance", "Primary resistance, by definition", "A laboratory error", "Poor adherence"], "answer": 1, "explain": "They were infected with a resistant strain. The response is contact investigation and infection control, not adherence support."},
+ {"q": "Pooled global Beijing prevalence was 41% with I² = 99.8%. How should the figure be used?", "options": ["As the expected prevalence anywhere", "With caution: the regional figures, 63% in the Western Pacific against 6% in the Eastern Mediterranean, carry the information", "As proof that Beijing is declining", "It should be ignored entirely"], "answer": 1, "explain": "WHO region was the primary source of heterogeneity, and publication bias was present."},
+ {"q": "Whole-genome sequencing reported 47% Beijing against 31% for low-resolution methods. What follows?", "options": ["Beijing is becoming more common", "Older estimates were biased downward by the method used, not by real change", "Sequencing overcalls Beijing", "The two methods measure different lineages"], "answer": 1, "explain": "The authors conclude that whole-genome sequencing should be treated as the reference method."},
+ {"q": "A survey finds 70% of multidrug-resistant cases are in treatment-naive patients. What are the implied priorities?", "options": ["Adherence support above all", "Rapid universal drug susceptibility testing, infection control and contact investigation", "Longer regimens", "More second-line drugs in stock"], "answer": 1, "explain": "The epidemic is driven by transmission. Adherence support still matters for patients on treatment, but it will not change the trajectory."}
+]
 ```
 
 ## Key terms

@@ -35,7 +35,7 @@ A 2026 review of the evolution of TB treatment frames the history as a paradox. 
 
 The review's central argument explains why. Combination chemotherapy was developed empirically, driven by two goals: prevent resistance-based treatment failure, and keep toxicity tolerable. Pursuing those goals uncovered something the developers had not set out to find. **What determines treatment duration is not antimicrobial potency alone.** Other properties of a drug matter: how it distributes into a lesion, what the physiology of that lesion does to it, and whether the bacterial populations present are replicating or persistent.
 
-This reframes a question that recurs throughout this course. "Why six months?" is not answered by how well a drug kills bacteria in a test tube. It is answered by where the drug goes, what state the bacteria are in when it arrives, and which subpopulation survives.
+This reframes a question that recurs throughout this compendium. "Why six months?" is not answered by how well a drug kills bacteria in a test tube. It is answered by where the drug goes, what state the bacteria are in when it arrives, and which subpopulation survives.
 
 It also explains why a new drug with excellent laboratory activity does not automatically shorten treatment, and why regimen trials, not single-drug trials, are the only way to find out.
 

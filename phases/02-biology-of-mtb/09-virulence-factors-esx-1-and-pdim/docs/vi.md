@@ -1,6 +1,6 @@
 # Yếu tố độc lực: ESX-1 và PDIM
 
-> Một vùng gene bị mất làm BCG trở nên an toàn, và đồng thời tạo cơ sở cho một xét nghiệm chẩn đoán.
+> Một vùng gen bị mất làm BCG trở nên an toàn, và đồng thời tạo cơ sở cho một xét nghiệm chẩn đoán.
 
 **Giai đoạn:** 02 Sinh học của M. tuberculosis
 **Loại bài:** Kiến thức
@@ -19,7 +19,7 @@ BCG là chủng *M. bovis* được cấy chuyền 230 lần cho đến khi mấ
 
 **RD1** là một vùng khác biệt (region of difference), khoảng 9,5 kilobase, có ở các thành viên MTBC còn độc lực và không có ở BCG cũng như *M. microti*. Nó mã hóa một phần của **ESX-1**, một hệ thống type VII secretion, cùng hai protein tiết nổi tiếng là **ESAT-6** và **CFP-10**.
 
-Thí nghiệm quyết định là một phép đưa gene vào chứ không phải đánh gene ra: đặt RD1 trở lại BCG và *M. microti*. Kết quả là hình thái khuẩn lạc chuyển về giống trực khuẩn có độc lực, ba protein do RD1 mã hóa xuất hiện trong thành tế bào, ESAT-6 và CFP-10 có trong dịch nổi nuôi cấy, vi khuẩn mọc mạnh hơn ở chuột suy giảm miễn dịch kèm lách to và tạo u hạt (granuloma), và độc lực hồi phục một phần ở chuột có miễn dịch bình thường. Đưa trở lại năm locus RD khác thì không có tác dụng gì. Một vùng duy nhất, gần như toàn bộ sự giảm độc lực.
+Thí nghiệm quyết định là một phép đưa gen vào chứ không phải đánh gen ra: đặt RD1 trở lại BCG và *M. microti*. Kết quả là hình thái khuẩn lạc chuyển về giống trực khuẩn có độc lực, ba protein do RD1 mã hóa xuất hiện trong thành tế bào, ESAT-6 và CFP-10 có trong dịch nổi nuôi cấy, vi khuẩn mọc mạnh hơn ở chuột suy giảm miễn dịch kèm lách to và tạo u hạt (granuloma), và độc lực hồi phục một phần ở chuột có miễn dịch bình thường. Đưa trở lại năm locus RD khác thì không có tác dụng gì. Một vùng duy nhất, gần như toàn bộ sự giảm độc lực.
 
 ESX-1 làm gì cho vi khuẩn: nó phá màng phagosome, cho phép tiếp xúc với bào tương, từ đó thúc đẩy viêm, chết tế bào và lan sang tế bào mới.
 
@@ -27,7 +27,7 @@ ESX-1 làm gì cho vi khuẩn: nó phá màng phagosome, cho phép tiếp xúc v
 
 ### PDIM
 
-**Phthiocerol dimycocerosate (PDIM)** là một lipid bề mặt. Ngay sàng lọc di truyền đầu tiên ở *M. tuberculosis* đã tìm thấy các gene tổng hợp và vận chuyển PDIM nằm trong nhóm gene cần cho sự sống sót ở chuột. Nghiên cứu sau đó cho thấy mức PDIM tương quan trực tiếp với khả năng thoát khỏi phagosome và gây hoại tử cùng macroautophagy ở tế bào ký chủ, nhờ đó vi khuẩn ra khỏi tế bào và lan đi.
+**Phthiocerol dimycocerosate (PDIM)** là một lipid bề mặt. Ngay sàng lọc di truyền đầu tiên ở *M. tuberculosis* đã tìm thấy các gen tổng hợp và vận chuyển PDIM nằm trong nhóm gen cần cho sự sống sót ở chuột. Nghiên cứu sau đó cho thấy mức PDIM tương quan trực tiếp với khả năng thoát khỏi phagosome và gây hoại tử cùng macroautophagy ở tế bào ký chủ, nhờ đó vi khuẩn ra khỏi tế bào và lan đi.
 
 Một cảnh báo thực tế: **PDIM rất dễ mất khi cấy chuyền trong phòng thí nghiệm.** Một dòng cấy chuyền PDIM âm tính sẽ hành xử khác trong mô hình gây nhiễm. Các phòng thí nghiệm làm việc với chủng độc lực luôn kiểm tra tình trạng PDIM, vì mất độc lực không rõ nguyên nhân thường là do điều này.
 
@@ -97,7 +97,7 @@ Hai yếu tố độc lực nổi tiếng nhất thường được trình bày 
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
-| RD1 | Một gene | Một vùng khoảng 9,5 kb mã hóa một phần ESX-1, bị mất ở BCG |
+| RD1 | Một gen | Một vùng khoảng 9,5 kb mã hóa một phần ESX-1, bị mất ở BCG |
 | ESX-1 | Một độc tố | Hệ thống type VII secretion làm tổn thương màng phagosome |
 | PDIM | Một lớp áo sáp | Phthiocerol dimycocerosate, lipid bề mặt cần cho việc thoát phagosome |
 

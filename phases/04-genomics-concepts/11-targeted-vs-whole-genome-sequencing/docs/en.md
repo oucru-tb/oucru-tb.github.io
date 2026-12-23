@@ -70,6 +70,12 @@ Phenotypic testing typically adds two weeks or more, so this staging puts speed 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "A targeted panel reports a susceptible result for bedaquiline. What has it actually shown?", "options": ["The strain is susceptible to bedaquiline", "No resistance variant was found in the loci the panel covers", "The run failed", "Phenotypic testing is unnecessary"], "answer": 1, "explain": "A panel reports only on what it covers. Resistance through an uncovered gene or an unknown mechanism returns as susceptible, which is why bedaquiline results in particular still need confirmation."},
+ {"q": "Six TB cases in one district are suspected to be an outbreak. Which approach answers the question?", "options": ["Targeted sequencing", "Whole-genome sequencing", "Either, equally well", "Phenotypic drug susceptibility testing"], "answer": 1, "explain": "Deciding whether isolates are linked needs genome-wide variation. A panel of resistance loci does not carry enough information to measure relatedness."},
+ {"q": "Why must a panel cover the whole of pncA rather than a hotspot?", "options": ["pncA is unusually long", "Pyrazinamide resistance mutations are scattered across the gene", "pncA has many repeats", "The catalogue requires it"], "answer": 1, "explain": "Unlike rpoB, where mutations cluster in a short region, pncA mutations occur throughout the gene, so hotspot coverage would miss most of them."},
+ {"q": "Where does targeted sequencing sit in the WHO 2025 pathway?", "options": ["Before any other test", "After a rapid amplification test, before whole-genome sequencing or phenotypic testing", "Only for surveillance", "As a replacement for phenotypic testing in all cases"], "answer": 1, "explain": "The pathway is staged: rapid amplification test, then targeted sequencing for a broad profile, then whole-genome sequencing or phenotypic testing for discordance, confirmation and surveillance."}
+]
 ```
 
 ## Key terms

@@ -85,6 +85,12 @@ Bằng chứng kinh tế hiện khả quan hơn trước. Một phân tích đa 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Một bài báo công bố 280 hệ gen lao mà không ghi mã truy cập nào. Điều gì bị mất?", "options": ["Không mất gì, kết luận vẫn giữ nguyên giá trị", "Kết luận không kiểm chứng được và dữ liệu không dùng lại được", "Chỉ mất khả năng trích dẫn bài báo", "Toàn bộ chi phí giải trình tự bị lãng phí"], "answer": 1, "explain": "Không có mã truy cập thì không ai phân tích lại được dữ liệu hoặc gộp với dữ liệu của mình. Các chủng vẫn còn, nhưng các hệ gen đã công bố thì trên thực tế không dùng được."},
+ {"q": "Vì sao nên nộp dữ liệu đọc thô thay vì chỉ nộp danh sách biến thể?", "options": ["Dữ liệu đọc chiếm ít dung lượng hơn", "Dữ liệu đọc có thể phân tích lại khi quy trình phân tích hoặc danh mục đột biến thay đổi", "Tạp chí yêu cầu như vậy", "Danh sách biến thể khó đọc hơn"], "answer": 1, "explain": "Tệp VCF là sản phẩm của một phiên bản quy trình phân tích với một phiên bản danh mục đột biến. Dữ liệu đọc có thể chạy lại với phiên bản sau; tệp VCF thì cố định."},
+ {"q": "Trình tự vi khuẩn không chứa hệ gen người. Vì sao siêu dữ liệu vẫn là mối lo về quyền riêng tư?", "options": ["Đây không phải mối lo", "Một kiểu kháng thuốc hiếm gặp, kèm địa điểm cụ thể và mốc thời gian, có thể chỉ đích danh một người bệnh", "Dữ liệu đọc có thể nối với ADN người", "Các kho dữ liệu công bố tên người bệnh"], "answer": 1, "explain": "Khả năng nhận diện đến từ sự kết hợp các thông tin, không đến từ bản thân trình tự. Đây là lý do địa điểm thường chỉ được báo cáo ở mức tỉnh hoặc quốc gia."},
+ {"q": "Với mỗi chủng trong một bài báo, loại mã truy cập nào hữu ích nhất để báo cáo?", "options": ["Mã dự án (PRJEB/PRJNA)", "Mã lần chạy (ERR/SRR)", "Mã thí nghiệm", "Không cần, chỉ ghi tên kho dữ liệu là đủ"], "answer": 1, "explain": "Mã lần chạy trỏ đến đúng tệp dữ liệu đọc và nối mỗi hệ gen với chủng đã tạo ra nó. Nếu chỉ có mã dự án, người đọc phải tự xác định bộ dữ liệu nào thuộc chủng nào."}
+]
 ```
 
 ## Thuật ngữ chính

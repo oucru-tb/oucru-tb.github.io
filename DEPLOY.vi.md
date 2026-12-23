@@ -1,4 +1,4 @@
-# Đưa khóa học lên GitHub Pages
+# Đưa tài liệu tổng hợp lên GitHub Pages
 
 [English](DEPLOY.md)
 

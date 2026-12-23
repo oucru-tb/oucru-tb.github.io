@@ -95,6 +95,12 @@ Có thể là vậy. Nhưng khoảng cách giữa số mới mắc ước tính 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Con số nào sau đây là số đếm chứ không phải kết quả mô hình?", "options": ["Số mới mắc ước tính", "Số ca thông báo", "Số tử vong ước tính", "Độ bao phủ điều trị"], "answer": 1, "explain": "Độ bao phủ điều trị là tỷ số của một số đếm trên một ước tính, nên nó kế thừa sự không chắc chắn của ước tính."},
+ {"q": "Nguyên nhân hay gặp nhất tạo ra xu hướng giả trong số liệu thông báo là gì?", "options": ["Dân số tăng", "Thay đổi xét nghiệm, làm tăng số thông báo mà dịch tễ không hề thay đổi", "Biến thiên theo mùa", "Sai sót xét nghiệm"], "answer": 1, "explain": "Một chương trình chuyển sang xét nghiệm sinh học phân tử sẽ thông báo nhiều ca hơn từ cùng một tình hình dịch."},
+ {"q": "Việc dùng ước tính từ mô hình cấp dưới quốc gia đi kèm nghĩa vụ gì?", "options": ["Không có; đó là các con số đã được công bố", "So sánh chúng một cách có hệ thống với số liệu chương trình và cải tiến mô hình khi hai bên không khớp", "Công bố chúng hằng năm", "Thay chúng bằng các cuộc điều tra"], "answer": 1, "explain": "Chuẩn mực được đề xuất là tính hữu ích trong khuôn khổ các hạn chế đã nêu, không phải độ chính xác."},
+ {"q": "Vì sao khoảng cách giữa số mới mắc ước tính và số thông báo là điều dự kiến?", "options": ["Vì ước tính luôn quá cao", "Vì khoảng cách đó chính là định nghĩa của những người mắc lao còn bị bỏ sót", "Vì số thông báo luôn bị chậm", "Vì số mới mắc bao gồm cả nhiễm lao"], "answer": 1, "explain": "Độ bao phủ điều trị 78% nghĩa là 22% số ca ước tính chưa được thông báo."}
+]
 ```
 
 ## Thuật ngữ chính

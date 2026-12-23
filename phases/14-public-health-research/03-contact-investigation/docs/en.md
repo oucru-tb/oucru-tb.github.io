@@ -89,6 +89,12 @@ The yield data support it: up to 8.1% of contacts of paediatric index patients h
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why is contact investigation more productive than general population screening?", "options": ["It uses better tests", "Close and household contacts have a pooled tuberculosis prevalence of 3.6%, far above the general population", "It is cheaper per person", "It needs no laboratory"], "answer": 1, "explain": "That is roughly one case for every twenty-eight contacts tested."},
+ {"q": "Why does investigating the contacts of a child with tuberculosis have a high yield?", "options": ["Children transmit more", "A child was infected by an adult, usually in the household, so the investigation finds the undiagnosed source case", "Children have more contacts", "Tests work better in children"], "answer": 1, "explain": "Yield for active disease reaches up to 8.1%, above the 3.6% pooled prevalence among close contacts generally."},
+ {"q": "How should the figures \"up to 8.1%, 3.0% and 2.1%\" be read?", "options": ["As pooled estimates", "As upper bounds across studies, not expected values", "As the only values reported", "As national averages"], "answer": 1, "explain": "The review reported yields across 13 studies without pooling them."},
+ {"q": "What did the review of mobile health tools find about facilitators?", "options": ["They were all technological", "Mostly about people and process: stakeholder support, training, community engagement and patient-centred approaches, with only tool design about technology", "There were no facilitators", "Only funding mattered"], "answer": 1, "explain": "A tool nobody was trained on, or that the community does not accept, does not work."}
+]
 ```
 
 ## Key terms

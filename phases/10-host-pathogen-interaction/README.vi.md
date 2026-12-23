@@ -10,7 +10,7 @@
 | 02 | [Dual RNA-seq: đọc cả hai transcriptome](02-dual-rna-seq-reading-both-transcriptomes/docs/vi.md) | ⬚ | ~60 phút |
 | 03 | [TnSeq: độ khỏe của vi khuẩn bên trong ký chủ](03-tnseq-bacterial-fitness-inside-the-host/docs/vi.md) | ⬚ | ~60 phút |
 | 04 | [Sàng lọc CRISPR trên đại thực bào](04-crispr-screens-in-macrophages/docs/vi.md) | ⬚ | ~60 phút |
-| 05 | [Phagosome như một chiến trường](05-the-phagosome-as-a-battleground/docs/vi.md) | ⬚ | ~60 phút |
+| 05 | [Phagosome, nơi quyết định số phận vi khuẩn](05-the-phagosome-as-a-battleground/docs/vi.md) | ⬚ | ~60 phút |
 | 06 | [Kiểu gen vi khuẩn và ký chủ cùng lúc](06-bacterial-and-host-genotype-together/docs/vi.md) | ⬚ | ~60 phút |
 | 07 | [Chọn mô hình: từ đại thực bào tới khỉ](07-choosing-a-model-macrophage-to-macaque/docs/vi.md) | ⬚ | ~60 phút |
 | 08 | [Tích hợp nhiều lớp omics](08-integrating-multi-omics-layers/docs/vi.md) | ⬚ | ~60 phút |

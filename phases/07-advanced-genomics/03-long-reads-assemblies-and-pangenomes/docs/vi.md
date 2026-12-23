@@ -75,6 +75,12 @@ Trước khi coi đây là một tranh luận khoa học, hãy xem phần phươ
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao đoạn đọc dài quan trọng với các gen PE/PPE và trình tự chèn?", "options": ["Vì chính xác hơn trên mỗi base", "Vì vượt qua được vùng lặp mà đoạn đọc ngắn không vượt được, cho phép lắp ráp từ đầu và xác định trực tiếp biến thể cấu trúc", "Vì rẻ hơn", "Vì không cần danh mục đột biến"], "answer": 1, "explain": "Quy trình đoạn đọc ngắn che các vùng này, nên chúng vô hình trong một phân tích tiêu chuẩn."},
+ {"q": "Ước tính hệ gen lõi dao động từ 1.166 đến 3.767 gen. Điều gì giải thích khoảng dao động này?", "options": ["Khác biệt sinh học thật giữa các bộ sưu tập", "Khác biệt về quy trình phân tích, ngưỡng xếp vào lõi và thành phần bộ dữ liệu", "Lỗi giải trình tự", "Do đưa nhầm loài khác vào"], "answer": 1, "explain": "Bài tổng quan quy tranh luận mở hay đóng chủ yếu cho phương pháp chứ không phải sinh học."},
+ {"q": "Thiên lệch của quy trình nào nghiêm trọng nhất với một tác nhân dòng vô tính như M. tuberculosis?", "options": ["Roary làm phân mảnh các họ gen lặp", "Hiệu chỉnh lỗi nghiêm ngặt của Panaroo loại bỏ cả biến thể hiếm có thật", "BPGA gộp nhầm các thành viên PE/PPE", "Cả ba đều vô hại như nhau"], "answer": 1, "explain": "Thao tác hiệu chỉnh nhằm làm sạch hệ gen toàn loài nhiễu có thể xóa đi phần biến dị hiếm có thật của một loài dòng vô tính."},
+ {"q": "Hai bài báo đưa ra kích thước hệ gen lõi khác nhau. Việc đầu tiên cần kiểm tra là gì?", "options": ["Tạp chí nào uy tín hơn", "Quy trình phân tích, ngưỡng có mặt, số chủng và các dòng được dùng", "Bài nào công bố gần đây hơn", "Các tác giả có bất đồng trong phần bàn luận không"], "answer": 1, "explain": "Chừng nào quy trình chưa chuẩn hóa, kích thước hệ gen toàn loài giữa các nghiên cứu không so sánh được, và không con số nào nhất thiết sai."}
+]
 ```
 
 ## Thuật ngữ chính

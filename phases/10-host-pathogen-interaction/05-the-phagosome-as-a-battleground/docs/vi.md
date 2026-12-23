@@ -1,4 +1,4 @@
-# Phagosome như một chiến trường
+# Phagosome, nơi quyết định số phận vi khuẩn
 
 > Điều xảy ra trong khoang đó quyết định cuộc nhiễm trùng, và quyết định thuốc của bạn có tác dụng hay không.
 
@@ -36,7 +36,7 @@
 
 Nếu phagosome còn nguyên, vi khuẩn bị nhốt trong một chiếc hộp thù địch nhưng kín. Nếu màng bị tổn thương, nội dung bên trong gặp bào tương, các con đường cảm nhận bào tương và chết tế bào khởi động, và cán cân dịch chuyển.
 
-Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là cần để sửa chữa tổn thương đó, và cho thấy pyrazinamide kém hiệu quả hơn khi việc sửa chữa thất bại. Hoạt tính của pyrazinamide phụ thuộc môi trường toan, nên một gene ký chủ chi phối toàn vẹn khoang cũng chi phối tác dụng của thuốc.
+Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là cần để sửa chữa tổn thương đó, và cho thấy pyrazinamide kém hiệu quả hơn khi việc sửa chữa thất bại. Hoạt tính của pyrazinamide phụ thuộc môi trường toan, nên một gen ký chủ chi phối toàn vẹn khoang cũng chi phối tác dụng của thuốc.
 
 ### Sợi dây nối tới lâm sàng
 
@@ -51,7 +51,7 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 
 ```reveal
 [
- {"q": "Vì sao pH của phagosome lại quan trọng với pyrazinamide?", "a": "Hoạt tính của pyrazinamide phụ thuộc môi trường toan. Nếu toàn vẹn hoặc mức toan hóa của khoang thay đổi thì tác dụng của thuốc cũng đổi, đó là lý do một gene vận chuyển của ký chủ làm thay đổi hiệu lực pyrazinamide."},
+ {"q": "Vì sao pH của phagosome lại quan trọng với pyrazinamide?", "a": "Hoạt tính của pyrazinamide phụ thuộc môi trường toan. Nếu toàn vẹn hoặc mức toan hóa của khoang thay đổi thì tác dụng của thuốc cũng đổi, đó là lý do một gen vận chuyển của ký chủ làm thay đổi hiệu lực pyrazinamide."},
  {"q": "Vì sao việc Mtb làm tổn thương màng phagosome lại là con dao hai lưỡi?", "a": "Tổn thương cho vi khuẩn tiếp cận dưỡng chất và lối đi trong bào tương, nhưng cũng phơi bày DNA vi khuẩn cho các cảm biến bào tương và kích hoạt đáp ứng ký chủ, trong đó có chết tế bào. Độc lực ở đây là một cán cân, không phải lợi thế một chiều."}
 ]
 ```

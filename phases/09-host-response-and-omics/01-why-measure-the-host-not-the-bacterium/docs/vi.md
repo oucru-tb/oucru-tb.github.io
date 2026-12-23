@@ -1,6 +1,6 @@
 # Vì sao đo ký chủ chứ không đo vi khuẩn
 
-> Ở người ít vi khuẩn, vi khuẩn thì thầm còn hệ miễn dịch thì hét lên.
+> Ở người ít vi khuẩn, tín hiệu từ vi khuẩn rất yếu, còn tín hiệu từ hệ miễn dịch thì mạnh.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức
@@ -11,19 +11,19 @@
 
 ## Đặt vấn đề
 
-Mọi xét nghiệm trong Giai đoạn 09 đều đi tìm vi khuẩn. Soi tìm nó, nuôi cấy mọc nó, Xpert khuếch đại DNA của nó. Tất cả đều thất bại trong cùng những tình huống: người bệnh không khạc được đờm, vi khuẩn quá ít, bệnh ở ngoài phổi, hoặc người bệnh là trẻ em. Và không xét nghiệm nào nói được rằng một người đang hoàn toàn khỏe mạnh sẽ phát bệnh sau sáu tháng.
+Mọi xét nghiệm trong Giai đoạn 11 đều đi tìm vi khuẩn. Soi tìm nó, nuôi cấy mọc nó, Xpert khuếch đại DNA của nó. Tất cả đều thất bại trong cùng những tình huống: người bệnh không khạc được đờm, vi khuẩn quá ít, bệnh ở ngoài phổi, hoặc người bệnh là trẻ em. Và không xét nghiệm nào nói được rằng một người đang hoàn toàn khỏe mạnh sẽ phát bệnh sau sáu tháng.
 
-Ký chủ (host) để lại một dấu vết khác, và dấu vết đó có khắp trong máu.
+Ký chủ (host) để lại một dấu vết khác, và dấu vết đó có mặt khắp trong máu.
 
 ## Khái niệm
 
-Nhiễm trùng là một cuộc đối thoại. Vi khuẩn là một bên nói, và ở người ít vi khuẩn thì nó chỉ thì thầm. Hệ miễn dịch là bên còn lại, và nó hét lên. Đo đáp ứng ký chủ nghĩa là nghe bên nói to hơn.
+Nhiễm trùng để lại hai loại dấu vết: dấu vết của vi khuẩn và dấu vết của đáp ứng miễn dịch. Ở người ít vi khuẩn, dấu vết thứ nhất rất mờ, còn dấu vết thứ hai vẫn rõ. Đo đáp ứng ký chủ là chọn đo dấu vết rõ hơn.
 
 ### "Đáp ứng ký chủ" nghĩa là gì trong thực tế
 
 | Lớp | Đo cái gì | Bệnh phẩm thường dùng |
 | --- | --- | --- |
-| Hệ phiên mã (transcriptome) | Lượng mRNA của hàng nghìn gene | 2,5 mL máu toàn phần trong ống có chất ổn định |
+| Hệ phiên mã (transcriptome) | Lượng mRNA của hàng nghìn gen | 2,5 mL máu toàn phần trong ống có chất ổn định |
 | Hệ protein (proteome) | Protein lưu hành, từ hàng chục tới hàng nghìn | Huyết thanh hoặc huyết tương |
 | Hệ chuyển hóa (metabolome) | Phân tử nhỏ: lipid, acid amin, đường | Huyết thanh hoặc huyết tương |
 | Tế bào | Có những tế bào nào, và chúng biểu hiện gì | Máu toàn phần, PBMC, mô |
@@ -31,37 +31,43 @@ Nhiễm trùng là một cuộc đối thoại. Vi khuẩn là một bên nói, 
 
 ### Ba câu hỏi mà đáp ứng ký chủ trả lời được còn vi khuẩn thì không
 
-1. **Người này có sắp phát bệnh không?** Theo định nghĩa, xét nghiệm vi khuẩn âm tính ở giai đoạn incipient (sắp phát bệnh). Chữ ký (signature) ký chủ thì không.
+1. **Người này có sắp phát bệnh không?** Theo định nghĩa, xét nghiệm vi khuẩn âm tính ở giai đoạn lao sắp phát (incipient TB). Chữ ký (signature) ký chủ thì không.
 2. **Bệnh của người này có đang đỡ không?** Chuyển âm nuôi cấy mất nhiều tuần và chỉ cho câu trả lời có hoặc không. Chữ ký ký chủ thay đổi liên tục.
 3. **Bệnh rộng tới đâu?** Chữ ký 393 transcript mà Berry và cộng sự mô tả năm 2010 tương quan với mức độ tổn thương trên X-quang, và trở về gần hồ sơ người khỏe sau điều trị.
 
 ### Phát hiện mở ra cả lĩnh vực này
 
-Berry và cộng sự phân tích máu toàn phần ở người mắc lao, người nhiễm lao tiềm ẩn và người khỏe. Họ tìm ra chữ ký 393 transcript cho lao hoạt động, và một tập con 86 transcript phân biệt được lao với các bệnh viêm và nhiễm trùng khác. Sinh học nổi trội không như phần lớn nhà miễn dịch học chờ đợi: một hồ sơ **do bạch cầu trung tính dẫn dắt, cảm ứng bởi interferon**, có cả tín hiệu type I (IFN-alpha/beta) lẫn type II (IFN-gamma). Một số người nhiễm lao tiềm ẩn có chữ ký trông như lao hoạt động.
+Berry và cộng sự phân tích máu toàn phần ở người mắc lao, người nhiễm lao tiềm ẩn và người khỏe. Họ tìm ra chữ ký 393 transcript cho lao hoạt động, và một tập con 86 transcript phân biệt được lao với các bệnh viêm và nhiễm trùng khác. Sinh học nổi lên không giống điều phần lớn nhà miễn dịch học chờ đợi: một hồ sơ **do bạch cầu trung tính dẫn dắt, cảm ứng bởi interferon**, có cả tín hiệu type I (IFN-alpha/beta) lẫn type II (IFN-gamma). Một số người nhiễm lao tiềm ẩn có chữ ký trông như lao hoạt động.
 
 Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạng thái nhị phân thành một phổ liên tục, đúng như bài 03-04 mô tả.
 
 ```quiz
+[
+ {"q": "Một người nhiễm HIV có CD4 là 60 và Xpert đờm âm tính, nhưng bạn vẫn nghi lao. Vì sao chữ ký đáp ứng ký chủ có thể giúp ích?", "options": ["Nó phát hiện DNA vi khuẩn nhạy hơn Xpert", "Nó đo phản ứng miễn dịch, không phụ thuộc vào có bao nhiêu vi khuẩn trong mẫu", "Nó thay thế được nhu cầu khẳng định bằng nuôi cấy", "Nó không bị HIV ảnh hưởng"], "answer": 1, "explain": "Chữ ký ký chủ độc lập với tải lượng vi khuẩn trong bệnh phẩm. Lưu ý rằng HIV có làm thay đổi chữ ký, đó là một lý do phải thẩm định riêng chữ ký ở người nhiễm HIV."},
+ {"q": "Chữ ký 393 transcript trở về gần hồ sơ người khỏe sau điều trị. Điều đó khiến nó có thể hữu ích cho việc gì?", "options": ["Chẩn đoán kháng thuốc", "Theo dõi đáp ứng điều trị", "Xác định lineage", "Sàng lọc người tiếp xúc"], "answer": 1, "explain": "Một phép đo giảm dần khi bệnh thuyên giảm là ứng viên làm dấu ấn đáp ứng điều trị, nên các chữ ký này được nghiên cứu làm tiêu chí đánh giá trong thử nghiệm."},
+ {"q": "Một số người nhiễm lao tiềm ẩn có chữ ký giống lao hoạt động. Điều đó gợi ý gì?", "options": ["IGRA của họ dương tính giả", "Nhiễm lao tiềm ẩn là một phổ, và một số người trong đó đang có bệnh dưới lâm sàng", "Chữ ký không đáng tin", "Họ đồng nhiễm một virus"], "answer": 1, "explain": "Quan sát này là một trong những bằng chứng chính giúp nhìn nhận lại nhiễm lao tiềm ẩn là một dải liên tục chứ không phải trạng thái nhị phân."},
+ {"q": "Vì sao chưa đủ nếu chỉ chứng minh một chữ ký phân biệt được người mắc lao với người khỏe?", "options": ["Khó tuyển người khỏe làm nhóm chứng", "Ở phòng khám thật, nhóm so sánh là những người mắc bệnh khác cùng triệu chứng, và chữ ký interferon dùng chung với nhiều bệnh trong số đó", "Người khỏe không có RNA", "Cơ quan quản lý không chấp nhận thiết kế bệnh chứng"], "answer": 1, "explain": "Câu hỏi có ý nghĩa lâm sàng là phân biệt với chẩn đoán phân biệt, chứ không phải với người khỏe. Tập con 86 transcript được rút ra chính là để giải quyết điều này."}
+]
 ```
 
 ## Trong thực tế
 
-- **Chữ ký ký chủ không phải xét nghiệm lao theo nghĩa thông thường.** Nó không phát hiện *M. tuberculosis*. Nó phát hiện cơ thể đang phản ứng với một thứ gì đó, và tính đặc hiệu đến từ việc gene nào thay đổi và thay đổi bao nhiêu.
+- **Chữ ký ký chủ không phải xét nghiệm lao theo nghĩa thông thường.** Nó không phát hiện *M. tuberculosis*. Chữ ký phát hiện cơ thể đang phản ứng với một thứ gì đó, và tính đặc hiệu đến từ việc gen nào thay đổi và thay đổi bao nhiêu.
 - **Chữ ký interferon không đặc hiệu cho lao.** Nó xuất hiện trong lupus, trong nhiễm virus, và trong một số ung thư. Bất kỳ chữ ký nào định dùng trên lâm sàng đều phải được so với các bệnh mà nó sẽ gặp ở phòng khám thật, chứ không chỉ so với người khỏe.
 - **Lấy mẫu thì dễ, hậu cần thì khó.** Máu trong ống PAXgene hay Tempus rất dễ lấy, nhưng cần dây chuyền lạnh và máy giải trình tự hoặc PCR. Vì thế phần lớn lĩnh vực này còn nằm trong nghiên cứu, và biến nó thành một thiết bị là bài toán riêng (bài 09-10).
 
 ```reveal
 [
  {"q": "Vì sao xét nghiệm đáp ứng ký chủ vẫn chạy được ở người đờm soi âm, cấy âm?", "a": "Vì nó hoàn toàn không đo vi khuẩn. Một lượng nhỏ vi khuẩn vẫn có thể tạo ra đáp ứng miễn dịch lớn và đo được, nên tín hiệu không phụ thuộc vào tải lượng vi khuẩn trong bệnh phẩm."},
- {"q": "Chữ ký của Berry do bạch cầu trung tính dẫn dắt. Vì sao điều đó gây bất ngờ?", "a": "Miễn dịch học lao vốn tập trung vào T cell và đại thực bào. Việc tín hiệu trong máu chủ yếu là các gene cảm ứng interferon biểu hiện ở bạch cầu trung tính cho thấy tín hiệu lưu hành phản ánh một ngăn khác với u hạt (granuloma)."}
+ {"q": "Chữ ký của Berry do bạch cầu trung tính dẫn dắt. Vì sao điều đó gây bất ngờ?", "a": "Miễn dịch học lao vốn tập trung vào T cell và đại thực bào. Việc tín hiệu trong máu chủ yếu là các gen cảm ứng interferon biểu hiện ở bạch cầu trung tính cho thấy tín hiệu lưu hành phản ánh một ngăn khác với u hạt (granuloma)."}
 ]
 ```
 
 ## Ý chính
 
-- Đo đáp ứng ký chủ là nghe hệ miễn dịch thay vì nghe vi khuẩn, nên nó chạy được khi tải lượng vi khuẩn thấp.
+- Đo đáp ứng ký chủ là đo hệ miễn dịch thay vì đo vi khuẩn, nên phép đo vẫn hoạt động khi tải lượng vi khuẩn thấp.
 - Nó trả lời ba câu hỏi mà xét nghiệm vi khuẩn không trả lời được: ai sẽ tiến triển, điều trị có hiệu quả không, và bệnh rộng tới đâu.
-- Berry 2010 tìm ra chữ ký 393 transcript trong máu cho lao hoạt động, chủ yếu là gene cảm ứng interferon biểu hiện ở bạch cầu trung tính, kèm tập con 86 transcript phân biệt lao với bệnh khác.
+- Berry 2010 tìm ra chữ ký 393 transcript trong máu cho lao hoạt động, chủ yếu là gen cảm ứng interferon biểu hiện ở bạch cầu trung tính, kèm tập con 86 transcript phân biệt lao với bệnh khác.
 - Chữ ký interferon dùng chung với nhiều bệnh khác, nên phải chứng minh tính đặc hiệu trên nhóm so sánh thực tế.
 
 ## Thuật ngữ chính
@@ -69,7 +75,7 @@ Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạn
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
 | Đáp ứng ký chủ (Host response) | Hệ miễn dịch chống trả | Mọi thay đổi đo được ở phân tử hoặc tế bào của ký chủ do nhiễm trùng gây ra |
-| Chữ ký (signature) | Một danh sách gene | Một tập phép đo xác định, cộng với quy tắc gộp chúng thành một điểm số |
+| Chữ ký (signature) | Một danh sách gen | Một tập phép đo xác định, cộng với quy tắc gộp chúng thành một điểm số |
 | Hệ phiên mã (transcriptome) | Gene nào đang bật | Lượng RNA transcript tại một thời điểm trong một mẫu |
 
 ## Đọc thêm

@@ -2,6 +2,7 @@
 """Collect the course Markdown into site/assets/data.js so the site opens offline (file://) or on GitHub Pages."""
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,7 +111,26 @@ def write_roadmap(phases):
     (ROOT / "ROADMAP.md").write_text("\n".join(out), encoding="utf-8")
 
 
+IX_KINDS = ("quiz", "flashcards", "case", "order", "match", "reveal", "calc", "media", "vn")
+
+
+def check_blocks(md, where, problems):
+    """Every interactive block must hold readable JSON, or the page shows an error."""
+    for m in re.finditer(r"```(" + "|".join(IX_KINDS) + r")\n(.*?)```", md, re.S):
+        kind, body = m.group(1), m.group(2).strip()
+        if kind == "calc":
+            continue
+        if not body:
+            problems.append("%s: empty %s block" % (where, kind))
+            continue
+        try:
+            json.loads(body)
+        except ValueError as e:
+            problems.append("%s: %s block is not readable JSON (%s)" % (where, kind, e))
+
+
 def main():
+    problems = []
     phases = []
     for pdir in sorted((ROOT / "phases").iterdir()):
         if not pdir.is_dir():
@@ -128,6 +148,8 @@ def main():
             en = inline_figures(read(ldir / "docs" / "en.md"), ldir)
             vi = inline_figures(read(ldir / "docs" / "vi.md"), ldir, "vi")
             quiz = json.loads(read(ldir / "quiz.json") or "{}")
+            check_blocks(en, "%s/docs/en.md" % ldir.relative_to(ROOT), problems)
+            check_blocks(vi, "%s/docs/vi.md" % ldir.relative_to(ROOT), problems)
             lessons.append({
                 "id": f"{num}-{ldir.name[:2]}",
                 "slug": ldir.name,
@@ -176,6 +198,10 @@ def main():
                 l["status"] = {"en": "planned", "vi": "planned"}
                 l["md"] = {"en": "", "vi": ""}
                 l["quiz"] = []
+    if problems:
+        for line in problems:
+            print("ERROR " + line, file=sys.stderr)
+        raise SystemExit("%d interactive block(s) would fail to load; data.js not written" % len(problems))
     out = SITE / "assets" / "data.js"
     out.write_text("window.TB_DATA=" + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
     n = sum(len(p["lessons"]) for p in phases)

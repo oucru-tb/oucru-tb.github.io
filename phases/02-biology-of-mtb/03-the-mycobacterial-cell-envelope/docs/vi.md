@@ -23,7 +23,7 @@ Vi khuẩn mycobacteria có lớp vỏ khác hẳn vi khuẩn Gram dương và v
 4. **Mycolic acid.** Các acid béo phân nhánh rất dài, từ 60 đến 90 nguyên tử carbon, xếp sát nhau tạo thành lớp màng thứ hai có độ thấm rất thấp. **Isoniazid** ức chế quá trình tổng hợp mycolic acid thông qua enzyme InhA, sau khi isoniazid được enzyme catalase-peroxidase KatG hoạt hóa.
 5. **Lipid tự do và vỏ nhầy (capsule).** Trehalose dimycolate ("cord factor"), sulfolipid, PDIM, phenolic glycolipid, cùng một lớp ngoài cùng lỏng lẻo gồm polysaccharide và protein. Đây là phần tiếp xúc đầu tiên với tế bào ký chủ.
 
-Vi khuẩn lao dành phần lớn năng lực di truyền cho chuyển hóa lipid. Trong khoảng 4.000 gene của bộ gen, một tỷ lệ cao bất thường mã hóa các enzyme tổng hợp và phân giải lipid. Đây là một trong những nhận định đầu tiên khi bộ gen được giải trình tự.
+Vi khuẩn lao dành phần lớn năng lực di truyền cho chuyển hóa lipid. Trong khoảng 4.000 gen của bộ gen, một tỷ lệ cao bất thường mã hóa các enzyme tổng hợp và phân giải lipid. Đây là một trong những nhận định đầu tiên khi bộ gen được giải trình tự.
 
 ```media
 {"items": [{"kind": "image", "src": "media/cell-envelope.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9810820/", "title": "Các lớp của vỏ tế bào vi khuẩn lao", "note": "Từ trong ra ngoài: màng tế bào, peptidoglycan, arabinogalactan, lớp mycolic acid, và vỏ nhầy (capsule). Các chuỗi dài uốn lượn là mycolic acid. Đây chính là hàng rào làm vi khuẩn bắt màu acid-fast, khó bắt màu thông thường và nhiều kháng sinh khó đi qua.", "credit": "Xu X và cộng sự, Front Microbiol 2022;13:1056608, Hình 1A (đã cắt). CC BY 4.0.", "w": 820, "h": 677}]}
@@ -54,7 +54,7 @@ Trong điều kiện mà trực khuẩn gặp bên trong u hạt (granuloma), g�
 
 - **Quá trình tổng hợp bị kìm hãm.** Hai hệ enzyme fatty acid synthase là FAS-I và FAS-II, nguồn cung tiền chất cho mycolic acid, bị ức chế khi thiếu dinh dưỡng và khi thiếu oxy từ từ.
 - **Lipid sẵn có được phân bố lại chứ không được tổng hợp mới.** Mycolic acid tự do tăng lên trong khi trehalose monomycolate và trehalose dimycolate giảm xuống. Điều này phù hợp với giả thuyết vi khuẩn phân giải chính lipid bề mặt của mình để lấy carbon.
-- **Phần còn lại được xếp chặt hơn.** Hai enzyme cyclopropane synthase là *pcaA* và *cmaA2* được tăng biểu hiện, ngay cả khi phần lớn gene tổng hợp mycolate bị tắt. Phản ứng cyclopropan hóa làm giảm độ linh động của vách tế bào và tăng khả năng chống stress oxy hóa.
+- **Phần còn lại được xếp chặt hơn.** Hai enzyme cyclopropane synthase là *pcaA* và *cmaA2* được tăng biểu hiện, ngay cả khi phần lớn gen tổng hợp mycolate bị tắt. Phản ứng cyclopropan hóa làm giảm độ linh động của vách tế bào và tăng khả năng chống stress oxy hóa.
 - **Lipid trung tính tích lũy.** Triacylglyceride và wax ester tăng lên trong các mô hình ngủ đông và trong đại thực bào. Đây không phải hiện tượng ngẫu nhiên: các chủng đột biến không tổng hợp được triacylglyceride, hoặc không tích lũy được wax ester, có khả năng dung nạp thuốc thấp hơn rõ rệt.
 - **Vị trí lắp thêm vật liệu mới thay đổi.** Ở trực khuẩn đang nhân lên, mycolate được lắp chủ yếu ở hai cực. Khi thiếu glucose, vị trí lắp chuyển sang thành bên, đồng thời tế bào hấp thu ít propidium iodide hơn, nghĩa là vỏ đã trở nên kém thấm hơn.
 

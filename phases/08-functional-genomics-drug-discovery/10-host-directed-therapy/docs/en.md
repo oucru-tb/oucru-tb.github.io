@@ -94,6 +94,12 @@ The guideline-recommended answer has been yes, but the recent trial in Viet Nam 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What determines whether a patient should receive anti-inflammatory or immune-stimulating host-directed therapy?", "options": ["The drug resistance pattern", "Whether the problem is excessive inflammation causing tissue damage or insufficient immunity with poor clearance", "The patient's age", "The duration of treatment"], "answer": 1, "explain": "Giving the wrong one is harmful, and distinguishing the two is difficult."},
+ {"q": "Why is PD-1 blockade a cautionary case in tuberculosis?", "options": ["It is too expensive", "It can trigger reactivation, through TNF-alpha dysregulation, matrix metalloproteinase activation and granuloma disintegration", "It has no effect at all", "It only works in cancer patients"], "answer": 1, "explain": "More immune response is not better; the right response in the right place is."},
+ {"q": "What did the LTA4H genotype finding show about selecting patients for dexamethasone?", "options": ["Genotype reliably identifies who benefits", "Omitting dexamethasone in the presumptively low-inflammation CC and CT genotypes was not beneficial", "All genotypes should avoid steroids", "Genotype was never tested"], "answer": 1, "explain": "The attractive idea of genotype-guided steroid use did not hold up in that trial."},
+ {"q": "Which host-directed intervention has the largest population-level importance?", "options": ["Metformin", "Addressing undernutrition, the largest population-attributable risk factor, exceeding HIV and diabetes in most high-burden settings", "Checkpoint blockade", "Vitamin D supplementation"], "answer": 1, "explain": "It has received far less attention than pharmacological host-directed therapy."}
+]
 ```
 
 ## Key terms

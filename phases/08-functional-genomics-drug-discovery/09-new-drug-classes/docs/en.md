@@ -81,6 +81,12 @@ Sutezolid completed early phase 2 with better safety and equal or superior effic
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Eight oxazolidinones besides linezolid were identified. What happened to them?", "options": ["All reached phase 3", "All except posizolid and eperezolid gave positive preclinical outcomes; sutezolid and delpazolid completed early phase 2", "None gave positive results", "All replaced linezolid"], "answer": 1, "explain": "Two of eight failed before reaching people; the rest are spread across preclinical and early clinical stages."},
+ {"q": "What change in therapeutic drug monitoring of linezolid do the reviews propose?", "options": ["Stopping monitoring altogether", "Moving from measuring trough concentrations to detect toxicity, to proactive monitoring for dose optimisation", "Monitoring only in children", "Measuring peak rather than trough levels"], "answer": 1, "explain": "Optimising the dose avoids toxicity rather than detecting it after it occurs."},
+ {"q": "Why is bedaquiline resistance a concern despite the drug's effectiveness?", "options": ["The drug is no longer made", "Resistance via Rv0678 mutations is expected to increase with expanded use, and outcomes of bedaquiline-resistant disease are poor", "It only affects children", "Resistance is reversible"], "answer": 1, "explain": "This is why stewardship and continued development of new classes are both needed."},
+ {"q": "What did the SHINE trial establish, and why does it count as success?", "options": ["A higher cure rate with a new drug", "That four months of standard treatment was as effective as six in children with non-severe, smear-negative, drug-susceptible disease, improving adherence", "That children need longer treatment", "That linezolid can be removed"], "answer": 1, "explain": "Shortening is a form of success distinct from raising the cure rate."}
+]
 ```
 
 ## Key terms

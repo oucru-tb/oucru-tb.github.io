@@ -77,7 +77,7 @@ In a `case`, a choice with `next` moves on. A choice with only `feedback` shows 
 
 ## Rules
 
-- Knowledge course: no programming exercises.
+- Knowledge compendium: no programming exercises.
 - Clinical lessons state the guideline version and never give doses without the source.
 - Patient cases are synthetic or from openly licensed published cases. Never real records.
 - Images need a licence that allows reuse (CC BY or similar) and a credit line.

@@ -95,6 +95,12 @@ It may be. But the gap between estimated incidence and notifications is the defi
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Which of these is a count rather than a model output?", "options": ["Estimated incidence", "Notifications", "Estimated mortality", "Treatment coverage"], "answer": 1, "explain": "Treatment coverage is a ratio of a count to an estimate, so it inherits the estimate's uncertainty."},
+ {"q": "What is the commonest cause of a false trend in notification data?", "options": ["Population growth", "A change of diagnostic, which raises notifications without any change in the epidemic", "Seasonal variation", "Laboratory error"], "answer": 1, "explain": "A programme adopting a molecular test will notify more cases from the same epidemic."},
+ {"q": "What obligation comes with using subnational model estimates?", "options": ["None; they are published figures", "Systematically comparing them against programmatic data and improving the model when they disagree", "Publishing them annually", "Replacing them with surveys"], "answer": 1, "explain": "The standard proposed is usefulness under stated limitations, not accuracy."},
+ {"q": "Why is a gap between estimated incidence and notifications expected?", "options": ["Because estimates are always too high", "Because that gap is the definition of the missing people with tuberculosis", "Because notifications are always delayed", "Because incidence includes infection"], "answer": 1, "explain": "Treatment coverage of 78% means 22% of estimated cases were not notified."}
+]
 ```
 
 ## Key terms

@@ -1,6 +1,6 @@
 # Phiên mã không gian và chụp hình u hạt (granuloma)
 
-> U hạt (granuloma) không phải một túi tế bào. Nó là cấu trúc trong đó vị trí quyết định số phận.
+> U hạt (granuloma) không phải một túi tế bào, mà là cấu trúc trong đó vị trí quyết định số phận.
 
 **Giai đoạn:** 09 Đáp ứng ký chủ và omics
 **Loại bài:** Kiến thức
@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Mọi phương pháp cho tới đây đều phá hủy mô. RNA máu, protein huyết tương, tế bào đơn đã tách rời: tất cả đều vứt bỏ đúng thứ làm nên một u hạt (granuloma), đó là sự sắp xếp. U hạt không phải một túi tế bào. Nó là một cấu trúc trong đó vị trí quyết định số phận.
+Mọi phương pháp cho tới đây đều phá hủy mô. RNA máu, protein huyết tương, tế bào đơn đã tách rời: tất cả đều vứt bỏ đúng thứ làm nên một u hạt (granuloma), đó là sự sắp xếp. U hạt không phải một túi tế bào. Đây là cấu trúc trong đó vị trí quyết định số phận.
 
 Các phương pháp không gian giữ lại tấm bản đồ.
 
@@ -21,7 +21,7 @@ Các phương pháp không gian giữ lại tấm bản đồ.
 
 | Họ | Ví dụ | Cho ra gì |
 | --- | --- | --- |
-| Phiên mã không gian (spatial transcriptomics) | Visium, GeoMx, MERFISH, Xenium | RNA của nhiều gene kèm tọa độ; độ phân giải từ chấm 55 micromet tới từng phân tử |
+| Phiên mã không gian (spatial transcriptomics) | Visium, GeoMx, MERFISH, Xenium | RNA của nhiều gen kèm tọa độ; độ phân giải từ chấm 55 micromet tới từng phân tử |
 | Chụp hình đa dấu ấn | MIBI-TOF, CyCIF, CODEX, imaging mass cytometry | 20 đến 60 protein trên cùng một lát cắt mô, ở độ phân giải đơn tế bào |
 
 ### Chụp hình đã tìm thấy gì trong u hạt người

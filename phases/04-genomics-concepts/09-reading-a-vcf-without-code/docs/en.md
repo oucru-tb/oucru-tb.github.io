@@ -83,6 +83,12 @@ Position 2,155,168 is in *katG*. 28% of 64 reads carry the alternative base. Thi
 ## Check yourself
 
 ```quiz
+[
+ {"q": "A VCF file for a TB isolate has only 12 lines. What is the most likely explanation?", "options": ["The strain is nearly identical to H37Rv", "The run failed or filtering was too strict", "The strain is drug susceptible", "The file is a different format"], "answer": 1, "explain": "A typical TB isolate differs from H37Rv at 500 to 2,000 positions, even within the same lineage. Twelve lines points to a technical problem."},
+ {"q": "A variant in rpoB has DP=92 and AF=0.31, FILTER=PASS. What does this mean?", "options": ["A sequencing error", "About a third of the bacterial population carries the mutation", "The call failed quality control", "The sample is contaminated with NTM"], "answer": 1, "explain": "Depth is high and the call passed every filter, so the intermediate allele fraction is biological: a minority resistant population."},
+ {"q": "Why does the ##reference= line matter more than any other header line?", "options": ["It sets the file version", "Catalogue positions assume H37Rv, so a different reference silently shifts every coordinate", "It names the sequencing platform", "It controls which filters are applied"], "answer": 1, "explain": "Positions in the WHO catalogue are coordinates on H37Rv NC_000962.3. Against another reference the same mutation appears at a different number, or an unrelated position matches by chance."},
+ {"q": "A position in katG produces no line at all in the VCF. What can you conclude?", "options": ["It matches the reference", "Either it matches the reference or there was no coverage there", "It is masked", "The variant was filtered out"], "answer": 1, "explain": "Absence from a VCF is ambiguous. Coverage has to be checked separately before concluding that a position is wild type."}
+]
 ```
 
 ## Key terms

@@ -1,6 +1,6 @@
-# Kiểu gene vi khuẩn và ký chủ cùng lúc
+# Kiểu gen vi khuẩn và ký chủ cùng lúc
 
-> Dexamethasone có giúp ích hay không có thể phụ thuộc kiểu gene người bệnh, và điều đó được chứng minh tại Việt Nam.
+> Dexamethasone có giúp ích hay không có thể phụ thuộc kiểu gen người bệnh, và điều đó được chứng minh tại Việt Nam.
 
 **Giai đoạn:** 10 Tương tác ký chủ và mầm bệnh
 **Loại bài:** Kiến thức
@@ -11,19 +11,19 @@
 
 ## Đặt vấn đề
 
-Hai người bệnh nhận cùng một phác đồ cho cùng một bệnh. Một người hồi phục; một người tử vong. Giả sử khác biệt không nằm ở riêng thuốc cũng không ở riêng vi khuẩn, mà ở sự không ăn khớp giữa kiểu gene miễn dịch của người bệnh và mức viêm mà nhiễm trùng của họ gây ra.
+Hai người bệnh nhận cùng một phác đồ cho cùng một bệnh. Một người hồi phục; một người tử vong. Giả sử khác biệt không nằm ở riêng thuốc cũng không ở riêng vi khuẩn, mà ở sự không ăn khớp giữa kiểu gen miễn dịch của người bệnh và mức viêm mà nhiễm trùng của họ gây ra.
 
-Nếu đúng vậy thì điều trị đúng sẽ khác nhau với từng người bệnh, và bạn cần cả hai kiểu gene mới biết được là cái nào.
+Nếu đúng vậy thì điều trị đúng sẽ khác nhau với từng người bệnh, và bạn cần cả hai kiểu gen mới biết được là cái nào.
 
 ## Khái niệm
 
 ### Tương tác thống kê, làm cho đúng
 
-Bài 10-01 định nghĩa nghĩa chặt chẽ: ảnh hưởng của kiểu gene vi khuẩn phụ thuộc vào kiểu gene ký chủ. Kiểm chứng điều đó cần ba thứ hiếm khi đi cùng nhau.
+Bài 10-01 định nghĩa nghĩa chặt chẽ: ảnh hưởng của kiểu gen vi khuẩn phụ thuộc vào kiểu gen ký chủ. Kiểm chứng điều đó cần ba thứ hiếm khi đi cùng nhau.
 
 1. Một đoàn hệ đủ lớn, với một kết cục quan trọng trên lâm sàng.
-2. Giải trình tự kiểu gene ký chủ.
-3. Giải trình tự kiểu gene vi khuẩn từ chính những người bệnh đó.
+2. Giải trình tự kiểu gen ký chủ.
+3. Giải trình tự kiểu gen vi khuẩn từ chính những người bệnh đó.
 
 Ở những nơi có đủ ba thứ này, kết quả thu được nằm trong số có hệ quả lớn nhất của ngành lao.
 
@@ -34,17 +34,17 @@ Tobin và cộng sự làm việc trên cá ngựa vằn nhiễm *M. marinum* v�
 - Thừa lipoxin: viêm không đủ, TNF quá ít, dễ mắc bệnh.
 - Thừa leukotriene B4: viêm quá mức, TNF quá nhiều, dễ mắc bệnh.
 
-Cả hai thái cực đều hội tụ về TNF bị rối loạn điều hòa, và mỗi thái cực đáp ứng với một loại thuốc khác nhau. Sau đó các tác giả tìm ra một đa hình đơn nucleotide trong **promoter của LTA4H** điều hòa hoạt tính phiên mã của gene này ở người.
+Cả hai thái cực đều hội tụ về TNF bị rối loạn điều hòa, và mỗi thái cực đáp ứng với một loại thuốc khác nhau. Sau đó các tác giả tìm ra một đa hình đơn nucleotide trong **promoter của LTA4H** điều hòa hoạt tính phiên mã của gen này ở người.
 
-Trong **Lao màng não**, đa hình đó gắn với mức tập trung tế bào viêm, với tỷ lệ sống của người bệnh, và với **đáp ứng với điều trị chống viêm hỗ trợ**. Nói cách khác, việc dexamethasone có giúp ích hay không một phần phụ thuộc vào kiểu gene của người bệnh.
+Trong **Lao màng não**, đa hình đó gắn với mức tập trung tế bào viêm, với tỷ lệ sống của người bệnh, và với **đáp ứng với điều trị chống viêm hỗ trợ**. Nói cách khác, việc dexamethasone có giúp ích hay không một phần phụ thuộc vào kiểu gen của người bệnh.
 
 ```vn
-{"en": "**The human part of this work was done in Viet Nam.** The tuberculous meningitis cohort came from Pham Ngoc Thach Hospital and the Hospital for Tropical Diseases in Ho Chi Minh City, with Vietnamese investigators among the authors. It is one of the clearest examples of a laboratory mechanism, found in a fish, being tested against survival in Vietnamese patients, and it connects directly to the dexamethasone trial in lesson 12-03 and to the treatment lesson 13-12. The practical lesson for a lab here is that a TBM cohort with stored DNA, careful outcome data and the strain available is a globally scarce resource.", "vi": "**Phần nghiên cứu trên người của công trình này được thực hiện tại Việt Nam.** Đoàn hệ Lao màng não đến từ Bệnh viện Phạm Ngọc Thạch và Bệnh viện Bệnh Nhiệt đới ở TP. Hồ Chí Minh, với các nhà nghiên cứu Việt Nam trong nhóm tác giả. Đây là một trong những ví dụ rõ nhất về việc một cơ chế phòng thí nghiệm, tìm ra trên cá, được kiểm chứng bằng chính tỷ lệ sống của người bệnh Việt Nam, và nó nối thẳng với thử nghiệm dexamethasone ở bài 12-03 và bài điều trị 13-12. Bài học thực tế cho một phòng nghiên cứu ở đây là: một đoàn hệ Lao màng não có lưu DNA, có dữ liệu kết cục cẩn thận và có sẵn chủng vi khuẩn là nguồn tài nguyên khan hiếm trên toàn thế giới."}
+{"en": "**The human part of this work was done in Viet Nam.** The tuberculous meningitis cohort came from Pham Ngoc Thach Hospital and the Hospital for Tropical Diseases in Ho Chi Minh City, with Vietnamese investigators among the authors. It is one of the clearest examples of a laboratory mechanism, found in a fish, being tested against survival in Vietnamese patients, and it connects directly to the dexamethasone trial in lesson 12-03 and to the treatment lesson 13-12. The practical lesson for a lab here is that a TBM cohort with stored DNA, careful outcome data and the strain available is a globally scarce resource.", "vi": "**Phần nghiên cứu trên người của công trình này được thực hiện tại Việt Nam.** Đoàn hệ lao màng não đến từ Bệnh viện Phạm Ngọc Thạch và Bệnh viện Bệnh Nhiệt đới ở TP. Hồ Chí Minh, với các nhà nghiên cứu Việt Nam trong nhóm tác giả. Đây là một trong những ví dụ rõ nhất về việc một cơ chế phòng thí nghiệm, tìm ra trên cá, được kiểm chứng bằng chính tỷ lệ sống của người bệnh Việt Nam, và nó nối thẳng với thử nghiệm dexamethasone ở bài 12-03 và bài điều trị 13-12. Bài học thực tế cho một phòng nghiên cứu ở đây là: một đoàn hệ lao màng não có lưu DNA, có dữ liệu kết cục cẩn thận và có sẵn chủng vi khuẩn là nguồn tài nguyên khan hiếm trên toàn thế giới."}
 ```
 
-### Kiểu gene vi khuẩn cũng quan trọng, và riêng ở Việt Nam
+### Kiểu gen vi khuẩn cũng quan trọng, và riêng ở Việt Nam
 
-Caws và cộng sự cho thấy kiểu gene ký chủ và kiểu gene vi khuẩn cùng ảnh hưởng tới việc nhiễm trùng có trở thành lan tỏa hay không. Silcocks và cộng sự cho thấy quá trình tiến hóa và lan truyền kháng kháng sinh ở Việt Nam do lineage Beijing dẫn dắt, còn Huyen, Hang và cộng sự nối genotype Beijing cùng các sublineage của nó với tái phát và với kết cục điều trị không thuận lợi.
+Caws và cộng sự cho thấy kiểu gen ký chủ và kiểu gen vi khuẩn cùng ảnh hưởng tới việc nhiễm trùng có trở thành lan tỏa hay không. Silcocks và cộng sự cho thấy quá trình tiến hóa và lan truyền kháng kháng sinh ở Việt Nam do lineage Beijing dẫn dắt, còn Huyen, Hang và cộng sự nối genotype Beijing cùng các sublineage của nó với tái phát và với kết cục điều trị không thuận lợi.
 
 Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu chỉ giải trình tự một phía là đang ước lượng hiệu ứng chính trong khi tương tác vẫn nằm đó mà không được đo.
 
@@ -52,29 +52,29 @@ Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu ch�
 
 - **Lưu chủng vi khuẩn và DNA cùng nhau.** Một đoàn hệ có kết cục mà không có chủng, hoặc có chủng mà không có DNA ký chủ, về sau không kiểm chứng được tương tác.
 - **Tương tác cần cỡ mẫu lớn hơn nhiều so với hiệu ứng chính.** Tính lực thống kê cho tương tác ngay từ đầu, thay vì phát hiện nó sau khi đã có dữ liệu, là khác biệt giữa một phát hiện và một giả thuyết.
-- **Cẩn thận với phân tích nhóm nhỏ.** Phần lớn tương tác gene và điều trị được báo cáo đều không lặp lại được. Kết quả LTA4H đáng chú ý vì nó đi kèm một cơ chế và một mô hình, không chỉ một trị số p.
+- **Cẩn thận với phân tích nhóm nhỏ.** Phần lớn tương tác gen và điều trị được báo cáo đều không lặp lại được. Kết quả LTA4H đáng chú ý vì nó đi kèm một cơ chế và một mô hình, không chỉ một trị số p.
 - **Hãy báo cáo lineage.** Ở Việt Nam, tối thiểu là phân biệt Beijing với không phải Beijing, vì bằng chứng ở trên nối lineage với tái phát và kháng thuốc.
 
 ```reveal
 [
  {"q": "Vì sao trong mô hình LTA4H, viêm quá ít và viêm quá nhiều đều làm dễ mắc bệnh?", "a": "Vì cửa sổ bảo vệ bị chặn ở cả hai đầu. TNF quá ít thì không kiểm soát được vi khuẩn; TNF quá nhiều thì gây tổn thương ty thể và hoại tử đại thực bào đã nhiễm, giải phóng vi khuẩn vào một môi trường dễ dãi hơn."},
- {"q": "Vì sao chỉ giải trình tự kiểu gene người bệnh là chưa đủ?", "a": "Vì tương tác là tính chất của một cặp. Không có kiểu gene vi khuẩn thì bạn chỉ ước lượng hiệu ứng trung bình của biến thể ký chủ trên mọi chủng, và giá trị đó có thể gần bằng không ngay cả khi hiệu ứng trong từng nhóm chủng là rất lớn."}
+ {"q": "Vì sao chỉ giải trình tự kiểu gen người bệnh là chưa đủ?", "a": "Vì tương tác là tính chất của một cặp. Không có kiểu gen vi khuẩn thì bạn chỉ ước lượng hiệu ứng trung bình của biến thể ký chủ trên mọi chủng, và giá trị đó có thể gần bằng không ngay cả khi hiệu ứng trong từng nhóm chủng là rất lớn."}
 ]
 ```
 
 ## Ý chính
 
-- Một tương tác ký chủ và mầm bệnh thật sự cần đo cả hai kiểu gene trên cùng một đoàn hệ, với một kết cục quan trọng trên lâm sàng.
+- Một tương tác ký chủ và mầm bệnh thật sự cần đo cả hai kiểu gen trên cùng một đoàn hệ, với một kết cục quan trọng trên lâm sàng.
 - LTA4H điều khiển cán cân giữa leukotriene B4 gây viêm và lipoxin chống viêm, và cả hai thái cực đều hội tụ về TNF bị rối loạn điều hòa.
-- Một đa hình ở promoter LTA4H của người gắn với tỷ lệ sống trong Lao màng não và với đáp ứng điều trị chống viêm hỗ trợ; phần nghiên cứu trên người đó làm tại Việt Nam.
+- Một đa hình ở promoter LTA4H của người gắn với tỷ lệ sống trong lao màng não và với đáp ứng điều trị chống viêm hỗ trợ; phần nghiên cứu trên người đó làm tại Việt Nam.
 - Ở Việt Nam, chủng lineage Beijing gắn với tái phát, với kết cục không thuận lợi và với lan truyền kháng thuốc, nên lineage phải nằm trong phân tích.
 
 ## Thuật ngữ chính
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Tương tác gene và điều trị (Gene-by-treatment interaction) | Y học cá thể hóa | Hiệu quả điều trị khác nhau theo kiểu gene, cần một phép kiểm định riêng chứ không phải liếc qua nhóm nhỏ |
-| Đa hình promoter (Promoter polymorphism) | Một đột biến | Biến thể trình tự làm đổi mức phiên mã của gene, chứ không làm đổi protein |
+| Tương tác gen và điều trị (Gene-by-treatment interaction) | Y học cá thể hóa | Hiệu quả điều trị khác nhau theo kiểu gen, cần một phép kiểm định riêng chứ không phải liếc qua nhóm nhỏ |
+| Đa hình promoter (Promoter polymorphism) | Một đột biến | Biến thể trình tự làm đổi mức phiên mã của gen, chứ không làm đổi protein |
 | Hiệu ứng chính (Main effect) | Kết quả | Hiệu ứng trung bình của một yếu tố trên mọi mức của yếu tố kia, có thể che giấu các hiệu ứng ngược chiều nhau |
 
 ## Đọc thêm

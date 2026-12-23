@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Một gene vi khuẩn chỉ "cần cho độc lực" trong một bối cảnh cụ thể. Cần trong canh thang, cần trong đại thực bào, và cần trong phổi chuột là ba tuyên bố khác nhau, và tuyên bố thứ ba mới là điều có ý nghĩa với bệnh. Kiểm chứng từng gene một thì mất cả sự nghiệp.
+Một gen vi khuẩn chỉ "cần cho độc lực" trong một bối cảnh cụ thể. Cần trong canh thang, cần trong đại thực bào, và cần trong phổi chuột là ba tuyên bố khác nhau, và tuyên bố thứ ba mới là điều có ý nghĩa với bệnh. Kiểm chứng từng gen một thì mất cả sự nghiệp.
 
 Giải trình tự transposon kiểm chứng tất cả cùng một lúc.
 
@@ -19,15 +19,15 @@ Giải trình tự transposon kiểm chứng tất cả cùng một lúc.
 
 ### Cách làm
 
-Một transposon chèn ngẫu nhiên vào hệ gen, tạo ra thư viện đột biến mà gộp lại thì gần như mọi gene không thiết yếu đều bị phá hỏng ở một vi khuẩn nào đó. Gây nhiễm bằng cả thư viện, chờ, thu lại vi khuẩn, rồi giải trình tự các vị trí chèn. Gene nào mà đột biến của nó biến mất là gene cần cho sống sót trong bối cảnh đó. Gene nào mà đột biến của nó tăng lên là gene gây bất lợi.
+Một transposon chèn ngẫu nhiên vào hệ gen, tạo ra thư viện đột biến mà gộp lại thì gần như mọi gen không thiết yếu đều bị phá hỏng ở một vi khuẩn nào đó. Gây nhiễm bằng cả thư viện, chờ, thu lại vi khuẩn, rồi giải trình tự các vị trí chèn. Gene nào mà đột biến của nó biến mất là gen cần cho sống sót trong bối cảnh đó. Gene nào mà đột biến của nó tăng lên là gen gây bất lợi.
 
 Điểm tinh tế là kết quả đọc ra là **độ dồi dào tương đối**, nên mọi đột biến cạnh tranh với nhau trong cùng một con vật, loại bỏ được biến thiên giữa các con vật.
 
 ### Nó đã tìm ra gì
 
-Sassetti và Rubin gây đột biến gần như mọi gene không thiết yếu của *M. tuberculosis* và đo ảnh hưởng của từng phá hỏng lên tăng trưởng trong quá trình nhiễm. Họ xác định **194 gene cần riêng cho tăng trưởng trong cơ thể sống**. Hành vi của các đột biến đó vẽ nên bức tranh về môi trường thay đổi mà vi khuẩn gặp phải khi nhiễm trùng tiến triển, và một tỷ lệ lớn đáng ngạc nhiên trong số đó chỉ có ở mycobacteria và các loài họ hàng gần.
+Sassetti và Rubin gây đột biến gần như mọi gen không thiết yếu của *M. tuberculosis* và đo ảnh hưởng của từng phá hỏng lên tăng trưởng trong quá trình nhiễm. Họ xác định **194 gen cần riêng cho tăng trưởng trong cơ thể sống**. Hành vi của các đột biến đó vẽ nên bức tranh về môi trường thay đổi mà vi khuẩn gặp phải khi nhiễm trùng tiến triển, và một tỷ lệ lớn đáng ngạc nhiên trong số đó chỉ có ở mycobacteria và các loài họ hàng gần.
 
-Điểm cuối này có cạnh thực tế: những gene không có đối ứng ở vi khuẩn khác là đích thuốc hấp dẫn, vì ức chế chúng ít có khả năng làm xáo trộn hệ vi sinh.
+Điểm cuối này có cạnh thực tế: những gen không có đối ứng ở vi khuẩn khác là đích thuốc hấp dẫn, vì ức chế chúng ít có khả năng làm xáo trộn hệ vi sinh.
 
 ### Thư viện bão hòa và một hiệu chỉnh phương pháp
 
@@ -38,7 +38,7 @@ Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh gi
 Đây là ví dụ tốt cho một bài học chung: một giả định cài sẵn trong phương pháp sẽ trở nên vô hình, và hiệu chỉnh nó làm thay đổi kết luận về mọi đặc trưng nhỏ trước đây bị gọi là thiết yếu chỉ vì không có chèn.
 
 ```case
-{"title": "Diễn giải một kết quả TnSeq", "steps": [{"text": "Đột biến của một gene bị suy giảm mạnh trong phổi chuột ở tuần 4 nhưng không suy giảm trong canh thang. Bạn có thể kết luận gì?", "options": [{"label": "Gene này cần trong cơ thể sống nhưng không cần cho tăng trưởng in vitro", "next": 1, "ok": true}, {"label": "Gene này là thiết yếu", "next": 2}, {"label": "Gene này là một đích thuốc", "next": 2}]}, {"text": "Đúng. Giờ cũng những đột biến đó bị suy giảm ở tuần 4 nhưng vẫn còn ở tuần 1. Điều đó bổ sung gì?", "options": [{"label": "Nhu cầu với gene này xuất hiện khi môi trường thay đổi, có lẽ khi miễn dịch thích ứng khởi động", "next": 3, "ok": true}, {"label": "Các đột biến đã mọc trở lại", "next": 2}]}, {"text": "Quá mạnh. 'Thiết yếu' theo quy ước nghĩa là cần cho tăng trưởng trong môi trường chuẩn, còn một đích thuốc thì cần nhiều bằng chứng hơn hẳn một khiếm khuyết về độ khỏe.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Theo dõi theo thời gian là phần giàu thông tin nhất của một thí nghiệm TnSeq, vì nó lập bản đồ thời điểm từng áp lực được đặt lên.", "options": []}]}
+{"title": "Diễn giải một kết quả TnSeq", "steps": [{"text": "Đột biến của một gen bị suy giảm mạnh trong phổi chuột ở tuần 4 nhưng không suy giảm trong canh thang. Bạn có thể kết luận gì?", "options": [{"label": "Gene này cần trong cơ thể sống nhưng không cần cho tăng trưởng in vitro", "next": 1, "ok": true}, {"label": "Gene này là thiết yếu", "next": 2}, {"label": "Gene này là một đích thuốc", "next": 2}]}, {"text": "Đúng. Giờ cũng những đột biến đó bị suy giảm ở tuần 4 nhưng vẫn còn ở tuần 1. Điều đó bổ sung gì?", "options": [{"label": "Nhu cầu với gen này xuất hiện khi môi trường thay đổi, có lẽ khi miễn dịch thích ứng khởi động", "next": 3, "ok": true}, {"label": "Các đột biến đã mọc trở lại", "next": 2}]}, {"text": "Quá mạnh. 'Thiết yếu' theo quy ước nghĩa là cần cho tăng trưởng trong môi trường chuẩn, còn một đích thuốc thì cần nhiều bằng chứng hơn hẳn một khiếm khuyết về độ khỏe.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Theo dõi theo thời gian là phần giàu thông tin nhất của một thí nghiệm TnSeq, vì nó lập bản đồ thời điểm từng áp lực được đặt lên.", "options": []}]}
 ```
 
 ## Trong thực tế
@@ -46,21 +46,21 @@ Khi tính đến thiên lệch này bằng mô hình Markov ẩn, họ đánh gi
 - **Phải nói rõ điều kiện nào.** "Cần cho độc lực" mà không nêu mô hình và thời điểm thì chưa phải một kết quả.
 - **Khiếm khuyết về độ khỏe không phải là đích thuốc.** Nó là điểm khởi đầu. Giai đoạn 08 nói về những gì một đích thuốc còn cần thêm.
 - **Nút thắt cổ chai phá hủy thông tin.** Nếu chỉ vài trăm vi khuẩn thiết lập được nhiễm trùng thì thư viện bị lấy mẫu ngẫu nhiên, và suy giảm biểu kiến có thể chỉ là hiệu ứng sáng lập. Hãy báo cáo kích thước nút thắt.
-- **Dư thừa che giấu gene.** Hai gene làm cùng một việc thì khi tắt riêng từng cái đều trông như không cần. TnSeq tìm ra nhu cầu ở mức một gene, không tìm ra ở mức con đường chuyển hóa.
+- **Dư thừa che giấu gen.** Hai gen làm cùng một việc thì khi tắt riêng từng cái đều trông như không cần. TnSeq tìm ra nhu cầu ở mức một gen, không tìm ra ở mức con đường chuyển hóa.
 
 ## Ý chính
 
-- TnSeq phá hỏng gần như mọi gene không thiết yếu cùng một lúc và đọc ra đột biến nào biến mất trong một điều kiện cho trước.
-- Sassetti và Rubin tìm ra 194 gene cần riêng cho tăng trưởng của mycobacteria trong cơ thể sống, nhiều gene không có đối ứng ở vi khuẩn khác.
+- TnSeq phá hỏng gần như mọi gen không thiết yếu cùng một lúc và đọc ra đột biến nào biến mất trong một điều kiện cho trước.
+- Sassetti và Rubin tìm ra 194 gen cần riêng cho tăng trưởng của mycobacteria trong cơ thể sống, nhiều gen không có đối ứng ở vi khuẩn khác.
 - DeJesus và cộng sự cho thấy transposon Himar1 có thiên lệch trình tự khiến khoảng 9% vị trí TA ít cho phép chèn hơn, và hiệu chỉnh bằng mô hình Markov ẩn.
-- Phân tích sau hiệu chỉnh mở rộng được kết luận thiết yếu sang gene nhỏ, RNA không mã hóa, vị trí methyl hóa và promoter.
+- Phân tích sau hiệu chỉnh mở rộng được kết luận thiết yếu sang gen nhỏ, RNA không mã hóa, vị trí methyl hóa và promoter.
 - Kết quả gắn với điều kiện cụ thể, nhạy với nút thắt cổ chai, và mù trước sự dư thừa chức năng.
 
 ## Thuật ngữ chính
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Gene thiết yếu (Essential gene) | Gene mà vi khuẩn cần | Gene cần cho tăng trưởng trong một điều kiện xác định, mặc định là môi trường chuẩn nếu không nói khác |
+| Gene thiết yếu (Essential gen) | Gene mà vi khuẩn cần | Gene cần cho tăng trưởng trong một điều kiện xác định, mặc định là môi trường chuẩn nếu không nói khác |
 | Khiếm khuyết độ khỏe (Fitness defect) | Đột biến bị yếu | Độ dồi dào tương đối của một đột biến giảm so với phần còn lại của thư viện trong điều kiện đó |
 | Nút thắt cổ chai (bottleneck) | Ít vi khuẩn | Sự thu hẹp kích thước quần thể làm mất ngẫu nhiên các thành viên thư viện, trông giống như chọn lọc |
 

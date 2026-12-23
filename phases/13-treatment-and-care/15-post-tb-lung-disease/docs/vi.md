@@ -42,7 +42,7 @@ Chưa có gói chăm sóc sau lao nào được chứng minh bằng thử nghi�
 - **Khảo sát ho ra máu cho đúng.** Ở người đã điều trị, hãy nghĩ tới u nấm (aspergilloma), giãn phế quản và lao tái phát, theo thứ tự tần suất tùy bối cảnh. Đừng chỉ dựa vào một xét nghiệm phân tử dương tính để điều trị lại: DNA tồn tại rất lâu.
 - **Nói trước với người bệnh điều gì sẽ xảy ra.** Nhiều người nghĩ rằng đã khỏi thì phải thấy bình thường, và tự trách mình khi không được như vậy.
 
-### Điều này có ý nghĩa gì với cả ngành
+### Ý nghĩa với cả ngành
 
 Nếu chỉ đo kết quả "điều trị thành công" thì toàn bộ gánh nặng này là vô hình. Các thử nghiệm ngày càng đưa chức năng phổi và chất lượng sống vào tiêu chí; còn chương trình thì phần lớn chưa. Khoảng trống đó là một trong những chỗ rõ nhất mà chăm sóc lao có thể tốt lên mà không cần thuốc mới.
 
@@ -58,7 +58,7 @@ Một phụ nữ 45 tuổi hoàn thành điều trị lao thể hang lan rộng 
 - Bệnh phổi sau lao gồm tắc nghẽn, hạn chế, giãn phế quản, nấm phổi và tăng áp phổi.
 - Đánh giá triệu chứng và chức năng phổi vào cuối đợt điều trị, và điều trị những gì điều trị được.
 - Ho ra máu sau khi khỏi thường là aspergilloma hoặc giãn phế quản hơn là tái phát; riêng Xpert dương tính không chứng minh được tái phát.
-- Chương trình không đo gánh nặng này một cách thường quy, nên nó vẫn vô hình.
+- Chương trình không đo gánh nặng này theo thường quy, nên gánh nặng vẫn vô hình.
 
 ## Thuật ngữ chính
 

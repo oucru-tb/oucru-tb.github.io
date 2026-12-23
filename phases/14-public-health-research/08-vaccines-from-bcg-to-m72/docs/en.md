@@ -86,6 +86,12 @@ That is not what efficacy means. Fifty per cent efficacy means the rate of disea
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What does \"54.0% efficacy (2.9 to 78.2)\" tell you?", "options": ["Half of vaccinated people are protected", "The disease rate was about half that of controls, and the wide interval means the true value is poorly pinned down", "The vaccine failed", "54% of participants seroconverted"], "answer": 1, "explain": "A lower bound of 2.9% establishes that the vaccine does something, not how much."},
+ {"q": "Why must tuberculosis vaccine efficacy be shown by counting disease over years?", "options": ["Regulators insist on it for all vaccines", "There is no correlate of protection: no measurement shows that a vaccinated person is protected", "Antibody tests are too expensive", "Disease appears within weeks"], "answer": 1, "explain": "This is the same gap as the biomarker problem in lesson 07-08."},
+ {"q": "What did M72/AS01E establish conceptually?", "options": ["That BCG should be withdrawn", "That vaccinating adults with immunological evidence of previous infection can reduce progression to disease", "That infection cannot be prevented", "That mRNA platforms work best"], "answer": 1, "explain": "Before this result, that was an assumption rather than a demonstrated fact."},
+ {"q": "Why do shorter preventive treatment regimens have more programmatic effect?", "options": ["They are more efficacious per dose", "Completion and hepatotoxicity constrained the longer isoniazid regimens, and 3HP has similar efficacy with better completion", "They cost more", "They need no monitoring"], "answer": 1, "explain": "Completion matters more than efficacy per dose when the problem is that people stop."}
+]
 ```
 
 ## Key terms

@@ -93,6 +93,12 @@ Con số đó phụ thuộc vào các giả định về bao nhiêu người ti�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao sự phân biệt giữa mô hình ngăn và mô hình tác nhân lại đặc biệt quan trọng với bệnh lao?", "options": ["Vì bệnh lao lây một cách ngẫu nhiên", "Vì lây truyền tập trung ở hộ gia đình, nơi làm việc, trại giam và một số khu dân cư, nên giả định tiếp xúc ngẫu nhiên sẽ ước tính sai các can thiệp có nhắm mục tiêu", "Vì mô hình tác nhân luôn sai", "Vì mô hình ngăn không đưa được điều trị vào"], "answer": 1, "explain": "Cấu trúc tiếp xúc chính là thứ quyết định tác động của một can thiệp có nhắm mục tiêu."},
+ {"q": "Khoảng trống đáng chú ý nhất trong tổng quan 26 mô hình tác nhân là gì?", "options": ["Không mô hình nào dùng cấu trúc hộ gia đình", "Chỉ một mô hình báo cáo có thẩm định các tham số đã hiệu chỉnh trên bộ số liệu độc lập", "Không mô hình nào được công bố", "Tất cả đều thiếu mã nguồn"], "answer": 1, "explain": "Một mô hình được hiệu chỉnh theo số liệu mà chưa kiểm tra trên số liệu khác thì mới chỉ được khớp, chưa được thẩm định."},
+ {"q": "Vì sao mô hình hóa kháng thuốc bằng các ngăn rời rạc là một sự đơn giản hóa?", "options": ["Vì kháng thuốc không tồn tại", "Vì kháng thuốc tồn tại trên một phổ nồng độ ức chế tối thiểu (minimum inhibitory concentration); cách phân loại rời rạc đến từ chẩn đoán và điều trị, không phải từ sinh học", "Vì ngăn rời rạc chính xác hơn", "Vì kháng thuốc luôn là hoàn toàn"], "answer": 1, "explain": "Các mô hình kế thừa ranh giới nhị phân từ nồng độ tới hạn (critical concentration) ở bài 05-02."},
+ {"q": "Với điều kiện nào thì các mô hình cấp dưới quốc gia trở nên chính xác hơn theo thời gian?", "options": ["Tự động, khi khả năng tính toán tốt lên", "Nếu các ước tính của chúng được so sánh một cách có hệ thống với số liệu của chương trình", "Nếu được dùng ít hơn", "Chỉ khi có điều tra quốc gia"], "answer": 1, "explain": "Một mô hình được dùng mà không bao giờ được kiểm chứng thì không tốt lên."}
+]
 ```
 
 ## Thuật ngữ chính

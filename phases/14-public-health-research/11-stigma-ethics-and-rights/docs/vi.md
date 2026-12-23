@@ -88,6 +88,12 @@ Mục tiêu kiểm soát nhiễm khuẩn là chính đáng, nhưng cách thiết
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao kỳ thị dự đoán trước dễ bị bỏ sót?", "options": ["Vì hiếm gặp", "Vì nó làm thay đổi hành vi, chẳng hạn trì hoãn đi khám, ngay cả khi không có sự phân biệt đối xử nào xảy ra", "Vì chỉ ảnh hưởng đến nhân viên y tế", "Vì biến mất sau khi được chẩn đoán"], "answer": 1, "explain": "Không có sự việc nào để ghi nhận, chỉ có một người đã không đến khám."},
+ {"q": "Vì sao dự phòng lây qua không khí áp dụng cho tất cả lại giảm kỳ thị?", "options": ["Vì rẻ hơn", "Vì áp dụng cho mọi người thay vì chỉ cho ca bệnh đã biết nên biện pháp đó không đánh dấu riêng một cá nhân", "Vì thay thế được điều trị", "Vì không ai nhìn thấy"], "answer": 1, "explain": "Cách thiết kế một chính sách kiểm soát nhiễm khuẩn quyết định chính sách đó tạo ra bao nhiêu kỳ thị."},
+ {"q": "Nguyên tắc có đi có lại đòi hỏi điều gì?", "options": ["Rằng người bệnh phải hoàn trả chi phí điều trị", "Rằng nếu một người chấp nhận hạn chế vì lợi ích chung thì cộng đồng phải hỗ trợ họ về thu nhập, lương thực, chỗ ở và đi lại", "Rằng phải cho người tiếp xúc biết tên ca chỉ điểm", "Rằng điều trị phải là bắt buộc"], "answer": 1, "explain": "Đó là lý do bảo trợ xã hội là nghĩa vụ đạo đức chứ không chỉ là một biện pháp kinh tế."},
+ {"q": "Dữ liệu hệ gen đưa thêm chiều cạnh đạo đức nào?", "options": ["Không có; dữ liệu này chỉ liên quan đến vi khuẩn", "Việc nối hai mẫu phân lập có thể xác lập lây truyền giữa hai người, đó là thông tin về mối quan hệ của họ", "Nó thay thế cho việc lấy đồng thuận", "Nó khiến điều tra người tiếp xúc trở nên không cần thiết"], "answer": 1, "explain": "Việc lấy đồng thuận và quản trị dữ liệu cần nêu rõ ai được xem mối liên hệ đó và được dùng vào việc gì."}
+]
 ```
 
 ## Thuật ngữ chính

@@ -94,6 +94,12 @@ Câu trả lời theo hướng dẫn xưa nay là có, nhưng thử nghiệm g�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Điều gì quyết định người bệnh nên dùng điều trị hướng vật chủ (host-directed therapy) chống viêm hay kích thích miễn dịch?", "options": ["Kiểu kháng thuốc", "Vấn đề là viêm quá mức gây tổn thương mô hay miễn dịch không đủ với khả năng loại trừ vi khuẩn kém", "Tuổi của người bệnh", "Thời gian điều trị"], "answer": 1, "explain": "Cho nhầm loại sẽ gây hại, và phân biệt hai tình trạng này là việc khó."},
+ {"q": "Vì sao ức chế PD-1 là ví dụ cảnh báo trong bệnh lao?", "options": ["Vì quá đắt", "Vì có thể gây tái hoạt động bệnh, qua rối loạn điều hòa TNF-alpha, hoạt hóa matrix metalloproteinase và làm tan rã u hạt (granuloma)", "Vì hoàn toàn không có tác dụng", "Vì chỉ có tác dụng ở người bệnh ung thư"], "answer": 1, "explain": "Đáp ứng miễn dịch nhiều hơn không có nghĩa là tốt hơn; đáp ứng đúng ở đúng chỗ mới là điều cần."},
+ {"q": "Kết quả về kiểu gen LTA4H cho thấy điều gì về việc chọn người bệnh dùng dexamethasone?", "options": ["Kiểu gen xác định đáng tin cậy ai được lợi", "Bỏ dexamethasone ở các kiểu gen CC và CT, vốn được cho là đáp ứng viêm thấp, không mang lại lợi ích", "Mọi kiểu gen đều nên tránh corticosteroid", "Kiểu gen chưa bao giờ được thử nghiệm"], "answer": 1, "explain": "Ý tưởng hấp dẫn là dùng kiểu gen để hướng dẫn chỉ định corticosteroid đã không được khẳng định trong thử nghiệm đó."},
+ {"q": "Can thiệp hướng vật chủ nào quan trọng nhất ở cấp quần thể?", "options": ["Metformin", "Giải quyết suy dinh dưỡng, yếu tố nguy cơ quy thuộc quần thể lớn nhất, vượt cả HIV và đái tháo đường ở hầu hết các nơi có gánh nặng bệnh cao", "Ức chế điểm kiểm soát miễn dịch", "Bổ sung vitamin D"], "answer": 1, "explain": "Vấn đề này được quan tâm ít hơn nhiều so với điều trị hướng vật chủ (host-directed therapy) bằng thuốc."}
+]
 ```
 
 ## Thuật ngữ chính

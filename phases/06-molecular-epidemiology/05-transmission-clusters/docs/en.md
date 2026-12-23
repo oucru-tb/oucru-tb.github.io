@@ -76,6 +76,12 @@ Before crediting the intervention, ask what changed in the method. Did the sampl
 ## Check yourself
 
 ```quiz
+[
+ {"q": "A programme's clustered proportion falls from 42% to 28%. What should be checked first?", "options": ["Whether transmission really fell", "Whether the sampling fraction, time window or threshold changed", "Whether the laboratory changed supplier", "Whether more patients were cured"], "answer": 1, "explain": "Any of the three produces that drop with no change in transmission."},
+ {"q": "What did the Baltimore guinea pig studies show?", "options": ["All patients were equally infectious", "A small subset of patients caused the overwhelming majority of infections while most caused none", "Air filtration prevented all transmission", "Guinea pigs do not acquire TB"], "answer": 1, "explain": "One patient with laryngeal tuberculosis infected 15 guinea pigs in a single month."},
+ {"q": "A cluster of 20 isolates is found. What does superspreading imply about interpreting it?", "options": ["It must be a long transmission chain", "It may be a single superspreading event rather than a chain, which is a different control problem", "It is a sampling artefact", "It proves poor treatment"], "answer": 1, "explain": "Chain and single event call for different interventions: contact tracing of one index case against sustained local transmission."},
+ {"q": "Which question validates combining genetics with location data?", "options": ["How many cases occurred", "Whether spatial proximity of cases relates to genetic similarity of their isolates", "How many clusters were found", "Which lineage predominates"], "answer": 1, "explain": "Where the two track each other, local transmission is likely; where they do not, the cluster may follow a social network."}
+]
 ```
 
 ## Key terms

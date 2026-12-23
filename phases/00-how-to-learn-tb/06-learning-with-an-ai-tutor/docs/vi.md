@@ -13,7 +13,7 @@
 
 Khi được hỏi về phác đồ lao đa kháng thuốc (MDR-TB) hiện hành, một mô hình ngôn ngữ có thể trả lời trôi chảy, kèm một tài liệu tham khảo nghe hợp lý và một liều thuốc cụ thể. Trên thực tế, phác đồ được nêu đã bị thay thế từ ba năm trước, tài liệu tham khảo không tồn tại và liều dùng sai đối với trẻ em.
 
-Mô hình ngôn ngữ đã trở thành một phần của việc học trong y khoa, kể cả trong khóa học này. Nếu dùng thiếu thận trọng, chúng tạo ra những câu trả lời sai nhưng được trình bày rất thuyết phục. Nếu dùng đúng cách, đây là công cụ hỗ trợ học tập hiệu quả. Khác biệt nằm ở cách sử dụng.
+Mô hình ngôn ngữ đã trở thành một phần của việc học trong y khoa, kể cả trong tài liệu này. Nếu dùng thiếu thận trọng, chúng tạo ra những câu trả lời sai nhưng được trình bày rất thuyết phục. Nếu dùng đúng cách, đây là công cụ hỗ trợ học tập hiệu quả. Khác biệt nằm ở cách sử dụng.
 
 ## Khái niệm
 
@@ -52,7 +52,7 @@ Hãy dùng mô hình như một **người dạy kèm mà bạn kiểm tra lại
 
 Đừng đưa dữ liệu định danh được của người bệnh vào một mô hình dùng chung. Tên, ngày sinh, số hồ sơ, ảnh, và cả những tổ hợp chi tiết bất thường đều có thể định danh. Hãy mô tả vấn đề lâm sàng mà không có những thứ đó. Đây là quy tắc quản trị thông tin, không phải chuyện tùy ý cá nhân, và cơ quan bạn gần như chắc chắn có quy định về điều này.
 
-### Dùng nó với khóa học này thế nào
+### Dùng nó với tài liệu này thế nào
 
 Hợp lý: nhờ nó kiểm tra bạn về một bài đã đọc; nhờ nó giải thích một hình theo cách diễn đạt của bạn; nhờ nó so sánh hai phác đồ *rồi đối chiếu so sánh đó với bài 13-06*.
 

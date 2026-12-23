@@ -75,6 +75,12 @@ What this supports:
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why is genotypic prediction harder for pyrazinamide than for rifampicin?", "options": ["pncA is longer than rpoB", "Resistance mutations are scattered across the whole of pncA rather than concentrated in one short region", "pncA is on a plasmid", "Pyrazinamide has no genetic resistance mechanism"], "answer": 1, "explain": "Any loss-of-function change will do, so catalogues fill with variants of uncertain significance."},
+ {"q": "What did the meta-analysis find about pyrazinamide resistance and outcome?", "options": ["Worse overall outcome and faster conversion", "No significant difference in overall outcome, but roughly halved rates of culture conversion", "Better outcome", "No effect on either"], "answer": 1, "explain": "Seven cohorts, five in the meta-analysis. The adjusted hazard ratio for conversion was 0.44."},
+ {"q": "Why do laboratories disagree about ethambutol susceptibility?", "options": ["The drug is unstable", "embB306 substitutions raise the minimum inhibitory concentration to around the critical concentration, so results sit at the boundary", "Ethambutol has no genetic target", "Media differ in pH"], "answer": 1, "explain": "Resistance is graded rather than binary, so a borderline strain falls on either side depending on the run."},
+ {"q": "Why does pyrazinamide shorten treatment despite looking weak in standard culture?", "options": ["It is given at high dose", "Its active form works in acidic conditions on semi-dormant bacilli that other drugs reach poorly", "It blocks rifampicin efflux", "It kills faster than isoniazid"], "answer": 1, "explain": "Standard culture is not acidic, so the assay underestimates what the drug does inside lesions."}
+]
 ```
 
 ## Key terms

@@ -19,7 +19,7 @@ Di truyền ký chủ trong bệnh lao hoạt động ở hai quy mô rất khá
 
 ### Biến thể hiếm, tác động rất lớn: mẫn cảm kiểu Mendel
 
-**MSMD (Mendelian susceptibility to mycobacterial disease, mẫn cảm kiểu Mendel với bệnh do mycobacteria)** là một nhóm rối loạn bẩm sinh hiếm, trong đó những đứa trẻ vốn khỏe mạnh lại mắc bệnh nặng do các mycobacteria độc lực yếu, kể cả chính BCG và NTM trong môi trường. Các gene liên quan nằm trên cùng một con đường: **tín hiệu IL-12 và interferon-gamma**, gồm *IFNGR1*, *IFNGR2*, *IL12B*, *IL12RB1*, *STAT1*, *IRF8*, *ISG15*, *NEMO* và *CYBB*.
+**MSMD (Mendelian susceptibility to mycobacterial disease, mẫn cảm kiểu Mendel với bệnh do mycobacteria)** là một nhóm rối loạn bẩm sinh hiếm, trong đó những đứa trẻ vốn khỏe mạnh lại mắc bệnh nặng do các mycobacteria độc lực yếu, kể cả chính BCG và NTM trong môi trường. Các gen liên quan nằm trên cùng một con đường: **tín hiệu IL-12 và interferon-gamma**, gồm *IFNGR1*, *IFNGR2*, *IL12B*, *IL12RB1*, *STAT1*, *IRF8*, *ISG15*, *NEMO* và *CYBB*.
 
 Những đứa trẻ này hiếm, nhưng đây là bằng chứng mạnh nhất hiện có cho thấy trục IL-12 và IFN-gamma là **thiết yếu** ở người, chứ không chỉ ở chuột. Một trẻ thiếu hoàn toàn IFNGR1 cung cấp hiểu biết về cơ chế nhiều hơn hàng nghìn nghiên cứu liên kết di truyền cộng lại.
 
@@ -39,9 +39,9 @@ Các nghiên cứu genome-wide association study (GWAS, nghiên cứu kết hợ
 
 ### Vì sao đến nay vẫn chưa có thang điểm nguy cơ di truyền cho bệnh lao
 
-Thang điểm nguy cơ đa gene đã được dùng thường quy trong bệnh tim mạch và bệnh chuyển hóa. Một bài tổng quan năm 2025 giải thích vì sao chưa có thang điểm nào như vậy cho bệnh lao.
+Thang điểm nguy cơ đa gen đã được dùng thường quy trong bệnh tim mạch và bệnh chuyển hóa. Một bài tổng quan năm 2025 giải thích vì sao chưa có thang điểm nào như vậy cho bệnh lao.
 
-Cấu trúc di truyền của tính nhạy cảm gồm hai phần. **Các biến thể hiếm có độ thấm cao** gây tính nhạy cảm đơn gene, rõ nhất là biến thể *TYK2* P1104A. Tuy nhiên, phần lớn nguy cơ di truyền đến từ **tác động cộng dồn của nhiều biến thể phổ biến**, mỗi biến thể có ảnh hưởng nhỏ. Đây đúng là tình huống mà thang điểm nguy cơ đa gene được thiết kế để xử lý. Dù vậy, **chưa có thang điểm nguy cơ đa gene nào cho tính nhạy cảm với bệnh lao được thẩm định một cách nhất quán**.
+Cấu trúc di truyền của tính nhạy cảm gồm hai phần. **Các biến thể hiếm có độ thấm cao** gây tính nhạy cảm đơn gen, rõ nhất là biến thể *TYK2* P1104A. Tuy nhiên, phần lớn nguy cơ di truyền đến từ **tác động cộng dồn của nhiều biến thể phổ biến**, mỗi biến thể có ảnh hưởng nhỏ. Đây đúng là tình huống mà thang điểm nguy cơ đa gen được thiết kế để xử lý. Dù vậy, **chưa có thang điểm nguy cơ đa gen nào cho tính nhạy cảm với bệnh lao được thẩm định một cách nhất quán**.
 
 Các trở ngại rất đáng lưu ý, vì đó cũng là những trở ngại của mọi nghiên cứu di truyền về bệnh này:
 

@@ -77,6 +77,12 @@ Một hợp chất làm sạch vi khuẩn trong phổi chuột BALB/c sau bốn 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao kết quả trên chuột BALB/c không kết luận được hợp chất có đến được số vi khuẩn tồn tại dai dẳng hay không?", "options": ["Vì chuột BALB/c đề kháng với nhiễm khuẩn", "Vì chúng không tạo u hạt (granuloma) hoại tử hay thiếu oxy, nơi chứa số vi khuẩn đó ở người", "Vì không kiểm soát được liều", "Vì chúng tự loại trừ được vi khuẩn"], "answer": 1, "explain": "Chuột C3HeB/FeJ và chuột lang tạo được lõi hoại tử và được dùng cho câu hỏi đó."},
+ {"q": "Locus sst1 kiểm soát điều gì, và quan trọng ở dòng chuột nào?", "options": ["Chuyển hóa thuốc ở chuột lang", "Sự hình thành u hạt (granuloma) và hoại tử phổi, ở chuột C3HeB/FeJ", "Sản xuất kháng thể ở thỏ", "Tốc độ phát triển của vi khuẩn"], "answer": 1, "explain": "Locus này được lập bản đồ trên nhiễm sắc thể 1 từ phép lai với chuột C57BL/6 đề kháng; gen Ipr1 trong đó chịu trách nhiệm."},
+ {"q": "Vì sao bệnh phổi sau lao có liên quan đến thử nghiệm thuốc tiền lâm sàng?", "options": ["Vì nó không ảnh hưởng đến việc chọn thuốc", "Vì hơn một nửa số người đã khỏi bệnh mắc tình trạng này, nên tổn thương mô phải là một tiêu chí bên cạnh tải lượng vi khuẩn", "Vì chỉ xảy ra ở bệnh lao kháng thuốc", "Vì phác đồ hiện nay đã phòng được"], "answer": 1, "explain": "Phác đồ chuẩn loại trừ được vi khuẩn nhưng hiếm khi phục hồi được chức năng phổi."},
+ {"q": "Quần thể chuột tham chiếu di truyền bổ sung được điều gì mà nghiên cứu liên kết ở người không có?", "options": ["Cỡ mẫu lớn hơn", "Phơi nhiễm, chủng và liều được kiểm soát, nên khác biệt về bệnh có thể quy về các vùng hệ gen vật chủ", "Đáp ứng miễn dịch của người", "Chi phí giải trình tự thấp hơn"], "answer": 1, "explain": "Đây là phiên bản trên chuột của nghiên cứu liên kết toàn hệ gen, với mức phơi nhiễm giữ không đổi."}
+]
 ```
 
 ## Thuật ngữ chính

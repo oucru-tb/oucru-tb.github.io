@@ -67,7 +67,7 @@ The conclusion the authors draw is a programmatic one. As long as asymptomatic T
 
 - **Screening.** Prevalence surveys in Asia and Africa find many people with bacteriologically confirmed TB who report no symptoms. These people are on the subclinical part of the spectrum and are missed by symptom screening alone.
 - **Prevention.** Preventive treatment targets people at highest risk of moving right on the spectrum: recent contacts, children under 5, people with HIV.
-- **Biomarkers.** Blood RNA signatures (Phase 07) aim to detect incipient TB months before symptoms.
+- **Biomarkers.** Blood RNA signatures (Phase 09) aim to detect incipient TB months before symptoms.
 
 ```case
 {"title": "A contact with a positive IGRA", "start": "s1", "steps": {

@@ -72,6 +72,12 @@ The fluoroquinolone and isoniazid results can be acted on with confidence. A bed
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Where do the 2025 WHO guidelines place targeted next-generation sequencing?", "options": ["Before any rapid molecular test", "After an initial automated nucleic acid amplification test, with whole-genome sequencing and phenotypic testing kept for discordance and confirmation", "As a replacement for whole-genome sequencing in surveillance", "Only for research"], "answer": 1, "explain": "It replaces the long wait in the middle, not the test at either end."},
+ {"q": "Pooled sensitivity was 94.1% but ranged from 99.1% for rifampicin to 76.5% for capreomycin. What does that mean in practice?", "options": ["The pooled figure is what matters", "Performance must be judged drug by drug; a single headline figure hides which results can be trusted", "The assay is unreliable", "Capreomycin should never be tested"], "answer": 1, "explain": "Data are also limited for bedaquiline, pretomanid and linezolid, the drugs current regimens depend on."},
+ {"q": "A bedaquiline variant is graded of uncertain significance. How should it be reported?", "options": ["As susceptible", "As resistant", "As uncertain, with the regimen built on drugs that have interpretable results and phenotypic testing requested", "It should be omitted from the report"], "answer": 2, "explain": "Converting an uncertain variant into either a susceptible or a resistant call is a clinical error."},
+ {"q": "Which is the hardest requirement when setting up a targeted sequencing service?", "options": ["Buying the sequencer", "Bioinformatics capacity, quality assurance, standardised reporting and network design", "Finding patients", "Choosing a panel manufacturer"], "answer": 1, "explain": "Batching also trades turnaround time against cost per sample, which is a network design decision."}
+]
 ```
 
 ## Key terms

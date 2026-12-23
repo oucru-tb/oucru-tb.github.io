@@ -69,6 +69,12 @@ Three things follow. The substitution is a low-to-moderate one, so moxifloxacin 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why does M. tuberculosis have only one fluoroquinolone target?", "options": ["It lacks DNA replication", "It has gyrase but no topoisomerase IV", "The drug only enters one compartment", "Topoisomerase IV is not essential"], "answer": 1, "explain": "Most bacteria have both. The single target is why resistance concentrates in so few codons of gyrA."},
+ {"q": "A report gives gyrA D94G. What should be assumed about the class?", "options": ["Only levofloxacin is affected", "High-level resistance with broad cross-resistance, so both levofloxacin and moxifloxacin are compromised", "Only moxifloxacin is affected", "No clinical effect"], "answer": 1, "explain": "Lower-level substitutions such as A90V can leave moxifloxacin with some activity; D94G does not."},
+ {"q": "Why can phenotypic testing report susceptible when sequencing shows a resistance mutation at 20% allele fraction?", "options": ["The sequencing is wrong", "Phenotypic testing reports the dominant population, so a minority resistant subpopulation is invisible", "The mutation is silent", "The drug concentration was too high"], "answer": 1, "explain": "This is heteroresistance. The minority population is what expands under treatment."},
+ {"q": "What distinguishes tolerance from resistance?", "options": ["Tolerance is inherited, resistance is not", "In tolerance the minimum inhibitory concentration is unchanged; the bacteria simply are not killed", "Tolerance only affects fluoroquinolones", "They are the same thing"], "answer": 1, "explain": "Susceptibility testing measures growth inhibition, so a tolerant population is not detected at all."}
+]
 ```
 
 ## Key terms

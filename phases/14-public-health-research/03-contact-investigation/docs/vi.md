@@ -89,6 +89,12 @@ Số liệu hiệu suất ủng hộ việc này: lên tới 8,1% người tiế
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao điều tra người tiếp xúc hiệu quả hơn sàng lọc dân số chung?", "options": ["Vì dùng xét nghiệm tốt hơn", "Vì người tiếp xúc gần và người cùng hộ có tỷ lệ hiện mắc lao gộp 3,6%, cao hơn nhiều so với dân số chung", "Vì chi phí trên mỗi người thấp hơn", "Vì không cần phòng xét nghiệm"], "answer": 1, "explain": "Tức là khoảng một ca bệnh trên mỗi hai mươi tám người tiếp xúc được xét nghiệm."},
+ {"q": "Vì sao điều tra người tiếp xúc của một trẻ mắc lao có hiệu suất cao?", "options": ["Vì trẻ em lây nhiều hơn", "Vì trẻ bị lây từ một người lớn, thường trong cùng hộ gia đình, nên việc điều tra tìm ra ca nguồn chưa được chẩn đoán", "Vì trẻ em có nhiều người tiếp xúc hơn", "Vì xét nghiệm hoạt động tốt hơn ở trẻ em"], "answer": 1, "explain": "Hiệu suất phát hiện bệnh hoạt động lên tới 8,1%, cao hơn tỷ lệ hiện mắc gộp 3,6% ở người tiếp xúc gần nói chung."},
+ {"q": "Nên đọc các con số \"lên tới 8,1%, 3,0% và 2,1%\" như thế nào?", "options": ["Như các ước lượng gộp", "Như giới hạn trên trên nhiều nghiên cứu, không phải giá trị kỳ vọng", "Như những giá trị duy nhất được báo cáo", "Như số trung bình quốc gia"], "answer": 1, "explain": "Bài tổng quan báo cáo hiệu suất từ 13 nghiên cứu mà không gộp lại."},
+ {"q": "Tổng quan về công cụ y tế di động tìm thấy gì về các yếu tố thuận lợi?", "options": ["Tất cả đều thuộc về công nghệ", "Chủ yếu về con người và quy trình: sự ủng hộ của các bên liên quan, đào tạo, sự tham gia của cộng đồng và cách tiếp cận lấy người bệnh làm trung tâm, chỉ có thiết kế công cụ là về công nghệ", "Không có yếu tố thuận lợi nào", "Chỉ có kinh phí là quan trọng"], "answer": 1, "explain": "Một công cụ mà không ai được đào tạo, hoặc cộng đồng không chấp nhận, thì không hoạt động được."}
+]
 ```
 
 ## Thuật ngữ chính

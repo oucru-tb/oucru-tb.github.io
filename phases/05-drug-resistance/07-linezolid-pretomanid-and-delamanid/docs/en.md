@@ -72,6 +72,12 @@ Linezolid should be assumed lost; the minimum inhibitory concentration is likely
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Which linezolid dosing strategy did the pooled analysis favour?", "options": ["600 mg daily for 8 weeks", "600 mg daily for 16 weeks then 300 mg daily for 8 weeks", "600 mg daily for 39 weeks", "1200 mg daily for 25 weeks"], "answer": 1, "explain": "Success 90.4%. The 1200 mg arm reached 96.0% but more than doubled grade 3 or higher adverse events without a significant gain in success."},
+ {"q": "Why is sequence-based prediction of pretomanid resistance weak?", "options": ["The drug has no genetic target", "Resistance can arise from loss of function in any of several genes of the F420 activation pathway", "The gene is too short", "Pretomanid is not a prodrug"], "answer": 1, "explain": "ddn, fgd1 and fbiA to fbiD all matter, and loss-of-function mutations can lie anywhere in them."},
+ {"q": "Baseline linezolid resistance was 0.53% but 33% in treatment-failure populations. What does the contrast show?", "options": ["The baseline figure is wrong", "Resistance is largely acquired during treatment, so it is detected late", "Linezolid should not be used", "The two populations were tested differently"], "answer": 1, "explain": "Without a rapid test, resistance surfaces at failure. Testing minimum inhibitory concentrations in failing patients is the practical answer."},
+ {"q": "A patient on BPaLM has rplC C154R at month 4. What else should be checked?", "options": ["Nothing further", "Bedaquiline and pretomanid resistance, and whether linezolid was dose-reduced or interrupted", "Only adherence", "Only the chest radiograph"], "answer": 1, "explain": "The same selection pressure acted on every drug in the regimen, and under-exposure is how the mutation was selected."}
+]
 ```
 
 ## Key terms

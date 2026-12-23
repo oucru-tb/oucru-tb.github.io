@@ -85,6 +85,12 @@ Notifications count people diagnosed and reported, not people who fell ill. A ri
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Notifications in a district rise by 20%. What are the two broad explanations?", "options": ["Only more transmission", "More transmission, or better case detection and reporting, including private-sector notification", "Only laboratory error", "Only population growth"], "answer": 1, "explain": "Notifications measure the health system as much as the epidemic."},
+ {"q": "What problem did India's Ni-kshay platform address?", "options": ["Drug supply shortages", "Incomplete notification from the private sector, where much tuberculosis care historically took place", "Laboratory quality", "Treatment adherence"], "answer": 1, "explain": "It improved real-time reporting and integrated private-sector notifications into national surveillance."},
+ {"q": "How does tuberculosis funding compare with its targets?", "options": ["It exceeds the targets", "US$5.9 billion in 2024 against a US$22 billion annual target, and US$1.2 billion for research in 2023 against US$5 billion", "Funding is not measured", "Research funding meets its target"], "answer": 1, "explain": "Both prevention and research are funded at roughly a quarter of the stated need."},
+ {"q": "Why are care cascades described as a lost opportunity?", "options": ["They cannot be estimated", "They can be estimated but are not routinely applied at national and subnational level", "They duplicate notification data", "They are only useful for HIV"], "answer": 1, "explain": "The gaps between milestones show exactly where people are lost, which is actionable information."}
+]
 ```
 
 ## Key terms

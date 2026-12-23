@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Lao ổ bụng là bậc thầy bắt chước của vùng bụng. Nó biểu hiện như báng bụng giống ung thư, như tổn thương hồi manh tràng giống bệnh Crohn, như một khối giống ung thư, và như tắc ruột phải lên bàn mổ. Hai sai lầm mà nó mời gọi thì ngược nhau và đều đắt giá: điều trị ung thư như lao, và điều trị lao như Crohn bằng thuốc ức chế miễn dịch.
+Lao ổ bụng là bậc thầy bắt chước của vùng bụng. Bệnh biểu hiện như báng bụng giống ung thư, như tổn thương hồi manh tràng giống bệnh Crohn, như một khối giống ung thư, và như tắc ruột phải lên bàn mổ. Hai sai lầm mà nó mời gọi thì ngược nhau và đều đắt giá: điều trị ung thư như lao, và điều trị lao như Crohn bằng thuốc ức chế miễn dịch.
 
 Bài này nói về lao ổ bụng, và nói ngắn gọn về những vị trí ngoài phổi khác mà bác sĩ đa khoa hay gặp.
 

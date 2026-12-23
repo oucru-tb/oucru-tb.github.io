@@ -84,6 +84,12 @@ That is more than the evidence supports. The device performs well for rifampicin
 ## Check yourself
 
 ```quiz
+[
+ {"q": "When is metagenomic nanopore sequencing most useful in a TB laboratory?", "options": ["For routine resistance reporting", "As diagnostic rescue when first-line tests are negative, discordant or low-yield, or when mixed infection is suspected", "For cluster analysis", "For confirming rifampicin resistance"], "answer": 1, "explain": "Targeted sequencing is the one aligned with predefined confirmation and resistance workflows."},
+ {"q": "Nanopore detection of M. tuberculosis had a negative predictive value of 84.33%. What follows clinically?", "options": ["A negative result excludes TB", "A negative result does not exclude TB in a patient with a convincing clinical picture", "The test should not be used", "Specificity is the problem"], "answer": 1, "explain": "Roughly one negative in six would be wrong in the populations studied."},
+ {"q": "For which drugs did MinION underperform in the meta-analysis?", "options": ["Pyrazinamide and rifampicin", "Isoniazid and ethambutol", "Bedaquiline and linezolid", "All drugs equally"], "answer": 1, "explain": "Bedaquiline, pretomanid and linezolid were not underperforming; studies on them were simply lacking."},
+ {"q": "What is the specific obstacle to metagenomic nanopore sequencing of sputum?", "options": ["Read length", "Human DNA background swamping the mycobacterial signal", "Cost of the flow cell", "Lack of a mutation catalogue"], "answer": 1, "explain": "Pre-analytical variation, contamination control, inconsistent bioinformatics and workforce are the other implementation constraints."}
+]
 ```
 
 ## Key terms

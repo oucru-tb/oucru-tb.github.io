@@ -88,6 +88,12 @@ The infection control goal is legitimate, but the design marks out the people wh
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why is anticipated stigma easy to miss?", "options": ["It is rare", "It changes behaviour, such as delaying care, even when no discrimination actually occurs", "It only affects health workers", "It disappears after diagnosis"], "answer": 1, "explain": "There is no incident to record, only a person who did not come."},
+ {"q": "Why do universal airborne precautions reduce stigma?", "options": ["They are cheaper", "Applying them to everyone rather than only to known cases stops the measure marking out the individual", "They replace treatment", "They are invisible"], "answer": 1, "explain": "How an infection control policy is designed determines how much stigma it creates."},
+ {"q": "What does the principle of reciprocity require?", "options": ["That patients repay treatment costs", "That if a person accepts a restriction for the public good, the public supports them with income, food, housing and transport", "That contacts be told the index patient's name", "That treatment be compulsory"], "answer": 1, "explain": "This is why social protection is an ethical obligation and not only an economic measure."},
+ {"q": "What additional ethical dimension does genomic data introduce?", "options": ["None; it concerns only bacteria", "Linking two isolates can establish transmission between two people, which is information about their relationship", "It replaces consent", "It makes contact investigation unnecessary"], "answer": 1, "explain": "Consent and data governance should state who may see a link and what it may be used for."}
+]
 ```
 
 ## Key terms

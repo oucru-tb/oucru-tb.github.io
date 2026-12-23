@@ -78,6 +78,12 @@ Một điều tra quốc gia cho thấy 70% ca lao đa kháng (MDR-TB) là ở n
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Một người bệnh chưa từng điều trị mang đột biến kháng rifampicin. Điều này cho thấy gì?", "options": ["Kháng thuốc mắc phải", "Kháng thuốc tiên phát, theo định nghĩa", "Lỗi xét nghiệm", "Tuân thủ điều trị kém"], "answer": 1, "explain": "Người bệnh đã nhiễm một chủng kháng thuốc. Hướng xử trí là điều tra người tiếp xúc và kiểm soát nhiễm khuẩn, không phải hỗ trợ tuân thủ."},
+ {"q": "Tỷ lệ Beijing gộp toàn cầu là 41% với I² = 99,8%. Nên sử dụng con số này thế nào?", "options": ["Như tỷ lệ dự kiến ở bất kỳ đâu", "Một cách thận trọng: các con số theo khu vực, 63% ở Tây Thái Bình Dương so với 6% ở Đông Địa Trung Hải, mới mang thông tin", "Như bằng chứng rằng Beijing đang giảm", "Nên bỏ qua hoàn toàn"], "answer": 1, "explain": "Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính, và có sai lệch công bố."},
+ {"q": "Giải trình tự toàn bộ hệ gen cho tỷ lệ Beijing 47% so với 31% của các phương pháp độ phân giải thấp. Điều gì rút ra?", "options": ["Beijing đang trở nên phổ biến hơn", "Các ước tính cũ bị kéo xuống do phương pháp đo, không phải do thay đổi thật", "Giải trình tự báo thừa dòng Beijing", "Hai phương pháp đo những dòng khác nhau"], "answer": 1, "explain": "Nhóm tác giả kết luận rằng giải trình tự toàn bộ hệ gen nên được coi là phương pháp tham chiếu."},
+ {"q": "Một điều tra cho thấy 70% ca lao đa kháng (MDR-TB) là ở người chưa từng điều trị. Các ưu tiên kéo theo là gì?", "options": ["Trước hết là hỗ trợ tuân thủ", "Kháng sinh đồ nhanh cho mọi ca, kiểm soát nhiễm khuẩn và điều tra người tiếp xúc", "Phác đồ dài hơn", "Dự trữ nhiều thuốc hàng hai hơn"], "answer": 1, "explain": "Dịch bệnh được thúc đẩy bởi lây truyền. Hỗ trợ tuân thủ vẫn quan trọng với người đang điều trị, nhưng sẽ không làm thay đổi diễn tiến."}
+]
 ```
 
 ## Thuật ngữ chính

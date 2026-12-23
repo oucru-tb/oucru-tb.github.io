@@ -13,7 +13,7 @@
 
 Mọi phác đồ trong giai đoạn này đều giả định rằng thuốc được nuốt. Phần lớn các cách mà điều trị lao thất bại trên thực tế không phải chuyện dược lý. Đó là một người mất một ngày công cho mỗi lần đến phòng khám, không đủ tiền đi xe, xấu hổ khi bị nhìn thấy bước vào phòng khám lao, thấy khỏe rồi nên không thấy lý do để uống tiếp, hoặc không có ai giúp khi cơn buồn nôn ập đến.
 
-Chữ "không tuân thủ" chỉ gọi tên kết cục và quy lỗi cho người bệnh. Nó không giải thích được gì.
+Chữ "không tuân thủ" chỉ gọi tên kết cục và quy lỗi cho người bệnh. Con số đó không giải thích được gì.
 
 ## Khái niệm
 

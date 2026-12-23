@@ -100,7 +100,7 @@ mono
 - Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại: đó là đơn trị liệu dưới một cái tên khác.
 - Diệt khuẩn làm hết triệu chứng trong vài tuần; tiệt khuẩn ngăn tái phát và mất nhiều tháng.
 - Các giai đoạn điều trị tương ứng với hai nhiệm vụ đó.
-- Kháng thuốc được tạo ra bởi đơn trị liệu, điều trị gián đoạn, và nồng độ thuốc không đủ.
+- Đơn trị liệu, điều trị gián đoạn và nồng độ thuốc không đủ đều tạo ra kháng thuốc.
 
 ## Tự kiểm tra
 

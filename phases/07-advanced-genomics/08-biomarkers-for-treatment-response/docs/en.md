@@ -82,6 +82,12 @@ The appeal is obvious: faster, applicable to patients without sputum, and contin
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Of 678 novel biomarkers across 41 trial studies, how many met WHO standards for predicting long-term treatment outcomes?", "options": ["Nine", "None", "All nine baseline markers also met it", "More than fifty"], "answer": 1, "explain": "Nine met the threshold for baseline stratification; no on-treatment marker met the outcome-prediction standard."},
+ {"q": "What did the review attribute the failure of on-treatment biomarkers to?", "options": ["The biology of treatment response", "Biases in sampling strategies", "Laboratory error", "Insufficient funding"], "answer": 1, "explain": "Samples collected only from completers or at convenient visits cannot support a claim about long-term outcome."},
+ {"q": "Where was the evidence strongest in the umbrella review, by use case?", "options": ["Treatment monitoring for all classes", "Detection: host proteins, host transcriptomics and pathogen antigens; progression: host transcriptomics for short-term risk", "Progression: pathogen antigens", "Evidence was equally strong everywhere"], "answer": 1, "explain": "For treatment monitoring, evidence for predicting clinical outcomes was scarce."},
+ {"q": "Why are prospective head-to-head studies in representative populations needed?", "options": ["They are cheaper", "Comparing published figures compares populations as much as markers, and case-control designs flatter every marker", "They are required by regulators", "They produce higher accuracy"], "answer": 1, "explain": "Most primary studies were at high risk of selection bias and accuracy estimates varied widely."}
+]
 ```
 
 ## Key terms

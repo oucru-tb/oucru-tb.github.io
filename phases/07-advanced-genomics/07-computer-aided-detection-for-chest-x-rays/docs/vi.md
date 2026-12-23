@@ -75,6 +75,12 @@ Có hai giả định không an toàn trong câu trên. Con số 95% nhiều kh�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Điều gì quyết định phần mềm phát hiện có máy tính hỗ trợ làm được gì trong một chương trình?", "options": ["Kiến trúc của mô hình", "Ngưỡng được chọn cho điểm bất thường", "Kỹ thuật viên chụp phim", "Con số độ chính xác nhà sản xuất công bố"], "answer": 1, "explain": "Ngưỡng thấp bắt được nhiều ca hơn và gửi nhiều người đi xét nghiệm hơn; ngưỡng cao tiết kiệm xét nghiệm và bỏ sót nhiều hơn."},
+ {"q": "WHO khuyến cáo dùng phát hiện có máy tính hỗ trợ cho đối tượng nào?", "options": ["Mọi đối tượng, kể cả trẻ em", "Người từ 15 tuổi trở lên, để sàng lọc và phân loại trong những bối cảnh cụ thể", "Chỉ người có triệu chứng", "Chỉ ở nơi tỷ lệ mắc thấp"], "answer": 1, "explain": "Đây là ứng dụng trí tuệ nhân tạo trưởng thành nhất trong bệnh lao, với độ nhạy tương đương người đọc phim."},
+ {"q": "Vì sao các con số độ chính xác do nhà sản xuất công bố thường cao hơn thực tế?", "options": ["Vì phần mềm được xây dựng kém", "Vì bộ dữ liệu được tuyển chọn hoặc làm giàu chứa nhiều ca bệnh rõ trên phim và điều kiện chụp tốt hơn so với quần thể sàng lọc thường quy", "Vì các bác sĩ chẩn đoán hình ảnh bất đồng", "Vì ảnh quá nhỏ"], "answer": 1, "explain": "Thiên lệch phổ bệnh và thiết kế bệnh chứng là hai vấn đề được nêu tên; thẩm định độc lập trên ảnh thực tế là cách khắc phục."},
+ {"q": "Vì sao phải hiệu chỉnh lại ngưỡng sau khi nhà sản xuất cập nhật phiên bản?", "options": ["Vì quy định bắt buộc", "Vì mô hình đã thay đổi, nên ngưỡng hiệu chỉnh theo phiên bản cũ có thể không còn mang ý nghĩa như trước", "Vì ảnh thay đổi", "Không cần hiệu chỉnh lại"], "answer": 1, "explain": "Giám sát sau khi đưa vào sử dụng và quản lý phiên bản nằm trong bảng kiểm quản trị dựa trên nguyên tắc của WHO."}
+]
 ```
 
 ## Thuật ngữ chính

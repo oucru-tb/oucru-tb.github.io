@@ -15,7 +15,7 @@ Mọi đột biến trong lĩnh vực lao đều được ghi theo một hệ t�
 
 ## Khái niệm
 
-**H37Rv** là một chủng *M. tuberculosis* dùng trong phòng thí nghiệm, phân lập từ một người bệnh năm 1905 và được duy trì ở trạng thái còn độc lực. Chữ "Rv" viết tắt của virulent, nghĩa là có độc lực; chủng cùng nguồn gốc H37Ra đã giảm độc lực. Bộ gen H37Rv công bố năm 1998 gồm **4.411.529 cặp base**, khoảng 4.000 gene, hàm lượng guanine và cytosine cao, một nhiễm sắc thể vòng duy nhất và không có plasmid.
+**H37Rv** là một chủng *M. tuberculosis* dùng trong phòng thí nghiệm, phân lập từ một người bệnh năm 1905 và được duy trì ở trạng thái còn độc lực. Chữ "Rv" viết tắt của virulent, nghĩa là có độc lực; chủng cùng nguồn gốc H37Ra đã giảm độc lực. Bộ gen H37Rv công bố năm 1998 gồm **4.411.529 cặp base**, khoảng 4.000 gen, hàm lượng guanine và cytosine cao, một nhiễm sắc thể vòng duy nhất và không có plasmid.
 
 Ba điều khiến nó thành bản tham chiếu:
 
@@ -23,7 +23,7 @@ Ba điều khiến nó thành bản tham chiếu:
 2. **Đây là trình tự khép kín, chất lượng cao,** không phải một bản lắp ráp sơ bộ.
 3. **Cộng đồng chuyên môn thống nhất tiếp tục sử dụng bản tham chiếu này.** Sự thống nhất đó quan trọng hơn bất kỳ đặc tính nào của bản thân chủng vi khuẩn.
 
-Tên gene được đặt theo mẫu **Rv** kèm một con số, đánh thứ tự dọc theo nhiễm sắc thể: `Rv0667` là *rpoB*, `Rv1908c` là *katG*. Chữ **c** ở cuối cho biết gene nằm trên mạch bổ sung.
+Tên gen được đặt theo mẫu **Rv** kèm một con số, đánh thứ tự dọc theo nhiễm sắc thể: `Rv0667` là *rpoB*, `Rv1908c` là *katG*. Chữ **c** ở cuối cho biết gen nằm trên mạch bổ sung.
 
 ```calc
 snp-distance
@@ -31,7 +31,7 @@ snp-distance
 
 ### H37Rv không phải là gì
 
-- **Không phải một chủng lâm sàng điển hình.** H37Rv thuộc dòng 4 và đã được cấy chuyển trong phòng thí nghiệm suốt một thế kỷ. Các chủng lâm sàng vừa mang những gene mà H37Rv không có, vừa thiếu một số gene mà H37Rv có.
+- **Không phải một chủng lâm sàng điển hình.** H37Rv thuộc dòng 4 và đã được cấy chuyển trong phòng thí nghiệm suốt một thế kỷ. Các chủng lâm sàng vừa mang những gen mà H37Rv không có, vừa thiếu một số gen mà H37Rv có.
 - **Không phải chủng tổ tiên.** Gốc của cây phả hệ MTBC nằm ở vị trí khác. H37Rv chỉ là một nhánh ngọn tình cờ được mô tả kỹ.
 - **Không phản ánh đầy đủ bộ gen của chủng gây bệnh trên người bệnh.** Nhiều quy trình phân tích loại bỏ các đoạn đọc không gióng được vào H37Rv, nên phần trình tự riêng của chủng có thể bị mất mà không ai nhận ra.
 
@@ -39,11 +39,11 @@ snp-distance
 
 ### Vượt ra ngoài một bản tham chiếu: hệ gen toàn phần
 
-Nếu H37Rv là một bộ gen đơn lẻ, thì **hệ gen toàn phần (pangenome)** là toàn bộ vốn gene của tất cả các chủng đã được giải trình tự trong loài. Một bài tổng quan năm 2025 trình bày những điều đã biết và cả những điều còn tranh luận.
+Nếu H37Rv là một bộ gen đơn lẻ, thì **hệ gen toàn phần (pangenome)** là toàn bộ vốn gen của tất cả các chủng đã được giải trình tự trong loài. Một bài tổng quan năm 2025 trình bày những điều đã biết và cả những điều còn tranh luận.
 
-Hệ gen lõi, tức tập hợp các gene có mặt ở gần như mọi chủng, được ước tính trong khoảng **từ 1.166 đến 3.767 gene**. Đây là khoảng dao động gấp ba lần cho cùng một loài vi khuẩn. Bài tổng quan cho thấy khoảng dao động này không phản ánh khác biệt sinh học mà phản ánh khác biệt về phương pháp: các quy trình phân tích khác nhau (Roary, BPGA, Panaroo), các ngưỡng khác nhau để xếp một gene vào hệ gen lõi (có mặt ở 95% hay ở 100% số chủng), và các bộ chủng khác nhau.
+Hệ gen lõi, tức tập hợp các gen có mặt ở gần như mọi chủng, được ước tính trong khoảng **từ 1.166 đến 3.767 gen**. Đây là khoảng dao động gấp ba lần cho cùng một loài vi khuẩn. Bài tổng quan cho thấy khoảng dao động này không phản ánh khác biệt sinh học mà phản ánh khác biệt về phương pháp: các quy trình phân tích khác nhau (Roary, BPGA, Panaroo), các ngưỡng khác nhau để xếp một gen vào hệ gen lõi (có mặt ở 95% hay ở 100% số chủng), và các bộ chủng khác nhau.
 
-Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc hệ gen toàn phần là mở, tức là vẫn xuất hiện thêm gene mới khi giải trình tự thêm chủng, hay đã đóng. Vì vậy, một con số về hệ gen lõi trong y văn cần được hiểu là đặc điểm của một quy trình phân tích và một bộ dữ liệu, không phải đặc tính của loài *M. tuberculosis*.
+Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc hệ gen toàn phần là mở, tức là vẫn xuất hiện thêm gen mới khi giải trình tự thêm chủng, hay đã đóng. Vì vậy, một con số về hệ gen lõi trong y văn cần được hiểu là đặc điểm của một quy trình phân tích và một bộ dữ liệu, không phải đặc tính của loài *M. tuberculosis*.
 
 Ý nghĩa thực hành: một quy trình gióng toàn bộ dữ liệu vào H37Rv rồi loại bỏ phần còn lại chỉ có thể nhìn thấy phần bộ gen mà chủng lâm sàng chia sẻ với H37Rv. Các phương pháp hệ gen toàn phần chính là cách làm có hệ thống cho nguyên tắc đã nêu ở trên: phải biết các đoạn đọc không gióng được đã đi đâu.
 
@@ -52,7 +52,7 @@ Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc 
 ## Trong thực tế
 
 - Khi phiếu ghi "vị trí 761155, C thành T", đó là tọa độ trên bộ gen H37Rv. Dùng bản tham chiếu khác thì con số sẽ khác.
-- Danh mục đột biến của WHO ghi theo tọa độ và tên gene H37Rv. TB-Profiler, Mykrobe và hầu hết công cụ dự đoán kháng thuốc cũng dùng hệ tọa độ này.
+- Danh mục đột biến của WHO ghi theo tọa độ và tên gen H37Rv. TB-Profiler, Mykrobe và hầu hết công cụ dự đoán kháng thuốc cũng dùng hệ tọa độ này.
 - Nếu phòng xét nghiệm chuyển sang bản tham chiếu mới hoặc một bản lắp ráp hoàn chỉnh từ chủng lâm sàng, toàn bộ tọa độ đã lưu phải được quy đổi. Nếu không, kết quả cũ và kết quả mới sẽ không khớp nhau.
 
 ```match
@@ -62,15 +62,15 @@ Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc 
 ## Ý chính
 
 - H37Rv là chủng phòng thí nghiệm thuộc dòng 4; bộ gen công bố năm 1998 đã trở thành hệ tọa độ chung.
-- Mọi tọa độ đột biến và tên gene chuẩn trong lĩnh vực lao đều là tọa độ H37Rv.
-- Số Rv được đánh dọc theo nhiễm sắc thể; chữ c ở cuối cho biết gene nằm trên mạch bổ sung.
+- Mọi tọa độ đột biến và tên gen chuẩn trong lĩnh vực lao đều là tọa độ H37Rv.
+- Số Rv được đánh dọc theo nhiễm sắc thể; chữ c ở cuối cho biết gen nằm trên mạch bổ sung.
 - Bản tham chiếu không thể hiện những phần mà chủng lâm sàng có nhưng H37Rv không có. Vì vậy luôn cần hỏi quy trình phân tích đã xử lý các đoạn đọc không gióng được như thế nào.
 
 ## Tự kiểm tra
 
 ```reveal
 [
- {"q": "Vì sao hai phòng xét nghiệm có thể báo vị trí khác nhau cho cùng một đột biến?", "a": "Hai phòng xét nghiệm có thể dùng hai bản tham chiếu khác nhau, hoặc đánh số theo hai cách khác nhau ở mức gene, tức theo codon hoặc theo tọa độ trên bộ gen. Phiếu kết quả cần ghi rõ bản tham chiếu được dùng và con số là codon hay vị trí nucleotide."},
+ {"q": "Vì sao hai phòng xét nghiệm có thể báo vị trí khác nhau cho cùng một đột biến?", "a": "Hai phòng xét nghiệm có thể dùng hai bản tham chiếu khác nhau, hoặc đánh số theo hai cách khác nhau ở mức gen, tức theo codon hoặc theo tọa độ trên bộ gen. Phiếu kết quả cần ghi rõ bản tham chiếu được dùng và con số là codon hay vị trí nucleotide."},
  {"q": "Quy trình phân tích báo 97% đoạn đọc gióng được vào H37Rv. Vậy 3% còn lại có phải là nhiễu không?", "a": "Không hẳn. Phần này có thể là tạp nhiễm, nhưng cũng có thể là trình tự riêng có thật của chủng mà bản tham chiếu không có. Lắp ráp các đoạn đọc không gióng được sẽ trả lời câu hỏi này."}
 ]
 ```
@@ -80,7 +80,7 @@ Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là gì |
 | --- | --- | --- |
 | H37Rv | Bộ gen chung của vi khuẩn lao | Một chủng phòng thí nghiệm thuộc dòng 4, được dùng làm hệ tọa độ chung |
-| Số Rv | Tên gene | Ký hiệu vị trí của gene dọc theo nhiễm sắc thể H37Rv |
+| Số Rv | Tên gen | Ký hiệu vị trí của gen dọc theo nhiễm sắc thể H37Rv |
 | Thiên lệch tham chiếu (reference bias) | Lỗi của máy giải trình tự | Mất thông tin do các đoạn đọc không khớp bản tham chiếu bị loại bỏ |
 
 ## Đọc thêm

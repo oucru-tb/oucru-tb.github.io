@@ -77,6 +77,12 @@ Thiết yếu trong môi trường lỏng không giống thiết yếu trong cơ
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Trong một sàng lọc transposon, không thu được thể chèn nào trong một gen nghĩa là gì?", "options": ["Gen đó không tồn tại", "Gen đó thiết yếu trong điều kiện đã thử nghiệm", "Transposon tránh vùng đó", "Gen đó không cần thiết"], "answer": 1, "explain": "Thể đột biến mất gen thiết yếu không mọc được, nên vắng mặt trong quần thể sau chọn lọc."},
+ {"q": "Vì sao danh sách gen thiết yếu rút ra từ môi trường lỏng tiêu chuẩn chỉ là điểm khởi đầu cho nghiên cứu thuốc?", "options": ["Vì thí nghiệm trong môi trường lỏng không đáng tin", "Vì tính thiết yếu gắn với điều kiện: gen không cần trong môi trường lỏng có thể lại cần trong đại thực bào, và ngược lại", "Vì transposon chèn ngẫu nhiên", "Vì hệ gen quá lớn"], "answer": 1, "explain": "Tính thiết yếu cũng không đồng nghĩa với khả năng tác động bằng thuốc, đó là một câu hỏi riêng."},
+ {"q": "Các hệ biểu hiện có điều kiện như promoter dựa trên TetR giải quyết vấn đề gì?", "options": ["Làm vi khuẩn mọc nhanh hơn", "Gen thiết yếu không thể xóa, nên giảm biểu hiện thay vì tắt hẳn cho phép đánh giá chức năng và giá trị đích tác dụng của gen", "Cải thiện độ chính xác giải trình tự", "Loại bỏ nhu cầu dùng transposon"], "answer": 1, "explain": "Gen thiết yếu đúng là nhóm đích tác dụng đáng quan tâm nhất, và suốt một thời gian dài lại là nhóm khó nghiên cứu nhất."},
+ {"q": "Thư viện sắp xếp theo ô đo được điều gì mà thư viện gộp không đo được?", "options": ["Khả năng sinh tồn trong cạnh tranh", "Kiểu hình của từng thể đột biến riêng lẻ, như thay đổi hình thái hay mức nhạy cảm thuốc, vốn không thấy được khi nuôi cạnh tranh gộp", "Tính thiết yếu của gen", "Vị trí chèn"], "answer": 1, "explain": "Mỗi thể đột biến nằm riêng một giếng, nên có thể đo riêng bất kỳ kiểu hình nào."}
+]
 ```
 
 ## Thuật ngữ chính

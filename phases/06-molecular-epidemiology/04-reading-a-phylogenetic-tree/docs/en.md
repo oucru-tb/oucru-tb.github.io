@@ -77,6 +77,12 @@ Questions to ask before accepting that. What fraction of district cases were seq
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Two isolates are drawn next to each other at the tips of a tree. What does that tell you?", "options": ["They are closely related", "Nothing by itself; tips can be rotated around any node, so only the path along branches counts", "They came from the same patient", "They share a resistance mutation"], "answer": 1, "explain": "Vertical position carries no information in a phylogeny."},
+ {"q": "Why should resistance genes be excluded when building a transmission tree?", "options": ["They sequence poorly", "They are under strong selection, so similarity there reflects shared drug pressure rather than shared ancestry", "They are too short", "They are in repetitive regions"], "answer": 1, "explain": "Keeping them pulls unrelated resistant strains together and invents clusters."},
+ {"q": "A node has 100% bootstrap support. What does that mean?", "options": ["The isolates below it are closely related", "That particular split appeared in every resampling of the data; it says nothing about relatedness", "The whole tree is correct", "The tree is time-scaled"], "answer": 1, "explain": "Support is about the robustness of a grouping, not about genetic distance. Pairwise SNP distances answer the relatedness question."},
+ {"q": "What makes M. tuberculosis phylogenies unusually reliable?", "options": ["Its genome is small", "It does not recombine and its clock is slow and fairly regular, so the whole genome tells one story", "It has many plasmids", "It mutates rapidly"], "answer": 1, "explain": "In recombining organisms different genes give different trees; that problem does not arise here."}
+]
 ```
 
 ## Key terms

@@ -88,6 +88,12 @@ That establishes essentiality under one condition and nothing else. The question
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why is DprE1 attractive as a drug target beyond its essentiality?", "options": ["It has no human homologue at all", "Drugs acting on it disrupt cell wall integrity without having to enter the cytoplasm, avoiding the permeability barrier", "It is the most abundant protein", "It is outside the bacterium"], "answer": 1, "explain": "The impermeable envelope is a recurring obstacle in tuberculosis drug discovery."},
+ {"q": "Why are Ser531, His526 and Asp516 the common rifampicin resistance positions?", "options": ["They are mutation hotspots by chance", "They line the rifampicin binding pocket, so changing them abolishes binding while the enzyme still works", "They are outside the gene", "They affect drug efflux"], "answer": 1, "explain": "A mutation that abolished enzyme function would kill the bacterium, so the viable ones are those that spare it."},
+ {"q": "Which pathway does bedaquiline exploit, and what does its success show?", "options": ["Cell wall synthesis; that the envelope can be breached", "Energy metabolism, by inhibiting ATP synthase; that this step is not redundant", "Nucleic acid replication; that gyrase is essential", "Protein synthesis"], "answer": 1, "explain": "Redundancy is the reason many fully inhibited targets have no effect, so a drug that works tells you the step has no alternative."},
+ {"q": "A knockout kills the bacterium in culture. What has this established?", "options": ["That the protein is a good drug target", "Essentiality under one condition only; vulnerability, redundancy, pocket and reachability all remain to be checked", "That no resistance can arise", "That the compound will work"], "answer": 1, "explain": "Knockout lethality is the first of six filters, not a conclusion."}
+]
 ```
 
 ## Key terms

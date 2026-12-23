@@ -28,7 +28,7 @@ Quyết định xem điều đó có nghĩa gì là một trong số ít chỗ m
 | Nguyên nhân thường gặp | đột biến dưới áp lực thuốc, hoặc lây truyền một hỗn hợp | tái nhiễm, hoặc phơi nhiễm ở nơi gánh nặng cao | đa dạng trong ký chủ bình thường |
 | Ý nghĩa lâm sàng | điều trị có thể thất bại nếu quần thể thiểu số bùng lên | chủng kháng có thể chiếm ưu thế về sau | thường không có |
 
-Yếu tố phân biệt là **vị trí** của các lần gọi hỗn hợp. Gọi hỗn hợp rải rác ở các vị trí định danh lineage nghĩa là hai chủng. Gọi hỗn hợp chỉ giới hạn trong một gene kháng thuốc, trên nền một lineage duy nhất sạch sẽ, nghĩa là heteroresistance.
+Yếu tố phân biệt là **vị trí** của các lần gọi hỗn hợp. Gọi hỗn hợp rải rác ở các vị trí định danh lineage nghĩa là hai chủng. Gọi hỗn hợp chỉ giới hạn trong một gen kháng thuốc, trên nền một lineage duy nhất sạch sẽ, nghĩa là heteroresistance.
 
 ### Dữ liệu thật sự cho thấy gì
 
@@ -53,10 +53,10 @@ Một chủng nuôi cấy dương tính là sản phẩm của nhiều tuần ch
 Trước khi gọi heteroresistance, phải loại trừ ba lỗi kỹ thuật:
 
 - **Index hopping.** Một biến thể tần suất thấp khớp với mẫu khác trên cùng flow cell. Kiểm tra danh sách mẫu của lần chạy.
-- **Nhiễm tạp.** Read không phải MTBC gióng vào một gene kháng thuốc. Kiểm tra tỷ lệ nhiễm tạp.
+- **Nhiễm tạp.** Read không phải MTBC gióng vào một gen kháng thuốc. Kiểm tra tỷ lệ nhiễm tạp.
 - **Gióng sai.** Một lần gọi hỗn hợp ở rìa một vùng lặp hoặc một indel. Hãy xem pile-up.
 
-Một lần gọi hỗn hợp ở mức 3 đến 10% trong một gene duy nhất, không có bằng chứng hỗ trợ, thường là kỹ thuật hơn là sinh học. Cũng lần gọi đó ở mức 30% với độ sâu tốt, chỉ số sạch và có lý do lâm sàng để chờ đợi nó, thì thường là thật.
+Một lần gọi hỗn hợp ở mức 3 đến 10% trong một gen duy nhất, không có bằng chứng hỗ trợ, thường là kỹ thuật hơn là sinh học. Cũng lần gọi đó ở mức 30% với độ sâu tốt, chỉ số sạch và có lý do lâm sàng để chờ đợi nó, thì thường là thật.
 
 ```calc
 snp-distance
@@ -77,7 +77,7 @@ snp-distance
 ## Ý chính
 
 - Gọi hỗn hợp có thể nghĩa là heteroresistance, nhiễm trùng hỗn hợp hoặc vi tiến hóa trong ký chủ, và đặc điểm phân biệt là vị trí của chúng trên bộ gen.
-- Gọi hỗn hợp ở nhiều vị trí định danh lineage nghĩa là hai chủng; gọi hỗn hợp chỉ ở một gene kháng thuốc trên nền sạch nghĩa là heteroresistance.
+- Gọi hỗn hợp ở nhiều vị trí định danh lineage nghĩa là hai chủng; gọi hỗn hợp chỉ ở một gen kháng thuốc trên nền sạch nghĩa là heteroresistance.
 - Trong một cohort điều trị ở Nam Phi, heteroresistance ban đầu gặp ở 6 trên 10 chủng có biến thể kháng bedaquiline (60%) và 9 trên 62 với fluoroquinolone (13%).
 - Biến thể kháng thuốc dị hợp tồn tại dai dẳng hoặc trở thành cố định ở 85% người bệnh có chủng nhiều thời điểm; kháng thuốc mới xuất hiện ở 3%.
 - Chỉ ở một ca có thể thấy biến thể tần suất thấp trước khi kháng thuốc xuất hiện, nên việc dự đoán từ trình tự vẫn chưa giải quyết được.

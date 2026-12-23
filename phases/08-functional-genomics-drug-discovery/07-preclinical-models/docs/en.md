@@ -77,6 +77,12 @@ That is a real result, but BALB/c mice do not form necrotic granulomas. The comp
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why can a result in BALB/c mice not settle whether a compound reaches persistent bacteria?", "options": ["BALB/c mice are resistant to infection", "They do not develop necrotic or hypoxic granulomas, which is where those bacteria sit in a person", "The dose cannot be controlled", "They clear the infection on their own"], "answer": 1, "explain": "C3HeB/FeJ mice and guinea pigs form necrotic cores and are used for that question."},
+ {"q": "What does the sst1 locus control, and in which strain does it matter?", "options": ["Drug metabolism in guinea pigs", "Granuloma formation and lung necrosis, in C3HeB/FeJ mice", "Antibody production in rabbits", "Bacterial growth rate"], "answer": 1, "explain": "It was mapped to chromosome 1 from a cross with resistant C57BL/6 mice; the Ipr1 gene within it is responsible."},
+ {"q": "Why is post-tuberculosis lung disease relevant to preclinical drug testing?", "options": ["It does not affect drug choice", "Over half of cured patients have it, so tissue damage must be an endpoint alongside bacterial load", "It only occurs in drug-resistant disease", "It is prevented by current regimens"], "answer": 1, "explain": "Standard regimens eliminate the bacterium but rarely restore lung health."},
+ {"q": "What do mouse genetic reference populations add that human association studies cannot?", "options": ["Larger sample sizes", "Controlled exposure, strain and dose, so disease differences can be mapped to host genomic regions", "Human immune responses", "Lower cost of sequencing"], "answer": 1, "explain": "This is the mouse counterpart of a genome-wide association study, with the exposure held constant."}
+]
 ```
 
 ## Key terms

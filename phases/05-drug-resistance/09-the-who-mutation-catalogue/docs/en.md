@@ -78,6 +78,12 @@ Act on the two grade 1 calls. For the grade 3 call, say explicitly in the report
 ## Check yourself
 
 ```quiz
+[
+ {"q": "A mutation is graded 3 in the catalogue. How should the report read it?", "options": ["As susceptible", "As resistant", "As uncertain: the evidence is insufficient, so susceptibility is undetermined by sequencing", "As a sequencing error"], "answer": 2, "explain": "Treating grade 3 as susceptible makes a clinical decision the catalogue declined to make."},
+ {"q": "Pooled sensitivity across tools was 0.96 for rifampicin and 0.86 for pyrazinamide. What follows?", "options": ["Both can be acted on equally", "Rifampicin prediction is good enough to act on; pyrazinamide needs more caution and often phenotypic confirmation", "Neither should be used", "The difference is not meaningful"], "answer": 1, "explain": "This pattern is consistent across both meta-analyses and reflects how mutations are distributed in rpoB and pncA."},
+ {"q": "Why should the catalogue edition be recorded with every report?", "options": ["For audit paperwork only", "Because mutations move between grades across editions, so the same reads can give a different call", "Because editions change the sequencing method", "It is not necessary"], "answer": 1, "explain": "This is also why stored reads are valuable: re-analysis under a newer edition is cheap."},
+ {"q": "What is epistasis, and why does it limit the catalogue?", "options": ["Two mutations in the same codon; the catalogue cannot read them", "Two mutations together behaving differently from either alone; the catalogue grades mutations individually", "A mutation in a non-coding region", "A sequencing artefact"], "answer": 1, "explain": "Compensatory mutations are the clearest TB example, and they are the subject of lesson 05-12."}
+]
 ```
 
 ## Key terms

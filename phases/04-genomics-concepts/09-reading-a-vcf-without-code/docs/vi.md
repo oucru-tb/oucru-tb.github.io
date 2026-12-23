@@ -56,7 +56,7 @@ Sau các cột này là cột FORMAT và một cột cho mỗi mẫu, chứa ki�
 NC_000962.3  761155  .  C  T  4821  PASS  DP=87;AF=1.00
 ```
 
-Vị trí 761.155, hệ gen tham chiếu là C, mẫu này là T, có 87 đoạn đọc và tất cả đều mang T, đạt mọi bộ lọc. Vị trí 761.155 nằm trong gene *rpoB*, và thay đổi này chính là đột biến tại codon 450 liên quan đến kháng rifampicin. Câu kết luận mà TB-Profiler hiển thị chính là được tạo ra từ dòng này.
+Vị trí 761.155, hệ gen tham chiếu là C, mẫu này là T, có 87 đoạn đọc và tất cả đều mang T, đạt mọi bộ lọc. Vị trí 761.155 nằm trong gen *rpoB*, và thay đổi này chính là đột biến tại codon 450 liên quan đến kháng rifampicin. Câu kết luận mà TB-Profiler hiển thị chính là được tạo ra từ dòng này.
 
 Một dòng khác:
 
@@ -64,7 +64,7 @@ Một dòng khác:
 NC_000962.3  2155168  .  C  G  310  PASS  DP=64;AF=0.28
 ```
 
-Vị trí 2.155.168 nằm trong gene *katG*. 28% trong số 64 đoạn đọc mang base thay thế. Đây là một quần thể kháng thuốc thiểu số, và xét nghiệm kiểu hình trên một khuẩn lạc đơn lẻ rất có thể vẫn báo còn nhạy cảm.
+Vị trí 2.155.168 nằm trong gen *katG*. 28% trong số 64 đoạn đọc mang base thay thế. Đây là một quần thể kháng thuốc thiểu số, và xét nghiệm kiểu hình trên một khuẩn lạc đơn lẻ rất có thể vẫn báo còn nhạy cảm.
 
 ## Trong thực tế
 
@@ -83,6 +83,12 @@ Vị trí 2.155.168 nằm trong gene *katG*. 28% trong số 64 đoạn đọc ma
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Một tệp VCF của một chủng lao chỉ có 12 dòng. Giải thích nào khả dĩ nhất?", "options": ["Chủng này gần giống hệt H37Rv", "Lần chạy thất bại hoặc lọc quá chặt", "Chủng này nhạy cảm thuốc", "Tệp này thuộc định dạng khác"], "answer": 1, "explain": "Một chủng lao điển hình khác H37Rv ở 500 đến 2.000 vị trí, ngay cả khi cùng dòng. Chỉ 12 dòng là dấu hiệu của sự cố kỹ thuật."},
+ {"q": "Một biến thể trong gen rpoB có DP=92, AF=0,31 và FILTER=PASS. Điều này có nghĩa gì?", "options": ["Lỗi giải trình tự", "Khoảng một phần ba quần thể vi khuẩn mang đột biến này", "Kết quả gọi biến thể không đạt kiểm soát chất lượng", "Mẫu bị tạp nhiễm vi khuẩn lao không điển hình (nontuberculous mycobacteria)"], "answer": 1, "explain": "Độ sâu cao và kết quả đạt mọi bộ lọc, nên tỷ lệ alen trung gian ở đây là hiện tượng sinh học: một quần thể kháng thuốc thiểu số."},
+ {"q": "Vì sao dòng ##reference= quan trọng hơn mọi dòng khác ở phần đầu tệp?", "options": ["Nó xác định phiên bản tệp", "Các vị trí trong danh mục đột biến đều dựa trên H37Rv, nên một hệ gen tham chiếu khác sẽ làm lệch toàn bộ tọa độ một cách âm thầm", "Nó cho biết nền tảng giải trình tự", "Nó quyết định các bộ lọc được áp dụng"], "answer": 1, "explain": "Các vị trí trong danh mục của WHO là tọa độ trên H37Rv NC_000962.3. Trên một hệ gen tham chiếu khác, cùng một đột biến sẽ nằm ở số khác, hoặc một vị trí không liên quan lại trùng khớp một cách ngẫu nhiên."},
+ {"q": "Một vị trí trong gen katG hoàn toàn không xuất hiện dòng nào trong tệp VCF. Có thể kết luận gì?", "options": ["Vị trí đó giống hệ gen tham chiếu", "Hoặc vị trí đó giống hệ gen tham chiếu, hoặc không có đoạn đọc nào bao phủ", "Vị trí đó bị che", "Biến thể tại đó đã bị lọc bỏ"], "answer": 1, "explain": "Việc một vị trí không có trong tệp VCF là thông tin không rõ ràng. Cần kiểm tra độ bao phủ riêng trước khi kết luận vị trí đó mang kiểu gen hoang dại."}
+]
 ```
 
 ## Thuật ngữ chính

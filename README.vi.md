@@ -1,10 +1,10 @@
-# Khóa học Lao OUCRU: bệnh lao từ sinh học đến giường bệnh
+# Tài liệu tổng hợp Lao OUCRU: bệnh lao từ sinh học đến giường bệnh
 
 [English](README.md)
 
-Khóa học miễn phí, song ngữ (tiếng Anh và tiếng Việt) về bệnh lao dành cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Nội dung đi từ sinh học của *M. tuberculosis*, qua phòng xét nghiệm và lâm sàng, đến y tế công cộng. Đây là khóa học kiến thức: không cần lập trình.
+Tài liệu tổng hợp miễn phí, song ngữ (tiếng Anh và tiếng Việt) về bệnh lao dành cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Nội dung đi từ sinh học của *M. tuberculosis*, qua phòng xét nghiệm và lâm sàng, đến y tế công cộng. Đây là tài liệu tổng hợp kiến thức: không cần lập trình.
 
-> 177 bài · 16 giai đoạn · khoảng 180 giờ · tiếng Anh và tiếng Việt
+> 171 bài · 15 giai đoạn · khoảng 150 giờ · tiếng Anh và tiếng Việt
 
 **Trạng thái:** bản nháp ban đầu. 27 bài đã được viết bằng cả hai ngôn ngữ (toàn bộ Giai đoạn 01, phần miễn dịch cốt lõi của Giai đoạn 03 và các bài thử nghiệm). Mọi bài đã viết đều trích dẫn bài báo có trên PubMed hoặc tài liệu chính thức của WHO; các bài còn lại đang lên kế hoạch. Xem [ROADMAP.md](ROADMAP.md).
 
@@ -16,7 +16,7 @@ Không cần máy chủ. Mở tệp `site/index.html` bằng bất kỳ trình d
 
 ## Chọn lộ trình theo vị trí công việc
 
-Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình, và kết thúc bằng một dự án tổng hợp.
+Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài được chọn cho công việc của mình.
 
 | Vị trí công việc | Dành cho ai | Số bài | Lộ trình chi tiết |
 | --- | --- | --- | --- |
@@ -46,7 +46,6 @@ Tất cả bắt đầu với 12 bài lõi chung, sau đó học các bài đư�
 | 12 | [Lao lâm sàng: biểu hiện và chẩn đoán](phases/12-clinical-presentation-diagnosis/README.vi.md) | 12 | Lâm sàng |
 | 13 | [Điều trị và chăm sóc](phases/13-treatment-and-care/README.vi.md) | 16 | Lâm sàng |
 | 14 | [Y tế công cộng và nghiên cứu](phases/14-public-health-research/README.vi.md) | 12 | Tất cả |
-| 15 | [Dự án tổng hợp](phases/15-capstones/README.vi.md) | 6 | Tất cả |
 
 ## Cấu trúc mỗi bài
 
@@ -54,10 +53,10 @@ Mỗi bài có cùng các phần: Vấn đề, Khái niệm, Trong thực tế, 
 
 ## Lưu ý quan trọng
 
-Khóa học chỉ nhằm mục đích giáo dục, không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng. Mỗi bài lâm sàng ghi rõ phiên bản hướng dẫn được sử dụng. Mọi ca bệnh đều là giả định hoặc lấy từ ca đã công bố có giấy phép mở.
+Tài liệu tổng hợp chỉ nhằm mục đích giáo dục, không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng. Mỗi bài lâm sàng ghi rõ phiên bản hướng dẫn được sử dụng. Mọi ca bệnh đều là giả định hoặc lấy từ ca đã công bố có giấy phép mở.
 
 ## Đóng góp và duyệt bài
 
 Xem [CONTRIBUTING.md](CONTRIBUTING.md) và [REVIEWERS.md](REVIEWERS.md). Nội dung được cấp phép theo [CC BY 4.0](LICENSE).
 
-Cấu trúc khóa học lấy cảm hứng từ [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).
+Cấu trúc tài liệu tổng hợp lấy cảm hứng từ [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch).

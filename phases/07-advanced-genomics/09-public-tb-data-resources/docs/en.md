@@ -75,6 +75,12 @@ The first check is whether the variant appears in a strain or variome database a
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Which resource links genomes to clinical information?", "options": ["SITVIT", "TB Portals", "SpoTyping", "A sequence read archive"], "answer": 1, "explain": "Most sequence archives hold reads without treatment or outcome data."},
+ {"q": "What does a strain database with 128,000 strains from 160 countries let you answer?", "options": ["Whether a patient is infectious", "Whether the type you are looking at is locally novel or globally common", "Which drug to use", "The patient's outcome"], "answer": 1, "explain": "That is the question a single study cannot answer from its own data."},
+ {"q": "Why must you check what a public collection is before reusing it?", "options": ["To cite it correctly", "Because a referral-laboratory collection is enriched for resistance and unusual strains, and reuse inherits that bias", "Because of copyright", "Because the files may be corrupted"], "answer": 1, "explain": "Surveillance, referral, outbreak and research collections have different sampling frames."},
+ {"q": "A variant is absent from every resistance catalogue. What does that mean?", "options": ["It confers susceptibility", "It may be genuinely rare, merely uncurated, or an artefact; the report says uncertain and a phenotypic test follows", "It confers resistance", "The catalogue is wrong"], "answer": 1, "explain": "Absence from a database is not absence from the world; it may never have been sequenced in that setting."}
+]
 ```
 
 ## Key terms

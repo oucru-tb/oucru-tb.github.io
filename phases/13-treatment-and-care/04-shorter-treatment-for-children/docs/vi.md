@@ -26,7 +26,7 @@ Thử nghiệm SHINE định nghĩa rất rõ, và định nghĩa này nay là c
 - AFB âm tính trên bệnh phẩm hô hấp;
 - không suy dinh dưỡng nặng, không viêm phổi nặng lúc nhập viện.
 
-Mọi trường hợp khác — có hang, lao kê, AFB dương tính, Lao màng não, lao xương hay lao ổ bụng — đều là thể nặng và dùng đủ sáu tháng.
+Mọi trường hợp khác — có hang, lao kê, AFB dương tính, lao màng não, lao xương hay lao ổ bụng — đều là thể nặng và dùng đủ sáu tháng.
 
 ### Thử nghiệm cho thấy gì
 
@@ -38,7 +38,7 @@ SHINE phân ngẫu nhiên 1.204 trẻ dưới 16 tuổi bị lao không nặng, 
 
 ### Vì sao điều này quan trọng hơn chuyện bốn tháng
 
-Ý sâu hơn là **thời gian điều trị nên theo tải lượng vi khuẩn, chứ không theo nhãn chẩn đoán**. Lao trẻ em là nơi đầu tiên kiểm chứng được điều này một cách sạch sẽ, vì bệnh paucibacillary ở đó vừa phổ biến vừa định nghĩa được. Logic tương tự đang được thử ở người lớn có tổn thương tối thiểu.
+Ý sâu hơn là **thời gian điều trị nên theo tải lượng vi khuẩn, chứ không theo nhãn chẩn đoán**. Lao trẻ em là nơi đầu tiên kiểm chứng được điều này một cách rõ ràng, vì bệnh paucibacillary ở đó vừa phổ biến vừa định nghĩa được. Logic tương tự đang được thử ở người lớn có tổn thương tối thiểu.
 
 ### Chẩn đoán vẫn là phần khó
 
@@ -46,7 +46,7 @@ Rút ngắn điều trị giả định rằng bạn biết mình đang điều 
 
 ### Liều và dạng bào chế
 
-Đã có viên phối hợp liều cố định phân tán, vị trái cây, dành cho trẻ em, dùng cho cả giai đoạn tấn công và duy trì, chia theo dải cân nặng. Điều này quan trọng hơn vẻ ngoài của nó: nghiền viên người lớn cho liều không ổn định và trẻ không chịu uống. Khóa học này không ghi liều; hãy dùng bảng liều quốc gia hoặc của WHO hiện hành.
+Đã có viên phối hợp liều cố định phân tán, vị trái cây, dành cho trẻ em, dùng cho cả giai đoạn tấn công và duy trì, chia theo dải cân nặng. Chi tiết này quan trọng hơn vẻ ngoài của nó: nghiền viên người lớn cho liều không ổn định và trẻ không chịu uống. Tài liệu này không ghi liều; hãy dùng bảng liều quốc gia hoặc của WHO hiện hành.
 
 ## Trong thực tế
 
@@ -55,14 +55,14 @@ Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (la
 Đây là lao trong lồng ngực không nặng. Bé đủ điều kiện điều trị bốn tháng. Bạn vẫn cần kết quả kháng sinh đồ của người bố: nếu ông kháng rifampicin thì mọi thứ thay đổi, và bé cần được đánh giá hoàn toàn khác.
 
 ```vn
-{"en": "**Viet Nam has adopted the four-month paediatric regimen, with three conditions that must all hold.** Decision 162/QĐ-BYT calls it **regimen A2a: 2HRZE/2RH**, for children from **three months to 16 years** with non-severe TB.\n\nAll three criteria must be met:\n\n1. Chest X-ray showing **limited disease**, without cavitation or miliary pattern.\n2. Bacteriology that is **Xpert negative, trace, very low or low**, or nhuộm soi AFB negative.\n3. **Mild clinical features** with no danger signs and no severe malnutrition.\n\nIf any one fails, the child takes the six-month regimen A2. The guideline's point is that these criteria are a package, not a menu: a child with mild symptoms but a cavity on the film is not eligible. In a busy district hospital that is the mistake to guard against.", "vi": "**Việt Nam đã áp dụng phác đồ 4 tháng cho trẻ em, với ba điều kiện phải đồng thời thỏa mãn.** Quyết định 162/QĐ-BYT gọi đây là **phác đồ A2a: 2HRZE/2RH**, dùng cho trẻ từ **03 tháng đến 16 tuổi** mắc lao thể không nặng.\n\nCả ba tiêu chuẩn đều phải đạt:\n\n1. Xquang ngực cho thấy **tổn thương khu trú**, không có hang, không có hình ảnh lao kê.\n2. Kết quả vi sinh **Xpert âm tính, trace, rất thấp hoặc thấp**, hoặc nhuộm soi AFB âm tính.\n3. **Triệu chứng lâm sàng nhẹ**, không có dấu hiệu nguy hiểm, không suy dinh dưỡng nặng.\n\nThiếu một tiêu chuẩn thì trẻ dùng phác đồ 6 tháng A2. Ý của hướng dẫn là ba tiêu chuẩn này đi thành bộ, không phải để chọn lựa: một trẻ triệu chứng nhẹ nhưng có hang trên phim thì không đủ điều kiện. Ở một bệnh viện tuyến huyện đông người bệnh, đó chính là sai sót cần đề phòng."}
+{"en": "**Viet Nam has adopted the four-month paediatric regimen, with three conditions that must all hold.** Decision 162/QĐ-BYT calls it **regimen A2a: 2HRZE/2RH**, for children from **three months to 16 years** with non-severe TB.\n\nAll three criteria must be met:\n\n1. Chest X-ray showing **limited disease**, without cavitation or miliary pattern.\n2. Bacteriology that is **Xpert negative, trace, very low or low**, or AFB smear negative.\n3. **Mild clinical features** with no danger signs and no severe malnutrition.\n\nIf any one fails, the child takes the six-month regimen A2. The guideline's point is that these criteria are a package, not a menu: a child with mild symptoms but a cavity on the film is not eligible. In a busy district hospital that is the mistake to guard against.", "vi": "**Việt Nam đã áp dụng phác đồ 4 tháng cho trẻ em, với ba điều kiện phải đồng thời thỏa mãn.** Quyết định 162/QĐ-BYT gọi đây là **phác đồ A2a: 2HRZE/2RH**, dùng cho trẻ từ **03 tháng đến 16 tuổi** mắc lao thể không nặng.\n\nCả ba tiêu chuẩn đều phải đạt:\n\n1. Xquang ngực cho thấy **tổn thương khu trú**, không có hang, không có hình ảnh lao kê.\n2. Kết quả vi sinh **Xpert âm tính, trace, rất thấp hoặc thấp**, hoặc nhuộm soi AFB âm tính.\n3. **Triệu chứng lâm sàng nhẹ**, không có dấu hiệu nguy hiểm, không suy dinh dưỡng nặng.\n\nThiếu một tiêu chuẩn thì trẻ dùng phác đồ 6 tháng A2. Ý của hướng dẫn là ba tiêu chuẩn này đi thành bộ, không phải để chọn lựa: một trẻ triệu chứng nhẹ nhưng có hang trên phim thì không đủ điều kiện. Ở một bệnh viện tuyến huyện đông người bệnh, đó chính là sai sót cần đề phòng."}
 ```
 
 ## Ý chính
 
 - Trẻ bị lao không nặng, nhạy thuốc có thể điều trị bốn tháng thay vì sáu (SHINE).
 - Định nghĩa "không nặng" rất cụ thể: lao hạch hoặc lao trong lồng ngực giới hạn, không hang, AFB âm tính, không suy dinh dưỡng nặng.
-- Thể nặng, Lao màng não, lao xương khớp và lao kê đều giữ phác đồ dài.
+- Thể nặng, lao màng não, lao xương khớp và lao kê đều giữ phác đồ dài.
 - Nguyên tắc phía sau là thời gian điều trị nên theo tải lượng vi khuẩn.
 - Luôn kiểm tra kháng sinh đồ của nguồn lây trước khi điều trị một trẻ như lao nhạy thuốc.
 

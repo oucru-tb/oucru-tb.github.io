@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Đau lưng là một trong những lý do đi khám phổ biến nhất, và gần như không có ca nào là lao. Thế nhưng lao cột sống lại là thể lao xương khớp làm người bệnh tàn phế, và nó làm điều đó một cách chậm rãi, qua một khoảng thời gian mà nếu điều trị thì đã ngăn được tất cả.
+Đau lưng là một trong những lý do đi khám phổ biến nhất, và gần như không có ca nào là lao. Thế nhưng lao cột sống lại là thể lao xương khớp làm người bệnh tàn phế, và nó gây tàn phế chậm, qua một khoảng thời gian mà nếu điều trị thì đã ngăn được tất cả.
 
 Vì vậy nhiệm vụ lâm sàng không phải là đi tìm lao ở mọi ca đau lưng. Nhiệm vụ là nhận ra một nhóm nhỏ các dấu hiệu tách lao cột sống khỏi đau lưng cơ học, rồi hành động không chậm trễ.
 

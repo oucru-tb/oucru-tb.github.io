@@ -61,6 +61,12 @@ Tình huống ngược lại còn nặng hơn: một chủng mang I491F thật �
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Gần như toàn bộ đột biến kháng rifampicin nằm ở đâu?", "options": ["Rải khắp gen rpoB", "Trong vùng 81 cặp base của rpoB gọi là RRDR", "Trong gen katG", "Trong vùng khởi động của rpoB"], "answer": 1, "explain": "Các codon 426 đến 452 theo cách đánh số của M. tuberculosis, trong đó S450L phổ biến nhất."},
+ {"q": "Một chủng mang đột biến rpoB I491F. Xpert MTB/RIF sẽ báo kết quả gì?", "options": ["Kháng rifampicin", "Nhạy rifampicin, vì I491F nằm ngoài vùng mà xét nghiệm khảo sát", "Kết quả không hợp lệ", "Kết quả không xác định"], "answer": 1, "explain": "Kết quả nhạy thuốc giả này đã gây ra những ổ dịch được ghi nhận ở một số vùng Nam Phi. Giải trình tự toàn bộ gen giúp tránh tình huống này."},
+ {"q": "S450L và S531L chỉ…", "options": ["Hai đột biến khác nhau", "Cùng một đột biến theo cách đánh số của M. tuberculosis và của E. coli", "Một đột biến ở rpoB và một ở katG", "Hai codon của cùng một gen"], "answer": 1, "explain": "Y văn cũ dùng cách đánh số của E. coli. Cần kiểm tra bài báo hoặc phiếu kết quả dùng hệ nào trước khi so sánh."},
+ {"q": "Vì sao kháng rifampicin được dùng làm chỉ dấu thay cho lao đa kháng (MDR-TB)?", "options": ["Đột biến rpoB cũng gây kháng isoniazid", "Kháng rifampicin gần như luôn xuất hiện khi đã có sẵn kháng isoniazid", "Rifampicin và isoniazid có chung đích tác động", "WHO không có xét nghiệm cho isoniazid"], "answer": 1, "explain": "Đây là một quan sát dịch tễ học, không phải mối liên hệ di truyền. Hai gen này không liên quan đến nhau."}
+]
 ```
 
 ## Thuật ngữ chính

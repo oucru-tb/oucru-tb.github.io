@@ -32,7 +32,7 @@ Chọn sai thì tốn kém và khó sửa, vì máy sai sẽ hỏng một cách 
 
 ### Vì sao chiều dài read quan trọng với *M. tuberculosis*
 
-Bộ gen dài 4,4 Mb và khoảng 10% là vùng lặp: họ gene PE/PPE, các bản sao IS*6110*, và nhiều đoạn nhân đôi. Một read 150 base nằm trọn trong vùng lặp thì không thể xác định được vị trí. Một read 20.000 base bắc qua vùng lặp và chạm vào trình tự duy nhất ở cả hai đầu thì xác định được.
+Bộ gen dài 4,4 Mb và khoảng 10% là vùng lặp: họ gen PE/PPE, các bản sao IS*6110*, và nhiều đoạn nhân đôi. Một read 150 base nằm trọn trong vùng lặp thì không thể xác định được vị trí. Một read 20.000 base bắc qua vùng lặp và chạm vào trình tự duy nhất ở cả hai đầu thì xác định được.
 
 Đó là lý do pipeline short read che (mask) các vùng lặp (xem bài 04-07), còn pipeline long read thì không cần.
 

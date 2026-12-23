@@ -87,6 +87,12 @@ Hãy chạy bảng kiểm. Tình huống sử dụng: đây là dự đoán khá
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Kiểu nói quá phổ biến nhất trong lĩnh vực này là gì?", "options": ["Nêu khoảng tin cậy", "Trình bày con số hiệu năng của sàng lọc phân loại như một khẳng định chẩn đoán", "Dùng đối chứng", "Đăng ký đề cương trước"], "answer": 1, "explain": "Sàng lọc phân loại cần độ nhạy 90% và độ đặc hiệu 70%; chẩn đoán không dùng đờm cần 80% và 98%."},
+ {"q": "Một bài báo báo cáo độ chính xác mà không nêu đối chứng. Điều đó cho bạn biết gì?", "options": ["Công cụ rất tốt", "Chính sự vắng mặt đó là kết quả cần ghi nhận; công cụ vượt trội so với không gì cả thì chưa chứng minh được gì", "Đối chứng đã được ngầm hiểu", "Chỉ cần độ chính xác là đủ"], "answer": 1, "explain": "Đối chứng hữu ích là xét nghiệm đang dùng: Xpert, kháng sinh đồ kiểu hình, người đọc phim, TBProfiler hay Mykrobe."},
+ {"q": "Vì sao một ước tính gộp với I² trên 90% cần được xử lý thận trọng?", "options": ["Vì cỡ mẫu quá nhỏ", "Vì các nghiên cứu không thống nhất đáng kể, nên nêu con số điểm một mình là bản tóm tắt gây hiểu sai", "Vì phân tích không hợp lệ", "Vì công cụ kém"], "answer": 1, "explain": "Khoảng tin cậy, chỉ số không đồng nhất và khoảng dự đoán đều phải nằm trong bản tóm tắt."},
+ {"q": "Câu hỏi cuối cùng trong bảng kiểm là gì?", "options": ["Giá bao nhiêu?", "Nếu khẳng định đó đúng thì quyết định nào sẽ thay đổi?", "Ai công bố?", "Cỡ mẫu bao nhiêu?"], "answer": 1, "explain": "Một công cụ chính xác hơn nhưng không làm thay đổi quyết định nào, hoặc trả kết quả sau khi đã quyết định, thì không có giá trị lâm sàng."}
+]
 ```
 
 ## Thuật ngữ chính

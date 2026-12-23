@@ -88,6 +88,12 @@ Một bài báo đề xuất một enzyme mới làm đích tác dụng vì xóa
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Ngoài tính thiết yếu, vì sao DprE1 hấp dẫn khi làm đích tác dụng?", "options": ["Vì hoàn toàn không có protein tương đồng ở người", "Vì thuốc tác động lên nó phá vỡ tính toàn vẹn vách tế bào mà không cần vào bào tương, nhờ đó né được hàng rào thấm", "Vì đây là protein có nhiều nhất", "Vì nó nằm ngoài vi khuẩn"], "answer": 1, "explain": "Lớp vỏ khó thấm là trở ngại lặp đi lặp lại trong nghiên cứu thuốc lao."},
+ {"q": "Vì sao Ser531, His526 và Asp516 là những vị trí kháng rifampicin thường gặp?", "options": ["Vì tình cờ là điểm nóng đột biến", "Vì chúng tạo thành thành túi gắn rifampicin, nên thay đổi chúng làm mất khả năng gắn thuốc trong khi enzyme vẫn hoạt động", "Vì nằm ngoài gen", "Vì ảnh hưởng đến bơm đẩy thuốc"], "answer": 1, "explain": "Một đột biến làm mất chức năng enzyme sẽ giết vi khuẩn, nên các đột biến tồn tại được là những đột biến giữ nguyên chức năng."},
+ {"q": "Bedaquiline khai thác con đường nào, và thành công của nó cho thấy điều gì?", "options": ["Tổng hợp vách tế bào; cho thấy có thể xuyên qua lớp vỏ", "Chuyển hóa năng lượng, bằng cách ức chế ATP synthase; cho thấy bước này không có dự phòng chức năng", "Sao chép acid nucleic; cho thấy gyrase là thiết yếu", "Tổng hợp protein"], "answer": 1, "explain": "Dự phòng chức năng là lý do nhiều đích bị ức chế hoàn toàn mà không có tác dụng, nên một thuốc có hiệu lực cho thấy bước đó không có đường thay thế."},
+ {"q": "Xóa gen làm chết vi khuẩn trong môi trường nuôi cấy. Điều này đã xác lập được gì?", "options": ["Rằng protein đó là đích tác dụng tốt", "Chỉ xác lập tính thiết yếu trong một điều kiện; mức dễ tổn thương, dự phòng chức năng, túi gắn và khả năng tiếp cận đều còn phải kiểm tra", "Rằng không thể phát sinh kháng thuốc", "Rằng hợp chất sẽ có hiệu lực"], "answer": 1, "explain": "Chết khi xóa gen là bộ lọc đầu tiên trong sáu bộ lọc, không phải một kết luận."}
+]
 ```
 
 ## Thuật ngữ chính

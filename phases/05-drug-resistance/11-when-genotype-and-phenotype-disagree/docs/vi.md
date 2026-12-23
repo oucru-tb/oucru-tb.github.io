@@ -68,6 +68,12 @@ L452P là đột biến còn tranh cãi, và trong loạt nghiên cứu nêu tr�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Trong loạt 265 chủng, giải trình tự cho thấy gì về các chủng bất đồng?", "options": ["Không chủng nào mang đột biến kháng thuốc", "Cả 10 chủng được giải trình tự đều mang đột biến rpoB liên quan kháng rifampicin", "Một nửa số chủng mang đột biến", "Chỉ những chủng kháng trên MGIT mới mang đột biến"], "answer": 1, "explain": "Leu452Pro ở 5 trong 10 chủng. Bất đồng kết quả đánh dấu kháng thuốc thật với MIC gần ngưỡng phân định."},
+ {"q": "Kiểu gen cho thấy đột biến kháng thuốc với tỷ lệ alen 12%; kiểu hình nhạy thuốc. Giải thích khả dĩ nhất là gì?", "options": ["Lỗi giải trình tự", "Kháng thuốc không đồng nhất: một quần thể kháng thuốc thiểu số mà xét nghiệm kiểu hình không thấy được", "Đột biến là đột biến câm", "Mẫu nuôi cấy bị tạp nhiễm"], "answer": 1, "explain": "Xét nghiệm kiểu hình phản ánh quần thể chiếm ưu thế. Chính quần thể thiểu số sẽ nhân lên dưới áp lực điều trị."},
+ {"q": "Hai phương pháp nuôi cấy bất đồng và sự khác biệt vẫn tồn tại khi xét nghiệm lại. Điều đó gợi ý gì?", "options": ["Sai số ngẫu nhiên", "Một đặc tính thật của chủng, thường là MIC nằm gần nồng độ tới hạn (critical concentration)", "Nhầm nhãn mẫu", "Tạp nhiễm"], "answer": 1, "explain": "Trong loạt nghiên cứu đó, khác biệt vẫn tồn tại ở 59% số chủng xét nghiệm lại, nên phần lớn không phải sai số ngẫu nhiên."},
+ {"q": "Với rifampicin, sai lầm nào thường nghiêm trọng hơn?", "options": ["Coi một chủng nhạy thuốc là kháng thuốc", "Coi một chủng kháng thuốc là nhạy thuốc", "Hai sai lầm tương đương nhau", "Không sai lầm nào quan trọng nếu người bệnh cải thiện"], "answer": 1, "explain": "Sai lầm này dẫn đến nguy cơ thất bại điều trị, mắc phải thêm kháng thuốc và tiếp tục lây truyền. Sai lầm ngược lại gây độc tính thuốc hàng hai không cần thiết."}
+]
 ```
 
 ## Thuật ngữ chính

@@ -88,6 +88,12 @@ The likely explanations are a failure to enter the host cell or to reach the com
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What is the principle behind scaffold hopping?", "options": ["Any change to a molecule improves it", "Structurally distinct compounds can keep activity for the same target if they preserve the key ligand-target interactions", "Larger molecules bind better", "Changing the backbone always reduces toxicity"], "answer": 1, "explain": "What matters is the pattern of contacts with the protein, not the skeleton holding them in place."},
+ {"q": "Which degree of scaffold hopping has the highest success rate, and why?", "options": ["Topology overhaul, because it changes the most", "Heterocyclic replacement, because it retains the spatial arrangement of the original", "Peptidomimetics, because peptides bind well", "All are equally successful"], "answer": 1, "explain": "The later degrees change more of the molecule and carry more risk."},
+ {"q": "How can a new scaffold circumvent resistance to the original compound?", "options": ["It binds a different target", "Resistance is a property of the specific compound-target interaction, so different contacts may be unaffected by the mutation", "It is given at a higher dose", "It is not metabolised"], "answer": 1, "explain": "The compound still binds the same pocket, but through contacts the mutation does not disrupt."},
+ {"q": "A compound works in broth but not in infected macrophages. Which explanation can chemistry not fix?", "options": ["Failure to enter the host cell", "Inactivation inside the cell", "The target is not essential under intracellular conditions", "Poor solubility"], "answer": 2, "explain": "Entry and stability are physicochemical problems; a target that is dispensable in the host is not."}
+]
 ```
 
 ## Key terms

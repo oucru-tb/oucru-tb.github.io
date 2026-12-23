@@ -85,6 +85,12 @@ Economic evidence is more encouraging than it used to be. A multi-country analys
 ## Check yourself
 
 ```quiz
+[
+ {"q": "A paper reports 280 TB genomes with no accession number. What is lost?", "options": ["Nothing, the conclusions still stand", "The conclusions cannot be checked and the data cannot be reused", "Only the ability to cite it", "The sequencing was wasted money"], "answer": 1, "explain": "Without an accession, nobody can reanalyse the data or combine it with their own. The isolates still exist, but the published genomes are effectively unavailable."},
+ {"q": "Why deposit raw reads rather than only the variant calls?", "options": ["Reads take less space", "Reads can be re-analysed when the pipeline or catalogue changes", "Journals require it", "Variant calls are harder to read"], "answer": 1, "explain": "A VCF is the output of one pipeline version against one catalogue edition. Reads can be re-run against a later edition; a VCF is frozen."},
+ {"q": "Bacterial sequence contains no human genome. Why is metadata still a privacy concern?", "options": ["It is not a concern", "A rare resistance pattern plus a precise location and date can identify one patient", "The reads can be linked to human DNA", "Archives publish patient names"], "answer": 1, "explain": "Identification comes from the combination, not from the sequence. This is why location is normally reported at province or country level."},
+ {"q": "Which accession is most useful to report for each isolate in a paper?", "options": ["The project accession (PRJEB/PRJNA)", "The run accession (ERR/SRR)", "The experiment accession", "None, a repository name is enough"], "answer": 1, "explain": "The run accession points to the actual read file and links each genome to the isolate it came from. A project accession alone leaves the reader to work out which reads belong to which isolate."}
+]
 ```
 
 ## Key terms

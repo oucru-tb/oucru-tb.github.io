@@ -86,6 +86,12 @@ Có ba câu hỏi. Thuốc đó đang ở giai đoạn nào, và giai đoạn 2 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Các đích tác dụng trong danh mục thuốc lâm sàng cho thấy điều gì về phân tích đích ở bài 08-05?", "options": ["Hoàn toàn không khớp nhau", "Khớp nhau: DprE1, MmpL3, ATP synthase và phức hợp cytochrome bc1 đều có mặt trong các hợp chất đang phát triển", "Danh mục thuốc chỉ dùng các đích cũ", "Không hợp chất nào đang phát triển có đích đã biết"], "answer": 1, "explain": "Phân tích theo con đường chuyển hóa và danh mục thuốc mô tả cùng một tập hợp đích."},
+ {"q": "Vì sao macozinone được phát triển khi đã có BTZ-043?", "options": ["Vì có đích tác dụng khác", "Vì có dược động học tốt hơn BTZ-043", "Vì rẻ hơn để sản xuất", "Vì BTZ-043 đã bị rút khỏi nghiên cứu"], "answer": 1, "explain": "Đây là quá trình tối ưu hóa từ chất có hoạt tính đến chất dẫn đường, nhìn thấy ngay trong danh mục thuốc lâm sàng."},
+ {"q": "Vì sao một thuốc tốt hơn không giải quyết được phần lớn số tử vong do lao?", "options": ["Vì thuốc luôn có hiệu lực", "Vì một phần đáng kể tử vong xảy ra trước khi bắt đầu điều trị, do chẩn đoán muộn và mất dấu trước điều trị", "Vì tử vong chỉ do kháng thuốc", "Vì mọi ca tử vong xảy ra sau khi khỏi bệnh"], "answer": 1, "explain": "Chẩn đoán và kết nối với điều trị là vấn đề riêng, tách khỏi việc phát triển thuốc."},
+ {"q": "Tình huống của SQ109 minh họa điều gì về cách đánh giá một hợp chất?", "options": ["Rằng nên đánh giá một hợp chất một cách độc lập", "Rằng giá trị của nó phụ thuộc vào thuốc phối hợp, vì việc phát triển tiếp phụ thuộc vào điều đó", "Rằng MmpL3 không phải đích hợp lệ", "Rằng giai đoạn 2 nghĩa là đã được phê duyệt"], "answer": 1, "explain": "Bệnh lao được điều trị bằng phối hợp thuốc, nên các thử nghiệm thử nghiệm phác đồ chứ không phải từng thuốc."}
+]
 ```
 
 ## Thuật ngữ chính

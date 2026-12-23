@@ -93,6 +93,12 @@ The number depends on assumptions about how many people reach testing, how trans
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why does the compartmental versus agent-based distinction matter especially for tuberculosis?", "options": ["Tuberculosis spreads randomly", "Transmission is concentrated in households, workplaces, prisons and specific neighbourhoods, so random mixing misestimates targeted interventions", "Agent-based models are always wrong", "Compartmental models cannot include treatment"], "answer": 1, "explain": "The structure of mixing is what determines the effect of a targeted intervention."},
+ {"q": "What was the most striking gap in the review of 26 agent-based models?", "options": ["None used household structure", "Only one reported validating tuned parameters against an independent dataset", "None were published", "All lacked code"], "answer": 1, "explain": "A model calibrated to data and never tested on other data has been fitted, not validated."},
+ {"q": "Why is modelling resistance as discrete compartments a simplification?", "options": ["Resistance does not exist", "Resistance exists on a spectrum of minimum inhibitory concentrations; the discrete classification comes from diagnosis and treatment, not biology", "Discrete compartments are more accurate", "Resistance is always complete"], "answer": 1, "explain": "Models inherit the binary from the critical concentration of lesson 05-02."},
+ {"q": "Under what condition do subnational models become more accurate over time?", "options": ["Automatically, as computing improves", "If their estimates are systematically compared against programmatic data", "If they are used less", "Only with national surveys"], "answer": 1, "explain": "A model used and never checked does not improve."}
+]
 ```
 
 ## Key terms

@@ -46,7 +46,7 @@ accuracy
 - Xpert MTB/RIF Ultra has high sensitivity in smear-positive TB but lower in smear-negative, paediatric and HIV-associated TB. A negative result does not rule TB out when clinical suspicion is high.
 - Low-prevalence screening (for example, community X-ray) produces many false positives, so positives are confirmed with a second, highly specific test.
 - In very low-prevalence settings, a rifampicin-resistance result has a lower PPV, so WHO suggests confirmatory testing in some situations.
-- Diagnostic accuracy studies are reported using the **STARD** checklist (Phase 13 capstone).
+- Diagnostic accuracy studies are reported using the **STARD** checklist.
 
 ## Take it away
 

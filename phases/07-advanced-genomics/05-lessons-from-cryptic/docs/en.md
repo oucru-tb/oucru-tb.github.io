@@ -74,6 +74,12 @@ That reverses what uncertain means. The variant may be absent from the catalogue
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why was reporting minimum inhibitory concentrations, rather than resistant-or-susceptible calls, so valuable?", "options": ["It is faster", "It lets a variant be associated with a small shift in concentration, not only with crossing a threshold", "It avoids the need for sequencing", "It is required by WHO"], "answer": 1, "explain": "It matters most where the critical concentration sits close to the wild-type distribution."},
+ {"q": "What was the consequence of excluding heteroresistant mutations below 75% frequency?", "options": ["Cleaner data with no loss", "Removal of variants common in mmpR5, which are exactly the ones that may explain emerging bedaquiline resistance", "Higher sensitivity", "No effect on results"], "answer": 1, "explain": "Mixed populations are routine in clinical samples, not a rare curiosity."},
+ {"q": "Current open-access prediction tools are described as clinically useful rule-out tests. What does that imply?", "options": ["Both positive and negative results can be acted on equally", "A predicted-susceptible result is trustworthy; a predicted-resistant result in a low-prevalence setting needs confirmation", "They replace phenotypic testing entirely", "They should not be used clinically"], "answer": 1, "explain": "Performance for second-line drugs remains limited by data scarcity."},
+ {"q": "Resistance to delamanid was found in 0.56% of CRyPTIC isolates. Why is that a problem for prediction?", "options": ["It means delamanid is useless", "When resistance is rare, even 15,000 isolates yield too few resistant ones to learn a reliable rule from", "It means the assay failed", "It means resistance is impossible"], "answer": 1, "explain": "This is why catalogues mark so many new-drug variants uncertain, and why a phenotypic test remains the honest answer."}
+]
 ```
 
 ## Key terms

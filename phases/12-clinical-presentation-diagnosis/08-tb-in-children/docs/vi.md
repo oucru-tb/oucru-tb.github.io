@@ -19,7 +19,7 @@ Một đứa trẻ mắc lao không phải là một người lớn mắc lao th
 
 Trước khi có thuốc điều trị, những nghiên cứu đoàn hệ tỉ mỉ đã theo dõi trẻ em từ lúc nhiễm trở đi. Những phát hiện đó đến nay vẫn chi phối thực hành:
 
-- **Tuổi lúc nhiễm quyết định nguy cơ.** Trẻ nhũ nhi và trẻ dưới hai tuổi có nguy cơ tiến triển thành bệnh cao hơn hẳn, và nguy cơ cao nhất với các thể nặng là lao kê và Lao màng não.
+- **Tuổi lúc nhiễm quyết định nguy cơ.** Trẻ nhũ nhi và trẻ dưới hai tuổi có nguy cơ tiến triển thành bệnh cao hơn hẳn, và nguy cơ cao nhất với các thể nặng là lao kê và lao màng não.
 - **Khoảng cửa sổ nguy hiểm thì ngắn.** Phần lớn bệnh xuất hiện trong vòng năm đầu sau nhiễm, nhiều ca ngay trong vài tháng đầu.
 - **Trẻ lớn hơn, khoảng năm đến mười tuổi, được bảo vệ tương đối**, và nguy cơ tăng trở lại ở tuổi vị thành niên, khi bệnh bắt đầu giống người lớn với hang lao và đờm dương tính.
 
@@ -42,7 +42,7 @@ Hệ quả: **phần lớn trẻ em không thể có chẩn đoán vi sinh**, v�
 
 - Phác đồ chuẩn, liều theo cân nặng bằng viên phối hợp liều cố định dành cho trẻ em, chữa khỏi phần lớn trẻ mắc lao.
 - **Bốn tháng nay là một lựa chọn cho thể không nặng.** Một thử nghiệm ngẫu nhiên không thua kém ở trẻ em châu Phi và Ấn Độ cho thấy bốn tháng không thua kém sáu tháng với thể không nặng, soi đờm âm tính, và hướng dẫn của WHO đã đưa điều này vào.
-- **Các thể nặng, đặc biệt là Lao màng não và lao xương khớp, được điều trị dài hơn** với phác đồ chọn theo khả năng thấm thuốc.
+- **Các thể nặng, đặc biệt là lao màng não và lao xương khớp, được điều trị dài hơn** với phác đồ chọn theo khả năng thấm thuốc.
 - **Điều trị dự phòng cho trẻ nhỏ đã phơi nhiễm** là một trong những can thiệp có giá trị cao nhất trong chăm sóc lao.
 
 Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc của WHO hiện hành theo cân nặng của trẻ.
@@ -54,7 +54,7 @@ Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc
  "s1": {"text": "Bé 18 tháng ho một tháng và sụt cân qua ba lần khám. Cha bé bắt đầu điều trị lao sáu tuần trước. Việc đầu tiên bạn làm là gì?", "choices": [
   {"label": "Coi tiền sử tiếp xúc là một phát hiện quan trọng: khám, cân, chụp X-quang ngực, và gửi những bệnh phẩm lấy được", "next": "s2"},
   {"label": "Chờ lấy hai mẫu đờm", "feedback": "Bé 18 tháng không khạc được đờm. Chờ đờm là cầm chắc sự chậm trễ ở đúng nhóm tuổi xấu đi nhanh nhất.", "correct": false},
-  {"label": "Cho kháng sinh điều trị viêm phổi và hẹn sau một tháng", "feedback": "Chờ một tháng ở trẻ dưới hai tuổi có tiếp xúc trong nhà chính là sự chậm trễ dẫn tới lao kê và Lao màng não.", "correct": false}]},
+  {"label": "Cho kháng sinh điều trị viêm phổi và hẹn sau một tháng", "feedback": "Chờ một tháng ở trẻ dưới hai tuổi có tiếp xúc trong nhà chính là sự chậm trễ dẫn tới lao kê và lao màng não.", "correct": false}]},
  "s2": {"text": "X-quang ngực: hạch rốn phổi phải to kèm hẹp đường thở. Xpert trên phân: không phát hiện MTB. Bé quấy nhưng không có dấu thần kinh. Giờ làm gì?", "choices": [
   {"label": "Bắt đầu điều trị trên cơ sở lâm sàng: tiếp xúc, triệu chứng, sụt cân và hình ảnh phù hợp", "next": "s3"},
   {"label": "Không điều trị vì Xpert âm tính", "feedback": "Phần lớn trẻ mắc lao không bao giờ được khẳng định bằng vi sinh. Hướng dẫn của WHO cho phép rõ ràng việc chẩn đoán lâm sàng trong tình huống này.", "correct": false}]},
@@ -83,7 +83,7 @@ Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc
 [
  {"q": "Vì sao Xpert trên phân âm tính không loại trừ lao ở trẻ nhỏ?", "a": "Lao trẻ em ít vi khuẩn. Mọi xét nghiệm vi sinh đều có độ nhạy hạn chế ở trẻ, nên một kết quả âm tính có rất ít giá trị trước một bệnh cảnh lâm sàng mạnh."},
  {"q": "Dấu hiệu lâm sàng hữu ích nhất ở trẻ nhỏ là gì?", "a": "Đường cân nặng được ghi chép: không lên cân hoặc sụt cân rõ theo thời gian, chứ không phải một lần đo."},
- {"q": "Vì sao điều tra tiếp xúc ở trẻ dưới năm tuổi là việc khẩn?", "a": "Vì tiến triển thành bệnh, kể cả lao kê và Lao màng não, thường xảy ra trong năm đầu sau nhiễm và nhiều khi chỉ trong vài tháng."}
+ {"q": "Vì sao điều tra tiếp xúc ở trẻ dưới năm tuổi là việc khẩn?", "a": "Vì tiến triển thành bệnh, kể cả lao kê và lao màng não, thường xảy ra trong năm đầu sau nhiễm và nhiều khi chỉ trong vài tháng."}
 ]
 ```
 

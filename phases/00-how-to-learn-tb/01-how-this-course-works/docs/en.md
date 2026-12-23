@@ -1,4 +1,4 @@
-# How this course works
+# How to use this compendium
 
 > Read, try, check: every lesson asks you to do something, not just read.
 
@@ -14,7 +14,7 @@ Bioinformaticians, microbiologists and clinicians start from very different plac
 
 ## The concept
 
-**Structure.** 16 phases, 177 lessons. Everyone takes Phases 00 to 03, then follows one track, and all tracks meet at the capstones in Phase 15. Choose your track on the [Tracks](#/tracks) page.
+**Structure.** 15 phases, 171 lessons. Everyone takes Phases 00 to 03, then follows one track. Choose your track on the [Tracks](#/tracks) page.
 
 **Lesson types.**
 
@@ -31,7 +31,7 @@ Bioinformaticians, microbiologists and clinicians start from very different plac
 
 ## See it in practice
 
-Try each interactive component below. They appear throughout the course.
+Try each interactive component below. They appear throughout the compendium.
 
 ```quiz
 [{"q": "This is a quiz question. Which language versions does every lesson have?", "options": ["English only", "English and Vietnamese", "Vietnamese only"], "answer": 1, "explain": "Switch language with the EN / VI buttons at the top right."}]
@@ -48,7 +48,7 @@ Try each interactive component below. They appear throughout the course.
 ```case
 {"title": "A tiny case", "start": "s1", "steps": {
  "s1": {"text": "In a case, you choose what to do next. A wrong choice shows feedback and lets you try again. What will you do first in this course?", "choices": [
-  {"label": "Skip straight to the capstones", "feedback": "The capstones assume the shared core. Start with Phases 00 to 03.", "correct": false},
+  {"label": "Skip straight to the clinical phases", "feedback": "The clinical phases assume the shared core. Start with Phases 00 to 03.", "correct": false},
   {"label": "Choose a track and start Phase 01", "next": "s2"}]},
  "s2": {"text": "Good. Mark each lesson complete when you finish it; your progress is saved in this browser.", "end": "Ready to start."}}}
 ```
@@ -59,11 +59,11 @@ Try each interactive component below. They appear throughout the course.
 
 ## Take it away
 
-- Shared core (00 to 03), then a track, then capstones.
+- Shared core (00 to 03), then the track for your job.
 - Four lesson types: Learn, Bench, Genome, Case.
 - Use the interactive checks; mark lessons complete to track progress.
 - Drafts are not yet reviewed: read critically and report errors.
-- This course is educational and does not replace guidelines or clinical judgement.
+- This compendium is educational and does not replace guidelines or clinical judgement.
 
 ## Check yourself
 
@@ -75,7 +75,7 @@ Try each interactive component below. They appear throughout the course.
 
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
-| Track | A separate course | A recommended order of phases for your role, on top of the shared core |
+| Track | A separate compendium | A recommended order of phases for your role, on top of the shared core |
 | Draft | Unfinished | Written lesson awaiting reviewer sign-off |
 
 ## Further reading

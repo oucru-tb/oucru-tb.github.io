@@ -1,200 +1,188 @@
 {
-  "id": "lab-scientist",
-  "icon": "microbiologist",
-  "title": {
-    "en": "TB laboratory scientist",
-    "vi": "Cán bộ xét nghiệm vi sinh lao"
-  },
-  "who": {
-    "en": "Microbiologists and laboratory technicians working in TB culture, molecular or reference laboratories.",
-    "vi": "Nhà vi sinh và kỹ thuật viên xét nghiệm làm việc tại phòng xét nghiệm nuôi cấy, sinh học phân tử hoặc phòng xét nghiệm lao tham chiếu."
-  },
-  "summary": {
-    "en": "Run and quality-assure TB tests safely, interpret phenotypic and molecular DST, and explain discordant results to clinicians.",
-    "vi": "Thực hiện xét nghiệm lao an toàn và có đảm bảo chất lượng, diễn giải drug susceptibility testing (kháng sinh đồ) kiểu hình và phân tử, và giải thích kết quả không thống nhất cho bác sĩ."
-  },
-  "outcomes": {
-    "en": [
-      "Work safely with M. tuberculosis and choose the right biosafety level",
-      "Choose and validate tests from smear to targeted NGS",
-      "Interpret phenotypic DST, MICs and critical concentrations",
-      "Explain resistance mutations using the WHO catalogue",
-      "Run quality assurance and external quality assessment"
-    ],
-    "vi": [
-      "Làm việc an toàn với vi khuẩn lao và chọn đúng cấp độ an toàn sinh học",
-      "Lựa chọn và thẩm định xét nghiệm từ sputum smear microscopy (soi đờm) đến targeted NGS",
-      "Diễn giải drug susceptibility testing kiểu hình, MIC và critical concentration (nồng độ tới hạn)",
-      "Giải thích mutation (đột biến) kháng thuốc theo danh mục của WHO",
-      "Thực hiện đảm bảo chất lượng và ngoại kiểm"
-    ]
-  },
-  "stages": [
-    {
-      "title": {
-        "en": "Shared core",
-        "vi": "Phần lõi chung"
-      },
-      "lessons": [
-        "00-01",
-        "01-01",
-        "01-02",
-        "01-03",
-        "01-04",
-        "01-05",
-        "01-06",
-        "01-07",
-        "01-08",
-        "02-01",
-        "03-01",
-        "03-04"
-      ]
-    },
-    {
-      "title": {
-        "en": "The organism in the laboratory",
-        "vi": "Vi khuẩn trong phòng xét nghiệm"
-      },
-      "lessons": [
-        "02-03",
-        "02-07",
-        "02-08",
-        "02-11",
-        "02-12"
-      ]
-    },
-    {
-      "title": {
-        "en": "From specimen to result",
-        "vi": "Từ bệnh phẩm đến kết quả"
-      },
-      "lessons": [
-        "11-01",
-        "11-02",
-        "11-03",
-        "11-04",
-        "11-05",
-        "11-06",
-        "11-07",
-        "11-08",
-        "11-09",
-        "11-10",
-        "11-11",
-        "11-12",
-        "11-13",
-        "11-14"
-      ]
-    },
-    {
-      "title": {
-        "en": "Drug resistance",
-        "vi": "Kháng thuốc"
-      },
-      "lessons": [
-        "05-01",
-        "05-02",
-        "05-03",
-        "05-04",
-        "05-05",
-        "05-06",
-        "05-07",
-        "05-08",
-        "05-09",
-        "05-10",
-        "05-11",
-        "05-12"
-      ]
-    },
-    {
-      "title": {
-        "en": "Sequencing in the laboratory",
-        "vi": "Sequencing (giải trình tự) trong phòng xét nghiệm"
-      },
-      "lessons": [
-        "04-01",
-        "04-02",
-        "04-04",
-        "04-08",
-        "04-11",
-        "07-01",
-        "07-02"
-      ]
-    },
-    {
-      "title": {
-        "en": "Capstone",
-        "vi": "Dự án tổng hợp"
-      },
-      "lessons": [
-        "15-02",
-        "15-05"
-      ]
-    }
+ "id": "lab-scientist",
+ "icon": "microbiologist",
+ "title": {
+  "en": "TB laboratory scientist",
+  "vi": "Cán bộ xét nghiệm vi sinh lao"
+ },
+ "who": {
+  "en": "Microbiologists and laboratory technicians working in TB culture, molecular or reference laboratories.",
+  "vi": "Nhà vi sinh và kỹ thuật viên xét nghiệm làm việc tại phòng xét nghiệm nuôi cấy, sinh học phân tử hoặc phòng xét nghiệm lao tham chiếu."
+ },
+ "summary": {
+  "en": "Run and quality-assure TB tests safely, interpret phenotypic and molecular DST, and explain discordant results to clinicians.",
+  "vi": "Thực hiện xét nghiệm lao an toàn và có đảm bảo chất lượng, diễn giải drug susceptibility testing (kháng sinh đồ) kiểu hình và phân tử, và giải thích kết quả không thống nhất cho bác sĩ."
+ },
+ "outcomes": {
+  "en": [
+   "Work safely with M. tuberculosis and choose the right biosafety level",
+   "Choose and validate tests from smear to targeted NGS",
+   "Interpret phenotypic DST, MICs and critical concentrations",
+   "Explain resistance mutations using the WHO catalogue",
+   "Run quality assurance and external quality assessment"
   ],
-  "order": 1,
-  "phases": [
-    "00",
-    "01",
-    "02",
-    "03",
-    "04",
-    "05",
-    "07",
-    "09",
-    "13"
-  ],
-  "lessons": [
-    "phases/00-how-to-learn-tb/01-how-this-course-works",
-    "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
-    "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
-    "phases/01-tb-in-one-week/03-the-end-tb-strategy",
-    "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
-    "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
-    "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
-    "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
-    "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
-    "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
-    "phases/03-host-transmission-immunity/01-aerosol-transmission",
-    "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
-    "phases/02-biology-of-mtb/03-the-mycobacterial-cell-envelope",
-    "phases/02-biology-of-mtb/07-slow-growth-and-metabolism",
-    "phases/02-biology-of-mtb/08-dormancy-and-persisters",
-    "phases/02-biology-of-mtb/11-how-resistance-emerges-in-a-patient",
-    "phases/02-biology-of-mtb/12-nontuberculous-mycobacteria-for-comparison",
-    "phases/11-laboratory-diagnosis/01-biosafety-and-bsl-3",
-    "phases/11-laboratory-diagnosis/02-specimen-collection-and-transport",
-    "phases/11-laboratory-diagnosis/03-smear-microscopy",
-    "phases/11-laboratory-diagnosis/04-solid-and-liquid-culture",
-    "phases/11-laboratory-diagnosis/05-identification-of-mtbc-and-ntm",
-    "phases/11-laboratory-diagnosis/06-xpert-mtb-rif-ultra",
-    "phases/11-laboratory-diagnosis/07-xpert-mtb-xdr-and-other-molecular-tests",
-    "phases/11-laboratory-diagnosis/08-line-probe-assays",
-    "phases/11-laboratory-diagnosis/09-lf-lam-in-people-with-hiv",
-    "phases/11-laboratory-diagnosis/10-phenotypic-dst",
-    "phases/11-laboratory-diagnosis/11-targeted-ngs-in-the-routine-lab",
-    "phases/11-laboratory-diagnosis/12-diagnostic-accuracy-sensitivity-specificity-predictive-value",
-    "phases/11-laboratory-diagnosis/13-quality-assurance-and-eqa",
-    "phases/11-laboratory-diagnosis/14-the-who-diagnostic-algorithms",
-    "phases/05-drug-resistance/01-how-tb-drugs-work",
-    "phases/05-drug-resistance/02-isoniazid-katg-and-inha",
-    "phases/05-drug-resistance/03-rifampicin-rpob",
-    "phases/05-drug-resistance/04-ethambutol-and-pyrazinamide",
-    "phases/05-drug-resistance/05-fluoroquinolones-gyra-and-gyrb",
-    "phases/05-drug-resistance/06-bedaquiline-and-rv0678",
-    "phases/05-drug-resistance/07-linezolid-pretomanid-and-delamanid",
-    "phases/05-drug-resistance/08-mics-and-critical-concentrations",
-    "phases/05-drug-resistance/09-the-who-mutation-catalogue",
-    "phases/05-drug-resistance/10-reading-a-tb-profiler-or-mykrobe-report",
-    "phases/05-drug-resistance/11-when-genotype-and-phenotype-disagree",
-    "phases/05-drug-resistance/12-compensatory-mutations-and-fitness",
-    "phases/04-genomics-concepts/01-sequencing-technologies-compared",
-    "phases/04-genomics-concepts/02-from-culture-or-straight-from-sputum",
-    "phases/04-genomics-concepts/04-contamination-and-ntm-in-sequencing-data",
-    "phases/04-genomics-concepts/08-heteroresistance-and-mixed-infections",
-    "phases/04-genomics-concepts/11-targeted-vs-whole-genome-sequencing",
-    "phases/07-advanced-genomics/01-targeted-ngs-assays",
-    "phases/07-advanced-genomics/02-nanopore-sequencing-for-tb",
-    "phases/13-capstones/02-genotype-vs-phenotype",
-    "phases/13-capstones/05-diagnostic-accuracy-study"
+  "vi": [
+   "Làm việc an toàn với vi khuẩn lao và chọn đúng cấp độ an toàn sinh học",
+   "Lựa chọn và thẩm định xét nghiệm từ sputum smear microscopy (soi đờm) đến targeted NGS",
+   "Diễn giải drug susceptibility testing kiểu hình, MIC và critical concentration (nồng độ tới hạn)",
+   "Giải thích mutation (đột biến) kháng thuốc theo danh mục của WHO",
+   "Thực hiện đảm bảo chất lượng và ngoại kiểm"
   ]
+ },
+ "stages": [
+  {
+   "title": {
+    "en": "Shared core",
+    "vi": "Phần lõi chung"
+   },
+   "lessons": [
+    "00-01",
+    "01-01",
+    "01-02",
+    "01-03",
+    "01-04",
+    "01-05",
+    "01-06",
+    "01-07",
+    "01-08",
+    "02-01",
+    "03-01",
+    "03-04"
+   ]
+  },
+  {
+   "title": {
+    "en": "The organism in the laboratory",
+    "vi": "Vi khuẩn trong phòng xét nghiệm"
+   },
+   "lessons": [
+    "02-03",
+    "02-07",
+    "02-08",
+    "02-11",
+    "02-12"
+   ]
+  },
+  {
+   "title": {
+    "en": "From specimen to result",
+    "vi": "Từ bệnh phẩm đến kết quả"
+   },
+   "lessons": [
+    "11-01",
+    "11-02",
+    "11-03",
+    "11-04",
+    "11-05",
+    "11-06",
+    "11-07",
+    "11-08",
+    "11-09",
+    "11-10",
+    "11-11",
+    "11-12",
+    "11-13",
+    "11-14"
+   ]
+  },
+  {
+   "title": {
+    "en": "Drug resistance",
+    "vi": "Kháng thuốc"
+   },
+   "lessons": [
+    "05-01",
+    "05-02",
+    "05-03",
+    "05-04",
+    "05-05",
+    "05-06",
+    "05-07",
+    "05-08",
+    "05-09",
+    "05-10",
+    "05-11",
+    "05-12"
+   ]
+  },
+  {
+   "title": {
+    "en": "Sequencing in the laboratory",
+    "vi": "Sequencing (giải trình tự) trong phòng xét nghiệm"
+   },
+   "lessons": [
+    "04-01",
+    "04-02",
+    "04-04",
+    "04-08",
+    "04-11",
+    "07-01",
+    "07-02"
+   ]
+  }
+ ],
+ "order": 1,
+ "phases": [
+  "00",
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "07",
+  "09",
+  "13"
+ ],
+ "lessons": [
+  "phases/00-how-to-learn-tb/01-how-this-course-works",
+  "phases/01-tb-in-one-week/01-a-short-history-from-koch-to-bpalm",
+  "phases/01-tb-in-one-week/02-the-global-burden-of-tb",
+  "phases/01-tb-in-one-week/03-the-end-tb-strategy",
+  "phases/01-tb-in-one-week/04-tb-in-viet-nam-and-the-region",
+  "phases/01-tb-in-one-week/05-natural-history-from-exposure-to-disease",
+  "phases/01-tb-in-one-week/06-the-patient-journey-through-care",
+  "phases/01-tb-in-one-week/07-drug-resistant-tb-at-a-glance",
+  "phases/01-tb-in-one-week/08-who-does-what-clinic-lab-and-programme",
+  "phases/02-biology-of-mtb/01-the-m-tuberculosis-complex",
+  "phases/03-host-transmission-immunity/01-aerosol-transmission",
+  "phases/03-host-transmission-immunity/04-the-spectrum-from-infection-to-disease",
+  "phases/02-biology-of-mtb/03-the-mycobacterial-cell-envelope",
+  "phases/02-biology-of-mtb/07-slow-growth-and-metabolism",
+  "phases/02-biology-of-mtb/08-dormancy-and-persisters",
+  "phases/02-biology-of-mtb/11-how-resistance-emerges-in-a-patient",
+  "phases/02-biology-of-mtb/12-nontuberculous-mycobacteria-for-comparison",
+  "phases/11-laboratory-diagnosis/01-biosafety-and-bsl-3",
+  "phases/11-laboratory-diagnosis/02-specimen-collection-and-transport",
+  "phases/11-laboratory-diagnosis/03-smear-microscopy",
+  "phases/11-laboratory-diagnosis/04-solid-and-liquid-culture",
+  "phases/11-laboratory-diagnosis/05-identification-of-mtbc-and-ntm",
+  "phases/11-laboratory-diagnosis/06-xpert-mtb-rif-ultra",
+  "phases/11-laboratory-diagnosis/07-xpert-mtb-xdr-and-other-molecular-tests",
+  "phases/11-laboratory-diagnosis/08-line-probe-assays",
+  "phases/11-laboratory-diagnosis/09-lf-lam-in-people-with-hiv",
+  "phases/11-laboratory-diagnosis/10-phenotypic-dst",
+  "phases/11-laboratory-diagnosis/11-targeted-ngs-in-the-routine-lab",
+  "phases/11-laboratory-diagnosis/12-diagnostic-accuracy-sensitivity-specificity-predictive-value",
+  "phases/11-laboratory-diagnosis/13-quality-assurance-and-eqa",
+  "phases/11-laboratory-diagnosis/14-the-who-diagnostic-algorithms",
+  "phases/05-drug-resistance/01-how-tb-drugs-work",
+  "phases/05-drug-resistance/02-isoniazid-katg-and-inha",
+  "phases/05-drug-resistance/03-rifampicin-rpob",
+  "phases/05-drug-resistance/04-ethambutol-and-pyrazinamide",
+  "phases/05-drug-resistance/05-fluoroquinolones-gyra-and-gyrb",
+  "phases/05-drug-resistance/06-bedaquiline-and-rv0678",
+  "phases/05-drug-resistance/07-linezolid-pretomanid-and-delamanid",
+  "phases/05-drug-resistance/08-mics-and-critical-concentrations",
+  "phases/05-drug-resistance/09-the-who-mutation-catalogue",
+  "phases/05-drug-resistance/10-reading-a-tb-profiler-or-mykrobe-report",
+  "phases/05-drug-resistance/11-when-genotype-and-phenotype-disagree",
+  "phases/05-drug-resistance/12-compensatory-mutations-and-fitness",
+  "phases/04-genomics-concepts/01-sequencing-technologies-compared",
+  "phases/04-genomics-concepts/02-from-culture-or-straight-from-sputum",
+  "phases/04-genomics-concepts/04-contamination-and-ntm-in-sequencing-data",
+  "phases/04-genomics-concepts/08-heteroresistance-and-mixed-infections",
+  "phases/04-genomics-concepts/11-targeted-vs-whole-genome-sequencing",
+  "phases/07-advanced-genomics/01-targeted-ngs-assays",
+  "phases/07-advanced-genomics/02-nanopore-sequencing-for-tb"
+ ]
 }

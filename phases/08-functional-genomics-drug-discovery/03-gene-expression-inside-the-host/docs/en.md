@@ -76,6 +76,12 @@ Redundancy is the first thing to check: does the organism have a second enzyme c
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why does extensive sigma factor use matter for adaptation?", "options": ["It speeds up replication", "A sigma factor acts on many genes, so whole programmes of expression can be switched at once", "It increases GC content", "It stabilises the ribosome"], "answer": 1, "explain": "That is what adaptation to a changing host environment requires."},
+ {"q": "Why does complete functional redundancy not survive evolution?", "options": ["It is too costly in energy", "One of two fully overlapping genes would accumulate mutations until it was lost; what persists is partial overlap", "Bacteria have small genomes", "Redundant genes are always deleted"], "answer": 1, "explain": "Partial overlap, with divergent secondary functions, is what provides phenotypic plasticity."},
+ {"q": "A compound fully inhibits its purified target but does not stop bacterial growth. What should be checked first?", "options": ["The assay was wrong", "Whether the target is redundant, with a second enzyme covering the same step", "Whether the strain is resistant", "Whether the compound degraded"], "answer": 1, "explain": "Failure to enter the cell is the other common explanation, given the impermeable envelope."},
+ {"q": "Why can a gene look dispensable in a transposon screen when its function is essential?", "options": ["The transposon avoids it", "A redundant partner covers for it, so only a double disruption reveals the essentiality", "Sequencing depth was too low", "The gene is too short"], "answer": 1, "explain": "This is the same redundancy that makes a fully inhibited target have no effect on growth."}
+]
 ```
 
 ## Key terms

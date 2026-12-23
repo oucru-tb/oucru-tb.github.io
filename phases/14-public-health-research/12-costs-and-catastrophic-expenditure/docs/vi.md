@@ -86,6 +86,12 @@ Thuốc miễn phí không chi trả tiền đi lại đến cơ sở y tế h�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Bao nhiêu phần trăm hộ gia đình có người mắc lao đa kháng thuốc (MDR-TB) phải chịu chi phí thảm họa?", "options": ["Khoảng một phần tư", "81,58% (khoảng tin cậy 95% từ 74,13 đến 89,04)", "Khoảng một nửa, như với lao nhạy cảm thuốc", "Dưới 10%"], "answer": 1, "explain": "Chi phí trực tiếp trung bình là 1.936,25 đô la Mỹ và cao hơn chi phí gián tiếp."},
+ {"q": "Vì sao chi phí là nguyên nhân của lây truyền chứ không chỉ là hậu quả của bệnh?", "options": ["Không đúng; chi phí chỉ đi sau bệnh", "Vì chi phí khiến người bệnh ngần ngại đi khám, điều này duy trì lây truyền và làm xấu kết cục", "Vì chi phí làm thuốc kém hiệu lực hơn", "Vì chi phí trực tiếp làm tăng kháng thuốc"], "answer": 1, "explain": "Một người không đến được dịch vụ chăm sóc thì vẫn còn khả năng lây."},
+ {"q": "Con số 1,3% của Philippines minh họa điều gì?", "options": ["Rằng quyền lợi đó không tồn tại", "Rằng quyền lợi đã có và các hộ đủ điều kiện, nên khoảng trống nằm ở mối liên kết giữa phòng khám và quyền lợi", "Rằng các hộ gia đình từ chối hỗ trợ", "Rằng nghèo đói là hiếm gặp"], "answer": 1, "explain": "Hơn ba phần tư số hộ được khảo sát sống dưới chuẩn nghèo."},
+ {"q": "Vì sao thuốc miễn phí và xét nghiệm miễn phí vẫn có thể để một hộ gia đình chịu chi phí thảm họa?", "options": ["Vì thuốc không thực sự miễn phí", "Vì đi lại, thu nhập bị mất và ăn uống không được chi trả, và đó mới là những khoản tạo ra con số này", "Vì chi phí thảm họa chỉ tính tiền thuốc", "Vì các hộ gia đình tự chọn chi tiêu quá mức"], "answer": 1, "explain": "Ngưỡng này tính cả chi phí trực tiếp ngoài y tế và chi phí gián tiếp, bên cạnh chi phí y tế."}
+]
 ```
 
 ## Thuật ngữ chính

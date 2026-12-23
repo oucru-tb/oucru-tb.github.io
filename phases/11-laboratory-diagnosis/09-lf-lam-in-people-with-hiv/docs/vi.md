@@ -13,7 +13,7 @@
 
 Một người đàn ông nhiễm HIV giai đoạn tiến triển nhập viện trong tình trạng khó thở, suy kiệt, CD4 là 40. Ông không khạc được đờm. X-quang ngực không đặc hiệu. Ông rất có thể tử vong trong vài ngày nếu không được điều trị lao, và cũng rất có thể tử vong nếu điều trị bị trì hoãn để chờ một mẫu bệnh phẩm mà ông không thể cho.
 
-Đây chính là tình huống lâm sàng mà LF-LAM được tạo ra để giải quyết. Nó không phải là test lao tốt hơn Xpert. Nó là test hoạt động được khi người bệnh không thể cho bạn thứ mà Xpert cần.
+Đây chính là tình huống lâm sàng mà LF-LAM được tạo ra để giải quyết. LF-LAM không phải là test lao tốt hơn Xpert. Đây là test hoạt động được khi người bệnh không thể cho bạn thứ mà Xpert cần.
 
 ## Khái niệm
 
@@ -25,7 +25,7 @@ Lipoarabinomannan là một lipoglycan của vách tế bào mycobacteria. Trong
 
 Ở người nhiễm HIV, độ nhạy gộp khoảng 40% nói chung, tăng lên khi CD4 giảm, còn độ đặc hiệu khoảng 90%. Ở người không nhiễm HIV, hiệu năng kém đến mức không được khuyến cáo.
 
-Một test có độ nhạy 40% trông có vẻ vô dụng, cho đến khi bạn hỏi nó đang cạnh tranh với cái gì. Với người bệnh không khạc được đờm, lựa chọn thay thế không phải là Xpert, mà là **không có xét nghiệm vi sinh nào cả**. LF-LAM biến một phần những người bệnh đó thành người được chẩn đoán và điều trị ngay trong ngày nhập viện.
+Một xét nghiệm có độ nhạy 40% trông có vẻ vô dụng, cho đến khi bạn hỏi nó đang cạnh tranh với cái gì. Với người bệnh không khạc được đờm, lựa chọn thay thế không phải là Xpert, mà là **không có xét nghiệm vi sinh nào cả**. LF-LAM biến một phần những người bệnh đó thành người được chẩn đoán và điều trị ngay trong ngày nhập viện.
 
 ### Bằng chứng quan trọng là về tử vong, không phải về độ chính xác
 
@@ -34,7 +34,7 @@ Hai thử nghiệm ngẫu nhiên đã đặt đúng câu hỏi cần thiết.
 - Thử nghiệm **LAM-RCT** phân ngẫu nhiên người bệnh nội trú nhiễm HIV vào nhóm có hoặc không dùng LF-LAM để định hướng điều trị, và thấy giảm tử vong ở tuần thứ 8.
 - Thử nghiệm **STAMP** phân ngẫu nhiên người bệnh nội trú nhiễm HIV vào nhóm được sàng lọc bằng nước tiểu (LF-LAM kèm Xpert nước tiểu) bổ sung cho xét nghiệm đờm, và thấy giảm tử vong, với lợi ích tập trung ở nhóm bệnh nặng, CD4 thấp hoặc thiếu máu.
 
-Điều này là bất thường trong chẩn đoán lao: phần lớn xét nghiệm được đánh giá bằng độ chính xác, còn test này giành được chỗ đứng vì làm thay đổi khả năng sống còn.
+Đó là điều bất thường trong chẩn đoán lao: phần lớn xét nghiệm được đánh giá bằng độ chính xác, còn xét nghiệm này giành được chỗ đứng vì làm thay đổi khả năng sống còn.
 
 ### Theo WHO, ai nên được làm xét nghiệm
 
@@ -87,7 +87,7 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 [
  {"q": "Vì sao một xét nghiệm có độ nhạy 40% lại được WHO khuyến cáo?", "a": "Vì ở nhóm đích của nó, thứ để so sánh thường là không có xét nghiệm vi sinh nào cả, và các thử nghiệm ngẫu nhiên cho thấy dùng nó làm giảm tử vong."},
  {"q": "Vì sao LF-LAM hoạt động tốt hơn khi CD4 giảm?", "a": "Bệnh lan tỏa nhiều hơn, lượng vi khuẩn cao hơn và tổn thương thận đều làm tăng lượng LAM thải vào nước tiểu."},
- {"q": "Một người nhiễm HIV, CD4 500, bị ho. Có nên chỉ định LF-LAM không?", "a": "Không. Hiệu năng ở người ít suy giảm miễn dịch rất kém. Hãy dùng test phân tử nhanh trên đờm."}
+ {"q": "Một người nhiễm HIV, CD4 500, bị ho. Có nên chỉ định LF-LAM không?", "a": "Không. Hiệu năng ở người ít suy giảm miễn dịch rất kém. Hãy dùng xét nghiệm phân tử nhanh trên đờm."}
 ]
 ```
 

@@ -72,6 +72,12 @@ Cần coi linezolid đã mất tác dụng; nồng độ ức chế tối thiể
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Phân tích gộp (meta-analysis) ủng hộ chiến lược liều linezolid nào?", "options": ["600 mg mỗi ngày trong 8 tuần", "600 mg mỗi ngày trong 16 tuần rồi 300 mg mỗi ngày trong 8 tuần", "600 mg mỗi ngày trong 39 tuần", "1200 mg mỗi ngày trong 25 tuần"], "answer": 1, "explain": "Tỷ lệ thành công 90,4%. Nhóm 1200 mg đạt 96,0% nhưng làm tăng hơn gấp đôi biến cố bất lợi độ 3 trở lên mà không có lợi ích có ý nghĩa về tỷ lệ thành công."},
+ {"q": "Vì sao dự đoán kháng pretomanid dựa trên trình tự lại yếu?", "options": ["Vì thuốc không có đích tác động về di truyền", "Vì kháng thuốc có thể phát sinh do mất chức năng ở bất kỳ gen nào trong nhóm gen của con đường hoạt hóa F420", "Vì gen quá ngắn", "Vì pretomanid không phải tiền thuốc"], "answer": 1, "explain": "Các gen ddn, fgd1 và fbiA đến fbiD đều có vai trò, và đột biến mất chức năng có thể nằm ở bất kỳ vị trí nào trong chúng."},
+ {"q": "Kháng linezolid ban đầu là 0,53% nhưng 33% ở nhóm thất bại điều trị. Sự tương phản này cho thấy điều gì?", "options": ["Con số ban đầu là sai", "Kháng thuốc chủ yếu mắc phải trong quá trình điều trị, nên bị phát hiện muộn", "Không nên dùng linezolid", "Hai quần thể được xét nghiệm theo cách khác nhau"], "answer": 1, "explain": "Khi chưa có xét nghiệm nhanh, kháng thuốc chỉ lộ ra lúc thất bại điều trị. Đo nồng độ ức chế tối thiểu (minimum inhibitory concentration) ở người bệnh thất bại điều trị là giải pháp thực tế."},
+ {"q": "Một người bệnh dùng BPaLM có rplC C154R ở tháng thứ tư. Cần kiểm tra thêm điều gì?", "options": ["Không cần kiểm tra thêm", "Kháng bedaquiline và pretomanid, cùng với việc linezolid có bị giảm liều hay gián đoạn hay không", "Chỉ cần kiểm tra tuân thủ điều trị", "Chỉ cần chụp X-quang ngực"], "answer": 1, "explain": "Cùng một áp lực chọn lọc đã tác động lên mọi thuốc trong phác đồ, và phơi nhiễm thuốc dưới mức là cách đột biến này được chọn lọc."}
+]
 ```
 
 ## Thuật ngữ chính

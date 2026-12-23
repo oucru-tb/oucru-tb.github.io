@@ -82,6 +82,12 @@ Sức hấp dẫn rất rõ: nhanh hơn, dùng được cho người bệnh khô
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Trong 678 dấu ấn sinh học mới trên 41 nghiên cứu thử nghiệm, bao nhiêu dấu ấn đạt chuẩn WHO về dự đoán kết cục điều trị dài hạn?", "options": ["Chín", "Không có dấu ấn nào", "Cả chín dấu ấn phân tầng ban đầu đều đạt", "Hơn năm mươi"], "answer": 1, "explain": "Chín dấu ấn đạt ngưỡng cho phân tầng ban đầu; không dấu ấn nào đo trong điều trị đạt chuẩn dự đoán kết cục."},
+ {"q": "Bài tổng quan quy thất bại của các dấu ấn đo trong điều trị cho nguyên nhân nào?", "options": ["Bản chất sinh học của đáp ứng điều trị", "Sai lệch trong chiến lược lấy mẫu", "Lỗi phòng xét nghiệm", "Thiếu kinh phí"], "answer": 1, "explain": "Mẫu chỉ lấy từ người hoàn thành điều trị hoặc vào lần khám thuận tiện thì không đủ để kết luận về kết cục dài hạn."},
+ {"q": "Trong tổng quan bao trùm, bằng chứng mạnh nhất ở đâu, theo từng tình huống sử dụng?", "options": ["Theo dõi điều trị, với mọi nhóm dấu ấn", "Phát hiện bệnh: protein vật chủ, phiên mã vật chủ và kháng nguyên tác nhân; tiến triển: phiên mã vật chủ cho nguy cơ ngắn hạn", "Tiến triển: kháng nguyên của tác nhân", "Bằng chứng mạnh như nhau ở mọi chỗ"], "answer": 1, "explain": "Với theo dõi điều trị, bằng chứng về dự đoán kết cục lâm sàng còn ít."},
+ {"q": "Vì sao cần nghiên cứu tiến cứu so sánh trực tiếp trên quần thể đại diện?", "options": ["Vì rẻ hơn", "Vì đối chiếu các con số đã công bố là so sánh quần thể không kém gì so sánh dấu ấn, và thiết kế bệnh chứng làm đẹp cho mọi dấu ấn", "Vì cơ quan quản lý yêu cầu", "Vì cho độ chính xác cao hơn"], "answer": 1, "explain": "Phần lớn nghiên cứu gốc có nguy cơ sai lệch chọn mẫu cao và các ước tính độ chính xác dao động rộng."}
+]
 ```
 
 ## Thuật ngữ chính

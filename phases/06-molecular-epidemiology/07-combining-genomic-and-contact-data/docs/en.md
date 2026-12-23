@@ -71,6 +71,12 @@ Spatial dispersal with genetic tightness points away from neighbourhood transmis
 ## Check yourself
 
 ```quiz
+[
+ {"q": "A genetic link exists but contact investigation finds no contact. What does that mean?", "options": ["The genetic result is wrong", "There is an unsampled case, an undisclosed contact, or a shared setting neither patient mentioned", "The patients are unrelated", "Transmission is proven"], "answer": 1, "explain": "The genomic result tells the field team that a connection is worth looking for."},
+ {"q": "Which combination supports a transmission claim?", "options": ["Contact known, no genetic link", "Genetic link with a known contact", "No contact, no genetic link", "Any genetic link"], "answer": 1, "explain": "Even then, direction remains open: who infected whom is not shown by either source."},
+ {"q": "A cluster is genetically tight but spans three districts with no household links. What should be looked for?", "options": ["Nothing; it is a coincidence", "A shared setting such as a workplace, clinic, transport route or institution", "Laboratory error", "More sequencing of the same isolates"], "answer": 1, "explain": "Settings of this kind never appear in a household contact list, which is why they must be asked about directly."},
+ {"q": "Why does assuming household transmission bias studies of preventive interventions?", "options": ["It inflates the effect size", "It misclassifies community-acquired cases as household transmission, biasing results toward the null", "It excludes too many participants", "It changes the sequencing result"], "answer": 1, "explain": "Real effects then look smaller than they are. In the Lima cohort about four in ten pairs were not linked."}
+]
 ```
 
 ## Key terms

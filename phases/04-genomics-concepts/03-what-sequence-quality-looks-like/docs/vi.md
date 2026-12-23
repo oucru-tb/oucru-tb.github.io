@@ -31,9 +31,9 @@ Không chỉ số nào có ngưỡng phổ quát. Mỗi phòng xét nghiệm t�
 
 ### Vì sao độ rộng quan trọng hơn độ sâu trung bình
 
-Độ sâu trung bình là một con số trung bình, mà trung bình thì che giấu lỗ hổng. Một lần chạy có thể đạt độ sâu trung bình 80 lần nhưng *pncA* chỉ được phủ 4 lần, vì một đoạn giàu GC hoặc một lỗi gióng. Pipeline khi đó sẽ gọi yếu, hoặc không gọi, đúng ở gene quyết định pyrazinamide.
+Độ sâu trung bình là một con số trung bình, mà trung bình thì che giấu lỗ hổng. Một lần chạy có thể đạt độ sâu trung bình 80 lần nhưng *pncA* chỉ được phủ 4 lần, vì một đoạn giàu GC hoặc một lỗi gióng. Pipeline khi đó sẽ gọi yếu, hoặc không gọi, đúng ở gen quyết định pyrazinamide.
 
-Câu hỏi đúng không bao giờ chỉ là "độ sâu trung bình bao nhiêu" mà là "bao nhiêu phần của các gene kháng thuốc được phủ ở độ sâu đủ". Một báo cáo tốt trả lời theo từng gene.
+Câu hỏi đúng không bao giờ chỉ là "độ sâu trung bình bao nhiêu" mà là "bao nhiêu phần của các gen kháng thuốc được phủ ở độ sâu đủ". Một báo cáo tốt trả lời theo từng gen.
 
 ### Bao phủ không đều có nguyên nhân, không chỉ có hậu quả
 
@@ -41,14 +41,14 @@ Câu hỏi đúng không bao giờ chỉ là "độ sâu trung bình bao nhiêu"
 - **Vùng lặp.** Read từ vùng lặp hoặc gióng vào khắp nơi, hoặc không gióng vào đâu cả.
 - **DNA đầu vào ít.** Càng ít phân tử gốc thì việc lấy mẫu càng không đều, và tỷ lệ trùng lặp càng cao.
 
-Marin và cộng sự, dùng 36 chủng lâm sàng được giải trình tự bằng cả Illumina và PacBio, thấy gọi biến thể từ short read đạt tối đa 89,0% độ nhạy, và cho thấy các vị trí bao phủ kém trùng khớp mạnh với vùng có tính duy nhất thấp, biến thể cấu trúc và độ phủ thấp. Cũng nghiên cứu đó thấy 68% vị trí thường bị loại khỏi phân tích thật ra lại được short read gọi chính xác, kể cả 52 trong 168 gene PE/PPE.
+Marin và cộng sự, dùng 36 chủng lâm sàng được giải trình tự bằng cả Illumina và PacBio, thấy gọi biến thể từ short read đạt tối đa 89,0% độ nhạy, và cho thấy các vị trí bao phủ kém trùng khớp mạnh với vùng có tính duy nhất thấp, biến thể cấu trúc và độ phủ thấp. Cũng nghiên cứu đó thấy 68% vị trí thường bị loại khỏi phân tích thật ra lại được short read gọi chính xác, kể cả 52 trong 168 gen PE/PPE.
 
 ### Chất lượng ở mức read: bước trước khi gióng
 
 Trước khi gióng, read thô mang theo điểm chất lượng của riêng mình, mỗi base một điểm. Việc cắt tỉa (trimming) tiêu chuẩn loại bỏ trình tự adapter và phần đuôi chất lượng thấp. Cắt tỉa quá tay cũng là một kiểu hỏng: cắt mạnh làm read ngắn lại, khiến chúng khó gióng vào một vị trí duy nhất hơn.
 
 ```order
-{"prompt": "Sắp xếp các bước kiểm soát chất lượng theo đúng thứ tự", "items": ["Kiểm tra điểm chất lượng read thô và hàm lượng adapter", "Cắt adapter và phần đuôi chất lượng kém", "Phân loại read theo phân loại học và loại bỏ read không phải MTBC", "Gióng vào bộ gen tham chiếu", "Kiểm tra độ sâu trung bình, độ rộng và độ phủ từng gene", "Gọi biến thể"]}
+{"prompt": "Sắp xếp các bước kiểm soát chất lượng theo đúng thứ tự", "items": ["Kiểm tra điểm chất lượng read thô và hàm lượng adapter", "Cắt adapter và phần đuôi chất lượng kém", "Phân loại read theo phân loại học và loại bỏ read không phải MTBC", "Gióng vào bộ gen tham chiếu", "Kiểm tra độ sâu trung bình, độ rộng và độ phủ từng gen", "Gọi biến thể"]}
 ```
 
 ### Lần chạy trông ổn mà không ổn
@@ -63,19 +63,19 @@ Có ba kiểu đáng gọi tên:
 
 - **Đưa chỉ số chất lượng vào báo cáo, không để ở phụ lục.** Bác sĩ không cần chúng, nhưng người ký duyệt báo cáo thì cần.
 - **Đặt ngưỡng thất bại và tuân thủ.** Lần chạy thất bại thì làm lại hoặc chuyển sang nuôi cấy. Lần chạy thất bại mà vẫn trả kết quả còn tệ hơn không chạy.
-- **Xem độ phủ từng gene với những gene quan trọng.** *rpoB*, *katG*, *inhA*, *pncA*, *gyrA*, *rrs*, *rv0678*. Số trung bình có thể che giấu một lỗ hổng ở bất kỳ gene nào.
+- **Xem độ phủ từng gen với những gen quan trọng.** *rpoB*, *katG*, *inhA*, *pncA*, *gyrA*, *rrs*, *rv0678*. Số trung bình có thể che giấu một lỗ hổng ở bất kỳ gen nào.
 - **Loại trùng lặp trước khi đánh giá độ sâu.** Nếu không, một thư viện khuếch đại nhiều sẽ trông rất sâu.
 - **Lưu chỉ số chất lượng cùng với dữ liệu.** Khi một kết quả bị chất vấn vài tháng sau, chỉ số là cách duy nhất để dựng lại xem nó có đáng tin không.
 
 ```reveal
-{"prompt": "Một báo cáo ghi: độ sâu trung bình 85 lần, 99,1% bộ gen ở mức ≥10 lần, 97% read là MTBC, tỷ lệ trùng lặp 6%. Độ phủ pncA không được ghi và kết quả pyrazinamide là 'không phát hiện đột biến'. Bạn làm gì?", "answer": "Hỏi độ phủ riêng của pncA trước khi chấp nhận 'không phát hiện đột biến' là 'nhạy cảm'. Các con số tổng thể đều tốt, nhưng pncA là gene nhỏ mà kháng thuốc phát sinh qua nhiều đột biến mất chức năng rải rác, nên một lỗ hổng độ phủ cục bộ sẽ cho ra đúng kết quả này. Nếu pncA được phủ tốt thì báo cáo là đáng tin."}
+{"prompt": "Một báo cáo ghi: độ sâu trung bình 85 lần, 99,1% bộ gen ở mức ≥10 lần, 97% read là MTBC, tỷ lệ trùng lặp 6%. Độ phủ pncA không được ghi và kết quả pyrazinamide là 'không phát hiện đột biến'. Bạn làm gì?", "answer": "Hỏi độ phủ riêng của pncA trước khi chấp nhận 'không phát hiện đột biến' là 'nhạy cảm'. Các con số tổng thể đều tốt, nhưng pncA là gen nhỏ mà kháng thuốc phát sinh qua nhiều đột biến mất chức năng rải rác, nên một lỗ hổng độ phủ cục bộ sẽ cho ra đúng kết quả này. Nếu pncA được phủ tốt thì báo cáo là đáng tin."}
 ```
 
 ## Ý chính
 
 - Pipeline lúc nào cũng cho ra kết quả; chỉ có kiểm soát chất lượng mới quyết định kết quả đó có nghĩa hay không.
 - Độ sâu trung bình, độ rộng bao phủ, tỷ lệ gióng, tỷ lệ đúng loài và tỷ lệ trùng lặp là năm con số cần tìm.
-- Độ rộng quan trọng hơn độ sâu trung bình, vì số trung bình che giấu lỗ hổng độ phủ đúng ở những gene quyết định điều trị.
+- Độ rộng quan trọng hơn độ sâu trung bình, vì số trung bình che giấu lỗ hổng độ phủ đúng ở những gen quyết định điều trị.
 - Gọi biến thể từ short read đạt tối đa 89,0% độ nhạy trong một so sánh cẩn thận với long read, với lỗi tập trung ở vùng có tính duy nhất thấp.
 - Hãy trả chỉ số chất lượng cùng kết quả, và định nghĩa trước thế nào là một lần chạy thất bại.
 

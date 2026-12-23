@@ -75,6 +75,12 @@ Câu trả lời trung thực là dòng vi khuẩn cho biết chủng nằm ở 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao các SNP phát sinh chủng loại là chỉ dấu đáng tin cậy của dòng vi khuẩn?", "options": ["Vì chúng xuất hiện thường xuyên", "Vì phức hợp này không tái tổ hợp, nên một thay đổi xảy ra một lần trên một nhánh sẽ chỉ nằm trong nhánh đó", "Vì chúng chịu áp lực chọn lọc của thuốc", "Vì chúng nằm ở vùng lặp"], "answer": 1, "explain": "Không có chuyển gen ngang nghĩa là chỉ dấu không di chuyển ngang, nên mã vạch ổn định."},
+ {"q": "'Beijing' có nghĩa hoàn toàn giống 'dòng 2' không?", "options": ["Có, hai tên hoàn toàn giống nhau", "Hai tên tương ứng đại thể nhưng không một đối một; một là họ spoligotype, một là dòng theo hệ gen", "Hai thuật ngữ không liên quan đến nhau", "Beijing là dòng phụ của dòng 4"], "answer": 1, "explain": "Sự chưa khớp giữa danh pháp lịch sử và danh pháp hệ gen này vẫn đang được hài hòa hóa."},
+ {"q": "Một nghiên cứu báo cáo kết cục xấu hơn với dòng 2 ở một quốc gia. Hạn chế chính là gì?", "options": ["Cỡ mẫu quá nhỏ", "Dòng vi khuẩn bị nhiễu bởi yếu tố địa lý, quần thể vật chủ và hệ thống y tế", "Không thể xác định dòng một cách chính xác", "Kết cục chưa được định nghĩa"], "answer": 1, "explain": "Các dòng không phân bố ngẫu nhiên, nên không tách được bản thân chủng khỏi mọi yếu tố khác biệt khác ở nơi nó lưu hành."},
+ {"q": "Thông tin về dòng trên phiếu kết quả có làm thay đổi xử trí người bệnh này không?", "options": ["Có, dòng 2 cần phác đồ dài hơn", "Không; kết quả kháng sinh đồ mới làm thay đổi xử trí, còn dòng vi khuẩn hữu ích cho việc so sánh và giám sát", "Có, dòng 1 cần sàng lọc lao ngoài phổi", "Chỉ ở trẻ em"], "answer": 1, "explain": "Các mối liên quan ở cấp quần thể không dự đoán được diễn tiến bệnh của một cá nhân."}
+]
 ```
 
 ## Thuật ngữ chính

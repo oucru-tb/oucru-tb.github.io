@@ -79,6 +79,12 @@ Vấn đề là phần mất dấu theo dõi, không phải biên. Trong thử n
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao việc thực hiện thử nghiệm cẩu thả lại có lợi cho nhánh mới trong thử nghiệm không thua kém?", "options": ["Không có chuyện đó; tác động giống như trong thử nghiệm chứng minh ưu thế", "Mất dấu theo dõi và phân loại sai làm mờ khác biệt giữa hai nhánh, và đó là hướng ủng hộ kết luận không thua kém", "Vì làm tăng biên", "Vì làm tăng tỷ lệ khỏi bệnh"], "answer": 1, "explain": "Trong thử nghiệm chứng minh ưu thế, cùng sự cẩu thả đó lại thận trọng; ở đây thì không."},
+ {"q": "Vì sao đưa lao không triệu chứng vào tiêu chí đánh giá chính có thể giúp ích cho thử nghiệm vắc xin?", "options": ["Vì dễ chẩn đoán hơn", "Vì có thể xảy ra thường xuyên hơn lao có triệu chứng, nên thử nghiệm có thể nhỏ hơn hoặc ngắn hơn", "Vì không cần nhánh đối chứng nữa", "Vì cơ quan quản lý đã chấp nhận"], "answer": 1, "explain": "Vẫn cần thêm nghiên cứu, và cơ quan quản lý phải đồng ý rằng phòng được dạng bệnh này là lợi ích đủ để cấp phép."},
+ {"q": "Cái giá của sàng lọc không phụ thuộc triệu chứng trong một thử nghiệm là gì?", "options": ["Lực thống kê thấp hơn", "Khối lượng công việc xác minh ca bệnh cao hơn, vì nhiều ca nghi ngờ hơn và mỗi ca đều phải được xác minh", "Mất tính mù", "Ít người tham gia hơn"], "answer": 1, "explain": "Thử nghiệm đánh đổi lực thống kê lấy khối lượng công việc xét nghiệm và lâm sàng."},
+ {"q": "Tổng quan hệ thống (systematic review) trên 678 dấu ấn sinh học kết luận gì?", "options": ["Phần lớn đã sẵn sàng để sử dụng", "9 dấu ấn đạt ngưỡng WHO cho phân tầng ban đầu, và không dấu ấn nào đạt ngưỡng dự đoán kết cục dài hạn trong quá trình điều trị", "Tất cả đều thất bại", "Chỉ có nuôi cấy là dùng được"], "answer": 1, "explain": "Thất bại của các dấu ấn trong quá trình điều trị chủ yếu được quy cho sai lệch trong cách lấy mẫu."}
+]
 ```
 
 ## Thuật ngữ chính

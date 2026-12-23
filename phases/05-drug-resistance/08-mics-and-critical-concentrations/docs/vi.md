@@ -77,6 +77,12 @@ Chủng thứ nhất vẫn có thể đáp ứng với moxifloxacin liều cao; 
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Vì sao không có giá trị MIC nào được báo cáo là 0,3 µg/mL?", "options": ["Vì phòng xét nghiệm làm tròn số", "Vì MIC được đo trên dãy pha loãng gấp đôi, nên giá trị là một trong các nồng độ đã thử", "Vì 0,3 nằm dưới ngưỡng phát hiện", "Vì chỉ dùng số nguyên"], "answer": 1, "explain": "0,125; 0,25; 0,5; 1; 2; 4 và tiếp tục như vậy. Chênh lệch một bậc giữa các lần xét nghiệm là dao động bình thường."},
+ {"q": "ECOFF cho biết điều gì?", "options": ["Điều trị có thất bại hay không", "Chủng đã thay đổi so với hoang dại hay chưa", "Liều an toàn cho người bệnh", "Nồng độ tới hạn (critical concentration) của xét nghiệm"], "answer": 1, "explain": "Ngưỡng này chỉ dựa trên phân bố MIC của chủng hoang dại. Ngưỡng phân định lâm sàng cần dữ liệu kết cục điều trị."},
+ {"q": "Phiến Sensititre MYCOTB có độ nhạy gộp 0,436 với cycloserine. Điều này dẫn đến gì trong thực hành?", "options": ["Kháng cycloserine hiếm gặp", "Kết quả nhạy cycloserine trên phiến này không loại trừ được kháng thuốc", "Hoàn toàn không nên dùng phiến này", "Luôn luôn nên dùng cycloserine"], "answer": 1, "explain": "Chưa tới một nửa số chủng thực sự kháng thuốc được phát hiện. Độ đặc hiệu rất cao, nên kết quả kháng thuốc đáng tin; kết quả nhạy thuốc thì không."},
+ {"q": "Hai chủng đều 'kháng moxifloxacin' nhưng MIC là 1 và 8 µg/mL. Vì sao khác biệt này quan trọng?", "options": ["Không quan trọng; cả hai đều kháng thuốc", "Chủng thứ nhất có thể đáp ứng với liều cao hơn, chủng thứ hai thì không", "Chủng thứ hai là lỗi xét nghiệm", "Chỉ chủng thứ nhất cần đổi phác đồ"], "answer": 1, "explain": "Đây chính là thông tin mà báo cáo theo phân loại làm mất, và là lý do cần ghi con số bên cạnh nhãn phân loại."}
+]
 ```
 
 ## Thuật ngữ chính

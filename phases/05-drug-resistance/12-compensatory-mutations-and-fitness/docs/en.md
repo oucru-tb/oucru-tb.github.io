@@ -72,6 +72,12 @@ Read it this way. The patient has primary multidrug-resistant TB: they were infe
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What does a compensatory mutation do?", "options": ["Reverses the resistance mutation", "Restores the function damaged by the resistance mutation while leaving resistance intact", "Causes resistance to a second drug", "Repairs the DNA"], "answer": 1, "explain": "For rpoB resistance these are usually in rpoC or rpoA, other subunits of the same polymerase."},
+ {"q": "Why does compensation change how drug-resistant TB spreads?", "options": ["It makes the bacteria resistant to more drugs", "It removes the fitness disadvantage, so resistant strains transmit as well as susceptible ones", "It makes the disease milder", "It shortens the incubation period"], "answer": 1, "explain": "Primary resistance then dominates: most patients are infected with a resistant strain rather than generating one."},
+ {"q": "A treatment-naive patient has rpoB S450L with rpoC G594E. What follows?", "options": ["Poor adherence caused the resistance", "This is primary resistance in a fit, transmissible strain, so contact investigation is a priority", "The result is a laboratory error", "The regimen should include rifampicin"], "answer": 1, "explain": "The patient has not been treated, so resistance cannot have been acquired during their own treatment."},
+ {"q": "Why can a mutation-by-mutation catalogue not capture compensation?", "options": ["Compensatory mutations are too rare", "The effect of the second mutation depends on the first, which is epistasis", "They occur outside coding regions", "They are not detected by sequencing"], "answer": 1, "explain": "An rpoC substitution alone means little; alongside rpoB S450L it means a fit, transmissible resistant strain."}
+]
 ```
 
 ## Key terms

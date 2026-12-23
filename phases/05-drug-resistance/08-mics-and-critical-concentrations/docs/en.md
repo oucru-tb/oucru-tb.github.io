@@ -77,6 +77,12 @@ The first may still respond to high-dose moxifloxacin; the second will not. The 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why is there no such thing as a reported MIC of 0.3 µg/mL?", "options": ["The laboratory rounds the number", "MICs are measured on a doubling dilution series, so the value is one of the tested concentrations", "0.3 is below the limit of detection", "Only whole numbers are used"], "answer": 1, "explain": "0.125, 0.25, 0.5, 1, 2, 4 and so on. One step of difference between runs is normal variation."},
+ {"q": "What does an ECOFF tell you?", "options": ["Whether treatment will fail", "Whether the strain has changed from wild type", "The safe dose for the patient", "The critical concentration of the assay"], "answer": 1, "explain": "It is based on the wild-type MIC distribution alone. A clinical breakpoint needs outcome data."},
+ {"q": "The Sensititre MYCOTB plate had pooled sensitivity of 0.436 for cycloserine. What follows for practice?", "options": ["Cycloserine resistance is rare", "A susceptible result for cycloserine on this plate does not exclude resistance", "The plate should not be used at all", "Cycloserine should always be given"], "answer": 1, "explain": "Fewer than half of truly resistant isolates are detected. Specificity was excellent, so a resistant result is believable; a susceptible one is not."},
+ {"q": "Two isolates are both 'moxifloxacin resistant' but have MICs of 1 and 8 µg/mL. Why does the difference matter?", "options": ["It does not; both are resistant", "The first may respond to a higher dose, the second will not", "The second is a laboratory error", "Only the first needs a regimen change"], "answer": 1, "explain": "This is the information a categorical report discards, and the reason for giving the number alongside the label."}
+]
 ```
 
 ## Key terms

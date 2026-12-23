@@ -63,6 +63,12 @@ Những gì có thể nói: hai chủng không phân biệt được với nhau,
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Hai chủng cách nhau 0 SNP. Có thể kết luận gì?", "options": ["Người bệnh A đã lây cho người bệnh B", "Hai chủng không phân biệt được với nhau, phù hợp với một mối liên hệ, nhưng chiều lây truyền, thời điểm và trung gian đều chưa rõ", "Hai ca nhiễm không liên quan", "Cả hai người bệnh đều tái phát"], "answer": 1, "explain": "Cũng cần kiểm tra ngày xử lý tại phòng xét nghiệm: tạp nhiễm chéo tạo ra đúng kết quả này."},
+ {"q": "Điều mạnh nhất mà giải trình tự đóng góp cho một cuộc điều tra lây truyền là gì?", "options": ["Chứng minh ai lây cho ai", "Loại trừ lây truyền giữa các chủng cách xa nhau", "Xác định thời điểm nhiễm", "Thay thế việc điều tra người tiếp xúc"], "answer": 1, "explain": "Kết luận phủ định thì đáng tin; kết luận khẳng định chỉ xếp hạng các giả thuyết chứ không giải quyết dứt điểm."},
+ {"q": "Tỷ lệ tái nhiễm gộp trong lao tái diễn là 22% khi theo dõi dưới 2 năm và 34% khi theo dõi từ 2 năm trở lên. Điều này cho thấy gì?", "options": ["Tái nhiễm hiếm gặp", "Theo dõi ngắn làm ước tính thấp tái nhiễm một cách có hệ thống", "Tái phát phổ biến hơn người ta nghĩ", "Các nghiên cứu được thực hiện kém"], "answer": 1, "explain": "Tái nhiễm tích lũy theo thời gian, nên một nghiên cứu theo dõi 1 năm ghi nhận ít biến cố hơn. Tỷ số chênh (odds ratio) hiệu chỉnh là 1,94."},
+ {"q": "Trong thuần tập Lima, 62% cặp ca chỉ điểm và người tiếp xúc trong hộ có liên hệ di truyền. Điều gì rút ra?", "options": ["Mọi người tiếp xúc trong hộ đều nhiễm tại nhà", "Khoảng bốn trong mười người nhiễm từ cộng đồng, nên giả định về hộ gia đình phân loại sai một số kết cục", "Lây truyền trong hộ gia đình không xảy ra", "Việc giải trình tự không đáng tin cậy"], "answer": 1, "explain": "Ở nơi tỷ lệ mắc từ 250 trên 100.000 trở xuống, tỷ lệ liên hệ luôn từ 61% trở lên; vùng gánh nặng cao thì dao động nhiều."}
+]
 ```
 
 ## Thuật ngữ chính

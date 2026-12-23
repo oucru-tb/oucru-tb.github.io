@@ -86,6 +86,12 @@ Three questions. Which phase is it in, and phase 2 is not approval. What has it 
 ## Check yourself
 
 ```quiz
+[
+ {"q": "What do the targets of the clinical pipeline show about the target analysis of lesson 08-05?", "options": ["They disagree completely", "They agree: DprE1, MmpL3, ATP synthase and the cytochrome bc1 complex all appear in compounds in development", "The pipeline uses only old targets", "No compound in development has a known target"], "answer": 1, "explain": "The pathway analysis and the pipeline describe the same set of targets."},
+ {"q": "Why was macozinone developed when BTZ-043 already existed?", "options": ["It has a different target", "For better pharmacokinetics than BTZ-043", "It is cheaper to make", "BTZ-043 was withdrawn"], "answer": 1, "explain": "This is hit-to-lead optimisation visible in the clinical pipeline."},
+ {"q": "Why does a better drug not address a large part of tuberculosis mortality?", "options": ["Drugs are always effective", "Substantial mortality occurs before treatment starts, from delayed diagnosis and loss to follow-up", "Mortality is caused only by resistance", "All deaths occur after cure"], "answer": 1, "explain": "Diagnosis and linkage to care are a separate problem from drug development."},
+ {"q": "What does SQ109's situation illustrate about assessing a compound?", "options": ["That a compound should be judged alone", "That its value depends on its partner drugs, since its further development depends on them", "That MmpL3 is not a valid target", "That phase 2 means approval"], "answer": 1, "explain": "Tuberculosis is treated with combinations, so trials test regimens, not drugs."}
+]
 ```
 
 ## Key terms

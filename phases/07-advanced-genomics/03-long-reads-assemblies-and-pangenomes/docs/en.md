@@ -75,6 +75,12 @@ Before treating this as a scientific controversy, look at the methods: which pip
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why do long reads matter for PE/PPE genes and insertion sequences?", "options": ["They are more accurate per base", "They span repeats that short reads cannot, allowing de novo assembly and direct structural variant calling", "They are cheaper", "They avoid the need for a catalogue"], "answer": 1, "explain": "Short-read pipelines mask these regions, which is why they are invisible in a standard analysis."},
+ {"q": "Core genome estimates range from 1,166 to 3,767 genes. What explains the range?", "options": ["Real biological differences between collections", "Differences in pipeline, core inclusion threshold and dataset composition", "Sequencing errors", "Different species being included"], "answer": 1, "explain": "The review attributes the open-or-closed controversy primarily to methodology rather than biology."},
+ {"q": "Which pipeline bias is most serious for a clonal organism like M. tuberculosis?", "options": ["Roary fragmenting repetitive families", "Panaroo's stringent error correction excluding genuine rare variants", "BPGA merging PE/PPE members", "All are equally harmless"], "answer": 1, "explain": "The correction designed to clean noisy pangenomes can delete the real rare variation a clonal species carries."},
+ {"q": "Two papers report different core genome sizes. What is the first thing to check?", "options": ["Which journal is more reputable", "The pipeline, presence threshold, strain number and lineages used", "Which was published more recently", "Whether the authors disagree in the discussion"], "answer": 1, "explain": "Until protocols are standardised, pangenome sizes from different studies are not comparable, and neither number need be wrong."}
+]
 ```
 
 ## Key terms

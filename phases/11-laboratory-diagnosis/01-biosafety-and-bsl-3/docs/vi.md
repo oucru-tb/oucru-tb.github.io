@@ -22,7 +22,7 @@ Sổ tay an toàn sinh học phòng xét nghiệm lao của WHO đã thay hệ t
 
 | Mức | Công việc điển hình | Biện pháp kiểm soát chính |
 | --- | --- | --- |
-| Nguy cơ thấp | Nhuộm soi trực tiếp, Xpert và các test hộp tương tự trên đờm chưa xử lý | Luồng khí có hướng, thông khí tốt, không có bước sinh aerosol trên bàn hở |
+| Nguy cơ thấp | Nhuộm soi trực tiếp, Xpert và các xét nghiệm hộp tương tự trên đờm chưa xử lý | Luồng khí có hướng, thông khí tốt, không có bước sinh aerosol trên bàn hở |
 | Nguy cơ trung bình | Xử lý và cô đặc bệnh phẩm, làm kháng sinh đồ trực tiếp trên bệnh phẩm đã xử lý | Tủ an toàn sinh học (biological safety cabinet, BSC), cốc ly tâm kín, nhân viên được đào tạo |
 | Nguy cơ phòng lưu giữ lao (cao) | Thao tác trên nuôi cấy, định danh, kháng sinh đồ kiểu hình trên nuôi cấy | Phòng áp suất âm, ≥6 đến 12 lần thay khí mỗi giờ, BSC, kiểm soát ra vào, khẩu trang chuyên dụng |
 
@@ -32,10 +32,10 @@ Logic của cách xếp hạng này là **lượng vi khuẩn và khả năng si
 
 Thứ tự rất quan trọng. Khẩu trang là tuyến cuối, không phải tuyến đầu.
 
-1. **Loại bỏ hoặc thay thế.** Có thể làm xét nghiệm mà không cần nuôi cấy không? Một test phân tử trên đờm thô loại bỏ hoàn toàn bước nguy cơ cao nhất. Đây là lợi ích an toàn lớn nhất của thời kỳ Xpert.
+1. **Loại bỏ hoặc thay thế.** Có thể làm xét nghiệm mà không cần nuôi cấy không? Một xét nghiệm phân tử trên đờm thô loại bỏ hoàn toàn bước nguy cơ cao nhất. Đây là lợi ích an toàn lớn nhất của thời kỳ Xpert.
 2. **Kiểm soát kỹ thuật.** Luồng khí có hướng (khí đi từ khu sạch sang khu bẩn rồi ra ngoài), BSC được kiểm định, máy ly tâm có cốc an toàn kín, nồi hấp.
 3. **Kiểm soát hành chính.** Quy trình thao tác chuẩn, dòng bệnh phẩm đi một chiều, giới hạn người ra vào, lịch làm việc cho phép aerosol lắng xuống, khám sức khỏe nhân viên hằng năm.
-4. **Phương tiện bảo hộ cá nhân.** Khẩu trang đã kiểm tra độ khít (N95 hoặc FFP2), áo choàng, găng tay. Nó chỉ bảo vệ một người, và chỉ khi được đeo đúng cách.
+4. **Phương tiện bảo hộ cá nhân.** Khẩu trang đã kiểm tra độ khít (N95 hoặc FFP2), áo choàng, găng tay. Khẩu trang chỉ bảo vệ một người, và chỉ khi đeo đúng cách.
 
 ### Aerosol thực sự sinh ra từ đâu
 

@@ -72,6 +72,12 @@ Câu trả lời trung thực: kết quả phù hợp với một ổ dịch nh�
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Spoligotyping đo điều gì?", "options": ["Số bản sao của IS6110", "Sự có mặt hay vắng mặt của 43 đoạn đệm trong vùng lặp trực tiếp", "Số đoạn lặp tại 24 locus", "SNP trên toàn bộ hệ gen"], "answer": 1, "explain": "Kết quả là một chuỗi 43 bit, dễ chia sẻ nhưng độ phân giải thấp: chỉ xác định các họ chủng như Beijing."},
+ {"q": "Mười bốn người bệnh có cùng kiểu MIRU-VNTR ở 24 locus. Có thể kết luận gì?", "options": ["Điều này chứng minh có một ổ dịch", "Kết quả phù hợp với một ổ dịch nhưng hiện tượng hội tụ khiến nó không phải bằng chứng", "Các chủng chắc chắn không liên quan", "Việc định type đã thất bại"], "answer": 1, "explain": "Giải trình tự các chủng đã lưu sẽ giải quyết được. Nếu không, phát hiện này chỉ là một giả thuyết."},
+ {"q": "Vì sao IS6110 RFLP hiện ít được dùng?", "options": ["Vì quá nhạy", "Vì cần nhiều ADN từ mẫu nuôi cấy thuần, mất nhiều tuần, và kiểu vạch khó so sánh giữa các phòng xét nghiệm", "Vì không phân biệt được các dòng", "Vì đòi hỏi phải giải trình tự"], "answer": 1, "explain": "Phương pháp này cũng phân biệt kém giữa các chủng có ít bản sao IS6110."},
+ {"q": "Vì sao những tên như Beijing và Haarlem vẫn tồn tại?", "options": ["Vì đó là tên các dòng theo hệ gen", "Vì chúng đến từ cơ sở dữ liệu spoligotype và vẫn được dùng kể cả khi cách phân loại theo hệ gen khác đi", "Vì chúng mô tả kiểu kháng thuốc", "Vì đó là tên gọi do WHO quy định"], "answer": 1, "explain": "Beijing trước hết là tên một họ spoligotype. Việc đối chiếu nó với dòng 2 là một bước riêng, xuất hiện sau."}
+]
 ```
 
 ## Thuật ngữ chính

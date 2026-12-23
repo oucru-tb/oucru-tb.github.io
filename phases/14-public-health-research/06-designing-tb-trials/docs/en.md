@@ -86,6 +86,12 @@ The usual explanation is not that the trial was wrong. The trial recruited peopl
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why have conditional WHO recommendations slowed uptake of new regimens?", "options": ["The regimens do not work", "Recent phase 3 trials were more explanatory, making results hard to interpret for a real-world context", "WHO does not review new drugs", "The drugs are unavailable"], "answer": 1, "explain": "This produced a disconnect between trial results and programme implementation."},
+ {"q": "What constraint applies to pragmatic trial design?", "options": ["None; pragmatism removes requirements", "Appropriate standards for participant safety, laboratory quality and data reliability must be kept", "It must use narrow eligibility", "It must avoid cluster randomisation"], "answer": 1, "explain": "A trial with unreliable laboratory results answers neither question."},
+ {"q": "When is cluster randomisation the right choice?", "options": ["Always, as it is simpler", "When the intervention changes how a facility or community works and contamination between arms would otherwise be unavoidable", "Only for drug regimens", "When the sample is small"], "answer": 1, "explain": "The community-wide active case finding trial of lesson 14-04 is a cluster design for this reason."},
+ {"q": "Why does current treatment overtreat most patients?", "options": ["Doctors prefer long regimens", "There is no effective way to stratify patients, so everyone receives a duration set for the hardest to treat", "Drugs are cheap", "Guidelines require it for safety"], "answer": 1, "explain": "Stratification by host and pathogen factors is how the field expects to shorten treatment."}
+]
 ```
 
 ## Key terms

@@ -39,7 +39,7 @@ Good hand-offs share three habits:
 
 - Each role sees a part of the patient journey; outcomes depend on the hand-offs.
 - Reports should say what to do and how sure we are.
-- This course gives each group enough of the others' language to work together.
+- This compendium gives each group enough of the others' language to work together.
 
 ## Check yourself
 

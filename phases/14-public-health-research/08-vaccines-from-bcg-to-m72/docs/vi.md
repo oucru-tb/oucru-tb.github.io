@@ -86,6 +86,12 @@ Hiệu lực không có nghĩa như vậy. Hiệu lực 50% nghĩa là tỷ lệ
 ## Tự kiểm tra
 
 ```quiz
+[
+ {"q": "Con số \"hiệu lực 54,0% (2,9 đến 78,2)\" cho biết điều gì?", "options": ["Một nửa số người được tiêm là đã được bảo vệ", "Tỷ lệ mắc bệnh bằng khoảng một nửa nhóm chứng, và khoảng rộng nghĩa là giá trị thật chưa được xác định chặt", "Vắc xin thất bại", "54% người tham gia chuyển đổi huyết thanh"], "answer": 1, "explain": "Giới hạn dưới 2,9% xác lập rằng vắc xin có tác dụng, chứ không phải tác dụng bao nhiêu."},
+ {"q": "Vì sao hiệu lực vắc xin phòng lao phải được chứng minh bằng cách đếm số ca bệnh qua nhiều năm?", "options": ["Vì cơ quan quản lý yêu cầu như vậy với mọi vắc xin", "Vì không có chỉ dấu bảo vệ (correlate of protection): không phép đo nào cho thấy một người đã tiêm là đã được bảo vệ", "Vì xét nghiệm kháng thể quá đắt", "Vì bệnh xuất hiện trong vài tuần"], "answer": 1, "explain": "Đây cũng chính là khoảng trống của vấn đề dấu ấn sinh học ở bài 07-08."},
+ {"q": "Về mặt khái niệm, M72/AS01E xác lập được điều gì?", "options": ["Rằng nên ngừng dùng BCG", "Rằng tiêm vắc xin cho người lớn có bằng chứng miễn dịch của nhiễm lao trước đó có thể giảm tiến triển thành bệnh", "Rằng không thể phòng được nhiễm lao", "Rằng nền tảng mRNA là tốt nhất"], "answer": 1, "explain": "Trước kết quả này, đó mới chỉ là một giả định chứ chưa phải sự thật đã được chứng minh."},
+ {"q": "Vì sao các phác đồ điều trị dự phòng ngắn hơn có tác động chương trình lớn hơn?", "options": ["Vì hiệu lực trên mỗi liều cao hơn", "Vì tỷ lệ hoàn thành và độc tính trên gan hạn chế các phác đồ isoniazid dài hơn, còn 3HP có hiệu lực tương tự với tỷ lệ hoàn thành tốt hơn", "Vì chi phí cao hơn", "Vì không cần theo dõi"], "answer": 1, "explain": "Tỷ lệ hoàn thành quan trọng hơn hiệu lực trên mỗi liều khi vấn đề là người bệnh bỏ dở."}
+]
 ```
 
 ## Thuật ngữ chính

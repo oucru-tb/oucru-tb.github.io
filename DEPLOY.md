@@ -1,4 +1,4 @@
-# Hosting the course on GitHub Pages
+# Hosting the compendium on GitHub Pages
 
 [Tiếng Việt](DEPLOY.vi.md)
 

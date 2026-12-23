@@ -54,7 +54,7 @@ Nếu không tăng được lượng DNA *M. tuberculosis*, bạn có thể bỏ
 
 - **Ly giải chọn lọc (Differential lysis)** phá tế bào người và rửa trôi DNA của chúng trước khi phá vỡ vi khuẩn lao.
 - **Bắt đích (Target capture)** dùng đầu dò gắn biotin bổ sung với bộ gen *M. tuberculosis* để câu DNA của nó ra.
-- **Khuếch đại đích** (bài 04-11) từ bỏ cả bộ gen và chỉ khuếch đại những gene quan trọng, nên chạy được ở tải lượng mà giải trình tự toàn bộ gen không chạy nổi. Jouet và cộng sự dự đoán được kiểu hình kháng thuốc không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên 1.494 mẫu đờm khó ở Cộng hòa Dân chủ Congo.
+- **Khuếch đại đích** (bài 04-11) từ bỏ cả bộ gen và chỉ khuếch đại những gen quan trọng, nên chạy được ở tải lượng mà giải trình tự toàn bộ gen không chạy nổi. Jouet và cộng sự dự đoán được kiểu hình kháng thuốc không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên 1.494 mẫu đờm khó ở Cộng hòa Dân chủ Congo.
 
 ```match
 {"prompt": "Ghép bệnh phẩm với hướng xử lý hợp lý", "pairs": [["Đờm soi 3+, nghi lao đa kháng (MDR-TB), cần kết quả trong tuần này", "Giải trình tự đích trực tiếp"], ["Đờm soi âm tính, giám sát thường quy", "Nuôi cấy, rồi giải trình tự toàn bộ gen"], ["Chai nuôi cấy dương tính ở phòng xét nghiệm tham chiếu", "Giải trình tự toàn bộ gen từ nuôi cấy"], ["Dịch não tủy tải lượng rất thấp", "Không dùng cả hai; dùng Xpert Ultra và điều trị"]]}

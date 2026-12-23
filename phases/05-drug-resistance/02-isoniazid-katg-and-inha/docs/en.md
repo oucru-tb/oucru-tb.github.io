@@ -67,6 +67,12 @@ Read it this way: isoniazid resistance is likely to be low level, so the isolate
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Why is isoniazid called a prodrug?", "options": ["It is given before other drugs", "It is inactive until KatG activates it inside the bacterium", "It is a precursor of rifampicin", "It only works in children"], "answer": 1, "explain": "The activated drug forms an adduct with NAD that inhibits InhA and blocks mycolic acid synthesis."},
+ {"q": "An isolate carries inhA C-15T only. Which drug should also be assumed compromised?", "options": ["Rifampicin", "Ethionamide", "Bedaquiline", "Amikacin"], "answer": 1, "explain": "Ethionamide and prothionamide act on InhA, the same target, so raising InhA production compromises them too."},
+ {"q": "Why does katG S315T spread so successfully?", "options": ["It makes the bacterium grow faster", "It blocks drug activation while preserving catalase activity, so the fitness cost is small", "It is transmitted on a plasmid", "It only occurs in lineage 2"], "answer": 1, "explain": "Losing KatG entirely would leave the bacterium defenceless against the oxidative burst; S315T avoids that trade-off."},
+ {"q": "A genotypic report finds no isoniazid resistance mutation. How should this be read?", "options": ["Isoniazid susceptibility is certain", "Reassuring but weaker than the same result for rifampicin, since 10 to 15% of resistance is unexplained by katG and inhA", "The test failed", "The isolate must be retested by sequencing"], "answer": 1, "explain": "Efflux and uncharacterised mechanisms account for part of the gap, so a negative isoniazid genotype carries less weight."}
+]
 ```
 
 ## Key terms

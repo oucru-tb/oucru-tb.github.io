@@ -1,4 +1,4 @@
-# Tiến hóa không có chuyển gene ngang
+# Tiến hóa không có chuyển gen ngang
 
 > Nó không vay được kháng thuốc, nên phải tự phát minh, ở mọi người bệnh, mọi lần.
 
@@ -11,17 +11,17 @@
 
 ## Đặt vấn đề
 
-*Staphylococcus aureus* nhận một gene kháng thuốc từ loài khác và trở thành MRSA. *Klebsiella* trao đổi gene carbapenemase qua plasmid. *M. tuberculosis* không có các cơ chế này, nhưng lao siêu kháng thuốc (XDR-TB) vẫn tồn tại. Bài học này giải thích vì sao một vi khuẩn không nhận gene từ bên ngoài vẫn có thể kháng gần như mọi thuốc.
+*Staphylococcus aureus* nhận một gen kháng thuốc từ loài khác và trở thành MRSA. *Klebsiella* trao đổi gen carbapenemase qua plasmid. *M. tuberculosis* không có các cơ chế này, nhưng lao siêu kháng thuốc (XDR-TB) vẫn tồn tại. Bài học này giải thích vì sao một vi khuẩn không nhận gen từ bên ngoài vẫn có thể kháng gần như mọi thuốc.
 
 ## Khái niệm
 
-MTBC là **dòng vô tính (clonal)**. Không có chuyển gene ngang đáng kể giữa các chủng: không plasmid tiếp hợp mang gene kháng thuốc, không biến nạp, không tải nạp nào có ý nghĩa thực tế. Bộ gen của mỗi chủng là bản sao trực tiếp của chủng mẹ, cộng thêm các đột biến phát sinh trong quá trình nhân lên.
+MTBC là **dòng vô tính (clonal)**. Không có chuyển gen ngang đáng kể giữa các chủng: không plasmid tiếp hợp mang gen kháng thuốc, không biến nạp, không tải nạp nào có ý nghĩa thực tế. Bộ gen của mỗi chủng là bản sao trực tiếp của chủng mẹ, cộng thêm các đột biến phát sinh trong quá trình nhân lên.
 
 Từ đặc điểm này có ba hệ quả, và cả ba chi phối toàn bộ lĩnh vực hệ gen học bệnh lao.
 
 **1. Cây phả hệ phản ánh quan hệ có thật.** Vì các nhánh không bao giờ nhập lại, cây phát sinh loài của MTBC là một gia phả thật sự, không phải một mạng lưới. Vì vậy việc gán dòng (lineage) cho kết quả ổn định và khoảng cách SNP (SNP distance) có ý nghĩa sinh học: hai chủng cách nhau bốn khác biệt thực sự có chung một tổ tiên gần.
 
-**2. Kháng thuốc phát sinh lại từ đầu ở từng người bệnh.** Không có nguồn gene kháng thuốc nào từ bên ngoài. Mọi đột biến kháng thuốc đều xuất hiện ngẫu nhiên trong quần thể vi khuẩn bên trong một người, rồi được thuốc chọn lọc. Đó là lý do kháng thuốc gắn chặt với tiền sử điều trị, mức phơi nhiễm thuốc và tải lượng vi khuẩn, và vì sao kháng thuốc "nguyên phát" có nghĩa là người bệnh nhiễm một chủng đã kháng thuốc sẵn từ người khác.
+**2. Kháng thuốc phát sinh lại từ đầu ở từng người bệnh.** Không có nguồn gen kháng thuốc nào từ bên ngoài. Mọi đột biến kháng thuốc đều xuất hiện ngẫu nhiên trong quần thể vi khuẩn bên trong một người, rồi được thuốc chọn lọc. Đó là lý do kháng thuốc gắn chặt với tiền sử điều trị, mức phơi nhiễm thuốc và tải lượng vi khuẩn, và vì sao kháng thuốc "nguyên phát" có nghĩa là người bệnh nhiễm một chủng đã kháng thuốc sẵn từ người khác.
 
 **3. Mất đoạn là dấu ấn vĩnh viễn.** Một vùng gen đã mất không thể được phục hồi từ chủng khác. Vì vậy các vùng khác biệt (region of difference) đánh dấu được quan hệ phả hệ, và kỹ thuật spoligotyping hoạt động được.
 
@@ -40,17 +40,17 @@ Tính clonal không có nghĩa là đứng yên. Có ba lực tác động:
 - **Tiến hóa bù trừ.** Một đột biến kháng thuốc thường phải trả giá bằng độ khỏe. Các đột biến thứ hai ở nơi khác, ví dụ ở *rpoA* hay *rpoC* sau khi có *rpoB*, khôi phục lại độ khỏe đó. Chúng không phải đột biến kháng thuốc nhưng quyết định chủng kháng thuốc có lan được hay không.
 
 ```match
-{"prompt": "Ghép mỗi quan sát với cơ chế giải thích nó.", "pairs": [["Việc gán dòng ổn định và không mơ hồ", "Không tái tổ hợp, nên các nhánh không bao giờ nhập lại"], ["Lao siêu kháng thuốc hình thành ở một người bệnh trong vài tháng", "Đột biến từng bước dưới áp lực chọn lọc của thuốc"], ["Nhiều khác biệt giữa các chủng có ảnh hưởng chức năng", "Chọn lọc thanh lọc yếu cộng với trôi dạt di truyền"], ["Một chủng kháng thuốc bắt đầu lây lan tốt", "Đột biến bù trừ khôi phục độ khỏe"], ["Một vùng khác biệt đã mất không bao giờ quay lại", "Không có chuyển gene ngang để khôi phục nó"]]}
+{"prompt": "Ghép mỗi quan sát với cơ chế giải thích nó.", "pairs": [["Việc gán dòng ổn định và không mơ hồ", "Không tái tổ hợp, nên các nhánh không bao giờ nhập lại"], ["Lao siêu kháng thuốc hình thành ở một người bệnh trong vài tháng", "Đột biến từng bước dưới áp lực chọn lọc của thuốc"], ["Nhiều khác biệt giữa các chủng có ảnh hưởng chức năng", "Chọn lọc thanh lọc yếu cộng với trôi dạt di truyền"], ["Một chủng kháng thuốc bắt đầu lây lan tốt", "Đột biến bù trừ khôi phục độ khỏe"], ["Một vùng khác biệt đã mất không bao giờ quay lại", "Không có chuyển gen ngang để khôi phục nó"]]}
 ```
 
 ### Vi khuẩn thật sự thay đổi những gì trên một người bệnh
 
-Một phân tích gộp (meta-analysis) năm 2026 cho đến nay là bức tranh rõ nhất về tiến hóa trong vật chủ. Nhóm tác giả tập hợp **5.882 bộ gen chất lượng cao từ 1.044 người bệnh**, mỗi người có nhiều hơn một chủng phân lập được giải trình tự, rồi tìm các gene bị đột biến với tần suất cao hơn nhiều so với mức ngẫu nhiên, lặp lại ở những người bệnh không liên quan với nhau. Kiểu tiến hóa hội tụ như vậy là bằng chứng mạnh của chọn lọc, không phải của trôi dạt di truyền.
+Một phân tích gộp (meta-analysis) năm 2026 cho đến nay là bức tranh rõ nhất về tiến hóa trong vật chủ. Nhóm tác giả tập hợp **5.882 bộ gen chất lượng cao từ 1.044 người bệnh**, mỗi người có nhiều hơn một chủng phân lập được giải trình tự, rồi tìm các gen bị đột biến với tần suất cao hơn nhiều so với mức ngẫu nhiên, lặp lại ở những người bệnh không liên quan với nhau. Kiểu tiến hóa hội tụ như vậy là bằng chứng mạnh của chọn lọc, không phải của trôi dạt di truyền.
 
-Nhóm nghiên cứu xác định được **21 gene, 25 operon và 27 vùng khởi động** có mật độ đột biến cao bất thường. Danh sách này chia thành hai nhóm:
+Nhóm nghiên cứu xác định được **21 gen, 25 operon và 27 vùng khởi động** có mật độ đột biến cao bất thường. Danh sách này chia thành hai nhóm:
 
-- **Kháng thuốc**, gồm các locus liên quan đến thuốc hàng một, hàng hai và các thuốc cuối cùng còn lại, cùng những gene nghi ngờ liên quan đến dung nạp thuốc như *prpR*, *fadD11*, *ndhA*, *fadE5* và operon *mce1*.
-- **Độc lực**, cụ thể là các gene điều hòa (*phoR*, *whiB6*, *mycP1*) và các gene hiệu ứng (*espK*, *eccE1*) của locus ESX-1. Như vậy, vi khuẩn không chỉ né tránh thuốc mà còn điều chỉnh cách tương tác với hệ miễn dịch ngay trong một lần nhiễm.
+- **Kháng thuốc**, gồm các locus liên quan đến thuốc hàng một, hàng hai và các thuốc cuối cùng còn lại, cùng những gen nghi ngờ liên quan đến dung nạp thuốc như *prpR*, *fadD11*, *ndhA*, *fadE5* và operon *mce1*.
+- **Độc lực**, cụ thể là các gen điều hòa (*phoR*, *whiB6*, *mycP1*) và các gen hiệu ứng (*espK*, *eccE1*) của locus ESX-1. Như vậy, vi khuẩn không chỉ né tránh thuốc mà còn điều chỉnh cách tương tác với hệ miễn dịch ngay trong một lần nhiễm.
 
 Một kết quả có ý nghĩa lâm sàng trực tiếp: **kháng fluoroquinolone được thu nhận trong quá trình điều trị thường xuyên hơn kháng các thuốc khác**. Nhóm tác giả nêu hai cách giải thích, cả hai đều phù hợp với bối cảnh Việt Nam. Thứ nhất, fluoroquinolone được dùng theo kinh nghiệm cho nhiễm khuẩn cộng đồng, nên vi khuẩn thường tiếp xúc với thuốc trước khi có ai nghĩ đến bệnh lao. Thứ hai, tình trạng kháng thuốc dị thể với fluoroquinolone phổ biến hơn, tạo sẵn một quần thể nhỏ mang đột biến kháng để chọn lọc tác động lên.
 
@@ -77,7 +77,7 @@ Tính dòng vô tính giải thích cơ chế phát sinh kháng thuốc, nhưng 
 
 ## Ý chính
 
-- MTBC không có chuyển gene ngang đáng kể, nên hoàn toàn là dòng vô tính.
+- MTBC không có chuyển gen ngang đáng kể, nên hoàn toàn là dòng vô tính.
 - Cây phát sinh loài là gia phả thật, nhờ đó khoảng cách SNP và việc gán dòng mới diễn giải được.
 - Kháng thuốc phải xuất hiện mới ở từng người bệnh bằng đột biến, rồi được thuốc chọn lọc.
 - Trôi dạt và chọn lọc thanh lọc yếu, chứ không chỉ thích nghi, định hình phần lớn sự đa dạng giữa các chủng.

@@ -71,6 +71,12 @@ The width of that interval is the honest part of the answer. Reported as "this c
 ## Check yourself
 
 ```quiz
+[
+ {"q": "Which mutation rate should be used when dating a cluster of clinical isolates?", "options": ["The pooled rate of 0.63 SNPs per year", "The clinical-strain rate of 0.55 SNPs per year", "The model-strain rate of 1.14 SNPs per year", "Any of them; they do not differ"], "answer": 1, "explain": "Clinical and model strains differed significantly on meta-regression (p = 0.006). Use the figure that matches the material."},
+ {"q": "Heterogeneity was I² = 92.7% and the prediction interval ran from 0.04 to 1.22. What follows for a new outbreak?", "options": ["The pooled rate applies exactly", "A single cluster may be evolving several times faster or slower, so clock-based dates carry wide uncertainty", "The clock cannot be used at all", "The studies were poorly done"], "answer": 1, "explain": "The interval must be reported with the date; a bare year implies a precision the data do not support."},
+ {"q": "Why does long latency make a genuine transmission link fall outside a 5-SNP cluster definition?", "options": ["Latency stops mutation", "Mutations keep accumulating during latency without any transmission, so a case reactivating after fifteen years differs by about 8 SNPs", "The laboratory makes errors on old strains", "Latent strains are a different lineage"], "answer": 1, "explain": "The review found no significant difference in rate between transmission and reactivation (p = 0.497)."},
+ {"q": "A phylogeny built from 30% of notified cases dates a cluster's ancestor to 2009. What does that date describe?", "options": ["The start of the epidemic", "The ancestor of the sampled isolates, which may be younger than the epidemic itself", "The date of the first notification", "Nothing useful"], "answer": 1, "explain": "Sampling limits every phylodynamic inference: the tree knows only what was sequenced."}
+]
 ```
 
 ## Key terms

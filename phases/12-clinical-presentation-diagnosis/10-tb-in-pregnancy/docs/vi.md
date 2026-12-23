@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Mang thai không bảo vệ khỏi bệnh lao, và lao trong thai kỳ nguy hiểm cho hai người cùng lúc. Vậy mà nó bị chẩn đoán sót một cách có hệ thống, vì một lý do rất dễ nói: những triệu chứng sớm của lao, mệt mỏi, lên cân kém, khó thở và uể oải, đều bị quy cho thai kỳ.
+Mang thai không bảo vệ khỏi bệnh lao, và lao trong thai kỳ nguy hiểm cho hai người cùng lúc. Vậy mà bệnh bị chẩn đoán sót có hệ thống, vì một lý do rất dễ nói: những triệu chứng sớm của lao, mệt mỏi, lên cân kém, khó thở và uể oải, đều bị quy cho thai kỳ.
 
 Thêm hai nỗi sợ nữa, đều phổ biến và đều sai theo cách thường được áp dụng, gây ra tổn hại: sợ chụp X-quang ngực, và sợ thuốc.
 
@@ -47,7 +47,7 @@ Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào vi�
 3. Nếu trẻ khỏe và mẹ đang được điều trị thì trẻ được đánh giá và cho điều trị dự phòng, còn thời điểm tiêm BCG theo chính sách quốc gia.
 4. Tách mẹ và con không phải là thường quy, và nên giữ mẹ con bên nhau trong lúc cả hai được điều trị.
 
-**Lao bẩm sinh** hiếm nhưng có thật, biểu hiện trong những tuần đầu với gan lách to, suy hô hấp, sốt và bú kém. Nó rất dễ bị nhầm với nhiễm khuẩn huyết sơ sinh.
+**Lao bẩm sinh** hiếm nhưng có thật, biểu hiện trong những tuần đầu với gan lách to, suy hô hấp, sốt và bú kém. Bệnh cảnh này rất dễ bị nhầm với nhiễm khuẩn huyết sơ sinh.
 
 ### Sau sinh
 
@@ -72,7 +72,7 @@ Giai đoạn sau sinh là thời kỳ tăng nguy cơ tiến triển và nguy cơ
 - Lao trong thai kỳ bị chẩn đoán sót vì các triệu chứng sớm đều bị quy cho thai kỳ.
 - Phim X-quang ngực có che chắn đủ an toàn đến mức nỗi sợ nó không bao giờ nên làm chậm chẩn đoán.
 - Điều trị hàng một vẫn được dùng trong thai kỳ và không nên hoãn đến sau sinh.
-- Vẫn tiếp tục cho con bú, và không tách mẹ con một cách thường quy.
+- Vẫn tiếp tục cho con bú, và không tách mẹ con theo thường quy.
 - Lao bẩm sinh hiếm gặp và rất dễ bị nhầm với nhiễm khuẩn huyết sơ sinh.
 
 ## Tự kiểm tra

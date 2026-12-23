@@ -15,7 +15,7 @@ BCG được tiêm cho hầu hết trẻ sơ sinh ở các nước gánh nặng 
 
 ## Khái niệm
 
-**BCG bảo vệ chống lại gì.** Một tổng quan hệ thống (systematic review) các thử nghiệm ngẫu nhiên cho thấy BCG bảo vệ mạnh nhất ở trẻ sơ sinh và ở trẻ được xét nghiệm để loại trừ nhiễm hoặc mẫn cảm trước đó, với mức bảo vệ cao chống lao kê và Lao màng não. Mức bảo vệ chống lao phổi khác nhau nhiều giữa các thử nghiệm và thấp hơn ở vĩ độ gần xích đạo và ở người đã mẫn cảm ([Mangtani 2014](https://doi.org/10.1093/cid/cit790)).
+**BCG bảo vệ chống lại gì.** Một tổng quan hệ thống (systematic review) các thử nghiệm ngẫu nhiên cho thấy BCG bảo vệ mạnh nhất ở trẻ sơ sinh và ở trẻ được xét nghiệm để loại trừ nhiễm hoặc mẫn cảm trước đó, với mức bảo vệ cao chống lao kê và lao màng não. Mức bảo vệ chống lao phổi khác nhau nhiều giữa các thử nghiệm và thấp hơn ở vĩ độ gần xích đạo và ở người đã mẫn cảm ([Mangtani 2014](https://doi.org/10.1093/cid/cit790)).
 
 **Miễn dịch huấn luyện (trained immunity).** Tế bào miễn dịch bẩm sinh có thể giữ "trí nhớ" lâu dài sau một số kích thích như BCG. Trí nhớ này được lưu dưới dạng tái lập trình biểu sinh (epigenetic reprogramming) và chuyển hóa, không phải thụ thể đặc hiệu kháng nguyên, và khiến tế bào đáp ứng mạnh hơn với lần tiếp xúc sau ([Netea 2020](https://doi.org/10.1038/s41577-020-0285-6)). Ở chuột, BCG đến được tủy xương đã tái lập trình tế bào gốc tạo máu để sinh ra đại thực bào bảo vệ tốt hơn chống vi khuẩn lao ([Kaufmann 2018](https://doi.org/10.1016/j.cell.2017.12.031)).
 

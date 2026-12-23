@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Một chữ ký (signature) là một danh sách gene cộng với một quy tắc. Đã có hàng chục chữ ký được công bố. Chúng khác nhau về kích thước, về gene, và tác giả nào cũng báo cáo hiệu năng rất tốt. Một bác sĩ đọc y văn này sẽ hỏi rất hợp lý: nên dùng cái nào, và có cái nào đủ tốt chưa?
+Một chữ ký (signature) là một danh sách gen cộng với một quy tắc. Đã có hàng chục chữ ký được công bố. Chúng khác nhau về kích thước, về gen, và tác giả nào cũng báo cáo hiệu năng rất tốt. Một bác sĩ đọc y văn này sẽ hỏi rất hợp lý: nên dùng cái nào, và có cái nào đủ tốt chưa?
 
 Câu trả lời trung thực đến từ một phân tích gộp, chứ không từ bài báo riêng lẻ nào.
 
@@ -24,15 +24,15 @@ Câu trả lời trung thực đến từ một phân tích gộp, chứ không 
 | Chữ ký | Kích thước | Được xây để làm gì |
 | --- | --- | --- |
 | Berry 393 / 86 | 393, rồi 86 | Phát hiện; lao hoạt động so với bệnh khác |
-| Sweeney 3 | 3 gene: GBP5, DUSP3, KLF2 | Chẩn đoán lao phổi hoạt động, từ 14 bộ dữ liệu ở 10 nước |
+| Sweeney 3 | 3 gen: GBP5, DUSP3, KLF2 | Chẩn đoán lao phổi hoạt động, từ 14 bộ dữ liệu ở 10 nước |
 | RISK11, RISK6, RISK4 | 11, 6, 4 | Nguy cơ tiến triển |
 | Zak 16 (ACS COR) | 16 | Dự báo tiến triển ở thanh thiếu niên |
 
-**Điểm số** thường là hiệu giữa biểu hiện trung bình của nhóm gene tăng và nhóm gene giảm, sau khi chuẩn hóa. Một con số, một ngưỡng.
+**Điểm số** thường là hiệu giữa biểu hiện trung bình của nhóm gen tăng và nhóm gen giảm, sau khi chuẩn hóa. Một con số, một ngưỡng.
 
-### Ba gene của Sweeney
+### Ba gen của Sweeney
 
-Một phân tích đa đoàn hệ trên 14 bộ dữ liệu, 2.572 mẫu, cả người lớn và trẻ em, ở 10 nước, rút ra ba gene từ ba bộ dữ liệu khám phá rồi thẩm định trên mười một bộ còn lại. Diện tích dưới đường cong ROC là 0,90 so với người khỏe, 0,88 so với nhiễm lao tiềm ẩn và 0,84 so với bệnh khác. Điểm số không bị nhiễu bởi tình trạng HIV, kháng thuốc hay tiêm BCG, và nó giảm dần trong quá trình điều trị.
+Một phân tích đa đoàn hệ trên 14 bộ dữ liệu, 2.572 mẫu, cả người lớn và trẻ em, ở 10 nước, rút ra ba gen từ ba bộ dữ liệu khám phá rồi thẩm định trên mười một bộ còn lại. Diện tích dưới đường cong ROC là 0,90 so với người khỏe, 0,88 so với nhiễm lao tiềm ẩn và 0,84 so với bệnh khác. Điểm số không bị nhiễu bởi tình trạng HIV, kháng thuốc hay tiêm BCG, và nó giảm dần trong quá trình điều trị.
 
 ### Phân tích gộp đã đặt lại kỳ vọng
 
@@ -54,18 +54,18 @@ pre-test-probability
 ## Trong thực tế
 
 - **Đọc mọi bài báo chữ ký mới qua ba câu hỏi.** Nhóm so sánh là ai? Cửa sổ thời gian tới lúc phát bệnh là bao lâu? Xác suất tiền nghiệm ở bối cảnh đó là bao nhiêu?
-- **Đừng ấn tượng với số lượng gene.** Phân tích gộp cho thấy một transcript có thể làm tốt ngang hai mươi lăm. Chữ ký nhỏ hơn thì dễ đưa vào cartridge hơn, chứ không chính xác hơn.
+- **Đừng ấn tượng với số lượng gen.** Phân tích gộp cho thấy một transcript có thể làm tốt ngang hai mươi lăm. Chữ ký nhỏ hơn thì dễ đưa vào cartridge hơn, chứ không chính xác hơn.
 - **PPV thấp không phải khiếm khuyết, mà là số học.** Với xác suất tiền nghiệm 2%, ngay cả xét nghiệm rất đặc hiệu cũng cho nhiều dương tính giả hơn dương tính thật. Cách xử lý là nâng xác suất tiền nghiệm lên bằng cách chọn đúng người để xét nghiệm.
 - **Xét nghiệm lặp lại làm thay đổi câu hỏi.** Xét nghiệm người tiếp xúc trong hộ gia đình mỗi sáu tháng là chuyện khác với xét nghiệm một lần, và bằng chứng ủng hộ cách thứ nhất.
 
 ```order
-{"prompt": "Sắp xếp theo thứ tự lĩnh vực này đã đi qua", "items": ["Berry 2010: chữ ký khám phá 393 transcript", "Sweeney 2016: chữ ký 3 gene thẩm định trên 14 bộ dữ liệu", "Zak 2016: dự báo tiến triển tiến cứu ở thanh thiếu niên", "Gupta và Turner 2020: phân tích gộp so trực tiếp, đặt lại kỳ vọng thực tế", "Hồ sơ sản phẩm mục tiêu của WHO cho xét nghiệm lao incipient"]}
+{"prompt": "Sắp xếp theo thứ tự lĩnh vực này đã đi qua", "items": ["Berry 2010: chữ ký khám phá 393 transcript", "Sweeney 2016: chữ ký 3 gen thẩm định trên 14 bộ dữ liệu", "Zak 2016: dự báo tiến triển tiến cứu ở thanh thiếu niên", "Gupta và Turner 2020: phân tích gộp so trực tiếp, đặt lại kỳ vọng thực tế", "Hồ sơ sản phẩm mục tiêu của WHO cho xét nghiệm lao incipient"]}
 ```
 
 ## Ý chính
 
-- Chữ ký là một danh sách gene cộng quy tắc tạo ra một điểm số duy nhất.
-- Ba gene của Sweeney (GBP5, DUSP3, KLF2) đạt AUC 0,84 đến 0,90 trên 14 bộ dữ liệu và không bị nhiễu bởi HIV, kháng thuốc hay BCG.
+- Chữ ký là một danh sách gen cộng quy tắc tạo ra một điểm số duy nhất.
+- Ba gen của Sweeney (GBP5, DUSP3, KLF2) đạt AUC 0,84 đến 0,90 trên 14 bộ dữ liệu và không bị nhiễu bởi HIV, kháng thuốc hay BCG.
 - Trong phân tích gộp so trực tiếp 17 chữ ký, tám chữ ký tương đương nhau, AUC 0,70 đến 0,77 cho lao incipient trong hai năm, bất kể kích thước.
 - Chữ ký đo nguy cơ ngắn hạn: độ nhạy tăng mạnh trong vòng 3 tháng trước chẩn đoán, và không chữ ký nào đạt mốc WHO trong trọn hai năm.
 
@@ -91,4 +91,4 @@ pre-test-probability
 
 - Zhang X và cộng sự. A narrative review of transcriptomic biomarkers for non-sputum tuberculosis diagnosis and triage: From bench to bedside. *J Infect Public Health* 2026. [PMID 42585900](https://pubmed.ncbi.nlm.nih.gov/42585900/) · [DOI](https://doi.org/10.1016/j.jiph.2026.103329)
 - Yan N và cộng sự. Host-response biomarkers for precision tuberculosis: from immune transcriptomic signatures to clinical risk stratification. *Front Cell Dev Biol* 2026. [PMID 42707592](https://pubmed.ncbi.nlm.nih.gov/42707592/) · [DOI](https://doi.org/10.3389/fcell.2026.1916291) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13547665/)
-- Greenan-Barrett J và cộng sự. Single-gene transcripts for subclinical tuberculosis: an individual participant data meta-analysis. *Lancet Microbe* 2025. [PMID 41046860](https://pubmed.ncbi.nlm.nih.gov/41046860/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101186)
+- Greenan-Barrett J và cộng sự. Single-gen transcripts for subclinical tuberculosis: an individual participant data meta-analysis. *Lancet Microbe* 2025. [PMID 41046860](https://pubmed.ncbi.nlm.nih.gov/41046860/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101186)

@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-TnSeq hỏi gene nào của vi khuẩn là quan trọng. Câu hỏi đối xứng là gene nào của **ký chủ** quan trọng, và cho tới gần đây vẫn chưa có công cụ tương đương. Bạn có thể knockout một gene ở chuột rồi chờ một năm, hoặc kiểm chứng từng ứng viên một trên tế bào.
+TnSeq hỏi gen nào của vi khuẩn là quan trọng. Câu hỏi đối xứng là gen nào của **ký chủ** quan trọng, và cho tới gần đây vẫn chưa có công cụ tương đương. Bạn có thể knockout một gen ở chuột rồi chờ một năm, hoặc kiểm chứng từng ứng viên một trên tế bào.
 
 Sàng lọc CRISPR làm với hệ gen ký chủ đúng điều TnSeq làm với hệ gen vi khuẩn.
 
@@ -19,7 +19,7 @@ Sàng lọc CRISPR làm với hệ gen ký chủ đúng điều TnSeq làm với
 
 ### Một sàng lọc gộp hoạt động thế nào
 
-Một thư viện RNA dẫn đường (guide RNA), thường vài guide cho mỗi gene trên toàn hệ gen, được đưa vào đại thực bào có biểu hiện Cas9. Mỗi tế bào mất một gene. Cả quần thể được gây nhiễm, một phép chọn lọc được áp dụng, rồi guide trong các tế bào sống sót hoặc được sort sẽ được giải trình tự. Guide tăng lên hoặc giảm đi chỉ ra gene ký chủ giúp hoặc cản trở vi khuẩn.
+Một thư viện RNA dẫn đường (guide RNA), thường vài guide cho mỗi gen trên toàn hệ gen, được đưa vào đại thực bào có biểu hiện Cas9. Mỗi tế bào mất một gen. Cả quần thể được gây nhiễm, một phép chọn lọc được áp dụng, rồi guide trong các tế bào sống sót hoặc được sort sẽ được giải trình tự. Guide tăng lên hoặc giảm đi chỉ ra gen ký chủ giúp hoặc cản trở vi khuẩn.
 
 Phần khó không phải thư viện. Phần khó là **phép chọn lọc**: bạn phải biến thứ sinh học bạn quan tâm thành một thứ tách được tế bào về mặt vật lý.
 
@@ -32,11 +32,11 @@ Phần khó không phải thư viện. Phần khó là **phép chọn lọc**: b
 
 ### Hai kết quả đáng biết
 
-**Toàn vẹn màng phagosome.** Jani và cộng sự dùng sàng lọc CRISPR toàn hệ gen để tìm yếu tố ký chủ cần cho sửa chữa màng phagosome bị Mtb làm tổn thương. **VPS18**, một thành phần của phức hợp vận chuyển HOPS và CORVET, nằm trong nhóm kết quả hàng đầu. Nó đồng định vị với Mtb ngay sau khi nhiễm; đại thực bào knockout VPS18 có nhiều tổn thương phagosome hơn mà không bị suy giảm tự thực (autophagy); Mtb mọc tốt hơn trong các tế bào đó; và đáng chú ý, **pyrazinamide kém hiệu quả hơn** ở những tế bào này. Một gene ký chủ làm thay đổi mức hiệu quả của thuốc hàng một là cây cầu trực tiếp từ sinh học tế bào sang điều trị.
+**Toàn vẹn màng phagosome.** Jani và cộng sự dùng sàng lọc CRISPR toàn hệ gen để tìm yếu tố ký chủ cần cho sửa chữa màng phagosome bị Mtb làm tổn thương. **VPS18**, một thành phần của phức hợp vận chuyển HOPS và CORVET, nằm trong nhóm kết quả hàng đầu. VPS18 đồng định vị với Mtb ngay sau khi nhiễm; đại thực bào knockout VPS18 có nhiều tổn thương phagosome hơn mà không bị suy giảm tự thực (autophagy); Mtb mọc tốt hơn trong các tế bào đó; và đáng chú ý, **pyrazinamide kém hiệu quả hơn** ở những tế bào này. Một gen ký chủ làm thay đổi mức hiệu quả của thuốc hàng một là cây cầu trực tiếp từ sinh học tế bào sang điều trị.
 
-**Một sàng lọc đọc trạng thái vi khuẩn chứ không đọc số lượng.** Kalam và cộng sự tạo ra chủng Mtb đa huỳnh quang báo hiệu trạng thái sống sót, nhân lên chủ động, và không nhân lên do stress, rồi chạy sàng lọc CRISPR toàn hệ gen tìm yếu tố ký chủ làm Mtb chuyển giữa các kiểu hình đó. Ưu tiên **MMGT1**, họ thấy đại thực bào thiếu MMGT1 đẩy Mtb sang trạng thái dai dẳng, tăng biểu hiện các gene chuyển hóa lipid và tích tụ **giọt lipid**. Chặn tổng hợp triacylglycerol làm giảm cả việc tạo giọt lẫn trạng thái dai dẳng, và một thụ thể bắt cặp protein G mồ côi, **GPR156**, là yếu tố thúc đẩy tích tụ giọt lipid trong tế bào knockout.
+**Một sàng lọc đọc trạng thái vi khuẩn chứ không đọc số lượng.** Kalam và cộng sự tạo ra chủng Mtb đa huỳnh quang báo hiệu trạng thái sống sót, nhân lên chủ động, và không nhân lên do stress, rồi chạy sàng lọc CRISPR toàn hệ gen tìm yếu tố ký chủ làm Mtb chuyển giữa các kiểu hình đó. Ưu tiên **MMGT1**, họ thấy đại thực bào thiếu MMGT1 đẩy Mtb sang trạng thái dai dẳng, tăng biểu hiện các gen chuyển hóa lipid và tích tụ **giọt lipid**. Chặn tổng hợp triacylglycerol làm giảm cả việc tạo giọt lẫn trạng thái dai dẳng, và một thụ thể bắt cặp protein G mồ côi, **GPR156**, là yếu tố thúc đẩy tích tụ giọt lipid trong tế bào knockout.
 
-Hãy để ý lựa chọn thiết kế: sàng lọc chọn theo **kiểu hình** của vi khuẩn, không theo số lượng vi khuẩn. Đó là cách tìm ra những gene làm thay đổi việc vi khuẩn đang làm gì chứ không phải có bao nhiêu vi khuẩn, và nó nối thẳng với sinh học ngủ đông và dai dẳng ở bài 02-08.
+Hãy để ý lựa chọn thiết kế: sàng lọc chọn theo **kiểu hình** của vi khuẩn, không theo số lượng vi khuẩn. Đó là cách tìm ra những gen làm thay đổi việc vi khuẩn đang làm gì chứ không phải có bao nhiêu vi khuẩn, và nó nối thẳng với sinh học ngủ đông và dai dẳng ở bài 02-08.
 
 ```match
 {"prompt": "Ghép phép chọn lọc với câu hỏi nó trả lời", "pairs": [["Sort theo tập trung galectin", "Gene ký chủ nào duy trì toàn vẹn màng phagosome"], ["Sort theo chỉ thị nhân lên trong Mtb", "Gene ký chủ nào đẩy Mtb sang trạng thái dai dẳng"], ["Chọn tế bào sống sót", "Gene ký chủ nào điều khiển chết tế bào do nhiễm trùng"], ["Sort theo tổng huỳnh quang của vi khuẩn", "Gene ký chủ nào làm đổi tải lượng vi khuẩn mỗi tế bào"]]}
@@ -44,27 +44,27 @@ Hãy để ý lựa chọn thiết kế: sàng lọc chọn theo **kiểu hình*
 
 ## Trong thực tế
 
-- **Sàng lọc chỉ tốt bằng phép chọn lọc của nó.** Phần lớn sàng lọc thất bại là do phép chọn lọc không tách được kiểu hình một cách dứt khoát.
-- **Phải thẩm định riêng từng kết quả.** Một "hit" chỉ là sự tăng lên của guide. Bằng chứng là một knockout độc lập, lý tưởng là có bổ trợ gene (complementation).
-- **Coi chừng gene thiết yếu.** Tế bào mất gene cần cho chính sự sống của nó sẽ rụng đi bất kể nhiễm trùng, tạo ra kết quả dương tính giả.
+- **Sàng lọc chỉ tốt bằng phép chọn lọc của nó.** Phần lớn sàng lọc thất bại là do phép chọn lọc không tách dứt được kiểu hình.
+- **Phải thẩm định riêng từng kết quả.** Một "hit" chỉ là sự tăng lên của guide. Bằng chứng là một knockout độc lập, lý tưởng là có bổ trợ gen (complementation).
+- **Coi chừng gen thiết yếu.** Tế bào mất gen cần cho chính sự sống của nó sẽ rụng đi bất kể nhiễm trùng, tạo ra kết quả dương tính giả.
 - **Là dòng tế bào, không phải người bệnh.** Sàng lọc thường làm trên đại thực bào bất tử hóa hoặc biệt hóa từ iPSC, hành vi khác tế bào người nguyên phát, chưa nói tới khác một tổn thương thật.
 - **Hãy hỏi liệu hit đó có làm đổi tác dụng thuốc không.** Kết quả VPS18 cho thấy đây là câu hỏi đáng đặt ra với mọi yếu tố ký chủ tìm được.
 
 ## Ý chính
 
-- Sàng lọc CRISPR làm với hệ gen ký chủ điều TnSeq làm với hệ gen vi khuẩn, kiểm chứng mọi gene trong một thí nghiệm gộp.
+- Sàng lọc CRISPR làm với hệ gen ký chủ điều TnSeq làm với hệ gen vi khuẩn, kiểm chứng mọi gen trong một thí nghiệm gộp.
 - Bước chọn lọc, chứ không phải thư viện, quyết định một sàng lọc tìm được gì.
 - VPS18 được xác định là cần cho sửa chữa màng phagosome bị Mtb làm tổn thương, và mất nó khiến pyrazinamide kém hiệu quả hơn.
 - Sàng lọc theo kiểu hình vi khuẩn thay vì số lượng đã tìm ra MMGT1, mà mất nó làm tích tụ giọt lipid qua GPR156 và đẩy Mtb sang trạng thái dai dẳng.
-- Mọi hit đều cần thẩm định riêng, và gene thiết yếu của ký chủ là nguồn giả tạo thường gặp.
+- Mọi hit đều cần thẩm định riêng, và gen thiết yếu của ký chủ là nguồn giả tạo thường gặp.
 
 ## Thuật ngữ chính
 
 | Thuật ngữ | Người ta hay nói | Thực ra nghĩa là |
 | --- | --- | --- |
-| Sàng lọc gộp (Pooled screen) | Kiểm chứng mọi gene | Một quần thể trộn lẫn trong đó mỗi tế bào thiếu một gene khác nhau, đọc ra bằng giải trình tự guide |
+| Sàng lọc gộp (Pooled screen) | Kiểm chứng mọi gen | Một quần thể trộn lẫn trong đó mỗi tế bào thiếu một gen khác nhau, đọc ra bằng giải trình tự guide |
 | Chọn lọc (selection) | Thí nghiệm | Bước tách tế bào về mặt vật lý theo kiểu hình; chính nó định nghĩa sàng lọc phát hiện được gì |
-| Hit | Một gene quan trọng | Một guide tăng hoặc giảm vượt ngưỡng thống kê, và vẫn cần được thẩm định |
+| Hit | Một gen quan trọng | Một guide tăng hoặc giảm vượt ngưỡng thống kê, và vẫn cần được thẩm định |
 
 ## Đọc thêm
 
