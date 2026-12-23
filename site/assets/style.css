@@ -267,6 +267,8 @@ details.reveal > div { padding: 10px 14px; font-size: 16px; }
 .search-box li a { display: block; padding: 10px 16px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule-soft); }
 .search-box li a:hover, .search-box li a.sel { background: var(--tint); }
 .search-box li small { display: block; font: 11px var(--font-mono); color: var(--ink-mute); text-transform: uppercase; }
+.search-box li .snip { display: block; margin-top: 3px; font-size: 12.5px; font-style: normal; color: var(--ink-mute); line-height: 1.45; }
+.search-box li.no-hit { padding: 14px 16px; color: var(--ink-mute); font-size: 14px; }
 
 /* footer */
 .site-footer { border-top: 1.5px solid var(--rule); margin-top: 64px; padding: 28px 0 40px; font: 13px var(--font-mono); color: var(--ink-mute); }

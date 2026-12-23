@@ -638,15 +638,211 @@
   function openSearch() { sOv.hidden = false; sIn.placeholder = t('search'); sIn.value = ''; runSearch(); sIn.focus(); }
   function closeSearch() { sOv.hidden = true; }
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }
-  function runSearch() {
-    var q = norm(sIn.value.trim()), res = [];
-    lessonsFlat.forEach(function (l) {
-      var hay = norm(l.title.en + ' ' + l.title.vi + ' ' + (q.length > 2 ? l.md.en + ' ' + l.md.vi : ''));
-      if (!q || hay.indexOf(q) !== -1) res.push(l);
-    });
-    sel = 0;
-    sRes.innerHTML = res.slice(0, 30).map(function (l, i) { return '<li><a href="#/lesson/' + l.id + '"' + (i === 0 ? ' class="sel"' : '') + '><small>' + l.id + ' · ' + esc(L(l.phase.title)) + '</small>' + esc(L(l.title)) + '</a></li>'; }).join('');
+
+  /* Words that mean the same thing to a reader. Typing any member of a group
+     also searches for the others, in either language and with or without
+     diacritics, so "thuoc chich lao cho tre so sinh" finds the BCG reading. */
+  var SYN = [
+    ['vac xin', 'vaccine', 'bcg', 'tiem chung', 'chung ngua', 'thuoc chich', 'tiem phong'],
+    ['tre so sinh', 'newborn', 'infant', 'neonate', 'tre em', 'children', 'childhood', 'pediatric', 'nhi khoa'],
+    ['rifampicin', 'rifampin', 'rpob'],
+    ['isoniazid', 'katg', 'inha'],
+    ['khang thuoc', 'resistance', 'resistant', 'de khang'],
+    ['da khang thuoc', 'mdr', 'multidrug', 'lao da khang'],
+    ['sieu khang thuoc', 'xdr', 'tien sieu khang', 'pre xdr'],
+    ['pyrazinamide', 'pnca'],
+    ['ethambutol', 'embb'],
+    ['fluoroquinolone', 'levofloxacin', 'moxifloxacin', 'gyra'],
+    ['bedaquiline', 'rv0678', 'atpe'],
+    ['linezolid', 'rplc'],
+    ['amikacin', 'kanamycin', 'aminoglycoside', 'rrs'],
+    ['pretomanid', 'delamanid', 'ddn', 'fbia'],
+    ['xpert', 'genexpert', 'ultra', 'sinh hoc phan tu', 'xet nghiem phan tu', 'molecular test', 'pcr'],
+    ['nuoi cay', 'culture', 'mgit', 'lowenstein', 'moi truong'],
+    ['nhuom soi', 'smear', 'afb', 'ziehl', 'kinh hien vi', 'microscopy', 'soi dom'],
+    ['lam nuoc tieu', 'urine lam', 'tb lam'],
+    ['lao mang nao', 'meningitis', 'dich nao tuy', 'csf', 'than kinh trung uong'],
+    ['lao mang phoi', 'pleural', 'dich mang phoi'],
+    ['lao hach', 'lymph node', 'hach bach huyet'],
+    ['lao cot song', 'pott', 'spinal', 'xuong khop'],
+    ['lao ke', 'miliary', 'lan toa', 'disseminated'],
+    ['lao ngoai phoi', 'extrapulmonary'],
+    ['hiv', 'aids', 'dong nhiem', 'art', 'arv'],
+    ['dai thao duong', 'tieu duong', 'diabetes'],
+    ['suy dinh duong', 'thieu dinh duong', 'malnutrition', 'dinh duong'],
+    ['hut thuoc', 'thuoc la', 'smoking'],
+    ['u hat', 'granuloma', 'hoai tu ba dau', 'caseous'],
+    ['dai thuc bao', 'macrophage', 'bach cau don nhan', 'monocyte'],
+    ['te bao t', 't cell', 'cd4', 'cd8', 'lympho'],
+    ['cytokine', 'interferon', 'tnf', 'interleukin'],
+    ['lao tiem an', 'latent', 'ltbi', 'nhiem lao'],
+    ['dieu tri du phong', 'preventive treatment', 'tpt', '3hp', '1hp', 'du phong'],
+    ['dieu tra tiep xuc', 'contact investigation', 'tiep xuc'],
+    ['phat hien chu dong', 'active case finding', 'sang loc', 'screening'],
+    ['lay truyen', 'transmission', 'airborne', 'khi dung', 'giot ban', 'aerosol'],
+    ['kiem soat lay nhiem', 'infection control', 'thong khi', 'ventilation', 'khau trang', 'n95'],
+    ['giai trinh tu', 'sequencing', 'wgs', 'he gen', 'genome', 'illumina', 'nanopore'],
+    ['goi bien the', 'variant calling', 'snp', 'bien di', 'dot bien', 'mutation'],
+    ['phat sinh chung loai', 'phylogeny', 'cay phat sinh', 'dong ho phan tu', 'molecular clock'],
+    ['dong', 'lineage', 'beijing', 'spoligotyping', 'kieu gen', 'genotype'],
+    ['cum lay truyen', 'cluster', 'chuoi lay truyen', 'khoang cach snp'],
+    ['lap rap', 'assembly', 'pangenome', 'doc dai', 'long read'],
+    ['hoc may', 'machine learning', 'tri tue nhan tao', 'deep learning'],
+    ['dau an sinh hoc', 'biomarker', 'chi dau', 'phien ma', 'rna signature', 'transcriptomic'],
+    ['phac do', 'regimen', 'bpalm', 'hrze', 'dieu tri'],
+    ['tuan thu', 'adherence', 'dot', 'vot', 'bo tri dieu tri'],
+    ['tac dung phu', 'adverse event', 'doc tinh', 'toxicity', 'doc gan', 'hepatotoxicity'],
+    ['tai phat', 'relapse', 'that bai dieu tri', 'treatment failure', 'tai nhiem'],
+    ['ket cuc', 'outcome', 'tu vong', 'mortality'],
+    ['chi phi', 'cost', 'kinh te', 'tham hoa', 'catastrophic'],
+    ['ky thi', 'stigma'],
+    ['ganh nang', 'burden', 'so lieu', 'bao cao who', 'thong ke', 'ty le mac'],
+    ['mo hinh hoa', 'modelling', 'du bao'],
+    ['thu nghiem lam sang', 'clinical trial', 'ngau nhien', 'randomised', 'randomized', 'rct'],
+    ['phat trien thuoc', 'drug discovery', 'dich tac dung', 'drug target', 'sang loc hop chat'],
+    ['huong vao vat chu', 'host directed', 'hdt'],
+    ['duoc dong hoc', 'pharmacokinetic', 'nong do thuoc', 'tdm'],
+    ['x quang', 'chest xray', 'cxr', 'chup phoi', 'doc phim', 'cad'],
+    ['thai ky', 'mang thai', 'pregnancy', 'pregnant'],
+    ['vo te bao', 'cell wall', 'mycolic', 'lipid'],
+    ['ngu dong', 'dormancy', 'persister', 'dai dang'],
+    ['ntm', 'mycobacteria khong lao', 'nontuberculous'],
+    ['chuong trinh chong lao', 'national programme', 'ntp', 'y te cong cong', 'public health'],
+    ['bang chung', 'evidence', 'tong quan he thong', 'systematic review', 'phan tich gop', 'meta analysis'],
+    ['do nhay', 'sensitivity', 'do dac hieu', 'specificity', 'gia tri du doan']
+  ];
+
+  var STOP = {};
+  ('the a an and or of for to in on with is are be as at by from that this it its what how why which when who '
+   + 'va cua trong voi khi nao gi la mot cac nhung cho den tu co khong thi ma nhu ve se da bi duoc o hay ra len '
+   + 'theo tai nay do ai sao bao nhieu').split(' ').forEach(function (w) { if (w) STOP[w] = 1; });
+
+  function toks(s) {
+    var m = norm(s).match(/[a-z0-9]+/g) || [], out = [];
+    for (var i = 0; i < m.length; i++) {
+      var w = m[i];
+      if (w.length < 2 || STOP[w]) continue;
+      if (w.length > 4 && w.charAt(w.length - 1) === 's') w = w.slice(0, -1);
+      out.push(w);
+    }
+    return out;
   }
+
+  /* The index is built from data.js, which the page already holds, so the
+     search costs no extra download. It is built once, after the first paint. */
+  var IDX = null;
+  function buildIndex() {
+    if (IDX) return;
+    var docs = [], df = {};
+    lessonsFlat.forEach(function (l) {
+      var w = {};
+      function add(text, weight, uniq) {
+        var ts = toks(text), seen = {};
+        for (var i = 0; i < ts.length; i++) {
+          if (uniq) { if (seen[ts[i]]) continue; seen[ts[i]] = 1; }
+          w[ts[i]] = (w[ts[i]] || 0) + weight;
+        }
+      }
+      var body = (l.md.en || '') + '\n' + (l.md.vi || '');
+      add(l.title.en + ' ' + l.title.vi, 8);
+      add(l.phase.title.en + ' ' + l.phase.title.vi, 2);
+      add((body.match(/^#{1,4} .+$/gm) || []).join(' '), 3, true);
+      add(body, 1, true);
+      docs.push({ l: l, w: w });
+      for (var k in w) df[k] = (df[k] || 0) + 1;
+    });
+    IDX = { docs: docs, df: df, n: docs.length, terms: Object.keys(df) };
+  }
+  if (window.requestIdleCallback) requestIdleCallback(buildIndex); else setTimeout(buildIndex, 1200);
+
+  function expand(qn, qt) {
+    var have = {}, extra = [];
+    qt.forEach(function (w) { have[w] = 1; });
+    SYN.forEach(function (g) {
+      var hit = false;
+      for (var i = 0; i < g.length && !hit; i++) {
+        var p = norm(g[i]);
+        hit = p.indexOf(' ') > -1 ? qn.indexOf(p) > -1 : have[p] === 1;
+      }
+      if (hit) g.forEach(function (m) { extra = extra.concat(toks(m)); });
+    });
+    return extra;
+  }
+
+  function searchLessons(raw) {
+    var qn = norm(String(raw).trim());
+    if (!qn) return lessonsFlat.slice();
+    buildIndex();
+    var qt = toks(raw), seen = {}, query = [];
+    qt.forEach(function (w) { if (!seen[w]) { seen[w] = 1; query.push({ t: w, b: 1 }); } });
+    /* A word pulled in by a synonym group only counts when it is specific:
+       a word that already sits in half the readings adds nothing. */
+    expand(qn, qt).forEach(function (w) {
+      if (seen[w] || (IDX.df[w] || 0) > IDX.n * 0.35) return;
+      seen[w] = 1; query.push({ t: w, b: 0.7 });
+    });
+    if (!query.length) return [];
+    /* A word nobody wrote exactly: stand in for it with the words that start
+       the same way, so "khang" also finds "khangsinh" and "rifamp" finds
+       "rifampicin". The dictionary is scanned once, not once per reading. */
+    var unknown = query.filter(function (q) { return !IDX.df[q.t] && q.t.length >= 3; });
+    if (unknown.length) {
+      unknown.forEach(function (q) {
+        var found = [];
+        for (var i = 0; i < IDX.terms.length; i++) {
+          var k = IDX.terms[i];
+          if (k.length > q.t.length && k.indexOf(q.t) === 0) found.push(k);
+          if (found.length >= 12) break;
+        }
+        found.forEach(function (k) { if (!seen[k]) { seen[k] = 1; query.push({ t: k, b: q.b * 0.5 }); } });
+      });
+    }
+    var out = [];
+    IDX.docs.forEach(function (d) {
+      var s = 0, hits = 0;
+      for (var i = 0; i < query.length; i++) {
+        var q = query[i], w = d.w[q.t] || 0;
+        if (w) {
+          s += w * Math.log(1 + IDX.n / (1 + (IDX.df[q.t] || 1))) * q.b;
+          if (q.b === 1) hits++;
+        }
+      }
+      if (s > 0) {
+        if (qt.length > 1 && hits === qt.length) s *= 2.2;
+        else if (qt.length > 2 && hits >= qt.length - 1) s *= 1.4;
+        var ti = norm(d.l.title.en) + ' | ' + norm(d.l.title.vi);
+        if (ti === qn || ti.indexOf(' | ' + qn) === ti.length - qn.length - 3 || ti.indexOf(qn + ' | ') === 0) s *= 4;
+        else if (ti.indexOf(qn) > -1) s *= 2.5;
+        out.push({ l: d.l, s: s });
+      }
+    });
+    out.sort(function (a, b) { return b.s - a.s || (a.l.id < b.l.id ? -1 : 1); });
+    return out.map(function (x) { return x.l; });
+  }
+
+  function snippet(l, qt) {
+    var body = String(L(l.md) || '').replace(/```[\s\S]*?```/g, ' '), nb = norm(body);
+    for (var i = 0; i < qt.length; i++) {
+      var p = nb.indexOf(qt[i]);
+      if (p < 0) continue;
+      var a = Math.max(0, p - 55), b = Math.min(body.length, p + 95);
+      var s = body.slice(a, b).replace(/[#*`|>\[\]]+/g, ' ').replace(/\s+/g, ' ').trim();
+      return (a ? '… ' : '') + s + ' …';
+    }
+    return '';
+  }
+
+  function runSearch() {
+    var raw = sIn.value.trim(), res = searchLessons(raw), qt = toks(raw);
+    sel = 0;
+    if (!res.length) { sRes.innerHTML = '<li class="no-hit">' + esc(lang === 'vi' ? 'Không tìm thấy bài nào.' : 'Nothing found.') + '</li>'; return; }
+    sRes.innerHTML = res.slice(0, 30).map(function (l, i) {
+      var sn = raw ? snippet(l, qt) : '';
+      return '<li><a href="#/lesson/' + l.id + '"' + (i === 0 ? ' class="sel"' : '') + '><small>' + l.id + ' · ' + esc(L(l.phase.title)) + '</small>' + esc(L(l.title)) +
+        (sn ? '<em class="snip">' + esc(sn) + '</em>' : '') + '</a></li>';
+    }).join('');
+  }
+
   sIn.addEventListener('input', runSearch);
   sIn.addEventListener('keydown', function (e) {
     var as = $$('a', sRes);
