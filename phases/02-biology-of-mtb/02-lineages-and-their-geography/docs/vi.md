@@ -59,7 +59,7 @@ Hai bài tổng quan gần đây làm rõ thêm một số nội dung của bài
 
 Hai hệ quả thực hành: các dòng mới vẫn tiếp tục được phát hiện ở những nơi trước đây ít được giải trình tự, và phòng xét nghiệm không cập nhật cơ sở dữ liệu định type sẽ phân loại sai các dòng này mà không nhận ra.
 
-**Dòng Beijing và khả năng lây truyền, kèm con số cụ thể.** Một phân tích gộp (meta-analysis) trên 46 nghiên cứu với 42.700 người bệnh tại 27 quốc gia cho thấy chủng Beijing có khả năng nằm trong các cụm liên quan đến lây truyền cao hơn chủng không thuộc Beijing, với tỷ số chênh (odds ratio) 1,81 (khoảng tin cậy 95% từ 1,5 đến 2,2). Đây là khác biệt có thật nhưng ở mức trung bình. Ngoài ra, việc nằm trong cùng một cụm chỉ là chỉ số gián tiếp của lây truyền gần đây, không phải phép đo trực tiếp.
+**Dòng Beijing và khả năng lây truyền, kèm con số cụ thể.** Một phân tích gộp (meta-analysis) trên 46 nghiên cứu với 42.700 người bệnh tại 27 quốc gia cho thấy chủng Beijing có khả năng nằm trong các cụm liên quan đến lây truyền cao hơn chủng không thuộc Beijing, với tỷ số chênh (odds ratio) 1,81 (khoảng tin cậy 95% từ 1,28 đến 2,57; [Karmakar 2019](https://doi.org/10.1016/j.jinf.2019.09.016)). Đây là khác biệt có thật nhưng ở mức trung bình. Các nghiên cứu rất không đồng nhất (I² = 94%), nên mức khác biệt thay đổi theo từng nơi. Ngoài ra, việc nằm trong cùng một cụm chỉ là chỉ số gián tiếp của lây truyền gần đây, không phải phép đo trực tiếp.
 
 **Một đoạn mất có ý nghĩa chức năng.** Ranh giới giữa nhóm dòng vẫn được gọi là cổ và nhóm được gọi là hiện đại được đánh dấu bằng vùng TbD1, vùng đã mất ở dòng 2, dòng 3 và dòng 4. Chính việc mất vùng này có thể góp phần vào sự thành công của các dòng đó, thông qua thay đổi cách vi khuẩn đáp ứng với tình trạng thiếu oxy bên trong u hạt (granuloma).
 
@@ -132,6 +132,7 @@ Hai đặc điểm ở hàng cuối bù trừ cho nhau, nên số lây nhiễm h
 - Castro RAD và cộng sự. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 - Hershberg R và cộng sự. High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography. *PLoS Biol* 2008. [PMID 19090620](https://pubmed.ncbi.nlm.nih.gov/19090620/) · [DOI](https://doi.org/10.1371/journal.pbio.0060311)
 - Goig GA và cộng sự. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
+- Karmakar M và cộng sự. Hyper transmission of Beijing lineage Mycobacterium tuberculosis: Systematic review and meta-analysis. *J Infect* 2019. [PMID 31585190](https://pubmed.ncbi.nlm.nih.gov/31585190/) · [DOI](https://doi.org/10.1016/j.jinf.2019.09.016)
 
 ### Tổng quan gần đây
 

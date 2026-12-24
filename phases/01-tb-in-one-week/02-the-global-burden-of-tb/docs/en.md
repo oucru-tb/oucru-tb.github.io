@@ -84,11 +84,15 @@ The eight highest-burden countries together accounted for about two-thirds of gl
 | Region | Main feature | What drives the epidemic |
 | --- | --- | --- |
 | Africa | Highest incidence rates | HIV, undernutrition, limited laboratories |
-| South-East Asia | Largest number of cases, nearly half the world total | Undernutrition, catastrophic costs, fragmented private care |
+| South-East Asia | Largest number of cases, 35% of the world total in 2025 ([WHO 2026](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence)) | Undernutrition, catastrophic costs, fragmented private care |
 | Western Pacific | Marked differences between countries | Urbanisation, ageing, migration |
 | Eastern Mediterranean | Variable burden, affected by conflict | Displacement, interrupted treatment |
 | Europe | Low incidence, highest proportion of drug resistance | Vulnerable groups, late diagnosis |
 | Americas | Small share, rising in some countries | Social inequality, prisons, crowded cities |
+
+**WHO regions are not the same as geographical regions.** The WHO South-East Asia Region includes India and Bangladesh, which are in South Asia. Viet Nam, the Philippines and Indonesia are geographically in Southeast Asia, but belong to the WHO Western Pacific Region. Indonesia [moved to that region in 2025](https://www.who.int/indonesia/news/detail/11-06-2025-welcoming-a-new-family-member--indonesia-s-flag-is-raised-at-the-who-western-pacific-regional-office). Regional shares in reports before 2025 are therefore not directly comparable with current ones.
+
+According to the [Global Tuberculosis Report 2026](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence), people who fell ill in 2025 were distributed as follows: South-East Asia Region 35%, Western Pacific 27%, Africa 25%, Eastern Mediterranean 8.7%, the Americas 3.4% and Europe 1.7%.
 
 **Risk factors at population level.** Undernutrition ranks first, linked to about 2.2 million new cases a year, roughly one fifth of the global burden ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Lesson 03-09 covers the evidence for nutritional support.
 
@@ -100,7 +104,7 @@ The eight highest-burden countries together accounted for about two-thirds of gl
 {"items": [{"kind": "image", "src": "media/mtb-sem.jpg", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Scanning electron micrograph of M. tuberculosis", "note": "The rods you count on a slide, seen in three dimensions.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons", "w": 798, "h": 988}]}
 ```
 
-- Most TB is in a small number of countries in South-East Asia, the Western Pacific and Africa. Country profiles on the WHO TB data portal show each country's estimates, notifications and treatment outcomes.
+- Eight countries accounted for about two thirds of people who fell ill with TB in 2025 ([WHO 2026](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence)). By geography, these are India (about 25%), Pakistan (6.4%) and Bangladesh (3.7%) in South Asia; Indonesia (10%) and the Philippines (6.8%) in Southeast Asia; China (6.5%) in East Asia; and Nigeria (4.9%) and the Democratic Republic of the Congo (3.9%) in Africa. Country profiles on the WHO TB data portal show each country's estimates, notifications and treatment outcomes.
 - Men carry more of the burden than women in most settings, partly from more exposure, smoking and alcohol, and partly from seeking care later.
 - Undernutrition, HIV, diabetes, alcohol use and smoking are the main population-level risk factors WHO tracks.
 

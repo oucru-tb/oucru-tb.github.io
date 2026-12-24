@@ -19,12 +19,10 @@ Toàn bộ do mô hình ngôn ngữ thực hiện. **Chưa có người chuyên 
 - 88 quan hệ có câu trích lấy từ phần tóm tắt vì không có toàn văn mở.
 - Các thuốc mới thêm chưa có mã ChEMBL vì dịch vụ tra cứu không phản hồi.
 
-## Hai điểm nên xem lại trong bài đọc
+## Bài đọc đã được đối chiếu lại
 
-Bài đọc chưa bị sửa.
-
-- **Bài 02-02**: tỷ số chênh 1,81 của dòng Beijing được ghi khoảng tin cậy 95% là 1,5 đến 2,2, trong khi bài báo được dẫn (PMID 43093074) ghi 1,28 đến 2,57.
-- **Bài 06-07**: bài đọc viết sai số phân loại làm kết quả lệch về phía không có khác biệt. Đoạn tìm được trong bài báo được dẫn chỉ viết là có thể làm sai lệch kết quả.
+- **Bài 02-02**: khoảng tin cậy của tỷ số chênh 1,81 đã được sửa thành 1,28 đến 2,57, theo phân tích gộp gốc (PMID 31585190).
+- **Bài 06-07**: bài đọc viết đúng. Phần mở đầu của Huang 2026 (PMID 41964650) ghi rõ sai lệch phân loại không phân biệt kéo kết quả về phía không có tác dụng. Nhận xét trước đây trong biên bản này là sai.
 
 Ngoài ra, ý về tủ an toàn sinh học ở bài 11-01 chưa tìm thấy đoạn chứng minh trong các tài liệu được dẫn.
 

@@ -84,11 +84,15 @@ Tám quốc gia có gánh nặng lao cao nhất chiếm khoảng hai phần ba s
 | Khu vực | Đặc điểm chính | Yếu tố thúc đẩy dịch |
 | --- | --- | --- |
 | Châu Phi | Tỷ suất mới mắc cao nhất | Nhiễm HIV, suy dinh dưỡng, năng lực xét nghiệm hạn chế |
-| Đông Nam Á | Số ca tuyệt đối lớn nhất, gần một nửa toàn cầu | Suy dinh dưỡng, chi phí thảm họa, y tế tư nhân phân mảnh |
+| Đông Nam Á | Số ca tuyệt đối lớn nhất, 35% toàn cầu năm 2025 ([WHO 2026](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence)) | Suy dinh dưỡng, chi phí thảm họa, y tế tư nhân phân mảnh |
 | Tây Thái Bình Dương | Mức độ không đồng đều giữa các quốc gia | Đô thị hóa, già hóa dân số, di cư |
 | Đông Địa Trung Hải | Gánh nặng thay đổi, bị ảnh hưởng bởi xung đột | Di dời dân cư, gián đoạn điều trị |
 | Châu Âu | Số ca thấp, tỷ lệ kháng thuốc cao nhất | Nhóm dễ tổn thương, chẩn đoán muộn |
 | Châu Mỹ | Tỷ trọng thấp, một số quốc gia đang tăng | Bất bình đẳng xã hội, trại giam, đô thị đông đúc |
+
+**Khu vực của WHO khác với khu vực địa lý.** Khu vực Đông Nam Á của WHO gồm Ấn Độ và Bangladesh, là hai nước Nam Á. Việt Nam, Philippines và Indonesia nằm ở Đông Nam Á về địa lý, nhưng thuộc khu vực Tây Thái Bình Dương của WHO. Indonesia [chuyển sang khu vực này năm 2025](https://www.who.int/indonesia/news/detail/11-06-2025-welcoming-a-new-family-member--indonesia-s-flag-is-raised-at-the-who-western-pacific-regional-office). Vì vậy, tỷ lệ theo khu vực trong các báo cáo trước năm 2025 không so sánh trực tiếp được với báo cáo hiện nay.
+
+Theo [Báo cáo Lao toàn cầu 2026](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence), số người mắc lao năm 2025 phân bố như sau: khu vực Đông Nam Á 35%, Tây Thái Bình Dương 27%, châu Phi 25%, Đông Địa Trung Hải 8,7%, châu Mỹ 3,4% và châu Âu 1,7%.
 
 **Yếu tố nguy cơ ở cấp quần thể.** Suy dinh dưỡng đứng đầu, liên quan đến khoảng 2,2 triệu ca mới mỗi năm, tương đương khoảng một phần năm gánh nặng toàn cầu ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Bài 03-09 trình bày bằng chứng về can thiệp dinh dưỡng.
 
@@ -100,7 +104,7 @@ Tám quốc gia có gánh nặng lao cao nhất chiếm khoảng hai phần ba s
 {"items": [{"kind": "image", "src": "media/mtb-sem.jpg", "href": "https://commons.wikimedia.org/wiki/File:51638435426e102731be8o.png", "title": "Ảnh hiển vi điện tử quét M. tuberculosis", "note": "Chính là trực khuẩn được đếm trên tiêu bản nhuộm, nhìn ở dạng ba chiều.", "credit": "NIAID, CC BY 2.0, Wikimedia Commons", "w": 798, "h": 988}]}
 ```
 
-- Phần lớn bệnh lao tập trung ở một số ít quốc gia thuộc Đông Nam Á, Tây Thái Bình Dương và châu Phi. Hồ sơ từng quốc gia trên cổng dữ liệu lao của WHO trình bày số ước tính, số báo cáo và kết quả điều trị của nước đó.
+- Tám nước chiếm khoảng hai phần ba số người mắc lao năm 2025 ([WHO 2026](https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2026/tb-disease-burden/1-1-tb-incidence)). Xếp theo vị trí địa lý, đó là Ấn Độ (khoảng 25%), Pakistan (6,4%) và Bangladesh (3,7%) ở Nam Á; Indonesia (10%) và Philippines (6,8%) ở Đông Nam Á; Trung Quốc (6,5%) ở Đông Á; Nigeria (4,9%) và Cộng hòa Dân chủ Congo (3,9%) ở châu Phi. Hồ sơ từng quốc gia trên cổng dữ liệu lao của WHO trình bày số ước tính, số báo cáo và kết quả điều trị của nước đó.
 - Ở hầu hết các nơi, gánh nặng bệnh lao ở nam giới cao hơn nữ giới. Nguyên nhân một phần do nam giới phơi nhiễm nhiều hơn, hút thuốc lá và uống rượu bia, một phần do đi khám muộn hơn.
 - WHO theo dõi năm yếu tố nguy cơ ở cấp quần thể: suy dinh dưỡng, nhiễm HIV, đái tháo đường, uống rượu bia và hút thuốc lá.
 

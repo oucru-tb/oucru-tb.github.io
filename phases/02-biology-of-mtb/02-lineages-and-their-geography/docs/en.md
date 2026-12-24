@@ -59,7 +59,7 @@ Two recent reviews sharpen several points in this lesson.
 
 Two practical consequences: new lineages are still being found wherever genomic sampling has been thin, and a laboratory that has not updated its typing database will silently misassign them.
 
-**Beijing and transmission, with a number.** A meta-analysis of 46 studies and 42,700 patients from 27 countries found Beijing strains more likely than non-Beijing strains to fall into transmission-related clusters (odds ratio 1.81, 95% CI 1.5 to 2.2). This is a real but moderate effect, and clustering is a proxy for recent transmission, not a direct measurement of it.
+**Beijing and transmission, with a number.** A meta-analysis of 46 studies and 42,700 patients from 27 countries found Beijing strains more likely than non-Beijing strains to fall into transmission-related clusters (odds ratio 1.81, 95% CI 1.28 to 2.57; [Karmakar 2019](https://doi.org/10.1016/j.jinf.2019.09.016)). This is a real but moderate effect. The studies differed widely (I² = 94%), so its size varies between settings, and clustering is a proxy for recent transmission, not a direct measurement of it.
 
 **One deletion with a functional story.** The split between the lineages historically called ancestral and those called modern is marked by TbD1, a region lost in lineages 2, 3 and 4. That loss may itself be part of their success, by altering how the bacterium responds to the low oxygen inside a granuloma.
 
@@ -132,6 +132,7 @@ The two features in the last row offset each other, so the effective reproductiv
 - Castro RAD et al. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 - Hershberg R et al. High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography. *PLoS Biol* 2008. [PMID 19090620](https://pubmed.ncbi.nlm.nih.gov/19090620/) · [DOI](https://doi.org/10.1371/journal.pbio.0060311)
 - Goig GA et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
+- Karmakar M et al. Hyper transmission of Beijing lineage Mycobacterium tuberculosis: Systematic review and meta-analysis. *J Infect* 2019. [PMID 31585190](https://pubmed.ncbi.nlm.nih.gov/31585190/) · [DOI](https://doi.org/10.1016/j.jinf.2019.09.016)
 
 ### Recent reviews
 
