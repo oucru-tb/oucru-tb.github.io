@@ -80,5 +80,4 @@ Try each interactive component below. They appear throughout the library.
 
 ## Further reading
 
-- [Roadmap](#/roadmap): what is written and what is coming.
 - [Glossary](#/glossary): terms and common myths.

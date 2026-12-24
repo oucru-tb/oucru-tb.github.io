@@ -80,5 +80,4 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 
 ## Đọc thêm
 
-- [Tiến độ](#/roadmap): những bài đã viết và sắp có.
 - [Thuật ngữ](#/glossary): thuật ngữ và những hiểu lầm thường gặp.

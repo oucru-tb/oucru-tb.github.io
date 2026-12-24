@@ -252,12 +252,6 @@ details.reveal > div { padding: 10px 14px; font-size: 16px; }
 .calc .out b { display: block; font: 400 32px/1 var(--font-display); color: var(--blueprint); }
 .calc .out span { font: 11px var(--font-mono); text-transform: uppercase; color: var(--ink-mute); }
 
-/* roadmap */
-.status-dot { display: inline-block; width: 10px; height: 10px; border: 1.5px solid var(--rule); }
-.status-dot.reviewed { background: var(--ok); } .status-dot.draft { background: var(--blueprint); } .status-dot.planned { background: transparent; border-color: var(--planned); }
-.legend { display: flex; gap: 18px; font: 12px var(--font-mono); text-transform: uppercase; color: var(--ink-soft); margin: 12px 0; flex-wrap: wrap; }
-.legend span { display: inline-flex; gap: 6px; align-items: center; }
-
 /* search */
 .search-overlay { position: fixed; inset: 0; background: rgba(26,26,26,.55); z-index: 50; display: flex; justify-content: center; padding-top: 12vh; }
 .search-overlay[hidden] { display: none; }
@@ -342,7 +336,7 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
 .loop > div:last-child { border-right: 1px solid var(--rule-soft); }
 @media (max-width: 800px) { .loop { grid-template-columns: 1fr 1fr; } }
 /* soften monospace UI labels */
-th, .crumbs, .side h4, .ix-head, .q-stage, .bar-label, .fc-nav, .case-log .pick, .calc label, .calc .out span, .legend, .search-box li small, .site-footer, .mono, .meta-line, .prereq {
+th, .crumbs, .side h4, .ix-head, .q-stage, .bar-label, .fc-nav, .case-log .pick, .calc label, .calc .out span, .search-box li small, .site-footer, .mono, .meta-line, .prereq {
   font-family: var(--font-body) !important; text-transform: none !important; letter-spacing: 0 !important;
 }
 th { font-weight: 600; font-size: 13px; }

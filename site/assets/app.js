@@ -12,10 +12,10 @@
 
   var T = {
     en: {
-      nav: [['#/', 'Home'], ['#/phases', 'Curriculum'], ['#/tracks', 'Tracks'], ['#/roadmap', 'Roadmap'], ['#/glossary', 'Glossary'], ['#/cheatsheets', 'Cheatsheets']],
+      nav: [['#/', 'Home'], ['#/phases', 'Curriculum'], ['#/tracks', 'Tracks'], ['#/glossary', 'Glossary'], ['#/cheatsheets', 'Cheatsheets']],
       heroA: 'Tuberculosis', heroB: 'from scratch',
       lead: 'A free, bilingual knowledge library on TB for clinicians, microbiologists, cell biologists, immunologists and bioinformaticians. Start with the bacterium, see how the body fights it, follow it through the lab and the clinic, and finish with the population.',
-      start: 'Start reading', choose: 'Choose a track', roadmap: 'Roadmap',
+      start: 'Start reading', choose: 'Choose a track',
       lessons: 'readings', phases: 'phases', hours: 'hours', langs: 'languages',
       loopTitle: 'Every reading follows the same structure',
       loop: [['The problem', 'A real situation where not knowing this hurts a patient, a lab or a programme.'], ['The concept', 'The mechanism, with diagrams, before any guideline.'], ['In practice', 'How the lab, the clinic and WHO guidance actually handle it.'], ['Take it away', 'A one-page summary, checklist or decision aid you keep.']],
@@ -23,7 +23,7 @@
       curriculum: 'Curriculum', all: 'View all phases',
       written: 'written', yours: 'completed by you', phase: 'Phase', lesson: 'Reading',
       planned: 'Planned', draft: 'Draft, awaiting review', reviewed: 'Reviewed',
-      plannedTitle: 'This reading is planned', plannedText: 'It has not been written yet. The roadmap shows what is coming next.',
+      plannedTitle: 'This reading is planned', plannedText: 'It has not been written yet.',
       viMissing: 'The Vietnamese version of this reading is not written yet, so the English version is shown.',
       enMissing: 'The English version of this reading is not written yet, so the Vietnamese version is shown.',
       markDone: 'Mark as complete', isDone: 'Completed', prev: 'Previous', next: 'Next',
@@ -34,18 +34,17 @@
       vn: 'In Viet Nam', media: 'Visual resources', openSrc: 'Open the source', playVid: 'Play the video', offline: 'These items load from their original sites, so they need an internet connection.',
       safety: 'Educational content. It does not replace national or local guidelines or clinical judgement.',
       tracksPage: 'Reading tracks', tracksPageLead: 'Pick the role closest to your work. Each track lists its readings in the order to read them.', whoFor: 'Who it is for', youWill: 'By the end you will be able to', stage: 'Stage',
-      roadmapLead: 'Status of every reading. A reading is complete only when both languages are written and a reviewer has signed off.',
       glossary: 'Glossary', myths: 'Common myths', cheats: 'Cheatsheets', search: 'Search readings…',
       minutes: 'min', type: { learn: 'Learn', bench: 'Bench', genome: 'Genome', 'case': 'Case' },
       footer: 'OUCRU TB Knowledge Library · text CC BY 4.0 · structure inspired by AI Engineering from Scratch',
-      progress: 'Your progress', reset: 'Reset my progress', resetQ: 'Clear all completed readings on this device?',
+      progress: 'Your progress',
       empty: 'Nothing here yet.'
     },
     vi: {
-      nav: [['#/', 'Trang chủ'], ['#/phases', 'Chương trình'], ['#/tracks', 'Lộ trình'], ['#/roadmap', 'Tiến độ'], ['#/glossary', 'Thuật ngữ'], ['#/cheatsheets', 'Tóm tắt']],
+      nav: [['#/', 'Trang chủ'], ['#/phases', 'Chương trình'], ['#/tracks', 'Lộ trình'], ['#/glossary', 'Thuật ngữ'], ['#/cheatsheets', 'Tóm tắt']],
       heroA: 'Bệnh lao', heroB: 'từ cơ bản',
       lead: 'Kho tổng hợp tài liệu kiến thức song ngữ miễn phí về bệnh lao cho bác sĩ lâm sàng, nhà vi sinh, nhà sinh học tế bào, nhà miễn dịch học và chuyên gia tin sinh học. Bắt đầu từ vi khuẩn, xem cơ thể chống lại nó thế nào, theo nó qua phòng xét nghiệm và lâm sàng, và kết thúc ở cộng đồng.',
-      start: 'Bắt đầu đọc', choose: 'Chọn lộ trình', roadmap: 'Tiến độ',
+      start: 'Bắt đầu đọc', choose: 'Chọn lộ trình',
       lessons: 'bài đọc', phases: 'giai đoạn', hours: 'giờ', langs: 'ngôn ngữ',
       loopTitle: 'Mọi bài đọc đều theo cùng một cấu trúc',
       loop: [['Vấn đề', 'Một tình huống thật, nơi thiếu kiến thức này gây hại cho người bệnh, phòng xét nghiệm hay chương trình.'], ['Khái niệm', 'Cơ chế, kèm sơ đồ, trước khi đến hướng dẫn.'], ['Trong thực tế', 'Phòng xét nghiệm, lâm sàng và hướng dẫn của WHO xử lý thế nào.'], ['Ý chính', 'Một trang tóm tắt, bảng kiểm hoặc công cụ ra quyết định.']],
@@ -53,7 +52,7 @@
       curriculum: 'Chương trình', all: 'Xem tất cả giai đoạn',
       written: 'đã viết', yours: 'bạn đã hoàn thành', phase: 'Giai đoạn', lesson: 'Bài',
       planned: 'Kế hoạch', draft: 'Bản nháp, chờ duyệt', reviewed: 'Đã duyệt',
-      plannedTitle: 'Bài đọc này đang được lên kế hoạch', plannedText: 'Bài chưa được viết. Trang Tiến độ cho biết các bài sắp có.',
+      plannedTitle: 'Bài đọc này đang được lên kế hoạch', plannedText: 'Bài chưa được viết.',
       viMissing: 'Bản tiếng Việt của bài này chưa được viết, nên đang hiển thị bản tiếng Anh.',
       enMissing: 'Bản tiếng Anh của bài này chưa được viết, nên đang hiển thị bản tiếng Việt.',
       markDone: 'Đánh dấu hoàn thành', isDone: 'Đã hoàn thành', prev: 'Bài trước', next: 'Bài sau',
@@ -64,11 +63,10 @@
       vn: 'Ở Việt Nam', media: 'Tư liệu trực quan', openSrc: 'Mở nguồn gốc', playVid: 'Phát video', offline: 'Các mục này tải từ trang gốc nên cần kết nối internet.',
       safety: 'Nội dung giáo dục. Không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng.',
       tracksPage: 'Lộ trình đọc', tracksPageLead: 'Chọn vị trí gần với công việc của bạn. Mỗi lộ trình liệt kê các bài theo thứ tự nên đọc.', whoFor: 'Dành cho ai', youWill: 'Sau lộ trình, bạn có thể', stage: 'Chặng',
-      roadmapLead: 'Trạng thái của từng bài. Một bài chỉ hoàn thành khi có đủ hai ngôn ngữ và đã được duyệt.',
       glossary: 'Thuật ngữ', myths: 'Những hiểu lầm thường gặp', cheats: 'Tóm tắt nhanh', search: 'Tìm bài đọc…',
       minutes: 'phút', type: { learn: 'Kiến thức', bench: 'Xét nghiệm', genome: 'Hệ gen', 'case': 'Tình huống' },
       footer: 'Kho tài liệu bệnh lao OUCRU · nội dung CC BY 4.0 · cấu trúc lấy cảm hứng từ AI Engineering from Scratch',
-      progress: 'Tiến độ của bạn', reset: 'Xóa tiến độ', resetQ: 'Xóa tất cả bài đã hoàn thành trên thiết bị này?',
+      progress: 'Tiến độ của bạn',
       empty: 'Chưa có nội dung.'
     }
   };
@@ -567,7 +565,7 @@
     if (!anyWritten(l)) {
       var inTracks = Object.keys(D.paths).filter(function (k) { return trackLessons(D.paths[k]).indexOf(l) >= 0; });
       var ready = p.lessons.filter(function (x) { return anyWritten(x); });
-      h += '<div class="planned-box"><div class="display">' + esc(t('plannedTitle')) + '</div><p>' + esc(t('plannedText')) + '</p><a class="btn small" href="#/roadmap">' + esc(t('roadmap')) + '</a></div>';
+      h += '<div class="planned-box"><div class="display">' + esc(t('plannedTitle')) + '</div><p>' + esc(t('plannedText')) + '</p></div>';
       if (inTracks.length) h += '<h3>' + esc(lang === 'vi' ? 'Bài này thuộc các lộ trình' : 'This lesson is part of') + '</h3><p>' + inTracks.map(function (k) { return '<a class="chip" href="#/track/' + k + '">' + esc(L(D.paths[k].title)) + '</a>'; }).join(' ') + '</p>';
       if (ready.length) h += '<h3>' + esc(lang === 'vi' ? 'Đọc trước trong giai đoạn này' : 'Read now in this phase') + '</h3><ul class="lesson-list">' + ready.map(function (x) { return lessonRow(x); }).join('') + '</ul>';
     } else {
@@ -603,20 +601,6 @@
       h += '<h3 class="stage-h"><span class="stage-n">' + esc(t('stage')) + ' ' + (i + 1) + '</span> ' + esc(L(st.title)) + '</h3><ul class="lesson-list">' + sl.map(function (l) { return lessonRow(l, true); }).join('') + '</ul>';
     });
     main.innerHTML = h; setTitle(L(p.title));
-  }
-
-  function pageRoadmap() {
-    var counts = { planned: 0, draft: 0, reviewed: 0 };
-    lessonsFlat.forEach(function (l) { counts[l.status.en]++; });
-    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('roadmap')) + '</div><h1>' + esc(t('roadmap')) + '</h1><p>' + esc(t('roadmapLead')) + '</p></div>';
-    h += '<div class="legend"><span><i class="status-dot reviewed"></i>' + esc(t('reviewed')) + ' (' + counts.reviewed + ')</span><span><i class="status-dot draft"></i>' + esc(t('draft')) + ' (' + counts.draft + ')</span><span><i class="status-dot planned"></i>' + esc(t('planned')) + ' (' + counts.planned + ')</span></div>';
-    D.phases.forEach(function (p) {
-      h += '<h3>' + p.num + ' · ' + esc(L(p.title)) + '</h3><div class="table-wrap"><table><thead><tr><th>#</th><th>' + esc(t('lesson')) + '</th><th>EN</th><th>VI</th><th>' + esc(t('minutes')) + '</th></tr></thead><tbody>' +
-        p.lessons.map(function (l) { return '<tr><td class="mono">' + l.id.slice(3) + '</td><td><a href="#/lesson/' + l.id + '">' + esc(L(l.title)) + '</a></td><td><i class="status-dot ' + l.status.en + '" title="' + esc(t(l.status.en)) + '"></i></td><td><i class="status-dot ' + l.status.vi + '" title="' + esc(t(l.status.vi)) + '"></i></td><td class="mono">' + l.mins + '</td></tr>'; }).join('') + '</tbody></table></div>';
-    });
-    h += '<p style="margin-top:32px"><button class="btn small" type="button" id="reset">' + esc(t('reset')) + '</button></p>';
-    main.innerHTML = h; setTitle(t('roadmap'));
-    $('#reset').onclick = function () { if (confirm(t('resetQ'))) { done = {}; store.set('tb-done', done); pageRoadmap(); } };
   }
 
   function pageDoc(keys, title, crumb) {
@@ -978,7 +962,6 @@
     else if (seg[0] === 'lesson') pageLesson(seg[1]);
     else if (seg[0] === 'tracks') pageTracks();
     else if (seg[0] === 'track') pageTrack(seg[1]);
-    else if (seg[0] === 'roadmap') pageRoadmap();
     else if (seg[0] === 'glossary') pageDoc(['glossary', 'myths'], t('glossary'));
     else if (seg[0] === 'cheatsheets') pageCheats();
     else if (seg[0] === 'cheatsheet') pageDoc([seg[1]], t('cheats'), t('cheats'));
