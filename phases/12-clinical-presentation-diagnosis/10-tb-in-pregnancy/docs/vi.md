@@ -61,6 +61,64 @@ Việc xử trí một trẻ sinh ra từ mẹ mắc lao phụ thuộc vào vi�
 
 Giai đoạn sau sinh là thời kỳ tăng nguy cơ tiến triển và nguy cơ bộc lộ bệnh, nhất là ở phụ nữ nhiễm HIV bắt đầu thuốc kháng virus. Phụ nữ được chẩn đoán trong thai kỳ cần được theo dõi tiếp, không dừng lại ở lúc sinh.
 
+### Nguy cơ mắc lao thay đổi thế nào quanh cuộc sinh
+
+[Mafirakureva và cộng sự 2026](https://doi.org/10.1016/S2214-109X%2825%2900431-0) tổng hợp các nghiên cứu đoàn hệ dựa trên sổ đăng ký bệnh. So với phụ nữ không mang thai, tỷ suất mới mắc lao cao gấp 1,3 đến 1,4 lần trong thai kỳ và 1,9 đến 2,0 lần sau sinh. Riêng ở phụ nữ nhiễm HIV, một nghiên cứu tại Nam Phi không thấy nguy cơ tăng trong thai kỳ hay sau sinh so với trước khi mang thai. Bằng chứng ở nhóm này còn ít và chưa thống nhất.
+
+Một cách giải thích là đáp ứng miễn dịch thay đổi khi mang thai. Theo [Rodrigues và cộng sự 2026](https://doi.org/10.36416/1806-3756/e20250341), đáp ứng miễn dịch chuyển từ hướng tế bào T hỗ trợ type 1 sang type 2. Đáp ứng type 1 cần cho việc kiểm soát vi khuẩn lao. Sự chuyển hướng này cũng có thể làm triệu chứng kín đáo hơn.
+
+Gánh nặng thật sự khó đo. Tình trạng mang thai thường không được ghi trong sổ lao, và bệnh lao cũng không được ghi trong sổ quản lý thai.
+
+### Hậu quả đối với mẹ và con
+
+Rodrigues và cộng sự tóm tắt các nguy cơ đi kèm lao trong thai kỳ:
+
+| Đối tượng | Nguy cơ tăng |
+| --- | --- |
+| Mẹ | Tiền sản giật, băng huyết sau sinh, thiếu máu |
+| Thai | Sinh non và nhẹ cân (khoảng gấp 2 lần), chậm phát triển trong tử cung |
+| Trẻ quanh cuộc sinh | Tử vong chu sinh (khoảng gấp 6 lần) |
+
+### Sàng lọc bằng bốn triệu chứng là chưa đủ
+
+Bộ câu hỏi bốn triệu chứng của WHO gồm ho, sốt, ra mồ hôi đêm và sụt cân. Độ nhạy của bộ câu hỏi này thấp ở phụ nữ có thai nhiễm HIV. Người trả lời "không" cho cả bốn câu vẫn có thể mắc lao. Cần hỏi thêm về tiếp xúc, theo dõi mức tăng cân và chỉ định xét nghiệm sớm khi còn nghi ngờ.
+
+### Thuốc nào dùng được, thuốc nào cần tránh
+
+| Thuốc | Trong thai kỳ |
+| --- | --- |
+| Isoniazid, rifampicin, ethambutol | Dùng được; kèm pyridoxine khi có isoniazid |
+| Pyrazinamide | Có trong phác đồ chuẩn; một số quốc gia tránh dùng do thiếu dữ liệu |
+| Streptomycin, amikacin | Tránh dùng vì có thể gây điếc cho thai |
+| Ethionamide | Chống chỉ định |
+| Linezolid | Dữ liệu còn hạn chế, cân nhắc theo từng trường hợp |
+| Pretomanid (có trong BPaLM) | Chưa khuyến cáo vì thiếu dữ liệu an toàn |
+
+Với lao kháng thuốc, phác đồ uống chín tháng hoặc phác đồ cá thể hóa thường được ưu tiên hơn BPaLM trong thai kỳ. Quyết định thuộc về hội đồng chuyên môn.
+
+Khoảng trống dữ liệu có nguyên nhân rõ ràng: phụ nữ có thai bị loại khỏi hầu hết các thử nghiệm thuốc lao ([Trajman và cộng sự 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). Thiếu dữ liệu không đồng nghĩa với có bằng chứng gây hại.
+
+### Phân biệt lao bẩm sinh với lao mắc sau sinh
+
+Lao bẩm sinh rất hiếm. [Lima và cộng sự 2026](https://doi.org/10.3390/diseases14030102) ghi nhận dưới 500 ca được báo cáo trong y văn, với tỷ lệ tử vong từ 34 đến 53%. Triệu chứng khởi phát từ ngày đầu đến ngày thứ 84 sau sinh và không đặc hiệu. Phần lớn trẻ mắc lao quanh cuộc sinh bị lây qua đường hô hấp sau khi ra đời.
+
+Tiêu chuẩn Cantwell giúp phân biệt. Trẻ phải có tổn thương lao đã được chứng minh, kèm ít nhất một trong bốn điểm sau:
+
+1. Tổn thương xuất hiện trong tuần đầu sau sinh.
+2. Phức hợp nguyên thủy ở gan, hoặc u hạt bã đậu ở gan.
+3. Nhiễm lao ở bánh rau hoặc đường sinh dục của mẹ.
+4. Đã loại trừ lây truyền sau sinh bằng điều tra người tiếp xúc.
+
+Khi nghi ngờ, trẻ cần được khám toàn diện, chụp X-quang ngực và lấy dịch dạ dày làm xét nghiệm vi sinh. Mẹ cần được khám lại, vì lao kê hoặc lao sinh dục ở mẹ có thể chỉ lộ ra sau khi con được chẩn đoán.
+
+### Cho con bú và phòng lây
+
+- Mẹ vẫn cho con bú trong khi điều trị. Mẹ đeo khẩu trang y tế khi còn khả năng lây.
+- Ngoại lệ là tổn thương lao ở vú: không cho bú trực tiếp ở bên vú bị bệnh.
+- Trẻ bú mẹ đang dùng isoniazid cũng cần pyridoxine.
+- Không tiêm BCG cho phụ nữ có thai.
+- Khi trẻ cần điều trị dự phòng, BCG thường được hoãn đến khi hoàn thành điều trị. Loại thuốc và thời gian theo hướng dẫn quốc gia.
+
 ## Trong thực tế
 
 ```case
@@ -82,6 +140,7 @@ Giai đoạn sau sinh là thời kỳ tăng nguy cơ tiến triển và nguy cơ
 - Điều trị hàng một vẫn được dùng trong thai kỳ và không nên hoãn đến sau sinh.
 - Vẫn tiếp tục cho con bú, và không tách mẹ con theo thường quy.
 - Lao bẩm sinh hiếm gặp và rất dễ bị nhầm với nhiễm khuẩn huyết sơ sinh.
+- Nguy cơ mắc lao tăng rõ nhất sau sinh, nên cần tiếp tục hỏi triệu chứng trong những tháng đầu sau sinh.
 
 ## Tự kiểm tra
 
@@ -107,11 +166,7 @@ Giai đoạn sau sinh là thời kỳ tăng nguy cơ tiến triển và nguy cơ
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 5: xử trí lao ở trẻ em và trẻ vị thành niên. 2022. [WHO](https://www.who.int/publications/b/63875)
 - Hasan N và cộng sự. Management of the infant born to a mother with tuberculosis: a systematic review and consensus practice guideline. *Lancet Child Adolesc Health* 2024. [PMID 38522446](https://pubmed.ncbi.nlm.nih.gov/38522446/) · [DOI](https://doi.org/10.1016/S2352-4642(23)00345-0)
 - Meintjes G và cộng sự. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
 - Rodrigues CS và cộng sự. Addressing the challenges of tuberculosis in pregnancy and postpartum: a question-and-answer-based review. *Respir Res Clin Pract* 2026. [PMID 43017610](https://pubmed.ncbi.nlm.nih.gov/43017610/) · [DOI](https://doi.org/10.36416/1806-3756/e20250341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13754188/)
 - Lima T và cộng sự. Navigating Tuberculosis in Pregnancy and Lactation: A Review of Maternal and Neonatal Considerations. *Diseases* 2026. [PMID 41892003](https://pubmed.ncbi.nlm.nih.gov/41892003/) · [DOI](https://doi.org/10.3390/diseases14030102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13025932/)
 - Mafirakureva N và cộng sự. Global estimates of tuberculosis incidence during pregnancy and postpartum: a rapid review and modelling analysis. *Lancet Glob Health* 2026. [PMID 41519136](https://pubmed.ncbi.nlm.nih.gov/41519136/) · [DOI](https://doi.org/10.1016/S2214-109X%2825%2900431-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12916327/)
+- Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

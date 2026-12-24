@@ -35,7 +35,7 @@ The last row is a common and expensive error. **Do not use Xpert to monitor trea
 
 Culture conversion is defined as two consecutive negative cultures taken at least 30 days apart, dated to the first of them. It is the standard intermediate marker in DR-TB programmes and in trials.
 
-The important caveat comes from a systematic review of sputum monitoring: **two-month culture conversion is a modest predictor of relapse**. Pooled sensitivity for predicting relapse was around 40% and specificity around 80%. In other words, most people who relapse had converted at two months.
+The important caveat comes from a systematic review of sputum monitoring: **two-month culture conversion is a modest predictor of relapse**. Pooled sensitivity for predicting relapse was around 40% and specificity around 85%. In other words, most people who relapse had converted at two months.
 
 So culture conversion is useful for the individual as reassurance and for the programme as a monitoring indicator, but it cannot be used to decide that an individual is cured, nor to shorten their treatment.
 
@@ -64,6 +64,52 @@ Then repeat DST.
 
 A person who completes treatment should be told what recurrence looks like and to come back early. Routine culture surveillance after cure is not recommended, but symptom-based return is.
 
+### Reading the month 2 result correctly
+
+[Horne et al. 2010](https://doi.org/10.1016/S1473-3099%2810%2970071-2) pooled studies that used month 2 sputum results to predict outcome:
+
+| Test at month 2 | Predicts | Sensitivity (95% confidence interval) | Specificity (95% confidence interval) |
+| --- | --- | --- | --- |
+| Smear | Relapse | 24% (12 to 42) | 85% (72 to 90) |
+| Culture | Relapse | 40% (25 to 56) | 85% (77 to 91) |
+| Smear | Treatment failure | 57% | 81% |
+
+Take 1,000 people on treatment, 40 of whom will relapse. With 40% sensitivity, month 2 culture is positive in 16 of these 40 and misses 24. With 85% specificity, it is also positive in about 144 of the 960 who will not relapse. So of 160 people with a positive result, only about 1 in 10 goes on to relapse.
+
+A positive result at month 2 still calls for action. Check adherence, do drug susceptibility testing and follow the person more closely. It is not enough to declare failure.
+
+### Weight: simple, cheap, useful, but not enough
+
+In a Brazilian cohort of 547 people, [Peetluk et al. 2020](https://doi.org/10.1093/infdis/jiz595) found that each extra kilogram gained in the first two months went with a 12% lower risk of an unsuccessful outcome.
+
+A Peruvian cohort of 650 people ([Krapp et al. 2008](https://pubmed.ncbi.nlm.nih.gov/18812045/)) was more cautious. Gaining no more than 5% by the end of treatment went with about twice the risk of a poor outcome. Weight at month 1 and at the end of the intensive phase did not predict the outcome.
+
+A reasonable way to use weight:
+
+- Use the same scale at every visit and write the number down.
+- No gain after two months is a reason to ask carefully about adherence, food and other illness, and to check for drug resistance.
+- Weight gain does not rule out microbiological failure, so it cannot replace sputum tests.
+
+### When to measure drug levels in blood
+
+Therapeutic drug monitoring finds people with low levels despite regular dosing. [Noeriman et al. 2026](https://doi.org/10.1007/s40262-025-01609-x) reviewed 29 clinical studies. In one study of 56 people with both TB and diabetes, early monitoring went with faster culture conversion (mean 42 against 61 days). Conversion by month 2 was 80% against 50%. In contrast, a retrospective study of 109 people with drug-resistant TB found slower conversion in the monitored group.
+
+Most studies were small and observational. The evidence therefore supports selective use, not routine use. Situations usually listed are:
+
+- Slow response despite good adherence and susceptible bacteria.
+- Another illness that affects absorption, metabolism or clearance of the drugs.
+- Suspected toxicity related to drug levels.
+
+### Tests still in research
+
+Bacterial RNA breaks down faster than DNA after the bacteria die. The molecular bacterial load assay uses this to track how many live bacteria remain. For now it is a research tool.
+
+[Mann et al. 2026](https://doi.org/10.1016/j.lanmic.2026.101580) assessed systematic reviews of TB biomarkers and judged the evidence for treatment monitoring to be weak. When you read a new study, ask three questions:
+
+1. Was the marker compared with actual relapse, or only with culture conversion at month 2?
+2. Did enough people in the study relapse?
+3. Was the cut-off tested again in a different group of patients?
+
 ## See it in practice
 
 A woman on the standard six-month regimen has a positive smear at the end of month 2 but her culture from the same sample is negative, she has gained 4 kg and her cough has stopped.
@@ -81,6 +127,7 @@ This is a smear that is detecting dead bacilli. The culture is the test that mat
 - Two-month conversion predicts relapse only modestly; it is not proof of cure for an individual.
 - Before calling failure resistance, exclude non-adherence, malabsorption and the wrong diagnosis.
 - Persisting X-ray shadowing is usually scarring, not active disease.
+- No weight gain after two months is a signal to reassess, but weight gain cannot replace sputum tests.
 
 ## Key terms
 
@@ -97,6 +144,10 @@ This is a smear that is detecting dead bacilli. The culture is the test that mat
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - McClean MCW et al. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)
+- Horne DJ et al. Sputum monitoring during tuberculosis treatment for predicting outcome: systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20510279](https://pubmed.ncbi.nlm.nih.gov/20510279/) · [DOI](https://doi.org/10.1016/s1473-3099%2810%2970071-2)
+- Peetluk LS et al. Lack of Weight Gain During the First 2 Months of Treatment and Human Immunodeficiency Virus Independently Predict Unsuccessful Treatment Outcomes in Tuberculosis. *J Infect Dis* 2020. [PMID 31724035](https://pubmed.ncbi.nlm.nih.gov/31724035/) · [DOI](https://doi.org/10.1093/infdis/jiz595)
+- Noeriman AR et al. Therapeutic Drug Monitoring for Improving Tuberculosis Treatment Outcomes: A Scoping Review of Clinical Studies. *Clin Pharmacokinet* 2026. [PMID 41566098](https://pubmed.ncbi.nlm.nih.gov/41566098/) · [DOI](https://doi.org/10.1007/s40262-025-01609-x)
+- **Was it a case-control design?** Clear-cut cases against healthy controls flatter every marker and every model. The umbrella review found most primary studies at high risk of selection bias, with accuracy estimates varying widely ([Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580)).
 
 ### Recent reviews
 

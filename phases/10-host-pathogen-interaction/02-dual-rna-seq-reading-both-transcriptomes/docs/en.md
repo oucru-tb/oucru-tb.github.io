@@ -58,6 +58,55 @@ Westermann, Barquist and Vogel's review sets out the experimental and computatio
 ]
 ```
 
+### How deep must you sequence
+
+[Westermann, Barquist and Vogel 2017](https://doi.org/10.1371/journal.ppat.1006033) give practical figures:
+
+| Side | Non-ribosomal reads |
+| --- | --- |
+| Host | About 10 to 20 million is enough for most analyses; quantifying rare transcripts needs over 80 million |
+| Bacteria | About 3 to 5 million for a full analysis |
+| Total for one mixed sample | About 25 million reads usually gives usable data |
+
+Below that, the data still has limited value. In work on Salmonella, the main virulence genes could be seen with 40,000 to 60,000 bacterial reads. Subtler changes, such as bacterial metabolism inside the cell, need far more depth.
+
+Before running a whole batch, estimate the ratio of bacterial to host RNA with a quantitative PCR. That number decides how deep to sequence, or whether more enrichment is needed.
+
+### Enriching bacterial RNA during extraction
+
+[Pisu et al. 2020](https://doi.org/10.1016/j.celrep.2019.12.033) did dual RNA-seq on infected lung macrophages from mice, not on cultured cells. Their extraction rests on one simple point: the host cell membrane breaks more easily than the cell wall of *M. tuberculosis*.
+
+1. Incubate the sorted cells in lysis reagent at room temperature. Host cells break; the bacteria stay whole.
+2. Centrifuge. The bacteria and host debris go to the bottom.
+3. Take off most of the supernatant with the host RNA, leaving a little so the pellet is not disturbed.
+4. Add zirconia beads and fresh reagent, and break the bacteria mechanically.
+5. Add back part of the host RNA, enough to build a sequencing library.
+
+Step three is the enrichment. The more host RNA you take off, the higher the share of bacterial reads. Even so, in the animal experiments the bacterial share was only 0.3% to 2% of mapped reads.
+
+### The result: environment shapes the phenotype
+
+Pisu et al. compared two macrophage populations in mouse lungs and found a signature of 180 bacterial genes expressed only in the living animal, not in broth or in short-term cultured macrophages. The pathways involved included cholesterol metabolism, nitrogen assimilation, detoxification of nitric oxide, and protein and lipid export.
+
+The two host populations also differed:
+
+- **Alveolar macrophages** allowed the bacteria to grow, and strongly expressed iron and fatty acid metabolism pathways.
+- **Interstitial macrophages**, derived from blood monocytes, restricted the bacteria, held on to iron and made more nitric oxide.
+
+In other words, one strain in one lung has different phenotypes depending on the cell it sits in. This is the strongest reason not to treat a cell culture result as representative of disease.
+
+### Limits at single-cell level
+
+According to [Redondo et al. 2026](https://doi.org/10.1128/msystems.01804-25), dual RNA-seq at single-cell level is much harder. Each cell gives about 10,000 host reads but only about 100 to 300 detectable bacterial genes. Methods that capture RNA by its poly-A tail also miss most bacterial RNA, which has no such tail.
+
+In practice, the bacterial side of single-cell data shows only the most strongly expressed genes. When you read such a paper, look at the number of bacterial genes detected per cell before trusting conclusions about differences between cells.
+
+### Mapping and normalisation
+
+- Map to a combined reference holding both genomes in one run, then discard reads that match both.
+- Normalise each side separately. The host and bacterial parts have different depth and distribution, so one shared scaling factor distorts both.
+- Common normalisation methods assume most genes do not change. That assumption can fail for bacteria moving from growth into stationary phase.
+
 ## See it in practice
 
 - **Report the bacterial read fraction.** It determines what the study could have detected, and reviewers should ask for it.
@@ -71,6 +120,7 @@ Westermann, Barquist and Vogel's review sets out the experimental and computatio
 - Dual RNA-seq combines early fixation, enrichment of infected cells, double ribosomal RNA depletion and deep sequencing to read both transcriptomes at once.
 - It revealed virulence-associated small non-coding RNA phenotypes invisible in standard assays.
 - Its strengths are shared timing and pairing within one sample; its weaknesses are low bacterial power, selection by sorting, and averaging across cells with different bacterial loads.
+- The share of bacterial reads must be reported, because it decides what the study can detect.
 
 ## Key terms
 
@@ -85,10 +135,11 @@ Westermann, Barquist and Vogel's review sets out the experimental and computatio
 - Westermann AJ, Barquist L, Vogel J. Resolving host-pathogen interactions by dual RNA-seq. *PLoS Pathog* 2017. [PMID 28207848](https://pubmed.ncbi.nlm.nih.gov/28207848/) · [DOI](https://doi.org/10.1371/journal.ppat.1006033)
 - Penn BH et al. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
 - Kalam H et al. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
+- Pisu D et al. Dual RNA-Seq of Mtb-Infected Macrophages In Vivo Reveals Ontologically Distinct Host-Pathogen Interactions. *Cell Rep* 2020. [PMID 31940480](https://pubmed.ncbi.nlm.nih.gov/31940480/) · [DOI](https://doi.org/10.1016/j.celrep.2019.12.033)
+- Redondo JA et al. Heterogeneity of bacterial host-pathogen interactions across biological scales. *mSystems* 2026. [PMID 41914736](https://pubmed.ncbi.nlm.nih.gov/41914736/) · [DOI](https://doi.org/10.1128/msystems.01804-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13098198/)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Redondo JA et al. Heterogeneity of bacterial host-pathogen interactions across biological scales. *mSystems* 2026. [PMID 41914736](https://pubmed.ncbi.nlm.nih.gov/41914736/) · [DOI](https://doi.org/10.1128/msystems.01804-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13098198/)
 - Nesakumar M et al. Next-Gen Dual Transcriptomics for Adult Extrapulmonary Tuberculosis Biomarkers and Host-Pathogen Interplay in Human Cells: A Strategic Review. *Indian J Microbiol* 2024. [PMID 38468742](https://pubmed.ncbi.nlm.nih.gov/38468742/) · [DOI](https://doi.org/10.1007/s12088-023-01143-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10924812/)

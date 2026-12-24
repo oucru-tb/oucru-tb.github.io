@@ -57,6 +57,75 @@ Hai điểm thực hành rút ra từ đó:
 
 CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất và biến chứng, và nó là cách thường dùng để mô tả tổn thương cột sống, ổ bụng và màng ngoài tim. Kết quả đó cũng không khẳng định được lao, và không nên thay cho việc lấy bệnh phẩm.
 
+### Đọc từng dạng tổn thương kỹ hơn
+
+[Pattamapaspong và cộng sự 2024](https://doi.org/10.1093/bjro/tzae031) mô tả đặc điểm giúp nhận ra từng dạng tổn thương:
+
+| Dạng tổn thương | Đặc điểm cần tìm |
+| --- | --- |
+| Hang | Gặp ở tối đa 50% người bệnh; thường nhiều hang, thành dày và không đều, mỏng dần khi điều trị |
+| Đông đặc | Có thể cần đến 2 năm mới hết trên phim |
+| U lao | Gặp ở khoảng 5%; có tới 80% kèm các nốt vệ tinh xung quanh |
+| Nốt dạng nụ cây | Nốt 2 đến 4 mm ở trung tâm tiểu thùy, nối với nhánh phế quản; nhìn rõ nhất trên phim cắt lớp vi tính |
+| Hạch trung thất | Gặp ở 96% trẻ em và 43% người lớn mắc lao tiên phát; thường một bên, hay ở bên phải; hạch trên 2 cm có trung tâm giảm tỷ trọng và ngấm thuốc viền |
+| Lao kê | Nốt 1 đến 3 mm, phân bố ngẫu nhiên và đều khắp hai phổi |
+| Tràn dịch màng phổi | Gặp ở khoảng một phần tư số ca lao tiên phát, thường 3 đến 7 tháng sau phơi nhiễm |
+
+Phân biệt "tiên phát" và "tái hoạt" dựa vào phim có giới hạn. Hình ảnh phụ thuộc vào tình trạng miễn dịch của người bệnh nhiều hơn là vào thời gian từ lúc nhiễm. Người suy giảm miễn dịch hay có tổn thương thùy dưới, hạch và tràn dịch, dù nhiễm từ lâu.
+
+### Dấu hiệu gợi ý bệnh đang hoạt động hay đã lành
+
+| Nghiêng về đang hoạt động | Nghiêng về đã lành |
+| --- | --- |
+| Hang thành dày | Dải xơ, co kéo rốn phổi |
+| Nốt dạng nụ cây, đông đặc | Nốt vôi hóa |
+| Hạch hoại tử trung tâm | Hạch vôi hóa |
+| Tổn thương mới so với phim cũ | Không đổi qua nhiều phim |
+
+Không dấu hiệu nào trong bảng là tuyệt đối. Phim cũ là bằng chứng mạnh nhất, nên hãy hỏi người bệnh có giữ phim cũ không. Khi nghi ngờ, vẫn phải lấy bệnh phẩm.
+
+### Hình ảnh thay đổi theo mức CD4
+
+Ở người nhiễm HIV, hình ảnh X-quang đi theo mức suy giảm miễn dịch ([Meintjes và Maartens 2024](https://doi.org/10.1056/NEJMra2308181)):
+
+- **CD4 trên khoảng 300 tế bào/µl:** tổn thương thùy trên kèm hang, giống người không nhiễm HIV.
+- **CD4 giảm dần:** hạch trung thất và tràn dịch màng phổi gặp nhiều hơn.
+- **CD4 rất thấp:** nốt ở vùng thấp, hiếm khi có hang.
+
+Trong số người nhiễm HIV có đờm nuôi cấy dương tính, 8 đến 29% có phim ngực bình thường. Không có hang là do cơ thể không tạo được u hạt hoàn chỉnh, không phải do bệnh nhẹ.
+
+### Con số cần nhớ khi dùng X-quang để sàng lọc
+
+Theo [Trajman và cộng sự 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6), độ nhạy của X-quang ngực, có hoặc không có phần mềm hỗ trợ, là 71 đến 93%, và độ đặc hiệu là 64 đến 80%.
+
+Ví dụ: sàng lọc 1.000 người, trong đó 10 người mắc lao phổi. Giả sử độ nhạy là 90% và độ đặc hiệu là 75%:
+
+- Phim bất thường ở 9 trong 10 người mắc lao; 1 người bị bỏ sót.
+- Phim cũng bất thường ở khoảng 248 trong 990 người không mắc lao.
+- Trong 257 người có phim bất thường, chỉ 9 người mắc lao, tức khoảng 3,5%.
+
+Vì vậy, điều trị lao chỉ dựa vào phim trong bối cảnh sàng lọc sẽ khiến phần lớn người được điều trị không mắc bệnh.
+
+Phần mềm hỗ trợ đọc phim kém chính xác hơn ở người không triệu chứng, người cao tuổi, người nhiễm HIV, người từng mắc lao và người soi đờm âm tính. Đây lại là những nhóm hay được sàng lọc, nên ngưỡng cần được hiệu chỉnh tại chỗ. Với trẻ em, chưa có phần mềm nào được thẩm định đầy đủ.
+
+### Biến chứng nhìn thấy trên phim
+
+- **U nấm trong hang cũ:** khối tròn có liềm khí phía trên, thay đổi vị trí theo tư thế.
+- **Phình động mạch phổi cạnh hang (Rasmussen aneurysm):** hiếm gặp, có thể gây ho ra máu nặng. Cần chụp cắt lớp vi tính có thuốc cản quang.
+- **Giãn phế quản và hẹp phế quản:** gây nhiễm trùng tái diễn sau khi đã khỏi lao.
+- **Dày và vôi hóa màng phổi:** hạn chế hô hấp lâu dài.
+
+### Mô tả phim thế nào cho có ích
+
+Một phiếu đọc phim tốt trả lời bốn câu hỏi:
+
+1. Tổn thương gì, ở đâu, một bên hay hai bên?
+2. Có hang không? Hang và kết quả soi đờm giúp dự báo nguy cơ tái phát.
+3. So với phim cũ, tổn thương mới, không đổi hay giảm?
+4. Bước tiếp theo là gì?
+
+Cụm từ "tổn thương nghi lao, đề nghị xét nghiệm đờm" có ích hơn "lao phổi". Cụm từ sau biến một gợi ý thành chẩn đoán mà chưa có bằng chứng vi khuẩn học.
+
 ## Trong thực tế
 
 ```match
@@ -85,6 +154,7 @@ CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất v
 - Phim kém tin cậy nhất ở người nhiễm HIV và ở trẻ em.
 - WHO khuyến cáo dùng phát hiện có hỗ trợ máy tính để sàng lọc và phân loại ở người từ 15 tuổi trở lên.
 - Ngưỡng của phần mềm là một quyết định của chương trình, đánh đổi giữa độ nhạy và chi phí test khẳng định.
+- Trong sàng lọc, phần lớn người có phim bất thường không mắc lao, nên phim không thể thay xét nghiệm đờm.
 
 ## Tự kiểm tra
 
@@ -112,11 +182,13 @@ CT nhạy hơn với tổn thương nụ cây, hang nhỏ, hạch trung thất v
 - Tavaziva G và cộng sự. Chest X-ray analysis with deep learning-based software as a triage test for pulmonary tuberculosis: an individual patient data meta-analysis of diagnostic accuracy. *Clin Infect Dis* 2022. [PMID 34286831](https://pubmed.ncbi.nlm.nih.gov/34286831/) · [DOI](https://doi.org/10.1093/cid/ciab639)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Pattamapaspong N và cộng sự. Imaging of thoracic tuberculosis: pulmonary and extrapulmonary. *BJR Open* 2024. [PMID 39363908](https://pubmed.ncbi.nlm.nih.gov/39363908/) · [DOI](https://doi.org/10.1093/bjro/tzae031) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/)
+- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
+- Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Bomanji JB và cộng sự. Imaging Modalities in Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41912289](https://pubmed.ncbi.nlm.nih.gov/41912289/) · [DOI](https://doi.org/10.1101/cshperspect.a041827) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13322062/)
-- Pattamapaspong N và cộng sự. Imaging of thoracic tuberculosis: pulmonary and extrapulmonary. *BJR Open* 2024. [PMID 39363908](https://pubmed.ncbi.nlm.nih.gov/39363908/) · [DOI](https://doi.org/10.1093/bjro/tzae031) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/)
 - Lawal IO và cộng sự. Updates on tuberculosis imaging. *Semin Nucl Med* 2026. [PMID 42025532](https://pubmed.ncbi.nlm.nih.gov/42025532/) · [DOI](https://doi.org/10.1053/j.semnuclmed.2026.04.005)

@@ -55,6 +55,57 @@ Chest signs in pulmonary TB are often normal or minimal, even with extensive rad
 
 The clinical reasoning is short: *could this be TB?* If yes, send a rapid molecular test on the best specimen you can get, ask for an HIV test, and look for extrapulmonary involvement. Duration of cough is a trigger, not a gate.
 
+### Asymptomatic TB: name, frequency and course
+
+Since 2024, WHO has used the term "asymptomatic TB". It means bacteriologically confirmed pulmonary TB in a person who reports no cough, fever, night sweats or weight loss. Many studies still say "subclinical TB" for the same group.
+
+[Duarte et al. 2026](https://doi.org/10.1093/cid/ciag150) reviewed prevalence surveys and make four points:
+
+- **Frequency:** about 30 to 50% of bacteriologically confirmed cases have no symptoms when found. Some surveys report 50 to 60%.
+- **Infectiousness:** a substantial share of this group is smear positive.
+- **Lung damage:** imaging and immune tests show that the disease is active.
+- **Course:** about 20 to 30% progress to symptomatic TB within 2 years. The rest may stay stable or regress on their own.
+
+People without symptoms often have few bacteria and struggle to produce sputum. A negative test on a poor sample is therefore not enough to rule out TB when the chest film is abnormal.
+
+### Why diagnosis comes late
+
+According to [Trajman et al. 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6), the time from first symptoms to diagnosis ranges from 1 to 12 months. Delay happens on both sides:
+
+| Side | Usual reasons | What helps |
+| --- | --- | --- |
+| Patient | Mild, slowly growing symptoms; blamed on smoking or hard work; fear of stigma; fear of cost | Ask actively, explain that TB can be cured |
+| Health service | Repeated antibiotic courses without a test; waiting for two weeks of cough; trust in a normal chest examination | Send a molecular test at the first visit for people at risk |
+
+In people at high risk, symptoms of any duration are enough to test. The two-week mark only makes sense for screening the general community.
+
+One detail is easily missed: fluoroquinolone antibiotics. They act on *M. tuberculosis*, so they can ease symptoms for a while and delay diagnosis. If TB is still on your mind, collect sputum before giving one.
+
+### Presentation changes with the person
+
+| Group | What differs |
+| --- | --- |
+| Children | Poor weight gain, lethargy, less activity; cavities and positive smears are uncommon |
+| Older people | Tiredness, poor appetite, confusion; cough and fever may be unclear |
+| People with HIV, CD4 still high | Like people without HIV: upper-lobe disease, possibly a cavity |
+| People with HIV, low CD4 | Fast course, high fever, mediastinal nodes, chest film may be normal; spreads easily |
+
+In advanced HIV, TB can look like sepsis. In high-burden countries, almost half of inpatients with both HIV and TB have *M. tuberculosis* in the blood ([Meintjes and Maartens 2024](https://doi.org/10.1056/NEJMra2308181)). This group needs a urine LAM test as well, not sputum alone.
+
+### Undernutrition: a large risk factor that few ask about
+
+Undernutrition contributes to about 2.2 million TB cases a year worldwide, about one fifth of the total. It both raises the risk of TB and results from it. Weight and body mass index at the first visit therefore serve three purposes: judging risk, calculating doses and setting a baseline for response.
+
+### Signs that need urgent referral
+
+Most people with pulmonary TB are treated as outpatients. These signs need urgent care alongside TB testing:
+
+- Heavy coughing of blood, or repeated bleeding over a short time.
+- Breathlessness at rest, low oxygen saturation, fast breathing.
+- Sudden chest pain with breathlessness: think of pneumothorax.
+- Persistent headache, vomiting, confusion or a stiff neck: think of TB meningitis.
+- Low blood pressure or altered consciousness in a person with HIV.
+
 ## See it in practice
 
 ```case
@@ -85,6 +136,7 @@ The clinical reasoning is short: *could this be TB?* If yes, send a rapid molecu
 - Risk factors change your pre-test probability and how you read a negative result.
 - Chest examination is often normal, so it cannot be used to rule out TB.
 - Duration of cough is a trigger for testing, not a gate that must be passed.
+- In people at high risk, symptoms of any duration are enough reason to test for TB.
 
 ## Check yourself
 
@@ -112,10 +164,12 @@ The clinical reasoning is short: *could this be TB?* If yes, send a rapid molecu
 - Emery JC et al. Estimating the contribution of subclinical tuberculosis disease to transmission: an individual patient data analysis from prevalence surveys. *eLife* 2023. [PMID 38109277](https://pubmed.ncbi.nlm.nih.gov/38109277/) · [DOI](https://doi.org/10.7554/eLife.82469)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Duarte BB et al. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
+- Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)
+- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Pillay T et al. Tuberculosis. *Ann Intern Med* 2026. [PMID 42704895](https://pubmed.ncbi.nlm.nih.gov/42704895/) · [DOI](https://doi.org/10.7326/ANNALS-26-03002)
-- Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

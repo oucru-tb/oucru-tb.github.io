@@ -61,6 +61,55 @@ The **CyCIF Tuberculosis Granulomas Atlas** publishes multiplexed images of huma
 ]
 ```
 
+### Which platform to choose
+
+[Oh 2026](https://doi.org/10.3390/vaccines14020158) compares the spatial transcriptomics platforms used in infectious disease research:
+
+| Platform | Resolution | Genes read |
+| --- | --- | --- |
+| Visium | 55 micrometre spots; the HD version about 2 micrometres | Whole transcriptome |
+| GeoMx | Regions chosen by the user | A large gene panel |
+| MERFISH | Below cell level | A chosen gene panel |
+| Xenium | Molecules placed to 200 to 300 nanometres | A chosen gene panel |
+| CosMx | Below cell level | About 6,000 RNAs |
+
+The trade-off is clear. Sequencing-based methods read the whole transcriptome, but each spot holds several cells, usually 1 to 10. Imaging-based methods reach single cells but read only genes chosen in advance.
+
+So the question decides the platform:
+
+- You need to know **what is there** in the lesion: take a sequencing method.
+- You know what to look for and need to know **which cell** expresses it: take an imaging method.
+
+### Histology decides the quality of the data
+
+RNA in tissue degrades quickly, and formalin-fixed paraffin-embedded blocks are usually fragmented. Oh advises formalin fixation of about 1 to 2 days followed by prompt embedding. Tissue from people with TB must be handled under the right biosafety conditions, and that requirement itself tends to stretch fixation beyond the ideal.
+
+Before running a whole batch, measure an RNA integrity score on a test section. Necrotic tissue is the hardest of all, and the caseous centre is exactly what we most want to read.
+
+### What spatial studies have shown
+
+- The hypoxic necrotic core holds macrophages carrying immunosuppressive programmes, ringed by a cuff of T cells making interferon gamma.
+- A macrophage subset marked by SPP1 forms a concentric layer around the necrosis and is thought to organise granuloma structure.
+- [Lawrence and Tan 2025](https://doi.org/10.1021/acsinfecdis.4c00840) review the imaging work and note that granulomas differ even within one person. In a study of tissue from 14 people, the proportions of immune cell populations varied greatly between granulomas, some rich in B cells, others in T cells.
+
+### Why position decides how well drugs work
+
+Lawrence and Tan stress what spatial organisation means for treatment:
+
+- Bacteria in the caseum divide little, so isoniazid, which acts on dividing bacteria, works poorly there.
+- Pyrazinamide acts in an acidic environment.
+- Bedaquiline and moxifloxacin penetrate the caseous centre poorly, so the concentration reaching the bacteria is lower than in blood.
+
+In other words, one dose creates different pressure at points a few hundred micrometres apart inside the same lesion.
+
+### Reading a paper that uses spatial methods
+
+1. How many people, and how many granulomas? Many studies have only a few of each.
+2. If spots hold several cells, "cell type" is an estimate from a deconvolution algorithm, not a direct observation.
+3. Through which plane was the lesion cut? An off-centre section will miss the necrotic core.
+4. Where did the tissue come from: surgical resection, diagnostic biopsy or autopsy? These three sources represent three different stages of disease.
+5. Was the finding checked with a second method?
+
 ## See it in practice
 
 - **Check the resolution.** A 55 micrometre spot contains many cells, so a Visium "cell type" is a deconvolution estimate, not an observation.
@@ -75,6 +124,7 @@ The **CyCIF Tuberculosis Granulomas Atlas** publishes multiplexed images of huma
 - A key microenvironment was IFN-gamma-depleted and enriched for TGF-beta, regulatory T cells and IDO1-positive PD-L1-positive myeloid cells, showing active immunoregulation inside the lesion.
 - The same immunoregulatory trends were detectable in blood, and PD-L1 was associated with progression and with treatment response.
 - The CyCIF atlas lets you explore human granuloma images directly.
+- Spots hold several cells, so the "cell type" from sequencing methods is an estimate, not a direct observation.
 
 ## Key terms
 
@@ -89,10 +139,10 @@ The **CyCIF Tuberculosis Granulomas Atlas** publishes multiplexed images of huma
 - McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Gideon HP et al. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
 - Esaulova E et al. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
+- Oh T. Advances in Spatial Transcriptomics for Infectious Disease Research: Insight for Vaccine Development. *Vaccines (Basel)* 2026. [PMID 41746079](https://pubmed.ncbi.nlm.nih.gov/41746079/) · [DOI](https://doi.org/10.3390/vaccines14020158) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944962/)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Oh T. Advances in Spatial Transcriptomics for Infectious Disease Research: Insight for Vaccine Development. *Vaccines (Basel)* 2026. [PMID 41746079](https://pubmed.ncbi.nlm.nih.gov/41746079/) · [DOI](https://doi.org/10.3390/vaccines14020158) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944962/)
 - Lawrence AE, Tan S. Building Spatiotemporal Understanding of Mycobacterium tuberculosis-Host Interactions. *ACS Infect Dis* 2025. [PMID 39847659](https://pubmed.ncbi.nlm.nih.gov/39847659/) · [DOI](https://doi.org/10.1021/acsinfecdis.4c00840) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11828672/)

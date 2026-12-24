@@ -54,6 +54,65 @@ Whether a 5% variant should change the regimen is a separate, and unsettled, que
 3. **Specimen-limited.** Paucibacillary specimens may not yield enough DNA for adequate depth across every target. Coverage must be reported per gene, not as a single average.
 4. **It does not replace culture.** Viability, phenotype for unlisted drugs, and strain storage all still need a culture.
 
+### The accuracy we have, and the data we lack
+
+[Schwab et al. 2024](https://doi.org/10.1016/S1473-3099%2824%2900263-9) pooled 29 studies. Across all drugs, sensitivity was 94.1% (interval 90.9 to 96.3) and specificity 98.1% (97.0 to 98.9). Drug by drug:
+
+- **Rifampicin:** sensitivity 99.1%, specificity 97.5%.
+- **Isoniazid and ethambutol:** sensitivity above 95%.
+- **Ethambutol:** the lowest specificity, 93.1%. False resistance is more common for this drug than for others.
+- **Pyrazinamide and the injectables:** sensitivity varied widely between studies, and tended to be lower directly on clinical specimens.
+- **Bedaquiline, linezolid and pretomanid:** too little data to pool.
+
+The last line matters most, because these are the drugs of BPaLM. A result of "bedaquiline resistance not detected" therefore carries less certainty than the same words for rifampicin.
+
+Another limit is how accuracy was calculated. Most studies counted only samples that gave a readable result and left many failed samples out. A laboratory should track one more figure: the share of samples received that gave a complete result.
+
+### Where it sits in the testing sequence
+
+[Jung 2026](https://doi.org/10.3390/biomedicines14010093) describes the sequence in line with WHO guidance:
+
+1. An automated molecular test to confirm TB and rifampicin resistance.
+2. tNGS for people who need broader resistance information.
+3. Whole-genome sequencing or phenotypic testing when results disagree or are indeterminate.
+
+The three assays WHO names are Deeplex Myc-TB, AmPORE-TB and TBseq. They differ in sequencer, gene panel, samples per run and time. From extracted DNA, for example, Deeplex reports within 48 hours, while AmPORE needs about 5 to 6 hours with about 22 samples per run.
+
+### "Not detected" is not "indeterminate"
+
+Each drug needs one of three results:
+
+| Result | Condition |
+| --- | --- |
+| Resistance detected | A variant that the WHO catalogue links to resistance |
+| Resistance not detected | The relevant genes have enough depth and no resistance variant |
+| Indeterminate | At least one relevant gene lacks enough depth |
+
+The most dangerous mistake is to report a gene without enough depth as "susceptible". It happens easily with *pncA* and *Rv0678*, where resistance mutations are scattered along the gene. Both genes need to be read over their full length.
+
+A stretch of gene can fail to amplify even in a sample rich in bacteria. The usual causes are a mutation right under a primer, or a region rich in guanine and cytosine. A missing target is therefore not always a poor specimen.
+
+### Choosing samples before the run
+
+tNGS needs roughly 100 to 1,000 bacterial genomes in the sample. Smear grade or the Xpert Ultra Ct value helps predict which samples will work:
+
+- Many bacteria: run directly from the specimen.
+- Few bacteria: consider another specimen, and send culture from the start.
+- Trace only: depth will probably be too low, so give priority to culture.
+
+### What the report must state
+
+- The version of the WHO mutation catalogue and of the software.
+- Depth of coverage for each gene, and the laboratory's minimum.
+- The share of reads carrying the variant, and the limit for detecting minority variants.
+- The drugs the panel does not cover.
+
+The WHO catalogue is updated from time to time. Stating the version lets someone reinterpret an old result when it changes.
+
+### Do not confuse it with metagenomic sequencing
+
+tNGS reads only the chosen genes, so it suits looking for resistance once TB is suspected. Metagenomic sequencing reads all genetic material in the sample, so it suits cases where the cause is unknown. According to [Wang 2026](https://doi.org/10.3390/diagnostics16121850), the two complement each other and neither replaces the other. Cost per sample depends heavily on how many samples share a run.
+
 ## See it in practice
 
 ```match
@@ -79,6 +138,7 @@ Whether a 5% variant should change the regimen is a separate, and unsettled, que
 - Deep coverage makes minority resistant subpopulations (heteroresistance) visible.
 - Accuracy is high for rifampicin and isoniazid and thinner for the newest drugs, mirroring the catalogue.
 - Report coverage per gene, name variants of uncertain significance, and keep sending cultures.
+- A gene without enough depth must be reported as "indeterminate", not "susceptible".
 
 ## Check yourself
 
@@ -104,10 +164,6 @@ Whether a 5% variant should change the regimen is a separate, and unsettled, que
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Schwab TC et al. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099(24)00263-9)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
+- Schwab TC et al. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099%2824%2900263-9)
 - Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12839338/)
 - Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13297816/)

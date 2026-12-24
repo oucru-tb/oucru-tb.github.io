@@ -60,6 +60,57 @@ Phân tích gộp (meta-analysis) cho thấy LPA hàng một rất chính xác v
 
 Trong phần lớn thuật toán quốc gia, LPA đã lùi từ tuyến đầu về phòng xét nghiệm tham chiếu, với Xpert MTB/RIF Ultra và Xpert MTB/XDR làm phần việc nhanh ở tuyến ngoại vi, còn giải trình tự ngày càng đảm nhận vai trò bao phủ rộng.
 
+### Độ chính xác theo từng thuốc
+
+[Lin và cộng sự 2022](https://doi.org/10.1016/j.cca.2022.06.020) gộp kết quả của các nghiên cứu về LPA:
+
+| Mục đích | Số bộ dữ liệu | Độ nhạy | Độ đặc hiệu |
+| --- | --- | --- | --- |
+| Kháng rifampicin | 131 | 96% | 99% |
+| Kháng isoniazid | 116 | 91% | 99% |
+| Lao đa kháng thuốc | 42 | 93% | 100% |
+| Kháng thuốc tiêm hàng hai | 9 | 83% | 98% |
+| Lao siêu kháng thuốc | 9 | 60% | 100% |
+| Phát hiện vi khuẩn lao | 74 | 89% | 94% |
+
+Hai điểm cần rút ra từ bảng này:
+
+- **Độ đặc hiệu cao, nên kết quả kháng thuốc đáng tin.** Độ nhạy thấp hơn, nên kết quả "không phát hiện kháng" chưa loại trừ được kháng thuốc.
+- **Kết quả gộp cho lao siêu kháng thuốc dựa trên ít dữ liệu.** Chỉ có 9 bộ dữ liệu, và các nghiên cứu dùng định nghĩa cũ của lao siêu kháng thuốc.
+
+Các nghiên cứu khác nhau nhiều, nên con số gộp chỉ là giá trị trung bình. Phòng xét nghiệm cần biết độ chính xác của chính mình qua ngoại kiểm.
+
+### Bệnh phẩm soi đờm âm tính làm kết quả thay đổi thế nào
+
+Cùng phân tích trên so sánh hai nhóm bệnh phẩm. Độ nhạy phát hiện vi khuẩn lao là 93% ở bệnh phẩm soi đờm dương tính và 79% ở bệnh phẩm soi đờm âm tính. Độ nhạy phát hiện kháng isoniazid lần lượt là 88% và 79%. Với rifampicin, chỉ có ba bộ dữ liệu trên bệnh phẩm soi đờm âm tính, nên chưa đủ để kết luận.
+
+Trong thực hành, bệnh phẩm soi đờm âm tính thường cho vạch mờ hoặc mất vạch ở nhiều vị trí. Khi đó, phòng xét nghiệm nên ghi "không xác định" và làm lại từ chủng nuôi cấy, không cố đọc.
+
+### Vì sao độ nhạy với isoniazid thấp hơn rifampicin
+
+Kháng rifampicin tập trung ở một vùng ngắn của gen *rpoB*. Kháng isoniazid phân tán ở nhiều gen hơn. Theo tổng quan của [Nguyễn và cộng sự 2026](https://doi.org/10.1016/j.lanmic.2026.101362), trên toàn cầu, đột biến ở vị trí 315 của *katG* chiếm khoảng 64% các chủng kháng isoniazid, và đột biến ở vị trí -15 của vùng khởi động *inhA* chiếm khoảng 19%. Phần còn lại nằm ngoài các vị trí mà thanh xét nghiệm nhắm tới.
+
+Hai gen này còn mang ý nghĩa điều trị khác nhau:
+
+| Vạch bất thường | Mức kháng isoniazid thường gặp | Ý nghĩa thêm |
+| --- | --- | --- |
+| *katG* | Cao | Tăng liều isoniazid thường không đủ bù |
+| Vùng khởi động *inhA* | Thấp | Có thể kháng chéo với ethionamide |
+| Cả hai | Cao | Mất cả isoniazid lẫn ethionamide |
+
+Bài 05-02 giải thích cơ chế của hai kiểu kháng thuốc này.
+
+### Các bước kiểm tra trước khi trả kết quả
+
+1. Vạch chứng cộng hợp và vạch chứng khuếch đại có hiện rõ không? Nếu không, thanh không hợp lệ.
+2. Vạch nhận diện phức hợp *M. tuberculosis* có hiện không? Nếu không, không đọc phần kháng thuốc.
+3. Vạch chứng của từng gen có hiện không? Nếu một gen mất vạch chứng, không kết luận về thuốc liên quan đến gen đó.
+4. So từng vạch hoang dại và đột biến với độ đậm của vạch chứng khuếch đại. Vạch mờ hơn vạch chứng này thường không được tính là dương tính.
+5. Người thứ hai đọc độc lập. Khi hai người khác ý kiến, làm lại xét nghiệm.
+6. Chứng âm phải sạch. Có vạch ở chứng âm nghĩa là cả lô có thể bị nhiễm sản phẩm khuếch đại.
+
+Thời gian thao tác từ bệnh phẩm đến kết quả khoảng 5 đến 6 giờ ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). Thời gian người bệnh chờ thường dài hơn vì phòng xét nghiệm gom mẫu để chạy theo lô.
+
 ## Trong thực tế
 
 ```match
@@ -88,6 +139,7 @@ Trong phần lớn thuật toán quốc gia, LPA đã lùi từ tuyến đầu v
 - LPA hàng một bao phủ rifampicin và isoniazid; MTBDRsl bao phủ fluoroquinolone và thuốc tiêm.
 - LPA được thẩm định trên bệnh phẩm nhuộm soi dương và nuôi cấy, đó là hạn chế chính so với Xpert.
 - Chi phí thực là hạ tầng: phòng tách biệt, quy trình nghiêm ngặt, người đọc được đào tạo.
+- Độ đặc hiệu với kháng thuốc rất cao, nhưng độ nhạy với isoniazid thấp hơn rifampicin, nên kết quả "không phát hiện kháng" chưa loại trừ kháng isoniazid.
 
 ## Tự kiểm tra
 
@@ -115,10 +167,6 @@ Trong phần lớn thuật toán quốc gia, LPA đã lùi từ tuyến đầu v
 - Nathavitharana RR và cộng sự. Accuracy of line probe assays for the diagnosis of pulmonary and multidrug-resistant tuberculosis: a systematic review and meta-analysis. *Eur Respir J* 2017. [PMID 28100546](https://pubmed.ncbi.nlm.nih.gov/28100546/) · [DOI](https://doi.org/10.1183/13993003.01075-2016)
 - Theron G và cộng sự. GenoType MTBDRsl assay for resistance to second-line anti-tuberculosis drugs. *Cochrane Database Syst Rev* 2016. [PMID 27605387](https://pubmed.ncbi.nlm.nih.gov/27605387/) · [DOI](https://doi.org/10.1002/14651858.CD010705.pub3)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
-- Nguyen TM và cộng sự. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
 - Lin M và cộng sự. Systematic evaluation of line probe assays for the diagnosis of tuberculosis and drug-resistant tuberculosis. *Clin Chim Acta* 2022. [PMID 35792161](https://pubmed.ncbi.nlm.nih.gov/35792161/) · [DOI](https://doi.org/10.1016/j.cca.2022.06.020)
+- Nguyen TM và cộng sự. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

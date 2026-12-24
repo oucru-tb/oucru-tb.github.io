@@ -61,6 +61,55 @@ Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy th
 ]
 ```
 
+### Chọn nền tảng nào
+
+[Oh 2026](https://doi.org/10.3390/vaccines14020158) so sánh các nền tảng phiên mã không gian đang dùng trong nghiên cứu bệnh nhiễm trùng:
+
+| Nền tảng | Độ phân giải | Số gen đọc được |
+| --- | --- | --- |
+| Visium | Chấm 55 micromet; bản HD khoảng 2 micromet | Toàn bộ hệ phiên mã |
+| GeoMx | Vùng do người chọn | Bảng gen lớn |
+| MERFISH | Dưới mức tế bào | Bảng gen đã chọn |
+| Xenium | Định vị phân tử ở mức 200 đến 300 nanomet | Bảng gen đã chọn |
+| CosMx | Dưới mức tế bào | Khoảng 6.000 RNA |
+
+Sự đánh đổi rất rõ. Phương pháp dựa trên giải trình tự đọc được toàn bộ hệ phiên mã nhưng mỗi chấm chứa nhiều tế bào, thường từ 1 đến 10 tế bào. Phương pháp dựa trên chụp hình đạt mức từng tế bào nhưng chỉ đọc những gen đã chọn trước.
+
+Vì vậy, câu hỏi quyết định lựa chọn:
+
+- Cần biết **có gì** trong tổn thương: chọn phương pháp giải trình tự.
+- Đã biết cần tìm gì và cần biết **tế bào nào** biểu hiện: chọn phương pháp chụp hình.
+
+### Khâu mô học quyết định chất lượng dữ liệu
+
+RNA trong mô phân hủy nhanh, và khối mô cố định formalin vùi paraffin thường bị phân mảnh. Oh khuyến cáo cố định formalin trong khoảng 1 đến 2 ngày rồi vùi ngay. Với mẫu từ người mắc lao, mô phải được xử lý trong điều kiện an toàn sinh học phù hợp, và chính yêu cầu này làm thời gian cố định dễ kéo dài hơn mức tối ưu.
+
+Trước khi chạy cả mẻ, nên đo chỉ số toàn vẹn RNA trên một lát cắt thử. Mô hoại tử là loại mô khó nhất, mà trung tâm bã đậu lại là nơi ta muốn đọc nhất.
+
+### Các nghiên cứu không gian đã cho thấy gì
+
+- Trung tâm hoại tử thiếu oxy chứa các đại thực bào mang chương trình ức chế miễn dịch, bao quanh là vành tế bào T sản xuất interferon gamma.
+- Một phân nhóm đại thực bào mang dấu ấn SPP1 tạo thành lớp đồng tâm quanh vùng hoại tử, được xem là nhóm tổ chức cấu trúc u hạt.
+- [Lawrence và Tan 2025](https://doi.org/10.1021/acsinfecdis.4c00840) tổng hợp các nghiên cứu hình ảnh và nêu rằng u hạt của cùng một người bệnh cũng khác nhau. Trong một nghiên cứu trên mô của 14 người, tỷ lệ các quần thể tế bào miễn dịch thay đổi rất nhiều giữa các u hạt, có tổn thương giàu tế bào B, có tổn thương giàu tế bào T.
+
+### Vì sao vị trí quyết định cả hiệu quả thuốc
+
+Lawrence và Tan nhấn mạnh hệ quả điều trị của tổ chức không gian:
+
+- Vi khuẩn trong vùng bã đậu ít nhân lên, nên isoniazid, vốn tác động lên vi khuẩn đang chia, kém hiệu quả ở đó.
+- Pyrazinamide hoạt động trong môi trường acid.
+- Bedaquiline và moxifloxacin thấm kém vào trung tâm bã đậu, nên nồng độ thuốc đến được vi khuẩn thấp hơn nồng độ trong máu.
+
+Nói cách khác, cùng một liều thuốc tạo ra áp lực khác nhau ở những vị trí cách nhau vài trăm micromet trong cùng một tổn thương.
+
+### Đọc một bài báo dùng phương pháp không gian
+
+1. Số mẫu là bao nhiêu người bệnh, bao nhiêu u hạt? Nhiều nghiên cứu chỉ có vài người.
+2. Nếu dùng chấm chứa nhiều tế bào, "loại tế bào" là kết quả ước lượng bằng thuật toán giải chập, không phải quan sát trực tiếp.
+3. Lát cắt được lấy ở mặt phẳng nào của tổn thương? Một lát cắt lệch tâm sẽ không thấy vùng hoại tử.
+4. Mô lấy từ đâu: phẫu thuật cắt bỏ, sinh thiết chẩn đoán hay tử thiết? Ba nguồn này tương ứng với ba giai đoạn bệnh khác nhau.
+5. Kết quả có được kiểm chứng bằng một phương pháp thứ hai không?
+
 ## Trong thực tế
 
 - **Kiểm tra độ phân giải.** Một chấm 55 micromet chứa nhiều tế bào, nên "loại tế bào" của Visium là một ước lượng giải chập (deconvolution), không phải một quan sát.
@@ -75,6 +124,7 @@ Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy th
 - Một vi môi trường then chốt cạn kiệt IFN-gamma và giàu TGF-beta, T cell điều hòa và tế bào dòng tủy IDO1 dương PD-L1 dương, cho thấy có điều hòa miễn dịch tích cực ngay trong tổn thương.
 - Chính các xu hướng điều hòa miễn dịch đó phát hiện được trong máu, và PD-L1 gắn với tiến triển bệnh và với đáp ứng điều trị.
 - Atlas CyCIF cho phép bạn khám phá trực tiếp ảnh u hạt người.
+- Chấm chứa nhiều tế bào nên "loại tế bào" của phương pháp giải trình tự là ước lượng, không phải quan sát trực tiếp.
 
 ## Thuật ngữ chính
 
@@ -89,10 +139,10 @@ Một vi khuẩn ở trung tâm hoại tử bã đậu đối mặt với oxy th
 - McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
 - Esaulova E và cộng sự. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
+- Oh T. Advances in Spatial Transcriptomics for Infectious Disease Research: Insight for Vaccine Development. *Vaccines (Basel)* 2026. [PMID 41746079](https://pubmed.ncbi.nlm.nih.gov/41746079/) · [DOI](https://doi.org/10.3390/vaccines14020158) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944962/)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Oh T. Advances in Spatial Transcriptomics for Infectious Disease Research: Insight for Vaccine Development. *Vaccines (Basel)* 2026. [PMID 41746079](https://pubmed.ncbi.nlm.nih.gov/41746079/) · [DOI](https://doi.org/10.3390/vaccines14020158) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12944962/)
 - Lawrence AE, Tan S. Building Spatiotemporal Understanding of Mycobacterium tuberculosis-Host Interactions. *ACS Infect Dis* 2025. [PMID 39847659](https://pubmed.ncbi.nlm.nih.gov/39847659/) · [DOI](https://doi.org/10.1021/acsinfecdis.4c00840) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11828672/)

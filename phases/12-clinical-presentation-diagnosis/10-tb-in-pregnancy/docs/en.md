@@ -61,6 +61,64 @@ The management of an infant born to a mother with TB depends on whether the moth
 
 Postpartum is a period of increased risk of progression and of unmasking, particularly in women with HIV who start antiretroviral therapy. Women diagnosed in pregnancy need follow-up that does not stop at delivery.
 
+### How the risk of TB changes around birth
+
+[Mafirakureva et al. 2026](https://doi.org/10.1016/S2214-109X%2825%2900431-0) reviewed registry-based cohort studies. Compared with women who are not pregnant, TB incidence was 1.3 to 1.4 times higher during pregnancy and 1.9 to 2.0 times higher after birth. In women with HIV, one South African study found no increase during pregnancy or after birth compared with before conception. Evidence in this group is thin and inconsistent.
+
+One explanation is that immune responses change in pregnancy. According to [Rodrigues et al. 2026](https://doi.org/10.36416/1806-3756/e20250341), the response shifts from T helper type 1 towards type 2. Type 1 responses are needed to control *M. tuberculosis*. The shift may also make symptoms less obvious.
+
+The true burden is hard to measure. Pregnancy is usually not recorded in TB registers, and TB is not recorded in antenatal registers.
+
+### Consequences for mother and child
+
+Rodrigues et al. summarise the risks that go with TB in pregnancy:
+
+| Who | Raised risk |
+| --- | --- |
+| Mother | Pre-eclampsia, postpartum haemorrhage, anaemia |
+| Fetus | Preterm birth and low birth weight (about 2-fold), growth restriction in the womb |
+| Baby around birth | Perinatal death (about 6-fold) |
+
+### The four-symptom screen is not enough
+
+The WHO four-symptom screen asks about cough, fever, night sweats and weight loss. Its sensitivity is low in pregnant women with HIV. A woman who answers "no" to all four can still have TB. Ask about contact as well, follow weight gain, and test early if doubt remains.
+
+### Which drugs can be used, and which to avoid
+
+| Drug | In pregnancy |
+| --- | --- |
+| Isoniazid, rifampicin, ethambutol | Can be used; give pyridoxine with isoniazid |
+| Pyrazinamide | Part of the standard regimen; some countries avoid it for lack of data |
+| Streptomycin, amikacin | Avoid: can cause deafness in the fetus |
+| Ethionamide | Contraindicated |
+| Linezolid | Limited data; decide case by case |
+| Pretomanid (part of BPaLM) | Not recommended yet, for lack of safety data |
+
+For drug-resistant TB, a nine-month oral or individualised regimen is usually preferred over BPaLM in pregnancy. An expert panel should decide.
+
+The gap in data has a clear cause: pregnant women are excluded from almost all TB drug trials ([Trajman et al. 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6)). A lack of data is not evidence of harm.
+
+### Telling congenital TB from TB caught after birth
+
+Congenital TB is very rare. [Lima et al. 2026](https://doi.org/10.3390/diseases14030102) note fewer than 500 reported cases, with mortality of 34 to 53%. Onset ranges from day 1 to day 84 after birth, and the signs are nonspecific. Most babies who get TB around birth are infected through the air after delivery.
+
+The Cantwell criteria help. The baby must have a proven TB lesion plus at least one of the following:
+
+1. Lesions in the first week of life.
+2. A primary complex in the liver, or caseating granulomas in the liver.
+3. TB of the placenta or the mother's genital tract.
+4. Postnatal transmission excluded by contact investigation.
+
+If you suspect it, the baby needs a full examination, a chest film and gastric aspirates for microbiology. Re-examine the mother too, because her miliary or genital TB may only come to light after the baby is diagnosed.
+
+### Breastfeeding and preventing transmission
+
+- The mother keeps breastfeeding during treatment. She wears a surgical mask while she may be infectious.
+- The exception is TB of the breast: do not feed directly from the affected breast.
+- A breastfed baby whose mother takes isoniazid also needs pyridoxine.
+- Do not give BCG to pregnant women.
+- When the baby needs preventive treatment, BCG is usually deferred until it is complete. Follow national guidance for the drug and duration.
+
 ## See it in practice
 
 ```case
@@ -82,6 +140,7 @@ Postpartum is a period of increased risk of progression and of unmasking, partic
 - First-line treatment is given in pregnancy and should not be deferred to the postpartum period.
 - Breastfeeding continues, and mother and infant are not routinely separated.
 - Congenital TB is rare and is easily mistaken for neonatal sepsis.
+- The risk of TB rises most after birth, so keep asking about symptoms in the first months postpartum.
 
 ## Check yourself
 
@@ -107,11 +166,7 @@ Postpartum is a period of increased risk of progression and of unmasking, partic
 - WHO consolidated guidelines on tuberculosis, Module 5: management of tuberculosis in children and adolescents. 2022. [WHO](https://www.who.int/publications/b/63875)
 - Hasan N et al. Management of the infant born to a mother with tuberculosis: a systematic review and consensus practice guideline. *Lancet Child Adolesc Health* 2024. [PMID 38522446](https://pubmed.ncbi.nlm.nih.gov/38522446/) · [DOI](https://doi.org/10.1016/S2352-4642(23)00345-0)
 - Meintjes G et al. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
 - Rodrigues CS et al. Addressing the challenges of tuberculosis in pregnancy and postpartum: a question-and-answer-based review. *Respir Res Clin Pract* 2026. [PMID 43017610](https://pubmed.ncbi.nlm.nih.gov/43017610/) · [DOI](https://doi.org/10.36416/1806-3756/e20250341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13754188/)
 - Lima T et al. Navigating Tuberculosis in Pregnancy and Lactation: A Review of Maternal and Neonatal Considerations. *Diseases* 2026. [PMID 41892003](https://pubmed.ncbi.nlm.nih.gov/41892003/) · [DOI](https://doi.org/10.3390/diseases14030102) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13025932/)
 - Mafirakureva N et al. Global estimates of tuberculosis incidence during pregnancy and postpartum: a rapid review and modelling analysis. *Lancet Glob Health* 2026. [PMID 41519136](https://pubmed.ncbi.nlm.nih.gov/41519136/) · [DOI](https://doi.org/10.1016/S2214-109X%2825%2900431-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12916327/)
+- Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

@@ -59,6 +59,57 @@ Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính
 3. **Không đáp ứng ở hai tháng là một thông tin.** Hãy kiểm tra tuân thủ, kiểm tra kết quả kháng sinh đồ, và xem xét lại chẩn đoán. Đừng chỉ kéo dài phác đồ ra.
 4. **Soi dương tính mà Xpert âm tính nghĩa là hãy hỏi phòng xét nghiệm**, chứ không phải bỏ qua.
 
+### Tiêu chuẩn chẩn đoán bệnh phổi do NTM
+
+[Nguyen và cộng sự 2024](https://doi.org/10.1093/cid/ciae421) tóm tắt cách áp dụng tiêu chuẩn của hướng dẫn quốc tế. Người bệnh cần có đủ ba nhóm tiêu chuẩn, sau khi đã loại trừ chẩn đoán khác:
+
+| Nhóm | Yêu cầu |
+| --- | --- |
+| Lâm sàng | Triệu chứng hô hấp hoặc toàn thân phù hợp |
+| Hình ảnh | Nốt, giãn phế quản hoặc hang; phim cắt lớp vi tính được ưu tiên hơn X-quang |
+| Vi sinh | Cùng một loài được phân lập lặp lại |
+
+Khi nghi ngờ, lấy ít nhất ba mẫu đờm vào các ngày khác nhau, tốt nhất cách nhau từ một tuần trở lên. Một lần cấy đờm dương tính có thể chỉ là vi khuẩn từ nước hoặc đất lẫn vào mẫu.
+
+Hiện đã biết hơn 190 loài NTM. Phức hợp *M. avium* và *M. abscessus* là hai nhóm gây bệnh phổi thường gặp nhất. Một loài cần lưu ý là *M. kansasii*, vì loài này gây hang ở thùy trên giống hệt lao.
+
+### Hai thể hình ảnh, hai mức độ nặng
+
+- **Thể nốt và giãn phế quản:** nốt nhỏ kèm giãn phế quản, thường tiến triển chậm.
+- **Thể hang:** hang ở thùy trên, thường ở người có bệnh phổi nền. Thể này tiến triển nhanh hơn và cần điều trị sớm.
+
+Không phải ai đủ tiêu chuẩn cũng cần dùng thuốc ngay. Bệnh do phức hợp *M. avium* tiến triển ở khoảng 50 đến 60% số người không điều trị, nghĩa là một phần đáng kể vẫn ổn định. Các yếu tố ủng hộ điều trị sớm gồm có hang, tổn thương rộng, soi đờm dương tính và chỉ số khối cơ thể dưới 18,5.
+
+Khi điều trị phức hợp *M. avium*, thời gian ít nhất là 12 tháng và tỷ lệ thành công chỉ khoảng 52 đến 65%. Trước khi bắt đầu, cần biết vi khuẩn còn nhạy cảm với macrolide không. Với *M. abscessus*, gen *erm* có thể gây kháng macrolide sau khi tiếp xúc với thuốc, dù kết quả ban đầu là nhạy cảm.
+
+### Phân lập được NTM không đồng nghĩa với mắc bệnh
+
+Dữ liệu trong khu vực cho thấy rõ khoảng cách này:
+
+- [McCarthy và cộng sự 2012](https://doi.org/10.1164/rccm.201107-1327oc) theo dõi 1.060 người nhiễm HIV tại Thái Lan và Việt Nam. NTM được phân lập ở 21%, nhưng chỉ 2% có bệnh do NTM.
+- [Nguyen-Ho và cộng sự 2025](https://doi.org/10.2174/0118743064392945250613055623) phát hiện NTM bằng PCR trong dịch rửa phế quản ở 52 trên 99 người bị giãn phế quản tại Thành phố Hồ Chí Minh. PCR chỉ cho biết có DNA vi khuẩn, chưa chứng minh vi khuẩn gây bệnh.
+- [Thuong và cộng sự 2025](https://doi.org/10.4103/ijmy.ijmy_118_25) nghiên cứu các chủng NTM tại Bệnh viện 74 Trung ương. Trong 123 chủng, có 40 chủng thuộc phức hợp *M. abscessus*. Cả 40 chủng này đều kháng thuốc lao hàng một và đều nhạy cảm với amikacin; 24 chủng nhạy cảm với clarithromycin.
+
+Kết quả cuối cùng cho thấy vì sao thuốc lao chuẩn không có tác dụng với nhóm vi khuẩn này. Nghiên cứu lấy từ một bệnh viện, nên không đại diện cho cả nước.
+
+### Bệnh phổi sau lao: cách nhận ra và đánh giá
+
+Hội nghị quốc tế đầu tiên về chủ đề này định nghĩa bệnh phổi sau lao là bất thường hô hấp mạn tính, có hoặc không có triệu chứng, do lao trước đây gây ra ít nhất một phần. Theo [Ofori-Anyinam và cộng sự 2026](https://doi.org/10.1128/iai.00523-24):
+
+- Hơn một nửa số người đã khỏi lao còn suy giảm chức năng hô hấp kéo dài.
+- Nguy cơ tử vong cao gấp ba lần người chưa từng mắc lao.
+- Di chứng chiếm khoảng 58 triệu trong 122 triệu năm sống điều chỉnh theo mức độ khuyết tật do lao.
+
+Khi người đã điều trị lao trở lại vì ho hoặc khó thở, nên làm theo thứ tự:
+
+1. Xét nghiệm đờm để tìm lao tái phát, ưu tiên nuôi cấy. Xpert có thể còn dương tính do DNA của vi khuẩn đã chết.
+2. So sánh phim ngực mới với phim lúc kết thúc điều trị.
+3. Đo chức năng hô hấp. Tắc nghẽn, hạn chế hoặc hỗn hợp đều có thể gặp.
+4. Chụp cắt lớp vi tính khi nghĩ đến giãn phế quản hoặc u nấm.
+5. Xử trí theo tổn thương: cai thuốc lá, thuốc giãn phế quản khi có tắc nghẽn, phục hồi chức năng hô hấp, tiêm chủng.
+
+Bài 13-15 trình bày chi tiết phần xử trí.
+
 ## Trong thực tế
 
 ```case
@@ -88,6 +139,7 @@ Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính
 - Ho sau khi hoàn thành điều trị lao thường là bệnh phổi sau lao chứ không phải tái phát.
 - Soi dương tính kèm Xpert âm tính phải làm bạn nghĩ tới NTM, và phòng xét nghiệm là nơi quyết định loài.
 - Bệnh do NTM cần kết hợp tiêu chí lâm sàng, hình ảnh và vi sinh, cùng điều trị theo loài.
+- Một lần cấy NTM dương tính chưa đủ để chẩn đoán bệnh; cần cùng một loài được phân lập lặp lại.
 
 ## Tự kiểm tra
 
@@ -116,11 +168,12 @@ Bệnh do NTM không được chẩn đoán từ một lần cấy dương tính
 - Burney P và cộng sự. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Nguyen MH và cộng sự. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)
+- Ofori-Anyinam B và cộng sự. Post-TB lung disease: pathogenesis, host-directed therapies, and the C3HeB/FeJ model for pre-clinical advances. *Infect Immun* 2026. [PMID 41661106](https://pubmed.ncbi.nlm.nih.gov/41661106/) · [DOI](https://doi.org/10.1128/iai.00523-24)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Nguyen MH và cộng sự. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)
 - Moreira-Sousa D và cộng sự. Consensus on the management of refractory nontuberculous mycobacterial pulmonary disease. *Eur Respir J* 2026. [PMID 41198394](https://pubmed.ncbi.nlm.nih.gov/41198394/) · [DOI](https://doi.org/10.1183/13993003.00400-2025)
 - Bagheri B và cộng sự. Is it tuberculosis or chronic pulmonary aspergillosis? Diagnostic challenges, consequences of misdiagnosis, and potential solutions in resource-limited settings. *Clin Microbiol Rev* 2026. [PMID 42975123](https://pubmed.ncbi.nlm.nih.gov/42975123/) · [DOI](https://doi.org/10.1128/cmr.00195-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13854170/)

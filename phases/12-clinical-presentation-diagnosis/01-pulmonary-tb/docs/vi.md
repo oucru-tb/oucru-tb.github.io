@@ -55,6 +55,57 @@ Dấu hiệu tại phổi trong lao phổi thường bình thường hoặc rấ
 
 Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* Nếu có, hãy gửi một xét nghiệm phân tử nhanh trên bệnh phẩm tốt nhất lấy được, đề nghị xét nghiệm HIV, và tìm tổn thương ngoài phổi. Thời gian ho là một tín hiệu kích hoạt, không phải một cánh cổng.
 
+### Lao không triệu chứng: tên gọi, tần suất và diễn tiến
+
+Từ năm 2024, WHO dùng thuật ngữ "lao không triệu chứng" (asymptomatic TB). Thuật ngữ này chỉ người có bằng chứng vi khuẩn học của lao phổi nhưng không khai báo ho, sốt, ra mồ hôi đêm hay sụt cân. Nhiều nghiên cứu vẫn dùng từ "lao cận lâm sàng" cho cùng nhóm này.
+
+[Duarte và cộng sự 2026](https://doi.org/10.1093/cid/ciag150) tổng quan các điều tra tỷ lệ hiện mắc và rút ra bốn điểm:
+
+- **Tần suất:** khoảng 30 đến 50% số ca lao có bằng chứng vi khuẩn học không có triệu chứng khi được phát hiện. Một số điều tra ghi nhận đến 50 đến 60%.
+- **Khả năng lây:** một phần đáng kể trong nhóm này soi đờm dương tính.
+- **Tổn thương phổi:** hình ảnh và xét nghiệm miễn dịch cho thấy bệnh vẫn đang hoạt động.
+- **Diễn tiến:** khoảng 20 đến 30% tiến triển thành lao có triệu chứng trong vòng 2 năm. Số còn lại có thể ổn định hoặc tự thoái lui.
+
+Người không triệu chứng thường có ít vi khuẩn và khó khạc đờm. Vì vậy, kết quả xét nghiệm âm tính trên một mẫu đờm kém chưa đủ để loại trừ bệnh khi X-quang bất thường.
+
+### Vì sao người bệnh được chẩn đoán muộn
+
+Theo [Trajman và cộng sự 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6), khoảng thời gian từ khi có triệu chứng đến khi được chẩn đoán dao động từ 1 đến 12 tháng. Sự chậm trễ xảy ra ở hai phía:
+
+| Phía | Lý do thường gặp | Cách giảm |
+| --- | --- | --- |
+| Người bệnh | Triệu chứng nhẹ, tăng dần; cho là do hút thuốc hoặc làm việc nặng; ngại kỳ thị; ngại chi phí | Hỏi chủ động, giải thích rằng lao chữa được |
+| Cơ sở y tế | Điều trị nhiều đợt kháng sinh mà không xét nghiệm; đợi đủ hai tuần ho; tin vào phổi nghe bình thường | Gửi xét nghiệm phân tử ngay lần khám đầu ở người có nguy cơ |
+
+Với người có nguy cơ cao, triệu chứng kéo dài bao lâu cũng là đủ để xét nghiệm. Mốc hai tuần chỉ có ý nghĩa sàng lọc ở cộng đồng chung.
+
+Một chi tiết dễ bỏ qua là kháng sinh nhóm fluoroquinolone. Thuốc có tác dụng với vi khuẩn lao, nên có thể làm triệu chứng tạm giảm và làm chậm chẩn đoán. Khi còn nghĩ đến lao, hãy lấy đờm trước khi dùng nhóm thuốc này.
+
+### Biểu hiện thay đổi theo người bệnh
+
+| Nhóm | Điểm khác biệt |
+| --- | --- |
+| Trẻ em | Tăng cân kém, li bì, giảm hoạt động; ít khi có hang hoặc soi đờm dương tính |
+| Người cao tuổi | Mệt mỏi, chán ăn, lú lẫn; ho và sốt có thể không rõ |
+| Người nhiễm HIV, CD4 còn cao | Giống người không nhiễm HIV: tổn thương thùy trên, có thể có hang |
+| Người nhiễm HIV, CD4 thấp | Diễn tiến nhanh, sốt cao, hạch trung thất, X-quang có thể bình thường; dễ lan tỏa |
+
+Ở người nhiễm HIV nặng, lao có thể biểu hiện như nhiễm khuẩn huyết. Tại các nước có gánh nặng cao, gần một nửa số người bệnh nội trú mắc cả HIV và lao có vi khuẩn lao trong máu ([Meintjes và Maartens 2024](https://doi.org/10.1056/NEJMra2308181)). Nhóm này cần làm thêm xét nghiệm LAM nước tiểu, không chỉ dựa vào đờm.
+
+### Suy dinh dưỡng là yếu tố nguy cơ lớn mà ít được hỏi
+
+Suy dinh dưỡng góp phần vào khoảng 2,2 triệu ca lao mỗi năm trên toàn cầu, tương đương khoảng một phần năm số ca mắc. Suy dinh dưỡng vừa làm tăng nguy cơ mắc bệnh, vừa là hậu quả của bệnh. Do đó, đo cân nặng và chỉ số khối cơ thể ở lần khám đầu phục vụ ba mục đích: đánh giá nguy cơ, tính liều thuốc và làm mốc theo dõi đáp ứng.
+
+### Dấu hiệu cần chuyển tuyến ngay
+
+Phần lớn người mắc lao phổi được điều trị ngoại trú. Những dấu hiệu sau cần được xử trí khẩn cấp, song song với xét nghiệm lao:
+
+- Ho ra máu lượng nhiều hoặc tái diễn trong thời gian ngắn.
+- Khó thở khi nghỉ, độ bão hòa oxy thấp, thở nhanh.
+- Đau ngực đột ngột kèm khó thở: nghĩ đến tràn khí màng phổi.
+- Đau đầu kéo dài, nôn, lú lẫn hoặc cứng gáy: nghĩ đến lao màng não.
+- Huyết áp thấp hoặc rối loạn ý thức ở người nhiễm HIV.
+
 ## Trong thực tế
 
 ```case
@@ -85,6 +136,7 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 - Yếu tố nguy cơ làm thay đổi xác suất tiền nghiệm và cách bạn đọc một kết quả âm tính.
 - Khám phổi thường bình thường, nên không thể dùng nó để loại trừ lao.
 - Thời gian ho là tín hiệu để xét nghiệm, không phải cánh cổng bắt buộc phải qua.
+- Ở người có nguy cơ cao, triệu chứng kéo dài bao lâu cũng đủ để xét nghiệm lao.
 
 ## Tự kiểm tra
 
@@ -112,10 +164,12 @@ Lập luận lâm sàng rất ngắn: *liệu đây có thể là lao không?* N
 - Emery JC và cộng sự. Estimating the contribution of subclinical tuberculosis disease to transmission: an individual patient data analysis from prevalence surveys. *eLife* 2023. [PMID 38109277](https://pubmed.ncbi.nlm.nih.gov/38109277/) · [DOI](https://doi.org/10.7554/eLife.82469)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Duarte BB và cộng sự. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
+- Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)
+- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Pillay T và cộng sự. Tuberculosis. *Ann Intern Med* 2026. [PMID 42704895](https://pubmed.ncbi.nlm.nih.gov/42704895/) · [DOI](https://doi.org/10.7326/ANNALS-26-03002)
-- Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

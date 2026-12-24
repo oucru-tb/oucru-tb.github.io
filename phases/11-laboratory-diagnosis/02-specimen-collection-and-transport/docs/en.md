@@ -65,6 +65,54 @@ In children, induced sputum has been shown to perform at least as well as gastri
 
 A principle runs through the table: **send the specimen from the diseased compartment, and send enough of it.** For paucibacillary disease, volume is often the difference between a positive and a negative result.
 
+### Saliva-like samples: ask again, but still test
+
+Studies of sputum quality do not agree with each other:
+
+| Study | People | Result |
+| --- | --- | --- |
+| [Oliveira da Silva 2024](https://doi.org/10.5588/ijtld.23.0244) | 4,368 people screened in Brazilian prisons | Xpert positive in 12.0% of mucoid or mucopurulent samples, 3.7% of salivary samples |
+| [Meyer 2017](https://doi.org/10.1371/journal.pone.0180572) | Smear-negative adults in Uganda | Xpert sensitivity was 66% in salivary samples, higher than in mucoid ones; only 28% in blood-stained samples |
+| [Moe 2026](https://doi.org/10.64898/2026.04.01.26350003), preprint, not peer reviewed | 1,855 people in seven countries, including Vietnam | Xpert Ultra sensitivity was high in every type: salivary 89%, mucoid 91%, mucopurulent 87% |
+
+A low share of positives in salivary samples may mean those people had less TB, not that the test did badly. So keep two questions apart: how often is this kind of sample positive, and does the test miss TB in it?
+
+Practical rules that follow:
+
+1. Coach the patient and ask for a good sample the first time.
+2. If the sample looks like saliva, ask for another.
+3. If you cannot get a better one, still send what you have for molecular testing, and record its quality on the form.
+4. Repeat the test when a blood-stained sample is negative, because sensitivity may be lower.
+
+### When the laboratory is far away
+
+Cooling is the standard answer to slow transport. Places without a cold chain can use a chemical preservative. [Hiza et al. 2017](https://doi.org/10.1186/s12879-017-2642-z) split smear-positive sputum samples in Tanzania in half. One half was mixed with cetylpyridinium chloride and kept at ambient temperature for 7 days; the other was processed as usual.
+
+- Culture was positive in 94% of preserved samples, against 73% of the usual ones (10-minute decontamination).
+- Contamination was 2 to 6%, against 15 to 16%.
+- Xpert was hardly affected: 90 of 91 samples were positive.
+
+The chemical has one important limit: treated samples can only be cultured on solid media, not in the MGIT liquid system. The study also included only smear-positive samples. Ask the receiving laboratory before you use it.
+
+### People who cannot produce sputum: tongue swabs and pooling
+
+In 2026, WHO added three things to its policy: near point-of-care molecular tests, tongue swabs for people who cannot produce sputum, and pooling of sputum samples to save cartridges ([Walzl et al. 2026](https://doi.org/10.1016/j.lanmic.2026.101435)).
+
+- **Tongue swabs** are easy to take and need no cough. Sensitivity is lower than with sputum and falls further when bacteria are few, especially in children. Swabs add to sputum; they do not replace it.
+- **Pooling** means mixing samples from several people into one test. If it is positive, each sample is tested alone. It saves most when TB is uncommon, and can miss samples with few bacteria because they are diluted.
+
+### The request form, and errors that get samples rejected
+
+A good sample loses its value when information is missing. The form needs:
+
+- The person's name and identifier, matching the label on the **body** of the cup, not the lid.
+- Specimen type, and date and time of collection.
+- Purpose: diagnosis or treatment follow-up. Molecular tests are not for treatment follow-up.
+- Previous TB treatment and current drugs.
+- HIV status, if the person agrees to share it.
+
+Common reasons for rejection are a leaking cup, a label that does not match the form, and biopsy tissue placed in formalin. Formalin kills the bacteria, so that sample cannot be cultured. Tissue for culture belongs in sterile normal saline.
+
 ## See it in practice
 
 ```order
@@ -90,6 +138,7 @@ A principle runs through the table: **send the specimen from the diseased compar
 - Keep cool, keep out of the sun, transport promptly. Contamination is the enemy of culture.
 - For extrapulmonary disease, volume and the right compartment matter more than the choice of test.
 - A negative result on a poor specimen is not a negative result.
+- Ask again when a sample looks like saliva; if no better one comes, still run the molecular test.
 
 ## Check yourself
 
@@ -117,6 +166,11 @@ A principle runs through the table: **send the specimen from the diseased compar
 - Davis JL et al. Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2013. [PMID 23099183](https://pubmed.ncbi.nlm.nih.gov/23099183/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70232-3)
 - Zar HJ et al. Induced sputum versus gastric lavage for microbiological confirmation of pulmonary tuberculosis in infants and young children: a prospective study. *Lancet* 2005. [PMID 15639294](https://pubmed.ncbi.nlm.nih.gov/15639294/) · [DOI](https://doi.org/10.1016/S0140-6736(05)17702-2)
 - Kay AW et al. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
+- Hiza H et al. Preservation of sputum samples with cetylpyridinium chloride (CPC) for tuberculosis cultures and Xpert MTB/RIF in a low-income country. *BMC Infect Dis* 2017. [PMID 28778186](https://pubmed.ncbi.nlm.nih.gov/28778186/) · [DOI](https://doi.org/10.1186/s12879-017-2642-z)
+- Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Oliveira da Silva B et al. The impact of sputum quality on Xpert positivity in active case-finding for TB. *Int J Tuberc Lung Dis* 2024. [PMID 38178289](https://pubmed.ncbi.nlm.nih.gov/38178289/) · [DOI](https://doi.org/10.5588/ijtld.23.0244) (abstract only read so far)
+- Meyer AJ et al. Sputum quality and diagnostic performance of GeneXpert MTB/RIF among smear-negative adults with presumed tuberculosis in Uganda. *PLoS One* 2017. [PMID 28686705](https://pubmed.ncbi.nlm.nih.gov/28686705/) · [DOI](https://doi.org/10.1371/journal.pone.0180572) (abstract only read so far)
+- Moe CA et al. Impact of sputum quality on Xpert MTB/RIF Ultra test results for tuberculosis: A multi-country study. *medRxiv* 2026. [PMID 41959809](https://pubmed.ncbi.nlm.nih.gov/41959809/) · [DOI](https://doi.org/10.64898/2026.04.01.26350003) (abstract only read so far)
 
 ### Recent reviews
 

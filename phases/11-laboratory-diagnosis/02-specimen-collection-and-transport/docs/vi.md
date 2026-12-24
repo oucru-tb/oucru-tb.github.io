@@ -65,6 +65,54 @@ Xét nghiệm phân tử dễ tính hơn nuôi cấy, vì chúng phát hiện AD
 
 Một nguyên tắc xuyên suốt bảng trên: **gửi bệnh phẩm từ đúng khoang bị bệnh, và gửi đủ nhiều.** Với thể bệnh ít vi khuẩn, thể tích thường là ranh giới giữa kết quả dương tính và âm tính.
 
+### Mẫu giống nước bọt: lấy lại, nhưng vẫn xét nghiệm
+
+Các nghiên cứu về chất lượng đờm cho kết quả không giống nhau:
+
+| Nghiên cứu | Đối tượng | Kết quả |
+| --- | --- | --- |
+| [Oliveira da Silva 2024](https://doi.org/10.5588/ijtld.23.0244) | 4.368 người được sàng lọc tại nhà tù ở Brazil | Xpert dương tính 12,0% ở mẫu nhầy hoặc nhầy mủ, 3,7% ở mẫu nước bọt |
+| [Meyer 2017](https://doi.org/10.1371/journal.pone.0180572) | Người lớn soi đờm âm tính tại Uganda | Độ nhạy của Xpert ở mẫu nước bọt là 66%, cao hơn mẫu nhầy; ở mẫu lẫn máu chỉ 28% |
+| [Moe 2026](https://doi.org/10.64898/2026.04.01.26350003), bản thảo chưa bình duyệt | 1.855 người tại bảy nước, trong đó có Việt Nam | Độ nhạy của Xpert Ultra cao ở mọi loại mẫu: nước bọt 89%, nhầy 91%, nhầy mủ 87% |
+
+Tỷ lệ dương tính thấp ở mẫu nước bọt có thể do những người này ít mắc lao hơn, không hẳn do xét nghiệm kém. Vì vậy, cần tách hai câu hỏi: mẫu có dễ dương tính không, và xét nghiệm có bỏ sót lao ở mẫu đó không.
+
+Quy tắc thực hành rút ra:
+
+1. Hướng dẫn và xin mẫu tốt ngay từ lần đầu.
+2. Nếu mẫu giống nước bọt, xin thêm mẫu nữa.
+3. Nếu không lấy được mẫu tốt hơn, vẫn gửi mẫu đang có để làm xét nghiệm phân tử và ghi chất lượng mẫu vào phiếu.
+4. Mẫu lẫn máu cho kết quả âm tính cần được làm lại, vì độ nhạy có thể giảm.
+
+### Khi phòng xét nghiệm ở xa
+
+Giữ lạnh là cách chuẩn khi vận chuyển chậm. Nơi không có dây chuyền lạnh có thể dùng hóa chất bảo quản. [Hiza và cộng sự 2017](https://doi.org/10.1186/s12879-017-2642-z) chia đôi mẫu đờm soi dương tính tại Tanzania để so sánh. Một nửa được trộn với cetylpyridinium chloride và để ở nhiệt độ môi trường 7 ngày; nửa còn lại được xử lý theo cách thông thường.
+
+- Tỷ lệ nuôi cấy dương tính ở nhóm dùng hóa chất là 94%, so với 73% ở nhóm thông thường (khử tạp 10 phút).
+- Tỷ lệ nhiễm tạp là 2 đến 6%, so với 15 đến 16%.
+- Kết quả Xpert hầu như không bị ảnh hưởng: 90 trên 91 mẫu dương tính.
+
+Hóa chất này có một giới hạn quan trọng: mẫu đã xử lý chỉ cấy được trên môi trường đặc, không dùng được với hệ thống nuôi cấy lỏng MGIT. Nghiên cứu cũng chỉ gồm mẫu soi dương tính. Trước khi áp dụng, hãy hỏi phòng xét nghiệm nhận mẫu.
+
+### Người không khạc được đờm: que ngoáy lưỡi và gộp mẫu
+
+Năm 2026, WHO đưa vào chính sách ba nội dung mới: xét nghiệm phân tử gần nơi chăm sóc, que ngoáy lưỡi cho người không lấy được đờm, và gộp mẫu đờm để tiết kiệm hộp xét nghiệm ([Walzl và cộng sự 2026](https://doi.org/10.1016/j.lanmic.2026.101435)).
+
+- **Que ngoáy lưỡi** dễ lấy và không cần ho. Độ nhạy thấp hơn đờm và giảm nhiều khi có ít vi khuẩn, nhất là ở trẻ em. Que ngoáy bổ sung cho đờm, không thay thế đờm.
+- **Gộp mẫu** nghĩa là trộn mẫu của nhiều người vào một lần xét nghiệm. Nếu kết quả dương tính, từng mẫu được làm riêng. Cách này tiết kiệm nhất khi tỷ lệ mắc thấp, và có thể bỏ sót mẫu ít vi khuẩn do bị pha loãng.
+
+### Phiếu gửi mẫu và những lỗi khiến mẫu bị từ chối
+
+Một mẫu tốt vẫn mất giá trị khi thiếu thông tin. Phiếu cần có:
+
+- Họ tên và mã người bệnh, trùng với nhãn dán trên **thân** cốc, không dán trên nắp.
+- Loại bệnh phẩm, ngày giờ lấy mẫu.
+- Mục đích: chẩn đoán hay theo dõi điều trị. Xét nghiệm phân tử không dùng để theo dõi điều trị.
+- Tiền sử điều trị lao và thuốc đang dùng.
+- Tình trạng HIV nếu người bệnh đồng ý cung cấp.
+
+Các lý do từ chối thường gặp là cốc rò rỉ, nhãn không khớp phiếu, và mẫu sinh thiết ngâm trong formalin. Formalin giết vi khuẩn, nên mẫu đó không nuôi cấy được. Mô để nuôi cấy cần được giữ trong nước muối sinh lý vô khuẩn.
+
 ## Trong thực tế
 
 ```order
@@ -90,6 +138,7 @@ Một nguyên tắc xuyên suốt bảng trên: **gửi bệnh phẩm từ đún
 - Giữ mát, tránh nắng, vận chuyển sớm. Nhiễm tạp làm hỏng nuôi cấy.
 - Với bệnh ngoài phổi, thể tích và đúng khoang bệnh quan trọng hơn chọn loại xét nghiệm nào.
 - Kết quả âm tính trên mẫu kém chất lượng không phải là kết quả âm tính.
+- Mẫu giống nước bọt cần được lấy lại; nếu không có mẫu tốt hơn, vẫn làm xét nghiệm phân tử.
 
 ## Tự kiểm tra
 
@@ -117,6 +166,11 @@ Một nguyên tắc xuyên suốt bảng trên: **gửi bệnh phẩm từ đún
 - Davis JL và cộng sự. Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2013. [PMID 23099183](https://pubmed.ncbi.nlm.nih.gov/23099183/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70232-3)
 - Zar HJ và cộng sự. Induced sputum versus gastric lavage for microbiological confirmation of pulmonary tuberculosis in infants and young children: a prospective study. *Lancet* 2005. [PMID 15639294](https://pubmed.ncbi.nlm.nih.gov/15639294/) · [DOI](https://doi.org/10.1016/S0140-6736(05)17702-2)
 - Kay AW và cộng sự. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
+- Hiza H và cộng sự. Preservation of sputum samples with cetylpyridinium chloride (CPC) for tuberculosis cultures and Xpert MTB/RIF in a low-income country. *BMC Infect Dis* 2017. [PMID 28778186](https://pubmed.ncbi.nlm.nih.gov/28778186/) · [DOI](https://doi.org/10.1186/s12879-017-2642-z)
+- Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Oliveira da Silva B và cộng sự. The impact of sputum quality on Xpert positivity in active case-finding for TB. *Int J Tuberc Lung Dis* 2024. [PMID 38178289](https://pubmed.ncbi.nlm.nih.gov/38178289/) · [DOI](https://doi.org/10.5588/ijtld.23.0244) (mới đọc tóm tắt)
+- Meyer AJ và cộng sự. Sputum quality and diagnostic performance of GeneXpert MTB/RIF among smear-negative adults with presumed tuberculosis in Uganda. *PLoS One* 2017. [PMID 28686705](https://pubmed.ncbi.nlm.nih.gov/28686705/) · [DOI](https://doi.org/10.1371/journal.pone.0180572) (mới đọc tóm tắt)
+- Moe CA và cộng sự. Impact of sputum quality on Xpert MTB/RIF Ultra test results for tuberculosis: A multi-country study. *medRxiv* 2026. [PMID 41959809](https://pubmed.ncbi.nlm.nih.gov/41959809/) · [DOI](https://doi.org/10.64898/2026.04.01.26350003) (mới đọc tóm tắt)
 
 ### Tổng quan gần đây
 

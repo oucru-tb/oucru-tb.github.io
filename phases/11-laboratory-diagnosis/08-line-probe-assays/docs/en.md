@@ -60,6 +60,57 @@ Meta-analysis found first-line LPAs highly accurate for rifampicin and somewhat 
 
 In most national algorithms, LPAs have shifted from the front line to the reference laboratory, with Xpert MTB/RIF Ultra and Xpert MTB/XDR doing the rapid work at the periphery, and sequencing increasingly taking over the breadth role.
 
+### Accuracy drug by drug
+
+[Lin et al. 2022](https://doi.org/10.1016/j.cca.2022.06.020) pooled the studies of LPAs:
+
+| Purpose | Datasets | Sensitivity | Specificity |
+| --- | --- | --- | --- |
+| Rifampicin resistance | 131 | 96% | 99% |
+| Isoniazid resistance | 116 | 91% | 99% |
+| Multidrug-resistant TB | 42 | 93% | 100% |
+| Second-line injectable resistance | 9 | 83% | 98% |
+| Extensively drug-resistant TB | 9 | 60% | 100% |
+| Detecting *M. tuberculosis* | 74 | 89% | 94% |
+
+Two things to take from this table:
+
+- **Specificity is high, so a resistant result can be trusted.** Sensitivity is lower, so "resistance not detected" does not rule resistance out.
+- **The pooled figure for extensively drug-resistant TB rests on little data.** There were only 9 datasets, and the studies used the older definition of extensively drug-resistant TB.
+
+The studies varied a lot, so a pooled number is only an average. A laboratory learns its own accuracy through external quality assessment.
+
+### What smear-negative specimens do to the result
+
+The same analysis compared two groups of specimens. Sensitivity for detecting *M. tuberculosis* was 93% in smear-positive and 79% in smear-negative specimens. Sensitivity for isoniazid resistance was 88% and 79%. For rifampicin there were only three smear-negative datasets, too few for a conclusion.
+
+In practice, smear-negative specimens often give faint bands or lose bands at several positions. The laboratory should then report "indeterminate" and repeat from a cultured isolate, not force a reading.
+
+### Why isoniazid sensitivity is lower than rifampicin
+
+Rifampicin resistance sits in one short stretch of *rpoB*. Isoniazid resistance is spread over more genes. In the review by [Nguyen et al. 2026](https://doi.org/10.1016/j.lanmic.2026.101362), mutations at position 315 of *katG* account for about 64% of isoniazid-resistant strains worldwide, and mutations at position -15 of the *inhA* promoter for about 19%. The rest lie outside the positions the strip targets.
+
+The two genes also mean different things for treatment:
+
+| Abnormal band | Usual level of isoniazid resistance | What else it means |
+| --- | --- | --- |
+| *katG* | High | Raising the isoniazid dose is usually not enough |
+| *inhA* promoter | Low | Possible cross-resistance to ethionamide |
+| Both | High | Both isoniazid and ethionamide are lost |
+
+Lesson 05-02 explains the mechanism behind each.
+
+### Checks before you release a result
+
+1. Are the conjugate control and the amplification control bands clear? If not, the strip is invalid.
+2. Is the *M. tuberculosis* complex band there? If not, do not read the resistance section.
+3. Is each gene's control band there? If one gene lacks it, draw no conclusion about the related drug.
+4. Compare each wild-type and mutant band with the strength of the amplification control. A band fainter than this control is usually not counted as positive.
+5. A second person reads the strip independently. If the two disagree, repeat the test.
+6. The negative control must be clean. Bands there mean the whole batch may be contaminated with amplified product.
+
+Working time from specimen to result is about 5 to 6 hours ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). Patients usually wait longer, because laboratories collect samples to run in a batch.
+
 ## See it in practice
 
 ```match
@@ -88,6 +139,7 @@ In most national algorithms, LPAs have shifted from the front line to the refere
 - First-line LPAs cover rifampicin and isoniazid; MTBDRsl covers fluoroquinolones and injectables.
 - LPAs are validated on smear-positive specimens and cultures, which is their main limitation against Xpert.
 - The real cost is infrastructure: separated rooms, strict workflow, trained readers.
+- Specificity for resistance is very high, but sensitivity is lower for isoniazid than for rifampicin, so "resistance not detected" does not rule out isoniazid resistance.
 
 ## Check yourself
 
@@ -115,10 +167,6 @@ In most national algorithms, LPAs have shifted from the front line to the refere
 - Nathavitharana RR et al. Accuracy of line probe assays for the diagnosis of pulmonary and multidrug-resistant tuberculosis: a systematic review and meta-analysis. *Eur Respir J* 2017. [PMID 28100546](https://pubmed.ncbi.nlm.nih.gov/28100546/) · [DOI](https://doi.org/10.1183/13993003.01075-2016)
 - Theron G et al. GenoType MTBDRsl assay for resistance to second-line anti-tuberculosis drugs. *Cochrane Database Syst Rev* 2016. [PMID 27605387](https://pubmed.ncbi.nlm.nih.gov/27605387/) · [DOI](https://doi.org/10.1002/14651858.CD010705.pub3)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
-- Nguyen TM et al. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
 - Lin M et al. Systematic evaluation of line probe assays for the diagnosis of tuberculosis and drug-resistant tuberculosis. *Clin Chim Acta* 2022. [PMID 35792161](https://pubmed.ncbi.nlm.nih.gov/35792161/) · [DOI](https://doi.org/10.1016/j.cca.2022.06.020)
+- Nguyen TM et al. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

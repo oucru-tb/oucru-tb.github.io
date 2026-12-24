@@ -59,6 +59,57 @@ NTM disease is not diagnosed from a single positive culture. The ATS/ERS/ESCMID/
 3. **No response at two months is information.** Check adherence, check the susceptibility result, and reconsider the diagnosis. Do not simply extend the regimen.
 4. **A positive smear with a negative Xpert means ask the laboratory**, not ignore it.
 
+### Diagnostic criteria for NTM lung disease
+
+[Nguyen et al. 2024](https://doi.org/10.1093/cid/ciae421) summarise how to apply the international guideline. The person must meet all three groups of criteria, after other diagnoses are excluded:
+
+| Group | Requirement |
+| --- | --- |
+| Clinical | Matching respiratory or general symptoms |
+| Imaging | Nodules, bronchiectasis or cavities; CT is preferred over a chest film |
+| Microbiology | The same species isolated repeatedly |
+
+If you suspect it, collect at least three sputum samples on different days, ideally a week or more apart. A single positive sputum culture may only reflect bacteria from water or soil in the sample.
+
+More than 190 NTM species are known. The *M. avium* complex and *M. abscessus* most often cause lung disease. One species to watch is *M. kansasii*, because it causes upper-lobe cavities just like TB.
+
+### Two imaging types, two levels of severity
+
+- **Nodular bronchiectatic type:** small nodules with bronchiectasis, usually slow to progress.
+- **Cavitary type:** upper-lobe cavities, often in people with existing lung disease. It progresses faster and needs early treatment.
+
+Not everyone who meets the criteria needs drugs at once. *M. avium* complex disease progresses in about 50 to 60% of untreated people, so a good share stays stable. Factors in favour of early treatment include cavities, extensive disease, a positive smear and a body mass index below 18.5.
+
+Treatment of *M. avium* complex lasts at least 12 months, and success is only about 52 to 65%. Before starting, you need to know whether the bacteria are still susceptible to macrolides. In *M. abscessus*, the *erm* gene can cause macrolide resistance after exposure to the drug, even when the first result is susceptible.
+
+### Finding NTM is not the same as having the disease
+
+Data from the region show the gap clearly:
+
+- [McCarthy et al. 2012](https://doi.org/10.1164/rccm.201107-1327oc) studied 1,060 people with HIV in Thailand and Vietnam. NTM were isolated in 21%, but only 2% had NTM disease.
+- [Nguyen-Ho et al. 2025](https://doi.org/10.2174/0118743064392945250613055623) found NTM by PCR in bronchial lavage in 52 of 99 people with bronchiectasis in Ho Chi Minh City. PCR only shows that bacterial DNA is there, not that the bacteria cause the disease.
+- [Thuong et al. 2025](https://doi.org/10.4103/ijmy.ijmy_118_25) studied NTM isolates at National Hospital 74 in Vietnam. Of 123 isolates, 40 were *M. abscessus* complex. All 40 were resistant to first-line TB drugs and susceptible to amikacin; 24 were susceptible to clarithromycin.
+
+The last result shows why standard TB drugs do not work on these bacteria. The study comes from one hospital, so it does not represent the whole country.
+
+### Post-TB lung disease: recognising and assessing it
+
+The first international symposium on the subject defined post-TB lung disease as a chronic respiratory abnormality, with or without symptoms, caused at least in part by previous TB. According to [Ofori-Anyinam et al. 2026](https://doi.org/10.1128/iai.00523-24):
+
+- More than half of TB survivors have lasting impairment of breathing.
+- Their risk of death is three times that of people who never had TB.
+- After-effects account for about 58 million of the 122 million disability-adjusted life years due to TB.
+
+When a person treated for TB comes back with cough or breathlessness, work in this order:
+
+1. Test sputum for relapse, with culture as the priority. Xpert may still be positive from the DNA of dead bacteria.
+2. Compare the new chest film with the one from the end of treatment.
+3. Measure lung function. Obstruction, restriction or a mixture can all occur.
+4. Do a CT if you suspect bronchiectasis or a fungal ball.
+5. Treat what you find: stopping smoking, bronchodilators for obstruction, pulmonary rehabilitation, vaccination.
+
+Lesson 13-15 covers management in detail.
+
 ## See it in practice
 
 ```case
@@ -88,6 +139,7 @@ NTM disease is not diagnosed from a single positive culture. The ATS/ERS/ESCMID/
 - A cough after completed TB treatment is often post-TB lung disease, not relapse.
 - Smear positive with Xpert negative should raise NTM, and the laboratory decides the species.
 - NTM disease needs combined clinical, radiological and microbiological criteria, and species-specific treatment.
+- One positive NTM culture is not enough for a diagnosis; the same species must be isolated repeatedly.
 
 ## Check yourself
 
@@ -116,11 +168,12 @@ NTM disease is not diagnosed from a single positive culture. The ATS/ERS/ESCMID/
 - Burney P et al. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Nguyen MH et al. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)
+- Ofori-Anyinam B et al. Post-TB lung disease: pathogenesis, host-directed therapies, and the C3HeB/FeJ model for pre-clinical advances. *Infect Immun* 2026. [PMID 41661106](https://pubmed.ncbi.nlm.nih.gov/41661106/) · [DOI](https://doi.org/10.1128/iai.00523-24)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Nguyen MH et al. Nontuberculous Mycobacterial Pulmonary Disease: Patients, Principles, and Prospects. *Clin Infect Dis* 2024. [PMID 39405483](https://pubmed.ncbi.nlm.nih.gov/39405483/) · [DOI](https://doi.org/10.1093/cid/ciae421)
 - Moreira-Sousa D et al. Consensus on the management of refractory nontuberculous mycobacterial pulmonary disease. *Eur Respir J* 2026. [PMID 41198394](https://pubmed.ncbi.nlm.nih.gov/41198394/) · [DOI](https://doi.org/10.1183/13993003.00400-2025)
 - Bagheri B et al. Is it tuberculosis or chronic pulmonary aspergillosis? Diagnostic challenges, consequences of misdiagnosis, and potential solutions in resource-limited settings. *Clin Microbiol Rev* 2026. [PMID 42975123](https://pubmed.ncbi.nlm.nih.gov/42975123/) · [DOI](https://doi.org/10.1128/cmr.00195-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13854170/)

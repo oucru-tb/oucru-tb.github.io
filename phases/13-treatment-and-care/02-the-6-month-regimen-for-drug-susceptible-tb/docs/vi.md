@@ -64,6 +64,59 @@ Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lự
 {"items": [{"kind": "image", "src": "media/four-versus-six-month-subgroups.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6685538/", "title": "Kết cục không thuận lợi của phác đồ 4 tháng có fluoroquinolone so với phác đồ 6 tháng", "note": "Ô nằm càng về bên phải thì phác đồ 4 tháng càng kém hơn. Tính chung, phác đồ 4 tháng có thêm 7,3 điểm phần trăm kết cục không thuận lợi. Màu đỏ là phân nhóm đạt tiêu chuẩn không kém hơn, chủ yếu gồm người có ít vi khuẩn trong đờm hoặc không có hang.", "credit": "Imperial MZ et al., Nat Med 2018;24:1708-1715, Figure 3. CC BY 4.0. Đã cắt, chỉ lấy phần a.", "w": 704, "h": 424}]}
 ```
 
+### Bỏ thuốc bao nhiêu thì ảnh hưởng đến kết cục
+
+[Imperial và cộng sự 2018](https://doi.org/10.1038/s41591-018-0224-2) gộp dữ liệu từng người bệnh của ba thử nghiệm rút ngắn điều trị, gồm hơn 3.400 người. Ở nhóm dùng phác đồ sáu tháng, các tác giả so sánh nguy cơ kết cục không thuận lợi theo số liều đã bỏ:
+
+| Số liều bỏ | Tỷ số nguy cơ so với người uống đủ | Khoảng tin cậy 95% |
+| --- | --- | --- |
+| Dưới 10% số liều | 2,4 | 1,6 đến 3,6 |
+| Từ 10% số liều trở lên | 5,9 | 3,3 đến 10,5 |
+
+Bỏ một tỷ lệ nhỏ số liều đã đi kèm nguy cơ cao hơn. Đây là dữ liệu quan sát trong thử nghiệm, nên người bỏ liều có thể còn khác người uống đủ ở những điểm chưa đo được. Dù vậy, mức chênh lệch đủ lớn để coi mỗi liều bị bỏ là một tín hiệu cần hỏi ngay, không đợi đến lần khám cuối giai đoạn tấn công.
+
+Cùng phân tích này cho thấy uống thuốc đủ 7 ngày mỗi tuần cho kết quả tốt hơn 6 ngày mỗi tuần.
+
+### Người bệnh nào có nguy cơ tái phát cao hơn
+
+Phác đồ sáu tháng dùng chung cho mọi người, nhưng nguy cơ không đồng đều. Trong phân tích trên, các yếu tố sau đi kèm kết cục không thuận lợi:
+
+- Nhiễm HIV: tỷ số nguy cơ 3,1.
+- Nuôi cấy còn dương tính ở tháng thứ 2: tỷ số nguy cơ 1,8.
+- Nam giới: tỷ số nguy cơ 1,5.
+- Chỉ số khối cơ thể thấp: tỷ số nguy cơ 1,5 cho mỗi 5 kg/m² thấp hơn.
+
+Các tác giả chia người bệnh thành nhóm dễ điều trị và nhóm khó điều trị dựa trên soi đờm và X-quang:
+
+- **Nhóm dễ điều trị**, khoảng 47%: soi đờm âm tính hoặc nhiều nhất 1+, hoặc không có hang. Phác đồ bốn tháng ở nhóm này không kém hơn phác đồ sáu tháng.
+- **Nhóm khó điều trị**, khoảng 34%: soi đờm 3+ và có hang. Phác đồ bốn tháng ở nhóm này kém hơn rõ rệt, và một số người có thể cần hơn sáu tháng.
+
+Cách phân nhóm này giúp nhận ra ai cần theo dõi sát. Kết quả chưa phải là căn cứ để tự rút ngắn hoặc kéo dài điều trị ngoài hướng dẫn quốc gia.
+
+### Hiệu quả và giới hạn của phác đồ
+
+Theo [Trajman và cộng sự 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6), tỷ lệ điều trị thành công lao nhạy cảm thuốc trên toàn cầu là 88%. Tái phát xảy ra ở khoảng 3 đến 4% người bệnh. Biến cố bất lợi mức độ 3 đến 4 gặp ở khoảng 5 đến 10% người tham gia thử nghiệm. Tổn thương gan là biến cố đáng lo nhất, và pyrazinamide là thuốc có nguy cơ cao nhất.
+
+Kháng isoniazid không được phát hiện làm tăng thất bại, tái phát và kháng thuốc mắc phải. Vì vậy, kết quả "không phát hiện kháng rifampicin" chưa đủ để khẳng định vi khuẩn nhạy cảm với cả phác đồ.
+
+Với trẻ em, thử nghiệm SHINE cho thấy bốn tháng điều trị (2HRZE/2HR) không kém hơn sáu tháng ở trẻ từ 3 tháng đến 16 tuổi mắc lao không nặng. Kết quả này không áp dụng cho người lớn. Bài 13-04 trình bày chi tiết.
+
+### Khi men gan tăng trong lúc điều trị
+
+[Hội Lồng ngực Hoa Kỳ](https://doi.org/10.1164/rccm.200510-1666ST) đưa ra các ngưỡng sau trong tuyên bố năm 2006. Tài liệu đã cũ nhưng vẫn được trích dẫn rộng rãi; hướng dẫn quốc gia được ưu tiên khi có khác biệt.
+
+| Tình huống | Xử trí |
+| --- | --- |
+| Alanin aminotransferase trên 3 lần giới hạn trên và có triệu chứng hoặc vàng da | Ngừng các thuốc độc với gan |
+| Alanin aminotransferase trên 5 lần giới hạn trên, không triệu chứng | Ngừng các thuốc độc với gan |
+| Đang ngừng thuốc nhưng bệnh lao cần điều trị tiếp | Dùng ít nhất ba thuốc ít độc với gan |
+| Alanin aminotransferase đã về dưới 2 lần giới hạn trên | Dùng lại rifampicin, có hoặc không kèm ethambutol; sau 3 đến 7 ngày thêm isoniazid |
+| Triệu chứng tái xuất hiện hoặc men gan tăng lại | Ngừng thuốc vừa thêm sau cùng |
+
+Người đã bị viêm gan nặng hoặc kéo dài có thể không dùng lại pyrazinamide. Khi đó, thời gian điều trị cần kéo dài đến chín tháng.
+
+Xét nghiệm men gan ban đầu và định kỳ được đề xuất cho người uống rượu, người có bệnh gan hoặc viêm gan virus, người nhiễm HIV, người đang dùng thuốc độc với gan khác, và phụ nữ có thai hoặc trong ba tháng đầu sau sinh.
+
 ## Trong thực tế
 
 ```order
@@ -93,6 +146,8 @@ Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lự
 - Nhiệm vụ của ethambutol là bảo vệ các thuốc kia trước tình trạng kháng isoniazid chưa phát hiện.
 - Viên phối hợp liều cố định tồn tại để ngăn việc bỏ riêng một thuốc.
 - Cân nặng ở mỗi lần khám vừa là yêu cầu để tính liều vừa là dấu hiệu tốt cho thấy đáp ứng.
+- Bỏ dưới 10% số liều đã đi kèm nguy cơ kết cục không thuận lợi cao hơn; cần hỏi về liều bị bỏ ở mỗi lần khám.
+- Người có hang và soi đờm 3+ có nguy cơ tái phát cao hơn, nên cần theo dõi sát.
 
 ## Tự kiểm tra
 
@@ -120,6 +175,10 @@ Phác đồ này thành công vì nó cân bằng được ba thứ: hiệu lự
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Dorman SE và cộng sự. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Imperial MZ và cộng sự. A patient-level pooled analysis of treatment-shortening regimens for drug-susceptible pulmonary tuberculosis. *Nat Med* 2018. [DOI](https://doi.org/10.1038/s41591-018-0224-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6685538/)
+- Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)
+- Saukkonen JJ và cộng sự. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
+- Turkova A và cộng sự. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 
 ### Tổng quan gần đây
 

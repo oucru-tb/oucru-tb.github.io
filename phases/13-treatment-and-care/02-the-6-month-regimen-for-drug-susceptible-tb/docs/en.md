@@ -64,6 +64,59 @@ The regimen succeeded because it balanced three things: efficacy, tolerability a
 {"items": [{"kind": "image", "src": "media/four-versus-six-month-subgroups.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6685538/", "title": "Unfavourable outcomes with 4-month fluoroquinolone regimens against 6 months", "note": "The further right a square sits, the worse the 4-month regimen did. Overall it had 7.3 percentage points more unfavourable outcomes. Red marks subgroups that met non-inferiority, mostly people with few bacilli in sputum or no cavity.", "credit": "Imperial MZ et al., Nat Med 2018;24:1708-1715, Figure 3. CC BY 4.0. Panel a only, cropped.", "w": 704, "h": 424}]}
 ```
 
+### How many missed doses change the outcome
+
+[Imperial et al. 2018](https://doi.org/10.1038/s41591-018-0224-2) pooled individual patient data from three treatment-shortening trials with more than 3,400 people. In the six-month arm, the authors compared the hazard of an unfavourable outcome by the number of doses missed:
+
+| Doses missed | Hazard ratio against people who missed none | 95% confidence interval |
+| --- | --- | --- |
+| Fewer than 10% of doses | 2.4 | 1.6 to 3.6 |
+| 10% of doses or more | 5.9 | 3.3 to 10.5 |
+
+Missing even a small share of doses went with a higher risk. These are observational data within trials, so people who miss doses may also differ in ways nobody measured. The gap is still large enough to treat each missed dose as a signal to ask about now, not at the end of the intensive phase.
+
+The same analysis found that dosing seven days a week did better than six.
+
+### Who is at higher risk of relapse
+
+Everyone gets the same six months, but the risk is not equal. In this analysis, the following went with an unfavourable outcome:
+
+- HIV infection: hazard ratio 3.1.
+- Positive culture at month 2: hazard ratio 1.8.
+- Male sex: hazard ratio 1.5.
+- Low body mass index: hazard ratio 1.5 for each 5 kg/m² lower.
+
+The authors split people into easier-to-treat and harder-to-treat groups by smear and chest film:
+
+- **Easier to treat**, about 47%: smear negative or at most 1+, or no cavity. Four-month regimens were non-inferior to six months here.
+- **Harder to treat**, about 34%: smear 3+ and a cavity. Four-month regimens were clearly worse here, and some people may need more than six months.
+
+This grouping helps you see who needs close follow-up. It is not yet a reason to shorten or extend treatment outside national guidance.
+
+### What the regimen achieves, and its limits
+
+According to [Trajman et al. 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6), treatment success for drug-susceptible TB is 88% worldwide. Relapse occurs in about 3 to 4% of people. Grade 3 to 4 adverse events occur in about 5 to 10% of trial participants. Liver injury is the most worrying, and pyrazinamide carries the highest risk.
+
+Unrecognised isoniazid resistance raises failure, relapse and acquired resistance. A result of "rifampicin resistance not detected" is therefore not enough to call the bacteria susceptible to the whole regimen.
+
+In children, the SHINE trial showed that four months (2HRZE/2HR) was non-inferior to six in those aged 3 months to 16 years with non-severe TB. This does not apply to adults. Lesson 13-04 covers it in detail.
+
+### When liver enzymes rise during treatment
+
+The [American Thoracic Society](https://doi.org/10.1164/rccm.200510-1666ST) set these thresholds in a 2006 statement. It is old but still widely cited; national guidance takes priority where they differ.
+
+| Situation | Action |
+| --- | --- |
+| Alanine aminotransferase above 3 times the upper limit, with symptoms or jaundice | Stop the hepatotoxic drugs |
+| Alanine aminotransferase above 5 times the upper limit, no symptoms | Stop the hepatotoxic drugs |
+| Drugs stopped but TB still needs treatment | Use at least three less hepatotoxic drugs |
+| Alanine aminotransferase back below 2 times the upper limit | Restart rifampicin, with or without ethambutol; add isoniazid after 3 to 7 days |
+| Symptoms return or enzymes rise again | Stop the last drug added |
+
+People who had severe or prolonged hepatitis may not restart pyrazinamide. Treatment then extends to nine months.
+
+Baseline and follow-up liver enzymes are suggested for people who drink alcohol, have liver disease or viral hepatitis, live with HIV, take other hepatotoxic drugs, or are pregnant or within three months of delivery.
+
 ## See it in practice
 
 ```order
@@ -93,6 +146,8 @@ The regimen succeeded because it balanced three things: efficacy, tolerability a
 - Ethambutol's job is to protect the others against undetected isoniazid resistance.
 - Fixed-dose combinations exist to prevent selective non-adherence to one drug.
 - Weight at every visit is both a dosing requirement and a good marker of response.
+- Missing even fewer than 10% of doses went with a higher risk of an unfavourable outcome; ask about missed doses at every visit.
+- People with a cavity and a 3+ smear are at higher risk of relapse and need close follow-up.
 
 ## Check yourself
 
@@ -120,6 +175,10 @@ The regimen succeeded because it balanced three things: efficacy, tolerability a
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Dorman SE et al. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Imperial MZ et al. A patient-level pooled analysis of treatment-shortening regimens for drug-susceptible pulmonary tuberculosis. *Nat Med* 2018. [DOI](https://doi.org/10.1038/s41591-018-0224-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6685538/)
+- Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)
+- Saukkonen JJ et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
+- Turkova A et al. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 
 ### Recent reviews
 

@@ -13,7 +13,7 @@
 
 Một người bệnh lao đa kháng (MDR-TB) cần phác đồ ngay hôm nay. Các bộ xét nghiệm đóng hộp bao phủ rifampicin, isoniazid, fluoroquinolone và amikacin. Chúng không bao phủ bedaquiline, linezolid, clofazimine, delamanid hay pretomanid, tức là không bao phủ chính những thuốc mà phác đồ được dựng lên từ đó. Giải trình tự toàn bộ hệ gen sẽ bao phủ tất cả, nhưng nó cần nuôi cấy, nên câu trả lời đến sau nhiều tuần.
 
-Targeted next-generation giải trình tự (giải trình tự thế hệ mới có chủ đích, tNGS) là nỗ lực đạt được độ rộng gần như toàn hệ gen ngay từ bệnh phẩm, mà không phải chờ nuôi cấy.
+Giải trình tự thế hệ mới có chủ đích (targeted next-generation sequencing, tNGS) là nỗ lực đạt được độ rộng gần như toàn hệ gen ngay từ bệnh phẩm, mà không phải chờ nuôi cấy.
 
 ## Khái niệm
 
@@ -54,6 +54,65 @@ Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không
 3. **Giới hạn bởi bệnh phẩm.** Mẫu ít vi khuẩn có thể không cho đủ ADN để đạt độ sâu cần thiết trên mọi đích. Phải báo cáo độ bao phủ theo từng gen, không phải một con số trung bình duy nhất.
 4. **Nó không thay thế nuôi cấy.** Khả năng sống, kiểu hình với các thuốc không có trong bảng, và việc lưu giữ chủng đều vẫn cần nuôi cấy.
 
+### Độ chính xác hiện có, và phần dữ liệu còn thiếu
+
+[Schwab và cộng sự 2024](https://doi.org/10.1016/S1473-3099%2824%2900263-9) gộp 29 nghiên cứu. Tính chung mọi thuốc, độ nhạy là 94,1% (khoảng tin cậy 90,9 đến 96,3) và độ đặc hiệu là 98,1% (97,0 đến 98,9). Theo từng thuốc:
+
+- **Rifampicin:** độ nhạy 99,1%, độ đặc hiệu 97,5%.
+- **Isoniazid và ethambutol:** độ nhạy trên 95%.
+- **Ethambutol:** độ đặc hiệu thấp nhất, 93,1%. Tỷ lệ kháng giả của thuốc này cao hơn các thuốc khác.
+- **Pyrazinamide và các thuốc tiêm:** độ nhạy dao động rất rộng giữa các nghiên cứu, và có xu hướng thấp hơn khi làm trực tiếp trên bệnh phẩm.
+- **Bedaquiline, linezolid và pretomanid:** chưa đủ dữ liệu để gộp.
+
+Dòng cuối cùng rất quan trọng, vì đây là các thuốc của phác đồ BPaLM. Kết quả "không phát hiện kháng bedaquiline" vì vậy có mức tin cậy thấp hơn kết quả tương tự với rifampicin.
+
+Một hạn chế khác nằm ở cách tính. Phần lớn nghiên cứu chỉ tính các mẫu đọc được kết quả và loại nhiều mẫu thất bại ra khỏi phép tính. Khi áp dụng, phòng xét nghiệm cần theo dõi thêm một chỉ số: tỷ lệ mẫu cho kết quả đầy đủ trên tổng số mẫu nhận vào.
+
+### Vị trí trong chuỗi xét nghiệm
+
+[Jung 2026](https://doi.org/10.3390/biomedicines14010093) mô tả trình tự theo định hướng của WHO:
+
+1. Xét nghiệm phân tử tự động để khẳng định lao và kháng rifampicin.
+2. tNGS cho người cần thông tin kháng thuốc rộng hơn.
+3. Giải trình tự toàn bộ hệ gen hoặc kháng sinh đồ kiểu hình khi kết quả không thống nhất hoặc không xác định.
+
+Ba bộ xét nghiệm được WHO nêu tên là Deeplex Myc-TB, AmPORE-TB và TBseq. Các bộ khác nhau về máy giải trình tự, danh mục gen, số mẫu mỗi lượt chạy và thời gian. Ví dụ, từ DNA đã tách, Deeplex cho kết quả trong vòng 48 giờ, còn AmPORE cần khoảng 5 đến 6 giờ với khoảng 22 mẫu mỗi lượt.
+
+### "Không phát hiện" khác "không xác định"
+
+Mỗi thuốc cần được trả một trong ba kết quả:
+
+| Kết quả | Điều kiện |
+| --- | --- |
+| Phát hiện kháng thuốc | Có biến thể được danh mục WHO xếp là liên quan đến kháng thuốc |
+| Không phát hiện kháng thuốc | Các gen liên quan đủ độ sâu và không có biến thể kháng thuốc |
+| Không xác định | Ít nhất một gen liên quan không đủ độ sâu |
+
+Lỗi nguy hiểm nhất là báo một gen không đủ độ sâu thành "nhạy cảm". Lỗi này dễ xảy ra với *pncA* và *Rv0678*, vì đột biến kháng thuốc nằm rải khắp gen. Cả hai gen cần được đọc trọn chiều dài.
+
+Một đoạn gen có thể không khuếch đại được dù mẫu có nhiều vi khuẩn. Nguyên nhân thường là đột biến nằm đúng vị trí gắn mồi, hoặc vùng gen giàu guanin và cytosin. Mất một đoạn vì vậy không phải lúc nào cũng do mẫu kém.
+
+### Chọn mẫu trước khi chạy
+
+tNGS cần khoảng 100 đến 1.000 bộ gen vi khuẩn trong mẫu. Kết quả soi đờm hoặc giá trị Ct của Xpert Ultra giúp dự đoán mẫu nào có khả năng thành công:
+
+- Mẫu nhiều vi khuẩn: chạy trực tiếp từ bệnh phẩm.
+- Mẫu ít vi khuẩn: cân nhắc lấy thêm mẫu, đồng thời gửi nuôi cấy ngay từ đầu.
+- Mẫu chỉ phát hiện ở mức vết: khả năng cao không đủ độ sâu, nên ưu tiên nuôi cấy.
+
+### Phiếu kết quả cần ghi gì
+
+- Phiên bản danh mục đột biến WHO và phiên bản phần mềm.
+- Độ sâu bao phủ của từng gen và ngưỡng tối thiểu của phòng xét nghiệm.
+- Tỷ lệ lượt đọc mang biến thể, cùng giới hạn phát hiện biến thể thiểu số.
+- Những thuốc không có trong bảng xét nghiệm.
+
+Danh mục WHO được cập nhật định kỳ. Ghi rõ phiên bản giúp diễn giải lại kết quả cũ khi danh mục thay đổi.
+
+### Đừng nhầm với giải trình tự metagenomic
+
+tNGS chỉ đọc các gen đã chọn, nên phù hợp để tìm kháng thuốc khi đã nghĩ đến lao. Giải trình tự metagenomic đọc toàn bộ vật liệu di truyền trong mẫu, nên phù hợp khi chưa rõ tác nhân. Theo [Wang 2026](https://doi.org/10.3390/diagnostics16121850), hai phương pháp bổ sung cho nhau và không thay thế nhau. Chi phí mỗi mẫu phụ thuộc nhiều vào số mẫu gộp trong một lượt chạy.
+
 ## Trong thực tế
 
 ```match
@@ -79,6 +138,7 @@ Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không
 - Độ sâu bao phủ lớn làm hiện ra các quần thể kháng thuốc thiểu số (heteroresistance).
 - Độ chính xác cao với rifampicin và isoniazid, mỏng hơn với các thuốc mới nhất, đúng như tình trạng danh mục.
 - Hãy báo cáo độ bao phủ theo từng gen, gọi tên các biến thể chưa rõ ý nghĩa, và vẫn tiếp tục gửi nuôi cấy.
+- Gen không đủ độ sâu phải được báo "không xác định", không báo "nhạy cảm".
 
 ## Tự kiểm tra
 
@@ -104,10 +164,6 @@ Việc một biến thể chiếm 5% có nên làm đổi phác đồ hay không
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - WHO. Danh mục đột biến ở phức hợp Mycobacterium tuberculosis và liên quan với kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Schwab TC và cộng sự. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099(24)00263-9)
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
+- Schwab TC và cộng sự. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099%2824%2900263-9)
 - Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12839338/)
 - Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13297816/)

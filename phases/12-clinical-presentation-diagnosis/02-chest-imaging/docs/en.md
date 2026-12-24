@@ -57,6 +57,75 @@ Two practical points follow:
 
 CT is more sensitive for tree-in-bud change, small cavities, mediastinal nodes and complications, and it is the usual way spinal, abdominal and pericardial disease is characterised. It does not confirm TB either, and it should not replace getting a specimen.
 
+### Reading each pattern more closely
+
+[Pattamapaspong et al. 2024](https://doi.org/10.1093/bjro/tzae031) describe what helps to recognise each pattern:
+
+| Pattern | What to look for |
+| --- | --- |
+| Cavity | In up to 50% of people; often several, with thick irregular walls that thin with treatment |
+| Consolidation | May take up to 2 years to clear on the film |
+| Tuberculoma | In about 5%; up to 80% have satellite nodules around them |
+| Tree-in-bud nodules | Nodules of 2 to 4 mm at the centre of the lobule, joined to a bronchial branch; best seen on CT |
+| Mediastinal nodes | In 96% of children and 43% of adults with primary TB; usually one side, often the right; nodes over 2 cm have a low-density centre with rim enhancement |
+| Miliary TB | Nodules of 1 to 3 mm, spread randomly and evenly through both lungs |
+| Pleural effusion | In about a quarter of primary TB, usually 3 to 7 months after exposure |
+
+Telling "primary" from "reactivation" TB by the film has limits. The picture depends more on the person's immune state than on the time since infection. People with weak immunity often have lower-lobe disease, nodes and effusion, even when infected long ago.
+
+### Signs that suggest active or healed disease
+
+| Leans towards active | Leans towards healed |
+| --- | --- |
+| Thick-walled cavity | Fibrous bands, hilum pulled up |
+| Tree-in-bud nodules, consolidation | Calcified nodules |
+| Nodes with a necrotic centre | Calcified nodes |
+| New compared with an old film | Unchanged over several films |
+
+None of these is absolute. An old film is the strongest evidence, so ask whether the person has kept one. If in doubt, you still need a specimen.
+
+### The picture changes with the CD4 count
+
+In people with HIV, the film follows the degree of immune loss ([Meintjes and Maartens 2024](https://doi.org/10.1056/NEJMra2308181)):
+
+- **CD4 above about 300 cells/µl:** upper-lobe disease with cavities, as in people without HIV.
+- **CD4 falling:** mediastinal nodes and pleural effusion become more common.
+- **CD4 very low:** nodules in the lower zones, rarely cavities.
+
+Among people with HIV whose sputum culture is positive, 8 to 29% have a normal chest film. The missing cavity means the body cannot build proper granulomas, not that the disease is mild.
+
+### Numbers to remember when using the film to screen
+
+According to [Trajman et al. 2025](https://doi.org/10.1016/S0140-6736%2824%2902479-6), the chest film, with or without software support, has a sensitivity of 71 to 93% and a specificity of 64 to 80%.
+
+An example: screen 1,000 people, 10 of whom have pulmonary TB. Assume 90% sensitivity and 75% specificity:
+
+- The film is abnormal in 9 of the 10 people with TB; 1 is missed.
+- It is also abnormal in about 248 of the 990 without TB.
+- Of 257 people with an abnormal film, only 9 have TB, about 3.5%.
+
+Treating for TB on the film alone in a screening setting would therefore mostly treat people without the disease.
+
+Reading software is less accurate in people without symptoms, older people, people with HIV, people with past TB and people with negative smears. These are the groups most often screened, so the threshold needs local calibration. No software has been fully validated for children.
+
+### Complications you can see on the film
+
+- **Fungal ball in an old cavity:** a round mass with a crescent of air above it that moves with position.
+- **Aneurysm of a pulmonary artery beside a cavity (Rasmussen aneurysm):** rare, can cause severe bleeding. It needs contrast CT.
+- **Bronchiectasis and bronchial narrowing:** cause repeated infections after TB is cured.
+- **Pleural thickening and calcification:** restrict breathing in the long term.
+
+### How to write a useful report
+
+A good film report answers four questions:
+
+1. What is the lesion, where, on one side or both?
+2. Is there a cavity? Cavities and smear results help predict relapse.
+3. Compared with an old film, is it new, unchanged or smaller?
+4. What is the next step?
+
+"Findings suspicious for TB, sputum testing advised" is more useful than "pulmonary TB". The second phrase turns a hint into a diagnosis without bacteriological evidence.
+
 ## See it in practice
 
 ```match
@@ -85,6 +154,7 @@ CT is more sensitive for tree-in-bud change, small cavities, mediastinal nodes a
 - Films are least reliable in people with HIV and in children.
 - WHO recommends computer-aided detection for screening and triage in people aged 15 and over.
 - The CAD threshold is a programme decision that trades sensitivity against confirmatory testing cost.
+- In screening, most people with an abnormal film do not have TB, so the film cannot replace sputum testing.
 
 ## Check yourself
 
@@ -112,11 +182,13 @@ CT is more sensitive for tree-in-bud change, small cavities, mediastinal nodes a
 - Tavaziva G et al. Chest X-ray analysis with deep learning-based software as a triage test for pulmonary tuberculosis: an individual patient data meta-analysis of diagnostic accuracy. *Clin Infect Dis* 2022. [PMID 34286831](https://pubmed.ncbi.nlm.nih.gov/34286831/) · [DOI](https://doi.org/10.1093/cid/ciab639)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Pattamapaspong N et al. Imaging of thoracic tuberculosis: pulmonary and extrapulmonary. *BJR Open* 2024. [PMID 39363908](https://pubmed.ncbi.nlm.nih.gov/39363908/) · [DOI](https://doi.org/10.1093/bjro/tzae031) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/)
+- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
+- Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Bomanji JB et al. Imaging Modalities in Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41912289](https://pubmed.ncbi.nlm.nih.gov/41912289/) · [DOI](https://doi.org/10.1101/cshperspect.a041827) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13322062/)
-- Pattamapaspong N et al. Imaging of thoracic tuberculosis: pulmonary and extrapulmonary. *BJR Open* 2024. [PMID 39363908](https://pubmed.ncbi.nlm.nih.gov/39363908/) · [DOI](https://doi.org/10.1093/bjro/tzae031) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449295/)
 - Lawal IO et al. Updates on tuberculosis imaging. *Semin Nucl Med* 2026. [PMID 42025532](https://pubmed.ncbi.nlm.nih.gov/42025532/) · [DOI](https://doi.org/10.1053/j.semnuclmed.2026.04.005)
