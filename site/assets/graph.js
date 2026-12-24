@@ -23,6 +23,7 @@
       viewMap: 'Sơ đồ', viewTable: 'Bảng quan hệ', focus: 'Chỉ hiện quanh nút đang chọn',
       none: 'Không có nút nào khớp.', pick: 'Chưa chọn nút nào.',
       pickHint: 'Bấm vào một nút trên sơ đồ, hoặc tìm theo tên.',
+      focusHint: 'Đang bật "chỉ hiện quanh nút đang chọn": chọn một nút thì sơ đồ sẽ chỉ giữ nút đó và các nút nối với nó.',
       ids: 'Mã định danh', lessons: 'Bài đọc', rels: 'Quan hệ', source: 'Nguồn',
       note: 'Ghi chú', refs: 'Tài liệu', checked: 'Đã đối chiếu bản gốc', unchecked: 'Chưa đối chiếu bản gốc',
       takenFrom: 'Trích từ bài đọc', fromAbstract: 'chỉ đọc được phần tóm tắt', nodes: 'nút', edges: 'quan hệ', refsN: 'tài liệu',
@@ -34,6 +35,7 @@
       viewMap: 'Map', viewTable: 'Relation table', focus: 'Show only around the selected node',
       none: 'No node matches.', pick: 'No node selected.',
       pickHint: 'Click a node on the map, or search by name.',
+      focusHint: '"Show only around the selected node" is on: pick a node and the map keeps only that node and its neighbours.',
       ids: 'Identifiers', lessons: 'Readings', rels: 'Relations', source: 'Source',
       note: 'Note', refs: 'References', checked: 'Checked against the source', unchecked: 'Not checked against the source',
       takenFrom: 'Taken from the reading', fromAbstract: 'abstract only', nodes: 'nodes', edges: 'relations', refsN: 'references',
@@ -183,7 +185,8 @@
     var el = $('#kg-panel');
     if (!el) return;
     if (!state.sel) {
-      el.innerHTML = '<p class="kg-empty"><b>' + esc(t('pick')) + '</b><br>' + esc(t('pickHint')) + '</p>';
+      el.innerHTML = '<p class="kg-empty"><b>' + esc(t('pick')) + '</b><br>' + esc(t('pickHint')) +
+        (state.focus ? '<br>' + esc(t('focusHint')) : '') + '</p>';
       return;
     }
     var n = nodeById(g, state.sel);
@@ -206,12 +209,9 @@
     });
   }
 
-  function select(id) {
-    state.sel = id;
-    var g = graph();
-    panel(g);
-    if (state.focus) { render(); return; }
+  function paintSelection() {
     if (!sim) return;
+    var id = state.sel;
     $$('#kg-svg .kg-node').forEach(function (el) {
       el.classList.toggle('on', el.dataset.id === id);
       el.classList.toggle('kg-quiet', !(el.dataset.id === id || el.dataset.loud === '1'));
@@ -219,6 +219,16 @@
     sim.lines.forEach(function (ln) {
       ln.el.classList.toggle('on', ln.a === id || ln.b === id);
     });
+  }
+
+  function select(id) {
+    state.sel = id;
+    var g = graph();
+    panel(g);
+    // Khi đang bật "chỉ hiện quanh nút đang chọn" thì phải vẽ lại sơ đồ với
+    // tập nút mới; các trường hợp còn lại chỉ tô màu, không dựng lại gì.
+    if (state.focus) { render(); return; }
+    paintSelection();
   }
 
   function tableHtml(g) {
@@ -241,6 +251,8 @@
     var g = graph();
     var main = $('#main');
     if (!main) return;
+    // Dựng lại phần nội dung làm trang tụt lên đầu; ghi nhớ vị trí cuộn rồi trả lại.
+    var keepScroll = window.pageYOffset || document.documentElement.scrollTop || 0;
     var nodes = visibleNodes(g);
     var vis = {};
     nodes.forEach(function (n) { vis[n.id] = 1; });
@@ -285,6 +297,10 @@
     }
     wire(g);
     document.title = t('title') + ' | ' + (lang() === 'vi' ? 'Bệnh lao từ cơ bản' : 'Tuberculosis from Scratch');
+    if (keepScroll) {
+      window.scrollTo(0, keepScroll);
+      requestAnimationFrame(function () { window.scrollTo(0, keepScroll); });
+    }
   }
 
   function startMap(g, nodes, edges) {
@@ -390,7 +406,7 @@
     sim = { svg: svg, pos: pos, lines: lines, byNode: byNode, groups: groups, w: w, h: hgt,
             labels: labels, tip: makeTip(svg.parentNode) };
     bindNodes(svg);
-    if (state.sel && groups[state.sel]) select(state.sel);
+    if (state.sel && groups[state.sel]) paintSelection();
   }
 
   function makeTip(stage) {
