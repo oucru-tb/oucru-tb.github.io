@@ -58,6 +58,20 @@ For a programme, that suggests two habits: deposit promptly, and record the meta
 - **Cite the resource**, both the database and the paper describing it.
 - **Do not assume absence means absence.** A variant not in a database may simply never have been sequenced in that setting.
 
+### What a self-updating resource looks like
+
+Nextstrain is a concrete example of how an open data resource behaves once it is automated ([Andrews et al 2026](https://doi.org/10.1093/bioinformatics/btag705)). The platform maintains phylogenetic analyses for 22 pathogens, of which *M. tuberculosis* is the only bacterium and the rest are viruses. The tuberculosis analysis is updated weekly, builds a single tree from about 1,100 samples, and draws its data from the raw read archive.
+
+The tuberculosis pipeline differs from the viral ones in that it starts from raw reads rather than assembled genomes. The steps run as follows: fetch the metadata for every *M. tuberculosis* sample with Illumina data in the archive, currently about 170,000; select a representative subset of about 1,000; download reads for that subset only; align them to a reference genome; mask the sites known to be hard to genotype in *M. tuberculosis* (lesson 04-07); build a maximum likelihood tree; and run TB-Profiler to assign a lineage and predict resistance for each sample.
+
+**Two features of this pipeline are worth remembering for any public resource.**
+
+First, **what the site shows is a selected subset, not the whole dataset**. About 1,000 samples out of roughly 170,000 available is a small fraction, and the authors give the technical reason: bacteria carry far more mutations than viruses, so displaying thousands of samples becomes slow. How the subset is chosen decides the picture a viewer sees, exactly as the sampling frame principle above says.
+
+Second, **how a database grants access decides whether it can be automated at all**. The authors state plainly that they rely on public archives with an application programming interface, because a database behind a login, or one that only allows manual downloads through a graphical interface, needs a person at the keyboard for every update. That is the difference between a resource you can look things up in and a resource you can run surveillance on.
+
+The platform also carries submitter names through into its metadata and displays them in the interface, along with terms of use for data whose resharing is restricted. Crediting the people who generated the data is part of reusing it, not a courtesy added afterwards.
+
 ## See it in practice
 
 A new isolate carries a variant not listed in any resistance catalogue.
@@ -71,6 +85,8 @@ The first check is whether the variant appears in a strain or variome database a
 - The software ecosystem around them includes SpolPred2, SpoTyping, Galru, TBDB, TB-Annotator, tbvar and TB Portals.
 - Public data inherit the sampling bias of the collection they came from, so check what the collection was before reusing it.
 - Integration of sequencing into routine surveillance remains limited, and prompt deposition with usable metadata is what changes that.
+- Nextstrain’s self-updating tuberculosis analysis builds its tree from about 1,000 of some 170,000 samples with read data, so what is displayed is a selected subset.
+- A database with an application programming interface can be automated; one that allows only manual downloads needs a person for every update.
 
 ## Check yourself
 
@@ -99,3 +115,4 @@ The first check is whether the variant appears in a strain or variome database a
 
 - Couvin D et al. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)
 - Mboowa G. Reimagining Tuberculosis Control in the Era of Genomics: The Case for Global Investment in Mycobacterium tuberculosis Genomic Surveillance. *Pathogens* 2025. [PMID 41156587](https://pubmed.ncbi.nlm.nih.gov/41156587/) · [DOI](https://doi.org/10.3390/pathogens14100975)
+- Andrews KR et al. Nextstrain automates real-time phylogenetic analysis of open data for endemic and emerging pathogens. *Bioinformatics* 2026. [PMID 42788655](https://pubmed.ncbi.nlm.nih.gov/42788655/) · [DOI](https://doi.org/10.1093/bioinformatics/btag705) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13661271/)

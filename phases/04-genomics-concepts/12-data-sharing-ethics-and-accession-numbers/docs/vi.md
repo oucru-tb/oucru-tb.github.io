@@ -70,6 +70,20 @@ Các rào cản được nêu rất cụ thể: chi phí giải trình tự, h�
 
 Bằng chứng kinh tế hiện khả quan hơn trước. Một phân tích đa quốc gia về giải trình tự có đích để phát hiện kháng thuốc cho thấy phương pháp này vừa tiết kiệm chi phí vừa cải thiện sức khỏe ở Ấn Độ; đạt hiệu quả chi phí ở Nam Phi với tỷ số chi phí hiệu quả gia tăng khoảng 15.619 đô la Mỹ cho mỗi năm sống hiệu chỉnh theo mức độ tàn tật tránh được, so với ngưỡng sẵn sàng chi trả 21.165 đô la Mỹ; và kém thuận lợi hơn ở Gruzia trong điều kiện nghiên cứu. Khi giảm một nửa chi phí mỗi lần xét nghiệm, phương pháp này đạt hiệu quả chi phí ở cả ba nước.
 
+### Chia sẻ dữ liệu công bằng, và vì sao chuyện này chưa xong
+
+Nộp dữ liệu vào kho lưu trữ công khai là việc đúng nên làm, nhưng ai được lợi từ dữ liệu đó lại là một câu hỏi chưa có lời giải trọn vẹn. Một bài phân tích chính sách của nhóm công tác về chia sẻ dữ liệu tác nhân gây bệnh thuộc Global Alliance for Genomics and Health trình bày hiện trạng ([Uberoi và cộng sự 2026](https://doi.org/10.2471/BLT.25.295479)).
+
+**Vấn đề.** Nhà khoa học ở các nước thu nhập thấp và trung bình tạo ra dữ liệu quan trọng cho giám sát, cho phát triển vắc-xin và xét nghiệm, nhưng thường có rất ít quyền kiểm soát việc dữ liệu đó được dùng ra sao và nhận được rất ít lợi ích. Khác với mẫu vật, vốn được chuyển giao giữa hai bên xác định được, dữ liệu trình tự tải lên kho công khai có thể được bất kỳ ai tải xuống ngay lập tức. Ví dụ bài báo nêu: các nước châu Phi chia sẻ dữ liệu hệ gen SARS-CoV-2 ngay từ năm 2020, nhưng đến tháng 4 năm 2021 mới nhận được chưa tới 2 phần trăm tổng số liều vắc-xin toàn cầu.
+
+**Các khung quốc tế hiện có đều hở.** Nghị định thư Nagoya được thiết kế cho mẫu vật thật, theo cơ chế thỏa thuận song phương, nên không phù hợp với dữ liệu số có thể sao chép tức thì. Khung chuẩn bị ứng phó cúm đại dịch của WHO chỉ áp dụng cho cúm và có kẽ hở cho phép nhà sản xuất lấy dữ liệu trình tự từ kho khác để tránh nghĩa vụ chia sẻ lợi ích. Quỹ Cali đặt mức đóng góp 0,1 phần trăm doanh thu hoặc 1 phần trăm lợi nhuận với người dùng thương mại, nhưng miễn trừ cơ sở nghiên cứu và kho dữ liệu công, nên phần đóng góp của chính người tạo ra dữ liệu không được bù đắp. Hệ thống tiếp cận và chia sẻ lợi ích cho tác nhân gây bệnh của WHO vẫn đang đàm phán, với thời hạn đã lùi tới tháng 5 năm 2027.
+
+**Hệ quả thấy được.** Khi không có bảo đảm nào, một số nước giữ lại dữ liệu để thương lượng, và việc đó làm chậm ứng phó dịch. Bài báo dẫn hai trường hợp: Indonesia từ chối chia sẻ mẫu H5N1 năm 2006 và Brazil hạn chế chia sẻ mẫu sinh học trong dịch Zika năm 2016.
+
+**Đề xuất của nhóm tác giả là hành động ở cấp cơ sở, không chờ hiệp định.** Năm hướng được nêu: lập cơ chế quản trị việc chia sẻ lợi ích; đưa điều khoản công bằng vào hợp đồng; theo dõi nguồn gốc và việc sử dụng dữ liệu; giám sát tuân thủ; và bảo đảm ghi công cùng ghi nhận đóng góp.
+
+Hướng cuối cùng liên quan trực tiếp tới nội dung bài này: mã truy cập và siêu dữ liệu không chỉ để người khác lặp lại được phân tích, mà còn là cách duy nhất để lần ngược một bộ dữ liệu về nơi đã tạo ra nó.
+
 ## Trong thực tế
 
 - **Đăng ký dự án trước khi giải trình tự.** Lấy mã truy cập ngay khi nộp dữ liệu, chứ không phải khi viết bản thảo, thì các mã này đã có trong bài từ bản nháp đầu tiên.
@@ -85,6 +99,9 @@ Bằng chứng kinh tế hiện khả quan hơn trước. Một phân tích đa 
 - Nguyên tắc FAIR thường được đáp ứng khi nộp dữ liệu đọc kèm siêu dữ liệu BioSample đầy đủ; thất bại thường gặp là siêu dữ liệu sơ sài.
 - Các rào cản được ghi nhận với giám sát hệ gen là chi phí, hạ tầng, nhân lực tin sinh học và thiếu chính sách quản trị dữ liệu, chứ không phải bản thân công nghệ.
 - Năng lực giải trình tự xây dựng trong đại dịch COVID-19 đã có ở nhiều nước gánh nặng cao và đang được dùng chưa đủ cho bệnh lao.
+- Các nước châu Phi chia sẻ dữ liệu hệ gen SARS-CoV-2 từ năm 2020 nhưng đến tháng 4 năm 2021 mới nhận chưa tới 2 phần trăm tổng số liều vắc-xin toàn cầu.
+- Các khung quốc tế hiện có được thiết kế cho mẫu vật chứ không cho dữ liệu trình tự, và hệ thống chia sẻ lợi ích của WHO vẫn đang đàm phán.
+- Ghi công và theo dõi nguồn gốc dữ liệu là việc cơ sở làm được ngay, không cần chờ hiệp định.
 
 ## Tự kiểm tra
 
@@ -116,3 +133,4 @@ Bằng chứng kinh tế hiện khả quan hơn trước. Một phân tích đa 
 - European Nucleotide Archive. Hướng dẫn nộp dữ liệu đọc thô. [link](https://ena-docs.readthedocs.io/en/latest/submit/reads.html)
 - NCBI Sequence Read Archive. Hướng dẫn nộp dữ liệu. [link](https://www.ncbi.nlm.nih.gov/sra/docs/submit/)
 - Wilkinson MD và cs. Nguyên tắc FAIR trong quản lý dữ liệu khoa học. *Sci Data* 2016. DOI 10.1038/sdata.2016.18. [link](https://doi.org/10.1038/sdata.2016.18)
+- Uberoi D và cộng sự. Operationalizing equity in pathogen genomic data sharing. *Bull World Health Organ* 2026. [PMID 43115521](https://pubmed.ncbi.nlm.nih.gov/43115521/) · [DOI](https://doi.org/10.2471/BLT.25.295479) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13817699/)

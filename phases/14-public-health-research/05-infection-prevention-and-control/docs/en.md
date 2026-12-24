@@ -66,6 +66,14 @@ The isolation evidence is a case study in a general problem. An intervention tha
 
 The relevant biology is in lesson 13-01: infectiousness falls quickly once effective treatment starts. The question is not whether isolation before treatment is sensible, but how long it should continue after treatment begins, and that is what the evidence does not answer.
 
+### Ventilation is more than an air-change number
+
+Infection control guidance usually specifies air changes per hour, as though meeting that number were the whole task. An experimental study in guinea pigs shows a more complicated picture. The team built caging systems inside a biosafety level 3 facility, placed infected animals in one compartment and naive animals in the other, and measured both aerosol particle transport and infection ([Naqvi et al 2026](https://doi.org/10.1128/msphere.00228-26)).
+
+The first two configurations produced no transmission at all over 12 months of exposure. In the static configuration, aerosol particles escaped through gaps and on convection currents driven by the animals' body heat, so they never reached the recipient's breathing zone. In the configuration with strong unidirectional airflow, particles were swept away before exposure could occur. Only when airflow was controlled at low velocity and the cage was sealed did particles of 1 to 5 micrometres persist long enough: after 17 weeks, 9 of 12 recipient animals converted their tuberculin skin test, with antibody responses and early-stage pulmonary inflammation.
+
+The result supports the familiar principle that sufficient ventilation reduces transmission. What it adds is a reminder that the well-mixed air assumption does not always hold: local flow patterns, how well a space is sealed, and body heat itself also decide where aerosols go. This is animal data from a purpose-built system, not a recommendation about air changes per hour for a ward.
+
 ## See it in practice
 
 A hospital requires two weeks of inpatient isolation for every patient starting treatment for drug-susceptible tuberculosis.
@@ -79,6 +87,7 @@ The policy is biologically motivated but not directly evidence-based for the per
 - Respiratory isolation after treatment starts has limited supporting data; the one randomised comparison, sanatorium versus home, found no difference in contact incidence.
 - Modelling studies supporting isolation relied on assumptions and were confounded by co-implemented interventions.
 - Isolation harms employment, education, food and housing security and mental health, with effects compounded in marginalised groups, so guidance should weigh harms against transmission reduction.
+- An air-change rate does not describe the whole risk: local flow patterns and how well a space is sealed also decide where aerosols go.
 
 ## Check yourself
 
@@ -107,3 +116,4 @@ The policy is biologically motivated but not directly evidence-based for the per
 
 - Daradkeh AF et al. Strategies for Tuberculosis Prevention in Healthcare Settings: A Narrative Review. *Trop Med Infect Dis* 2025. [PMID 41295580](https://pubmed.ncbi.nlm.nih.gov/41295580/) · [DOI](https://doi.org/10.3390/tropicalmed10110316)
 - Nathavitharana RR et al. Effects of Respiratory Isolation for Tuberculosis to Reduce Community-based Transmission: A Systematic Review. *Clin Infect Dis* 2025. [PMID 39401315](https://pubmed.ncbi.nlm.nih.gov/39401315/) · [DOI](https://doi.org/10.1093/cid/ciae496)
+- Naqvi KF et al. Airflow constraints govern natural airborne transmission of tuberculosis. *mSphere* 2026. [PMID 42610704](https://pubmed.ncbi.nlm.nih.gov/42610704/) · [DOI](https://doi.org/10.1128/msphere.00228-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13621838/)

@@ -58,6 +58,34 @@ Rút ngắn điều trị giả định rằng bạn biết mình đang điều 
 
 Đã có viên phối hợp liều cố định phân tán, vị trái cây, dành cho trẻ em, dùng cho cả giai đoạn tấn công và duy trì, chia theo dải cân nặng. Chi tiết này quan trọng hơn vẻ ngoài của nó: nghiền viên người lớn cho liều không ổn định và trẻ không chịu uống. Tài liệu này không ghi liều; hãy dùng bảng liều quốc gia hoặc của WHO hiện hành.
 
+### Thuật toán quyết định điều trị không chuyển được nguyên vẹn giữa các nơi
+
+Thuật toán quyết định điều trị được xây dựng từ dữ liệu của một quần thể. Khi đem sang nơi khác, kết quả có thể đổi hoàn toàn.
+
+Một nghiên cứu đã lấy thuật toán tính điểm nguy cơ xây dựng từ trẻ em ở Pakistan và áp dụng cho 10.486 trẻ được đánh giá vì nghi lao tại Bangladesh, trong đó 1.791 trẻ (17,1%) được chẩn đoán lao ([Brooks và cộng sự 2026](https://doi.org/10.1093/ofid/ofag787)).
+
+| Cách áp dụng | Độ nhạy | Độ đặc hiệu |
+| --- | --- | --- |
+| Giữ nguyên điểm và ngưỡng của Pakistan | 98,9% | 16,0% |
+| Giữ nguyên điểm, đặt lại ngưỡng theo dữ liệu Bangladesh | 80,0% | 75,4% |
+| Tính lại điểm và ngưỡng theo dữ liệu Bangladesh | 77,7% | 78,3% |
+
+Để thấy ý nghĩa thực tế, hãy tính trên 1.000 trẻ được đánh giá, trong đó 171 trẻ được bác sĩ chẩn đoán lao. Thuật toán giữ nguyên sẽ xếp khoảng 865 trẻ vào diện cần điều trị, trong đó khoảng 697 trẻ không được chẩn đoán lao. Sau khi đặt lại ngưỡng, con số giảm còn khoảng 341 trẻ, trong đó khoảng 204 trẻ không được chẩn đoán lao.
+
+Nguyên nhân nằm ở khác biệt giữa hai quần thể. Ở Pakistan, cân nặng dưới bách phân vị thứ 5 gặp ở 11,2% trẻ không mắc lao, tiền sử gia đình có lao ở 6,5% và phim gợi ý lao ở 0,2%. Ở Bangladesh, ba đặc điểm đó lần lượt là 55,3%, 41,4% và 8,8% ở trẻ không mắc lao. Khi các đặc điểm làm căn cứ chấm điểm trở nên phổ biến ở cả trẻ không mắc bệnh, điểm số mất khả năng phân biệt.
+
+Điểm rút ra cho thực hành: **một thuật toán mượn từ nơi khác cần được hiệu chỉnh ngưỡng theo dữ liệu tại chỗ trước khi dùng, và cần theo dõi sau đó**. Chỉ cần đặt lại ngưỡng, không cần xây mô hình mới, đã đủ cải thiện phần lớn.
+
+Một hạn chế mà chính các tác giả nêu rõ: chỉ 4,1% số trẻ được khẳng định vi sinh, nên tiêu chuẩn tham chiếu phần lớn là chẩn đoán lâm sàng dựa trên chính những biến số mà mô hình dùng. Điều này làm độ chính xác báo cáo cao hơn so với khi đối chiếu với bệnh thật sự. Hạn chế này áp dụng cho cả các thuật toán của WHO.
+
+### Thuốc cho trẻ: dạng bào chế quyết định việc uống được hay không
+
+Dạng bào chế không phải chi tiết phụ. Một nghiên cứu định tính tại KwaZulu-Natal, Nam Phi phỏng vấn người chăm sóc của tám trẻ mắc lao kháng thuốc được điều trị bằng cả viên dành cho người lớn và dạng bào chế dành cho trẻ ([Seepamore và cộng sự 2026](https://doi.org/10.5334/aogh.5233)).
+
+Khi phải dùng viên của người lớn, người chăm sóc phải tự nghiền, chia và pha thuốc, rồi tìm cách để trẻ chịu uống: trộn vào thức ăn, nài nỉ, dọa, và đôi khi giữ chặt trẻ để cho thuốc. Nghiên cứu ghi nhận việc này làm căng thẳng quan hệ giữa người chăm sóc và trẻ, bên cạnh gánh nặng về thời gian và tiền bạc. Người chăm sóc và trẻ đều thích dạng bào chế dành cho trẻ hơn, vì dễ chuẩn bị và dễ cho uống hơn, dù mọi dạng đều có tác dụng không mong muốn.
+
+Kết luận của nhóm nghiên cứu là dạng bào chế dành cho trẻ cần có sẵn ở mọi nơi và trở thành chuẩn mực chăm sóc. Với bài này, đó là lời nhắc rằng rút ngắn phác đồ chỉ có ích nếu trẻ thực sự nuốt được thuốc trong suốt thời gian đó.
+
 ## Trong thực tế
 
 Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (lao phổi AFB dương tính), X-quang ngực có hạch rốn phổi phải, không hang, Xpert Ultra trên phân âm tính. Bé dinh dưỡng tốt, không khó thở.
@@ -75,6 +103,8 @@ Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (la
 - Thể nặng, lao màng não, lao xương khớp và lao kê đều giữ phác đồ dài.
 - Nguyên tắc phía sau là thời gian điều trị nên theo tải lượng vi khuẩn.
 - Luôn kiểm tra kháng sinh đồ của nguồn lây trước khi điều trị một trẻ như lao nhạy thuốc.
+- Thuật toán quyết định điều trị cần hiệu chỉnh ngưỡng theo dữ liệu tại chỗ; giữ nguyên ngưỡng của nơi khác có thể làm độ đặc hiệu rơi xuống 16%.
+- Dạng bào chế dành cho trẻ quyết định việc trẻ có uống hết thuốc hay không, nên là một phần của kế hoạch điều trị.
 
 ## Thuật ngữ chính
 
@@ -91,6 +121,8 @@ Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (la
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Marais BJ và cộng sự. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)
 - Conradie F và cộng sự. A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis. *N Engl J Med* 2026. [PMID 42341301](https://pubmed.ncbi.nlm.nih.gov/42341301/) · [DOI](https://doi.org/10.1056/NEJMoa2503687)
+- Brooks MB và cộng sự. Transportability of Treatment Decision-Making Algorithms for Children at Risk of Tuberculosis. *Open Forum Infect Dis* 2026. [PMID 43151757](https://pubmed.ncbi.nlm.nih.gov/43151757/) · [DOI](https://doi.org/10.1093/ofid/ofag787) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13843487/)
+- Seepamore B và cộng sự. "I Would Have to Hold Him and Pin Him Down": Caregiver Experiences of Administering Drug-Resistant Tuberculosis Treatment to Children in KwaZulu-Natal, South Africa. *Ann Glob Health* 2026. [PMID 42491692](https://pubmed.ncbi.nlm.nih.gov/42491692/) · [DOI](https://doi.org/10.5334/aogh.5233) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13378431/)
 
 ### Tổng quan gần đây
 

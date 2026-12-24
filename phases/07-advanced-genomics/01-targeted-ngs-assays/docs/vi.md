@@ -59,6 +59,27 @@ Cũng tổng quan đó liệt kê các yêu cầu thực tế, và không yêu c
 
 Cả hai nền tảng đều đang được dùng. Quy trình trên Illumina và trên Nanopore khác nhau về thời gian trả kết quả và về hiệu năng khi làm trực tiếp từ mẫu, đây là nội dung của bài 07-02.
 
+### Một bộ panel tự thiết kế, với số liệu đầy đủ
+
+Các bộ kit thương mại được WHO công nhận chỉ bao phủ sáu tới mười thuốc. Một phòng xét nghiệm tham chiếu quốc gia đã tự thiết kế bộ panel rộng hơn và công bố toàn bộ số liệu thẩm định, nên đây là ví dụ tốt để hiểu phương pháp này làm được gì ([Rosendal và cộng sự 2026](https://doi.org/10.1080/22221751.2026.2627072)).
+
+Bộ panel gồm **30 đoạn khuếch đại, nhắm 19 vùng hệ gen, liên quan tới kháng 20 thuốc**, chạy trực tiếp trên 71 mẫu lâm sàng soi đờm dương tính, chủ yếu là đờm, rồi giải trình tự trên máy MinION.
+
+Kết quả đối chiếu:
+
+| So với | Mức trùng khớp, tính cả kết quả không xác định | Trùng khớp, bỏ kết quả không xác định |
+| --- | --- | --- |
+| Kháng sinh đồ kiểu hình, thuốc hàng một | 88 phần trăm | 97 phần trăm |
+| Giải trình tự toàn hệ gen, mọi thuốc | 92 phần trăm | 99,5 phần trăm |
+
+Khoảng 10 phần trăm số kết quả rơi vào nhóm **không xác định**, nghĩa là có ít nhất một vị trí quan trọng không đủ độ sâu 10 lần đọc. Đây là điểm cần nhớ khi đọc một báo cáo tNGS: tỷ lệ trùng khớp cao thường được tính sau khi đã loại nhóm này ra, nên phải xem cả tỷ lệ kết quả không xác định.
+
+Lợi thế về thời gian và chi phí rất rõ. Toàn bộ quy trình, từ nhận mẫu tới kết quả cho 20 thuốc, mất **năm ngày**, so với 2 tới 15 tuần của kháng sinh đồ kiểu hình hoặc giải trình tự toàn hệ gen phải chờ nuôi cấy. Chi phí ước tính 40 tới 100 euro mỗi mẫu, so với khoảng 250 euro cho giải trình tự toàn hệ gen.
+
+Một hạn chế cốt lõi của mọi panel có đích lộ ra trong chính nghiên cứu này. Một mẫu kháng ethambutol trên kiểu hình bị bộ panel xếp là nhạy cảm, vì đột biến chính nằm ở gen *embA*, một gen **không có trong panel**. Giải trình tự toàn hệ gen thấy đột biến đó. Nói cách khác, panel chỉ thấy được thứ nó được thiết kế để nhìn, và mọi cơ chế kháng thuốc nằm ngoài danh sách đích đều vô hình.
+
+Nghiên cứu cũng không có mẫu soi đờm âm tính, nên chưa trả lời được câu hỏi quan trọng nhất trên thực địa là phương pháp này chạy được tới mức tải lượng vi khuẩn thấp đến đâu.
+
 ## Trong thực tế
 
 Một người bệnh có kháng rifampicin trên Xpert cần chọn phác đồ ngay. Giải trình tự có đích trên chính mẫu đờm đó trả về, trong vài ngày, một bộ kết quả gồm isoniazid, fluoroquinolone, bedaquiline, linezolid và clofazimine.
@@ -72,6 +93,9 @@ Kết quả về fluoroquinolone và isoniazid có thể dùng để quyết đ�
 - Độ nhạy gộp là 94,1% và độ đặc hiệu 98,1%, với độ chính xác tương đương giữa mẫu trực tiếp và chủng nuôi cấy.
 - Hiệu năng theo từng thuốc chênh nhau nhiều, từ độ nhạy 99,1% với rifampicin xuống 76,5% với capreomycin, và dữ liệu còn hạn chế với bedaquiline, pretomanid và linezolid.
 - Những yêu cầu khó nhất là tin sinh học, bảo đảm chất lượng, báo cáo theo mẫu thống nhất và thiết kế mạng lưới, không phải chiếc máy giải trình tự.
+- Một bộ panel 30 đoạn khuếch đại nhắm 20 thuốc trùng khớp 97 phần trăm với kháng sinh đồ kiểu hình cho thuốc hàng một, trong năm ngày thay vì nhiều tuần.
+- Tỷ lệ trùng khớp cao thường được tính sau khi loại nhóm kết quả không xác định, nên phải đọc cả tỷ lệ đó.
+- Panel chỉ thấy được gen mà nó nhắm tới: một mẫu kháng ethambutol bị bỏ sót vì đột biến nằm ở gen không có trong panel.
 
 ## Tự kiểm tra
 
@@ -100,3 +124,4 @@ Kết quả về fluoroquinolone và isoniazid có thể dùng để quyết đ�
 
 - Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093)
 - Schwab TC và cộng sự. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099%2824%2900263-9)
+- Rosendal E và cộng sự. Rapid drug resistance prediction in positive Mycobacterium tuberculosis clinical samples using an extensive targeted next-generation sequencing panel. *Emerg Microbes Infect* 2026. [PMID 41631669](https://pubmed.ncbi.nlm.nih.gov/41631669/) · [DOI](https://doi.org/10.1080/22221751.2026.2627072) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12903939/)

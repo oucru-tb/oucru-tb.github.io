@@ -79,6 +79,41 @@ Dolutegravir interacts little with drugs for resistant TB. When HIV is resistant
 
 Never add a single drug to a failing regimen. If a regimen is failing, the resistant population has already been selected; adding one drug gives it a new target to select against. Rebuild the whole regimen with at least four likely-effective drugs, or none.
 
+### Dose and duration of linezolid
+
+Linezolid is the backbone of all-oral regimens and also the drug in them that causes most harm. [Kwak et al. 2025](https://doi.org/10.1183/13993003.00315-2025) analysed individual patient data from eight studies, 945 people, grouping how linezolid was actually used into four patterns.
+
+| Group | Pattern | Treatment success | Grade 3 or higher adverse events |
+| --- | --- | --- | --- |
+| 1 | 600 mg daily for 8 weeks | 59.1% | 30.7% |
+| 2 | 600 mg daily for 16 weeks, then 300 mg for 8 weeks | 90.4% | 22.6% |
+| 3 | 600 mg daily, median 39 weeks | 91.3% | 13.7% |
+| 4 | 1,200 mg daily for 25 weeks | 96.0% | 43.0% |
+
+Against group 2, groups 1 and 3 had lower success after adjusting for age, sex, body mass index, cavities and smear. Group 4 did not differ in success but had more than twice the rate of adverse events.
+
+The authors conclude that **a tapering strategy, 600 mg for 16 weeks then 300 mg for 8 weeks, balances efficacy and safety best.**
+
+Read the table carefully. Group 1 was not a designed regimen; it largely comprises people who stopped linezolid early because of adverse events, treatment failure or death. Its low success rate reflects those reasons as much as the duration.
+
+### Two kinds of toxicity arrive at different times
+
+The analysis gives a useful rule for monitoring:
+
+- **Myelosuppression appears early.** It was commonest in the group with the shortest exposure, because it is what stopped the drug. Of 21 people with myelosuppression in group 1, 11 stopped linezolid immediately afterwards.
+- **Peripheral neuropathy appears late**, typically between months 3 and 6, and tracks cumulative dose. It was commonest at 1,200 mg daily, at 15.0%.
+- **Optic neuropathy** occurred in only 2 people, both on 1,200 mg.
+
+Monitoring should follow this: blood counts more often in the first two months, while asking about numbness, paraesthesia and vision continues throughout and intensifies from month three.
+
+### Other factors linked to outcome
+
+In the same analysis, older age went with lower success and higher body mass index with higher success. Notably, cavities and a positive smear at baseline were **not** significantly associated with outcome in this population.
+
+That differs from drug-susceptible TB, where cavitation predicts strongly. One reading is that these regimens are potent enough to erase much of the difference made by extent of disease, leaving tolerability and nutrition as what decides.
+
+Practically: in a thin, frail patient, nutritional support and early management of side-effects may matter as much as the choice of drugs.
+
 ## See it in practice
 
 A 41-year-old man has been on a shortened regimen for five months. His culture was negative at month 2 but is positive again at months 4 and 5. Repeat DST on the month-4 isolate shows rifampicin, isoniazid and fluoroquinolone resistance, with bedaquiline susceptibility unknown because the laboratory does not offer it.
@@ -92,6 +127,7 @@ What not to do: add linezolid to the current regimen. What to do: treat this as 
 - "Likely effective" needs DST where a reliable test exists, no prior failure on that drug, and no resistance in the source case.
 - The evidence base is a large observational individual patient data meta-analysis, not randomised trials.
 - Never add a single drug to a failing regimen.
+- Linezolid myelosuppression appears early; peripheral neuropathy appears late and tracks cumulative dose.
 
 ## Key terms
 
@@ -107,6 +143,7 @@ What not to do: add linezolid to the current regimen. What to do: treat this as 
 - Ahmad N et al. Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis. *Lancet* 2018. [PMID 30215381](https://pubmed.ncbi.nlm.nih.gov/30215381/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31644-1)
 - Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
 - Abadie M et al. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
+- Kwak N et al. Optimal dosing and duration of linezolid for the treatment of multidrug-resistant and rifampicin-resistant tuberculosis: an individual patient data meta-analysis. *Eur Respir J* 2025. [PMID 40675768](https://pubmed.ncbi.nlm.nih.gov/40675768/) · [DOI](https://doi.org/10.1183/13993003.00315-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371315/)
 
 ### Recent reviews
 
@@ -114,4 +151,3 @@ What not to do: add linezolid to the current regimen. What to do: treat this as 
 
 - Nkomo T et al. Clinical best practices for caring for people with expanded resistance to newer TB drugs. *IJTLD Open* 2025. [PMID 40530383](https://pubmed.ncbi.nlm.nih.gov/40530383/) · [DOI](https://doi.org/10.5588/ijtldopen.25.0240) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12168730/)
 - Sepulcri C et al. Recent advances and unmet needs in the treatment of drug-resistant tuberculosis. *Expert Rev Clin Pharmacol* 2025. [PMID 41410344](https://pubmed.ncbi.nlm.nih.gov/41410344/) · [DOI](https://doi.org/10.1080/17512433.2025.2606982)
-- Kwak N et al. Optimal dosing and duration of linezolid for the treatment of multidrug-resistant and rifampicin-resistant tuberculosis: an individual patient data meta-analysis. *Eur Respir J* 2025. [PMID 40675768](https://pubmed.ncbi.nlm.nih.gov/40675768/) · [DOI](https://doi.org/10.1183/13993003.00315-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371315/)

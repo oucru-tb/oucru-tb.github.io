@@ -67,6 +67,33 @@ An algorithm encodes the pre-test probability of each step. The same Xpert resul
 {"items": [{"kind": "image", "src": "media/sensitivity-by-population.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/", "title": "The sensitivity of one test changes with the people tested and the reference standard", "note": "In the table, Xpert sensitivity against culture is 85% in people seeking care but 73% in people with cough found in a community survey. The “Novel” test is hypothetical. When you read an algorithm, ask which population the numbers came from.", "credit": "Kendall EA et al., Lancet Microbe 2025;6:101237, Figure 3. CC BY 4.0.", "w": 1400, "h": 568}]}
 ```
 
+### An algorithm judged as a test
+
+An algorithm has a sensitivity and a specificity too, and needs validating somewhere other than where it was built. The two WHO treatment decision algorithms for children are the clearest example, because they were re-evaluated on an independent dataset of 1,886 children in 11 countries ([Olbrich et al. 2025](https://doi.org/10.1371/journal.pmed.1004610)).
+
+The result: sensitivity 84.3% for the algorithm using chest X-ray and 90.6% for the one without, but specificity only 50.6% and 30.8%. The right reading is not "the algorithm is poor" but "the algorithm is deliberately tilted towards missing few, accepting overtreatment".
+
+Three things to ask of any algorithm:
+
+1. **Which error is it optimised against?** An algorithm for young children prioritises not missing cases, because a miss kills. A community screening algorithm prioritises not running too many confirmatory tests.
+2. **Which population do the numbers come from?** In that study, specificity ranged from 25.5% to 73.2% across the component studies. Same algorithm, very different results by setting.
+3. **Which step was not evaluated?** That study could not evaluate the initial triage step, since the data were retrospective. The unevaluated part of an algorithm is often the part deciding who enters it.
+
+### The algorithm and the person using it
+
+Agreement between algorithm and local clinician was 85.4%. The disagreement clustered in the unlikely-TB group. Algorithm and experienced clinician agree on the easy cases and differ on the hard ones, exactly where the decision matters.
+
+Hence a principle that holds for any algorithm, adult diagnosis included: an algorithm raises the floor, not the ceiling. It keeps inexperienced settings from missing cases, but does not replace thinking in a complex case.
+
+### When to depart from the algorithm
+
+Some situations justify a documented departure:
+
+- The person is severely ill and cannot wait, so empirical treatment starts first.
+- A different diagnosis is more likely and the algorithm is obscuring it, such as NTM lung disease or lung cancer.
+- A result does not fit the whole picture, such as an isolated rifampicin-resistant result where resistance is rare, which needs confirming before the regimen changes.
+- The person has been treated for TB before, so the pre-test probability of resistance is quite different.
+
 ## See it in practice
 
 ```order
@@ -96,6 +123,7 @@ An algorithm encodes the pre-test probability of each step. The same Xpert resul
 - A negative rapid test does not exclude TB: repeat, culture, consider other specimens, and reassess.
 - The algorithm branches for HIV, children, extrapulmonary disease and previously treated patients.
 - Screening and diagnosis are different tasks with different tools.
+- An algorithm raises the floor, not the ceiling: it keeps inexperienced settings from missing cases, but does not replace thinking in hard ones.
 
 ## Check yourself
 
@@ -126,6 +154,7 @@ An algorithm encodes the pre-test probability of each step. The same Xpert resul
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
+- Olbrich L et al. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)
 
 ### Recent reviews
 
@@ -133,4 +162,3 @@ An algorithm encodes the pre-test probability of each step. The same Xpert resul
 
 - Léveillé N et al. A review of tuberculosis diagnostic guidelines: identification of areas of consensus and divergence to support diagnostic access decision-making. *J Clin Microbiol* 2026. [PMID 43012554](https://pubmed.ncbi.nlm.nih.gov/43012554/) · [DOI](https://doi.org/10.1128/jcm.01206-25)
 - Kendall EA et al. Whom tuberculosis tests detect and why it matters: implications for diagnostic algorithms. *Lancet Microbe* 2025. [PMID 41115442](https://pubmed.ncbi.nlm.nih.gov/41115442/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101237) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/)
-- Olbrich L et al. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)

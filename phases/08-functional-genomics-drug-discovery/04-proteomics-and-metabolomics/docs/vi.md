@@ -70,6 +70,20 @@ Cả hai bài tổng quan đều chỉ ra cùng những trở ngại:
 
 Các hồ sơ đặc tính sản phẩm mục tiêu ở bài 07-06 áp dụng nguyên vẹn ở đây: độ nhạy 90% và độ đặc hiệu 70% cho sàng lọc phân loại, 80% và 98% cho chẩn đoán không dùng đờm. Một chỉ dấu lipid hay protein được đánh giá bằng cùng mốc chuẩn với chỉ dấu phiên mã, và tổng quan bao trùm ở bài 07-08 xếp protein của vật chủ vào nhóm có bằng chứng phát hiện bệnh mạnh nhất.
 
+### Một ví dụ dùng chủng từ Việt Nam
+
+Phần lớn mô tả về chuyển hóa của Mtb được xây dựng trên một chủng duy nhất là H37Rv. Một nghiên cứu đo chuyển hóa trên 14 chủng phân lập từ người bệnh tại Việt Nam cho thấy giới hạn của cách làm đó ([Cheyne và cộng sự 2026](https://doi.org/10.1128/spectrum.02887-25)).
+
+Các chủng thuộc ba lineage: lineage 1 là lineage cổ, lineage 2 tức dòng Beijing và lineage 4 là hai lineage hiện đại. Toàn bộ được giải trình tự trước, cho 5.258 đa hình đơn nucleotide so với H37Rv, trong đó 3.501 là đột biến làm đổi acid amin. Chuyển hóa được đo bằng sắc ký lỏng ghép khối phổ, trên 43 chất chuyển hóa đích và 266 chất không đích.
+
+Kết quả chính: **ba lineage có hồ sơ chuyển hóa tách biệt nhau**, và lineage 1 khác hẳn hai lineage hiện đại, trong khi lineage 2 và lineage 4 chồng lấn nhau khi tính cả chất chuyển hóa không đích. Khác biệt tập trung ở ba nhóm: các chất trung gian tổng hợp peptidoglycan gồm L-lysine, acid aminoadipic, acid diaminopimelic, D-alanyl-D-alanine và UDP-GlcNAc; chuyển hóa nitơ; và ergothioneine, một dẫn xuất histidine có vai trò chống oxy hóa.
+
+Mức ergothioneine thấp ở lineage 1 là điểm đáng chú ý, vì ergothioneine cần cho khả năng chịu áp lực oxy hóa và cho tính dai dẳng. Nhóm tác giả nêu rõ một điều quan trọng: họ **không tìm thấy đột biến nào ở các gen tổng hợp ergothioneine**, nên khác biệt này không giải thích được bằng trình tự gen. Đây chính là lý do phải đo chất chuyển hóa chứ không chỉ đọc hệ gen.
+
+Có ba giới hạn, và chính nhóm tác giả nêu ra. Vi khuẩn được nuôi trong điều kiện ít áp lực oxy hóa, nên chưa biết khác biệt sẽ thế nào khi có áp lực. Nghiên cứu không đo biểu hiện gen, nên thiếu mối nối giữa hệ gen và hệ chuyển hóa. Và phân tích đích chỉ bao phủ một phần các con đường chuyển hóa.
+
+Hệ quả thực tiễn cho nghiên cứu thuốc: nếu đích tác dụng nằm trên con đường tổng hợp peptidoglycan, như D-cycloserine, thì hiệu lực của thuốc có thể khác nhau giữa các lineage. Một thuốc được thẩm định trên H37Rv chưa chắc có cùng hiệu lực trên chủng đang lưu hành tại một nơi mà lineage khác chiếm ưu thế.
+
 ## Trong thực tế
 
 Một nghiên cứu trên chuột báo cáo một chất chuyển hóa phân biệt gần như hoàn hảo giữa con vật nhiễm và không nhiễm, và đề xuất dùng làm dấu ấn sinh học chẩn đoán.
@@ -83,6 +97,8 @@ Mức phân biệt đó nhiều khả năng là thật trên chuột và khó ch
 - Glycerophospholipid và sphingolipid là hai nhóm lipid được nêu nhiều nhất.
 - Mô hình động vật chỉ tái hiện được 4,7% số chất chuyển hóa khác biệt liên quan đến bệnh lao ở người, cao nhất là 3,8% ở mô phổi chuột nhắt.
 - Rối loạn bảo tồn xuất hiện ở chuyển hóa acid amin, glutathione và một carbon, nên con đường chuyển hóa chuyển được giữa các loài còn từng phân tử thì không.
+- Ba lineage của Mtb có hồ sơ chuyển hóa tách biệt nhau, nên mô tả dựa trên riêng chủng H37Rv là chưa đủ.
+- Mức ergothioneine thấp ở lineage 1 không đi kèm đột biến nào ở gen tổng hợp chất này, nên khác biệt chuyển hóa không đọc được từ trình tự gen.
 
 ## Tự kiểm tra
 
@@ -111,3 +127,4 @@ Mức phân biệt đó nhiều khả năng là thật trên chuột và khó ch
 
 - Gombe JO và cộng sự. Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence. *Front Cell Infect Microbiol* 2026. [PMID 43207702](https://pubmed.ncbi.nlm.nih.gov/43207702/) · [DOI](https://doi.org/10.3389/fcimb.2026.1918433)
 - Caudron R và cộng sự. Animal models in tuberculosis metabolomics: a systematic review of current evidence and the road to translational relevance. *Front Mol Biosci* 2025. [PMID 41169614](https://pubmed.ncbi.nlm.nih.gov/41169614/) · [DOI](https://doi.org/10.3389/fmolb.2025.1688882)
+- Cheyne A và cộng sự. Metabolomics profiling reveals changes in peptidoglycan and redox metabolism between ancient and modern Mycobacterium tuberculosis. *Microbiol Spectr* 2026. [PMID 42400480](https://pubmed.ncbi.nlm.nih.gov/42400480/) · [DOI](https://doi.org/10.1128/spectrum.02887-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13436370/)

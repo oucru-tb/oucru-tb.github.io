@@ -62,6 +62,14 @@ Reactivation. If mutations accumulate at the same rate in latent as in active in
 
 Sampling is the other limitation: a phylogeny of 30% of cases dates the ancestor of what was sampled, not of the epidemic.
 
+### Using a model to validate the SNP threshold itself
+
+The 5 SNP and 12 SNP thresholds were originally set from contact investigation data: people looked at how far apart the strains of two patients with a known contact were. That approach inherits every limitation of contact investigation, including recall bias and differing levels of detail between programmes.
+
+A Dutch team used phylodynamics as an alternative reference. They analysed 2,008 genomes collected nationally between 2015 and 2019, split them into genetic clusters within a 20 SNP range, then used the phybreak model to infer transmission events from sequences and sampling dates. The result was 79 clusters with a median size of 4 strains. A 4 SNP threshold captured 98 percent of the inferred transmission events while discarding pairs with no transmission link; beyond 12 SNPs transmission was effectively excluded ([Van der Roest et al 2025](https://doi.org/10.1038/s41598-025-94646-2)).
+
+The methodological point worth noting is the choice of model. TransPhylo links every observed case into a single transmission tree and assumes that all cases, observed and unobserved, share the same time-to-detection and generation time distributions. That assumption does not fit settings where many patients were infected in another country. phybreak instead assumes a source population of unobserved cases that can give rise to several smaller transmission trees. Which model is chosen is not a technical detail: it decides which results count as plausible.
+
 ## See it in practice
 
 A dated phylogeny puts the common ancestor of a 20-isolate cluster at 2009, with a 95% credible interval from 2004 to 2014.
@@ -75,6 +83,7 @@ The width of that interval is the honest part of the answer. Reported as "this c
 - The clinical rate is below 1 SNP per genome per year, which is the basis for the 12-SNP and 5-SNP cluster thresholds.
 - Heterogeneity was I² = 92.7% and the prediction interval ran from 0.04 to 1.22, so clock-based dates carry wide uncertainty that must be reported.
 - Long latency adds SNPs without transmission, so reactivated cases fall outside tight cluster definitions despite being genuine links.
+- Phylodynamics can validate the SNP thresholds themselves, in place of contact investigation data; the model's assumptions decide the result.
 
 ## Check yourself
 
@@ -102,3 +111,4 @@ The width of that interval is the honest part of the answer. Reported as "this c
 ## Further reading
 
 - Wang JL et al. Clinical Mycobacterium tuberculosis isolates exhibit a molecular clock rate below 1 SNP per genome per year. *Front Microbiol* 2025. [PMID 40584032](https://pubmed.ncbi.nlm.nih.gov/40584032/) · [DOI](https://doi.org/10.3389/fmicb.2025.1591792)
+- Van der Roest BR et al. Phylodynamic assessment of SNP distances from whole genome sequencing for determining Mycobacterium tuberculosis transmission. *Sci Rep* 2025. [PMID 40155671](https://pubmed.ncbi.nlm.nih.gov/40155671/) · [DOI](https://doi.org/10.1038/s41598-025-94646-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11953417/)

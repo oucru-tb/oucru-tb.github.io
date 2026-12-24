@@ -60,6 +60,18 @@ Two laboratories with the same data, the same reference and different masks will
 
 If you are comparing your isolates with a public dataset, you must apply the same mask to both, or the comparison is not a comparison.
 
+### Measuring what masking removes, using complete genomes
+
+The only way to learn what the masked regions contain is to resequence the same strains with technology that reads through repeats. One study did exactly that for 216 clinical isolates collected in 2016 in the Valencia Region of Spain, assembling each into a complete genome from long-read data and comparing it with short-read data from the same isolate ([García-Marín et al 2026](https://doi.org/10.1038/s41467-026-73869-5)).
+
+**How much information is lost.** Comparing isolates pairwise, complete genomes yield a median of **312 additional differing positions per pair** relative to short-read mapping. Of those additional positions, 88 percent lie in regions the short-read pipeline discarded. Across the dataset, 20 percent of polymorphic sites sit in regions that are never assessed.
+
+**What is lost is not noise.** The authors identify 94 high-diversity regions, 60 percent of them inside masked segments, with the PE/PPE family dominant. Estimating the evolutionary rate of lineage 4 from complete genomes gives a figure **1.44-fold higher** than the short-read estimate; after removing gene conversion events it is still 1.25-fold higher.
+
+**At short distances the effect is uneven.** Among 52 pairs separated by at most 20 positions on short-read data, 70 percent gained variation with complete genomes. But 12 of 14 pairs at zero distance stayed at zero. In other words, the conclusion that two isolates are identical is generally reliable from short reads, while distances around 5 or 10 are less stable, since roughly half the pairs at those thresholds gain variation.
+
+**The practical conclusion matches the point above.** The authors show that masking individual positions is worth more than masking whole regions, and that a reference close to the isolates under analysis sharply reduces false calls. A mask drawn by gene family is a blunt instrument; it is safe for resistance reporting but costs resolution on exactly the questions that need it most.
+
 ## See it in practice
 
 - **Find out what your pipeline masks.** It is a file; read it. If you cannot find it, you cannot interpret your own results.
@@ -79,6 +91,8 @@ If you are comparing your isolates with a public dataset, you must apply the sam
 - About 68% of the usually excluded positions, including 52 of 168 PE/PPE genes, are in fact called accurately by short reads.
 - SNP distances are only comparable between analyses that used the same mask and the same mapping-quality threshold.
 - Match the mask to the question: conservative for transmission, minimal for discovery, long reads when the answer lies inside the mask.
+- Complete genomes of 216 isolates add a median of 312 differing positions per pair, 88 percent of them in regions the short-read pipeline discarded.
+- A zero distance from short-read data generally holds, while at 5 or 10 positions about half the pairs change once complete genomes are used.
 
 ## Key terms
 
@@ -93,6 +107,7 @@ If you are comparing your isolates with a public dataset, you must apply the sam
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
 - Goig GA et al. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
+- García-Marín AM et al. Complete genomes reveal a refined map of Mycobacterium tuberculosis genetic diversity across evolutionary scales. *Nat Commun* 2026. [PMID 42251028](https://pubmed.ncbi.nlm.nih.gov/42251028/) · [DOI](https://doi.org/10.1038/s41467-026-73869-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396471/)
 
 ### Recent reviews
 

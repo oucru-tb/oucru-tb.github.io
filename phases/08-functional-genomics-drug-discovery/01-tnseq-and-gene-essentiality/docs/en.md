@@ -64,6 +64,22 @@ Conditional expression deserves emphasis. An essential gene cannot be deleted, s
 
 Pooled libraries measure fitness in competition. **Arrayed libraries**, where each mutant is kept in its own well, allow any phenotype to be measured individually, including ones invisible in a pooled competition such as changes in morphology or in drug susceptibility ([Winkler 2023](https://doi.org/10.1111/mmi.15103)).
 
+### When every screen is gathered in one place
+
+Dozens of transposon screens have been published, each analysed its own way, so they can hardly be compared. One group collected them into a single database, **MtbTnDB** ([Jinich et al 2025](https://doi.org/10.1111/mmi.15370)).
+
+The database holds 158 comparisons between an experimental and a control condition, drawn from 21 publications and from the FLUTE database. Of these, 47 are in culture, spanning many carbon sources and stresses including antibiotics, low oxygen, acidic pH, nitrosative stress, iron limitation and amino acid starvation; 109 are in mice; and two use macrophage and dendritic cell infection. All raw data were reprocessed with one statistical method, the resampling test in the TRANSIT tool, so that every screen is comparable with every other.
+
+Standardising this way shows three things that a reader of any single screen cannot see.
+
+**Reanalysis changes the answer.** Compared with the original publications, about 2 percent of conditional essentiality calls change, half in each direction. One mouse screen had 403 genes called essential in the original data that were not called essential after reprocessing.
+
+**Batch effects are real and visible.** Dimensionality reduction split the screens into two clusters, one almost entirely from a single study, including its C57BL/6 arm, a mouse strain that also appears in other studies. Comparison showed a nearly ten-fold difference in bacterial load at the same timepoint after infection between two studies using the same library and the same mouse strain from the same vendor.
+
+**Conditional essentiality is very unevenly distributed.** There are 2,285 genes never called conditionally essential in any screen. At the other end, the PDIM biosynthesis genes appear in at least 76 screens, but the authors warn these are likely false positives, since losing PDIM biosynthesis is an advantage in culture and those genes drop out of the library.
+
+The database also has a co-essentiality mode, which finds gene pairs with similar profiles across all screens. Genes in the same genomic neighbourhood tend to have similar profiles, and clusters of genes with similar profiles tend to share functional categories, so this is a way to predict function for genes that still have none.
+
 ## See it in practice
 
 A transposon screen in standard broth reports 600 essential genes. A colleague proposes taking all 600 as drug targets.
@@ -77,6 +93,8 @@ Essential in broth is not the same as essential in a patient, and essentiality i
 - Transposon insertion sequencing estimates each gene's fitness contribution by comparing mutant abundance before and after selection.
 - TraDIS, Tn-seq, INSeq and HITS share one idea and differ only in transposon and library preparation.
 - Essentiality is always conditional, and conditional expression systems made essential genes, the most interesting drug targets, studiable at last.
+- The MtbTnDB database gathers 158 comparisons from transposon screens and reprocesses them with one method, making conditions comparable.
+- Reprocessing changes about 2 percent of essentiality calls, and batch effects between studies are large enough to be visible on dimensionality reduction.
 
 ## Check yourself
 
@@ -106,3 +124,4 @@ Essential in broth is not the same as essential in a patient, and essentiality i
 - Stamilla A et al. Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools. *Microbiologyopen* 2025. [PMID 41423823](https://pubmed.ncbi.nlm.nih.gov/41423823/) · [DOI](https://doi.org/10.1002/mbo3.70206)
 - Nolan LM et al. Throwing a spotlight on genomic dark matter: The power and potential of transposon-insertion sequencing. *J Biol Chem* 2025. [PMID 40378959](https://pubmed.ncbi.nlm.nih.gov/40378959/) · [DOI](https://doi.org/10.1016/j.jbc.2025.110231)
 - Winkler KR et al. High-throughput functional genomics: A (myco)bacterial perspective. *Mol Microbiol* 2023. [PMID 37278255](https://pubmed.ncbi.nlm.nih.gov/37278255/) · [DOI](https://doi.org/10.1111/mmi.15103)
+- Jinich A et al. The Mycobacterium tuberculosis transposon sequencing database (MtbTnDB): a large-scale guide to genetic conditional essentiality. *Mol Microbiol* 2025. [PMID 40527579](https://pubmed.ncbi.nlm.nih.gov/40527579/) · [DOI](https://doi.org/10.1111/mmi.15370) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12242109/)

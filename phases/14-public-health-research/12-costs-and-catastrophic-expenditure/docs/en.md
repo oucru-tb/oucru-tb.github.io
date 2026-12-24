@@ -73,6 +73,16 @@ The Philippine figure is the instructive one. The benefit existed, the household
 
 The assessment is described as a foundation for embedding social protection into national tuberculosis responses in these five countries, and the authors suggest replicating it in other high-burden countries ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
 
+### A national survey: Nepal, 2024
+
+Pooled figures describe a general pattern; a national survey shows the structure of the costs. Nepal ran its first national tuberculosis patient cost survey among 1,000 people on treatment in the national programme, 600 with drug-susceptible and 400 with drug-resistant disease ([Shrestha et al 2026](https://doi.org/10.1093/heapol/czag095)).
+
+The share of households facing catastrophic costs at the 20 percent threshold of annual income was 51.1 percent: 75.6 percent among drug-resistant and 50.5 percent among drug-susceptible cases. The composition is the striking part: direct non-medical costs accounted for 44 percent and indirect costs for 39 percent, while direct medical costs were only 17 percent. Most of the burden therefore lies outside what a free-services policy touches.
+
+The effect on poverty was measured directly. Before tuberculosis-related costs, 24 percent of households were below the poverty line; afterwards, 37 percent, meaning 13 percent of households were newly impoverished. Among drug-resistant households the figure rose from 22 percent to 53 percent.
+
+Three factors were significantly associated with catastrophic costs after adjustment: the patient being the household's primary income earner (adjusted odds ratio 2.81; 95% CI 1.90 to 4.14), the household being uninsured (1.93; 1.15 to 3.22), and drug-resistant disease (3.06; 1.92 to 4.87). In this sample only 11 percent of patients had health insurance.
+
 ## See it in practice
 
 A programme provides free drugs and free diagnostics, and a patient still stops treatment in month three.
@@ -86,6 +96,7 @@ Free drugs do not cover transport to the clinic every month, the day's wages los
 - Cost deters people from seeking care, which perpetuates transmission, so expenditure is a cause as well as a consequence.
 - In five Western Pacific countries, tuberculosis-specific benefits usually reach only people with multidrug-resistant disease, and uptake elsewhere was 0.4% in Lao PDR and 1.3% in the Philippines.
 - The main recommended fix is linking the health and social protection sectors, since in the Philippines the benefit existed and eligible households were not receiving it.
+- In Nepal's national survey, direct non-medical and indirect costs made up 83 percent of the burden, so free medical services reach only a small part of it.
 
 ## Check yourself
 
@@ -115,3 +126,4 @@ Free drugs do not cover transport to the clinic every month, the day's wages los
 - Akalu TY et al. Economic burden of multidrug-resistant tuberculosis on patients and households: a global systematic review and meta-analysis. *Sci Rep* 2023. [PMID 38102144](https://pubmed.ncbi.nlm.nih.gov/38102144/) · [DOI](https://doi.org/10.1038/s41598-023-47094-9)
 - Lestyoningrum SD et al. The Cost Dynamics of Tuberculosis Comprehensive Programme: A Systematic Review. *Malays J Med Sci* 2026. [PMID 42953559](https://pubmed.ncbi.nlm.nih.gov/42953559/) · [DOI](https://doi.org/10.21315/mjms-05-2025-377)
 - Boccia D et al. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region: a social protection baseline assessment and policy entry points. *Trop Med Health* 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/) · [DOI](https://doi.org/10.1186/s41182-025-00887-2)
+- Shrestha P et al. Catastrophic costs and impoverishment among tuberculosis-affected households in Nepal: results from the first national survey. *Health Policy Plan* 2026. [PMID 42497305](https://pubmed.ncbi.nlm.nih.gov/42497305/) · [DOI](https://doi.org/10.1093/heapol/czag095) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13586624/)

@@ -73,6 +73,16 @@ Con số của Philippines là ví dụ đáng tham khảo. Quyền lợi đã c
 
 Đánh giá này được mô tả là nền tảng để lồng ghép bảo trợ xã hội vào hoạt động phòng chống lao quốc gia ở năm nước này, và các tác giả đề xuất nhân rộng cách làm sang các nước có gánh nặng bệnh cao khác ([Boccia 2026](https://doi.org/10.1186/s41182-025-00887-2)).
 
+### Một điều tra quốc gia: Nepal, 2024
+
+Các con số gộp mô tả quy luật chung; một điều tra quốc gia cho thấy cấu trúc của chi phí. Nepal tiến hành điều tra chi phí người bệnh lao toàn quốc đầu tiên trên 1.000 người đang điều trị trong chương trình chống lao quốc gia, gồm 600 người mắc lao nhạy thuốc và 400 người mắc lao kháng thuốc ([Shrestha và cộng sự 2026](https://doi.org/10.1093/heapol/czag095)).
+
+Tỷ lệ hộ gia đình chịu chi phí thảm họa ở ngưỡng 20 phần trăm thu nhập năm là 51,1 phần trăm, trong đó 75,6 phần trăm ở nhóm lao kháng thuốc và 50,5 phần trăm ở nhóm lao nhạy thuốc. Cơ cấu chi phí mới là phần đáng chú ý: chi phí trực tiếp ngoài y tế chiếm 44 phần trăm và chi phí gián tiếp chiếm 39 phần trăm, trong khi chi phí y tế trực tiếp chỉ chiếm 17 phần trăm. Nghĩa là phần lớn gánh nặng nằm ngoài phạm vi mà chính sách miễn phí dịch vụ y tế chạm tới.
+
+Tác động lên nghèo đói được đo trực tiếp. Trước khi tính chi phí do lao, 24 phần trăm số hộ nằm dưới chuẩn nghèo; sau khi tính, tỷ lệ này là 37 phần trăm, tức thêm 13 phần trăm số hộ rơi xuống dưới chuẩn nghèo. Ở nhóm lao kháng thuốc, tỷ lệ tăng từ 22 phần trăm lên 53 phần trăm.
+
+Ba yếu tố liên quan có ý nghĩa với chi phí thảm họa sau khi hiệu chỉnh: người bệnh là lao động chính của hộ (tỷ số chênh hiệu chỉnh 2,81; khoảng tin cậy 95% từ 1,90 đến 4,14), hộ không có bảo hiểm y tế (1,93; từ 1,15 đến 3,22), và lao kháng thuốc (3,06; từ 1,92 đến 4,87). Trong mẫu này, chỉ 11 phần trăm người bệnh có bảo hiểm y tế.
+
 ## Trong thực tế
 
 Một chương trình cấp thuốc miễn phí và xét nghiệm miễn phí, mà người bệnh vẫn bỏ điều trị ở tháng thứ ba.
@@ -86,6 +96,7 @@ Thuốc miễn phí không chi trả tiền đi lại đến cơ sở y tế h�
 - Chi phí khiến người bệnh ngần ngại đi khám, điều này duy trì lây truyền, nên chi tiêu vừa là nguyên nhân vừa là hậu quả.
 - Ở năm nước khu vực Tây Thái Bình Dương, quyền lợi riêng cho bệnh lao thường chỉ đến được người mắc lao đa kháng thuốc, và mức tiếp cận ở nơi khác là 0,4% tại Lào và 1,3% tại Philippines.
 - Giải pháp được khuyến nghị chủ yếu là kết nối ngành y tế với ngành bảo trợ xã hội, vì ở Philippines quyền lợi đã có mà các hộ đủ điều kiện lại không nhận được.
+- Trong điều tra quốc gia tại Nepal, chi phí trực tiếp ngoài y tế và chi phí gián tiếp chiếm 83 phần trăm tổng gánh nặng, nên miễn phí dịch vụ y tế chỉ chạm tới một phần nhỏ.
 
 ## Tự kiểm tra
 
@@ -115,3 +126,4 @@ Thuốc miễn phí không chi trả tiền đi lại đến cơ sở y tế h�
 - Akalu TY và cộng sự. Economic burden of multidrug-resistant tuberculosis on patients and households: a global systematic review and meta-analysis. *Sci Rep* 2023. [PMID 38102144](https://pubmed.ncbi.nlm.nih.gov/38102144/) · [DOI](https://doi.org/10.1038/s41598-023-47094-9)
 - Lestyoningrum SD và cộng sự. The Cost Dynamics of Tuberculosis Comprehensive Programme: A Systematic Review. *Malays J Med Sci* 2026. [PMID 42953559](https://pubmed.ncbi.nlm.nih.gov/42953559/) · [DOI](https://doi.org/10.21315/mjms-05-2025-377)
 - Boccia D và cộng sự. Towards universal social protection for people affected by tuberculosis in the Western Pacific Region: a social protection baseline assessment and policy entry points. *Trop Med Health* 2026. [PMID 41821111](https://pubmed.ncbi.nlm.nih.gov/41821111/) · [DOI](https://doi.org/10.1186/s41182-025-00887-2)
+- Shrestha P và cộng sự. Catastrophic costs and impoverishment among tuberculosis-affected households in Nepal: results from the first national survey. *Health Policy Plan* 2026. [PMID 42497305](https://pubmed.ncbi.nlm.nih.gov/42497305/) · [DOI](https://doi.org/10.1093/heapol/czag095) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13586624/)

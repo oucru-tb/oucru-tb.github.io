@@ -103,6 +103,37 @@ Dùng cùng phác đồ với lao phổi: sáu tháng khi vi khuẩn nhạy cả
 
 Tổn thương thường cải thiện sau 4 đến 6 tuần. Nếu không, cần xem lại bốn khả năng: chẩn đoán sai, kháng thuốc, dùng thuốc không đều và mycobacteria không lao. Sẹo còn lại không có nghĩa là bệnh còn hoạt động. Phẫu thuật dành cho tổn thương khu trú khó lành, ung thư hóa hoặc sửa sẹo.
 
+### Lao da ở trẻ em
+
+Phân bố các thể ở trẻ em khác người lớn. Theo [Maloney và Cohen 2023](https://doi.org/10.1016/j.jdin.2023.05.001), ở trẻ em thể hay gặp nhất là lao da lan từ hạch hoặc xương, còn lupus lao đứng thứ hai; ở người lớn tại Ấn Độ thì lupus lao đứng đầu. Lao cóc hầu như là bệnh của người lớn: một nghiên cứu ở Ấn Độ ghi nhận 80% ca lao cóc xảy ra ở người trên 14 tuổi.
+
+Ban lao dạng lichen gần như là bệnh của trẻ em: trên 80% số ca xảy ra ở trẻ, và trong một loạt ca ở Ấn Độ, thể này chiếm khoảng 7,6% các ca lao da. Tổn thương thường hết trong 8 đến 12 tuần điều trị và không để lại sẹo.
+
+Hai yếu tố làm nặng bệnh ở trẻ là suy dinh dưỡng và suy giảm miễn dịch. Các tác giả nhấn mạnh rằng suy dinh dưỡng tự nó là một dạng suy giảm miễn dịch, và nhiều ca gôm lao hay lao kê ở da được báo cáo ở trẻ suy dinh dưỡng nhưng không nhiễm HIV.
+
+### Vắc xin BCG cũng có thể gây tổn thương da
+
+BCG là một chủng *M. bovis* sống giảm độc lực, nên có thể gây các thể lao da tại chỗ tiêm hoặc lan xa:
+
+- Lupus lao xuất hiện sau tiêm BCG, khỏi hoàn toàn sau 6 tháng điều trị.
+- Săng lao tại chỗ tiêm, biểu hiện bằng loét và ngứa, đôi khi cần cắt lọc kèm điều trị.
+- Ban lao sẩn hoại tử sau tiêm BCG, có trường hợp tự khỏi trong 2 tháng.
+- Lao kê ở da do BCG, hiếm gặp ở trẻ có miễn dịch bình thường. Ở trẻ có suy giảm miễn dịch tiên phát thì hay gặp hơn, và mô bệnh học có thể thấy nhiều đại thực bào chứa đầy vi khuẩn kháng acid.
+
+Vì vậy, một tổn thương da dai dẳng ở trẻ nhỏ sau tiêm BCG, nhất là khi lan ra ngoài chỗ tiêm, cần được sinh thiết và cần đánh giá miễn dịch.
+
+### Độ nhạy của các xét nghiệm trên bệnh phẩm da
+
+Một nghiên cứu ở Ấn Độ năm 2017 so sánh ba phương pháp trên cùng bệnh phẩm da và cho kết quả rất chênh lệch: xét nghiệm phân tử 24,5%, nuôi cấy 16,3%, còn mô bệnh học 91,8%.
+
+Con số này giải thích vì sao mô bệnh học vẫn là trụ cột trong chẩn đoán lao da, dù không đặc hiệu. Nó cũng nhắc rằng kết quả xét nghiệm phân tử âm tính trên mảnh sinh thiết da có rất ít giá trị loại trừ, khác hẳn với ý nghĩa của xét nghiệm phân tử trên đờm.
+
+### Lao da kháng thuốc
+
+Một loạt 5 ca ở Ấn Độ mô tả trẻ từ 12 đến 18 tuổi có lao da lan từ hạch kháng nhiều thuốc. Dù đã dùng thuốc lao từ 6 đến 12 tháng, các em vẫn xuất hiện tổn thương mới. Sau khi chuyển sang phác đồ dành cho lao kháng thuốc, tổn thương bắt đầu lui sau 6 tuần.
+
+Điểm rút ra cho thực hành: tổn thương da mới xuất hiện trong khi đang điều trị không phải lúc nào cũng là phản ứng nghịch lý. Cần đặt câu hỏi về kháng thuốc và gửi bệnh phẩm làm kháng sinh đồ.
+
 ## Trong thực tế
 
 ```case
@@ -132,6 +163,7 @@ Tổn thương thường cải thiện sau 4 đến 6 tuần. Nếu không, cầ
 - Luôn phân biệt với bệnh phong và mycobacteria không lao.
 - Tìm lao ở cơ quan khác cho mọi người bệnh, kể cả người chỉ có ban lao.
 - Phác đồ giống lao phổi. Không cải thiện sau 4 đến 6 tuần thì phải xem lại chẩn đoán.
+- Trên bệnh phẩm da, mô bệnh học cho tỷ lệ dương tính cao hơn hẳn nuôi cấy và xét nghiệm phân tử.
 
 ## Tự kiểm tra
 
@@ -161,9 +193,4 @@ Tổn thương thường cải thiện sau 4 đến 6 tuần. Nếu không, cầ
 - Kaul S và cộng sự. Cutaneous tuberculosis. Part II: Complications, diagnostic workup, histopathologic features, and treatment. *J Am Acad Dermatol* 2023. [PMID 35149148](https://pubmed.ncbi.nlm.nih.gov/35149148/) · [DOI](https://doi.org/10.1016/j.jaad.2021.12.064)
 - Gramminger C, Biedermann T. Recognising cutaneous tuberculosis. *J Dtsch Dermatol Ges* 2025. [PMID 40613433](https://pubmed.ncbi.nlm.nih.gov/40613433/) · [DOI](https://doi.org/10.1111/ddg.15674) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12257070/)
 - Dhattarwal N, Ramesh V. Tuberculids: A Narrative Review. *Indian Dermatol Online J* 2023. [PMID 37266079](https://pubmed.ncbi.nlm.nih.gov/37266079/) · [DOI](https://doi.org/10.4103/idoj.idoj_284_22) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10231720/)
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
 - Maloney ME, Cohen B. Cutaneous tuberculosis in the pediatric population: A review. *JAAD Int* 2023. [PMID 37404246](https://pubmed.ncbi.nlm.nih.gov/37404246/) · [DOI](https://doi.org/10.1016/j.jdin.2023.05.001) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10315778/)

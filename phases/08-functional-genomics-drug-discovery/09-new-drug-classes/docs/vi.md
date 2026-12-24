@@ -72,6 +72,23 @@ Các thử nghiệm định hình thực hành hiện nay đo những thứ khá
 
 Rút ngắn điều trị là một dạng thành công khác với tăng tỷ lệ khỏi bệnh. Một phác đồ chữa khỏi cùng một tỷ lệ trong bốn tháng thay vì sáu tháng là đã cải thiện điều trị.
 
+### Một hướng khác: đổi cách đưa thuốc chứ không đổi thuốc
+
+Mọi phần ở trên đều đi tìm phân tử mới. Có một hướng khác đang được theo đuổi: giữ nguyên hoặc gần như nguyên hoạt chất, nhưng đổi dạng bào chế thành **thuốc tiêm tác dụng kéo dài (long-acting injectable)**. Một báo cáo đồng thuận từ hội thảo chuyên gia do Medicines for Malaria Venture và Quỹ Gates tổ chức đã tổng kết hiện trạng của hướng này cho bệnh lao và sốt rét ([Long-acting Injectable Workshop Group 2026](https://doi.org/10.12688/gatesopenres.16401.1)).
+
+Cơ sở của hướng này đến từ HIV. Thay thuốc uống hằng ngày bằng tiêm cabotegravir phối hợp rilpivirine mỗi hai tháng là một bước tiến lớn, và lenacapavir tiêm hai lần mỗi năm để dự phòng trước phơi nhiễm đã làm thay đổi cục diện cho người khó tuân thủ điều trị. Câu hỏi đặt ra là liệu điều tương tự có làm được cho bệnh lao hay không, khi phác đồ chuẩn vẫn là ít nhất sáu tháng uống thuốc hằng ngày.
+
+Hình dung hiện nay cho bệnh lao là **một tới hai tháng tấn công bằng thuốc uống, rồi chuyển sang thuốc tiêm tác dụng kéo dài đủ cho ít nhất hai tháng, tổng thời gian điều trị tối đa bốn tháng**.
+
+Vấn đề kỹ thuật không nhỏ.
+
+- Giả thuyết hiện nay là **phải có ít nhất hai thuốc nửa đời dài cùng hiện diện trong tổn thương bã đậu suốt khoảng cách giữa hai lần tiêm**, để diệt được quần thể vi khuẩn chịu thuốc. Vì vậy phần duy trì cần hợp chất vừa mạnh vừa thấm được vào tổn thương.
+- Yêu cầu về tính chất hóa lý **ngược với thuốc uống**. Độ tan trong nước thấp, vốn là nhược điểm khi làm thuốc uống, lại là ưu điểm vì giúp thuốc lưu lại lâu ở kho chứa tại chỗ tiêm.
+- Thuốc tiêm tác dụng kéo dài có dược động học kiểu đảo ngược, nghĩa là **tốc độ hấp thu từ chỗ tiêm quyết định thời gian thuốc tồn tại trong cơ thể**, chứ không phải tốc độ thải trừ. Đây là nguồn bất định lớn nhất khi suy từ động vật sang người, và nhóm chuyên gia khuyến cáo trình bày liều dự đoán dưới dạng một khoảng từ tình huống tốt nhất tới xấu nhất.
+- Những yêu cầu thực tế khác gồm tiêm được qua kim cỡ 22 tới 25, không cần dây chuyền lạnh, bền trong khí hậu nhiệt đới, và không gây phản ứng nặng tại chỗ tiêm.
+
+Một rủi ro riêng của dạng thuốc này cũng được nêu: khi nồng độ thuốc giảm dần ở cuối khoảng cách giữa hai lần tiêm, vi khuẩn có thể tiếp xúc với nồng độ dưới mức điều trị trong thời gian dài, và đó là điều kiện thuận lợi cho kháng thuốc.
+
 ## Trong thực tế
 
 Một chương trình đặt câu hỏi có nên thay linezolid bằng sutezolid trong phác đồ lao đa kháng thuốc hay không.
@@ -85,6 +102,8 @@ Sutezolid đã hoàn thành giai đoạn 2 sớm với độ an toàn tốt hơn
 - Linezolid vẫn được dự kiến là thuốc chủ lực, với sự quan tâm trở lại dành cho theo dõi nồng độ thuốc.
 - Dược động học của thuốc khác nhau giữa các người bệnh, nên có đề xuất theo dõi chủ động để tối ưu hóa liều chứ không chỉ phát hiện độc tính.
 - Kháng bedaquiline, do đột biến Rv0678, dự kiến tăng lên khi thuốc được dùng rộng rãi hơn, và kết cục điều trị kém, nên vẫn cần các nhóm thuốc mới.
+- Thuốc tiêm tác dụng kéo dài là một hướng khác: giữ hoạt chất nhưng đổi dạng bào chế, với hình dung là một tới hai tháng thuốc uống rồi chuyển sang thuốc tiêm, tổng cộng tối đa bốn tháng.
+- Yêu cầu hóa lý của dạng này ngược với thuốc uống, và nồng độ giảm dần ở cuối khoảng cách giữa hai lần tiêm là một nguy cơ gây kháng thuốc.
 
 ## Tự kiểm tra
 
@@ -114,3 +133,4 @@ Sutezolid đã hoàn thành giai đoạn 2 sớm với độ an toàn tốt hơn
 - Chen RH và cộng sự. New Oxazolidinones for Tuberculosis: Are Novel Treatments on the Horizon? *Pharmaceutics* 2024. [PMID 38931939](https://pubmed.ncbi.nlm.nih.gov/38931939/) · [DOI](https://doi.org/10.3390/pharmaceutics16060818)
 - Cross GB. New drugs for the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 40990707](https://pubmed.ncbi.nlm.nih.gov/40990707/) · [DOI](https://doi.org/10.1097/QCO.0000000000001156)
 - Marais BJ và cộng sự. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)
+- Long-acting Injectable Workshop Group. Long-acting injectables for global health: drug development considerations and applications in malaria and tuberculosis. *Gates Open Res* 2026. [PMID 42892766](https://pubmed.ncbi.nlm.nih.gov/42892766/) · [DOI](https://doi.org/10.12688/gatesopenres.16401.1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13668881/)

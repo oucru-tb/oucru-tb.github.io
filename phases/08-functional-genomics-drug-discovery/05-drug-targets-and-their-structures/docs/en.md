@@ -75,6 +75,20 @@ The same reviews cover three other strategies: **antimicrobial peptides**, **hos
 5. Is there a structure, and a pocket?
 6. Can the compound reach it?
 
+### What a real binding pocket looks like
+
+Asking whether a protein has a binding pocket sounds simple, but real structures are more complicated. An analysis of 21 crystal structures of the **cytochrome P450 CYP125** family shows this ([Masinga et al 2025](https://doi.org/10.3390/ijms26178531)). CYP125A1 works in Mtb cholesterol metabolism, and cholesterol is an important carbon source for the bacterium inside macrophages, so the enzyme has long been treated as a target.
+
+Of the 21 structures, 71 percent are in the closed conformation, that is with a ligand bound alongside the heme, and the rest are open with heme only.
+
+**The shape of the cavity decides what counts as a substrate.** The active site cavity of CYP125A1 is shaped like a letter box, lined with hydrophobic residues, then narrows into a funnel toward the heme. Because of that shape, cholesterol and cholest-4-en-3-one are substrates, since their long alkyl side chain reaches down the narrow funnel to the heme iron, while androstenedione is not, because it lacks that chain.
+
+**The cavity shrinks when a ligand binds.** Average surface area falls by about 69 square angstroms and volume by about 82 cubic angstroms from the open to the closed form. This is the opposite of human drug-metabolising P450 enzymes: CYP3A4 expands greatly on binding ketoconazole or erythromycin. That difference is the basis for designing an inhibitor that binds the bacterial enzyme and not its human counterpart.
+
+**Flexibility is a parameter too.** The root-mean-square difference across 19 CYP125A1 structures is about 0.6 angstroms, so the enzyme is fairly rigid compared with some other P450s such as CYP102A1 at 4.4 angstroms. A rigid target is easier to design against than one that changes shape with every ligand.
+
+What to take away when reading a paper about a target: the question does not stop at whether a structure exists, but what that structure says about the shape of the cavity, how much it moves on binding, and how different it is from the human counterpart.
+
 ## See it in practice
 
 A paper proposes a new enzyme as a drug target because knocking it out kills the bacterium in culture.
@@ -88,6 +102,8 @@ That establishes essentiality under one condition and nothing else. The question
 - The resistance mutations of phase 05 are positions lining the drug's binding pocket: Ser531, His526 and Asp516 in RpoB, Ser94 and Tyr158 in InhA, Met306 in EmbB.
 - Current targets cluster in cell wall synthesis, nucleic acid replication and transcription, and energy metabolism.
 - Antimicrobial peptides, host-directed therapy and nanoparticle delivery are the main strategies beyond conventional small molecules.
+- The shape of the active site cavity decides what is a substrate: the letter-box cavity of CYP125A1 narrowing into a funnel admits only molecules with a long side chain.
+- The CYP125A1 cavity shrinks on ligand binding, the opposite of human drug-metabolising P450 enzymes, which is a basis for selective inhibitor design.
 
 ## Check yourself
 
@@ -116,3 +132,4 @@ That establishes essentiality under one condition and nothing else. The question
 
 - Zhang Y et al. Progress of anti-tuberculosis drug targets and novel therapeutic strategies. *Front Microbiol* 2025. [PMID 40980328](https://pubmed.ncbi.nlm.nih.gov/40980328/) · [DOI](https://doi.org/10.3389/fmicb.2025.1637254)
 - Zhang X et al. The progress of Mycobacterium tuberculosis drug targets. *Front Med (Lausanne)* 2024. [PMID 39497852](https://pubmed.ncbi.nlm.nih.gov/39497852/) · [DOI](https://doi.org/10.3389/fmed.2024.1455715)
+- Masinga N, Nelson DR, Syed K. Structure-function analysis of Mycobacterium tuberculosis drug target cytochrome P450 125 (CYP125) enzyme family. *Int J Mol Sci* 2025. [PMID 40943450](https://pubmed.ncbi.nlm.nih.gov/40943450/) · [DOI](https://doi.org/10.3390/ijms26178531) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12429392/)

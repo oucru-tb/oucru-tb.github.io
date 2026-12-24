@@ -66,6 +66,20 @@ Cập nhật phiên bản đáng được nhấn mạnh. Nhà sản xuất có t
 
 Phân tích hình ảnh cắt lớp vi tính, đọc siêu âm tại chỗ, phân tích âm thanh ho và tiếng nghe ống, các mô hình nguy cơ lâm sàng và dự đoán kháng thuốc từ hệ gen đều đang được phát triển. Đánh giá của bài tổng quan giống nhau với tất cả: hứa hẹn nhưng không đồng nhất, và phần lớn còn cần thẩm định độc lập và đánh giá tiến cứu.
 
+### Một đánh giá triển khai thực tế ở Tanzania
+
+Những con số trong bài báo thẩm định là một chuyện, còn phần mềm hoạt động ra sao trong chương trình thường quy lại là chuyện khác. Một phân tích hồi cứu trên dữ liệu sàng lọc của 11.923 người tại các xe lưu động của Tanzania cho thấy khoảng cách đó ([Mzurikwao và cộng sự 2026](https://doi.org/10.1186/s12879-026-13460-x)). Các xe này được trang bị máy X quang kỹ thuật số, phần mềm CAD4TB phiên bản 6 và máy GeneXpert, và GeneXpert được chương trình dùng làm xét nghiệm khẳng định trên thực địa.
+
+**Phần lớn phát hiện của nghiên cứu không nói về thuật toán mà nói về quy trình.** Theo quy trình dự kiến, kỹ thuật viên đọc phim trước, đối chiếu với phần mềm, rồi chỉ gửi ca nghi ngờ đi làm GeneXpert. Thực tế khác hẳn: một xe không ghi kết quả đọc phim vào sổ, hai xe khác gửi toàn bộ người đến sàng lọc đi làm GeneXpert bất kể phim và điểm số nói gì. Dữ liệu còn chứa cả điểm âm, tương ứng với những ảnh không phải phim X quang ngực đã bị tải nhầm vào phần mềm.
+
+**So sánh người đọc phim với xét nghiệm khẳng định cho thấy vì sao cần công cụ hỗ trợ.** Ở hai xe có đủ cả ba loại dữ liệu, kỹ thuật viên gắn nhãn nghi ngờ cho 818 người, trong đó chỉ 15 người có GeneXpert dương. Tính trên tổng số người được sàng lọc ở hai xe này, người đọc phim gắn nhãn nghi ngờ cho 12 phần trăm, phần mềm ở mức điểm 30 gắn nhãn cho 0,63 phần trăm, còn tỷ lệ GeneXpert dương là 0,69 phần trăm. Người đọc ở đây là kỹ thuật viên X quang có kinh nghiệm, không phải bác sĩ chẩn đoán hình ảnh, và chính nhóm tác giả nêu điều đó như một phần của bối cảnh.
+
+**Ngưỡng tạo ra khác biệt đúng như lý thuyết dự đoán.** Với ngưỡng mặc định 50 của nhà sản xuất, 8 trong 47 ca GeneXpert dương nằm dưới ngưỡng. Với ngưỡng 30, số ca dương nằm trên ngưỡng là 43 trên 47, tức 91,5 phần trăm.
+
+**Nhưng nghiên cứu này không cho phép kết luận ngưỡng nào đúng, và nhóm tác giả nói rõ như vậy.** Vì GeneXpert không được làm cho tất cả mọi người theo cùng một quy tắc, mẫu nghiên cứu mắc sai lệch do xác minh không đồng nhất (verification bias), không dựng được đường cong ROC không thiên lệch, và không tính được độ nhạy hay độ đặc hiệu. Tổng số ca khẳng định chỉ là 47, quá ít để một con số hiệu năng đứng vững. Nhóm tác giả xếp bài báo của mình vào loại đánh giá triển khai, không phải nghiên cứu độ chính xác chẩn đoán, và khuyến nghị một nghiên cứu tiến cứu tuân thủ quy trình để đặt ngưỡng quốc gia.
+
+Đây là điều cần rút ra cho người đọc tài liệu về công cụ mới: chất lượng dữ liệu thường quy quyết định có trả lời được câu hỏi hay không, và một nghiên cứu mô tả trung thực giới hạn của mình vẫn hữu ích, miễn là không bị trích dẫn như thể nó đã chứng minh một ngưỡng.
+
 ## Trong thực tế
 
 Một chương trình mua sản phẩm được quảng cáo độ nhạy 95% và triển khai với ngưỡng mặc định của nhà sản xuất.
@@ -79,6 +93,9 @@ Có hai giả định không an toàn trong câu trên. Con số 95% nhiều kh�
 - Độ nhạy tương đương người đọc phim, nhưng thay đổi theo sản phẩm, quần thể và điều kiện chụp, nên phải hiệu chỉnh tại chỗ.
 - Bộ dữ liệu của nhà sản xuất được làm giàu ca bệnh rõ làm độ chính xác báo cáo bị thổi phồng; thẩm định độc lập trên ảnh thực tế là cách khắc phục.
 - Triển khai ở các nước thu nhập thấp và trung bình đã tăng số ca phát hiện, rút ngắn thời gian trả kết quả, và phát hiện được bệnh bất kể có triệu chứng hay không.
+- Trong một đánh giá triển khai ở Tanzania, kỹ thuật viên gắn nhãn nghi ngờ cho 818 người nhưng chỉ 15 người có xét nghiệm khẳng định dương.
+- Ngưỡng mặc định 50 bỏ sót 8 trong 47 ca khẳng định dương, còn ngưỡng 30 giữ lại 43 trong 47 ca.
+- Khi xét nghiệm khẳng định không được làm theo cùng một quy tắc cho mọi người, không tính được độ nhạy và độ đặc hiệu, nên không thể chốt ngưỡng từ dữ liệu đó.
 
 ## Tự kiểm tra
 
@@ -107,3 +124,4 @@ Có hai giả định không an toàn trong câu trên. Con số 95% nhiều kh�
 
 - Nguyen HTT và cộng sự. Artificial Intelligence for Tuberculosis Screening and Detection: From Evidence to Policy and Implementation. *Diagnostics (Basel)* 2026. [PMID 42072753](https://pubmed.ncbi.nlm.nih.gov/42072753/) · [DOI](https://doi.org/10.3390/diagnostics16081127)
 - Vijayan S và cộng sự. Artificial intelligence-assisted chest X-ray for tuberculosis case finding in low- and middle-income countries: implementation experiences and impact. *BJR Open* 2026. [PMID 41908062](https://pubmed.ncbi.nlm.nih.gov/41908062/) · [DOI](https://doi.org/10.1093/bjro/tzag007)
+- Mzurikwao D và cộng sự. Artificial intelligence on chest X-ray for tuberculosis screening in Tanzania: a multicentre evaluation. *BMC Infect Dis* 2026. [PMID 42070033](https://pubmed.ncbi.nlm.nih.gov/42070033/) · [DOI](https://doi.org/10.1186/s12879-026-13460-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13289455/)

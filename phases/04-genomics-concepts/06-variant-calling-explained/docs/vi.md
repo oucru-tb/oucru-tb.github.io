@@ -79,6 +79,22 @@ Chưa có một quy trình phân tích nào được công nhận là tiêu chu�
 
 Hệ gen vi khuẩn lao ít đa dạng và tích lũy đột biến chậm. Vì vậy chỉ vài đa hình đơn nucleotide gọi sai cũng có thể làm thay đổi kết luận về lây truyền, hoặc khiến một trường hợp tái phát nội sinh bị xếp nhầm thành tái nhiễm.
 
+### Quy trình gọi biến thể bỏ sót bao nhiêu
+
+Các con số độ chính xác công bố cho một quy trình phân tích phụ thuộc vào cách người ta dựng bộ dữ liệu để kiểm tra nó. Một nghiên cứu gần đây cho thấy sự phụ thuộc đó lớn đến mức nào ([Le Meur và cộng sự 2026](https://doi.org/10.1099/mgen.0.001829)).
+
+**Cách kiểm tra cũ quá dễ.** Cách thông dụng là lấy bộ gen tham chiếu, chèn vào đó vài trăm vị trí thay thế base và vài chục biến thể thêm hoặc mất base, rồi tạo dữ liệu đọc giả từ bộ gen đó. Bộ gen nhân tạo kiểu này gióng khớp hoàn toàn với bộ gen tham chiếu, vì nó không có biến thể cấu trúc nào. Chạy ba quy trình phổ biến trên dữ liệu như vậy, độ chính xác trung bình bằng 1,0 và độ nhạy từ 96,8 đến 99,5 phần trăm.
+
+**Chủng thật không giống như vậy.** Nhóm tác giả viết một công cụ tạo bộ gen nhân tạo có thêm các biến thể cấu trúc thật sự gặp ở chủng lâm sàng: dịch chuyển các phần tử IS*6110*, ba đoạn mất, các đoạn trình tự có ở chủng tổ tiên nhưng không có trong bộ gen tham chiếu, và một đoạn nhân đôi dài 150 kilobase. Khoảng cách trung bình giữa bộ gen nhân tạo và bộ gen tham chiếu khi đó là 0,56 phần trăm, gần bằng mức 0,5 phần trăm đo được ở các bộ gen tự nhiên.
+
+**Chạy lại cùng ba quy trình trên bộ gen nhân tạo thực tế hơn, độ nhạy giảm rõ.** Độ nhạy trung bình của cả ba là 90,1 phần trăm, cụ thể là 89,8 phần trăm với TB-Profiler, 91,3 phần trăm với MTBseq và 91,9 phần trăm với Genotube. Nói cách khác, có tới khoảng một phần mười số biến thể thật không được báo cáo. Độ chính xác thì vẫn rất cao: khoảng 3 kết quả dương tính giả trên 600 biến thể thật.
+
+**Các biến thể bị bỏ sót không rải đều.** Chúng tập trung ở vùng nhân đôi và ở hai bên những đoạn trình tự có trong mẫu nhưng không có trong bộ gen tham chiếu. Đây chính là cơ chế đã mô tả ở bài 04-05: khi đoạn đọc mang trình tự mà bộ gen tham chiếu không có, phần mềm gióng chúng lệch chỗ, và trình gọi biến thể không nhìn thấy những gì lẽ ra phải thấy.
+
+Nghiên cứu còn một kết quả đáng chú ý về chính các nghiên cứu kiểm chuẩn: ngay cả công cụ gióng hai bộ gen hoàn chỉnh với nhau, vốn được dùng để định nghĩa "đâu là biến thể thật" trong nhiều bài kiểm chuẩn khác, cũng bỏ sót tới 7,5 phần trăm số biến thể.
+
+Điều cần rút ra cho người đọc một bài báo kiểm chuẩn: hãy hỏi bộ dữ liệu chuẩn được dựng bằng cách nào, trước khi tin vào con số độ nhạy.
+
 ## Trong thực tế
 
 - **Hãy đọc độ sâu và tỷ lệ allele, không chỉ đọc tên biến thể.** "Phát hiện *rpoB* S450L" mang ý nghĩa khác nhau khi 60 read và 95% so với khi 11 read và 38%.
@@ -98,6 +114,8 @@ Hệ gen vi khuẩn lao ít đa dạng và tích lũy đột biến chậm. Vì 
 - Kháng thuốc do *katG* thường phát sinh qua dịch khung hoặc mất đoạn, vốn là loại biến thể khó nhất với short read.
 - Gọi biến thể bằng short read đạt tối đa khoảng 89% độ nhạy với trên 98,5% độ chính xác, nên khoảng một trên bảy đến tám biến thể thật bị bỏ sót.
 - "Không phát hiện biến thể" và "không đánh giá được vị trí" là hai phát biểu khác nhau và phải được báo khác nhau.
+- Trên bộ gen nhân tạo chỉ có thay thế base, ba quy trình phổ biến đạt độ nhạy 96,8 đến 99,5 phần trăm; trên bộ gen nhân tạo có cả biến thể cấu trúc, độ nhạy trung bình còn 90,1 phần trăm.
+- Các biến thể bị bỏ sót tập trung ở vùng nhân đôi và hai bên những đoạn trình tự không có trong bộ gen tham chiếu, chứ không rải đều.
 
 ## Thuật ngữ chính
 
@@ -112,6 +130,7 @@ Hệ gen vi khuẩn lao ít đa dạng và tích lũy đột biến chậm. Vì 
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Walker TM và cộng sự. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
 - Nimmo C và cộng sự. Dynamics of within-host Mycobacterium tuberculosis diversity and heteroresistance during treatment. *EBioMedicine* 2020 (correction *EBioMedicine* 2021;66:103295). [PMID 32361247](https://pubmed.ncbi.nlm.nih.gov/32361247/) · [DOI](https://doi.org/10.1016/j.ebiom.2020.102747)
+- Le Meur A và cộng sự. Maketube: improving the benchmark of variant calling in clonal bacteria using realistic in silico genomes, the case of Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 43152855](https://pubmed.ncbi.nlm.nih.gov/43152855/) · [DOI](https://doi.org/10.1099/mgen.0.001829) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847011/)
 
 ### Tổng quan gần đây
 

@@ -72,6 +72,16 @@ Số ca bệnh do nhóm vi khuẩn này được báo cáo đang tăng trên to�
 
 Hệ quả thực tiễn đối với phòng xét nghiệm tại nước có gánh nặng lao cao là: khi vi khuẩn lao không điển hình gia tăng, tỷ lệ tiêu bản soi dương tính với trực khuẩn kháng acid nhưng không phải lao cũng tăng theo. Vì vậy, khi tỷ lệ mắc lao giảm, việc khẳng định phức hợp MTBC bằng xét nghiệm phân tử nhanh càng trở nên quan trọng hơn.
 
+### Khi năng lực chẩn đoán quyết định điều người ta thấy
+
+Hiểu biết về mycobacteria không gây lao phụ thuộc rất nhiều vào năng lực xét nghiệm tại chỗ. Một nghiên cứu thuần tập tiến cứu hai năm tại Ukraine, nơi gánh nặng bệnh lao cao, cho thấy điều này ([Diricks và cộng sự 2026](https://doi.org/10.1186/s12879-026-14016-9)).
+
+Từ tháng 12 năm 2022 đến tháng 2 năm 2024, 19.529 bệnh phẩm của khoảng 8.200 người bệnh được gửi nuôi cấy mycobacteria. Giải trình tự hệ gen 100 chủng mycobacteria không gây lao từ 99 người bệnh xác định 21 loài đã biết cùng một loài có thể là loài mới. *M. kansasii* chiếm 43 phần trăm và *M. avium* chiếm 16 phần trăm.
+
+Phân tích cụm cho kết quả khác nhau theo loài. Trong 41 chủng *M. kansasii*, có sáu cụm giới hạn theo địa lý, mỗi cụm gồm 2 đến 4 chủng. Trong 13 chủng *M. avium*, 5 chủng tạo thành một cụm mà trong đó còn có cả chủng từ nước khác. Với *M. abscessus*, không có cụm nào chứa quá một chủng của Ukraine, nhưng bốn trong năm chủng thuộc về các dòng vô tính đang lưu hành phổ biến trên toàn cầu.
+
+Phần về xử trí lâm sàng mới là điều đáng suy nghĩ. Mọi người bệnh đều có triệu chứng hô hấp và tổn thương trên hình ảnh, nhưng không thể áp dụng chặt chẽ tiêu chuẩn chẩn đoán của Hội Lồng ngực Hoa Kỳ vì thiếu điều kiện xét nghiệm. Tất cả đều được dùng kháng sinh, song phác đồ thường khác với khuyến cáo quốc tế. Nhóm tác giả kết luận rằng cần củng cố năng lực chẩn đoán và xây dựng hướng dẫn quốc gia để khẳng định bệnh do mycobacteria không gây lao trước khi điều trị.
+
 ## Trong thực tế
 
 - **Không bắt đầu điều trị lao chỉ dựa trên kết quả soi trực khuẩn kháng acid** ở những nơi NTM phổ biến. Cần khẳng định MTBC bằng một xét nghiệm phân tử nhanh.
@@ -85,6 +95,7 @@ Hệ quả thực tiễn đối với phòng xét nghiệm tại nước có gá
 - Một lần cấy NTM dương tính không phải chẩn đoán; phải đủ cả tiêu chuẩn lâm sàng, hình ảnh và vi sinh.
 - Thuốc lao chuẩn thường không có tác dụng, riêng *M. abscessus* kháng hầu hết.
 - Định danh loài làm thay đổi xử trí, nên luôn phải báo cáo.
+- Chẩn đoán bệnh do mycobacteria không gây lao đòi hỏi năng lực xét nghiệm mà nhiều nơi chưa có, nên tiêu chuẩn quốc tế thường không áp dụng được đầy đủ.
 
 ## Tự kiểm tra
 
@@ -107,6 +118,7 @@ Hệ quả thực tiễn đối với phòng xét nghiệm tại nước có gá
 
 - Prevots DR, Marras TK. Epidemiology of human pulmonary infection with nontuberculous mycobacteria: a review. *Clin Chest Med* 2015. [PMID 25676516](https://pubmed.ncbi.nlm.nih.gov/25676516/) · [DOI](https://doi.org/10.1016/j.ccm.2014.10.002)
 - Daley CL và cộng sự. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+- Diricks M và cộng sự. Molecular epidemiology and management of non-tuberculous mycobacteria isolated from patients in Ukraine. *BMC Infect Dis* 2026. [PMID 43114175](https://pubmed.ncbi.nlm.nih.gov/43114175/) · [DOI](https://doi.org/10.1186/s12879-026-14016-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818502/)
 
 ### Tổng quan gần đây
 

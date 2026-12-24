@@ -58,6 +58,16 @@ The authors' conclusion is the one this lesson rests on: peripheral Th1 cytokine
 
 *Sources: Lin T et al. Antigen-specific Th1 cytokine markers and protection against tuberculosis: a systematic review and meta-analysis. 2026. [PMID 41798754](https://pubmed.ncbi.nlm.nih.gov/41798754/) · Wang J et al. Immune correlates of protection as a game changer in tuberculosis vaccine development. 2024. [PMID 39478007](https://pubmed.ncbi.nlm.nih.gov/39478007/)*
 
+### Why replacing IFN-gamma with another marker is not enough either
+
+A 2026 review surveys the routes tried as replacements for IFN-gamma ([Zhang 2026](https://doi.org/10.3390/vaccines14100896)). The first is polyfunctional T cells, which secrete IFN-gamma, TNF-alpha and interleukin-2 at the same time. Several studies link these responses to vaccine-induced immunity, but the link has not held consistently across trials, so they have not been accepted as a correlate of protection.
+
+The second is where the immune response sits. *M. tuberculosis* enters through the airway, yet almost every vaccine trial measures responses in peripheral blood because samples are easy to obtain. Blood measurements may not represent immunity in lung tissue, where tissue-resident memory T cells act. Excessive immune activation also contributes to tissue damage, so a stronger response does not mean better protection.
+
+The third is trained immunity. The review states plainly that trained immunity has not been validated as a correlate of protection against TB disease in humans, that the assays are not standardised across laboratories, and that excessive innate activation may drive immunopathology rather than control.
+
+The review's conclusion is that no single immune parameter is likely to serve as a correlate of protection for TB. A more realistic framework spans several dimensions at once: the magnitude and functional quality of antigen-specific T-cell responses, their anatomical localisation, the contribution of trained innate immunity, and antibody functions beyond titre. Establishing such a correlate will require prospective evaluation inside efficacy trials, harmonised assays, and regulatory consensus on what counts as acceptable evidence.
+
 ## See it in practice
 
 - **Every TB vaccine trial needs a clinical endpoint.** Without a correlate, there is no shortcut: you must follow thousands of people for years and count cases.
@@ -94,6 +104,7 @@ The authors' conclusion is the one this lesson rests on: peripheral Th1 cytokine
 - Nemes E et al. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
 - Tait DR et al. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
 - Mangtani P et al. Protection by BCG vaccine against tuberculosis: a systematic review of randomized controlled trials. *Clin Infect Dis* 2014. [PMID 24336911](https://pubmed.ncbi.nlm.nih.gov/24336911/) · [DOI](https://doi.org/10.1093/cid/cit790)
+- Zhang Z, et al. Advancing Tuberculosis Vaccination: Immunological Insights and Emerging Strategies for Improved Protection. *Vaccines* 2026. [PMID 42931425](https://pubmed.ncbi.nlm.nih.gov/42931425/) · [DOI](https://doi.org/10.3390/vaccines14100896) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13709725/)
 
 ### Recent reviews
 

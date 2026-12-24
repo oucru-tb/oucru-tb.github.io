@@ -60,10 +60,19 @@ Most tubercle bacilli live inside macrophages. The state of that cell shapes dru
 
 The two findings do not contradict each other, because they measure different stages and different cell states. Both come from cells and animals, and are not a basis for changing a patient's treatment. Reading 03-02 covers macrophage types in more detail.
 
+### A known target can still leave the mechanism disputed: the bedaquiline case
+
+Bedaquiline binds the AtpE subunit of ATP synthase. Even so, when the drug is placed on living bacteria the oxygen consumption rate rises, the opposite of what an ATP synthase inhibitor should do. Two explanations circulated for years: either bedaquiline is also an uncoupler that dissipates the proton gradient across the membrane by itself, or mycobacteria lack the feedback that slows the electron transport chain when ATP synthase is blocked.
+
+A study using remission spectroscopy to measure cytochromes directly inside respiring bacterial suspensions found no evidence of uncoupling, protonophoric or ionophoric ([Harrison et al 2025](https://doi.org/10.1038/s41467-025-65928-0)). The actual mechanism is different: bedaquiline inhibits ATP synthase, the proton-motive force rises, that force slows the main respiratory supercomplex, and within less than a second electron flux is redirected to the cytochrome bd oxidase. That enzyme consumes oxygen faster, so the measured oxygen consumption rate goes up. The same approach applied to human cells detected no inhibition of mitochondrial function, although such inhibition is seen in isolated systems.
+
+The lesson for a reader is not specific to bedaquiline. One drug can give opposite results in isolated enzymes, inverted membrane vesicles and intact living cells, because the drug meets a different physiological context in each system.
+
 ## See it in practice
 
 - **Prodrugs** (isoniazid, pyrazinamide, pretomanid, delamanid, ethionamide) need bacterial activation; mutations in the activating enzyme (katG, pncA, ddn, ethA) cause resistance.
 - The **intensive phase** (first 2 months) uses more drugs to kill quickly and prevent resistance; the **continuation phase** sterilises.
+- **Cytochrome bd oxidase** is already present in bacteria grown in plentiful oxygen, so the electron redirection route is available the moment ATP synthase is blocked ([Harrison et al 2025](https://doi.org/10.1038/s41467-025-65928-0)).
 - Drug **tolerance** (persisters) is not resistance: those bacteria are killed by the same drug with time.
 
 ## Take it away
@@ -74,6 +83,7 @@ The two findings do not contradict each other, because they measure different st
 - Tolerance and resistance are different.
 - Understanding a drug takes five layers: target, concentration inside the bacterium, bacterial state, concentration at the lesion, and the patient. Susceptibility testing measures only the first two.
 - Macrophages can help drugs through autophagy and can also make bacteria drug-tolerant; the evidence so far comes from cells and animals.
+- A confirmed target does not mean the mechanism is settled; isolated enzymes and living cells can give opposite results.
 
 ## Check yourself
 
@@ -102,6 +112,7 @@ The two findings do not contradict each other, because they measure different st
 - Krug S et al. Inhibition of host PARP1 contributes to the anti-inflammatory and antitubercular activity of pyrazinamide. *Nat Commun* 2023. [PMID 38071218](https://pubmed.ncbi.nlm.nih.gov/38071218/) · [DOI](https://doi.org/10.1038/s41467-023-43937-1)
 - Kim JJ et al. Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action. *Cell Host Microbe* 2012. [PMID 22607799](https://pubmed.ncbi.nlm.nih.gov/22607799/) · [DOI](https://doi.org/10.1016/j.chom.2012.03.008)
 - Russell DG et al. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
+- Harrison SH et al. Remission spectroscopy resolves the mechanism of action of bedaquiline within living mycobacteria. *Nat Commun* 2025. [PMID 41290674](https://pubmed.ncbi.nlm.nih.gov/41290674/) · [DOI](https://doi.org/10.1038/s41467-025-65928-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12695928/)
 
 ### Recent reviews
 

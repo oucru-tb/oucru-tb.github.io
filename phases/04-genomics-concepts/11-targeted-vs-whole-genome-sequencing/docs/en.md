@@ -56,6 +56,22 @@ The WHO 2025 consolidated guidelines place them in sequence rather than in compe
 
 Phenotypic testing typically adds two weeks or more, so this staging puts speed where treatment decisions are made and keeps the confirmatory and public-health functions downstream.
 
+### A head-to-head comparison on one set of samples
+
+One study ran two culture-free approaches in parallel on the same 96 sputum samples, taken from a vaccine trial, with bacillary loads spanning less than 10 to more than 1,000 genome copies per microlitre ([Iannucci et al 2026](https://doi.org/10.1186/s13073-026-01726-7)). One was targeted next-generation sequencing, the other whole-genome sequencing directly from the specimen using an enrichment step. Both were benchmarked against whole-genome sequencing from culture.
+
+| | Targeted sequencing | Direct whole-genome sequencing |
+| --- | --- | --- |
+| Samples giving an interpretable resistance profile | 96.6% | 75% |
+| Limit of detection | about 10 genome copies | about 100 genome copies |
+| Transmission analysis | no | possible in 65% of samples |
+
+**The main difference is how much DNA is needed.** Targeted sequencing amplifies only a few dozen regions, so it works at roughly ten-fold lower bacillary load. Whole-genome sequencing needs more DNA but returns data across the genome, which makes transmission analysis possible and allows resistance loci outside the target panel to be examined.
+
+**The errors matter more than the headline figures.** One fluoroquinolone-resistant case was missed because the variant fell below the frequency threshold the pipeline applied. One case was misclassified for delamanid and one for clofazimine, through interpretation rules rather than the data. At adequate bacillary load, in other words, the limiting factor is no longer the chemistry but the thresholds and the rules for reading the result.
+
+The authors propose combining the two approaches according to bacillary load, and state their own limits: the cohort was predominantly drug-susceptible, so resistance detection was not fully stressed, and larger studies are needed to confirm clinical and epidemiological predictive performance.
+
 ## See it in practice
 
 - **Match the technology to the question.** If the question is "which regimen for this patient, this week", targeted sequencing answers it. If the question is "are these six cases an outbreak", only whole-genome sequencing answers it.
@@ -70,6 +86,9 @@ Phenotypic testing typically adds two weeks or more, so this staging puts speed 
 - Pooled accuracy of targeted sequencing across drugs is about 94% sensitivity and 98% specificity, but data remain thin for bedaquiline, pretomanid and linezolid.
 - The WHO 2025 pathway runs rapid amplification test, then targeted sequencing, then whole-genome sequencing or phenotypic testing for discordance and surveillance.
 - Panel design decides what the assay can see: whole-gene coverage where mutations are scattered, and primer sites clear of lineage-defining positions.
+- On the same 96 sputum samples, targeted sequencing gave an interpretable resistance profile in 96.6 percent, direct whole-genome sequencing in 75 percent.
+- Targeted sequencing works at roughly ten-fold lower bacillary load but cannot support transmission analysis.
+- The errors observed came from variant frequency thresholds and interpretation rules rather than from data quality.
 
 ## Check yourself
 
@@ -99,3 +118,4 @@ Phenotypic testing typically adds two weeks or more, so this staging puts speed 
 - Schwab TC et al. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099%2824%2900263-9)
 - Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093)
 - Negrete-Paz AM et al. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567)
+- Iannucci I et al. Towards culture-free sequencing of Mycobacterium tuberculosis: evaluating new targeted and whole-genome approaches for genotyping and drug resistance profiling. *Genome Med* 2026. [PMID 42482138](https://pubmed.ncbi.nlm.nih.gov/42482138/) · [DOI](https://doi.org/10.1186/s13073-026-01726-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13670635/)

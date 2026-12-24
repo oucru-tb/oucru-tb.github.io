@@ -67,6 +67,39 @@ High reproducibility does not mean the result is right. A laboratory can misread
 
 A short set, reviewed monthly, catches most problems: smear positivity rate, culture contamination rate, culture positivity rate, Xpert error/invalid rate, rifampicin resistance rate, and turnaround time. Each one is a number whose *change* matters more than its absolute value.
 
+### The gap between the rules and practice
+
+A survey of 34 Xpert sites and 9 culture laboratories in Ethiopia found quality assurance was often only partly done ([Abebaw et al. 2022](https://doi.org/10.1371/journal.pone.0269601)).
+
+| Activity | Share of sites doing it |
+| --- | --- |
+| Internal quality control for smear microscopy | 50% |
+| Lot-to-lot verification of stains | 67.6% |
+| Lot-to-lot verification of Xpert cartridges | 8.8% |
+| Method validation for Xpert | 20.6% |
+| Negative controls in culture | 100% of culture laboratories |
+| Lot-to-lot verification for MGIT | 88.9% |
+
+Proficiency testing fared better: 79.4% for smear microscopy, 100% for Xpert and 88.9% for culture. The two commonest problems were delayed arrival of microscopy panels, at 40.7% of sites, and no external quality assessment feedback for Xpert, at 38.2%.
+
+Notably, 79.4% of Xpert sites and 77.8% of culture laboratories were enrolled in a stepwise programme towards accreditation, but only 1 of 27 sites and 1 of 7 laboratories were accredited.
+
+Three lessons follow:
+
+1. **The weakest link is usually molecular testing**, not microscopy. Many places treat a cartridge assay as self-controlling and skip lot verification and method validation.
+2. **Feedback is part of external quality assessment.** Sending panels away without getting results back is not quality assessment, only paperwork.
+3. **Enrolment is not achievement.** The gap between enrolment and accreditation shows the hard part is sustaining the work, not starting it.
+
+### Quality control for molecular testing
+
+Since this is the step most often skipped, here it is concretely:
+
+- Check each new cartridge lot with a known positive and a negative sample before patient use.
+- Track error and invalid rates **by module**, since one failing module is hidden in the instrument's overall figures.
+- Calibrate the instrument to the manufacturer's schedule and keep the records.
+- Monitor cartridge storage temperature, since overheated cartridges give higher error rates.
+- Keep sample preparation and the instrument in separate areas to reduce cross-contamination.
+
 ## See it in practice
 
 ```match
@@ -92,6 +125,7 @@ A short set, reviewed monthly, catches most problems: smear positivity rate, cul
 - A high false positive rate is the most serious error, because patients without TB are treated.
 - Watch a short set of indicators monthly, and look at the direction of change.
 - A sudden change in positivity, contamination or resistance rate is a quality signal until proven otherwise.
+- The most often skipped part of quality assurance is molecular testing, because a cartridge assay is easily taken to control itself.
 
 ## Check yourself
 
@@ -120,6 +154,7 @@ A short set, reviewed monthly, catches most problems: smear positivity rate, cul
 - Chang E et al. External quality assessment of sputum smear microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)
 - Banoo S et al. Evaluation of diagnostic tests for infectious diseases: general principles. *Nat Rev Microbiol* 2006. [PMID 17366684](https://pubmed.ncbi.nlm.nih.gov/17366684/) · [DOI](https://doi.org/10.1038/nrmicro1570)
 
+- Abebaw Y, et al. Quality assurance practices in tuberculosis diagnostic health facilities in Ethiopia. *PLoS One* 2022. P35679308 · [DOI](https://doi.org/10.1371/journal.pone.0269601)
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.

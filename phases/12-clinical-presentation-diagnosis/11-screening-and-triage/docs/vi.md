@@ -62,6 +62,41 @@ Phần điều kiện kèm theo rất quan trọng: đây là bối cảnh tỷ 
 {"en": "The clearest evidence that community-wide screening can lower TB prevalence came from Viet Nam. The **ACT3 trial** in Cà Mau province offered annual sputum Xpert testing to every adult in intervention communities, regardless of symptoms, for three years. After four years, prevalence was substantially lower than in control communities, and the result fed into WHO guidance on systematic screening.\n\nTwo things are worth taking from this beyond the headline. First, the trial worked because it was done where prevalence was high and the programme could follow through on every positive result. Second, screening without symptoms only makes sense once you accept that a large share of disease is subclinical, which is what the trial's own yield demonstrated.", "vi": "Bằng chứng rõ ràng nhất cho thấy sàng lọc toàn cộng đồng có thể làm giảm tỷ lệ hiện mắc lao đến từ Việt Nam. **Thử nghiệm ACT3** tại tỉnh Cà Mau đã đề nghị xét nghiệm Xpert trên đờm hằng năm cho mọi người lớn ở các cộng đồng can thiệp, bất kể triệu chứng, trong ba năm. Sau bốn năm, tỷ lệ hiện mắc thấp hơn đáng kể so với các cộng đồng đối chứng, và kết quả này đã đi vào hướng dẫn của WHO về sàng lọc có hệ thống.\n\nNgoài kết quả chính, có hai điều đáng rút ra. Thứ nhất, thử nghiệm thành công vì nó được làm ở nơi tỷ lệ hiện mắc cao và chương trình đủ sức theo đến cùng với mọi kết quả dương tính. Thứ hai, sàng lọc không dựa vào triệu chứng chỉ có ý nghĩa khi ta chấp nhận rằng một phần lớn bệnh là cận lâm sàng, và chính tỷ lệ phát hiện của thử nghiệm đã chứng minh điều đó."}
 ```
 
+### Phát hiện sớm một ca bệnh mang lại lợi ích bao nhiêu
+
+Sàng lọc tốn kém, nên câu hỏi then chốt không phải "tìm được bao nhiêu ca" mà "mỗi ca tìm được sớm mang lại bao nhiêu lợi ích sức khỏe". [Kendall và Dowdy 2025](https://doi.org/10.1016/S1473-3099%2825%2900214-2) xây dựng một khung ước tính và áp dụng cho sàng lọc bằng X-quang ngực trên cộng đồng ở nơi có gánh nặng lao cao.
+
+Ước tính trung vị là **2,4 năm sống hiệu chỉnh theo mức độ tàn tật (DALY) tránh được cho mỗi ca lao được phát hiện qua sàng lọc**, khoảng không chắc chắn từ 0,8 đến 7,4. Lợi ích chia ra như sau:
+
+| Nguồn lợi ích | DALY tránh được |
+| --- | --- |
+| Giảm lây truyền sang người khác | 1,5 (0,4 đến 5,8) |
+| Giảm di chứng sau lao | 0,4 (0,1 đến 1,3) |
+| Giảm tử vong do lao | 0,3 (0,0 đến 1,2) |
+| Giảm thời gian bệnh tật | 0,04 (0,01 đến 0,10) |
+
+Điều đáng chú ý nhất: khoảng 65% lợi ích đến từ việc **ngăn lây truyền**, chứ không phải từ lợi ích cho chính người được phát hiện. Nói cách khác, sàng lọc là một can thiệp y tế công cộng trước khi là một can thiệp lâm sàng.
+
+### Vì sao người được sàng lọc phát hiện lại khác người đến khám
+
+Khung của hai tác giả nêu rõ một điểm thường bị bỏ qua. Sàng lọc một lần có xác suất phát hiện tỷ lệ thuận với **thời gian người bệnh ở trong trạng thái phát hiện được mà chưa được chẩn đoán**. Vì vậy sàng lọc ưu tiên bắt được những người có diễn biến bệnh chậm và kéo dài.
+
+Nhóm này có hai đặc điểm trái chiều:
+
+1. Họ lây cho nhiều người hơn, vì thời gian mang bệnh dài hơn.
+2. Họ có nguy cơ tử vong thấp hơn, vì khi bệnh nặng lên đủ để đi khám thì vẫn còn thời gian để chẩn đoán và điều trị thường quy cứu được họ.
+
+Hệ quả là sàng lọc tránh được tỷ lệ lây truyền lớn hơn mức trung bình, nhưng tránh được tỷ lệ tử vong nhỏ hơn mức trung bình. Bỏ qua sự khác biệt này sẽ ước tính sai lợi ích của sàng lọc.
+
+### Dùng con số này để tính chi phí hiệu quả
+
+Khi đã có lợi ích trên mỗi ca phát hiện, có thể nối với chi phí thực tế của chương trình. Các tác giả nêu ba ví dụ chi phí cho mỗi ca phát hiện bằng X-quang ngực hàng loạt: 180 đô la Mỹ ở Zimbabwe, 963 đô la Mỹ khi sàng lọc người cao tuổi ở Trung Quốc, và 435 đô la Mỹ cho mỗi người được chẩn đoán và bắt đầu điều trị ở Zambia. Chia cho 2,4 sẽ ra chi phí cho mỗi DALY tránh được, và cả ba đều nằm trong ngưỡng được coi là có hiệu quả chi phí cao.
+
+Hai lưu ý khi dùng phép tính này:
+
+- Sàng lọc chỉ bằng triệu chứng có chi phí thấp hơn cho mỗi ca phát hiện, nhưng cửa sổ phát hiện ngắn hơn và muộn hơn, nên lợi ích trên mỗi ca cũng thấp hơn. Không thể lấy con số 2,4 áp cho mọi hình thức sàng lọc.
+- Phép tính giả định tỷ lệ hiện mắc lao trong quần thể được sàng lọc từ 0,5% trở lên, là ngưỡng WHO khuyến cáo sàng lọc hệ thống. Ở quần thể có tỷ lệ hiện mắc thấp hơn, hiệu quả chi phí giảm nhanh.
+
 ## Trong thực tế
 
 ```case
@@ -87,6 +122,7 @@ Phần điều kiện kèm theo rất quan trọng: đây là bối cảnh tỷ 
 - CAD trên X-quang ngực hoạt động tương đương người đọc phim khi dùng làm xét nghiệm phân loại, trong một phân tích tổng hợp dữ liệu từng người bệnh.
 - CAD cho một điểm số; bạn chọn ngưỡng, và lựa chọn đó đánh đổi độ nhạy với năng lực xét nghiệm khẳng định.
 - Sàng lọc toàn cộng đồng đã làm giảm tỷ lệ hiện mắc trong một thử nghiệm ở nơi gánh nặng cao; kết quả đó không tự động chuyển sang nơi tỷ lệ hiện mắc thấp.
+- Khoảng hai phần ba lợi ích của sàng lọc đến từ việc ngăn lây truyền, chứ không phải từ lợi ích cho người được phát hiện.
 
 ## Tự kiểm tra
 
@@ -113,6 +149,7 @@ Phần điều kiện kèm theo rất quan trọng: đây là bối cảnh tỷ 
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Tavaziva G và cộng sự. Chest X-ray analysis with deep learning-based software as a triage test for pulmonary tuberculosis: an individual patient data meta-analysis of diagnostic accuracy. *Clin Infect Dis* 2022. [PMID 34286831](https://pubmed.ncbi.nlm.nih.gov/34286831/) · [DOI](https://doi.org/10.1093/cid/ciab639)
 - Emery JC và cộng sự. Estimating the contribution of subclinical tuberculosis disease to transmission: an individual patient data analysis from prevalence surveys. *eLife* 2023. [PMID 38109277](https://pubmed.ncbi.nlm.nih.gov/38109277/) · [DOI](https://doi.org/10.7554/eLife.82469)
+- Kendall EA, Dowdy DW. The health impact of identifying a person with tuberculosis through systematic screening. *Lancet Infect Dis* 2025. [PMID 40409325](https://pubmed.ncbi.nlm.nih.gov/40409325/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900214-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12354030/)
 
 ### Tổng quan gần đây
 
@@ -120,4 +157,3 @@ Phần điều kiện kèm theo rất quan trọng: đây là bối cảnh tỷ 
 
 - Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Burua A và cộng sự. Sensitivity of chest X-ray from community screening: a meta-reanalysis of TB prevalence survey data. *Int J Tuberc Lung Dis* 2026. [PMID 42665896](https://pubmed.ncbi.nlm.nih.gov/42665896/) · [DOI](https://doi.org/10.5588/ijtld.25.0744)
-- Kendall EA, Dowdy DW. The health impact of identifying a person with tuberculosis through systematic screening. *Lancet Infect Dis* 2025. [PMID 40409325](https://pubmed.ncbi.nlm.nih.gov/40409325/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900214-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12354030/)

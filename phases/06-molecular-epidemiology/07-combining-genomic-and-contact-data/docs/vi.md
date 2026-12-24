@@ -58,6 +58,14 @@ Vị trí là nguồn dữ liệu thứ ba, và ngày càng được sử dụng
 - **Ghi lại các bối cảnh, không chỉ tên người.** Một quán ăn, một phòng chờ khám hay một tuyến xe buýt chung sẽ không xuất hiện trong danh sách người tiếp xúc trong hộ.
 - **Bảo vệ danh tính.** Dữ liệu hệ gen, tiếp xúc và vị trí ghép lại trên một chủng hiếm có thể nhận diện được một cá nhân, đây là vấn đề riêng tư đã bàn trong bài 04-12.
 
+### Khi nguồn dữ liệu thứ hai là sàng lọc chủ động
+
+Dữ liệu tiếp xúc không phải nguồn duy nhất ghép được với dữ liệu hệ gen. Trong nghiên cứu tại Brazil nêu ở bài 06-06, nguồn thứ hai là một chương trình sàng lọc có hệ thống trong ba trại giam lớn nhất của bang, nơi mọi người bị giam đều được hỏi triệu chứng theo bộ câu hỏi chuẩn, chụp X quang ngực và xét nghiệm đờm bằng Xpert MTB/RIF, không phụ thuộc vào việc họ có triệu chứng hay không ([da Silva và cộng sự 2026](https://doi.org/10.1016/j.lanmic.2026.101407)).
+
+Cách thiết kế này giải quyết một vấn đề cụ thể. Nếu chỉ dựa vào ca bệnh phát hiện thụ động, nhóm không triệu chứng gần như không xuất hiện trong dữ liệu, vì người không triệu chứng không đi khám. Khi đó, mọi so sánh giữa hai nhóm đều chịu sai lệch do cách chẩn đoán. Vì vậy, nhóm tác giả giới hạn phép so sánh trong số 505 người được phát hiện bằng sàng lọc chủ động, chứ không dùng toàn bộ 2.362 chủng.
+
+Ghép hai nguồn dữ liệu cũng cho thấy quan hệ giữa trại giam và cộng đồng. Chủng của người đang bị giam và của người ngoài cộng đồng nằm xen kẽ nhau trên cây phát sinh chủng loại chứ không tách thành nhánh riêng. Tỷ lệ nằm trong cụm là 83,8 phần trăm ở người đang bị giam, 75,9 phần trăm ở người từng bị giam và 71,1 phần trăm ở người chưa từng bị giam. Tiền sử giam giữ là yếu tố dự báo mạnh cho mức thành công lan truyền của chủng, còn tình trạng triệu chứng thì không.
+
 ## Trong thực tế
 
 Một cụm gồm năm chủng, tất cả trong vòng 4 SNP, trải trên ba quận. Điều tra người tiếp xúc không tìm thấy mối liên hệ nào giữa các người bệnh.
@@ -71,6 +79,7 @@ Phân tán về không gian nhưng chặt về di truyền thì hướng ra kh�
 - Trong thuần tập Lima, 62% cặp ca chỉ điểm và người tiếp xúc trong hộ có liên hệ di truyền; mặc định rằng tất cả đều có sẽ kéo kết quả nghiên cứu can thiệp về phía không có tác dụng.
 - Tỷ lệ liên hệ từ 61% trở lên ở nơi tỷ lệ mắc từ 250 trên 100.000 trở xuống, và dao động nhiều hơn hẳn ở vùng gánh nặng cao.
 - Một cụm chặt về di truyền nhưng phân tán về không gian hướng đến một bối cảnh chung chứ không phải một khu dân cư.
+- Sàng lọc chủ động không phụ thuộc triệu chứng là nguồn dữ liệu thứ hai cho phép so sánh các nhóm mà cách chẩn đoán thụ động không tạo ra được.
 
 ## Tự kiểm tra
 
@@ -99,3 +108,4 @@ Phân tán về không gian nhưng chặt về di truyền thì hướng ra kh�
 
 - Lan Y và cộng sự. Integrating genomic and spatial analyses to describe tuberculosis transmission: a scoping review. *Lancet Microbe* 2025. [PMID 40228509](https://pubmed.ncbi.nlm.nih.gov/40228509/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101094)
 - Huang CC và cộng sự. Quantifying within-household tuberculosis transmission: a systematic review and prospective cohort study. *Int J Epidemiol* 2026. [PMID 41964650](https://pubmed.ncbi.nlm.nih.gov/41964650/) · [DOI](https://doi.org/10.1093/ije/dyag042)
+- da Silva KE và cộng sự. Comparison of phylogenetic metrics of transmission between symptomatic and asymptomatic tuberculosis in individuals who were incarcerated in Brazil in 2008-24: a retrospective genomic epidemiology study. *Lancet Microbe* 2026. [PMID 42276094](https://pubmed.ncbi.nlm.nih.gov/42276094/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101407) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482504/)

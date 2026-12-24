@@ -61,6 +61,14 @@ What determines function is **Fc characteristics and epitope specificity**, not 
 {"items": [{"kind": "image", "src": "media/ibalt-formation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913489/", "title": "Proposed three stages in the formation of inducible bronchus-associated lymphoid tissue in TB", "note": "Persistent inflammation activates lung stromal cells (initiation). Chemokines draw in B and T cells (maturation). A positive feedback loop keeps the structure in place (maintenance). The authors present this as a putative mechanism.", "credit": "Dutt TS et al., Front Immunol 2026;17:1743572, Figure 1. CC BY 4.0.", "w": 1400, "h": 831}]}
 ```
 
+### How the Fc decides: the specific evidence
+
+The claim that function matters more than titre rests on a chain of testable experiments ([van Meijgaarden et al 2026](https://doi.org/10.1128/iai.00394-25)).
+
+In humans the IgG subclasses are not equivalent. Antigen-specific IgG3 titres were lower in people with recurrent tuberculosis than in those without recurrence, and consistently with that, complement factors C4 and C3, which IgG3 activates, were lower in 23 percent of people with confirmed relapse among 130 with tuberculosis disease. IgG4 binding purified protein derivative, by contrast, was higher in people with active disease than in those with infection or treated disease. Depleting IgG4 from a sample increased the remaining antibodies' ability to drive neutrophil phagocytosis and to activate natural killer cells. Some antibodies are therefore not merely less effective but obstruct others by competing for the same antigenic sites.
+
+The decisive experiment is to change the Fc while keeping antigen recognition fixed. A high-affinity human monoclonal antibody against arabinomannan protected mice when given with a mouse IgG2a Fc, but not as IgG1, and not as the D265A point mutant that cannot bind Fc receptors. Same binding site, same titre, entirely different outcome.
+
 ## See it in practice
 
 - **Do not order TB serology.** If a commercial antibody test is offered in your setting, the WHO recommendation against it is the answer.
@@ -80,6 +88,7 @@ What determines function is **Fc characteristics and epitope specificity**, not 
 - Newer research measures antibody function and glycosylation rather than titre.
 - Antibodies from latently infected people differ functionally from those in active disease, including in driving macrophage killing.
 - None of this has yet produced a clinical test or a vaccine, and the direction of causation is unresolved.
+- Changing the Fc while keeping the antigen-binding site abolishes protection, so an antibody titre says nothing about function.
 
 ## Key terms
 
@@ -93,6 +102,7 @@ What determines function is **Fc characteristics and epitope specificity**, not 
 
 - Lu LL et al. A functional role for antibodies in tuberculosis. *Cell* 2016. [PMID 27667685](https://pubmed.ncbi.nlm.nih.gov/27667685/) · [DOI](https://doi.org/10.1016/j.cell.2016.08.072)
 - O'Garra A et al. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)
+- van Meijgaarden KE et al. Antibodies in tuberculosis: functional capacity as key determinant. *Infect Immun* 2026. [PMID 41563251](https://pubmed.ncbi.nlm.nih.gov/41563251/) · [DOI](https://doi.org/10.1128/iai.00394-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890035/)
 
 ### Recent reviews
 

@@ -62,6 +62,41 @@ Các định nghĩa ca bệnh dùng cho nơi nguồn lực hạn chế tồn t�
 - **Độc tính chồng lấn.** Viêm gan, phát ban và bệnh thần kinh ngoại biên có thể đến từ cả hai nhóm thuốc.
 - **Dự phòng bằng co-trimoxazole** làm giảm tử vong ở người nhiễm HIV mắc lao và là một phần của chăm sóc chuẩn.
 
+### Các con số đứng sau khuyến cáo
+
+Biết xét nghiệm nào nên dùng là một chuyện; biết nó bỏ sót bao nhiêu là chuyện khác. Một tổng quan tường thuật tổng hợp dữ liệu hiện có cho người nhiễm HIV ([Cuéllar-Nevárez và cộng sự 2026](https://doi.org/10.3390/tropicalmed11080213)).
+
+**Soi đờm** ở người nhiễm HIV có độ nhạy từ 23,0% đến 66,7%, trung bình 43,3%. Nghĩa là hơn một nửa số ca bị bỏ sót nếu chỉ dựa vào soi đờm.
+
+**Xpert Ultra** ở người nhiễm HIV có độ nhạy 87,7% và độ đặc hiệu 95,3%, so với 90,7% và 94,8% ở quần thể chung. Với lao có nuôi cấy dương nhưng soi đờm âm, độ nhạy là 80,7%. Với kháng rifampicin, độ nhạy gộp là 95,8% và độ đặc hiệu 98,3%.
+
+**LF-LAM nước tiểu** có độ nhạy khác nhau rất rõ theo bệnh cảnh, và đây là lý do khuyến cáo giới hạn theo tình huống chứ không áp dụng cho mọi người bệnh:
+
+| Nhóm | Độ nhạy nội trú | Độ nhạy ngoại trú |
+| --- | --- | --- |
+| Người lớn có triệu chứng | 52% | 29% |
+| Người lớn không chọn theo triệu chứng | 62% | 31% |
+
+Độ nhạy gộp ở người lớn có triệu chứng là 42% với độ đặc hiệu 91%. Con số này thấp, nhưng xét nghiệm vẫn hữu ích vì nó cho kết quả tại giường trong khoảng 25 phút và vì nó bắt được đúng nhóm người bệnh nặng nhất mà các xét nghiệm dựa vào đờm bỏ sót.
+
+**FujiLAM**, thế hệ tiếp theo, có độ nhạy gộp 63% và độ đặc hiệu 90% trong phân tích gộp 13 nghiên cứu với 5.819 người. Phiên bản đầu từng cho độ nhạy 87,1% ở nhóm CD4 từ 100 tế bào/mm³ trở xuống, nhưng các đánh giá sau phát hiện chênh lệch lớn giữa các lô sản xuất. Vì vậy LF-LAM vẫn là xét nghiệm LAM nằm trong hướng dẫn hiện hành, còn FujiLAM II là công nghệ đang được đánh giá.
+
+### Kết quả trace nghĩa là gì
+
+Việt Nam chấp nhận kết quả trace trên Xpert Ultra là bằng chứng vi khuẩn khẳng định lao, nên câu hỏi tiếp theo là kết quả đó dự báo điều gì.
+
+Trong một nghiên cứu sàng lọc cộng đồng tại Uganda, chỉ 14% người có đờm trace dương có nuôi cấy dương lúc ban đầu, 24% đạt tiêu chuẩn vi sinh rộng hơn, và 26% được xếp là mắc lao sau khi đánh giá lâm sàng.
+
+Theo dõi dọc cho thấy điều quan trọng hơn. Ở những người có trace dương không được điều trị, xác suất tích lũy mắc lao là **24% sau một năm và 33% sau hai năm**, so với 3% sau hai năm ở người có Ultra âm tính. X-quang ngực bất thường lúc ban đầu dự báo mạnh việc sẽ được chẩn đoán lao sau đó (tỷ số nguy hại 14,6; khoảng tin cậy 95% từ 3,3 đến 63,8), trong khi triệu chứng đơn thuần thì không.
+
+Nghiên cứu này không giới hạn ở người nhiễm HIV, nên cần thận trọng khi áp dụng. Nhưng ý chính phù hợp với quy định của Việt Nam: trace không phải kết quả dương tính giả cần bỏ qua, cũng không phải bằng chứng chắc chắn của bệnh đang hoạt động. Nó là tín hiệu cần đánh giá lại ngay, làm thêm xét nghiệm vi sinh và theo dõi sát, và cần cân nhắc điều trị khi có phim bất thường, suy giảm miễn dịch nặng hoặc bệnh cảnh nặng.
+
+### Vì sao sàng lọc bốn triệu chứng không đủ
+
+Bộ bốn triệu chứng của WHO, gồm ho, sốt, sụt cân và ra mồ hôi đêm, được dùng rộng rãi để loại trừ lao đang hoạt động trước khi bắt đầu điều trị dự phòng. Một tổng quan hệ thống và phân tích gộp cho thấy độ nhạy của bộ này **thấp hơn ở người đang dùng thuốc kháng virus** so với người chưa dùng. Thêm X-quang ngực làm tăng độ nhạy nhưng giảm độ đặc hiệu.
+
+Đây là lý do Việt Nam bổ sung CRP trên 5 mg/L vào tiêu chuẩn sàng lọc dương tính: ở người nhiễm HIV, vắng triệu chứng kinh điển không loại trừ được bệnh.
+
 ## Trong thực tế
 
 ```case
@@ -94,6 +129,9 @@ Các định nghĩa ca bệnh dùng cho nơi nguồn lực hạn chế tồn t�
 - Thuốc kháng virus nên bắt đầu sớm trong lúc điều trị lao, và nhóm CD4 thấp nhất hưởng lợi nhiều nhất. Lao màng não là ngoại lệ.
 - Nặng lên sau khi bắt đầu thuốc kháng virus thường là IRIS chứ không phải thất bại. Hãy kiểm tra tuân thủ và kháng sinh đồ trước khi đổi bất cứ thứ gì.
 - Rifampicin tương tác với nhiều thuốc kháng virus; hãy đối chiếu phối hợp thuốc với hướng dẫn hiện hành mỗi lần.
+- Soi đờm bỏ sót hơn một nửa số ca lao ở người nhiễm HIV; Xpert Ultra đạt độ nhạy 87,7% ở nhóm này.
+- Độ nhạy của LF-LAM ở người bệnh nội trú cao gần gấp đôi so với ngoại trú, nên khuyến cáo giới hạn theo bệnh cảnh.
+- Kết quả trace không được điều trị đi kèm xác suất mắc lao 24% sau một năm, nên cần theo dõi sát chứ không bỏ qua.
 
 ## Tự kiểm tra
 
@@ -123,11 +161,12 @@ Các định nghĩa ca bệnh dùng cho nơi nguồn lực hạn chế tồn t�
 - Meintjes G và cộng sự. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
 - Gupta-Wright A và cộng sự. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Cuéllar-Nevárez GE và cộng sự. Current and Emerging Diagnostic Approaches for Tuberculosis in People Living with HIV: Challenges and Future Perspectives. *Trop Med Infect Dis* 2026. [PMID 42646790](https://pubmed.ncbi.nlm.nih.gov/42646790/) · [DOI](https://doi.org/10.3390/tropicalmed11080213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/)
+
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Cuéllar-Nevárez GE và cộng sự. Current and Emerging Diagnostic Approaches for Tuberculosis in People Living with HIV: Challenges and Future Perspectives. *Trop Med Infect Dis* 2026. [PMID 42646790](https://pubmed.ncbi.nlm.nih.gov/42646790/) · [DOI](https://doi.org/10.3390/tropicalmed11080213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/)
 - Maartens G. The changing landscape of diagnosing HIV-associated tuberculosis. *S Afr Med J* 2026. [PMID 42563647](https://pubmed.ncbi.nlm.nih.gov/42563647/) · [DOI](https://doi.org/10.7196/SAMJ.2026.v116i6b.3965)
 - Boyles T và cộng sự. Empiric tuberculosis treatment in hospitalised adults with advanced HIV disease in Africa: applying the therapeutic threshold to clinical practice. *Lancet Infect Dis* 2026. [PMID 42508442](https://pubmed.ncbi.nlm.nih.gov/42508442/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900351-8)

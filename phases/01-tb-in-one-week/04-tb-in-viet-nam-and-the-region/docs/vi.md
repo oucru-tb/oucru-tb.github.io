@@ -41,6 +41,16 @@ Từ năm 2022 đến năm 2025, Văn phòng WHO khu vực Tây Thái Bình Dư�
 {"items": [{"kind": "image", "src": "media/wpro-trend.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827672/", "title": "Ước tính tỷ lệ mới mắc lao (trái) và số ca tử vong do lao (phải) tại khu vực Tây Thái Bình Dương, 2000 đến 2023", "note": "Đường xanh là tổng số, đường đỏ là phần ở người nhiễm HIV, đường xám là tỷ lệ báo cáo ca bệnh. Đường chấm ngang là mốc năm 2025 của Chiến lược chấm dứt bệnh lao. Khoảng cách giữa đường xanh và đường xám là số người mắc lao chưa được phát hiện hoặc chưa được báo cáo.", "credit": "Oh KH et al., IJTLD Open 2025;2:64-72, Figure 1. CC BY 4.0.", "w": 777, "h": 446}]}
 ```
 
+### Lao kháng rifampicin tại Thành phố Hồ Chí Minh là do lây truyền hay do điều trị
+
+Việt Nam ước tính có gần 10.000 ca lao kháng rifampicin mới mỗi năm. Câu hỏi cốt lõi với chương trình là các ca này chủ yếu do lây chủng đã kháng sẵn hay do kháng thuốc phát sinh trong quá trình điều trị, vì hai tình huống đòi hỏi hai hướng can thiệp khác nhau.
+
+Một nghiên cứu lấy mẫu dày trên toàn thành phố đã trả lời câu hỏi này cho Thành phố Hồ Chí Minh. Từ tháng 3 năm 2020 đến tháng 4 năm 2024, trong 2.319 ca lao phổi kháng rifampicin được chẩn đoán, 1.491 chủng, tức 64 phần trăm, được giải trình tự thành công; 1.320 chủng, tức 89 phần trăm, thuộc dòng 2. Sau khi hiệu chỉnh cho độ bao phủ lấy mẫu và độ không chắc chắn của phân tích phát sinh chủng loại, nhóm nghiên cứu ước tính 72 đến 87 phần trăm số ca là do lây truyền chủng đã kháng, phần còn lại là kháng thuốc mới phát sinh ([Spies và cộng sự 2026](https://doi.org/10.1016/j.lanwpc.2026.101906)).
+
+Phân tích gắn mốc thời gian cho thấy các biến cố xuất hiện kháng rifampicin lặp đi lặp lại từ thập niên 1980 đến nay, và những biến cố sớm đã gieo mầm cho các nhánh lây truyền tồn tại lâu dài trên phạm vi toàn thành phố. Các nhánh này phân tán về địa lý, ít tập trung trong hộ gia đình, và chỉ liên quan yếu với đặc điểm nhân khẩu học của người bệnh, phù hợp với lây truyền lan tỏa trong thành phố hơn là lây truyền khu trú.
+
+Hệ quả cho chương trình là phải làm cả hai việc cùng lúc: chẩn đoán sớm và điều trị kịp thời để cắt đứt lây truyền, đồng thời tìm cho ra nguyên nhân của phần kháng thuốc mới phát sinh, vì phần này không nhỏ.
+
 ## Trong thực tế
 
 **Thử nghiệm ACT3** tại tỉnh Cà Mau đánh giá sàng lọc toàn cộng đồng: mọi người lớn được đề nghị xét nghiệm đờm bằng Xpert, bất kể triệu chứng, mỗi năm trong 3 năm. Sau 4 năm, tỷ lệ hiện mắc lao ở cộng đồng can thiệp thấp hơn khoảng 44% so với cộng đồng đối chứng (Marks và cộng sự, *NEJM* 2019). Thử nghiệm này đã ảnh hưởng đến hướng dẫn của WHO về sàng lọc hệ thống.
@@ -67,6 +77,7 @@ Từ năm 2022 đến năm 2025, Văn phòng WHO khu vực Tây Thái Bình Dư�
 - Nhiều người mắc lao tại Việt Nam không có triệu chứng, vì vậy sàng lọc bằng X-quang ngực và xét nghiệm sinh học phân tử giữ vai trò quan trọng.
 - Dòng 2, tức họ Bắc Kinh, và Dòng 1 đều phổ biến tại Việt Nam.
 - Thử nghiệm ACT3 cho thấy sàng lọc bằng Xpert cho toàn cộng đồng có thể làm giảm tỷ lệ hiện mắc.
+- Tại Thành phố Hồ Chí Minh, 72 đến 87 phần trăm lao kháng rifampicin là do lây truyền chủng đã kháng, nên chẩn đoán sớm là ưu tiên hàng đầu.
 
 ## Tự kiểm tra
 
@@ -90,6 +101,7 @@ Từ năm 2022 đến năm 2025, Văn phòng WHO khu vực Tây Thái Bình Dư�
 - Marks GB và cộng sự. Community-wide screening for tuberculosis in a high-prevalence setting. *N Engl J Med* 2019. [PMID 31577876](https://pubmed.ncbi.nlm.nih.gov/31577876/) · [DOI](https://doi.org/10.1056/NEJMoa1902129)
 - Nguyen HV và cộng sự. The second national tuberculosis prevalence survey in Vietnam. *PLoS One* 2020. [PMID 32324806](https://pubmed.ncbi.nlm.nih.gov/32324806/) · [DOI](https://doi.org/10.1371/journal.pone.0232142)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Spies R và cộng sự. Transmission of rifampicin-resistant tuberculosis in Ho Chi Minh City, Viet Nam: a prospective genomic epidemiology study. *Lancet Reg Health West Pac* 2026. [PMID 42376242](https://pubmed.ncbi.nlm.nih.gov/42376242/) · [DOI](https://doi.org/10.1016/j.lanwpc.2026.101906) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13312105/)
 
 ### Tổng quan gần đây
 

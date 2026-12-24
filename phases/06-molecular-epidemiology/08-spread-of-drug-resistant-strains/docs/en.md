@@ -69,6 +69,14 @@ Three factors, in combination:
 
 Each gap lengthens the infectious period, and the infectious period is what drives transmission.
 
+### When a single sublineage carries most of the resistance
+
+The link between lineage and drug resistance is usually clearest at sublineage rather than lineage level. A study in eastern Ethiopia sequenced 257 archived strains collected between 2018 and 2020 from both pulmonary and extrapulmonary patients ([Abdela et al 2026](https://doi.org/10.1099/mgen.0.001902)). Lineage 4 accounted for 59.5 percent and lineage 3 for 30.7 percent, but sublineage L4.2.2.2 alone contributed disproportionately to the resistant strains: it was significantly associated with rifampicin and isoniazid resistance, and its multidrug-resistant strains fell within genomic clusters.
+
+That pattern is the signature of transmission rather than of resistance acquired repeatedly and independently. At a 10 SNP threshold the study identified 39 clusters covering 48.6 percent of strains, with a recent transmission index of 33.5 percent. Resistance mutations were found in 19.8 percent of strains, including 3.5 percent multidrug-resistant tuberculosis.
+
+The study also compared genome-based prediction with phenotypic drug susceptibility testing, and the agreement was uneven across drugs. For rifampicin and isoniazid, sensitivity was 100 percent and specificity 99.6 percent. For streptomycin, sensitivity fell to 27.8 percent. This is why resistance results inferred from the genome have to be read drug by drug, as lesson 05-09 sets out.
+
 ## See it in practice
 
 A national survey finds that 70% of multidrug-resistant cases are in patients never treated for TB before.
@@ -82,6 +90,7 @@ That is a measurement of primary resistance, and it says the epidemic is driven 
 - Pooled global Beijing prevalence was 41%, but with I² = 99.8% and publication bias the regional figures matter more: 63% in the Western Pacific against 6% in the Eastern Mediterranean.
 - Whole-genome sequencing reported 47% Beijing against 31% by low-resolution methods, so older estimates were biased downward by method.
 - Resistant strains spread because compensation restores fitness, diagnosis is delayed and the care cascade leaks, all of which lengthen the infectious period.
+- Resistance often concentrates in one sublineage and within genomic clusters, the signature of transmission rather than of repeatedly acquired resistance.
 
 ## Check yourself
 
@@ -110,3 +119,4 @@ That is a measurement of primary resistance, and it says the epidemic is driven 
 
 - Yang R et al. Global emergence and expansion of the Beijing lineage of Mycobacterium tuberculosis: A systematic review and meta-analysis. *J Glob Antimicrob Resist* 2026. [PMID 42815830](https://pubmed.ncbi.nlm.nih.gov/42815830/) · [DOI](https://doi.org/10.1016/j.jgar.2026.09.010)
 - Yapa HM et al. Drug-resistant tuberculosis: a priority pathogen for enhanced public health research and practice. *Clin Microbiol Rev* 2025. [PMID 41186421](https://pubmed.ncbi.nlm.nih.gov/41186421/) · [DOI](https://doi.org/10.1128/cmr.00064-25)
+- Abdela MG et al. Whole-genome sequencing-based genomic diversity, drug resistance and genomic clustering of Mycobacterium tuberculosis in eastern Ethiopia. *Microb Genom* 2026. [PMID 43147054](https://pubmed.ncbi.nlm.nih.gov/43147054/) · [DOI](https://doi.org/10.1099/mgen.0.001902) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13844042/)

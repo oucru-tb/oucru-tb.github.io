@@ -67,6 +67,33 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 {"items": [{"kind": "image", "src": "media/sensitivity-by-population.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/", "title": "Độ nhạy của cùng một xét nghiệm thay đổi theo người được xét nghiệm và tiêu chuẩn tham chiếu", "note": "Trong bảng, độ nhạy của Xpert so với nuôi cấy là 85% ở người tự đến khám, nhưng 73% ở người có ho được tìm thấy khi điều tra cộng đồng. Xét nghiệm \"Novel\" là một xét nghiệm giả định. Khi đọc một thuật toán, cần hỏi số liệu lấy từ quần thể nào.", "credit": "Kendall EA et al., Lancet Microbe 2025;6:101237, Figure 3. CC BY 4.0.", "w": 1400, "h": 568}]}
 ```
 
+### Một thuật toán được đánh giá như một xét nghiệm
+
+Thuật toán cũng có độ nhạy và độ đặc hiệu, và cũng cần được kiểm chứng ở nơi khác nơi nó được xây dựng. Hai thuật toán quyết định điều trị cho trẻ em của WHO là ví dụ rõ nhất, vì chúng đã được đánh giá lại trên một bộ dữ liệu độc lập gồm 1.886 trẻ ở 11 quốc gia ([Olbrich và cộng sự 2025](https://doi.org/10.1371/journal.pmed.1004610)).
+
+Kết quả: độ nhạy 84,3% với thuật toán dùng X-quang ngực và 90,6% với thuật toán không dùng, nhưng độ đặc hiệu chỉ 50,6% và 30,8%. Cách đọc đúng con số này không phải "thuật toán kém", mà là "thuật toán được cố ý thiết kế lệch về phía bỏ sót ít, chấp nhận điều trị thừa".
+
+Ba điều rút ra khi đọc bất kỳ thuật toán nào:
+
+1. **Hỏi thuật toán được tối ưu cho sai sót nào.** Một thuật toán cho trẻ nhỏ ưu tiên không bỏ sót, vì bỏ sót dẫn đến tử vong. Một thuật toán sàng lọc cộng đồng lại ưu tiên không làm quá nhiều xét nghiệm khẳng định.
+2. **Hỏi số liệu đến từ quần thể nào.** Trong nghiên cứu trên, độ đặc hiệu dao động từ 25,5% đến 73,2% giữa các nghiên cứu thành phần. Cùng một thuật toán, kết quả rất khác nhau tùy nơi thực hiện.
+3. **Hỏi bước nào chưa được đánh giá.** Nghiên cứu trên không đánh giá được bước phân loại ban đầu, vì dữ liệu là hồi cứu. Phần chưa được đánh giá của một thuật toán thường là phần quyết định ai bước vào thuật toán.
+
+### Thuật toán và người thực hiện
+
+Mức đồng thuận giữa thuật toán và quyết định của bác sĩ tại chỗ là 85,4%. Phần không đồng thuận tập trung ở nhóm ít khả năng mắc lao. Nói cách khác, thuật toán và người có kinh nghiệm cho kết quả giống nhau ở ca dễ, và khác nhau ở ca khó, đúng chỗ mà quyết định thực sự có ý nghĩa.
+
+Điều này dẫn tới một nguyên tắc dùng được cho mọi thuật toán, kể cả thuật toán chẩn đoán cho người lớn: thuật toán nâng sàn, không nâng trần. Nó giúp nơi ít kinh nghiệm không bỏ sót, nhưng không thay thế được việc suy nghĩ ở ca phức tạp.
+
+### Khi nào nên lệch khỏi thuật toán
+
+Một số tình huống cần được ghi nhận rõ trong hồ sơ khi đi khác với thuật toán:
+
+- Người bệnh nặng và không thể chờ kết quả, nên điều trị theo kinh nghiệm được bắt đầu trước.
+- Chẩn đoán khác có khả năng cao hơn và đang bị thuật toán che khuất, ví dụ bệnh phổi do NTM hay ung thư phổi.
+- Kết quả xét nghiệm không phù hợp với toàn bộ bệnh cảnh, như một kết quả kháng rifampicin đơn độc ở nơi tỷ lệ kháng rất thấp, cần khẳng định lại trước khi chuyển phác đồ.
+- Người bệnh đã từng điều trị lao, nên xác suất tiền nghiệm của kháng thuốc khác hẳn với người mới.
+
 ## Trong thực tế
 
 ```order
@@ -96,6 +123,7 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 - Test nhanh âm tính không loại trừ lao: làm lại, nuôi cấy, cân nhắc bệnh phẩm khác, và đánh giá lại.
 - Thuật toán rẽ nhánh cho HIV, trẻ em, lao ngoài phổi và người đã từng điều trị.
 - Sàng lọc và chẩn đoán là hai nhiệm vụ khác nhau với công cụ khác nhau.
+- Thuật toán nâng sàn chứ không nâng trần: nó giúp nơi ít kinh nghiệm không bỏ sót, nhưng không thay thế việc suy nghĩ ở ca khó.
 
 ## Tự kiểm tra
 
@@ -126,6 +154,7 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
+- Olbrich L và cộng sự. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)
 
 ### Tổng quan gần đây
 
@@ -133,4 +162,3 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 
 - Léveillé N và cộng sự. A review of tuberculosis diagnostic guidelines: identification of areas of consensus and divergence to support diagnostic access decision-making. *J Clin Microbiol* 2026. [PMID 43012554](https://pubmed.ncbi.nlm.nih.gov/43012554/) · [DOI](https://doi.org/10.1128/jcm.01206-25)
 - Kendall EA và cộng sự. Whom tuberculosis tests detect and why it matters: implications for diagnostic algorithms. *Lancet Microbe* 2025. [PMID 41115442](https://pubmed.ncbi.nlm.nih.gov/41115442/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101237) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829553/)
-- Olbrich L và cộng sự. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)

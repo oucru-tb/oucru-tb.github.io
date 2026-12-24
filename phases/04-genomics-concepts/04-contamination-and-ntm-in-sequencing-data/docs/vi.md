@@ -66,6 +66,18 @@ Goig và cộng sự cho thấy việc loại read nhiễm tạp bằng công c�
 mono
 ```
 
+### Một ví dụ gần đây, và một chỉ số dễ gây nhầm
+
+Một nghiên cứu về giải trình tự trực tiếp từ đờm cho thấy nhiễm tạp xảy ra như thế nào trong thực tế ([Walter và cộng sự 2026](https://doi.org/10.1099/mgen.0.001806)). Nhóm tác giả xử lý bảy cặp mẫu gồm đờm và chủng nuôi cấy của cùng người bệnh. Ở mẫu nuôi cấy, trung bình 92 phần trăm số đoạn đọc thuộc về vi khuẩn lao. Ở mẫu đờm sau bắt giữ lai, tỷ lệ đó chỉ còn 48 phần trăm, và **bốn trong bảy mẫu có hơn một phần tư số đoạn đọc thuộc chi *Pseudomonas***, chủ yếu là *Pseudomonas fluorescens*, một vi khuẩn môi trường thường gặp.
+
+Hậu quả đo được rất rõ: độ bao phủ trung bình của bốn mẫu bị nhiễm tạp nặng là 120 lần, so với 1.980 lần ở các mẫu còn lại. Khi lượng DNA đích ít, vi khuẩn khác cạnh tranh ngay ở bước làm giàu.
+
+**Phát hiện quan trọng nhất là về cách phát hiện nhiễm tạp.** Sau bước lọc theo phân loại học, tỷ lệ đoạn đọc gióng được vào hệ gen vi khuẩn lao vẫn cao ở cả những mẫu nhiễm tạp nặng, khoảng 95 phần trăm. Nói cách khác, **tỷ lệ gióng được không phải là chỉ số phát hiện nhiễm tạp**. Một mẫu hỏng vẫn có thể cho ra con số kiểm soát chất lượng đẹp. Cần một bộ lọc ở mức mẫu, dựa trên thành phần phân loại học của toàn bộ dữ liệu đọc, chứ không dựa vào tỷ lệ gióng.
+
+**Phần nhiễu còn sót lại đi đâu.** Ở các mẫu nhiễm tạp, biến thể tần suất thấp còn lại sau khi lọc tập trung ở gen *rrs*, tức gen 16S, vốn được bảo tồn giữa vi khuẩn lao và *Pseudomonas*. Đoạn đọc từ vi khuẩn khác gióng được vào chính gen này, và trình gọi biến thể báo các điểm lệch đó là biến thể thật. Nhóm tác giả đề nghị loại các gen bảo tồn giữa các loài, như *rrs*, khỏi bước nhận biến thể khi làm giải trình tự không qua nuôi cấy.
+
+Điểm này đáng ghi nhớ vì *rrs* cũng là gen liên quan kháng aminoglycoside. Một kết quả bất thường ở *rrs* trong mẫu không qua nuôi cấy cần được kiểm tra xem có phải do nhiễm tạp hay không, trước khi được đọc là kháng thuốc.
+
 ## Trong thực tế
 
 - **Hãy giải trình tự cả mẫu trắng.** Nó chỉ tốn một phần nhỏ flow cell và là cách duy nhất để mô tả nền nhiễm tạp hóa chất của chính bạn.
@@ -85,6 +97,9 @@ mono
 - Bốn nguồn là NTM, vi hệ khoang miệng, nền hóa chất và index hopping; chỉ ba nguồn đầu bị bộ lọc phân loại học loại bỏ.
 - Index hopping tạo ra read *M. tuberculosis* thật từ một mẫu khác và giả dạng heteroresistance.
 - Pipeline không có bước lọc phân loại học, không ghi tỷ lệ nhiễm tạp và không giải trình tự mẫu chứng âm nên được coi là chưa thẩm định.
+- Trong bảy mẫu đờm giải trình tự trực tiếp, bốn mẫu có hơn một phần tư số đoạn đọc thuộc Pseudomonas, và độ bao phủ giảm từ khoảng 1.980 lần xuống 120 lần.
+- Tỷ lệ đoạn đọc gióng được vẫn cao ở mẫu nhiễm tạp nặng, nên không dùng được làm chỉ số phát hiện nhiễm tạp.
+- Nhiễu còn sót lại tập trung ở gen rrs, vốn được bảo tồn giữa các loài và cũng là gen liên quan kháng aminoglycoside.
 
 ## Thuật ngữ chính
 
@@ -99,6 +114,7 @@ mono
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Walter KS và cộng sự. Optimizing culture-free approaches to recover high-quality Mycobacterium tuberculosis genomic variation. *Microb Genom* 2026. [PMID 42611044](https://pubmed.ncbi.nlm.nih.gov/42611044/) · [DOI](https://doi.org/10.1099/mgen.0.001806) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13485273/)
 
 ### Tổng quan gần đây
 

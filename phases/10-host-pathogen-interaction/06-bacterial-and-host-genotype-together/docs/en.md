@@ -54,6 +54,18 @@ Caws and colleagues showed that host and bacterial genotype together influenced 
 
 So the two sides are both doing work, and a study that genotypes only one of them is estimating a main effect while the interaction sits unmeasured.
 
+### A different design: choosing the right comparison group
+
+A study in Uganda shows that how the question is framed decides whether an interaction can be seen at all ([Stein et al 2026](https://doi.org/10.1093/infdis/jiag218)).
+
+In Kampala the **L4-Uganda** sub-lineage diverged recently from lineage 4 and is found only in Uganda and a few neighbouring countries, while older L4 sub-lineages have coexisted with the local population far longer. The authors took 276 culture-confirmed pulmonary TB cases who had both human genotype data and bacterial lineage data, and ran a genome-wide association study with the outcome **infection with L4-Uganda versus infection with non-Uganda L4**. This case-only design is a classic one for studying interaction, because bacterial isolates can only be obtained from people with active disease.
+
+Ten single nucleotide polymorphisms reached p below 10 to the minus 6 and another 81 reached the suggestive threshold. The sample was small, so no locus reached genome-wide significance, and the authors say so plainly. The value of the study lies in several independent kinds of evidence pointing the same way: the chromosome 12 locus sits in *SLC8B1* and carries a signature of recent natural selection, present only in African populations, that is, exactly the populations exposed to L4-Uganda; the loci on chromosomes 1 and 16 are eQTLs for genes whose expression changes when macrophages meet Mtb; and one of those genes also appears in the CRISPR screen of lesson 10-04.
+
+The study also replicated published findings. *SLC11A1*, also called *NRAMP1*, and *TLR2* were both associated with L4-Uganda infection. *TLR2* had previously been reported as associated with Beijing lineage infection in Vietnam. This is the explanation for why so many TB genetic findings fail to replicate across populations: the effect of a host gene depends on which lineage circulates there.
+
+The design lesson is in the sensitivity analysis. When the authors folded lineage 3 into the comparison group, every one of the strongest signals fell to a level that would not have been noticed. Lineage 3 diverged very long ago, so including it made the comparison group heterogeneous and erased the effect. The comparison group has to follow the evolutionary hypothesis, not whatever samples happen to be available.
+
 ## See it in practice
 
 - **Store the strain and the DNA together.** A cohort with outcomes but no isolate, or isolates but no host DNA, cannot test an interaction later.
@@ -74,6 +86,8 @@ So the two sides are both doing work, and a study that genotypes only one of the
 - LTA4H controls the balance between pro-inflammatory leukotriene B4 and anti-inflammatory lipoxins, and both extremes converge on dysregulated TNF.
 - A human LTA4H promoter polymorphism was associated with survival in tuberculous meningitis and with response to adjunctive anti-inflammatory therapy in a cohort in Viet Nam. The 2026 randomised trial did not establish that people with CC or CT genotype can safely go without dexamethasone.
 - In Viet Nam, Beijing lineage strains are linked to relapse, to unfavourable outcomes and to the spread of resistance, so lineage belongs in the analysis.
+- A Ugandan study shows the effect of a host gene depends on the infecting lineage, which is why many genetic findings fail to replicate across populations.
+- The comparison group must follow the evolutionary hypothesis: folding in a long-diverged lineage erased every signal.
 
 ## Key terms
 
@@ -91,6 +105,7 @@ So the two sides are both doing work, and a study that genotypes only one of the
 - Silcocks M et al. Evolution and transmission of antibiotic resistance is driven by Beijing lineage Mycobacterium tuberculosis in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
 - Huyen MNT et al. Tuberculosis relapse in Vietnam is significantly associated with Mycobacterium tuberculosis Beijing genotype infections. *J Infect Dis* 2013. [PMID 23408848](https://pubmed.ncbi.nlm.nih.gov/23408848/) · [DOI](https://doi.org/10.1093/infdis/jit048)
 - Hang NTL et al. Sublineages of Mycobacterium tuberculosis Beijing genotype strains and unfavorable outcomes of anti-tuberculosis treatment. *Tuberculosis (Edinb)* 2015. [PMID 25732626](https://pubmed.ncbi.nlm.nih.gov/25732626/) · [DOI](https://doi.org/10.1016/j.tube.2015.02.040)
+- Stein CM et al. Human genetic variation associates with infection by derived Ugandan M. tuberculosis lineage. *J Infect Dis* 2026. [PMID 41999581](https://pubmed.ncbi.nlm.nih.gov/41999581/) · [DOI](https://doi.org/10.1093/infdis/jiag218) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600372/)
 
 ### Recent reviews
 

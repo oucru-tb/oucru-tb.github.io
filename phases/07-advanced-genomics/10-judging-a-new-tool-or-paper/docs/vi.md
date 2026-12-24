@@ -90,6 +90,16 @@ Giả sử khẳng định đó hoàn toàn đúng. Chương trình của bạn 
 
 Để đối chiếu, hãy xem những bài báo tốt hơn trong giai đoạn này đã làm gì: đăng ký trước trên PROSPERO, báo cáo theo PRISMA, đánh giá nguy cơ sai lệch chính thức bằng QUADAS-2 hoặc AMSTAR-2, hồi quy gộp để xác định nguồn gây dao động, và nêu rõ những gì dữ liệu không đủ để khẳng định. Chính kết luận của tổng quan bao trùm, rằng không dấu ấn sinh học nào đạt ổn định ngưỡng của WHO, là một ví dụ về bài báo trình bày rõ ràng một kết quả âm tính.
 
+### Thử bảng kiểm trên một bài báo thật
+
+Lấy một đánh giá triển khai phần mềm đọc phim X quang ở Tanzania làm ví dụ ([Mzurikwao và cộng sự 2026](https://doi.org/10.1186/s12879-026-13460-x)). Bài báo phân tích dữ liệu sàng lọc của 11.923 người tại các xe lưu động, đối chiếu điểm số phần mềm, kết quả đọc phim của kỹ thuật viên và kết quả xét nghiệm phân tử.
+
+Chạy qua bảng kiểm, câu trả lời lần lượt như sau. **Tình huống sử dụng** là sàng lọc tại cộng đồng, và phần thẩm định đúng là ở bối cảnh đó. **Quần thể** là người đến sàng lọc thực tế, không phải nhóm bệnh chứng, đây là điểm mạnh. **Đối chứng** có đủ: vừa có người đọc phim, vừa có xét nghiệm phân tử. Nhưng đến câu hỏi về thiết kế thì xuất hiện vấn đề quyết định: xét nghiệm khẳng định **không được làm theo cùng một quy tắc cho mọi người**, có nơi chỉ làm cho ca nghi ngờ, có nơi làm cho tất cả. Vì vậy không tính được độ nhạy hay độ đặc hiệu, dù bài báo có đủ số liệu thô. Tổng số ca khẳng định dương chỉ là 47, nên theo phép tính cỡ mẫu ở trên, mọi ước tính độ nhạy đều có khoảng tin cậy rất rộng.
+
+Điều đáng chú ý là chính nhóm tác giả đã nêu tất cả những điểm này, tự xếp bài báo vào loại đánh giá triển khai chứ không phải nghiên cứu độ chính xác, và nói rõ rằng mức điểm 30 mà họ quan sát thấy không phải là ngưỡng đề xuất cho chương trình quốc gia.
+
+Đó là hình mẫu của một bài báo trung thực. Rủi ro không nằm ở bài báo mà nằm ở cách trích dẫn nó: con số 91,5 phần trăm trong bài rất dễ bị trích lại như thể là độ nhạy đã thẩm định. **Khi đọc, hãy tách điều bài báo đo được khỏi điều người khác sẽ nói rằng bài báo đã chứng minh.**
+
 ## Trong thực tế
 
 Một đồng nghiệp chuyển cho bạn một bản thảo tiền công bố: mô hình mới dự đoán kháng bedaquiline với độ chính xác 96%.
@@ -103,6 +113,8 @@ Hãy chạy bảng kiểm. Tình huống sử dụng: đây là dự đoán khá
 - Tỷ lệ kháng thuốc chi phối độ đặc hiệu, nên độ chính xác đã công bố không chuyển sang bối cảnh khác được.
 - Công cụ không nêu đối chứng thì chưa chứng minh được gì; đối chứng phải là xét nghiệm đang được dùng.
 - Câu hỏi cuối cùng là quyết định nào sẽ thay đổi, vì độ chính xác không làm thay đổi quyết định nào thì không có giá trị lâm sàng.
+- Một nghiên cứu có thể có đủ số liệu thô mà vẫn không tính được độ nhạy, nếu xét nghiệm khẳng định không được làm theo cùng một quy tắc cho mọi người.
+- Khi đọc, hãy tách điều bài báo đo được khỏi điều người khác sẽ nói rằng bài báo đã chứng minh.
 
 ## Tự kiểm tra
 
@@ -132,3 +144,4 @@ Hãy chạy bảng kiểm. Tình huống sử dụng: đây là dự đoán khá
 - Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
 - Banoo S và cộng sự. Evaluation of diagnostic tests for infectious diseases: general principles. *Nat Rev Microbiol* 2006. [PMID 17366684](https://pubmed.ncbi.nlm.nih.gov/17366684/) · [DOI](https://doi.org/10.1038/nrmicro1570)
+- Mzurikwao D và cộng sự. Artificial intelligence on chest X-ray for tuberculosis screening in Tanzania: a multicentre evaluation. *BMC Infect Dis* 2026. [PMID 42070033](https://pubmed.ncbi.nlm.nih.gov/42070033/) · [DOI](https://doi.org/10.1186/s12879-026-13460-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13289455/)

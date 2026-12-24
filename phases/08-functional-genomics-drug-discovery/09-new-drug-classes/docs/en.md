@@ -72,6 +72,23 @@ The trials that defined current practice measured different things ([Cross 2025]
 
 Shortening is a form of success distinct from higher cure rates. A regimen that cures the same proportion in four months rather than six has improved treatment.
 
+### A different route: change the delivery, not the drug
+
+Everything above looks for new molecules. There is another route under way: keep the active compound, or nearly so, and change the formulation into a **long-acting injectable**. A consensus report from an expert workshop convened by Medicines for Malaria Venture and the Gates Foundation sets out where this stands for tuberculosis and malaria ([Long-acting Injectable Workshop Group 2026](https://doi.org/10.12688/gatesopenres.16401.1)).
+
+The case comes from HIV. Replacing daily tablets with injections of cabotegravir plus rilpivirine every two months was a major advance, and twice-yearly lenacapavir for pre-exposure prophylaxis was transformative for people who struggle with adherence. The question is whether the same can be done for tuberculosis, where standard treatment is still at least six months of daily tablets.
+
+The current vision for tuberculosis is **a one to two month oral induction phase, then a long-acting injectable covering at least two months, for a total treatment duration of at most four months**.
+
+The technical problems are not small.
+
+- The current hypothesis is that **at least two drugs with long half-lives must be present in caseous lesions simultaneously throughout the dosing interval** in order to kill the tolerant populations. The continuation phase therefore needs compounds that are both potent and able to penetrate lesions.
+- The physicochemical requirements are **the opposite of those for an oral drug**. Low aqueous solubility, a drawback in oral development, is an advantage here because it prolongs retention in the depot at the injection site.
+- Long-acting injectables show flip-flop pharmacokinetics, meaning **the absorption rate from the injection site, not elimination, determines how long the drug persists**. This is the largest source of uncertainty in going from animals to humans, and the experts recommend presenting predicted doses as a range spanning best and worst case assumptions.
+- Other practical requirements include injectability through a 22 to 25 gauge needle, no cold chain, stability in tropical climates, and no severe injection site reactions.
+
+One risk specific to this form is also noted: as concentrations fall at the end of a dosing interval, bacteria may be exposed to subtherapeutic levels for a long stretch, which favours the emergence of resistance.
+
 ## See it in practice
 
 A programme asks whether to replace linezolid with sutezolid in its multidrug-resistant tuberculosis regimen.
@@ -85,6 +102,8 @@ Sutezolid completed early phase 2 with better safety and equal or superior effic
 - Linezolid is still expected to remain the mainstay, with renewed interest in drug monitoring.
 - Its pharmacokinetics differ between patients, so proactive monitoring for dose optimisation, not only toxicity detection, is proposed.
 - Bedaquiline resistance, mediated by Rv0678 mutations, is expected to increase with expanded use, and outcomes are poor, which is why new classes are still needed.
+- Long-acting injectables are another route: the same active compound in a different formulation, with a vision of one to two months oral then injectable, at most four months in total.
+- Their physicochemical requirements are the opposite of an oral drug, and falling concentrations at the end of a dosing interval are a resistance risk.
 
 ## Check yourself
 
@@ -114,3 +133,4 @@ Sutezolid completed early phase 2 with better safety and equal or superior effic
 - Chen RH et al. New Oxazolidinones for Tuberculosis: Are Novel Treatments on the Horizon? *Pharmaceutics* 2024. [PMID 38931939](https://pubmed.ncbi.nlm.nih.gov/38931939/) · [DOI](https://doi.org/10.3390/pharmaceutics16060818)
 - Cross GB. New drugs for the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 40990707](https://pubmed.ncbi.nlm.nih.gov/40990707/) · [DOI](https://doi.org/10.1097/QCO.0000000000001156)
 - Marais BJ et al. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)
+- Long-acting Injectable Workshop Group. Long-acting injectables for global health: drug development considerations and applications in malaria and tuberculosis. *Gates Open Res* 2026. [PMID 42892766](https://pubmed.ncbi.nlm.nih.gov/42892766/) · [DOI](https://doi.org/10.12688/gatesopenres.16401.1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13668881/)

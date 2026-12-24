@@ -77,6 +77,16 @@ Với thiết kế thử nghiệm, điều này có hệ quả trực tiếp. M�
 5. Phân nhóm ngẫu nhiên theo cá nhân hay theo cụm, và khả năng ảnh hưởng lẫn nhau giữa các nhánh có hợp lý không?
 6. Quần thể có được phân tầng không, và nếu có thì theo tiêu chí nào?
 
+### Định nghĩa kết cục quyết định kết quả phân tích
+
+Thiết kế thử nghiệm không chỉ nằm ở cách phân nhóm và cách chọn người tham gia. Cách định nghĩa kết cục cũng làm thay đổi kết luận, kể cả khi dữ liệu không đổi.
+
+Một phân tích trên đoàn hệ 1.233 người bệnh lao phổi có soi đờm dương tính tại Lima, Peru minh họa điều này. Thay vì gộp mọi kết cục không phải khỏi bệnh vào một nhóm chung, nhóm tác giả tách thành ba nhóm loại trừ lẫn nhau: bỏ theo dõi, tử vong, và không đánh giá được hoặc chuyển đi, rồi so với nhóm được ghi nhận khỏi bệnh. Trong đoàn hệ có 1.016 người khỏi bệnh, 127 người bỏ theo dõi, 30 người tử vong và 60 người không đánh giá được hoặc chuyển đi ([Vera-Ponce và cộng sự 2026](https://doi.org/10.3390/idr18050108)).
+
+Khi tách ra, các yếu tố liên quan hiện rõ theo từng kết cục. Sử dụng ma túy liên quan chủ yếu với bỏ theo dõi (tỷ số chênh hiệu chỉnh 4,15; khoảng tin cậy 95% từ 2,55 đến 6,75), còn nhiễm HIV liên quan mạnh nhất với tử vong, dù ước tính rất thiếu chính xác vì chỉ có sáu ca tử vong trong 22 người nhiễm HIV. Khi dùng kết cục gộp, độ lớn và cách diễn giải của nhiều mối liên quan đều thay đổi.
+
+Điều cần rút ra áp dụng được cho mọi thử nghiệm và mọi báo cáo chương trình: một kết cục gộp như "kết quả điều trị không thuận lợi" trộn lẫn những tình huống có nguyên nhân khác nhau và cần can thiệp khác nhau. Nên báo cáo kết cục tách riêng song song với chỉ số gộp. Nhóm tác giả cũng lưu ý đây là đoàn hệ từ giai đoạn 2010 đến 2011, nên các con số không phải ước tính nguy cơ hiện nay cho Lima.
+
 ## Trong thực tế
 
 Một phác đồ được chứng minh không thua kém trong thử nghiệm giai đoạn 3 lại cho kết quả kém hơn khi một chương trình quốc gia áp dụng.
@@ -90,6 +100,7 @@ Cách giải thích thường gặp không phải là thử nghiệm đã sai. T
 - PRECIS-2 xem tính thực dụng như một tập hợp các chiều: chọn người tham gia, tuyển chọn, bối cảnh, tổ chức chăm sóc, hỗ trợ tuân thủ, tiêu chí đánh giá, theo dõi, phân tích, thu thập số liệu và giám sát.
 - Thiết kế thực dụng vẫn phải bảo đảm an toàn cho người tham gia, chất lượng xét nghiệm và độ tin cậy của số liệu.
 - Điều trị hiện nay điều trị quá mức cho phần lớn người bệnh vì thiếu phân tầng; phân tầng theo yếu tố vật chủ và mầm bệnh là cách lĩnh vực này kỳ vọng sẽ rút ngắn được điều trị.
+- Kết cục gộp kiểu kết quả điều trị không thuận lợi trộn lẫn những tình huống khác nhau; nên báo cáo kết cục tách riêng song song với chỉ số gộp.
 
 ## Tự kiểm tra
 
@@ -118,3 +129,4 @@ Cách giải thích thường gặp không phải là thử nghiệm đã sai. T
 
 - Phillips PPJ và cộng sự. Guiding principles for pragmatic randomised trials of tuberculosis treatments. *Lancet Infect Dis* 2026. [PMID 42600623](https://pubmed.ncbi.nlm.nih.gov/42600623/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900359-2)
 - Dartois VA và cộng sự. Strategies for shortening tuberculosis therapy. *Nat Med* 2025. [PMID 40514466](https://pubmed.ncbi.nlm.nih.gov/40514466/) · [DOI](https://doi.org/10.1038/s41591-025-03742-3)
+- Vera-Ponce VJ và cộng sự. How Endpoint Definitions Shape Epidemiologic Inference on Tuberculosis Treatment Outcomes. *Infect Dis Rep* 2026. [PMID 42930499](https://pubmed.ncbi.nlm.nih.gov/42930499/) · [DOI](https://doi.org/10.3390/idr18050108) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13704616/)

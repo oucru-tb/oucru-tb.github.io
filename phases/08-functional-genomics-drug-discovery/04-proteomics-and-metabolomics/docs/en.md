@@ -70,6 +70,20 @@ Both reviews point at the same obstacles:
 
 The target product profiles of lesson 07-06 apply here unchanged: 90% sensitivity and 70% specificity for triage, 80% and 98% for a non-sputum diagnostic. A lipid or protein signature is judged by the same bar as a transcriptomic one, and the umbrella review of lesson 07-08 found host proteins among the classes with the strongest detection evidence.
 
+### An example using strains from Vietnam
+
+Most descriptions of Mtb metabolism are built on a single strain, H37Rv. A study that measured metabolism in 14 clinical isolates from Vietnam shows the limits of that ([Cheyne et al 2026](https://doi.org/10.1128/spectrum.02887-25)).
+
+The strains belong to three lineages: lineage 1, an ancient lineage, and the modern lineages 2, the Beijing family, and 4. All had been sequenced, giving 5,258 single nucleotide polymorphisms relative to H37Rv, of which 3,501 were non-synonymous. Metabolism was measured by liquid chromatography-mass spectrometry across 43 targeted and 266 untargeted metabolites.
+
+The main finding: **the three lineages have separate metabolic profiles**, with lineage 1 clearly apart from the two modern lineages, while lineages 2 and 4 overlapped once untargeted metabolites were included. The differences concentrate in three groups: peptidoglycan synthesis intermediates, namely L-lysine, aminoadipic acid, diaminopimelic acid, D-alanyl-D-alanine and UDP-GlcNAc; nitrogen metabolism; and ergothioneine, a histidine derivative with antioxidant activity.
+
+The low ergothioneine in lineage 1 stands out, because ergothioneine is needed for oxidative stress tolerance and persistence. The authors make an important point: they **found no mutations in the genes for ergothioneine biosynthesis**, so this difference cannot be explained from the sequence. That is exactly why metabolites have to be measured rather than read off the genome.
+
+There are three limits, stated by the authors. The bacteria were grown under low oxidative stress, so it is unknown how the differences behave under stress. Gene expression was not measured, so the link between genome and metabolome is missing. And the targeted panel covers only part of the metabolic pathways.
+
+The practical consequence for drug work: if a target sits in peptidoglycan synthesis, as D-cycloserine does, drug potency may differ between lineages. A drug validated on H37Rv need not behave the same against the strains circulating where another lineage predominates.
+
 ## See it in practice
 
 A mouse study reports a metabolite that distinguishes infected from uninfected animals with near-perfect separation, and proposes it as a diagnostic biomarker.
@@ -83,6 +97,8 @@ The separation is probably real in mice and unlikely to transfer: only about one
 - Glycerophospholipids and sphingolipids are the most frequently implicated lipid classes.
 - Animal models captured only 4.7% of human tuberculosis-associated differential metabolites, best in mouse lung tissue at 3.8%.
 - Conserved disruptions appeared in amino acid, glutathione and one-carbon metabolism, so pathways transfer between species and individual molecules do not.
+- Three Mtb lineages have separate metabolic profiles, so a description built on H37Rv alone is not enough.
+- Low ergothioneine in lineage 1 came with no mutation in its biosynthesis genes, so metabolic differences cannot be read off the sequence.
 
 ## Check yourself
 
@@ -111,3 +127,4 @@ The separation is probably real in mice and unlikely to transfer: only about one
 
 - Gombe JO et al. Lipidomics for tuberculosis biomarker discovery: a scoping review of human, animal, ex vivo, and in vitro evidence. *Front Cell Infect Microbiol* 2026. [PMID 43207702](https://pubmed.ncbi.nlm.nih.gov/43207702/) · [DOI](https://doi.org/10.3389/fcimb.2026.1918433)
 - Caudron R et al. Animal models in tuberculosis metabolomics: a systematic review of current evidence and the road to translational relevance. *Front Mol Biosci* 2025. [PMID 41169614](https://pubmed.ncbi.nlm.nih.gov/41169614/) · [DOI](https://doi.org/10.3389/fmolb.2025.1688882)
+- Cheyne A et al. Metabolomics profiling reveals changes in peptidoglycan and redox metabolism between ancient and modern Mycobacterium tuberculosis. *Microbiol Spectr* 2026. [PMID 42400480](https://pubmed.ncbi.nlm.nih.gov/42400480/) · [DOI](https://doi.org/10.1128/spectrum.02887-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13436370/)

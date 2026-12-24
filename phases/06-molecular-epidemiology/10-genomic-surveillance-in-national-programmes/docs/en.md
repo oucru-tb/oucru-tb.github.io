@@ -69,6 +69,14 @@ Decide the purpose first, because it determines everything else:
 
 A programme that sequences without deciding which of these it is doing will do all three badly.
 
+### The gap between a genomic result and an investigation result
+
+A national programme in Suriname puts numbers on this gap. Between 2019 and 2024 the programme notified 698 patients, of whom 368 had a sequencing result: 96 percent of culture-positive samples but only 53 percent of all cases. Clustering was 85 percent, and 66 percent of sequenced patients belonged to just six large clusters ([Commiesie et al 2026](https://doi.org/10.5588/ijtldopen.26.0115)).
+
+The striking part is the reconciliation step. Only 13 percent of clustered cases were confirmed to have an epidemiological link to another case in the same cluster, against 57 percent reported in the Netherlands. The authors give four reasons: in the Netherlands cluster investigation is done in real time and has run for decades, whereas in Suriname cluster results arrived only after patients had finished treatment; programme staffing is limited, so interviews are fewer and less detailed; patients struggle to recall an index case because the incubation period is long; and index patients may not disclose their disease.
+
+Epidemiological links were also more frequent in small clusters, 26 percent, than in large ones, 10 percent. Turnaround, including shipping samples to a laboratory in another country, was about 14 to 17 days; the bottleneck is that results do not arrive while the investigation is live, not the quality of the sequencing.
+
 ## See it in practice
 
 A national laboratory sequences every multidrug-resistant isolate but the results take eight weeks and go only into an annual report.
@@ -82,6 +90,7 @@ The resistance result is clinically useless at eight weeks, since treatment star
 - Evaluation was mostly process-driven, with turnaround time measured but no established outcome metrics for public health impact.
 - Published experience comes from low-incidence settings; sequencing capacity built for COVID-19 in low- and middle-income countries is the opportunity to change that.
 - Decide the programme's purpose first, because resistance prediction, transmission investigation and trend surveillance need different things.
+- In Suriname only 13 percent of clustered cases had a confirmed epidemiological link, against 57 percent in the Netherlands; the difference lies in real-time investigation and staffing, not technique.
 
 ## Check yourself
 
@@ -110,3 +119,4 @@ The resistance result is clinically useless at eight weeks, since treatment star
 
 - Denholm JT et al. Whole genome sequencing for Mycobacterium tuberculosis in public health responses: a review of current practice and enablers in select low-incidence jurisdictions. *BMC Public Health* 2026. [PMID 41840620](https://pubmed.ncbi.nlm.nih.gov/41840620/) · [DOI](https://doi.org/10.1186/s12889-026-26979-0)
 - Mboowa G. Reimagining Tuberculosis Control in the Era of Genomics: The Case for Global Investment in Mycobacterium tuberculosis Genomic Surveillance. *Pathogens* 2025. [PMID 41156587](https://pubmed.ncbi.nlm.nih.gov/41156587/) · [DOI](https://doi.org/10.3390/pathogens14100975)
+- Commiesie E et al. Genomic surveillance of TB: cluster identification and transmission insights. *IJTLD Open* 2026. [PMID 43032806](https://pubmed.ncbi.nlm.nih.gov/43032806/) · [DOI](https://doi.org/10.5588/ijtldopen.26.0115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13763967/)

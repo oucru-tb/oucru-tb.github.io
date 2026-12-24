@@ -55,6 +55,20 @@ Như vậy, chuyên ngành đang phải chấp nhận đồng thời hai thực 
 {"items": [{"kind": "image", "src": "media/repeats-pangenome.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/", "title": "Trình tự lặp lại làm sai lệch việc dựng hệ gen toàn thể của M. tuberculosis", "note": "Khi không có trình tự lặp lại (phía trên), thuật toán nhận diện đúng các gen tương đồng. Khi có trình tự lặp lại như họ PE/PPE và IS6110 (phía dưới), thuật toán tách nhầm các gen tương đồng, khiến số gen không cốt lõi có vẻ nhiều hơn thực tế.", "credit": "Negrete-Paz AM et al., Front Microbiol 2025;16:1695567, Figure 1. CC BY 4.0.", "w": 1400, "h": 1318}]}
 ```
 
+### Khi đọc được trọn vẹn nhóm gen này thì thấy gì
+
+Nhóm nghiên cứu đã lắp ráp 216 bộ gen hoàn chỉnh từ chủng lâm sàng và phân tích riêng 169 gen PE/PPE, trong đó 109 gen có mặt ở mọi bộ gen ([García-Marín và cộng sự 2026](https://doi.org/10.1038/s41467-026-73869-5)).
+
+**Mức đa dạng rất không đồng đều.** Trong cùng một họ, có gen gần như bất biến, có gen biến đổi rất mạnh, và ngay bên trong một gen mức đa dạng cũng phân bố không đều. Nguồn gây đa dạng chính không phải là đột biến điểm tích lũy dần, mà là **chuyển đổi gen (gene conversion)**, tức việc một đoạn trình tự của gen này được thay bằng đoạn tương ứng của gen họ hàng. Nhóm tác giả xác định 172 sự kiện như vậy ở 28 gen PE/PPE.
+
+Điều này giải thích vì sao nhóm gen này gây khó cho phân tích hệ gen: một sự kiện chuyển đổi gen có thể tạo ra hàng chục vị trí khác biệt cùng lúc. Trong phân tích lây truyền của chính nghiên cứu, một chủng mang sự kiện chuyển đổi giữa hai gen *pe_pgrs* làm xuất hiện thêm 14 vị trí khác biệt, và phải được tính là một sự kiện duy nhất chứ không phải 14 đột biến độc lập.
+
+**Về vắc-xin, kết quả có hai mặt.** Các epitope của kháng nguyên PE/PPE nhìn chung được bảo tồn rất mạnh: tỷ số dN/dS ở vùng epitope là 0,17, so với 0,48 và 0,45 ở các vùng khác, tức là chọn lọc thanh lọc (purifying selection) đang giữ cho những vùng này ít thay đổi. Đây là tin tốt cho một kháng nguyên vắc-xin, vì nghĩa là đích nhắm tương đối ổn định.
+
+Nhưng có ngoại lệ, và ngoại lệ rơi đúng vào nhóm gen đang được quan tâm: các epitope của *ppe57*, *ppe19* và *ppe18* có xảy ra chuyển đổi gen và tích lũy nhiều thay đổi acid amin. Nhóm tác giả cũng ghi nhận một đoạn mất 6 base ảnh hưởng một epitope của *ppe18* ở hai chủng, và một đoạn mất 4.670 base ảnh hưởng một epitope của *pe_pgrs35* ở một chủng. Hệ quả của những thay đổi này đối với đáp ứng vắc-xin chưa được biết, và chính nhóm tác giả nêu như vậy.
+
+Điều cần rút ra: phần bộ gen bị che không chỉ khó đọc, mà còn biến đổi theo một cơ chế khác với phần còn lại, nên không thể suy từ phần còn lại ra.
+
 ## Trong thực tế
 
 - **Dự đoán kháng thuốc thường quy không bị ảnh hưởng.** Không có yếu tố kháng thuốc hàng một hay hàng hai nào nằm trong gen PE/PPE, nên che các vùng này không làm hỏng phiếu TB-Profiler.
@@ -72,6 +86,9 @@ Như vậy, chuyên ngành đang phải chấp nhận đồng thời hai thực 
 - Các quy trình phân tích dùng đoạn đọc ngắn che các vùng này, vì vùng lặp làm việc gióng trở nên không rõ ràng.
 - Chúng không đơn thuần là kháng nguyên biến đổi; một số thành viên có vai trò trong độc lực và quá trình tiết.
 - Che vùng này an toàn cho dự đoán kháng thuốc, tốn kém chút ít cho phân tích lây truyền, và là tai họa cho nghiên cứu kháng nguyên.
+- Chuyển đổi gen (gene conversion), chứ không phải đột biến điểm tích lũy dần, là nguồn đa dạng chính trong họ PE/PPE: 172 sự kiện ở 28 gen trong 216 bộ gen hoàn chỉnh.
+- Một sự kiện chuyển đổi gen có thể tạo ra hàng chục vị trí khác biệt cùng lúc, nên phải được tính là một sự kiện trong phân tích lây truyền.
+- Epitope của kháng nguyên PE/PPE nhìn chung được bảo tồn mạnh, nhưng epitope của ppe57, ppe19 và ppe18 có xảy ra chuyển đổi gen.
 
 ## Thuật ngữ chính
 
@@ -86,6 +103,7 @@ Như vậy, chuyên ngành đang phải chấp nhận đồng thời hai thực 
 - Fishbein S và cộng sự. Phylogeny to function: PE/PPE protein evolution and impact on Mycobacterium tuberculosis pathogenicity. *Mol Microbiol* 2015. [PMID 25727695](https://pubmed.ncbi.nlm.nih.gov/25727695/) · [DOI](https://doi.org/10.1111/mmi.12981)
 - Ates LS và cộng sự. RD5-mediated lack of PE_PGRS and PPE-MPTR export in BCG vaccine strains results in strong reduction of antigenic repertoire but little impact on protection. *PLoS Pathog* 2018. [PMID 29912964](https://pubmed.ncbi.nlm.nih.gov/29912964/) · [DOI](https://doi.org/10.1371/journal.ppat.1007139)
 - Cole ST và cộng sự. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+- García-Marín AM và cộng sự. Complete genomes reveal a refined map of Mycobacterium tuberculosis genetic diversity across evolutionary scales. *Nat Commun* 2026. [PMID 42251028](https://pubmed.ncbi.nlm.nih.gov/42251028/) · [DOI](https://doi.org/10.1038/s41467-026-73869-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396471/)
 
 ### Tổng quan gần đây
 

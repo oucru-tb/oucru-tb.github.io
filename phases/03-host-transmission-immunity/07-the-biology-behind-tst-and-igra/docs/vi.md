@@ -67,6 +67,16 @@ Làm lại IGRA là việc thường gặp khi điều tra người tiếp xúc 
 
 Một câu hỏi các tác giả để ngỏ: người có IGRA chuyển âm liệu có còn hưởng lợi từ điều trị lao tiềm ẩn hay không. Hiện chưa có bằng chứng theo cả hai hướng.
 
+### Giá trị định lượng của IGRA không phân biệt được bệnh với nhiễm
+
+Phiếu kết quả IGRA luôn kèm một con số, chẳng hạn nồng độ interferon-gamma hay số đốm. Một câu hỏi thường gặp là con số càng cao thì khả năng mắc bệnh lao hoạt động càng lớn hay không.
+
+Một nghiên cứu hồi cứu tại Nhật Bản đã kiểm chứng điều này trên 10.745 người từ 65 tuổi trở lên được làm IGRA trong giai đoạn 2015 đến 2024 tại hai bệnh viện, trong đó 310 người mắc lao hoạt động có khẳng định vi sinh và 1.158 người nhiễm lao tiềm ẩn ([Mutoh và cộng sự 2026](https://doi.org/10.1128/spectrum.02763-25)). Giá trị định lượng của hai nhóm chồng lấn rất nhiều.
+
+Với QuantiFERON-TB Gold Plus, diện tích dưới đường cong trên toàn bộ người bệnh chỉ là 0,462 với kháng nguyên TB1 và 0,470 với TB2, nghĩa là gần như không phân biệt được. Khi chỉ xét những người có IGRA dương tính, các giá trị này tăng lên 0,630 và 0,645. Với T-SPOT.TB, kết quả khác nhau giữa hai bệnh viện: ở một nơi, diện tích dưới đường cong trong nhóm IGRA dương tính là 0,679 với ESAT-6 và 0,670 với CFP-10; ở nơi còn lại, giá trị trên toàn bộ người bệnh lại thấp bất thường, 0,367 và 0,362, tức là theo chiều ngược với mong đợi.
+
+Kết luận của nhóm tác giả rõ ràng: ở người cao tuổi, giá trị định lượng của IGRA không dùng riêng để phân biệt lao hoạt động với nhiễm lao tiềm ẩn được, dù có thể hỗ trợ phân tầng nguy cơ trong một số tình huống. Nói cách khác, con số trên phiếu kết quả trả lời câu hỏi về trí nhớ miễn dịch, không trả lời câu hỏi người bệnh có đang mắc lao hay không.
+
 ## Trong thực tế
 
 ```media
@@ -87,6 +97,7 @@ Một câu hỏi các tác giả để ngỏ: người có IGRA chuyển âm li�
 - Kháng nguyên IGRA thuộc vùng RD1, không có trong BCG, nên IGRA tránh được phản ứng chéo với BCG.
 - Cả hai có thể âm tính khi suy giảm miễn dịch nặng và khi đang bị lao hoạt động.
 - Không xét nghiệm nào phân biệt nhiễm lao với bệnh lao.
+- Giá trị định lượng của IGRA không phân biệt được lao hoạt động với nhiễm lao tiềm ẩn; con số trên phiếu nói về trí nhớ miễn dịch, không nói về bệnh hiện tại.
 
 ## Tự kiểm tra
 
@@ -110,6 +121,7 @@ Một câu hỏi các tác giả để ngỏ: người có IGRA chuyển âm li�
 - Pai M và cộng sự. Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. *Clin Microbiol Rev* 2014. [PMID 24396134](https://pubmed.ncbi.nlm.nih.gov/24396134/) · [DOI](https://doi.org/10.1128/CMR.00034-13)
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, tests for TB infection. 2022. [WHO](https://www.who.int/publications/i/item/9789240056084)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Mutoh Y và cộng sự. Diagnostic utility of quantitative interferon-gamma release assays in elderly patients with tuberculosis. *Microbiol Spectr* 2026. [PMID 41665373](https://pubmed.ncbi.nlm.nih.gov/41665373/) · [DOI](https://doi.org/10.1128/spectrum.02763-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12955447/)
 
 ### Tổng quan gần đây
 

@@ -76,6 +76,55 @@ Bedaquiline, delamanid, clofazimine and the fluoroquinolones all prolong the QT 
 
 Active TB drug-safety monitoring and management (aDSM) is the WHO framework for systematically detecting, managing and reporting serious adverse events in people on new TB drugs and regimens. It exists because these regimens were approved on limited safety data, and the only way the field learns their real safety profile is if programmes report. A serious adverse event you manage but do not report is a lesson nobody else receives.
 
+### Adverse events on bedaquiline- and pretomanid-based regimens
+
+[Maria et al. 2025](https://doi.org/10.1002/bcp.70541) systematically reviewed 14 studies of bedaquiline- and pretomanid-based regimens: seven clinical trials, six implementation studies and one pharmacovigilance study. They did not pool the data, because detection and reporting differed too much between studies.
+
+That difference is itself the most striking result:
+
+| Study type | People with at least one adverse event |
+| --- | --- |
+| Clinical trials, with active structured monitoring | 62.2 to 100% |
+| Implementation studies, relying on spontaneous reporting | 41.8 to 72.8% |
+
+The gap does not mean the regimens are safer in routine care. It means **how you monitor decides the number**. Waiting for people to volunteer symptoms misses many events.
+
+Other figures from the review:
+
+- Serious adverse events occurred in 2.2 to 30.2% of people.
+- Among those, 7.7 to 54.3% needed TB drugs interrupted, and 3.5 to 13% needed them withdrawn.
+- 79.2% recovered fully.
+- 23 to 32% still reported adverse events after completing treatment.
+
+That last figure matters for how care is organised: monitoring should not stop on the last day of the regimen.
+
+### Events by organ system
+
+The authors grouped events into 11 organ systems. Some notable figures:
+
+| Event | Reported range |
+| --- | --- |
+| Peripheral neuropathy | 80.7% in one trial, 30.0% in one implementation study |
+| Gastrointestinal disorders | Up to 66.9% |
+| Myelosuppression | 2.2 to 47.7%, reported in trials only |
+| Neutropenia | 6.6 to 14.6% |
+| Transient leukopenia | 1.8 to 21.3% in trials, 5.0% in implementation |
+| Thrombocytopenia | 0.8 to 5.5% |
+| Cardiac rhythm abnormality or QT prolongation | Up to 18.8% in one study |
+
+A four-year pharmacovigilance report recorded 32,965 adverse event reports related to the BPaL regimen, including 2,079 for drug-induced liver injury.
+
+### How events were managed
+
+Management depended on severity. For linezolid, two BPaL trials reported interruption in 4% of people, dose reduction in 7.7%, and permanent discontinuation in 1.5 to 4.4%.
+
+The principles that follow:
+
+1. **Reduce the dose before stopping the drug**, especially for linezolid, since stopping weakens the regimen markedly.
+2. **Monitor actively**, by checklist and scheduled tests, rather than waiting for complaints.
+3. **Record severity on one consistent scale**, because the decision to stop or reduce turns on grade, not on the name of the event.
+4. **Keep asking after treatment ends**, since nearly a third still have events then.
+
 ## See it in practice
 
 A man one month into BPaLM has haemoglobin falling from 12.5 to 8.9 g/dL and reports numb feet.
@@ -89,6 +138,7 @@ Both are linezolid. Anaemia is usually reversible on dose reduction or interrupt
 - For drug-induced liver injury: stop, exclude other causes, then reintroduce one drug at a time.
 - Count the QT-prolonging drugs in a regimen; correct electrolytes; use QTcF.
 - Report serious adverse events through aDSM, so that the next programme knows.
+- The rate of adverse events recorded depends on how they are sought, so active monitoring is essential.
 
 ## Key terms
 
@@ -104,11 +154,11 @@ Both are linezolid. Anaemia is usually reversible on dose reduction or interrupt
 - Saukkonen JJ et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
 - Conradie F et al. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)
 - Miyahara R et al. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
+- Maria N et al. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Maria N et al. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
 - Kumar R et al. Acute liver failure from anti-tuberculosis drug-induced liver injury: An update. *World J Hepatol* 2025. [PMID 40501479](https://pubmed.ncbi.nlm.nih.gov/40501479/) · [DOI](https://doi.org/10.4254/wjh.v17.i5.106618) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/)
 - Amiri M et al. Safety and tolerability of linezolid to treat tuberculosis: a systematic review and meta-analysis. *Respir Res Clin Pract* 2026. [PMID 42740774](https://pubmed.ncbi.nlm.nih.gov/42740774/) · [DOI](https://doi.org/10.36416/1806-3756/e20250464) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13568797/)

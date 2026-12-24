@@ -77,6 +77,20 @@ The population seen in the data is what remains after several rounds of selectio
 
 A resistant population of 1% or more is considered clinically relevant, while whole-genome pipelines usually set detection limits at 10% or higher. A result of "no heteroresistance detected" therefore does not exclude a minority resistant population. The ability to recognise mixed infection also depends on the ratio of the two strains and on the number of SNPs that separate them.
 
+### Most low-frequency variants in routine data are artefacts
+
+This lesson says that a non-fixed variant can be a genuine biological finding. The other half of the statement needs saying too: most such variants in routine data are **not** genuine.
+
+One study tested this in a way that is rarely possible. The authors had a complete genome of each patient's own isolate, so they could map short reads from later isolates to that patient's own genome rather than to H37Rv ([García-Marín et al 2026](https://doi.org/10.1038/s41467-026-73869-5)).
+
+The result across five patients with serial isolates: of the non-fixed variants detected by mapping to the common reference with the standard mask, **524 of 640, or 82 percent, were false positives**. The median share of non-fixed variants that could be validated was 5.1 percent per patient. A stricter filter helped but did not solve it: 69.7 percent were still false positives.
+
+Most striking: some false calls reached an allele frequency of 0.85. A high frequency is therefore **no reassurance that a variant is real**.
+
+At the scale of transmission clusters, using a reference genome from the cluster itself reduced non-fixed variant calls **ten-fold** against the pipeline using a common reference, and five-fold against the pipeline using a refined mask. Once that noise was removed, the remaining non-fixed variation became usable: the authors incorporated it into 31 of 77 clusters and improved epidemiological resolution in 18.
+
+The practical consequence for a laboratory: a low-frequency variant in a routine report is a **hypothesis, not a conclusion**. Before acting on it as heteroresistance, rule out the technical causes described above, and if a treatment decision depends on it, obtain an independent test.
+
 ## See it in practice
 
 - **Report the allele fraction, always.** "*rv0678* frameshift, 42% of 88 reads" is interpretable. "*rv0678* frameshift detected" is not.
@@ -98,6 +112,9 @@ A resistant population of 1% or more is considered clinically relevant, while wh
 - Low-frequency variants could be seen before emergent resistance in only one case, so predicting emergence from sequence remains unsolved.
 - Index hopping, contamination and misalignment must be excluded before a mixed call is called biological.
 - A resistant population of 1% is already clinically relevant, but whole-genome sequencing usually detects only about 10% or more.
+- Mapping to a common reference with the standard mask, 82 percent of non-fixed variants in serial isolates were false positives.
+- Some false calls reached an allele frequency of 0.85, so a high frequency does not guarantee a variant is real.
+- A reference close to the isolates reduced non-fixed calls ten-fold, and only then did the remainder become usable for transmission analysis.
 
 ## Key terms
 
@@ -112,6 +129,7 @@ A resistant population of 1% or more is considered clinically relevant, while wh
 - Phelan JE et al. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
 - Jouet A et al. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- García-Marín AM et al. Complete genomes reveal a refined map of Mycobacterium tuberculosis genetic diversity across evolutionary scales. *Nat Commun* 2026. [PMID 42251028](https://pubmed.ncbi.nlm.nih.gov/42251028/) · [DOI](https://doi.org/10.1038/s41467-026-73869-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396471/)
 
 ### Recent reviews
 

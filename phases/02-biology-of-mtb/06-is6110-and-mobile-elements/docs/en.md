@@ -56,6 +56,14 @@ The review also points to the scale of the reference data now available: the SIT
 
 *Source: Couvin D et al. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, software and analytical tools. 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/)*
 
+### Copy number varies by lineage, and that is a source of bias
+
+Saying that most strains carry 8 to 15 copies hides something important: copy number is distributed very differently across lineages. In an analysis of 1,377 strains from lineages 1 to 7, copy number ranged from 0 to 27. Lineage 2 had the highest mean, 20.24, followed by lineage 3 at 16.13, while all four lineage 7 strains carried a single copy. Lineage 1 showed marked internal heterogeneity: most strains carried either 1 to 2 or 12 to 13 copies ([Valencia-Trujillo et al 2026](https://doi.org/10.3390/pathogens15111168)).
+
+The consequence connects directly to the limitation above. Because IS6110-RFLP loses discriminatory power in low-copy strains, the method's capability depends on which lineages circulate where the study is done. The same laboratory procedure performs well where lineage 2 predominates and markedly worse where low-copy strains are common.
+
+At finer resolution, an analysis of 902 lineage 2 genomes identified 17,972 IS6110 insertions at 827 independent positions, including both conserved and sublineage-specific sites. Animal-adapted members give their own picture: among 81 *M. bovis* genomes, 53, or 65.4 percent, carried a single copy, 20 carried 2 to 5 copies and 8 carried more than 6. IS6110 typing of *M. bovis* therefore has almost no discriminatory power. In *M. orygis* the picture is reversed: among 67 genomic datasets, 61, or 91.0 percent, were high-copy genomes, and 255 insertion loci were identified in total. Three genomes, or 4.5 percent, had no detectable IS6110 insertion at all.
+
 ## See it in practice
 
 - **Older cluster studies.** A reported cluster from the 1990s used RFLP. Strains with few copies cluster spuriously, so transmission may have been over-called in those settings.
@@ -68,6 +76,7 @@ The review also points to the scale of the reference data now available: the SIT
 - It underpinned RFLP fingerprinting, standardised in 1993, and indirectly spoligotyping.
 - MIRU-VNTR, standardised at 24 loci in 2006, replaced it before sequencing took over.
 - IS6110 is not inert: its insertions change gene expression and may contribute to adaptation.
+- IS6110 copy number varies by lineage, so the discriminatory power of RFLP depends on which lineages circulate in the study setting.
 
 ## Check yourself
 
@@ -91,6 +100,7 @@ The review also points to the scale of the reference data now available: the SIT
 - van Embden JD et al. Strain identification of Mycobacterium tuberculosis by DNA fingerprinting: recommendations for a standardized methodology. *J Clin Microbiol* 1993. [PMID 8381814](https://pubmed.ncbi.nlm.nih.gov/8381814/) · [DOI](https://doi.org/10.1128/jcm.31.2.406-409.1993)
 - Supply P et al. Proposal for standardization of optimized mycobacterial interspersed repetitive unit-variable-number tandem repeat typing of Mycobacterium tuberculosis. *J Clin Microbiol* 2006. [PMID 17005759](https://pubmed.ncbi.nlm.nih.gov/17005759/) · [DOI](https://doi.org/10.1128/JCM.01392-06)
 - McEvoy CRE et al. The role of IS6110 in the evolution of Mycobacterium tuberculosis. *Tuberculosis (Edinb)* 2007. [PMID 17627889](https://pubmed.ncbi.nlm.nih.gov/17627889/) · [DOI](https://doi.org/10.1016/j.tube.2007.05.010)
+- Valencia-Trujillo D et al. Lineage Diversity in the Mycobacterium tuberculosis Complex: Implications for Transmission, Drug Resistance, Diagnostics and Genomic Surveillance. *Pathogens* 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · [DOI](https://doi.org/10.3390/pathogens15111168) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13806609/)
 
 ### Recent reviews
 

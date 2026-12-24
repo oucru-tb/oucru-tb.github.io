@@ -62,6 +62,41 @@ The qualifier matters: this was a high-prevalence setting with a well-functionin
 {"en": "The clearest evidence that community-wide screening can lower TB prevalence came from Viet Nam. The **ACT3 trial** in Cà Mau province offered annual sputum Xpert testing to every adult in intervention communities, regardless of symptoms, for three years. After four years, prevalence was substantially lower than in control communities, and the result fed into WHO guidance on systematic screening.\n\nTwo things are worth taking from this beyond the headline. First, the trial worked because it was done where prevalence was high and the programme could follow through on every positive result. Second, screening without symptoms only makes sense once you accept that a large share of disease is subclinical, which is what the trial's own yield demonstrated.", "vi": "Bằng chứng rõ ràng nhất cho thấy sàng lọc toàn cộng đồng có thể làm giảm prevalence lao đến từ Việt Nam. **Thử nghiệm ACT3** tại tỉnh Cà Mau đã đề nghị xét nghiệm Xpert trên đờm hằng năm cho mọi người lớn ở các cộng đồng can thiệp, bất kể triệu chứng, trong ba năm. Sau bốn năm, prevalence thấp hơn đáng kể so với các cộng đồng đối chứng, và kết quả này đã đi vào hướng dẫn của WHO về sàng lọc có hệ thống.\n\nNgoài kết quả chính, có hai điều đáng rút ra. Thứ nhất, thử nghiệm thành công vì nó được làm ở nơi prevalence cao và chương trình đủ sức theo đến cùng với mọi kết quả dương tính. Thứ hai, sàng lọc không dựa vào triệu chứng chỉ có ý nghĩa khi ta chấp nhận rằng một phần lớn bệnh là cận lâm sàng, và chính tỷ lệ phát hiện của thử nghiệm đã chứng minh điều đó."}
 ```
 
+### How much good does finding one case early do
+
+Screening is expensive, so the key question is not "how many cases were found" but "how much health does each early case bring". [Kendall and Dowdy 2025](https://doi.org/10.1016/S1473-3099%2825%2900214-2) build a framework for estimating this and apply it to population-based chest X-ray screening in a high-burden setting.
+
+The median estimate is **2.4 disability-adjusted life years (DALYs) averted per person with TB found by screening**, uncertainty range 0.8 to 7.4. The benefit breaks down as:
+
+| Source of benefit | DALYs averted |
+| --- | --- |
+| Transmission averted | 1.5 (0.4 to 5.8) |
+| Post-TB sequelae averted | 0.4 (0.1 to 1.3) |
+| TB mortality averted | 0.3 (0.0 to 1.2) |
+| Morbidity during illness | 0.04 (0.01 to 0.10) |
+
+The striking part: about 65% of the benefit comes from **averted transmission**, not from benefit to the person found. Screening is a public health intervention before it is a clinical one.
+
+### Why people found by screening differ from people who present
+
+The framework makes explicit a point often skipped. A one-off screen detects people in proportion to the **time they spend undiagnosed but detectable**. Screening therefore preferentially catches slower, longer disease courses.
+
+That group has two opposing features:
+
+1. They transmit to more people, because they carry disease longer.
+2. They have lower mortality risk, because by the time they are unwell enough to seek care there is still a window in which routine diagnosis and treatment saves them.
+
+So screening averts a larger-than-average share of transmission and a smaller-than-average share of deaths. Ignoring this difference misestimates the value of screening.
+
+### Using the figure for cost-effectiveness
+
+With a benefit per case found, it links directly to real programme costs. The authors cite three costs per case detected by mass chest X-ray: US$180 in Zimbabwe, US$963 screening elderly people in China, and US$435 per person diagnosed and started on treatment in Zambia. Dividing by 2.4 gives cost per DALY averted, and all three fall within thresholds considered highly cost-effective.
+
+Two cautions:
+
+- Symptom-only screening costs less per case found, but its detectable window is shorter and later, so the benefit per case is lower too. The 2.4 figure cannot be applied to every form of screening.
+- The calculation assumes TB prevalence of at least 0.5% in the screened population, the WHO threshold for systematic screening. Below that, cost-effectiveness falls quickly.
+
 ## See it in practice
 
 ```case
@@ -87,6 +122,7 @@ The qualifier matters: this was a high-prevalence setting with a well-functionin
 - CAD on chest radiography performed comparably to human readers as a triage test in an individual patient data meta-analysis.
 - CAD gives a score; you choose the threshold, and that choice trades sensitivity against confirmatory testing capacity.
 - Community-wide screening lowered prevalence in a high-burden trial setting; that result does not transfer automatically to low-prevalence settings.
+- About two thirds of the benefit of screening comes from averted transmission, not from benefit to the person found.
 
 ## Check yourself
 
@@ -113,6 +149,7 @@ The qualifier matters: this was a high-prevalence setting with a well-functionin
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Tavaziva G et al. Chest X-ray analysis with deep learning-based software as a triage test for pulmonary tuberculosis: an individual patient data meta-analysis of diagnostic accuracy. *Clin Infect Dis* 2022. [PMID 34286831](https://pubmed.ncbi.nlm.nih.gov/34286831/) · [DOI](https://doi.org/10.1093/cid/ciab639)
 - Emery JC et al. Estimating the contribution of subclinical tuberculosis disease to transmission: an individual patient data analysis from prevalence surveys. *eLife* 2023. [PMID 38109277](https://pubmed.ncbi.nlm.nih.gov/38109277/) · [DOI](https://doi.org/10.7554/eLife.82469)
+- Kendall EA, Dowdy DW. The health impact of identifying a person with tuberculosis through systematic screening. *Lancet Infect Dis* 2025. [PMID 40409325](https://pubmed.ncbi.nlm.nih.gov/40409325/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900214-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12354030/)
 
 ### Recent reviews
 
@@ -120,4 +157,3 @@ The qualifier matters: this was a high-prevalence setting with a well-functionin
 
 - Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Burua A et al. Sensitivity of chest X-ray from community screening: a meta-reanalysis of TB prevalence survey data. *Int J Tuberc Lung Dis* 2026. [PMID 42665896](https://pubmed.ncbi.nlm.nih.gov/42665896/) · [DOI](https://doi.org/10.5588/ijtld.25.0744)
-- Kendall EA, Dowdy DW. The health impact of identifying a person with tuberculosis through systematic screening. *Lancet Infect Dis* 2025. [PMID 40409325](https://pubmed.ncbi.nlm.nih.gov/40409325/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900214-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12354030/)

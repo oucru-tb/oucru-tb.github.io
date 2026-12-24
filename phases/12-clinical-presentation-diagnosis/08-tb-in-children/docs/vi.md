@@ -51,6 +51,30 @@ Hệ quả: **phần lớn trẻ em không thể có chẩn đoán vi sinh**, v�
 
 Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc của WHO hiện hành theo cân nặng của trẻ.
 
+### Thuật toán quyết định điều trị ở trẻ em hoạt động thế nào
+
+Vì phần lớn trẻ không có bằng chứng vi khuẩn, WHO năm 2022 đưa ra hai thuật toán quyết định điều trị: thuật toán A dùng ở nơi có X-quang ngực, thuật toán B dùng ở nơi không có. Cả hai cộng điểm từ triệu chứng, tiền sử tiếp xúc, kết quả xét nghiệm phân tử và, với thuật toán A, các dấu hiệu trên phim. Tổng điểm trên 10 thì bắt đầu điều trị.
+
+[Olbrich và cộng sự 2025](https://doi.org/10.1371/journal.pmed.1004610) đánh giá lại hai thuật toán này trên dữ liệu của 1.886 trẻ dưới 10 tuổi, gộp từ bốn nghiên cứu ở 11 quốc gia. Trong nhóm này, 14,9% có lao được khẳng định, 35,6% được xếp là lao chưa khẳng định và 49,5% là ít khả năng lao.
+
+| Thuật toán | Độ nhạy | Độ đặc hiệu |
+| --- | --- | --- |
+| A, có X-quang ngực | 84,3% (74,8 đến 90,6) | 50,6% (30,4 đến 70,7) |
+| B, không có X-quang ngực | 90,6% (83,8 đến 94,7) | 30,8% (21,5 đến 42,0) |
+
+Hai thuật toán đánh đổi theo hướng ngược nhau. Bỏ phim phổi làm tăng độ nhạy nhưng giảm mạnh độ đặc hiệu. Hệ quả là điều trị thừa: với thuật toán A, 28,7% số trẻ sẽ được chỉ định điều trị dù không mắc lao; với thuật toán B, tỷ lệ này cao hơn. Ngược lại, tỷ lệ bỏ sót thấp: 7,3% với thuật toán A và 4,5% với thuật toán B.
+
+Các tác giả cho rằng mức điều trị thừa này nhìn chung được chấp nhận, vì lao trẻ em không được điều trị có tỷ lệ tử vong cao, phác đồ tương đối an toàn và kết quả điều trị tốt. Nhưng điều trị thừa cũng có giá: một trẻ được điều trị lao là một trẻ không được tìm nguyên nhân thật của bệnh.
+
+### Những con số đáng nhớ khi dùng thuật toán
+
+- **Gần một nửa số trẻ được chỉ định điều trị chỉ vì có tiền sử tiếp xúc**, trước cả bước tính điểm. Trong nghiên cứu, 814 trong 1.684 trẻ không có xét nghiệm phân tử dương tính lại có tiếp xúc gần hoặc tiếp xúc trong nhà.
+- **Chỉ 11,0% có xét nghiệm phân tử dương tính** trên bệnh phẩm hô hấp. Con số này nhắc lại rằng xét nghiệm vi sinh không phải là trục chính của chẩn đoán lao trẻ em.
+- **41,8% phim phổi được đọc là bình thường.** Phim bình thường không loại trừ lao ở trẻ.
+- **Độ đặc hiệu cao hơn ở nhóm nguy cơ cao**, tức trẻ dưới 2 tuổi, trẻ nhiễm HIV và trẻ suy dinh dưỡng cấp nặng, chủ yếu do nhóm dưới 2 tuổi.
+
+Mức đồng thuận giữa thuật toán và quyết định của bác sĩ tại chỗ là 85,4% với thuật toán A. Chỗ không đồng thuận nằm ở nhóm ít khả năng lao: hơn một nửa số trẻ mà thuật toán khuyên điều trị lại không được bác sĩ điều trị. Điều này cho thấy thuật toán được thiết kế cho nơi không có bác sĩ nhiều kinh nghiệm, chứ không phải để thay thế người có kinh nghiệm.
+
 ## Trong thực tế
 
 ```case
@@ -80,6 +104,7 @@ Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc
 - Một tiếp xúc trong nhà được ghi nhận rõ có giá trị chẩn đoán rất lớn ở trẻ nhỏ.
 - Đường cân nặng theo thời gian hữu ích hơn một lần đo đơn lẻ.
 - Bốn tháng nay là một lựa chọn cho thể không nặng ở trẻ em, dựa trên bằng chứng từ một thử nghiệm ngẫu nhiên không thua kém.
+- Thuật toán quyết định điều trị ở trẻ em có độ nhạy cao nhưng độ đặc hiệu thấp, nên chấp nhận một mức điều trị thừa.
 
 ## Tự kiểm tra
 
@@ -108,6 +133,7 @@ Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc
 - Turkova A và cộng sự. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 - Kay AW và cộng sự. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Olbrich L và cộng sự. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)
 
 ### Tổng quan gần đây
 
@@ -115,4 +141,3 @@ Bài này không nêu liều thuốc. Hãy dùng bảng liều quốc gia hoặc
 
 - Marais BJ, Schaaf HS. Pediatric Tuberculosis: Epidemiology, Disease Spectrum, Diagnosis, and Management. *Cold Spring Harb Perspect Med* 2026. [PMID 41184127](https://pubmed.ncbi.nlm.nih.gov/41184127/) · [DOI](https://doi.org/10.1101/cshperspect.a041805) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138322/)
 - Moore BK và cộng sự. Pediatric Tuberculosis: A Review of Evidence-Based Best Practices for Clinicians and Health Care Providers. *Pathogens* 2024. [PMID 38921765](https://pubmed.ncbi.nlm.nih.gov/38921765/) · [DOI](https://doi.org/10.3390/pathogens13060467) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11206390/)
-- Olbrich L và cộng sự. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)

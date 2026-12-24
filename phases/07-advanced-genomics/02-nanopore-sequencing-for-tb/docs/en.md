@@ -71,6 +71,23 @@ The diagnostics review lists what actually goes wrong in implementation: pre-ana
 | Which species is this mycobacterium? | Either; evidence is good for identification |
 | Is this NTM causing disease? | Sequencing does not answer this |
 
+### Nanopore against Illumina on routine cultures
+
+A hospital validation study shows what nanopore can do today and where it still goes wrong, starting from positive MGIT cultures ([Baker et al 2026](https://doi.org/10.1128/spectrum.01402-26)).
+
+The authors processed 264 positive MGIT cultures, mostly from sputum, and sequenced them on nanopore and Illumina in parallel. The biggest practical problem was DNA quantity: **66 percent of samples fell below the DNA input that the PCR-free nanopore workflow requires**, so a PCR-amplified workflow had to be used. Median DNA concentration was 12.4 nanograms per microlitre, against 0.5 with their previous extraction method.
+
+Across the 240 samples with data from both platforms:
+
+- **Species assignment agreed for 98.3 percent**, with 21 distinct mycobacterial species detected. Every disagreement was explainable by mixed infection.
+- **Lineage assignment agreed completely** across the 42 TB samples of sufficient quality, covering all four main lineages and 20 sub-lineages.
+- **The mean cross-platform SNP distance was 0.3**, with 81 percent of samples showing no SNP differences at all and a maximum of 7.
+- **Reliable species identification was reached after 6 hours of sequencing** in 98.3 percent of samples, while resistance prediction needed longer runs for sufficient depth.
+
+One wrong result is worth memorising. **54.8 percent of nanopore genomes were called delamanid-resistant** while Illumina called them susceptible. The cause was a 62 base pair deletion in a tandem repeat downstream of *fbiC*, starting seven bases before the end of the gene. A rule in the WHO mutation catalogue treats any loss-of-function variant in that gene as resistance, so the software returned resistant, even though the deletion does not affect the coding sequence.
+
+This is an example of an error that comes not from mis-sequencing but from **a technical property of the platform meeting an automated interpretation rule**. The SNPs that differed between platforms were also not scattered at random but clustered in particular regions, so masking those regions is the fix.
+
 ## See it in practice
 
 A laboratory buys a MinION to replace culture-based susceptibility testing for all drugs.
@@ -84,6 +101,8 @@ That is more than the evidence supports. The device performs well for rifampicin
 - Agreement is strongest for rifampicin and isoniazid targets; in nontuberculous mycobacteria it supports identification rather than a diagnosis of disease.
 - GridION detected M. tuberculosis with 88.61% sensitivity and 93.18% specificity; MinION performed well for pyrazinamide and rifampicin and less well for isoniazid and ethambutol.
 - Implementation fails on pre-analytical variation, contamination, host background, inconsistent bioinformatics and workforce, not on the sequencer.
+- On MGIT cultures, nanopore and Illumina agreed on species in 98.3 percent of samples and differed by 0.3 SNPs on average.
+- A deletion in a tandem repeat after fbiC made over half the nanopore genomes falsely called delamanid-resistant through an automated interpretation rule.
 
 ## Check yourself
 
@@ -112,3 +131,4 @@ That is more than the evidence supports. The device performs well for rifampicin
 
 - Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850)
 - Carandang THDC et al. Diagnostic accuracy of nanopore sequencing for detecting Mycobacterium tuberculosis and drug-resistant strains: a systematic review and meta-analysis. *Sci Rep* 2025 (correction: Sci Rep. 2025 May 26;15(1):18418). [PMID 40185766](https://pubmed.ncbi.nlm.nih.gov/40185766/) · [DOI](https://doi.org/10.1038/s41598-025-90089-x)
+- Baker CS et al. Validation of an optimized Oxford Nanopore sequencing workflow versus Illumina for mycobacteria from primary MGIT culture. *Microbiol Spectr* 2026. [PMID 42622428](https://pubmed.ncbi.nlm.nih.gov/42622428/) · [DOI](https://doi.org/10.1128/spectrum.01402-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13689354/)

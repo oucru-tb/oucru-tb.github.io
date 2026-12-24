@@ -64,6 +64,18 @@ This has a direct consequence for preclinical work: a model is needed in which *
 4. For how long, at what exposure, and does that exposure resemble what a person would get?
 5. One host genotype or several?
 
+### In vitro models have pitfalls of their own
+
+The list of models above leans toward animals, but one in vitro model accepted by a regulator also matters in TB drug development. The **hollow fiber system** grows bacteria in the extracapillary space of a cartridge while drug is infused into the intracapillary space along the concentration-time curve seen in humans. This makes it possible to study the link between pharmacokinetics and killing without animals, and the European Medicines Agency has qualified the system to support anti-TB drug development.
+
+A study of the system's technical conditions shows that results depend on something few would think of: **the material the fibres are made of** ([Sanz-García et al 2026](https://doi.org/10.1016/j.isci.2026.115292)). The authors tested ten anti-TB drugs, namely bedaquiline, clarithromycin, delamanid, ethambutol, isoniazid, linezolid, moxifloxacin, pretomanid, rifampicin and rifapentine, plus the three-drug BPaL combination, across the three common fibre materials polysulfone, polyvinylidene fluoride and cellulose.
+
+Results differed sharply between drugs. Ethambutol and linezolid were within the compatibility range on all three fibre types. Isoniazid worked with polysulfone and cellulose but not polyvinylidene fluoride. Clarithromycin and moxifloxacin worked only with polysulfone. Rifampicin and rifapentine could only be used with cellulose. Pretomanid and delamanid were outside the range on every fibre. Bedaquiline failed with polysulfone and polyvinylidene fluoride. Broadly, the more hydrophilic the drug the easier the fit, while lipophilic drugs bound to the fibres or failed to cross the semipermeable membrane.
+
+The second point matters even more to anyone reading a paper that uses this system. Most studies report drug concentrations only in the intracapillary space, while **the bacteria sit in the extracapillary space**, and the two concentrations are not the same. The authors treat measurement in the extracapillary space as a required verification step, and recommend that every study run drug-fibre compatibility tests without bacteria before the main experiment.
+
+This is an instance of a general rule: every model carries its own set of technical pitfalls, and a reader has to know where a model can go wrong before trusting the numbers it produces.
+
 ## See it in practice
 
 A compound sterilises the lungs of BALB/c mice after four weeks.
@@ -77,6 +89,8 @@ That is a real result, but BALB/c mice do not form necrotic granulomas. The comp
 - C3HeB/FeJ mice and guinea pigs do form necrotic cores; C3HeB/FeJ susceptibility maps to the sst1 locus and the *Ipr1* gene within it.
 - Mouse genetic reference populations allow quantitative trait locus mapping of tuberculosis phenotypes, and show that drug effect depends on host genotype.
 - Over half of cured patients have post-tuberculosis lung disease, with 155 million survivors estimated in 2020, so tissue damage is an endpoint alongside bacterial load.
+- The hollow fiber system is qualified by the European Medicines Agency, but drug compatibility with the fibre material differs sharply between drugs.
+- The bacteria sit in the extracapillary space, so drug concentration has to be measured there and not only in the intracapillary space.
 
 ## Check yourself
 
@@ -106,3 +120,4 @@ That is a real result, but BALB/c mice do not form necrotic granulomas. The comp
 - Nangpal P et al. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential and impediments. *Front Cell Infect Microbiol* 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/) · [DOI](https://doi.org/10.3389/fcimb.2025.1572547)
 - Meade RK, Smith CM. Immunological roads diverged: mapping tuberculosis outcomes in mice. *Trends Microbiol* 2025. [PMID 39034171](https://pubmed.ncbi.nlm.nih.gov/39034171/) · [DOI](https://doi.org/10.1016/j.tim.2024.06.007)
 - Ofori-Anyinam B et al. Post-TB lung disease: pathogenesis, host-directed therapies, and the C3HeB/FeJ model for pre-clinical advances. *Infect Immun* 2026. [PMID 41661106](https://pubmed.ncbi.nlm.nih.gov/41661106/) · [DOI](https://doi.org/10.1128/iai.00523-24)
+- Sanz-García F et al. An assay toolkit for anti-tuberculosis drugs in the hollow fiber system. *iScience* 2026. [PMID 41940336](https://pubmed.ncbi.nlm.nih.gov/41940336/) · [DOI](https://doi.org/10.1016/j.isci.2026.115292) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13049661/)

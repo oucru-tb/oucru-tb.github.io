@@ -73,6 +73,25 @@ Các read:   C C C C T C C C C C C C C C T ...
 
 Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột như vậy.
 
+### Khi bản tham chiếu thuộc dòng khác với chủng của bạn
+
+Phần trên nói rằng thiên lệch tham chiếu tồn tại. Một nghiên cứu gần đây đo trực tiếp mức ảnh hưởng của nó ở dòng 2, tức dòng Beijing, là dòng phổ biến ở Đông Á và Việt Nam ([Chen và cộng sự 2026](https://doi.org/10.1099/mgen.0.001688)).
+
+Nhóm tác giả lắp ráp hoàn chỉnh bộ gen của một chủng Beijing lâm sàng còn nhạy cảm thuốc. So với H37Rv, chủng này khác ở **2.277 vị trí thay thế base, 373 biến thể thêm hoặc mất base và 219 biến thể cấu trúc**, tập trung ở họ gen PE/PPE và ở các con đường chuyển hóa. Một đoạn mất dài 9,2 kilobase có mặt ở khoảng 90 phần trăm số bộ gen hoàn chỉnh của dòng 2 đang công bố công khai, nghĩa là đây là đặc điểm của cả dòng chứ không phải của riêng một chủng.
+
+Sau đó, nhóm tác giả lấy 3.359 chủng dòng 2 và chạy **cùng một quy trình phân tích hai lần**, một lần gióng vào H37Rv và một lần gióng vào chủng Beijing vừa lắp ráp. Khác biệt như sau:
+
+| | Gióng vào H37Rv | Gióng vào chủng Beijing |
+| --- | --- | --- |
+| Tỷ lệ đoạn đọc gióng được (trung vị) | 98,72% | 99,52% |
+| Độ bao phủ bộ gen (trung vị) | 98,50% | 99,73% |
+| Số cụm lây truyền ở ngưỡng 5 SNP | 285 | 273 |
+| Tỷ lệ chủng nằm trong cụm ở ngưỡng 50 SNP | 56,4% | 53,1% |
+
+**Hướng của khác biệt mới là điều đáng chú ý.** Dùng bản tham chiếu thuộc dòng khác làm xuất hiện thêm các vị trí khác biệt giả ở những vùng đặc trưng của dòng 2, nhưng những vị trí giả đó dùng chung cho nhiều chủng dòng 2, nên chúng không đẩy các chủng ra xa nhau mà làm nhiều cặp chủng trông giống nhau hơn mức thật. Hệ quả là **số cụm lây truyền bị ước tính cao hơn thực tế**, và khoảng cách giữa hai cách làm rộng dần khi nới ngưỡng.
+
+Giới hạn của nghiên cứu, do chính nhóm tác giả nêu: chỉ dùng một chủng dòng 2 làm bản tham chiếu, nên một số khác biệt có thể là của phân dòng chứ không phải của cả dòng 2, và các vùng đặc trưng tìm được chưa được kiểm chứng về chức năng. Kết luận thực hành vì vậy có giới hạn rõ: với dự đoán kháng thuốc, H37Rv vẫn phù hợp vì các gen liên quan nằm trong phần lõi được bảo tồn; với phân tích lây truyền ở nơi dòng 2 chiếm ưu thế, lựa chọn bản tham chiếu là một quyết định có ảnh hưởng và cần được ghi lại.
+
 ## Trong thực tế
 
 - **Luôn hỏi bộ gen tham chiếu nào và phiên bản nào.** H37Rv có nhiều mã truy cập với khác biệt nhỏ về chú giải. Báo cáo không nêu tên bộ gen tham chiếu thì không lặp lại được.
@@ -92,6 +111,9 @@ Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột nh
 - H37Rv là chủng lineage 4 từ năm 1905, và việc so mọi thứ với nó tạo ra thiên lệch tham chiếu, mạnh nhất với indel và với các lineage xa.
 - Nâng ngưỡng chất lượng gióng lên 40 cho độ nhạy khoảng 85,8% ở độ chính xác 99,1%; che thêm vùng lặp cho độ nhạy 70,2% ở độ chính xác 99,6%.
 - Bộ gen tham chiếu, ngưỡng chất lượng gióng và các vùng bị che nên được nêu cùng mọi kết quả.
+- Một chủng dòng 2 Beijing khác H37Rv ở 2.277 vị trí thay thế base, 373 biến thể thêm hoặc mất base và 219 biến thể cấu trúc.
+- Chạy cùng quy trình trên 3.359 chủng dòng 2, gióng vào H37Rv cho 285 cụm lây truyền ở ngưỡng 5 SNP, còn gióng vào bản tham chiếu cùng dòng cho 273 cụm.
+- Bản tham chiếu khác dòng làm số cụm lây truyền bị ước tính cao hơn thực tế, nhưng không ảnh hưởng tới dự đoán kháng thuốc vì các gen đó nằm trong phần lõi được bảo tồn.
 
 ## Thuật ngữ chính
 
@@ -106,6 +128,7 @@ Toàn bộ bài 04-06 bàn về việc nên kết luận gì từ một cột nh
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
 - Walker TM và cộng sự. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
+- Chen H và cộng sự. Hybrid sequencing reveals incompleteness of the H37Rv reference genome and highlights lineage-specific genomic divergence in Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 42224013](https://pubmed.ncbi.nlm.nih.gov/42224013/) · [DOI](https://doi.org/10.1099/mgen.0.001688) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13225438/)
 
 ### Tổng quan gần đây
 

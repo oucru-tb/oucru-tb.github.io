@@ -74,6 +74,14 @@ Protein **MfpA** có hình dạng và điện tích giống một đoạn ADN. M
 
 Moxifloxacin tập trung nhiều trong vùng giàu tế bào nhưng khuếch tán kém vào bã đậu ([Prideaux 2015](https://doi.org/10.1038/nm.3937)). Ngược lại, vi khuẩn trong bã đậu lấy từ thỏ vẫn khá nhạy với moxifloxacin: nồng độ 2 µM đủ diệt 90% ([Sarathy 2018](https://doi.org/10.1128/aac.02266-17)). Kết quả cuối cùng phụ thuộc vào cả hai yếu tố.
 
+### Kháng kiểu hình mà không có đột biến ở vùng quyết định kháng quinolone
+
+Nếu mọi kháng thuốc đều nằm ở vài codon của *gyrA* và *gyrB* thì xét nghiệm phân tử nhắm vào các codon đó sẽ đủ. Một nghiên cứu nhỏ cho thấy giả định này không chắc chắn hoàn toàn. Nhóm nghiên cứu đo nồng độ ức chế tối thiểu của gemifloxacin bằng phương pháp resazurin trên 60 chủng lâm sàng, gồm 40 chủng nhạy thuốc hàng một và 20 chủng đa kháng. Sáu chủng, tức 10 phần trăm, kháng theo ngưỡng dịch tễ học từ 8 µg/mL trở lên, trong đó có hai chủng vốn nhạy thuốc hàng một. Khi giải trình tự Sanger các codon 90, 91, 94 của *gyrA* và codon 500 đến 540 của *gyrB* ở cả sáu chủng kháng, không phát hiện đột biến nào ([Hekmatpour và cộng sự 2026](https://doi.org/10.1128/spectrum.03710-25)).
+
+Cần đọc kết quả này đúng mức. Cỡ mẫu nhỏ, chỉ sáu chủng kháng được giải trình tự, và chỉ ở các đoạn đã chọn trước chứ không phải toàn bộ hai gen, nên không loại trừ được đột biến nằm ngoài các đoạn đó. Chính nhóm tác giả xếp nghiên cứu vào loại tạo giả thuyết và đề nghị các cơ chế thay thế như bơm đẩy thuốc hoặc thay đổi tính thấm. Gemifloxacin cũng không còn được dùng trên lâm sàng vì độc tính.
+
+Dù vậy, hướng suy luận vẫn đáng giữ: một kết quả xét nghiệm phân tử âm tính ở vùng quyết định kháng quinolone làm giảm khả năng kháng thuốc nhưng không loại trừ được, và kháng sinh đồ kiểu hình vẫn giữ vai trò riêng.
+
 ## Trong thực tế
 
 Một phiếu kết quả giải trình tự trên chủng kháng rifampicin ghi *gyrA* A90V với tỷ lệ alen 22%.
@@ -88,6 +96,7 @@ Có ba điều rút ra. Đây là thay thế gây kháng mức thấp đến tru
 - Kháng thuốc không đồng nhất quan trọng nhất ở đây: một quần thể kháng thuốc thiểu số nhân lên dưới áp lực điều trị, và chỉ giải trình tự có báo cáo tỷ lệ alen mới phát hiện được một cách đáng tin cậy.
 - Dung nạp thuốc là hiện tượng riêng: vi khuẩn sống sót mà nồng độ ức chế tối thiểu không thay đổi, nên kháng sinh đồ không thể phát hiện.
 - Hiệu lực của fluoroquinolone tương ứng với độ bền của phức hợp thuốc, gyrase và ADN, không chỉ với vị trí gắn.
+- Kết quả phân tử âm tính ở vùng quyết định kháng quinolone làm giảm khả năng kháng fluoroquinolone nhưng không loại trừ được.
 
 ## Tự kiểm tra
 
@@ -120,3 +129,4 @@ Có ba điều rút ra. Đây là thay thế gây kháng mức thấp đến tru
 - Roshdi Maleki M. A Comprehensive Review of Genetic Mechanisms of *Mycobacterium tuberculosis* Resistance to Injectable Agents, Second-Line Drugs, and Novel Therapeutics. *Infect Drug Resist* 2026. [PMID 41877900](https://pubmed.ncbi.nlm.nih.gov/41877900/) · [DOI](https://doi.org/10.2147/idr.s568121)
 - Prideaux B và cộng sự. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
 - Sarathy JP và cộng sự. Extreme Drug Tolerance of Mycobacterium tuberculosis in Caseum. *Antimicrob Agents Chemother* 2018. [PMID 29203492](https://pubmed.ncbi.nlm.nih.gov/29203492/) · [DOI](https://doi.org/10.1128/aac.02266-17)
+- Hekmatpour N và cộng sự. Gemifloxacin resistance in Mycobacterium tuberculosis without QRDR mutations in gyrA or gyrB: evidence for non-canonical resistance mechanisms. *Microbiol Spectr* 2026. [PMID 42294717](https://pubmed.ncbi.nlm.nih.gov/42294717/) · [DOI](https://doi.org/10.1128/spectrum.03710-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13339805/)

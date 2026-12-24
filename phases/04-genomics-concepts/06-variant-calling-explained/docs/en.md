@@ -79,6 +79,22 @@ No pipeline is accepted as the gold standard for the *M. tuberculosis* complex (
 
 Tuberculosis genomes have little diversity and accumulate mutations slowly. A few falsely called SNPs can therefore change a conclusion about transmission, or cause a relapse to be labelled a reinfection.
 
+### How much a variant-calling pipeline misses
+
+The accuracy figures published for a pipeline depend on how the test dataset was built. A recent study shows how large that dependence is ([Le Meur et al 2026](https://doi.org/10.1099/mgen.0.001829)).
+
+**The old way of testing is too easy.** The common approach takes the reference genome, inserts a few hundred substitutions and a few dozen indels, and generates simulated reads from it. An artificial genome of this kind aligns perfectly to the reference, because it contains no structural variation. Run three popular pipelines on such data and mean precision is 1.0 with recall between 96.8 and 99.5 percent.
+
+**Real strains do not look like that.** The authors wrote a tool that builds artificial genomes carrying the structural variation actually seen in clinical strains: movement of IS*6110* elements, three deletions, stretches of sequence present in ancestral genomes but absent from the reference, and a 150 kilobase duplication. The mean distance between such an artificial genome and the reference is then 0.56 percent, close to the 0.5 percent measured for natural genomes.
+
+**Run the same three pipelines on the more realistic genomes and recall drops clearly.** Mean recall across the three is 90.1 percent: 89.8 percent for TB-Profiler, 91.3 percent for MTBseq and 91.9 percent for Genotube. Roughly one in ten true variants goes unreported. Precision stays very high: about 3 false positives per 600 true variants.
+
+**The missed variants are not spread evenly.** They cluster in duplicated regions and on either side of sequence that is present in the sample but absent from the reference. This is the mechanism described in lesson 04-05: when reads carry sequence the reference lacks, the aligner places them wrongly, and the variant caller never sees what it should have seen.
+
+The study adds one notable result about benchmark studies themselves: even the tools that align two complete genomes to each other, used in other benchmarks to define what counts as a true variant, miss up to 7.5 percent of the variants.
+
+The point for anyone reading a benchmark paper: ask how the gold standard was built before trusting the recall figure.
+
 ## See it in practice
 
 - **Read the depth and the allele fraction, not just the variant.** "*rpoB* S450L detected" means something different at 60 reads and 95% than at 11 reads and 38%.
@@ -98,6 +114,8 @@ Tuberculosis genomes have little diversity and accumulate mutations slowly. A fe
 - *katG* resistance often arises by frameshift or deletion, which are the hardest variants for short reads.
 - Short-read calling reaches at best about 89% recall with over 98.5% precision, so roughly one true variant in seven or eight is missed.
 - "No variant detected" and "position not assessable" are different statements and must be reported differently.
+- On artificial genomes carrying only substitutions, three popular pipelines reach 96.8 to 99.5 percent recall; on artificial genomes that also carry structural variation, mean recall falls to 90.1 percent.
+- The missed variants cluster in duplicated regions and beside sequence absent from the reference, rather than being spread evenly.
 
 ## Key terms
 
@@ -112,6 +130,7 @@ Tuberculosis genomes have little diversity and accumulate mutations slowly. A fe
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Walker TM et al. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
 - Nimmo C et al. Dynamics of within-host Mycobacterium tuberculosis diversity and heteroresistance during treatment. *EBioMedicine* 2020 (correction *EBioMedicine* 2021;66:103295). [PMID 32361247](https://pubmed.ncbi.nlm.nih.gov/32361247/) · [DOI](https://doi.org/10.1016/j.ebiom.2020.102747)
+- Le Meur A et al. Maketube: improving the benchmark of variant calling in clonal bacteria using realistic in silico genomes, the case of Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 43152855](https://pubmed.ncbi.nlm.nih.gov/43152855/) · [DOI](https://doi.org/10.1099/mgen.0.001829) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847011/)
 
 ### Recent reviews
 

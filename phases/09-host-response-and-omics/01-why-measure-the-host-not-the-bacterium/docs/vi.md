@@ -71,6 +71,20 @@ Có một quy luật chung. Dấu ấn của ký chủ thường **nhạy nhưng
 
 Các tổng quan về phát hiện bệnh gần như chỉ đánh giá người có triệu chứng. Không tổng quan nào báo cáo riêng độ chính xác ở người chưa có triệu chứng.
 
+### Đo ký chủ làm được tới đâu
+
+Lập luận ở trên nói vì sao nên đo ký chủ. Câu hỏi tiếp theo là phép đo đó làm được tới đâu khi đưa ra thực địa. Một nghiên cứu đoàn hệ tiến cứu ở Mozambique, Nam Phi và Uganda đã so trực tiếp ba xét nghiệm máu dùng được gần nơi chăm sóc, trên 3.031 người tiếp xúc trong hộ gia đình với người mắc lao đã khẳng định bằng vi khuẩn ([Abdulgader và cộng sự 2026](https://doi.org/10.1038/s41591-026-04766-z)). Trong 12 tháng theo dõi, 66 người mắc lao mới có bằng chứng vi sinh.
+
+Ba xét nghiệm được so là Xpert MTB Host Response, nồng độ hemoglobin và C-reactive protein. Ở mức độ đặc hiệu tối thiểu 75% mà WHO yêu cầu cho xét nghiệm dự báo trong 6 tháng, độ nhạy lần lượt là **61% cho Xpert MTB Host Response và 37% cho hemoglobin**. C-reactive protein đạt độ nhạy 52% ở độ đặc hiệu 71%. **Không xét nghiệm đơn lẻ nào đạt hồ sơ sản phẩm mục tiêu.**
+
+Khi làm song song hai xét nghiệm, tức coi là dương nếu một trong hai dương, Xpert MTB Host Response cùng C-reactive protein đạt độ nhạy 76%, vừa đủ mức tối thiểu, nhưng độ đặc hiệu giảm còn 59%. Phân tích đường cong quyết định cho thấy chính cách kết hợp này mang lại lợi ích ròng cao nhất, cao hơn cả điều trị dự phòng cho tất cả lẫn không điều trị ai, trong khoảng mà chương trình chấp nhận điều trị 20 đến 50 người để ngăn một ca bệnh.
+
+Hai kết quả phụ cũng đáng ghi nhớ. Dự báo trong 12 tháng kém hơn hẳn dự báo trong 6 tháng, đúng như các nghiên cứu trước đã thấy. Và **thay đổi của điểm số theo thời gian dự báo kém hơn chính giá trị đo tại thời điểm sau**, nên xét nghiệm lặp lại có giá trị ở chỗ cho một phép đo mới gần hơn với thời điểm phát bệnh, chứ không phải ở chỗ theo dõi xu hướng.
+
+Nhóm tác giả rút ra một kết luận thẳng thắn: vì các chữ ký phiên mã hàng đầu tương quan rất chặt với nhau, khó có chữ ký nào vượt hẳn lên, nên dấu ấn phiên mã của ký chủ **bị giới hạn ngay từ bản chất** trong việc dự báo tiến triển. Hướng đi là kết hợp nhiều dấu ấn và cá thể hóa dự báo nguy cơ, chứ không phải chờ một chữ ký hoàn hảo.
+
+Đây cũng có thể là một trong những cơ hội cuối cùng để đo điều này, vì điều trị dự phòng nay đã là chuẩn mực ở nhóm nguy cơ cao, nên nghiên cứu quan sát quá trình tiến triển tự nhiên không được tiến hành nữa vì lý do đạo đức.
+
 ## Trong thực tế
 
 - **Chữ ký ký chủ không phải xét nghiệm lao theo nghĩa thông thường.** Nó không phát hiện *M. tuberculosis*. Chữ ký phát hiện cơ thể đang phản ứng với một thứ gì đó, và tính đặc hiệu đến từ việc gen nào thay đổi và thay đổi bao nhiêu.
@@ -90,6 +104,8 @@ Các tổng quan về phát hiện bệnh gần như chỉ đánh giá người 
 - Nó trả lời ba câu hỏi mà xét nghiệm vi khuẩn không trả lời được: ai sẽ tiến triển, điều trị có hiệu quả không, và bệnh rộng tới đâu.
 - Berry 2010 tìm ra chữ ký 393 transcript trong máu cho lao hoạt động, chủ yếu là gen cảm ứng interferon biểu hiện ở bạch cầu trung tính, kèm tập con 86 transcript phân biệt lao với bệnh khác.
 - Chữ ký interferon dùng chung với nhiều bệnh khác, nên phải chứng minh tính đặc hiệu trên nhóm so sánh thực tế.
+- Trong đoàn hệ 3.031 người tiếp xúc, không xét nghiệm ký chủ đơn lẻ nào đạt hồ sơ sản phẩm mục tiêu của WHO cho dự báo tiến triển.
+- Kết hợp song song Xpert MTB Host Response với C-reactive protein đạt độ nhạy 76% và cho lợi ích ròng cao nhất trong khoảng điều trị 20 đến 50 người để ngăn một ca.
 
 ## Thuật ngữ chính
 
@@ -106,6 +122,7 @@ Các tổng quan về phát hiện bệnh gần như chỉ đánh giá người 
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
 - Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
+- Abdulgader SM và cộng sự. Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings. *Nat Med* 2026. [PMID 43173276](https://pubmed.ncbi.nlm.nih.gov/43173276/) · [DOI](https://doi.org/10.1038/s41591-026-04766-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13863460/)
 
 ### Tổng quan gần đây
 

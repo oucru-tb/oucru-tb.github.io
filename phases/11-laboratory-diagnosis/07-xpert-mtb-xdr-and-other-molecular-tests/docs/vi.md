@@ -79,6 +79,38 @@ Ba thói quen ngăn được hầu hết sai lầm:
 2. **Không phát hiện đột biến không đồng nghĩa với nhạy cảm.** Test chỉ bao phủ những vùng mà nó nhắm tới. Kháng thuốc do gen ngoài bảng xét là vô hình.
 3. **Luôn đọc kết quả cùng với bệnh cảnh.** Kết quả kháng rifampicin ở nơi tỷ lệ kháng thấp và người bệnh không có yếu tố nguy cơ nào xứng đáng được làm test khẳng định trên mẫu thứ hai, vì ngay cả test rất đặc hiệu cũng cho dương tính giả khi xác suất tiền nghiệm thấp.
 
+### Độ chính xác của Xpert MTB/XDR theo tổng quan Cochrane
+
+Tổng quan Cochrane về Xpert MTB/XDR tổng hợp các nghiên cứu so sánh xét nghiệm này với kháng sinh đồ kiểu hình ([Pillay và cộng sự 2022](https://doi.org/10.1002/14651858.CD014841.pub2)).
+
+| Thuốc | Độ nhạy | Độ đặc hiệu | Số nghiên cứu và chủng |
+| --- | --- | --- | --- |
+| Isoniazid | 94,2% (87,5 đến 97,4) | 98,5% (92,6 đến 99,7) | 6 nghiên cứu, 1.083 người |
+| Fluoroquinolone | 93,2% (88,1 đến 96,2) | 98,0% (90,8 đến 99,6) | 6 nghiên cứu, 1.021 người |
+| Amikacin | 86,1% (75,0 đến 92,7) | 98,9% (93,0 đến 99,8) | 4 nghiên cứu, 490 người |
+| Ethionamide | 98,0% (74,2 đến 99,9) so với kháng sinh đồ kiểu gen | 99,7% | 4 nghiên cứu, 434 người, độ tin cậy rất thấp |
+
+Mức độ tin cậy của bằng chứng là trung bình với isoniazid và fluoroquinolone, và thấp hơn với các thuốc còn lại. Capreomycin có độ nhạy thấp hơn các thuốc khác.
+
+Hai điểm cần đọc kỹ. Thứ nhất, với ethionamide, độ nhạy 98% là so với kháng sinh đồ **kiểu gen**, tức là so với một xét nghiệm phân tử khác chứ không phải với kiểu hình; khi so với kháng sinh đồ kiểu hình, độ nhạy chỉ còn 51,7% (33,1 đến 69,8). Khác biệt này phản ánh thực tế là xét nghiệm chỉ đọc đột biến ở vùng khởi động *inhA*, trong khi kháng ethionamide còn do các cơ chế khác.
+
+Thứ hai, tổng quan không gộp được số liệu về khả năng phát hiện vi khuẩn lao, vì khoảng 90% người tham gia đã được Xpert phát hiện lao từ trước. Cách tuyển chọn này làm nguy cơ sai lệch cao, và nghĩa là các con số trên áp dụng cho người đã biết mắc lao, không phải cho người mới đến khám.
+
+### Dùng kết quả như thế nào
+
+- **Isoniazid kháng, rifampicin nhạy.** Đây là tình huống phổ biến nhất bị bỏ sót nếu chỉ làm Xpert Ultra. Kết quả này dẫn tới phác đồ riêng cho lao kháng isoniazid, không phải phác đồ chuẩn.
+- **Fluoroquinolone kháng.** Thay đổi ngay phác đồ lao kháng rifampicin, vì fluoroquinolone là xương sống của phác đồ dài và là điều kiện để dùng BPaLM.
+- **Kết quả âm tính với amikacin.** Giá trị thực tế đang giảm, vì các phác đồ hiện nay ít dùng thuốc tiêm.
+- **Kết quả không xác định.** Thường gặp ở bệnh phẩm có ít vi khuẩn. Hãy gửi kháng sinh đồ dựa trên nuôi cấy thay vì làm lại trên cùng mẫu.
+
+### Giới hạn chung của các bộ xét nghiệm phân tử kháng thuốc
+
+Mọi xét nghiệm trong nhóm này đều chỉ đọc được những vùng gen mà nó mang đầu dò. Vì vậy:
+
+1. Kết quả "không phát hiện đột biến" không đồng nghĩa với "nhạy cảm". Nó chỉ có nghĩa là không thấy đột biến trong các vùng được xét.
+2. Các thuốc mới, nhất là bedaquiline, linezolid và pretomanid, chưa có bộ xét nghiệm đóng hộp nào bao phủ. Muốn biết tình trạng kháng các thuốc này vẫn phải dựa vào kháng sinh đồ kiểu hình, giải trình tự đích hoặc giải trình tự toàn bộ hệ gen.
+3. Độ nhạy giảm trên bệnh phẩm ít vi khuẩn, nên kết quả âm tính ở trẻ em và người nhiễm HIV cần thận trọng hơn.
+
 ## Trong thực tế
 
 ```match
@@ -108,6 +140,7 @@ Ba thói quen ngăn được hầu hết sai lầm:
 - Truenat, TB-LAMP và NAAT mức phức tạp trung bình phục vụ các vai trò khác nhau; chỉ một số báo cáo kháng thuốc.
 - Chưa bộ xét nghiệm đóng hộp nào bao phủ bedaquiline. Vẫn cần phương pháp dựa trên nuôi cấy hoặc giải trình tự.
 - Xét nghiệm phân tử gần nơi chăm sóc nhạy hơn soi đờm nhưng kém nhạy hơn Xpert Ultra, và không phát hiện kháng thuốc.
+- Xpert MTB/XDR đáng tin nhất với isoniazid và fluoroquinolone; kết quả ethionamide chủ yếu được so với xét nghiệm phân tử khác, không phải với kiểu hình.
 
 ## Tự kiểm tra
 
@@ -138,6 +171,7 @@ Ba thói quen ngăn được hầu hết sai lầm:
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13650977/)
 - Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+
 
 ### Tổng quan gần đây
 

@@ -65,6 +65,38 @@ Cả ba hệ thống chỉ cho biết có vi sinh vật mọc. Việc xác đị
 {"items": [{"kind": "image", "src": "media/mgit-to-sequencing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/", "title": "Từ ống nuôi cấy MGIT dương tính đến kết quả giải trình tự toàn bộ hệ gen", "note": "Mười bước cho thấy nuôi cấy vẫn là nguồn ADN cho giải trình tự. Chú ý bước 3, kiểm tra ống dương tính có đúng là vi khuẩn lao hay bị tạp nhiễm, và bước 5, bất hoạt bằng nhiệt trước khi đưa mẫu ra khỏi khu vực an toàn sinh học.", "credit": "Conceição EC et al., Microb Genom 2025;11:None, Figure 5. CC BY 4.0.", "w": 735, "h": 441}]}
 ```
 
+### Từ ống MGIT dương tính đến giải trình tự
+
+Trước đây, muốn giải trình tự phải cấy chuyển chủng sang môi trường mới để có đủ vi khuẩn. Bước cấy chuyển kéo dài thời gian trả kết quả thêm vài tuần và làm mất tính đa dạng của quần thể vi khuẩn, nên có thể bỏ sót kháng thuốc dị hợp (heteroresistance). Hiện nay nhiều phòng xét nghiệm tách ADN thẳng từ ống MGIT dương tính đầu tiên.
+
+[Conceição và cộng sự 2025](https://doi.org/10.1099/mgen.0.001565) tổng quan hệ thống 15 nghiên cứu làm theo cách này và phân tích lại 1.065 tệp dữ liệu giải trình tự từ 11 nghiên cứu dùng máy Illumina. Kết quả chính:
+
+| Chỉ số | Giá trị |
+| --- | --- |
+| Tệp đạt mọi ngưỡng kiểm tra chất lượng | 96,1% |
+| Độ phủ hệ gen, trung vị | 65 lần |
+| Tỷ lệ đọc được gắn lên hệ gen vi khuẩn lao | 91,2% |
+
+Nguyên nhân thất bại chủ yếu là độ phủ dưới 5 lần hoặc bề rộng phủ dưới 0,90. Yếu tố duy nhất liên quan rõ với chất lượng là số chu kỳ giải trình tự; cách bất hoạt bằng nhiệt và cách tách ADN không cho khác biệt nhất quán.
+
+Các tác giả đề nghị bỏ cách gọi "nuôi cấy dương tính sớm" vì định nghĩa không thống nhất, và thay bằng "nuôi cấy tiên phát trên lâm sàng" (clinical primary culture), nghĩa là mọi quy trình dùng ống MGIT dương tính đầu tiên, có thể ủ thêm từ 0 đến 7 ngày trước khi tách ADN.
+
+### Những bước quyết định chất lượng
+
+Từ tổng quan trên, quy trình được đề nghị gồm các bước sau, và mỗi bước có một lý do cụ thể:
+
+1. **Khẳng định ống dương tính đúng là vi khuẩn lao** bằng test kháng nguyên hoặc nhuộm soi trước khi làm tiếp. Đây là bước kiểm tra chất lượng, không phải thủ tục.
+2. **Bất hoạt bằng nhiệt.** Phần lớn nghiên cứu dùng 95 độ C trong 15 phút đến 2 giờ; nhóm tác giả đề nghị 80 độ C trong 60 phút, vì nhiệt độ cao kéo dài làm hỏng ADN.
+3. **Rửa bằng nước muối trước khi tách ADN.** Bước khử tạp đờm bằng NALC-NaOH phá vỡ tế bào người và vi khuẩn tạp, nên ADN của chúng lắng cùng vi khuẩn lao và sẽ được giải trình tự chung nếu không rửa bỏ. Chỉ 7 trong 15 nghiên cứu có bước này.
+4. **Lấy mẫu sau khi lắc đều ống**, và chỉ lấy một phần, để phần còn lại vẫn làm được kháng sinh đồ và lưu giữ chủng.
+5. **Chuẩn hóa lượng ADN đưa vào bước chuẩn bị thư viện.** Bộ kit hay dùng nhất chỉ cần 1 nanogram.
+
+Một nhận xét đáng chú ý: không nghiên cứu nào báo cáo độ tinh sạch hay độ nguyên vẹn của ADN, chỉ báo cáo nồng độ. Khi đọc một bài báo về giải trình tự từ nuôi cấy, phần phương pháp thiếu các thông tin này là điều bình thường, nhưng cũng là giới hạn thật sự.
+
+### Phân bố nghiên cứu và ý nghĩa với nước có gánh nặng cao
+
+Trong 15 nghiên cứu, phần lớn mẫu đến từ nước thu nhập cao và gánh nặng lao thấp. Chỉ hai nghiên cứu được thực hiện ở nước thu nhập trung bình và gánh nặng cao là Trung Quốc và Nam Phi. Nói cách khác, quy trình này đã được chứng minh là khả thi, nhưng chủ yếu ở những nơi ít giống Việt Nam nhất về điều kiện phòng xét nghiệm.
+
 ## Trong thực tế
 
 ```order
@@ -86,6 +118,7 @@ Cả ba hệ thống chỉ cho biết có vi sinh vật mọc. Việc xác đị
 - Tỷ lệ nhiễm tạp là chỉ số chất lượng theo cả hai chiều; mục tiêu thường gặp cho nuôi cấy lỏng là khoảng 3 đến 5%.
 - Nuôi cấy lỏng nhanh hơn và nhạy hơn; nuôi cấy đặc cho thêm hình thái và là phương án dự phòng khi nhiễm tạp.
 - Chuyển âm nuôi cấy, nhất là từ tháng 5 trở đi, là tiêu chí xác định thất bại điều trị.
+- Giải trình tự thẳng từ ống MGIT dương tính đầu tiên tránh được bước cấy chuyển, vốn kéo dài thời gian và có thể làm mất kháng thuốc dị hợp.
 
 ## Tự kiểm tra
 
@@ -114,9 +147,4 @@ Cả ba hệ thống chỉ cho biết có vi sinh vật mọc. Việc xác đị
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
 - Conceição EC và cộng sự. Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis. *Microb Genom* 2025. [PMID 41277813](https://pubmed.ncbi.nlm.nih.gov/41277813/) · [DOI](https://doi.org/10.1099/mgen.0.001565) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/)

@@ -51,6 +51,30 @@ In a young child, a documented household contact with infectious TB carries more
 
 This lesson gives no doses. Use the current national or WHO dosing tables with the child's weight.
 
+### How the treatment decision algorithms for children work
+
+Because most children have no bacteriological evidence, WHO issued two treatment decision algorithms in 2022: algorithm A for settings with chest X-ray, algorithm B for settings without. Both add points from symptoms, contact history, the molecular test result and, for A, the film. A total above 10 means start treatment.
+
+[Olbrich et al. 2025](https://doi.org/10.1371/journal.pmed.1004610) re-evaluated both on data from 1,886 children under 10, pooled from four studies across 11 countries. Of these, 14.9% had confirmed TB, 35.6% were classed as unconfirmed TB and 49.5% as unlikely TB.
+
+| Algorithm | Sensitivity | Specificity |
+| --- | --- | --- |
+| A, with chest X-ray | 84.3% (74.8 to 90.6) | 50.6% (30.4 to 70.7) |
+| B, without chest X-ray | 90.6% (83.8 to 94.7) | 30.8% (21.5 to 42.0) |
+
+The two trade in opposite directions. Dropping the film raises sensitivity but sharply lowers specificity. The consequence is overtreatment: with algorithm A, 28.7% of children would be put on treatment without having TB; with algorithm B, more. Undertreatment was lower: 7.3% with A and 4.5% with B.
+
+The authors judge this degree of overtreatment broadly acceptable, since untreated childhood TB has high mortality, the regimen is relatively safe and outcomes are good. But it has a price: a child treated for TB is a child whose real illness is not pursued.
+
+### Figures worth remembering when using an algorithm
+
+- **Nearly half the children were put on treatment on contact history alone**, before any scoring. In the study, 814 of 1,684 children without a positive molecular test had close or household contact.
+- **Only 11.0% had a positive molecular test** on a respiratory specimen. Microbiology is not the main axis of childhood TB diagnosis.
+- **41.8% of films were read as normal.** A normal film does not exclude TB in a child.
+- **Specificity was higher in the high-risk groups**, that is children under 2, children with HIV and children with severe acute malnutrition, driven mostly by the under-2s.
+
+Agreement between algorithm and the local clinician's decision was 85.4% for algorithm A. The disagreement sat in the unlikely-TB group: over half the children the algorithm would have treated were not treated by the clinician. The algorithms are designed for places without experienced clinicians, not as a replacement for one.
+
 ## See it in practice
 
 ```case
@@ -80,6 +104,7 @@ This lesson gives no doses. Use the current national or WHO dosing tables with t
 - A documented household contact carries great diagnostic weight in a young child.
 - Weight trajectory over time is more useful than a single measurement.
 - Four months is now an option for non-severe disease in children, on the evidence of a randomised non-inferiority trial.
+- The childhood treatment decision algorithms are highly sensitive but poorly specific, so they accept a degree of overtreatment.
 
 ## Check yourself
 
@@ -108,6 +133,7 @@ This lesson gives no doses. Use the current national or WHO dosing tables with t
 - Turkova A et al. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 - Kay AW et al. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Olbrich L et al. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)
 
 ### Recent reviews
 
@@ -115,4 +141,3 @@ This lesson gives no doses. Use the current national or WHO dosing tables with t
 
 - Marais BJ, Schaaf HS. Pediatric Tuberculosis: Epidemiology, Disease Spectrum, Diagnosis, and Management. *Cold Spring Harb Perspect Med* 2026. [PMID 41184127](https://pubmed.ncbi.nlm.nih.gov/41184127/) · [DOI](https://doi.org/10.1101/cshperspect.a041805) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138322/)
 - Moore BK et al. Pediatric Tuberculosis: A Review of Evidence-Based Best Practices for Clinicians and Health Care Providers. *Pathogens* 2024. [PMID 38921765](https://pubmed.ncbi.nlm.nih.gov/38921765/) · [DOI](https://doi.org/10.3390/pathogens13060467) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11206390/)
-- Olbrich L et al. Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis. *PLoS Med* 2025. [PMID 41252347](https://pubmed.ncbi.nlm.nih.gov/41252347/) · [DOI](https://doi.org/10.1371/journal.pmed.1004610) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12626314/)

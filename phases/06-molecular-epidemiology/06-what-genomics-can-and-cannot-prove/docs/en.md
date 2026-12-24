@@ -50,6 +50,14 @@ Recurrent TB may be relapse of the original strain or reinfection with a new one
 
 The same review notes that current sequencing-based research is concentrated in Asia (50%, with China alone 36%) and lacks data from the Americas, so the pooled figures carry the geography of the studies that produced them.
 
+### When a negative conclusion is solid enough
+
+Genomics is strong at negative conclusions, but a negative conclusion is solid only when several independent measures support it. A study in the state of Mato Grosso do Sul, Brazil, shows how this is done. The team sequenced 2,362 lineage 4 strains collected between 2008 and 2024, of which 505 came from incarcerated people found through symptom-independent active screening ([da Silva et al 2026](https://doi.org/10.1016/j.lanmic.2026.101407)).
+
+The question was whether people with asymptomatic tuberculosis transmit less than those with symptoms. The team answered with four different measures: the proportion in a genomic cluster at a 12 SNP threshold, time-scaled haplotypic density, the local branching index, and the number of secondary infections inferred from Bayesian transmission trees. None showed a statistically significant difference: clustering was 76.9 percent in the symptomatic group and 85.5 percent in the asymptomatic group, and the median number of secondary infections was 0.37 against 0.44. The result held when the threshold was tightened to 6 SNPs.
+
+The agreement between four measures resting on different assumptions is what makes the conclusion credible. Even so, the authors state the limits: only 53.1 percent of notified cases over the period had a sequenced strain, and asymptomatic people had lower bacterial loads, so they are more easily missed by culture.
+
 ## See it in practice
 
 Two patients in one ward have isolates 0 SNPs apart. The infection control team asks for confirmation that transmission occurred on the ward.
@@ -63,6 +71,7 @@ What can be said: the isolates are indistinguishable, which is consistent with a
 - In a Lima cohort, 62% of index-household contact pairs were genetically linked; in settings with incidence at or below 250 per 100,000 linkage was consistently 61% or more, while high-burden settings varied widely.
 - Pooled reinfection in recurrent TB was 22% with under 2 years of follow-up and 34% with 2 years or more.
 - Sequencing-based transmission research is concentrated in Asia and thin in the Americas, so pooled estimates carry that geography.
+- A negative conclusion holds when several independent measures agree, and the share of cases sequenced must still be stated.
 
 ## Check yourself
 
@@ -92,3 +101,4 @@ What can be said: the isolates are indistinguishable, which is consistent with a
 - Zhou S et al. Impact of Follow-Up Duration and Geographical Distribution of Whole-Genome Sequencing Studies on Estimates of Exogenous Reinfection in Recurrent Tuberculosis: A Systematic Review and Meta-Analysis. *Pathogens* 2026. [PMID 43093020](https://pubmed.ncbi.nlm.nih.gov/43093020/) · [DOI](https://doi.org/10.3390/pathogens15111115)
 - Guégan J-F et al. Canonical fact versus hypothesis testing to decipher transmission of non-tuberculous and tuberculous mycobacteria: a comparative review. *Clin Microbiol Rev* 2025. [PMID 41051210](https://pubmed.ncbi.nlm.nih.gov/41051210/) · [DOI](https://doi.org/10.1128/cmr.00228-24)
 - Huang CC et al. Quantifying within-household tuberculosis transmission: a systematic review and prospective cohort study. *Int J Epidemiol* 2026. [PMID 41964650](https://pubmed.ncbi.nlm.nih.gov/41964650/) · [DOI](https://doi.org/10.1093/ije/dyag042)
+- da Silva KE et al. Comparison of phylogenetic metrics of transmission between symptomatic and asymptomatic tuberculosis in individuals who were incarcerated in Brazil in 2008-24: a retrospective genomic epidemiology study. *Lancet Microbe* 2026. [PMID 42276094](https://pubmed.ncbi.nlm.nih.gov/42276094/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101407) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482504/)

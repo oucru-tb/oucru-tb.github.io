@@ -55,6 +55,14 @@ Từ khi Koch phát hiện vi khuẩn năm 1882 đến khi có streptomycin năm
 
 Hai điểm còn giá trị đến nay. Thứ nhất, những người bệnh được điều trị trong giai đoạn này là lý do bệnh phổi sau lao được mô tả từ rất lâu trước khi có tên gọi chính thức. Thứ hai, lập luận rằng hang lao là nơi trú ẩn thuận lợi cho vi khuẩn chính là lập luận đang được dùng khi bàn về khả năng thấm của thuốc vào thành hang.
 
+### Giai đoạn sau BPaLM đang được chuẩn bị như thế nào
+
+Lịch sử này chưa dừng lại ở BPaLM. Một tổng quan năm 2026 điểm lại các thuốc chống lao đang được phát triển trong giai đoạn 2020 đến 2025 ([Pan 2026](https://doi.org/10.1186/s43556-026-00610-5)). Nhiều thuốc trong số đó là thế hệ sau của chính những thuốc đang dùng. TBAJ-876 là diarylquinoline thế hệ mới, cùng nhóm với bedaquiline, có hoạt tính mạnh hơn trên mycobacteria và có thể an toàn hơn; thử nghiệm giai đoạn I trên người khỏe mạnh cho thấy đặc tính dược động học thuận lợi. Sudapyridine cũng là dẫn xuất của bedaquiline, tác động lên ATP synthase và đã vào giai đoạn thử nghiệm muộn. TBI-166 là chất tương tự cấu trúc của clofazimine, được thiết kế để giữ hoạt tính nhưng giảm tác dụng phụ đổi màu da.
+
+Một nhóm khác nhắm vào đích mới. Các thuốc ức chế enzyme DprE1 như BTZ043, PBTZ169, TBA-7371 và OPC-167832 có hoạt tính tốt trên cả chủng nhạy cảm và chủng đa kháng; BTZ043 đang ở thử nghiệm giai đoạn II. Ganfeborole, thuộc nhóm benzoxaborole, ức chế enzyme leucyl-tRNA synthetase của vi khuẩn lao và cho hoạt tính diệt khuẩn sớm rõ rệt trong thử nghiệm giai đoạn IIa trên người bệnh lao nhạy cảm rifampicin chưa điều trị.
+
+Tổng quan cũng nêu rõ các rào cản làm chậm quá trình này: đầu tư của ngành công nghiệp còn hạn chế, bào chế phức tạp và tốn kém, và tuyển người bệnh vào thử nghiệm khó khăn. Thử nghiệm giai đoạn 2a của PBTZ169 đã phải dừng vì tuyển bệnh quá chậm. Như vậy, khoảng trống bốn mươi năm giữa rifampicin và bedaquiline không chỉ do thiếu hiểu biết khoa học.
+
 ## Trong thực tế
 
 - Quy tắc "không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại" có từ thời streptomycin.
@@ -67,6 +75,7 @@ Hai điểm còn giá trị đến nay. Thứ nhất, những người bệnh đ
 - Rifampicin làm cho phác đồ 6 tháng trở thành hiện thực. Tình trạng kháng rifampicin quyết định hướng xử trí lao kháng thuốc.
 - Hoạt động của chương trình chống lao, gồm phát hiện ca bệnh, hỗ trợ tuân thủ điều trị và cung ứng thuốc, quan trọng ngang với bản thân thuốc.
 - Trong 15 năm qua, chẩn đoán và điều trị lao kháng thuốc thay đổi nhiều hơn 40 năm trước đó.
+- Thế hệ thuốc tiếp theo đang ở thử nghiệm lâm sàng, gồm dẫn xuất của bedaquiline và clofazimine cùng các thuốc nhắm đích mới như DprE1 và leucyl-tRNA synthetase.
 
 ## Tự kiểm tra
 
@@ -89,6 +98,7 @@ Hai điểm còn giá trị đến nay. Thứ nhất, những người bệnh đ
 
 - Daniel TM. The history of tuberculosis. *Respir Med* 2006. [PMID 16949809](https://pubmed.ncbi.nlm.nih.gov/16949809/) · [DOI](https://doi.org/10.1016/j.rmed.2006.08.006)
 - Medical Research Council. Streptomycin treatment of pulmonary tuberculosis. *BMJ* 1948. [PMID 18890300](https://pubmed.ncbi.nlm.nih.gov/18890300/)
+- Pan Z và cộng sự. Recent advances in antituberculosis drugs and therapeutics: from mechanistic breakthroughs to clinical translation. *Mol Biomed* 2026. [PMID 42859361](https://pubmed.ncbi.nlm.nih.gov/42859361/) · [DOI](https://doi.org/10.1186/s43556-026-00610-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13653915/)
 
 ### Tổng quan gần đây
 

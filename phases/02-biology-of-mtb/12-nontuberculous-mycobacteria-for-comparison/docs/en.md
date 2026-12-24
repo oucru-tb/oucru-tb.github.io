@@ -72,6 +72,16 @@ Reported disease due to these organisms is rising worldwide, in both pulmonary a
 
 The practical consequence for a laboratory in a high-TB-burden country is that the rise in nontuberculous mycobacteria raises the proportion of acid-fast smears that are not TB. That makes rapid molecular confirmation of the complex more important, not less, as TB incidence falls.
 
+### When diagnostic capacity decides what is seen
+
+What is known about non-tuberculous mycobacteria depends heavily on local laboratory capacity. A two-year prospective cohort study in Ukraine, a high tuberculosis burden country, shows this ([Diricks et al 2026](https://doi.org/10.1186/s12879-026-14016-9)).
+
+Between December 2022 and February 2024, 19,529 clinical specimens from about 8,200 patients were submitted for mycobacterial culture. Whole-genome sequencing of 100 non-tuberculous mycobacterial isolates from 99 patients identified 21 known species plus one putative novel species. *M. kansasii* accounted for 43 percent and *M. avium* for 16 percent.
+
+Cluster analysis differed by species. Among 41 *M. kansasii* isolates there were six geographically restricted clusters of 2 to 4 isolates each. Among 13 *M. avium* isolates, 5 formed one cluster that also contained isolates from another country. For *M. abscessus*, no cluster contained more than one Ukrainian isolate, but four of five isolates belonged to known globally dominant circulating clones.
+
+The clinical management findings give most pause. Every patient had pulmonary symptoms and radiographic abnormalities, yet the American Thoracic Society diagnostic criteria could not be strictly applied because of diagnostic constraints. All were started on antibiotics, but the regimens often diverged from international recommendations. The authors conclude that diagnostic capacity needs strengthening and national guidance is needed for confirming non-tuberculous mycobacterial disease before treating it.
+
 ## See it in practice
 
 - **Do not start TB treatment on an AFB smear alone** where NTM are common. Confirm MTBC with a rapid molecular test.
@@ -85,6 +95,7 @@ The practical consequence for a laboratory in a high-TB-burden country is that t
 - A positive NTM culture is not a diagnosis; clinical, radiological and microbiological criteria must all be met.
 - Standard TB drugs often do not work, and *M. abscessus* in particular is resistant to most of them.
 - Species identification changes management, so always report it.
+- Diagnosing non-tuberculous mycobacterial disease needs laboratory capacity many settings lack, so international criteria often cannot be applied in full.
 
 ## Check yourself
 
@@ -107,6 +118,7 @@ The practical consequence for a laboratory in a high-TB-burden country is that t
 
 - Prevots DR, Marras TK. Epidemiology of human pulmonary infection with nontuberculous mycobacteria: a review. *Clin Chest Med* 2015. [PMID 25676516](https://pubmed.ncbi.nlm.nih.gov/25676516/) · [DOI](https://doi.org/10.1016/j.ccm.2014.10.002)
 - Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+- Diricks M et al. Molecular epidemiology and management of non-tuberculous mycobacteria isolated from patients in Ukraine. *BMC Infect Dis* 2026. [PMID 43114175](https://pubmed.ncbi.nlm.nih.gov/43114175/) · [DOI](https://doi.org/10.1186/s12879-026-14016-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13818502/)
 
 ### Recent reviews
 

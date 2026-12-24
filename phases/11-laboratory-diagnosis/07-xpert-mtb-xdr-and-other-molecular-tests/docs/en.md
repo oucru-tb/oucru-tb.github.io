@@ -79,6 +79,38 @@ Three habits prevent most errors:
 2. **No mutation detected is not the same as susceptible.** The test covers only the regions it targets. Resistance from a gene outside the panel is invisible.
 3. **Always read the result against the patient.** A rifampicin-resistant result in a low-prevalence setting with no risk factors deserves a confirmatory test on a second specimen, because even a highly specific test produces false positives when pre-test probability is low.
 
+### How accurate Xpert MTB/XDR is, by the Cochrane review
+
+The Cochrane review of Xpert MTB/XDR pooled studies comparing it with phenotypic susceptibility testing ([Pillay et al. 2022](https://doi.org/10.1002/14651858.CD014841.pub2)).
+
+| Drug | Sensitivity | Specificity | Studies and isolates |
+| --- | --- | --- | --- |
+| Isoniazid | 94.2% (87.5 to 97.4) | 98.5% (92.6 to 99.7) | 6 studies, 1,083 people |
+| Fluoroquinolones | 93.2% (88.1 to 96.2) | 98.0% (90.8 to 99.6) | 6 studies, 1,021 people |
+| Amikacin | 86.1% (75.0 to 92.7) | 98.9% (93.0 to 99.8) | 4 studies, 490 people |
+| Ethionamide | 98.0% (74.2 to 99.9) against genotypic testing | 99.7% | 4 studies, 434 people, very low certainty |
+
+Certainty was moderate for isoniazid and fluoroquinolones, and lower for the rest. Capreomycin had lower sensitivity than the other drugs.
+
+Two points deserve a close reading. First, for ethionamide the 98% sensitivity is against **genotypic** testing, that is against another molecular test rather than against phenotype; against phenotypic testing, sensitivity was only 51.7% (33.1 to 69.8). The test reads only the *inhA* promoter, while ethionamide resistance also arises by other mechanisms.
+
+Second, the review could not pool TB detection, because about 90% of participants already had TB detected by Xpert. That recruitment carries a high risk of bias, and means these figures apply to people already known to have TB, not to people newly presenting.
+
+### How to use the result
+
+- **Isoniazid resistant, rifampicin susceptible.** The commonest pattern missed by Xpert Ultra alone. It leads to the dedicated regimen for isoniazid-resistant TB, not the standard one.
+- **Fluoroquinolone resistant.** Changes the rifampicin-resistant regimen immediately, since fluoroquinolones are the backbone of the longer regimen and a condition for BPaLM.
+- **A negative amikacin result.** Of falling practical value, as current regimens use injectables less.
+- **An indeterminate result.** Common with paucibacillary specimens. Send culture-based susceptibility testing rather than repeating on the same sample.
+
+### The shared limits of molecular resistance assays
+
+Every assay in this group reads only the regions its probes cover. Therefore:
+
+1. "No mutation detected" does not mean "susceptible". It means no mutation was seen in the regions examined.
+2. The newer drugs, in particular bedaquiline, linezolid and pretomanid, are covered by no cartridge assay. Their resistance status still rests on phenotypic testing, targeted sequencing or whole-genome sequencing.
+3. Sensitivity falls on paucibacillary specimens, so a negative result in children and people with HIV needs more caution.
+
 ## See it in practice
 
 ```match
@@ -108,6 +140,7 @@ Three habits prevent most errors:
 - Truenat, TB-LAMP and moderate-complexity NAATs fill different niches; only some report resistance.
 - No cartridge covers bedaquiline. Culture-based or sequencing methods are still required.
 - Near point-of-care molecular tests are more sensitive than smear but less sensitive than Xpert Ultra, and do not detect drug resistance.
+- Xpert MTB/XDR is most reliable for isoniazid and fluoroquinolones; its ethionamide result was mostly compared with another molecular test, not with phenotype.
 
 ## Check yourself
 
@@ -138,6 +171,7 @@ Three habits prevent most errors:
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13650977/)
 - Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+
 
 ### Recent reviews
 

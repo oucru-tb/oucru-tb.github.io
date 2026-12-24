@@ -52,6 +52,34 @@ Kỳ thị làm chậm chẩn đoán, làm gián đoạn điều trị, và ở 
 5. **Dự liệu tác dụng phụ trước khi nó xảy ra**, gồm cả gọi cho ai.
 6. **Rà lại kế hoạch khi hoàn cảnh thay đổi**, vì chắc chắn sẽ thay đổi.
 
+### Công nghệ hỗ trợ tuân thủ: bằng chứng về triển khai
+
+Nhiều chương trình đang thay giám sát trực tiếp bằng **công nghệ số hỗ trợ tuân thủ (digital adherence technology)**: tin nhắn nhắc, gọi điện, hộp thuốc điện tử, vỏ thuốc có mã để người bệnh gọi báo (99DOTS), và giám sát qua video. Một tổng quan phạm vi (scoping review) tổng hợp 102 báo cáo theo khung RE-AIM, tức là xét độ phủ, mức chấp nhận của nhân viên y tế, độ trung thực khi triển khai và khả năng duy trì ([Chilala và cộng sự 2025](https://doi.org/10.1136/bmjgh-2024-016535)).
+
+Kết quả quan trọng nhất không nằm ở hiệu quả mà ở **chuỗi điều kiện phải thỏa mãn trước khi công nghệ phát huy tác dụng**:
+
+| Điều kiện | Điều các nghiên cứu ghi nhận |
+| --- | --- |
+| Có điện thoại | Tỷ lệ tiếp cận điện thoại dao động từ 50% đến 100% tùy nơi |
+| Không bị loại vì lý do kỹ thuật | Từ 2% đến 31% người bệnh bị loại vì không có sóng, không có mạng hoặc không nhắn tin được |
+| Đồng ý dùng | Từ 36% đến 100% người bệnh đồng ý, phần lớn trên 85% |
+| Dùng được lâu dài | Tỷ lệ ngày dùng thuốc có ghi nhận qua công nghệ khác nhau rõ giữa các loại |
+
+Tỷ lệ ngày có ghi nhận, tính trung bình có trọng số theo cỡ mẫu, là 60,7% với 99DOTS, 80,9% với tin nhắn, 81,6% với video, 84,9% với gọi điện và 86,6% với hộp thuốc điện tử. Nói cách khác, **hộp thuốc và video ghi nhận được nhiều ngày uống thuốc hơn hẳn 99DOTS**.
+
+Một con số khác đáng nhớ: chỉ 29% người bệnh đạt mức ghi nhận 100% số liều, nhưng 85% đạt mức trên 90%. Nếu chương trình lấy mốc hoàn hảo làm tiêu chuẩn, gần như ai cũng bị xếp là không tuân thủ.
+
+### Vì sao việc triển khai thất bại
+
+Tổng quan này cho thấy trở ngại thường nằm ở hai phía, chứ không ở người bệnh:
+
+- **Phía công nghệ:** điện thoại hỏng hoặc mất, hết pin, tin nhắn không tới, hộp thuốc hỏng hoặc mất dữ liệu, video không tải lên được. Trong các nghiên cứu về video, từ 40% đến 89% người bệnh gặp trục trặc ít nhất một lần, nhưng gặp thường xuyên thì hiếm, chỉ 8% đến 11%.
+- **Phía nhân viên y tế:** không truy cập được dữ liệu tuân thủ vì mất điện, mạng yếu hoặc phần mềm lỗi. Trong một nghiên cứu đa quốc gia, 59% nhân viên y tế từng gặp khó khăn khi truy cập dữ liệu.
+
+Điểm yếu lớn nhất là **không thực hiện bước tiếp theo**. Nhiều can thiệp quy định rằng khi mức ghi nhận thấp thì phải chuyển người bệnh sang giám sát chặt hơn. Trong ba nghiên cứu tại Trung Quốc, tỷ lệ người đủ tiêu chuẩn thực sự được chuyển sang quản lý tăng cường dao động từ 15,1% đến 82,1%, và tỷ lệ được chuyển sang giám sát trực tiếp hằng ngày dao động từ 3,8% đến 53,5%.
+
+Công nghệ chỉ cho biết ai đang bỏ liều. Nếu hệ thống không phản ứng với thông tin đó, việc ghi nhận không làm thay đổi kết quả điều trị.
+
 ## Trong thực tế
 
 Một công nhân xây dựng 26 tuổi bỏ hai tuần thuốc ở tháng thứ 3. Phản xạ đầu tiên của phòng khám là dán nhãn không tuân thủ và đếm lại từ đầu.
@@ -69,6 +97,8 @@ Hãy hỏi thay vì dán nhãn. Anh chuyển tới công trường cách 40 km �
 - Giám sát qua video cải thiện tỷ lệ hoàn thành các lần giám sát so với giám sát trực tiếp trong một thử nghiệm ngẫu nhiên.
 - Chi phí thảm họa vẫn phổ biến ngay cả nơi thuốc miễn phí, và chính nó gây gián đoạn điều trị.
 - Hãy xây kế hoạch cùng người bệnh, coi việc bỏ liều là một câu hỏi chứ không phải lời buộc tội, và rà lại kế hoạch.
+- Hộp thuốc điện tử và giám sát qua video ghi nhận được nhiều ngày uống thuốc hơn 99DOTS, nhưng mọi công nghệ đều phụ thuộc vào điện thoại và sóng.
+- Công nghệ hỗ trợ tuân thủ chỉ có ích khi hệ thống thực sự hành động với thông tin bỏ liều mà nó phát hiện.
 
 ## Thuật ngữ chính
 
@@ -83,11 +113,11 @@ Hãy hỏi thay vì dán nhãn. Anh chuyển tới công trường cách 40 km �
 - Alipanah N và cộng sự. Tuân thủ điều trị interventions and outcomes of tuberculosis treatment: a systematic review and meta-analysis of trials and observational studies. *PLoS Med* 2018. [PMID 29969463](https://pubmed.ncbi.nlm.nih.gov/29969463/) · [DOI](https://doi.org/10.1371/journal.pmed.1002595)
 - Story A và cộng sự. Smartphone-enabled video-observed versus directly observed treatment for tuberculosis: a randomised controlled superiority trial. *Lancet* 2019. [PMID 30799062](https://pubmed.ncbi.nlm.nih.gov/30799062/) · [DOI](https://doi.org/10.1016/S0140-6736(18)32993-3)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Chilala CI và cộng sự. Implementation outcomes of tuberculosis digital adherence technologies: a scoping review using the RE-AIM framework. *BMJ Glob Health* 2025. [PMID 39947715](https://pubmed.ncbi.nlm.nih.gov/39947715/) · [DOI](https://doi.org/10.1136/bmjgh-2024-016535) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11831268/)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Ramos JP và cộng sự. Comparing adherence strategies and facility DOT in TB care: a systematic review with meta-analysis. *Int J Tuberc Lung Dis* 2026. [PMID 42538630](https://pubmed.ncbi.nlm.nih.gov/42538630/) · [DOI](https://doi.org/10.5588/ijtld.25.0604)
-- Chilala CI và cộng sự. Implementation outcomes of tuberculosis digital adherence technologies: a scoping review using the RE-AIM framework. *BMJ Glob Health* 2025. [PMID 39947715](https://pubmed.ncbi.nlm.nih.gov/39947715/) · [DOI](https://doi.org/10.1136/bmjgh-2024-016535) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11831268/)
 - Bin Qamar RA và cộng sự. Psychosocial Interventions for Improving Treatment Adherence in Tuberculosis Patients: A Scoping Review of Evidence-Based Approaches. *Adv Respir Med* 2026. [PMID 42201235](https://pubmed.ncbi.nlm.nih.gov/42201235/) · [DOI](https://doi.org/10.3390/arm94030032) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13214482/)

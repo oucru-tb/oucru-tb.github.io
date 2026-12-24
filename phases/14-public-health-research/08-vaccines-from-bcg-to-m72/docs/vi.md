@@ -73,6 +73,16 @@ Quy luật ở đây giống như với điều trị: phác đồ ngắn hơn t
 
 Điều trị dự phòng tác động lên những người đã nhiễm và đã được xác định. Vắc xin có thể tác động trước khi nhiễm và không cần phải tìm ra ai. Hai cách không thay thế được nhau, và bài tổng quan xem chúng là một chủ đề chung vì lý do đó: **vắc xin và điều trị dự phòng là hai công cụ phòng bệnh**, và khả năng tiếp cận cả hai mới là bước giới hạn ([da Costa 2026](https://doi.org/10.1016/j.lanmic.2026.101443)).
 
+### Thử nghiệm vắc xin đo được loại bệnh nào
+
+Hiệu lực vắc xin luôn được đo trên một định nghĩa ca bệnh cụ thể, và định nghĩa đó quyết định phần nào của phổ bệnh lao được tính. Các thử nghiệm phòng bệnh truyền thống chỉ tiến hành xét nghiệm vi sinh khi người tham gia khai có triệu chứng, nên bệnh lao không triệu chứng hoàn toàn không được ghi nhận ([Ruhwald và cộng sự 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
+
+Chi tiết về định nghĩa cũng khác nhau giữa các thử nghiệm. Thử nghiệm giai đoạn 2b của M72/AS01E xếp một ca là lao phổi có khẳng định xét nghiệm khi có ít nhất một trong tối đa sáu kết quả dương tính, trong khi thử nghiệm giai đoạn 3 của M72/AS01E và thử nghiệm giai đoạn 2b của MTBVAC đều yêu cầu ít nhất hai kết quả dương tính. Cùng một người bệnh có thể được tính là ca bệnh trong thử nghiệm này và không được tính trong thử nghiệm kia.
+
+Việc thu thập ca bệnh trên thực địa cũng không trọn vẹn. Ở nhánh giả dược của thử nghiệm giai đoạn 2b, chỉ 26 trong 33 ca lao phổi có khẳng định vi sinh được đưa vào phân tích kết cục chính, tức 78,8 phần trăm. Bảy ca còn lại có triệu chứng, đi khám ngoài hệ thống của thử nghiệm và đã bắt đầu điều trị trước khi đến điểm nghiên cứu.
+
+Các tác giả nêu một đánh đổi chưa giải quyết được. Sàng lọc không phụ thuộc triệu chứng sẽ thu được ca bệnh nhanh hơn và bao phủ phổ bệnh rộng hơn, nhưng nếu đưa vào cả những trường hợp có tải lượng vi khuẩn rất thấp hoặc thoáng qua thì hiệu lực đo được có thể bị pha loãng. WHO ghi nhận lao không triệu chứng là lĩnh vực cần nghiên cứu thêm, và các khuyến cáo điều trị hiện hành chưa phân biệt lao có triệu chứng với lao không triệu chứng.
+
 ## Trong thực tế
 
 Một đồng nghiệp nói M72 có hiệu lực 50%, nên một nửa số người được tiêm là đã được bảo vệ.
@@ -86,6 +96,7 @@ Hiệu lực không có nghĩa như vậy. Hiệu lực 50% nghĩa là tỷ lệ
 - M72/AS01E cho hiệu lực 54,0% (2,9 đến 78,2) ở giai đoạn 2b và 49,7% (2,1 đến 74,2) ở ba năm, chứng minh rằng tiêm vắc xin cho người lớn đã nhiễm có thể giảm tiến triển thành bệnh.
 - Các trở ngại chính là thiếu chỉ dấu bảo vệ, thiếu kháng nguyên đủ mạnh, và biến dị di truyền của vật chủ trong đáp ứng miễn dịch.
 - Điều trị dự phòng đã có sẵn: 6 đến 9H, 3HP và 3HR được khuyến cáo mạnh, 1HP và 4R được khuyến cáo có điều kiện, bất kể tình trạng HIV.
+- Hiệu lực vắc xin đo được phụ thuộc vào định nghĩa ca bệnh: thử nghiệm chỉ xét nghiệm khi có triệu chứng thì không ghi nhận lao không triệu chứng.
 
 ## Tự kiểm tra
 
@@ -115,3 +126,4 @@ Hiệu lực không có nghĩa như vậy. Hiệu lực 50% nghĩa là tỷ lệ
 - da Costa C và cộng sự. Advances in development of tuberculosis vaccines and preventive drug therapies: current pipeline, evidence, and access. *Lancet Microbe* 2026. [PMID 42526489](https://pubmed.ncbi.nlm.nih.gov/42526489/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101443)
 - Xu B và cộng sự. Recent Advances in Clinical Research of Prophylactic Vaccines Against Tuberculosis. *Vaccines (Basel)* 2025. [PMID 41012162](https://pubmed.ncbi.nlm.nih.gov/41012162/) · [DOI](https://doi.org/10.3390/vaccines13090959)
 - Shaji A và cộng sự. BCG and beyond: unlocking new frontiers in TB vaccine development. *Front Immunol* 2025. [PMID 40808947](https://pubmed.ncbi.nlm.nih.gov/40808947/) · [DOI](https://doi.org/10.3389/fimmu.2025.1608104)
+- Ruhwald M và cộng sự. Symptom-agnostic endpoints in tuberculosis vaccine efficacy trials. *Lancet Glob Health* 2026. [PMID 42822494](https://pubmed.ncbi.nlm.nih.gov/42822494/) · [DOI](https://doi.org/10.1016/j.langlo.2026.104079) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13755382/)

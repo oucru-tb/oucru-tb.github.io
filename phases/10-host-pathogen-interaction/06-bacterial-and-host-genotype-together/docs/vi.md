@@ -54,6 +54,18 @@ Caws và cộng sự cho thấy kiểu gen ký chủ và kiểu gen vi khuẩn c
 
 Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu chỉ giải trình tự một phía là đang ước lượng hiệu ứng chính trong khi tương tác vẫn nằm đó mà không được đo.
 
+### Một thiết kế khác: chọn nhóm so sánh cho đúng
+
+Nghiên cứu ở Uganda cho thấy câu hỏi đặt ra thế nào sẽ quyết định có thấy được tương tác hay không ([Stein và cộng sự 2026](https://doi.org/10.1093/infdis/jiag218)).
+
+Tại Kampala, phân nhóm **L4-Uganda** mới tách ra khỏi lineage 4 và chỉ gặp ở Uganda cùng vài nước lân cận, trong khi các phân nhóm L4 cổ hơn đã chung sống lâu đời với dân cư ở đó. Nhóm nghiên cứu dùng 276 người bệnh lao phổi có nuôi cấy dương tính, đã có dữ liệu kiểu gen người và phân lineage vi khuẩn, rồi chạy nghiên cứu tương quan toàn hệ gen với kết cục là **nhiễm L4-Uganda so với nhiễm L4 không phải Uganda**. Thiết kế chỉ gồm người bệnh này là thiết kế kinh điển để nghiên cứu tương tác, vì chỉ lấy được chủng vi khuẩn từ người đang mắc bệnh.
+
+Kết quả gồm mười đa hình đơn nucleotide đạt mức p dưới 10 mũ trừ 6 và 81 đa hình khác đạt mức gợi ý. Cỡ mẫu nhỏ nên không locus nào đạt ngưỡng toàn hệ gen, và các tác giả nêu rõ giới hạn này. Giá trị của nghiên cứu nằm ở chỗ nhiều loại bằng chứng độc lập cùng chỉ về một hướng: locus trên nhiễm sắc thể 12 nằm trong gen *SLC8B1* mang dấu vết chọn lọc tự nhiên gần đây, và chỉ ở các quần thể châu Phi, tức là đúng quần thể từng tiếp xúc với L4-Uganda; các locus trên nhiễm sắc thể 1 và 16 là eQTL của những gen đổi mức biểu hiện khi đại thực bào gặp Mtb; và một trong các gen đó cũng xuất hiện trong sàng lọc CRISPR ở bài 10-04.
+
+Nghiên cứu cũng lặp lại được các kết quả đã công bố. *SLC11A1*, còn gọi là *NRAMP1*, và *TLR2* đều liên quan tới nhiễm L4-Uganda. *TLR2* trước đó đã được báo cáo là liên quan tới nhiễm chủng Beijing ở Việt Nam. Đây chính là lời giải thích cho việc nhiều kết quả di truyền của ngành lao không lặp lại được giữa các quần thể: hiệu ứng của gen ký chủ phụ thuộc vào lineage đang lưu hành ở nơi đó.
+
+Điều cần rút ra về thiết kế nằm ở phân tích độ nhạy. Khi các tác giả gộp thêm lineage 3 vào nhóm so sánh, mọi tín hiệu mạnh nhất đều tụt xuống mức không còn đáng kể. Lineage 3 tách ra từ rất lâu, nên gộp nó vào làm nhóm so sánh mất tính đồng nhất và xóa mất hiệu ứng. Nhóm so sánh phải được chọn theo giả thuyết tiến hóa, không phải theo thứ gì sẵn có.
+
 ## Trong thực tế
 
 - **Lưu chủng vi khuẩn và DNA cùng nhau.** Một đoàn hệ có kết cục mà không có chủng, hoặc có chủng mà không có DNA ký chủ, về sau không kiểm chứng được tương tác.
@@ -74,6 +86,8 @@ Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu ch�
 - LTA4H điều khiển cán cân giữa leukotriene B4 gây viêm và lipoxin chống viêm, và cả hai thái cực đều hội tụ về TNF bị rối loạn điều hòa.
 - Một đa hình ở promoter LTA4H của người gắn với tỷ lệ sống trong lao màng não và với đáp ứng điều trị chống viêm hỗ trợ trong một đoàn hệ tại Việt Nam. Thử nghiệm ngẫu nhiên năm 2026 không chứng minh được rằng người có kiểu gen CC hoặc CT có thể bỏ dexamethasone một cách an toàn.
 - Ở Việt Nam, chủng lineage Beijing gắn với tái phát, với kết cục không thuận lợi và với lan truyền kháng thuốc, nên lineage phải nằm trong phân tích.
+- Một nghiên cứu tại Uganda cho thấy hiệu ứng của gen ký chủ phụ thuộc vào lineage vi khuẩn, và đó là lý do nhiều kết quả di truyền không lặp lại được giữa các quần thể.
+- Nhóm so sánh phải được chọn theo giả thuyết tiến hóa: gộp thêm một lineage tách ra đã lâu làm mất hết tín hiệu.
 
 ## Thuật ngữ chính
 
@@ -91,6 +105,7 @@ Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu ch�
 - Silcocks M và cộng sự. Evolution and transmission of antibiotic resistance is driven by Beijing lineage Mycobacterium tuberculosis in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
 - Huyen MNT và cộng sự. Tuberculosis relapse in Vietnam is significantly associated with Mycobacterium tuberculosis Beijing genotype infections. *J Infect Dis* 2013. [PMID 23408848](https://pubmed.ncbi.nlm.nih.gov/23408848/) · [DOI](https://doi.org/10.1093/infdis/jit048)
 - Hang NTL và cộng sự. Sublineages of Mycobacterium tuberculosis Beijing genotype strains and unfavorable outcomes of anti-tuberculosis treatment. *Tuberculosis (Edinb)* 2015. [PMID 25732626](https://pubmed.ncbi.nlm.nih.gov/25732626/) · [DOI](https://doi.org/10.1016/j.tube.2015.02.040)
+- Stein CM và cộng sự. Human genetic variation associates with infection by derived Ugandan M. tuberculosis lineage. *J Infect Dis* 2026. [PMID 41999581](https://pubmed.ncbi.nlm.nih.gov/41999581/) · [DOI](https://doi.org/10.1093/infdis/jiag218) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600372/)
 
 ### Tổng quan gần đây
 

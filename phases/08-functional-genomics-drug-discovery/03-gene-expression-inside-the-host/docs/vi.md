@@ -63,6 +63,18 @@ Với nghiên cứu thuốc, hệ quả vừa khó chịu vừa quan trọng: **
 - Dữ liệu biểu hiện gen từ môi trường lỏng mô tả một trạng thái mà vi khuẩn không ở trong đó khi đang được điều trị.
 - Một đáp ứng phiên mã là sự chuyển đổi giữa các chương trình, không phải việc bật một gen, vì các yếu tố sigma tác động lên nhiều gen cùng lúc.
 
+### Trong phổi, vi khuẩn không ngủ đông
+
+Bức tranh "chuyển sang dị hóa lipid và nhân lên chậm lại" là tóm tắt từ nhiều nghiên cứu, phần lớn làm trên đại thực bào hoặc trên đờm. Một nghiên cứu đo biểu hiện gen của vi khuẩn ngay trong phổi thỏ cho thấy bức tranh đó cần được nói chính xác hơn ([Bhargavi và cộng sự 2026](https://doi.org/10.3389/fimmu.2026.1875227)).
+
+Thỏ được gây nhiễm chủng HN878 bằng khí dung, và ở tuần thứ tư, phổi có u hạt đặc với thâm nhiễm tế bào dày và tải lượng vi khuẩn khoảng 7 log10 đơn vị khuẩn lạc. RNA của vi khuẩn được tách từ dịch đồng thể phổi rồi so với RNA của chính chủng đó nuôi trong môi trường lỏng. Trong 1.118 bản phiên mã thay đổi ít nhất 1,5 lần, có 575 bản tăng và 543 bản giảm, và 107 bản vẫn thay đổi khi nâng ngưỡng lên 3 lần.
+
+Điều bất ngờ nằm ở chiều thay đổi. **Các gen thuộc nhóm điều hòa bởi DosR, vốn gắn với tình trạng ngủ đông do thiếu oxy, lại giảm biểu hiện**, gồm *hspX*, *narK2*, *sigF* và *whiB1*. Cùng lúc, các gen tổng hợp protein, tái tạo vỏ tế bào và vận chuyển tăng biểu hiện. Nhóm tác giả kết luận rằng ở giai đoạn cấp, vi khuẩn trong phổi ở trạng thái hoạt động chuyển hóa và nhân lên, chứ không đi theo một đường thẳng tới ngủ đông.
+
+Phần chuyển hóa lipid cũng không đơn giản là tăng. Các gen tổng hợp acid mycolic và kéo dài acid béo gồm *kasA*, *kasB* và *inhA* đều giảm biểu hiện, trong khi các enzyme sửa đổi acid mycolic vẫn giữ nguyên hoặc tăng. Ở nhóm tổng hợp PDIM, *pks12*, *pks13* và *ppsA* tăng nhưng *fadD26* lại giảm, nên nhóm tác giả diễn giải đây là trạng thái hoạt hóa một phần chứ không phải tăng tổng hợp PDIM thật sự. Nói cách khác, vi khuẩn giảm phần tổng hợp tốn năng lượng để tăng trưởng và giữ lại phần sửa đổi vỏ tế bào.
+
+Một giới hạn được chính nhóm tác giả nêu, và nó áp dụng cho mọi nghiên cứu loại này: RNA tách từ cả lá phổi gộp chung mọi tổn thương, nên che mất khác biệt giữa các u hạt. Mức biểu hiện đo được là mức trung bình trên các quần thể vi khuẩn đang ở những vi môi trường rất khác nhau.
+
 ## Trong thực tế
 
 Một hợp chất ức chế hoàn toàn enzyme đích đã tinh sạch trong ống nghiệm, nhưng không ảnh hưởng gì đến sự phát triển của vi khuẩn.
@@ -76,6 +88,8 @@ Dự phòng chức năng là điều cần kiểm tra đầu tiên: vi khuẩn c
 - Trong cơ thể vật chủ, vi khuẩn chuyển sang dị hóa lipid, hoạt hóa đáp ứng với áp lực môi trường và nhân lên chậm lại.
 - Dư thừa chức năng hoàn toàn không tồn tại qua tiến hóa, nhưng trùng lặp một phần thì có, và nó mang lại tính mềm dẻo kiểu hình để thích nghi với các ổ khác nhau trong vật chủ.
 - Một đích tác dụng có dự phòng chức năng có thể bị ức chế hoàn toàn mà không ảnh hưởng đến sự phát triển, nên phải kiểm tra điều này trước khi theo đuổi một đích.
+- Ở giai đoạn cấp trong phổi thỏ, các gen nhóm DosR giảm biểu hiện còn gen tổng hợp protein tăng, nên vi khuẩn ở trạng thái hoạt động chứ không ngủ đông.
+- RNA tách từ cả lá phổi là mức trung bình của nhiều vi môi trường khác nhau, nên che mất khác biệt giữa các u hạt.
 
 ## Tự kiểm tra
 
@@ -104,3 +118,4 @@ Dự phòng chức năng là điều cần kiểm tra đầu tiên: vi khuẩn c
 
 - Hazra N, Mukhopadhyay J. Recent advances in mycobacterial transcription: insights beyond the general pathway. *J Bacteriol* 2025. [PMID 40552809](https://pubmed.ncbi.nlm.nih.gov/40552809/) · [DOI](https://doi.org/10.1128/jb.00154-25)
 - Silva M và cộng sự. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. *PLoS Pathog* 2025. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/) · [DOI](https://doi.org/10.1371/journal.ppat.1013749)
+- Bhargavi G và cộng sự. Genome-wide transcriptional landscape of Mycobacterium tuberculosis during acute lung infection. *Front Immunol* 2026. [PMID 42729219](https://pubmed.ncbi.nlm.nih.gov/42729219/) · [DOI](https://doi.org/10.3389/fimmu.2026.1875227) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13561785/)

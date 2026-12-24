@@ -72,6 +72,20 @@ Giải trình tự trực tiếp nghĩa là giải trình tự mọi thứ trong
 
 Giải trình tự không qua nuôi cấy loại bỏ thời gian chờ vi khuẩn mọc và loại bỏ sai lệch do chọn lọc trong môi trường nuôi cấy. Trở ngại chính là phần lớn đoạn đọc thuộc về người bệnh và hệ vi khuẩn thường trú. Độ sâu trên hệ gen *M. tuberculosis* vì vậy có thể không đủ để gọi biến thể đáng tin, kể cả ở mẫu có tải lượng vi khuẩn cao ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)). Hướng khắc phục gồm cải thiện bước ly giải tế bào, làm giàu chọn lọc DNA vi khuẩn lao hoặc loại bớt DNA người, rồi lọc các đoạn đọc còn lẫn khi phân tích.
 
+### Bắt giữ lai: cách làm giàu DNA vi khuẩn lao từ bệnh phẩm
+
+Giải trình tự trực tiếp từ bệnh phẩm vướng ở chỗ DNA của vi khuẩn lao chỉ chiếm một phần rất nhỏ trong tổng số DNA có trong mẫu. **Bắt giữ lai (hybrid capture)** giải quyết việc đó bằng cách dùng các đoạn dò RNA gắn biotin bắt cặp với DNA đích rồi kéo riêng ra.
+
+Một nghiên cứu đã đo xem cách này chính xác đến đâu ([Walter và cộng sự 2026](https://doi.org/10.1099/mgen.0.001806)). Nhóm tác giả trộn DNA của hai chủng đã biết rõ trình tự theo tỷ lệ định sẵn, rồi pha loãng vào DNA người sao cho DNA vi khuẩn lao chỉ còn chiếm 0,01 đến 0,3 phần trăm tổng số, tương ứng với mức soi đờm dương một cộng đến ba cộng.
+
+**Kết quả ở mẫu pha chế.** Ngay ở mức 0,01 phần trăm, 97 phần trăm số đoạn đọc sau bắt giữ vẫn được xếp vào chi *Mycobacterium*, và độ bao phủ trung bình rất cao. Với các vùng ngoài họ gen PE/PPE, độ nhạy nhận biến thể từ 91 phần trăm trở lên và độ chính xác từ 97 phần trăm trở lên. Tần suất alen quan sát được tương quan chặt với tần suất đưa vào, nghĩa là cách này giữ được cả thông tin về quần thể hỗn hợp.
+
+**Nhưng có hai giới hạn rõ ràng.** Thứ nhất, trong họ gen PE/PPE, độ nhạy và độ chính xác đều sụt mạnh, với độ chính xác chỉ 0,39 và 0,50 ở hai chủng. Thứ hai, các đoạn dò được thiết kế dựa trên trình tự đã biết, nên chủng cùng dòng với trình tự dùng thiết kế cho kết quả tốt hơn chủng khác dòng. Đây là một dạng thiên lệch tham chiếu mới: thiên lệch ngay ở bước thu nhận mẫu, trước cả bước phân tích.
+
+**Ở bệnh phẩm thật, vấn đề khác hẳn.** Trong bảy cặp mẫu đờm và chủng nuôi cấy từ cùng người bệnh, bốn mẫu đờm sau bắt giữ bị vi khuẩn môi trường lấn át, nội dung này được bàn ở bài 04-04.
+
+Kết luận của nhóm tác giả thận trọng: bắt giữ lai thu được hệ gen chính xác mà không cần nuôi cấy, nhưng mức tương đồng về biến thể thiểu số giữa mẫu nuôi cấy và mẫu bắt giữ còn thấp, và cần nghiên cứu lớn hơn trước khi dùng thay nuôi cấy trong thực hành.
+
 ## Trong thực tế
 
 - **Quyết định theo từng mẫu, không theo cả phòng xét nghiệm.** Mức độ soi đã có sẵn trên phiếu. Hãy dùng nó.
@@ -91,6 +105,8 @@ Giải trình tự không qua nuôi cấy loại bỏ thời gian chờ vi khu�
 - Giải trình tự toàn bộ gen trực tiếp thành công ở 62% mẫu soi dương tính trong nghiên cứu Oxford, và ít khả năng thành công hơn nhiều khi soi âm tính.
 - Làm giàu bằng differential lysis, target capture hoặc khuếch đại đích là con đường trung gian thực tế; giải trình tự amplicon đích dự đoán được kiểu hình không cần nuôi cấy cho 76,7% số cặp thuốc–mẫu trên các mẫu đờm khó ở Congo.
 - Một lần chạy trực tiếp thất bại nghĩa là không có thông tin, không bao giờ là "nhạy cảm".
+- Bắt giữ lai vẫn thu được hệ gen chính xác khi DNA vi khuẩn lao chỉ chiếm 0,01 phần trăm tổng DNA, với độ nhạy từ 91 phần trăm trở lên ngoài họ gen PE/PPE.
+- Đoạn dò được thiết kế từ trình tự đã biết, nên chủng khác dòng với trình tự thiết kế cho kết quả kém hơn.
 
 ## Thuật ngữ chính
 
@@ -105,6 +121,7 @@ Giải trình tự không qua nuôi cấy loại bỏ thời gian chờ vi khu�
 - Jouet A và cộng sự. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Goig GA và cộng sự. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Walter KS và cộng sự. Optimizing culture-free approaches to recover high-quality Mycobacterium tuberculosis genomic variation. *Microb Genom* 2026. [PMID 42611044](https://pubmed.ncbi.nlm.nih.gov/42611044/) · [DOI](https://doi.org/10.1099/mgen.0.001806) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13485273/)
 
 ### Tổng quan gần đây
 

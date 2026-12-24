@@ -57,9 +57,19 @@ Bài tổng quan về học máy đi tới cùng kết luận từ hướng khá
 
 ### Điều này có nghĩa gì với một thuốc mới
 
-Với bedaquiline, pretomanid, linezolid và delamanid, dữ liệu ghép cặp đơn giản là chưa có ở quy mô như CRyPTIC. Trong nghiên cứu về delamanid, kháng thuốc trong bộ sưu tập CRyPTIC chỉ gặp ở 0,56% số chủng ([Islam 2026](https://doi.org/10.1002/hsr2.72481)), và đây là nửa còn lại của vấn đề: khi kháng thuốc hiếm, ngay cả 15.000 chủng cũng chỉ cho rất ít chủng kháng để học.
+Với bedaquiline, pretomanid, linezolid và delamanid, dữ liệu ghép cặp đơn giản là chưa có ở quy mô như CRyPTIC. Trong nghiên cứu về delamanid, kháng thuốc trong bộ sưu tập CRyPTIC chỉ gặp ở 0,56% số chủng ([Islam 2026](https://doi.org/10.1002/hsr2.72481)), và đây là nửa còn lại của vấn đề: khi kháng thuốc hiếm, ngay cả 15.000 chủng cũng chỉ cho rất ít chủng kháng để rút ra quy tắc.
 
 Đó là lý do các danh mục đánh dấu rất nhiều biến thể của thuốc mới là chưa rõ ý nghĩa, và vì sao câu trả lời trung thực cho những thuốc này vẫn là một xét nghiệm kiểu hình.
+
+### Dùng lại dữ liệu mở: được gì và phải cẩn thận chỗ nào
+
+Giá trị của một bộ dữ liệu mở nằm ở những phân tích mà người khác làm trên đó. Hai bài báo gần đây cho thấy cả hai mặt.
+
+**Mặt được.** Một nhóm nghiên cứu phát hiện biến thể *embB* Q445R trên 129 chủng lâm sàng, rồi kiểm chứng tác động của nó bằng thực nghiệm: biến thể này làm nồng độ ức chế tối thiểu của ethambutol tăng từ 4 lên 8 µg/mL, trong khi biến thể D1024N không làm thay đổi nồng độ. Sau đó, nhóm tác giả mang giả thuyết ấy sang bộ dữ liệu CRyPTIC gồm 10.523 chủng và báo cáo rằng đưa Q445R vào bảng biến thể làm độ nhạy của chẩn đoán phân tử tăng từ 88,21 lên 90,66 phần trăm, nhận thêm 55 chủng kháng, và biến thể này không đi kèm bất kỳ đột biến *embB* nào đã được WHO xác nhận là liên quan kháng thuốc ([Yao và cộng sự 2026](https://doi.org/10.1007/s00284-026-05266-6)). Một phòng xét nghiệm đơn lẻ không thể tự có 10.000 chủng; dữ liệu mở cho phép kiểm chứng ở quy mô đó.
+
+**Mặt phải cẩn thận.** Một nhóm khác phân tích lại dữ liệu rifampicin của CRyPTIC và mô tả ba vấn đề trong khâu chuẩn bị dữ liệu mà họ phải xử lý: nhầm lẫn giữa rifampicin và rifabutin trong mã thuốc, chiếm 24,6 phần trăm số bản ghi họ kiểm tra; những chủng không có bản ghi đột biến bị coi như đã xác nhận là chủng hoang dại; và một nhóm bản ghi có số đột biến trên mỗi gen không hợp lý về mặt sinh học. Sau khi xử lý, chỉ còn 239 chủng vừa có kiểu hình hợp lệ vừa có dữ liệu đột biến, tức 0,53 phần trăm số chủng đã có kiểu hình rifampicin ([Vijayakumar và cộng sự 2026](https://doi.org/10.1177/15578100261508662)). Nhóm tác giả không kết luận rằng bộ dữ liệu sai, mà kết luận rằng mọi phân tích lại dữ liệu kháng thuốc công khai đều cần bước kiểm tra nguồn gốc dữ liệu trước khi chạy mô hình.
+
+Hai bài này mới chỉ được đọc ở phần tóm tắt, nên các con số nên được đối chiếu với toàn văn trước khi trích dẫn lại. Nhưng điều rút ra không phụ thuộc vào con số cụ thể: **tải được tệp về không có nghĩa là đã hiểu tệp đó**. Trước khi phân tích, cần biết mỗi cột nghĩa là gì, giá trị trống nghĩa là gì, và bao nhiêu phần trăm số chủng thực sự có đủ cả hai loại dữ liệu mà phân tích cần.
 
 ## Trong thực tế
 
@@ -74,6 +84,8 @@ Cách hiểu đó làm đảo ngược ý nghĩa của "chưa rõ". Biến thể
 - Kháng thuốc dị thể dưới ngưỡng tần suất 75% bị loại khỏi các phân tích bedaquiline trước đây, trong khi loại đột biến này phổ biến ở gen *mmpR5*.
 - Thiên lệch theo dòng, rò rỉ dữ liệu và lấy mẫu chọn lọc vẫn giới hạn mức độ khái quát của các công cụ dự đoán.
 - Các công cụ mã nguồn mở hiện nay hữu ích trên lâm sàng với vai trò xét nghiệm loại trừ cho rifampicin, isoniazid và fluoroquinolone, và bị giới hạn vì thiếu dữ liệu với thuốc hàng hai.
+- Dữ liệu mở cho phép kiểm chứng một giả thuyết ở quy mô hàng chục nghìn chủng, điều mà một phòng xét nghiệm đơn lẻ không làm được.
+- Phân tích lại dữ liệu công khai cần bước kiểm tra nguồn gốc dữ liệu trước, vì mã thuốc, giá trị trống và bản ghi bất thường đều có thể làm sai kết quả.
 
 ## Tự kiểm tra
 
@@ -82,7 +94,7 @@ Cách hiểu đó làm đảo ngược ý nghĩa của "chưa rõ". Biến thể
  {"q": "Vì sao việc báo nồng độ ức chế tối thiểu (minimum inhibitory concentration), thay vì chỉ kết luận kháng hay nhạy, lại có giá trị lớn như vậy?", "options": ["Vì nhanh hơn", "Vì cho phép gắn một biến thể với mức dịch chuyển nhỏ của nồng độ, không chỉ với việc vượt ngưỡng", "Vì không cần giải trình tự nữa", "Vì WHO bắt buộc"], "answer": 1, "explain": "Điều này quan trọng nhất ở những thuốc có nồng độ tới hạn (critical concentration) nằm sát phân bố của chủng hoang dại."},
  {"q": "Việc loại bỏ các đột biến kháng thuốc dị thể có tần suất dưới 75% dẫn đến hệ quả gì?", "options": ["Dữ liệu sạch hơn mà không mất gì", "Loại đi các biến thể phổ biến ở mmpR5, mà đó đúng là những biến thể có thể giải thích kháng bedaquiline mới nổi", "Độ nhạy cao hơn", "Không ảnh hưởng gì đến kết quả"], "answer": 1, "explain": "Quần thể hỗn hợp là chuyện thường gặp trong mẫu lâm sàng, không phải hiện tượng hiếm."},
  {"q": "Các công cụ dự đoán mã nguồn mở hiện nay được mô tả là xét nghiệm loại trừ hữu ích trên lâm sàng. Điều đó hàm ý gì?", "options": ["Cả kết quả dương và âm đều dùng để quyết định như nhau", "Kết quả dự đoán còn nhạy cảm thì đáng tin; kết quả dự đoán kháng ở nơi tỷ lệ kháng thấp thì cần khẳng định", "Chúng thay thế hoàn toàn kháng sinh đồ kiểu hình", "Không nên dùng trên lâm sàng"], "answer": 1, "explain": "Hiệu năng với thuốc hàng hai vẫn bị giới hạn vì thiếu dữ liệu."},
- {"q": "Kháng delamanid chỉ gặp ở 0,56% số chủng trong CRyPTIC. Vì sao đó là vấn đề với việc dự đoán?", "options": ["Nghĩa là delamanid vô dụng", "Khi kháng thuốc hiếm, ngay cả 15.000 chủng cũng cho quá ít chủng kháng để học ra một quy tắc đáng tin", "Nghĩa là xét nghiệm thất bại", "Nghĩa là không thể có kháng thuốc"], "answer": 1, "explain": "Đó là lý do các danh mục đánh dấu rất nhiều biến thể của thuốc mới là chưa rõ, và vì sao xét nghiệm kiểu hình vẫn là câu trả lời trung thực."}
+ {"q": "Kháng delamanid chỉ gặp ở 0,56% số chủng trong CRyPTIC. Vì sao đó là vấn đề với việc dự đoán?", "options": ["Nghĩa là delamanid vô dụng", "Khi kháng thuốc hiếm, ngay cả 15.000 chủng cũng cho quá ít chủng kháng để rút ra một quy tắc đáng tin", "Nghĩa là xét nghiệm thất bại", "Nghĩa là không thể có kháng thuốc"], "answer": 1, "explain": "Đó là lý do các danh mục đánh dấu rất nhiều biến thể của thuốc mới là chưa rõ, và vì sao xét nghiệm kiểu hình vẫn là câu trả lời trung thực."}
 ]
 ```
 
@@ -102,3 +114,5 @@ Cách hiểu đó làm đảo ngược ý nghĩa của "chưa rõ". Biến thể
 
 - Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Areeya HB và cộng sự. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)
+- Yao J và cộng sự. Integration of Molecular Simulations and Experimental Validation to Assess the Effects of Mycobacterium tuberculosis embB Q445R and D1024N Mutations on Ethambutol Resistance. *Curr Microbiol* 2026. [PMID 43217761](https://pubmed.ncbi.nlm.nih.gov/43217761/) · [DOI](https://doi.org/10.1007/s00284-026-05266-6) (mới đọc tóm tắt)
+- Vijayakumar K và cộng sự. Exploiting RNA-Polymerase Fitness Costs in Rifampicin-Resistant Mycobacterium tuberculosis: A Real-World Genotype-Phenotype Mechanistic Study Using CRyPTIC Data. *OMICS* 2026. [PMID 43052226](https://pubmed.ncbi.nlm.nih.gov/43052226/) · [DOI](https://doi.org/10.1177/15578100261508662) (mới đọc tóm tắt)

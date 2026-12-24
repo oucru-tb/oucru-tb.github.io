@@ -59,6 +59,25 @@ Kết luận không phải là chữ ký thất bại. Mà là chúng đo **nguy
 pre-test-probability
 ```
 
+### Một gen có đủ không
+
+Nếu kích thước chữ ký không quyết định độ chính xác thì câu hỏi tiếp theo là liệu một gen duy nhất có làm được việc không. Một phân tích gộp dữ liệu từng người tham gia đã trả lời trực tiếp ([Greenan-Barrett và cộng sự 2025](https://doi.org/10.1016/j.lanmic.2025.101186), mới đọc tóm tắt). Nhóm nghiên cứu gộp bảy bộ dữ liệu, gồm bốn bộ giải trình tự RNA và ba bộ PCR định lượng, tổng cộng 6.544 mẫu, trong đó 283 mẫu từ 214 người mắc lao dưới lâm sàng, rồi so 80 transcript đơn lẻ với tám chữ ký nhiều gen trong cửa sổ 12 tháng.
+
+Năm transcript đơn lẻ là BATF2, FCGR1A/B, ANKRD22, GBP2 và SERPING1 cho diện tích dưới đường cong từ 0,75 đến 0,77, tương đương chữ ký nhiều gen tốt nhất. Không transcript nào đạt hồ sơ sản phẩm mục tiêu tối thiểu của WHO cho xét nghiệm dự báo tiến triển.
+
+Phần có ý nghĩa thực hành nhất là so sánh với xét nghiệm giải phóng interferon gamma (IGRA). Độ đặc hiệu của IGRA là 74% ở nơi gánh nặng lao thấp nhưng chỉ 32% ở nơi gánh nặng cao, vì phần lớn dân số đã nhiễm. Transcript đơn lẻ tốt nhất giữ hiệu năng ổn định giữa hai bối cảnh, với độ nhạy 67% so với 78% và độ đặc hiệu 72% so với 67%. Phân tích đường cong quyết định (decision curve analysis) cho thấy ở nơi gánh nặng cao, phân tầng điều trị dự phòng theo transcript đơn lẻ có lợi ích ròng lớn hơn theo IGRA, còn IGRA gần như không hơn gì so với điều trị cho tất cả. Ở nơi gánh nặng thấp thì ngược lại, và kết hợp cả hai xét nghiệm cho lợi ích ròng cao nhất khi chương trình muốn điều trị dưới 50 người để ngăn một ca bệnh.
+
+### Chữ ký đo gì và không đo gì
+
+Một tổng quan năm 2026 tập hợp các kết quả thẩm định gần đây và nêu rõ những giới hạn mà bài báo gốc thường không nhấn mạnh ([Yan và cộng sự 2026](https://doi.org/10.3389/fcell.2026.1916291)).
+
+- **Nhóm so sánh quyết định con số.** So chữ ký với người khỏe hoặc người nhiễm lao tiềm ẩn cho độ đặc hiệu cao hơn thực tế. Tình huống lâm sàng thật là phân biệt lao với các bệnh hô hấp khác có triệu chứng giống nhau.
+- **Ở người nhiễm HIV chưa điều trị thuốc kháng virus**, chữ ký RNA máu không vượt CRP đủ nhiều để dùng một mình.
+- **Ở lao hạch và lao màng ngoài tim**, chữ ký vượt CRP nhưng vẫn chưa đạt mức tối ưu của hồ sơ sản phẩm mục tiêu WHO.
+- **Một kết quả dương có thể chỉ thoáng qua.** Theo dõi dọc RISK11 cho thấy nhiều người dương rồi âm trở lại, một phần do nhiễm virus xen kẽ làm tăng đáp ứng interferon. Vì vậy có đề xuất xét nghiệm lại sau 2 đến 4 tuần trước khi coi một kết quả dương là bền vững.
+- **Chữ ký không dùng để theo dõi đáp ứng điều trị.** Mức hồi phục của chữ ký RNA máu không phân biệt được ai còn nuôi cấy dương ở tuần thứ tám. Ở người mắc đái tháo đường, quá trình hồi phục phiên mã còn chậm hơn, nên cùng một ngưỡng sẽ hiểu sai.
+- **Nền tảng xét nghiệm là rào cản thực tế.** Giải trình tự RNA không khả thi cho chương trình thường quy. Muốn triển khai thì phải chuyển chữ ký sang PCR định lượng hoặc cartridge, và phải hiệu chỉnh ngưỡng riêng cho từng nhóm người bệnh.
+
 ## Trong thực tế
 
 - **Đọc mọi bài báo chữ ký mới qua ba câu hỏi.** Nhóm so sánh là ai? Cửa sổ thời gian tới lúc phát bệnh là bao lâu? Xác suất tiền nghiệm ở bối cảnh đó là bao nhiêu?
@@ -76,6 +95,8 @@ pre-test-probability
 - Ba gen của Sweeney (GBP5, DUSP3, KLF2) đạt AUC 0,84 đến 0,90 trên 14 bộ dữ liệu và không bị nhiễu bởi HIV, kháng thuốc hay BCG.
 - Trong phân tích gộp so trực tiếp 17 chữ ký, tám chữ ký tương đương nhau, AUC 0,70 đến 0,77 cho lao incipient trong hai năm, bất kể kích thước.
 - Chữ ký đo nguy cơ ngắn hạn: độ nhạy tăng mạnh trong vòng 3 tháng trước chẩn đoán, và không chữ ký nào đạt mốc WHO trong trọn hai năm.
+- Năm transcript đơn lẻ cho độ chính xác tương đương chữ ký nhiều gen trong 12 tháng, và ổn định hơn IGRA giữa nơi gánh nặng cao và nơi gánh nặng thấp.
+- Chữ ký phiên mã không dùng để theo dõi đáp ứng điều trị, và một kết quả dương có thể chỉ thoáng qua nên cần xét nghiệm lại.
 
 ## Thuật ngữ chính
 
@@ -92,11 +113,11 @@ pre-test-probability
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
 - Berry MPR và cộng sự. An interferon-inducible neutrophil-driven blood transcriptional signature in human tuberculosis. *Nature* 2010. [PMID 20725040](https://pubmed.ncbi.nlm.nih.gov/20725040/) · [DOI](https://doi.org/10.1038/nature09247)
+- Yan N và cộng sự. Host-response biomarkers for precision tuberculosis: from immune transcriptomic signatures to clinical risk stratification. *Front Cell Dev Biol* 2026. [PMID 42707592](https://pubmed.ncbi.nlm.nih.gov/42707592/) · [DOI](https://doi.org/10.3389/fcell.2026.1916291) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13547665/)
+- Greenan-Barrett J và cộng sự. Single-gene transcripts for subclinical tuberculosis: an individual participant data meta-analysis. *Lancet Microbe* 2025. [PMID 41046860](https://pubmed.ncbi.nlm.nih.gov/41046860/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101186) (mới đọc tóm tắt)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Zhang X và cộng sự. A narrative review of transcriptomic biomarkers for non-sputum tuberculosis diagnosis and triage: From bench to bedside. *J Infect Public Health* 2026. [PMID 42585900](https://pubmed.ncbi.nlm.nih.gov/42585900/) · [DOI](https://doi.org/10.1016/j.jiph.2026.103329)
-- Yan N và cộng sự. Host-response biomarkers for precision tuberculosis: from immune transcriptomic signatures to clinical risk stratification. *Front Cell Dev Biol* 2026. [PMID 42707592](https://pubmed.ncbi.nlm.nih.gov/42707592/) · [DOI](https://doi.org/10.3389/fcell.2026.1916291) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13547665/)
-- Greenan-Barrett J và cộng sự. Single-gen transcripts for subclinical tuberculosis: an individual participant data meta-analysis. *Lancet Microbe* 2025. [PMID 41046860](https://pubmed.ncbi.nlm.nih.gov/41046860/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101186)

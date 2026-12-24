@@ -58,6 +58,18 @@ The practical reading for this lesson: a strong T-cell response to an antigen te
 
 *Source: Lewinsohn DA et al. Immunodominant Tuberculosis Antigens Recognized by Human CD4+ and CD8+ T Cells. 2026. [PMID 41997731](https://pubmed.ncbi.nlm.nih.gov/41997731/)*
 
+### The bacterium actively suppresses one arm of the T cell response
+
+In humans the development of IL-17A-producing Th17 cells correlates with protection, yet not everyone develops such a response; in mice, experimental vaccines can elicit protective Th17 cells while primary infection produces almost none. A mouse study looked for the explanation of that paradox ([Zilinskas et al 2026](https://doi.org/10.7554/eLife.110008)).
+
+The team first excluded simpler explanations: the absence of a Th17 response did not depend on the route of infection or its duration. Using *Tbx21*-deficient mice, they showed that the Th1 response the bacterium drives itself limits Th17 production, and does so independently of IFN-γ.
+
+The second part identifies two bacterial factors. The ESX-1 type VII secretion system and the lipid phthiocerol dimycocerosate both suppress Th17 responses. Mice infected with ESX-1 or PDIM mutants had significantly more Th17 cells and more IL-17A in the lungs, and infecting IL-17A-deficient animals partially restored the virulence of those mutants. The mechanism does not run through type I interferon as might be expected: both factors reduce production of IL-23, the cytokine that promotes Th17 differentiation, in dendritic cells of the mediastinal lymph nodes.
+
+The diagnostic implication is worth noting too. IGRA tests measure the Th1 response through IFN-γ, the arm the bacterium leaves intact. The Th17 arm, which correlates with protection in humans, lies outside what routinely used tests measure, so a positive IGRA says nothing about that arm of the response.
+
+This is mouse data. The direction of the reasoning is worth keeping: when an arm of the immune response is missing in natural infection, the reason may be that the pathogen actively prevents it rather than that the host cannot mount it.
+
 ## See it in practice
 
 ```media
@@ -75,6 +87,7 @@ The practical reading for this lesson: a strong T-cell response to an antigen te
 - Many other cell types contribute, and their roles are still being defined.
 - More IFN-γ does not mean more protection.
 - TST and IGRA measure T-cell memory.
+- The missing Th17 response in natural infection may be bacterial suppression, with ESX-1 and the lipid PDIM reducing IL-23 in dendritic cells.
 
 ## Check yourself
 
@@ -99,6 +112,7 @@ The practical reading for this lesson: a strong T-cell response to an antigen te
 - Flynn JL et al. An essential role for interferon gamma in resistance to Mycobacterium tuberculosis infection. *J Exp Med* 1993. [PMID 7504064](https://pubmed.ncbi.nlm.nih.gov/7504064/) · [DOI](https://doi.org/10.1084/jem.178.6.2249)
 - Bustamante J et al. Mendelian susceptibility to mycobacterial disease: genetic, immunological, and clinical features of inborn errors of IFN-γ immunity. *Semin Immunol* 2014. [PMID 25453225](https://pubmed.ncbi.nlm.nih.gov/25453225/) · [DOI](https://doi.org/10.1016/j.smim.2014.09.008)
 - O'Garra A et al. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)
+- Zilinskas A et al. Mycobacterium tuberculosis suppresses protective Th17 responses during primary infection. *eLife* 2026. [PMID 42924856](https://pubmed.ncbi.nlm.nih.gov/42924856/) · [DOI](https://doi.org/10.7554/eLife.110008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13694095/)
 
 ### Recent reviews
 

@@ -63,6 +63,20 @@ Both reviews name the same limitations:
 
 The host-response review lists the use cases the evidence supports: sputum-independent triage of symptomatic patients, short-term prediction of progression among exposed contacts, identifying subclinical or incipient disease, monitoring treatment response, and detecting recurrence after treatment ([Yan 2026](https://doi.org/10.3389/fcell.2026.1916291)). That last group is the subject of lesson 07-08.
 
+### How RISK6 is built, and where its strength lies
+
+Looking closely at one signature makes the points above concrete ([Mamudi et al 2026](https://doi.org/10.3390/pathogens15050489)).
+
+**Construction.** RISK6 consists of six genes arranged as paired ratios: three upregulated, *GBP2*, *FCGR1B* and *SERPING1*, and three downregulated, *TUBGCP6*, *TRMT2A* and *SDR39U1*. The upregulated group belongs to interferon-inducible and immune activation pathways; the downregulated group relates to cellular homeostasis and metabolic regulation. Computing ratios between pairs, rather than absolute expression levels, reduces technical variability across platforms and sample conditions, which is why the signature can run on an ordinary quantitative PCR instrument.
+
+**Diagnosis.** Across cohorts, RISK6 separates active tuberculosis from latent infection and healthy individuals with an area under the curve approaching 0.94. But interferon-driven responses also appear in other infectious and inflammatory conditions, so specificity is inherently limited, and the review places RISK6 as a triage tool within an integrated diagnostic framework rather than as a replacement for microbiological testing.
+
+**Predicting progression.** RISK6 performs best within a window of roughly 6 to 9 months before clinical disease, the stage of incipient tuberculosis. Performance declines over longer follow-up. The practical consequence: the signature suits repeated testing at intervals rather than a single baseline measurement.
+
+**Treatment monitoring.** RISK6 scores fall during effective treatment, and transcriptomic change may occur earlier than culture conversion. The review separates two levels of evidence clearly: the decline during effective therapy has been shown across multiple cohorts, whereas using the signature to predict treatment failure remains emerging evidence. There is also no standardised threshold for defining treatment response, and evidence in multidrug-resistant tuberculosis is scarce, precisely where response assessment matters most.
+
+**Quality of the evidence.** The review screened 866 records, read 124 in full, kept 67 as the broader evidence base, and analysed 6 RISK6 studies in depth. Risk-of-bias assessment with QUADAS-2 found that diagnostic studies were predominantly at high risk, concentrated in patient selection and in the reference standard, while the index test domain was at low risk. In other words, the measurement itself is stable; the weakness lies in how people were selected for measurement.
+
 ## See it in practice
 
 A clinic proposes using a blood signature to diagnose tuberculosis in patients who cannot produce sputum.
@@ -76,6 +90,9 @@ That is asking a triage test to do a diagnostic job. At 90% specificity the publ
 - WHO requires 90% sensitivity and 70% specificity for triage, and 80% sensitivity with 98% specificity for a non-sputum diagnostic test.
 - In a prospective comparison of 27 signatures, four separated TB from other conditions but none reached the diagnostic benchmark at 90% specificity.
 - RISK6 approaches the triage criteria but is context-dependent and unlikely to work as a standalone biomarker.
+- RISK6 uses ratios between gene pairs, which limits technical variability and lets it run on an ordinary quantitative PCR instrument.
+- It predicts best within about 6 to 9 months of clinical disease, so it suits repeated testing rather than a single measurement.
+- In RISK6 studies the index test itself was at low risk of bias, while high risk lay in patient selection and in the reference standard.
 
 ## Check yourself
 

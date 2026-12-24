@@ -70,6 +70,32 @@ NC_000962.3  2155168  .  C  G  310  PASS  DP=64;AF=0.28
 
 Vị trí 2.155.168 nằm trong gen *katG*. 28% trong số 64 đoạn đọc mang base thay thế. Đây là một quần thể kháng thuốc thiểu số, và xét nghiệm kiểu hình trên một khuẩn lạc đơn lẻ rất có thể vẫn báo còn nhạy cảm.
 
+### Vì sao cùng một mẫu cho hai tệp VCF khác nhau
+
+Cột FILTER không có nghĩa cố định. Nó mang nghĩa mà quy trình phân tích tạo ra tệp đó đặt cho nó, và các quy trình đặt ngưỡng khác nhau. Một nghiên cứu kiểm chuẩn đã ghi lại rõ các ngưỡng mà ba quy trình thông dụng dùng ([Le Meur và cộng sự 2026](https://doi.org/10.1099/mgen.0.001829)):
+
+| Quy trình | Yêu cầu để giữ một biến thể |
+| --- | --- |
+| MTBseq | ít nhất 75 phần trăm số đoạn đọc mang biến thể, và ít nhất 4 đoạn đọc mỗi chiều |
+| TB-Profiler | ít nhất 90 phần trăm số đoạn đọc mang biến thể, và ít nhất 3 đoạn đọc mỗi chiều |
+| Genotube | ít nhất 80 phần trăm số đoạn đọc mang biến thể, tối thiểu 5 đoạn đọc, chất lượng trên 30 |
+
+Hãy đọc lại cột AF trong ví dụ ở trên dưới ánh sáng của bảng này. Một biến thể có tỷ lệ alen 0,85 sẽ được MTBseq và Genotube giữ lại nhưng bị TB-Profiler loại, vì ngưỡng của TB-Profiler là 0,90. Cùng một mẫu, cùng một dữ liệu đọc, hai kết luận khác nhau, và không bên nào sai về mặt kỹ thuật.
+
+Điều này giải thích ba hiện tượng mà người đọc tệp VCF hay gặp:
+
+- **Một biến thể có trong tệp này mà không có trong tệp kia.** Nguyên nhân thường là ngưỡng tỷ lệ alen, không phải lỗi giải trình tự.
+- **Số biến thể tổng cộng chênh nhau.** Ngưỡng chặt hơn cho ít biến thể hơn và ít kết quả giả hơn, kèm theo bỏ sót nhiều hơn, đúng như đánh đổi đã nêu ở bài 04-07.
+- **Một biến thể kháng thuốc tần suất trung gian biến mất khi đổi quy trình.** Đây là trường hợp nguy hiểm nhất, vì nó liên quan trực tiếp tới kháng thuốc dị thể ở bài 04-08.
+
+Vì vậy, khi đọc một tệp VCF, phần đầu tệp và tên quy trình phân tích quan trọng ngang phần dữ liệu. Nếu định so hai tệp với nhau, hãy kiểm tra hai tệp đó được tạo ra bằng cùng một quy trình và cùng một bộ ngưỡng, hoặc chấp nhận rằng khác biệt tìm thấy có thể chỉ phản ánh cấu hình phần mềm.
+
+### Một tệp VCF đẹp vẫn có thể đến từ một mẫu hỏng
+
+Có một giới hạn mà bản thân tệp VCF không bộc lộ: tệp chỉ cho biết quy trình phân tích đã kết luận gì, không cho biết dữ liệu đọc ban đầu chứa những gì. Trong một nghiên cứu giải trình tự trực tiếp từ đờm, các mẫu bị vi khuẩn môi trường lấn át vẫn có tỷ lệ đoạn đọc gióng được vào hệ gen vi khuẩn lao khoảng 95 phần trăm sau bước lọc theo phân loại học ([Walter và cộng sự 2026](https://doi.org/10.1099/mgen.0.001806)). Nghĩa là chỉ số kiểm soát chất lượng thường được in kèm báo cáo vẫn đẹp, trong khi phần lớn dữ liệu gốc đến từ loài khác.
+
+Vì vậy, khi một kết quả bất thường cần được kiểm chứng, hãy hỏi thêm thành phần phân loại học của toàn bộ dữ liệu đọc, chứ không chỉ hỏi tệp VCF và tỷ lệ gióng.
+
 ## Trong thực tế
 
 - **Luôn kiểm tra hệ gen tham chiếu trước tiên.** Một tệp VCF dựng trên hệ gen tham chiếu khác, hoặc trên một phiên bản H37Rv khác, cho ra các vị trí trông vẫn hợp lý nhưng sai. Đây là lỗi âm thầm thường gặp nhất.
@@ -83,6 +109,8 @@ Vị trí 2.155.168 nằm trong gen *katG*. 28% trong số 64 đoạn đọc man
 - Kiểm tra dòng `##reference=` trước mọi việc khác; các vị trí trong danh mục đột biến đều dựa trên H37Rv NC_000962.3.
 - DP cho biết lượng bằng chứng, tỷ lệ alen cho biết phần quần thể mang biến thể, và FILTER cho biết quy trình phân tích có tin kết quả này hay không.
 - Tỷ lệ alen thấp hơn hẳn 1,0 tại một vị trí kháng thuốc là một phát hiện cần xử trí, không phải nhiễu kỹ thuật.
+- Ngưỡng tỷ lệ alen khác nhau giữa các quy trình, từ 75 đến 90 phần trăm, nên cùng một dữ liệu có thể cho hai tệp VCF khác nhau.
+- Một biến thể ở tỷ lệ alen 0,85 được quy trình này giữ lại và bị quy trình khác loại bỏ, mà không bên nào sai về kỹ thuật.
 
 ## Tự kiểm tra
 
@@ -112,3 +140,5 @@ Vị trí 2.155.168 nằm trong gen *katG*. 28% trong số 64 đoạn đọc man
 - Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Le Meur A và cộng sự. Maketube: improving the benchmark of variant calling in clonal bacteria using realistic in silico genomes, the case of Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 43152855](https://pubmed.ncbi.nlm.nih.gov/43152855/) · [DOI](https://doi.org/10.1099/mgen.0.001829) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847011/)
+- Walter KS và cộng sự. Optimizing culture-free approaches to recover high-quality Mycobacterium tuberculosis genomic variation. *Microb Genom* 2026. [PMID 42611044](https://pubmed.ncbi.nlm.nih.gov/42611044/) · [DOI](https://doi.org/10.1099/mgen.0.001806) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13485273/)

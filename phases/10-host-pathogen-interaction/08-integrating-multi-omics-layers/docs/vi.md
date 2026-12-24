@@ -54,6 +54,22 @@ Trước khi tích hợp, hãy viết ra câu kết luận bạn mong muốn. N�
 {"prompt": "Ghép mục đích tích hợp với phương pháp phù hợp", "pairs": [["Xây bộ phân loại tốt nhất từ RNA và protein", "Gộp mô hình từng lớp và thẩm định ngoại"], ["Tìm cấu trúc biến thiên trên mọi lớp", "Phân tích nhân tố đa omics"], ["Xếp hạng 20 ứng viên để làm thí nghiệm knockout", "Giao các lớp rồi kiểm chứng"], ["Chứng minh X tác động qua Y", "Thí nghiệm có định hướng, không phải chỉ tích hợp"]]}
 ```
 
+### Một ví dụ có số liệu
+
+Lý thuyết ở trên dễ nghe. Một nghiên cứu gần đây cho thấy nó hoạt động ra sao khi áp vào dữ liệu thật ([Mousavian và cộng sự 2026](https://doi.org/10.1186/s12014-026-09614-3)).
+
+Nhóm nghiên cứu lấy proteomics và metabolomics huyết tương của 237 trẻ được đánh giá vì nghi lao tại bốn nước có gánh nặng cao, gồm 80 trẻ lao khẳng định bằng vi sinh và 157 trẻ ít khả năng mắc lao. Nhóm chứng ở đây là trẻ mắc bệnh hô hấp khác, đúng như nguyên tắc chọn nhóm so sánh ở bài 09-03. Dữ liệu gồm 859 protein và 105 chất chuyển hóa trên cùng những người bệnh, nên đây là tích hợp khớp theo mẫu chứ không phải so hai nghiên cứu khác nhau.
+
+Hai mục đích được tách riêng, và kết quả đi theo hai hướng khác nhau.
+
+**Về cơ chế, tích hợp có thêm giá trị.** Trong 2.799 con đường tín hiệu được xét, proteomics riêng cho 115 con đường, metabolomics riêng cho 74, còn phân tích gộp cho 42 con đường có ý nghĩa, trong đó bốn con đường chỉ xuất hiện khi gộp hai lớp. Tuy vậy, sau khi hiệu chỉnh cho kiểm định nhiều lần, không con đường nào còn giữ ý nghĩa thống kê, và nhóm tác giả nói rõ điều đó.
+
+**Về dự báo, tích hợp gần như không thêm gì.** Mô hình chỉ dùng protein đạt diện tích dưới đường cong 0,73 đến 0,75; mô hình chỉ dùng chất chuyển hóa đạt 0,56 đến 0,61; mô hình gộp đạt 0,73 đến 0,76. Nói cách khác, phần lớn tín hiệu dự báo nằm ở lớp protein, và thêm lớp chất chuyển hóa chỉ dịch chuyển con số trong khoảng dao động của khoảng tin cậy. Không mô hình nào đạt hồ sơ sản phẩm mục tiêu cho xét nghiệm phân loại, vốn đòi độ nhạy trên 90% ở độ đặc hiệu tối thiểu 70%.
+
+Đây là một kết quả âm tính hữu ích, và nó minh họa quy tắc thực hành ở trên. Nếu câu hỏi là "hiểu bệnh sinh", tích hợp mở ra những con đường mà từng lớp riêng không thấy. Nếu câu hỏi là "làm xét nghiệm tốt hơn", phải hỏi trước lớp nào mang tín hiệu, vì thêm một lớp yếu vào một lớp mạnh thường không cải thiện gì mà lại làm xét nghiệm đắt hơn.
+
+Một chi tiết trong cùng nghiên cứu cho thấy giá trị của việc gộp lớp. Chất chuyển hóa nicotinamide tăng ở nhóm lao khẳng định và chính nó kéo theo phần lớn các con đường chuyển hóa được làm giàu, trong khi phân tích riêng lớp protein không nêu được điều này. Nhóm tác giả cũng nêu một hạn chế thường gặp mà người đọc hay bỏ qua: tỷ lệ protein và chất chuyển hóa thật sự đo được trong mỗi con đường tín hiệu còn thấp, nên kết quả làm giàu con đường phụ thuộc vào phạm vi đo của từng nền tảng.
+
 ## Trong thực tế
 
 - **Khớp theo mẫu, không phải theo nghiên cứu.** Tích hợp mạnh nhất khi các lớp đến từ cùng những bệnh phẩm; so transcriptome của bạn với proteome của người khác từ một đoàn hệ khác thì chỉ là so sánh y văn kèm thêm vài bước.
@@ -68,6 +84,7 @@ Trước khi tích hợp, hãy viết ra câu kết luận bạn mong muốn. N�
 - Các lớp đo ở thang khác nhau, và cùng chịu nhiễu kỹ thuật chung, không tự khớp chỉ vì được phân tích cùng nhau.
 - Mô thức mạnh là một chuỗi thí nghiệm trong đó mỗi lớp làm một việc riêng và mắt xích nào cũng có thể bị bác bỏ.
 - Hãy viết kết luận dự kiến trước khi tích hợp; "các lớp đồng thuận" là kiểm tra chất lượng, không phải kết quả.
+- Trong một nghiên cứu trên 237 trẻ, gộp proteomics với metabolomics mở thêm bốn con đường tín hiệu nhưng gần như không cải thiện độ chính xác chẩn đoán so với chỉ dùng protein.
 
 ## Thuật ngữ chính
 
@@ -83,6 +100,7 @@ Trước khi tích hợp, hãy viết ra câu kết luận bạn mong muốn. N�
 - Westermann AJ, Barquist L, Vogel J. Resolving host-pathogen interactions by dual RNA-seq. *PLoS Pathog* 2017. [PMID 28207848](https://pubmed.ncbi.nlm.nih.gov/28207848/) · [DOI](https://doi.org/10.1371/journal.ppat.1006033)
 - Leek JT và cộng sự. Tackling the widespread and critical impact of batch effects in high-throughput data. *Nat Rev Genet* 2010. [PMID 20838408](https://pubmed.ncbi.nlm.nih.gov/20838408/) · [DOI](https://doi.org/10.1038/nrg2825)
 - Kalam H và cộng sự. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
+- Mousavian Z và cộng sự. A multi-omics study reveals pathway-level insights and predictive biomarkers in pediatric TB. *Clin Proteomics* 2026. [PMID 42260364](https://pubmed.ncbi.nlm.nih.gov/42260364/) · [DOI](https://doi.org/10.1186/s12014-026-09614-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13277094/)
 
 ### Tổng quan gần đây
 

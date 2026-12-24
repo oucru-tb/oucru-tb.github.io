@@ -66,6 +66,16 @@ Một kết quả kháng thuốc dễ bị quy cho việc người bệnh không
 {"items": [{"kind": "image", "src": "media/acquired-vs-transmitted.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9538507/", "title": "Hai con đường dẫn đến lao kháng thuốc: kháng thuốc phát sinh trong điều trị (trái) và kháng thuốc do lây truyền (phải)", "note": "Ở bên trái, người bệnh nhiễm chủng nhạy cảm và chủng này trở nên kháng thuốc trong quá trình điều trị. Ở bên phải, người bệnh nhiễm ngay từ đầu một chủng đã kháng thuốc, nên phác đồ chuẩn không hiệu quả dù tuân thủ tốt.", "credit": "Liebenberg D et al., Front Cell Infect Microbiol 2022;12:943545, Figure 2. CC BY 4.0.", "w": 1272, "h": 1500}]}
 ```
 
+### Kết cục điều trị khác nhau theo kiểu kháng thuốc, và theo tình trạng dinh dưỡng
+
+Nói "lao kháng thuốc khó điều trị hơn" là đúng nhưng chưa đủ chi tiết để hữu ích. Một tổng quan hệ thống và phân tích gộp trên 35 nghiên cứu với 7.556 người bệnh lao kháng thuốc đã tách kết cục theo kiểu kháng thuốc và theo chỉ số khối cơ thể trung bình của từng nghiên cứu ([Ghafari và cộng sự 2026](https://doi.org/10.1016/j.nmni.2026.101890)).
+
+Những nghiên cứu có chỉ số khối cơ thể trung bình từ 18,5 kg/m² trở lên báo cáo tỷ lệ điều trị thành công gộp cao hơn, 75,7 phần trăm so với 66,7 phần trăm, và tỷ lệ tử vong thấp hơn, 6,3 phần trăm so với 14,5 phần trăm. Trong nhóm nghiên cứu có chỉ số khối cơ thể trung bình từ 18,5 trở lên, tỷ lệ thành công dao động từ 75,0 phần trăm ở nhóm kháng rifampicin hoặc đa kháng đến 78,0 phần trăm ở các quần thể gồm cả lao tiền siêu kháng và siêu kháng. Phân tích hồi quy gộp xác định chỉ số khối cơ thể trung bình là biến số duy nhất ở cấp nghiên cứu liên quan có ý nghĩa với tỷ lệ điều trị thành công.
+
+Chính nhóm tác giả nêu rõ giới hạn quan trọng nhất: các con số này dựa trên giá trị trung bình của từng nghiên cứu chứ không phải dữ liệu của từng người bệnh, nên không được suy ra cho một cá nhân cụ thể. Đây là dạng suy luận sai do dùng số liệu nhóm để kết luận về cá thể, và cần có nghiên cứu ở mức cá thể để kiểm chứng.
+
+Dù vậy, hướng gợi ý vẫn đáng chú ý trên thực hành: tình trạng dinh dưỡng của quần thể người bệnh có thể giải thích một phần khác biệt giữa các chương trình, bên cạnh kiểu kháng thuốc và phác đồ được dùng.
+
 ## Trong thực tế
 
 - Năm 2025, WHO ước tính khoảng 370.000 người mắc lao kháng rifampicin và khoảng 140.000 người tử vong. Chỉ 42% số này được điều trị ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
@@ -78,6 +88,7 @@ Một kết quả kháng thuốc dễ bị quy cho việc người bệnh không
 - Kháng thuốc bắt nguồn từ đột biến nhiễm sắc thể, được chọn lọc khi điều trị không đầy đủ, sau đó lan rộng qua lây truyền.
 - Phần lớn người bệnh kháng rifampicin vẫn chưa được điều trị.
 - Phác đồ uống ngắn hạn hiện là phác đồ chuẩn cho lao đa kháng và lao kháng rifampicin.
+- Kết cục của lao kháng thuốc khác nhau theo kiểu kháng thuốc và theo tình trạng dinh dưỡng của quần thể, nhưng số liệu ở mức nghiên cứu không áp dụng được cho từng người bệnh.
 
 ## Tự kiểm tra
 
@@ -100,6 +111,7 @@ Một kết quả kháng thuốc dễ bị quy cho việc người bệnh không
 
 - WHO. Meeting report on the definition of extensively drug-resistant TB. 2021. [WHO](https://www.who.int/publications/i/item/9789240018662)
 - Kendall EA và cộng sự. Burden of transmitted MDR-TB. *Lancet Respir Med* 2015. [PMID 26597127](https://pubmed.ncbi.nlm.nih.gov/26597127/) · [DOI](https://doi.org/10.1016/S2213-2600(15)00458-0)
+- Ghafari N và cộng sự. Treatment outcomes in drug-resistant tuberculosis with different resistance patterns: a systematic review and meta-analysis. *New Microbes New Infect* 2026. [PMID 43143925](https://pubmed.ncbi.nlm.nih.gov/43143925/) · [DOI](https://doi.org/10.1016/j.nmni.2026.101890) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13839341/)
 
 ### Tổng quan gần đây
 

@@ -61,6 +61,16 @@ For bedaquiline, pretomanid, linezolid and delamanid, the paired data simply do 
 
 That is why catalogues mark so many new-drug variants as uncertain, and why the honest answer for these drugs is still a phenotypic test.
 
+### Reusing open data: what it buys, and where to be careful
+
+The value of an open dataset lies in the analyses other people run on it. Two recent papers show both sides.
+
+**The gain.** One group found the *embB* Q445R variant in 129 clinical isolates, then tested its effect experimentally: the variant raised the ethambutol minimum inhibitory concentration from 4 to 8 µg/mL, while D1024N changed nothing. The group then took that hypothesis to the CRyPTIC dataset of 10,523 isolates and reports that adding Q445R to the variant panel raised molecular diagnostic sensitivity from 88.21 to 90.66 percent, picked up 55 further resistant isolates, and that the variant did not co-occur with any *embB* mutation that WHO has confirmed as resistance-associated ([Yao et al 2026](https://doi.org/10.1007/s00284-026-05266-6)). No single laboratory holds 10,000 isolates of its own; open data makes testing at that scale possible.
+
+**The caution.** Another group reanalysed CRyPTIC's rifampicin data and describes three data-preparation hazards they had to correct: rifampicin conflated with rifabutin in the drug codes, affecting 24.6 percent of the records they checked; isolates with no mutation record treated as confirmed wild type; and a cluster of records with biologically implausible per-gene mutation counts. After correction only 239 isolates had both a valid phenotype and mutation data, 0.53 percent of the rifampicin-phenotyped pool ([Vijayakumar et al 2026](https://doi.org/10.1177/15578100261508662)). The authors do not conclude that the dataset is wrong; they conclude that any reanalysis of a public resistance dataset needs a provenance check before the modelling starts.
+
+Only the abstracts of these two papers have been read, so the figures should be checked against the full texts before being quoted onward. The point does not depend on the exact figures: **downloading a file is not the same as understanding it**. Before analysing, you need to know what each column means, what a blank value means, and what share of isolates actually carry both kinds of data the analysis requires.
+
 ## See it in practice
 
 A catalogue lists a bedaquiline *mmpR5* variant as uncertain. A colleague suggests treating it as susceptible because it is not graded as resistant.
@@ -74,6 +84,8 @@ That reverses what uncertain means. The variant may be absent from the catalogue
 - Heteroresistance below a 75% frequency cut-off was excluded from earlier bedaquiline analyses, and such mutations are common in *mmpR5*.
 - Lineage bias, data leakage and selective sampling still limit how far prediction tools generalise.
 - Current open-access tools are clinically useful as rule-out tests for rifampicin, isoniazid and fluoroquinolones, and limited by data scarcity for second-line drugs.
+- Open data makes it possible to test a hypothesis across tens of thousands of isolates, which no single laboratory can do.
+- Reanalysing public data needs a provenance check first, because drug codes, blank values and implausible records can all distort the result.
 
 ## Check yourself
 
@@ -102,3 +114,5 @@ That reverses what uncertain means. The variant may be absent from the catalogue
 
 - Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Areeya HB et al. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)
+- Yao J et al. Integration of Molecular Simulations and Experimental Validation to Assess the Effects of Mycobacterium tuberculosis embB Q445R and D1024N Mutations on Ethambutol Resistance. *Curr Microbiol* 2026. [PMID 43217761](https://pubmed.ncbi.nlm.nih.gov/43217761/) · [DOI](https://doi.org/10.1007/s00284-026-05266-6) (abstract only read so far)
+- Vijayakumar K et al. Exploiting RNA-Polymerase Fitness Costs in Rifampicin-Resistant Mycobacterium tuberculosis: A Real-World Genotype-Phenotype Mechanistic Study Using CRyPTIC Data. *OMICS* 2026. [PMID 43052226](https://pubmed.ncbi.nlm.nih.gov/43052226/) · [DOI](https://doi.org/10.1177/15578100261508662) (abstract only read so far)

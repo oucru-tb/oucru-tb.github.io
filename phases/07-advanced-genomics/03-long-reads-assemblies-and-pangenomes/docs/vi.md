@@ -62,6 +62,20 @@ Bài tổng quan nêu ba hướng ứng dụng đã cho thấy giá trị thật
 
 Chuẩn hóa là điều đáng theo dõi. Chừng nào quy trình và ngưỡng chưa thống nhất, kích thước hệ gen toàn loài từ các nghiên cứu khác nhau vẫn không so sánh được với nhau.
 
+### Hệ gen lõi và hệ gen phụ của phức hợp lao, với con số
+
+Khái niệm pangenome chỉ có ích khi đi kèm con số cụ thể, và chính các con số đó lại phụ thuộc nhiều vào cách lắp ráp và cách phân tích. Một nghiên cứu dùng bộ dữ liệu đã được chọn lọc kỹ cho thấy rõ điều này ([Behruznia và cộng sự 2025](https://doi.org/10.7554/eLife.97870)).
+
+Nhóm nghiên cứu gộp 339 hệ gen đóng, bao phủ mọi lineage đã biết của phức hợp *M. tuberculosis* trừ lineage 10, trong đó có 11 hệ gen do chính họ giải trình tự để bổ sung các phân nhóm còn thiếu đại diện. Mỗi hệ gen trung bình có 3.950 gen mã hóa protein.
+
+Kết quả: pangenome gồm **4.118 gen, với 3.638 gen lõi và 480 gen phụ**, tức là một pangenome nhỏ và đóng. Nhưng con số này chưa đúng. Khi đối chiếu từng gen với hệ gen tham chiếu H37Rv, nhóm nghiên cứu phát hiện 86 gen bị xếp nhầm vào nhóm gen phụ do khâu chú giải cắt một gen thành nhiều mảnh. Sau khi sửa, hệ gen phụ giảm từ 480 xuống **394 gen, tức giảm gần 20 phần trăm**. Đáng chú ý, một nửa số gen thuộc nhóm hiếm nhất, gặp ở dưới 15 phần trăm số chủng, thực ra là gen lõi bị cắt nhầm.
+
+Đây là điều quan trọng nhất của bài báo đối với người đọc. Một nghiên cứu trước đó cho thấy ước lượng hệ gen phụ của phức hợp lao dao động từ 314 tới 2.951 gen, chỉ tùy theo chất lượng bản lắp ráp, phần mềm và tham số. **Khoảng dao động gần mười lần đó phản ánh phương pháp chứ không phản ánh sinh học.**
+
+Nguyên nhân chính là các vùng lặp. Khoảng 10 phần trăm trình tự mã hóa của phức hợp lao thuộc họ gen PE và PPE, vốn lặp và đa hình, nên bản lắp ráp từ đọc ngắn hay bị đứt đoạn ở đó, làm gen bị đếm thành thiếu và pangenome bị thổi phồng. Đây chính là lý do đọc dài có vai trò trong câu hỏi này.
+
+Khi phân tích bằng cách tiếp cận đồ thị, bao gồm cả vùng không mã hóa, tỷ lệ thuộc phần phụ tăng lên khoảng 22 phần trăm, nghĩa là còn biến dị nằm ngoài vùng mã hóa mà cách phân tích theo gen không thấy được.
+
 ## Trong thực tế
 
 Một bài báo cho rằng hệ gen lõi của *M. tuberculosis* có 1.200 gen. Một bài khác cho rằng 3.700.
@@ -75,6 +89,8 @@ Trước khi coi đây là một tranh luận khoa học, hãy xem phần phươ
 - Hệ gen toàn loài chia gen thành phần lõi, lõi mở rộng (ít nhất 95% số chủng) và phụ trợ.
 - Ước tính hệ gen lõi của *M. tuberculosis* dao động từ 1.166 đến 3.767 gen, và bất đồng đó thuộc về phương pháp, không phải sinh học.
 - Roary, BPGA và Panaroo đều có thiên lệch đặc trưng, nên kích thước hệ gen toàn loài không so sánh được giữa các nghiên cứu cho tới khi quy trình được chuẩn hóa.
+- Phức hợp lao có pangenome nhỏ và đóng, với khoảng 3.600 gen lõi và chỉ khoảng 400 gen phụ sau khi sửa lỗi chú giải.
+- Ước lượng hệ gen phụ từng dao động từ 314 tới 2.951 gen chỉ vì khác nhau về cách lắp ráp và phần mềm, nên con số phải đi kèm phương pháp.
 
 ## Tự kiểm tra
 
@@ -102,3 +118,4 @@ Trước khi coi đây là một tranh luận khoa học, hãy xem phần phươ
 ## Đọc thêm
 
 - Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567)
+- Behruznia M và cộng sự. The Mycobacterium tuberculosis complex pangenome is small and shaped by sub-lineage-specific regions of difference. *Elife* 2025. [PMID 40910469](https://pubmed.ncbi.nlm.nih.gov/40910469/) · [DOI](https://doi.org/10.7554/eLife.97870) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12413193/)

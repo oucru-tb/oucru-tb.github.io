@@ -75,6 +75,29 @@ Both traditional medicinal chemistry and **in silico** methods are used, the com
 - **Combine safely** with the other drugs of a regimen, since tuberculosis is never treated with one drug.
 - **Tolerate months of dosing**, so a toxicity acceptable in a five-day course may not be acceptable here.
 
+### The funnel, with real numbers
+
+The clearest way to understand the path from screen to lead is to watch how many compounds survive each step. A screen aimed at the trehalose recycling pathway of Mtb shows every step ([Vande Voorde et al 2026](https://doi.org/10.3390/antibiotics15080743)).
+
+The selection was designed so that the pathway of interest became a condition of survival: bacteria were grown in minimal medium with trehalose as the only carbon source, so only a compound that blocks trehalose uptake can stop growth. The readout was reduction of resazurin, which changes colour while cells are still metabolically active.
+
+| Step | Compounds left |
+| --- | --- |
+| Primary screen in *M. smegmatis* | 50,000 |
+| More than 50 percent growth inhibition | 168, a hit rate of 0.34 percent |
+| Still selective after counter-screening against glucose and rich medium | 57 |
+| Reordered and confirmed in *M. smegmatis* | 39 |
+| Confirmed in Mtb | 23 |
+| Not toxic to human cells | 13 |
+| Both potent, with 50 percent inhibitory concentration 3 to 10 micromolar, and non-toxic | 6 |
+| More than 1 log10 reduction in intracellular burden when used alone | 9 |
+
+Note the **counter-screen** at the third step. Any compound that inhibited growth in every medium was dropped, because that is a general poison and not an inhibitor of the pathway of interest. Without this step, the hit list would consist mostly of cytotoxic compounds.
+
+Another confirmation step is worth learning from. The authors compared wild type, a transposon knockout of the LpqY-SugABC transporter, and a complemented strain. Losing the transporter made the bacteria die faster under isoniazid, rifampicin and bedaquiline, but not under moxifloxacin. That is genetic evidence that the pathway really is tied to drug tolerance, and the reason to keep pursuing the compounds found.
+
+Even so, 6 compounds that are potent and non-toxic in vitro are still a long way from a drug. They have no pharmacokinetic data, no animal testing, and micromolar potency is far too weak for a lead compound.
+
 ## See it in practice
 
 A compound shows excellent activity against *M. tuberculosis* in broth but no effect in an infected macrophage model.
@@ -88,6 +111,8 @@ The likely explanations are a failure to enter the host cell or to reach the com
 - The four degrees run from heterocyclic replacement, the simplest and most successful, to complete topology overhauls.
 - It has delivered better pharmacokinetics, higher efficacy, lower toxicity and circumvention of resistance in tuberculosis programmes.
 - A tuberculosis compound must also cross the envelope, reach the granuloma, act on slow-growing bacteria and tolerate months of dosing in combination.
+- A screen of 50,000 compounds left 23 confirmed in Mtb, and 6 that were both potent and non-toxic to human cells.
+- The counter-screen in another medium is what removes general cytotoxins; without it the hit list is close to useless.
 
 ## Check yourself
 
@@ -115,3 +140,4 @@ The likely explanations are a failure to enter the host cell or to reach the com
 ## Further reading
 
 - Kovar O et al. Scaffold Hopping in Tuberculosis Drug Discovery: Principles, Applications, and Case Studies. *J Med Chem* 2025. [PMID 41055946](https://pubmed.ncbi.nlm.nih.gov/41055946/) · [DOI](https://doi.org/10.1021/acs.jmedchem.5c01100)
+- Vande Voorde R et al. A trehalose-based phenotypic screen identifies candidate inhibitors of Mycobacterium tuberculosis recycling pathway. *Antibiotics (Basel)* 2026. [PMID 42650667](https://pubmed.ncbi.nlm.nih.gov/42650667/) · [DOI](https://doi.org/10.3390/antibiotics15080743) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13509902/)

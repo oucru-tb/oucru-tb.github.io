@@ -104,6 +104,36 @@ Visual acuity is not the only measure. Follow inflammation, fundus images and th
 
 Inflammation can worsen in the first weeks as a paradoxical reaction. Before settling on that, review the diagnosis, adherence, resistance and other infections. People with HIV may have immune reconstitution inflammatory syndrome or cytomegalovirus retinitis.
 
+### A scoring tool for deciding whether to treat
+
+Because bacteriological proof is rare, the international Collaborative Ocular Tuberculosis Study built an online calculator scoring 1 to 5 for the probability that a person has tubercular uveitis. A score of 4 is high probability and 5 very high.
+
+[Zhang et al. 2024](https://doi.org/10.1001/jamaophthalmol.2024.4567, abstract only read so far) validated it in 492 patients, using 12-month treatment response as the reference, since there is no true gold standard.
+
+| Way of deciding | Sensitivity | Specificity |
+| --- | --- | --- |
+| Clinician judgment | 95.5% (92.9 to 97.4) | 29.6% (21.4 to 38.8) |
+| Score of 4 or more | 48.8% (43.7 to 54.0) | 64.3% (54.9 to 73.1) |
+| Score of 5 | 26.0% (21.6 to 30.7) | 88.7% (81.4 to 93.8) |
+
+The two approaches complement rather than replace each other. Clinician judgment catches nearly every true case but drags in many that are not TB. A threshold of 5 filters out most non-TB cases but misses three quarters of the true ones.
+
+The authors propose a two-step use: the clinician screens first so as not to miss cases, then a score of 5 acts as a second opinion to reduce unnecessary treatment. Positive predictive value and sensitivity were both higher in people from TB-endemic settings.
+
+### Limits of this evidence
+
+Three limits belong in the notes and in the conversation with the patient:
+
+1. **The reference standard is treatment response**, not bacteriology. Someone improving on the accompanying corticosteroid may be counted as ocular TB.
+2. **The data are retrospective**, collected from 2004 to 2014, before several current tests were widely used.
+3. **The tool has not been validated prospectively**, so the score organises the reasoning rather than prescribing treatment.
+
+### Using this in a high-burden setting
+
+In a TB-endemic country, latent infection is common and a positive IGRA discriminates less than it does where burden is low. That cuts both ways: the pre-test probability of ocular TB is higher, but so is the number of positives without disease.
+
+The sensible approach is to record three things before starting treatment: the pattern of eye disease, the conditions excluded, and the level of diagnostic certainty. If the eye does not respond after 6 to 8 weeks, those three allow a reasoned review instead of treatment continued by inertia.
+
 ## See it in practice
 
 ```case
@@ -134,6 +164,7 @@ Inflammation can worsen in the first weeks as a paradoxical reaction. Before set
 - Choroidal granuloma, serpiginous-like choroiditis and occlusive vasculitis are the three most suggestive patterns.
 - Do not give corticosteroids alone while TB is suspected.
 - Consider replacing ethambutol when vision is already reduced, and always monitor acuity and colour vision.
+- Clinician judgment is highly sensitive but not specific; a high score mainly helps reduce unnecessary treatment.
 
 ## Check yourself
 
@@ -160,3 +191,4 @@ Inflammation can worsen in the first weeks as a paradoxical reaction. Before set
 - WHO consolidated guidelines on tuberculosis, Module 4: treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107243)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, Decision 162/QĐ-BYT, 19 January 2024. (Viet Nam national TB guideline)
 - Kon OM et al. BTS clinical statement for the diagnosis and management of ocular tuberculosis. *BMJ Open Respir Res* 2022. [PMID 35379660](https://pubmed.ncbi.nlm.nih.gov/35379660/) · [DOI](https://doi.org/10.1136/bmjresp-2022-001225) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021811/)
+- Zhang L, et al. Validation of the Online Collaborative Ocular Tuberculosis Study Calculator for Tubercular Uveitis. *JAMA Ophthalmol* 2024. P39480402 · [DOI](https://doi.org/10.1001/jamaophthalmol.2024.4567) (abstract only read so far)

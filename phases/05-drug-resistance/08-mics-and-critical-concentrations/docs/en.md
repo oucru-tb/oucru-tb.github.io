@@ -76,6 +76,14 @@ Both examples lead to the same habit: when a value sits at the cut-off or one st
 
 The other half is the drug concentration in the patient. At the same isoniazid dose, the area under the curve in fast acetylators is about half that in slow acetylators (19.5 against 40.4 µg·h/mL) ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). A borderline minimum inhibitory concentration therefore means different things in two patients. Reading 05-02 covers the NAT2 gene and reading 13-10 covers measuring drug levels.
 
+### Epidemiological cut-offs can differ between settings
+
+An epidemiological cut-off is derived from the distribution of minimum inhibitory concentrations across wild-type strains, so it depends on the strain set that was measured. A team in Chennai measured seven second-line drugs against wild-type strains and strains resistant to first-line drugs using broth dilution, then compared the observed cut-offs with those WHO recommends ([Dusthackeer et al 2026](https://doi.org/10.3389/fmicb.2026.1739149)).
+
+Five drugs deviated. Bedaquiline came out one dilution higher and clofazimine two dilutions higher; delamanid and levofloxacin one dilution lower; moxifloxacin differed only marginally. Linezolid and pretomanid matched the WHO values.
+
+The verification step is worth noting. The authors sequenced the whole genomes of 28 wild-type strains whose minimum inhibitory concentrations sat above the WHO cut-off but at or below the one they observed, and checked them against the WHO mutation catalogue. None carried a known resistance mutation. Applying the WHO cut-offs to this strain set would therefore have misclassified 28 wild-type strains as resistant.
+
 ## See it in practice
 
 Two isolates are both reported "moxifloxacin resistant" by a critical-concentration method. Sequencing shows one carries *gyrA* A90V and the other D94G. MIC testing gives 1 µg/mL and 8 µg/mL.
@@ -121,3 +129,4 @@ The first may still respond to high-dose moxifloxacin; the second will not. The 
 - Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
 - Li MC et al. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)
 - Miyahara R et al. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
+- Dusthackeer A et al. Wild-type MIC distribution and evaluation of epidemiological cut-offs of second-line TB-drugs. *Front Microbiol* 2026. [PMID 41889647](https://pubmed.ncbi.nlm.nih.gov/41889647/) · [DOI](https://doi.org/10.3389/fmicb.2026.1739149) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13013479/)

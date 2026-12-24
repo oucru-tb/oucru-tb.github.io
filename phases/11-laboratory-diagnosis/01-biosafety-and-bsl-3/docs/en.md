@@ -47,6 +47,46 @@ Order matters. A respirator is the last line, not the first.
 
 A biological safety cabinet protects the worker only when airflow is intact: it must be certified annually, not blocked by stacked tubes, and not placed opposite a door or a fan.
 
+### How laboratory-acquired infections happen
+
+[Dhawan et al. 2025](https://doi.org/10.1016/j.lanmic.2025.101157) systematically reviewed reports from 2000 to 2024: 250 reports covering 712 laboratory-acquired infections. Research laboratories accounted for 276 cases and 8 deaths; clinical laboratories for 227 cases and 5 deaths.
+
+Among the 227 cases from clinical laboratories, *Mycobacterium* came second with 29 cases, 12.8%, behind only *Staphylococcus*. That is a striking figure, because most clinical laboratories handle no other dangerous pathogen as routinely as *M. tuberculosis*.
+
+The leading causes in both settings were sharps injuries and ineffective use of protective equipment or containment. Research laboratories more often reported poor decontamination; clinical laboratories more often reported mishandling of specimens.
+
+The authors stress what is particular to clinical laboratories: staff receive specimens without knowing what is in them, workloads are high and the pace is fast, while safety procedures in many places were written for a different situation. Most of the work happens at biosafety level 2.
+
+One important limit to these numbers: laboratory-acquired infections are under-reported. For TB, telling laboratory transmission from community transmission is nearly impossible where community incidence is high ([Blacksell et al. 2024](https://doi.org/10.1016/S2666-5247%2823%2900319-1)). The true figure is therefore higher than the recorded one.
+
+### Why people fall ill without any accident
+
+This explains why most laboratory-acquired TB has no single incident behind it. The risk builds up from daily repeated tasks, each releasing a small amount of aerosol.
+
+So an investigation of a case in a staff member should not stop at "was there an accident". Review instead:
+
+1. When was the safety cabinet last certified, and is its airflow blocked?
+2. Does the centrifuge have sealed buckets, and where are they opened?
+3. Is the waiting time after vortexing observed?
+4. Has the room's air change rate been measured?
+5. Has each person been fit-tested for their respirator?
+
+### Occupational health for staff
+
+Staff in TB laboratories need systematic health follow-up:
+
+- A baseline assessment before starting work, including a test for TB infection and a baseline chest film.
+- Teaching on recognising symptoms, and a reporting route without delay.
+- Repeat assessment at intervals, as often as the risk of the work requires.
+- Assessment straight after an exposure incident, with that incident recorded.
+- Consideration of treatment for TB infection in staff who convert, especially those working with cultures.
+
+Staff who are immunosuppressed, pregnant or taking immunosuppressive drugs need a separate assessment and should be moved to lower-risk work.
+
+### Recording and reporting incidents
+
+An incident log is only worth keeping if staff actually write in it. Two conditions usually decide that: reporting leads to no disciplinary action, and every report is answered with a concrete change. Record the time, the task under way, the specimen type, the protective equipment in use, how many people were in the room, and what was done immediately afterwards.
+
 ## See it in practice
 
 ```match
@@ -75,6 +115,7 @@ A practical rule of thumb for any new procedure: ask "could this put a droplet i
 - Controls work in order: eliminate, engineer, administer, then PPE.
 - Molecular tests on unprocessed sputum are a safety intervention as well as a diagnostic one.
 - A BSC with blocked airflow, or an uncertified one, is furniture.
+- Among reported laboratory-acquired infections in clinical laboratories, Mycobacterium ranks second in frequency.
 
 ## Check yourself
 
@@ -100,10 +141,5 @@ A practical rule of thumb for any new procedure: ask "could this put a droplet i
 - WHO. Tuberculosis laboratory biosafety manual. 2012. [WHO](https://www.who.int/publications/i/item/9789241504638)
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
 - Dhawan S et al. Risk factors and mitigation strategies of laboratory-acquired infections in research and clinical laboratories worldwide: a systematic review. *Lancet Microbe* 2025. [PMID 40609561](https://pubmed.ncbi.nlm.nih.gov/40609561/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101157)
 - Blacksell SD et al. Laboratory-acquired infections and pathogen escapes worldwide between 2000 and 2021: a scoping review. *Lancet Microbe* 2024. [PMID 38101440](https://pubmed.ncbi.nlm.nih.gov/38101440/) · [DOI](https://doi.org/10.1016/S2666-5247%2823%2900319-1)

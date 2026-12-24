@@ -70,6 +70,32 @@ NC_000962.3  2155168  .  C  G  310  PASS  DP=64;AF=0.28
 
 Position 2,155,168 is in *katG*. 28% of 64 reads carry the alternative base. This is a minority resistant population, and a phenotypic test on a single colony may well report susceptible.
 
+### Why the same sample gives two different VCF files
+
+The FILTER column has no fixed meaning. It carries the meaning given to it by the pipeline that produced the file, and pipelines set different thresholds. A benchmark study records the thresholds three common pipelines use ([Le Meur et al 2026](https://doi.org/10.1099/mgen.0.001829)):
+
+| Pipeline | Requirement to keep a variant |
+| --- | --- |
+| MTBseq | at least 75 percent of reads carrying the variant, and at least 4 reads in each direction |
+| TB-Profiler | at least 90 percent of reads carrying the variant, and at least 3 reads in each direction |
+| Genotube | at least 80 percent of reads carrying the variant, a minimum of 5 reads, quality above 30 |
+
+Read the AF field in the example above in the light of this table. A variant at an allele fraction of 0.85 is kept by MTBseq and Genotube but dropped by TB-Profiler, whose threshold is 0.90. Same sample, same reads, two different conclusions, and neither is technically wrong.
+
+This explains three things readers of VCF files keep meeting:
+
+- **A variant present in one file and absent from another.** The cause is usually the allele fraction threshold, not a sequencing error.
+- **Different total variant counts.** A stricter threshold yields fewer variants and fewer false calls, at the cost of more missed ones, exactly the trade-off described in lesson 04-07.
+- **A resistance variant at intermediate frequency disappearing when the pipeline changes.** This is the dangerous case, since it bears directly on the heteroresistance of lesson 04-08.
+
+So when reading a VCF file, the header and the name of the pipeline matter as much as the data. If you intend to compare two files, check that both were produced by the same pipeline with the same thresholds, or accept that a difference you find may only reflect software configuration.
+
+### A clean VCF file can still come from a ruined sample
+
+There is one limit the file itself does not reveal: a VCF says what the pipeline concluded, not what the original reads contained. In a study sequencing directly from sputum, samples overwhelmed by environmental bacteria still showed about 95 percent of reads mapping to the tuberculosis genome after taxonomic filtering ([Walter et al 2026](https://doi.org/10.1099/mgen.0.001806)). The quality metric usually printed alongside a report therefore looked fine while most of the original data came from another organism.
+
+So when an unexpected result needs checking, ask for the taxonomic composition of the whole read set, not only for the VCF file and the mapping rate.
+
 ## See it in practice
 
 - **Always check the reference first.** A VCF built against a different reference, or against a different version of H37Rv, gives positions that look plausible and are wrong. This is the most common silent error.
@@ -83,6 +109,8 @@ Position 2,155,168 is in *katG*. 28% of 64 reads carry the alternative base. Thi
 - Check `##reference=` before anything else; the catalogue positions assume H37Rv NC_000962.3.
 - DP tells you how much evidence there is, allele fraction tells you what proportion of the population carries the variant, and FILTER tells you whether the pipeline trusted the call.
 - An allele fraction well below 1.0 at a resistance position is a finding, not noise.
+- Allele fraction thresholds differ between pipelines, from 75 to 90 percent, so the same data can produce two different VCF files.
+- A variant at an allele fraction of 0.85 is kept by one pipeline and dropped by another, with neither being technically wrong.
 
 ## Check yourself
 
@@ -112,3 +140,5 @@ Position 2,155,168 is in *katG*. 28% of 64 reads carry the alternative base. Thi
 - Marin M et al. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Le Meur A et al. Maketube: improving the benchmark of variant calling in clonal bacteria using realistic in silico genomes, the case of Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 43152855](https://pubmed.ncbi.nlm.nih.gov/43152855/) · [DOI](https://doi.org/10.1099/mgen.0.001829) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847011/)
+- Walter KS et al. Optimizing culture-free approaches to recover high-quality Mycobacterium tuberculosis genomic variation. *Microb Genom* 2026. [PMID 42611044](https://pubmed.ncbi.nlm.nih.gov/42611044/) · [DOI](https://doi.org/10.1099/mgen.0.001806) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13485273/)

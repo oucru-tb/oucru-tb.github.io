@@ -41,6 +41,16 @@ Between 2022 and 2025 the WHO Western Pacific Regional Office assessed diagnosti
 {"items": [{"kind": "image", "src": "media/wpro-trend.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827672/", "title": "Estimated TB incidence rate (left) and TB deaths (right), Western Pacific Region, 2000 to 2023", "note": "Blue is the total, red is the share among people with HIV, and grey is the case notification rate. The dotted horizontal lines are the 2025 End TB milestones. The gap between blue and grey is people with TB who were not diagnosed or not reported.", "credit": "Oh KH et al., IJTLD Open 2025;2:64-72, Figure 1. CC BY 4.0.", "w": 777, "h": 446}]}
 ```
 
+### Is rifampicin-resistant tuberculosis in Ho Chi Minh City transmitted or acquired
+
+Viet Nam has an estimated 10,000 incident rifampicin-resistant tuberculosis cases a year. The central question for the programme is whether these arise mainly from transmission of already-resistant strains or from resistance acquired during treatment, because the two call for different responses.
+
+A densely sampled city-wide study answered this for Ho Chi Minh City. Between March 2020 and April 2024, of 2,319 pulmonary rifampicin-resistant cases diagnosed, 1,491 isolates, or 64 percent, were successfully sequenced; 1,320, or 89 percent, were lineage 2. After correcting for sampling coverage and phylogenetic uncertainty, the team estimated that 72 to 87 percent of cases were attributable to transmission of already-resistant strains, with the rest reflecting newly acquired resistance ([Spies et al 2026](https://doi.org/10.1016/j.lanwpc.2026.101906)).
+
+Bayesian dating showed that resistance emergence events occurred repeatedly from the 1980s to the present, with early events seeding long-lived, city-wide transmission clades. Those clades were geographically dispersed, with limited household clustering, and only weakly structured by patient demographics, consistent with diffuse city-wide transmission rather than localised spread.
+
+The programme implication is to do both things at once: diagnose early and treat promptly to interrupt transmission, and identify what drives the acquired-resistance share, which is not small.
+
 ## See it in practice
 
 The **ACT3 trial** in Cà Mau province tested community-wide screening: every adult was offered sputum testing with Xpert, regardless of symptoms, every year for 3 years. After 4 years, TB prevalence was about 44% lower in intervention communities than in control communities (Marks et al., *NEJM* 2019). The trial influenced WHO guidance on systematic screening.
@@ -67,6 +77,7 @@ The **ACT3 trial** in Cà Mau province tested community-wide screening: every ad
 - Many people with TB here do not report symptoms, so X-ray and molecular screening matter.
 - Lineage 2 (Beijing) and Lineage 1 are both common.
 - ACT3 showed community-wide Xpert screening can cut prevalence.
+- In Ho Chi Minh City, 72 to 87 percent of rifampicin-resistant tuberculosis comes from transmission of already-resistant strains, so early diagnosis is the first priority.
 
 ## Check yourself
 
@@ -90,6 +101,7 @@ The **ACT3 trial** in Cà Mau province tested community-wide screening: every ad
 - Marks GB et al. Community-wide screening for tuberculosis in a high-prevalence setting. *N Engl J Med* 2019. [PMID 31577876](https://pubmed.ncbi.nlm.nih.gov/31577876/) · [DOI](https://doi.org/10.1056/NEJMoa1902129)
 - Nguyen HV et al. The second national tuberculosis prevalence survey in Vietnam. *PLoS One* 2020. [PMID 32324806](https://pubmed.ncbi.nlm.nih.gov/32324806/) · [DOI](https://doi.org/10.1371/journal.pone.0232142)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Spies R et al. Transmission of rifampicin-resistant tuberculosis in Ho Chi Minh City, Viet Nam: a prospective genomic epidemiology study. *Lancet Reg Health West Pac* 2026. [PMID 42376242](https://pubmed.ncbi.nlm.nih.gov/42376242/) · [DOI](https://doi.org/10.1016/j.lanwpc.2026.101906) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13312105/)
 
 ### Recent reviews
 

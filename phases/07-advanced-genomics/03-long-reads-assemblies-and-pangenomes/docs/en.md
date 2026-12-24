@@ -62,6 +62,20 @@ The review identifies three application areas where the approach has shown real 
 
 Standardisation is the one to watch. Until pipelines and thresholds are agreed, pangenome sizes from different studies are not comparable.
 
+### The core and accessory genome of the complex, with numbers
+
+A pangenome is only useful with concrete numbers, and those numbers depend heavily on assembly and analysis. A study using a carefully curated dataset shows this clearly ([Behruznia et al 2025](https://doi.org/10.7554/eLife.97870)).
+
+The authors combined 339 closed genomes covering every known lineage of the *M. tuberculosis* complex except lineage 10, including 11 they sequenced themselves to fill in under-represented sub-lineages. Each genome carried on average 3,950 protein-coding genes.
+
+The result: a pangenome of **4,118 genes, with 3,638 core and 480 accessory genes**, that is, a small and closed pangenome. But that number is not yet right. Mapping every gene back to the reference genome H37Rv, the authors found 86 genes misclassified as accessory because the annotation step had split one gene into pieces. After correction, the accessory genome fell from 480 to **394 genes, a reduction of almost 20 percent**. Notably, half of the rarest class, genes present in under 15 percent of strains, turned out to be core genes that had been split.
+
+This is the most important part of the paper for a reader. An earlier study found that estimates of the complex's accessory genome ranged from 314 to 2,951 genes purely as a function of assembly quality, software and parameters. **That near ten-fold range reflects method, not biology.**
+
+The main cause is repetitive regions. About 10 percent of the coding sequence of the complex belongs to the PE and PPE gene families, which are repetitive and polymorphic, so short-read assemblies break there, genes are counted as missing and the pangenome is inflated. This is exactly why long reads matter for this question.
+
+A graph-based analysis including non-coding regions raised the accessory share to about 22 percent, meaning there is variation outside coding sequence that a gene-by-gene analysis does not see.
+
 ## See it in practice
 
 A paper reports that the *M. tuberculosis* core genome contains 1,200 genes. Another reports 3,700.
@@ -75,6 +89,8 @@ Before treating this as a scientific controversy, look at the methods: which pip
 - A pangenome divides genes into core, soft core (at least 95% of strains) and accessory compartments.
 - Core genome estimates for *M. tuberculosis* range from 1,166 to 3,767 genes, and the disagreement is methodological, not biological.
 - Roary, BPGA and Panaroo each have characteristic biases, so pangenome sizes are not comparable across studies until protocols are standardised.
+- The complex has a small, closed pangenome, with about 3,600 core genes and only about 400 accessory genes after annotation errors are corrected.
+- Accessory genome estimates have ranged from 314 to 2,951 genes purely through differences in assembly and software, so any number needs its method stated.
 
 ## Check yourself
 
@@ -102,3 +118,4 @@ Before treating this as a scientific controversy, look at the methods: which pip
 ## Further reading
 
 - Negrete-Paz AM et al. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567)
+- Behruznia M et al. The Mycobacterium tuberculosis complex pangenome is small and shaped by sub-lineage-specific regions of difference. *Elife* 2025. [PMID 40910469](https://pubmed.ncbi.nlm.nih.gov/40910469/) · [DOI](https://doi.org/10.7554/eLife.97870) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12413193/)

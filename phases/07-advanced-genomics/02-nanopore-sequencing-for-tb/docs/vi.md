@@ -71,6 +71,23 @@ Bài tổng quan về chẩn đoán liệt kê những gì thực sự trục tr
 | Mycobacteria này là loài nào? | Cả hai đều được; bằng chứng tốt cho định danh |
 | Mycobacteria không lao này có gây bệnh không? | Giải trình tự không trả lời được câu này |
 
+### Nanopore so với Illumina, trên mẫu nuôi cấy thường quy
+
+Một nghiên cứu thẩm định tại bệnh viện cho thấy nanopore hiện làm được gì và còn sai ở đâu, khi đi từ ống nuôi cấy MGIT dương tính ([Baker và cộng sự 2026](https://doi.org/10.1128/spectrum.01402-26)).
+
+Nhóm nghiên cứu xử lý 264 ống MGIT dương tính, chủ yếu từ đờm, rồi giải trình tự song song bằng nanopore và Illumina. Vấn đề thực tế lớn nhất là lượng DNA: **66 phần trăm số mẫu không đạt ngưỡng DNA mà quy trình nanopore không dùng PCR đòi hỏi**, nên phải chuyển sang quy trình có khuếch đại PCR. Nồng độ DNA trung vị là 12,4 nanogram trên microlit, so với 0,5 ở quy trình tách chiết cũ.
+
+Kết quả đối chiếu trên 240 mẫu có đủ dữ liệu hai nền tảng:
+
+- **Định danh loài trùng khớp ở 98,3 phần trăm**, với 21 loài mycobacteria khác nhau được phát hiện. Những ca không trùng đều có thể giải thích bằng nhiễm nhiều loài cùng lúc.
+- **Phân lineage trùng khớp hoàn toàn** trên 42 mẫu lao có chất lượng đủ, bao gồm cả bốn lineage chính và 20 phân nhóm.
+- **Khoảng cách SNP giữa hai nền tảng trung bình là 0,3**, với 81 phần trăm số mẫu không khác SNP nào, và chênh lệch lớn nhất là 7 SNP.
+- **Định danh loài tin cậy đạt được sau 6 giờ giải trình tự** ở 98,3 phần trăm số mẫu, trong khi dự đoán kháng thuốc cần chạy lâu hơn để đủ độ sâu.
+
+Một kết quả sai đáng nhớ. Có **54,8 phần trăm số hệ gen đọc bằng nanopore bị xếp là kháng delamanid**, trong khi Illumina xếp là nhạy cảm. Nguyên nhân là một đoạn mất 62 base nằm ở vùng lặp nối tiếp phía sau gen *fbiC*, bắt đầu cách điểm kết thúc gen bảy base. Quy tắc trong danh mục đột biến của WHO coi mọi biến thể làm mất chức năng gen này là kháng thuốc, nên phần mềm trả về kết quả kháng, dù đoạn mất đó không ảnh hưởng tới phần mã hóa.
+
+Đây là ví dụ cho một dạng sai không phải do giải trình tự sai, mà do **một đặc tính kỹ thuật của nền tảng gặp một quy tắc diễn giải tự động**. Các SNP khác biệt giữa hai nền tảng cũng không rải đều mà tập trung ở một số vùng nhất định, nên che vùng là cách khắc phục.
+
 ## Trong thực tế
 
 Một phòng xét nghiệm mua MinION để thay thế kháng sinh đồ nuôi cấy cho mọi loại thuốc.
@@ -84,6 +101,8 @@ Như vậy là đi xa hơn những gì bằng chứng cho phép. Thiết bị ch
 - Mức phù hợp cao nhất ở các đích rifampicin và isoniazid; với mycobacteria không lao, kỹ thuật hỗ trợ định danh chứ không khẳng định được là có bệnh.
 - GridION phát hiện M. tuberculosis với độ nhạy 88,61% và độ đặc hiệu 93,18%; MinION tốt với pyrazinamide và rifampicin, kém hơn với isoniazid và ethambutol.
 - Việc triển khai thất bại ở khâu trước phân tích, ngoại nhiễm, nền DNA của người, tin sinh học không thống nhất và nhân lực, chứ không phải ở máy giải trình tự.
+- Trên mẫu nuôi cấy MGIT, nanopore và Illumina trùng khớp 98,3 phần trăm về định danh loài và trung bình chỉ chênh 0,3 SNP.
+- Một đoạn mất ở vùng lặp sau gen fbiC làm hơn một nửa số hệ gen đọc bằng nanopore bị xếp nhầm là kháng delamanid, do quy tắc diễn giải tự động.
 
 ## Tự kiểm tra
 
@@ -112,3 +131,4 @@ Như vậy là đi xa hơn những gì bằng chứng cho phép. Thiết bị ch
 
 - Wang M. Nanopore Sequencing in Mycobacterial Diagnostics: Clinical and Laboratory Roles of mNGS and tNGS. *Diagnostics (Basel)* 2026. [PMID 42351509](https://pubmed.ncbi.nlm.nih.gov/42351509/) · [DOI](https://doi.org/10.3390/diagnostics16121850)
 - Carandang THDC và cộng sự. Diagnostic accuracy of nanopore sequencing for detecting Mycobacterium tuberculosis and drug-resistant strains: a systematic review and meta-analysis. *Sci Rep* 2025 (đính chính: Sci Rep. 2025 May 26;15(1):18418). [PMID 40185766](https://pubmed.ncbi.nlm.nih.gov/40185766/) · [DOI](https://doi.org/10.1038/s41598-025-90089-x)
+- Baker CS và cộng sự. Validation of an optimized Oxford Nanopore sequencing workflow versus Illumina for mycobacteria from primary MGIT culture. *Microbiol Spectr* 2026. [PMID 42622428](https://pubmed.ncbi.nlm.nih.gov/42622428/) · [DOI](https://doi.org/10.1128/spectrum.01402-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13689354/)

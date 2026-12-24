@@ -67,6 +67,40 @@ Region of difference analysis, spoligotyping or whole-genome sequencing distingu
 
 NTM pulmonary disease is diagnosed on a combination of clinical, radiological and microbiological criteria, not on a single positive culture. One isolate from a patient with no compatible illness is often colonisation or contamination. Treatment differs by species, is often multi-drug and prolonged, and for some species results are poor. Sending every NTM to a laboratory that can identify the species is therefore worth the effort.
 
+### How accurate MALDI-TOF mass spectrometry is
+
+A meta-analysis of 55 studies published between 2011 and May 2024 found that MALDI-TOF mass spectrometry identified nontuberculous mycobacteria to species correctly in 88% of clinical isolates, 95% confidence interval 84% to 91% ([Wang et al. 2026](https://doi.org/10.1007/s10096-025-05308-0), abstract only read so far). Results varied by subgroup:
+
+| Subgroup | Correct identification |
+| --- | --- |
+| Rapidly growing species | 93% |
+| Slowly growing species | 89% |
+| Isolates from solid media | 91% |
+| Isolates from liquid media | 85% |
+| Isolates from co-culture systems | 84% |
+
+The two commercial platforms performed comparably. Some species were identified very accurately, above 95%: *M. fortuitum*, *M. smegmatis* and *M. marinum*. Rare or closely related species, such as *M. colombiense* and *M. parascrofulaceum*, were poorly discriminated.
+
+Two practical points follow. First, MALDI-TOF is good enough for most routine NTM work, but "not identified" or a rare species needs sequencing to confirm. Second, isolates from solid media do better, so where both tubes are available, prefer colonies from agar.
+
+### Why identification to species is hard
+
+Species within one complex have very similar genomes. *M. abscessus* alone splits into three subspecies, and the distinction decides treatment, because subspecies *abscessus* usually carries a functional *erm*(41) gene that abolishes the effect of macrolides. Subspecies-level work is beyond most routine tests and needs sequencing.
+
+A sensible order in a provincial laboratory:
+
+1. Settle whether it is MTBC, by MPT64 or a molecular test.
+2. If not, identify to species by MALDI-TOF or a line probe assay.
+3. Refer upward any isolate that cannot be identified, any rare species, and every *M. abscessus* where the subspecies matters.
+4. Keep the isolate until a treatment decision is made, since NTM disease usually requires repeated cultures.
+
+### Sources of confusion in identification
+
+- **Contamination from water.** Many NTM live in water systems. Equipment rinsed with tap water or non-sterile distilled water can introduce NTM into specimens and create a false cluster of "cases".
+- **Cross-contamination between tubes** during processing. When several samples grow one rare species in a single batch, think of cross-contamination before a real cluster.
+- **Dual infection.** A person can have TB and carry NTM at once. One positive identification does not exclude the other, especially in chronic lung disease.
+- **More than one organism in a tube.** When the smear shows mixed morphology, subculture to purity before identification, because mass spectrometry needs a pure isolate.
+
 ## See it in practice
 
 ```case
@@ -91,6 +125,7 @@ NTM pulmonary disease is diagnosed on a combination of clinical, radiological an
 - Rapid growth argues strongly against MTBC; pigment, cording and morphology are triage clues only.
 - Within MTBC, *M. bovis* matters because it is intrinsically pyrazinamide-resistant.
 - NTM disease needs clinical, radiological and microbiological criteria together, not one culture.
+- MALDI-TOF identifies about 88% of clinical NTM isolates correctly, and is weakest for rare and closely related species.
 
 ## Check yourself
 
@@ -117,11 +152,11 @@ NTM pulmonary disease is diagnosed on a combination of clinical, radiological an
 - Yin X et al. Commercial MPT64-based tests for rapid identification of Mycobacterium tuberculosis complex: a meta-analysis. *J Infect* 2013. [PMID 23796870](https://pubmed.ncbi.nlm.nih.gov/23796870/) · [DOI](https://doi.org/10.1016/j.jinf.2013.06.009)
 - Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
 - Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
+- Wang X et al. Diagnostic performance of MALDI-TOF MS for non-tuberculous mycobacteria: A systematic review and meta-analysis. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 41171362](https://pubmed.ncbi.nlm.nih.gov/41171362/) · [DOI](https://doi.org/10.1007/s10096-025-05308-0) (abstract only read so far)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Severova L et al. Detection, Isolation, and Identification of Mycobacteria That Cause Nontuberculous Mycobacterial Disease and Tuberculosis. *Pathogens* 2025. [PMID 41471257](https://pubmed.ncbi.nlm.nih.gov/41471257/) · [DOI](https://doi.org/10.3390/pathogens14121302) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12735535/)
-- Wang X et al. Diagnostic performance of MALDI-TOF MS for non-tuberculous mycobacteria: A systematic review and meta-analysis. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 41171362](https://pubmed.ncbi.nlm.nih.gov/41171362/) · [DOI](https://doi.org/10.1007/s10096-025-05308-0)
 - Thwe PM et al. Current Trends in Identification and Susceptibility Testing of Mycobacteria. *Clin Lab Med* 2025. [PMID 39892940](https://pubmed.ncbi.nlm.nih.gov/39892940/) · [DOI](https://doi.org/10.1016/j.cll.2024.10.002)

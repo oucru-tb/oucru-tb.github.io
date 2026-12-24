@@ -73,6 +73,20 @@ This is the cell-biological explanation of things you already know clinically:
 ]
 ```
 
+### From membrane damage to cell lysis
+
+Damage to the phagosome membrane is only the first step. The last step is rupture of the plasma membrane, which lets the bacteria leave the macrophage corpse and spread to neighbouring cells. This last step was long seen as the passive consequence of a cell swelling until it bursts. Work in human macrophages shows it has an executioner ([Sætra et al 2026](https://doi.org/10.1126/sciadv.aei8773)).
+
+The membrane protein **NINJ1** is that executioner. On Mtb infection of macrophages derived from induced pluripotent stem cells, NINJ1 shifted from monomers and dimers into higher-order oligomers, clustering into bright puncta at the plasma membrane over 3 to 20 hours. Once started the process was fast, and the membrane lost its integrity within the next 5 minutes. Knocking out NINJ1, or blocking oligomerisation with glycine, markedly reduced lactate dehydrogenase release, that is, reduced plasma membrane rupture. Loss of NINJ1 also reduced bacterial spread, while cytokine secretion stayed largely intact.
+
+Two mechanistic findings stand out.
+
+First, **Mtb-induced rupture does not run through any of the familiar regulated cell death pathways**. The authors inhibited apoptosis, pyroptosis, necroptosis and ferroptosis, singly and then in combination. None prevented NINJ1 oligomerisation or membrane rupture. With classical cell death stimuli NINJ1 still oligomerised, but it was genuinely required for rupture only in pyroptosis and in the late stage of apoptosis.
+
+Second, the trigger lies on the bacterial side: **NINJ1 oligomerised only when Mtb carried an intact ESX-1 secretion system**. That is a direct link between the virulence factor of lesson 02-09 and tissue damage in the clinic.
+
+The methodological lesson is that inhibiting one pathway and still seeing cells die does not show the pathway is irrelevant. Several pathways have to be inhibited together, and the final step itself has to be measured, before concluding that the cell ruptures by another mechanism.
+
 ## See it in practice
 
 - **The compartment is a drug environment.** When a drug works in broth and not in cells, ask about pH, lipid content and penetration into the compartment, not only about efflux.
@@ -86,6 +100,8 @@ This is the cell-biological explanation of things you already know clinically:
 - Mtb downregulates SIRT3, reprogramming mitochondrial metabolism, raising reactive oxygen species and promoting macrophage death; SIRT3-deficient mice have higher bacterial burden and worse pathology.
 - Phagosome membrane integrity is the pivot: VPS18 is required for repair, and losing it reduced pyrazinamide efficacy.
 - The compartment is simultaneously an immune environment and a drug environment.
+- The protein NINJ1 executes plasma membrane rupture in Mtb-infected macrophages, and losing it reduces bacterial spread.
+- This rupture requires the ESX-1 secretion system but does not run through the familiar regulated cell death pathways.
 
 ## Key terms
 
@@ -103,6 +119,7 @@ This is the cell-biological explanation of things you already know clinically:
 - Penn BH et al. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
 - Cambier CJ et al. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
 - Russell DG et al. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
+- Sætra RSR et al. NINJ1 mediates lysis of Mycobacterium tuberculosis-infected human macrophages. *Sci Adv* 2026. [PMID 43159496](https://pubmed.ncbi.nlm.nih.gov/43159496/) · [DOI](https://doi.org/10.1126/sciadv.aei8773) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13850567/)
 
 ### Recent reviews
 

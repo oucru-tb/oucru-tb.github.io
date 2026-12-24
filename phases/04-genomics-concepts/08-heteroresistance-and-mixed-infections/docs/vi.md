@@ -77,6 +77,20 @@ Quần thể vi khuẩn thấy được trong dữ liệu chỉ là phần còn 
 
 Quần thể kháng thuốc từ 1% trở lên được coi là có ý nghĩa lâm sàng, trong khi giới hạn phát hiện của các quy trình giải trình tự toàn hệ gen thường từ 10% trở lên. Vì vậy, kết quả "không phát hiện kháng thuốc dị hợp" không loại trừ được quần thể kháng thuốc thiểu số. Khả năng nhận ra nhiễm hỗn hợp cũng phụ thuộc vào tỷ lệ giữa hai chủng và số đa hình đơn nucleotide khác nhau giữa chúng.
 
+### Phần lớn biến thể tần suất thấp đọc được là kết quả giả
+
+Bài này nói rằng một biến thể không cố định có thể là hiện tượng sinh học thật. Cần nói thêm vế còn lại: phần lớn những biến thể như vậy trong dữ liệu thường quy **không** phải hiện tượng sinh học thật.
+
+Một nghiên cứu đã kiểm tra điều đó bằng cách hiếm khi làm được. Nhóm tác giả có bộ gen hoàn chỉnh của chính chủng phân lập từ từng người bệnh, nên có thể gióng dữ liệu đọc ngắn của các lần phân lập sau vào bộ gen của chính người bệnh đó, thay vì vào H37Rv ([García-Marín và cộng sự 2026](https://doi.org/10.1038/s41467-026-73869-5)).
+
+Kết quả ở năm người bệnh có nhiều lần phân lập: trong số các biến thể không cố định phát hiện được khi gióng vào bộ gen tham chiếu chung kèm danh sách che tiêu chuẩn, **524 trên 640, tức 82 phần trăm, là kết quả dương tính giả**. Trung vị tỷ lệ biến thể không cố định được xác nhận là đúng chỉ 5,1 phần trăm mỗi người bệnh. Dùng bộ lọc chặt hơn có cải thiện nhưng không giải quyết được: vẫn còn 69,7 phần trăm là dương tính giả.
+
+Đáng chú ý nhất: một số kết quả giả có tần suất alen lên tới 0,85. Nghĩa là **không thể dựa vào tần suất cao để yên tâm rằng biến thể là thật**.
+
+Khi phân tích ở quy mô cụm lây truyền, việc dùng bộ gen tham chiếu của chính cụm đó làm giảm số biến thể không cố định xuống **một phần mười** so với quy trình dùng bộ gen tham chiếu chung, và giảm năm lần so với quy trình dùng danh sách che tinh chỉnh. Sau khi loại nhiễu như vậy, phần biến thể không cố định còn lại trở nên dùng được: nhóm tác giả đưa chúng vào tái dựng 31 trong 77 cụm và tăng được độ phân giải dịch tễ ở 18 cụm.
+
+Hệ quả thực hành cho phòng xét nghiệm: một biến thể tần suất thấp trong báo cáo thường quy là **giả thuyết, không phải kết luận**. Trước khi xử trí theo hướng kháng thuốc dị thể, cần loại trừ các nguyên nhân kỹ thuật đã nêu ở trên, và nếu quyết định điều trị phụ thuộc vào nó thì cần một xét nghiệm độc lập.
+
 ## Trong thực tế
 
 - **Luôn báo tỷ lệ allele.** "*rv0678* dịch khung, 42% của 88 read" là diễn giải được. "Phát hiện *rv0678* dịch khung" thì không.
@@ -98,6 +112,9 @@ Quần thể kháng thuốc từ 1% trở lên được coi là có ý nghĩa l�
 - Chỉ ở một ca có thể thấy biến thể tần suất thấp trước khi kháng thuốc xuất hiện, nên việc dự đoán từ trình tự vẫn chưa giải quyết được.
 - Phải loại trừ index hopping, nhiễm tạp và gióng sai trước khi coi một lần gọi hỗn hợp là sinh học.
 - Quần thể kháng thuốc từ 1% đã có ý nghĩa lâm sàng, nhưng giải trình tự toàn hệ gen thường chỉ phát hiện từ khoảng 10% trở lên.
+- Khi gióng vào bộ gen tham chiếu chung kèm danh sách che tiêu chuẩn, 82 phần trăm biến thể không cố định ở các lần phân lập nối tiếp là kết quả dương tính giả.
+- Một số kết quả giả có tần suất alen tới 0,85, nên tần suất cao không bảo đảm biến thể là thật.
+- Dùng bộ gen tham chiếu gần với chủng đang phân tích làm giảm mười lần số biến thể không cố định, và phần còn lại mới dùng được cho phân tích lây truyền.
 
 ## Thuật ngữ chính
 
@@ -112,6 +129,7 @@ Quần thể kháng thuốc từ 1% trở lên được coi là có ý nghĩa l�
 - Phelan JE và cộng sự. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
 - Jouet A và cộng sự. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- García-Marín AM và cộng sự. Complete genomes reveal a refined map of Mycobacterium tuberculosis genetic diversity across evolutionary scales. *Nat Commun* 2026. [PMID 42251028](https://pubmed.ncbi.nlm.nih.gov/42251028/) · [DOI](https://doi.org/10.1038/s41467-026-73869-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396471/)
 
 ### Tổng quan gần đây
 

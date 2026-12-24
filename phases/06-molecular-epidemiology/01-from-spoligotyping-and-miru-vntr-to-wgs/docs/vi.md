@@ -59,6 +59,16 @@ Spoligotyping và MIRU-VNTR cho khả năng phân biệt và tính lặp lại t
 - **Cách đặt tên.** Nhiều thuật ngữ đang dùng, gồm Beijing, Haarlem và họ LAM, xuất phát từ cơ sở dữ liệu spoligotype chứ không từ hệ gen học phát sinh chủng loại. Các tên này vẫn tồn tại ngay cả khi cách phân loại theo hệ gen khác đi.
 - **Cơ sở dữ liệu.** Các nguồn như SITVIT, được xây dựng suốt hai thập niên tại Viện Pasteur Guadeloupe, lập chỉ mục một lượng lớn hồ sơ spoligotype và MIRU và vẫn là cách đặt một chủng cũ vào bối cảnh toàn cầu ([Couvin 2025](https://doi.org/10.1093/femsre/fuaf017)).
 
+### Mỗi phương pháp mất bao nhiêu độ phân giải
+
+Nói rằng phương pháp cũ có độ phân giải thấp hơn thì đúng nhưng chưa đủ. Một bài tổng quan tập hợp các con số cụ thể, và chính các con số này quyết định cách đọc một bài báo cũ ([Valencia-Trujillo và cộng sự 2026](https://doi.org/10.3390/pathogens15111168)).
+
+Với spoligotyping, mức tương ứng với cây phát sinh chủng loại giảm dần theo độ sâu phân loại. Trong phân tích 24.661 hệ gen công bố công khai, 408 trong 415 kiểu spoligotype 43 đoạn đệm, tức 98,3 phần trăm, chỉ thuộc về một dòng chính duy nhất. Nhưng ở cấp dòng phụ thứ hai, thứ ba và thứ tư, tỷ lệ tương ứng hoàn toàn chỉ còn 72,3 phần trăm, 69,4 phần trăm và 65,3 phần trăm. Dùng 68 đoạn đệm thay vì 43 thì các tỷ lệ này tăng lên 88,0 phần trăm, 86,3 phần trăm và 84,2 phần trăm, nhưng vẫn không đạt mức tương ứng hoàn toàn.
+
+Với MIRU-VNTR, con số đáng nhớ nhất đến từ một so sánh trực tiếp với giải trình tự trên 245 chủng. Lấy khoảng cách dưới 10 SNP tới chủng gần nhất làm tiêu chuẩn cho lây truyền gần đây, kiểu MIRU 24 locus đạt độ nhạy 95 phần trăm nhưng độ đặc hiệu chỉ 47 phần trăm, và 48 trong 149 ca thứ phát suy ra từ phân cụm MIRU, tức 32 phần trăm, là dương tính giả so với tiêu chuẩn dựa trên hệ gen. Khả năng phân biệt cũng không đồng đều giữa các dòng: với 535 chủng Beijing, thêm bốn locus siêu biến vào bộ 24 locus chuẩn làm tăng số kiểu phân biệt được từ 223 lên 340 và giảm tỷ lệ phân cụm từ 58,3 phần trăm xuống 36,6 phần trăm.
+
+Với IS6110, giới hạn nằm ở tốc độ biến đổi. Phân tích các mẫu lấy nối tiếp cho thấy thời gian trung bình giữa hai lần chuyển vị của IS6110 là từ 0,5 đến 5 năm, nên dấu vân tay IS6110 có thể thay đổi ngay trong một chuỗi lây truyền, hoặc ngược lại không thay đổi suốt nhiều năm.
+
 ## Trong thực tế
 
 Một bài báo năm 2011 mô tả một ổ dịch được xác định bằng kiểu MIRU-VNTR giống hệt nhau ở 14 người bệnh. Bạn được hỏi liệu đây có thực sự là một ổ dịch hay không.
@@ -72,6 +82,7 @@ Câu trả lời trung thực: kết quả phù hợp với một ổ dịch nh�
 - MIRU-VNTR cải thiện hơn và đã được chuẩn hóa, nhưng hiện tượng hội tụ khiến kiểu giống hệt nhau không chứng minh được lây truyền.
 - Giải trình tự toàn bộ hệ gen so sánh cả hệ gen và cho cả dòng vi khuẩn lẫn kháng thuốc từ cùng một lần chạy.
 - Dữ liệu cũ và tên gọi cũ vẫn tồn tại, nên đọc y văn lịch sử đòi hỏi biết mỗi phương pháp phân biệt được gì và không phân biệt được gì.
+- Kiểu MIRU 24 locus đạt độ nhạy 95 phần trăm nhưng độ đặc hiệu chỉ 47 phần trăm so với tiêu chuẩn dưới 10 SNP, nên một cụm MIRU là giả thuyết chứ không phải kết luận. Mức tương ứng giữa spoligotype và cây phát sinh chủng loại cũng giảm còn khoảng hai phần ba ở cấp dòng phụ.
 
 ## Tự kiểm tra
 
@@ -99,3 +110,4 @@ Câu trả lời trung thực: kết quả phù hợp với một ổ dịch nh�
 ## Đọc thêm
 
 - Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)
+- Valencia-Trujillo D và cộng sự. Lineage Diversity in the Mycobacterium tuberculosis Complex: Implications for Transmission, Drug Resistance, Diagnostics and Genomic Surveillance. *Pathogens* 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · [DOI](https://doi.org/10.3390/pathogens15111168) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13806609/)

@@ -50,6 +50,14 @@ Lao tái diễn có thể là tái phát với chủng ban đầu hoặc tái nh
 
 Cũng bài tổng quan đó lưu ý rằng nghiên cứu dựa trên giải trình tự hiện tập trung ở châu Á (50%, riêng Trung Quốc 36%) và thiếu dữ liệu từ châu Mỹ, nên các con số gộp mang theo đặc điểm địa lý của những nghiên cứu đã tạo ra chúng.
 
+### Khi nào một kết luận phủ định đủ vững
+
+Hệ gen học mạnh ở kết luận phủ định, nhưng một kết luận phủ định cũng chỉ vững khi được nhiều thước đo độc lập cùng ủng hộ. Một nghiên cứu tại bang Mato Grosso do Sul, Brazil là ví dụ về cách làm này. Nhóm nghiên cứu giải trình tự 2.362 chủng dòng 4 thu thập từ năm 2008 đến 2024, trong đó 505 chủng lấy từ người đang bị giam và được phát hiện bằng sàng lọc chủ động không phụ thuộc triệu chứng ([da Silva và cộng sự 2026](https://doi.org/10.1016/j.lanmic.2026.101407)).
+
+Câu hỏi là người mắc lao không triệu chứng có lây ít hơn người có triệu chứng hay không. Nhóm nghiên cứu trả lời bằng bốn thước đo khác nhau: tỷ lệ nằm trong cụm ở ngưỡng 12 điểm đa hình, mật độ kiểu gen theo thang thời gian, chỉ số phân nhánh cục bộ, và số ca thứ phát suy ra từ cây lây truyền theo phương pháp Bayes. Không thước đo nào cho thấy khác biệt có ý nghĩa thống kê: tỷ lệ nằm trong cụm là 76,9 phần trăm ở nhóm có triệu chứng và 85,5 phần trăm ở nhóm không triệu chứng, và số ca thứ phát trung vị là 0,37 so với 0,44. Kết quả giữ nguyên khi hạ ngưỡng xuống 6 điểm đa hình.
+
+Sự đồng thuận giữa bốn thước đo dựa trên những giả định khác nhau là điều làm kết luận đáng tin. Dù vậy, nhóm tác giả vẫn nêu giới hạn: chỉ 53,1 phần trăm số ca được báo cáo trong giai đoạn đó có chủng được giải trình tự, và người không triệu chứng có tải lượng vi khuẩn thấp hơn nên dễ bị bỏ sót khi nuôi cấy.
+
 ## Trong thực tế
 
 Hai người bệnh trong một khoa có các chủng cách nhau 0 SNP. Nhóm kiểm soát nhiễm khuẩn đề nghị khẳng định rằng lây truyền đã xảy ra tại khoa.
@@ -63,6 +71,7 @@ Những gì có thể nói: hai chủng không phân biệt được với nhau,
 - Trong thuần tập Lima, 62% cặp ca chỉ điểm và người tiếp xúc trong hộ có liên hệ di truyền; ở nơi tỷ lệ mắc từ 250 trên 100.000 trở xuống, tỷ lệ liên hệ luôn từ 61% trở lên, còn vùng gánh nặng cao thì dao động nhiều.
 - Tỷ lệ tái nhiễm gộp trong lao tái diễn là 22% khi theo dõi dưới 2 năm và 34% khi theo dõi từ 2 năm trở lên.
 - Nghiên cứu lây truyền dựa trên giải trình tự tập trung ở châu Á và rất ít ở châu Mỹ, nên các ước tính gộp mang theo đặc điểm địa lý đó.
+- Một kết luận phủ định vững khi nhiều thước đo độc lập cùng chỉ một hướng, và vẫn phải nêu rõ tỷ lệ ca bệnh đã được giải trình tự.
 
 ## Tự kiểm tra
 
@@ -92,3 +101,4 @@ Những gì có thể nói: hai chủng không phân biệt được với nhau,
 - Zhou S và cộng sự. Impact of Follow-Up Duration and Geographical Distribution of Whole-Genome Sequencing Studies on Estimates of Exogenous Reinfection in Recurrent Tuberculosis: A Systematic Review and Meta-Analysis. *Pathogens* 2026. [PMID 43093020](https://pubmed.ncbi.nlm.nih.gov/43093020/) · [DOI](https://doi.org/10.3390/pathogens15111115)
 - Guégan J-F và cộng sự. Canonical fact versus hypothesis testing to decipher transmission of non-tuberculous and tuberculous mycobacteria: a comparative review. *Clin Microbiol Rev* 2025. [PMID 41051210](https://pubmed.ncbi.nlm.nih.gov/41051210/) · [DOI](https://doi.org/10.1128/cmr.00228-24)
 - Huang CC và cộng sự. Quantifying within-household tuberculosis transmission: a systematic review and prospective cohort study. *Int J Epidemiol* 2026. [PMID 41964650](https://pubmed.ncbi.nlm.nih.gov/41964650/) · [DOI](https://doi.org/10.1093/ije/dyag042)
+- da Silva KE và cộng sự. Comparison of phylogenetic metrics of transmission between symptomatic and asymptomatic tuberculosis in individuals who were incarcerated in Brazil in 2008-24: a retrospective genomic epidemiology study. *Lancet Microbe* 2026. [PMID 42276094](https://pubmed.ncbi.nlm.nih.gov/42276094/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101407) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482504/)

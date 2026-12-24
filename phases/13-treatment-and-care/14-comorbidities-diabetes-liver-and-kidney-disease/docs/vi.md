@@ -59,6 +59,33 @@ Chỉ số khối cơ thể thấp lúc chẩn đoán dự báo tử vong trong 
 
 Cả hai đều làm xấu kết quả và cả hai đều thay đổi được. Rượu còn làm phức tạp việc đánh giá độc tính gan và việc tuân thủ. Hãy nêu ra, không lên giọng dạy dỗ, như một phần của kế hoạch điều trị.
 
+### Sàng lọc đái tháo đường thu được gì
+
+Sàng lọc chỉ đáng làm nếu phát hiện được ca bệnh chưa biết. Một tổng quan hệ thống và phân tích gộp trên 33 nghiên cứu với 19.581 người mắc lao, tại 21 quốc gia, đo đúng điều đó: tỷ lệ phát hiện đái tháo đường mới ở người được chẩn đoán lao ([Gujral và cộng sự 2026](https://doi.org/10.1016/j.eclinm.2026.103803)). Nghiên cứu chỉ nhận các nghiên cứu có xét nghiệm khẳng định theo tiêu chuẩn của WHO, chứ không nhận chẩn đoán dựa trên lời khai hay hồ sơ.
+
+Tỷ lệ phát hiện chung là **7,8%** (khoảng tin cậy 95% từ 5,1 đến 11,1). Tức là cứ khoảng 13 người mắc lao được sàng lọc thì phát hiện thêm một người đái tháo đường chưa từng được chẩn đoán. Tỷ lệ hiện mắc chung, gồm cả ca đã biết, là 16,2% (từ 12,2 đến 20,7).
+
+Khác biệt giữa các khu vực rất lớn, từ 2,6% ở khu vực Tây Thái Bình Dương đến 31,6% ở khu vực Đông Địa Trung Hải. Tuổi cũng tạo khác biệt rõ: ở quần thể có tuổi trung bình từ 40 trở lên, tỷ lệ phát hiện là 12,6%, so với 4,5% ở quần thể trẻ hơn.
+
+Ý nghĩa cho chương trình: **sàng lọc đại trà cho mọi người bệnh lao có hiệu suất khác nhau tùy nơi và tùy tuổi**, nên cần tính theo bối cảnh dịch tễ tại chỗ chứ không áp dụng một con số chung.
+
+### Kiểm soát đường huyết quan trọng tới mức nào
+
+Sàng lọc chỉ có ích nếu việc kiểm soát đường huyết sau đó làm thay đổi kết cục. Một tổng quan hệ thống và phân tích gộp trên 12 nghiên cứu, với 1.572 người có HbA1c từ 7% trở lên và 748 người có HbA1c dưới 7%, cho thấy ([Zahid và cộng sự 2025](https://doi.org/10.1111/tmi.14140)):
+
+| Kết cục | Kiểm soát kém | Kiểm soát tốt | Nguy cơ tương đối |
+| --- | --- | --- | --- |
+| Thất bại điều trị | 13,8% | 7,9% | 1,91 (từ 1,81 đến 3,07) |
+| Còn AFB dương ở tháng thứ 3 | 34,7% | 10,6% | 2,97 (từ 1,10 đến 8,07) |
+| Khỏi | 76,7% | 82,2% | 0,91, khác biệt không có ý nghĩa thống kê |
+| Tử vong | 7,5% | 7,6% | 0,96, khác biệt không có ý nghĩa thống kê |
+
+Phân tích theo nhóm cho một kết quả đáng chú ý. Khi chỉ xét sáu nghiên cứu **thực sự đo đường huyết theo thời gian**, thay vì lấy số liệu từ hồ sơ bệnh án, mối liên quan mạnh lên rõ rệt: nguy cơ thất bại điều trị cao gấp 3,07 lần, và nguy cơ còn AFB dương ở tháng thứ 3 cao gấp 8,35 lần, với độ không đồng nhất gần bằng không. Các nghiên cứu dựa vào hồ sơ không thấy mối liên quan nào.
+
+Nói cách khác, mối liên quan giữa đường huyết và kết cục bị che lấp khi dữ liệu đường huyết được lấy từ hồ sơ sẵn có. Đo thật thì thấy.
+
+Hai điểm cần lưu ý khi áp dụng. Thứ nhất, các nghiên cứu này dùng mốc HbA1c 7%, trong khi hướng dẫn của Liên minh Quốc tế Chống lao và Bệnh phổi dùng mốc 8% cho người mắc lao kèm đái tháo đường. Thứ hai, mức độ chắc chắn của bằng chứng được xếp là thấp, do bốn trong 12 nghiên cứu có chất lượng kém và độ không đồng nhất cao ở phân tích chung.
+
 ## Trong thực tế
 
 Một người nam 58 tuổi, đái tháo đường type 2 (HbA1c 10,2%), BMI 17, được chẩn đoán lao phổi AFB dương tính. Ở tháng 2 nuôi cấy vẫn dương.
@@ -72,6 +99,8 @@ Trước khi nghĩ tới kháng thuốc: đái tháo đường của ông kiểm
 - Ở suy thận, chỉnh khoảng cách liều ethambutol, pyrazinamide và levofloxacin; cho thuốc sau buổi lọc máu.
 - Suy dinh dưỡng dự báo tử vong và tái phát; hỗ trợ dinh dưỡng là một phần của điều trị.
 - Đáp ứng chậm ở người có bệnh kèm không mặc nhiên là kháng thuốc.
+- Sàng lọc đái tháo đường ở người mắc lao phát hiện thêm khoảng 7,8% ca mới, cao hơn ở quần thể từ 40 tuổi trở lên.
+- Đường huyết kiểm soát kém đi kèm thất bại điều trị và chuyển âm chậm, và mối liên quan chỉ rõ khi đường huyết được đo thật chứ không lấy từ hồ sơ.
 
 ## Thuật ngữ chính
 
@@ -86,6 +115,8 @@ Trước khi nghĩ tới kháng thuốc: đái tháo đường của ông kiểm
 - Baker MA và cộng sự. The impact of diabetes on tuberculosis treatment outcomes: a systematic review. *BMC Med* 2011. [PMID 21722362](https://pubmed.ncbi.nlm.nih.gov/21722362/) · [DOI](https://doi.org/10.1186/1741-7015-9-81)
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
 - Saukkonen JJ và cộng sự. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
+- Gujral UP và cộng sự. Diabetes screening among people with tuberculosis: a systematic review and meta analysis. *EClinicalMedicine* 2026. [PMID 41816191](https://pubmed.ncbi.nlm.nih.gov/41816191/) · [DOI](https://doi.org/10.1016/j.eclinm.2026.103803) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12972728/)
+- Zahid M và cộng sự. Effect of glycemic control on tuberculosis treatment outcomes among patients with tuberculosis and diabetes mellitus: A systematic review and meta-analysis. *Trop Med Int Health* 2025. [PMID 40551384](https://pubmed.ncbi.nlm.nih.gov/40551384/) · [DOI](https://doi.org/10.1111/tmi.14140) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12318439/)
 
 ### Tổng quan gần đây
 

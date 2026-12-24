@@ -70,6 +70,51 @@ Two other points matter in practice:
 
 It does not protect against reinfection. In a high-transmission setting, a person completing TPT can be infected again the following year. That is why TPT is a complement to finding and treating infectious cases, not a substitute for it.
 
+### Choosing a preventive regimen: similar efficacy, different completion
+
+For decades the only option was 6 to 9 months of isoniazid. The 9-month regimen is efficacious, but its effectiveness is pulled down by completion rates of only 30 to 64% ([Chihota et al. 2025](https://doi.org/10.1007/s40265-024-02131-3)).
+
+Four shorter regimens have since been developed, and network meta-analyses find comparable efficacy and completion:
+
+| Regimen | Schedule |
+| --- | --- |
+| 3HP | Isoniazid and rifapentine weekly for 12 weeks |
+| 1HP | Isoniazid and rifapentine daily for 4 weeks |
+| 3HR | Isoniazid and rifampicin daily for 3 months |
+| 4R | Rifampicin daily for 4 months |
+
+Every short regimen contains a rifamycin, because rifamycins act on non-replicating bacteria: their mechanism does not depend on cell division.
+
+WHO recommends 9H, 3HP or 3HR as first-line options, with 1HP and 4R as alternatives.
+
+The point: when efficacy is similar, **the choice turns on whether the person will finish the course**, along with drug interactions, child-friendly formulations and local availability.
+
+### Evidence on the efficacy and safety of isoniazid
+
+Comstock's community trial in Alaska, where annual TB incidence was 1%, found that 12 months of isoniazid reduced TB incidence by 60%.
+
+Systematic reviews of 11 trials in 73,375 people without HIV found 60% efficacy, with no significant difference between 6 and 12 months. Hepatotoxicity occurred in 0.36% of those treated for 6 months and 0.52% of those treated for 12.
+
+Protection lasts at least 2 years and depends on the risk of reinfection. In low-burden countries it is thought to be lifelong. In Alaska, during a period of high community burden, protection was documented beyond 19 years.
+
+That last figure matters in high-burden settings: the benefit of preventive treatment is bounded by reinfection, not by the drug.
+
+### Pregnancy
+
+Only two randomised trials have directly evaluated preventive treatment in pregnancy.
+
+TB APPRISE randomised pregnant people with HIV to 6 months of isoniazid during pregnancy or deferred until 12 weeks after delivery. Maternal adverse events were similar, but the group treated during pregnancy had more composite adverse pregnancy outcomes: stillbirth, spontaneous abortion, low birth weight, preterm delivery or congenital anomaly.
+
+A secondary analysis of BRIEF TB likewise linked first-trimester isoniazid to more composite adverse pregnancy outcomes.
+
+Observational studies in South Africa found no such association. The evidence conflicts, and the newer regimens have not been tested in pregnancy. The decision should rest on the individual's risk of TB, with the reasoning recorded.
+
+### The scale of the problem
+
+About 3 in every 1,000 people worldwide are estimated to carry multidrug-resistant infection, and children with TB infection are more likely than adults to carry a resistant strain. For them levofloxacin is used for prevention, including in children, in whom the risk of joint pain and tendonitis is lower than in adults.
+
+On targets, the 2018 United Nations High-Level Meeting set 30 million people to receive preventive treatment within five years. The target for people with HIV was met; the overall target, and those for children under 5 and for household contacts, were missed. In 2023 a new target of 45 million by 2027 was set.
+
 ## See it in practice
 
 ```vn
@@ -92,6 +137,7 @@ Active TB is excluded clinically. He should be offered preventive treatment with
 - Do not require a positive TST or IGRA where the risk is high and the tests perform poorly.
 - Contacts of MDR/RR-TB need a different approach: levofloxacin, guided by the source case's DST.
 - TPT does not prevent reinfection.
+- When preventive regimens have similar efficacy, the choice turns on whether the course gets finished.
 
 ## Key terms
 
@@ -108,11 +154,11 @@ Active TB is excluded clinically. He should be offered preventive treatment with
 - Menzies D et al. Four months of rifampin or nine months of isoniazid for latent tuberculosis in adults. *N Engl J Med* 2018. [PMID 30067931](https://pubmed.ncbi.nlm.nih.gov/30067931/) · [DOI](https://doi.org/10.1056/NEJMoa1714283)
 - Fox GJ et al. Levofloxacin for the prevention of multidrug-resistant tuberculosis in Vietnam (VQUIN). *N Engl J Med* 2024. [PMID 39693541](https://pubmed.ncbi.nlm.nih.gov/39693541/) · [DOI](https://doi.org/10.1056/NEJMoa2314325)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Chihota V et al. Tuberculosis Preventive Treatment in High TB-Burden Settings: A State-of-the-Art Review. *Drugs* 2025. [PMID 39733063](https://pubmed.ncbi.nlm.nih.gov/39733063/) · [DOI](https://doi.org/10.1007/s40265-024-02131-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11802714/)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Linde LR et al. Duration of effectiveness of tuberculosis preventive treatment across various tuberculosis burden settings: a systematic review and individual-participant meta-analysis. *Lancet Respir Med* 2026. [PMID 42759526](https://pubmed.ncbi.nlm.nih.gov/42759526/) · [DOI](https://doi.org/10.1016/S2213-2600%2826%2900219-5)
-- Chihota V et al. Tuberculosis Preventive Treatment in High TB-Burden Settings: A State-of-the-Art Review. *Drugs* 2025. [PMID 39733063](https://pubmed.ncbi.nlm.nih.gov/39733063/) · [DOI](https://doi.org/10.1007/s40265-024-02131-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11802714/)
 - da Costa C et al. Advances in development of tuberculosis vaccines and preventive drug therapies: current pipeline, evidence, and access. *Lancet Microbe* 2026. [PMID 42526489](https://pubmed.ncbi.nlm.nih.gov/42526489/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101443)

@@ -73,6 +73,25 @@ Reads:     C C C C T C C C C C C C C C T ...
 
 Everything in lesson 04-06 is about what to conclude from such a column.
 
+### When the reference belongs to a different lineage from your strains
+
+The section above states that reference bias exists. A recent study measured how large it is for lineage 2, the Beijing lineage that predominates in East Asia and Viet Nam ([Chen et al 2026](https://doi.org/10.1099/mgen.0.001688)).
+
+The authors assembled the complete genome of a drug-susceptible clinical Beijing strain. Against H37Rv it differs at **2,277 substitutions, 373 insertions or deletions and 219 structural variants**, concentrated in the PE/PPE families and in metabolic pathways. A 9.2 kilobase deletion is present in about 90 percent of publicly available complete lineage 2 genomes, so this is a feature of the lineage rather than of one strain.
+
+The authors then took 3,359 lineage 2 isolates and ran **the same pipeline twice**, once mapping to H37Rv and once to the newly assembled Beijing genome. The difference:
+
+| | Mapped to H37Rv | Mapped to the Beijing strain |
+| --- | --- | --- |
+| Median read alignment rate | 98.72% | 99.52% |
+| Median genome coverage | 98.50% | 99.73% |
+| Transmission clusters at a 5 SNP threshold | 285 | 273 |
+| Share of isolates in a cluster at 50 SNPs | 56.4% | 53.1% |
+
+**The direction of the difference is what matters.** Using a reference from another lineage creates spurious differences in lineage 2 specific regions, but those spurious calls are shared across many lineage 2 isolates, so they do not push isolates apart; they make pairs look more alike than they are. The consequence is that **transmission clusters are overestimated**, and the gap between the two approaches widens as the threshold is relaxed.
+
+The authors state their own limits: a single lineage 2 strain served as the reference, so some differences may belong to a sublineage rather than to lineage 2 as a whole, and the lineage-specific regions found were not functionally validated. The practical conclusion is correspondingly bounded: for resistance prediction H37Rv remains suitable, since the relevant genes sit in the conserved core; for transmission analysis where lineage 2 predominates, the choice of reference is a consequential decision and should be recorded.
+
 ## See it in practice
 
 - **Always ask which reference and which version.** H37Rv has several accessions with small differences in annotation. A report that does not name its reference cannot be reproduced.
@@ -92,6 +111,9 @@ Everything in lesson 04-06 is about what to conclude from such a column.
 - H37Rv is a lineage 4 strain from 1905, and comparing everything to it introduces reference bias, strongest for indels and for distant lineages.
 - Raising the mapping-quality threshold to 40 gives about 85.8% recall at 99.1% precision; adding masking gives 70.2% recall at 99.6% precision.
 - The reference, the mapping-quality threshold and the masked regions should be stated with every result.
+- A lineage 2 Beijing strain differs from H37Rv at 2,277 substitutions, 373 indels and 219 structural variants.
+- Running the same pipeline over 3,359 lineage 2 isolates, mapping to H37Rv gave 285 transmission clusters at a 5 SNP threshold against 273 with a same-lineage reference.
+- A reference from another lineage overestimates transmission clusters, but does not affect resistance prediction, whose genes lie in the conserved core.
 
 ## Key terms
 
@@ -106,6 +128,7 @@ Everything in lesson 04-06 is about what to conclude from such a column.
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
 - Walker TM et al. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. *Lancet Infect Dis* 2015 (correction *Lancet Infect Dis* 2018;18:21). [PMID 26116186](https://pubmed.ncbi.nlm.nih.gov/26116186/) · [DOI](https://doi.org/10.1016/S1473-3099(15)00062-6)
+- Chen H et al. Hybrid sequencing reveals incompleteness of the H37Rv reference genome and highlights lineage-specific genomic divergence in Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 42224013](https://pubmed.ncbi.nlm.nih.gov/42224013/) · [DOI](https://doi.org/10.1099/mgen.0.001688) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13225438/)
 
 ### Recent reviews
 

@@ -63,6 +63,20 @@ Cả hai bài tổng quan đều nêu cùng những hạn chế:
 
 Bài tổng quan về đáp ứng vật chủ liệt kê những tình huống sử dụng mà bằng chứng ủng hộ: sàng lọc phân loại không phụ thuộc đờm ở người bệnh có triệu chứng, dự đoán ngắn hạn nguy cơ tiến triển ở người tiếp xúc, nhận diện bệnh dưới lâm sàng hoặc giai đoạn khởi phát, theo dõi đáp ứng điều trị, và phát hiện tái phát sau điều trị ([Yan 2026](https://doi.org/10.3389/fcell.2026.1916291)). Nhóm cuối cùng là nội dung của bài 07-08.
 
+### RISK6 được cấu tạo thế nào, và mạnh ở đâu
+
+Đi sâu vào một chỉ dấu cụ thể giúp thấy rõ những gì vừa nói ở trên ([Mamudi và cộng sự 2026](https://doi.org/10.3390/pathogens15050489)).
+
+**Cấu tạo.** RISK6 gồm sáu gen xếp thành các cặp tỷ số: ba gen tăng biểu hiện là *GBP2*, *FCGR1B* và *SERPING1*, ba gen giảm biểu hiện là *TUBGCP6*, *TRMT2A* và *SDR39U1*. Nhóm tăng thuộc các con đường do interferon cảm ứng và hoạt hóa miễn dịch, nhóm giảm liên quan cân bằng nội môi và chuyển hóa của tế bào. Việc tính theo tỷ số giữa các cặp gen, thay vì theo mức biểu hiện tuyệt đối, làm giảm dao động kỹ thuật giữa các nền tảng và các điều kiện mẫu, và đó là lý do chỉ dấu này chạy được trên máy PCR định lượng thông thường.
+
+**Chẩn đoán.** Qua nhiều thuần tập, RISK6 phân biệt lao hoạt động với nhiễm lao tiềm ẩn và người khỏe mạnh với diện tích dưới đường cong tiệm cận 0,94. Nhưng đáp ứng do interferon dẫn dắt cũng xuất hiện ở các bệnh nhiễm trùng và bệnh viêm khác, nên độ đặc hiệu vốn có giới hạn, và bài tổng quan xếp RISK6 vào vai trò sàng lọc phân loại trong một khung chẩn đoán tích hợp, không phải vật thay thế cho xét nghiệm vi sinh.
+
+**Dự đoán tiến triển.** RISK6 hoạt động tốt nhất trong cửa sổ khoảng 6 đến 9 tháng trước khi bệnh biểu hiện trên lâm sàng, tức giai đoạn lao khởi phát (incipient TB). Hiệu năng giảm dần khi thời gian theo dõi kéo dài hơn. Hệ quả thực hành: chỉ dấu này hợp với xét nghiệm lặp lại theo chu kỳ, chứ không hợp với một lần đo duy nhất ở thời điểm ban đầu.
+
+**Theo dõi điều trị.** Điểm RISK6 giảm trong quá trình điều trị hiệu quả, và thay đổi phiên mã có thể xảy ra sớm hơn chuyển âm nuôi cấy. Bài tổng quan phân biệt rõ hai mức bằng chứng: việc điểm số giảm khi điều trị hiệu quả đã được chứng minh qua nhiều thuần tập, còn việc dùng chỉ dấu này để dự đoán thất bại điều trị vẫn là bằng chứng đang hình thành. Hiện cũng chưa có ngưỡng chuẩn để định nghĩa thế nào là đáp ứng điều trị, và bằng chứng ở lao đa kháng còn ít, đúng ở nơi mà việc đánh giá đáp ứng là cần nhất.
+
+**Chất lượng bằng chứng.** Bài tổng quan sàng 866 bản ghi, đọc toàn văn 124 bài, giữ 67 bài làm nền chung, và phân tích sâu 6 nghiên cứu về RISK6. Đánh giá nguy cơ sai lệch bằng QUADAS-2 cho thấy các nghiên cứu chẩn đoán phần lớn có nguy cơ sai lệch cao, tập trung ở khâu chọn người bệnh và ở tiêu chuẩn đối chiếu, trong khi khâu thực hiện chính xét nghiệm có nguy cơ thấp. Nói cách khác, bản thân phép đo ổn định; phần yếu nằm ở cách chọn người để đo.
+
 ## Trong thực tế
 
 Một phòng khám đề xuất dùng chỉ dấu từ máu để chẩn đoán lao ở những người bệnh không khạc được đờm.
@@ -76,6 +90,9 @@ Như vậy là bắt một xét nghiệm sàng lọc phân loại làm công vi�
 - WHO yêu cầu độ nhạy 90% và độ đặc hiệu 70% cho sàng lọc phân loại, và độ nhạy 80% với độ đặc hiệu 98% cho xét nghiệm chẩn đoán không dùng đờm.
 - Trong nghiên cứu tiến cứu so sánh 27 chỉ dấu, bốn chỉ dấu phân biệt được lao với bệnh khác nhưng không chỉ dấu nào đạt mốc chẩn đoán ở độ đặc hiệu 90%.
 - RISK6 tiệm cận tiêu chí sàng lọc phân loại nhưng phụ thuộc bối cảnh và khó dùng đơn độc.
+- RISK6 tính theo tỷ số giữa các cặp gen nên ít dao động kỹ thuật và chạy được trên máy PCR định lượng thông thường.
+- Chỉ dấu này dự đoán tốt nhất trong khoảng 6 đến 9 tháng trước khi bệnh biểu hiện, nên hợp với xét nghiệm lặp lại hơn là một lần đo duy nhất.
+- Trong các nghiên cứu về RISK6, khâu thực hiện xét nghiệm có nguy cơ sai lệch thấp, còn nguy cơ cao nằm ở cách chọn người bệnh và ở tiêu chuẩn đối chiếu.
 
 ## Tự kiểm tra
 

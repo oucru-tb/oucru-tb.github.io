@@ -48,6 +48,18 @@ This is the most important conceptual result in the field in recent years, and i
 {"title": "Reading a single-cell result", "steps": [{"text": "A colleague shows you a UMAP of blood cells from TB patients and controls, with one cluster much larger in patients. They conclude that this cell type is activated by TB. What do you ask first?", "options": [{"label": "Whether the cluster is larger because there are more of those cells, or because each cell expresses more", "next": 1, "ok": true}, {"label": "Whether they used ten thousand cells", "next": 2}, {"label": "Whether the UMAP used enough dimensions", "next": 2}]}, {"text": "Correct. Cluster size on a UMAP reflects cell number, not activation. They check the full blood count and find patients have twice the monocytes. What does that change?", "options": [{"label": "The finding is now about cell composition, and any per-cell activation must be shown within the cluster", "next": 3, "ok": true}, {"label": "Nothing, the conclusion stands", "next": 2}]}, {"text": "Not the first question. Cell number and per-cell expression are different claims, and a UMAP cluster's size is about number.", "options": [{"label": "Go back", "next": 0}]}, {"text": "Right. Composition and activation are separate findings, and both are interesting, but they imply different biology and different follow-up experiments.", "options": []}]}
 ```
 
+### The lesion that is not a granuloma
+
+Granulomas draw so much attention that it is easy to forget most diseased lung is not granuloma. In post-primary TB the early lesion is alveolar pneumonia filled with foamy macrophages. A study combining spatial transcriptomics, single-cell RNA sequencing, high-resolution imaging and functional assays on lung biopsies from four people with TB compared the two regions within the same lung ([Teles et al 2026](https://doi.org/10.1038/s41467-026-76814-8)).
+
+About 45,000 cells yielded 27 cell types, including five macrophage clusters. The notable one is **TREM2-expressing lipid-associated macrophages**, roughly 25 to 30% of all macrophages. Spatial analysis placed this cluster in the alveolar pneumonia, while granuloma cores held SPP1-expressing and IFN-gamma-activated macrophages.
+
+The two regions differ sharply in antimicrobial capacity. Of a pre-specified panel of 52 antimicrobial genes, alveolar regions expressed 3 and granuloma cores expressed 15. Conversely, lipoarabinomannan antigen and *M. tuberculosis* RNA were more abundant in the alveolar regions. In other words, **the compartment carrying the most bacteria had the weakest antimicrobial response**.
+
+The experimental work addresses mechanism. In cultured human macrophages, two bacterial lipids, PDIM and free mycolic acids, raised TREM2 expression on about 50 to 55% of cells, more strongly than live infection did, while lipoarabinomannan and peptidoglycan did not. Macrophages with high TREM2 and abundant lipid droplets held roughly twice as many viable bacilli as control macrophages. Pretreatment with 1,25-dihydroxyvitamin D3 lowered TREM2 expression and reduced colony counts by about 1 log10 by day 4.
+
+Two limits deserve stating. The study included only four patients. And the TREM2 transcriptional programme is not specific to TB: it also appears in chronic obstructive pulmonary disease, pulmonary fibrosis, COVID-19 and normal lung, so it is a shared macrophage state rather than a TB marker.
+
 ## See it in practice
 
 - **Ask what the denominator is.** A cell type that is 10% of a sample in disease and 5% in health has doubled in proportion, which may mean it expanded or that something else shrank.
@@ -61,6 +73,8 @@ This is the most important conceptual result in the field in recent years, and i
 - In macaque lungs, active disease showed plasmacytoid dendritic cells and interferon-responsive macrophages; latent infection showed a CD27-positive NK subset also found in human blood.
 - Gideon and colleagues showed that granulomas within one animal differ: control was associated with type 1 and type 17 and cytotoxic T cells, persistence with mast cells, fibroblasts and type 2 wound-healing programmes.
 - Statistics must be done across individuals, not across cells, and neutrophils are poorly represented in most single-cell data.
+- Spatial transcriptomics showed the alveolar pneumonia carries the most bacteria yet expresses the fewest antimicrobial genes, the opposite of the granuloma core.
+- The bacterial lipids PDIM and mycolic acids induce TREM2 on human macrophages, and TREM2-high macrophages hold more viable bacteria.
 
 ## Key terms
 
@@ -75,6 +89,7 @@ This is the most important conceptual result in the field in recent years, and i
 - Esaulova E et al. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
 - Gideon HP et al. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
 - McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+- Teles RMB et al. Identification of a spatially organized TREM2-associated permissive macrophage niche in human pulmonary tuberculosis alveolar pneumonia. *Nat Commun* 2026. [PMID 42875426](https://pubmed.ncbi.nlm.nih.gov/42875426/) · [DOI](https://doi.org/10.1038/s41467-026-76814-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13669344/)
 
 ### Recent reviews
 

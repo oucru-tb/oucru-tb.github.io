@@ -58,6 +58,34 @@ Shortening treatment presupposes you know what you are treating. In children, ba
 
 Dispersible, fruit-flavoured fixed-dose combinations for children exist for both the intensive and continuation phases, with weight bands. They matter more than they sound: crushing adult tablets gives unreliable doses and children refuse them. This course does not give doses; use the current national or WHO dosing tables.
 
+### Treatment decision algorithms do not transport unchanged
+
+A treatment decision algorithm is built from one population's data. Moved elsewhere, its performance can change completely.
+
+One study took a risk-score algorithm derived from children in Pakistan and applied it to 10,486 children evaluated for presumptive TB in Bangladesh, of whom 1,791 (17.1%) were diagnosed with TB ([Brooks et al. 2026](https://doi.org/10.1093/ofid/ofag787)).
+
+| How it was applied | Sensitivity | Specificity |
+| --- | --- | --- |
+| Pakistan scores and threshold, unchanged | 98.9% | 16.0% |
+| Same scores, threshold re-set on the Bangladesh data | 80.0% | 75.4% |
+| Scores and threshold both re-derived in Bangladesh | 77.7% | 78.3% |
+
+To see what that means in practice, take 1,000 children evaluated, of whom clinicians diagnosed 171 with TB. The unchanged algorithm would classify about 865 as needing treatment, including about 697 not diagnosed with TB. After the threshold was re-set, the figure fell to about 341, including about 204 not diagnosed with TB.
+
+The cause lies in the differences between the populations. In Pakistan, weight below the 5th percentile was present in 11.2% of children without TB, a family history of TB in 6.5% and a radiograph suggestive of TB in 0.2%. In Bangladesh those three features were present in 55.3%, 41.4% and 8.8% of children without TB. When the features that earn points are common among children who do not have the disease, the score stops discriminating.
+
+The practical lesson: **a borrowed algorithm needs its threshold calibrated on local data before use, and monitoring afterwards**. Re-setting the threshold alone, without building a new model, captured most of the improvement.
+
+One limitation the authors state plainly: only 4.1% of the children were bacteriologically confirmed, so the reference standard was mostly a clinical diagnosis made from the same variables the model uses. That makes reported accuracy higher than it would be against true disease. The same limitation applies to the WHO algorithms.
+
+### Formulations decide whether a child can take the drugs
+
+Formulation is not a secondary detail. A qualitative study in KwaZulu-Natal, South Africa interviewed caregivers of eight children treated for drug-resistant TB with both adult tablets and child-friendly formulations ([Seepamore et al. 2026](https://doi.org/10.5334/aogh.5233)).
+
+With adult tablets, caregivers had to crush, split and mix the drugs themselves, then find a way to get the child to take them: hiding them in food, pleading, threatening, and sometimes holding the child down. The study records the strain this put on the caregiver-child relationship, on top of the burden on time and money. Caregivers and children preferred the child-friendly formulations, which were easier to prepare and to give, even though every formulation had side effects.
+
+The authors conclude that child-friendly formulations should be widely available and become the standard of care. For this reading, that is a reminder that a shorter regimen helps only if the child can actually swallow the drugs for its whole duration.
+
 ## See it in practice
 
 A 4-year-old has a cough for three weeks, a positive contact history with her father (smear-positive pulmonary TB), a chest X-ray showing right hilar lymphadenopathy with no cavitation, and a negative stool Xpert Ultra. She is well nourished and not breathless.
@@ -75,6 +103,8 @@ This is non-severe intrathoracic TB. She is eligible for four months of treatmen
 - Severe disease, TB meningitis, osteoarticular TB and miliary TB all keep the longer course.
 - The principle underneath is that duration should follow bacterial burden.
 - Always check the source case's drug susceptibility before treating a child as drug-susceptible.
+- A treatment decision algorithm needs its threshold calibrated locally; keeping another setting’s threshold can drop specificity to 16%.
+- Child-friendly formulations decide whether a child finishes the course, so they belong in the treatment plan.
 
 ## Key terms
 
@@ -91,6 +121,8 @@ This is non-severe intrathoracic TB. She is eligible for four months of treatmen
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Marais BJ et al. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)
 - Conradie F et al. A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis. *N Engl J Med* 2026. [PMID 42341301](https://pubmed.ncbi.nlm.nih.gov/42341301/) · [DOI](https://doi.org/10.1056/NEJMoa2503687)
+- Brooks MB et al. Transportability of Treatment Decision-Making Algorithms for Children at Risk of Tuberculosis. *Open Forum Infect Dis* 2026. [PMID 43151757](https://pubmed.ncbi.nlm.nih.gov/43151757/) · [DOI](https://doi.org/10.1093/ofid/ofag787) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13843487/)
+- Seepamore B et al. "I Would Have to Hold Him and Pin Him Down": Caregiver Experiences of Administering Drug-Resistant Tuberculosis Treatment to Children in KwaZulu-Natal, South Africa. *Ann Glob Health* 2026. [PMID 42491692](https://pubmed.ncbi.nlm.nih.gov/42491692/) · [DOI](https://doi.org/10.5334/aogh.5233) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13378431/)
 
 ### Recent reviews
 

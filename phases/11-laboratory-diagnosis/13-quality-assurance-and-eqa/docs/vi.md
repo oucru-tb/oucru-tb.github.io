@@ -67,6 +67,39 @@ Tính lặp lại cao không có nghĩa là kết quả đúng. Một phòng xé
 
 Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần lớn vấn đề: tỷ lệ nhuộm soi dương tính, tỷ lệ nhiễm tạp nuôi cấy, tỷ lệ nuôi cấy dương tính, tỷ lệ lỗi hoặc không hợp lệ của Xpert, tỷ lệ kháng rifampicin, và thời gian trả kết quả. Mỗi chỉ số là một con số mà *sự thay đổi* của nó quan trọng hơn giá trị tuyệt đối.
 
+### Khoảng cách giữa quy định và thực tế
+
+Một khảo sát tại 34 cơ sở chạy Xpert và 9 phòng nuôi cấy ở Ethiopia cho thấy việc đảm bảo chất lượng thường được làm một phần ([Abebaw và cộng sự 2022](https://doi.org/10.1371/journal.pone.0269601)).
+
+| Hoạt động | Tỷ lệ cơ sở thực hiện |
+| --- | --- |
+| Nội kiểm cho nhuộm soi | 50% |
+| Kiểm tra thuốc nhuộm khi đổi lô | 67,6% |
+| Kiểm tra bộ xét nghiệm Xpert khi đổi lô | 8,8% |
+| Thẩm định phương pháp cho Xpert | 20,6% |
+| Chứng âm trong nuôi cấy | 100% phòng nuôi cấy |
+| Kiểm tra khi đổi lô cho MGIT | 88,9% |
+
+Tham gia kiểm tra năng lực tốt hơn: 79,4% cho nhuộm soi, 100% cho Xpert và 88,9% cho nuôi cấy. Hai vấn đề hay gặp nhất là bộ mẫu kiểm tra nhuộm soi đến chậm, ở 40,7% cơ sở, và không nhận được phản hồi ngoại kiểm cho Xpert, ở 38,2% cơ sở.
+
+Đáng chú ý, 79,4% cơ sở Xpert và 77,8% phòng nuôi cấy đã tham gia chương trình từng bước hướng tới công nhận, nhưng chỉ 1 trong 27 cơ sở và 1 trong 7 phòng nuôi cấy đạt công nhận.
+
+Ba điều rút ra từ số liệu này:
+
+1. **Khâu yếu nhất thường là xét nghiệm phân tử**, không phải nhuộm soi. Nhiều nơi coi bộ xét nghiệm đóng hộp là tự kiểm soát chất lượng, nên bỏ qua việc kiểm tra lô và thẩm định phương pháp.
+2. **Phản hồi là một phần của ngoại kiểm.** Gửi mẫu đi mà không nhận lại kết quả thì không phải ngoại kiểm, mà chỉ là một việc hành chính.
+3. **Tham gia chương trình không đồng nghĩa với đạt chuẩn.** Khoảng cách giữa tham gia và công nhận cho thấy phần khó nằm ở việc duy trì, không phải việc bắt đầu.
+
+### Những việc kiểm soát chất lượng cho xét nghiệm phân tử
+
+Vì đây là khâu hay bị bỏ sót nhất, nên nêu cụ thể:
+
+- Kiểm tra mỗi lô bộ xét nghiệm mới bằng một mẫu dương tính đã biết và một mẫu âm tính trước khi dùng cho người bệnh.
+- Theo dõi tỷ lệ lỗi và tỷ lệ kết quả không hợp lệ **theo từng mô-đun**, vì một mô-đun hỏng sẽ bị che lấp trong số liệu chung của máy.
+- Hiệu chuẩn máy theo lịch của nhà sản xuất và lưu hồ sơ hiệu chuẩn.
+- Theo dõi nhiệt độ bảo quản bộ xét nghiệm, vì bộ xét nghiệm để quá nóng cho tỷ lệ lỗi cao hơn.
+- Tách riêng khu vực chuẩn bị mẫu và khu vực chạy máy để giảm nguy cơ nhiễm chéo.
+
 ## Trong thực tế
 
 ```match
@@ -92,6 +125,7 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 - Tỷ lệ dương tính giả cao là sai sót nghiêm trọng nhất, vì người không mắc lao bị điều trị.
 - Hãy theo dõi một bộ chỉ số ngắn hằng tháng, và nhìn vào chiều thay đổi.
 - Thay đổi đột ngột của tỷ lệ dương tính, tỷ lệ nhiễm tạp hay tỷ lệ kháng thuốc là tín hiệu chất lượng, cho đến khi chứng minh được điều ngược lại.
+- Khâu đảm bảo chất lượng hay bị bỏ sót nhất là xét nghiệm phân tử, vì bộ xét nghiệm đóng hộp dễ bị coi là tự kiểm soát.
 
 ## Tự kiểm tra
 
@@ -120,6 +154,7 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 - Chang E và cộng sự. External quality assessment of nhuộm soi đờm microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)
 - Banoo S và cộng sự. Evaluation of diagnostic tests for infectious diseases: general principles. *Nat Rev Microbiol* 2006. [PMID 17366684](https://pubmed.ncbi.nlm.nih.gov/17366684/) · [DOI](https://doi.org/10.1038/nrmicro1570)
 
+- Abebaw Y và cộng sự. Quality assurance practices in tuberculosis diagnostic health facilities in Ethiopia. *PLoS One* 2022. P35679308 · [DOI](https://doi.org/10.1371/journal.pone.0269601)
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
