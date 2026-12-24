@@ -58,6 +58,16 @@ Kết luận của nhóm tác giả cũng là nội dung chính của bài đọ
 
 *Nguồn: Lin T và cộng sự. Antigen-specific Th1 cytokine markers and protection against tuberculosis: a systematic review and meta-analysis. 2026. [PMID 41798754](https://pubmed.ncbi.nlm.nih.gov/41798754/) · Wang J và cộng sự. Immune correlates of protection as a game changer in tuberculosis vaccine development. 2024. [PMID 39478007](https://pubmed.ncbi.nlm.nih.gov/39478007/)*
 
+### Vì sao thay IFN-gamma bằng chỉ dấu khác cũng chưa đủ
+
+Một tổng quan năm 2026 điểm lại các hướng đã được thử để thay thế IFN-gamma ([Zhang 2026](https://doi.org/10.3390/vaccines14100896)). Hướng thứ nhất là tế bào T đa chức năng (polyfunctional T cell), tức tế bào tiết đồng thời IFN-gamma, TNF-alpha và interleukin-2. Nhiều nghiên cứu cho thấy đáp ứng này có liên quan với miễn dịch do vắc-xin tạo ra, nhưng mức liên quan không ổn định giữa các thử nghiệm, nên chưa được chấp nhận là chỉ dấu tương quan với bảo vệ.
+
+Hướng thứ hai là vị trí của đáp ứng miễn dịch. Vi khuẩn lao xâm nhập qua đường hô hấp, trong khi gần như mọi thử nghiệm vắc-xin đều đo đáp ứng trong máu ngoại vi vì dễ lấy mẫu. Đáp ứng trong máu có thể không phản ánh đúng miễn dịch tại nhu mô phổi, nơi tế bào T nhớ cư trú tại mô (tissue-resident memory T cell) hoạt động. Thêm nữa, hoạt hóa miễn dịch quá mức góp phần gây tổn thương mô, nên đáp ứng mạnh hơn không đồng nghĩa với bảo vệ tốt hơn.
+
+Hướng thứ ba là miễn dịch huấn luyện (trained immunity). Tổng quan này nêu rõ miễn dịch huấn luyện chưa được chứng minh là chỉ dấu tương quan với bảo vệ khỏi bệnh lao ở người, các xét nghiệm đo nó chưa được chuẩn hóa giữa các phòng xét nghiệm, và hoạt hóa miễn dịch bẩm sinh quá mức có thể gây bệnh lý hơn là kiểm soát vi khuẩn.
+
+Kết luận của tổng quan là không một chỉ số miễn dịch đơn lẻ nào có khả năng trở thành chỉ dấu tương quan với bảo vệ cho bệnh lao. Khung thực tế hơn gồm nhiều chiều cùng lúc: cường độ và chất lượng chức năng của đáp ứng tế bào T đặc hiệu kháng nguyên, vị trí giải phẫu của đáp ứng, phần đóng góp của miễn dịch bẩm sinh được huấn luyện, và chức năng của kháng thể vượt ra ngoài hiệu giá. Muốn xác lập một chỉ dấu như vậy thì phải đánh giá tiến cứu ngay trong các thử nghiệm hiệu lực, với xét nghiệm được chuẩn hóa và với sự đồng thuận của cơ quan quản lý về mức bằng chứng chấp nhận được.
+
 ## Trong thực tế
 
 - **Mọi thử nghiệm vắc-xin lao đều cần tiêu chí lâm sàng.** Không có chỉ dấu tương quan thì không có đường tắt: phải theo dõi hàng nghìn người trong nhiều năm và đếm số ca.
@@ -94,6 +104,7 @@ Kết luận của nhóm tác giả cũng là nội dung chính của bài đọ
 - Nemes E và cộng sự. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
 - Tait DR và cộng sự. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
 - Mangtani P và cộng sự. Protection by BCG vaccine against tuberculosis: a systematic review of randomized controlled trials. *Clin Infect Dis* 2014. [PMID 24336911](https://pubmed.ncbi.nlm.nih.gov/24336911/) · [DOI](https://doi.org/10.1093/cid/cit790)
+- Zhang Z và cộng sự. Advancing Tuberculosis Vaccination: Immunological Insights and Emerging Strategies for Improved Protection. *Vaccines* 2026. [PMID 42931425](https://pubmed.ncbi.nlm.nih.gov/42931425/) · [DOI](https://doi.org/10.3390/vaccines14100896) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13709725/)
 
 ### Tổng quan gần đây
 

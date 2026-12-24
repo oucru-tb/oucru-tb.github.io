@@ -73,6 +73,16 @@ The pattern matches treatment: shorter regimens win on completion, which matters
 
 Preventive treatment acts on people already infected and identified. A vaccine could act before infection and without needing to find anyone. Neither replaces the other, and the review treats them as one subject for that reason: **vaccines and preventive treatment are the two prevention tools**, and access to both is the limiting step ([da Costa 2026](https://doi.org/10.1016/j.lanmic.2026.101443)).
 
+### Which disease a vaccine trial measures
+
+Vaccine efficacy is always measured against a specific case definition, and that definition decides which part of the tuberculosis spectrum is counted. Traditional prevention-of-disease trials test microbiologically only when a participant reports symptoms, so asymptomatic tuberculosis is never ascertained at all ([Ruhwald et al 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
+
+The definitions also differ between trials. The M72/AS01E phase 2b trial counted a laboratory-confirmed pulmonary tuberculosis case as at least one positive among up to six test results, whereas the M72/AS01E phase 3 trial and the MTBVAC phase 2b trial both require at least two positive results. The same patient could be a case in one trial and not in the other.
+
+Case capture in the field is also incomplete. In the placebo arm of the phase 2b trial, only 26 of 33 microbiologically confirmed pulmonary tuberculosis cases entered the primary endpoint analysis, or 78.8 percent. The remaining seven had symptoms, sought care outside the trial and started treatment before presenting at the trial site.
+
+The authors set out an unresolved trade-off. Symptom-agnostic screening accrues endpoints faster and covers a broader disease spectrum, but including very low-burden or transient bacteriological positivity could dilute measured efficacy. WHO lists asymptomatic tuberculosis as an area needing further research, and current treatment recommendations do not distinguish symptomatic from asymptomatic disease.
+
 ## See it in practice
 
 A colleague says M72 has 50% efficacy, so half of vaccinated people are protected.
@@ -86,6 +96,7 @@ That is not what efficacy means. Fifty per cent efficacy means the rate of disea
 - M72/AS01E showed 54.0% efficacy (2.9 to 78.2) in phase 2b and 49.7% (2.1 to 74.2) at three years, proving that vaccinating already-infected adults can reduce progression.
 - The main obstacles are the lack of a correlate of protection, the shortage of potent antigens, and host genetic variation in immune response.
 - Preventive treatment already exists: 6 to 9H, 3HP and 3HR are strongly recommended, 1HP and 4R conditionally, regardless of HIV status.
+- Measured vaccine efficacy depends on the case definition: a trial that tests only on symptoms never ascertains asymptomatic tuberculosis.
 
 ## Check yourself
 
@@ -115,3 +126,4 @@ That is not what efficacy means. Fifty per cent efficacy means the rate of disea
 - da Costa C et al. Advances in development of tuberculosis vaccines and preventive drug therapies: current pipeline, evidence, and access. *Lancet Microbe* 2026. [PMID 42526489](https://pubmed.ncbi.nlm.nih.gov/42526489/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101443)
 - Xu B et al. Recent Advances in Clinical Research of Prophylactic Vaccines Against Tuberculosis. *Vaccines (Basel)* 2025. [PMID 41012162](https://pubmed.ncbi.nlm.nih.gov/41012162/) · [DOI](https://doi.org/10.3390/vaccines13090959)
 - Shaji A et al. BCG and beyond: unlocking new frontiers in TB vaccine development. *Front Immunol* 2025. [PMID 40808947](https://pubmed.ncbi.nlm.nih.gov/40808947/) · [DOI](https://doi.org/10.3389/fimmu.2025.1608104)
+- Ruhwald M et al. Symptom-agnostic endpoints in tuberculosis vaccine efficacy trials. *Lancet Glob Health* 2026. [PMID 42822494](https://pubmed.ncbi.nlm.nih.gov/42822494/) · [DOI](https://doi.org/10.1016/j.langlo.2026.104079) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13755382/)

@@ -76,6 +76,14 @@ Cả hai ví dụ dẫn đến cùng một cách đọc: khi giá trị đo nằ
 
 Nửa còn lại là nồng độ thuốc trong cơ thể người bệnh. Với cùng một liều isoniazid, diện tích dưới đường cong ở người acetyl hóa nhanh chỉ bằng khoảng một nửa ở người acetyl hóa chậm (19,5 so với 40,4 µg·giờ/mL) ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). Như vậy, một giá trị nồng độ ức chế tối thiểu ở mức ranh giới có ý nghĩa khác nhau giữa hai người bệnh. Bài 05-02 trình bày về gen NAT2 và bài 13-10 trình bày về đo nồng độ thuốc.
 
+### Ngưỡng dịch tễ học có thể khác nhau giữa các nơi
+
+Ngưỡng dịch tễ học được tính từ phân bố nồng độ ức chế tối thiểu của các chủng hoang dại, nên bản thân nó phụ thuộc vào bộ chủng đã được đo. Một nhóm nghiên cứu tại Chennai đo bảy thuốc hàng hai trên các chủng hoang dại và các chủng kháng thuốc hàng một bằng phương pháp pha loãng trong môi trường lỏng, rồi so ngưỡng quan sát được với ngưỡng mà WHO khuyến cáo ([Dusthackeer và cộng sự 2026](https://doi.org/10.3389/fmicb.2026.1739149)).
+
+Năm thuốc cho kết quả lệch. Bedaquiline lệch cao hơn một bậc pha loãng và clofazimine cao hơn hai bậc; delamanid và levofloxacin thấp hơn một bậc; moxifloxacin lệch không đáng kể. Linezolid và pretomanid trùng với khuyến cáo của WHO.
+
+Bước kiểm chứng của nghiên cứu đáng chú ý. Nhóm tác giả giải trình tự toàn bộ hệ gen 28 chủng hoang dại có nồng độ ức chế tối thiểu nằm trên ngưỡng của WHO nhưng dưới ngưỡng họ quan sát được, rồi đối chiếu với danh mục đột biến của WHO. Không chủng nào mang đột biến kháng thuốc đã biết. Như vậy, nếu áp dụng ngưỡng của WHO cho bộ chủng này thì 28 chủng hoang dại sẽ bị xếp nhầm là kháng thuốc.
+
 ## Trong thực tế
 
 Hai chủng đều được báo "kháng moxifloxacin" bằng phương pháp nồng độ tới hạn. Giải trình tự cho thấy một chủng mang *gyrA* A90V, chủng kia mang D94G. Đo MIC cho kết quả 1 µg/mL và 8 µg/mL.
@@ -121,3 +129,4 @@ Chủng thứ nhất vẫn có thể đáp ứng với moxifloxacin liều cao; 
 - Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
 - Li MC và cộng sự. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)
 - Miyahara R và cộng sự. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
+- Dusthackeer A và cộng sự. Wild-type MIC distribution and evaluation of epidemiological cut-offs of second-line TB-drugs. *Front Microbiol* 2026. [PMID 41889647](https://pubmed.ncbi.nlm.nih.gov/41889647/) · [DOI](https://doi.org/10.3389/fmicb.2026.1739149) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13013479/)

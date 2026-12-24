@@ -56,6 +56,22 @@ Hướng dẫn hợp nhất của WHO năm 2025 xếp hai phương pháp theo tr
 
 Xét nghiệm kiểu hình thường kéo dài thêm từ hai tuần trở lên, nên cách sắp xếp này đặt tốc độ ở nơi ra quyết định điều trị, và giữ chức năng khẳng định cùng chức năng y tế công cộng ở phía sau.
 
+### Một phép so sánh trực tiếp trên cùng bộ mẫu
+
+Một nghiên cứu đã chạy song song hai cách tiếp cận không cần nuôi cấy trên cùng 96 mẫu đờm dương tính, lấy từ một thử nghiệm vắc-xin, với tải lượng vi khuẩn trải rộng từ dưới 10 đến trên 1.000 bản sao hệ gen mỗi microlit ([Iannucci và cộng sự 2026](https://doi.org/10.1186/s13073-026-01726-7)). Một bên là giải trình tự đích thế hệ mới, một bên là giải trình tự toàn hệ gen trực tiếp từ bệnh phẩm nhờ bước làm giàu. Cả hai được đối chiếu với giải trình tự toàn hệ gen từ chủng nuôi cấy.
+
+| | Giải trình tự đích | Toàn hệ gen trực tiếp từ bệnh phẩm |
+| --- | --- | --- |
+| Tỷ lệ mẫu cho hồ sơ kháng thuốc diễn giải được | 96,6% | 75% |
+| Ngưỡng phát hiện | khoảng 10 bản sao hệ gen | khoảng 100 bản sao hệ gen |
+| Phân tích lây truyền | không | được ở 65% số mẫu |
+
+**Khác biệt chính nằm ở lượng DNA cần có.** Giải trình tự đích chỉ khuếch đại vài chục vùng, nên chạy được ở mức tải lượng thấp hơn mười lần. Giải trình tự toàn hệ gen cần nhiều DNA hơn, nhưng đổi lại cho dữ liệu trên toàn bộ hệ gen, nghĩa là dùng được cho phân tích lây truyền và cho việc tìm các vị trí kháng thuốc chưa nằm trong bảng đích.
+
+**Các lỗi gặp phải đáng chú ý hơn các con số.** Một ca kháng fluoroquinolone bị bỏ sót vì biến thể nằm dưới ngưỡng tần suất mà quy trình đặt ra. Một ca bị xếp sai về delamanid và một ca về clofazimine, nguyên nhân là quy tắc diễn giải chứ không phải dữ liệu. Nói cách khác, ở mức tải lượng đủ, phần hạn chế không còn nằm ở hóa học mà nằm ở ngưỡng và quy tắc đọc kết quả.
+
+Nhóm tác giả đề xuất phối hợp hai cách theo tải lượng vi khuẩn, và nêu rõ giới hạn của chính nghiên cứu: nhóm mẫu này phần lớn là chủng còn nhạy cảm thuốc, nên khả năng phát hiện kháng thuốc chưa được thử thách đầy đủ, và cần nghiên cứu lớn hơn để khẳng định giá trị dự báo trên lâm sàng và trong dịch tễ.
+
 ## Trong thực tế
 
 - **Chọn công nghệ theo câu hỏi.** Nếu câu hỏi là "dùng phác đồ nào cho người bệnh này, trong tuần này", giải trình tự có đích trả lời được. Nếu câu hỏi là "sáu ca này có phải một ổ dịch không", chỉ giải trình tự toàn bộ hệ gen trả lời được.
@@ -70,6 +86,9 @@ Xét nghiệm kiểu hình thường kéo dài thêm từ hai tuần trở lên,
 - Độ chính xác gộp của giải trình tự có đích trên các thuốc là khoảng 94% độ nhạy và 98% độ đặc hiệu, nhưng dữ liệu với bedaquiline, pretomanid và linezolid còn ít.
 - Quy trình của WHO năm 2025 đi theo thứ tự: xét nghiệm khuếch đại nhanh, rồi giải trình tự có đích, rồi giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình khi kết quả không phù hợp và khi cần giám sát.
 - Thiết kế bộ đích quyết định những gì xét nghiệm nhìn thấy được: bao phủ toàn bộ gen ở nơi đột biến rải rác, và vị trí gắn mồi tránh các vị trí đặc trưng cho dòng.
+- Trên cùng 96 mẫu đờm, giải trình tự đích cho hồ sơ kháng thuốc diễn giải được ở 96,6 phần trăm số mẫu, còn giải trình tự toàn hệ gen trực tiếp đạt 75 phần trăm.
+- Giải trình tự đích chạy được ở tải lượng vi khuẩn thấp hơn khoảng mười lần, nhưng không dùng được cho phân tích lây truyền.
+- Các sai sót gặp phải đến từ ngưỡng tần suất biến thể và quy tắc diễn giải, không phải từ chất lượng dữ liệu.
 
 ## Tự kiểm tra
 
@@ -99,3 +118,4 @@ Xét nghiệm kiểu hình thường kéo dài thêm từ hai tuần trở lên,
 - Schwab TC và cộng sự. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099%2824%2900263-9)
 - Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093)
 - Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. *Front Microbiol* 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/) · [DOI](https://doi.org/10.3389/fmicb.2025.1695567)
+- Iannucci I và cộng sự. Towards culture-free sequencing of Mycobacterium tuberculosis: evaluating new targeted and whole-genome approaches for genotyping and drug resistance profiling. *Genome Med* 2026. [PMID 42482138](https://pubmed.ncbi.nlm.nih.gov/42482138/) · [DOI](https://doi.org/10.1186/s13073-026-01726-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13670635/)

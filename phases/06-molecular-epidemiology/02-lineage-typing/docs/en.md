@@ -80,6 +80,14 @@ Read these figures with care:
 - The study could not separate relapse from reinfection.
 - Patients took an 8-month regimen with rifampicin only in the first 2 months. The result may not carry over to today's 6-month regimen.
 
+### SNP barcodes have grown over time
+
+The barcode is not a fixed set. The first widely used one, built by Coll and colleagues from 1,601 genomes, held 62 SNPs and distinguished the major human lineages and 55 sublineages. Napier and colleagues then analysed 35,298 genomes and expanded this to a 90-SNP barcode covering 90 lineages, sublineages or species, animal-adapted species included. More recently, Shitikov and Bespiatykh integrated the published schemes across more than 10,000 genomes, identified 169 lineages and sublineages plus nine animal-adapted species across five hierarchical levels, and proposed a set of 213 barcoding SNPs ([Valencia-Trujillo et al 2026](https://doi.org/10.3390/pathogens15111168)).
+
+The list of lineages is not closed either. In 2024, an analysis of more than 100,000 genomes found a previously unrecognised Central African branch, proposed as *M. africanum* lineage 10. Its two genomes shared 375 lineage-specific SNPs, 243 of which were absent from the 102,001-genome reference dataset.
+
+A lineage call is therefore tied to the version of the tool and barcode used. The review's authors propose that every study report four elements with a lineage assignment: the genotyping method, the hierarchical level assigned, the marker set or bioinformatic tool applied, and the historical family name where one applies. Where no direct correspondence between a historical name and the genomic classification can be established, both should be reported without implying equivalence.
+
 ## See it in practice
 
 A report gives "lineage 4.3.3 (LAM)". A colleague asks whether this strain is more dangerous.
@@ -94,6 +102,7 @@ The honest answer is that the lineage tells you where the strain sits on the tre
 - Lineage is associated with transmission, resistance patterns and diagnostic performance at population level, but is confounded with geography and host population.
 - Lineage does not change the management of an individual patient; drug susceptibility does.
 - In a Hanoi cohort, modern Beijing strains were associated with recurrence but not independently with treatment failure.
+- SNP barcodes have grown from 62 to 90 and then 213 SNPs, so a lineage call should be reported together with the tool and marker set used.
 
 ## Check yourself
 

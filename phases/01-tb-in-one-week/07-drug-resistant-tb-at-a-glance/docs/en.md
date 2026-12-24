@@ -66,6 +66,16 @@ The practical reading: when a patient presents with resistant disease, ask where
 {"items": [{"kind": "image", "src": "media/acquired-vs-transmitted.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9538507/", "title": "Two routes to drug-resistant TB: acquired during treatment (left) and transmitted (right)", "note": "On the left, a person is infected with a susceptible strain that becomes resistant during treatment. On the right, the infecting strain is already resistant, so a standard regimen fails even with good adherence.", "credit": "Liebenberg D et al., Front Cell Infect Microbiol 2022;12:943545, Figure 2. CC BY 4.0.", "w": 1272, "h": 1500}]}
 ```
 
+### Treatment outcomes differ by resistance pattern, and by nutritional status
+
+Saying that drug-resistant tuberculosis is harder to treat is true but too coarse to be useful. A systematic review and meta-analysis of 35 studies covering 7,556 patients with drug-resistant tuberculosis separated outcomes by resistance pattern and by each study's mean body mass index ([Ghafari et al 2026](https://doi.org/10.1016/j.nmni.2026.101890)).
+
+Studies with a mean body mass index of 18.5 kg/m² or above reported higher pooled treatment success, 75.7 percent against 66.7 percent, and lower mortality, 6.3 percent against 14.5 percent. Among studies with a mean index of 18.5 or above, success ranged from 75.0 percent in rifampicin-resistant or multidrug-resistant disease to 78.0 percent in populations that also included pre-extensively and extensively drug-resistant disease. Meta-regression identified mean body mass index as the only study-level variable significantly associated with treatment success.
+
+The authors state the most important limitation themselves: these figures rest on study-level means rather than individual patient data, so they must not be extrapolated to an individual. This is the familiar error of drawing conclusions about individuals from group-level data, and individual-level studies are needed.
+
+The direction is still worth noting in practice: the nutritional status of a patient population may explain part of the difference between programmes, alongside the resistance pattern and the regimen used.
+
 ## See it in practice
 
 - In 2025 WHO estimated about 370,000 people developed RR-TB and about 140,000 died; only 42% started treatment ([WHO, 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
@@ -78,6 +88,7 @@ The practical reading: when a patient presents with resistant disease, ask where
 - Resistance comes from chromosomal mutations selected by inadequate treatment, then spreads by transmission.
 - Most people with RR-TB still never start treatment.
 - Short all-oral regimens are now standard for MDR/RR-TB.
+- Outcomes in drug-resistant tuberculosis differ by resistance pattern and by a population's nutritional status, but study-level data do not apply to an individual patient.
 
 ## Check yourself
 
@@ -100,6 +111,7 @@ The practical reading: when a patient presents with resistant disease, ask where
 
 - WHO. Meeting report on the definition of extensively drug-resistant TB. 2021. [WHO](https://www.who.int/publications/i/item/9789240018662)
 - Kendall EA et al. Burden of transmitted MDR-TB. *Lancet Respir Med* 2015. [PMID 26597127](https://pubmed.ncbi.nlm.nih.gov/26597127/) · [DOI](https://doi.org/10.1016/S2213-2600(15)00458-0)
+- Ghafari N et al. Treatment outcomes in drug-resistant tuberculosis with different resistance patterns: a systematic review and meta-analysis. *New Microbes New Infect* 2026. [PMID 43143925](https://pubmed.ncbi.nlm.nih.gov/43143925/) · [DOI](https://doi.org/10.1016/j.nmni.2026.101890) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13839341/)
 
 ### Recent reviews
 

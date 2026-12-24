@@ -78,6 +78,16 @@ Hai điểm bài tổng quan nhấn mạnh:
 - **Khoảng trống phát hiện rất lớn và không phân bố đều.** Trong năm báo cáo của bài, khoảng 10,6 triệu người mắc lao nhưng chỉ 7,5 triệu ca được báo cáo, và hơn một nửa số trẻ em mắc lao bị bỏ sót. Trên 275.000 người mắc lao kháng thuốc nằm trong khoảng trống này.
 - **Chăm sóc không kết thúc khi hết phác đồ.** Di chứng lâu dài rất thường gặp, nên theo dõi sau khỏi bệnh là một phần của chuỗi chăm sóc chứ không phải việc làm thêm. Bài tổng quan cũng đặt dinh dưỡng, hút thuốc, rượu bia và việc kiểm soát đái tháo đường cùng HIV vào trung tâm của điều trị, thay vì coi đó là vấn đề phụ.
 
+### Khu vực Tây Thái Bình Dương đang ở đâu so với các mục tiêu này
+
+Khu vực Tây Thái Bình Dương chiếm hơn một phần tư gánh nặng lao toàn cầu, nên tiến độ của khu vực này nói lên nhiều điều về tiến độ chung. Một phân tích dữ liệu giám sát của 37 quốc gia và vùng lãnh thổ trong khu vực, giai đoạn 2010 đến 2024, cho thấy khoảng cách so với mục tiêu ([Morishita và cộng sự 2026](https://doi.org/10.1186/s41182-026-00971-1)).
+
+Năm 2024, ước tính 2,9 triệu người trong khu vực mắc lao và 227.000 người tử vong do lao. So với năm 2015, tỷ suất mới mắc không giảm mà còn tăng 1,6 phần trăm, còn tử vong chỉ giảm 1,3 phần trăm. Mốc 2025 của Chiến lược chấm dứt bệnh lao là giảm 50 phần trăm số mới mắc và 75 phần trăm số tử vong, nên khoảng cách là rất lớn.
+
+Một số chỉ số về quy trình lại cải thiện rõ rệt. Tỷ lệ sử dụng các xét nghiệm nhanh được WHO khuyến cáo tăng từ 4,2 phần trăm năm 2015 lên 70 phần trăm năm 2024, và tỷ lệ ca được khẳng định bằng vi khuẩn học tăng từ 43 lên 59 phần trăm. Số ca lao đa kháng hoặc kháng rifampicin được phát hiện tăng gấp đôi trong một thập kỷ. Số người được điều trị dự phòng tăng hơn 14 lần so với năm 2015, nhưng độ bao phủ ở người tiếp xúc đủ điều kiện vẫn chỉ đạt 7,4 phần trăm. Thông báo ca bệnh đã hồi phục về gần mức trước đại dịch, đạt 2,2 triệu ca năm 2024, song độ bao phủ điều trị mới ở mức 75 phần trăm.
+
+Đọc chung lại, các chỉ số kỹ thuật tiến bộ nhanh hơn hẳn các chỉ số về kết quả dịch tễ. Chẩn đoán tốt hơn chưa tự động kéo theo số mới mắc giảm.
+
 ## Trong thực tế
 
 - Đến năm 2025, tỷ suất mới mắc mới giảm 14% so với năm 2015, còn cách xa mốc 50% ([Báo cáo Lao toàn cầu 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
@@ -89,6 +99,7 @@ Hai điểm bài tổng quan nhấn mạnh:
 - So với năm 2015, mục tiêu đến năm 2030 là giảm 90% số tử vong và 80% tỷ suất mới mắc, theo Mục tiêu phát triển bền vững của Liên Hợp Quốc.
 - Không hộ gia đình nào phải chịu chi phí thảm họa là một mục tiêu chính thức, vì bệnh lao làm nghèo các gia đình.
 - Tiến độ hiện còn rất chậm. Vì vậy nghiên cứu và đổi mới, tức trụ cột 3, là một phần bắt buộc của chiến lược.
+- Tại khu vực Tây Thái Bình Dương, các chỉ số kỹ thuật cải thiện nhanh trong khi số mới mắc không giảm, cho thấy chẩn đoán tốt hơn chưa đủ để đạt mục tiêu.
 
 ## Tự kiểm tra
 
@@ -112,6 +123,7 @@ Hai điểm bài tổng quan nhấn mạnh:
 - WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [Báo cáo Lao toàn cầu 2026 của WHO](https://www.who.int/publications/i/item/9789240126480)
 - Zenner D và cộng sự. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
+- Morishita F và cộng sự. Tuberculosis epidemiology and programmatic progress in the WHO Western Pacific Region, 2010-2024: an analysis of surveillance data. *Trop Med Health* 2026. [PMID 42581387](https://pubmed.ncbi.nlm.nih.gov/42581387/) · [DOI](https://doi.org/10.1186/s41182-026-00971-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13459332/) (đính chính: Trop Med Health 2026;54:253, sửa tỷ lệ điều trị thành công của Australia từ 47% thành 83%; kết quả cấp khu vực không đổi)
 
 ### Tổng quan gần đây
 

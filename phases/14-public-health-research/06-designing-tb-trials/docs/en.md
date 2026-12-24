@@ -77,6 +77,16 @@ For trial design, this has a direct consequence. A trial of a shorter regimen in
 5. Individually or cluster randomised, and was contamination plausible?
 6. Is the population stratified, and if so by what?
 
+### Endpoint definitions shape the analysis
+
+Trial design is not only about allocation and participant selection. How the endpoint is defined also changes the conclusion, even with the same data.
+
+An analysis of a cohort of 1,233 smear-positive pulmonary tuberculosis patients in Lima, Peru illustrates this. Instead of lumping every non-cure outcome into one category, the authors separated three mutually exclusive outcomes, loss to follow-up, death, and not evaluated or transferred, and compared each with documented cure. The cohort held 1,016 cures, 127 lost to follow-up, 30 deaths and 60 not evaluated or transferred ([Vera-Ponce et al 2026](https://doi.org/10.3390/idr18050108)).
+
+Disaggregated, the associated factors separate by outcome. Drug use was associated mainly with loss to follow-up (adjusted odds ratio 4.15; 95% CI 2.55 to 6.75), while HIV-positive status showed the strongest association with death, although the estimate is very imprecise with only six deaths among 22 HIV-positive participants. With composite endpoints, the magnitude and interpretation of several associations changed.
+
+The lesson applies to any trial and any programme report: a composite such as "unfavourable treatment outcome" mixes situations with different causes that call for different responses. Disaggregated outcomes should be reported alongside the composite indicator. The authors also note that this is a cohort from 2010 to 2011, so the figures are not current risk estimates for Lima.
+
 ## See it in practice
 
 A regimen shown non-inferior in a phase 3 trial performs worse when a national programme adopts it.
@@ -90,6 +100,7 @@ The usual explanation is not that the trial was wrong. The trial recruited peopl
 - PRECIS-2 treats pragmatism as a set of dimensions: eligibility, recruitment, setting, organisation of care, adherence support, outcomes, follow-up, analysis, data collection and monitoring.
 - Pragmatic design must still protect participant safety, laboratory quality and data reliability.
 - Treatment currently overtreats most patients because stratification is lacking; stratifying by host and pathogen factors is how the field expects to shorten treatment.
+- A composite such as unfavourable treatment outcome mixes different situations; disaggregated outcomes should be reported alongside the composite.
 
 ## Check yourself
 
@@ -118,3 +129,4 @@ The usual explanation is not that the trial was wrong. The trial recruited peopl
 
 - Phillips PPJ et al. Guiding principles for pragmatic randomised trials of tuberculosis treatments. *Lancet Infect Dis* 2026. [PMID 42600623](https://pubmed.ncbi.nlm.nih.gov/42600623/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900359-2)
 - Dartois VA et al. Strategies for shortening tuberculosis therapy. *Nat Med* 2025. [PMID 40514466](https://pubmed.ncbi.nlm.nih.gov/40514466/) · [DOI](https://doi.org/10.1038/s41591-025-03742-3)
+- Vera-Ponce VJ et al. How Endpoint Definitions Shape Epidemiologic Inference on Tuberculosis Treatment Outcomes. *Infect Dis Rep* 2026. [PMID 42930499](https://pubmed.ncbi.nlm.nih.gov/42930499/) · [DOI](https://doi.org/10.3390/idr18050108) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13704616/)

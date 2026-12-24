@@ -76,6 +76,16 @@ There are three ways to get transmission information out of genomes ([Goig 2025]
 
 The first two are simple but should not be used for direct comparison between lineages or settings. A district that sequences 80% of its cases will show more clustering than one that sequences 10%, even if transmission is the same.
 
+### A fifth rule: branch lengths depend on the sites that were thrown away
+
+The four rules above all assume that the genetic distance drawn on the tree is the real distance. In fact that distance is computed only over the positions the pipeline kept.
+
+A study that completely sequenced 216 genomes and compared the result with a standard analysis found a median of 312 polymorphic sites missed per pair of strains, 88 percent of them in regions the standard pipeline discards ([García-Marín et al 2026](https://doi.org/10.1038/s41467-026-73869-5)). Computing the evolutionary rate on the complete data gave a value 1.44 times higher than the standard analysis. The same set of strains can therefore produce branches of different lengths purely because the filters differ.
+
+Choosing the reference genome has a comparable effect. Analysing 3,359 Chinese lineage 2 strains against a lineage-matched reference instead of H37Rv raised the alignment rate from 98.72 percent to 99.52 percent and reduced the number of clusters at a 5 SNP threshold from 285 to 273 ([Chen et al 2026](https://doi.org/10.1099/mgen.0.001688)). The cluster structure changed although no strain had been added.
+
+So when reading a tree, look in the methods for three things: the reference genome, the list of masked regions, and the quality thresholds. Two trees built from the same strains but differing in these three choices cannot be compared directly.
+
 ## See it in practice
 
 A manuscript shows a tree in which 12 isolates from one district form a clade with 100% bootstrap support, and concludes there is an ongoing outbreak.
@@ -90,6 +100,7 @@ Questions to ask before accepting that. What fraction of district cases were seq
 - Support values apply to one node at a time and say nothing about relatedness.
 - Exclude resistance genes from transmission trees, and always ask what fraction of cases was sampled.
 - Clustering rate and terminal branch length depend on sampling density, so they cannot be compared directly between settings.
+- Branch lengths and cluster structure shift with the reference genome, the masked regions and the quality thresholds; look for all three in the methods.
 
 ## Check yourself
 
@@ -118,3 +129,5 @@ Questions to ask before accepting that. What fraction of district cases were seq
 
 - Goig GA et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
 - Sweeney MI et al. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. *PLoS Pathog* 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/) · [DOI](https://doi.org/10.1371/journal.ppat.1012956)
+- García-Marín AM et al. Complete genomes reveal hidden diversity and recombination in the Mycobacterium tuberculosis complex. *Nat Commun* 2026. [PMID 42251028](https://pubmed.ncbi.nlm.nih.gov/42251028/) · [DOI](https://doi.org/10.1038/s41467-026-73869-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396471/)
+- Chen H et al. Hybrid sequencing reveals incompleteness of the H37Rv reference genome and highlights lineage-specific genomic variation. *Microb Genom* 2026. [PMID 42224013](https://pubmed.ncbi.nlm.nih.gov/42224013/) · [DOI](https://doi.org/10.1099/mgen.0.001688) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13225438/)

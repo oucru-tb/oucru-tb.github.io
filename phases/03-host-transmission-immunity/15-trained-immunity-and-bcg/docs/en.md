@@ -52,6 +52,18 @@ The last point is the one that matters for interpreting BCG trials. If the mecha
 
 *Source: Torracinta L et al. Immune mechanisms mediating the heterologous effects of BCG vaccination: a systematic review. 2025. [PMID 40458396](https://pubmed.ncbi.nlm.nih.gov/40458396/)*
 
+### BCG-infected cells can pass epigenetic changes to other cells
+
+Most work on trained immunity describes changes inside the cell that met the stimulus. A study in human cells asked a different question: do BCG-infected cells alter cells that never encountered the bacterium ([Ellinger et al 2026](https://doi.org/10.1111/tra.70060))?
+
+The team used a transwell system in which BCG-infected macrophages and naive monocytes never touch but can exchange soluble factors and extracellular vesicles. Macrophages differentiating from those monocytes showed DNA methylation patterns different from controls, which included monocytes co-cultured with untreated macrophages, with *S. aureus*-infected macrophages, and with macrophages exposed to hydrogen peroxide. The methylation changes came with a trend toward lower *M. tuberculosis* burden in vitro. Extracellular vesicles released by BCG-infected macrophages also carried a distinct protein cargo, enriched in tuberculosis-related pathways.
+
+Integrating the vesicle protein data with the recipient cells' methylation data, the team identified a TNF-centred network enriched in phagosome and tuberculosis pathways. That fits TNF's established role in controlling *M. tuberculosis*, but here TNF appears as a node in signalling between cells rather than as a cytokine secreted by the recipient cell itself.
+
+The result needs reading at its true weight. The reduction in bacterial burden was a trend, the integration of the two datasets was exploratory, and the authors state that studies with purified vesicles are needed to separate the contribution of vesicles from that of other soluble mediators.
+
+What is worth keeping is the direction of the question: if a training signal can pass between cells, BCG's reach extends beyond the cells that actually met the bacterium.
+
 ## See it in practice
 
 ```media
@@ -73,6 +85,7 @@ The last point is the one that matters for interpreting BCG trials. If the mecha
 - Trained immunity is innate memory stored as epigenetic and metabolic changes.
 - Route and dose change BCG's effect in animal models.
 - New vaccines like M72/AS01E show promise but need confirmation.
+- Signals from BCG-infected macrophages can alter DNA methylation in cells that never met the bacterium, but the evidence is so far exploratory and in vitro.
 
 ## Check yourself
 
@@ -99,6 +112,7 @@ The last point is the one that matters for interpreting BCG trials. If the mecha
 - Darrah PA et al. Prevention of tuberculosis in macaques after intravenous BCG immunization. *Nature* 2020. [PMID 31894150](https://pubmed.ncbi.nlm.nih.gov/31894150/) · [DOI](https://doi.org/10.1038/s41586-019-1817-8)
 - Tait DR et al. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Ellinger L et al. Epigenetic Crosstalk Between BCG-Infected Macrophages and Naive Monocytes: Potential Role of the Extracellular Vesicles. *Traffic* 2026. [PMID 43081668](https://pubmed.ncbi.nlm.nih.gov/43081668/) · [DOI](https://doi.org/10.1111/tra.70060) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798133/)
 
 ### Recent reviews
 

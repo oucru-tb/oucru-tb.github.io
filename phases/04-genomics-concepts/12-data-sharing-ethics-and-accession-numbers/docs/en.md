@@ -70,6 +70,20 @@ The barriers named are concrete: sequencing cost, laboratory infrastructure, sho
 
 Economic evidence is more encouraging than it used to be. A multi-country analysis of targeted sequencing for drug resistance found it cost-saving and health-improving in India, cost-effective in South Africa at an incremental cost-effectiveness ratio of about USD 15,619 per disability-adjusted life year averted against a willingness-to-pay threshold of USD 21,165, and less favourable in Georgia under the conditions studied. Halving the per-test cost made it cost-effective in all three.
 
+### Equitable data sharing, and why it is unfinished
+
+Depositing data in a public archive is the right thing to do, but who benefits from that data is a question without a settled answer. A policy analysis from the pathogen data-sharing group of the Global Alliance for Genomics and Health sets out where matters stand ([Uberoi et al 2026](https://doi.org/10.2471/BLT.25.295479)).
+
+**The problem.** Scientists in low- and middle-income countries generate data that is critical for surveillance and for developing vaccines and diagnostics, yet often have little control over how it is used and receive few benefits. Unlike physical specimens, which pass between identifiable parties, sequence data uploaded to an open repository can be downloaded immediately by anyone. The paper's example: African countries shared SARS-CoV-2 genomic data from 2020, but by April 2021 had received less than 2 percent of global vaccine doses.
+
+**The existing international frameworks all have gaps.** The Nagoya Protocol was designed for physical specimens under bilateral agreements, which does not fit digital data that copies instantly. WHO's Pandemic Influenza Preparedness framework covers influenza only and contains loopholes that let manufacturers obtain sequence data from other repositories and avoid benefit-sharing obligations. The Cali Fund sets contributions at 0.1 percent of revenue or 1 percent of profits for commercial users, but exempts research institutions and public databases, so the contribution of the people who generated the data goes unrewarded. WHO's pathogen access and benefit-sharing system is still under negotiation, with its deadline extended to May 2027.
+
+**The visible consequence.** With no assurance, some countries withhold data in the hope of better terms, and that slows outbreak response. The paper cites two cases: Indonesia's refusal to share H5N1 samples in 2006 and Brazil's legal restrictions on sharing biological samples during the 2016 Zika outbreak.
+
+**The authors' proposal is institutional action now, without waiting for a treaty.** Five strategies: establish benefit-sharing governance structures; embed equity in contracts; track data provenance and use; monitor compliance; and ensure attribution and recognition.
+
+The last of these bears directly on this lesson: accession numbers and metadata are not only how someone else reproduces an analysis, they are the only way to trace a dataset back to the people who produced it.
+
 ## See it in practice
 
 - **Register the project before you sequence.** An accession obtained at submission time, not at manuscript time, means the identifiers are in the paper from the first draft.
@@ -85,6 +99,9 @@ Economic evidence is more encouraging than it used to be. A multi-country analys
 - FAIR is usually satisfied by depositing reads with complete BioSample metadata; thin metadata is the common failure.
 - The reported barriers to genomic surveillance are cost, infrastructure, bioinformatics staffing and absent data governance policy, not the technology itself.
 - Capacity built for COVID-19 sequencing exists in many high-burden countries and is under-used for TB.
+- African countries shared SARS-CoV-2 genomic data from 2020 but had received less than 2 percent of global vaccine doses by April 2021.
+- The existing international frameworks were designed for physical specimens rather than sequence data, and WHO’s benefit-sharing system is still under negotiation.
+- Attribution and provenance tracking are things an institution can implement now, without waiting for a treaty.
 
 ## Check yourself
 
@@ -116,3 +133,4 @@ Economic evidence is more encouraging than it used to be. A multi-country analys
 - European Nucleotide Archive. How to submit raw reads. [link](https://ena-docs.readthedocs.io/en/latest/submit/reads.html)
 - NCBI Sequence Read Archive. Submission quick start. [link](https://www.ncbi.nlm.nih.gov/sra/docs/submit/)
 - Wilkinson MD et al. The FAIR Guiding Principles for scientific data management and stewardship. *Sci Data* 2016. DOI 10.1038/sdata.2016.18. [link](https://doi.org/10.1038/sdata.2016.18)
+- Uberoi D et al. Operationalizing equity in pathogen genomic data sharing. *Bull World Health Organ* 2026. [PMID 43115521](https://pubmed.ncbi.nlm.nih.gov/43115521/) · [DOI](https://doi.org/10.2471/BLT.25.295479) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13817699/)

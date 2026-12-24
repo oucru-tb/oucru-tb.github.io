@@ -72,6 +72,16 @@ Con số cuối đáng để người làm khoa học ở các giai đoạn trư
 
 Muốn diễn giải đúng dịch tễ học bệnh lao thì phải dùng nhất quán các **định nghĩa khái niệm và định nghĩa thao tác** cho các trạng thái nhiễm và bệnh, cho gánh nặng bệnh, và cho các chỉ số của chương trình, những định nghĩa đã thay đổi qua các năm ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Bài 01-04 và 14-10 bàn về các định nghĩa và cách đọc số liệu.
 
+### Chương trình nhìn từ bên trong: một ví dụ cụ thể
+
+Bảng chức năng ở trên mô tả chương trình ở mức khái quát. Một báo cáo từ chương trình chống lao quốc gia của Suriname cho thấy các chức năng đó vận hành ra sao trong thực tế ở một nước nhỏ ([Commiesie và cộng sự 2026](https://doi.org/10.5588/ijtldopen.26.0115)).
+
+Điều dưỡng của chương trình thu thập thông tin nhân khẩu học, xã hội và lâm sàng của mọi người bệnh được chẩn đoán, rồi ghi vào Sổ đăng ký lao quốc gia. Trong giai đoạn 2019 đến 2024, chương trình thông báo 730 đợt bệnh ở 698 người; 72 đợt, tức 10 phần trăm, xảy ra ở người đã từng điều trị lao trước đó. Mẫu nuôi cấy dương tính được bất hoạt bằng nhiệt rồi gửi theo lô hằng quý sang phòng xét nghiệm tham chiếu ở một nước khác để giải trình tự, và kết quả được trả về cả phòng xét nghiệm trung ương lẫn chương trình.
+
+Một chi tiết nhỏ cho thấy khoảng cách giữa hồ sơ giấy và dữ liệu dùng được. Điều dưỡng thường quy hỏi người bệnh mới chẩn đoán rằng họ có biết ai mắc lao hay không, nhưng câu trả lời chỉ được ghi vào hồ sơ giấy và không được nhập vào sổ đăng ký điện tử. Nhóm nghiên cứu phải rà soát toàn bộ hồ sơ giấy để lấy thông tin này. Trong 658 người bệnh mới, 167 người, tức 25 phần trăm, nêu được ít nhất một ca chỉ điểm giả định; 132 ca trong số đó tìm được trong sổ đăng ký điện tử, còn 35 ca không xác định được.
+
+Nhóm tác giả cũng nêu thẳng rằng nhân lực của chương trình rất hạn chế, nên tần suất và mức độ chi tiết của các cuộc phỏng vấn người bệnh bị giới hạn. Đây là loại ràng buộc không xuất hiện trong bất kỳ hướng dẫn nào nhưng quyết định dữ liệu cuối cùng trông ra sao.
+
 ## Trong thực tế
 
 Một chương trình báo cáo số ca thông báo tăng lên và xem đó là tin xấu.
@@ -85,6 +95,7 @@ Số ca thông báo đếm những người được chẩn đoán và được 
 - Khám chữa bệnh ngoài chương trình và khoảng trống chẩn đoán ở các nhóm yếu thế là lý do chính khiến thông báo bỏ sót ca bệnh; nền tảng Ni-kshay của Ấn Độ là ví dụ về việc thu hẹp khoảng trống đó.
 - Số mới mắc chỉ giảm 1% từ 2023 đến 2024 và còn rất xa các mốc năm 2025 của Chiến lược Chấm dứt bệnh lao.
 - Kinh phí là 5,9 tỷ đô la Mỹ năm 2024 so với mục tiêu 22 tỷ, và kinh phí nghiên cứu là 1,2 tỷ đô la Mỹ năm 2023 so với mục tiêu 5 tỷ.
+- Dữ liệu của chương trình bị giới hạn bởi những ràng buộc không có trong hướng dẫn: thông tin ghi trên hồ sơ giấy không vào sổ điện tử, và nhân lực quyết định mức chi tiết của phỏng vấn.
 
 ## Tự kiểm tra
 
@@ -113,3 +124,4 @@ Số ca thông báo đếm những người được chẩn đoán và được 
 
 - Zenner D và cộng sự. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
 - Faust L và cộng sự. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)
+- Commiesie E và cộng sự. Genomic surveillance of TB: cluster identification and transmission insights. *IJTLD Open* 2026. [PMID 43032806](https://pubmed.ncbi.nlm.nih.gov/43032806/) · [DOI](https://doi.org/10.5588/ijtldopen.26.0115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13763967/)

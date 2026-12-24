@@ -78,6 +78,16 @@ Two examples show that the weakest step differs between countries ([Faust 2023](
 
 Three common reasons for losing people between diagnosis and treatment are transfer between facilities without a shared identifier, contact details that cannot be read, and paper registers. Laboratory and clinic staff can improve all three directly. Lesson 14-02 explains how to build and read a cascade.
 
+### How diagnostic delay connects to treatment outcomes
+
+The care cascade is not only a descriptive diagram. A prospective multi-country cohort measured the link between the length of the patient journey and the outcome directly. It enrolled 1,438 people aged 15 and over with pulmonary tuberculosis who started treatment between September 2022 and April 2024 at five TB/HIV clinics in Malawi, Mozambique, South Africa, Zambia and Zimbabwe ([Wüthrich et al 2026](https://doi.org/10.1186/s40249-026-01517-7)).
+
+The median time from the first symptom to diagnosis was 41 days, interquartile range 19 to 80 days. About half the patients, 684 or 48 percent, had no healthcare visit at all before diagnosis; the rest most often attended a primary healthcare clinic or a public hospital first.
+
+The associations with outcome are quantified. Each additional 41 days of delay carried an odds ratio for death of 1.06 (95% CI 1.03 to 1.08) and for loss to follow-up of 1.08 (1.06 to 1.10). More striking, each additional visit before diagnosis carried an odds ratio for death of 1.49 (1.20 to 1.85). Longer delays also went with lower quality of life.
+
+The figure on prior visits is worth pausing on. A patient who has attended several times without a diagnosis has not merely lost time: each missed opportunity marks either more advanced disease or an atypical presentation. This is an observational study, so the figures describe associations rather than proving causation.
+
 ## See it in practice
 
 ```case
@@ -102,6 +112,7 @@ Three common reasons for losing people between diagnosis and treatment are trans
 - Learn the WHO outcome definitions: they are how programmes measure success.
 - Support that fits people's lives prevents loss to follow-up.
 - The step that loses the most people differs between settings, so look at local data before choosing an intervention.
+- Each visit before diagnosis carried an odds ratio for death of 1.49, so the number of missed encounters is an indicator worth tracking.
 
 ## Check yourself
 
@@ -126,6 +137,7 @@ Three common reasons for losing people between diagnosis and treatment are trans
 - Subbaraman R et al. The tuberculosis cascade of care in India's public sector. *PLoS Med* 2016. [PMID 27780217](https://pubmed.ncbi.nlm.nih.gov/27780217/) · [DOI](https://doi.org/10.1371/journal.pmed.1002149)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Faust L et al. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)
+- Wüthrich L et al. Diagnostic delays and patient journeys through the tuberculosis care cascade and associations with treatment outcomes. *Infect Dis Poverty* 2026. [PMID 43229348](https://pubmed.ncbi.nlm.nih.gov/43229348/) · [DOI](https://doi.org/10.1186/s40249-026-01517-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13894586/)
 
 ### Recent reviews
 

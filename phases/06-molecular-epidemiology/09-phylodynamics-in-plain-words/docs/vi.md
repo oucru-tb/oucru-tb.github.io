@@ -62,6 +62,14 @@ Tái hoạt. Nếu đột biến tích lũy ở nhiễm tiềm ẩn với cùng 
 
 Lấy mẫu là hạn chế còn lại: một cây dựng từ 30% số ca cho biết thời điểm tổ tiên của phần được lấy mẫu, không phải của cả vụ dịch.
 
+### Dùng mô hình để kiểm chứng chính ngưỡng SNP
+
+Các ngưỡng 5 SNP và 12 SNP vốn được xác lập bằng dữ liệu điều tra người tiếp xúc: người ta xem hai người bệnh có mối tiếp xúc đã biết thì chủng của họ cách nhau bao nhiêu. Cách làm đó kế thừa mọi hạn chế của điều tra tiếp xúc, gồm sai lệch do nhớ lại và mức độ chi tiết khác nhau giữa các chương trình.
+
+Một nhóm nghiên cứu tại Hà Lan dùng động học phát sinh chủng loại làm mốc đối chiếu thay thế. Họ phân tích 2.008 hệ gen thu thập trong cả nước từ năm 2015 đến 2019, chia thành cụm di truyền trong phạm vi 20 SNP, rồi dùng mô hình phybreak để suy ra các sự kiện lây truyền từ trình tự và ngày lấy mẫu. Kết quả là 79 cụm, kích thước trung vị 4 chủng. Ngưỡng 4 SNP bao phủ 98 phần trăm số sự kiện lây truyền mà mô hình suy ra, trong khi loại bớt các cặp không có liên hệ lây truyền; vượt quá 12 SNP thì gần như chắc chắn không có lây truyền ([Van der Roest và cộng sự 2025](https://doi.org/10.1038/s41598-025-94646-2)).
+
+Điểm đáng chú ý về phương pháp là cách chọn mô hình. Mô hình TransPhylo nối mọi ca quan sát được vào một cây lây truyền duy nhất và giả định mọi ca, kể cả ca chưa quan sát được, có cùng phân bố thời gian đến khi phát hiện và cùng khoảng cách thế hệ. Giả định này không phù hợp với nơi nhiều người bệnh đã nhiễm ở nước khác. Mô hình phybreak thay vào đó giả định có một quần thể nguồn gồm các ca chưa quan sát được, có thể sinh ra nhiều cây lây truyền nhỏ. Việc chọn mô hình nào không phải chi tiết kỹ thuật: nó quyết định kết quả nào được coi là hợp lý.
+
 ## Trong thực tế
 
 Một cây gắn mốc thời gian đặt tổ tiên chung của một cụm 20 chủng vào năm 2009, với khoảng tin cậy 95% từ 2004 đến 2014.
@@ -75,6 +83,7 @@ Một cây gắn mốc thời gian đặt tổ tiên chung của một cụm 20 
 - Tốc độ ở chủng lâm sàng dưới 1 SNP trên mỗi hệ gen mỗi năm, và đó là cơ sở của các ngưỡng cụm 12 SNP và 5 SNP.
 - Mức không đồng nhất I² = 92,7% và khoảng dự đoán từ 0,04 đến 1,22, nên các mốc thời gian suy ra từ đồng hồ phân tử mang độ không chắc chắn rộng và phải được nêu kèm.
 - Nhiễm tiềm ẩn kéo dài cộng thêm SNP mà không có lây truyền, nên ca tái hoạt rơi ra ngoài định nghĩa cụm chặt dù là mối liên hệ thật.
+- Động học phát sinh chủng loại dùng được để kiểm chứng chính các ngưỡng SNP, thay cho dữ liệu điều tra người tiếp xúc; giả định của mô hình quyết định kết quả.
 
 ## Tự kiểm tra
 
@@ -102,3 +111,4 @@ Một cây gắn mốc thời gian đặt tổ tiên chung của một cụm 20 
 ## Đọc thêm
 
 - Wang JL và cộng sự. Clinical Mycobacterium tuberculosis isolates exhibit a molecular clock rate below 1 SNP per genome per year. *Front Microbiol* 2025. [PMID 40584032](https://pubmed.ncbi.nlm.nih.gov/40584032/) · [DOI](https://doi.org/10.3389/fmicb.2025.1591792)
+- Van der Roest BR và cộng sự. Phylodynamic assessment of SNP distances from whole genome sequencing for determining Mycobacterium tuberculosis transmission. *Sci Rep* 2025. [PMID 40155671](https://pubmed.ncbi.nlm.nih.gov/40155671/) · [DOI](https://doi.org/10.1038/s41598-025-94646-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11953417/)

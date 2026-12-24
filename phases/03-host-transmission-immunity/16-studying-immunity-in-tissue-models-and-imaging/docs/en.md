@@ -66,6 +66,16 @@ Zebrafish larvae have no adaptive immunity yet still form granulomas with epithe
 
 **Macaques and thoracic nodes.** PET-CT in macaques can follow lymph nodes as well as lung. Imaging does not fully mirror bacterial status, though: 96.3% of strongly FDG-avid nodes held live bacteria, but so did 40 of 240 nodes not visible on PET ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)).
 
+### Granuloma-like structures built from human blood cells
+
+One increasingly used model is the granuloma-like structure, produced by infecting human peripheral blood mononuclear cells with *M. tuberculosis* and letting them organise themselves ([Mastrostefano et al 2026](https://doi.org/10.1093/femsre/fuag053)).
+
+The model reproduces several features of early granuloma formation. Monocytes differentiate into macrophages even without added cytokines or growth factors. Lymphocytes are indispensable: cultured as isolated macrophages, the cells still permit bacterial replication but do not organise into three-dimensional aggregates and do not become epithelioid cells or multinucleated giant cells. Aggregate formation comes with an inflammatory phase dominated by TNF-α, IFN-γ, IL-6, IL-8 and IL-12, usually peaking within the first 5 to 6 days; from day 6 to 8, IL-10 rises while TNF-α and IFN-γ fall.
+
+The donor's immune background changes the result: lymphocytes from donors with latent infection promote stronger aggregate formation, higher cytokine production and better bacterial control. So does the infecting strain: across 14 clinical strains from five lineages, CD4 and CD8 T cell activation correlated negatively with bacterial growth rate, with ancestral lineage 1 and lineage 5 strains eliciting the strongest responses and modern Beijing strains the weakest.
+
+The limits should be stated plainly. Over a typical two-week culture these aggregates develop neither compact organisation nor a necrotic caseous core, and neutrophils and antigen-experienced T and B cell responses are absent or underrepresented. The model describes the early, innate phase of the host response, not a mature granuloma.
+
 ## See it in practice
 
 **Explore real images.** The [CyCIF TB Granulomas Atlas (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) lets you zoom through multiplexed images of TB granulomas in your browser. Try this:
@@ -87,6 +97,7 @@ Cite the atlas as "CyCIF.org, RRID:SCR_016267".
 - Multiplexed imaging shows cell neighbourhoods inside granulomas.
 - Lesions differ, even within one person.
 - Public atlases let anyone explore real TB tissue images.
+- Granuloma-like structures from human blood cells reproduce the early host response, without a caseous necrotic core and without antigen-experienced lymphocyte responses.
 
 ## Check yourself
 
@@ -113,6 +124,7 @@ Cite the atlas as "CyCIF.org, RRID:SCR_016267".
 - McCaffrey EF et al. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022. [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Ramakrishnan L. Revisiting the role of the granuloma in tuberculosis. *Nat Rev Immunol* 2012. [PMID 22517424](https://pubmed.ncbi.nlm.nih.gov/22517424/) · [DOI](https://doi.org/10.1038/nri3211)
 - [CyCIF TB Granulomas Atlas, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022), RRID:SCR_016267.
+- Mastrostefano E et al. Granuloma-like structures in tuberculosis: a critical review of their biology, quantitation and use. *FEMS Microbiol Rev* 2026. [PMID 42905457](https://pubmed.ncbi.nlm.nih.gov/42905457/) · [DOI](https://doi.org/10.1093/femsre/fuag053) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13741237/)
 
 ### Recent reviews
 

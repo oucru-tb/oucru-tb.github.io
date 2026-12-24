@@ -67,6 +67,16 @@ Repeat testing is common in contact investigation and in occupational screening,
 
 One open question the authors leave explicitly open: whether people whose IGRA reverts would still benefit from TB preventive treatment. There is no evidence yet either way.
 
+### Quantitative IGRA values do not separate disease from infection
+
+An IGRA report always carries a number, such as an interferon-gamma concentration or a spot count. A common question is whether a higher number means a greater chance of active tuberculosis.
+
+A retrospective study in Japan tested this in 10,745 people aged 65 and over who had an IGRA between 2015 and 2024 at two hospitals, including 310 with microbiologically confirmed active disease and 1,158 with latent infection ([Mutoh et al 2026](https://doi.org/10.1128/spectrum.02763-25)). The quantitative values of the two groups overlapped substantially.
+
+For QuantiFERON-TB Gold Plus, the area under the curve across all patients was only 0.462 for the TB1 antigen and 0.470 for TB2, which is close to no discrimination at all. Restricted to IGRA-positive people, these rose to 0.630 and 0.645. For T-SPOT.TB the result differed between hospitals: at one, the area under the curve among IGRA-positive cases was 0.679 for ESAT-6 and 0.670 for CFP-10; at the other, the all-patient values were unusually low, 0.367 and 0.362, an inverse association.
+
+The authors' conclusion is clear: in elderly people, quantitative IGRA values alone cannot distinguish active tuberculosis from latent infection, although they may assist risk stratification in selected situations. The number on the report answers a question about immune memory, not about whether the patient has tuberculosis now.
+
 ## See it in practice
 
 ```media
@@ -87,6 +97,7 @@ One open question the authors leave explicitly open: whether people whose IGRA r
 - IGRA antigens come from RD1, absent from BCG, so IGRA avoids BCG cross-reaction.
 - Both can be negative in severe immune suppression and in active TB.
 - Neither distinguishes infection from disease.
+- Quantitative IGRA values do not separate active disease from latent infection; the number reports immune memory, not current disease.
 
 ## Check yourself
 
@@ -110,6 +121,7 @@ One open question the authors leave explicitly open: whether people whose IGRA r
 - Pai M et al. Gamma interferon release assays for detection of Mycobacterium tuberculosis infection. *Clin Microbiol Rev* 2014. [PMID 24396134](https://pubmed.ncbi.nlm.nih.gov/24396134/) · [DOI](https://doi.org/10.1128/CMR.00034-13)
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis, tests for TB infection. 2022. [WHO](https://www.who.int/publications/i/item/9789240056084)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Mutoh Y et al. Diagnostic utility of quantitative interferon-gamma release assays in elderly patients with tuberculosis. *Microbiol Spectr* 2026. [PMID 41665373](https://pubmed.ncbi.nlm.nih.gov/41665373/) · [DOI](https://doi.org/10.1128/spectrum.02763-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12955447/)
 
 ### Recent reviews
 

@@ -60,10 +60,19 @@ Phần lớn vi khuẩn lao sống trong đại thực bào. Trạng thái của
 
 Hai kết quả này không mâu thuẫn, vì chúng đo hai giai đoạn và hai trạng thái tế bào khác nhau. Cả hai đều là dữ liệu trên tế bào và động vật, chưa phải cơ sở để thay đổi điều trị cho người bệnh. Bài 03-02 trình bày kỹ hơn về các loại đại thực bào.
 
+### Một đích tác động đã biết vẫn có thể gây tranh luận kéo dài: trường hợp bedaquiline
+
+Bedaquiline gắn vào tiểu đơn vị AtpE của ATP synthase. Mặc dù vậy, khi đặt thuốc lên tế bào vi khuẩn sống thì mức tiêu thụ oxy lại tăng lên, trái với điều người ta chờ đợi ở một thuốc ức chế ATP synthase. Hai cách giải thích được đưa ra trong nhiều năm: hoặc bedaquiline còn là một chất phá ghép (uncoupler), tự nó làm tiêu tán gradient proton qua màng, hoặc vi khuẩn lao không có cơ chế phản hồi ngược làm chậm chuỗi vận chuyển điện tử khi ATP synthase bị chặn.
+
+Một nghiên cứu dùng quang phổ phản xạ đo trực tiếp các cytochrome trong huyền dịch vi khuẩn đang hô hấp cho thấy không có bằng chứng về tác dụng phá ghép, dù theo kiểu vận chuyển proton hay vận chuyển ion ([Harrison và cộng sự 2025](https://doi.org/10.1038/s41467-025-65928-0)). Cơ chế thực tế khác hẳn: bedaquiline ức chế ATP synthase, làm lực vận động proton tăng lên, lực này làm chậm phức hợp hô hấp chính, và chỉ trong chưa tới một giây dòng điện tử được chuyển hướng sang enzyme oxy hóa cytochrome bd. Enzyme này tiêu thụ oxy mạnh hơn, nên mức tiêu thụ oxy tăng. Nhóm nghiên cứu cũng áp dụng cùng phương pháp trên tế bào người và không phát hiện ức chế chức năng ty thể, trong khi ức chế này vẫn thấy ở các hệ enzyme tách rời.
+
+Điều cần rút ra cho người đọc tài liệu không nằm ở riêng bedaquiline. Cùng một thuốc có thể cho kết quả trái ngược nhau giữa hệ enzyme tách rời, túi màng đảo ngược và tế bào sống nguyên vẹn, vì ở mỗi hệ thống thuốc gặp một bối cảnh sinh lý khác nhau.
+
 ## Trong thực tế
 
 - **Tiền thuốc** (isoniazid, pyrazinamide, pretomanid, delamanid, ethionamide) cần vi khuẩn hoạt hóa; đột biến ở enzyme hoạt hóa (katG, pncA, ddn, ethA) gây kháng thuốc.
 - **Giai đoạn tấn công** (2 tháng đầu) dùng nhiều thuốc để diệt nhanh và ngăn kháng thuốc; **giai đoạn duy trì** để tiệt khuẩn.
+- **Enzyme oxy hóa cytochrome bd** có mặt sẵn trong vi khuẩn ngay cả khi nuôi cấy trong môi trường giàu oxy, nên đường chuyển hướng điện tử dùng được ngay khi ATP synthase bị chặn ([Harrison và cộng sự 2025](https://doi.org/10.1038/s41467-025-65928-0)).
 - **Dung nạp** thuốc (tế bào tồn lưu) không phải kháng thuốc: các vi khuẩn này vẫn bị chính thuốc đó tiêu diệt theo thời gian.
 
 ## Ý chính
@@ -74,6 +83,7 @@ Hai kết quả này không mâu thuẫn, vì chúng đo hai giai đoạn và ha
 - Dung nạp và kháng thuốc là hai khái niệm khác nhau.
 - Hiểu một thuốc cần đủ năm lớp: đích, nồng độ trong vi khuẩn, trạng thái vi khuẩn, nồng độ tại tổn thương và đặc điểm người bệnh. Kháng sinh đồ chỉ đo hai lớp đầu.
 - Đại thực bào vừa có thể hỗ trợ thuốc qua tự thực bào, vừa có thể làm vi khuẩn dung nạp thuốc; bằng chứng hiện có đến từ tế bào và động vật.
+- Một đích tác động đã được xác định không có nghĩa là cơ chế đã rõ; kết quả trên hệ enzyme tách rời và trên tế bào sống có thể trái ngược nhau.
 
 ## Tự kiểm tra
 
@@ -102,6 +112,7 @@ Hai kết quả này không mâu thuẫn, vì chúng đo hai giai đoạn và ha
 - Krug S và cộng sự. Inhibition of host PARP1 contributes to the anti-inflammatory and antitubercular activity of pyrazinamide. *Nat Commun* 2023. [PMID 38071218](https://pubmed.ncbi.nlm.nih.gov/38071218/) · [DOI](https://doi.org/10.1038/s41467-023-43937-1)
 - Kim JJ và cộng sự. Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action. *Cell Host Microbe* 2012. [PMID 22607799](https://pubmed.ncbi.nlm.nih.gov/22607799/) · [DOI](https://doi.org/10.1016/j.chom.2012.03.008)
 - Russell DG và cộng sự. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
+- Harrison SH và cộng sự. Remission spectroscopy resolves the mechanism of action of bedaquiline within living mycobacteria. *Nat Commun* 2025. [PMID 41290674](https://pubmed.ncbi.nlm.nih.gov/41290674/) · [DOI](https://doi.org/10.1038/s41467-025-65928-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12695928/)
 
 ### Tổng quan gần đây
 

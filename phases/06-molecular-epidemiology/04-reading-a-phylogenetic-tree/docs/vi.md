@@ -76,6 +76,16 @@ Có ba cách rút ra thông tin lây truyền từ dữ liệu hệ gen ([Goig 2
 
 Hai phương pháp đầu dễ thực hiện nhưng không nên dùng để so sánh trực tiếp giữa các dòng hoặc giữa các địa bàn. Một địa bàn giải trình tự 80% số ca sẽ có tỷ lệ phân cụm cao hơn địa bàn chỉ giải trình tự 10%, ngay cả khi mức lây truyền như nhau.
 
+### Quy tắc thứ năm: chiều dài nhánh phụ thuộc vào những vị trí đã bị loại bỏ
+
+Bốn quy tắc trên đều giả định rằng khoảng cách di truyền vẽ trên cây là khoảng cách thật. Thực ra, khoảng cách đó chỉ tính trên những vị trí mà quy trình phân tích giữ lại.
+
+Một nghiên cứu giải trình tự hoàn chỉnh 216 hệ gen rồi so sánh với cách phân tích thông thường cho thấy mỗi cặp chủng còn trung bình 312 điểm đa hình bị bỏ sót, và 88 phần trăm số điểm này nằm trong các vùng mà quy trình chuẩn loại đi ([García-Marín và cộng sự 2026](https://doi.org/10.1038/s41467-026-73869-5)). Khi tính tốc độ tiến hóa trên dữ liệu hoàn chỉnh, giá trị thu được cao gấp 1,44 lần so với cách phân tích thông thường. Nói cách khác, cùng một bộ chủng có thể cho ra những nhánh dài ngắn khác nhau, chỉ vì bộ lọc khác nhau.
+
+Việc chọn hệ gen tham chiếu cũng tác động tương tự. Khi phân tích 3.359 chủng dòng 2 của Trung Quốc bằng một hệ gen tham chiếu cùng dòng thay vì H37Rv, tỷ lệ gióng trình tự tăng từ 98,72 phần trăm lên 99,52 phần trăm, và số cụm ở ngưỡng 5 điểm đa hình giảm từ 285 xuống 273 ([Chen và cộng sự 2026](https://doi.org/10.1099/mgen.0.001688)). Cấu trúc cụm thay đổi mặc dù không có chủng nào mới được thêm vào.
+
+Vì vậy, khi đọc một cây, cần tìm trong phần phương pháp ba thông tin: hệ gen tham chiếu, danh sách vùng đã che, và ngưỡng chất lượng. Hai cây dựng từ cùng một bộ chủng nhưng khác ba lựa chọn này không so sánh trực tiếp được với nhau.
+
 ## Trong thực tế
 
 Một bản thảo trình bày cây trong đó 12 chủng từ một huyện tạo thành một nhánh với giá trị bootstrap 100%, và kết luận rằng đang có một ổ dịch.
@@ -90,6 +100,7 @@ Những câu hỏi cần đặt trước khi chấp nhận kết luận đó. Ba
 - Giá trị hỗ trợ áp dụng cho từng nút một và không nói gì về mức độ quan hệ gần gũi.
 - Loại các gen kháng thuốc khỏi cây lây truyền, và luôn hỏi bao nhiêu phần trăm ca bệnh đã được lấy mẫu.
 - Tỷ lệ phân cụm và chiều dài nhánh tận phụ thuộc vào mật độ lấy mẫu, nên không so sánh trực tiếp được giữa các địa bàn.
+- Chiều dài nhánh và cấu trúc cụm thay đổi theo hệ gen tham chiếu, vùng được che và ngưỡng chất lượng; cần đọc ba thông tin này trong phần phương pháp.
 
 ## Tự kiểm tra
 
@@ -118,3 +129,5 @@ Những câu hỏi cần đặt trước khi chấp nhận kết luận đó. Ba
 
 - Goig GA và cộng sự. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
 - Sweeney MI và cộng sự. Understanding Mycobacterium tuberculosis through its genomic diversity and evolution. *PLoS Pathog* 2025. [PMID 40019877](https://pubmed.ncbi.nlm.nih.gov/40019877/) · [DOI](https://doi.org/10.1371/journal.ppat.1012956)
+- García-Marín AM và cộng sự. Complete genomes reveal hidden diversity and recombination in the Mycobacterium tuberculosis complex. *Nat Commun* 2026. [PMID 42251028](https://pubmed.ncbi.nlm.nih.gov/42251028/) · [DOI](https://doi.org/10.1038/s41467-026-73869-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396471/)
+- Chen H và cộng sự. Hybrid sequencing reveals incompleteness of the H37Rv reference genome and highlights lineage-specific genomic variation. *Microb Genom* 2026. [PMID 42224013](https://pubmed.ncbi.nlm.nih.gov/42224013/) · [DOI](https://doi.org/10.1099/mgen.0.001688) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13225438/)

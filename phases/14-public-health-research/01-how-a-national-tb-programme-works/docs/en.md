@@ -72,6 +72,16 @@ The last figure deserves attention from anyone working on the science of earlier
 
 Interpreting tuberculosis epidemiology correctly requires consistent use of the **conceptual and operational definitions** for infection and disease states, burden, and programmatic indicators, which have changed over the years ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Lessons 01-04 and 14-10 cover the definitions and how to read the data.
 
+### A programme seen from inside: a concrete example
+
+The table of functions above describes a programme in the abstract. A report from Suriname's national tuberculosis programme shows how those functions work in practice in a small country ([Commiesie et al 2026](https://doi.org/10.5588/ijtldopen.26.0115)).
+
+Programme nurses collect demographic, social and clinical information for every diagnosed patient and record it in the National TB Register. Between 2019 and 2024 the programme notified 730 episodes in 698 people; 72 episodes, or 10 percent, occurred in people previously treated for tuberculosis. Culture-positive samples were heat-killed and shipped in quarterly batches to a reference laboratory in another country for sequencing, with results returned both to the central laboratory and to the programme.
+
+One small detail shows the gap between paper records and usable data. Nurses routinely ask newly diagnosed patients whether they know anyone with tuberculosis, but the answer is recorded only in paper files and never entered into the electronic register. The study team had to review every paper file to retrieve it. Among 658 new patients, 167, or 25 percent, named at least one presumed index patient; 132 of those were found in the electronic register and 35 could not be identified.
+
+The authors also state plainly that programme staffing is very limited, restricting the frequency and detail of patient interviews. This is the kind of constraint that appears in no guideline yet decides what the final data look like.
+
 ## See it in practice
 
 A programme reports rising notifications and treats this as bad news.
@@ -85,6 +95,7 @@ Notifications count people diagnosed and reported, not people who fell ill. A ri
 - Care outside the programme and diagnostic gaps in marginalised groups are the main reasons notifications miss cases; India's Ni-kshay platform is an example of closing that gap.
 - Incidence fell only 1% from 2023 to 2024 and is far off track for the 2025 End TB Strategy milestones.
 - Funding was US$5.9 billion in 2024 against a US$22 billion target, and research funding US$1.2 billion in 2023 against a US$5 billion target.
+- Programme data are limited by constraints that appear in no guideline: information kept on paper never reaches the electronic register, and staffing decides how detailed interviews can be.
 
 ## Check yourself
 
@@ -113,3 +124,4 @@ Notifications count people diagnosed and reported, not people who fell ill. A ri
 
 - Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
 - Faust L et al. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)
+- Commiesie E et al. Genomic surveillance of TB: cluster identification and transmission insights. *IJTLD Open* 2026. [PMID 43032806](https://pubmed.ncbi.nlm.nih.gov/43032806/) · [DOI](https://doi.org/10.5588/ijtldopen.26.0115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13763967/)

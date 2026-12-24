@@ -83,6 +83,16 @@ For a variant seen once, statistics cannot separate the effect of the mutation f
 
 The *embB* gene is the opposite case. In the study of 159 isolates from China, the six mutations significantly associated with ethambutol resistance (M306I, M306L, M306V, G406A, G406D, Q497R) were all already grade 1 in the catalogue ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)). Mutations that recur often gather evidence early.
 
+### The catalogue is anchored to the phenotype, so it inherits the phenotypic threshold
+
+Every grade in the catalogue is derived by matching mutations against phenotypic drug susceptibility results. Those phenotypic results in turn depend on the critical concentration or epidemiological cut-off chosen, as lesson 05-08 sets out. When the phenotypic threshold is off, catalogue and phenotype disagree even though neither is wrong.
+
+A study in Chennai shows this with data. The authors sequenced 28 wild-type strains whose minimum inhibitory concentrations sat above the WHO cut-off but at or below the one they observed, and checked them against the second edition of the WHO mutation catalogue. None carried a known resistance mutation ([Dusthackeer et al 2026](https://doi.org/10.3389/fmicb.2026.1739149)). Judged on phenotype at the WHO cut-off alone, these 28 strains would look resistant with no catalogue explanation.
+
+The reverse happens too. In the eastern Ethiopia study, eight strains carried *embB* variants while remaining phenotypically susceptible to ethambutol, and the sensitivity of genome-based prediction for streptomycin was only 27.8 percent ([Abdela et al 2026](https://doi.org/10.1099/mgen.0.001902)).
+
+When the two results disagree, the first question is not which one is wrong, but at what concentration the phenotype was measured and which version of the catalogue was used.
+
 ## See it in practice
 
 A report lists *katG* S315T (grade 1), *gyrA* A90V (grade 1) and *pncA* V139A (grade 3), with catalogue edition and pipeline version recorded.
@@ -97,6 +107,7 @@ Act on the two grade 1 calls. For the grade 3 call, say explicitly in the report
 - Rule-based and machine-learning tools performed similarly (0.920 against 0.899) in an exploratory comparison.
 - The catalogue grades mutations individually, so epistasis and novel variants fall outside it.
 - Of 73 Rv0678 variants in South Africa, 66% were seen in a single isolate, which is why many variants of this gene struggle to leave grade 3.
+- The catalogue is anchored to phenotypic results, so a shifted phenotypic threshold alone can make catalogue and phenotype disagree.
 
 ## Check yourself
 
@@ -127,3 +138,5 @@ Act on the two grade 1 calls. For the grade 3 call, say explicitly in the report
 - Peng B et al. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)
 - Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
 - Li MC et al. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)
+- Dusthackeer A et al. Wild-type MIC distribution and evaluation of epidemiological cut-offs of second-line TB-drugs. *Front Microbiol* 2026. [PMID 41889647](https://pubmed.ncbi.nlm.nih.gov/41889647/) · [DOI](https://doi.org/10.3389/fmicb.2026.1739149) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13013479/)
+- Abdela MG et al. Whole-genome sequencing-based genomic diversity, drug resistance and genomic clustering of Mycobacterium tuberculosis in eastern Ethiopia. *Microb Genom* 2026. [PMID 43147054](https://pubmed.ncbi.nlm.nih.gov/43147054/) · [DOI](https://doi.org/10.1099/mgen.0.001902) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13844042/)

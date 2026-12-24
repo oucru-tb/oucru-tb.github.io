@@ -61,6 +61,14 @@ Yếu tố quyết định chức năng là **đặc điểm phần Fc và tính
 {"items": [{"kind": "image", "src": "media/ibalt-formation.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12913489/", "title": "Giả thuyết về ba giai đoạn hình thành mô lympho cảm ứng quanh phế quản trong bệnh lao", "note": "Viêm kéo dài kích hoạt tế bào đệm ở phổi (khởi đầu). Các chemokine thu hút tế bào B và tế bào T (trưởng thành). Vòng phản hồi dương duy trì cấu trúc này (duy trì). Các tác giả trình bày đây là cơ chế giả định.", "credit": "Dutt TS et al., Front Immunol 2026;17:1743572, Figure 1. CC BY 4.0.", "w": 1400, "h": 831}]}
 ```
 
+### Phần Fc quyết định như thế nào: các bằng chứng cụ thể
+
+Nhận định rằng chức năng quan trọng hơn hiệu giá dựa trên một chuỗi thí nghiệm có thể kiểm chứng được ([van Meijgaarden và cộng sự 2026](https://doi.org/10.1128/iai.00394-25)).
+
+Ở người, các dưới lớp IgG không tương đương nhau. Hiệu giá IgG3 đặc hiệu với kháng nguyên vi khuẩn lao thấp hơn ở người bị lao tái diễn so với người không tái diễn, và phù hợp với điều đó, nồng độ bổ thể C4 và C3, vốn được IgG3 hoạt hóa, cũng thấp hơn ở 23 phần trăm số người có tái phát được khẳng định trong 130 người mắc lao. Ngược lại, IgG4 gắn dẫn xuất protein tinh chế lại tăng ở người mắc bệnh lao hoạt động so với người nhiễm lao hoặc người đã điều trị xong. Khi loại IgG4 ra khỏi mẫu, khả năng thúc đẩy thực bào của bạch cầu trung tính và khả năng hoạt hóa tế bào diệt tự nhiên của phần kháng thể còn lại đều tăng lên. Như vậy, một phần kháng thể không chỉ kém hiệu quả mà còn cản trở các kháng thể khác bằng cách cạnh tranh cùng vị trí kháng nguyên.
+
+Thí nghiệm có tính quyết định là thay đổi phần Fc trong khi giữ nguyên phần nhận diện kháng nguyên. Một kháng thể đơn dòng người có ái lực cao với arabinomannan bảo vệ được chuột khi mang phần Fc dạng IgG2a của chuột, nhưng không bảo vệ khi mang dạng IgG1, cũng không bảo vệ khi mang đột biến điểm D265A vốn không gắn được thụ thể Fc. Cùng một vị trí gắn kháng nguyên, cùng hiệu giá, mà kết quả khác hẳn nhau.
+
 ## Trong thực tế
 
 - **Đừng chỉ định huyết thanh chẩn đoán lao.** Nếu nơi bạn làm việc có bán xét nghiệm kháng thể thương mại, khuyến cáo phản đối của WHO chính là câu trả lời.
@@ -80,6 +88,7 @@ Yếu tố quyết định chức năng là **đặc điểm phần Fc và tính
 - Nghiên cứu mới đo chức năng và kiểu glycosyl hóa của kháng thể thay vì đo hiệu giá.
 - Kháng thể của người nhiễm tiềm ẩn khác biệt về chức năng so với người mắc bệnh, kể cả khả năng thúc đẩy đại thực bào diệt khuẩn.
 - Chưa điều nào trong số đó tạo ra được một xét nghiệm hay một vắc-xin, và chiều nhân quả vẫn chưa ngã ngũ.
+- Thay phần Fc mà giữ nguyên vị trí gắn kháng nguyên cũng làm mất khả năng bảo vệ, nên hiệu giá kháng thể không nói được điều gì về chức năng.
 
 ## Thuật ngữ chính
 
@@ -93,6 +102,7 @@ Yếu tố quyết định chức năng là **đặc điểm phần Fc và tính
 
 - Lu LL và cộng sự. A functional role for antibodies in tuberculosis. *Cell* 2016. [PMID 27667685](https://pubmed.ncbi.nlm.nih.gov/27667685/) · [DOI](https://doi.org/10.1016/j.cell.2016.08.072)
 - O'Garra A và cộng sự. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)
+- van Meijgaarden KE và cộng sự. Antibodies in tuberculosis: functional capacity as key determinant. *Infect Immun* 2026. [PMID 41563251](https://pubmed.ncbi.nlm.nih.gov/41563251/) · [DOI](https://doi.org/10.1128/iai.00394-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12890035/)
 
 ### Tổng quan gần đây
 

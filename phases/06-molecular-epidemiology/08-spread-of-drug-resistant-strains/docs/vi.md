@@ -69,6 +69,14 @@ Ba yếu tố, khi kết hợp với nhau:
 
 Mỗi khoảng hở làm kéo dài thời gian lây nhiễm, và thời gian lây nhiễm chính là yếu tố thúc đẩy lây truyền.
 
+### Khi một dòng phụ duy nhất gánh phần lớn kháng thuốc
+
+Mối liên hệ giữa dòng vi khuẩn và kháng thuốc thường rõ nhất ở cấp dòng phụ chứ không phải cấp dòng. Một nghiên cứu ở miền đông Ethiopia giải trình tự 257 chủng lưu trữ, thu thập từ năm 2018 đến 2020 ở cả người bệnh lao phổi và lao ngoài phổi ([Abdela và cộng sự 2026](https://doi.org/10.1099/mgen.0.001902)). Dòng 4 chiếm 59,5 phần trăm và dòng 3 chiếm 30,7 phần trăm, nhưng riêng dòng phụ L4.2.2.2 lại chiếm phần không tương xứng trong số các chủng kháng thuốc: dòng phụ này liên quan có ý nghĩa với kháng rifampicin và kháng isoniazid, và các chủng lao đa kháng thuốc thuộc dòng phụ này nằm trong cùng cụm di truyền.
+
+Mẫu hình đó chính là dấu hiệu của lây truyền chứ không phải của kháng thuốc mắc phải nhiều lần độc lập. Ở ngưỡng 10 điểm đa hình, nghiên cứu xác định 39 cụm, bao gồm 48,6 phần trăm số chủng, với chỉ số lây truyền gần đây là 33,5 phần trăm. Kháng thuốc được phát hiện ở 19,8 phần trăm số chủng, trong đó lao đa kháng thuốc là 3,5 phần trăm.
+
+Nghiên cứu cũng đối chiếu dự đoán từ hệ gen với kháng sinh đồ kiểu hình, và kết quả không đồng đều giữa các thuốc. Với rifampicin và isoniazid, độ nhạy đạt 100 phần trăm và độ đặc hiệu 99,6 phần trăm. Với streptomycin, độ nhạy chỉ còn 27,8 phần trăm. Đây là lý do vì sao kết quả kháng thuốc suy ra từ hệ gen phải được đọc riêng theo từng thuốc, như bài 05-09 trình bày.
+
 ## Trong thực tế
 
 Một điều tra quốc gia cho thấy 70% ca lao đa kháng (MDR-TB) là ở những người chưa từng điều trị lao.
@@ -82,6 +90,7 @@ Một điều tra quốc gia cho thấy 70% ca lao đa kháng (MDR-TB) là ở n
 - Tỷ lệ Beijing gộp toàn cầu là 41%, nhưng với I² = 99,8% và có sai lệch công bố thì các con số theo khu vực quan trọng hơn: 63% ở Tây Thái Bình Dương so với 6% ở Đông Địa Trung Hải.
 - Giải trình tự toàn bộ hệ gen cho tỷ lệ Beijing 47% so với 31% của các phương pháp độ phân giải thấp, nên các ước tính cũ bị kéo xuống do phương pháp.
 - Chủng kháng thuốc lan rộng vì bù trừ khôi phục khả năng sinh tồn, vì chẩn đoán chậm và vì chuỗi chăm sóc có khoảng hở, cả ba đều kéo dài thời gian lây nhiễm.
+- Kháng thuốc thường tập trung ở một dòng phụ và trong các cụm di truyền, đó là dấu hiệu của lây truyền chứ không phải của kháng thuốc mắc phải nhiều lần.
 
 ## Tự kiểm tra
 
@@ -110,3 +119,4 @@ Một điều tra quốc gia cho thấy 70% ca lao đa kháng (MDR-TB) là ở n
 
 - Yang R và cộng sự. Global emergence and expansion of the Beijing lineage of Mycobacterium tuberculosis: A systematic review and meta-analysis. *J Glob Antimicrob Resist* 2026. [PMID 42815830](https://pubmed.ncbi.nlm.nih.gov/42815830/) · [DOI](https://doi.org/10.1016/j.jgar.2026.09.010)
 - Yapa HM và cộng sự. Drug-resistant tuberculosis: a priority pathogen for enhanced public health research and practice. *Clin Microbiol Rev* 2025. [PMID 41186421](https://pubmed.ncbi.nlm.nih.gov/41186421/) · [DOI](https://doi.org/10.1128/cmr.00064-25)
+- Abdela MG và cộng sự. Whole-genome sequencing-based genomic diversity, drug resistance and genomic clustering of Mycobacterium tuberculosis in eastern Ethiopia. *Microb Genom* 2026. [PMID 43147054](https://pubmed.ncbi.nlm.nih.gov/43147054/) · [DOI](https://doi.org/10.1099/mgen.0.001902) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13844042/)

@@ -58,6 +58,18 @@ Cách đọc có ý nghĩa thực hành cho bài đọc này: một đáp ứng 
 
 *Nguồn: Lewinsohn DA và cộng sự. Immunodominant Tuberculosis Antigens Recognized by Human CD4+ and CD8+ T Cells. 2026. [PMID 41997731](https://pubmed.ncbi.nlm.nih.gov/41997731/)*
 
+### Vi khuẩn chủ động kìm hãm một nhánh đáp ứng tế bào T
+
+Ở người, sự phát triển của tế bào Th17 sản xuất IL-17A tương quan với khả năng được bảo vệ, nhưng không phải ai cũng tạo ra được đáp ứng này; ở chuột, vắc xin thực nghiệm tạo ra được tế bào Th17 bảo vệ, trong khi nhiễm trùng tiên phát hầu như không tạo ra. Một nghiên cứu trên chuột tìm lời giải thích cho nghịch lý đó ([Zilinskas và cộng sự 2026](https://doi.org/10.7554/eLife.110008)).
+
+Trước hết, nhóm nghiên cứu loại trừ một số cách giải thích đơn giản: việc thiếu đáp ứng Th17 không phụ thuộc vào đường vào của vi khuẩn hay thời gian nhiễm. Dùng chuột thiếu gen *Tbx21*, họ cho thấy chính đáp ứng Th1 do vi khuẩn lao tạo ra đã hạn chế việc sinh tế bào Th17, và cơ chế này không qua IFN-γ.
+
+Phần thứ hai chỉ ra hai yếu tố của chính vi khuẩn. Hệ thống tiết loại VII mang tên ESX-1 và lipid phthiocerol dimycocerosate đều kìm hãm đáp ứng Th17. Chuột nhiễm chủng đột biến mất ESX-1 hoặc mất lipid này có số tế bào Th17 và lượng IL-17A trong phổi tăng rõ rệt, và khi gây nhiễm trên chuột thiếu IL-17A thì độc lực của các chủng đột biến này được khôi phục một phần. Cơ chế không đi qua interferon loại I như người ta có thể nghĩ: hai yếu tố này làm giảm sản xuất IL-23, cytokine thúc đẩy biệt hóa Th17, ở tế bào đuôi gai trong hạch trung thất.
+
+Hệ quả cho chẩn đoán cũng đáng lưu ý. Các xét nghiệm IGRA đo đáp ứng Th1 qua IFN-γ, tức nhánh mà vi khuẩn vẫn để cho hình thành. Nhánh Th17, vốn tương quan với khả năng được bảo vệ ở người, không nằm trong phạm vi đo của các xét nghiệm đang dùng thường quy, nên một kết quả IGRA dương tính không nói gì về nhánh đáp ứng này.
+
+Đây là dữ liệu trên chuột. Nhưng hướng suy luận đáng ghi nhớ: khi một nhánh đáp ứng miễn dịch vắng mặt trong nhiễm trùng tự nhiên, lý do có thể là vi khuẩn đã chủ động ngăn nhánh đó hình thành, chứ không phải vật chủ không có khả năng tạo ra.
+
 ## Trong thực tế
 
 ```media
@@ -75,6 +87,7 @@ Cách đọc có ý nghĩa thực hành cho bài đọc này: một đáp ứng 
 - Nhiều loại tế bào khác góp phần, và vai trò của chúng vẫn đang được xác định.
 - Nhiều IFN-γ hơn không có nghĩa là bảo vệ tốt hơn.
 - TST và IGRA đo trí nhớ tế bào T.
+- Việc thiếu đáp ứng Th17 trong nhiễm trùng tự nhiên có thể do chính vi khuẩn kìm hãm, qua ESX-1 và lipid PDIM làm giảm IL-23 ở tế bào đuôi gai.
 
 ## Tự kiểm tra
 
@@ -99,6 +112,7 @@ Cách đọc có ý nghĩa thực hành cho bài đọc này: một đáp ứng 
 - Flynn JL và cộng sự. An essential role for interferon gamma in resistance to Mycobacterium tuberculosis infection. *J Exp Med* 1993. [PMID 7504064](https://pubmed.ncbi.nlm.nih.gov/7504064/) · [DOI](https://doi.org/10.1084/jem.178.6.2249)
 - Bustamante J và cộng sự. Mendelian susceptibility to mycobacterial disease: genetic, immunological, and clinical features of inborn errors of IFN-γ immunity. *Semin Immunol* 2014. [PMID 25453225](https://pubmed.ncbi.nlm.nih.gov/25453225/) · [DOI](https://doi.org/10.1016/j.smim.2014.09.008)
 - O'Garra A và cộng sự. The immune response in tuberculosis. *Annu Rev Immunol* 2013. [PMID 23516984](https://pubmed.ncbi.nlm.nih.gov/23516984/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-095939)
+- Zilinskas A và cộng sự. Mycobacterium tuberculosis suppresses protective Th17 responses during primary infection. *eLife* 2026. [PMID 42924856](https://pubmed.ncbi.nlm.nih.gov/42924856/) · [DOI](https://doi.org/10.7554/eLife.110008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13694095/)
 
 ### Tổng quan gần đây
 

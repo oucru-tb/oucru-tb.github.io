@@ -78,6 +78,16 @@ Two points the Seminar stresses:
 - **The detection gap is large and is not evenly spread.** In its reporting year about 10.6 million people developed TB while 7.5 million were reported, and more than half of children with TB were missed. Over 275,000 people with drug-resistant TB were part of that gap.
 - **Care does not end when treatment ends.** Long-term sequelae are common, so follow-up after cure is part of the cascade, not an optional extra. The Seminar also makes nutrition, smoking, alcohol and the management of diabetes and HIV central to treatment rather than peripheral to it.
 
+### Where the Western Pacific Region stands against these targets
+
+The Western Pacific Region carries more than a quarter of the global tuberculosis burden, so its progress says a good deal about progress overall. An analysis of surveillance data from 37 countries and areas in the region, covering 2010 to 2024, shows the distance to the targets ([Morishita et al 2026](https://doi.org/10.1186/s41182-026-00971-1)).
+
+In 2024, an estimated 2.9 million people in the region developed tuberculosis and 227,000 died of it. Compared with 2015, incidence did not fall but rose by 1.6 percent, while mortality declined by only 1.3 percent. The End TB Strategy milestone for 2025 is a 50 percent fall in incidence and a 75 percent fall in deaths, so the gap is very large.
+
+Several process indicators did improve markedly. Use of WHO-recommended rapid diagnostics rose from 4.2 percent in 2015 to 70 percent in 2024, and bacteriological confirmation from 43 to 59 percent. Detection of multidrug- or rifampicin-resistant tuberculosis doubled over the decade. Enrolment on preventive treatment rose more than 14-fold since 2015, yet coverage of eligible contacts remained at 7.4 percent. Notifications recovered to near pre-pandemic levels, reaching 2.2 million in 2024, while treatment coverage stood at 75 percent.
+
+Read together, the technical indicators are improving far faster than the epidemiological ones. Better diagnosis does not automatically translate into falling incidence.
+
 ## See it in practice
 
 - By 2025 incidence had fallen 14% from 2015, far from the 50% milestone ([WHO Global TB Report 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)).
@@ -89,6 +99,7 @@ Two points the Seminar stresses:
 - Targets are relative to 2015: 90% fewer deaths and 80% lower incidence by 2030, under the SDGs.
 - Zero catastrophic costs is a target, not an afterthought: TB impoverishes families.
 - Progress is far off track, which is why research (pillar 3) is part of the strategy.
+- In the Western Pacific Region technical indicators improved quickly while incidence did not fall, showing that better diagnosis alone does not meet the targets.
 
 ## Check yourself
 
@@ -112,6 +123,7 @@ Two points the Seminar stresses:
 - WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [WHO Global TB Report 2026](https://www.who.int/publications/i/item/9789240126480)
 - Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
+- Morishita F et al. Tuberculosis epidemiology and programmatic progress in the WHO Western Pacific Region, 2010-2024: an analysis of surveillance data. *Trop Med Health* 2026. [PMID 42581387](https://pubmed.ncbi.nlm.nih.gov/42581387/) · [DOI](https://doi.org/10.1186/s41182-026-00971-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13459332/) (correction: Trop Med Health 2026;54:253, revises Australia treatment success from 47% to 83%; regional results unchanged)
 
 ### Recent reviews
 

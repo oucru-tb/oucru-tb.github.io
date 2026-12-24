@@ -63,6 +63,18 @@ Có ba kiểu đáng gọi tên:
 - **Lần chạy lẫn.** Tỷ lệ gióng 94%, nhưng 20% read được phân loại là thứ khác, không phải MTBC. Những read đó vẫn gióng vào đâu đó, và tạo ra SNP không có thật.
 - **Lần chạy trùng lặp.** Độ sâu thô 200 lần, độ sâu sau khi loại trùng chỉ còn 15 lần. Thư viện có rất ít phân tử gốc và bị khuếch đại mạnh. Con số ấn tượng chỉ là ảo giác.
 
+### Chỉ số nào dự báo được kết quả, và chỉ số nào không
+
+Một nghiên cứu so sánh 14 cách tách chiết DNA từ ống nuôi cấy lỏng của chủng lâm sàng, rồi theo dõi từng mẫu qua suốt quy trình cho tới dữ liệu giải trình tự ([Conceição và cộng sự 2026](https://doi.org/10.1186/s12864-026-12812-w)). Thiết kế này cho phép trả lời một câu hỏi thực tế: đo gì ở đầu vào thì biết được kết quả đầu ra.
+
+**Tỷ số độ tinh sạch đo bằng quang phổ dự báo kém.** Nhiều mẫu có tỷ số A260/A230 thấp hơn ngưỡng 2,0 thường được khuyến cáo, do các chất như polysaccharide từ vách tế bào vi khuẩn lao đi kèm trong dịch chiết. Dù vậy, chính những mẫu đó vẫn tạo được thư viện tốt, với kích thước đoạn phù hợp, tỷ lệ gióng và độ bao phủ đạt yêu cầu, sau khi làm sạch bằng hạt từ. Nhóm tác giả kết luận rằng với loại bệnh phẩm này, tỷ số quang phổ cần được diễn giải thận trọng, và nêu rõ giới hạn của chính nghiên cứu: chỉ ba mẫu mỗi phương pháp được giải trình tự, nên không đủ lực thống kê để khẳng định mối liên hệ.
+
+**Những chỉ số thật sự nói lên chất lượng** là nồng độ thư viện, kích thước đoạn, tỷ lệ đoạn đọc gióng được và độ bao phủ trung vị. Trong nghiên cứu, các phương pháp tốt nhất cho tỷ lệ gióng trên 80 phần trăm và độ bao phủ khoảng 110 lần.
+
+**Thời gian và chi phí cũng là một phần của chất lượng xét trên quy mô chương trình.** Phương pháp cổ điển bằng CTAB cho DNA tốt nhưng mất hơn 8 giờ, trong khi một bộ kit thương mại hoàn tất trong 1 giờ 20 phút. Chi phí mỗi mẫu dao động từ 0,90 đến 6,46 euro theo tính toán của nhóm tác giả. Một phương pháp chậm và đắt sẽ không được dùng đều đặn, và một quy trình không chạy đều thì không tạo ra dữ liệu giám sát.
+
+Điều cần rút ra: đừng loại một mẫu chỉ vì tỷ số quang phổ xấu, và đừng yên tâm chỉ vì tỷ số đó đẹp. Hãy xem các chỉ số sau giải trình tự.
+
 ## Trong thực tế
 
 - **Đưa chỉ số chất lượng vào báo cáo, không để ở phụ lục.** Bác sĩ không cần chúng, nhưng người ký duyệt báo cáo thì cần.
@@ -82,6 +94,9 @@ Có ba kiểu đáng gọi tên:
 - Độ rộng quan trọng hơn độ sâu trung bình, vì số trung bình che giấu lỗ hổng độ phủ đúng ở những gen quyết định điều trị.
 - Gọi biến thể từ short read đạt tối đa 89,0% độ nhạy trong một so sánh cẩn thận với long read, với lỗi tập trung ở vùng có tính duy nhất thấp.
 - Hãy trả chỉ số chất lượng cùng kết quả, và định nghĩa trước thế nào là một lần chạy thất bại.
+- Tỷ số độ tinh sạch đo bằng quang phổ dự báo kém kết quả giải trình tự của DNA tách từ ống nuôi cấy lỏng.
+- Các chỉ số nói lên chất lượng là nồng độ thư viện, kích thước đoạn, tỷ lệ gióng và độ bao phủ trung vị.
+- Thời gian và chi phí tách chiết quyết định quy trình có chạy đều được hay không, nên cũng là một phần của chất lượng.
 
 ## Thuật ngữ chính
 
@@ -96,6 +111,7 @@ Có ba kiểu đáng gọi tên:
 - Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Goig GA và cộng sự. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
 - Kohl TA và cộng sự. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Conceição EC và cộng sự. Evaluation of DNA extraction methods from clinical Mycobacterium tuberculosis primary liquid culture for whole-genome sequencing. *BMC Genomics* 2026. [PMID 42157084](https://pubmed.ncbi.nlm.nih.gov/42157084/) · [DOI](https://doi.org/10.1186/s12864-026-12812-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13352775/)
 
 ### Tổng quan gần đây
 

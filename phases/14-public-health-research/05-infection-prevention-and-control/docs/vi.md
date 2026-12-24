@@ -66,6 +66,14 @@ Bằng chứng về cách ly là ví dụ cho một vấn đề chung. Một can
 
 Phần sinh học liên quan nằm ở bài 13-01: khả năng lây giảm nhanh khi bắt đầu điều trị hiệu quả. Câu hỏi không phải là cách ly trước điều trị có hợp lý hay không, mà là nên tiếp tục cách ly bao lâu sau khi bắt đầu điều trị, và đó chính là điều mà bằng chứng chưa trả lời được.
 
+### Thông khí: không chỉ là số lần trao đổi không khí
+
+Các khuyến cáo về kiểm soát nhiễm khuẩn thường quy định số lần trao đổi không khí mỗi giờ, như thể chỉ cần đạt con số đó là đủ. Một nghiên cứu thực nghiệm trên chuột lang cho thấy bức tranh phức tạp hơn. Nhóm nghiên cứu dựng hệ thống chuồng nuôi trong phòng thí nghiệm an toàn sinh học cấp 3, đặt chuột đã nhiễm bệnh ở một ngăn và chuột chưa nhiễm ở ngăn kia, rồi đo cả quá trình vận chuyển hạt khí dung lẫn tình trạng nhiễm bệnh ([Naqvi và cộng sự 2026](https://doi.org/10.1128/msphere.00228-26)).
+
+Hai cấu hình đầu tiên không tạo ra lây truyền nào sau 12 tháng phơi nhiễm. Ở cấu hình tĩnh, hạt khí dung thoát ra ngoài qua các khe hở và theo dòng đối lưu do thân nhiệt con vật, nên không tới được vùng thở của con vật nhận. Ở cấu hình có dòng khí một chiều mạnh, hạt bị cuốn đi quá nhanh trước khi kịp gây phơi nhiễm. Chỉ khi dòng khí được kiểm soát ở vận tốc thấp và chuồng được làm kín, các hạt kích thước từ 1 đến 5 micromet mới lưu lại đủ lâu: sau 17 tuần, 9 trong 12 con vật nhận chuyển dương tính với phản ứng lao tố, kèm đáp ứng kháng thể và tổn thương viêm phổi giai đoạn sớm.
+
+Kết quả này ủng hộ nguyên tắc quen thuộc rằng thông khí đủ mạnh làm giảm lây truyền. Phần bổ sung là lời nhắc rằng giả định không khí hòa trộn đều không phải lúc nào cũng đúng: hình thái dòng khí tại chỗ, độ kín của không gian và chính nhiệt lượng từ cơ thể người cũng quyết định hạt khí dung đi về đâu. Đây là dữ liệu trên động vật trong một hệ thống thiết kế riêng, không phải khuyến cáo về số lần trao đổi không khí cho buồng bệnh.
+
 ## Trong thực tế
 
 Một bệnh viện yêu cầu cách ly nội trú hai tuần với mọi người bệnh bắt đầu điều trị lao nhạy cảm thuốc.
@@ -79,6 +87,7 @@ Chính sách này có cơ sở sinh học nhưng không dựa trên bằng chứ
 - Cách ly hô hấp sau khi bắt đầu điều trị có ít số liệu ủng hộ; phép so sánh ngẫu nhiên duy nhất, viện điều dưỡng so với tại nhà, không thấy khác biệt về số mới mắc ở người tiếp xúc.
 - Các nghiên cứu mô hình ủng hộ cách ly đều dựa trên giả định và bị nhiễu bởi các can thiệp triển khai đồng thời.
 - Cách ly gây hại cho việc làm, học hành, an ninh lương thực và nhà ở, và sức khỏe tâm thần, nặng hơn ở các nhóm yếu thế, nên hướng dẫn cần cân nhắc tác hại so với mức giảm lây truyền.
+- Số lần trao đổi không khí không mô tả hết nguy cơ: hình thái dòng khí tại chỗ và độ kín của không gian cũng quyết định hạt khí dung đi về đâu.
 
 ## Tự kiểm tra
 
@@ -107,3 +116,4 @@ Chính sách này có cơ sở sinh học nhưng không dựa trên bằng chứ
 
 - Daradkeh AF và cộng sự. Strategies for Tuberculosis Prevention in Healthcare Settings: A Narrative Review. *Trop Med Infect Dis* 2025. [PMID 41295580](https://pubmed.ncbi.nlm.nih.gov/41295580/) · [DOI](https://doi.org/10.3390/tropicalmed10110316)
 - Nathavitharana RR và cộng sự. Effects of Respiratory Isolation for Tuberculosis to Reduce Community-based Transmission: A Systematic Review. *Clin Infect Dis* 2025. [PMID 39401315](https://pubmed.ncbi.nlm.nih.gov/39401315/) · [DOI](https://doi.org/10.1093/cid/ciae496)
+- Naqvi KF và cộng sự. Airflow constraints govern natural airborne transmission of tuberculosis. *mSphere* 2026. [PMID 42610704](https://pubmed.ncbi.nlm.nih.gov/42610704/) · [DOI](https://doi.org/10.1128/msphere.00228-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13621838/)

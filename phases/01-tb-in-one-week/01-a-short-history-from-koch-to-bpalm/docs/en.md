@@ -55,6 +55,14 @@ Between Koch's discovery in 1882 and streptomycin in 1944 there was no drug that
 
 Two things carry forward. First, patients treated in that era are the reason post-TB lung disease was described long before it had a name. Second, the logic that a cavity is a privileged site for the bacillus is the same logic behind modern discussions of drug penetration into cavity walls.
 
+### How the era after BPaLM is being prepared
+
+This history does not stop at BPaLM. A 2026 review surveys the anti-TB agents in development between 2020 and 2025 ([Pan 2026](https://doi.org/10.1186/s43556-026-00610-5)). Several are next generations of the drugs already in use. TBAJ-876 is a new-generation diarylquinoline, the same class as bedaquiline, with stronger antimycobacterial activity and a possibly better safety profile; a phase I trial in healthy volunteers found favourable pharmacokinetics. Sudapyridine is likewise a bedaquiline derivative acting on ATP synthase and has entered late-stage clinical evaluation. TBI-166 is a structural analogue of clofazimine designed to keep the activity while reducing skin discolouration.
+
+Another group aims at new targets. DprE1 inhibitors such as BTZ043, PBTZ169, TBA-7371 and OPC-167832 are active against both susceptible and multidrug-resistant strains, and BTZ043 is in phase II trials. Ganfeborole, a benzoxaborole, inhibits the leucyl-tRNA synthetase of *M. tuberculosis* and showed marked early bactericidal activity in a phase IIa trial in previously untreated, rifampicin-susceptible patients.
+
+The review also states the barriers that slow this work: limited industrial investment, complex and costly formulation, and difficulty enrolling patients. The phase 2a trial of PBTZ169 was terminated because recruitment was too slow. The forty-year gap between rifampicin and bedaquiline was therefore not only a gap in scientific understanding.
+
 ## See it in practice
 
 - The rule "never add a single drug to a failing regimen" comes straight from the streptomycin era.
@@ -67,6 +75,7 @@ Two things carry forward. First, patients treated in that era are the reason pos
 - Rifampicin made 6-month treatment possible; rifampicin resistance defines the DR-TB pathway.
 - Programmes (case finding, adherence support, supply chains) matter as much as drugs.
 - The last 15 years changed diagnosis and DR-TB treatment more than the 40 years before.
+- The next generation of drugs is already in clinical trials: derivatives of bedaquiline and clofazimine, and agents aimed at new targets such as DprE1 and leucyl-tRNA synthetase.
 
 ## Check yourself
 
@@ -89,6 +98,7 @@ Two things carry forward. First, patients treated in that era are the reason pos
 
 - Daniel TM. The history of tuberculosis. *Respir Med* 2006. [PMID 16949809](https://pubmed.ncbi.nlm.nih.gov/16949809/) · [DOI](https://doi.org/10.1016/j.rmed.2006.08.006)
 - Medical Research Council. Streptomycin treatment of pulmonary tuberculosis. *BMJ* 1948. [PMID 18890300](https://pubmed.ncbi.nlm.nih.gov/18890300/)
+- Pan Z, et al. Recent advances in antituberculosis drugs and therapeutics: from mechanistic breakthroughs to clinical translation. *Mol Biomed* 2026. [PMID 42859361](https://pubmed.ncbi.nlm.nih.gov/42859361/) · [DOI](https://doi.org/10.1186/s43556-026-00610-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13653915/)
 
 ### Recent reviews
 

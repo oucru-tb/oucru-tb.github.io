@@ -63,6 +63,18 @@ Three patterns are worth recognising by name:
 - **The mixed run.** Mapping rate 94%, but 20% of reads classify as something other than MTBC. Those reads still map somewhere, and they create SNPs that are not real.
 - **The duplicated run.** Raw depth 200-fold, deduplicated depth 15-fold. The library had very few original molecules and was amplified heavily. The impressive number is an illusion.
 
+### Which metrics predict the outcome, and which do not
+
+One study compared 14 DNA extraction methods from clinical liquid cultures and followed each sample through the whole workflow to the sequencing data ([Conceição et al 2026](https://doi.org/10.1186/s12864-026-12812-w)). The design answers a practical question: what can be measured at the input that tells you about the output.
+
+**Spectrophotometric purity ratios predict poorly.** Many samples had A260/A230 ratios below the commonly recommended threshold of 2.0, because compounds such as polysaccharides from the mycobacterial cell envelope co-purify with the DNA. Those same samples nonetheless produced good libraries, with suitable fragment size, adequate mapping rate and coverage, after a bead clean-up. The authors conclude that for this specimen type the ratios should be interpreted cautiously, and state their own limit: only three samples per method were sequenced, too few to establish an association formally.
+
+**The metrics that do speak to quality** are library concentration, fragment size, the proportion of reads that map, and median coverage. In the study the best methods gave mapping rates above 80 percent and coverage around 110-fold.
+
+**Time and cost are part of quality at programme scale.** The classical CTAB method gave good DNA but took more than 8 hours, while one commercial kit finished in 1 hour 20 minutes. Cost per sample ranged from 0.90 to 6.46 euro by the authors' calculation. A slow, expensive method will not be used consistently, and a workflow that does not run consistently produces no surveillance data.
+
+The point to take away: do not discard a sample because a spectrophotometric ratio looks poor, and do not be reassured because it looks good. Look at the post-sequencing metrics.
+
 ## See it in practice
 
 - **Make the quality metrics part of the report, not an appendix.** A clinician does not need them, but the person authorising the report does.
@@ -82,6 +94,9 @@ Three patterns are worth recognising by name:
 - Breadth matters more than mean depth, because averages hide coverage holes in exactly the genes that decide treatment.
 - Short-read variant calling reached at most 89.0% recall in a careful benchmark against long reads, with errors concentrated in low-uniqueness regions.
 - Report quality metrics with the result, and define in advance what counts as a failed run.
+- Spectrophotometric purity ratios are poor predictors of sequencing outcome for DNA extracted from liquid cultures.
+- The metrics that reflect quality are library concentration, fragment size, mapping rate and median coverage.
+- Extraction time and cost decide whether a workflow runs consistently, so they are part of quality too.
 
 ## Key terms
 
@@ -96,6 +111,7 @@ Three patterns are worth recognising by name:
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Goig GA et al. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
 - Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Conceição EC et al. Evaluation of DNA extraction methods from clinical Mycobacterium tuberculosis primary liquid culture for whole-genome sequencing. *BMC Genomics* 2026. [PMID 42157084](https://pubmed.ncbi.nlm.nih.gov/42157084/) · [DOI](https://doi.org/10.1186/s12864-026-12812-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13352775/)
 
 ### Recent reviews
 

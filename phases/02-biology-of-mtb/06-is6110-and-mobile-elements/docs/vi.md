@@ -56,6 +56,14 @@ Bài tổng quan cũng cho thấy quy mô dữ liệu tham chiếu hiện có: h
 
 *Nguồn: Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, software and analytical tools. 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/)*
 
+### Số bản sao thay đổi theo dòng, và đó là một nguồn sai lệch
+
+Việc nói rằng phần lớn chủng mang 8 đến 15 bản sao che đi một điều quan trọng: số bản sao phân bố rất khác nhau giữa các dòng. Trong phân tích 1.377 chủng thuộc các dòng 1 đến 7, số bản sao dao động từ 0 đến 27. Dòng 2 có số bản sao trung bình cao nhất, 20,24, tiếp theo là dòng 3 với 16,13, trong khi cả bốn chủng dòng 7 chỉ mang một bản sao. Dòng 1 có mức dao động nội bộ rất lớn: phần lớn chủng mang hoặc 1 đến 2 bản sao, hoặc 12 đến 13 bản sao ([Valencia-Trujillo và cộng sự 2026](https://doi.org/10.3390/pathogens15111168)).
+
+Hệ quả nối trực tiếp với giới hạn nêu ở trên. Vì kỹ thuật IS6110-RFLP mất khả năng phân biệt ở chủng ít bản sao, năng lực của phương pháp này phụ thuộc vào dòng vi khuẩn đang lưu hành tại nơi nghiên cứu. Cùng một quy trình xét nghiệm sẽ cho kết quả tốt ở vùng dòng 2 chiếm ưu thế và cho kết quả kém hơn hẳn ở vùng nhiều chủng ít bản sao.
+
+Ở cấp độ chi tiết hơn, phân tích 902 hệ gen dòng 2 xác định 17.972 vị trí chèn IS6110 tại 827 vị trí độc lập, gồm cả những vị trí chèn được bảo tồn và những vị trí đặc trưng cho từng dòng phụ. Các thành viên thích nghi với động vật cũng cho bức tranh riêng: trong 81 hệ gen *M. bovis*, 53 chủng, tức 65,4 phần trăm, chỉ mang một bản sao, 20 chủng mang từ 2 đến 5 bản sao, và 8 chủng mang trên 6 bản sao. Định type bằng IS6110 cho *M. bovis* vì vậy gần như không có khả năng phân biệt. Ở *M. orygis*, bức tranh ngược lại: trong 67 bộ dữ liệu hệ gen, 61 bộ, tức 91,0 phần trăm, thuộc nhóm nhiều bản sao, và tổng cộng 255 vị trí chèn được xác định. Ba chủng, tức 4,5 phần trăm, không phát hiện được vị trí chèn IS6110 nào.
+
 ## Trong thực tế
 
 - **Các nghiên cứu về cụm lây truyền trước đây.** Các cụm được báo cáo trong thập niên 1990 đều dựa trên kỹ thuật RFLP. Chủng mang ít bản sao dễ tạo cụm giả, nên mức độ lây truyền tại những bối cảnh đó có thể đã bị ước tính cao hơn thực tế.
@@ -68,6 +76,7 @@ Bài tổng quan cũng cho thấy quy mô dữ liệu tham chiếu hiện có: h
 - Nó là nền của RFLP fingerprinting, chuẩn hóa năm 1993, và gián tiếp của spoligotyping.
 - MIRU-VNTR, chuẩn hóa ở 24 locus năm 2006, thay thế nó trước khi giải trình tự lên ngôi.
 - IS6110 không trơ: các đoạn chèn của nó làm thay đổi biểu hiện gen và có thể góp phần vào thích nghi.
+- Số bản sao IS6110 thay đổi theo dòng, nên khả năng phân biệt của kỹ thuật RFLP phụ thuộc vào các dòng đang lưu hành tại nơi nghiên cứu.
 
 ## Tự kiểm tra
 
@@ -91,6 +100,7 @@ Bài tổng quan cũng cho thấy quy mô dữ liệu tham chiếu hiện có: h
 - van Embden JD và cộng sự. Strain identification of Mycobacterium tuberculosis by DNA fingerprinting: recommendations for a standardized methodology. *J Clin Microbiol* 1993. [PMID 8381814](https://pubmed.ncbi.nlm.nih.gov/8381814/) · [DOI](https://doi.org/10.1128/jcm.31.2.406-409.1993)
 - Supply P và cộng sự. Proposal for standardization of optimized mycobacterial interspersed repetitive unit-variable-number tandem repeat typing of Mycobacterium tuberculosis. *J Clin Microbiol* 2006. [PMID 17005759](https://pubmed.ncbi.nlm.nih.gov/17005759/) · [DOI](https://doi.org/10.1128/JCM.01392-06)
 - McEvoy CRE và cộng sự. The role of IS6110 in the evolution of Mycobacterium tuberculosis. *Tuberculosis (Edinb)* 2007. [PMID 17627889](https://pubmed.ncbi.nlm.nih.gov/17627889/) · [DOI](https://doi.org/10.1016/j.tube.2007.05.010)
+- Valencia-Trujillo D và cộng sự. Lineage Diversity in the Mycobacterium tuberculosis Complex: Implications for Transmission, Drug Resistance, Diagnostics and Genomic Surveillance. *Pathogens* 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · [DOI](https://doi.org/10.3390/pathogens15111168) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13806609/)
 
 ### Tổng quan gần đây
 

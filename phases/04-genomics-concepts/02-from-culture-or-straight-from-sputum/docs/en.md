@@ -72,6 +72,20 @@ Direct sequencing means sequencing everything in the sample. If the pipeline doe
 
 Culture-free sequencing removes the wait for growth and the selection bias that culture introduces. The main obstacle is that most reads come from the patient and from commensal bacteria. Depth on the *M. tuberculosis* genome may then be too low for reliable variant calling, even in specimens with a high bacterial load ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)). Remedies include better cell lysis, selective enrichment of mycobacterial DNA or depletion of human DNA, followed by filtering of residual reads during analysis.
 
+### Hybrid capture: enriching tuberculosis DNA from a specimen
+
+Sequencing directly from a specimen runs into the fact that tuberculosis DNA is a tiny fraction of the total DNA present. **Hybrid capture** addresses this with biotinylated RNA probes that bind the target DNA so it can be pulled out separately.
+
+One study measured how accurate this is ([Walter et al 2026](https://doi.org/10.1099/mgen.0.001806)). The authors mixed DNA from two well-characterised strains in set proportions, then diluted the mixture into human DNA so that tuberculosis DNA made up 0.01 to 0.3 percent of the total, corresponding to smear grades 1+ to 3+.
+
+**Results in the prepared mixtures.** Even at 0.01 percent, 97 percent of captured reads were still assigned to the genus *Mycobacterium*, and mean coverage was high. Outside the PE/PPE families, variant recall was 91 percent or better and precision 97 percent or better. Observed minor allele frequencies correlated closely with the input frequencies, so information about mixed populations survives the procedure.
+
+**Two clear limits.** First, inside the PE/PPE families both recall and precision fall sharply, with precision of just 0.39 and 0.50 for the two strains. Second, the probes are designed from previously characterised sequence, so a strain from the same lineage as the design sequence performs better than one from another lineage. This is a new form of reference bias: bias at the point of collection, before any analysis.
+
+**In real specimens the problem is different.** Among seven paired sputum and culture samples from the same patients, four captured sputum samples were overwhelmed by environmental bacteria, which lesson 04-04 takes up.
+
+The authors' conclusion is cautious: hybrid capture recovers accurate genomes without culture, but agreement on minority variants between cultured and captured samples remains low, and larger studies are needed before it replaces culture in practice.
+
 ## See it in practice
 
 - **Decide per sample, not per laboratory.** The smear grade is on the report already. Use it.
@@ -91,6 +105,8 @@ Culture-free sequencing removes the wait for growth and the selection bias that 
 - Direct whole-genome sequencing worked for 62% of smear-positive samples in the Oxford study and is much less likely to work when the smear is negative.
 - Enrichment by differential lysis, target capture or targeted amplification is the practical middle road; targeted amplicon sequencing predicted culture-free phenotypes for 76.7% of drug-sample combinations in difficult Congolese sputa.
 - A failed direct run means no information, never "susceptible".
+- Hybrid capture still recovers accurate genomes when tuberculosis DNA is 0.01 percent of the total, with recall of 91 percent or better outside the PE/PPE families.
+- Probes are designed from known sequence, so strains from a lineage other than the design sequence perform less well.
 
 ## Key terms
 
@@ -105,6 +121,7 @@ Culture-free sequencing removes the wait for growth and the selection bias that 
 - Jouet A et al. Deep amplicon sequencing for culture-free prediction of susceptibility or resistance to 13 anti-tuberculous drugs. *Eur Respir J* 2021 (correction *Eur Respir J* 2022;60:2052338). [PMID 32943401](https://pubmed.ncbi.nlm.nih.gov/32943401/) · [DOI](https://doi.org/10.1183/13993003.02338-2020)
 - Goig GA et al. Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability. *BMC Biol* 2020. [PMID 32122347](https://pubmed.ncbi.nlm.nih.gov/32122347/) · [DOI](https://doi.org/10.1186/s12915-020-0748-z)
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
+- Walter KS et al. Optimizing culture-free approaches to recover high-quality Mycobacterium tuberculosis genomic variation. *Microb Genom* 2026. [PMID 42611044](https://pubmed.ncbi.nlm.nih.gov/42611044/) · [DOI](https://doi.org/10.1099/mgen.0.001806) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13485273/)
 
 ### Recent reviews
 

@@ -62,6 +62,22 @@ A third axis, which the brochures do not advertise, is whether the machine can w
 
 That is a real result, and also a warning: 62% is not 100%, and all 40 samples were smear-positive. Lesson 04-02 deals with this properly.
 
+### How far the two technologies agree
+
+A hospital validation study ran both technologies in parallel on the same positive MGIT cultures, 264 in total, of which 240 had data from both ([Baker et al 2026](https://doi.org/10.1128/spectrum.01402-26)).
+
+At the level of conclusions, the two almost coincide. Species identification agreed for 98.3 percent of samples across 21 species. Across 42 tuberculosis genomes, lineage assignment agreed completely. The cross-platform SNP distance averaged 0.3, with 81 percent of samples identical and a maximum difference of 7 positions.
+
+For the questions "what species is this, which lineage, is it close to that other isolate", the choice of technology barely changes the answer.
+
+**The differences lie elsewhere.** The same study found a systematic error on the nanopore side, discussed in lesson 07-02, and a more consequential practical difference: DNA yield. With the older extraction protocol, 66 percent of samples fell below the DNA input needed for PCR-free library preparation; the optimised protocol raised the median concentration from about 0.5 to 12.4 nanograms per microlitre.
+
+**What this means when choosing an instrument.** What decides feasibility is usually not the sequencing chemistry but the steps before it: DNA extraction, how much DNA is recovered, and the time from a positive culture to a result. In this study species identification was available within 6 hours for 98.3 percent of samples, and that figure is what changes how a laboratory works.
+
+### A fourth axis: how much target DNA a method needs
+
+Working directly on specimens, the decisive parameter is not read length but the minimum amount of tuberculosis DNA required. A study running two approaches in parallel on the same 96 sputum samples measured two clearly different thresholds: targeted sequencing works from about 10 genome copies, while direct whole-genome sequencing needs about 100 ([Iannucci et al 2026](https://doi.org/10.1186/s13073-026-01726-7)). That ten-fold gap decides what share of patients can be tested at all, and it appears on no instrument specification sheet. Lesson 04-11 examines the trade-off in detail.
+
 ## See it in practice
 
 - **Ask what the laboratory will actually sequence.** Cultures only, or direct samples too? That single answer narrows the choice more than any specification.
@@ -81,6 +97,8 @@ That is a real result, and also a warning: 62% is not 100%, and all 40 samples w
 - Depth of coverage, usually 30 to 50-fold or more, matters as much as read length for calling resistance.
 - Direct-from-sample sequencing is possible but incomplete: in the Oxford study, 24 of 40 smear-positive samples (62%) yielded a full susceptibility prediction.
 - The right machine depends on sample throughput, supply chain and maintenance at least as much as on chemistry.
+- Across 240 cultures with data from both technologies, species identification agreed in 98.3 percent and the mean cross-platform SNP distance was 0.3.
+- What usually decides feasibility is DNA extraction and turnaround time rather than the sequencing chemistry.
 
 ## Key terms
 
@@ -95,6 +113,8 @@ That is a real result, and also a warning: 62% is not 100%, and all 40 samples w
 - Votintseva AA et al. Same-day diagnostic and surveillance data for tuberculosis via whole-genome sequencing of direct respiratory samples. *J Clin Microbiol* 2017. [PMID 28275074](https://pubmed.ncbi.nlm.nih.gov/28275074/) · [DOI](https://doi.org/10.1128/JCM.02483-16)
 - Marin M et al. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Phelan JE et al. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
+- Baker CS et al. Validation of an optimized Oxford Nanopore sequencing workflow versus Illumina for mycobacteria from primary MGIT culture. *Microbiol Spectr* 2026. [PMID 42622428](https://pubmed.ncbi.nlm.nih.gov/42622428/) · [DOI](https://doi.org/10.1128/spectrum.01402-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13689354/)
+- Iannucci I et al. Towards culture-free sequencing of Mycobacterium tuberculosis: evaluating new targeted and whole-genome approaches for genotyping and drug resistance profiling. *Genome Med* 2026. [PMID 42482138](https://pubmed.ncbi.nlm.nih.gov/42482138/) · [DOI](https://doi.org/10.1186/s13073-026-01726-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13670635/)
 
 ### Recent reviews
 

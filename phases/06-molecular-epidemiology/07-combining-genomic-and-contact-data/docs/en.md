@@ -58,6 +58,14 @@ Where proximity and genetic similarity move together, a neighbourhood explanatio
 - **Record the settings, not only the names.** A shared bar, clinic waiting room or minibus route will not appear in a household contact list.
 - **Protect identity.** Combined genomic, contact and location data on a rare strain can identify an individual, which is the privacy issue discussed in lesson 04-12.
 
+### When the second data source is active screening
+
+Contact data is not the only source that can be joined to genomic data. In the Brazilian study described in lesson 06-06, the second source was a systematic screening programme in the state's three largest prisons, where every incarcerated person was asked about symptoms with a standard questionnaire, had a chest X-ray and had sputum tested with Xpert MTB/RIF, whatever their symptoms ([da Silva et al 2026](https://doi.org/10.1016/j.lanmic.2026.101407)).
+
+The design solves a specific problem. Relying on passively detected cases, the asymptomatic group barely appears in the data at all, because people without symptoms do not present for care. Any comparison between the two groups then carries a diagnostic bias. The authors therefore restricted the comparison to the 505 people found by active screening rather than using all 2,362 strains.
+
+Joining the two sources also showed the relation between prison and community. Strains from incarcerated people and from the community were interspersed across the phylogeny instead of forming separate clades. Clustering was 83.8 percent among currently incarcerated people, 75.9 percent among those previously incarcerated and 71.1 percent among those never incarcerated. Incarceration history was a strong predictor of a strain's epidemic success, while symptom status was not.
+
 ## See it in practice
 
 A cluster of five isolates, all within 4 SNPs, spans three districts. Contact investigation finds no links between the patients.
@@ -71,6 +79,7 @@ Spatial dispersal with genetic tightness points away from neighbourhood transmis
 - In the Lima cohort, 62% of index-household contact pairs were genetically linked; assuming all of them were biases intervention studies toward the null.
 - Linkage was 61% or more where incidence was at or below 250 per 100,000, and much more variable in high-burden settings.
 - A genetically tight but spatially dispersed cluster points to a shared setting rather than a neighbourhood.
+- Symptom-independent active screening is a second data source that makes comparisons possible where passive diagnosis would never generate the groups.
 
 ## Check yourself
 
@@ -99,3 +108,4 @@ Spatial dispersal with genetic tightness points away from neighbourhood transmis
 
 - Lan Y et al. Integrating genomic and spatial analyses to describe tuberculosis transmission: a scoping review. *Lancet Microbe* 2025. [PMID 40228509](https://pubmed.ncbi.nlm.nih.gov/40228509/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101094)
 - Huang CC et al. Quantifying within-household tuberculosis transmission: a systematic review and prospective cohort study. *Int J Epidemiol* 2026. [PMID 41964650](https://pubmed.ncbi.nlm.nih.gov/41964650/) · [DOI](https://doi.org/10.1093/ije/dyag042)
+- da Silva KE et al. Comparison of phylogenetic metrics of transmission between symptomatic and asymptomatic tuberculosis in individuals who were incarcerated in Brazil in 2008-24: a retrospective genomic epidemiology study. *Lancet Microbe* 2026. [PMID 42276094](https://pubmed.ncbi.nlm.nih.gov/42276094/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101407) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482504/)

@@ -53,6 +53,18 @@ Why this matters at the bench. A pipeline that maps everything to H37Rv and disc
 
 *Source: Negrete-Paz AM et al. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/)*
 
+### What resequencing H37Rv itself revealed
+
+One group regrew a laboratory stock of H37Rv held in China, sequenced it with both short and long reads, assembled a complete circular chromosome and compared it with the reference sequence itself ([Chen et al 2026](https://doi.org/10.1099/mgen.0.001688)).
+
+The result: the new assembly is 4,415,456 base pairs long and differs from the reference at **145 substitutions, 49 insertions or deletions and 14 structural variants**, with 84 of the substitutions changing an amino acid. The 14 structural variants sit in nine regions, mostly in the PE_PGRS and PPE gene families, along with a duplicated copy of an IS*6110* element. One region carries an intact PPE38 copy, a truncated PPE38 paralogue and two *esx* genes absent from the reference.
+
+**Most of these differences are not strain evolution.** The authors argue they reflect the limits of the 1998 sequencing technology. The supporting evidence is that when compared with another group's earlier long-read resequencing of H37Rv, the two assemblies differ at only 16 positions. Two independent laboratories using current technology agree with each other, and both differ from the 1998 version in the same places.
+
+Since about 10 percent of the genome is repetitive, the older technology was most likely to miss exactly the elements that sit inside repeats, virulence-related genes among them. The authors propose updating the reference with a hybrid approach, ideally starting from primary stock held in a culture collection.
+
+None of this breaks everyday work: resistance mutations lie in conserved core genes where the reference is accurate. But it restates the point above concretely: **a reference is a technical product of the moment it was made, not a constant of nature.**
+
 ## See it in practice
 
 - When a report says "position 761155, C to T", that position is in H37Rv coordinates. Different reference, different number.
@@ -69,6 +81,8 @@ Why this matters at the bench. A pipeline that maps everything to H37Rv and disc
 - All standard mutation coordinates and gene names in TB are H37Rv coordinates.
 - Rv numbers run along the chromosome; a trailing c means the complementary strand.
 - The reference hides what clinical strains have and it does not: always ask what happened to unmapped reads.
+- Resequencing H37Rv itself with current technology yields 145 substitutions, 49 indels and 14 structural variants against the 1998 reference sequence.
+- Most of those differences reflect the limits of 1998 technology rather than strain evolution; two independent resequencing efforts differ from each other at only 16 positions.
 
 ## Check yourself
 
@@ -92,6 +106,7 @@ Why this matters at the bench. A pipeline that maps everything to H37Rv and disc
 - WHO. Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
 - Comas I et al. Out-of-Africa migration and Neolithic coexpansion of Mycobacterium tuberculosis with modern humans. *Nat Genet* 2013. [PMID 23995134](https://pubmed.ncbi.nlm.nih.gov/23995134/) · [DOI](https://doi.org/10.1038/ng.2744)
+- Chen H et al. Hybrid sequencing reveals incompleteness of the H37Rv reference genome and highlights lineage-specific genomic divergence in Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 42224013](https://pubmed.ncbi.nlm.nih.gov/42224013/) · [DOI](https://doi.org/10.1099/mgen.0.001688) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13225438/)
 
 ### Recent reviews
 

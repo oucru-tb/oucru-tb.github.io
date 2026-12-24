@@ -74,6 +74,14 @@ The protein **MfpA** resembles a stretch of DNA in shape and charge. It binds gy
 
 Moxifloxacin concentrates in cellular regions but diffuses poorly into caseum ([Prideaux 2015](https://doi.org/10.1038/nm.3937)). On the other hand, bacteria in rabbit caseum remain fairly susceptible to it: 2 µM kills 90% ([Sarathy 2018](https://doi.org/10.1128/aac.02266-17)). The net result depends on both.
 
+### Phenotypic resistance without a mutation in the quinolone resistance-determining region
+
+If all resistance sat in a few codons of *gyrA* and *gyrB*, a molecular test aimed at those codons would be enough. A small study suggests that assumption is not entirely safe. The team measured gemifloxacin minimum inhibitory concentrations by the resazurin method in 60 clinical strains, 40 susceptible to first-line drugs and 20 multidrug-resistant. Six strains, or 10 percent, were resistant at an epidemiological cut-off of 8 µg/mL or above, two of them otherwise first-line susceptible. Sanger sequencing of *gyrA* codons 90, 91 and 94 and *gyrB* codons 500 to 540 in all six resistant strains found no mutation ([Hekmatpour et al 2026](https://doi.org/10.1128/spectrum.03710-25)).
+
+The result needs to be read at its true weight. The sample is small, only six resistant strains were sequenced, and only across preselected segments rather than the whole of both genes, so mutations outside those segments are not excluded. The authors themselves class the work as hypothesis-generating and propose alternative mechanisms such as efflux or altered permeability. Gemifloxacin is also no longer used clinically because of toxicity.
+
+The direction of the reasoning still holds: a negative molecular result in the quinolone resistance-determining region lowers the probability of resistance without excluding it, and phenotypic testing keeps a role of its own.
+
 ## See it in practice
 
 A sequencing report on a rifampicin-resistant isolate gives *gyrA* A90V at an allele fraction of 22%.
@@ -88,6 +96,7 @@ Three things follow. The substitution is a low-to-moderate one, so moxifloxacin 
 - Heteroresistance matters most here: a minority resistant population expands under treatment, and only sequencing with reported allele fractions reliably shows it.
 - Tolerance is a separate phenomenon: bacteria survive without any change in minimum inhibitory concentration, so susceptibility testing cannot see it.
 - Fluoroquinolone potency tracks with the stability of the drug, gyrase and DNA complex, not only with where the drug binds.
+- A negative molecular result in the quinolone resistance-determining region lowers the probability of fluoroquinolone resistance without excluding it.
 
 ## Check yourself
 
@@ -120,3 +129,4 @@ Three things follow. The substitution is a low-to-moderate one, so moxifloxacin 
 - Roshdi Maleki M. A Comprehensive Review of Genetic Mechanisms of *Mycobacterium tuberculosis* Resistance to Injectable Agents, Second-Line Drugs, and Novel Therapeutics. *Infect Drug Resist* 2026. [PMID 41877900](https://pubmed.ncbi.nlm.nih.gov/41877900/) · [DOI](https://doi.org/10.2147/idr.s568121)
 - Prideaux B et al. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
 - Sarathy JP et al. Extreme Drug Tolerance of Mycobacterium tuberculosis in Caseum. *Antimicrob Agents Chemother* 2018. [PMID 29203492](https://pubmed.ncbi.nlm.nih.gov/29203492/) · [DOI](https://doi.org/10.1128/aac.02266-17)
+- Hekmatpour N et al. Gemifloxacin resistance in Mycobacterium tuberculosis without QRDR mutations in gyrA or gyrB: evidence for non-canonical resistance mechanisms. *Microbiol Spectr* 2026. [PMID 42294717](https://pubmed.ncbi.nlm.nih.gov/42294717/) · [DOI](https://doi.org/10.1128/spectrum.03710-25) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13339805/)

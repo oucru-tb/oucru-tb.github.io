@@ -69,6 +69,14 @@ Quyết định mục đích trước, vì mục đích chi phối mọi thứ c
 
 Một chương trình giải trình tự mà không xác định mình đang làm mục đích nào trong ba mục đích trên sẽ làm kém cả ba.
 
+### Khoảng cách giữa kết quả hệ gen và kết quả điều tra
+
+Một chương trình quốc gia ở Suriname cho thấy khoảng cách này bằng con số. Trong giai đoạn 2019 đến 2024, chương trình ghi nhận 698 người bệnh, trong đó 368 người có kết quả giải trình tự, tức 96 phần trăm số mẫu nuôi cấy dương tính nhưng chỉ 53 phần trăm tổng số ca. Tỷ lệ nằm trong cụm là 85 phần trăm, và 66 phần trăm số người bệnh có kết quả giải trình tự thuộc về chỉ sáu cụm lớn ([Commiesie và cộng sự 2026](https://doi.org/10.5588/ijtldopen.26.0115)).
+
+Phần đáng chú ý nằm ở bước đối chiếu. Chỉ 13 phần trăm số ca trong cụm được xác nhận có mối liên hệ dịch tễ với một ca khác cùng cụm, so với 57 phần trăm được báo cáo tại Hà Lan. Nhóm tác giả nêu bốn lý do: tại Hà Lan việc điều tra cụm được thực hiện theo thời gian thực và đã vận hành nhiều thập kỷ, còn tại Suriname kết quả phân cụm chỉ có sau khi người bệnh đã kết thúc điều trị; nhân lực của chương trình hạn chế nên phỏng vấn ít và sơ lược hơn; người bệnh khó nhớ ca chỉ điểm vì thời gian ủ bệnh dài; và người bệnh có thể không công khai tình trạng bệnh của mình.
+
+Tỷ lệ liên hệ dịch tễ cũng cao hơn ở cụm nhỏ, 26 phần trăm, so với 10 phần trăm ở cụm lớn. Thời gian trả kết quả, gồm cả việc gửi mẫu sang phòng xét nghiệm ở nước khác, là khoảng 14 đến 17 ngày; chính việc kết quả không đến kịp lúc điều tra chứ không phải chất lượng giải trình tự mới là nút thắt.
+
 ## Trong thực tế
 
 Một phòng xét nghiệm quốc gia giải trình tự mọi chủng đa kháng nhưng kết quả mất tám tuần mới có và chỉ đưa vào báo cáo thường niên.
@@ -82,6 +90,7 @@ Kết quả kháng thuốc ở tuần thứ tám không còn giá trị lâm sà
 - Việc đánh giá chủ yếu dựa trên quy trình, có đo thời gian trả kết quả nhưng chưa có chỉ số đầu ra nào được xác lập về tác động y tế công cộng.
 - Kinh nghiệm đã công bố đến từ nơi tỷ lệ mắc thấp; năng lực giải trình tự xây dựng cho COVID-19 ở các nước thu nhập thấp và trung bình là cơ hội để thay đổi điều đó.
 - Quyết định mục đích của chương trình trước, vì dự đoán kháng thuốc, điều tra lây truyền và giám sát xu hướng đòi hỏi những điều kiện khác nhau.
+- Tại Suriname, chỉ 13 phần trăm ca trong cụm được xác nhận có liên hệ dịch tễ, so với 57 phần trăm tại Hà Lan; khác biệt nằm ở việc điều tra theo thời gian thực và nhân lực, không ở kỹ thuật.
 
 ## Tự kiểm tra
 
@@ -110,3 +119,4 @@ Kết quả kháng thuốc ở tuần thứ tám không còn giá trị lâm sà
 
 - Denholm JT và cộng sự. Whole genome sequencing for Mycobacterium tuberculosis in public health responses: a review of current practice and enablers in select low-incidence jurisdictions. *BMC Public Health* 2026. [PMID 41840620](https://pubmed.ncbi.nlm.nih.gov/41840620/) · [DOI](https://doi.org/10.1186/s12889-026-26979-0)
 - Mboowa G. Reimagining Tuberculosis Control in the Era of Genomics: The Case for Global Investment in Mycobacterium tuberculosis Genomic Surveillance. *Pathogens* 2025. [PMID 41156587](https://pubmed.ncbi.nlm.nih.gov/41156587/) · [DOI](https://doi.org/10.3390/pathogens14100975)
+- Commiesie E và cộng sự. Genomic surveillance of TB: cluster identification and transmission insights. *IJTLD Open* 2026. [PMID 43032806](https://pubmed.ncbi.nlm.nih.gov/43032806/) · [DOI](https://doi.org/10.5588/ijtldopen.26.0115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13763967/)

@@ -66,6 +66,18 @@ Goig and colleagues showed that removing contaminant reads with a taxonomic clas
 mono
 ```
 
+### A recent example, and a misleading metric
+
+A study of sequencing directly from sputum shows how contamination behaves in practice ([Walter et al 2026](https://doi.org/10.1099/mgen.0.001806)). The authors processed seven pairs of sputum and cultured isolate from the same patients. In the cultured samples a mean of 92 percent of reads belonged to tuberculosis. In the captured sputum samples that fell to 48 percent, and **four of seven samples had more than a quarter of their reads assigned to *Pseudomonas***, mostly *Pseudomonas fluorescens*, a common environmental organism.
+
+The measured consequence is clear: mean coverage in the four heavily contaminated samples was 120-fold against 1,980-fold in the rest. When target DNA is scarce, other organisms compete at the enrichment step itself.
+
+**The most important finding concerns how contamination is detected.** After taxonomic filtering, the proportion of reads mapping to the tuberculosis genome stayed high even in heavily contaminated samples, around 95 percent. In other words, **mapping rate is not a contamination metric**. A ruined sample can still produce reassuring quality numbers. What is needed is a sample-level filter based on the taxonomic composition of the whole read set, not on the mapping rate.
+
+**Where the residual noise goes.** In the contaminated samples, the low-frequency variants surviving filtration were concentrated in *rrs*, the 16S gene, which is conserved between tuberculosis and *Pseudomonas*. Reads from the other organism map onto that gene, and the variant caller reports the mismatches as real variants. The authors recommend excluding genes conserved across species, such as *rrs*, from variant identification in culture-free sequencing.
+
+This is worth remembering because *rrs* is also the gene linked to aminoglycoside resistance. An unexpected *rrs* result in a culture-free sample should be checked for contamination before it is read as resistance.
+
 ## See it in practice
 
 - **Sequence your blanks.** It costs a fraction of a flow cell and it is the only way to characterise your own reagent background.
@@ -85,6 +97,9 @@ mono
 - The four sources are NTM, oral flora, reagent background and index hopping; only the first three are removed by taxonomic filtering.
 - Index hopping produces genuine *M. tuberculosis* reads from another sample and mimics heteroresistance.
 - A pipeline without a taxonomic filtering step, a recorded contaminant fraction and sequenced negative controls should be treated as unvalidated.
+- Among seven directly sequenced sputum samples, four had more than a quarter of reads from Pseudomonas, and coverage fell from about 1,980-fold to 120-fold.
+- The mapping rate stayed high in heavily contaminated samples, so it cannot serve as a contamination metric.
+- The residual noise concentrated in rrs, a gene conserved across species that is also linked to aminoglycoside resistance.
 
 ## Key terms
 
@@ -99,6 +114,7 @@ mono
 - Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 - Marin M et al. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Kohl TA et al. MTBseq: a comprehensive pipeline for whole genome sequence analysis of Mycobacterium tuberculosis complex isolates. *PeerJ* 2018. [PMID 30479891](https://pubmed.ncbi.nlm.nih.gov/30479891/) · [DOI](https://doi.org/10.7717/peerj.5895)
+- Walter KS et al. Optimizing culture-free approaches to recover high-quality Mycobacterium tuberculosis genomic variation. *Microb Genom* 2026. [PMID 42611044](https://pubmed.ncbi.nlm.nih.gov/42611044/) · [DOI](https://doi.org/10.1099/mgen.0.001806) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13485273/)
 
 ### Recent reviews
 

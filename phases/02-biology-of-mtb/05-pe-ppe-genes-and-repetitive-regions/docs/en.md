@@ -55,6 +55,20 @@ So the field is holding two facts at once: the part of the genome that routine p
 {"items": [{"kind": "image", "src": "media/repeats-pangenome.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580352/", "title": "Repetitive sequence distorts reconstruction of the M. tuberculosis pangenome", "note": "Without repeats (top), clustering identifies homologous genes correctly. With repeats such as PE/PPE and IS6110 (bottom), homologous genes are split by mistake, so the accessory genome looks larger than it is.", "credit": "Negrete-Paz AM et al., Front Microbiol 2025;16:1695567, Figure 1. CC BY 4.0.", "w": 1400, "h": 1318}]}
 ```
 
+### What becomes visible once these genes can be read in full
+
+The authors assembled 216 complete genomes from clinical isolates and analysed the 169 pe/ppe genes separately, 109 of which are present in every genome ([García-Marín et al 2026](https://doi.org/10.1038/s41467-026-73869-5)).
+
+**Diversity is highly uneven.** Within the same family some genes are almost invariant, others highly variable, and within a single gene diversity is unevenly distributed. The main source of that diversity is not point mutation accumulating gradually but **gene conversion**, in which a stretch of one gene is replaced by the corresponding stretch of a relative. The authors delineate 172 such events across 28 pe/ppe genes.
+
+This explains why the family disrupts genomic analysis: one conversion event can create dozens of differing positions at once. In the study's own transmission analysis, an isolate carrying a conversion between two *pe_pgrs* genes gained 14 differing positions, which had to be counted as a single event rather than 14 independent mutations.
+
+**For vaccines the result cuts both ways.** Epitopes of PE/PPE antigens are generally strongly conserved: the dN/dS ratio in epitope regions is 0.17 against 0.48 and 0.45 elsewhere, indicating purifying selection holding these regions in place. That is good news for a vaccine antigen, since the target is relatively stable.
+
+There are exceptions, and they fall in the genes currently of interest: epitopes of *ppe57*, *ppe19* and *ppe18* did undergo gene conversion and accumulated many amino acid changes. The authors also record a 6 base deletion affecting one *ppe18* epitope in two isolates, and a 4,670 base deletion affecting one *pe_pgrs35* epitope in one isolate. What these changes mean for vaccine responses is not known, as the authors themselves state.
+
+The point to take away: the masked part of the genome is not merely hard to read, it also varies by a different mechanism from the rest, so it cannot be inferred from the rest.
+
 ## See it in practice
 
 - **Routine resistance calling is unaffected.** No first-line or second-line resistance determinant sits in a PE/PPE gene, so masking them does not hurt a TB-Profiler report.
@@ -72,6 +86,9 @@ So the field is holding two facts at once: the part of the genome that routine p
 - Short-read pipelines mask them because repeats make mapping ambiguous.
 - They are not simply variable antigens; selected members matter for virulence and export.
 - Masking is safe for resistance calling, slightly costly for transmission work, and fatal for antigen studies.
+- Gene conversion, not gradually accumulating point mutation, is the main source of diversity in the PE/PPE family: 172 events across 28 genes in 216 complete genomes.
+- A single conversion event can create dozens of differing positions at once, so it must be counted as one event in transmission analysis.
+- PE/PPE antigen epitopes are generally strongly conserved, but epitopes of ppe57, ppe19 and ppe18 did undergo gene conversion.
 
 ## Key terms
 
@@ -86,6 +103,7 @@ So the field is holding two facts at once: the part of the genome that routine p
 - Fishbein S et al. Phylogeny to function: PE/PPE protein evolution and impact on Mycobacterium tuberculosis pathogenicity. *Mol Microbiol* 2015. [PMID 25727695](https://pubmed.ncbi.nlm.nih.gov/25727695/) · [DOI](https://doi.org/10.1111/mmi.12981)
 - Ates LS et al. RD5-mediated lack of PE_PGRS and PPE-MPTR export in BCG vaccine strains results in strong reduction of antigenic repertoire but little impact on protection. *PLoS Pathog* 2018. [PMID 29912964](https://pubmed.ncbi.nlm.nih.gov/29912964/) · [DOI](https://doi.org/10.1371/journal.ppat.1007139)
 - Cole ST et al. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
+- García-Marín AM et al. Complete genomes reveal a refined map of Mycobacterium tuberculosis genetic diversity across evolutionary scales. *Nat Commun* 2026. [PMID 42251028](https://pubmed.ncbi.nlm.nih.gov/42251028/) · [DOI](https://doi.org/10.1038/s41467-026-73869-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13396471/)
 
 ### Recent reviews
 

@@ -53,6 +53,18 @@ Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc 
 
 *Nguồn: Negrete-Paz AM và cộng sự. Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications. 2025. [PMID 41190272](https://pubmed.ncbi.nlm.nih.gov/41190272/)*
 
+### Giải lại chính chủng H37Rv cho thấy điều gì
+
+Một nhóm nghiên cứu đã nuôi lại chủng H37Rv lưu giữ trong phòng thí nghiệm ở Trung Quốc, giải trình tự bằng cả đoạn đọc ngắn và đoạn đọc dài, rồi lắp ráp thành một nhiễm sắc thể vòng hoàn chỉnh và so với chính trình tự tham chiếu ([Chen và cộng sự 2026](https://doi.org/10.1099/mgen.0.001688)).
+
+Kết quả: bản lắp ráp mới dài 4.415.456 cặp base, khác trình tự tham chiếu ở **145 vị trí thay thế base, 49 biến thể thêm hoặc mất base và 14 biến thể cấu trúc**, trong đó 84 vị trí thay thế làm đổi acid amin. Mười bốn biến thể cấu trúc nằm rải ở chín vùng, phần lớn thuộc họ gen PE_PGRS và PPE, cùng một bản sao nhân đôi của phần tử IS*6110*. Một vùng chứa bản sao PPE38 nguyên vẹn, một bản sao PPE38 bị cắt ngắn và hai gen *esx* chưa có trong trình tự tham chiếu.
+
+**Phần lớn những khác biệt này không phải là tiến hóa của chủng.** Nhóm tác giả lập luận rằng chúng phản ánh giới hạn của công nghệ giải trình tự năm 1998. Bằng chứng ủng hộ là khi so với một nhóm khác đã giải trình tự lại H37Rv bằng đoạn đọc dài trước đó, hai bản lắp ráp chỉ khác nhau 16 vị trí. Nói cách khác, hai phòng thí nghiệm độc lập dùng công nghệ mới cho ra kết quả gần như trùng nhau, và cả hai đều khác bản năm 1998 ở những chỗ giống nhau.
+
+Vì khoảng 10 phần trăm bộ gen là vùng lặp, công nghệ cũ dễ bỏ sót đúng những phần tử nằm trong vùng lặp, kể cả gen liên quan độc lực. Nhóm tác giả đề nghị cập nhật trình tự tham chiếu bằng phương pháp phối hợp hai công nghệ, và nên làm từ chủng gốc được lưu giữ ở ngân hàng chủng.
+
+Điều này không làm hỏng công việc hằng ngày: các đột biến kháng thuốc nằm trong các gen lõi được bảo tồn, nơi trình tự tham chiếu chính xác. Nhưng nó nhắc lại ý đã nêu ở trên theo cách cụ thể: **bản tham chiếu là một sản phẩm kỹ thuật của thời điểm nó được tạo ra, không phải một hằng số của tự nhiên.**
+
 ## Trong thực tế
 
 - Khi phiếu ghi "vị trí 761155, C thành T", đó là tọa độ trên bộ gen H37Rv. Dùng bản tham chiếu khác thì con số sẽ khác.
@@ -69,6 +81,8 @@ Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc 
 - Mọi tọa độ đột biến và tên gen chuẩn trong lĩnh vực lao đều là tọa độ H37Rv.
 - Số Rv được đánh dọc theo nhiễm sắc thể; chữ c ở cuối cho biết gen nằm trên mạch bổ sung.
 - Bản tham chiếu không thể hiện những phần mà chủng lâm sàng có nhưng H37Rv không có. Vì vậy luôn cần hỏi quy trình phân tích đã xử lý các đoạn đọc không gióng được như thế nào.
+- Giải lại chính chủng H37Rv bằng công nghệ hiện nay cho ra 145 vị trí thay thế base, 49 biến thể thêm hoặc mất base và 14 biến thể cấu trúc khác với trình tự tham chiếu năm 1998.
+- Phần lớn khác biệt đó phản ánh giới hạn của công nghệ năm 1998, chứ không phải chủng đã tiến hóa; hai phòng thí nghiệm giải lại độc lập chỉ khác nhau 16 vị trí.
 
 ## Tự kiểm tra
 
@@ -92,6 +106,7 @@ Cũng chính khác biệt phương pháp này tạo ra tranh luận về việc 
 - WHO. Danh mục đột biến ở phức hợp Mycobacterium tuberculosis và liên quan với kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240124653)
 - Cole ST và cộng sự. Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence. *Nature* 1998. [PMID 9634230](https://pubmed.ncbi.nlm.nih.gov/9634230/) · [DOI](https://doi.org/10.1038/31159)
 - Comas I và cộng sự. Out-of-Africa migration and Neolithic coexpansion of Mycobacterium tuberculosis with modern humans. *Nat Genet* 2013. [PMID 23995134](https://pubmed.ncbi.nlm.nih.gov/23995134/) · [DOI](https://doi.org/10.1038/ng.2744)
+- Chen H và cộng sự. Hybrid sequencing reveals incompleteness of the H37Rv reference genome and highlights lineage-specific genomic divergence in Mycobacterium tuberculosis. *Microb Genom* 2026. [PMID 42224013](https://pubmed.ncbi.nlm.nih.gov/42224013/) · [DOI](https://doi.org/10.1099/mgen.0.001688) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13225438/)
 
 ### Tổng quan gần đây
 

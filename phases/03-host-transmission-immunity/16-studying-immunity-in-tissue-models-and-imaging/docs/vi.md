@@ -66,6 +66,16 @@ Cùng một tác nhân có thể tạo hai loại u hạt ở hai vật chủ kh
 
 **Khỉ và hạch trung thất.** PET-CT trên khỉ theo dõi được cả hạch, không chỉ phổi. Tuy nhiên, hình ảnh không phản ánh hoàn toàn tình trạng vi khuẩn: 96,3% hạch bắt FDG mạnh có vi khuẩn sống, nhưng 40 trong 240 hạch không phát hiện được trên PET cũng có vi khuẩn sống ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)).
 
+### Cấu trúc giống u hạt dựng từ tế bào máu người
+
+Một mô hình được dùng ngày càng nhiều là cấu trúc giống u hạt, tạo ra bằng cách gây nhiễm vi khuẩn lao vào tế bào đơn nhân máu ngoại vi của người rồi để chúng tự tổ chức lại ([Mastrostefano và cộng sự 2026](https://doi.org/10.1093/femsre/fuag053)).
+
+Mô hình này tái hiện được một số đặc điểm của giai đoạn hình thành u hạt sớm. Bạch cầu đơn nhân biệt hóa thành đại thực bào ngay cả khi không bổ sung cytokine hay yếu tố tăng trưởng. Lympho bào là thành phần không thể thiếu: nếu nuôi riêng đại thực bào thì vi khuẩn vẫn nhân lên nhưng các tế bào không tụ lại thành khối ba chiều và không biệt hóa thành tế bào dạng biểu mô hay tế bào khổng lồ nhiều nhân. Quá trình tạo khối đi kèm một pha viêm với TNF-α, IFN-γ, IL-6, IL-8 và IL-12, thường đạt đỉnh trong 5 đến 6 ngày đầu; từ ngày thứ 6 đến thứ 8, IL-10 tăng lên trong khi TNF-α và IFN-γ giảm.
+
+Nền miễn dịch của người cho mẫu cũng làm thay đổi kết quả: lympho bào từ người nhiễm lao tiềm ẩn tạo ra cấu trúc nhiều hơn, tiết nhiều cytokine hơn và kiểm soát vi khuẩn tốt hơn. Chủng vi khuẩn cũng vậy: trên 14 chủng lâm sàng thuộc năm dòng, mức hoạt hóa tế bào T CD4 và CD8 tương quan nghịch với tốc độ phát triển của vi khuẩn, trong đó các chủng cổ thuộc dòng 1 và dòng 5 gây đáp ứng mạnh nhất còn các chủng Beijing hiện đại gây đáp ứng yếu nhất.
+
+Giới hạn của mô hình cần được nêu rõ. Trong khoảng hai tuần nuôi cấy, các khối này không tạo được cấu trúc đặc chắc hay lõi hoại tử bã đậu, còn bạch cầu trung tính và các đáp ứng lympho T và B đã có trí nhớ miễn dịch thì vắng mặt hoặc rất ít. Nói cách khác, mô hình mô tả pha sớm, mang tính bẩm sinh, của đáp ứng vật chủ chứ không phải u hạt trưởng thành.
+
 ## Trong thực tế
 
 **Khám phá hình ảnh thật.** [Atlas u hạt lao CyCIF (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) cho phép phóng to hình ảnh đa kênh của u hạt lao ngay trên trình duyệt. Hãy thử:
@@ -87,6 +97,7 @@ Trích dẫn atlas là "CyCIF.org, RRID:SCR_016267".
 - Multiplexed imaging cho thấy "khu phố tế bào" bên trong u hạt.
 - Các tổn thương khác nhau, ngay trong cùng một người.
 - Các atlas công khai cho phép mọi người khám phá hình ảnh mô lao thật.
+- Cấu trúc giống u hạt từ tế bào máu người tái hiện pha sớm của đáp ứng vật chủ, không có lõi hoại tử bã đậu và không có đáp ứng lympho đã có trí nhớ miễn dịch.
 
 ## Tự kiểm tra
 
@@ -113,6 +124,7 @@ Trích dẫn atlas là "CyCIF.org, RRID:SCR_016267".
 - McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022. [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Ramakrishnan L. Revisiting the role of the granuloma in tuberculosis. *Nat Rev Immunol* 2012. [PMID 22517424](https://pubmed.ncbi.nlm.nih.gov/22517424/) · [DOI](https://doi.org/10.1038/nri3211)
 - [Atlas u hạt lao CyCIF, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022), RRID:SCR_016267.
+- Mastrostefano E và cộng sự. Granuloma-like structures in tuberculosis: a critical review of their biology, quantitation and use. *FEMS Microbiol Rev* 2026. [PMID 42905457](https://pubmed.ncbi.nlm.nih.gov/42905457/) · [DOI](https://doi.org/10.1093/femsre/fuag053) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13741237/)
 
 ### Tổng quan gần đây
 

@@ -52,6 +52,18 @@ Ba kết quả đáng ghi nhớ:
 
 *Nguồn: Torracinta L và cộng sự. Immune mechanisms mediating the heterologous effects of BCG vaccination: a systematic review. 2025. [PMID 40458396](https://pubmed.ncbi.nlm.nih.gov/40458396/)*
 
+### Tế bào đã nhiễm BCG có thể truyền thay đổi biểu sinh sang tế bào khác
+
+Phần lớn nghiên cứu về miễn dịch huấn luyện mô tả thay đổi xảy ra bên trong chính tế bào đã tiếp xúc với kích thích. Một nghiên cứu trên tế bào người đặt câu hỏi khác: tế bào đã nhiễm BCG có làm thay đổi những tế bào chưa từng tiếp xúc với vi khuẩn hay không ([Ellinger và cộng sự 2026](https://doi.org/10.1111/tra.70060)).
+
+Nhóm nghiên cứu dùng hệ thống nuôi cấy hai ngăn, trong đó đại thực bào đã nhiễm BCG và bạch cầu đơn nhân chưa tiếp xúc không chạm vào nhau nhưng trao đổi được các yếu tố hòa tan và túi ngoại bào. Các đại thực bào hình thành từ nhóm bạch cầu đơn nhân này có kiểu methyl hóa ADN khác với nhóm chứng, gồm nhóm nuôi cùng đại thực bào không xử lý, nhóm nuôi cùng đại thực bào nhiễm *S. aureus*, và nhóm nuôi cùng đại thực bào phơi nhiễm hydrogen peroxide. Thay đổi methyl hóa đi kèm xu hướng giảm tải lượng vi khuẩn lao trong ống nghiệm. Túi ngoại bào do đại thực bào nhiễm BCG tiết ra cũng có thành phần protein riêng, giàu các con đường liên quan đến bệnh lao.
+
+Khi đối chiếu dữ liệu protein của túi ngoại bào với dữ liệu methyl hóa của tế bào nhận, nhóm nghiên cứu nhận ra một mạng lưới lấy TNF làm trung tâm, giàu các con đường liên quan đến thực bào và bệnh lao. Điều này phù hợp với vai trò đã biết của TNF trong kiểm soát vi khuẩn lao, nhưng ở đây TNF xuất hiện như một điểm nút của tín hiệu giữa các tế bào chứ không phải như một cytokine do chính tế bào nhận tiết ra.
+
+Cần đọc kết quả này đúng mức. Mức giảm tải lượng vi khuẩn chỉ là xu hướng, phân tích kết hợp hai bộ dữ liệu là phân tích thăm dò, và chính nhóm tác giả nêu rằng cần nghiên cứu với túi ngoại bào tinh sạch để tách vai trò của túi ngoại bào khỏi vai trò của các yếu tố hòa tan khác.
+
+Điều đáng ghi nhớ là hướng đặt câu hỏi: nếu tín hiệu huấn luyện truyền được giữa các tế bào, thì phạm vi ảnh hưởng của BCG rộng hơn số tế bào thực sự gặp vi khuẩn.
+
 ## Trong thực tế
 
 ```media
@@ -73,6 +85,7 @@ Ba kết quả đáng ghi nhớ:
 - Trained immunity là trí nhớ bẩm sinh lưu dưới dạng thay đổi biểu sinh và chuyển hóa.
 - Đường tiêm và liều làm thay đổi tác dụng của BCG trong mô hình động vật.
 - Vắc-xin mới như M72/AS01E đầy hứa hẹn nhưng cần được khẳng định.
+- Tín hiệu từ đại thực bào đã nhiễm BCG có thể làm thay đổi methyl hóa ADN ở tế bào chưa tiếp xúc, nhưng bằng chứng hiện mới ở mức thăm dò trong ống nghiệm.
 
 ## Tự kiểm tra
 
@@ -99,6 +112,7 @@ Ba kết quả đáng ghi nhớ:
 - Darrah PA và cộng sự. Prevention of tuberculosis in macaques after intravenous BCG immunization. *Nature* 2020. [PMID 31894150](https://pubmed.ncbi.nlm.nih.gov/31894150/) · [DOI](https://doi.org/10.1038/s41586-019-1817-8)
 - Tait DR và cộng sự. Final analysis of a trial of M72/AS01E vaccine to prevent tuberculosis. *N Engl J Med* 2019. [PMID 31661198](https://pubmed.ncbi.nlm.nih.gov/31661198/) · [DOI](https://doi.org/10.1056/NEJMoa1909953)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Ellinger L và cộng sự. Epigenetic Crosstalk Between BCG-Infected Macrophages and Naive Monocytes: Potential Role of the Extracellular Vesicles. *Traffic* 2026. [PMID 43081668](https://pubmed.ncbi.nlm.nih.gov/43081668/) · [DOI](https://doi.org/10.1111/tra.70060) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13798133/)
 
 ### Tổng quan gần đây
 

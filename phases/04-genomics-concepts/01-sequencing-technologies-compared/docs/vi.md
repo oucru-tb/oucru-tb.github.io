@@ -62,6 +62,22 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 
 Đó là kết quả thật, và cũng là lời cảnh báo: 62% không phải 100%, và cả 40 mẫu đều soi dương tính. Bài 04-02 bàn kỹ chuyện này.
 
+### Hai công nghệ cho cùng một câu trả lời đến mức nào
+
+Một nghiên cứu thẩm định tại bệnh viện đã chạy song song hai công nghệ trên cùng các ống nuôi cấy MGIT dương tính, tổng cộng 264 ống, trong đó 240 ống có dữ liệu của cả hai bên ([Baker và cộng sự 2026](https://doi.org/10.1128/spectrum.01402-26)).
+
+Ở mức kết luận, hai công nghệ gần như trùng nhau. Định danh loài khớp ở 98,3 phần trăm số mẫu, trên 21 loài khác nhau. Trên 42 hệ gen vi khuẩn lao, kết quả gán dòng khớp hoàn toàn. Khoảng cách SNP tính chéo giữa hai nền tảng trung bình là 0,3, với 81 phần trăm số mẫu cho kết quả giống hệt nhau, và mức chênh lớn nhất là 7 vị trí.
+
+Nói cách khác, với câu hỏi "đây là loài gì, dòng nào, có gần chủng kia không", việc chọn công nghệ gần như không làm thay đổi câu trả lời.
+
+**Khác biệt nằm ở những chỗ khác.** Nghiên cứu đó cũng cho thấy một sai sót hệ thống ở phía nanopore, được bàn trong bài 07-02, và một khác biệt thực hành quan trọng hơn: lượng DNA thu được. Với quy trình tách chiết cũ, 66 phần trăm số mẫu không đạt mức DNA cần cho phương pháp chuẩn bị thư viện không dùng PCR; quy trình tối ưu nâng nồng độ trung vị từ khoảng 0,5 lên 12,4 nanogram mỗi microlit.
+
+**Điểm cần rút ra khi chọn mua máy.** Phần quyết định được hay không thường không phải là hóa học giải trình tự, mà là các bước trước đó: tách chiết DNA, lượng DNA thu được, và thời gian từ lúc ống nuôi cấy dương tính đến lúc có kết quả. Trong nghiên cứu này, định danh loài có được sau 6 giờ ở 98,3 phần trăm số mẫu, và chính con số đó mới là thứ thay đổi cách làm việc của phòng xét nghiệm.
+
+### Trục thứ tư: lượng DNA đích mà phương pháp cần có
+
+Khi làm việc trực tiếp trên bệnh phẩm, thông số quyết định không phải chiều dài đoạn đọc mà là lượng DNA vi khuẩn lao tối thiểu cần có. Một nghiên cứu chạy song song hai cách tiếp cận trên cùng 96 mẫu đờm đo được hai ngưỡng khác nhau rõ rệt: giải trình tự đích hoạt động từ khoảng 10 bản sao hệ gen, còn giải trình tự toàn hệ gen trực tiếp cần khoảng 100 bản sao ([Iannucci và cộng sự 2026](https://doi.org/10.1186/s13073-026-01726-7)). Chênh lệch mười lần này quyết định bao nhiêu phần trăm số người bệnh có thể được làm xét nghiệm, và nó không xuất hiện trong bất kỳ bảng thông số kỹ thuật nào của máy. Bài 04-11 bàn kỹ phép đánh đổi này.
+
 ## Trong thực tế
 
 - **Hỏi xem phòng xét nghiệm sẽ giải trình tự cái gì.** Chỉ chủng nuôi cấy, hay cả bệnh phẩm trực tiếp? Câu trả lời này thu hẹp lựa chọn hơn mọi thông số kỹ thuật.
@@ -81,6 +97,8 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 - Độ sâu bao phủ, thường từ 30 đến 50 lần trở lên, quan trọng ngang chiều dài read khi gọi kháng thuốc.
 - Giải trình tự trực tiếp từ bệnh phẩm là khả thi nhưng chưa trọn vẹn: trong nghiên cứu Oxford, 24 trên 40 mẫu soi dương tính (62%) cho dự đoán kháng thuốc đầy đủ.
 - Máy phù hợp phụ thuộc vào số mẫu, chuỗi cung ứng và bảo trì ít nhất ngang với hóa học.
+- Trên 240 ống nuôi cấy có dữ liệu của cả hai công nghệ, định danh loài khớp 98,3 phần trăm và khoảng cách SNP tính chéo trung bình là 0,3.
+- Yếu tố quyết định thường là bước tách chiết DNA và thời gian trả kết quả, chứ không phải hóa học giải trình tự.
 
 ## Thuật ngữ chính
 
@@ -95,6 +113,8 @@ Trục thứ ba, mà catalogue không quảng cáo, là máy có làm việc đ�
 - Votintseva AA và cộng sự. Same-day diagnostic and surveillance data for tuberculosis via whole-genome sequencing of direct respiratory samples. *J Clin Microbiol* 2017. [PMID 28275074](https://pubmed.ncbi.nlm.nih.gov/28275074/) · [DOI](https://doi.org/10.1128/JCM.02483-16)
 - Marin M và cộng sự. Benchmarking the empirical accuracy of short-read sequencing across the M. tuberculosis genome. *Bioinformatics* 2022 (correction *Bioinformatics* 2023;39:btad107). [PMID 35020793](https://pubmed.ncbi.nlm.nih.gov/35020793/) · [DOI](https://doi.org/10.1093/bioinformatics/btac023)
 - Phelan JE và cộng sự. Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs. *Genome Med* 2019. [PMID 31234910](https://pubmed.ncbi.nlm.nih.gov/31234910/) · [DOI](https://doi.org/10.1186/s13073-019-0650-x)
+- Baker CS và cộng sự. Validation of an optimized Oxford Nanopore sequencing workflow versus Illumina for mycobacteria from primary MGIT culture. *Microbiol Spectr* 2026. [PMID 42622428](https://pubmed.ncbi.nlm.nih.gov/42622428/) · [DOI](https://doi.org/10.1128/spectrum.01402-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13689354/)
+- Iannucci I và cộng sự. Towards culture-free sequencing of Mycobacterium tuberculosis: evaluating new targeted and whole-genome approaches for genotyping and drug resistance profiling. *Genome Med* 2026. [PMID 42482138](https://pubmed.ncbi.nlm.nih.gov/42482138/) · [DOI](https://doi.org/10.1186/s13073-026-01726-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13670635/)
 
 ### Tổng quan gần đây
 

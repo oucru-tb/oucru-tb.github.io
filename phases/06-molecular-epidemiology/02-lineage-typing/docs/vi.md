@@ -80,6 +80,14 @@ Cần đọc các số liệu này một cách thận trọng:
 - Nghiên cứu không phân biệt được tái phát do chủng cũ với tái nhiễm.
 - Người bệnh dùng phác đồ 8 tháng, chỉ có rifampicin trong 2 tháng đầu. Kết quả có thể không áp dụng cho phác đồ 6 tháng hiện nay.
 
+### Mã vạch SNP được mở rộng theo thời gian
+
+Mã vạch không phải một bộ cố định. Bộ đầu tiên được dùng rộng rãi do Coll và cộng sự xây dựng từ 1.601 hệ gen, gồm 62 SNP, phân biệt các dòng chính ở người và 55 dòng phụ. Napier và cộng sự sau đó phân tích 35.298 hệ gen và mở rộng thành bộ 90 SNP, bao phủ 90 dòng, dòng phụ hoặc loài, gồm cả các loài thích nghi với động vật. Gần đây hơn, Shitikov và Bespiatykh hợp nhất các hệ thống đã công bố trên hơn 10.000 hệ gen, nhận diện 169 dòng và dòng phụ cùng chín loài thích nghi với động vật, sắp xếp theo năm cấp bậc, và đề xuất bộ 213 SNP mã vạch ([Valencia-Trujillo và cộng sự 2026](https://doi.org/10.3390/pathogens15111168)).
+
+Danh sách dòng cũng chưa khép lại. Năm 2024, phân tích hơn 100.000 hệ gen phát hiện một nhánh ở Trung Phi chưa từng được mô tả, được đề xuất là dòng 10 của *M. africanum*. Hai hệ gen thuộc nhánh này mang 375 SNP đặc trưng, trong đó 243 SNP không có trong bộ dữ liệu tham chiếu 102.001 hệ gen.
+
+Vì vậy, một kết quả xác định dòng luôn gắn với phiên bản công cụ và bộ mã vạch đã dùng. Nhóm tác giả tổng quan đề nghị mỗi nghiên cứu nêu đủ bốn yếu tố khi báo cáo dòng: phương pháp định type, cấp bậc phân loại được gán, bộ chỉ dấu hoặc công cụ tin sinh học đã dùng, và tên họ chủng lịch sử nếu có. Khi không thiết lập được tương ứng trực tiếp giữa tên lịch sử và phân loại hệ gen, nên ghi cả hai mà không hàm ý chúng tương đương.
+
 ## Trong thực tế
 
 Một phiếu kết quả ghi "dòng 4.3.3 (LAM)". Một đồng nghiệp hỏi chủng này có nguy hiểm hơn không.
@@ -94,6 +102,7 @@ Câu trả lời trung thực là dòng vi khuẩn cho biết chủng nằm ở 
 - Dòng vi khuẩn có liên quan đến lây truyền, kiểu kháng thuốc và hiệu năng chẩn đoán ở cấp quần thể, nhưng bị nhiễu bởi yếu tố địa lý và quần thể vật chủ.
 - Dòng vi khuẩn không làm thay đổi xử trí một người bệnh cụ thể; kết quả kháng sinh đồ thì có.
 - Trong một đoàn hệ tại Hà Nội, chủng Beijing hiện đại liên quan đến tái phát, nhưng không liên quan độc lập đến thất bại điều trị.
+- Bộ mã vạch SNP đã lớn dần từ 62 lên 90 rồi 213 SNP, nên khi báo cáo dòng cần nêu cả công cụ và bộ chỉ dấu đã dùng.
 
 ## Tự kiểm tra
 

@@ -78,6 +78,16 @@ Hai ví dụ cho thấy khâu mất dấu nhiều nhất khác nhau giữa các 
 
 Ba nguyên nhân thường gặp làm người bệnh mất dấu giữa chẩn đoán và điều trị là chuyển cơ sở nhưng không có mã định danh thống nhất, thông tin liên lạc không đọc được và sổ sách trên giấy. Đây là những khâu mà nhân viên phòng xét nghiệm và phòng khám có thể cải thiện trực tiếp. Bài 14-02 trình bày chi tiết cách xây dựng và đọc chuỗi chăm sóc.
 
+### Chậm trễ chẩn đoán gắn với kết cục điều trị như thế nào
+
+Chuỗi chăm sóc không chỉ là sơ đồ mô tả. Một nghiên cứu thuần tập tiến cứu đa quốc gia đã đo trực tiếp mối liên hệ giữa độ dài của hành trình người bệnh và kết cục. Nghiên cứu thu nhận 1.438 người từ 15 tuổi trở lên mắc lao phổi, bắt đầu điều trị từ tháng 9 năm 2022 đến tháng 4 năm 2024 tại năm phòng khám lao và HIV ở Malawi, Mozambique, Nam Phi, Zambia và Zimbabwe ([Wüthrich và cộng sự 2026](https://doi.org/10.1186/s40249-026-01517-7)).
+
+Thời gian trung vị từ khi có triệu chứng đầu tiên đến khi được chẩn đoán là 41 ngày, khoảng tứ phân vị từ 19 đến 80 ngày. Khoảng một nửa số người bệnh, 684 người tức 48 phần trăm, không đi khám ở đâu trước khi được chẩn đoán; số còn lại thường đến trạm y tế ban đầu hoặc bệnh viện công trước.
+
+Các mối liên quan với kết cục được đo bằng con số. Mỗi 41 ngày chậm trễ thêm đi kèm tỷ số chênh tử vong 1,06 (khoảng tin cậy 95% từ 1,03 đến 1,08) và tỷ số chênh bỏ theo dõi 1,08 (từ 1,06 đến 1,10). Đáng chú ý hơn, mỗi lần đi khám trước khi được chẩn đoán đi kèm tỷ số chênh tử vong 1,49 (từ 1,20 đến 1,85). Thời gian chậm trễ dài hơn cũng đi kèm chất lượng cuộc sống thấp hơn.
+
+Con số về số lần đi khám đáng để dừng lại. Một người bệnh đã đến cơ sở y tế nhiều lần mà vẫn chưa được chẩn đoán không chỉ mất thời gian: mỗi lần bỏ lỡ cơ hội chẩn đoán là một dấu hiệu cho thấy bệnh đã nặng hơn hoặc biểu hiện không điển hình. Đây là nghiên cứu quan sát, nên các con số mô tả mối liên quan chứ không chứng minh quan hệ nhân quả.
+
 ## Trong thực tế
 
 ```case
@@ -102,6 +112,7 @@ Ba nguyên nhân thường gặp làm người bệnh mất dấu giữa chẩn 
 - Cần nắm vững định nghĩa kết quả điều trị của WHO, vì đó là cách chương trình đo lường thành công.
 - Hình thức hỗ trợ phù hợp với điều kiện sống của người bệnh giúp ngăn tình trạng bỏ điều trị.
 - Khâu làm mất dấu nhiều người bệnh nhất khác nhau giữa các địa phương, nên cần xem số liệu tại chỗ trước khi chọn can thiệp.
+- Mỗi lần đi khám trước khi được chẩn đoán đi kèm tỷ số chênh tử vong 1,49, nên số lần tiếp xúc bị bỏ lỡ là một chỉ số đáng theo dõi.
 
 ## Tự kiểm tra
 
@@ -126,6 +137,7 @@ Ba nguyên nhân thường gặp làm người bệnh mất dấu giữa chẩn 
 - Subbaraman R và cộng sự. The tuberculosis cascade of care in India's public sector. *PLoS Med* 2016. [PMID 27780217](https://pubmed.ncbi.nlm.nih.gov/27780217/) · [DOI](https://doi.org/10.1371/journal.pmed.1002149)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Faust L và cộng sự. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)
+- Wüthrich L và cộng sự. Diagnostic delays and patient journeys through the tuberculosis care cascade and associations with treatment outcomes. *Infect Dis Poverty* 2026. [PMID 43229348](https://pubmed.ncbi.nlm.nih.gov/43229348/) · [DOI](https://doi.org/10.1186/s40249-026-01517-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13894586/)
 
 ### Tổng quan gần đây
 
