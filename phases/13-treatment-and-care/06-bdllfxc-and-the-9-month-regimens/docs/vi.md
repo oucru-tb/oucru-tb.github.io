@@ -101,6 +101,24 @@ Mọi lựa chọn đều phụ thuộc vào kết quả kháng sinh đồ fluor
 {"items": [{"kind": "image", "src": "media/inspire-tb-fq-split.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107636/", "title": "Kết quả nhạy cảm với fluoroquinolone quyết định nhánh điều trị: sơ đồ thử nghiệm INSPIRE-TB", "note": "Ngay sau khi xác định kháng rifampicin, xét nghiệm Xpert MTB/XDR chia người bệnh thành hai nhóm: nhạy, FQ(S), và kháng fluoroquinolone, FQ(R). Mỗi nhóm có phác đồ so sánh riêng. Dấu nhân đỏ là nhánh đã ngừng tuyển. Đây là thiết kế nghiên cứu, chưa phải kết quả.", "credit": "Zhang Y et al., BMC Infect Dis 2026;26:828, Figure 1. CC BY 4.0.", "w": 798, "h": 502}]}
 ```
 
+### So sánh gián tiếp các phác đồ ngắn với nhau
+
+Không có thử nghiệm nào so sánh trực tiếp mọi phác đồ ngắn với nhau. Phân tích gộp mạng lưới (network meta-analysis) lấp khoảng trống đó bằng cách dùng nhóm điều trị chuẩn làm điểm nối chung. Một phân tích gộp mạng lưới trên 11 nghiên cứu, gồm 4 thử nghiệm ngẫu nhiên và 7 nghiên cứu thuần tập, với 3.548 người mắc lao đa kháng hoặc kháng rifampicin, xếp hạng các phác đồ theo hiệu quả và theo biến cố bất lợi ([Abraham và cộng sự 2024](https://doi.org/10.1186/s12879-024-09960-3)).
+
+| Phác đồ | Kết cục thuận lợi so với điều trị chuẩn dài ngày |
+| --- | --- |
+| 6 tháng BdqLzdLfxZ kèm Trd, Eto hoặc Hh | Nguy cơ tương đối 2,20 (khoảng tin cậy 95% từ 1,22 đến 4,13) |
+| 9 đến 12 tháng có aminoglycoside, kèm moxifloxacin hoặc levofloxacin | Nguy cơ tương đối 1,67 (từ 1,45 đến 1,92) |
+| 6 tháng BPaLM | Nguy cơ tương đối 1,64 (từ 1,24 đến 2,16) |
+
+Về an toàn, thứ tự đảo ngược một phần. So với điều trị chuẩn, nguy cơ biến cố bất lợi nặng từ độ 3 trở lên thấp hơn rõ ở BPaLM (nguy cơ tương đối 0,33; từ 0,20 đến 0,55), ở BPaL (0,36; từ 0,22 đến 0,59) và ở BPaLC (0,54; từ 0,37 đến 0,80). Ngược lại, phác đồ 6 tháng BdqLzdLfxZ kèm Trd, Eto hoặc Hh, tức phác đồ đứng đầu về hiệu quả, lại **làm tăng** nguy cơ biến cố bất lợi nặng (nguy cơ tương đối 1,43; từ 1,09 đến 1,90).
+
+Nguyên nhân chủ yếu là linezolid. Trong thử nghiệm NExT, 17 trên 49 người phải ngừng hoặc đổi thuốc vì biến cố bất lợi; linezolid là thủ phạm ở 11 trong 17 trường hợp, và 10 trong 11 trường hợp đó là thiếu máu.
+
+Phác đồ BPaL và các biến thể của nó cũng ít biến cố bất lợi hơn ở từng hệ cơ quan: thận (BPaLC), gan (BPaL, nguy cơ tương đối 0,21), kéo dài khoảng QTc (BPaL, 0,05) và bệnh thần kinh ngoại biên (BPaLC 0,43 và BPaLM 0,50). Phác đồ 9 đến 11 tháng có aminoglycoside đứng đầu về biến cố tai và tiền đình, đúng như dự đoán với thuốc tiêm.
+
+Cần đọc kết quả này một cách thận trọng. Bảy trong 11 nghiên cứu là nghiên cứu thuần tập, phần lớn là nhãn mở, thời gian điều trị và nhóm chứng khác nhau giữa các nghiên cứu, và hầu hết nghiên cứu thực hiện ở người lớn. Nói cách khác, bảng xếp hạng này hỗ trợ cho khuyến cáo của WHO chứ không thay thế được một thử nghiệm so sánh trực tiếp.
+
 ## Trong thực tế
 
 Một phụ nữ 34 tuổi bị lao phổi kháng rifampicin. Xpert MTB/XDR không thấy kháng fluoroquinolone. Chị đang mang thai 14 tuần.
@@ -117,6 +135,8 @@ BPaLM không phải lựa chọn đầu tay trong thai kỳ vì dữ liệu về
 - Ba phác đồ 9 tháng BLMZ, BLLfxCZ và BDLLfxZ không thua kém điều trị chuẩn, nhưng chỉ dùng khi đã loại trừ kháng fluoroquinolone.
 - endTB-Q **chưa** chứng minh được BDLC rút ngắn không thua kém ở người kháng fluoroquinolone; người có tổn thương lan rộng có thể cần điều trị dài hơn.
 - Kết quả kháng sinh đồ fluoroquinolone là điểm rẽ cho mọi quyết định trên.
+- Phân tích gộp mạng lưới xếp BPaLM vào nhóm hiệu quả cao nhất, đồng thời là nhóm ít biến cố bất lợi nặng nhất.
+- Phác đồ hiệu quả nhất trong phân tích đó lại làm tăng biến cố bất lợi nặng, chủ yếu do thiếu máu vì linezolid.
 
 ## Thuật ngữ chính
 
@@ -135,6 +155,7 @@ BPaLM không phải lựa chọn đầu tay trong thai kỳ vì dữ liệu về
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Conradie F và cộng sự. A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis. *N Engl J Med* 2026. [PMID 42341301](https://pubmed.ncbi.nlm.nih.gov/42341301/) · [DOI](https://doi.org/10.1056/NEJMoa2503687)
 - Abadie M và cộng sự. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
+- Abraham Y và cộng sự. Efficacy and safety of shorter multidrug-resistant or rifampicin-resistant tuberculosis regimens: a network meta-analysis. *BMC Infect Dis* 2024. [PMID 39354416](https://pubmed.ncbi.nlm.nih.gov/39354416/) · [DOI](https://doi.org/10.1186/s12879-024-09960-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11443784/)
 
 ### Tổng quan gần đây
 
@@ -142,4 +163,3 @@ BPaLM không phải lựa chọn đầu tay trong thai kỳ vì dữ liệu về
 
 - Saukkonen JJ và cộng sự. Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline. *Am J Respir Crit Care Med* 2025. [PMID 40693952](https://pubmed.ncbi.nlm.nih.gov/40693952/) · [DOI](https://doi.org/10.1164/rccm.202410-2096ST) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/)
 - Davoli C và cộng sự. Can 6-month long regimens become the standardized treatment for MDR-TB globally? *Int J Infect Dis* 2025. [PMID 40953688](https://pubmed.ncbi.nlm.nih.gov/40953688/) · [DOI](https://doi.org/10.1016/j.ijid.2025.108065)
-- Abraham Y và cộng sự. Efficacy and safety of shorter multidrug-resistant or rifampicin-resistant tuberculosis regimens: a network meta-analysis. *BMC Infect Dis* 2024. [PMID 39354416](https://pubmed.ncbi.nlm.nih.gov/39354416/) · [DOI](https://doi.org/10.1186/s12879-024-09960-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11443784/)

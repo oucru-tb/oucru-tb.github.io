@@ -47,6 +47,46 @@ Thứ tự rất quan trọng. Khẩu trang là tuyến cuối, không phải tu
 
 BSC chỉ bảo vệ người làm khi luồng khí còn nguyên vẹn: phải kiểm định hằng năm, không bị chất đống ống nghiệm che chắn, và không đặt đối diện cửa ra vào hay quạt.
 
+### Nhiễm trùng mắc phải trong phòng xét nghiệm xảy ra như thế nào
+
+[Dhawan và cộng sự 2025](https://doi.org/10.1016/j.lanmic.2025.101157) tổng quan hệ thống các báo cáo từ năm 2000 đến 2024: 250 báo cáo ghi nhận 712 ca nhiễm trùng mắc phải trong phòng xét nghiệm. Phòng nghiên cứu chiếm 276 ca và 8 ca tử vong; phòng xét nghiệm lâm sàng chiếm 227 ca và 5 ca tử vong.
+
+Trong 227 ca từ phòng xét nghiệm lâm sàng, *Mycobacterium* đứng thứ hai với 29 ca, chiếm 12,8%, chỉ sau *Staphylococcus*. Đây là con số đáng chú ý, vì phần lớn phòng xét nghiệm lâm sàng không làm việc với mầm bệnh nguy hiểm nào khác ở mức độ thường xuyên như vi khuẩn lao.
+
+Nguyên nhân hàng đầu ở cả hai loại phòng xét nghiệm là tổn thương do vật sắc nhọn và việc dùng phương tiện bảo hộ hoặc biện pháp ngăn chặn không hiệu quả. Phòng nghiên cứu hay gặp lỗi khử nhiễm; phòng xét nghiệm lâm sàng hay gặp lỗi thao tác với bệnh phẩm.
+
+Các tác giả nhấn mạnh đặc điểm riêng của phòng xét nghiệm lâm sàng: nhân viên nhận bệnh phẩm chưa biết chứa gì, khối lượng công việc lớn và nhịp độ nhanh, trong khi quy trình an toàn nhiều nơi được viết cho tình huống khác. Phần lớn công việc diễn ra ở mức an toàn sinh học 2.
+
+Một giới hạn quan trọng của các con số trên: nhiễm trùng mắc phải trong phòng xét nghiệm bị báo cáo thiếu. Với bệnh lao, việc phân biệt lây trong phòng xét nghiệm với lây ngoài cộng đồng gần như không thể khi tỷ lệ mắc trong cộng đồng cao ([Blacksell và cộng sự 2024](https://doi.org/10.1016/S2666-5247%2823%2900319-1)). Vì vậy, con số thật cao hơn con số được ghi nhận.
+
+### Vì sao không có sự cố nào mà vẫn mắc bệnh
+
+Thực tế trên giải thích vì sao phần lớn ca lao mắc phải trong phòng xét nghiệm không có một sự cố cụ thể. Nguy cơ tích lũy từ những việc lặp lại hằng ngày, mỗi việc chỉ tạo ra một lượng hạt khí dung nhỏ.
+
+Vì vậy, điều tra một ca bệnh ở nhân viên không nên dừng ở câu hỏi "có sự cố nào không". Nên rà soát:
+
+1. Tủ an toàn sinh học được kiểm định lần cuối khi nào, và có bị che chắn luồng khí không?
+2. Máy ly tâm có cốc kín, và cốc được mở ở đâu?
+3. Thời gian chờ sau khi vortex có được tuân thủ không?
+4. Số lần thay khí mỗi giờ của phòng có được đo không?
+5. Khẩu trang có được kiểm tra độ khít cho từng người không?
+
+### Khám sức khỏe nhân viên
+
+Nhân viên phòng xét nghiệm lao cần được theo dõi sức khỏe có hệ thống:
+
+- Đánh giá ban đầu trước khi nhận việc, gồm xét nghiệm nhiễm lao và phim X-quang ngực nền.
+- Hướng dẫn nhận biết triệu chứng và kênh báo cáo không bị trì hoãn.
+- Đánh giá lại định kỳ, mức độ thường xuyên theo nguy cơ của công việc.
+- Đánh giá ngay sau sự cố phơi nhiễm, và ghi chép sự cố đó.
+- Cân nhắc điều trị lao tiềm ẩn cho nhân viên chuyển từ âm tính sang dương tính, nhất là người làm việc với nuôi cấy.
+
+Nhân viên có suy giảm miễn dịch, đang mang thai hoặc đang dùng thuốc ức chế miễn dịch cần được đánh giá riêng, và nên được bố trí công việc ít nguy cơ hơn.
+
+### Ghi chép và báo cáo sự cố
+
+Sổ sự cố chỉ có giá trị khi nhân viên thật sự ghi vào. Hai điều kiện thường quyết định việc này: báo cáo không dẫn đến kỷ luật, và mỗi báo cáo đều được phản hồi bằng một thay đổi cụ thể. Nội dung cần ghi gồm thời điểm, công việc đang làm, loại bệnh phẩm, phương tiện bảo hộ đang dùng, số người có mặt trong phòng và biện pháp đã xử lý ngay sau đó.
+
 ## Trong thực tế
 
 ```match
@@ -75,6 +115,7 @@ Một quy tắc thực hành cho mọi kỹ thuật mới: hãy hỏi "việc n�
 - Các biện pháp kiểm soát có thứ tự: loại bỏ, kỹ thuật, hành chính, rồi mới đến bảo hộ cá nhân.
 - Test phân tử trên đờm chưa xử lý vừa là biện pháp chẩn đoán vừa là biện pháp an toàn.
 - BSC bị cản luồng khí, hoặc chưa kiểm định, chỉ là một món đồ nội thất.
+- Trong các ca nhiễm trùng mắc phải tại phòng xét nghiệm lâm sàng được báo cáo, Mycobacterium đứng thứ hai về tần suất.
 
 ## Tự kiểm tra
 
@@ -100,10 +141,5 @@ Một quy tắc thực hành cho mọi kỹ thuật mới: hãy hỏi "việc n�
 - WHO. Sổ tay an toàn sinh học phòng xét nghiệm lao. 2012. [WHO](https://www.who.int/publications/i/item/9789241504638)
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
 - Dhawan S và cộng sự. Risk factors and mitigation strategies of laboratory-acquired infections in research and clinical laboratories worldwide: a systematic review. *Lancet Microbe* 2025. [PMID 40609561](https://pubmed.ncbi.nlm.nih.gov/40609561/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101157)
 - Blacksell SD và cộng sự. Laboratory-acquired infections and pathogen escapes worldwide between 2000 and 2021: a scoping review. *Lancet Microbe* 2024. [PMID 38101440](https://pubmed.ncbi.nlm.nih.gov/38101440/) · [DOI](https://doi.org/10.1016/S2666-5247%2823%2900319-1)

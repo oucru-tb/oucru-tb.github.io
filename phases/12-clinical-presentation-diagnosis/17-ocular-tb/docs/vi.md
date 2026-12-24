@@ -104,6 +104,36 @@ Thị lực không phải thước đo duy nhất. Cần xem cả mức viêm, h
 
 Viêm có thể nặng lên trong những tuần đầu do phản ứng nghịch lý. Trước khi kết luận, phải xem lại chẩn đoán, việc dùng thuốc, kháng thuốc và bệnh nhiễm trùng khác. Người nhiễm HIV có thể có hội chứng viêm phục hồi miễn dịch hoặc viêm võng mạc do cytomegalovirus.
 
+### Một công cụ tính điểm để quyết định có điều trị hay không
+
+Vì hiếm khi có bằng chứng vi khuẩn, nhóm nghiên cứu quốc tế Collaborative Ocular Tuberculosis Study xây dựng một công cụ tính điểm trực tuyến, cho điểm từ 1 đến 5 theo xác suất người bệnh mắc viêm màng bồ đào do lao. Điểm 4 là xác suất cao và điểm 5 là xác suất rất cao.
+
+[Zhang và cộng sự 2024](https://doi.org/10.1001/jamaophthalmol.2024.4567, mới đọc tóm tắt) kiểm chứng công cụ này trên 492 người bệnh, lấy đáp ứng điều trị sau 12 tháng làm tiêu chuẩn tham chiếu vì không có tiêu chuẩn vàng thật sự.
+
+| Cách quyết định | Độ nhạy | Độ đặc hiệu |
+| --- | --- | --- |
+| Bác sĩ tự quyết định | 95,5% (92,9 đến 97,4) | 29,6% (21,4 đến 38,8) |
+| Điểm từ 4 trở lên | 48,8% (43,7 đến 54,0) | 64,3% (54,9 đến 73,1) |
+| Điểm bằng 5 | 26,0% (21,6 đến 30,7) | 88,7% (81,4 đến 93,8) |
+
+Kết quả cho thấy hai cách làm bổ sung cho nhau chứ không thay thế nhau. Phán đoán của bác sĩ bắt được gần như mọi ca thật nhưng cũng kéo theo rất nhiều ca không phải lao. Ngưỡng điểm 5 lọc được phần lớn ca không phải lao nhưng bỏ sót ba phần tư số ca thật.
+
+Các tác giả đề nghị cách dùng theo hai bước: bác sĩ sàng lọc trước để không bỏ sót, rồi dùng điểm 5 như một lần hội chẩn thứ hai để giảm số người phải dùng thuốc lao không cần thiết. Giá trị tiên đoán dương và độ nhạy đều cao hơn ở nhóm người bệnh sống tại vùng dịch tễ lao.
+
+### Giới hạn của bằng chứng này
+
+Ba giới hạn cần nói rõ với người bệnh và ghi trong hồ sơ:
+
+1. **Tiêu chuẩn tham chiếu là đáp ứng điều trị**, không phải bằng chứng vi khuẩn. Người đỡ nhờ corticosteroid dùng kèm có thể bị tính là lao mắt.
+2. **Dữ liệu là hồi cứu**, thu thập từ năm 2004 đến 2014, trước khi nhiều xét nghiệm hiện nay được dùng rộng rãi.
+3. **Công cụ chưa được kiểm chứng tiến cứu**, nên điểm số là một cách sắp xếp lập luận, không phải một chỉ định điều trị.
+
+### Cách dùng trên thực tế ở Việt Nam
+
+Việt Nam là vùng dịch tễ lao, nên tỷ lệ nhiễm lao trong dân số cao và IGRA dương tính có ít giá trị phân biệt hơn so với nước có gánh nặng thấp. Điều này kéo theo hai hệ quả trái chiều: xác suất tiền nghiệm của lao mắt cao hơn, nhưng số người dương tính nhưng không mắc bệnh cũng nhiều hơn.
+
+Cách xử trí hợp lý là ghi rõ trong hồ sơ ba điều trước khi bắt đầu thuốc lao: dạng tổn thương ở mắt, các bệnh đã loại trừ, và mức chắc chắn của chẩn đoán. Khi tổn thương không đáp ứng sau 6 đến 8 tuần, chính ba điều này cho phép xem lại quyết định một cách có căn cứ, thay vì tiếp tục điều trị theo quán tính.
+
 ## Trong thực tế
 
 ```case
@@ -134,6 +164,7 @@ Viêm có thể nặng lên trong những tuần đầu do phản ứng nghịch
 - U hạt hắc mạc, viêm lan ngoằn ngoèo và viêm mạch gây tắc là ba dạng gợi ý lao nhất.
 - Không dùng corticosteroid đơn độc khi còn nghi lao.
 - Cân nhắc thay ethambutol khi thị lực đã giảm, và luôn theo dõi thị lực, sắc giác.
+- Phán đoán lâm sàng rất nhạy nhưng ít đặc hiệu; thang điểm cao chủ yếu giúp giảm điều trị không cần thiết.
 
 ## Tự kiểm tra
 
@@ -160,3 +191,4 @@ Viêm có thể nặng lên trong những tuần đầu do phản ứng nghịch
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 4: điều trị. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107243)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Kon OM và cộng sự. BTS clinical statement for the diagnosis and management of ocular tuberculosis. *BMJ Open Respir Res* 2022. [PMID 35379660](https://pubmed.ncbi.nlm.nih.gov/35379660/) · [DOI](https://doi.org/10.1136/bmjresp-2022-001225) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9021811/)
+- Zhang L và cộng sự. Validation of the Online Collaborative Ocular Tuberculosis Study Calculator for Tubercular Uveitis. *JAMA Ophthalmol* 2024. P39480402 · [DOI](https://doi.org/10.1001/jamaophthalmol.2024.4567) (mới đọc tóm tắt)

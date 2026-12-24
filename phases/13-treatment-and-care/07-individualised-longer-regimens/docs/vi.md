@@ -79,6 +79,41 @@ Dolutegravir ít tương tác với các thuốc chống lao kháng thuốc. Khi
 
 Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại. Nếu phác đồ đang thất bại thì quần thể kháng thuốc đã được chọn lọc rồi; thêm một thuốc chỉ cho nó một đích mới để chọn lọc tiếp. Hãy xây lại cả phác đồ với ít nhất bốn thuốc nhiều khả năng còn tác dụng, hoặc không làm gì cả.
 
+### Liều và thời gian dùng linezolid
+
+Linezolid là trụ cột của các phác đồ uống hoàn toàn, nhưng cũng là thuốc gây nhiều tác dụng không mong muốn nhất trong nhóm. [Kwak và cộng sự 2025](https://doi.org/10.1183/13993003.00315-2025) phân tích dữ liệu của từng người bệnh từ tám nghiên cứu, gồm 945 người, và xếp cách dùng linezolid thực tế thành bốn nhóm.
+
+| Nhóm | Cách dùng | Thành công điều trị | Biến cố bất lợi độ 3 trở lên |
+| --- | --- | --- | --- |
+| 1 | 600 mg mỗi ngày trong 8 tuần | 59,1% | 30,7% |
+| 2 | 600 mg mỗi ngày trong 16 tuần, rồi 300 mg trong 8 tuần | 90,4% | 22,6% |
+| 3 | 600 mg mỗi ngày, trung vị 39 tuần | 91,3% | 13,7% |
+| 4 | 1.200 mg mỗi ngày trong 25 tuần | 96,0% | 43,0% |
+
+So với nhóm 2, nhóm 1 và nhóm 3 có tỷ lệ thành công thấp hơn khi hiệu chỉnh theo tuổi, giới, chỉ số khối cơ thể, hang lao và soi đờm. Nhóm 4 không khác nhóm 2 về hiệu quả nhưng có tỷ lệ biến cố bất lợi cao gấp hơn hai lần.
+
+Kết luận của các tác giả: **giảm liều theo bậc, 600 mg trong 16 tuần rồi 300 mg trong 8 tuần, là cách cân bằng tốt nhất giữa hiệu quả và an toàn.**
+
+Cần đọc bảng trên một cách thận trọng. Nhóm 1 không phải là một phác đồ được thiết kế, mà phần lớn gồm những người phải ngừng linezolid sớm vì biến cố bất lợi, vì thất bại điều trị hoặc vì tử vong. Vì vậy tỷ lệ thành công thấp của nhóm này phản ánh cả nguyên nhân khiến họ ngừng thuốc.
+
+### Hai kiểu độc tính xuất hiện vào hai thời điểm khác nhau
+
+Phân tích trên cho thấy một quy luật hữu ích khi theo dõi người bệnh:
+
+- **Ức chế tủy xương xuất hiện sớm.** Trong nghiên cứu, biến cố này hay gặp nhất ở nhóm dùng 8 tuần, tức nhóm có thời gian dùng thuốc ngắn nhất, vì chính nó khiến người bệnh phải ngừng thuốc. Trong 21 người bị ức chế tủy ở nhóm 1, có 11 người ngừng linezolid ngay sau đó.
+- **Bệnh thần kinh ngoại biên xuất hiện muộn**, thường trong khoảng tháng thứ 3 đến tháng thứ 6, và liên quan tới liều tích lũy. Biến cố này hay gặp nhất ở nhóm dùng 1.200 mg mỗi ngày, với tỷ lệ 15,0%.
+- **Viêm thần kinh thị giác** chỉ gặp ở 2 người, cả hai đều ở nhóm dùng liều 1.200 mg.
+
+Lịch theo dõi nên bám theo quy luật này: xét nghiệm công thức máu dày hơn trong hai tháng đầu, còn hỏi về tê bì, dị cảm và thay đổi thị lực thì phải duy trì suốt đợt điều trị và tăng cường từ tháng thứ ba.
+
+### Những yếu tố khác liên quan đến kết quả
+
+Trong cùng phân tích, tuổi cao hơn đi kèm tỷ lệ thành công thấp hơn, còn chỉ số khối cơ thể cao hơn đi kèm tỷ lệ thành công cao hơn. Đáng chú ý, hang lao và soi đờm dương tính lúc bắt đầu điều trị **không** liên quan có ý nghĩa với kết quả trong nhóm người bệnh này.
+
+Điểm này khác với lao nhạy cảm thuốc, nơi hang lao là yếu tố tiên lượng mạnh. Một cách giải thích là các phác đồ mới đủ mạnh để xóa phần lớn khác biệt do mức độ tổn thương, và khi đó yếu tố quyết định chuyển sang khả năng dung nạp thuốc và tình trạng dinh dưỡng.
+
+Hệ quả thực hành: ở người bệnh gầy yếu, việc hỗ trợ dinh dưỡng và xử trí sớm tác dụng không mong muốn có thể quan trọng không kém việc chọn thuốc.
+
 ## Trong thực tế
 
 Một người nam 41 tuổi đã dùng phác đồ rút ngắn được năm tháng. Nuôi cấy âm tính ở tháng 2 nhưng dương tính trở lại ở tháng 4 và 5. Kháng sinh đồ lặp lại trên chủng tháng 4 cho thấy kháng rifampicin, isoniazid và fluoroquinolone, còn tính nhạy bedaquiline chưa rõ vì phòng xét nghiệm không làm.
@@ -92,6 +127,7 @@ Việc không nên làm: thêm linezolid vào phác đồ hiện tại. Việc n
 - "Nhiều khả năng còn tác dụng" cần có kháng sinh đồ nơi có xét nghiệm đáng tin, chưa thất bại với thuốc đó, và nguồn lây không kháng thuốc đó.
 - Nền bằng chứng là một phân tích gộp dữ liệu từng người bệnh cỡ lớn, không phải thử nghiệm ngẫu nhiên.
 - Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại.
+- Ức chế tủy xương do linezolid xuất hiện sớm, còn bệnh thần kinh ngoại biên xuất hiện muộn và theo liều tích lũy.
 
 ## Thuật ngữ chính
 
@@ -107,6 +143,7 @@ Việc không nên làm: thêm linezolid vào phác đồ hiện tại. Việc n
 - Ahmad N và cộng sự. Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis. *Lancet* 2018. [PMID 30215381](https://pubmed.ncbi.nlm.nih.gov/30215381/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31644-1)
 - Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
 - Abadie M và cộng sự. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
+- Kwak N và cộng sự. Optimal dosing and duration of linezolid for the treatment of multidrug-resistant and rifampicin-resistant tuberculosis: an individual patient data meta-analysis. *Eur Respir J* 2025. [PMID 40675768](https://pubmed.ncbi.nlm.nih.gov/40675768/) · [DOI](https://doi.org/10.1183/13993003.00315-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371315/)
 
 ### Tổng quan gần đây
 
@@ -114,4 +151,3 @@ Việc không nên làm: thêm linezolid vào phác đồ hiện tại. Việc n
 
 - Nkomo T và cộng sự. Clinical best practices for caring for people with expanded resistance to newer TB drugs. *IJTLD Open* 2025. [PMID 40530383](https://pubmed.ncbi.nlm.nih.gov/40530383/) · [DOI](https://doi.org/10.5588/ijtldopen.25.0240) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12168730/)
 - Sepulcri C và cộng sự. Recent advances and unmet needs in the treatment of drug-resistant tuberculosis. *Expert Rev Clin Pharmacol* 2025. [PMID 41410344](https://pubmed.ncbi.nlm.nih.gov/41410344/) · [DOI](https://doi.org/10.1080/17512433.2025.2606982)
-- Kwak N và cộng sự. Optimal dosing and duration of linezolid for the treatment of multidrug-resistant and rifampicin-resistant tuberculosis: an individual patient data meta-analysis. *Eur Respir J* 2025. [PMID 40675768](https://pubmed.ncbi.nlm.nih.gov/40675768/) · [DOI](https://doi.org/10.1183/13993003.00315-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371315/)

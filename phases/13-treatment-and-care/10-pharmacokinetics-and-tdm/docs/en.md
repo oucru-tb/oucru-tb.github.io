@@ -81,6 +81,36 @@ These three figures come from **one** retrospective study of 170 people with TB 
 
 TDM targets in TB are derived mostly from observational work and pharmacokinetic modelling, not from randomised trials showing that dose adjustment improves cure. Do not treat a target range as a law. Use TDM to find the person whose concentration is far outside what you expected, and act on that.
 
+### Ethambutol: a complete worked example of dose, exposure and outcome
+
+Ethambutol has been in use for over 50 years, yet until recently lacked pharmacokinetic data from large populations. Study 31/A5349 sampled every drug in the regimen, allowing a model built on 1,493 participants and 3,077 plasma samples ([Alkhafaji et al. 2026](https://doi.org/10.1093/infdis/jiag431)).
+
+Three factors increased clearance, meaning lower exposure at the same dose: **diabetes** (13.1% higher clearance), **higher body weight** and **higher creatinine clearance**. This is a concrete instance of what this reading says above: comorbidity and renal function shift exposure in predictable directions.
+
+The relationship with outcomes runs in two opposite directions:
+
+- **Efficacy.** Lower exposure was associated with earlier and more frequent TB-related unfavourable outcomes. The exposure estimated to reach a 95% durable cure rate was 8.88 µg·h/mL in the 6-month control regimen, but 25.6 µg·h/mL in the 4-month rifapentine regimen.
+- **Toxicity.** Each 5 µg·h/mL increase in the area under the curve raised the odds of a grade 3 or higher adverse event by 30% (unadjusted odds ratio 1.30; 95% confidence interval 1.06 to 1.59).
+
+The striking point is that **the target exposure belongs to the regimen, not to the drug**. The same drug at the same dose needs an almost threefold higher threshold for efficacy when it sits inside the 4-month regimen. Simulations showed that reducing the dose in the middle and highest weight bands, from 1,200 to 1,000 mg and from 1,600 to 1,200 mg, could lower toxicity while preserving efficacy in the control regimen, but risked falling short in the rifapentine regimen.
+
+In this trial, ocular adverse events occurred in 1.8% of participants, that is 29 people; one had bilateral optic neuropathy and one a grade 3 decline in visual acuity in the left eye. Both had exposures close to the cohort median, and both resolved.
+
+### Therapeutic drug monitoring in extrapulmonary tuberculosis
+
+Intestinal TB is a setting where exposure is likely to be low, because the disease sits in the organ that absorbs the drugs. A prospective cohort study in China monitored isoniazid and rifampicin concentrations in 81 people with intestinal TB and compared them with 40 people treated earlier without monitoring ([Fu et al. 2026](https://doi.org/10.2147/IDR.S660849)).
+
+Subtherapeutic concentrations were common: 35.8% for isoniazid and 59.3% for rifampicin. Dose adjustment was required in 62 of 81 people, 14 for isoniazid, 33 for rifampicin and 15 for both.
+
+| Outcome | With monitoring | Without |
+| --- | --- | --- |
+| Treatment success | 95.1% | 82.5% |
+| Adverse drug reactions | 12.3% | 27.5% |
+
+The risk difference for success was 12.6 percentage points (95% confidence interval 1.3 to 27.3).
+
+Read this at its proper weight. The comparison group was a historical cohort treated in an earlier period, there were only 11 unfavourable-outcome events, and the authors state plainly that these are associations in a non-randomised comparison, not causal effects. The study strengthens the case for monitoring in people responding slowly or suspected of malabsorption; it does not show that monitoring raises cure rates.
+
 ## See it in practice
 
 A 52-year-old man with poorly controlled type 2 diabetes is still culture-positive at month 3 on a standard regimen. Pill counts and his family both say he takes his drugs. DST on the month-3 isolate shows full susceptibility.
@@ -94,6 +124,8 @@ This is exactly the TDM indication. Measuring rifampicin and isoniazid at 2 and 
 - NAT2 acetylator status, malabsorption, weight and interactions explain most of the variation.
 - Use TDM for slow responders with good adherence, diabetes, HIV, malabsorption, organ impairment and linezolid toxicity.
 - Targets are modelled, not proven by trials; use TDM to find the outlier, not to fine-tune everybody.
+- The target exposure belongs to the regimen: ethambutol’s threshold in the 4-month regimen is nearly three times that in the standard one.
+- In intestinal TB, more than half of patients had subtherapeutic rifampicin concentrations.
 
 ## Key terms
 
@@ -110,6 +142,8 @@ This is exactly the TDM indication. Measuring rifampicin and isoniazid at 2 and 
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
 - Miyahara R et al. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
 - Noeriman AR et al. Therapeutic Drug Monitoring for Improving Tuberculosis Treatment Outcomes: A Scoping Review of Clinical Studies. *Clin Pharmacokinet* 2026. [PMID 41566098](https://pubmed.ncbi.nlm.nih.gov/41566098/) · [DOI](https://doi.org/10.1007/s40262-025-01609-x)
+- Alkhafaji S et al. Ethambutol Population Pharmacokinetics and Pharmacodynamics From a Phase 3 Confirmatory Trial for the Treatment of Tuberculosis. *J Infect Dis* 2026. [PMID 42813385](https://pubmed.ncbi.nlm.nih.gov/42813385/) · [DOI](https://doi.org/10.1093/infdis/jiag431) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629508/)
+- Fu A et al. Therapeutic Drug Monitoring and Treatment Outcomes in Intestinal Tuberculosis: A Prospective Cohort Study with Historical Controls. *Infect Drug Resist* 2026. [PMID 43190138](https://pubmed.ncbi.nlm.nih.gov/43190138/) · [DOI](https://doi.org/10.2147/IDR.S660849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13867757/)
 
 ### Recent reviews
 

@@ -62,6 +62,41 @@ Case definitions for use in resource-limited settings exist precisely because IR
 - **Overlapping toxicity.** Hepatitis, rash and peripheral neuropathy can come from either set of drugs.
 - **Co-trimoxazole preventive therapy** reduces mortality in people with HIV and TB and is part of standard care.
 
+### The numbers behind the recommendations
+
+Knowing which test to use is one thing; knowing how much it misses is another. A narrative review synthesises the available data for people with HIV ([Cuéllar-Nevárez et al. 2026](https://doi.org/10.3390/tropicalmed11080213)).
+
+**Sputum smear microscopy** in people with HIV has a sensitivity of 23.0% to 66.7%, mean 43.3%. More than half of cases are missed if smear alone is relied on.
+
+**Xpert Ultra** in people with HIV has a sensitivity of 87.7% and specificity of 95.3%, against 90.7% and 94.8% in the general population. In smear-negative, culture-positive TB, sensitivity is 80.7%. For rifampicin resistance, pooled sensitivity is 95.8% and specificity 98.3%.
+
+**Urine LF-LAM** varies sharply by clinical context, which is why the recommendation is restricted by scenario rather than applied to everyone:
+
+| Group | Sensitivity, inpatients | Sensitivity, outpatients |
+| --- | --- | --- |
+| Symptomatic adults | 52% | 29% |
+| Adults not selected by symptoms | 62% | 31% |
+
+Pooled sensitivity in symptomatic adults is 42% with specificity 91%. That is low, but the test still earns its place because it gives a bedside result in about 25 minutes and because it catches precisely the sickest group that sputum-based tests miss.
+
+**FujiLAM**, the next generation, has a pooled sensitivity of 63% and specificity of 90% across 13 studies and 5,819 participants. The original version reached 87.1% sensitivity in people with CD4 counts of 100 cells/mm³ or below, but later evaluations found substantial lot-to-lot variability. LF-LAM therefore remains the urine LAM assay in current guidelines, with FujiLAM II still under evaluation.
+
+### What a trace result means
+
+Vietnam accepts a trace result on Xpert Ultra as bacteriological confirmation, so the next question is what that result predicts.
+
+In a community screening study in Uganda, only 14% of people with trace-positive sputum were culture-positive at baseline, 24% met broader microbiological criteria, and 26% were classified as having TB after clinical assessment.
+
+Longitudinal follow-up shows something more important. Among untreated people with a trace-positive result, the cumulative hazard of TB was **24% at one year and 33% at two years**, against 3% at two years in people with an Ultra-negative result. An abnormal baseline chest radiograph strongly predicted a later TB diagnosis (hazard ratio 14.6; 95% confidence interval 3.3 to 63.8), whereas symptoms alone did not.
+
+That cohort was not restricted to people with HIV, so apply it with care. But the message fits Vietnam's rule: a trace result is neither a false positive to dismiss nor firm evidence of active disease. It is a signal to reassess promptly, test further and follow closely, with treatment considered when the radiograph is abnormal, immunosuppression is advanced or the person is severely ill.
+
+### Why four-symptom screening is not enough
+
+The WHO four-symptom rule, covering cough, fever, weight loss and night sweats, is widely used to rule out active TB before starting preventive treatment. A systematic review and meta-analysis found its sensitivity **lower in people taking antiretroviral therapy** than in those not yet on it. Adding chest radiography raised sensitivity at the cost of specificity.
+
+This is why Vietnam added a CRP above 5 mg/L to the criteria for a positive screen: in people with HIV, the absence of classic symptoms does not exclude disease.
+
 ## See it in practice
 
 ```case
@@ -94,6 +129,9 @@ Case definitions for use in resource-limited settings exist precisely because IR
 - Antiretroviral therapy should start early during TB treatment, and the lowest CD4 counts benefit most. TB meningitis is the exception.
 - Deterioration after antiretrovirals start is often IRIS, not failure. Check adherence and susceptibility before changing anything.
 - Rifampicin interacts with several antiretrovirals; check the combination against current guidance every time.
+- Smear microscopy misses more than half of TB cases in people with HIV; Xpert Ultra reaches 87.7% sensitivity in this group.
+- LF-LAM sensitivity is nearly twice as high in inpatients as in outpatients, which is why the recommendation is restricted by setting.
+- An untreated trace result carries a 24% cumulative hazard of TB at one year, so it calls for close follow-up rather than dismissal.
 
 ## Check yourself
 
@@ -123,11 +161,12 @@ Case definitions for use in resource-limited settings exist precisely because IR
 - Meintjes G et al. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
 - Gupta-Wright A et al. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Cuéllar-Nevárez GE et al. Current and Emerging Diagnostic Approaches for Tuberculosis in People Living with HIV: Challenges and Future Perspectives. *Trop Med Infect Dis* 2026. [PMID 42646790](https://pubmed.ncbi.nlm.nih.gov/42646790/) · [DOI](https://doi.org/10.3390/tropicalmed11080213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/)
+
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Cuéllar-Nevárez GE et al. Current and Emerging Diagnostic Approaches for Tuberculosis in People Living with HIV: Challenges and Future Perspectives. *Trop Med Infect Dis* 2026. [PMID 42646790](https://pubmed.ncbi.nlm.nih.gov/42646790/) · [DOI](https://doi.org/10.3390/tropicalmed11080213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13517121/)
 - Maartens G. The changing landscape of diagnosing HIV-associated tuberculosis. *S Afr Med J* 2026. [PMID 42563647](https://pubmed.ncbi.nlm.nih.gov/42563647/) · [DOI](https://doi.org/10.7196/SAMJ.2026.v116i6b.3965)
 - Boyles T et al. Empiric tuberculosis treatment in hospitalised adults with advanced HIV disease in Africa: applying the therapeutic threshold to clinical practice. *Lancet Infect Dis* 2026. [PMID 42508442](https://pubmed.ncbi.nlm.nih.gov/42508442/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900351-8)

@@ -70,6 +70,51 @@ Hai điểm khác có ích cho thực hành:
 
 Nó không bảo vệ khỏi tái nhiễm. Ở nơi lây truyền mạnh, người vừa hoàn thành TPT có thể nhiễm lại vào năm sau. Vì vậy TPT bổ sung cho việc phát hiện và điều trị ca lây nhiễm, chứ không thay thế được việc đó.
 
+### Chọn phác đồ dự phòng: hiệu quả gần như nhau, khác nhau ở khả năng hoàn thành
+
+Trong nhiều thập kỷ, lựa chọn duy nhất là isoniazid 6 đến 9 tháng. Hiệu quả của phác đồ 9 tháng cao, nhưng hiệu quả thực tế bị kéo xuống vì tỷ lệ hoàn thành chỉ 30 đến 64% ([Chihota và cộng sự 2025](https://doi.org/10.1007/s40265-024-02131-3)).
+
+Bốn phác đồ ngắn hơn đã được phát triển, và các phân tích gộp mạng lưới cho thấy hiệu quả và tỷ lệ hoàn thành tương đương nhau:
+
+| Phác đồ | Cách dùng |
+| --- | --- |
+| 3HP | Isoniazid và rifapentine, mỗi tuần một lần, trong 12 tuần |
+| 1HP | Isoniazid và rifapentine hằng ngày trong 4 tuần |
+| 3HR | Isoniazid và rifampicin hằng ngày trong 3 tháng |
+| 4R | Rifampicin hằng ngày trong 4 tháng |
+
+Mọi phác đồ ngắn đều chứa một rifamycin. Lý do là rifamycin có tác dụng trên vi khuẩn ở trạng thái không nhân lên, vì cơ chế của nó không phụ thuộc vào sự phân chia tế bào.
+
+WHO khuyến cáo 9H, 3HP hoặc 3HR là lựa chọn hàng đầu, còn 1HP và 4R là lựa chọn thay thế.
+
+Điểm rút ra: khi hiệu quả gần như nhau, **tiêu chí chọn phác đồ chuyển sang khả năng người bệnh uống hết thuốc**, cùng với tương tác thuốc, dạng bào chế cho trẻ em và sẵn có tại chỗ.
+
+### Bằng chứng về hiệu quả và an toàn của isoniazid
+
+Thử nghiệm cộng đồng của Comstock tại Alaska, nơi tỷ lệ mắc lao hằng năm là 1%, cho thấy isoniazid dùng 12 tháng làm giảm 60% số ca lao mới.
+
+Tổng quan hệ thống 11 thử nghiệm với 73.375 người không nhiễm HIV cho thấy hiệu quả 60%, và không khác biệt có ý nghĩa giữa 6 tháng và 12 tháng. Độc tính gan gặp ở 0,36% người dùng 6 tháng và 0,52% người dùng 12 tháng.
+
+Thời gian bảo vệ ít nhất 2 năm, và phụ thuộc nguy cơ tái nhiễm. Ở nước có gánh nặng thấp, bảo vệ được cho là suốt đời. Tại Alaska, trong giai đoạn gánh nặng cộng đồng cao, thời gian bảo vệ được ghi nhận kéo dài hơn 19 năm.
+
+Con số cuối cùng quan trọng với Việt Nam: ở nơi còn lây truyền nhiều, lợi ích của điều trị dự phòng bị giới hạn bởi khả năng nhiễm lại, chứ không phải bởi thuốc.
+
+### Phụ nữ mang thai
+
+Chỉ có hai thử nghiệm ngẫu nhiên đánh giá trực tiếp điều trị dự phòng ở phụ nữ mang thai.
+
+Thử nghiệm TB APPRISE phân nhóm ngẫu nhiên phụ nữ mang thai nhiễm HIV dùng isoniazid 6 tháng ngay trong thai kỳ hoặc hoãn đến 12 tuần sau sinh. Tác dụng không mong muốn ở người mẹ tương đương nhau, nhưng nhóm dùng thuốc trong thai kỳ có tỷ lệ kết cục thai nghén bất lợi gộp cao hơn, gồm thai lưu, sẩy thai, cân nặng sơ sinh thấp, sinh non hoặc dị tật bẩm sinh.
+
+Phân tích thứ cấp của thử nghiệm BRIEF TB cũng cho thấy dùng isoniazid trong ba tháng đầu thai kỳ đi kèm tăng kết cục thai nghén bất lợi gộp.
+
+Tuy nhiên, các nghiên cứu quan sát ở Nam Phi lại không thấy mối liên quan này. Kết quả trái chiều, và các phác đồ mới hơn chưa được thử nghiệm ở phụ nữ mang thai. Vì vậy quyết định nên dựa trên nguy cơ mắc lao của từng người, và cần được ghi rõ căn cứ.
+
+### Quy mô của vấn đề
+
+Ước tính có khoảng 3 trên 1.000 người trên thế giới mang nhiễm lao đa kháng, và trẻ em có nhiễm lao có khả năng mang chủng đa kháng cao hơn người lớn. Với nhóm này, levofloxacin được dùng làm điều trị dự phòng, kể cả ở trẻ em, nơi nguy cơ đau khớp và viêm gân thấp hơn người lớn.
+
+Về mục tiêu toàn cầu, cuộc họp cấp cao của Liên hợp quốc năm 2018 đặt mục tiêu 30 triệu người được điều trị dự phòng trong 5 năm. Mục tiêu cho người nhiễm HIV đã đạt, nhưng mục tiêu chung, mục tiêu cho trẻ dưới 5 tuổi và cho người tiếp xúc trong nhà đều không đạt. Năm 2023, mục tiêu mới được đặt là 45 triệu người đến năm 2027.
+
 ## Trong thực tế
 
 ```vn
@@ -92,6 +137,7 @@ Lao hoạt động đã được loại trừ trên lâm sàng. Bé nên đượ
 - Đừng đòi TST hay IGRA dương tính ở nơi nguy cơ cao mà xét nghiệm lại hoạt động kém.
 - Người tiếp xúc với MDR/RR-TB cần cách tiếp cận khác: levofloxacin, theo kháng sinh đồ của nguồn lây.
 - TPT không ngăn được tái nhiễm.
+- Khi hiệu quả các phác đồ dự phòng gần như nhau, tiêu chí chọn chuyển sang khả năng hoàn thành đủ liều.
 
 ## Thuật ngữ chính
 
@@ -108,11 +154,11 @@ Lao hoạt động đã được loại trừ trên lâm sàng. Bé nên đượ
 - Menzies D và cộng sự. Four months of rifampin or nine months of isoniazid for latent tuberculosis in adults. *N Engl J Med* 2018. [PMID 30067931](https://pubmed.ncbi.nlm.nih.gov/30067931/) · [DOI](https://doi.org/10.1056/NEJMoa1714283)
 - Fox GJ et al. Levofloxacin for the prevention of multidrug-resistant tuberculosis in Vietnam (VQUIN). *N Engl J Med* 2024. [PMID 39693541](https://pubmed.ncbi.nlm.nih.gov/39693541/) · [DOI](https://doi.org/10.1056/NEJMoa2314325)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Chihota V và cộng sự. Tuberculosis Preventive Treatment in High TB-Burden Settings: A State-of-the-Art Review. *Drugs* 2025. [PMID 39733063](https://pubmed.ncbi.nlm.nih.gov/39733063/) · [DOI](https://doi.org/10.1007/s40265-024-02131-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11802714/)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Linde LR và cộng sự. Duration of effectiveness of tuberculosis preventive treatment across various tuberculosis burden settings: a systematic review and individual-participant meta-analysis. *Lancet Respir Med* 2026. [PMID 42759526](https://pubmed.ncbi.nlm.nih.gov/42759526/) · [DOI](https://doi.org/10.1016/S2213-2600%2826%2900219-5)
-- Chihota V và cộng sự. Tuberculosis Preventive Treatment in High TB-Burden Settings: A State-of-the-Art Review. *Drugs* 2025. [PMID 39733063](https://pubmed.ncbi.nlm.nih.gov/39733063/) · [DOI](https://doi.org/10.1007/s40265-024-02131-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11802714/)
 - da Costa C và cộng sự. Advances in development of tuberculosis vaccines and preventive drug therapies: current pipeline, evidence, and access. *Lancet Microbe* 2026. [PMID 42526489](https://pubmed.ncbi.nlm.nih.gov/42526489/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101443)

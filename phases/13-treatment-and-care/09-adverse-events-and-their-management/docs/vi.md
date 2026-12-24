@@ -76,6 +76,55 @@ Bedaquiline, delamanid, clofazimine và các fluoroquinolone đều kéo dài kh
 
 giám sát và xử trí chủ động an toàn thuốc lao (aDSM) là khung của WHO để phát hiện, xử trí và báo cáo có hệ thống các biến cố bất lợi nghiêm trọng ở người dùng thuốc và phác đồ lao mới. Khung này tồn tại vì các phác đồ đó được phê duyệt trên dữ liệu an toàn hạn chế, và cách duy nhất để cả ngành biết hồ sơ an toàn thật của chúng là các chương trình phải báo cáo. Một biến cố nghiêm trọng mà bạn xử trí nhưng không báo cáo là một điều không ai khác nhận được.
 
+### Tác dụng không mong muốn của các phác đồ chứa bedaquiline và pretomanid
+
+[Maria và cộng sự 2025](https://doi.org/10.1002/bcp.70541) tổng quan hệ thống 14 nghiên cứu về các phác đồ dựa trên bedaquiline và pretomanid, gồm bảy thử nghiệm lâm sàng, sáu nghiên cứu triển khai và một nghiên cứu cảnh giác dược. Các tác giả không gộp số liệu vì cách phát hiện và báo cáo quá khác nhau giữa các nghiên cứu.
+
+Chính sự khác nhau đó là kết quả đáng chú ý nhất:
+
+| Loại nghiên cứu | Tỷ lệ người có ít nhất một biến cố bất lợi |
+| --- | --- |
+| Thử nghiệm lâm sàng, theo dõi chủ động và có quy trình chuẩn | 62,2 đến 100% |
+| Nghiên cứu triển khai, dựa trên báo cáo tự phát | 41,8 đến 72,8% |
+
+Khoảng cách này không có nghĩa là phác đồ an toàn hơn trong thực tế. Nó có nghĩa là **cách theo dõi quyết định con số**. Khi chỉ chờ người bệnh tự khai, nhiều biến cố không được ghi nhận.
+
+Các con số khác trong tổng quan:
+
+- Biến cố bất lợi nghiêm trọng xảy ra ở 2,2 đến 30,2% người bệnh.
+- Trong số có biến cố nghiêm trọng, 7,7 đến 54,3% phải ngừng tạm thời thuốc lao, và 3,5 đến 13% phải ngừng hẳn.
+- 79,2% hồi phục hoàn toàn.
+- 23 đến 32% người bệnh vẫn còn biến cố sau khi đã kết thúc điều trị.
+
+Con số cuối cùng quan trọng với việc tổ chức chăm sóc: theo dõi tác dụng không mong muốn không nên dừng lại vào ngày kết thúc phác đồ.
+
+### Biến cố theo từng cơ quan
+
+Các tác giả xếp biến cố theo 11 nhóm cơ quan. Một số con số đáng chú ý:
+
+| Biến cố | Khoảng ghi nhận |
+| --- | --- |
+| Bệnh thần kinh ngoại biên | 80,7% trong một thử nghiệm, 30,0% trong một nghiên cứu triển khai |
+| Rối loạn tiêu hóa | Tới 66,9% |
+| Ức chế tủy xương | 2,2 đến 47,7%, chỉ báo cáo trong thử nghiệm |
+| Giảm bạch cầu trung tính | 6,6 đến 14,6% |
+| Giảm bạch cầu thoáng qua | 1,8 đến 21,3% trong thử nghiệm, 5,0% trong nghiên cứu triển khai |
+| Giảm tiểu cầu | 0,8 đến 5,5% |
+| Rối loạn nhịp tim hoặc kéo dài khoảng QT | Tới 18,8% trong một nghiên cứu |
+
+Một báo cáo cảnh giác dược trong bốn năm ghi nhận 32.965 báo cáo biến cố liên quan đến phác đồ BPaL, trong đó 2.079 báo cáo về tổn thương gan do thuốc.
+
+### Xử trí thường gặp
+
+Trong các nghiên cứu, cách xử trí phụ thuộc mức độ nặng. Với linezolid, hai thử nghiệm dùng phác đồ BPaL báo cáo: ngừng tạm thời ở 4% người bệnh, giảm liều ở 7,7%, và ngừng hẳn ở 1,5 đến 4,4%.
+
+Nguyên tắc rút ra từ các con số này:
+
+1. **Giảm liều trước khi ngừng hẳn**, nhất là với linezolid, vì ngừng hẳn làm phác đồ yếu đi rõ rệt.
+2. **Theo dõi chủ động**, nghĩa là hỏi theo danh mục và làm xét nghiệm theo lịch, chứ không chờ người bệnh khai.
+3. **Ghi lại mức độ theo một thang thống nhất**, vì quyết định ngừng hay giảm liều phụ thuộc mức độ chứ không phụ thuộc tên biến cố.
+4. **Tiếp tục hỏi sau khi kết thúc điều trị**, vì gần một phần ba người bệnh còn biến cố ở giai đoạn đó.
+
 ## Trong thực tế
 
 Một người nam dùng BPaLM được một tháng có hemoglobin giảm từ 12,5 xuống 8,9 g/dL và kể bị tê bàn chân.
@@ -89,6 +138,7 @@ Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm li�
 - Với tổn thương gan do thuốc: ngừng, loại trừ nguyên nhân khác, chờ ALT dưới 2 lần giới hạn trên, rồi cho lại từng thuốc, bắt đầu bằng rifampicin.
 - Hãy đếm số thuốc kéo dài QT trong phác đồ; chỉnh điện giải; dùng QTcF.
 - Báo cáo biến cố bất lợi nghiêm trọng qua aDSM, để chương trình khác biết.
+- Tỷ lệ biến cố bất lợi ghi nhận được phụ thuộc vào cách theo dõi, nên theo dõi chủ động là bắt buộc.
 
 ## Thuật ngữ chính
 
@@ -104,11 +154,11 @@ Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm li�
 - Saukkonen JJ và cộng sự. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
 - Conradie F và cộng sự. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)
 - Miyahara R và cộng sự. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
+- Maria N và cộng sự. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Maria N và cộng sự. Adverse events in bedaquiline- and pretomanid-based regimens for drug-resistant tuberculosis from trial, implementation and pharmacovigilance studies. *Br J Clin Pharmacol* 2026. [PMID 42121320](https://pubmed.ncbi.nlm.nih.gov/42121320/) · [DOI](https://doi.org/10.1002/bcp.70541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13420909/)
 - Kumar R và cộng sự. Acute liver failure from anti-tuberculosis drug-induced liver injury: An update. *World J Hepatol* 2025. [PMID 40501479](https://pubmed.ncbi.nlm.nih.gov/40501479/) · [DOI](https://doi.org/10.4254/wjh.v17.i5.106618) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/)
 - Amiri M và cộng sự. Safety and tolerability of linezolid to treat tuberculosis: a systematic review and meta-analysis. *Respir Res Clin Pract* 2026. [PMID 42740774](https://pubmed.ncbi.nlm.nih.gov/42740774/) · [DOI](https://doi.org/10.36416/1806-3756/e20250464) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13568797/)

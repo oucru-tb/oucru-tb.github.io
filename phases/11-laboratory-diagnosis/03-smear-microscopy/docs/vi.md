@@ -61,6 +61,46 @@ Mức độ có ý nghĩa lâm sàng. Người bệnh 3+ lây nhiều hơn, thư
 
 Vì vậy WHO khuyến cáo dùng một xét nghiệm phân tử nhanh làm xét nghiệm **đầu tiên** cho mọi người nghi lao, và vì vậy nhuộm soi đã chuyển từ vai trò chẩn đoán sang vai trò đánh giá khả năng lây và theo dõi điều trị.
 
+### Thuốc nhuộm thực ra gắn vào đâu
+
+Sách giáo khoa thường viết rằng carbol fuchsin và auramine O gắn vào mycolic acid của vỏ tế bào. [Hänscheid và cộng sự 2025](https://doi.org/10.1016/j.lanmic.2025.101233) cho rằng cách giải thích này không đúng. Bằng chứng mà các tác giả nêu:
+
+- Thuốc nhuộm bắt màu không đều bên trong tế bào, tạo hình ảnh chuỗi hạt. Nếu thuốc gắn vào vỏ, trực khuẩn sẽ bắt màu đều.
+- Phổ phát xạ của auramine O gần như không đổi khi có hoặc không có mycolic acid.
+- Các thuốc nhuộm acid nucleic kinh điển như acridine orange và SYBR Gold cũng cho kết quả kháng acid.
+
+Cách giải thích thay thế là thuốc nhuộm gắn vào acid nucleic bên trong tế bào, còn vỏ giàu lipid thì ngăn thuốc bị tẩy màu bằng acid-alcohol. Nói cách khác, "kháng acid" là một đặc tính của **vỏ tế bào còn nguyên vẹn**, không phải của mycolic acid.
+
+Hệ quả thực hành rất cụ thể. Khi vỏ tế bào bị phá vỡ, tính kháng acid giảm. Điều này giải thích vì sao tiêu bản mô học mỏng 2 đến 3 micromet làm mất tính kháng acid: trực khuẩn dài 3 đến 4 micromet bị lát cắt cắt ngang. Xylene dùng trong xử lý mô cũng làm giảm bắt màu.
+
+### Những gì khác cũng bắt màu kháng acid
+
+Nhuộm kháng acid không chỉ bắt vi khuẩn lao. Các sinh vật sau cũng bắt màu ở mức độ khác nhau:
+
+| Nhóm | Ví dụ |
+| --- | --- |
+| Vi khuẩn lao không điển hình | *M. avium* complex, *M. abscessus*, *M. kansasii* |
+| Vi khuẩn khác có vỏ giàu lipid | *Nocardia*, *Rhodococcus* |
+| Ký sinh trùng đường ruột | *Cryptosporidium*, *Cyclospora*, *Cystoisospora* |
+
+Vì vậy, kết quả soi dương tính trên bệnh phẩm hô hấp là một dấu hiệu gợi ý, và chỉ xét nghiệm phân tử hoặc nuôi cấy mới xác định được loài.
+
+### Đọc tiêu bản: điều gì làm sai kết quả
+
+- **Số vi trường đã soi.** Đọc quá ít vi trường là nguyên nhân hàng đầu của âm tính giả. Quy trình quốc gia quy định số vi trường tối thiểu cho từng phương pháp, và con số này phải được tuân thủ ngay cả khi phòng xét nghiệm quá tải.
+- **Thời gian đọc liên tục.** Khả năng phát hiện giảm khi người đọc mệt. Nhiều hướng dẫn giới hạn số tiêu bản một người đọc trong ngày.
+- **Chất lượng nhuộm.** Nhuộm không đủ hoặc tẩy màu quá tay đều làm mất trực khuẩn.
+- **Giả ảnh.** Sợi bông, mảnh vụn và tinh thể thuốc nhuộm có thể bắt màu. Trực khuẩn lao thường mảnh, hơi cong và có hình chuỗi hạt.
+- **Nhiễm chéo qua dầu soi.** Dầu soi chạm vào tiêu bản dương tính có thể mang trực khuẩn sang tiêu bản sau.
+
+### Hiểu đúng ngưỡng phát hiện
+
+Soi kính cần khoảng 5.000 đến 10.000 vi khuẩn trong một mililit để cho kết quả dương tính, còn nuôi cấy chỉ cần khoảng 100 ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). Chênh lệch khoảng 50 đến 100 lần này giải thích ba điều cùng lúc:
+
+1. Vì sao soi kính bỏ sót khoảng một nửa số ca lao phổi.
+2. Vì sao soi kính lại phản ánh tốt khả năng lây: người có đủ vi khuẩn để soi thấy cũng là người phát tán nhiều vi khuẩn.
+3. Vì sao soi kính yếu nhất ở trẻ em, người nhiễm HIV và lao ngoài phổi, là những thể bệnh ít vi khuẩn.
+
 ## Trong thực tế
 
 ```media
@@ -93,6 +133,7 @@ Vì vậy WHO khuyến cáo dùng một xét nghiệm phân tử nhanh làm xét
 - Mức độ là thước đo lượng vi khuẩn và khả năng lây, và phải có trong phiếu kết quả.
 - Smear không cho biết loài, khả năng sống hay kháng thuốc, và yếu nhất ở trẻ em, người nhiễm HIV và lao ngoài phổi.
 - Ngày nay smear dùng để đánh giá khả năng lây và theo dõi; xét nghiệm chẩn đoán đầu tiên nên là xét nghiệm phân tử.
+- Tính kháng acid phụ thuộc vào vỏ tế bào còn nguyên vẹn, nên lát cắt mô mỏng làm giảm bắt màu.
 
 ## Tự kiểm tra
 
@@ -117,14 +158,9 @@ Vì vậy WHO khuyến cáo dùng một xét nghiệm phân tử nhanh làm xét
 
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
-- Steingart KR và cộng sự. Fluorescence versus conventional nhuộm soi đờm microscopy for tuberculosis: a systematic review. *Lancet Infect Dis* 2006. [PMID 16931408](https://pubmed.ncbi.nlm.nih.gov/16931408/) · [DOI](https://doi.org/10.1016/S1473-3099(06)70578-3)
+- Steingart KR và cộng sự. Fluorescence versus conventional sputum smear microscopy for tuberculosis: a systematic review. *Lancet Infect Dis* 2006. [PMID 16931408](https://pubmed.ncbi.nlm.nih.gov/16931408/) · [DOI](https://doi.org/10.1016/S1473-3099(06)70578-3)
 - Davis JL và cộng sự. Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2013. [PMID 23099183](https://pubmed.ncbi.nlm.nih.gov/23099183/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70232-3)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 - Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
 - Hänscheid T và cộng sự. Fluorescent acid-fast stains for diagnosing mycobacteria and beyond: back to the future? *Lancet Microbe* 2025. [PMID 41135557](https://pubmed.ncbi.nlm.nih.gov/41135557/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101233)

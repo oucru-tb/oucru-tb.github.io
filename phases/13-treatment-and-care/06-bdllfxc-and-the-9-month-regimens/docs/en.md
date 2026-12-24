@@ -101,6 +101,24 @@ Every choice depends on having a fluoroquinolone DST result. Without it you are 
 {"items": [{"kind": "image", "src": "media/inspire-tb-fq-split.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107636/", "title": "The fluoroquinolone result decides the treatment branch: design of the INSPIRE-TB trial", "note": "Right after rifampicin resistance is found, Xpert MTB/XDR splits patients into fluoroquinolone-susceptible, FQ(S), and fluoroquinolone-resistant, FQ(R). Each group has its own comparator. Red crosses mark arms closed to recruitment. This is a study design, not a result.", "credit": "Zhang Y et al., BMC Infect Dis 2026;26:828, Figure 1. CC BY 4.0.", "w": 798, "h": 502}]}
 ```
 
+### Comparing the shorter regimens with one another
+
+No trial has compared every shorter regimen head to head. A network meta-analysis fills that gap by using the standard-of-care arm as a common connecting node. One network meta-analysis of 11 studies, 4 randomised trials and 7 cohorts, covering 3,548 people with multidrug-resistant or rifampicin-resistant TB, ranked the regimens by efficacy and by adverse events ([Abraham et al. 2024](https://doi.org/10.1186/s12879-024-09960-3)).
+
+| Regimen | Favourable outcome versus the longer standard of care |
+| --- | --- |
+| 6 months of BdqLzdLfxZ with Trd, Eto or Hh | Risk ratio 2.20 (95% confidence interval 1.22 to 4.13) |
+| 9 to 12 months with an aminoglycoside plus moxifloxacin or levofloxacin | Risk ratio 1.67 (1.45 to 1.92) |
+| 6 months of BPaLM | Risk ratio 1.64 (1.24 to 2.16) |
+
+On safety the order partly reverses. Compared with standard care, the risk of severe adverse events of grade 3 or above was clearly lower with BPaLM (risk ratio 0.33; 0.20 to 0.55), BPaL (0.36; 0.22 to 0.59) and BPaLC (0.54; 0.37 to 0.80). By contrast the 6-month BdqLzdLfxZ regimen with Trd, Eto or Hh, the one that ranked first on efficacy, **increased** the risk of severe adverse events (risk ratio 1.43; 1.09 to 1.90).
+
+Linezolid accounts for most of this. In the NExT trial, 17 of 49 participants had a drug stopped or changed because of an adverse event; linezolid was the culprit in 11 of the 17, and 10 of those 11 events were anaemia.
+
+BPaL and its variants also had fewer adverse events by organ system: renal (BPaLC), hepatic (BPaL, risk ratio 0.21), QTc prolongation (BPaL, 0.05) and peripheral neuropathy (BPaLC 0.43 and BPaLM 0.50). The 9 to 11 month regimens containing an aminoglycoside ranked worst for ear and labyrinth events, as expected with an injectable.
+
+Read this cautiously. Seven of the 11 studies were cohorts, most were open-label, treatment durations and control arms differed between studies, and most studies enrolled adults only. The ranking supports the WHO recommendations rather than replacing a head-to-head trial.
+
 ## See it in practice
 
 A 34-year-old woman has rifampicin-resistant pulmonary TB. Xpert MTB/XDR shows no fluoroquinolone resistance. She is 14 weeks pregnant.
@@ -117,6 +135,8 @@ BPaLM is not the first choice in pregnancy because pretomanid data in pregnancy 
 - Three 9-month regimens, BLMZ, BLLfxCZ and BDLLfxZ, were non-inferior to standard treatment, but only apply once fluoroquinolone resistance is excluded.
 - endTB-Q did **not** show non-inferiority for shortened BDLC in fluoroquinolone-resistant (pre-XDR) TB; that group probably needs longer, reinforced treatment.
 - The fluoroquinolone DST result is the branch point for all of these decisions.
+- The network meta-analysis places BPaLM among the most effective regimens and among those with the fewest severe adverse events.
+- The regimen that ranked first on efficacy there also increased severe adverse events, mostly linezolid-related anaemia.
 
 ## Key terms
 
@@ -135,6 +155,7 @@ BPaLM is not the first choice in pregnancy because pretomanid data in pregnancy 
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Conradie F et al. A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis. *N Engl J Med* 2026. [PMID 42341301](https://pubmed.ncbi.nlm.nih.gov/42341301/) · [DOI](https://doi.org/10.1056/NEJMoa2503687)
 - Abadie M et al. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
+- Abraham Y et al. Efficacy and safety of shorter multidrug-resistant or rifampicin-resistant tuberculosis regimens: a network meta-analysis. *BMC Infect Dis* 2024. [PMID 39354416](https://pubmed.ncbi.nlm.nih.gov/39354416/) · [DOI](https://doi.org/10.1186/s12879-024-09960-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11443784/)
 
 ### Recent reviews
 
@@ -142,4 +163,3 @@ BPaLM is not the first choice in pregnancy because pretomanid data in pregnancy 
 
 - Saukkonen JJ et al. Updates on the Treatment of Drug-Susceptible and Drug-Resistant Tuberculosis: An Official ATS/CDC/ERS/IDSA Clinical Practice Guideline. *Am J Respir Crit Care Med* 2025. [PMID 40693952](https://pubmed.ncbi.nlm.nih.gov/40693952/) · [DOI](https://doi.org/10.1164/rccm.202410-2096ST) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11755361/)
 - Davoli C et al. Can 6-month long regimens become the standardized treatment for MDR-TB globally? *Int J Infect Dis* 2025. [PMID 40953688](https://pubmed.ncbi.nlm.nih.gov/40953688/) · [DOI](https://doi.org/10.1016/j.ijid.2025.108065)
-- Abraham Y et al. Efficacy and safety of shorter multidrug-resistant or rifampicin-resistant tuberculosis regimens: a network meta-analysis. *BMC Infect Dis* 2024. [PMID 39354416](https://pubmed.ncbi.nlm.nih.gov/39354416/) · [DOI](https://doi.org/10.1186/s12879-024-09960-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11443784/)

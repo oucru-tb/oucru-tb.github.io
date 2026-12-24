@@ -61,6 +61,46 @@ Grade matters clinically. A 3+ patient is more infectious, tends to convert to c
 
 This is why WHO recommends a rapid molecular test as the **initial** diagnostic test for everyone with presumed TB, and why smear has moved from a diagnostic test to a test for infectiousness and treatment monitoring.
 
+### What the stain actually binds to
+
+Textbooks usually say that carbol fuchsin and auramine O bind to mycolic acids in the cell wall. [Hänscheid et al. 2025](https://doi.org/10.1016/j.lanmic.2025.101233) argue that this is wrong. The evidence they set out:
+
+- The stain is taken up unevenly inside the cell, giving the beaded appearance. If it bound to the wall, the bacilli would stain evenly.
+- The emission spectrum of auramine O is almost unchanged with or without mycolic acids.
+- Classic nucleic acid stains such as acridine orange and SYBR Gold also produce acid-fast staining.
+
+The alternative is that the stain binds nucleic acids inside the cell, while the lipid-rich wall prevents decolourisation by acid-alcohol. In other words, acid-fastness is a property of an **intact cell wall**, not of mycolic acids.
+
+The practical consequence is concrete. When the wall is broken, acid-fastness falls. This explains why histology sections of 2 to 3 micrometres lose acid-fastness: bacilli 3 to 4 micrometres long are cut through. Xylene used in tissue processing also reduces staining.
+
+### What else stains acid-fast
+
+Acid-fast staining does not pick out *M. tuberculosis* alone. These organisms also stain, to varying degrees:
+
+| Group | Examples |
+| --- | --- |
+| Nontuberculous mycobacteria | *M. avium* complex, *M. abscessus*, *M. kansasii* |
+| Other bacteria with lipid-rich walls | *Nocardia*, *Rhodococcus* |
+| Intestinal parasites | *Cryptosporidium*, *Cyclospora*, *Cystoisospora* |
+
+A positive smear on a respiratory specimen is therefore a pointer, and only a molecular test or culture names the species.
+
+### Reading the slide: what goes wrong
+
+- **Number of fields examined.** Reading too few fields is the leading cause of false negatives. National procedures set a minimum for each method, and it has to be kept even when the laboratory is overloaded.
+- **Time spent reading without a break.** Detection falls as the reader tires. Many guidelines cap how many slides one person reads in a day.
+- **Staining quality.** Under-staining and over-decolourising both lose bacilli.
+- **Artefacts.** Cotton fibres, debris and stain crystals can take up colour. TB bacilli are usually slender, slightly curved and beaded.
+- **Carry-over through immersion oil.** Oil that touched a positive slide can carry bacilli to the next one.
+
+### Understanding the limit of detection
+
+Microscopy needs about 5,000 to 10,000 bacteria per millilitre to turn positive, while culture needs about 100 ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). That 50- to 100-fold gap explains three things at once:
+
+1. Why microscopy misses about half of pulmonary TB.
+2. Why microscopy reflects infectiousness so well: someone with enough bacteria to be seen is also someone who sheds a lot of them.
+3. Why microscopy is weakest in children, people with HIV and extrapulmonary disease, the forms with fewest bacteria.
+
 ## See it in practice
 
 ```media
@@ -93,6 +133,7 @@ This is why WHO recommends a rapid molecular test as the **initial** diagnostic 
 - The grade is a measure of bacillary load and of infectiousness, and it belongs in the report.
 - Smear cannot tell species, viability or resistance, and is weakest in children, people with HIV and extrapulmonary disease.
 - Smear today is for infectiousness and monitoring; the initial diagnostic test should be molecular.
+- Acid-fastness depends on an intact cell wall, so thin tissue sections reduce staining.
 
 ## Check yourself
 
@@ -122,9 +163,4 @@ This is why WHO recommends a rapid molecular test as the **initial** diagnostic 
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 - Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
 - Hänscheid T et al. Fluorescent acid-fast stains for diagnosing mycobacteria and beyond: back to the future? *Lancet Microbe* 2025. [PMID 41135557](https://pubmed.ncbi.nlm.nih.gov/41135557/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101233)

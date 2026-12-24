@@ -65,6 +65,38 @@ All three show only that something is growing. Deciding whether it is *M. tuberc
 {"items": [{"kind": "image", "src": "media/mgit-to-sequencing.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/", "title": "From a positive MGIT culture to a whole-genome sequence", "note": "The ten steps show that culture is still the source of DNA for sequencing. Note step 3, checking that a positive tube holds TB bacteria and not a contaminant, and step 5, heat inactivation before the sample leaves the biosafety area.", "credit": "Conceição EC et al., Microb Genom 2025;11:None, Figure 5. CC BY 4.0.", "w": 735, "h": 441}]}
 ```
 
+### From a positive MGIT tube to sequencing
+
+Sequencing used to require subculturing the isolate onto fresh medium to get enough bacteria. That step adds weeks to turnaround and loses population diversity, so heteroresistance can be missed. Many laboratories now extract DNA straight from the first positive MGIT tube.
+
+[Conceição et al. 2025](https://doi.org/10.1099/mgen.0.001565) systematically reviewed 15 studies doing this and reanalysed 1,065 sequencing files from the 11 studies using Illumina. The main results:
+
+| Measure | Value |
+| --- | --- |
+| Files passing all quality control thresholds | 96.1% |
+| Median genome coverage | 65-fold |
+| Reads mapping to the TB genome | 91.2% |
+
+Failures were mostly coverage below 5-fold or breadth below 0.90. The only factor clearly associated with quality was the number of sequencing cycles; heat inactivation and DNA extraction method made no consistent difference.
+
+The authors propose dropping the term "early positive culture", whose definition is inconsistent, in favour of "clinical primary culture": any workflow using the first MGIT-positive culture, with 0 to 7 days of extra incubation before DNA extraction.
+
+### The steps that decide quality
+
+From that review, the proposed workflow runs as follows, each step for a concrete reason:
+
+1. **Confirm that the positive tube really holds *M. tuberculosis***, by antigen test or smear, before going further. This is quality control, not paperwork.
+2. **Heat inactivation.** Most studies used 95°C for 15 minutes to 2 hours; the authors propose 80°C for 60 minutes, because prolonged high temperature degrades DNA.
+3. **A saline wash before extraction.** NALC-NaOH decontamination lyses human and commensal cells, so their DNA pellets with the bacilli and gets sequenced along with them unless washed away. Only 7 of 15 studies did this.
+4. **Take the aliquot after vortexing**, and take only part of the tube, so the rest still serves susceptibility testing and storage.
+5. **Standardise the DNA input to library preparation.** The commonest kit needs only 1 nanogram.
+
+One finding is worth noting: no study reported DNA purity or integrity, only concentration. When reading a paper on sequencing from culture, a methods section missing these is normal, and also a real limitation.
+
+### Where the studies were done, and what that means for high-burden settings
+
+Of the 15 studies, most samples came from high-income, low-burden countries. Only two were done in middle-income, high-burden countries, China and South Africa. The workflow is proven feasible, but largely in the settings least like a high-burden laboratory.
+
 ## See it in practice
 
 ```order
@@ -86,6 +118,7 @@ All three show only that something is growing. Deciding whether it is *M. tuberc
 - The contamination rate is a quality indicator in both directions; around 3 to 5% is the usual liquid-culture target.
 - Liquid culture is faster and more sensitive; solid culture adds morphology and a contamination backup.
 - Culture conversion, especially at month 5 and beyond, is what defines treatment failure.
+- Sequencing straight from the first positive MGIT tube avoids subculture, which costs time and can lose heteroresistance.
 
 ## Check yourself
 
@@ -114,9 +147,4 @@ All three show only that something is growing. Deciding whether it is *M. tuberc
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
 - Conceição EC et al. Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis. *Microb Genom* 2025. [PMID 41277813](https://pubmed.ncbi.nlm.nih.gov/41277813/) · [DOI](https://doi.org/10.1099/mgen.0.001565) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/)

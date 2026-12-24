@@ -57,6 +57,39 @@ Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe)
 {"items": [{"kind": "image", "src": "media/disputed-rpob-mic.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6694172/", "title": "Nồng độ ức chế tối thiểu của rifampicin ở các chủng mang đột biến rpoB gây tranh cãi", "note": "Đường đứt là nồng độ tới hạn 1 µg/mL dùng ở thời điểm nghiên cứu. Chủng S450L (nâu) nằm hẳn bên phải và được đọc là kháng. Phần lớn chủng L430P, D435Y, L452P và I491F nằm bên trái đường đứt nên bị đọc là nhạy cảm. Tên đột biến ở đây dùng cách đánh số của M. tuberculosis.", "credit": "Torrea G et al., Sci Rep 2019;9:11826, Figure 1. CC BY 4.0. Đã cắt, chỉ lấy phần A.", "w": 660, "h": 439}]}
 ```
 
+### Xác định nồng độ ức chế tối thiểu bằng bản vi pha loãng thương mại
+
+Thay vì một câu trả lời nhị phân ở nồng độ tới hạn, bản Sensititre MYCOTB cho nồng độ ức chế tối thiểu của nhiều thuốc cùng lúc. Phân tích gộp 14 nghiên cứu với 1.728 chủng so sánh bản này với kháng sinh đồ tham chiếu ([Daniel Raj và cộng sự 2026](https://doi.org/10.1128/jcm.00813-26), mới đọc tóm tắt).
+
+| Thuốc | Nhận xét từ phân tích gộp |
+| --- | --- |
+| Rifampicin | Độ nhạy 0,976 và độ đặc hiệu 0,958, tính không đồng nhất thấp |
+| Isoniazid | Độ nhạy 0,977 và độ đặc hiệu 0,957, tính không đồng nhất thấp |
+| Amikacin, kanamycin, ofloxacin | Độ chính xác tốt, độ đặc hiệu trên 0,98 |
+| Ethambutol, streptomycin, ethionamide, rifabutin | Độ chính xác ở mức trung bình |
+| Moxifloxacin | Độ nhạy gộp 0,801 sau phân tích độ nhạy, khoảng tin cậy rộng |
+| Acid para-aminosalicylic | Độ nhạy gộp 0,76, khoảng tin cậy rộng |
+| Cycloserine | Độ nhạy chỉ 0,436; không dùng để loại trừ kháng thuốc |
+
+Các tác giả kết luận rằng xét nghiệm dựa trên nồng độ ức chế tối thiểu có thể đưa vào quyết định lâm sàng, nhưng phải thận trọng với cycloserine, moxifloxacin và acid para-aminosalicylic.
+
+Kết quả này minh họa một nguyên tắc chung: độ tin cậy của kháng sinh đồ kiểu hình thay đổi theo từng thuốc, và một bản xét nghiệm cho nhiều thuốc cùng lúc không có nghĩa là mọi ô trên bản đều đáng tin như nhau.
+
+### Vì sao biết nồng độ ức chế tối thiểu lại có ích
+
+Kết quả nhị phân mất thông tin. Một chủng có nồng độ ức chế tối thiểu nằm ngay dưới nồng độ tới hạn và một chủng có giá trị thấp hơn hàng chục lần đều được báo là nhạy cảm, nhưng ý nghĩa lâm sàng khác nhau. Giá trị nồng độ ức chế tối thiểu có ích trong ba tình huống:
+
+1. **Isoniazid.** Đột biến vùng khởi động *inhA* làm tăng nồng độ ức chế tối thiểu ở mức vừa phải, nên isoniazid liều cao vẫn có thể dùng được; đột biến *katG* 315 làm tăng mạnh hơn.
+2. **Các thuốc mới.** Với bedaquiline và linezolid, nồng độ tới hạn nằm sát phân bố của chủng hoang dại, nên một giá trị cụ thể cho biết nhiều hơn một kết luận nhạy hay kháng.
+3. **Theo dõi theo thời gian.** Nồng độ ức chế tối thiểu tăng dần qua các lần cấy là dấu hiệu sớm của kháng thuốc đang hình thành, trước khi kết quả chuyển thành kháng.
+
+### Những điều kiện làm sai kết quả kháng sinh đồ kiểu hình
+
+- **Mật độ vi khuẩn cấy vào.** Cấy quá nhiều vi khuẩn làm xuất hiện kháng giả; cấy quá ít làm xuất hiện nhạy giả. Ống chứng pha loãng 1:100 chính là để kiểm soát điều này.
+- **Thuốc bị phân hủy.** Một số thuốc kém bền trong môi trường nuôi cấy. Lô thuốc thử cần được kiểm tra bằng chủng chứng.
+- **Chủng không thuần.** Nhiễm hai loại vi khuẩn hoặc lẫn NTM làm kết quả không diễn giải được.
+- **Quần thể hỗn hợp.** Khi chủng gồm cả vi khuẩn kháng và nhạy, kết quả phụ thuộc tỷ lệ hai nhóm, và có thể thay đổi giữa hai lần làm.
+
 ## Trong thực tế
 
 ```match
@@ -86,6 +119,7 @@ Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe)
 - Nó đáng tin với rifampicin, isoniazid và fluoroquinolone; kém hơn nhiều với pyrazinamide, ethambutol và các thuốc mới.
 - Các đột biến *rpoB* gây tranh cãi cho kết quả nhạy cảm nhưng trên lâm sàng là kháng.
 - Không khớp giữa kiểu gen và kiểu hình là một thông tin. Hãy quyết định với thuốc, đột biến và người bệnh trong tầm nhìn.
+- Độ tin cậy của kháng sinh đồ kiểu hình thay đổi theo từng thuốc, kể cả trên cùng một bản xét nghiệm.
 
 ## Tự kiểm tra
 
@@ -114,10 +148,10 @@ Một số đột biến *rpoB* (511Pro, 516Tyr, 526Asn, 526Leu, 533Pro, 572Phe)
 - Van Deun A và cộng sự. Rifampin drug resistance tests for tuberculosis: challenging the gold standard. *J Clin Microbiol* 2013. [PMID 23761144](https://pubmed.ncbi.nlm.nih.gov/23761144/) · [DOI](https://doi.org/10.1128/JCM.00553-13)
 - Schön T và cộng sự. Antimicrobial susceptibility testing of Mycobacterium tuberculosis complex isolates: the EUCAST broth microdilution reference method for MIC determination. *Clin Microbiol Infect* 2020. [PMID 32750539](https://pubmed.ncbi.nlm.nih.gov/32750539/) · [DOI](https://doi.org/10.1016/j.cmi.2020.07.036)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Daniel Raj D và cộng sự. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13556204/) (mới đọc tóm tắt)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- D DR và cộng sự. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13556204/)
 - Sanchini A và cộng sự. Exploring diagnostic methods for drug-resistant tuberculosis: A comprehensive overview. *Tuberculosis (Edinb)* 2024. [PMID 38850839](https://pubmed.ncbi.nlm.nih.gov/38850839/) · [DOI](https://doi.org/10.1016/j.tube.2024.102522)

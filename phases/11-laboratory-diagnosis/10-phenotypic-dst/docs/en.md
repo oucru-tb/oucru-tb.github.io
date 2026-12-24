@@ -57,6 +57,39 @@ The practical lesson is not "molecular is better" but: **a discordant result is 
 {"items": [{"kind": "image", "src": "media/disputed-rpob-mic.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6694172/", "title": "Rifampicin MIC in strains with disputed rpoB mutations", "note": "The dashed line is the critical concentration of 1 µg/mL used at the time of the study. S450L strains (brown) sit well to the right and are read as resistant. Most L430P, D435Y, L452P and I491F strains sit to the left and are read as susceptible. Mutation names here use M. tuberculosis numbering.", "credit": "Torrea G et al., Sci Rep 2019;9:11826, Figure 1. CC BY 4.0. Panel A only, cropped.", "w": 660, "h": 439}]}
 ```
 
+### Determining minimum inhibitory concentrations with a commercial microdilution plate
+
+Instead of a binary answer at a critical concentration, the Sensititre MYCOTB plate gives minimum inhibitory concentrations for several drugs at once. A meta-analysis of 14 studies and 1,728 isolates compared it with reference susceptibility testing ([Daniel Raj et al. 2026](https://doi.org/10.1128/jcm.00813-26), abstract only read so far).
+
+| Drug | What the meta-analysis found |
+| --- | --- |
+| Rifampicin | Sensitivity 0.976 and specificity 0.958, low heterogeneity |
+| Isoniazid | Sensitivity 0.977 and specificity 0.957, low heterogeneity |
+| Amikacin, kanamycin, ofloxacin | Good accuracy, specificity above 0.98 |
+| Ethambutol, streptomycin, ethionamide, rifabutin | Moderate accuracy |
+| Moxifloxacin | Pooled sensitivity 0.801 after sensitivity analysis, wide interval |
+| Para-aminosalicylic acid | Pooled sensitivity 0.76, wide interval |
+| Cycloserine | Sensitivity only 0.436; not to be used to exclude resistance |
+
+The authors conclude that MIC-based testing can enter clinical decisions, with caution for cycloserine, moxifloxacin and para-aminosalicylic acid.
+
+This illustrates a general principle: the reliability of phenotypic testing varies by drug, and a plate covering many drugs at once does not make every well on it equally trustworthy.
+
+### Why a minimum inhibitory concentration is useful
+
+A binary result loses information. An isolate just below the critical concentration and one tenfold lower are both reported susceptible, but they mean different things. MIC values help in three situations:
+
+1. **Isoniazid.** An *inhA* promoter mutation raises the MIC moderately, so high-dose isoniazid may still work; *katG* 315 raises it much further.
+2. **The newer drugs.** For bedaquiline and linezolid the critical concentration sits close to the wild-type distribution, so a value says more than a susceptible-or-resistant call.
+3. **Following a patient over time.** A rising MIC across successive cultures is an early sign of emerging resistance, before the call turns resistant.
+
+### Conditions that distort a phenotypic result
+
+- **Inoculum size.** Too many bacteria produces false resistance; too few, false susceptibility. The 1:100 diluted control tube exists to control this.
+- **Degraded drug.** Some drugs are unstable in culture medium. Each reagent lot needs checking with a control strain.
+- **A non-pure isolate.** Dual infection or NTM in the tube makes the result uninterpretable.
+- **A mixed population.** Where the isolate holds both resistant and susceptible bacteria, the result depends on their proportions and can differ between runs.
+
 ## See it in practice
 
 ```match
@@ -86,6 +119,7 @@ The practical lesson is not "molecular is better" but: **a discordant result is 
 - It is reliable for rifampicin, isoniazid and fluoroquinolones; much less so for pyrazinamide, ethambutol and the newer drugs.
 - Disputed *rpoB* mutations test susceptible but are clinically resistant.
 - Discordance between genotype and phenotype is information. Decide with the drug, the mutation and the patient in view.
+- The reliability of phenotypic susceptibility testing varies by drug, even on the same test plate.
 
 ## Check yourself
 
@@ -114,10 +148,10 @@ The practical lesson is not "molecular is better" but: **a discordant result is 
 - Van Deun A et al. Rifampin drug resistance tests for tuberculosis: challenging the gold standard. *J Clin Microbiol* 2013. [PMID 23761144](https://pubmed.ncbi.nlm.nih.gov/23761144/) · [DOI](https://doi.org/10.1128/JCM.00553-13)
 - Schön T et al. Antimicrobial susceptibility testing of Mycobacterium tuberculosis complex isolates: the EUCAST broth microdilution reference method for MIC determination. *Clin Microbiol Infect* 2020. [PMID 32750539](https://pubmed.ncbi.nlm.nih.gov/32750539/) · [DOI](https://doi.org/10.1016/j.cmi.2020.07.036)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Daniel Raj D et al. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13556204/) (abstract only read so far)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- D DR et al. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13556204/)
 - Sanchini A et al. Exploring diagnostic methods for drug-resistant tuberculosis: A comprehensive overview. *Tuberculosis (Edinb)* 2024. [PMID 38850839](https://pubmed.ncbi.nlm.nih.gov/38850839/) · [DOI](https://doi.org/10.1016/j.tube.2024.102522)

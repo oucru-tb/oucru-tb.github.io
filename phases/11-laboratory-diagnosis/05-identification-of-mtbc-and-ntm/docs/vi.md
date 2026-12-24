@@ -67,6 +67,40 @@ Phân tích vùng khác biệt (region of difference), spoligotyping hoặc gi�
 
 Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩn lâm sàng, hình ảnh và vi sinh, không dựa trên một nuôi cấy dương tính đơn lẻ. Một chủng phân lập ở người không có bệnh cảnh phù hợp thường là vi khuẩn cư trú hoặc nhiễm bẩn. Điều trị khác nhau theo loài, thường nhiều thuốc và kéo dài, và với một số loài kết quả kém. Vì vậy, gửi mọi chủng NTM tới nơi định danh được loài là việc đáng làm.
 
+### Khối phổ MALDI-TOF chính xác đến đâu
+
+Phân tích gộp 55 nghiên cứu công bố từ năm 2011 đến tháng 5 năm 2024 cho thấy khối phổ MALDI-TOF định danh đúng loài vi khuẩn lao không điển hình trong 88% chủng phân lập trên lâm sàng, khoảng tin cậy 95% từ 84% đến 91% ([Wang và cộng sự 2026](https://doi.org/10.1007/s10096-025-05308-0), mới đọc tóm tắt). Kết quả thay đổi theo nhóm:
+
+| Phân nhóm | Tỷ lệ định danh đúng |
+| --- | --- |
+| Loài mọc nhanh | 93% |
+| Loài mọc chậm | 89% |
+| Chủng từ môi trường đặc | 91% |
+| Chủng từ môi trường lỏng | 85% |
+| Chủng từ hệ thống nuôi cấy hỗn hợp | 84% |
+
+Hai nền tảng thương mại cho kết quả tương đương nhau. Một số loài được định danh rất chính xác, trên 95%, như *M. fortuitum*, *M. smegmatis* và *M. marinum*. Ngược lại, các loài hiếm hoặc có quan hệ gần nhau, như *M. colombiense* và *M. parascrofulaceum*, bị phân biệt kém.
+
+Hai điểm rút ra cho thực hành. Thứ nhất, khối phổ MALDI-TOF đủ tốt cho phần lớn công việc thường quy về NTM, nhưng kết quả "không định danh được" hoặc một loài hiếm thì cần khẳng định bằng giải trình tự. Thứ hai, chủng lấy từ môi trường đặc cho kết quả tốt hơn, nên khi có cả hai loại ống, nên ưu tiên khuẩn lạc trên thạch.
+
+### Vì sao định danh đến mức loài lại khó
+
+Các loài trong cùng một phức hợp có bộ gen rất giống nhau. Riêng *M. abscessus* được chia thành ba phân loài, và sự phân biệt này quyết định điều trị, vì phân loài *abscessus* thường mang gen *erm*(41) hoạt động, làm mất tác dụng của macrolide. Phân biệt đến mức phân loài vượt quá khả năng của phần lớn xét nghiệm thường quy và cần giải trình tự.
+
+Thứ tự thực hành hợp lý ở một phòng xét nghiệm tuyến tỉnh:
+
+1. Khẳng định có phải MTBC hay không, bằng MPT64 hoặc xét nghiệm phân tử.
+2. Nếu không phải MTBC, định danh đến mức loài bằng khối phổ MALDI-TOF hoặc thử nghiệm lai đầu dò.
+3. Gửi tuyến trên những chủng không định danh được, những loài hiếm, và mọi chủng *M. abscessus* cần biết phân loài.
+4. Lưu chủng cho đến khi có quyết định điều trị, vì chẩn đoán bệnh do NTM thường cần nhiều lần cấy.
+
+### Nguồn gây nhầm lẫn trong định danh
+
+- **Nhiễm bẩn từ nước.** Nhiều NTM sống trong hệ thống nước. Dụng cụ rửa bằng nước máy hoặc nước cất không vô trùng có thể đưa NTM vào bệnh phẩm và tạo một chùm "ca bệnh" giả.
+- **Nhiễm chéo giữa các ống** trong lúc xử lý. Khi nhiều mẫu cùng mọc một loài hiếm trong một đợt, phải nghĩ đến nhiễm chéo trước khi nghĩ đến một chùm ca bệnh thật.
+- **Nhiễm hai loại vi khuẩn.** Một người có thể vừa mắc lao vừa mang NTM. Một kết quả định danh dương tính không loại trừ kết quả kia, nhất là ở người có bệnh phổi mạn tính.
+- **Ống nuôi cấy mọc nhiều hơn một loại.** Khi tiêu bản có hình thái không đồng nhất, cần cấy phân lập trước khi định danh, vì khối phổ cần chủng thuần.
+
 ## Trong thực tế
 
 ```case
@@ -91,6 +125,7 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 - Mọc nhanh là lý lẽ mạnh phản đối MTBC; sắc tố, tạo thừng và hình thái chỉ là dấu hiệu phân loại sơ bộ.
 - Trong MTBC, *M. bovis* quan trọng vì kháng pyrazinamide tự nhiên.
 - Bệnh do NTM cần đủ cả tiêu chuẩn lâm sàng, hình ảnh và vi sinh, không phải một lần cấy.
+- Khối phổ MALDI-TOF định danh đúng khoảng 88% chủng NTM trên lâm sàng, kém nhất với loài hiếm và loài có quan hệ gần.
 
 ## Tự kiểm tra
 
@@ -117,11 +152,11 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 - Yin X và cộng sự. Commercial MPT64-based tests for rapid identification of Mycobacterium tuberculosis complex: a meta-analysis. *J Infect* 2013. [PMID 23796870](https://pubmed.ncbi.nlm.nih.gov/23796870/) · [DOI](https://doi.org/10.1016/j.jinf.2013.06.009)
 - Daley CL và cộng sự. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
 - Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
+- Wang X và cộng sự. Diagnostic performance of MALDI-TOF MS for non-tuberculous mycobacteria: A systematic review and meta-analysis. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 41171362](https://pubmed.ncbi.nlm.nih.gov/41171362/) · [DOI](https://doi.org/10.1007/s10096-025-05308-0) (mới đọc tóm tắt)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Severova L và cộng sự. Detection, Isolation, and Identification of Mycobacteria That Cause Nontuberculous Mycobacterial Disease and Tuberculosis. *Pathogens* 2025. [PMID 41471257](https://pubmed.ncbi.nlm.nih.gov/41471257/) · [DOI](https://doi.org/10.3390/pathogens14121302) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12735535/)
-- Wang X và cộng sự. Diagnostic performance of MALDI-TOF MS for non-tuberculous mycobacteria: A systematic review and meta-analysis. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 41171362](https://pubmed.ncbi.nlm.nih.gov/41171362/) · [DOI](https://doi.org/10.1007/s10096-025-05308-0)
 - Thwe PM và cộng sự. Current Trends in Identification and Susceptibility Testing of Mycobacteria. *Clin Lab Med* 2025. [PMID 39892940](https://pubmed.ncbi.nlm.nih.gov/39892940/) · [DOI](https://doi.org/10.1016/j.cll.2024.10.002)

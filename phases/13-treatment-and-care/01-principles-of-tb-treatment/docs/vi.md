@@ -72,6 +72,44 @@ Mọi quy tắc vận hành trong một chương trình chống lao, từ viên 
 
 Bài này không nêu liều hay phác đồ cụ thể. Những nội dung đó nằm ở bài 13-02 trở đi và trong hướng dẫn quốc gia cùng của WHO hiện hành.
 
+### Vì sao sáu tháng, và vì sao sáu tháng là quá dài với phần lớn người bệnh
+
+Thời gian điều trị chuẩn không được chọn theo nhu cầu của người bệnh trung bình, mà theo nhu cầu của người bệnh nặng nhất. [Dartois và cộng sự 2025](https://doi.org/10.1038/s41591-025-03742-3) mô tả điều này bằng dữ liệu lịch sử về tỷ lệ tái phát theo thời gian điều trị.
+
+Trong các nghiên cứu đó, hơn 80% người bệnh đã khỏi sau 3 tháng điều trị phối hợp. Với số còn lại, phải tới trên 5 tháng thì tỷ lệ tái phát mới xuống dưới 5%. Ngay cả khi kéo dài tới 9 tháng, vẫn còn 1 đến 2% tái phát.
+
+Từ đó, các tác giả chia người bệnh thành ba nhóm:
+
+| Nhóm | Tỷ lệ | Đặc điểm |
+| --- | --- | --- |
+| Dễ điều trị | Khoảng 80% | Tổn thương ít, hang thành mỏng, lượng vi khuẩn trong đờm thấp |
+| Khó điều trị | 15 đến 18% | Hang lớn, thành dày, còn chất hoại tử bã đậu bên trong |
+| Rất khó điều trị | 1 đến 2% | Tái phát dù điều trị kéo dài |
+
+Nói cách khác, **phác đồ sáu tháng là một sự thỏa hiệp: điều trị quá mức cho phần lớn để bảo đảm khỏi bệnh cho một thiểu số.** Cách làm này hợp lý với một chương trình cần sự đơn giản, nhưng nó cũng là lý do mọi nỗ lực rút ngắn đều vấp phải cùng một trở ngại.
+
+### Vì sao ba thử nghiệm rút ngắn xuống bốn tháng đều thất bại
+
+Ba thử nghiệm giai đoạn 3 đã thử thêm một fluoroquinolone vào phác đồ chuẩn để rút xuống bốn tháng. Cả ba đều không chứng minh được tính không thua kém khi xét toàn bộ người tham gia.
+
+Nhưng khi phân tích lại theo từng người bệnh, phác đồ bốn tháng **không thua kém ở nhóm tổn thương ít** và **thua kém rõ ở nhóm có hang lan rộng**. Thất bại là thất bại của việc gộp chung mọi người bệnh vào một nhóm, không phải của ý tưởng rút ngắn.
+
+Thử nghiệm PredictTB dùng chụp PET-CT nhiều lần cho thấy nơi bệnh tái phát ở người điều trị bốn tháng chính là các hang có từ đầu, nhất là hang thành dày còn chứa chất hoại tử bã đậu.
+
+### Vì sao hang lao khó điều trị đến vậy
+
+Phần hoại tử bã đậu trong hang không có mạch máu nuôi. Thuốc chỉ tới được đó bằng khuếch tán thụ động, và với thuốc gắn mạnh vào protein huyết tương thì quá trình này mất nhiều tuần. Trong môi trường đó, vi khuẩn ở trạng thái không nhân lên và rất khó bị tiêu diệt.
+
+Hệ quả thứ hai nghiêm trọng hơn: nếu chỉ một thuốc trong phác đồ đạt được nồng độ đủ tại hang, thì tại chỗ đó người bệnh thực chất đang dùng **đơn trị liệu**, dù trên giấy tờ đang dùng bốn thuốc. Đây là một trong những cơ chế làm xuất hiện kháng thuốc trong lúc điều trị.
+
+Bedaquiline có thời gian bán thải rất dài so với các thuốc khác trong phác đồ, nên sau khi kết thúc điều trị, thuốc này còn lại một mình trong nhiều tuần đến nhiều tháng. Đây cũng là một dạng đơn trị liệu theo thời gian.
+
+### Hướng đi: phân tầng người bệnh
+
+Các tác giả cho rằng bước đi thực tế trước mắt không phải là một phác đồ mới cho tất cả, mà là phân biệt được nhóm dễ điều trị với nhóm khó điều trị ngay từ đầu. Một tổ hợp dấu hiệu đã được đề xuất để nhận diện bệnh có hang khi không có X-quang ngực: tình trạng nhiễm HIV, giới, chỉ số khối cơ thể và mức độ dương tính của soi đờm. Đây đều là những thông tin thu thập được ở mọi cơ sở.
+
+Một nguyên tắc an toàn đi kèm: thuật toán phân tầng nên **nghiêng về phía điều trị dài hơn cho các ca ở ranh giới**, vì cái giá của việc điều trị thiếu là tái phát và lây truyền tiếp.
+
 ## Trong thực tế
 
 ```calc
@@ -105,6 +143,7 @@ mono
 - Diệt khuẩn làm hết triệu chứng trong vài tuần; tiệt khuẩn ngăn tái phát và mất nhiều tháng.
 - Các giai đoạn điều trị tương ứng với hai nhiệm vụ đó.
 - Đơn trị liệu, điều trị gián đoạn và nồng độ thuốc không đủ đều tạo ra kháng thuốc.
+- Phác đồ sáu tháng là một thỏa hiệp: điều trị quá mức cho phần lớn người bệnh để bảo đảm khỏi bệnh cho nhóm có hang lao.
 
 ## Tự kiểm tra
 
@@ -132,6 +171,7 @@ mono
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Dorman SE và cộng sự. Four-month rifapentine regimens with or without moxifloxacin for tuberculosis (Study 31/A5349). *N Engl J Med* 2021. [PMID 33951360](https://pubmed.ncbi.nlm.nih.gov/33951360/) · [DOI](https://doi.org/10.1056/NEJMoa2033400)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Dartois VA và cộng sự. Strategies for shortening tuberculosis therapy. *Nat Med* 2025. [PMID 40514466](https://pubmed.ncbi.nlm.nih.gov/40514466/) · [DOI](https://doi.org/10.1038/s41591-025-03742-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12278330/)
 
 ### Tổng quan gần đây
 
@@ -139,4 +179,3 @@ mono
 
 - Waller NJE, Rhee KY. From Empirical Discovery to Targeted Therapy: The Evolution of Tuberculosis Treatment. *Cold Spring Harb Perspect Med* 2026. [PMID 42045064](https://pubmed.ncbi.nlm.nih.gov/42045064/) · [DOI](https://doi.org/10.1101/cshperspect.a041821) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13224853/)
 - Centis R và cộng sự. Update on Tuberculosis Treatment and Drug Regimens. *Cold Spring Harb Perspect Med* 2026. [PMID 41912288](https://pubmed.ncbi.nlm.nih.gov/41912288/) · [DOI](https://doi.org/10.1101/cshperspect.a041826) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138320/)
-- Dartois VA và cộng sự. Strategies for shortening tuberculosis therapy. *Nat Med* 2025. [PMID 40514466](https://pubmed.ncbi.nlm.nih.gov/40514466/) · [DOI](https://doi.org/10.1038/s41591-025-03742-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12278330/)

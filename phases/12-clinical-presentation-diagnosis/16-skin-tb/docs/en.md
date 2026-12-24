@@ -103,6 +103,37 @@ Use the same regimen as for pulmonary TB: six months when bacilli are susceptibl
 
 Lesions usually improve after 4 to 6 weeks. If not, reconsider four possibilities: wrong diagnosis, drug resistance, missed doses, and nontuberculous mycobacteria. A remaining scar does not mean active disease. Surgery is for small stubborn lesions, malignant change or scar repair.
 
+### Cutaneous TB in children
+
+The distribution of forms differs from adults. According to [Maloney and Cohen 2023](https://doi.org/10.1016/j.jdin.2023.05.001), the commonest form in children is scrofuloderma, with lupus vulgaris second; in adults in India lupus vulgaris leads. Tuberculosis verrucosa cutis is largely an adult disease: one Indian study found 80% of cases in people over 14.
+
+Lichen scrofulosorum is almost a paediatric disease: over 80% of cases occur in children, and in an Indian case series it accounted for about 7.6% of cutaneous TB. Lesions usually clear in 8 to 12 weeks of treatment without scarring.
+
+Two factors make disease worse in children: undernutrition and immunosuppression. The authors stress that undernutrition is itself a form of immunosuppression, and several reports of tuberculous gumma or miliary skin TB are in undernourished children without HIV.
+
+### BCG can also cause skin lesions
+
+BCG is a live attenuated *M. bovis* strain, so it can cause cutaneous TB at the injection site or at a distance:
+
+- Lupus vulgaris after BCG, with complete resolution after 6 months of treatment.
+- A tuberculous chancre at the injection site, with ulceration and itch, sometimes needing debridement alongside treatment.
+- Papulonecrotic tuberculid after BCG, in one case resolving spontaneously over 2 months.
+- Disseminated miliary skin disease from BCG, rare in immunocompetent children. It is commoner in primary immunodeficiency, where histology may show macrophages laden with acid-fast bacilli.
+
+A persistent skin lesion in a young child after BCG, especially one spreading beyond the injection site, needs a biopsy and an immune work-up.
+
+### Sensitivity of tests on skin specimens
+
+A 2017 Indian study compared three methods on the same skin specimens and found very different yields: molecular testing 24.5%, culture 16.3%, histopathology 91.8%.
+
+This is why histopathology remains the mainstay in cutaneous TB, non-specific though it is. It also means a negative molecular result on a skin biopsy carries little weight for exclusion, quite unlike a molecular test on sputum.
+
+### Drug-resistant cutaneous TB
+
+A series of 5 cases in India described children aged 12 to 18 with multidrug-resistant scrofuloderma. Despite 6 to 12 months of treatment, new lesions kept appearing. After a switch to a drug-resistant regimen, lesions began to settle after 6 weeks.
+
+The practical lesson: new skin lesions during treatment are not always a paradoxical reaction. Ask about resistance and send specimens for susceptibility testing.
+
 ## See it in practice
 
 ```case
@@ -132,6 +163,7 @@ Lesions usually improve after 4 to 6 weeks. If not, reconsider four possibilitie
 - Always separate it from leprosy and nontuberculous mycobacteria.
 - Look for TB in other organs in everyone, including people who only have a tuberculid.
 - The regimen is that of pulmonary TB. No improvement at 4 to 6 weeks means the diagnosis must be reviewed.
+- On skin specimens, histopathology yields far more than culture or molecular testing.
 
 ## Check yourself
 
@@ -161,9 +193,4 @@ Lesions usually improve after 4 to 6 weeks. If not, reconsider four possibilitie
 - Kaul S et al. Cutaneous tuberculosis. Part II: Complications, diagnostic workup, histopathologic features, and treatment. *J Am Acad Dermatol* 2023. [PMID 35149148](https://pubmed.ncbi.nlm.nih.gov/35149148/) · [DOI](https://doi.org/10.1016/j.jaad.2021.12.064)
 - Gramminger C, Biedermann T. Recognising cutaneous tuberculosis. *J Dtsch Dermatol Ges* 2025. [PMID 40613433](https://pubmed.ncbi.nlm.nih.gov/40613433/) · [DOI](https://doi.org/10.1111/ddg.15674) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12257070/)
 - Dhattarwal N, Ramesh V. Tuberculids: A Narrative Review. *Indian Dermatol Online J* 2023. [PMID 37266079](https://pubmed.ncbi.nlm.nih.gov/37266079/) · [DOI](https://doi.org/10.4103/idoj.idoj_284_22) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10231720/)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
 - Maloney ME, Cohen B. Cutaneous tuberculosis in the pediatric population: A review. *JAAD Int* 2023. [PMID 37404246](https://pubmed.ncbi.nlm.nih.gov/37404246/) · [DOI](https://doi.org/10.1016/j.jdin.2023.05.001) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10315778/)
