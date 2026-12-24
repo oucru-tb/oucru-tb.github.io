@@ -73,6 +73,20 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 ]
 ```
 
+### Từ tổn thương màng tới vỡ tế bào
+
+Tổn thương màng phagosome mới là bước đầu. Bước cuối là màng tế bào vỡ ra, vi khuẩn thoát khỏi xác đại thực bào và lan sang tế bào bên cạnh. Lâu nay người ta coi bước cuối này là hậu quả thụ động của việc tế bào trương lên rồi bục. Một nghiên cứu trên đại thực bào người cho thấy nó là một quá trình có người thực thi ([Sætra và cộng sự 2026](https://doi.org/10.1126/sciadv.aei8773)).
+
+Protein màng **NINJ1** là yếu tố thực thi đó. Khi gây nhiễm Mtb trên đại thực bào biệt hóa từ tế bào gốc vạn năng cảm ứng (induced pluripotent stem cell), NINJ1 chuyển từ dạng đơn phân và nhị phân sang dạng đa phân, tụ thành các đốm sáng trên màng tế bào trong khoảng 3 đến 20 giờ. Khi quá trình đã khởi động thì nó diễn ra rất nhanh, và màng mất tính kín ngay trong vòng 5 phút tiếp theo. Knockout NINJ1, hoặc ức chế quá trình đa phân hóa bằng glycine, làm giảm rõ rệt lượng lactate dehydrogenase thoát ra, tức là giảm vỡ màng tế bào. Mất NINJ1 cũng làm giảm sự lan truyền của vi khuẩn, trong khi việc tiết cytokine phần lớn không đổi.
+
+Hai kết quả đáng chú ý về cơ chế.
+
+Thứ nhất, **vỡ màng do Mtb không đi theo một con đường chết tế bào có điều hòa quen thuộc nào**. Nhóm nghiên cứu ức chế lần lượt rồi ức chế đồng thời chết theo chương trình (apoptosis), chết do viêm (pyroptosis), hoại tử có điều hòa (necroptosis) và chết do quá tải peroxide lipid (ferroptosis). Không cách nào ngăn được NINJ1 đa phân hóa và màng vỡ. Với các tác nhân gây chết tế bào kinh điển thì NINJ1 vẫn đa phân hóa như thường, nhưng nó chỉ thật sự cần cho việc vỡ màng trong chết do viêm và trong giai đoạn muộn của chết theo chương trình.
+
+Thứ hai, yếu tố khởi động nằm ở phía vi khuẩn: **NINJ1 chỉ đa phân hóa khi Mtb có hệ thống tiết ESX-1**. Đây là mối nối trực tiếp giữa yếu tố độc lực ở bài 02-09 và tổn thương mô trên lâm sàng.
+
+Điều cần rút ra về phương pháp ở đây là ức chế một con đường rồi thấy tế bào vẫn chết chưa đủ để kết luận con đường đó không liên quan. Phải ức chế đồng thời nhiều con đường, và phải đo đúng bước cuối cùng, trước khi kết luận rằng tế bào vỡ theo một cơ chế khác.
+
 ## Trong thực tế
 
 - **Khoang đó là một môi trường thuốc.** Khi một thuốc có tác dụng trong canh thang mà không có tác dụng trong tế bào, hãy hỏi về pH, hàm lượng lipid và khả năng thấm vào khoang, chứ không chỉ hỏi về bơm đẩy thuốc.
@@ -86,6 +100,8 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 - Mtb làm giảm SIRT3, tái lập trình chuyển hóa ty thể, tăng gốc oxy hoạt động và thúc đẩy chết đại thực bào; chuột thiếu SIRT3 có tải lượng vi khuẩn cao hơn và tổn thương nặng hơn.
 - Toàn vẹn màng phagosome là bản lề: VPS18 cần cho việc sửa chữa, và mất nó làm giảm hiệu lực pyrazinamide.
 - Khoang này vừa là môi trường miễn dịch vừa là môi trường thuốc.
+- Protein NINJ1 thực thi bước vỡ màng tế bào ở đại thực bào nhiễm Mtb, và mất NINJ1 làm giảm sự lan truyền của vi khuẩn.
+- Việc vỡ màng này cần hệ thống tiết ESX-1 nhưng không đi theo các con đường chết tế bào có điều hòa quen thuộc.
 
 ## Thuật ngữ chính
 
@@ -103,6 +119,7 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 - Penn BH và cộng sự. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
 - Cambier CJ và cộng sự. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
 - Russell DG và cộng sự. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
+- Sætra RSR và cộng sự. NINJ1 mediates lysis of Mycobacterium tuberculosis-infected human macrophages. *Sci Adv* 2026. [PMID 43159496](https://pubmed.ncbi.nlm.nih.gov/43159496/) · [DOI](https://doi.org/10.1126/sciadv.aei8773) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13850567/)
 
 ### Tổng quan gần đây
 

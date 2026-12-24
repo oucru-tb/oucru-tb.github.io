@@ -51,6 +51,22 @@ Hãy hỏi ba câu, theo thứ tự:
 {"prompt": "Sắp xếp các mô hình theo mức tương đồng cấu trúc tăng dần so với tổn thương lao ở người", "items": ["Dòng tế bào đại thực bào", "Đại thực bào người nguyên phát nuôi 2D", "U hạt ở ấu trùng cá ngựa vằn", "Phổi chuột C57BL/6", "Tổn thương hoại tử ở chuột C3HeB/FeJ", "U hạt ở khỉ"]}
 ```
 
+### Khi biến dị di truyền chính là thứ cần mô hình hóa
+
+Bảng trên xếp các mô hình theo mức giống với tổn thương ở người. Còn một trục khác: mức giống với **sự khác nhau giữa người với người**. Chuột cận huyết là những cá thể giống hệt nhau về di truyền, nên dù có tái hiện được bệnh thì chúng vẫn không tái hiện được điều cốt lõi của bệnh lao ở người, là chỉ 5 đến 10 phần trăm người nhiễm tiến triển thành bệnh.
+
+Quần thể chuột **Diversity Outbred** được tạo ra để lấp chỗ trống đó. Quần thể này sinh ra từ việc lai tám dòng chuột cận huyết gốc, nên tần số allele ở mọi vị trí trên hệ gen đều cân bằng ở mức một phần tám, và toàn quần thể mang hơn 40 triệu biến thể. Tần số allele cân bằng là điều kiện cần cho lập bản đồ di truyền, vì allele quá hiếm trong quần thể tự nhiên vừa làm giảm lực thống kê vừa làm tăng dương tính giả.
+
+Khi gây nhiễm Mtb, quần thể này tách ra đúng theo kiểu phân bố mà người ta mong muốn ở một mô hình ([Gatti và cộng sự 2024](https://doi.org/10.1371/journal.ppat.1011915)). Khoảng một phần ba số chuột tạo u hạt hoại tử tiến triển nhanh và chết trong vòng 60 ngày; số còn lại tạo u hạt không hoại tử và sống lâu hơn. Nhóm nghiên cứu lập bản đồ các tính trạng lâm sàng, vi sinh, mô bệnh học và các chất trung gian viêm, tìm được năm locus mới trên nhiễm sắc thể 1, 2, 4 và 16 cùng ba locus đã biết trên nhiễm sắc thể 3 và 17, rồi dùng học máy kết hợp dữ liệu biểu hiện gen để thu hẹp còn 11 gen ứng viên. Trong số đó, biến thể ở bốn gen được dự đoán làm hỏng chức năng protein. Các tác giả sau đó kiểm chứng bằng ba cách: so sánh thời gian sống theo allele tại locus trên nhiễm sắc thể 17, định lượng protein S100A8 ở các dòng chuột gốc, và gây nhiễm chuột C57BL/6 thiếu gen *S100a8*.
+
+Điểm cần rút ra không phải danh sách gen, mà là một hướng chọn mô hình khác. Nếu câu hỏi là "gen này có cần cho việc kiểm soát vi khuẩn không", một dòng chuột cận huyết là đủ. Nếu câu hỏi là "vì sao cùng một mức phơi nhiễm mà người này mắc bệnh còn người kia thì không", thì chính sự đồng nhất di truyền của dòng cận huyết đã loại bỏ mất biến số cần nghiên cứu.
+
+### Chọn loài theo thứ phải đo được
+
+Đôi khi loài vật được chọn không vì giống người về miễn dịch mà vì chỉ loài đó mới biểu hiện được tính trạng cần đo. Nghiên cứu về cơ chế gây ho ở bài 10-01 dùng chuột lang, vì sinh lý thần kinh và phân bố thần kinh cảm giác đường thở của chuột lang gần với người, và vì có phương pháp đo ho bằng ghi áp lực toàn thân đã được chuẩn hóa ([Naqvi và cộng sự 2026](https://doi.org/10.1038/s41564-026-02533-x)). Chuột nhắt không ho, nên dù công cụ di truyền phong phú tới đâu cũng không trả lời được câu hỏi đó.
+
+Cùng công trình ấy lại dùng tế bào thần kinh của người cho phần kiểm chứng tính liên quan với người, và dùng chủng vi khuẩn đột biến cho phần kiểm chứng nguyên nhân. Một công trình tốt thường không chọn một mô hình tốt nhất, mà ghép nhiều mô hình sao cho điểm yếu của mô hình này được mô hình khác bù lại.
+
 ## Trong thực tế
 
 - **Báo cáo dòng vật, đường gây nhiễm, liều và thời điểm.** Gây nhiễm khí dung liều thấp và tiêm tĩnh mạch liều cao là hai bệnh khác nhau trên cùng một con vật.
@@ -65,6 +81,9 @@ Hãy hỏi ba câu, theo thứ tự:
 - Khỉ tái hiện toàn bộ phổ bệnh ở người, kể cả tiềm ẩn, nên các nghiên cứu theo từng u hạt được làm trên khỉ.
 - Hãy chọn mô hình có thể bác bỏ được tuyên bố, và tự nêu ra điểm không khớp đã biết.
 - Đường gây nhiễm, liều và thời điểm là một phần của mô hình và phải được báo cáo.
+- Chuột Diversity Outbred mô hình hóa được biến dị di truyền giữa người với người: khoảng một phần ba số chuột tạo u hạt hoại tử và chết sớm, phần còn lại thì không.
+- Khi câu hỏi là vì sao người này mắc bệnh còn người kia thì không, sự đồng nhất di truyền của dòng chuột cận huyết đã loại mất chính biến số cần nghiên cứu.
+- Có khi loài vật được chọn chỉ vì nó biểu hiện được tính trạng cần đo, như chuột lang cho nghiên cứu về ho.
 
 ## Thuật ngữ chính
 
@@ -80,6 +99,8 @@ Hãy hỏi ba câu, theo thứ tự:
 - Kramnik I và cộng sự. Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2000. [PMID 10890913](https://pubmed.ncbi.nlm.nih.gov/10890913/) · [DOI](https://doi.org/10.1073/pnas.150227197)
 - Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
 - Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
+- Gatti DM và cộng sự. Systems genetics uncover new loci containing functional gene candidates in Mycobacterium tuberculosis-infected Diversity Outbred mice. *PLoS Pathog* 2024. [PMID 38861581](https://pubmed.ncbi.nlm.nih.gov/38861581/) · [DOI](https://doi.org/10.1371/journal.ppat.1011915) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11195971/)
+- Naqvi KF và cộng sự. Mycobacterial phenolic glycolipid triggers ATP-mediated neuronal signalling and cough. *Nat Microbiol* 2026. [PMID 43078934](https://pubmed.ncbi.nlm.nih.gov/43078934/) · [DOI](https://doi.org/10.1038/s41564-026-02533-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811848/)
 
 ### Tổng quan gần đây
 

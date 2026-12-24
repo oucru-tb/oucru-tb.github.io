@@ -48,6 +48,18 @@ Hai hệ quả xuất hiện ngay lập tức:
 {"title": "Đọc một kết quả đơn tế bào", "steps": [{"text": "Một đồng nghiệp đưa bạn xem UMAP của tế bào máu từ người mắc lao và nhóm chứng, có một cụm lớn hơn hẳn ở nhóm bệnh. Họ kết luận loại tế bào này được lao hoạt hóa. Bạn hỏi gì trước tiên?", "options": [{"label": "Cụm lớn hơn là do có nhiều tế bào loại đó hơn, hay do mỗi tế bào biểu hiện nhiều hơn", "next": 1, "ok": true}, {"label": "Họ có dùng mười nghìn tế bào không", "next": 2}, {"label": "UMAP có dùng đủ số chiều không", "next": 2}]}, {"text": "Đúng. Kích thước cụm trên UMAP phản ánh số lượng tế bào, không phải mức hoạt hóa. Họ kiểm tra công thức máu và thấy nhóm bệnh có số bạch cầu đơn nhân gấp đôi. Điều đó thay đổi gì?", "options": [{"label": "Phát hiện giờ là về thành phần tế bào, và muốn nói hoạt hóa trên từng tế bào thì phải chứng minh trong nội bộ cụm", "next": 3, "ok": true}, {"label": "Không thay đổi gì, kết luận vẫn đứng vững", "next": 2}]}, {"text": "Chưa phải câu hỏi đầu tiên. Số lượng tế bào và biểu hiện trên mỗi tế bào là hai tuyên bố khác nhau, và kích thước cụm UMAP nói về số lượng.", "options": [{"label": "Quay lại", "next": 0}]}, {"text": "Đúng. Thành phần và hoạt hóa là hai phát hiện riêng, cả hai đều thú vị, nhưng hàm ý sinh học khác nhau và dẫn tới thí nghiệm tiếp theo khác nhau.", "options": []}]}
 ```
 
+### Tổn thương không phải u hạt
+
+U hạt được chú ý nhiều đến mức dễ quên rằng phần lớn phổi bị bệnh không phải là u hạt. Trong lao sau sơ nhiễm, tổn thương sớm là viêm phổi phế nang chứa đầy đại thực bào bọt. Một nghiên cứu kết hợp hệ phiên mã không gian (spatial transcriptomics), giải trình tự RNA đơn tế bào, chụp ảnh độ phân giải cao và thí nghiệm chức năng trên sinh thiết phổi của bốn người mắc lao đã so sánh hai vùng này ngay trong cùng một lá phổi ([Teles và cộng sự 2026](https://doi.org/10.1038/s41467-026-76814-8)).
+
+Khoảng 45.000 tế bào cho ra 27 loại tế bào, trong đó có năm cụm đại thực bào. Cụm đáng chú ý là **đại thực bào gắn lipid biểu hiện TREM2**, chiếm khoảng 25 đến 30% toàn bộ đại thực bào. Phân tích không gian cho thấy cụm này tập trung ở vùng viêm phổi phế nang, còn lõi u hạt chứa đại thực bào biểu hiện SPP1 và đại thực bào hoạt hóa bởi IFN-gamma.
+
+Hai vùng khác nhau rõ rệt về khả năng diệt khuẩn. Trong bảng 52 gen kháng khuẩn được chọn trước, vùng phế nang chỉ biểu hiện 3 gen, còn lõi u hạt biểu hiện 15 gen. Ngược lại, kháng nguyên lipoarabinomannan và RNA của *M. tuberculosis* lại nhiều hơn ở vùng phế nang. Nói cách khác, **vùng chứa nhiều vi khuẩn nhất lại là vùng có đáp ứng kháng khuẩn yếu nhất**.
+
+Phần thí nghiệm trả lời câu hỏi cơ chế. Trên đại thực bào người nuôi cấy, hai lipid của vi khuẩn là PDIM và acid mycolic tự do làm tăng biểu hiện TREM2 trên khoảng 50 đến 55% tế bào, mạnh hơn cả nhiễm vi khuẩn sống, trong khi lipoarabinomannan và peptidoglycan không làm tăng. Đại thực bào có TREM2 cao và nhiều giọt lipid chứa số vi khuẩn còn sống gấp khoảng hai lần đại thực bào chứng. Xử lý trước bằng 1,25-dihydroxyvitamin D3 làm giảm biểu hiện TREM2 và giảm khoảng 1 log10 số khuẩn lạc vào ngày thứ tư.
+
+Hai giới hạn cần nêu rõ. Nghiên cứu chỉ có bốn người bệnh. Và chương trình phiên mã TREM2 không đặc hiệu cho lao: nó cũng xuất hiện trong bệnh phổi tắc nghẽn mạn tính, xơ phổi, COVID-19 và cả phổi bình thường, nên đây là một trạng thái đại thực bào dùng chung chứ không phải dấu ấn của lao.
+
 ## Trong thực tế
 
 - **Hỏi mẫu số là gì.** Một loại tế bào chiếm 10% mẫu ở người bệnh và 5% ở người khỏe là đã tăng gấp đôi về tỷ lệ, điều đó có thể nghĩa là nó tăng lên hoặc thứ khác giảm đi.
@@ -61,6 +73,8 @@ Hai hệ quả xuất hiện ngay lập tức:
 - Ở phổi khỉ, bệnh hoạt động có plasmacytoid tế bào đuôi gai và đại thực bào đáp ứng interferon; nhiễm tiềm ẩn có phân nhóm NK CD27 dương, cũng tìm thấy trong máu người.
 - Gideon và cộng sự cho thấy các u hạt trong cùng một con vật khác nhau: kiểm soát gắn với T cell type 1, type 17 và T cell gây độc, còn tồn tại dai dẳng gắn với mast cell, nguyên bào sợi và chương trình liền vết thương type 2.
 - Thống kê phải làm giữa các cá thể, không phải giữa các tế bào, và bạch cầu trung tính bị thiếu hụt trong phần lớn dữ liệu đơn tế bào.
+- Hệ phiên mã không gian cho thấy vùng viêm phổi phế nang chứa nhiều vi khuẩn nhất nhưng biểu hiện ít gen kháng khuẩn nhất, ngược với lõi u hạt.
+- Lipid PDIM và acid mycolic của vi khuẩn cảm ứng TREM2 trên đại thực bào người, và đại thực bào TREM2 cao chứa nhiều vi khuẩn sống hơn.
 
 ## Thuật ngữ chính
 
@@ -75,6 +89,7 @@ Hai hệ quả xuất hiện ngay lập tức:
 - Esaulova E và cộng sự. The immune landscape in tuberculosis reveals populations linked to disease and latency. *Cell Host Microbe* 2021. [PMID 33340449](https://pubmed.ncbi.nlm.nih.gov/33340449/) · [DOI](https://doi.org/10.1016/j.chom.2020.11.013)
 - Gideon HP và cộng sự. Multimodal profiling of lung granulomas in macaques reveals cellular correlates of tuberculosis control. *Immunity* 2022. [PMID 35483355](https://pubmed.ncbi.nlm.nih.gov/35483355/) · [DOI](https://doi.org/10.1016/j.immuni.2022.04.004)
 - McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
+- Teles RMB và cộng sự. Identification of a spatially organized TREM2-associated permissive macrophage niche in human pulmonary tuberculosis alveolar pneumonia. *Nat Commun* 2026. [PMID 42875426](https://pubmed.ncbi.nlm.nih.gov/42875426/) · [DOI](https://doi.org/10.1038/s41467-026-76814-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13669344/)
 
 ### Tổng quan gần đây
 

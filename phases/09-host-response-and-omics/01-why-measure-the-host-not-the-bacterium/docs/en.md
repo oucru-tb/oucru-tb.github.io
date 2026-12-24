@@ -71,6 +71,20 @@ There is a general pattern. Host markers tend to be **sensitive but not specific
 
 The reviews of disease detection drew almost entirely on people with symptoms. None reported accuracy separately for people without symptoms.
 
+### How far host measurement gets you
+
+The argument above says why to measure the host. The next question is how far that measurement goes in the field. A prospective cohort study in Mozambique, South Africa and Uganda compared three near-point-of-care blood tests head to head in 3,031 household contacts of people with bacteriologically confirmed TB ([Abdulgader et al 2026](https://doi.org/10.1038/s41591-026-04766-z)). Over 12 months of follow-up, 66 contacts developed bacteriologically confirmed incident TB.
+
+The three tests were Xpert MTB Host Response, haemoglobin and C-reactive protein. At the WHO minimum specificity of 75% for prediction within 6 months, sensitivity was **61% for Xpert MTB Host Response and 37% for haemoglobin**. C-reactive protein reached 52% sensitivity at 71% specificity. **No single test met the target product profile.**
+
+Used in parallel, so positive if either test is positive, Xpert MTB Host Response with C-reactive protein reached 76% sensitivity, just meeting the minimum, but specificity fell to 59%. Decision curve analysis showed this combination gave the greatest net benefit, above both treating everyone and treating no one, across the range where a programme accepts treating 20 to 50 people to prevent one case.
+
+Two secondary results are worth remembering. Prediction over 12 months was clearly worse than over 6 months, as earlier studies found. And **the change in score over time predicted worse than the later measurement alone**, so repeat testing helps by giving a fresh measurement closer to disease, not by tracking a trend.
+
+The authors draw a blunt conclusion: because the leading transcriptional signatures correlate closely with one another, no alternative signature is likely to do much better, so host transcriptional biomarkers are **fundamentally constrained** in predicting progression. The way forward is combining markers and personalising risk prediction, not waiting for a perfect signature.
+
+This may also be one of the last chances to measure any of this, since preventive treatment is now standard in high-risk groups, so observing untreated progression is no longer ethical in most settings.
+
 ## See it in practice
 
 - **A host signature is not a TB test in the ordinary sense.** It does not detect *M. tuberculosis*. It detects the body reacting to something, and the specificity comes from which genes move and by how much.
@@ -90,6 +104,8 @@ The reviews of disease detection drew almost entirely on people with symptoms. N
 - It can answer three questions bacterial tests cannot: who will progress, whether treatment is working, and how extensive disease is.
 - Berry 2010 found a 393-transcript blood signature for active TB, dominated by interferon-inducible, neutrophil-expressed genes, with an 86-transcript subset that discriminated TB from other diseases.
 - Interferon signatures are shared with other diseases, so specificity must be shown against realistic comparators.
+- In a cohort of 3,031 contacts, no single host test met the WHO target product profile for predicting progression.
+- Xpert MTB Host Response in parallel with C-reactive protein reached 76% sensitivity and gave the greatest net benefit across a willingness to treat 20 to 50 people per case prevented.
 
 ## Key terms
 
@@ -106,6 +122,7 @@ The reviews of disease detection drew almost entirely on people with symptoms. N
 - Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
 - Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
+- Abdulgader SM et al. Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings. *Nat Med* 2026. [PMID 43173276](https://pubmed.ncbi.nlm.nih.gov/43173276/) · [DOI](https://doi.org/10.1038/s41591-026-04766-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13863460/)
 
 ### Recent reviews
 

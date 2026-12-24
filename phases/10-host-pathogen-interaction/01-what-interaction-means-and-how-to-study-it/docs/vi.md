@@ -56,6 +56,24 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 {"prompt": "Ghép câu hỏi với mô hình phù hợp", "pairs": [["Gene vi khuẩn này có vai trò gì trong đại thực bào người không?", "Đại thực bào người nguyên phát"], ["Thuốc này có thấm vào tổn thương hoại tử không?", "Chuột C3HeB/FeJ"], ["U hạt hình thành thế nào, quan sát trực tiếp?", "Ấu trùng cá ngựa vằn"], ["Vắc-xin này có phòng được nhiễm trên toàn phổ bệnh không?", "Khỉ"]]}
 ```
 
+### Một ví dụ đi hết cả ba nghĩa
+
+Cách tốt nhất để thấy ba nghĩa đó khác nhau ra sao là theo một công trình đi qua cả ba. Nghiên cứu về cơ chế gây ho của Mtb là một ví dụ như vậy ([Naqvi và cộng sự 2026](https://doi.org/10.1038/s41564-026-02533-x)).
+
+Ho vừa là dấu hiệu của bệnh vừa là con đường lây truyền. Nhóm nghiên cứu hỏi vì sao một số chủng Mtb lại gây hoạt hóa thần kinh mạnh hơn chủng khác. Chủng HN878 thuộc lineage 2, tức dòng Beijing, mang gen *pks1-15* còn nguyên vẹn nên tổng hợp được **phenolic glycolipid**, trong khi các chủng lineage 4 như Erdman và H37Rv mang đột biến dịch khung ở gen này nên không tổng hợp được.
+
+**Bằng chứng gắn kết và hoạt hóa.** Dịch chiết lipid của HN878 hoạt hóa tế bào thần kinh cảm giác đau mạnh hơn dịch chiết của Erdman. Phenolic glycolipid tinh khiết làm tăng calci nội bào ở tế bào thần kinh hạch gai của chuột, ở tế bào thần kinh hạch mê tẩu, và ở tế bào thần kinh hạch gai của người.
+
+**Bằng chứng di truyền.** Chủng HN878 bị xóa *pks1-15* mất phần lớn khả năng hoạt hóa thần kinh, và chủng được bổ trợ gen trở lại thì khôi phục được khả năng đó. Đây chính là chuẩn mực đã nêu ở trên: một bạn gắn kết chỉ là giả thuyết cho tới khi có phép kiểm chứng bằng di truyền, mà ở đây gồm cả xóa gen lẫn bổ trợ gen.
+
+**Quan hệ cấu trúc và hoạt tính.** Bằng cách tổng hợp các chất tương tự, nhóm nghiên cứu thấy chuỗi đường mới là phần quyết định hoạt tính, còn phần lipid của phân tử thì không cần thiết. Dạng ba đường và bốn đường hoạt hóa thần kinh ở nồng độ picomol tới nanomol, còn dạng một đường và hai đường cần nồng độ cao hơn nhiều.
+
+**Bằng chứng ở mức cơ thể.** Khi cho chuột lang hít phenolic glycolipid tinh khiết dưới dạng khí dung, số cơn ho tăng có ý nghĩa thống kê ở liều cao. Đo khối phổ trên dịch đồng thể phổi của chuột lang nhiễm HN878 tìm thấy phenolic glycolipid ở nồng độ picomol, tức đúng khoảng nồng độ đủ hoạt hóa thần kinh trong thí nghiệm nuôi cấy.
+
+**Cơ chế và khả năng can thiệp.** Hoạt hóa xảy ra chậm hơn khoảng 50 đến 100 giây so với capsaicin, gợi ý có một chất trung gian khuếch tán. Chất đó là ATP ngoại bào, giải phóng qua kênh pannexin, rồi tác động lên thụ thể purinergic P2X3 của tế bào thần kinh. Chặn thụ thể này bằng gefapixant làm mất hiệu ứng.
+
+Hãy để ý rằng một mình bản đồ tương tác protein không dẫn tới kết luận nào trong số này. Chuỗi lập luận ở đây đi từ khác biệt giữa các chủng, qua phân tử tinh khiết, qua xóa gen và bổ trợ gen, tới một kết cục đo được trên cơ thể sống, rồi tới một thuốc chặn được cơ chế.
+
 ## Trong thực tế
 
 - **Nói rõ bạn dùng nghĩa nào của tương tác.** Nếu không, người phản biện và người đọc sẽ hiểu theo nghĩa chặt chẽ nhất.
@@ -69,6 +87,8 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 - Penn và cộng sự lập bản đồ 187 tương tác protein Mtb với người và cho thấy LpqN gắn CBL, vốn điều khiển công tắc giữa miễn dịch kháng khuẩn và kháng virus.
 - Mỗi mô hình trả lời một câu hỏi khác nhau; dòng tế bào cho quy mô, cá ngựa vằn cho quan sát trực tiếp, chuột C3HeB/FeJ cho tổn thương hoại tử, khỉ cho toàn bộ phổ bệnh.
 - Locus sst1 giải thích vì sao chỉ một số dòng chuột tạo tổn thương hoại tử giống người, nên phải báo cáo dòng chuột như một phần của kết quả.
+- Chuỗi bằng chứng đầy đủ về phenolic glycolipid gây ho đi từ khác biệt giữa các chủng, qua xóa gen và bổ trợ gen, tới số cơn ho đo được trên chuột lang.
+- Hoạt hóa thần kinh diễn ra qua ATP ngoại bào và thụ thể P2X3, và chặn thụ thể này bằng gefapixant làm mất hiệu ứng.
 
 ## Thuật ngữ chính
 
@@ -84,6 +104,7 @@ Bài tổng quan của Scanga và Flynn trình bày vì sao linh trưởng khôn
 - Scanga CA, Flynn JL. Modeling tuberculosis in nonhuman primates. *Cold Spring Harb Perspect Med* 2014. [PMID 25213189](https://pubmed.ncbi.nlm.nih.gov/25213189/) · [DOI](https://doi.org/10.1101/cshperspect.a018564)
 - Kramnik I và cộng sự. Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2000. [PMID 10890913](https://pubmed.ncbi.nlm.nih.gov/10890913/) · [DOI](https://doi.org/10.1073/pnas.150227197)
 - Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Naqvi KF và cộng sự. Mycobacterial phenolic glycolipid triggers ATP-mediated neuronal signalling and cough. *Nat Microbiol* 2026. [PMID 43078934](https://pubmed.ncbi.nlm.nih.gov/43078934/) · [DOI](https://doi.org/10.1038/s41564-026-02533-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811848/)
 
 ### Tổng quan gần đây
 

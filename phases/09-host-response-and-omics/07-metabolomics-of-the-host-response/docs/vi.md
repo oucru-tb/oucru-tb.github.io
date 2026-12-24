@@ -48,6 +48,28 @@ Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc bi�
 {"prompt": "Sắp xếp theo thứ tự chúng trở nên phát hiện được trước khi chẩn đoán lao", "items": ["Thay đổi chuyển hóa trong huyết thanh, sớm tới khoảng 12 tháng trước", "Chữ ký transcriptomics trong máu tăng lên, mạnh nhất trong vòng 3 đến 6 tháng", "Triệu chứng do người bệnh khai", "Bất thường trên X-quang", "Nuôi cấy đờm dương tính"]}
 ```
 
+### Theo dõi điều trị bằng chất chuyển hóa
+
+Dự báo tiến triển là một ứng dụng. Ứng dụng thứ hai, gần thực hành hơn, là theo dõi xem điều trị có hiệu quả không ở những người không khạc được đờm, mắc lao ngoài phổi, hoặc là trẻ em. Một tổng quan y văn có hệ thống đã tập hợp bằng chứng hiện có ([Nguyen và cộng sự 2026](https://doi.org/10.3390/diagnostics16091278)).
+
+Mười lăm nghiên cứu ở chín nước đạt tiêu chuẩn chọn vào, dùng huyết tương hoặc nước tiểu, phần lớn trên nền sắc ký lỏng ghép khối phổ. Tổng cộng 700 chất chuyển hóa được báo cáo. Các tác giả xếp kết quả theo bốn nhóm so sánh: trước điều trị so với kết thúc điều trị, trước điều trị so với giai đoạn tấn công, giai đoạn tấn công so với kết thúc điều trị, và thất bại điều trị so với khỏi bệnh.
+
+Điều đáng chú ý là có rất ít chất chuyển hóa lặp lại giữa các nghiên cứu. Nhóm so sánh trước điều trị với kết thúc điều trị gồm chín nghiên cứu và 219 chất chuyển hóa, nhưng chỉ tám chất xuất hiện ở hai nghiên cứu trở lên: 4-pyridoxate, glutamine, glycochenodeoxycholate, lysine, N1,N12-diacetylspermine, nicotinamide, acid quinolinic và trigonelline. Nhóm so sánh giai đoạn tấn công với kết thúc điều trị không có chất nào lặp lại. Nhóm thất bại so với khỏi bệnh chỉ có một chất lặp lại trong nước tiểu.
+
+Các tín hiệu lặp lại quy về bốn con đường: chuyển hóa acid amin, đặc biệt là trục tryptophan và kynurenine; chuyển hóa vitamin và coenzyme; tái cấu trúc lipid và chuyển hóa acid mật; và chuyển hóa polyamine cùng quá trình beta-oxy hóa acid béo.
+
+Hai cảnh báo của nhóm tác giả cần đọc kỹ. Thứ nhất, **chất chuyển hóa trong huyết tương và trong nước tiểu gần như không trùng nhau**, nên phải chọn bệnh phẩm theo mục đích sử dụng ngay từ đầu, chứ không đổi về sau. Thứ hai, **chất lượng phương pháp còn yếu**: trong bảy nghiên cứu xây dựng mô hình dự báo, sáu nghiên cứu có nguy cơ sai lệch cao, chủ yếu do cỡ mẫu nhỏ so với độ phức tạp của mô hình và do thiếu thẩm định nội bộ hoặc bên ngoài. Trong tám nghiên cứu còn lại, chỉ ba nghiên cứu có nguy cơ sai lệch thấp, và vấn đề hay gặp là không hiệu chỉnh đủ cho tình trạng HIV, đái tháo đường và kháng thuốc.
+
+Lipid và acid mật còn một hạn chế riêng. Những chất này thay đổi theo chế độ ăn, chức năng gan và việc dùng kháng sinh, nên không thể đọc một mình mà phải đặt cạnh các chỉ số lâm sàng khác.
+
+### Tryptophan: từ dấu ấn sinh học đến đích điều trị
+
+Trục tryptophan và kynurenine xuất hiện ở cả nghiên cứu dự báo lẫn nghiên cứu theo dõi điều trị, nên nó được xem xét như một đích can thiệp chứ không chỉ là dấu ấn ([Collins và cộng sự 2026](https://doi.org/10.1093/infdis/jiaf510), mới đọc tóm tắt).
+
+Nhiễm *Mycobacterium tuberculosis* làm tăng biểu hiện enzyme indoleamine 2,3-dioxygenase 1 (IDO1) của ký chủ, nên tryptophan bị chuyển thành kynurenine nhiều hơn. Trong bệnh lao, điều đó thể hiện bằng tỷ số kynurenine trên tryptophan trong huyết tương tăng cao, và tỷ số này giảm trở lại khi điều trị có hiệu quả. Đó là cơ sở để dùng nó vừa làm dấu ấn chẩn đoán vừa làm dấu ấn theo dõi đáp ứng.
+
+Kynurenine và các sản phẩm phía sau tạo ra vi môi trường ức chế miễn dịch trong u hạt, giúp vi khuẩn tránh đáp ứng của ký chủ. Trên linh trưởng không phải người, ức chế IDO làm tăng tế bào lympho T đi vào lõi u hạt, giảm gánh nặng vi khuẩn và giảm tổn thương mô. Đây là lập luận cho điều trị hướng ký chủ (host-directed therapy), nhưng cho đến nay vẫn cần thử nghiệm lâm sàng để kiểm chứng, và chưa có khuyến cáo nào cho thực hành.
+
 ## Trong thực tế
 
 - **Chuẩn hóa khâu lấy mẫu, nếu không thì mất tín hiệu.** Tình trạng nhịn ăn, thời điểm trong ngày, loại ống và khoảng thời gian trước khi đông lạnh phải được quy định trong đề cương, không để tùy nếp phòng khám.
@@ -61,6 +83,8 @@ Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc bi�
 - Weiner và cộng sự rút ra chữ ký xuyên châu Phi nhận diện được người sẽ tiến triển thành lao, với khoảng 69% độ nhạy ở 75% độ đặc hiệu trong vòng 5 tháng trước chẩn đoán.
 - Thay đổi chuyển hóa phát hiện được sớm tới 12 tháng trước chẩn đoán, phù hợp với bệnh dưới lâm sàng đã đang tiến triển chứ không phải dự báo một sự kiện ngẫu nhiên trong tương lai.
 - Các con đường liên quan gồm chuyển hóa tryptophan và lipid, nối với vùng điều hòa miễn dịch giàu IDO1 mô tả trong u hạt người.
+- Trong tổng quan 15 nghiên cứu theo dõi điều trị, rất ít chất chuyển hóa lặp lại giữa các nghiên cứu, và chất trong huyết tương gần như không trùng với chất trong nước tiểu.
+- Tỷ số kynurenine trên tryptophan tăng trong bệnh lao và giảm khi điều trị có hiệu quả, nên vừa là dấu ấn theo dõi vừa là đích của điều trị hướng ký chủ đang nghiên cứu.
 
 ## Thuật ngữ chính
 
@@ -75,11 +99,11 @@ Tiến triển gắn với thay đổi trong chuyển hóa acid amin, đặc bi�
 - Weiner J và cộng sự. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
 - McCaffrey EF và cộng sự. The immunoregulatory landscape of human tuberculosis granulomas. *Nat Immunol* 2022 (correction: *Nat Immunol* 2022;23:814). [PMID 35058616](https://pubmed.ncbi.nlm.nih.gov/35058616/) · [DOI](https://doi.org/10.1038/s41590-021-01121-x)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+- Nguyen HTT và cộng sự. Metabolomic Biomarkers for Monitoring Tuberculosis Treatment Response: A Comprehensive Literature Review. *Diagnostics (Basel)* 2026. [PMID 42121982](https://pubmed.ncbi.nlm.nih.gov/42121982/) · [DOI](https://doi.org/10.3390/diagnostics16091278) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13162725/)
+- Collins JM và cộng sự. Targeting Tryptophan Metabolism for Tuberculosis Biomarkers and Host-Directed Therapy. *J Infect Dis* 2026. [PMID 41037490](https://pubmed.ncbi.nlm.nih.gov/41037490/) · [DOI](https://doi.org/10.1093/infdis/jiaf510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12573232/) (mới đọc tóm tắt)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Collins JM và cộng sự. Targeting Tryptophan Metabolism for Tuberculosis Biomarkers and Host-Directed Therapy. *J Infect Dis* 2026. [PMID 41037490](https://pubmed.ncbi.nlm.nih.gov/41037490/) · [DOI](https://doi.org/10.1093/infdis/jiaf510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12573232/)
 - Stasiak P và cộng sự. The Kynurenine Pathway in Tuberculosis: Focus on Immunometabolic Regulation, Compartment-Specific Biology, and Therapeutic Potential. *Life (Basel)* 2026. [PMID 42653038](https://pubmed.ncbi.nlm.nih.gov/42653038/) · [DOI](https://doi.org/10.3390/life16081350) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13514684/)
-- Nguyen HTT và cộng sự. Metabolomic Biomarkers for Monitoring Tuberculosis Treatment Response: A Comprehensive Literature Review. *Diagnostics (Basel)* 2026. [PMID 42121982](https://pubmed.ncbi.nlm.nih.gov/42121982/) · [DOI](https://doi.org/10.3390/diagnostics16091278) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13162725/)

@@ -70,6 +70,33 @@ Ba điểm bổ sung cho bốn bước ở trên:
 
 Đến nay WHO chưa khuyến cáo chữ ký phiên mã nào.
 
+### Xpert MTB Host Response trên thực địa, có cả Việt Nam
+
+Hộp xét nghiệm ba gen nói trên nay đã có dữ liệu tiến cứu đa quốc gia, và kết quả cho thấy rõ khoảng cách giữa chữ ký và xét nghiệm dùng được ([FEND-TB, Alkabab và cộng sự 2025](https://doi.org/10.5588/ijtldopen.25.0380)). Nghiên cứu nhận 813 người lớn có triệu chứng nghi lao phổi tại Peru, Nam Phi, Uganda và Việt Nam. Mẫu là máu mao mạch đầu ngón tay, kết quả có trong vòng một giờ, điểm số được tính từ ngưỡng chu kỳ của ba gen GBP5, DUSP3 và TBP. Tiêu chuẩn đối chiếu là nuôi cấy và Xpert MTB/RIF Ultra trên hai mẫu đờm.
+
+Ngưỡng được chọn để đạt ít nhất 90% độ nhạy và tối đa hóa độ đặc hiệu. Kết quả chung là **độ nhạy 91% và độ đặc hiệu 45%**, với diện tích dưới đường cong 0,85. Độ đặc hiệu đó thấp hơn nhiều so với mức tối thiểu 70% của hồ sơ sản phẩm mục tiêu cho xét nghiệm phân loại.
+
+Phần quan trọng với Việt Nam nằm ở phân tích theo nước.
+
+| Nước | Diện tích dưới đường cong | Độ nhạy | Độ đặc hiệu | Giá trị tiên đoán âm |
+| --- | --- | --- | --- | --- |
+| Peru | 0,94 | 97% | 54% | 98% |
+| Uganda | 0,87 | 89% | 38% | 92% |
+| Nam Phi | 0,83 | 90% | 45% | 96% |
+| Việt Nam | 0,61 | 83% | 27% | 68% |
+
+Việt Nam là ngoại lệ rõ rệt, và không phải do HIV vì không người tham gia nào ở Việt Nam nhiễm HIV. Nhóm tác giả nêu hai cách giải thích. Thứ nhất, người bệnh ở Việt Nam có tải lượng vi khuẩn thấp hơn và ít triệu chứng toàn thân hơn, mà điểm số của xét nghiệm này lại phản ánh mức độ nặng của bệnh: điểm số tương quan nghịch với kết quả soi đờm. Thứ hai, các chữ ký phiên mã hiện có phần lớn được xây dựng từ dữ liệu ở châu Phi, nên ngưỡng có thể phải hiệu chỉnh riêng cho từng quần thể.
+
+Ba kết quả khác đáng ghi nhớ:
+
+- **Ở người nhiễm HIV**, độ nhạy vẫn 93% nhưng độ đặc hiệu chỉ 18%, có thể vì HIV tự nó hoạt hóa đáp ứng interferon type 1 là nền của các chữ ký này.
+- **Ở người soi đờm âm tính**, độ nhạy giảm còn 75% và diện tích dưới đường cong chỉ 0,63, trong khi ở người soi đờm dương tính độ nhạy là 98%. Đây đúng là nhóm mà xét nghiệm không dựa vào đờm lẽ ra phải giúp được nhiều nhất.
+- **Riêng gen GBP5 cho diện tích dưới đường cong 0,85**, không khác ba gen cộng lại, nên một xét nghiệm đơn giản hơn và rẻ hơn là khả thi.
+
+Một chi tiết kỹ thuật cũng là điều cần nhớ khi chuyển nền tảng: ngưỡng tối ưu cho máu mao mạch không dùng được cho máu tĩnh mạch, vì giá trị của gen TBP khác nhau giữa hai loại bệnh phẩm.
+
+Cần đọc kết quả này trong giới hạn của nó. Nghiên cứu chỉ nhận người khạc được đờm, không nhận lao ngoài phổi, và không theo dõi dọc những người âm tính ban đầu, nên không đánh giá được vai trò của xét nghiệm ở nhóm không lấy được đờm, vốn là lý do ban đầu người ta cần xét nghiệm dựa vào ký chủ.
+
 ## Trong thực tế
 
 - **Nêu tình huống sử dụng trong một câu, trước mọi thứ khác.** "Xét nghiệm phân loại cho người lớn bị ho đến khám tại phòng khám tuyến huyện, dùng trước Xpert." Mọi thứ còn lại suy ra từ câu đó.
@@ -89,6 +116,8 @@ Ba điểm bổ sung cho bốn bước ở trên:
 - Chuyển từ giải trình tự sang cartridge PCR làm đổi điểm số, nên phải xác định lại ngưỡng chứ không bê nguyên sang.
 - Với xác suất tiền nghiệm 2% và PPV 8%, khoảng mười hai người được điều tra cho mỗi ca thật, và đó là quyết định của chương trình.
 - Hai đòn bẩy cải thiện điều này mà không cần xét nghiệm tốt hơn là chọn quần thể nguy cơ cao hơn và xét nghiệm lặp lại.
+- Trong nghiên cứu tiến cứu bốn nước, Xpert MTB Host Response đạt độ nhạy 91% nhưng độ đặc hiệu chỉ 45%, không đạt hồ sơ sản phẩm mục tiêu cho xét nghiệm phân loại.
+- Hiệu năng ở Việt Nam thấp hơn hẳn các nước khác, phù hợp với tải lượng vi khuẩn thấp hơn và với việc chữ ký được xây dựng chủ yếu trên dữ liệu châu Phi.
 
 ## Thuật ngữ chính
 
@@ -106,6 +135,7 @@ Ba điểm bổ sung cho bốn bước ở trên:
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
 - Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Alkabab Y và cộng sự. Diagnostic accuracy of the Cepheid MTB host response assay for the detection of pulmonary TB. *IJTLD Open* 2025. [PMID 41246462](https://pubmed.ncbi.nlm.nih.gov/41246462/) · [DOI](https://doi.org/10.5588/ijtldopen.25.0380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12617089/)
 
 ### Tổng quan gần đây
 

@@ -84,7 +84,7 @@ Tham gia kiểm tra năng lực tốt hơn: 79,4% cho nhuộm soi, 100% cho Xper
 
 Đáng chú ý, 79,4% cơ sở Xpert và 77,8% phòng nuôi cấy đã tham gia chương trình từng bước hướng tới công nhận, nhưng chỉ 1 trong 27 cơ sở và 1 trong 7 phòng nuôi cấy đạt công nhận.
 
-Ba bài học rút ra từ số liệu này:
+Ba điều rút ra từ số liệu này:
 
 1. **Khâu yếu nhất thường là xét nghiệm phân tử**, không phải nhuộm soi. Nhiều nơi coi bộ xét nghiệm đóng hộp là tự kiểm soát chất lượng, nên bỏ qua việc kiểm tra lô và thẩm định phương pháp.
 2. **Phản hồi là một phần của ngoại kiểm.** Gửi mẫu đi mà không nhận lại kết quả thì không phải ngoại kiểm, mà chỉ là một việc hành chính.

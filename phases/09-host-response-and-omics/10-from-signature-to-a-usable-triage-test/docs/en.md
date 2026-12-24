@@ -70,6 +70,33 @@ Three points add to the four steps above:
 
 WHO has not yet recommended any transcriptomic signature.
 
+### Xpert MTB Host Response in the field, including Vietnam
+
+The three-gene cartridge now has prospective multi-country data, and the results show the gap between a signature and a usable test ([FEND-TB, Alkabab et al 2025](https://doi.org/10.5588/ijtldopen.25.0380)). The study enrolled 813 adults with symptoms of pulmonary TB in Peru, South Africa, Uganda and Vietnam. The specimen was finger-prick capillary blood, results came within one hour, and the score is computed from the cycle thresholds of three genes, GBP5, DUSP3 and TBP. The reference standard was culture and Xpert MTB/RIF Ultra on two sputum specimens.
+
+The threshold was set to reach at least 90% sensitivity while maximising specificity. Overall this gave **91% sensitivity and 45% specificity**, with an area under the curve of 0.85. That specificity falls well short of the triage test target product profile minimum of 70%.
+
+The part that matters for Vietnam is the country breakdown.
+
+| Country | Area under the curve | Sensitivity | Specificity | Negative predictive value |
+| --- | --- | --- | --- | --- |
+| Peru | 0.94 | 97% | 54% | 98% |
+| Uganda | 0.87 | 89% | 38% | 92% |
+| South Africa | 0.83 | 90% | 45% | 96% |
+| Vietnam | 0.61 | 83% | 27% | 68% |
+
+Vietnam was a clear outlier, and not because of HIV, since no participant in Vietnam was living with HIV. The authors offer two explanations. First, participants in Vietnam had lower bacillary burden and fewer systemic symptoms, and this score tracks disease severity: it correlates inversely with sputum smear results. Second, existing transcriptional signatures were largely derived from African datasets, so thresholds may need calibration for each population.
+
+Three further results are worth remembering:
+
+- **In people with HIV**, sensitivity stayed at 93% but specificity was only 18%, plausibly because HIV itself drives the type 1 interferon response that underlies these signatures.
+- **In smear-negative participants**, sensitivity fell to 75% with an area under the curve of 0.63, while in smear-positive participants sensitivity was 98%. These are exactly the people a non-sputum test should help most.
+- **GBP5 alone gave an area under the curve of 0.85**, indistinguishable from the three genes together, so a simpler and cheaper assay is feasible.
+
+One technical detail is also a general lesson about platform transfer: a threshold optimised for capillary blood cannot be used for venous blood, because the TBP values differ between the two specimens.
+
+Read the result within its limits. The study enrolled only people who could expectorate sputum, excluded extrapulmonary TB, and did not follow initially negative participants, so it says nothing about the group who cannot produce sputum, which was the original reason for wanting a host-based test.
+
 ## See it in practice
 
 - **Name the use case in one sentence before anything else.** "A triage test for adults with cough attending a district clinic, used before Xpert." Everything else follows from that sentence.
@@ -89,6 +116,8 @@ WHO has not yet recommended any transcriptomic signature.
 - Platform transfer from sequencing to a PCR cartridge changes the score, so thresholds must be re-derived rather than carried over.
 - With 2% pre-test probability and 8% positive predictive value, about twelve people are investigated per true case, which is a programme decision.
 - The two levers that improve this without a better test are selecting a higher-risk population and testing repeatedly.
+- In a prospective four-country study, Xpert MTB Host Response reached 91% sensitivity but only 45% specificity, missing the triage test target product profile.
+- Performance in Vietnam was clearly lower than elsewhere, consistent with lower bacillary burden and with signatures derived mainly from African data.
 
 ## Key terms
 
@@ -106,6 +135,7 @@ WHO has not yet recommended any transcriptomic signature.
 - Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
 - Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Alkabab Y et al. Diagnostic accuracy of the Cepheid MTB host response assay for the detection of pulmonary TB. *IJTLD Open* 2025. [PMID 41246462](https://pubmed.ncbi.nlm.nih.gov/41246462/) · [DOI](https://doi.org/10.5588/ijtldopen.25.0380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12617089/)
 
 ### Recent reviews
 

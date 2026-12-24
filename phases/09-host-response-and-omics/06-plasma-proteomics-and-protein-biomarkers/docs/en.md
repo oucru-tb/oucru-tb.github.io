@@ -57,6 +57,18 @@ According to [Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580), pooled s
 
 Most other proteins and multi-protein panels are at an earlier stage. Their performance usually falls when moving from case-control designs to studies of a single consecutive group, and is also lower in children. Many proteins decline during treatment, but evidence that they predict long-term outcome is scarce and inconsistent.
 
+### What the evidence actually holds
+
+A systematic review swept the literature on blood protein biomarkers for TB screening and set out the full picture ([Gaeddert et al 2024](https://doi.org/10.1128/jcm.00786-24)). The authors screened 4,651 records, included 65 studies with 16,010 participants from 17 countries, and assessed 156 host proteins in total.
+
+The most memorable number is not any marker's sensitivity but how thin the evidence is. Of 102 individual proteins assessed in adults with pulmonary TB, **72% rest on a single study**. Half the studies used a case-control design, and only 19 of 47 used people with other respiratory disease as the comparator, which is the group a clinic actually sees. Most studies chose the cut-off after seeing the results, so the reported performance is the best achievable on that very dataset.
+
+Heterogeneity was so high that only C-reactive protein could be pooled. At a 10 mg/L cut-off, pooled sensitivity was 86% (95% CI 80 to 95) and pooled specificity 67% (95% CI 54 to 79). In people with HIV, pooled sensitivity was 93% (90 to 95) and specificity only 59% (40 to 78). None of these meets the target product profile's minimum specificity of 70%.
+
+Restricting to studies at low risk of bias, four individual proteins held up in adults with pulmonary TB: **C-reactive protein, IP-10, NCAM-1 and serum amyloid A**. In children only five studies were eligible, and the markers meeting the criteria largely did not match those in adults.
+
+Two observations from the authors are worth carrying into any new paper you read. First, multi-protein signature performance appears to **plateau around an area under the curve of 0.90**, so adding markers to an already good panel rarely raises accuracy. Second, most studies used frozen serum or plasma, while a point-of-care test needs fresh capillary blood from a finger-prick, and the difference between those specimens has not been validated properly.
+
 ## See it in practice
 
 - **Ask what the comparator was, again.** Acute-phase proteins rise in any inflammation, so a panel validated against healthy controls tells you little.
@@ -78,6 +90,8 @@ Most other proteins and multi-protein panels are at an earlier stage. Their perf
 - Plasma spans ten orders of magnitude in concentration, so what a study reports is partly a property of its method.
 - Recurrent TB candidates include CRP, serum amyloid A, complement, IP-10 and matrix metalloproteinases, and CRP at 5 mg/L is already WHO-recommended for screening in people with HIV.
 - Transcript and protein levels correlate only modestly, so a protein test must be developed on its own evidence.
+- In a systematic review of 65 studies covering 156 proteins, 72% of proteins rest on a single study, and only C-reactive protein had enough data to pool.
+- The proteins that held up in low-bias studies were C-reactive protein, IP-10, NCAM-1 and serum amyloid A, and multi-protein panels plateau around an AUC of 0.90.
 
 ## Key terms
 
@@ -94,11 +108,11 @@ Most other proteins and multi-protein panels are at an earlier stage. Their perf
 - Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
+- Gaeddert M et al. Host blood protein biomarkers to screen for tuberculosis disease: a systematic review and meta-analysis. *J Clin Microbiol* 2024. [PMID 39445833](https://pubmed.ncbi.nlm.nih.gov/39445833/) · [DOI](https://doi.org/10.1128/jcm.00786-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11559064/)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Gaeddert M et al. Host blood protein biomarkers to screen for tuberculosis disease: a systematic review and meta-analysis. *J Clin Microbiol* 2024. [PMID 39445833](https://pubmed.ncbi.nlm.nih.gov/39445833/) · [DOI](https://doi.org/10.1128/jcm.00786-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11559064/)
 - Alfarafisa NM et al. Systemic Host Proteomic Signatures as Dynamic Markers for Monitoring Pulmonary Tuberculosis Treatment Response. *Infect Drug Resist* 2026. [PMID 42631269](https://pubmed.ncbi.nlm.nih.gov/42631269/) · [DOI](https://doi.org/10.2147/IDR.S627174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13496254/)
 - Pandey D, Ghosh D. Proteomics-based host-specific biomarkers for tuberculosis: The future of TB diagnosis. *J Proteomics* 2024. [PMID 38942234](https://pubmed.ncbi.nlm.nih.gov/38942234/) · [DOI](https://doi.org/10.1016/j.jprot.2024.105245)

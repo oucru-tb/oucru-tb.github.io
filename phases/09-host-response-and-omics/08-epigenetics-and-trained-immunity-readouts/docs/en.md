@@ -65,6 +65,22 @@ A TB vaccine reducing a viral infection in humans, through monocytes, is as clea
 ]
 ```
 
+### When immune readouts and protection do not match
+
+The most important lesson in this field is the gap between two kinds of endpoint. A systematic review and meta-analysis of BCG revaccination shows that gap plainly ([Ali et al 2026](https://doi.org/10.1080/21645515.2026.2630512)). The authors pooled six randomised controlled trials with more than 2,400 previously vaccinated participants, mostly adolescents and young adults.
+
+**On protection against infection, the result was negative.** Revaccination did not reduce initial QuantiFERON conversion, with a risk ratio of 0.99 (95% CI 0.80 to 1.21). For sustained conversion the risk ratio was 0.80 (0.46 to 1.39), also not significant and with high heterogeneity between studies.
+
+**On immune responses, the result was positive but small.** CD8+ T cell responses and cytokine-producing CD4+ T cell responses both rose significantly, while natural killer cell, gamma delta T cell and NKT-like responses did not, and were highly heterogeneous.
+
+**On non-specific effects there was a notable finding.** Revaccination reduced upper respiratory tract infections, with a risk ratio of 0.37 (0.19 to 0.73), rated high certainty with low heterogeneity. In exchange, local reactions and fever increased: the risk ratio was 2.38 for unsolicited adverse events and 3.44 for pyrexia.
+
+One detail matters especially for this lesson. In the trial reporting monocyte TNF-alpha responses, the canonical functional readout of trained immunity, the change between the revaccination and placebo groups was negligible.
+
+Read the result at its true weight. Four of the six trials were judged at high risk of bias, several outcomes pool only two studies, and the efficacy endpoint is test conversion rather than TB disease. The earlier trial by Nemes et al found that BCG revaccination reduced sustained infection, and the question is not closed.
+
+Still, the authors' conclusion is what to carry into study design: **measurable immune activation is not measurable protection**. An epigenetic mark or a raised cytokine level is a hypothesis about mechanism. Until a validated correlate of protection exists, trials must measure clinical outcomes.
+
 ## See it in practice
 
 - **Specify the second stimulus.** Trained immunity experiments are defined by the pair: the training agent and the unrelated restimulation. A paper that reports only the first is incomplete.
@@ -79,6 +95,8 @@ A TB vaccine reducing a viral infection in humans, through monocytes, is as clea
 - BCG protected SCID mice, which lack T and B cells, against disseminated candidiasis, showing the effect is not adaptive memory.
 - In a randomised human challenge study, BCG reduced yellow fever vaccine viraemia, correlating with IL-1beta rather than IFN-gamma.
 - The field's standard of proof is a functional restimulation experiment, not a chromatin mark alone.
+- In a meta-analysis of six trials, BCG revaccination did not reduce QuantiFERON conversion but did reduce upper respiratory tract infections, risk ratio 0.37.
+- Measurable immune activation is not measurable protection: epigenetic marks and cytokine levels are mechanistic hypotheses, not substitutes for clinical endpoints.
 
 ## Key terms
 
@@ -93,6 +111,7 @@ A TB vaccine reducing a viral infection in humans, through monocytes, is as clea
 - Kleinnijenhuis J et al. Bacille Calmette-Guerin induces NOD2-dependent nonspecific protection from reinfection via epigenetic reprogramming of monocytes. *Proc Natl Acad Sci U S A* 2012. [PMID 22988082](https://pubmed.ncbi.nlm.nih.gov/22988082/) · [DOI](https://doi.org/10.1073/pnas.1202870109)
 - Arts RJW et al. BCG vaccination protects against experimental viral infection in humans through the induction of cytokines associated with trained immunity. *Cell Host Microbe* 2018. [PMID 29324233](https://pubmed.ncbi.nlm.nih.gov/29324233/) · [DOI](https://doi.org/10.1016/j.chom.2017.12.010)
 - Nemes E et al. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
+- Ali SH et al. Efficacy, immunogenicity, and safety of BCG revaccination against Mycobacterium tuberculosis: a systematic review and meta-analysis. *Hum Vaccin Immunother* 2026. [PMID 41689765](https://pubmed.ncbi.nlm.nih.gov/41689765/) · [DOI](https://doi.org/10.1080/21645515.2026.2630512) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12915884/)
 
 ### Recent reviews
 

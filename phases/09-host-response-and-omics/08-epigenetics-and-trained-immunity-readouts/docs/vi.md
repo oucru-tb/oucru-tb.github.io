@@ -65,6 +65,22 @@ Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông 
 ]
 ```
 
+### Khi phép đo miễn dịch và phép đo bảo vệ không khớp nhau
+
+Điều quan trọng nhất cần rút ra từ lĩnh vực này nằm ở khoảng cách giữa hai loại kết cục. Một tổng quan hệ thống và phân tích gộp về tiêm nhắc BCG đã cho thấy khoảng cách đó rất rõ ([Ali và cộng sự 2026](https://doi.org/10.1080/21645515.2026.2630512)). Nhóm tác giả gộp sáu thử nghiệm ngẫu nhiên có đối chứng với hơn 2.400 người đã tiêm BCG trước đó, phần lớn là thanh thiếu niên và người trẻ.
+
+**Về hiệu quả phòng nhiễm, kết quả là âm tính.** Tiêm nhắc BCG không làm giảm chuyển đổi QuantiFERON ban đầu, với tỷ số nguy cơ 0,99 và khoảng tin cậy 95% từ 0,80 đến 1,21. Với chuyển đổi bền vững, tỷ số nguy cơ là 0,80 từ 0,46 đến 1,39, cũng không có ý nghĩa thống kê và mức không đồng nhất giữa các nghiên cứu cao.
+
+**Về đáp ứng miễn dịch, kết quả là dương tính nhưng nhỏ.** Đáp ứng tế bào lympho T CD8 dương và đáp ứng tế bào lympho T CD4 dương sinh cytokine đều tăng có ý nghĩa thống kê, trong khi đáp ứng tế bào diệt tự nhiên, tế bào T gamma delta và tế bào giống NKT không tăng có ý nghĩa và rất không đồng nhất giữa các nghiên cứu.
+
+**Về hiệu ứng không đặc hiệu, lại có một kết quả đáng chú ý.** Tiêm nhắc BCG làm giảm nhiễm khuẩn hô hấp trên, với tỷ số nguy cơ 0,37 và khoảng tin cậy từ 0,19 đến 0,73, mức chắc chắn cao và ít không đồng nhất. Đổi lại, phản ứng tại chỗ và sốt tăng lên: tỷ số nguy cơ cho biến cố bất lợi không yêu cầu báo cáo là 2,38 và cho sốt là 3,44.
+
+Có một chi tiết đặc biệt đáng chú ý cho bài này. Trong nghiên cứu báo cáo đáp ứng TNF-alpha của bạch cầu đơn nhân, tức là chính phép đo chức năng kinh điển của miễn dịch huấn luyện, mức thay đổi giữa nhóm tiêm nhắc BCG và nhóm giả dược là không đáng kể.
+
+Phải đọc kết quả này đúng mức. Bốn trong sáu thử nghiệm được xếp loại nguy cơ sai lệch cao, nhiều kết quả chỉ gộp từ hai nghiên cứu, và tiêu chí hiệu quả ở đây là chuyển đổi xét nghiệm chứ không phải bệnh lao. Thử nghiệm của Nemes và cộng sự trước đây từng cho thấy BCG tiêm nhắc làm giảm nhiễm trùng bền vững, và câu hỏi vẫn chưa khép lại.
+
+Nhưng chính kết luận của nhóm tác giả là điều cần mang theo khi thiết kế nghiên cứu: **hoạt hóa miễn dịch đo được không đồng nghĩa với bảo vệ đo được**. Một chỉ dấu ngoại di truyền hay một mức cytokine tăng lên là giả thuyết về cơ chế. Chừng nào chưa có một chỉ dấu tương quan bảo vệ đã được thẩm định, thử nghiệm vẫn phải đo kết cục lâm sàng.
+
 ## Trong thực tế
 
 - **Phải nêu rõ kích thích thứ hai.** Thí nghiệm miễn dịch huấn luyện được định nghĩa bằng một cặp: tác nhân huấn luyện và kích thích lại không liên quan. Bài báo chỉ báo cáo vế đầu là chưa đầy đủ.
@@ -79,6 +95,8 @@ Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông 
 - BCG bảo vệ chuột SCID, loại thiếu T cell và B cell, chống nhiễm Candida lan tỏa, cho thấy hiệu ứng này không phải trí nhớ thích ứng.
 - Trong nghiên cứu thử thách trên người có ngẫu nhiên hóa, BCG làm giảm virus máu của vắc-xin sốt vàng, tương quan với IL-1beta chứ không phải IFN-gamma.
 - Chuẩn bằng chứng của lĩnh vực này là thí nghiệm kích thích lại theo chức năng, không phải chỉ một dấu chromatin.
+- Trong phân tích gộp sáu thử nghiệm, tiêm nhắc BCG không giảm chuyển đổi QuantiFERON nhưng giảm nhiễm khuẩn hô hấp trên với tỷ số nguy cơ 0,37.
+- Hoạt hóa miễn dịch đo được không đồng nghĩa với bảo vệ: dấu ngoại di truyền và mức cytokine là giả thuyết cơ chế, không thay được kết cục lâm sàng.
 
 ## Thuật ngữ chính
 
@@ -93,6 +111,7 @@ Một vắc-xin phòng lao làm giảm một nhiễm virus ở người, thông 
 - Kleinnijenhuis J và cộng sự. Bacille Calmette-Guerin induces NOD2-dependent nonspecific protection from reinfection via epigenetic reprogramming of monocytes. *Proc Natl Acad Sci U S A* 2012. [PMID 22988082](https://pubmed.ncbi.nlm.nih.gov/22988082/) · [DOI](https://doi.org/10.1073/pnas.1202870109)
 - Arts RJW và cộng sự. BCG vaccination protects against experimental viral infection in humans through the induction of cytokines associated with trained immunity. *Cell Host Microbe* 2018. [PMID 29324233](https://pubmed.ncbi.nlm.nih.gov/29324233/) · [DOI](https://doi.org/10.1016/j.chom.2017.12.010)
 - Nemes E và cộng sự. Prevention of M. tuberculosis infection with H4:IC31 vaccine or BCG revaccination. *N Engl J Med* 2018. [PMID 29996082](https://pubmed.ncbi.nlm.nih.gov/29996082/) · [DOI](https://doi.org/10.1056/NEJMoa1714021)
+- Ali SH và cộng sự. Efficacy, immunogenicity, and safety of BCG revaccination against Mycobacterium tuberculosis: a systematic review and meta-analysis. *Hum Vaccin Immunother* 2026. [PMID 41689765](https://pubmed.ncbi.nlm.nih.gov/41689765/) · [DOI](https://doi.org/10.1080/21645515.2026.2630512) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12915884/)
 
 ### Tổng quan gần đây
 

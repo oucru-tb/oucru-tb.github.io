@@ -56,6 +56,24 @@ Scanga and Flynn's review sets out why non-human primates recapitulate the full 
 {"prompt": "Match the question to the right model", "pairs": [["Does this bacterial gene matter inside a human macrophage?", "Primary human macrophages"], ["Does this drug penetrate a necrotic lesion?", "C3HeB/FeJ mouse"], ["How does a granuloma form, watched live?", "Zebrafish larva"], ["Does this vaccine prevent infection across the full disease spectrum?", "Macaque"]]}
 ```
 
+### One example that runs through all three meanings
+
+The clearest way to see how the three meanings differ is to follow one body of work through all of them. The study of how Mtb causes cough is such an example ([Naqvi et al 2026](https://doi.org/10.1038/s41564-026-02533-x)).
+
+Cough is both a sign of disease and the route of transmission. The authors asked why some Mtb strains activate sensory neurons more strongly than others. Strain HN878, a lineage 2 or Beijing strain, carries an intact *pks1-15* gene and so makes **phenolic glycolipid**, while lineage 4 strains such as Erdman and H37Rv carry a frameshift mutation in that gene and make none.
+
+**Binding and activation.** Lipid extract from HN878 activated nociceptive neurons more strongly than extract from Erdman. Purified phenolic glycolipid raised intracellular calcium in mouse dorsal root ganglion neurons, in nodose ganglion neurons, and in human dorsal root ganglion neurons.
+
+**Genetic evidence.** An HN878 strain deleted for *pks1-15* lost most of its neuron-activating capacity, and the complemented strain regained it. This is exactly the standard set out above: a binding partner is only a hypothesis until a genetic test is done, here both deletion and complementation.
+
+**Structure-activity relationship.** By synthesising analogues, the authors showed the saccharide chain carries the activity, while the lipid part of the molecule is dispensable. Trisaccharide and tetrasaccharide forms activated neurons at picomolar to nanomolar concentrations, while monosaccharide and disaccharide forms needed far higher concentrations.
+
+**Organism-level evidence.** Nebulised purified phenolic glycolipid significantly increased the number of coughs in guinea pigs at the higher dose. Mass spectrometry of lung homogenate from guinea pigs infected with HN878 found phenolic glycolipid in the picomolar range, the same range that activated neurons in culture.
+
+**Mechanism and a point of intervention.** Activation lagged capsaicin by about 50 to 100 seconds, suggesting a diffusible mediator. That mediator is extracellular ATP, released through pannexin channels and acting on neuronal P2X3 purinergic receptors. Blocking that receptor with gefapixant abolished the effect.
+
+Note that a protein interaction map alone would have given none of these conclusions. The chain of reasoning here runs from a difference between strains, through a purified molecule, through deletion and complementation, to a measurable outcome in a living animal, and then to a drug that blocks the mechanism.
+
 ## See it in practice
 
 - **State which sense of interaction you mean.** Reviewers and readers will otherwise assume the strictest one.
@@ -69,6 +87,8 @@ Scanga and Flynn's review sets out why non-human primates recapitulate the full 
 - Penn and colleagues mapped 187 Mtb-human protein interactions and showed LpqN binds CBL, which governs a switch between antibacterial and antiviral immunity.
 - Each model answers a different question; cell lines give scale, zebrafish give live imaging, C3HeB/FeJ mice give necrotic lesions, macaques give the full spectrum.
 - The sst1 locus explains why only some mouse strains form necrotic, human-like lesions, so strain must be reported as part of the result.
+- The full evidence chain for phenolic glycolipid and cough runs from a difference between strains, through deletion and complementation, to measured coughs in guinea pigs.
+- Neuronal activation works through extracellular ATP and the P2X3 receptor, and blocking that receptor with gefapixant abolishes it.
 
 ## Key terms
 
@@ -84,6 +104,7 @@ Scanga and Flynn's review sets out why non-human primates recapitulate the full 
 - Scanga CA, Flynn JL. Modeling tuberculosis in nonhuman primates. *Cold Spring Harb Perspect Med* 2014. [PMID 25213189](https://pubmed.ncbi.nlm.nih.gov/25213189/) · [DOI](https://doi.org/10.1101/cshperspect.a018564)
 - Kramnik I et al. Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis. *Proc Natl Acad Sci U S A* 2000. [PMID 10890913](https://pubmed.ncbi.nlm.nih.gov/10890913/) · [DOI](https://doi.org/10.1073/pnas.150227197)
 - Tobin DM et al. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Naqvi KF et al. Mycobacterial phenolic glycolipid triggers ATP-mediated neuronal signalling and cough. *Nat Microbiol* 2026. [PMID 43078934](https://pubmed.ncbi.nlm.nih.gov/43078934/) · [DOI](https://doi.org/10.1038/s41564-026-02533-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13811848/)
 
 ### Recent reviews
 

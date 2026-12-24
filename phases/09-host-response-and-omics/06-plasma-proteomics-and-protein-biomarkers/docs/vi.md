@@ -57,6 +57,18 @@ Theo [Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580), độ nhạy g�
 
 Phần lớn các protein khác và các bộ nhiều protein còn ở giai đoạn sớm hơn. Hiệu năng của chúng thường thấp hơn khi chuyển từ thiết kế bệnh chứng sang nghiên cứu trên một nhóm người bệnh liên tiếp, và cũng thấp hơn ở trẻ em. Khi theo dõi điều trị, nhiều protein giảm dần, nhưng bằng chứng về khả năng dự đoán kết cục dài hạn còn ít và không nhất quán.
 
+### Bằng chứng thật sự có những gì
+
+Một tổng quan hệ thống đã rà toàn bộ y văn về dấu ấn protein trong máu cho sàng lọc lao và cho thấy bức tranh đầy đủ ([Gaeddert và cộng sự 2024](https://doi.org/10.1128/jcm.00786-24)). Nhóm tác giả sàng 4.651 bài, chọn 65 nghiên cứu với 16.010 người tham gia ở 17 nước, đánh giá tổng cộng 156 protein của ký chủ.
+
+Con số đáng nhớ nhất không phải là độ nhạy của protein nào, mà là mức độ mỏng của bằng chứng. Trong 102 protein đơn lẻ được đánh giá ở người lớn mắc lao phổi, **72% chỉ có duy nhất một nghiên cứu**. Một nửa số nghiên cứu dùng thiết kế bệnh chứng, và chỉ 19 trên 47 nghiên cứu lấy nhóm so sánh là người mắc bệnh hô hấp khác, tức nhóm thật sự gặp ở phòng khám. Phần lớn nghiên cứu chọn ngưỡng sau khi đã xem kết quả, nên hiệu năng báo cáo là hiệu năng tốt nhất có thể đạt được trên chính bộ dữ liệu đó.
+
+Vì mức độ không đồng nhất quá cao, chỉ C-reactive protein có đủ dữ liệu để gộp. Ở ngưỡng 10 mg/L, độ nhạy gộp là 86% với khoảng tin cậy 95% từ 80 đến 95%, độ đặc hiệu gộp là 67% với khoảng tin cậy từ 54 đến 79%. Riêng ở người nhiễm HIV, độ nhạy gộp là 93% từ 90 đến 95%, còn độ đặc hiệu chỉ 59% từ 40 đến 78%. Không con số nào trong đó đạt yêu cầu độ đặc hiệu tối thiểu 70% của hồ sơ sản phẩm mục tiêu.
+
+Khi chỉ giữ lại các nghiên cứu có nguy cơ sai lệch thấp, bốn protein đơn lẻ còn đứng vững ở người lớn mắc lao phổi là **C-reactive protein, IP-10, NCAM-1 và serum amyloid A**. Ở trẻ em, chỉ năm nghiên cứu được đưa vào, và các dấu ấn đạt tiêu chuẩn phần lớn không trùng với dấu ấn ở người lớn.
+
+Hai nhận định của nhóm tác giả đáng ghi nhớ cho người đọc bài báo mới. Thứ nhất, hiệu năng của các bộ nhiều protein dường như **chững lại quanh diện tích dưới đường cong 0,90**, nên thêm dấu ấn vào một bộ đã tốt thường không làm tăng độ chính xác. Thứ hai, phần lớn nghiên cứu dùng huyết thanh hoặc huyết tương đông lạnh, trong khi xét nghiệm tại chỗ cần máu mao mạch đầu ngón tay tươi, và chênh lệch giữa hai loại bệnh phẩm này chưa được thẩm định đầy đủ.
+
 ## Trong thực tế
 
 - **Lại hỏi nhóm so sánh là ai.** Protein pha cấp tăng trong mọi tình trạng viêm, nên một panel thẩm định so với người khỏe thì nói được rất ít.
@@ -78,6 +90,8 @@ Phần lớn các protein khác và các bộ nhiều protein còn ở giai đo�
 - Huyết tương trải mười bậc độ lớn về nồng độ, nên những gì một nghiên cứu báo cáo một phần là đặc tính của phương pháp.
 - Các ứng viên lặp lại trong lao gồm CRP, serum amyloid A, bổ thể, IP-10 và matrix metalloproteinase, và CRP ngưỡng 5 mg/L đã được WHO khuyến cáo sàng lọc ở người nhiễm HIV.
 - Transcript và protein chỉ tương quan vừa phải, nên xét nghiệm protein phải được phát triển bằng bằng chứng của riêng nó.
+- Trong tổng quan hệ thống 65 nghiên cứu với 156 protein, 72% protein chỉ có một nghiên cứu duy nhất, và chỉ C-reactive protein đủ dữ liệu để phân tích gộp.
+- Các protein đứng vững trong nghiên cứu ít sai lệch là C-reactive protein, IP-10, NCAM-1 và serum amyloid A, còn hiệu năng của bộ nhiều protein chững lại quanh AUC 0,90.
 
 ## Thuật ngữ chính
 
@@ -94,11 +108,11 @@ Phần lớn các protein khác và các bộ nhiều protein còn ở giai đo�
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
+- Gaeddert M và cộng sự. Host blood protein biomarkers to screen for tuberculosis disease: a systematic review and meta-analysis. *J Clin Microbiol* 2024. [PMID 39445833](https://pubmed.ncbi.nlm.nih.gov/39445833/) · [DOI](https://doi.org/10.1128/jcm.00786-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11559064/)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Gaeddert M và cộng sự. Host blood protein biomarkers to screen for tuberculosis disease: a systematic review and meta-analysis. *J Clin Microbiol* 2024. [PMID 39445833](https://pubmed.ncbi.nlm.nih.gov/39445833/) · [DOI](https://doi.org/10.1128/jcm.00786-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11559064/)
 - Alfarafisa NM và cộng sự. Systemic Host Proteomic Signatures as Dynamic Markers for Monitoring Pulmonary Tuberculosis Treatment Response. *Infect Drug Resist* 2026. [PMID 42631269](https://pubmed.ncbi.nlm.nih.gov/42631269/) · [DOI](https://doi.org/10.2147/IDR.S627174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13496254/)
 - Pandey D, Ghosh D. Proteomics-based host-specific biomarkers for tuberculosis: The future of TB diagnosis. *J Proteomics* 2024. [PMID 38942234](https://pubmed.ncbi.nlm.nih.gov/38942234/) · [DOI](https://doi.org/10.1016/j.jprot.2024.105245)

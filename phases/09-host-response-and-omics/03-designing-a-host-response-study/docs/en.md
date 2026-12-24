@@ -59,6 +59,38 @@ Power for a transcriptomic study depends on effect size and the number of tests,
 {"prompt": "Match the design flaw to its consequence", "pairs": [["Cases and controls processed in different months", "Batch effect mistaken for disease signal"], ["Healthy volunteers as comparator", "Accuracy that collapses in a real clinic"], ["No full blood count recorded", "Cannot tell cell composition from cell activation"], ["Single-site derivation only", "Model fails on external validation"]]}
 ```
 
+### How much harm batch effects do
+
+Two examples show that the consequences do not stay inside the paper ([Yu et al 2024](https://doi.org/10.1186/s13059-024-03401-9)).
+
+In one clinical trial, the RNA extraction solution was changed partway through. That technical change shifted the gene-based risk score, and **162 patients were misclassified, 28 of whom received an incorrect or unnecessary chemotherapy regimen**.
+
+The second example is a widely reported biological conclusion: that differences between human and mouse exceed differences between tissues within a species. Reanalysis showed the human and mouse data were generated three years apart under different designs. After batch correction, samples clustered by tissue rather than by species. The original conclusion was a batch effect read as biology.
+
+### Where batch effects enter the data
+
+| Stage | Common sources |
+| --- | --- |
+| Study design | Samples not randomised to batches; a small biological effect that technical variation can swamp |
+| Sample collection and storage | Centrifugal force, time and temperature before centrifugation, tube and anticoagulant type, freeze-thaw cycles |
+| Running the experiment | RNA enrichment protocol, instrument and laboratory, signal drift over time and sample run order on mass spectrometry platforms |
+| Data analysis | Pipeline and parameters, reference database, handling of missing values |
+
+Two entries matter particularly for TB work. Time and temperature before centrifugation substantially change plasma protein and metabolite levels, so different habits between clinics are enough to create a batch effect. On liquid chromatography mass spectrometry platforms the signal drifts over a run, so **sample run order is itself a variable to randomise**, not only the day.
+
+### The order of the defences
+
+The authors rank the solutions in the order they should be applied, and stress that perfect randomisation is close to impossible in multi-centre or longitudinal studies. So:
+
+1. Randomise as far as the study allows, and where it cannot, **record as many technical factors as possible**, because a variable that was never recorded cannot enter the model.
+2. Establish standard operating procedures at the outset, for the wet laboratory and for the analysis, using the same software version with the same parameters.
+3. Include replicate or reference samples in every batch.
+4. Only then apply a correction algorithm, and assess the batch effect both before and after correction.
+
+The last step carries a risk that is rarely discussed: **over-correction**. A correction algorithm has to capture the batch effect while preserving the biological signal, so it can overfit and cost both statistical power and generalisation to new data.
+
+The authors also point to another route. The Quartet project found that most inter-laboratory variation was technical rather than biological, and proposed moving from absolute values to **ratios against a common reference material run in the same batch**. Ratio-based data are far more resistant to batch effects.
+
 ## See it in practice
 
 - **Write the analysis plan before the first sample.** Which comparison, which covariates, which threshold rule. Pre-registration protects you from the temptation of the better-looking subgroup.
@@ -81,6 +113,8 @@ Power for a transcriptomic study depends on effect size and the number of tests,
 - Randomise samples across batches first; computational correction is the last defence, not the first.
 - Longitudinal designs are stronger than cross-sectional ones for treatment response.
 - Single-site derivation with internal validation routinely fails externally.
+- A single change of RNA extraction solution misclassified 162 patients and sent 28 to an incorrect chemotherapy regimen, so batch effects are a safety issue, not just noise.
+- Sample run order on mass spectrometry platforms also needs randomising, and correction algorithms can overcorrect, removing biological signal.
 
 ## Key terms
 
@@ -95,6 +129,7 @@ Power for a transcriptomic study depends on effect size and the number of tests,
 - Leek JT et al. Tackling the widespread and critical impact of batch effects in high-throughput data. *Nat Rev Genet* 2010. [PMID 20838408](https://pubmed.ncbi.nlm.nih.gov/20838408/) · [DOI](https://doi.org/10.1038/nrg2825)
 - Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+- Yu Y et al. Assessing and mitigating batch effects in large-scale omics studies. *Genome Biol* 2024. [PMID 39363244](https://pubmed.ncbi.nlm.nih.gov/39363244/) · [DOI](https://doi.org/10.1186/s13059-024-03401-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11447944/)
 
 ### Recent reviews
 
@@ -102,4 +137,3 @@ Power for a transcriptomic study depends on effect size and the number of tests,
 
 - Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
 - Gillespie SH et al. Developing biomarker assays to accelerate tuberculosis drug development: defining target product profiles. *Lancet Microbe* 2024. [PMID 38735303](https://pubmed.ncbi.nlm.nih.gov/38735303/) · [DOI](https://doi.org/10.1016/S2666-5247%2824%2900085-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482786/)
-- Yu Y et al. Assessing and mitigating batch effects in large-scale omics studies. *Genome Biol* 2024. [PMID 39363244](https://pubmed.ncbi.nlm.nih.gov/39363244/) · [DOI](https://doi.org/10.1186/s13059-024-03401-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11447944/)
