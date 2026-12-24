@@ -173,3 +173,7 @@
 .kg-tip b { display: block; }
 .kg-tip span { display: inline-block; margin-top: 2px; font-family: var(--font-mono); font-size: 0.78rem; opacity: 0.75; }
 .kg-tip i { display: block; margin-top: 2px; font-style: normal; font-size: 0.76rem; opacity: 0.6; }
+
+/* Lăn chuột để phóng to, kéo nền để di chuyển sơ đồ. */
+#kg-svg { cursor: default; }
+#kg-svg.kg-panning { cursor: grabbing; }

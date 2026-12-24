@@ -335,13 +335,83 @@
       (byNode[e.target] = byNode[e.target] || []).push(rec);
     });
 
-    // Chọn những nhãn hiện được mà không chồng lên nhau: ưu tiên nút nhiều quan
-    // hệ. Nút không hiện nhãn vẫn xem được tên ngay khi trỏ chuột vào.
-    var loudSet = {}, boxes = [];
-    // Các vòng tròn cũng là vật cản, để nhãn không đè lên nút khác.
+    var groups = {}, labels = {}, texts = {};
     nodes.forEach(function (n) {
-      var p = pos[n.id], r = 6 + Math.min(7, (deg[n.id] || 0));
-      boxes.push({ x1: p.x - r, x2: p.x + r, y1: p.y - r, y2: p.y + r });
+      labels[n.id] = { name: L(n.label), kind: L(g.node_types[n.type]), short: n.short || '' };
+      var p = pos[n.id];
+      var r = 6 + Math.min(7, (deg[n.id] || 0));
+      var gEl = document.createElementNS(NS, 'g');
+      gEl.setAttribute('class', 'kg-node');
+      gEl.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')');
+      gEl.setAttribute('tabindex', '0');
+      gEl.setAttribute('role', 'button');
+      gEl.setAttribute('aria-label', L(n.label));
+      gEl.dataset.id = n.id;
+      var c = document.createElementNS(NS, 'circle');
+      c.setAttribute('r', r);
+      c.setAttribute('fill', COLOR[n.type] || '#555');
+      gEl.appendChild(c);
+      var tx = document.createElementNS(NS, 'text');
+      tx.setAttribute('x', 0);
+      tx.setAttribute('y', r + 12);
+      // Ghi tên đầy đủ, không ghi tên viết tắt, để tìm bằng mắt được ngay.
+      var label = L(n.label);
+      tx.textContent = label.length > 30 ? label.slice(0, 29) + '…' : label;
+      gEl.appendChild(tx);
+      frag.appendChild(gEl);
+      groups[n.id] = gEl;
+      texts[n.id] = tx;
+    });
+    var view = document.createElementNS(NS, 'g');
+    view.setAttribute('class', 'kg-viewport');
+    view.appendChild(frag);
+    svg.appendChild(view);
+    placeLabels(nodes, pos, deg, groups, texts, w, hgt);
+    sim = { svg: svg, pos: pos, lines: lines, byNode: byNode, groups: groups, w: w, h: hgt,
+            labels: labels, tip: makeTip(svg.parentNode), texts: texts, nodes: nodes, deg: deg,
+            view: view, k: 1, tx: 0, ty: 0 };
+    if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+      var mine = sim;
+      document.fonts.ready.then(function () {
+        if (sim !== mine) return;
+        placeLabels(mine.nodes, mine.pos, mine.deg, mine.groups, mine.texts, mine.w, mine.h);
+        paintSelection();
+      });
+    }
+    bindNodes(svg);
+    if (state.sel && groups[state.sel]) paintSelection();
+  }
+
+  /* Đặt nhãn sao cho không chồng lên nhau. Bề rộng chữ được đo trực tiếp trên
+     trang, vì mỗi máy một phông chữ, ước lượng theo số ký tự thì sai. Mỗi nút
+     thử bốn chỗ: dưới, trên, phải, trái; hết chỗ thì ẩn nhãn, trỏ chuột vào vẫn
+     xem được tên. */
+  function placeLabels(nodes, pos, deg, groups, texts, w, h, offX, offY) {
+    offX = offX || 0; offY = offY || 0;
+    var boxes = [], size = {};
+    // Đặt lại trước khi tính, vì hàm này được gọi lần nữa sau khi phông chữ của
+    // trang tải xong (lúc đó bề rộng chữ mới đúng).
+    nodes.forEach(function (n) {
+      var tx = texts[n.id], gEl = groups[n.id];
+      if (!tx || !gEl) return;
+      var r = 6 + Math.min(7, (deg[n.id] || 0));
+      tx.setAttribute('x', 0);
+      tx.setAttribute('y', r + 12);
+      // Phải đặt bằng style, vì quy tắc text-anchor trong graph.css thắng thuộc tính.
+      tx.style.textAnchor = '';
+      gEl.classList.remove('kg-quiet');
+      // Đo kích thước chữ thật trên trang; ước lượng theo số ký tự thì sai, vì
+      // mỗi máy một phông chữ.
+      var bw = 0, up = 8, hh = 12;
+      try {
+        bw = tx.getComputedTextLength();
+        var bb = tx.getBBox();
+        up = (r + 12) - bb.y;
+        hh = bb.height;
+      } catch (e) { bw = (tx.textContent || '').length * 5.4; }
+      size[n.id] = { w: bw || (tx.textContent || '').length * 5.4, up: up, h: hh };
+      var p = pos[n.id];
+      boxes.push({ x1: p.x - r - 1, x2: p.x + r + 1, y1: p.y - r - 1, y2: p.y + r + 1 });
     });
     function free(b) {
       for (var i = 0; i < boxes.length; i++) {
@@ -352,61 +422,34 @@
     }
     nodes.slice().sort(function (a, b) { return (deg[b.id] || 0) - (deg[a.id] || 0); })
       .forEach(function (n) {
-        var p = pos[n.id];
-        var txt = L(n.label);
-        if (txt.length > 30) txt = txt.slice(0, 29) + '…';
-        var wide = txt.length * 2.7 + 4, r = 6 + Math.min(7, (deg[n.id] || 0));
+        var p = pos[n.id], r = 6 + Math.min(7, (deg[n.id] || 0)), m = size[n.id];
+        if (!m) return;
+        var halfW = m.w / 2 + 2;
+        function box(dx, dy, anchor) {
+          var x1 = anchor === 'middle' ? p.x + dx - halfW
+                 : anchor === 'start' ? p.x + dx - 2 : p.x + dx - m.w - 2;
+          var y1 = p.y + dy - m.up - 1;
+          return { x1: x1, x2: x1 + (anchor === 'middle' ? halfW * 2 : m.w + 4),
+                   y1: y1, y2: y1 + m.h + 2, dx: dx, dy: dy, anchor: anchor };
+        }
         // Thử bốn chỗ đặt nhãn quanh nút: dưới, trên, phải, trái.
-        var cand = [
-          { anchor: 'middle', dx: 0, dy: r + 12, x1: p.x - wide, x2: p.x + wide, y1: p.y + r + 3, y2: p.y + r + 16 },
-          { anchor: 'middle', dx: 0, dy: -r - 6, x1: p.x - wide, x2: p.x + wide, y1: p.y - r - 16, y2: p.y - r - 3 },
-          { anchor: 'start', dx: r + 5, dy: 4, x1: p.x + r + 4, x2: p.x + r + 5 + wide * 2, y1: p.y - 7, y2: p.y + 7 },
-          { anchor: 'end', dx: -r - 5, dy: 4, x1: p.x - r - 5 - wide * 2, x2: p.x - r - 4, y1: p.y - 7, y2: p.y + 7 }
-        ];
+        var cand = [box(0, r + 11, 'middle'), box(0, -r - 4, 'middle'),
+                    box(r + 4, 3.5, 'start'), box(-r - 4, 3.5, 'end')];
+        var tx = texts[n.id], gEl = groups[n.id];
         for (var i = 0; i < cand.length; i++) {
           var c = cand[i];
-          if (c.x1 < 2 || c.x2 > w - 2 || c.y1 < 2 || c.y2 > hgt - 2) continue;
+          if (c.x1 < offX + 2 || c.x2 > offX + w - 2 || c.y1 < offY + 2 || c.y2 > offY + h - 2) continue;
           if (!free(c)) continue;
           boxes.push(c);
-          loudSet[n.id] = c;
+          tx.setAttribute('x', c.dx);
+          tx.setAttribute('y', c.dy);
+          tx.style.textAnchor = c.anchor;
+          gEl.dataset.loud = '1';
           return;
         }
+        gEl.classList.add('kg-quiet');
+        gEl.dataset.loud = '0';
       });
-
-    var groups = {}, labels = {};
-    nodes.forEach(function (n) {
-      labels[n.id] = { name: L(n.label), kind: L(g.node_types[n.type]), short: n.short || '' };
-      var p = pos[n.id];
-      var r = 6 + Math.min(7, (deg[n.id] || 0));
-      var spot = loudSet[n.id], loud = !!spot;
-      var gEl = document.createElementNS(NS, 'g');
-      gEl.setAttribute('class', 'kg-node' + (loud ? '' : ' kg-quiet'));
-      gEl.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')');
-      gEl.setAttribute('tabindex', '0');
-      gEl.setAttribute('role', 'button');
-      gEl.setAttribute('aria-label', L(n.label));
-      gEl.dataset.id = n.id;
-      gEl.dataset.loud = loud ? '1' : '0';
-      var c = document.createElementNS(NS, 'circle');
-      c.setAttribute('r', r);
-      c.setAttribute('fill', COLOR[n.type] || '#555');
-      gEl.appendChild(c);
-      var tx = document.createElementNS(NS, 'text');
-      tx.setAttribute('x', spot ? spot.dx : 0);
-      tx.setAttribute('y', spot ? spot.dy : r + 12);
-      if (spot && spot.anchor !== 'middle') tx.setAttribute('text-anchor', spot.anchor);
-      // Ghi tên đầy đủ, không ghi tên viết tắt, để tìm bằng mắt được ngay.
-      var label = L(n.label);
-      tx.textContent = label.length > 30 ? label.slice(0, 29) + '…' : label;
-      gEl.appendChild(tx);
-      frag.appendChild(gEl);
-      groups[n.id] = gEl;
-    });
-    svg.appendChild(frag);
-    sim = { svg: svg, pos: pos, lines: lines, byNode: byNode, groups: groups, w: w, h: hgt,
-            labels: labels, tip: makeTip(svg.parentNode) };
-    bindNodes(svg);
-    if (state.sel && groups[state.sel]) paintSelection();
   }
 
   function makeTip(stage) {
@@ -441,6 +484,29 @@
 
   function hideTip() { if (sim && sim.tip) sim.tip.hidden = true; }
 
+  // Đổi toạ độ con trỏ sang toạ độ của sơ đồ, có tính mức phóng to.
+  function toGraph(ev) {
+    var r = sim.svg.getBoundingClientRect();
+    var x = (ev.clientX - r.left) / r.width * sim.w;
+    var y = (ev.clientY - r.top) / r.height * sim.h;
+    return [(x - sim.tx) / sim.k, (y - sim.ty) / sim.k];
+  }
+
+  function applyView() {
+    sim.view.setAttribute('transform',
+      'translate(' + sim.tx.toFixed(2) + ',' + sim.ty.toFixed(2) + ') scale(' + sim.k.toFixed(3) + ')');
+    // Giữ cỡ chữ không đổi trên màn hình, rồi xếp lại nhãn: phóng to thì chỗ
+    // rộng ra nên hiện được nhiều tên hơn.
+    sim.view.style.fontSize = (9.5 / sim.k).toFixed(2) + 'px';
+    clearTimeout(sim.relabel);
+    sim.relabel = setTimeout(function () {
+      if (!sim) return;
+      placeLabels(sim.nodes, sim.pos, sim.deg, sim.groups, sim.texts,
+                  sim.w / sim.k, sim.h / sim.k, -sim.tx / sim.k, -sim.ty / sim.k);
+      paintSelection();
+    }, 120);
+  }
+
   function moveNode(id, x, y) {
     var p = sim.pos[id];
     p.x = x; p.y = y;
@@ -453,10 +519,7 @@
 
   function bindNodes(svg) {
     var drag = null, frame = 0, pending = null;
-    svg.addEventListener('click', function (ev) {
-      var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
-      if (el) select(el.dataset.id);
-    });
+    var down = null;
     svg.addEventListener('keydown', function (ev) {
       if (ev.key !== 'Enter' && ev.key !== ' ') return;
       var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
@@ -479,12 +542,12 @@
       var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
       if (!el) return;
       drag = el.dataset.id;
+      down = { id: el.dataset.id, x: ev.clientX, y: ev.clientY };
       svg.setPointerCapture(ev.pointerId);
     });
     svg.addEventListener('pointermove', function (ev) {
       if (!drag || !sim) return;
-      var r = svg.getBoundingClientRect();
-      pending = [(ev.clientX - r.left) / r.width * sim.w, (ev.clientY - r.top) / r.height * sim.h];
+      pending = toGraph(ev);
       if (frame) return;
       frame = requestAnimationFrame(function () {
         frame = 0;
@@ -492,6 +555,14 @@
       });
     });
     function stop(ev) {
+      // Bấm chuột mà gần như không xê dịch thì tính là chọn nút. Không dùng sự
+      // kiện click vì khi đã bắt con trỏ (setPointerCapture) thì click không
+      // còn trỏ vào nút nữa.
+      if (down && ev && ev.clientX !== undefined &&
+          Math.abs(ev.clientX - down.x) < 5 && Math.abs(ev.clientY - down.y) < 5) {
+        select(down.id);
+      }
+      down = null;
       drag = null; pending = null;
       if (frame) { cancelAnimationFrame(frame); frame = 0; }
       if (ev && ev.pointerId !== undefined && svg.hasPointerCapture && svg.hasPointerCapture(ev.pointerId)) {
@@ -500,6 +571,42 @@
     }
     svg.addEventListener('pointerup', stop);
     svg.addEventListener('pointercancel', stop);
+
+    // Lăn chuột để phóng to, giữ nguyên điểm dưới con trỏ.
+    svg.addEventListener('wheel', function (ev) {
+      if (!sim) return;
+      ev.preventDefault();
+      var r = svg.getBoundingClientRect();
+      var cx = (ev.clientX - r.left) / r.width * sim.w;
+      var cy = (ev.clientY - r.top) / r.height * sim.h;
+      var k2 = Math.min(6, Math.max(0.5, sim.k * (ev.deltaY < 0 ? 1.15 : 1 / 1.15)));
+      sim.tx = cx - (cx - sim.tx) * (k2 / sim.k);
+      sim.ty = cy - (cy - sim.ty) * (k2 / sim.k);
+      sim.k = k2;
+      applyView();
+    }, { passive: false });
+
+    // Kéo trên nền để di chuyển cả sơ đồ.
+    var pan = null;
+    svg.addEventListener('pointerdown', function (ev) {
+      if (ev.target.closest && ev.target.closest('.kg-node')) return;
+      pan = { x: ev.clientX, y: ev.clientY, tx: sim ? sim.tx : 0, ty: sim ? sim.ty : 0 };
+      svg.classList.add('kg-panning');
+    });
+    svg.addEventListener('pointermove', function (ev) {
+      if (!pan || !sim) return;
+      var r = svg.getBoundingClientRect();
+      sim.tx = pan.tx + (ev.clientX - pan.x) / r.width * sim.w;
+      sim.ty = pan.ty + (ev.clientY - pan.y) / r.height * sim.h;
+      sim.view.setAttribute('transform',
+        'translate(' + sim.tx.toFixed(2) + ',' + sim.ty.toFixed(2) + ') scale(' + sim.k.toFixed(3) + ')');
+    });
+    function endPan() {
+      if (pan) { pan = null; svg.classList.remove('kg-panning'); if (sim) applyView(); }
+    }
+    svg.addEventListener('pointerup', endPan);
+    svg.addEventListener('pointercancel', endPan);
+    svg.addEventListener('pointerleave', endPan);
   }
 
   function wire(g) {
