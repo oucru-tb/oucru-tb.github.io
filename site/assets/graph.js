@@ -62,11 +62,29 @@
   function norm(s) {
     return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
   }
+  // Bảng từ viết tắt dùng chung của trang, nếu có: gõ cách nào cũng ra cùng khái niệm.
+  function expand(q) {
+    var out = [q];
+    var groups = window.TB_ALIASES;
+    if (!groups || !groups.length) return out;
+    for (var i = 0; i < groups.length; i++) {
+      for (var j = 0; j < groups[i].length; j++) {
+        if (norm(groups[i][j]) === q) {
+          groups[i].forEach(function (x) { out.push(norm(x)); });
+          return out;
+        }
+      }
+    }
+    return out;
+  }
+
   function matches(n) {
     if (!state.q) return true;
     var q = norm(state.q);
-    var hay = [n.id, n.short, L(n.label), n.label.en, n.label.vi].concat(n.aliases || []).join(' ');
-    return norm(hay).indexOf(q) >= 0;
+    var hay = norm([n.id, n.short, L(n.label), n.label.en, n.label.vi].concat(n.aliases || []).join(' '));
+    var qs = expand(q);
+    for (var i = 0; i < qs.length; i++) if (qs[i] && hay.indexOf(qs[i]) >= 0) return true;
+    return false;
   }
   function visibleNodes(g) {
     var keep = g.nodes.filter(function (n) { return !state.hidden[n.type] && matches(n); });
@@ -272,8 +290,8 @@
   function startMap(g, nodes, edges) {
     var svg = $('#kg-svg');
     var box = svg.parentNode.getBoundingClientRect();
-    var w = Math.max(320, Math.round(box.width * (box.width > 820 ? 0.62 : 1)) - 8);
-    var hgt = Math.max(420, Math.min(680, Math.round(window.innerHeight * 0.68)));
+    var w = Math.max(320, Math.round(box.width * (box.width > 820 ? 0.66 : 1)) - 8);
+    var hgt = Math.max(440, Math.min(760, Math.round(window.innerHeight * 0.74)));
     svg.setAttribute('viewBox', '0 0 ' + w + ' ' + hgt);
     svg.style.height = hgt + 'px';
     while (svg.firstChild) svg.removeChild(svg.firstChild);
@@ -301,11 +319,50 @@
       (byNode[e.target] = byNode[e.target] || []).push(rec);
     });
 
-    var groups = {};
+    // Chọn những nhãn hiện được mà không chồng lên nhau: ưu tiên nút nhiều quan
+    // hệ. Nút không hiện nhãn vẫn xem được tên ngay khi trỏ chuột vào.
+    var loudSet = {}, boxes = [];
+    // Các vòng tròn cũng là vật cản, để nhãn không đè lên nút khác.
     nodes.forEach(function (n) {
+      var p = pos[n.id], r = 6 + Math.min(7, (deg[n.id] || 0));
+      boxes.push({ x1: p.x - r, x2: p.x + r, y1: p.y - r, y2: p.y + r });
+    });
+    function free(b) {
+      for (var i = 0; i < boxes.length; i++) {
+        var o = boxes[i];
+        if (b.x1 < o.x2 && b.x2 > o.x1 && b.y1 < o.y2 && b.y2 > o.y1) return false;
+      }
+      return true;
+    }
+    nodes.slice().sort(function (a, b) { return (deg[b.id] || 0) - (deg[a.id] || 0); })
+      .forEach(function (n) {
+        var p = pos[n.id];
+        var txt = L(n.label);
+        if (txt.length > 30) txt = txt.slice(0, 29) + '…';
+        var wide = txt.length * 2.7 + 4, r = 6 + Math.min(7, (deg[n.id] || 0));
+        // Thử bốn chỗ đặt nhãn quanh nút: dưới, trên, phải, trái.
+        var cand = [
+          { anchor: 'middle', dx: 0, dy: r + 12, x1: p.x - wide, x2: p.x + wide, y1: p.y + r + 3, y2: p.y + r + 16 },
+          { anchor: 'middle', dx: 0, dy: -r - 6, x1: p.x - wide, x2: p.x + wide, y1: p.y - r - 16, y2: p.y - r - 3 },
+          { anchor: 'start', dx: r + 5, dy: 4, x1: p.x + r + 4, x2: p.x + r + 5 + wide * 2, y1: p.y - 7, y2: p.y + 7 },
+          { anchor: 'end', dx: -r - 5, dy: 4, x1: p.x - r - 5 - wide * 2, x2: p.x - r - 4, y1: p.y - 7, y2: p.y + 7 }
+        ];
+        for (var i = 0; i < cand.length; i++) {
+          var c = cand[i];
+          if (c.x1 < 2 || c.x2 > w - 2 || c.y1 < 2 || c.y2 > hgt - 2) continue;
+          if (!free(c)) continue;
+          boxes.push(c);
+          loudSet[n.id] = c;
+          return;
+        }
+      });
+
+    var groups = {}, labels = {};
+    nodes.forEach(function (n) {
+      labels[n.id] = { name: L(n.label), kind: L(g.node_types[n.type]), short: n.short || '' };
       var p = pos[n.id];
       var r = 6 + Math.min(7, (deg[n.id] || 0));
-      var loud = nodes.length <= 45 || (deg[n.id] || 0) >= 5;
+      var spot = loudSet[n.id], loud = !!spot;
       var gEl = document.createElementNS(NS, 'g');
       gEl.setAttribute('class', 'kg-node' + (loud ? '' : ' kg-quiet'));
       gEl.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')');
@@ -318,22 +375,55 @@
       c.setAttribute('r', r);
       c.setAttribute('fill', COLOR[n.type] || '#555');
       gEl.appendChild(c);
-      var ti = document.createElementNS(NS, 'title');
-      ti.textContent = L(n.label);
-      gEl.appendChild(ti);
       var tx = document.createElementNS(NS, 'text');
-      tx.setAttribute('y', r + 12);
-      var label = n.short || L(n.label);
-      tx.textContent = label.length > 22 ? label.slice(0, 21) + '…' : label;
+      tx.setAttribute('x', spot ? spot.dx : 0);
+      tx.setAttribute('y', spot ? spot.dy : r + 12);
+      if (spot && spot.anchor !== 'middle') tx.setAttribute('text-anchor', spot.anchor);
+      // Ghi tên đầy đủ, không ghi tên viết tắt, để tìm bằng mắt được ngay.
+      var label = L(n.label);
+      tx.textContent = label.length > 30 ? label.slice(0, 29) + '…' : label;
       gEl.appendChild(tx);
       frag.appendChild(gEl);
       groups[n.id] = gEl;
     });
     svg.appendChild(frag);
-    sim = { svg: svg, pos: pos, lines: lines, byNode: byNode, groups: groups, w: w, h: hgt };
+    sim = { svg: svg, pos: pos, lines: lines, byNode: byNode, groups: groups, w: w, h: hgt,
+            labels: labels, tip: makeTip(svg.parentNode) };
     bindNodes(svg);
     if (state.sel && groups[state.sel]) select(state.sel);
   }
+
+  function makeTip(stage) {
+    var el = stage.querySelector('.kg-tip');
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'kg-tip';
+      el.hidden = true;
+      stage.appendChild(el);
+    }
+    return el;
+  }
+
+  function showTip(id, ev) {
+    if (!sim || !sim.tip) return;
+    var info = sim.labels[id];
+    if (!info) return;
+    var box = sim.svg.getBoundingClientRect();
+    var stage = sim.svg.parentNode.getBoundingClientRect();
+    sim.tip.innerHTML = '<b>' + esc(info.name) + '</b>' +
+      (info.short ? '<span>' + esc(info.short) + '</span>' : '') +
+      '<i>' + esc(info.kind) + '</i>';
+    sim.tip.hidden = false;
+    var x = ev.clientX - stage.left + 14;
+    var y = ev.clientY - stage.top + 14;
+    var tw = sim.tip.offsetWidth, th = sim.tip.offsetHeight;
+    if (x + tw > box.right - stage.left) x = ev.clientX - stage.left - tw - 14;
+    if (y + th > box.bottom - stage.top) y = ev.clientY - stage.top - th - 14;
+    sim.tip.style.left = Math.max(0, x) + 'px';
+    sim.tip.style.top = Math.max(0, y) + 'px';
+  }
+
+  function hideTip() { if (sim && sim.tip) sim.tip.hidden = true; }
 
   function moveNode(id, x, y) {
     var p = sim.pos[id];
@@ -356,6 +446,19 @@
       var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
       if (el) { ev.preventDefault(); select(el.dataset.id); }
     });
+    svg.addEventListener('pointermove', function (ev) {
+      var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
+      if (el) showTip(el.dataset.id, ev); else hideTip();
+    });
+    svg.addEventListener('pointerleave', hideTip);
+    svg.addEventListener('focusin', function (ev) {
+      var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
+      if (!el || !sim) return;
+      var p = sim.pos[el.dataset.id], box = sim.svg.getBoundingClientRect();
+      showTip(el.dataset.id, { clientX: box.left + p.x / sim.w * box.width,
+                               clientY: box.top + p.y / sim.h * box.height });
+    });
+    svg.addEventListener('focusout', hideTip);
     svg.addEventListener('pointerdown', function (ev) {
       var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
       if (!el) return;

@@ -68,7 +68,7 @@
 .kg-node { cursor: pointer; }
 .kg-node circle { stroke: var(--card); stroke-width: 1.5; }
 .kg-node text {
-  font-size: 10px;
+  font-size: 9.5px;
   text-anchor: middle;
   fill: currentColor;
   pointer-events: none;
@@ -154,3 +154,22 @@
 }
 .kg-quote cite { display: block; margin-top: 4px; font-style: normal; font-size: 0.78rem; opacity: 0.7; }
 .kg-review { margin: 6px 0 0; font-size: 0.84rem; color: var(--warn); }
+
+/* Chú giải hiện ngay khi trỏ vào một nút. */
+.kg-stage { position: relative; }
+.kg-tip {
+  position: absolute;
+  z-index: 5;
+  max-width: 280px;
+  padding: 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  font-size: 0.86rem;
+  line-height: 1.35;
+  pointer-events: none;
+}
+.kg-tip b { display: block; }
+.kg-tip span { display: inline-block; margin-top: 2px; font-family: var(--font-mono); font-size: 0.78rem; opacity: 0.75; }
+.kg-tip i { display: block; margin-top: 2px; font-style: normal; font-size: 0.76rem; opacity: 0.6; }
