@@ -9,7 +9,7 @@
   var CODE = 'tb-ask-code', MAX = 500;
   var T = {
     vi: {
-      open: 'Hỏi kho tài liệu', title: 'Hỏi kho tài liệu', close: 'Đóng',
+      open: 'Hỏi kho tài liệu', title: 'Hỏi kho tài liệu', close: 'Đóng', clear: 'Xóa lịch sử trò chuyện',
       intro: 'Câu trả lời do Claude Haiku viết, chỉ dựa trên các bài đọc và đồ thị kiến thức của trang, có kèm đoạn gốc để đối chiếu. Mỗi câu hỏi được trả lời riêng, không nối tiếp câu trước.',
       safe: 'Không nhập họ tên, ngày sinh, số hồ sơ hay kết quả xét nghiệm của một người cụ thể. Câu hỏi được gửi tới dịch vụ Claude ở ngoài đơn vị.',
       ph: 'Nhập câu hỏi về bệnh lao…',
@@ -34,7 +34,7 @@
       }
     },
     en: {
-      open: 'Ask the library', title: 'Ask the library', close: 'Close',
+      open: 'Ask the library', title: 'Ask the library', close: 'Close', clear: 'Clear chat history',
       intro: 'Answers are written by Claude Haiku from the readings and the knowledge graph of this site only, with the original passages shown for checking. Each question is answered on its own and does not follow from the one before.',
       safe: 'Do not enter the name, date of birth, record number or test results of any one person. The question is sent to the Claude service, outside your institution.',
       ph: 'Type a question about TB…',
@@ -74,7 +74,7 @@
   var fab = el('button', 'ask-fab'); fab.type = 'button'; fab.setAttribute('aria-haspopup', 'dialog');
   var box = el('section', 'ask-box'); box.hidden = true; box.setAttribute('role', 'dialog');
   document.body.appendChild(fab); document.body.appendChild(box);
-  var log, form, intro, scroll, busy = false, draft = '', nAns = 0;
+  var log, form, intro, scroll, broom, busy = false, draft = '', nAns = 0;
 
   function show(on) {
     box.hidden = !on; fab.hidden = on;
@@ -90,6 +90,9 @@
     var ch = el('button', 'ask-link', L.codeChange); ch.type = 'button'; ch.hidden = !get();
     ch.onclick = function () { if (form.querySelector('#ask-code')) questionForm(t()); else codeForm(t()); form.querySelector('textarea, input').focus(); };
     head.appendChild(ch);
+    broom = el('button', 'ask-broom'); broom.type = 'button'; broom.title = L.clear; broom.setAttribute('aria-label', L.clear); broom.onclick = clear;
+    broom.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5l-7 7M10 8.500l5.500 5.500M10 8.500C8 11 5.500 12.300 3 12.500c1 4.500 4 7.500 8.500 8.500 .2-2.500 1.500-5 4-7M7 16.500l2.200-2.200M9.500 19l1.800-2.300"/></svg>';
+    broom.hidden = !(old && old.childNodes.length); head.appendChild(broom);
     var x = el('button', 'ask-x', '×'); x.type = 'button'; x.setAttribute('aria-label', L.close); x.onclick = function () { show(false); };
     head.appendChild(x); box.appendChild(head);
     /* The introduction gives way to the answers once a question is asked. */
@@ -127,12 +130,21 @@
   /* One line at rest, up to about five while typing. */
   function grow(ta) { ta.style.height = 'auto'; if (ta.scrollHeight) ta.style.height = Math.min(ta.scrollHeight + 2, 130) + 'px'; }
 
-  function toTop(item) { scroll.scrollTop += item.getBoundingClientRect().top - scroll.getBoundingClientRect().top - 12; }
+  /* The answers live only in this page. The access code and a question being typed stay. */
+  function clear() {
+    log.textContent = ''; intro.hidden = false; broom.hidden = true; scroll.scrollTop = 0;
+    var f = form.querySelector('textarea, input'); if (f) f.focus();
+  }
+
+  function toTop(item) {
+    if (!item.isConnected) return;
+    scroll.scrollTop += item.getBoundingClientRect().top - scroll.getBoundingClientRect().top - 12;
+  }
 
   function ask(q) {
     if (busy || q.length < 3) return;
     var L = t(), item = el('article', 'ask-item'), out = el('div', 'ask-out');
-    item.appendChild(el('p', 'ask-q', q)); item.appendChild(out); log.appendChild(item); intro.hidden = true;
+    item.appendChild(el('p', 'ask-q', q)); item.appendChild(out); log.appendChild(item); intro.hidden = true; broom.hidden = false;
     if (/\d(?:[ .-]?\d){8,}/.test(q)) return note(out, L.e.personal, true);
     busy = true; draft = ''; questionForm(L); note(out, L.wait); out.firstChild.classList.add('ask-wait');
     toTop(item);
