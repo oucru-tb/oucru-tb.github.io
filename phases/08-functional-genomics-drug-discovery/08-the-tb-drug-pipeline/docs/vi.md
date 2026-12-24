@@ -73,6 +73,22 @@ Vì vậy giá trị của một hợp chất phụ thuộc vào thuốc có th�
 
 Các ưu tiên được nêu trong các bài tổng quan ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442), [Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)): đơn giản hóa phác đồ hơn nữa, điều trị hướng vật chủ, và **công cụ dự đoán và theo dõi đáp ứng điều trị**, tức vấn đề dấu ấn sinh học ở bài 07-08. Việc tiếp tục tối ưu hóa phối hợp thuốc, cách dùng liều và độ an toàn được xem là thiết yếu để có những lựa chọn bền vững và triển khai được trên quy mô lớn.
 
+### Thử nghiệm phác đồ ngay từ giai đoạn sớm
+
+Cách phát triển thuốc lao đang chuyển từ đánh giá từng thuốc sang đánh giá phác đồ. Hợp chất mới được đưa thẳng vào phác đồ phối hợp, thường trong thiết kế thử nghiệm nền tảng hoặc thích ứng ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). Lý do là hiệu quả điều trị lao phụ thuộc vào tác dụng hiệp đồng, khả năng ngăn kháng thuốc và khả năng rút ngắn điều trị. Không thể đánh giá những đặc tính này khi thử nghiệm một thuốc đơn lẻ.
+
+Hai ví dụ cho thấy hiệu lực sớm mạnh chưa đủ để thành công:
+
+- **BPaMZ** (bedaquiline, pretomanid, moxifloxacin, pyrazinamide) có hoạt tính diệt khuẩn sớm mạnh. Các nghiên cứu sau đó ghi nhận nhiều biến cố bất lợi hơn, nhất là nguy cơ độc gan khi phối hợp pretomanid với pyrazinamide.
+- **SQ109** cho tín hiệu hiệu lực không đồng nhất.
+
+### Danh mục này chưa giải quyết được điều gì
+
+- **Kháng bedaquiline.** Chưa có bằng chứng rằng các diarylquinoline thế hệ mới khôi phục được hiệu lực ở chủng đã kháng bedaquiline. Hiện chưa có phác đồ nào được thử nghiệm giai đoạn 3 chứng minh hiệu quả cho nhóm người bệnh này.
+- **Vai trò thuốc cốt lõi.** Nhiều hợp chất nhiều khả năng chỉ đóng vai trò thuốc phối hợp.
+- **Các nhóm bị loại khỏi thử nghiệm.** Dữ liệu ở trẻ em, phụ nữ mang thai và người nhiễm HIV còn thiếu. BPaLM không được khuyến cáo trong thai kỳ vì thiếu dữ liệu an toàn của pretomanid. Pretomanid chưa được phê duyệt cho trẻ dưới 12 tuổi.
+- **Thể bệnh nặng ngoài phổi.** BPaLM và các biến thể không được khuyến cáo cho lao hệ thần kinh trung ương, lao xương và lao lan tỏa.
+
 ## Trong thực tế
 
 Một đồng nghiệp nói một thuốc ức chế DprE1 mới sắp thay thế phác đồ hiện tại.

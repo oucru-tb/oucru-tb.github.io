@@ -31,6 +31,24 @@ Nó không phải một bệnh duy nhất. Các kiểu thường gặp:
 {"items": [{"kind": "image", "src": "media/post-tb-lung-framework.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618543/", "title": "Từ lao phổi đến bệnh phổi sau lao và tàn tật", "note": "Đi theo hàng dưới từ trái sang phải. Các ô phía trên cho thấy bệnh kèm theo, thuốc lá và ô nhiễm không khí cũng góp phần, còn điều kiện xã hội tác động ở cả đầu và cuối chuỗi. Đường nét đứt là những ảnh hưởng có thể có.", "credit": "Meghji J et al., Lancet Respir Med 2025;13:460-472, Figure 1. CC BY 4.0.", "w": 800, "h": 365}]}
 ```
 
+### Định nghĩa ca bệnh dùng trong nghiên cứu
+
+Mỗi nghiên cứu định nghĩa bệnh phổi sau lao một cách khác nhau, nên kết quả khó so sánh. [Bisson 2026](https://doi.org/10.1016/s1473-3099%2825%2900548-1) đề xuất định nghĩa thống nhất. Người bệnh phải thỏa mãn **cả ba phần**:
+
+1. **Đã từng mắc lao phổi hoặc lao màng phổi, đã điều trị thành công**, có hồ sơ y tế, và hiện không mắc lao. Nếu lần mắc trước chỉ được chẩn đoán lâm sàng, phải có bằng chứng hình ảnh.
+2. **Hiện có bất thường ở ít nhất hai trong ba lĩnh vực** dưới đây.
+3. **Bất thường đó do lao gây ra ít nhất một phần**, không giải thích được hoàn toàn bằng bệnh khác như bệnh phổi do thuốc lá.
+
+| Lĩnh vực | Tiêu chuẩn |
+| --- | --- |
+| Chức năng hô hấp | Ít nhất một chỉ số ở mức bách phân vị thứ 5 hoặc thấp hơn (z-score từ −1,645 trở xuống): FEV₁, FVC, tỷ số FEV₁/FVC, khả năng khuếch tán khí hoặc dung tích toàn phổi |
+| Triệu chứng | Ho, khó thở, khò khè hoặc hạn chế hoạt động, kéo dài ít nhất 8 tuần ở người lớn hoặc 4 tuần ở trẻ em |
+| Hình ảnh | Xơ, hang, dày màng phổi, giãn phế quản hoặc giảm thể tích phổi |
+
+Người chỉ có bất thường ở một lĩnh vực được gọi là có **bất thường phổi sau lao**, chưa đủ tiêu chuẩn bệnh phổi sau lao.
+
+Định nghĩa này ưu tiên độ đặc hiệu và dành cho nghiên cứu. Khi chăm sóc người bệnh, không dùng định nghĩa này để từ chối đánh giá hoặc điều trị người chỉ có triệu chứng. Các tác giả cũng nêu rõ định nghĩa chưa được đối chiếu với kết cục lâu dài.
+
 ### Phổ biến và nghiêm trọng đến đâu
 
 Gánh nặng bệnh hô hấp mạn tính quy cho tiền sử lao trên toàn cầu không hề nhỏ: trong các nghiên cứu cộng đồng ở nước thu nhập thấp và trung bình, tiền sử lao là một trong những yếu tố nguy cơ mạnh nhất của tắc nghẽn luồng khí, tương đương hoặc vượt cả hút thuốc ở một số nơi.
@@ -77,6 +95,7 @@ Một phụ nữ 45 tuổi hoàn thành điều trị lao thể hang lan rộng 
 - Romanowski K và cộng sự. Long-term all-cause mortality in people treated for tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2019. [PMID 31324519](https://pubmed.ncbi.nlm.nih.gov/31324519/) · [DOI](https://doi.org/10.1016/S1473-3099(19)30309-3)
 - Allwood BW và cộng sự. Post-tuberculosis lung health: perspectives from the First International Symposium. *Int J Tuberc Lung Dis* 2020. [PMID 32912387](https://pubmed.ncbi.nlm.nih.gov/32912387/) · [DOI](https://doi.org/10.5588/ijtld.20.0067)
 - Burney P và cộng sự. The global burden of chronic respiratory disease in adults. *Int J Tuberc Lung Dis* 2015. [PMID 25519785](https://pubmed.ncbi.nlm.nih.gov/25519785/) · [DOI](https://doi.org/10.5588/ijtld.14.0446)
+- Bisson GP và cộng sự. Post-tuberculosis lung disease: a case definition for use in research studies. *Lancet Infect Dis* 2026. [PMID 41232546](https://pubmed.ncbi.nlm.nih.gov/41232546/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900548-1)
 
 ### Tổng quan gần đây
 
@@ -84,4 +103,3 @@ Một phụ nữ 45 tuổi hoàn thành điều trị lao thể hang lan rộng 
 
 - Meghji J và cộng sự. Post-tuberculosis lung disease: towards prevention, diagnosis, and care. *Lancet Respir Med* 2025. [PMID 40127662](https://pubmed.ncbi.nlm.nih.gov/40127662/) · [DOI](https://doi.org/10.1016/S2213-2600%2824%2900429-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618543/)
 - Fumagalli G và cộng sự. Post-tuberculosis lung disease: a guide for clinicians. *Infection* 2026. [PMID 40996670](https://pubmed.ncbi.nlm.nih.gov/40996670/) · [DOI](https://doi.org/10.1007/s15010-025-02645-2)
-- Bisson GP và cộng sự. Post-tuberculosis lung disease: a case definition for use in research studies. *Lancet Infect Dis* 2026. [PMID 41232546](https://pubmed.ncbi.nlm.nih.gov/41232546/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900548-1)

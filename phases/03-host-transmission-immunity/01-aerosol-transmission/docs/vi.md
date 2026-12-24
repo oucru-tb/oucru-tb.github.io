@@ -32,6 +32,15 @@ Lao **không** lây qua dùng chung bát đĩa, quần áo, chăn màn hay chạ
 {"prompt": "Mỗi biện pháp tác động chủ yếu qua cơ chế nào?", "pairs": [["Mở cửa sổ hoặc thông khí cơ học", "Pha loãng và loại bỏ hạt nhân giọt bắn"], ["Bắt đầu điều trị hiệu quả sớm", "Giảm lượng vi khuẩn nguồn lây thải ra"], ["Khẩu trang N95 / FFP2 cho nhân viên y tế", "Lọc hạt khi hít vào"], ["Khẩu trang y tế cho người bệnh đang ho", "Chặn giọt bắn tại nguồn"], ["Đèn UV diệt khuẩn phía trên phòng", "Tiêu diệt vi khuẩn trong không khí"]]}
 ```
 
+### Kích thước hạt quyết định nơi vi khuẩn đến được
+
+Vì sao vi khuẩn lao cần hạt rất nhỏ? Thí nghiệm kinh điển trên thỏ cho câu trả lời rõ ràng ([Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)).
+
+- Thỏ hít hạt lớn chứa **10.000 vi khuẩn** không bị nhiễm hoặc nhiễm rất ít, vì hạt mắc lại ở khí quản.
+- Thỏ hít hạt nhỏ chỉ chứa **1 đến 3 vi khuẩn** đều bị nhiễm tiến triển, vì hạt đến được phế nang.
+
+Đường hô hấp trên có nhiều vi khuẩn thường trú. Các vi khuẩn này liên tục thu hút những đại thực bào có khả năng diệt khuẩn mạnh. Phế nang có rất ít vi khuẩn thường trú, nên vi khuẩn lao gặp ít đại thực bào loại này hơn. Đây là giả thuyết được xây dựng chủ yếu từ mô hình cá ngựa vằn.
+
 ### Người bệnh này lây đến mức nào, và lây trong bao lâu?
 
 Một bài tổng quan năm 2025 tập hợp bằng chứng làm cơ sở cho quyết định cách ly, và bằng chứng này chia rõ thành hai giai đoạn: trước và sau khi bắt đầu điều trị.
@@ -59,6 +68,22 @@ Lây truyền không phân bố đều giữa những người mắc lao. Một 
 - **Cần đọc bằng chứng cùng với giới hạn của nó.** Kích thước cụm xác định bằng giải trình tự toàn bộ hệ gen phản ánh cả khả năng lây của ca nguồn lẫn mức độ dễ tiến triển bệnh của người tiếp xúc, nên không phải thước đo thuần túy của khả năng lây. Các nghiên cứu dựa trên phản ứng tuberculin hoặc IGRA không phân biệt được nhiễm gần đây với nhiễm từ lâu. Mức độ bao phủ của giải trình tự tại các nước gánh nặng cao vẫn còn thấp, nên chưa đủ cơ sở để khái quát hóa.
 - **Ý nghĩa thực hành.** Nếu phần lớn lây truyền xuất phát từ một số ít người, việc phát hiện sớm nhóm này mang lại hiệu quả lớn hơn nhiều so với số ca được phát hiện. Đây là cơ sở cho chủ trương phát hiện chủ động tại các môi trường tập trung đông người, thay vì sàng lọc đại trà không có trọng tâm.
 
+### Bằng chứng gốc về siêu lây lan và những câu hỏi còn bỏ ngỏ
+
+Hiện tượng siêu lây lan được ghi nhận từ các thí nghiệm cho chuột lang hít không khí từ phòng bệnh ([Brown 2026](https://doi.org/10.1016/s1473-3099%2826%2900168-4)).
+
+| Nghiên cứu | Kết quả |
+| --- | --- |
+| Phòng bệnh tại Hoa Kỳ, năm 1960 | 7 người bệnh gây ra 35 trong 48 ca nhiễm ở chuột lang (73%) |
+| Cùng loạt nghiên cứu | 53 trong 61 người bệnh (87%) không gây ca nhiễm nào; một người bệnh gây 14 ca |
+| Một ổ dịch lớn được giải trình tự độ sâu rất cao | 2 người bệnh liên quan đến 36 trong 48 ca thứ phát (75%) |
+
+**Khả năng lây của một người bệnh không đồng nghĩa với số người bị lây.** Người có hang và soi đờm dương tính mức cao vẫn có thể lây cho rất ít người nếu ít tiếp xúc. Ngược lại, một người lây vừa phải nhưng gặp nhiều người dễ mắc bệnh có thể gây ra nhiều ca.
+
+**Bão hòa người tiếp xúc trong gia đình.** Phần lớn người bệnh có thể đã lây cho những người ở gần nhất, nên tiếp xúc kéo dài thêm không tạo ra ca nhiễm mới trong nhà. Số ca vượt trội đến từ những người tiếp xúc ngoài gia đình. Giả thuyết này có thể giải thích vì sao ở nước gánh nặng cao, phần lớn các ca có liên quan về hệ gen không xác định được tiếp xúc gần.
+
+**Lây truyền không cần ho.** Vi khuẩn có thể thoát ra khi thở bình thường. Vai trò của lao không triệu chứng trong siêu lây lan chưa được xác định. Hiện cũng chưa có công cụ nào dự đoán được chính xác ai sẽ là người lây nhiều nhất.
+
 ## Trong thực tế
 
 - Hướng dẫn kiểm soát nhiễm khuẩn của WHO kết hợp **biện pháp hành chính** (phân loại, ưu tiên người ho, chẩn đoán nhanh), **biện pháp môi trường** (thông khí, UV) và **bảo vệ hô hấp** (khẩu trang N95 cho nhân viên, khẩu trang y tế cho người bệnh).
@@ -75,6 +100,7 @@ Lây truyền không phân bố đều giữa những người mắc lao. Một 
 - Bệnh có hang, AFB dương tính, chưa điều trị, trong phòng đông và kém thông khí có nguy cơ cao nhất.
 - Thông khí, chẩn đoán nhanh và điều trị hiệu quả là các biện pháp kiểm soát mạnh nhất.
 - Nhân viên y tế ở nơi nguy cơ cao cần khẩu trang N95/FFP2, không chỉ khẩu trang y tế.
+- Một số ít người bệnh gây ra phần lớn ca lây truyền; số ca thứ phát phụ thuộc cả vào khả năng lây của người bệnh và mạng lưới tiếp xúc.
 
 ## Tự kiểm tra
 
@@ -97,10 +123,11 @@ Lây truyền không phân bố đều giữa những người mắc lao. Một 
 
 - WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022. [WHO](https://www.who.int/publications/i/item/9789240055889)
 - Riley RL, Mills CC, Nyka W, và cộng sự. Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. *Am J Hyg* 1959; in lại trên *Am J Epidemiol* 1995. [PMID 7785671](https://pubmed.ncbi.nlm.nih.gov/7785671/) · [DOI](https://doi.org/10.1093/oxfordjournals.aje.a117542)
+- Brown TS và cộng sự. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
+- Cambier CJ và cộng sự. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Brown TS và cộng sự. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
 - Nathavitharana RR và cộng sự. Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. *J Infect Dis* 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/) · [DOI](https://doi.org/10.1093/infdis/jiae482) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054730/)

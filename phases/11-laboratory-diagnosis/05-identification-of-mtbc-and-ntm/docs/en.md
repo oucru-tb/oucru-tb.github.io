@@ -38,6 +38,10 @@ Two cautions on MPT64:
 {"items": [{"kind": "image", "src": "media/mpt64-false-positive.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977626/", "title": "False-positive MPT64 tests caused by Staphylococcus aureus", "note": "Arrows point to a faint line at position T. These culture tubes held only Staphylococcus aureus and no TB bacteria. This is why a positive tube should be stained to confirm acid-fast bacilli before the MPT64 result is read.", "credit": "Kochan M et al., J Clin Microbiol 2026;64:e0171125, Figure 1. CC BY 4.0.", "w": 617, "h": 293}]}
 ```
 
+### Identification by MALDI-TOF mass spectrometry
+
+MALDI-TOF mass spectrometry recognises bacteria from the profile of their ribosomal proteins. It is fast and reliably separates the *M. tuberculosis* complex from nontuberculous mycobacteria ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). It has two limits: it needs an isolate that has already grown in culture, and it gives no information on drug resistance.
+
 ### Clues before the identification result
 
 While waiting, some features are informative:
@@ -112,6 +116,7 @@ NTM pulmonary disease is diagnosed on a combination of clinical, radiological an
 - WHO consolidated guidelines on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Yin X et al. Commercial MPT64-based tests for rapid identification of Mycobacterium tuberculosis complex: a meta-analysis. *J Infect* 2013. [PMID 23796870](https://pubmed.ncbi.nlm.nih.gov/23796870/) · [DOI](https://doi.org/10.1016/j.jinf.2013.06.009)
 - Daley CL et al. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 
 ### Recent reviews
 

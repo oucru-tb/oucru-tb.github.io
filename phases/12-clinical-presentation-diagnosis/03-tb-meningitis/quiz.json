@@ -130,6 +130,32 @@
     "en": "The sixth nerve has the longest intracranial course and is affected early by basal exudate and raised pressure.",
     "vi": "Dây VI có đoạn đi trong sọ dài nhất nên bị ảnh hưởng sớm bởi dịch tiết nền sọ và tăng áp lực nội sọ."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In the 2026 international guideline, when do paradoxical inflammatory complications of TB meningitis typically begin?",
+    "vi": "Theo hướng dẫn quốc tế năm 2026, biến chứng viêm nghịch lý của lao màng não thường bắt đầu khi nào?"
+   },
+   "options": {
+    "en": [
+     "Within the first hour of treatment",
+     "After about 20 to 60 days of treatment",
+     "Only after treatment ends",
+     "Only in children"
+    ],
+    "vi": [
+     "Ngay giờ đầu điều trị",
+     "Sau khoảng 20 đến 60 ngày điều trị",
+     "Chỉ sau khi kết thúc điều trị",
+     "Chỉ ở trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "They can also come many months later. Worsening does not by itself mean drug failure, but resistance and other causes must be checked.",
+    "vi": "Cũng có thể muộn nhiều tháng. Bệnh nặng lên không tự nó có nghĩa là thuốc thất bại, nhưng phải tìm kháng thuốc và nguyên nhân khác."
+   }
   }
  ]
 }

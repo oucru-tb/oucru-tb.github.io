@@ -41,6 +41,12 @@ Isoniazid, rifampicin và pyrazinamide đều độc gan; pyrazinamide nhiều n
 - Theo dõi xét nghiệm gan dày hơn, không theo lịch cố định mà theo mức độ người bệnh gần ngưỡng tới đâu.
 - Trong viêm gan cấp, hoãn điều trị trừ khi lao đe dọa tính mạng; nếu có, dùng phối hợp thuốc không độc gan cho tới khi gan hồi phục.
 
+### Chọn phác đồ khi có bệnh gan từ trước
+
+Tuyên bố của Hội Lồng ngực Hoa Kỳ khuyên giữ isoniazid và đặc biệt là rifampicin nếu có thể, kể cả khi đã có bệnh gan, vì hai thuốc này quyết định hiệu quả điều trị ([Saukkonen 2006](https://doi.org/10.1164/rccm.200510-1666st)). Khi ALT ban đầu trên 3 lần giới hạn trên bình thường và không do lao, một lựa chọn là bỏ pyrazinamide: dùng isoniazid và rifampicin trong 9 tháng, kèm ethambutol cho đến khi có kết quả kháng sinh đồ.
+
+Khi điều trị, một số chuyên gia ngừng thuốc ở mức tăng men gan thấp hơn ngưỡng thường dùng nếu người bệnh có xơ gan hoặc bệnh não gan. Bài 13-09 trình bày cách cho dùng lại thuốc.
+
 ### Bệnh thận
 
 Isoniazid và rifampicin thải trừ chủ yếu qua gan, không cần chỉnh liều. Chất chuyển hóa của **ethambutol và pyrazinamide** tích lũy khi suy thận và thường được cho ba lần mỗi tuần thay vì hàng ngày khi mức lọc cầu thận thấp. Levofloxacin cũng cần giãn khoảng cách liều. Với người chạy thận nhân tạo, cho thuốc sau buổi lọc để thuốc không bị loại bỏ.

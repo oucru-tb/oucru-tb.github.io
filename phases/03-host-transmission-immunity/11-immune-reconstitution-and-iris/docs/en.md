@@ -21,7 +21,14 @@ A man with HIV and TB starts antiretroviral therapy. His CD4 count rises, his vi
 
 **Unmasking TB-IRIS.** The patient was not known to have TB. After antiretroviral therapy begins, TB appears, and it appears with unusually marked inflammation.
 
-A systematic review and meta-analysis across disease types found TB-IRIS in roughly 15% of people with HIV and TB who start antiretroviral therapy, with mortality among IRIS cases of a few percent overall, but much higher where the central nervous system is involved.
+**How often.** Two meta-analyses give similar answers.
+
+| Meta-analysis | TB-IRIS on starting antiretroviral therapy | Deaths among TB-IRIS cases |
+| --- | --- | --- |
+| [Müller 2010](https://doi.org/10.1016/S1473-3099%2810%2970026-8): 54 cohort studies, several opportunistic diseases | 15.7% (95% credibility interval 9.7 to 24.5%) | 3.2% |
+| Namale 2015: 40 cohort studies, paradoxical form in TB only, as cited by [Meintjes 2018](https://doi.org/10.1056/nejmoa1800762) and [Meintjes 2024](https://doi.org/10.1056/nejmra2308181) | 18% (range across studies 4 to 54%) | 2% |
+
+The figures 15.7% and 18% do not conflict: 18% lies inside the interval of the first analysis. The gap comes from which studies were included. The rate at any one site depends mainly on CD4 count and on when antiretrovirals start. Central nervous system involvement is the most dangerous form.
 
 ```media
 {"items": [{"kind": "image", "src": "media/paradoxical-iris-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393886/", "title": "CT before (a) and after 28 days of antiretroviral therapy (b) in a patient with paradoxical TB-IRIS", "note": "The patient was diagnosed with lymph node TB and HIV at the same time and started antiretroviral therapy after 14 days of TB treatment. The lungs had no obvious abnormality before. After 28 days the nodes were larger and the lungs showed miliary infiltrates.", "credit": "Xue M et al., BMC Infect Dis 2020;20:554, Figure 2. CC BY 4.0.", "w": 787, "h": 394}]}
@@ -49,6 +56,21 @@ IRIS is a **diagnosis of exclusion**. Before calling it IRIS, rule out:
 4. **Poor adherence** to either regimen.
 
 Getting this wrong in either direction is harmful: calling failure "IRIS" delays effective treatment; calling IRIS "failure" leads to an unnecessary regimen change, often with a single drug added, which creates resistance.
+
+### Prevention with prednisone: the PredART trial
+
+[Meintjes 2018](https://doi.org/10.1056/nejmoa1800762) randomised 240 people with HIV and a CD4 count of 100 cells/µL or fewer who had been on TB treatment for under 30 days and were starting antiretroviral therapy for the first time. The intervention was prednisone 40 mg a day for 14 days, then 20 mg a day for 14 days.
+
+| Outcome within 12 weeks | Prednisone | Placebo | Relative risk (95% CI) |
+| --- | --- | --- | --- |
+| IRIS | 32.5% | 46.7% | 0.70 (0.51 to 0.96) |
+| Corticosteroids needed to treat IRIS | 13.3% | 28.3% | 0.47 (0.27 to 0.81) |
+| Severe infection | 11 people | 18 people | No significant difference |
+| Death | 5 people | 4 people | No difference |
+
+Symptoms began a median of 8 to 10 days after starting antiretrovirals. From the absolute reduction of 14.2 percentage points, about 7 people need prophylaxis to prevent one case.
+
+**Where it applies.** The trial enrolled outpatients only and was too small to judge mortality. People with neurological or pericardial TB, rifampicin-resistant TB, Kaposi sarcoma, hepatitis B or uncontrolled diabetes were not enrolled. The result therefore does not apply to TB meningitis, and these conditions should be ruled out before prophylactic prednisone.
 
 ### Paradoxical reactions after treatment has finished
 
@@ -104,9 +126,10 @@ What the authors conclude, and the limits they put on it: the evidence is observ
 ## Take it away
 
 - IRIS is paradoxical worsening as a suppressed immune system recovers, in paradoxical and unmasking forms.
-- About 15% of people with HIV and TB starting antiretroviral therapy develop TB-IRIS.
+- About 16 to 18% of people with HIV and TB starting antiretroviral therapy develop TB-IRIS; in the high-risk group of the PredART trial it was 47% without prophylaxis.
 - Risk rises with low CD4 count, short interval to antiretroviral therapy and high bacterial load.
 - It is a diagnosis of exclusion: rule out failure, resistance, another infection and drug reactions first.
+- In people with CD4 of 100 cells/µL or fewer, prednisone for the first 4 weeks lowers the risk of IRIS by about 30%.
 
 ## Key terms
 
@@ -120,6 +143,8 @@ What the authors conclude, and the limits they put on it: the evidence is observ
 
 - Meintjes G et al. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
 - Müller M et al. Immune reconstitution inflammatory syndrome in patients starting antiretroviral therapy for HIV infection: a systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20334848](https://pubmed.ncbi.nlm.nih.gov/20334848/) · [DOI](https://doi.org/10.1016/S1473-3099(10)70026-8)
+- Meintjes G et al. Prednisone for the Prevention of Paradoxical Tuberculosis-Associated IRIS. *N Engl J Med* 2018. [PMID 30428290](https://pubmed.ncbi.nlm.nih.gov/30428290/) · [DOI](https://doi.org/10.1056/nejmoa1800762)
+- Meintjes G et al. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/nejmra2308181)
 
 ### Recent reviews
 

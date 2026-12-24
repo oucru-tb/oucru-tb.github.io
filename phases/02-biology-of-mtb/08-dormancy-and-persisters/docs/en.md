@@ -28,7 +28,7 @@ A patient finishes six months of fully supervised treatment, with negative cultu
 
 **The DosR regulon.** Low, non-toxic concentrations of nitric oxide and limited oxygen together switch on a 48-gene regulon and reversibly shut down aerobic respiration and growth. Oxygen and nitric oxide compete at what is probably a heme-containing terminal oxidase, which senses both and signals the regulon. This is a direct physiological link between the immune response and bacterial quiescence: the macrophage's own nitric oxide helps put the bacterium to sleep rather than killing it.
 
-**Heterogeneity, not a switch.** Time-lapse microscopy of single cells showed that replication and ribosomal activity vary between individual bacilli even in standard growth, and that stress amplifies this. In chronically infected mouse lungs there is a subpopulation of **non-growing but metabolically active** bacilli. That subpopulation is absent in mice lacking interferon-gamma and becomes prominent after isoniazid treatment, which points straight at post-treatment relapse.
+**Heterogeneity, not a switch.** Time-lapse microscopy of single cells showed that replication and ribosomal activity vary between individual bacilli even in standard growth, and that stress amplifies this. In chronically infected mouse lungs there is a subpopulation of **non-growing but metabolically active** bacilli. That subpopulation is nearly absent in mice lacking interferon-gamma and is still present after isoniazid treatment. This is one possible explanation for relapse after treatment, but it has not been shown directly in humans.
 
 **Invisible to culture.** In sputum from untreated patients, 80 to 99.99% of the bacilli that could be grown were detectable **only** when resuscitation-promoting factors were added. These cells are invisible to a standard colony count, and their proportion rises during chemotherapy.
 
@@ -69,6 +69,33 @@ Two cautions from the authors, which matter for how this is used:
 
 Used that way, the framework explains something the two-state model cannot: why reactivation happens in one granuloma while the others in the same lung stay contained.
 
+### Counting cell by cell: how many bacilli can still regrow
+
+Colony counts say how many bacilli grew. They do not say whether the rest are dead. [Manina 2015](https://doi.org/10.1016/j.chom.2014.11.016) put a fluorescent reporter under a ribosomal RNA promoter and followed single bacilli under the microscope once good growth conditions returned.
+
+| Condition | Result |
+| --- | --- |
+| Stationary-phase culture | Only 14% regrew |
+| Mouse lung, acute infection | 75% regrew |
+| Mouse lung, chronic infection | 5% regrew, after a longer lag |
+| Mice lacking interferon-gamma | Nearly all regrew |
+
+**After isoniazid in vitro**, 32% of bacilli lysed, 42% lost membrane integrity and 26% stayed intact. Of the original bacilli, only 0.3% regrew. About 2.1% did not grow but remained metabolically active, and 23.6% neither grew nor showed activity.
+
+Two points follow. First, bacilli that were not growing but still active outnumbered those that regrew about sevenfold, so colony counts underestimate survivors. Second, most survivors came from cells that were **dividing** before the drug, because non-dividing cells were only about 4% of the population. The idea that every persister was already dormant is therefore not accurate.
+
+These figures come from culture and mice. There is no equivalent measurement from human lung lesions.
+
+### Tolerance has several mechanisms and may come before resistance
+
+Not replicating is only one route to drug tolerance ([Datta 2024](https://doi.org/10.1111/febs.17142)).
+
+- **Efflux pumps.** Efflux genes make up about 2.5% of the bacterial gene set. Inside macrophages these pumps become more active even in dividing bacilli. Inhibitors such as verapamil reduce tolerance in the laboratory and in mice but are not in clinical use for this.
+- **Redox changes in the macrophage.** The acid phagolysosome produces groups of bacilli with different redox states. In experimental models chloroquine blocks this acidification and makes the bacteria more susceptible to drugs.
+- **Cell wall permeability.** The mycolic acid layer slows drug entry.
+
+A tolerant population survives longer under treatment, which gives resistance mutations more time to appear. Tolerance can therefore be a step before resistance. The host-directed approaches above are research directions, not treatment indications.
+
 ## See it in practice
 
 - **Culture-negative does not mean bacteria-free.** A negative culture at month two is a good prognostic marker, not proof of sterilisation.
@@ -89,6 +116,7 @@ Used that way, the framework explains something the two-state model cannot: why 
 - The Wayne model shows two distinct non-replicating stages with different drug susceptibility.
 - Nitric oxide and hypoxia jointly induce the DosR regulon and reversibly stop growth.
 - Much of the viable population in sputum is invisible to standard culture and grows only with resuscitation factors.
+- After isoniazid in vitro, bacilli that were not growing but still active outnumbered those able to regrow about sevenfold.
 
 ## Key terms
 
@@ -104,11 +132,11 @@ Used that way, the framework explains something the two-state model cannot: why 
 - Voskuil MI et al. Inhibition of respiration by nitric oxide induces a Mycobacterium tuberculosis dormancy program. *J Exp Med* 2003. [PMID 12953092](https://pubmed.ncbi.nlm.nih.gov/12953092/) · [DOI](https://doi.org/10.1084/jem.20030205)
 - Manina G, Dhar N, McKinney JD. Stress and host immunity amplify Mycobacterium tuberculosis phenotypic heterogeneity and induce nongrowing metabolically active forms. *Cell Host Microbe* 2015. [PMID 25543231](https://pubmed.ncbi.nlm.nih.gov/25543231/) · [DOI](https://doi.org/10.1016/j.chom.2014.11.016)
 - Mukamolova GV et al. Resuscitation-promoting factors reveal an occult population of tubercle bacilli in sputum. *Am J Respir Crit Care Med* 2010. [PMID 19875686](https://pubmed.ncbi.nlm.nih.gov/19875686/) · [DOI](https://doi.org/10.1164/rccm.200905-0661OC)
+- Datta D et al. Actionable mechanisms of drug tolerance and resistance in Mycobacterium tuberculosis. *FEBS J* 2024. [PMID 38676952](https://pubmed.ncbi.nlm.nih.gov/38676952/) · [DOI](https://doi.org/10.1111/febs.17142)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Datta D et al. Actionable mechanisms of drug tolerance and resistance in Mycobacterium tuberculosis. *FEBS J* 2024. [PMID 38676952](https://pubmed.ncbi.nlm.nih.gov/38676952/) · [DOI](https://doi.org/10.1111/febs.17142)
 - Garcia LS et al. Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments. *APMIS* 2026. [PMID 41806111](https://pubmed.ncbi.nlm.nih.gov/41806111/) · [DOI](https://doi.org/10.1111/apm.70166) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12974664/)
 - Zhang L et al. From Bacterial Persistence to Granuloma Failure: Mechanisms of LTBI Reactivation as a Framework for Tuberculosis Prevention and Treatment. *Antibiotics (Basel)* 2026. [PMID 43090087](https://pubmed.ncbi.nlm.nih.gov/43090087/) · [DOI](https://doi.org/10.3390/antibiotics15111048) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13799164/)

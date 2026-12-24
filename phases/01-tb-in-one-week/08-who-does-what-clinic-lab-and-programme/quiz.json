@@ -54,6 +54,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "When is the hand-off of a referred patient complete?",
+    "vi": "Khi nào việc bàn giao một người bệnh chuyển tuyến được coi là hoàn thành?"
+   },
+   "options": {
+    "en": [
+     "When the referral letter is signed",
+     "When the receiving facility confirms arrival and treatment",
+     "When the laboratory report is printed",
+     "At the end of the quarter"
+    ],
+    "vi": [
+     "Khi giấy chuyển đã được ký",
+     "Khi nơi nhận xác nhận người bệnh đã đến và được điều trị",
+     "Khi phiếu xét nghiệm đã được in",
+     "Khi hết quý báo cáo"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Until the receiver confirms, treatment may be interrupted without either side knowing.",
+    "vi": "Khi chưa có xác nhận của nơi nhận, người bệnh có thể gián đoạn điều trị mà cả hai nơi đều không biết."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Why close the loop between clinic and lab?",

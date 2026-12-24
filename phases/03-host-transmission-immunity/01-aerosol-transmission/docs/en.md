@@ -32,6 +32,15 @@ TB is **not** spread by sharing dishes, clothes, bedding or by touching surfaces
 {"prompt": "Which measure works mainly by which mechanism?", "pairs": [["Opening windows or mechanical ventilation", "Dilutes and removes droplet nuclei"], ["Starting effective treatment quickly", "Reduces bacilli released by the source"], ["N95 / FFP2 respirator on a health worker", "Filters inhaled particles"], ["Surgical mask on the coughing patient", "Catches droplets at the source"], ["Upper-room germicidal UV light", "Kills airborne bacilli"]]}
 ```
 
+### Particle size decides where the bacteria land
+
+Why does *M. tuberculosis* need very small particles? A classic rabbit experiment gives a clear answer ([Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)).
+
+- Rabbits given large particles holding **10,000 bacteria** had little or no infection, because the particles stuck in the trachea.
+- Rabbits given small particles holding only **1 to 3 bacteria** all developed progressive infection, because the particles reached the alveoli.
+
+The upper airway is full of resident bacteria, which constantly draw in strongly microbicidal macrophages. The alveoli have few residents, so *M. tuberculosis* meets fewer such macrophages there. This explanation is a hypothesis built mainly on the zebrafish model.
+
 ### How infectious is this patient, and for how long?
 
 A 2025 review gathers the evidence behind isolation decisions, and it splits cleanly into before and after treatment starts.
@@ -59,6 +68,22 @@ Transmission is not spread evenly across people with TB. A small minority accoun
 - **Read the evidence with its limits.** Cluster sizes derived from whole-genome sequencing reflect both transmission from the source case and the susceptibility of contacts to progression, so they are not a pure measure of infectiousness. Studies based on the tuberculin skin test or IGRA cannot separate recent from remote infection. Sequencing coverage in high-burden settings is still too thin to generalise confidently.
 - **Why it matters for practice.** If most transmission comes from few people, finding those people early has an effect out of proportion to the number of cases involved. That is the argument for active case finding in congregate settings rather than untargeted screening.
 
+### The original evidence for superspreading, and what is still open
+
+Superspreading was first seen in experiments where guinea pigs breathed air from hospital rooms ([Brown 2026](https://doi.org/10.1016/s1473-3099%2826%2900168-4)).
+
+| Study | Result |
+| --- | --- |
+| Hospital ward, United States, 1960 | 7 patients caused 35 of 48 guinea pig infections (73%) |
+| Same series | 53 of 61 patients (87%) caused none; one patient caused 14 |
+| A large outbreak sequenced at very high depth | 2 patients were linked to 36 of 48 secondary cases (75%) |
+
+**How infectious a patient is does not equal how many people they infect.** Someone with cavities and a high smear grade may infect few people if they meet few. Someone moderately infectious who meets many susceptible people can cause many cases.
+
+**Household saturation.** Most patients may already have infected the people closest to them, so further exposure at home adds no new infections. The excess comes from contacts outside the home. This hypothesis could explain why, in high-burden countries, most genomically linked cases have no known close contact.
+
+**Cough is not required.** Bacteria can leave with ordinary breathing. The part asymptomatic TB plays in superspreading is not known, and no tool yet predicts accurately who will transmit most.
+
 ## See it in practice
 
 - WHO infection prevention and control guidance combines **administrative controls** (triage, fast-tracking coughing patients, rapid diagnosis), **environmental controls** (ventilation, UV) and **respiratory protection** (respirators for staff, masks for patients).
@@ -75,6 +100,7 @@ Transmission is not spread evenly across people with TB. A small minority accoun
 - Cavitary, smear-positive, untreated disease in crowded, poorly ventilated rooms carries the highest risk.
 - Ventilation, rapid diagnosis and effective treatment are the strongest controls.
 - Health workers need respirators (N95/FFP2), not just surgical masks, in high-risk settings.
+- A few patients cause most transmission; the number of secondary cases depends on both infectiousness and the contact network.
 
 ## Check yourself
 
@@ -97,10 +123,11 @@ Transmission is not spread evenly across people with TB. A small minority accoun
 
 - WHO consolidated guidelines on tuberculosis, Module 1: prevention, infection prevention and control. 2022. [WHO](https://www.who.int/publications/i/item/9789240055889)
 - Riley RL, Mills CC, Nyka W, et al. Aerial dissemination of pulmonary tuberculosis: a two-year study of contagion in a tuberculosis ward. *Am J Hyg* 1959; reprinted *Am J Epidemiol* 1995. [PMID 7785671](https://pubmed.ncbi.nlm.nih.gov/7785671/) · [DOI](https://doi.org/10.1093/oxfordjournals.aje.a117542)
+- Brown TS et al. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
+- Cambier CJ et al. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Brown TS et al. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/S1473-3099%2826%2900168-4)
 - Nathavitharana RR et al. Assessing Infectiousness and the Impact of Effective Treatment to Guide Isolation Recommendations for People With Pulmonary Tuberculosis. *J Infect Dis* 2025. [PMID 39373221](https://pubmed.ncbi.nlm.nih.gov/39373221/) · [DOI](https://doi.org/10.1093/infdis/jiae482) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054730/)

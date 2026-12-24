@@ -43,6 +43,10 @@ A systematic search of the literature identified eight oxazolidinones besides li
 
 The review's conclusion is worth stating plainly: **linezolid is expected to continue as the mainstay**, with renewed interest in drug monitoring ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). A class with six viable relatives has not yet replaced its first member.
 
+### The two oxazolidinones furthest ahead
+
+According to [Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442), in the PanACEA SUDOCU-01 trial sutezolid showed strong bactericidal activity and was better tolerated than linezolid. In DECODE-01 the optimal dose of delpazolid was identified as 1,200 mg a day. Both remain in phase 2, so there are no data showing that they can replace linezolid in a regimen.
+
 ### Therapeutic drug monitoring as the alternative answer
 
 Linezolid has **complex pharmacokinetics that differ between patients**, which makes it a good candidate for drug monitoring and dose optimisation ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
@@ -109,3 +113,4 @@ Sutezolid completed early phase 2 with better safety and equal or superior effic
 
 - Chen RH et al. New Oxazolidinones for Tuberculosis: Are Novel Treatments on the Horizon? *Pharmaceutics* 2024. [PMID 38931939](https://pubmed.ncbi.nlm.nih.gov/38931939/) · [DOI](https://doi.org/10.3390/pharmaceutics16060818)
 - Cross GB. New drugs for the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 40990707](https://pubmed.ncbi.nlm.nih.gov/40990707/) · [DOI](https://doi.org/10.1097/QCO.0000000000001156)
+- Marais BJ et al. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)

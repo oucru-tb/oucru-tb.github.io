@@ -45,8 +45,8 @@ TB meningitis: add dexamethasone or prednisolone, **tapered over 6 to 8 weeks**;
 
 | Code | Regimen | Notes |
 | --- | --- | --- |
-| **BPaLM** | 6 months, 7 days a week | Age ≥ 14. Contraindications: QTcF > 500 ms, BMI < 17 or < 35 kg, pregnancy, severe extrapulmonary TB (CNS, bone/joint, pericardial) |
-| **BPaL** | 6 to 9 months | R plus fluoroquinolone resistance |
+| **BPaLM** | 6 months, 7 days a week | Age ≥ 14. Contraindications: QTcF > 450 ms and other risks for QT prolongation, pregnancy or breastfeeding, severe extrapulmonary TB (CNS, bone/joint, pericardial) |
+| **BPaL** | 6 to 9 months | R plus fluoroquinolone resistance. Also contraindicated: QTcF > 500 ms, BMI < 17 or < 35 kg |
 | **C1a** | 4-6 Bdq(6) Lfx Pto E Z Hh Cfz / 5 Lfx Cfz Z E | Shorter regimen with prothionamide |
 | **C2a** | As C1a with **Lzd** in place of Pto | **Preferred** where linezolid toxicity can be managed. Used **in pregnancy** |
 | **C3** | 9-11 Bdq(6) Lfx Lzd Cfz (Z) | Shorter all-oral regimen |

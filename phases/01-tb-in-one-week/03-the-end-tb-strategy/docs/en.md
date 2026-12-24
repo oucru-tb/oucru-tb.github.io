@@ -46,11 +46,21 @@ The review's own conclusion is worth stating carefully, because it is not the us
 
 For this lesson, that is the honest reading of the targets: they are not failing primarily for lack of tools.
 
-*Source: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+*Source: Zenner D et al. State of the global tuberculosis epidemic. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
 
 ```media
 {"items": [{"kind": "image", "src": "media/gbd-change-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187709/", "title": "Change in TB incidence rate (A) and deaths (B) from 2015 to 2020, by country", "note": "The 2020 milestones were a 20% fall in incidence rate and a 35% fall in deaths. The maps show how unevenly countries progressed, which a global average cannot show.", "credit": "GBD 2021 Tuberculosis Collaborators, Lancet Infect Dis 2024;24:698-725, Figure 2. CC BY 4.0.", "w": 725, "h": 816}]}
 ```
+
+**Against the 2025 milestones.** Between 2015 and 2024 the incidence rate fell by only 12%, against a milestone of 50%. Deaths fell by 29%, against a milestone of 75% ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). More than 100 countries have cut incidence by at least 20%, so progress is possible where interventions are fully delivered.
+
+**What has worked when scaled up** ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)):
+
+- Preventive treatment reaches more people when it is built into HIV services, maternal and child health, and primary care.
+- Case detection and outcomes improve when rapid molecular tests reach peripheral facilities and drug-resistant TB is managed in the community.
+- Cash transfers, food support and transport subsidies reduce catastrophic costs and improve adherence when linked directly to TB care.
+
+**Money needed.** At least US$22 billion a year by 2027 and US$35 billion a year by 2030 ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
 
 ### Where patients are lost, step by step
 
@@ -101,10 +111,10 @@ Two points the Seminar stresses:
 
 - WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [WHO Global TB Report 2026](https://www.who.int/publications/i/item/9789240126480)
+- Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
 - Trajman A et al. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

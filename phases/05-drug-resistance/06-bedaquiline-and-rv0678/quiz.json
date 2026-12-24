@@ -130,6 +130,32 @@
     "en": "Thirteen specific mmpR5 mutations were significantly associated with resistance. The rest were not.",
     "vi": "Mười ba đột biến cụ thể ở mmpR5 có liên quan có ý nghĩa với kháng thuốc. Các đột biến còn lại thì không."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A pipeline reports only single-nucleotide changes. Which kind of Rv0678 mutation will it miss?",
+    "vi": "Quy trình phân tích chỉ báo cáo thay đổi một nucleotide. Loại đột biến Rv0678 nào sẽ bị bỏ sót?"
+   },
+   "options": {
+    "en": [
+     "An amino acid substitution",
+     "An IS6110 insertion",
+     "A nonsense mutation from a single-nucleotide change",
+     "None"
+    ],
+    "vi": [
+     "Thay thế acid amin",
+     "Đoạn chèn IS6110",
+     "Đột biến vô nghĩa do đổi một nucleotide",
+     "Không loại nào"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In South Africa, IS6110 was inserted in Rv0678 or its promoter in 16 of 505 isolates.",
+    "vi": "Tại Nam Phi, IS6110 chèn vào Rv0678 hoặc vùng khởi động ở 16 trong 505 chủng."
+   }
   }
  ]
 }

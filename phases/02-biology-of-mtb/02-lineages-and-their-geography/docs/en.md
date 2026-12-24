@@ -76,6 +76,22 @@ A systematic review and meta-analysis of 356 genotyping studies gives the cleare
 - **The method changes the answer.** Whole-genome sequencing reported 47% prevalence, low-resolution typing methods 31%. The older spoligotyping and MIRU-VNTR literature therefore understates Beijing. When comparing two papers on Beijing prevalence, the typing method is the first thing to check.
 - **A temporal peak of 48% in 2014–2018 fell to 42% in 2019–2024**, which the authors link tentatively to disruption of TB services during COVID-19 rather than to a real change in the organism.
 
+### Lineage 1: the most cases and the least study
+
+Counted by global case numbers, lineage 1 comes first, followed by lineage 4, lineage 2 and lineage 3 ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Lineage 1 dominates in India and the Philippines, two countries with a very large TB burden. Most of what is known about TB nevertheless comes from lineage 2 and lineage 4 strains. Lineage 1 also circulates in Viet Nam, so these differences are worth knowing.
+
+| Feature of lineage 1 | Evidence | How firm |
+| --- | --- | --- |
+| TbD1 region intact | Genomics | Certain; it is a classification marker |
+| Lower virulence | Experimental models | Cannot be carried straight over to patients |
+| More extrapulmonary TB, especially bone | Over 12,000 patients in 8 countries; the ancestral form of EsxM helps the bacteria reach bone in a zebrafish model | A population-level association with an experimental mechanism behind it |
+| Higher pretomanid MIC, greater susceptibility to bedaquiline | In vitro testing | Clinical meaning unknown |
+| Slower transmission per unit time but a longer infectious period | Phylodynamic models | Depends on model assumptions |
+
+The two features in the last row offset each other, so the effective reproductive number of lineage 1 is close to that of other lineages. The longer infectious period has led to the hypothesis that lineage 1 causes more asymptomatic TB. That has not been shown.
+
+**Matching between lineage and human population.** An analysis of more than 5,000 cases and 28,000 contacts in New York, Amsterdam and Hamburg supports the idea that each lineage spreads better in the population it has long lived with. Migration and social mixing within communities could produce a similar pattern.
+
 ## See it in practice
 
 - A lineage call on a sequencing report tells you where the strain sits on the tree. It does not by itself change the regimen. The resistance prediction in the same report does.
@@ -88,6 +104,7 @@ A systematic review and meta-analysis of 356 genotyping studies gives the cleare
 - Their geography follows ancient human migration, not modern borders.
 - Lineage 2 is repeatedly associated with multidrug resistance. Whether a higher mutation rate explains this is unsettled, because laboratory studies disagree.
 - Lineage alone does not change treatment. Use it for epidemiology, not for prescribing.
+- Lineage 1 causes the most TB cases worldwide and is associated with extrapulmonary TB, especially of bone, yet it is studied less than lineages 2 and 4.
 
 ## Check yourself
 
@@ -114,6 +131,7 @@ A systematic review and meta-analysis of 356 genotyping studies gives the cleare
 - Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
 - Castro RAD et al. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 - Hershberg R et al. High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography. *PLoS Biol* 2008. [PMID 19090620](https://pubmed.ncbi.nlm.nih.gov/19090620/) · [DOI](https://doi.org/10.1371/journal.pbio.0060311)
+- Goig GA et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
 
 ### Recent reviews
 

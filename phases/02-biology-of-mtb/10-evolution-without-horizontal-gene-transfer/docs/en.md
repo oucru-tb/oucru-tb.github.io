@@ -72,6 +72,26 @@ Clonality explains how resistance arises, but not why some genotypes spread it f
 - **Measuring transmission has its own pitfalls.** SNP clustering and terminal branch lengths both depend on the molecular clock rate and on how densely a setting was sampled, so comparing clustering rates between lineages or between studies is not straightforward.
 - **One patient can carry more than one genotype.** Within-host diversity comes from microevolution of a single strain and from polyclonal infection, whether simultaneous or by later superinfection. Both produce mixed signals in sequencing data, and they need different clinical interpretations.
 
+### Structural change: what SNP analysis does not see
+
+No horizontal gene transfer does not mean strains differ only one nucleotide at a time. An analysis of complete genomes from 151 strains found 2,601 variable regions totalling 1.3 million base pairs, of which IS6110 insertions accounted for 455,000 ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Under biofilm growth conditions the bacteria also select large duplications of about 120,000 base pairs.
+
+Short-read sequencing usually leaves these regions out because reads cannot be aligned there reliably. Two strains that are "0 SNPs apart" can therefore still differ in genome structure.
+
+### The effect of a resistance mutation depends on the background
+
+How much a resistance mutation changes transmission depends on the strain that carries it. This is called epistasis. Work in Georgia, formerly a hot spot of multidrug-resistant TB, showed the following ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)):
+
+- In lineage 2, some multidrug-resistant genotypes transmitted **as well as** susceptible lineage 2 strains.
+- In lineage 4, multidrug resistance always came with **reduced** transmission.
+- The genotypes that transmitted well tended to carry *rpoB* S450L, which has a low growth cost in the laboratory, together with compensatory mutations in RNA polymerase.
+
+In India most TB is caused by lineages 1 and 3, yet most multidrug-resistant TB is linked to lineage 2. It is not known whether lineages 2 and 4 are biologically suited to multidrug resistance or whether the pattern reflects history and incomplete surveillance elsewhere.
+
+### Evolution inside a patient happens site by site
+
+Bacterial foci in the lung mix little. In macaques infected with barcoded strains, each granuloma grew almost independently. Drift therefore matters a great deal within each focus, and one sputum sample reflects only the lesions that open into the airways. Extrapulmonary TB, including meningitis, is not passed on and is regarded as an evolutionary dead end.
+
 ## See it in practice
 
 - **Outbreak work.** A SNP distance can be interpreted as time since a common ancestor only because there is no recombination. In *Streptococcus pneumoniae*, by contrast, recombination makes the same calculation unsafe.
@@ -85,6 +105,7 @@ Clonality explains how resistance arises, but not why some genotypes spread it f
 - Phylogenies are true genealogies, which is what makes SNP distances and lineage calls interpretable.
 - Resistance must arise de novo in each patient by mutation, then be selected by drug exposure.
 - Drift and reduced purifying selection, not only adaptation, shape much of the diversity between strains.
+- The same resistance mutation can reduce transmission in one lineage and not in another.
 
 ## Key terms
 

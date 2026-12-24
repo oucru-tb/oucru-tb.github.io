@@ -30,6 +30,20 @@ Mọi con số hiệu năng đều là con số cho một mục đích. Hãy h�
 
 Lấy con số của sàng lọc phân loại rồi trình bày như một khẳng định chẩn đoán là kiểu nói quá phổ biến nhất trong lĩnh vực này.
 
+### Ngưỡng của WHO khác nhau theo mục đích sử dụng
+
+Cùng một cặp độ nhạy và độ đặc hiệu có thể đạt yêu cầu ở mục đích này và không đạt ở mục đích khác. [Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580) và [McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306) dẫn các ngưỡng tối thiểu sau từ hồ sơ đặc tính sản phẩm mục tiêu của WHO:
+
+| Mục đích | Độ nhạy tối thiểu | Độ đặc hiệu tối thiểu |
+| --- | --- | --- |
+| Sàng lọc, xét nghiệm ưu tiên độ nhạy | 90% | 60% |
+| Dự đoán tiến triển từ nhiễm lao sang bệnh lao | 75% | 75% |
+| Phân tầng trước điều trị | 90% | 70% |
+| Theo dõi trong điều trị | 75% | 80% |
+| Xác nhận khỏi bệnh khi kết thúc điều trị | Mann: 80%; McClean: 75% | Mann: 90%; McClean: 80% |
+
+Ở dòng cuối, hai bài tổng quan dẫn hai cặp số khác nhau. Khi cần dùng ngưỡng này, cần tra trực tiếp tài liệu gốc của WHO.
+
 ### Sau đó hỏi về quần thể
 
 Ba câu hỏi, mỗi câu đều từng làm đổ một con số đã công bố trong các bài trên:
@@ -44,6 +58,12 @@ Ba câu hỏi, mỗi câu đều từng làm đổ một con số đã công b�
 - **Có độc lập với nhà phát triển không?** Đánh giá độc lập trên dữ liệu thực tế tránh được thiên lệch của bộ dữ liệu do nhà sản xuất xây dựng.
 - **Có so sánh trực tiếp không?** Đối chiếu các con số đã công bố là so sánh quần thể không kém gì so sánh công cụ.
 - **Có tiến cứu không?** Độ chính xác hồi cứu trên mẫu lưu trữ là một khẳng định yếu hơn hiệu năng tại phòng khám.
+
+### Cỡ mẫu có đủ không?
+
+[Banoo 2006](https://doi.org/10.1038/nrmicro1570) đưa ra cách kiểm tra nhanh. Để ước tính độ nhạy khoảng 80% với sai số 6 điểm phần trăm, cần khoảng 170 người **thực sự mắc bệnh**. Nếu tỷ lệ mắc trong quần thể nghiên cứu là 10%, phải tuyển khoảng 1.700 người. Nhiều bài báo có tổng cỡ mẫu lớn nhưng chỉ có vài chục ca bệnh, nên khoảng tin cậy của độ nhạy rất rộng.
+
+Mẫu lưu trữ giúp nghiên cứu nhanh hơn, nhưng thường chỉ gồm ca bệnh rất nặng và người chứng rất khỏe. Độ chính xác khi đó dễ bị ước tính cao hơn thực tế.
 
 ### Sau đó hỏi đối chứng là gì
 
@@ -111,3 +131,4 @@ Hãy chạy bảng kiểm. Tình huống sử dụng: đây là dự đoán khá
 
 - Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
+- Banoo S và cộng sự. Evaluation of diagnostic tests for infectious diseases: general principles. *Nat Rev Microbiol* 2006. [PMID 17366684](https://pubmed.ncbi.nlm.nih.gov/17366684/) · [DOI](https://doi.org/10.1038/nrmicro1570)

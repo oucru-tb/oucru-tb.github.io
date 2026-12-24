@@ -51,6 +51,25 @@ Hai cách cải thiện phép số học này mà không cần xét nghiệm t�
 pre-test-probability
 ```
 
+### Tình hình đến năm 2026
+
+Tổng quan của [Walzl 2026](https://doi.org/10.1016/j.lanmic.2026.101435) cho thấy mức độ sẵn sàng khác nhau giữa các tình huống sử dụng.
+
+| Tình huống sử dụng | Kết quả hiện có |
+| --- | --- |
+| Dự đoán phát bệnh trong 6 đến 9 tháng | Các chữ ký như RISK11 và Sweeney3 đạt yêu cầu của WHO trong nghiên cứu tiến cứu trên người tiếp xúc hộ gia đình |
+| Dự đoán phát bệnh dài hạn | Không chữ ký nào đạt yêu cầu |
+| Phân loại người có triệu chứng bằng máu toàn phần | Diện tích dưới đường cong từ 0,80 đến 0,95 tùy đoàn hệ; đa số chữ ký không đạt ngưỡng cũ của WHO khi đo bằng PCR định lượng vi lưu |
+| Phân loại bằng que thử máu đầu ngón tay | Que thử ba protein (C-reactive protein, IP-10, serum amyloid A) đạt ngưỡng tối thiểu ở người lớn có triệu chứng tại châu Phi và châu Á |
+
+Ba điểm bổ sung cho bốn bước ở trên:
+
+- **Chữ ký nhiều gen không nhất thiết tốt hơn một gen.** Trong phân tích gộp dữ liệu cá thể, một số bản phiên mã đơn lẻ như *BATF2*, *FCGR1A/B*, *GBP2* và *SERPING1* dự đoán tiến triển trong 12 tháng tương đương chữ ký nhiều gen.
+- **Hộp xét nghiệm ba gen Xpert MTB Host Response** đã đạt hiệu năng phân loại ở giai đoạn nguyên mẫu. Độ đặc hiệu thay đổi theo địa phương, dữ liệu ở trẻ em và người nhiễm HIV còn ít, và hiệu năng ở hai nhóm này có vẻ thấp hơn.
+- **WHO đã sửa hồ sơ đặc tính sản phẩm mục tiêu cho sàng lọc vào năm 2025.** Hồ sơ mới phân biệt sàng lọc một bước và nhiều bước. Trong quy trình nhiều bước, từng xét nghiệm được phép có ngưỡng thấp hơn, miễn là cả quy trình đạt mục tiêu. Một dấu ấn từng bị loại theo tiêu chuẩn cũ vì vậy có thể được đánh giá lại.
+
+Đến nay WHO chưa khuyến cáo chữ ký phiên mã nào.
+
 ## Trong thực tế
 
 - **Nêu tình huống sử dụng trong một câu, trước mọi thứ khác.** "Xét nghiệm phân loại cho người lớn bị ho đến khám tại phòng khám tuyến huyện, dùng trước Xpert." Mọi thứ còn lại suy ra từ câu đó.
@@ -86,11 +105,11 @@ pre-test-probability
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+- Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Gillespie SH và cộng sự. Developing biomarker assays to accelerate tuberculosis drug development: defining target product profiles. *Lancet Microbe* 2024. [PMID 38735303](https://pubmed.ncbi.nlm.nih.gov/38735303/) · [DOI](https://doi.org/10.1016/S2666-5247%2824%2900085-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482786/)
-- Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Quispe-Vicuña C và cộng sự. Diagnostic Accuracy of the Three-Gene Host-Response Test in Blood for Tuberculosis: A Systematic Review. *Int J Microbiol* 2026. [PMID 42999489](https://pubmed.ncbi.nlm.nih.gov/42999489/) · [DOI](https://doi.org/10.1155/ijm/3402245) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743860/)

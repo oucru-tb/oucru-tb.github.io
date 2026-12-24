@@ -130,6 +130,32 @@
     "en": "Standard culture is not acidic, so the assay underestimates what the drug does inside lesions.",
     "vi": "Nuôi cấy ở điều kiện chuẩn không có môi trường acid, nên xét nghiệm đánh giá thấp tác dụng thực của thuốc bên trong tổn thương."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A report shows only a ubiA mutation, with nothing in embB or the embC-embA region. Based on the Chinese study, how should it be read?",
+    "vi": "Phiếu kết quả chỉ ghi một đột biến ubiA, không có đột biến embB hay vùng giữa embC và embA. Theo nghiên cứu tại Trung Quốc, nên đọc thế nào?"
+   },
+   "options": {
+    "en": [
+     "Not enough to conclude ethambutol resistance",
+     "Certain high-level ethambutol resistance",
+     "Certain pyrazinamide resistance",
+     "The sample is contaminated"
+    ],
+    "vi": [
+     "Chưa đủ cơ sở để kết luận kháng ethambutol",
+     "Chắc chắn kháng ethambutol mức cao",
+     "Chắc chắn kháng pyrazinamide",
+     "Mẫu bị nhiễm tạp"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "In that study all five isolates with only a ubiA mutation were ethambutol-susceptible.",
+    "vi": "Trong nghiên cứu này, cả năm chủng chỉ mang đột biến ubiA đều nhạy với ethambutol."
+   }
   }
  ]
 }

@@ -51,6 +51,32 @@ TDM measures the person's actual concentration and lets you adjust the dose. It 
 
 Practically, a limited sampling strategy — typically concentrations at 2 and 6 hours after the dose — gives a workable estimate of peak and of whether absorption is delayed rather than reduced.
 
+### Dosing isoniazid by *NAT2* genotype
+
+The two metaboliser groups differ widely ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)):
+
+| | Rapid metabolisers | Slow metabolisers |
+| --- | --- | --- |
+| Median half-life | about 1.2 hours | about 3.3 hours |
+| AUC over 24 hours | 19.5 µg·h/mL | 40.4 µg·h/mL |
+| Main risk | Microbiological failure and acquired resistance, each about twofold higher | Liver injury, odds ratio about 3 |
+
+A randomised trial in Japan with 172 patients tested dosing by genotype: 7.5 mg/kg for rapid, 5 mg/kg for intermediate and 2.5 mg/kg for slow metabolisers. Among slow metabolisers none had liver injury, against 77.8% on the standard dose. Among rapid metabolisers, early failure at week 8 was 15% against 39.5%.
+
+The result is promising, but only 16 participants were slow metabolisers, so the estimate is uncertain. No international pharmacogenetic guideline yet gives isoniazid doses by *NAT2*.
+
+### Does drug monitoring improve outcomes?
+
+[Noeriman 2026](https://doi.org/10.1007/s40262-025-01609-x) reviewed 31 studies, 29 published and 2 protocols. They found no published trial of implementing therapeutic drug monitoring.
+
+| Outcome | Monitored | Not monitored |
+| --- | --- | --- |
+| Mean time to culture conversion | 34 days | 49 days |
+| Mean treatment duration | 32 weeks | 36 weeks |
+| Treatment success | 95% | 93%, not a significant difference |
+
+These three figures come from **one** retrospective study of 170 people with TB and diabetes. Two other studies found longer conversion or longer treatment in the monitored group. Selection bias may explain this: clinicians tend to measure concentrations in people who respond slowly or have other illnesses.
+
 ### The limits
 
 TDM targets in TB are derived mostly from observational work and pharmacokinetic modelling, not from randomised trials showing that dose adjustment improves cure. Do not treat a target range as a law. Use TDM to find the person whose concentration is far outside what you expected, and act on that.
@@ -82,11 +108,12 @@ This is exactly the TDM indication. Measuring rifampicin and isoniazid at 2 and 
 - Alsultan A, Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis: an update. *Drugs* 2014. [PMID 24846578](https://pubmed.ncbi.nlm.nih.gov/24846578/) · [DOI](https://doi.org/10.1007/s40265-014-0222-8)
 - Peloquin CA. Therapeutic drug monitoring in the treatment of tuberculosis. *Drugs* 2002. [PMID 12381217](https://pubmed.ncbi.nlm.nih.gov/12381217/) · [DOI](https://doi.org/10.2165/00003495-200262150-00001)
 - Jeon CY, Murray MB. Diabetes mellitus increases the risk of active tuberculosis: a systematic review of 13 observational studies. *PLoS Med* 2008. [PMID 18630984](https://pubmed.ncbi.nlm.nih.gov/18630984/) · [DOI](https://doi.org/10.1371/journal.pmed.0050152)
+- Miyahara R et al. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
+- Noeriman AR et al. Therapeutic Drug Monitoring for Improving Tuberculosis Treatment Outcomes: A Scoping Review of Clinical Studies. *Clin Pharmacokinet* 2026. [PMID 41566098](https://pubmed.ncbi.nlm.nih.gov/41566098/) · [DOI](https://doi.org/10.1007/s40262-025-01609-x)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Noeriman AR et al. Therapeutic Drug Monitoring for Improving Tuberculosis Treatment Outcomes: A Scoping Review of Clinical Studies. *Clin Pharmacokinet* 2026. [PMID 41566098](https://pubmed.ncbi.nlm.nih.gov/41566098/) · [DOI](https://doi.org/10.1007/s40262-025-01609-x)
 - Metarfi Y et al. Therapeutic drug monitoring in anti-tuberculosis treatment: a systematic review. *J Antimicrob Chemother* 2025. [PMID 40256853](https://pubmed.ncbi.nlm.nih.gov/40256853/) · [DOI](https://doi.org/10.1093/jac/dkaf126)
 - Cevik M et al. A systematic review on the effect of diabetes mellitus on the pharmacokinetics of TB drugs. *Int J Tuberc Lung Dis* 2024. [PMID 39188008](https://pubmed.ncbi.nlm.nih.gov/39188008/) · [DOI](https://doi.org/10.5588/ijtld.23.0507)

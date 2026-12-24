@@ -104,6 +104,32 @@
     "en": "Tolerance is phenotypic, not genetic.",
     "vi": "Dung nạp là kiểu hình, không phải di truyền."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Isoniazid does not trigger autophagy in macrophages infected with a resistant katG mutant. What does this suggest?",
+    "vi": "Isoniazid không kích hoạt tự thực bào ở đại thực bào nhiễm chủng mang đột biến katG kháng thuốc. Kết quả này gợi ý điều gì?"
+   },
+   "options": {
+    "en": [
+     "Isoniazid acts directly on the macrophage",
+     "The katG strain cannot enter macrophages",
+     "Autophagy starts only once the bacterium has activated the drug",
+     "Autophagy causes resistance"
+    ],
+    "vi": [
+     "Isoniazid tác động trực tiếp lên đại thực bào",
+     "Chủng katG không vào được đại thực bào",
+     "Tự thực bào chỉ khởi động khi vi khuẩn đã hoạt hóa thuốc",
+     "Tự thực bào gây kháng thuốc"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Isoniazid is a prodrug. If the bacterium does not activate it, the signal that starts autophagy does not appear.",
+    "vi": "Isoniazid là tiền thuốc. Khi vi khuẩn không hoạt hóa thuốc, tín hiệu khởi động tự thực bào cũng không xuất hiện."
+   }
   }
  ]
 }

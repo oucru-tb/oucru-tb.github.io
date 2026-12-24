@@ -21,7 +21,14 @@ Một người đàn ông nhiễm HIV và mắc lao bắt đầu điều trị k
 
 **IRIS lao thể lộ diện.** Người bệnh trước đó không biết mình mắc lao. Sau khi bắt đầu điều trị kháng virus, lao xuất hiện, và xuất hiện với mức độ viêm rầm rộ bất thường.
 
-Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên nhiều loại bệnh tìm thấy IRIS lao ở khoảng 15% số người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus, với tỷ lệ tử vong trong nhóm IRIS ở mức vài phần trăm, nhưng cao hơn nhiều khi có tổn thương thần kinh trung ương.
+**Tần suất.** Hai phân tích gộp (meta-analysis) cho kết quả gần nhau.
+
+| Phân tích gộp | Tỷ lệ IRIS lao khi bắt đầu điều trị kháng virus | Tử vong trong nhóm IRIS lao |
+| --- | --- | --- |
+| [Müller 2010](https://doi.org/10.1016/S1473-3099%2810%2970026-8): 54 nghiên cứu thuần tập, nhiều bệnh cơ hội | 15,7% (khoảng tin cậy Bayes 95% từ 9,7 đến 24,5%) | 3,2% |
+| Namale 2015: 40 nghiên cứu thuần tập, chỉ xét thể nghịch lý ở người mắc lao, dẫn theo [Meintjes 2018](https://doi.org/10.1056/nejmoa1800762) và [Meintjes 2024](https://doi.org/10.1056/nejmra2308181) | 18% (các nghiên cứu dao động từ 4 đến 54%) | 2% |
+
+Hai con số 15,7% và 18% không mâu thuẫn, vì 18% nằm trong khoảng tin cậy của phân tích thứ nhất. Khác biệt đến từ số nghiên cứu được đưa vào. Tỷ lệ tại từng cơ sở phụ thuộc chủ yếu vào số lượng CD4 và thời điểm bắt đầu thuốc kháng virus. Thể có tổn thương thần kinh trung ương là thể nguy hiểm nhất.
 
 ```media
 {"items": [{"kind": "image", "src": "media/paradoxical-iris-ct.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393886/", "title": "Cắt lớp vi tính trước (a) và sau 28 ngày điều trị kháng virus (b) ở một người bệnh có hội chứng viêm phục hồi miễn dịch thể nghịch lý", "note": "Người bệnh được chẩn đoán lao hạch cùng lúc với nhiễm HIV và bắt đầu điều trị kháng virus sau 14 ngày điều trị lao. Trước đó phổi không có bất thường rõ. Sau 28 ngày, hạch to hơn và phổi có thâm nhiễm dạng kê.", "credit": "Xue M et al., BMC Infect Dis 2020;20:554, Figure 2. CC BY 4.0.", "w": 787, "h": 394}]}
@@ -49,6 +56,21 @@ IRIS là một **chẩn đoán loại trừ**. Trước khi gọi là IRIS, ph�
 4. **Tuân thủ kém** với một trong hai phác đồ.
 
 Sai theo chiều nào cũng có hại: gọi thất bại điều trị là "IRIS" làm chậm điều trị hiệu quả; gọi IRIS là "thất bại" dẫn tới đổi phác đồ không cần thiết, thường là thêm một thuốc đơn lẻ, và như vậy là tạo ra kháng thuốc.
+
+### Dự phòng bằng prednisone: thử nghiệm PredART
+
+[Meintjes 2018](https://doi.org/10.1056/nejmoa1800762) phân ngẫu nhiên 240 người nhiễm HIV có CD4 không quá 100 tế bào/µL, đã điều trị lao dưới 30 ngày và bắt đầu thuốc kháng virus lần đầu. Nhóm can thiệp dùng prednisone 40 mg mỗi ngày trong 14 ngày, sau đó 20 mg mỗi ngày trong 14 ngày.
+
+| Kết cục trong 12 tuần | Prednisone | Giả dược | Tỷ số nguy cơ (khoảng tin cậy 95%) |
+| --- | --- | --- | --- |
+| Hội chứng viêm phục hồi miễn dịch | 32,5% | 46,7% | 0,70 (0,51 đến 0,96) |
+| Phải dùng corticosteroid để điều trị hội chứng | 13,3% | 28,3% | 0,47 (0,27 đến 0,81) |
+| Nhiễm trùng nặng | 11 người | 18 người | Không khác biệt có ý nghĩa |
+| Tử vong | 5 người | 4 người | Không khác biệt |
+
+Triệu chứng xuất hiện sau trung vị 8 đến 10 ngày kể từ khi bắt đầu thuốc kháng virus. Cứ khoảng 7 người được dự phòng thì tránh được một ca, tính từ mức giảm tuyệt đối 14,2 điểm phần trăm.
+
+**Phạm vi áp dụng.** Thử nghiệm chỉ tuyển người bệnh ngoại trú và không đủ lớn để đánh giá tử vong. Người mắc lao thần kinh, lao màng ngoài tim, lao kháng rifampicin, sarcoma Kaposi, viêm gan virus B hoặc đái tháo đường chưa kiểm soát đều không được tuyển. Vì vậy, không áp dụng kết quả này cho lao màng não, và cần loại trừ các tình trạng trên trước khi dùng prednisone dự phòng.
 
 ### Phản ứng nghịch lý sau khi đã kết thúc điều trị
 
@@ -104,9 +126,10 @@ Kết luận của các tác giả và giới hạn họ đặt ra: bằng chứ
 ## Ý chính
 
 - IRIS là tình trạng xấu đi nghịch lý khi hệ miễn dịch bị ức chế hồi phục, gồm thể nghịch lý và thể lộ diện.
-- Khoảng 15% người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus sẽ bị IRIS lao.
+- Khoảng 16 đến 18% người nhiễm HIV mắc lao khi bắt đầu điều trị kháng virus sẽ bị IRIS lao; ở nhóm nguy cơ cao trong thử nghiệm PredART, tỷ lệ này là 47% khi không dự phòng.
 - Nguy cơ tăng khi CD4 thấp, khoảng cách tới điều trị kháng virus ngắn và tải lượng vi khuẩn cao.
 - Đây là chẩn đoán loại trừ: trước hết phải loại trừ thất bại điều trị, kháng thuốc, nhiễm trùng khác và phản ứng thuốc.
+- Ở người có CD4 không quá 100 tế bào/µL, prednisone trong 4 tuần đầu làm giảm khoảng 30% nguy cơ hội chứng viêm phục hồi miễn dịch.
 
 ## Thuật ngữ chính
 
@@ -120,6 +143,8 @@ Kết luận của các tác giả và giới hạn họ đặt ra: bằng chứ
 
 - Meintjes G và cộng sự. Tuberculosis-associated immune reconstitution inflammatory syndrome: case definitions for use in resource-limited settings. *Lancet Infect Dis* 2008. [PMID 18652998](https://pubmed.ncbi.nlm.nih.gov/18652998/) · [DOI](https://doi.org/10.1016/S1473-3099(08)70184-1)
 - Müller M và cộng sự. Immune reconstitution inflammatory syndrome in patients starting antiretroviral therapy for HIV infection: a systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20334848](https://pubmed.ncbi.nlm.nih.gov/20334848/) · [DOI](https://doi.org/10.1016/S1473-3099(10)70026-8)
+- Meintjes G và cộng sự. Prednisone for the Prevention of Paradoxical Tuberculosis-Associated IRIS. *N Engl J Med* 2018. [PMID 30428290](https://pubmed.ncbi.nlm.nih.gov/30428290/) · [DOI](https://doi.org/10.1056/nejmoa1800762)
+- Meintjes G và cộng sự. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/nejmra2308181)
 
 ### Tổng quan gần đây
 

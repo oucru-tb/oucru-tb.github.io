@@ -80,7 +80,25 @@ Phát hiện này đáng chú ý với Việt Nam. Trong bộ dữ liệu trên,
 
 ### Kháng bedaquiline thường là dịch chuyển vừa phải
 
-Tại Nam Phi, trung vị nồng độ ức chế tối thiểu là 0,25 mg/L ở chủng có protein MmpR5 bị gián đoạn, so với 0,06 mg/L ở chủng hoang dại, và hai phân bố chồng lên nhau. Protein bị cắt cụt gặp ở 66% chủng kháng bedaquiline ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)). Các tác giả đề nghị báo cáo giá trị nồng độ ức chế tối thiểu thay vì chỉ ghi "nhạy" hoặc "kháng".
+Tại Nam Phi, trung vị nồng độ ức chế tối thiểu là 0,25 mg/L ở chủng có protein MmpR5 bị gián đoạn, so với 0,06 mg/L ở chủng hoang dại, và hai phân bố chồng lên nhau. Protein bị cắt cụt hoặc vùng khởi động bị gián đoạn gặp ở 21 trong 32 chủng kháng bedaquiline (66%). So với chủng gần nhất về phát sinh loài, chủng có protein bị cắt cụt có nồng độ ức chế tối thiểu cao hơn 4,2 lần (trung vị) ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)). Các tác giả đề nghị báo cáo giá trị nồng độ ức chế tối thiểu thay vì chỉ ghi "nhạy" hoặc "kháng".
+
+Toàn văn nghiên cứu này bổ sung bốn điểm giúp đọc phiếu kết quả ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)):
+
+- **Protein bị cắt cụt không đồng nghĩa với kết quả "kháng".** Trong 77 chủng có protein bị cắt cụt và có số đo, 51 chủng (66%) được xếp là kháng theo ngưỡng 0,25 mg/L, còn 26 chủng (34%) được xếp là nhạy. Nhiều chủng nằm ngay tại ngưỡng, nên kết quả hai mức dao động.
+- **Một phần đột biến là đoạn chèn IS6110.** Trong 505 chủng, đoạn này chèn vào giữa gen ở 12 chủng và vào vùng khởi động ở 4 chủng. Quy trình phân tích chỉ tìm thay đổi một nucleotide sẽ bỏ sót chúng.
+- **Kháng thuốc xuất hiện nhiều lần độc lập.** Có 31 đột biến khác nhau, và 53 trong 64 chủng mang đột biến (83%) thu nhận đột biến một cách độc lập. Nghiên cứu không thấy một chủng kháng nào lan rộng tại Nam Phi trong giai đoạn 2019 đến 2020.
+- **Mất bơm đẩy làm vi khuẩn nhạy hơn.** Bốn chủng có MmpL5 bị cắt cụt có trung vị nồng độ ức chế tối thiểu chỉ 0,008 mg/L. Kết quả này phù hợp với mục "Khi một đột biến xóa tác dụng của đột biến khác" ở trên, nhưng chỉ dựa trên bốn chủng và không có chủng nào hỏng đồng thời cả hai gen.
+
+### Kháng bedaquiline ảnh hưởng thế nào đến người bệnh
+
+Một nghiên cứu hồi cứu tại Nam Phi so sánh 82 người bệnh kháng bedaquiline với nhóm chứng ghép cặp còn nhạy bedaquiline (dẫn theo [Abadie 2026](https://doi.org/10.1097/COH.0000000000001003)):
+
+- Thời gian trung vị đến chuyển âm cấy đờm bền vững là **175 ngày**, so với **32 ngày** ở nhóm chứng.
+- Sau 18 tháng, chỉ 52% số người bệnh kháng bedaquiline còn sống và không mắc lao.
+- 78% đã từng dùng bedaquiline, nên phần còn lại có thể đã nhiễm chủng kháng thuốc từ đầu.
+- Tiếp tục dùng bedaquiline đi kèm tử vong thấp hơn (tỷ số nguy cơ hiệu chỉnh 0,74; KTC 95% 0,62 đến 0,88). Đây là dữ liệu quan sát, nên không chứng minh thuốc còn tác dụng và **không phải khuyến cáo điều trị**.
+
+Các thuốc cùng nhóm thế hệ mới (TBAJ-587, TBAJ-876) đang được thử nghiệm. Khả năng khôi phục hiệu quả khi vi khuẩn đã kháng bedaquiline chưa được chứng minh ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)).
 
 ## Trong thực tế
 
@@ -98,6 +116,8 @@ Tình huống ngược lại: một người bệnh thất bại với phác đ�
 - Mười ba đột biến cụ thể ở mmpR5 có liên quan có ý nghĩa với kháng thuốc; đây là nhóm cần hành động theo.
 - Với bedaquiline, kiểu gen và kiểu hình phải được kết hợp. Kiểu gen sạch không phải là bằng chứng yên tâm.
 - Đột biến Rv0678 cần được đọc cùng *mmpL5* và *mmpS5*: khi bơm đã hỏng, đột biến này có thể không gây kháng thuốc.
+- Một phần ba số chủng có MmpR5 bị cắt cụt vẫn được xếp là nhạy theo ngưỡng 0,25 mg/L, vì nồng độ ức chế tối thiểu nằm sát ngưỡng.
+- Quy trình phân tích cần tìm cả đoạn chèn IS6110 trong Rv0678.
 
 ## Tự kiểm tra
 
@@ -133,4 +153,6 @@ Tình huống ngược lại: một người bệnh thất bại với phác đ�
 - Xiong Z và cộng sự. Structure and assembly of the MmpL5/MmpS5 efflux transporter from Mycobacterium tuberculosis. *Nat Commun* 2025. [PMID 40442140](https://pubmed.ncbi.nlm.nih.gov/40442140/) · [DOI](https://doi.org/10.1038/s41467-025-60365-5)
 - Vargas R và cộng sự. Role of Epistasis in Amikacin, Kanamycin, Bedaquiline, and Clofazimine Resistance in Mycobacterium tuberculosis Complex. *Antimicrob Agents Chemother* 2021. [PMID 34460306](https://pubmed.ncbi.nlm.nih.gov/34460306/) · [DOI](https://doi.org/10.1128/aac.01164-21)
 - Nguyen QH và cộng sự. Multi-drug resistance and compensatory mutations in Mycobacterium tuberculosis in Vietnam. *Trop Med Int Health* 2025. [PMID 40078052](https://pubmed.ncbi.nlm.nih.gov/40078052/) · [DOI](https://doi.org/10.1111/tmi.14104)
-- Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3) (mới đọc phần tóm tắt)
+- Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
+- Abadie M, Kay A. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/COH.0000000000001003)
+- Marais BJ và cộng sự. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)

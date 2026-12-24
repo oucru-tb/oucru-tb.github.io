@@ -72,6 +72,26 @@ Tính dòng vô tính giải thích cơ chế phát sinh kháng thuốc, nhưng 
 - **Đo lường lây truyền có những hạn chế riêng.** Cả phương pháp phân cụm theo SNP lẫn phương pháp chiều dài nhánh tận đều phụ thuộc vào tốc độ đồng hồ phân tử và mật độ lấy mẫu của từng bối cảnh. Vì vậy, so sánh tỷ lệ phân cụm giữa các dòng hoặc giữa các nghiên cứu khác nhau cần hết sức thận trọng.
 - **Một người bệnh có thể mang nhiều hơn một kiểu gen.** Đa dạng trong cùng một ký chủ bắt nguồn từ vi tiến hóa của một chủng duy nhất và từ nhiễm đa dòng, xảy ra đồng thời hoặc do bội nhiễm sau đó. Cả hai đều tạo ra tín hiệu hỗn hợp trên dữ liệu giải trình tự, nhưng cần được diễn giải lâm sàng theo hai hướng khác nhau.
 
+### Thay đổi cấu trúc hệ gen: phần mà phân tích SNP không thấy
+
+Không có chuyển gen ngang không có nghĩa là các chủng chỉ khác nhau ở từng nucleotide. Một phân tích hệ gen hoàn chỉnh của 151 chủng tìm thấy 2.601 vùng biến đổi, tổng cộng 1,3 triệu cặp base. Trong đó, trình tự chèn IS6110 chiếm 455.000 cặp base ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Trong điều kiện nuôi cấy tạo màng sinh học, vi khuẩn còn chọn lọc được các đoạn lặp lớn khoảng 120.000 cặp base.
+
+Giải trình tự đoạn đọc ngắn thường bỏ qua các vùng này vì không gióng được chính xác. Vì vậy, hai chủng "cách nhau 0 SNP" vẫn có thể khác nhau về cấu trúc hệ gen.
+
+### Đột biến kháng thuốc phụ thuộc vào nền di truyền
+
+Tác động của một đột biến kháng thuốc lên khả năng lây truyền thay đổi theo nền di truyền của chủng. Hiện tượng này gọi là tương tác át chế gen (epistasis). Nghiên cứu tại Georgia, trước đây là điểm nóng của lao đa kháng thuốc, cho thấy ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)):
+
+- Ở dòng 2, một số kiểu gen đa kháng thuốc lây truyền **tương đương** các chủng dòng 2 nhạy cảm.
+- Ở dòng 4, đa kháng thuốc luôn đi kèm **giảm** khả năng lây truyền.
+- Các kiểu gen lây truyền tốt thường mang đột biến *rpoB* S450L, vốn ít làm giảm khả năng sinh trưởng trong phòng thí nghiệm, cùng với đột biến bù trừ ở RNA polymerase.
+
+Ở Ấn Độ, phần lớn ca lao do dòng 1 và dòng 3 gây ra, nhưng phần lớn ca lao đa kháng thuốc lại gắn với dòng 2. Hiện chưa rõ dòng 2 và dòng 4 có đặc tính sinh học thuận lợi cho đa kháng thuốc hay chỉ do hoàn cảnh lịch sử và giám sát chưa đầy đủ ở nơi khác.
+
+### Tiến hóa trong một người bệnh diễn ra theo từng vùng
+
+Các ổ vi khuẩn trong phổi ít trộn lẫn với nhau. Trên khỉ được gây nhiễm bằng các chủng có gắn mã vạch, mỗi u hạt (granuloma) phát triển gần như độc lập. Vì vậy, trôi dạt di truyền có vai trò lớn trong từng ổ, và một mẫu đờm chỉ phản ánh những tổn thương thông với đường thở. Lao ngoài phổi, kể cả lao màng não, không lây sang người khác nên được xem là ngõ cụt tiến hóa.
+
 ## Trong thực tế
 
 - **Điều tra ổ dịch.** Khoảng cách SNP quy đổi được thành thời gian kể từ tổ tiên chung chính vì không có tái tổ hợp. Ngược lại, ở *Streptococcus pneumoniae*, tái tổ hợp làm cho phép tính tương tự không còn tin cậy.
@@ -85,6 +105,7 @@ Tính dòng vô tính giải thích cơ chế phát sinh kháng thuốc, nhưng 
 - Cây phát sinh loài là gia phả thật, nhờ đó khoảng cách SNP và việc gán dòng mới diễn giải được.
 - Kháng thuốc phải xuất hiện mới ở từng người bệnh bằng đột biến, rồi được thuốc chọn lọc.
 - Trôi dạt và chọn lọc thanh lọc yếu, chứ không chỉ thích nghi, định hình phần lớn sự đa dạng giữa các chủng.
+- Cùng một đột biến kháng thuốc có thể làm giảm khả năng lây truyền ở dòng này nhưng không làm giảm ở dòng khác.
 
 ## Thuật ngữ chính
 

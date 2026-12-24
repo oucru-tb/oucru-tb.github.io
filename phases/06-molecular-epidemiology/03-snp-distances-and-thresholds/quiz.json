@@ -54,6 +54,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "Which use of SNP distance is best supported by the Walker 2013 data?",
+    "vi": "Theo số liệu của Walker và cộng sự (2013), khoảng cách SNP có giá trị nhất để làm gì?"
+   },
+   "options": {
+    "en": [
+     "Proving who infected whom",
+     "Ruling out recent direct transmission when the distance is large",
+     "Measuring infectiousness",
+     "Replacing contact investigation"
+    ],
+    "vi": [
+     "Chứng minh ai lây cho ai",
+     "Loại trừ lây truyền trực tiếp gần đây khi khoảng cách lớn",
+     "Đo mức độ lây của người bệnh",
+     "Thay thế điều tra tiếp xúc"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In community clusters, 62 of 75 pairs with no link found were also within 5 SNPs, so a small distance does not prove transmission.",
+    "vi": "Trong các cụm ở cộng đồng, 62 trên 75 cặp không tìm thấy liên hệ cũng cách nhau từ 5 SNP trở xuống, nên khoảng cách nhỏ không chứng minh lây truyền."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "What is a commonly used outer threshold for possible linkage?",

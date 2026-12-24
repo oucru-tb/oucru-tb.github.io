@@ -69,6 +69,20 @@ The pattern across both reviews is consistent and worth carrying: **rifampicin a
 - It cannot grade a mutation nobody has seen before. Novel variants arrive as grade 3 by default.
 - It says nothing about how far above the breakpoint the minimum inhibitory concentration sits, which is what lesson 05-08 was about.
 
+### Why so many mutations stay at grade 3
+
+Grading a mutation needs enough isolates that carry it. Data on Rv0678 (*mmpR5*) from South Africa show why that is hard. The study found 73 different variants of the gene ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)):
+
+| Isolates carrying the variant | Variants | Share |
+| --- | --- | --- |
+| Only 1 | 48 | 66% |
+| Exactly 2 | 10 | 14% |
+| 3 or more | 15 | 21% |
+
+For a variant seen once, statistics cannot separate the effect of the mutation from chance. One complementary approach groups variants by their effect on the protein, for example pooling all truncating mutations. Pooled this way, the rise in minimum inhibitory concentration is clear, but the authors themselves do not recommend using predicted truncation for direct clinical interpretation yet ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)).
+
+The *embB* gene is the opposite case. In the study of 159 isolates from China, the six mutations significantly associated with ethambutol resistance (M306I, M306L, M306V, G406A, G406D, Q497R) were all already grade 1 in the catalogue ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)). Mutations that recur often gather evidence early.
+
 ## See it in practice
 
 A report lists *katG* S315T (grade 1), *gyrA* A90V (grade 1) and *pncA* V139A (grade 3), with catalogue edition and pipeline version recorded.
@@ -82,6 +96,7 @@ Act on the two grade 1 calls. For the grade 3 call, say explicitly in the report
 - Pooled sensitivity across tools is about 0.93 overall, 0.96 for rifampicin, 0.93 for isoniazid and 0.86 for pyrazinamide.
 - Rule-based and machine-learning tools performed similarly (0.920 against 0.899) in an exploratory comparison.
 - The catalogue grades mutations individually, so epistasis and novel variants fall outside it.
+- Of 73 Rv0678 variants in South Africa, 66% were seen in a single isolate, which is why many variants of this gene struggle to leave grade 3.
 
 ## Check yourself
 
@@ -110,3 +125,5 @@ Act on the two grade 1 calls. For the grade 3 call, say explicitly in the report
 
 - Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Peng B et al. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)
+- Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
+- Li MC et al. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)

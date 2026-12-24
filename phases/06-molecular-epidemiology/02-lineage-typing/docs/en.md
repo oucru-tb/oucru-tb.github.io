@@ -62,6 +62,24 @@ A practical use that is not confounded: lineage affects how well some diagnostic
 {"items": [{"kind": "image", "src": "media/vietnam-lineages-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830128/", "title": "Phylogeny of 287 isolates from Viet Nam (A) and lineage proportions by province (B)", "note": "Blue is lineage 2, pink is lineage 1, red is lineage 4. Lineage 2 dominates at every site sampled. The isolates come from the VQUIN MDR trial, that is, households of people with multidrug-resistant TB, so they do not represent all TB in Viet Nam.", "credit": "Solomon OE et al., Sci Rep 2026;16:41088, Figure 4. CC BY 4.0.", "w": 1400, "h": 724}]}
 ```
 
+### Beijing sublineages and recurrence: a cohort in Hanoi
+
+Sublineages within the Beijing family may also differ. [Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040) followed people with new smear-positive pulmonary TB in Hanoi, enrolled from 2007 to 2009. Of 413 with a typed strain, 36.8% had ancient Beijing and 21.3% had modern Beijing.
+
+| Strain group | Recurrence within 16 months of treatment | Adjusted hazard ratio (95% CI) |
+| --- | --- | --- |
+| Non-Beijing | 6/165 (3.6%) | Reference |
+| Ancient Beijing | 13/143 (9.1%) | Not statistically significant |
+| Modern Beijing | 9/80 (11.3%) | 3.29 (1.17 to 9.27) |
+
+**Treatment failure gave a different answer.** After adjustment the associated factor was rifampicin resistance (odds ratio 6.64; 95% CI 1.48 to 29.73), not the Beijing sublineage.
+
+Read these figures with care:
+
+- There were only 30 recurrences, so the intervals are wide. The difference between ancient and modern Beijing was not statistically significant.
+- The study could not separate relapse from reinfection.
+- Patients took an 8-month regimen with rifampicin only in the first 2 months. The result may not carry over to today's 6-month regimen.
+
 ## See it in practice
 
 A report gives "lineage 4.3.3 (LAM)". A colleague asks whether this strain is more dangerous.
@@ -75,6 +93,7 @@ The honest answer is that the lineage tells you where the strain sits on the tre
 - Three naming systems coexist, spoligotype families, lineage numbers and regional names, and they map onto each other only approximately.
 - Lineage is associated with transmission, resistance patterns and diagnostic performance at population level, but is confounded with geography and host population.
 - Lineage does not change the management of an individual patient; drug susceptibility does.
+- In a Hanoi cohort, modern Beijing strains were associated with recurrence but not independently with treatment failure.
 
 ## Check yourself
 
@@ -103,3 +122,4 @@ The honest answer is that the lineage tells you where the strain sits on the tre
 
 - Valencia-Trujillo D et al. Lineage Diversity in the Mycobacterium tuberculosis Complex: Implications for Transmission, Diagnosis, Drug Resistance, and Genomic Surveillance. *Pathogens* 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · [DOI](https://doi.org/10.3390/pathogens15111168)
 - Couvin D et al. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)
+- Goig GA et al. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)

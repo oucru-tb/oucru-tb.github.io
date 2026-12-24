@@ -59,6 +59,33 @@ Two consequences for reading cluster data:
 - **A large cluster does not mean a long chain.** It may be one superspreading event, which is an entirely different problem for control.
 - **Most cases generate no onward transmission**, so an isolate that sits alone on the tree is the common outcome, not a failure of surveillance.
 
+### How uneven, in numbers
+
+The review by [Brown 2026](https://doi.org/10.1016/s1473-3099%2826%2900168-4) collects studies that measured the unevenness directly.
+
+| Data source | Result |
+| --- | --- |
+| Guinea pigs exposed to ward air, United States | 7 patients caused 35 of 48 culturable infections (73%) |
+| Guinea pigs, follow-on study in the United States | 53 of 61 patients (87%) caused no infection; one patient caused 14 |
+| Ultra-deep sequencing of one large outbreak | 2 patients linked to 36 of 48 secondary cases (about 75%) |
+| Contact investigation | about 10% of source cases caused about 75% of infections |
+| Cluster size distributions across many outbreaks | 2 to 31% of source cases caused 80% of transmission |
+
+The range of 2 to 31% is wide partly because each method measures something different. Contact investigation counts people **infected**. Genomic clustering counts only people who **became ill**, so it reflects both the infectiousness of the source and the susceptibility of contacts.
+
+### Biases to remember when inferring superspreading from clusters
+
+- **Detection bias.** Large clusters are more likely to be found and to be investigated thoroughly.
+- **Missing data.** In high-burden settings it is rare to sequence every case in a transmission network.
+- **Little variation.** Isolates within an outbreak are often nearly identical, so it is hard to tell who infected whom.
+- **Infected people who are not ill are missed.** They have no isolate to sequence.
+
+### Why most transmission happens outside the household
+
+In high-burden settings most genomically linked cases have no known close contact. Mathematical models offer one explanation, **contact saturation**. A patient quickly infects the people they live with, and further exposure at home adds no new infections. A person who is highly infectious, infectious for longer and has a wide contact network goes on to infect many people outside the household. This may help to explain why large trials of household contact screening have not shown a substantial epidemiological effect.
+
+It is not yet possible to predict reliably who is a superspreader. A patient with cavities and high-grade smear positivity may still cause few infections if their network is small or their contacts are not susceptible.
+
 ### Why a cluster is a hypothesis
 
 Two isolates close together are consistent with direct transmission, with transmission through an unsampled intermediate, or with both patients having been infected from the same source years earlier. Genomics ranks these possibilities; it does not choose between them. That is the subject of lesson 06-06.
@@ -76,6 +103,7 @@ Before crediting the intervention, ask what changed in the method. Did the sampl
 - 142 studies between 1994 and 2024 combined genetics with location, and sequencing replaced lower-resolution genotyping from 2020.
 - Superspreading means most secondary infections come from few people, and most people infect nobody; a large cluster may be one event, not a chain.
 - A cluster is a hypothesis about transmission, not a demonstration of it.
+- Depending on the method, 2 to 31% of source cases cause 80% of transmission; genomic clusters miss people who are infected but not ill.
 
 ## Check yourself
 

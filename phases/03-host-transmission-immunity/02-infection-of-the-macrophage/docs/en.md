@@ -60,6 +60,24 @@ Textbooks speak of "the macrophage" as a single cell type. The lung holds two se
 
 The practical consequence is that a host-directed therapy is not one intervention. Pushing a macrophage towards glycolysis or towards apoptosis helps only if it reaches the lineage that is actually carrying the bacteria at that stage of disease.
 
+### The bacterium chooses its macrophages
+
+*M. tuberculosis* carries none of the classic virulence factors such as a polysaccharide capsule, toxins or flagella. It relies on steering macrophages ([Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)). In the zebrafish model this takes two steps:
+
+1. **Hiding.** The surface lipid PDIM masks the molecules that Toll-like receptors usually recognise, so strongly microbicidal macrophages are not called in.
+2. **Recruiting.** A second lipid, phenolic glycolipid, makes the host release CCL2. This draws in macrophages that let the bacteria grow, and they then carry the bacteria across the epithelium into deeper tissue.
+
+Not every strain makes phenolic glycolipid. It is present in many W-Beijing strains that caused outbreaks in North America, but it is not essential for virulence.
+
+### Two kinds of cell death, two consequences
+
+| Kind of death | Cell membrane | What it means for the bacteria |
+| --- | --- | --- |
+| Apoptosis | Intact | Bacteria stay inside the dead cell and are taken up by new macrophages |
+| Necrosis | Ruptured | Bacteria are released and multiply very fast in caseum |
+
+Apoptosis does not always favour the host. In early granulomas, newly arrived macrophages engulf dead cells and become the next place for the bacteria to grow. ESX-1 both triggers cell death and draws in new macrophages through the enzyme MMP9 made by nearby epithelium.
+
 ## See it in practice
 
 - The ESX-1 region (RD1) is missing in BCG, one reason BCG is attenuated, and the source of the IGRA antigens (03-07).
@@ -75,6 +93,7 @@ The practical consequence is that a host-directed therapy is not one interventio
 - *M. tuberculosis* survives and grows inside macrophages by blocking phagosome maturation and using ESX-1.
 - Activated macrophages (via IFN-γ from T cells) kill better.
 - Necrotic death of infected macrophages helps spread; this seeds the granuloma.
+- In the zebrafish model the bacterium uses PDIM to avoid microbicidal macrophages and phenolic glycolipid to recruit permissive ones.
 
 ## Check yourself
 
@@ -96,10 +115,10 @@ The practical consequence is that a host-directed therapy is not one interventio
 ## Further reading
 
 - Cambier CJ, Falkow S, Ramakrishnan L. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
+- Russell DG et al. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Russell DG et al. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 - Lösslein AK, Henneke P. Macrophage Differentiation and Metabolic Adaptation in Mycobacterial Infections. *Annu Rev Immunol* 2025. [PMID 40014665](https://pubmed.ncbi.nlm.nih.gov/40014665/) · [DOI](https://doi.org/10.1146/annurev-immunol-082323-120757)

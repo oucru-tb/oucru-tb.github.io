@@ -53,6 +53,34 @@ Cả hai đều được quyết định trước khi mẫu tới bàn xét nghi
 - **Nuôi cấy vẫn là tiêu chuẩn tham chiếu**, và là con đường duy nhất tới một kết quả kháng sinh đồ kiểu hình đầy đủ, nhưng nó trả lời nhiều tuần sau khi quyết định đã phải được đưa ra. Nuôi cấy là để khẳng định, để có kháng sinh đồ và để lưu hồ sơ, chứ không phải để chọn lựa ban đầu.
 - **Sinh hóa hỗ trợ chứ không khẳng định.** Tăng tế bào ưu thế lympho kèm protein cao và tỷ lệ glucose dịch não tủy trên máu thấp là đặc trưng, chứ không phải chẩn đoán xác định.
 
+### Độ nhạy của từng xét nghiệm trên dịch não tủy
+
+[Huynh 2022](https://doi.org/10.1016/s1474-4422%2821%2900435-x) tổng hợp các xét nghiệm trên dịch não tủy. Độ nhạy thay đổi theo tiêu chuẩn tham chiếu và theo từng nghiên cứu.
+
+| Xét nghiệm | Độ nhạy | Ghi chú |
+| --- | --- | --- |
+| Soi nhuộm Ziehl-Neelsen | khoảng 30% trong nghiên cứu trên 618 người bệnh | Nhuộm cải tiến để tìm vi khuẩn nội bào không làm tăng độ nhạy |
+| Xpert Ultra | khoảng 70%; từ 44 đến 77% tùy nghiên cứu | Kết quả âm tính không loại trừ lao màng não |
+| Adenosine deaminase | 89% (84 đến 92), độ đặc hiệu 91% | Ngưỡng cắt khác nhau, từ 6 đến 16 IU/L; không phải xét nghiệm khẳng định |
+| LF-LAM thế hệ đầu | 22 đến 24% | Quá thấp để dùng riêng |
+
+### Định nghĩa ca bệnh dùng trong nghiên cứu
+
+Vì phần lớn ca bệnh không tìm thấy vi khuẩn, [Marais 2010](https://doi.org/10.1016/s1473-3099%2810%2970138-9) xây dựng định nghĩa thống nhất gồm bốn mức. **Chắc chắn** khi tìm thấy trực khuẩn kháng acid, nuôi cấy dương tính hoặc xét nghiệm khuếch đại acid nucleic thương mại dương tính trong dịch não tủy. Các ca còn lại được chấm điểm.
+
+| Nhóm tiêu chí | Tiêu chí và điểm | Tối đa |
+| --- | --- | --- |
+| Lâm sàng | Triệu chứng trên 5 ngày: 4. Triệu chứng toàn thân gợi ý lao: 2. Tiếp xúc gần với người bệnh lao phổi trong 1 năm, hoặc xét nghiệm nhiễm lao dương tính (chỉ tính ở trẻ dưới 10 tuổi): 2. Dấu thần kinh khu trú: 1. Liệt dây thần kinh sọ: 1. Rối loạn ý thức: 1 | 6 |
+| Dịch não tủy | Dịch trong: 1. Tế bào 10 đến 500/µL: 1. Lympho trên 50%: 1. Protein trên 1 g/L: 1. Tỷ lệ glucose dưới 50% hoặc glucose dưới 2,2 mmol/L: 1 | 4 |
+| Hình ảnh sọ não | Não úng thủy: 1. Tăng ngấm thuốc màng não nền: 2. U lao: 2. Nhồi máu: 1. Tăng tỷ trọng vùng nền trước tiêm thuốc: 2 | 6 |
+| Lao ở nơi khác | X-quang gợi ý lao: 2, lao kê: 4. Hình ảnh lao ngoài hệ thần kinh trung ương: 2. Tìm thấy vi khuẩn ở bệnh phẩm khác: 4. Xét nghiệm phân tử dương tính ở bệnh phẩm khác: 4 | 4 |
+
+- **Có khả năng cao (probable):** từ 12 điểm nếu có hình ảnh sọ não, từ 10 điểm nếu không có. Ít nhất 2 điểm phải đến từ dịch não tủy hoặc hình ảnh.
+- **Có thể (possible):** 6 đến 11 điểm nếu có hình ảnh, 6 đến 9 điểm nếu không có.
+- **Không phải lao màng não:** đã xác định được chẩn đoán khác.
+
+Thang điểm này được xây dựng để các nghiên cứu so sánh được với nhau. Thang điểm không nhằm quyết định điều trị cho từng người bệnh. Khi nghi ngờ lao màng não, không chờ đủ điểm mới điều trị.
+
 ### Vì sao lao màng não là ưu tiên nghiên cứu của các phòng xét nghiệm
 
 Khoảng cách giữa thứ bác sĩ cần trong ngày đầu tiên và thứ phòng xét nghiệm trả được trong ngày đầu tiên ở lao màng não rộng hơn bất kỳ chỗ nào khác trong bệnh lao. Chính khoảng cách đó là lý do người ta vẫn tiếp tục nghiên cứu về xử lý thể tích lớn, về khuếch đại nhạy hơn, về giải trình tự trực tiếp từ dịch não tủy, và về các dấu ấn đáp ứng của ký chủ. Bất kỳ phòng xét nghiệm nào xử lý dịch não tủy cho lao đều đang đứng đúng ở tuyến đầu này.
@@ -117,6 +145,8 @@ Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có kh
 - Wilkinson RJ và cộng sự. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Marais S và cộng sự. Tuberculous meningitis: a uniform case definition for use in clinical research. *Lancet Infect Dis* 2010. [PMID 20822958](https://pubmed.ncbi.nlm.nih.gov/20822958/) · [DOI](https://doi.org/10.1016/s1473-3099%2810%2970138-9)
+- Huynh J và cộng sự. Tuberculous meningitis: progress and remaining questions. *Lancet Neurol* 2022. [PMID 35429482](https://pubmed.ncbi.nlm.nih.gov/35429482/) · [DOI](https://doi.org/10.1016/s1474-4422%2821%2900435-x)
 
 ### Tổng quan gần đây
 

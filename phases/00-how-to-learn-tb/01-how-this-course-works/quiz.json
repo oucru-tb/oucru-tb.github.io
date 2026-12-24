@@ -12,19 +12,19 @@
      "4",
      "12",
      "15",
-     "171"
+     "177"
     ],
     "vi": [
      "4",
      "12",
      "15",
-     "171"
+     "177"
     ]
    },
    "answer": 2,
    "explain": {
-    "en": "15 phases, from 00 to 14, holding 171 lessons.",
-    "vi": "15 giai đoạn, từ 00 đến 14, gồm 171 bài."
+    "en": "15 phases, from 00 to 14, holding 177 lessons.",
+    "vi": "15 giai đoạn, từ 00 đến 14, gồm 177 bài."
    }
   },
   {

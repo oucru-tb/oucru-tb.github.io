@@ -66,6 +66,24 @@ Eight low-incidence jurisdictions running routine real-time sequencing were surv
 - Results used for clinical decisions, outbreak management, targeted active case finding, contact management, **detection of laboratory cross-contamination**, and monitoring of long-term trends.
 - Evaluation that is mostly **process-driven**: programmes measure whether the pipeline ran, not whether public health improved. Impact measures are still being proposed.
 
+### Three layers of validation
+
+[Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5) propose validating whole-genome sequencing in three layers. Each answers a different question.
+
+| Layer | Question | Method |
+| --- | --- | --- |
+| Technical validation | Does the pipeline call the right variants? | Run it on isolates with complete genomes and calculate false-positive and false-negative rates |
+| External quality control | Do laboratories get the same result? | Send the same DNA panel to many laboratories, as the Dutch National Institute for Public Health and the Environment does every year |
+| Task validation | Is the result right for the question asked? | Resistance prediction: compare with phenotypic testing. Transmission: compare with patient pairs whose epidemiological link is known |
+
+A pipeline that passes for one purpose may not pass for another. Resistance prediction needs to be right only at certain known positions; transmission analysis needs to be right across the genome.
+
+In CRyPTIC data on more than 10,000 isolates, prediction of susceptibility reached 99% sensitivity for rifampicin and isoniazid, and 93 to 96% for ethambutol and pyrazinamide. Prediction is less certain for rare or new mutations, especially for drugs whose resistance mutations are spread across a whole gene, such as *pncA* (pyrazinamide) and *ethA* (ethionamide).
+
+### Reports for readers who are not genomics specialists
+
+Studies of report design recommend avoiding abbreviations, making important information stand out, and including a summary statement. ISO 15189:2012 requires patient identifiers, assay details and the name of the testing laboratory.
+
 ## See it in practice
 
 - **Record four things with every result:** pipeline name and version, reference accession, masking scheme, and catalogue edition. Without them the result cannot be reproduced.
@@ -80,6 +98,7 @@ Eight low-incidence jurisdictions running routine real-time sequencing were surv
 - Pooled sensitivity for rifampicin and isoniazid is about 88–95% depending on the tool, but tools disagree substantially on pyrazinamide and ethambutol and have too little data for newer drugs.
 - Specificity falls as the resistance prevalence of the validation population rises, so published figures do not transfer unchanged to a different setting.
 - Adopting sequencing is not the same as integrating it; in one regional review no country had formally integrated genomic surveillance into its national programme.
+- Validation has three layers: technical, external quality control and task-specific. Passing one does not guarantee passing another.
 
 ## Check yourself
 
@@ -109,3 +128,4 @@ Eight low-incidence jurisdictions running routine real-time sequencing were surv
 - Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Denholm JT et al. Whole genome sequencing for Mycobacterium tuberculosis in public health responses: a review of current practice and enablers in select low-incidence jurisdictions. *BMC Public Health* 2026. [PMID 41840620](https://pubmed.ncbi.nlm.nih.gov/41840620/) · [DOI](https://doi.org/10.1186/s12889-026-26979-0)
 - Baiceanu D et al. Multidrug-Resistant Tuberculosis in Central and Eastern Europe: Implementation and Maturity of Whole-Genome Sequencing for Surveillance. *Diseases* 2026. [PMID 42187884](https://pubmed.ncbi.nlm.nih.gov/42187884/) · [DOI](https://doi.org/10.3390/diseases14050172)
+- Meehan CJ et al. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)

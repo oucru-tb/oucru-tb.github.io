@@ -23,8 +23,8 @@
    },
    "answer": 1,
    "explain": {
-    "en": "Below 50 cells/mm³, early ART reduced AIDS progression and death.",
-    "vi": "Dưới 50 tế bào/mm³, ART sớm làm giảm tiến triển AIDS và tử vong."
+    "en": "WHO and Viet Nam advise starting within 2 weeks at any CD4 count. The survival benefit is clearest below 50 cells/mm³.",
+    "vi": "WHO và Việt Nam khuyến cáo bắt đầu trong vòng 2 tuần ở mọi mức CD4. Lợi ích sống còn rõ nhất khi CD4 dưới 50 tế bào/mm³."
    }
   },
   {
@@ -50,7 +50,7 @@
    "answer": 1,
    "explain": {
     "en": "Early ART in TB meningitis increased severe adverse events without a survival benefit.",
-    "vi": "ART sớm trong Lao màng não làm tăng biến cố bất lợi nặng mà không cải thiện sống còn."
+    "vi": "ART sớm trong lao màng não làm tăng biến cố bất lợi nặng mà không cải thiện sống còn."
    }
   },
   {
@@ -75,8 +75,8 @@
    },
    "answer": 1,
    "explain": {
-    "en": "Rifampicin induces CYP3A4 and reduces dolutegravir exposure.",
-    "vi": "Rifampicin cảm ứng CYP3A4 và làm giảm phơi nhiễm dolutegravir."
+    "en": "Rifampicin induces UGT1A1 and CYP3A4, which lowers dolutegravir concentrations.",
+    "vi": "Rifampicin cảm ứng UGT1A1 và CYP3A4, làm giảm nồng độ dolutegravir."
    }
   },
   {

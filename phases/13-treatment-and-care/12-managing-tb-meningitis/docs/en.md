@@ -29,9 +29,43 @@ The obvious response, give more rifampicin and add a fluoroquinolone, was tested
 {"items": [{"kind": "image", "src": "media/cns-drug-penetration-rabbit.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436124/", "title": "Penetration of six drugs into cerebrospinal fluid and nervous tissue relative to plasma, in rabbits with TB meningitis", "note": "Orange bars are cerebrospinal fluid. Pyrazinamide (0.98) and isoniazid (0.85) enter well, rifampicin only 0.08. Bedaquiline is almost absent from the fluid (0.01) yet very high in the meninges, so fluid levels do not stand for tissue. These are animal data.", "credit": "Calderin JM et al., Antimicrob Agents Chemother 2026;70:e0026126, Figure 4. CC BY 4.0.", "w": 735, "h": 357}]}
 ```
 
+### A close reading of the intensified-treatment trial
+
+[Heemskerk 2016](https://doi.org/10.1056/nejmoa1507062) ran a double-blind trial in 817 adults at two hospitals in Viet Nam, 349 of them with HIV. The intensified group took rifampicin 15 mg/kg plus levofloxacin 20 mg/kg daily for the first 8 weeks. The standard group took rifampicin 10 mg/kg.
+
+| Result at 9 months | Intensified | Standard |
+| --- | --- | --- |
+| Deaths | 113 of 408 | 114 of 409 |
+| Seizures | 23 | 11 |
+| Grade 3 or 4 hyponatraemia | 112 | 81 |
+
+The hazard ratio for death was 0.94 (95% confidence interval 0.73 to 1.22). People with isoniazid-resistant strains may have benefited, but the signal did not reach statistical significance (p = 0.06). Among those with culture results, 26.7% had isoniazid-resistant strains, so testing for isoniazid resistance has practical value in TB meningitis.
+
+### Even higher rifampicin doses did not help
+
+One hypothesis was that 15 mg/kg was still too low. Pharmacokinetic studies supported it: at 35 mg/kg by mouth, 18 of 19 people reached a cerebrospinal fluid rifampicin concentration above the inhibitory level, against 2 of 18 on the standard dose ([Gray 2026](https://doi.org/10.1080/14656566.2026.2686440)).
+
+The phase 3 HARVEST trial tested 35 mg/kg in 499 people in Indonesia, South Africa and Uganda, 61% with HIV. The high dose **did not reduce deaths** at 6 months (hazard ratio 1.17; 95% confidence interval 0.89 to 1.54). Two subgroups had about twice the mortality: people already on antiretroviral therapy at presentation, and people with fewer than 5 white cells per cubic millimetre of cerebrospinal fluid ([Gray 2026](https://doi.org/10.1080/14656566.2026.2686440)).
+
+Better drug concentrations did not become better survival. One explanation is that most of the damage in TB meningitis comes from inflammation, not from too little bacterial killing. Other trials of high-dose rifampicin, linezolid and 6-month regimens are still running.
+
 ### Job 2: corticosteroids
 
 Adjunctive dexamethasone improved survival in a randomised trial in adolescents and adults with TB meningitis. Steroids are therefore standard adjunctive treatment, tapered over weeks. The benefit is on survival; it is less clear that steroids reduce disability among survivors.
+
+### Corticosteroids: who benefits, and how
+
+[Thwaites 2004](https://doi.org/10.1056/nejmoa040573) randomised 545 people over 14 years of age in Ho Chi Minh City to dexamethasone or placebo. Dexamethasone reduced the risk of death (relative risk 0.69; 95% confidence interval 0.52 to 0.92). Severe disability among survivors did not fall: 18.2% with dexamethasone against 13.8% with placebo (p = 0.27).
+
+Three further questions have since been addressed ([Gray 2026](https://doi.org/10.1080/14656566.2026.2686440)):
+
+| Question | Result |
+| --- | --- |
+| Does the benefit last? | The 2016 Cochrane review found about 25% fewer deaths at 2 to 24 months, but no clear benefit at 5 years. |
+| Do people with HIV benefit? | A trial of 520 people in Viet Nam and Indonesia did not show it (hazard ratio 0.85; 95% confidence interval 0.66 to 1.10). A small benefit is not excluded. |
+| Should treatment be chosen by *LTA4H* genotype? | A 2026 trial in 613 people without HIV and with CT or CC genotype: 35.4% died or had a new neurological event on dexamethasone, against 35.7% on placebo. Non-inferiority of placebo was not shown. |
+
+The authors of the 2026 trial concluded that dexamethasone should still be given to everyone without HIV who has TB meningitis, whatever the genotype.
 
 ### Job 3: the complications
 
@@ -47,6 +81,23 @@ Much of the death and disability in TB meningitis comes from the inflammatory ma
 | Drug toxicity | Hepatitis, visual change, neuropathy | Overlaps with the disease itself |
 
 **Falling consciousness during treatment is not a reason to assume the drugs are failing.** Think hydrocephalus, stroke, sodium, seizures and paradoxical reaction before you think resistance.
+
+### Paradoxical reaction: common and costly
+
+[Carter 2026](https://doi.org/10.1016/j.jinf.2026.106778) followed 229 adults without HIV who had central nervous system TB at 20 hospitals in the United Kingdom. In the first 12 months 21% had a paradoxical reaction (95% confidence interval 16 to 27%).
+
+- **Timing:** a median of 40 days after starting treatment.
+- **Presentation:** headache (56%), altered consciousness (46%), focal deficit (36%).
+- **Risk factors:** *M. tuberculosis* found in cerebrospinal fluid, tuberculoma at baseline, more severe disease, a high proportion of neutrophils in cerebrospinal fluid.
+- **Consequences:** more neurosurgery and longer hospital stays (median 49 days against 21).
+
+Most were given corticosteroids again or at a higher dose. About 40% also received high-dose methylprednisolone, thalidomide or infliximab. No randomised trial shows which is best.
+
+### Hyponatraemia and hydrocephalus
+
+Hyponatraemia occurs in about 40 to 50% of patients. Its two main mechanisms call for **opposite** treatment: the syndrome of inappropriate antidiuretic hormone secretion is conventionally managed by fluid restriction, while cerebral salt wasting needs fluid and salt. Restricting fluid in someone who is losing salt can reduce circulating volume and cause harm ([Wilkinson 2017](https://doi.org/10.1038/nrneurol.2017.120)).
+
+About 80% of hydrocephalus in TB meningitis is communicating. This form can be treated medically with diuretics and repeated lumbar puncture. The obstructive form needs a ventriculoperitoneal shunt or endoscopic third ventriculostomy ([Wilkinson 2017](https://doi.org/10.1038/nrneurol.2017.120)).
 
 ### Job 4: HIV and the timing of antiretroviral therapy
 
@@ -85,10 +136,11 @@ TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where
 ## Take it away
 
 - Isoniazid and pyrazinamide penetrate the CSF well; rifampicin and ethambutol do not.
-- Intensified therapy with higher-dose rifampicin and a fluoroquinolone did not improve survival in a randomised trial, so it is not standard.
+- Higher-dose rifampicin did not improve survival, either at 15 mg/kg with levofloxacin or at 35 mg/kg, so it is not routine treatment.
 - Adjunctive dexamethasone improved survival and is standard, tapered over weeks.
 - Most early deterioration is a complication, hydrocephalus, stroke, sodium or a paradoxical reaction, not drug failure.
 - TB meningitis is the exception to early antiretroviral therapy in HIV; timing is cautious and guided by current guidance.
+- A paradoxical reaction occurs in about one patient in five, typically around 40 days after treatment starts.
 
 ## Check yourself
 
@@ -118,11 +170,12 @@ TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where
 - Wilkinson RJ et al. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Abdool Karim SS et al. Integration of antiretroviral therapy with tuberculosis treatment (SAPiT). *N Engl J Med* 2011. [PMID 22010915](https://pubmed.ncbi.nlm.nih.gov/22010915/) · [DOI](https://doi.org/10.1056/NEJMoa1014181)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Gray RM et al. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
+- Carter EC et al. Incidence, risk factors and management of paradoxical reaction in central nervous system tuberculosis in the United Kingdom. *J Infect* 2026. [PMID 42242389](https://pubmed.ncbi.nlm.nih.gov/42242389/) · [DOI](https://doi.org/10.1016/j.jinf.2026.106778)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Donovan J et al. A clinical practice guideline for tuberculous meningitis. *Lancet Infect Dis* 2026 (correction: Lancet Infect Dis. 2025 Dec;25(12):e684). [PMID 40840485](https://pubmed.ncbi.nlm.nih.gov/40840485/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900364-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12419961/)
-- Gray RM et al. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
 - Nasiri MJ et al. A systematic review and meta-analysis of steroid use for treatment of TB meningitis. *Int J Tuberc Lung Dis* 2026. [PMID 42374702](https://pubmed.ncbi.nlm.nih.gov/42374702/) · [DOI](https://doi.org/10.5588/ijtld.25.0588)

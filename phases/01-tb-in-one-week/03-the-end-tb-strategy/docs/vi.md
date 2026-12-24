@@ -34,7 +34,7 @@ Chiến lược có ba trụ cột:
 
 ### Khoảng cách so với mục tiêu, tính bằng con số
 
-Cũng bài tổng quan năm 2026 nói trên đã đối chiếu Chiến lược chấm dứt bệnh lao với kết quả thực tế của năm 2024. Ba khoảng trống xác định khoảng cách đó.
+Một bài tổng quan năm 2026 trên Lancet Microbe đã đối chiếu Chiến lược chấm dứt bệnh lao với kết quả thực tế của năm 2024. Ba khoảng trống xác định khoảng cách đó.
 
 **Khoảng trống phát hiện ca bệnh.** 2,4 triệu trong số 10,7 triệu người mắc lao chưa từng được chẩn đoán hoặc không được báo cáo. Không một chiến lược nào dựa trên việc điều trị người bệnh có thể lấp được khoảng trống gồm những người mà hệ thống y tế chưa từng gặp.
 
@@ -46,11 +46,21 @@ Kết luận của nhóm tác giả cần được trình bày thận trọng, v
 
 Đối với bài đọc này, đó là cách đọc trung thực về các mục tiêu: chúng không chậm tiến độ chủ yếu vì thiếu công cụ.
 
-*Nguồn: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+*Nguồn: Zenner D và cộng sự. State of the global tuberculosis epidemic. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
 
 ```media
 {"items": [{"kind": "image", "src": "media/gbd-change-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11187709/", "title": "Thay đổi tỷ lệ mới mắc lao (A) và số ca tử vong do lao (B) từ năm 2015 đến năm 2020 theo quốc gia", "note": "Mốc cần đạt vào năm 2020 là giảm 20% tỷ lệ mới mắc và giảm 35% số ca tử vong. Bản đồ cho thấy tiến độ rất khác nhau giữa các nước, điều mà con số trung bình toàn cầu không thể hiện được.", "credit": "GBD 2021 Tuberculosis Collaborators, Lancet Infect Dis 2024;24:698-725, Figure 2. CC BY 4.0.", "w": 725, "h": 816}]}
 ```
+
+**Đối chiếu với các mốc của năm 2025.** Từ năm 2015 đến năm 2024, tỷ suất mới mắc chỉ giảm 12% trong khi mốc cần đạt là 50%. Số ca tử vong giảm 29% trong khi mốc cần đạt là 75% ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Hơn 100 quốc gia đã giảm được ít nhất 20% tỷ suất mới mắc, nên mục tiêu có thể đạt được khi các can thiệp được triển khai đầy đủ.
+
+**Những can thiệp đã chứng minh được hiệu quả khi mở rộng** ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)):
+
+- Điều trị dự phòng đạt độ bao phủ cao hơn khi được lồng ghép vào dịch vụ HIV, chăm sóc sức khỏe bà mẹ và trẻ em, và chăm sóc ban đầu.
+- Phát hiện ca bệnh và kết quả điều trị tốt hơn khi xét nghiệm phân tử nhanh được đưa về tuyến cơ sở và lao kháng thuốc được quản lý tại cộng đồng.
+- Hỗ trợ tiền mặt, dinh dưỡng và chi phí đi lại giúp giảm chi phí thảm họa và cải thiện tuân thủ khi được gắn trực tiếp với chăm sóc bệnh lao.
+
+**Nhu cầu kinh phí.** Ước tính cần ít nhất 22 tỷ đô la Mỹ mỗi năm vào năm 2027 và 35 tỷ đô la Mỹ mỗi năm vào năm 2030 ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
 
 ### Người bệnh bị mất ở những bước nào
 
@@ -101,10 +111,10 @@ Hai điểm bài tổng quan nhấn mạnh:
 
 - WHO. The End TB Strategy. 2015. [WHO](https://www.who.int/publications/i/item/WHO-HTM-TB-2015.19)
 - [Báo cáo Lao toàn cầu 2026 của WHO](https://www.who.int/publications/i/item/9789240126480)
+- Zenner D và cộng sự. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Zenner D và cộng sự. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)
 - Trajman A và cộng sự. Tuberculosis. *Lancet* 2025. [PMID 40057344](https://pubmed.ncbi.nlm.nih.gov/40057344/) · [DOI](https://doi.org/10.1016/S0140-6736%2824%2902479-6)

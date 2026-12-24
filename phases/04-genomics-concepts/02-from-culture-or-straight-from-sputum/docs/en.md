@@ -68,6 +68,10 @@ If you cannot increase the *M. tuberculosis* DNA, you can remove the rest or pul
 
 Direct sequencing means sequencing everything in the sample. If the pipeline does not remove non-mycobacterial reads, some of them will map, badly, onto the reference genome and produce variants that do not exist. Goig and colleagues showed that even slight contamination can introduce hundreds of false positive and false negative SNPs. Lesson 04-04 covers this.
 
+### Why sequencing straight from the specimen is still hard
+
+Culture-free sequencing removes the wait for growth and the selection bias that culture introduces. The main obstacle is that most reads come from the patient and from commensal bacteria. Depth on the *M. tuberculosis* genome may then be too low for reliable variant calling, even in specimens with a high bacterial load ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)). Remedies include better cell lysis, selective enrichment of mycobacterial DNA or depletion of human DNA, followed by filtering of residual reads during analysis.
+
 ## See it in practice
 
 - **Decide per sample, not per laboratory.** The smear grade is on the report already. Use it.

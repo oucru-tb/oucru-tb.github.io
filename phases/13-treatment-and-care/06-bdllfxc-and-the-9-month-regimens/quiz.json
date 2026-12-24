@@ -4,27 +4,27 @@
   {
    "stage": "pre",
    "q": {
-    "en": "When is a 9-month all-oral regimen preferred over BPaLM?",
-    "vi": "Khi nào ưu tiên phác đồ 9 tháng hoàn toàn đường uống hơn BPaLM?"
+    "en": "Which regimen does WHO recommend when BPaLM cannot be used in pregnancy or in a child?",
+    "vi": "WHO khuyến cáo phác đồ nào khi không dùng được BPaLM ở phụ nữ có thai hoặc trẻ em?"
    },
    "options": {
     "en": [
-     "Whenever the patient asks for it",
-     "When BPaLM cannot be used, for example in pregnancy or in children",
-     "When the strain is fluoroquinolone-resistant",
-     "When culture is negative"
+     "The 18-month regimen for everyone",
+     "BDLLfxC for 6 months, adjusted to the fluoroquinolone result",
+     "A regimen with an injectable drug",
+     "BPaLM at half dose"
     ],
     "vi": [
-     "Bất cứ khi nào người bệnh yêu cầu",
-     "Khi không dùng được BPaLM, ví dụ trong thai kỳ hoặc ở trẻ em",
-     "Khi chủng kháng fluoroquinolone",
-     "Khi nuôi cấy âm tính"
+     "Phác đồ 18 tháng cho mọi người",
+     "BDLLfxC trong 6 tháng, điều chỉnh theo kết quả fluoroquinolone",
+     "Phác đồ có thuốc tiêm",
+     "BPaLM với nửa liều"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Pretomanid data are limited in pregnancy and in young children.",
-    "vi": "Dữ liệu về pretomanid còn hạn chế ở thai kỳ và trẻ nhỏ."
+    "en": "Pretomanid data are limited in these groups. BEAT-TB included pregnant women and children from 6 years of age.",
+    "vi": "Dữ liệu về pretomanid còn hạn chế ở hai nhóm này. BEAT-TB có nhận phụ nữ có thai và trẻ từ 6 tuổi."
    }
   },
   {
@@ -42,41 +42,41 @@
     ],
     "vi": [
      "Không thua kém và nên dùng thường quy",
-     "Không chứng minh được non-inferiority; nhóm này có thể cần phác đồ dài hơn, tăng cường",
-     "Vượt trội so với standard of care",
+     "Chưa chứng minh được tính không thua kém; nhóm này có thể cần phác đồ dài hơn, tăng cường",
+     "Vượt trội so với điều trị chuẩn",
      "Bị dừng sớm vì vô hiệu"
     ]
    },
    "answer": 1,
    "explain": {
     "en": "87% versus 89%, adjusted risk difference 0.2% with a wide confidence interval.",
-    "vi": "87% so với 89%, chênh lệch nguy cơ hiệu chỉnh 0,2% với khoảng tin cậy rộng."
+    "vi": "87% so với 89%. Ở phân tích theo đề cương, khoảng tin cậy vượt biên không thua kém."
    }
   },
   {
    "stage": "check",
    "q": {
-    "en": "What practical advantage did the endTB 9-month regimens have over BPaL?",
-    "vi": "Các phác đồ endTB 9 tháng có ưu thế thực tế nào so với BPaL?"
+    "en": "What must be excluded before using an endTB 9-month regimen?",
+    "vi": "Phải loại trừ điều gì trước khi dùng phác đồ endTB 9 tháng?"
    },
    "options": {
     "en": [
-     "They are cheaper in every country",
-     "Lower linezolid exposure, so less linezolid toxicity",
-     "They need no DST",
-     "They are injectable"
+     "HIV infection",
+     "Fluoroquinolone resistance",
+     "Diabetes",
+     "Isoniazid resistance"
     ],
     "vi": [
-     "Rẻ hơn ở mọi quốc gia",
-     "Phơi nhiễm linezolid thấp hơn nên ít độc tính linezolid hơn",
-     "Không cần kháng sinh đồ",
-     "Có dạng tiêm"
+     "Nhiễm HIV",
+     "Kháng fluoroquinolone",
+     "Đái tháo đường",
+     "Kháng isoniazid"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Anaemia and peripheral neuropathy are the usual reasons linezolid is stopped.",
-    "vi": "Thiếu máu và bệnh thần kinh ngoại biên là lý do thường gặp phải ngừng linezolid."
+    "en": "endTB enrolled only people with fluoroquinolone-susceptible TB, and WHO recommends these regimens only where resistance is excluded.",
+    "vi": "endTB chỉ nhận người mắc lao còn nhạy fluoroquinolone, và WHO chỉ khuyến cáo các phác đồ này khi đã loại trừ kháng thuốc."
    }
   },
   {

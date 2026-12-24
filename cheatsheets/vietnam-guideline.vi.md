@@ -45,8 +45,8 @@ Lao màng não: thêm dexamethasone hoặc prednisolone, giảm liều dần tro
 
 | Mã | Phác đồ | Ghi chú |
 | --- | --- | --- |
-| **BPaLM** | 6 tháng, 7 ngày/tuần | ≥ 14 tuổi. Chống chỉ định: QTcF > 500 ms, BMI < 17 hoặc < 35 kg, có thai, lao ngoài phổi nặng (thần kinh trung ương, xương khớp, màng ngoài tim) |
-| **BPaL** | 6 đến 9 tháng | Kháng R kèm kháng fluoroquinolone |
+| **BPaLM** | 6 tháng, 7 ngày/tuần | ≥ 14 tuổi. Chống chỉ định: QTcF > 450 ms và các nguy cơ khác gây kéo dài QT, có thai hoặc cho con bú, lao ngoài phổi nặng (thần kinh trung ương, xương khớp, màng ngoài tim) |
+| **BPaL** | 6 đến 9 tháng | Kháng R kèm kháng fluoroquinolone. Chống chỉ định thêm: QTcF > 500 ms, BMI < 17 hoặc < 35 kg |
 | **C1a** | 4-6 Bdq(6) Lfx Pto E Z Hh Cfz / 5 Lfx Cfz Z E | Ngắn hạn, có prothionamid |
 | **C2a** | Như C1a, thay Pto bằng **Lzd** | **Ưu tiên** nơi quản lý được độc tính Lzd. Dùng cho **phụ nữ có thai** |
 | **C3** | 9-11 Bdq(6) Lfx Lzd Cfz (Z) | Ngắn hạn toàn đường uống |

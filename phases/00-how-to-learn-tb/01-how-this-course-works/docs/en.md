@@ -14,7 +14,7 @@ Bioinformaticians, microbiologists and clinicians start from very different plac
 
 ## The concept
 
-**Structure.** 15 phases, 171 lessons. Everyone takes Phases 00 to 03, then follows one track. Choose your track on the [Tracks](#/tracks) page.
+**Structure.** 15 phases, 177 lessons. Everyone takes Phases 00 to 03, then follows one track. Choose your track on the [Tracks](#/tracks) page.
 
 **Lesson types.**
 

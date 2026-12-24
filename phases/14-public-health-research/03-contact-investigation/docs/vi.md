@@ -52,6 +52,15 @@ Kết luận rút ra là mở rộng điều tra người tiếp xúc sang các 
 
 Lưu ý cách diễn đạt: đây là các con số "lên tới" trên nhiều nghiên cứu, không phải ước lượng gộp, nên chúng đặt ra giới hạn trên chứ không phải giá trị kỳ vọng.
 
+### Không phải ca chỉ điểm nào cũng lây như nhau
+
+Phần lớn người bệnh lao không lây cho ai hoặc chỉ lây cho rất ít người. Một số ít người gây ra phần lớn các ca thứ phát ([Brown 2026](https://doi.org/10.1016/s1473-3099%2826%2900168-4)). Hiện tượng này gọi là **siêu lây lan (superspreading)** và có hai hệ quả với điều tra người tiếp xúc:
+
+- **Số trung bình che khuất sự khác biệt.** Phần lớn các cuộc điều tra sẽ không tìm thấy ca bệnh nào, còn một số ít tìm thấy rất nhiều. Một cuộc điều tra không có kết quả chưa chứng tỏ quy trình kém.
+- **Số liệu dễ bị sai lệch.** Các ổ dịch lớn dễ được phát hiện và điều tra hơn. Bỏ sót ca chỉ điểm hoặc đường lây cũng làm sai ước lượng.
+
+Phần lớn bằng chứng đến từ những nơi có gánh nặng lao thấp, nên cần thận trọng khi áp dụng cho Việt Nam. Bài 06-05 trình bày số liệu chi tiết.
+
 ### Ai làm công việc này
 
 Ở hầu hết các nơi có gánh nặng bệnh cao, điều tra người tiếp xúc do **nhân viên y tế cộng đồng** thực hiện: họ đến thăm hộ gia đình, lập danh sách người tiếp xúc, sàng lọc và chuyển những người cần xét nghiệm.
@@ -121,3 +130,4 @@ Số liệu hiệu suất ủng hộ việc này: lên tới 8,1% người tiế
 
 - Madan A và cộng sự. TB yields from expanded contact tracing investigations. *Public Health Action* 2025. [PMID 40028636](https://pubmed.ncbi.nlm.nih.gov/40028636/) · [DOI](https://doi.org/10.5588/pha.24.0052)
 - Izhar MD và cộng sự. mHealth-supported tuberculosis contact investigation by community health workers in high-burden countries: a scoping review. *Glob Health Action* 2026. [PMID 42261846](https://pubmed.ncbi.nlm.nih.gov/42261846/) · [DOI](https://doi.org/10.1080/16549716.2026.2684132)
+- Brown TS và cộng sự. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/s1473-3099%2826%2900168-4)

@@ -69,6 +69,15 @@ The complex now counts ten human-adapted lineages, and their geography is not ra
 
 For Viet Nam this matters because the country sits where L1, L2 and L4 all circulate, so lineage is a variable in local studies rather than a constant.
 
+### Which species actually causes zoonotic TB
+
+About 140,000 people a year develop TB acquired from animals ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). *M. bovis* is usually assumed to be the only cause, but that does not hold everywhere.
+
+- **In South Asia the main cause is *M. orygis*.** In studies of patients of South Asian origin, *M. orygis* is found more often and *M. bovis* is rare.
+- **Human-to-human transmission of *M. bovis* is rare.** Most patients are infected directly from animals or from unpasteurised milk, so source finding should start with the herd and the food.
+
+For the laboratory, a test that only separates *M. tuberculosis* from *M. bovis* will miss *M. orygis*. Firm identification needs specific regions of difference or whole-genome sequencing.
+
 ## See it in practice
 
 - Molecular tests such as Xpert detect MTBC, not *M. tuberculosis* specifically. Species identification (for example by WGS or specific PCR) matters when *M. bovis* is suspected, because pyrazinamide will not work.
@@ -81,6 +90,7 @@ For Viet Nam this matters because the country sits where L1, L2 and L4 all circu
 - *M. tuberculosis* and *M. africanum* cause human TB; *M. bovis* is zoonotic and pyrazinamide resistant.
 - Regions of difference distinguish members; BCG lacks RD1.
 - NTM are outside the complex and are managed differently.
+- In South Asia, *M. orygis* rather than *M. bovis* is the main cause of zoonotic TB.
 
 ## Check yourself
 

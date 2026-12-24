@@ -61,6 +61,18 @@ Large contact cohorts have begun to turn the spectrum from a description into a 
 - **Resisters are measurable.** RePORT-India identified roughly 6% to 8% of contacts who stayed test-negative despite sustained exposure.
 - **Prognostic tests are close to the target.** The WHO target product profile for a TB prognostic test asks for at least 75% sensitivity and specificity. Cytokine combinations measured in IGRA supernatants, such as IP-10 with CCL19, or IL-8 with IL-10 and CCL3, have exceeded 80% for both. Metabolomic signatures perform less well. None of this has yet been made practical in a low-resource setting.
 
+### Risk is concentrated in the first months
+
+Studies that follow contacts show when, and in whom, the risk is highest ([Araújo-Pereira 2026](https://doi.org/10.1093/cid/ciag125)).
+
+- **Close contacts have 8 to 16 times the TB incidence** of the general population. Some 30% to 70% of close contacts become infected.
+- **Children under 5 are at high risk and progress fast.** A pooled analysis of more than 130,000 children in 34 countries found that 19% of infected children under 5 developed disease within 2 years, and 83% of those cases appeared within 90 days of exposure. Preventive treatment cut the risk by 91%. A child contact should be assessed now, not at the next visit.
+- **A positive IGRA or tuberculin skin test predicts poorly.** People who test positive carry a higher risk (hazard ratio 1.61 for IGRA and 1.72 for the skin test), yet only about 2.5% to 2.7% develop disease over 2 years.
+- **A negative IGRA does not remove the risk.** Among more than 60,000 IGRA-negative contacts in Singapore, 150 still developed TB. Diabetes, a smear-positive index case, and exposure in dormitories or nursing homes were the associated factors.
+- **Reversion from positive to negative is common.** It does not prove the bacteria have been cleared.
+
+Most TB in the community occurs in people with no recorded close contact. Contact investigation is necessary, but it does not replace case finding in the wider population.
+
 ## See it in practice
 
 ```media
@@ -81,13 +93,15 @@ Large contact cohorts have begun to turn the spectrum from a description into a 
 - Most infected people never get sick; risk is highest early and in immunocompromised people.
 - Subclinical TB is common and can transmit.
 - Untreated TB is often fatal.
+- In infected children under 5, 83% of cases appear within 90 days of exposure. Assess child contacts at once.
 
 ## Check yourself
 
 ```reveal
 [
  {"q": "A healthy 30-year-old has a positive IGRA and a normal chest X-ray. What state is this most likely?", "a": "TB infection without disease. Preventive treatment may be offered depending on risk factors and national policy."},
- {"q": "Why are recent contacts a priority for evaluation?", "a": "Most progression to disease happens within 2 years of infection."}
+ {"q": "Why are recent contacts a priority for evaluation?", "a": "Most progression to disease happens within 2 years of infection."},
+ {"q": "A contact with a negative IGRA asks whether follow-up is still needed. What do you say?", "a": "Yes. A negative IGRA lowers the risk but does not remove it. People with diabetes, or exposed to a smear-positive case, should know the symptoms and have a return visit."}
 ]
 ```
 
@@ -105,11 +119,11 @@ Large contact cohorts have begun to turn the spectrum from a description into a 
 - Drain PK et al. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018. [PMID 30021818](https://pubmed.ncbi.nlm.nih.gov/30021818/) · [DOI](https://doi.org/10.1128/CMR.00021-18)
 - Tiemersma EW et al. Natural history of tuberculosis. *PLoS One* 2011. [PMID 21483732](https://pubmed.ncbi.nlm.nih.gov/21483732/) · [DOI](https://doi.org/10.1371/journal.pone.0017601)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Araújo-Pereira M et al. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Duarte BB et al. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
-- Araújo-Pereira M et al. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)
 - Warner DF et al. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. *Nat Rev Microbiol* 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/) · [DOI](https://doi.org/10.1038/s41579-025-01201-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/)

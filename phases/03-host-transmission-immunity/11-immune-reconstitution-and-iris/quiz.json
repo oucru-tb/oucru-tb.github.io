@@ -35,13 +35,13 @@
    },
    "options": {
     "en": [
-     "About 15%",
+     "About 16 to 18%",
      "About 1%",
      "About 50%",
      "Over 80%"
     ],
     "vi": [
-     "Khoảng 15%",
+     "Khoảng 16 đến 18%",
      "Khoảng 1%",
      "Khoảng 50%",
      "Trên 80%"
@@ -49,8 +49,8 @@
    },
    "answer": 0,
    "explain": {
-    "en": "From a systematic review and meta-analysis across IRIS disease types.",
-    "vi": "Từ một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên các loại bệnh gây IRIS."
+    "en": "Two meta-analyses gave 15.7% (Müller 2010) and 18% (Namale 2015).",
+    "vi": "Hai phân tích gộp cho kết quả 15,7% (Müller 2010) và 18% (Namale 2015)."
    }
   },
   {

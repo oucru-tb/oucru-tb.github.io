@@ -64,6 +64,20 @@ Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp c�
 
 *Nguồn: Liu S và cộng sự. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms to advanced detection. 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/)*
 
+### Người bệnh nhiễm HIV và các đột biến có chi phí thích nghi cao
+
+Đột biến ở *rpoB* không giống nhau về chi phí thích nghi (fitness cost). S450L ít ảnh hưởng đến khả năng sinh trưởng nên chiếm ưu thế trong các chủng lây lan. Nhiều đột biến khác làm vi khuẩn sinh trưởng kém hơn. Một tổng quan hệ thống năm 2026 gồm 21 nghiên cứu đặt câu hỏi: ở người bệnh suy giảm miễn dịch, các đột biến kém thích nghi này có dễ tồn tại hơn không ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812))?
+
+| Nghiên cứu | Nhiễm HIV | Không nhiễm HIV | Nhận xét |
+| --- | --- | --- | --- |
+| 312 hệ gen từ 9 quốc gia | 72,3% mang đột biến *rpoB* kém thích nghi | 51,4% | Tỷ số chênh hiệu chỉnh 4,58 (khoảng tin cậy 95% từ 1,69 đến 12,44) |
+| Ethiopia | 80,0% | 14,3% | p = 0,041; cỡ mẫu nhỏ |
+| Uganda | | | Không có khác biệt có ý nghĩa thống kê |
+
+Kết quả gợi ý rằng khi miễn dịch suy giảm, áp lực loại bỏ các chủng kém thích nghi cũng giảm. Bằng chứng còn ít và chưa thống nhất, nên chưa thể coi đây là quy luật.
+
+**Ý nghĩa đối với xét nghiệm.** Một số đột biến trong nhóm này là đột biến ranh giới (borderline mutation), chỉ làm tăng nhẹ nồng độ ức chế tối thiểu của rifampicin. Ví dụ, đột biến L430P gặp ở 13,9% số chủng chỉ kháng rifampicin nhưng chỉ ở 1,1% số chủng đa kháng thuốc. Trong 10 chủng mang L430P được thử, 7 chủng cho kết quả nhạy cảm ở nồng độ 0,5 µg/ml. Kháng sinh đồ kiểu hình "nhạy cảm" vì vậy không loại trừ được đột biến có ý nghĩa. Các đột biến này cũng không hẳn là ngõ cụt: tại Bangladesh, tỷ lệ nằm trong cụm lây truyền là 35,6% ở chủng mang đột biến ranh giới và 34,5% ở chủng mang đột biến thường gặp.
+
 ## Trong thực tế
 
 - **Đơn trị liệu không chỉ là kê một thuốc.** Đơn trị liệu về mặt chức năng xảy ra khi phác đồ chỉ còn một thuốc mà chủng vẫn nhạy cảm, hoặc khi chỉ một thuốc đạt được nồng độ đủ tại tổn thương.
@@ -77,13 +91,15 @@ Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp c�
 - Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại.
 - Trong cùng một người bệnh, kháng cùng một thuốc có thể xuất hiện ở nhiều dòng vô tính cạnh tranh trước khi một dòng thắng.
 - Trong một nghiên cứu thực nghiệm, chủng dòng 2 thu nhận kháng thuốc nhanh hơn, nhưng các nghiên cứu khác không xác nhận tốc độ đột biến cao hơn.
+- Ở người bệnh nhiễm HIV, đột biến *rpoB* có chi phí thích nghi cao có thể gặp nhiều hơn, nhưng các nghiên cứu chưa thống nhất.
 
 ## Tự kiểm tra
 
 ```reveal
 [
  {"q": "Vì sao thêm một thuốc mới đơn lẻ vào phác đồ bốn thuốc đang thất bại lại gây kháng chính thuốc mới đó?", "a": "Vì quần thể đã kháng ba thuốc kia. Thuốc mới do đó trở thành đơn trị liệu về mặt chức năng, và những thể đột biến hiếm kháng nó sẽ được chọn lọc."},
- {"q": "Phiếu giải trình tự cho thấy katG S315T ở 23% số đoạn đọc. Điều đó nghĩa là gì?", "a": "Đây là kháng thuốc dị thể: một quần thể con kháng thuốc đã có mặt nhưng chưa chiếm ưu thế. Hãy xử trí như kháng thuốc, và dự kiến tỷ lệ đó sẽ tăng nếu áp lực thuốc tiếp tục."}
+ {"q": "Phiếu giải trình tự cho thấy katG S315T ở 23% số đoạn đọc. Điều đó nghĩa là gì?", "a": "Đây là kháng thuốc dị thể: một quần thể con kháng thuốc đã có mặt nhưng chưa chiếm ưu thế. Hãy xử trí như kháng thuốc, và dự kiến tỷ lệ đó sẽ tăng nếu áp lực thuốc tiếp tục."},
+ {"q": "Kháng sinh đồ kiểu hình nhạy cảm với rifampicin nhưng giải trình tự thấy rpoB L430P. Có thể bỏ qua đột biến này không?", "a": "Không. L430P là đột biến ranh giới, chỉ làm tăng nhẹ nồng độ ức chế tối thiểu. Trong một nghiên cứu, 7 trên 10 chủng mang đột biến này cho kết quả nhạy cảm ở nồng độ 0,5 µg/ml. Cần đối chiếu với danh mục đột biến của WHO và hội chẩn trước khi quyết định phác đồ."}
 ]
 ```
 
@@ -102,6 +118,7 @@ Câu hỏi thực hành đối với phòng xét nghiệm là phương pháp c�
 - Ford CB và cộng sự. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
 - Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
 - Castro RAD và cộng sự. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
+- Mukhtar M và cộng sự. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)
 
 ### Tổng quan gần đây
 

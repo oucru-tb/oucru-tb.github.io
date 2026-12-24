@@ -39,6 +39,10 @@ Lưu ý quan trọng đến từ một tổng quan hệ thống (systematic revi
 
 Vì vậy, chuyển âm nuôi cấy có ích để trấn an người bệnh và làm chỉ số theo dõi cho chương trình, nhưng không dùng để kết luận một cá nhân đã khỏi, cũng không dùng để rút ngắn điều trị cho họ.
 
+### Dấu ấn sinh học thay cho nuôi cấy: đã dùng được chưa
+
+Chưa. [McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306) tổng quan 678 dấu ấn sinh học từ 41 nghiên cứu và đối chiếu với tiêu chuẩn của WHO. Không dấu ấn nào đo **trong khi điều trị** đạt ngưỡng tối thiểu để dự báo kết cục lâu dài. Nuôi cấy vẫn là xét nghiệm tham chiếu, dù chậm và chỉ dự báo tái phát ở mức vừa phải.
+
 ### Lịch theo dõi trông thế nào
 
 - **Lao nhạy thuốc:** soi AFB hoặc nuôi cấy cuối giai đoạn tấn công và cuối đợt điều trị; cân nặng mỗi lần khám, chỉnh liều khi đổi dải cân nặng.
@@ -92,10 +96,10 @@ Một phụ nữ dùng phác đồ chuẩn sáu tháng có AFB dương cuối th
 - Horne DJ và cộng sự. Sputum monitoring during tuberculosis treatment for predicting outcome: systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20510279](https://pubmed.ncbi.nlm.nih.gov/20510279/) · [DOI](https://doi.org/10.1016/S1473-3099(10)70071-2)
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- McClean MCW và cộng sự. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- McClean MCW và cộng sự. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)
 - Gillespie SH, Sabiiti W. Tuberculosis molecular bacterial load assay in the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 39705386](https://pubmed.ncbi.nlm.nih.gov/39705386/) · [DOI](https://doi.org/10.1097/QCO.0000000000001084)

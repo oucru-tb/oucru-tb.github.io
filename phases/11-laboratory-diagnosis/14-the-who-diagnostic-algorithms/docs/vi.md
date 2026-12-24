@@ -29,6 +29,20 @@ Lý do là phép tính số học. Nhuộm soi bỏ sót khoảng một nửa s�
 4. **Không phát hiện lao, nhưng nghi ngờ lâm sàng vẫn còn** → đừng dừng lại. Làm lại trên bệnh phẩm tốt hơn, gửi nuôi cấy, cân nhắc loại bệnh phẩm khác, và cân nhắc điều trị theo lâm sàng ở người bệnh nặng.
 5. **Nuôi cấy và kháng sinh đồ song song** cho mọi người nếu nguồn lực cho phép, và luôn luôn ở người đã từng điều trị và người thất bại điều trị.
 
+### Những thay đổi gần đây trong lựa chọn xét nghiệm đầu tiên
+
+Thuật toán không đổi về nguyên tắc, nhưng có thêm lựa chọn ở bước 1 ([Walzl 2026](https://doi.org/10.1016/j.lanmic.2026.101435), [Horne 2026](https://doi.org/10.1002/14651858.cd016396)).
+
+| Tình huống | Lựa chọn |
+| --- | --- |
+| Tuyến huyện trở lên, có đờm | Xpert Ultra hoặc Truenat |
+| Tuyến cơ sở, không có máy Xpert | Xét nghiệm phân tử gần nơi chăm sóc; độ nhạy thấp hơn Xpert Ultra khoảng 7,5 điểm phần trăm |
+| Người lớn và trẻ vị thành niên không khạc được đờm | Mẫu phết lưỡi, theo khuyến cáo của WHO [tháng 3 năm 2026](https://www.who.int/news/item/24-03-2026-who-recommends-new-diagnostic-tools-to-help-end-tb) |
+| Nguồn lực rất hạn chế | Gộp mẫu đờm |
+| Người nhiễm HIV có triệu chứng hoặc bệnh nặng | Làm song song xét nghiệm phân tử và LF-LAM |
+
+Xét nghiệm phân tử gần nơi chăm sóc không báo kháng rifampicin. Nếu chọn xét nghiệm này ở bước 1, kết quả dương tính phải được nối ngay với một xét nghiệm kháng thuốc ở bước 2.
+
 ### Thuật toán rẽ nhánh ở đâu
 
 | Nhóm | Thay đổi trong chuỗi |
@@ -110,6 +124,8 @@ Một thuật toán mã hóa xác suất tiền nghiệm của từng bước. C
 - Kay AW và cộng sự. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
 
 ### Tổng quan gần đây
 

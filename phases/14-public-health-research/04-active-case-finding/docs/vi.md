@@ -29,6 +29,26 @@ Nếu phần lớn lây truyền xảy ra trước khi có triệu chứng thì 
 {"items": [{"kind": "image", "src": "media/asymptomatic-duration-countries.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579670/", "title": "Thời gian mắc lao có vi khuẩn trước khi được chẩn đoán, ước tính ở 11 nước", "note": "Vùng màu đỏ là giai đoạn chưa có triệu chứng. Ở Việt Nam, giai đoạn này ước tính khoảng nửa năm, còn tổng thời gian trước khi được phát hiện là 21 tháng (khoảng tin cậy 95% từ 18 đến 24). Hệ thống chờ người bệnh tự đến khám không thể rút ngắn phần màu đỏ. Đây là kết quả mô hình.", "credit": "Ku CC et al., BMC Med 2021;19:298, Figure 2. CC BY 4.0.", "w": 778, "h": 517}]}
 ```
 
+### Lao không triệu chứng: con số phụ thuộc vào định nghĩa
+
+Năm 2025, WHO chọn thuật ngữ **lao không triệu chứng (asymptomatic TB)** cho người có bằng chứng vi khuẩn học của lao phổi mà không có ho, sốt, ra mồ hôi đêm hoặc sụt cân. Nhiều nghiên cứu trước đó dùng "lao cận lâm sàng" theo nghĩa rộng hơn, gồm cả người có triệu chứng nhẹ ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+Một phân tích gộp dữ liệu từng người bệnh từ các điều tra tỷ lệ hiện mắc, được [Duarte 2026](https://doi.org/10.1093/cid/ciag150) dẫn lại, cho thấy định nghĩa làm thay đổi kết quả đến mức nào:
+
+| Định nghĩa | Tỷ lệ trong số ca lao có bằng chứng vi khuẩn học |
+| --- | --- |
+| Không ho kéo dài từ 2 tuần trở lên | 82,8% |
+| Không ho | 62,5% |
+| Không có triệu chứng nào trong bốn triệu chứng của WHO | 27,7% |
+
+Trong số người không ho, 23,1% có kết quả soi đờm dương tính.
+
+**Diễn biến tự nhiên.** Trong 1 đến 2 năm, khoảng 20 đến 30% tiến triển thành lao có triệu chứng và một tỷ lệ tương tự tự thoái lui.
+
+**Vai trò trong lây truyền còn chưa chắc chắn.** Các mô hình ước tính tỷ lệ lây truyền từ nhóm này rất khác nhau, từ hơn một phần ba đến phần lớn. Các tác giả nhấn mạnh rằng lây truyền trực tiếp từ người không triệu chứng **chưa được chứng minh**. Con số 80% ở phần trên là ước tính từ mô hình, không phải số đo trực tiếp.
+
+**Cách sàng lọc được đề xuất** gồm hai bước: chụp X-quang ngực di động có phần mềm hỗ trợ đọc, sau đó xét nghiệm phân tử khẳng định.
+
 ### Thử nghiệm tại Việt Nam
 
 Một can thiệp phát hiện ca bệnh chủ động trên toàn cộng đồng kéo dài bốn năm đã **làm giảm tỷ lệ hiện mắc lao 44% so với nhóm không can thiệp, với tỷ số hiện mắc 0,56 (khoảng tin cậy 95% từ 0,40 đến 0,78, p < 0,001)** ([Coleman 2024](https://doi.org/10.3390/tropicalmed9090214)).
@@ -70,7 +90,7 @@ Sàng lọc theo triệu chứng sẽ bỏ sót lao cận lâm sàng, vốn có 
 
 ## Ý chính
 
-- Lao cận lâm sàng có thể chiếm một nửa số ca hiện mắc, và ước tính 80% lây truyền xảy ra trước khi có triệu chứng, nên hệ thống khởi động bằng triệu chứng không chặn được lây truyền.
+- Lao cận lâm sàng có thể chiếm một nửa số ca hiện mắc, và mô hình ước tính tới 80% lây truyền xảy ra trước khi có triệu chứng. Lây truyền trực tiếp từ nhóm này chưa được chứng minh, nhưng hệ thống chỉ khởi động bằng triệu chứng chắc chắn bỏ sót nhiều ca bệnh.
 - Một can thiệp toàn cộng đồng kéo dài bốn năm ở nông thôn Việt Nam làm giảm tỷ lệ hiện mắc 44%, tỷ số hiện mắc 0,56 (0,40 đến 0,78).
 - ZAMSTAR, dùng phòng khám lưu động và soi đờm trực tiếp, không cho thấy hiệu quả; thiết kế và độ nhạy của xét nghiệm quyết định phát hiện ca bệnh chủ động có hiệu quả hay không.
 - WHO khuyến cáo phát hiện ca bệnh chủ động toàn cộng đồng ở nơi có số mới mắc cao, nhưng việc áp dụng còn thiếu ở chính những cộng đồng được lợi nhiều nhất.
@@ -80,7 +100,7 @@ Sàng lọc theo triệu chứng sẽ bỏ sót lao cận lâm sàng, vốn có 
 
 ```quiz
 [
- {"q": "Vì sao một hệ thống y tế khởi động bằng triệu chứng không chặn được lây truyền?", "options": ["Vì triệu chứng khó mô tả", "Vì ước tính 80% lây truyền xảy ra trước khi có triệu chứng, và lao cận lâm sàng có thể chiếm một nửa số ca hiện mắc", "Vì người bệnh giấu triệu chứng", "Vì triệu chứng xuất hiện quá sớm"], "answer": 1, "explain": "Người mắc lao cận lâm sàng (subclinical TB) không thấy mình ốm nên không đi khám, nhưng vẫn có khả năng lây."},
+ {"q": "Vì sao một hệ thống y tế khởi động bằng triệu chứng không chặn được lây truyền?", "options": ["Vì triệu chứng khó mô tả", "Vì mô hình ước tính tới 80% lây truyền xảy ra trước khi có triệu chứng, và lao cận lâm sàng có thể chiếm một nửa số ca hiện mắc", "Vì người bệnh giấu triệu chứng", "Vì triệu chứng xuất hiện quá sớm"], "answer": 1, "explain": "Người mắc lao cận lâm sàng (subclinical TB) không thấy mình ốm nên không đi khám, nhưng vẫn có khả năng lây."},
  {"q": "Can thiệp toàn cộng đồng kéo dài bốn năm ở nông thôn Việt Nam đạt được gì?", "options": ["Không có hiệu quả đo được", "Giảm 44% tỷ lệ hiện mắc, tỷ số hiện mắc 0,56 (khoảng tin cậy 95% từ 0,40 đến 0,78)", "Chỉ giảm 10% tử vong", "Tăng số thông báo mà tỷ lệ hiện mắc không đổi"], "answer": 1, "explain": "Nghiên cứu chứng minh rằng phát hiện ca bệnh chủ động trên toàn dân làm giảm lây truyền trong thời hiện đại."},
  {"q": "Vì sao ZAMSTAR không thấy khác biệt giữa cộng đồng can thiệp và cộng đồng so sánh?", "options": ["Vì hai cộng đồng giống hệt nhau", "Vì dùng phòng khám lưu động thay vì đến từng nhà, và dùng soi đờm trực tiếp, vốn loại trừ phần lớn số ca bệnh", "Vì kéo dài quá lâu", "Vì chỉ sàng lọc trẻ em"], "answer": 1, "explain": "Một chương trình phát hiện ca bệnh chủ động chỉ tốt bằng xét nghiệm mà nó sử dụng."},
  {"q": "Vì sao lợi ích của sàng lọc nằm ở lây truyền tránh được nhiều hơn là ở số tử vong tránh được?", "options": ["Vì sàng lọc không phát hiện được bệnh nặng", "Vì sàng lọc chủ yếu tìm ra người có diễn tiến bệnh kéo dài hơn, nhóm có tử vong thấp hơn nhưng lây truyền nhiều hơn", "Vì số tử vong không được tính", "Vì lây truyền dễ đo hơn"], "answer": 1, "explain": "Đây là hiệu ứng chọn mẫu thiên lệch theo thời gian mắc bệnh, vốn có trong mọi chương trình sàng lọc."}
@@ -103,3 +123,4 @@ Sàng lọc theo triệu chứng sẽ bỏ sót lao cận lâm sàng, vốn có 
 
 - Coleman M và cộng sự. Community-Wide Active Case Finding for Tuberculosis: Time to Use the Evidence We Have. *Trop Med Infect Dis* 2024. [PMID 39330903](https://pubmed.ncbi.nlm.nih.gov/39330903/) · [DOI](https://doi.org/10.3390/tropicalmed9090214)
 - Kendall EA, Dowdy DW. The health impact of identifying a person with tuberculosis through systematic screening. *Lancet Infect Dis* 2025. [PMID 40409325](https://pubmed.ncbi.nlm.nih.gov/40409325/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900214-2)
+- Duarte BB và cộng sự. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150)

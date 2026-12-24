@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "How long does the Vietnamese guideline treat adult bone and joint TB?",
+    "vi": "Hướng dẫn của Bộ Y tế điều trị lao xương khớp ở người lớn trong bao lâu?"
+   },
+   "options": {
+    "en": [
+     "4 months",
+     "6 months",
+     "12 months: 2HRZE/10RHE",
+     "24 months"
+    ],
+    "vi": [
+     "4 tháng",
+     "6 tháng",
+     "12 tháng: 2HRZE/10RHE",
+     "24 tháng"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "Several reviews cite 9 months, and some trials cured with 6. In Viet Nam follow the national guideline.",
+    "vi": "Một số tổng quan nêu 9 tháng và vài thử nghiệm chữa khỏi với 6 tháng. Tại Việt Nam cần theo hướng dẫn quốc gia."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "What is the role of surgery in spinal TB?",
@@ -103,6 +129,32 @@
    "explain": {
     "en": "Drug treatment is the cornerstone; surgery has defined indications.",
     "vi": "Thuốc là nền tảng; phẫu thuật có những chỉ định xác định."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Which synovial specimen gives the higher culture yield in joint TB?",
+    "vi": "Trong lao khớp, bệnh phẩm nào có tỷ lệ nuôi cấy dương tính cao hơn?"
+   },
+   "options": {
+    "en": [
+     "Synovial fluid",
+     "Synovial tissue",
+     "Venous blood",
+     "Urine"
+    ],
+    "vi": [
+     "Dịch khớp",
+     "Mô màng hoạt dịch",
+     "Máu tĩnh mạch",
+     "Nước tiểu"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In one series culture was positive in 31% of fluid and 90% of tissue samples.",
+    "vi": "Trong một loạt ca, nuôi cấy dương tính ở 31% mẫu dịch và 90% mẫu mô."
    }
   }
  ]

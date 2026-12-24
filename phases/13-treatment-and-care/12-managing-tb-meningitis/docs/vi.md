@@ -29,9 +29,43 @@ Phản ứng hiển nhiên là tăng liều rifampicin và thêm một fluoroqui
 {"items": [{"kind": "image", "src": "media/cns-drug-penetration-rabbit.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13436124/", "title": "Mức thấm của sáu thuốc vào dịch não tủy và mô thần kinh so với huyết tương, trên thỏ mắc lao màng não", "note": "Cột màu cam là dịch não tủy. Pyrazinamide (0,98) và isoniazid (0,85) thấm tốt, rifampicin chỉ 0,08. Bedaquiline gần như không có trong dịch não tủy (0,01) nhưng rất cao ở màng não, nên nồng độ trong dịch não tủy không đại diện cho mô. Đây là số liệu trên động vật.", "credit": "Calderin JM et al., Antimicrob Agents Chemother 2026;70:e0026126, Figure 4. CC BY 4.0.", "w": 735, "h": 357}]}
 ```
 
+### Đọc kỹ thử nghiệm phác đồ tăng cường
+
+[Heemskerk 2016](https://doi.org/10.1056/nejmoa1507062) thực hiện thử nghiệm mù đôi trên 817 người lớn tại hai bệnh viện ở Việt Nam, trong đó 349 người nhiễm HIV. Nhóm tăng cường dùng rifampicin 15 mg/kg và thêm levofloxacin 20 mg/kg mỗi ngày trong 8 tuần đầu. Nhóm chuẩn dùng rifampicin 10 mg/kg.
+
+| Kết quả sau 9 tháng | Tăng cường | Chuẩn |
+| --- | --- | --- |
+| Tử vong | 113 trên 408 | 114 trên 409 |
+| Co giật | 23 | 11 |
+| Hạ natri máu độ 3 hoặc 4 | 112 | 81 |
+
+Tỷ số nguy cơ tử vong là 0,94 (khoảng tin cậy 95% từ 0,73 đến 1,22). Nhóm có thể được lợi là người nhiễm chủng kháng isoniazid, nhưng tín hiệu này chưa đạt ý nghĩa thống kê (p = 0,06). Trong số người có kết quả nuôi cấy, 26,7% nhiễm chủng kháng isoniazid. Vì vậy xét nghiệm kháng isoniazid ở lao màng não có giá trị thực tế.
+
+### Liều rifampicin cao hơn nữa cũng không giúp ích
+
+Một giả thuyết cho rằng liều 15 mg/kg vẫn quá thấp. Các nghiên cứu dược động học ủng hộ giả thuyết này: với 35 mg/kg đường uống, 18 trên 19 người đạt nồng độ rifampicin trong dịch não tủy trên ngưỡng ức chế, so với 2 trên 18 người ở liều chuẩn ([Gray 2026](https://doi.org/10.1080/14656566.2026.2686440)).
+
+Thử nghiệm giai đoạn 3 HARVEST đã kiểm chứng liều 35 mg/kg trên 499 người ở Indonesia, Nam Phi và Uganda, 61% nhiễm HIV. Liều cao **không làm giảm tử vong** sau 6 tháng (tỷ số nguy cơ 1,17; khoảng tin cậy 95% từ 0,89 đến 1,54). Hai phân nhóm có tử vong cao hơn khoảng 2 lần: người đang dùng thuốc kháng virus khi nhập viện, và người có dưới 5 bạch cầu trong một milimét khối dịch não tủy ([Gray 2026](https://doi.org/10.1080/14656566.2026.2686440)).
+
+Nồng độ thuốc tốt hơn đã không chuyển thành sống còn tốt hơn. Một cách giải thích là phần lớn tổn thương trong lao màng não do phản ứng viêm gây ra, không do thiếu tác dụng diệt khuẩn. Các thử nghiệm khác về rifampicin liều cao, linezolid và phác đồ 6 tháng vẫn đang tiến hành.
+
 ### Nhiệm vụ 2: corticosteroid
 
 Dexamethasone bổ trợ đã cải thiện sống còn trong một thử nghiệm ngẫu nhiên ở trẻ vị thành niên và người lớn mắc lao màng não. Vì vậy corticosteroid là điều trị bổ trợ chuẩn, giảm liều dần trong nhiều tuần. Lợi ích là trên sống còn; còn việc corticosteroid có giảm tàn tật ở những người sống sót hay không thì chưa rõ bằng.
+
+### Corticosteroid: ai được lợi, và lợi ích gì
+
+[Thwaites 2004](https://doi.org/10.1056/nejmoa040573) phân ngẫu nhiên 545 người trên 14 tuổi tại Thành phố Hồ Chí Minh dùng dexamethasone hoặc giả dược. Dexamethasone làm giảm nguy cơ tử vong (nguy cơ tương đối 0,69; khoảng tin cậy 95% từ 0,52 đến 0,92). Tỷ lệ tàn tật nặng ở người sống sót không giảm: 18,2% ở nhóm dexamethasone so với 13,8% ở nhóm giả dược (p = 0,27).
+
+Ba câu hỏi đã được trả lời thêm sau đó ([Gray 2026](https://doi.org/10.1080/14656566.2026.2686440)):
+
+| Câu hỏi | Kết quả |
+| --- | --- |
+| Lợi ích có kéo dài không? | Tổng quan Cochrane năm 2016 thấy tử vong giảm khoảng 25% ở thời điểm 2 đến 24 tháng, nhưng không còn rõ sau 5 năm. |
+| Người nhiễm HIV có được lợi không? | Thử nghiệm tại Việt Nam và Indonesia trên 520 người không chứng minh được (tỷ số nguy cơ 0,85; khoảng tin cậy 95% từ 0,66 đến 1,10). Kết quả không loại trừ một lợi ích nhỏ. |
+| Có nên chọn người dùng theo gen *LTA4H* không? | Thử nghiệm năm 2026 trên 613 người không nhiễm HIV, kiểu gen CT hoặc CC: 35,4% tử vong hoặc có biến cố thần kinh mới khi dùng dexamethasone, so với 35,7% khi dùng giả dược. Kết quả chưa chứng minh được giả dược không thua kém. |
+
+Các tác giả của thử nghiệm năm 2026 kết luận vẫn nên dùng dexamethasone cho mọi người không nhiễm HIV mắc lao màng não, bất kể kiểu gen.
 
 ### Nhiệm vụ 3: các biến chứng
 
@@ -47,6 +81,23 @@ Phần lớn tử vong và tàn tật trong lao màng não đến từ khối vi
 | Độc tính thuốc | Viêm gan, thay đổi thị lực, bệnh thần kinh | Chồng lấn với chính bản thân bệnh |
 
 **Ý thức giảm dần trong lúc điều trị không phải là lý do để kết luận thuốc đang thất bại.** Hãy nghĩ đến não úng thủy, đột quỵ, natri, co giật và phản ứng nghịch thường trước khi nghĩ đến kháng thuốc.
+
+### Phản ứng nghịch thường: thường gặp và gây hậu quả
+
+[Carter 2026](https://doi.org/10.1016/j.jinf.2026.106778) theo dõi 229 người lớn không nhiễm HIV mắc lao hệ thần kinh trung ương tại 20 bệnh viện ở Anh. Trong 12 tháng đầu, 21% có phản ứng nghịch thường (khoảng tin cậy 95% từ 16 đến 27%).
+
+- **Thời điểm:** trung vị 40 ngày sau khi bắt đầu điều trị.
+- **Biểu hiện:** đau đầu (56%), rối loạn ý thức (46%), dấu thần kinh khu trú (36%).
+- **Yếu tố nguy cơ:** tìm thấy vi khuẩn lao trong dịch não tủy, có u lao lúc đầu, bệnh nặng hơn, tỷ lệ bạch cầu trung tính trong dịch não tủy cao.
+- **Hậu quả:** nhiều người cần phẫu thuật thần kinh hơn và nằm viện lâu hơn (trung vị 49 ngày so với 21 ngày).
+
+Phần lớn được dùng lại hoặc tăng liều corticosteroid. Khoảng 40% được dùng thêm methylprednisolone liều cao, thalidomide hoặc infliximab. Chưa có thử nghiệm ngẫu nhiên nào cho biết lựa chọn nào tốt hơn.
+
+### Hạ natri máu và não úng thủy
+
+Hạ natri máu gặp ở khoảng 40 đến 50% người bệnh. Hai cơ chế chính cần xử trí **ngược nhau**: hội chứng tiết hormon chống bài niệu không thích hợp thường được hạn chế dịch, còn hội chứng mất muối do não cần bù dịch và muối. Hạn chế dịch nhầm ở người đang mất muối có thể làm giảm thể tích tuần hoàn và gây hại ([Wilkinson 2017](https://doi.org/10.1038/nrneurol.2017.120)).
+
+Khoảng 80% não úng thủy trong lao màng não là thể thông. Thể này có thể điều trị nội khoa bằng thuốc lợi tiểu và chọc dịch não tủy nhiều lần. Thể tắc nghẽn cần dẫn lưu não thất ổ bụng hoặc mở thông sàn não thất ba qua nội soi ([Wilkinson 2017](https://doi.org/10.1038/nrneurol.2017.120)).
 
 ### Nhiệm vụ 4: HIV và thời điểm bắt đầu thuốc kháng virus
 
@@ -85,10 +136,11 @@ Lao màng não được quản lý phối hợp: bác sĩ lâm sàng, phòng xé
 ## Ý chính
 
 - Isoniazid và pyrazinamide thấm tốt vào dịch não tủy; rifampicin và ethambutol thì không.
-- Phác đồ tăng cường với rifampicin liều cao và một fluoroquinolone đã không cải thiện sống còn trong một thử nghiệm ngẫu nhiên, nên không phải là chuẩn mực.
+- Rifampicin liều cao không cải thiện sống còn, ở cả liều 15 mg/kg kèm levofloxacin và liều 35 mg/kg, nên không phải là điều trị thường quy.
 - Dexamethasone bổ trợ đã cải thiện sống còn và là chuẩn mực, giảm liều dần trong nhiều tuần.
 - Phần lớn các đợt xấu đi sớm là biến chứng: não úng thủy, đột quỵ, natri hoặc phản ứng nghịch thường, chứ không phải thuốc thất bại.
 - Lao màng não là ngoại lệ với việc dùng thuốc kháng virus sớm ở người nhiễm HIV; thời điểm phải thận trọng và theo hướng dẫn hiện hành.
+- Phản ứng nghịch thường gặp ở khoảng một phần năm người bệnh, thường khoảng 40 ngày sau khi bắt đầu điều trị.
 
 ## Tự kiểm tra
 
@@ -118,11 +170,12 @@ Lao màng não được quản lý phối hợp: bác sĩ lâm sàng, phòng xé
 - Wilkinson RJ và cộng sự. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Abdool Karim SS và cộng sự. Integration of antiretroviral therapy with tuberculosis treatment (SAPiT). *N Engl J Med* 2011. [PMID 22010915](https://pubmed.ncbi.nlm.nih.gov/22010915/) · [DOI](https://doi.org/10.1056/NEJMoa1014181)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Gray RM và cộng sự. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
+- Carter EC và cộng sự. Incidence, risk factors and management of paradoxical reaction in central nervous system tuberculosis in the United Kingdom. *J Infect* 2026. [PMID 42242389](https://pubmed.ncbi.nlm.nih.gov/42242389/) · [DOI](https://doi.org/10.1016/j.jinf.2026.106778)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Donovan J và cộng sự. A clinical practice guideline for tuberculous meningitis. *Lancet Infect Dis* 2026 (đính chính: Lancet Infect Dis. 2025 Dec;25(12):e684). [PMID 40840485](https://pubmed.ncbi.nlm.nih.gov/40840485/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900364-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12419961/)
-- Gray RM và cộng sự. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
 - Nasiri MJ và cộng sự. A systematic review and meta-analysis of steroid use for treatment of TB meningitis. *Int J Tuberc Lung Dis* 2026. [PMID 42374702](https://pubmed.ncbi.nlm.nih.gov/42374702/) · [DOI](https://doi.org/10.5588/ijtld.25.0588)

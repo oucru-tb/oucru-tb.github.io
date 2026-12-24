@@ -64,6 +64,18 @@ Cần đọc kỹ dòng cuối. Một xét nghiệm phát hiện chưa tới m�
 
 Trong lịch sử, kháng sinh đồ thường được xây dựng nhiều năm sau khi thuốc đã đến tay người bệnh. Một bài báo đề xuất khung làm việc trong đó kháng sinh đồ được phát triển ngay trong quá trình phát triển thuốc, với việc lập hồ sơ kháng thuốc từ giai đoạn sớm và xác định ECOFF trước khi triển khai rộng, cùng với hợp tác có cấu trúc giữa nhà phát triển thuốc, nhà sản xuất xét nghiệm, cơ quan quản lý, nhà tài trợ và nhà hoạch định chính sách ([Saluzzo 2026](https://doi.org/10.1016/S1473-3099%2825%2900547-X)). Khoảng trống cần lấp chính là tình huống đã xảy ra với bedaquiline: kháng thuốc xuất hiện trong chương trình trước khi có bất kỳ xét nghiệm thường quy nào để phát hiện.
 
+### Hai ví dụ cho thấy ngưỡng quyết định kết quả
+
+**Bedaquiline.** Trong 1.961 chủng của bộ dữ liệu CRyPTIC, trung vị nồng độ ức chế tối thiểu là 0,06 mg/L ở chủng không có protein bị cắt cụt và 0,25 mg/L ở chủng có MmpR5 bị cắt cụt. Ngưỡng dịch tễ học cũng là 0,25 mg/L. Vì vậy 34% số chủng có MmpR5 bị cắt cụt được xếp là nhạy, dù nồng độ ức chế đã tăng ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)).
+
+**Ethambutol.** Một nghiên cứu tại Trung Quốc đo 159 chủng lao đa kháng bằng phiến Sensititre. Trong 50 chủng có giá trị 4 µg/mL, 47 chủng mang đột biến ở các gen liên quan. Nếu lấy ngưỡng 4 µg/mL, các chủng này được xếp là nhạy; nếu lấy ngưỡng 2 µg/mL, chúng được xếp là kháng và kết quả khớp với kiểu gen hơn ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)).
+
+Cả hai ví dụ dẫn đến cùng một cách đọc: khi giá trị đo nằm tại ngưỡng hoặc cách ngưỡng một bậc, cần ghi kèm giá trị đo và tên đột biến.
+
+### Nồng độ ức chế tối thiểu chỉ là một nửa của phép so sánh
+
+Nửa còn lại là nồng độ thuốc trong cơ thể người bệnh. Với cùng một liều isoniazid, diện tích dưới đường cong ở người acetyl hóa nhanh chỉ bằng khoảng một nửa ở người acetyl hóa chậm (19,5 so với 40,4 µg·giờ/mL) ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). Như vậy, một giá trị nồng độ ức chế tối thiểu ở mức ranh giới có ý nghĩa khác nhau giữa hai người bệnh. Bài 05-02 trình bày về gen NAT2 và bài 13-10 trình bày về đo nồng độ thuốc.
+
 ## Trong thực tế
 
 Hai chủng đều được báo "kháng moxifloxacin" bằng phương pháp nồng độ tới hạn. Giải trình tự cho thấy một chủng mang *gyrA* A90V, chủng kia mang D94G. Đo MIC cho kết quả 1 µg/mL và 8 µg/mL.
@@ -77,6 +89,7 @@ Chủng thứ nhất vẫn có thể đáp ứng với moxifloxacin liều cao; 
 - Kháng mức ranh giới nghĩa là cao hơn hoang dại nhưng gần nồng độ tới hạn, và đây là vùng mà kết quả kiểu hình và kiểu gen bất đồng nhiều nhất.
 - Phiến Sensititre MYCOTB hoạt động tốt với rifampicin và isoniazid (độ nhạy khoảng 0,98) nhưng kém với cycloserine (độ nhạy gộp 0,436).
 - Thuốc mới đến tay người bệnh trước khi có kháng sinh đồ; giải pháp được đề xuất là xây dựng xét nghiệm ngay trong quá trình phát triển thuốc.
+- Khi giá trị đo nằm tại ngưỡng, đổi ngưỡng một bậc có thể đổi cả kết luận; bedaquiline và ethambutol là hai ví dụ.
 
 ## Tự kiểm tra
 
@@ -105,3 +118,6 @@ Chủng thứ nhất vẫn có thể đáp ứng với moxifloxacin liều cao; 
 
 - D DR và cộng sự. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26)
 - Saluzzo F và cộng sự. Future-proofing tuberculosis therapy: framework for concurrent drug and resistance testing development. *Lancet Infect Dis* 2026. [PMID 42223242](https://pubmed.ncbi.nlm.nih.gov/42223242/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900547-X)
+- Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
+- Li MC và cộng sự. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)
+- Miyahara R và cộng sự. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)

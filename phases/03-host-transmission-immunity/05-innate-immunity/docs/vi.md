@@ -40,6 +40,16 @@ Vì sao một tác nhân chỉ cần hít vào với số lượng rất nhỏ v
 {"prompt": "Ghép thành phần bẩm sinh với vai trò chính trong bệnh lao.", "pairs": [["Đại thực bào phế nang", "Tế bào đầu tiên bắt vi khuẩn hít vào"], ["Tế bào đuôi gai", "Mang kháng nguyên đến hạch để hoạt hóa tế bào T"], ["TLR2", "Nhận biết lipoprotein vi khuẩn trên bề mặt tế bào"], ["cGAS–STING", "Nhận biết ADN vi khuẩn trong bào tương"], ["Bạch cầu trung tính", "Nhiều trong bệnh hoạt động và liên quan tổn thương mô"]]}
 ```
 
+### Miễn dịch thích ứng bị trì hoãn ở nhiều bước
+
+Trên chuột, tế bào đuôi gai mang *M. tuberculosis* chỉ đến hạch và hoạt hóa tế bào T sau **9 đến 11 ngày**. Với nhiều tác nhân gây bệnh hô hấp khác, bước này chỉ mất 1 đến 3 ngày ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)). Sau đó còn thêm các rào cản khác ([Ramakrishnan 2012](https://doi.org/10.1038/nri3211), [Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)):
+
+1. **Đến muộn.** Tế bào T điều hòa đặc hiệu với vi khuẩn làm chậm sự di chuyển của tế bào T hiệu ứng vào u hạt.
+2. **Nhận diện kém.** Trong u hạt, chỉ một số ít tế bào T đặc hiệu tiết IFN-γ.
+3. **Đáp ứng kém.** Đại thực bào đã nhiễm giảm đáp ứng với IFN-γ. Hiện tượng này lan sang cả đại thực bào chưa nhiễm ở gần đó.
+
+Các rào cản này nối tiếp nhau. Vì vậy, một vắc-xin chỉ tạo ra nhiều tế bào T hơn trong máu chưa chắc đã bảo vệ tốt hơn.
+
 ### Bản đồ thụ thể, kèm một cảnh báo
 
 Một bài tổng quan năm 2025 tập hợp hiểu biết hiện nay về việc mỗi loại tế bào tại vị trí nhiễm thực sự mang những thụ thể nhận diện mẫu nào. Sự phân công giữa các loại tế bào rõ ràng hơn so với cách trình bày gộp trong một sơ đồ chung.
@@ -108,6 +118,7 @@ Bạch cầu trung tính là loại bạch cầu lưu hành nhiều nhất và c
 - Cambier CJ, Falkow S, Ramakrishnan L. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
 - Ernst JD. The immunological life cycle of tuberculosis. *Nat Rev Immunol* 2012. [PMID 22790178](https://pubmed.ncbi.nlm.nih.gov/22790178/) · [DOI](https://doi.org/10.1038/nri3259)
 - Pagán AJ, Ramakrishnan L. The formation and function of granulomas. *Annu Rev Immunol* 2018. [PMID 29400999](https://pubmed.ncbi.nlm.nih.gov/29400999/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-100022)
+- Ramakrishnan L. Revisiting the role of the granuloma in tuberculosis. *Nat Rev Immunol* 2012. [PMID 22517424](https://pubmed.ncbi.nlm.nih.gov/22517424/) · [DOI](https://doi.org/10.1038/nri3211)
 
 ### Tổng quan gần đây
 

@@ -40,6 +40,16 @@ Why does a pathogen that is inhaled in tiny numbers so often survive the lung's 
 {"prompt": "Match the innate component to its main role in TB.", "pairs": [["Alveolar macrophage", "First cell to take up inhaled bacilli"], ["Dendritic cell", "Carries antigen to the lymph node to prime T cells"], ["TLR2", "Senses mycobacterial lipoproteins at the cell surface"], ["cGAS–STING", "Senses bacterial DNA in the cytosol"], ["Neutrophil", "Abundant in active disease and linked to tissue damage"]]}
 ```
 
+### Adaptive immunity is delayed at several steps
+
+In mice, dendritic cells carrying *M. tuberculosis* reach the lymph node and prime T cells only after **9 to 11 days**. For many other respiratory pathogens this takes 1 to 3 days ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)). More barriers follow ([Ramakrishnan 2012](https://doi.org/10.1038/nri3211), [Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)):
+
+1. **Late arrival.** Regulatory T cells specific for the bacterium slow effector T cells entering the granuloma.
+2. **Poor recognition.** Within the granuloma only a few specific T cells make IFN-γ.
+3. **Poor response.** Infected macrophages respond less to IFN-γ, and this spreads to uninfected macrophages nearby.
+
+These barriers act in series. A vaccine that only puts more T cells in the blood may therefore not protect better.
+
 ### One receptor map, and one warning
 
 A 2025 review assembles what is known about which pattern recognition receptors each cell type at the site of infection actually carries. The division of labour is sharper than a single diagram suggests.
@@ -108,6 +118,7 @@ This is the clearest example in TB immunology of a cell that cannot be labelled 
 - Cambier CJ, Falkow S, Ramakrishnan L. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
 - Ernst JD. The immunological life cycle of tuberculosis. *Nat Rev Immunol* 2012. [PMID 22790178](https://pubmed.ncbi.nlm.nih.gov/22790178/) · [DOI](https://doi.org/10.1038/nri3259)
 - Pagán AJ, Ramakrishnan L. The formation and function of granulomas. *Annu Rev Immunol* 2018. [PMID 29400999](https://pubmed.ncbi.nlm.nih.gov/29400999/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-100022)
+- Ramakrishnan L. Revisiting the role of the granuloma in tuberculosis. *Nat Rev Immunol* 2012. [PMID 22517424](https://pubmed.ncbi.nlm.nih.gov/22517424/) · [DOI](https://doi.org/10.1038/nri3211)
 
 ### Recent reviews
 

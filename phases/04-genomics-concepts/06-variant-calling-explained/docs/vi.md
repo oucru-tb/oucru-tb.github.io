@@ -69,6 +69,16 @@ Nghĩa là khoảng một trên bảy đến tám biến thể thật bị bỏ 
 snp
 ```
 
+### Các quy trình phân tích khác nhau ở những bước nào
+
+Chưa có một quy trình phân tích nào được công nhận là tiêu chuẩn vàng cho phức hợp *M. tuberculosis* ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)). Ngoài ngưỡng độ sâu và tỷ lệ alen, các quy trình còn khác nhau ở những bước ít được nhắc đến:
+
+- **Loại đoạn đọc trùng lặp (duplicate removal).** Bước này có thể ảnh hưởng lớn đến danh sách biến thể và tỷ lệ alen.
+- **Gióng lại quanh vị trí thêm hoặc mất base (local realignment).** Bước này làm giảm số đa hình đơn nucleotide dương tính giả do gióng sai, nhưng ít được dùng trong các quy trình cho vi khuẩn lao.
+- **Giới hạn phát hiện quần thể thiểu số.** Giới hạn được đề xuất dao động từ 10% đến 75% và phụ thuộc nhiều vào độ sâu.
+
+Hệ gen vi khuẩn lao ít đa dạng và tích lũy đột biến chậm. Vì vậy chỉ vài đa hình đơn nucleotide gọi sai cũng có thể làm thay đổi kết luận về lây truyền, hoặc khiến một trường hợp tái phát nội sinh bị xếp nhầm thành tái nhiễm.
+
 ## Trong thực tế
 
 - **Hãy đọc độ sâu và tỷ lệ allele, không chỉ đọc tên biến thể.** "Phát hiện *rpoB* S450L" mang ý nghĩa khác nhau khi 60 read và 95% so với khi 11 read và 38%.

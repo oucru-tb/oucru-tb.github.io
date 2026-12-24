@@ -14,7 +14,7 @@ Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu t�
 
 ## Khái niệm
 
-**Cấu trúc.** 15 giai đoạn, 171 bài. Mọi người đọc Giai đoạn 00 đến 03, sau đó theo một lộ trình. Chọn lộ trình ở trang [Lộ trình](#/tracks).
+**Cấu trúc.** 15 giai đoạn, 177 bài. Mọi người đọc Giai đoạn 00 đến 03, sau đó theo một lộ trình. Chọn lộ trình ở trang [Lộ trình](#/tracks).
 
 **Loại bài.**
 

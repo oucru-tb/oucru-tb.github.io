@@ -38,7 +38,7 @@ Như các đột biến bù trừ cho thấy (bài 05-12), chủng kháng thuố
 
 ### Dòng Beijing như một nghiên cứu tình huống
 
-Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên 356 nghiên cứu định type công bố trước cuối năm 2024 ước tính **tỷ lệ dòng Beijing gộp toàn cầu là 41% (KTC 95% 38 đến 43)** ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)). Chính nhóm tác giả khuyến cáo thận trọng: mức không đồng nhất I² = 99,8% và có sai lệch công bố, nên con số toàn cầu đơn lẻ gần như không mang ý nghĩa gì nếu đứng riêng. Thông tin nằm ở kết quả phân nhóm:
+Một tổng quan hệ thống (systematic review) và phân tích gộp (meta-analysis) trên 356 nghiên cứu định type công bố trước cuối năm 2024 ước tính **tỷ lệ dòng Beijing gộp toàn cầu là 41% (khoảng tin cậy 95% từ 38 đến 43%)** ([Yang 2026](https://doi.org/10.1016/j.jgar.2026.09.010)). Chính nhóm tác giả khuyến cáo thận trọng: mức không đồng nhất I² = 99,8% và có sai lệch công bố, nên con số toàn cầu đơn lẻ gần như không mang ý nghĩa gì nếu đứng riêng. Thông tin nằm ở kết quả phân nhóm:
 
 | Phân nhóm | Tỷ lệ |
 | --- | --- |
@@ -54,6 +54,10 @@ Hai dòng trong bảng quan trọng hơn con số chính. **Khu vực theo phân
 Mức giảm từ 48% xuống 42% sau năm 2018 được nhóm tác giả cho là có thể liên quan đến gián đoạn do COVID-19, và đó là giả thuyết về việc thu thập dữ liệu không kém gì về sinh học.
 
 Với Việt Nam và khu vực, con số 63% của Tây Thái Bình Dương mới là con số liên quan: Beijing chiếm đa số những gì đang lưu hành, nên phát hiện dòng này ở một người bệnh tự nó không nói lên nhiều điều.
+
+### Chủng Beijing cổ và Beijing hiện đại tại Hà Nội
+
+Họ Beijing không đồng nhất. Trong đoàn hệ 430 người mới mắc lao phổi tại Hà Nội ([Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040)), kháng isoniazid và kháng streptomycin gặp nhiều hơn ở nhóm Beijing **cổ**. Ngược lại, tái phát sau điều trị liên quan đến nhóm Beijing **hiện đại**, và mối liên quan vẫn còn sau khi hiệu chỉnh theo kháng thuốc. Như vậy, một dòng phụ có thể mang nhiều kháng thuốc hơn mà không phải dòng phụ gây tái phát nhiều hơn. Báo cáo chung là "chủng Beijing" sẽ che mất khác biệt này. Số liệu chi tiết và các hạn chế nằm ở bài 06-02.
 
 ### Vì sao các chủng kháng thuốc lan rộng
 

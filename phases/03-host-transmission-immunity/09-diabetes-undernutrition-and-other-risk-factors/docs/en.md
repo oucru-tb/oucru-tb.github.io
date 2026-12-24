@@ -1,6 +1,6 @@
 # Diabetes, undernutrition and other risk factors
 
-> The most important TB trial of the decade tested food, not drugs.
+> One of the most important TB trials of the decade tested food, not drugs.
 
 **Phase:** 03 Host, transmission and immunity
 **Type:** Learn
@@ -39,6 +39,23 @@ That is one of the most important TB results of the last decade, and it is about
 ```media
 {"items": [{"kind": "image", "src": "media/risk-attributable.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11218967/", "title": "Global TB cases attributable to five risk factors, 2022", "note": "Undernourishment leads with about 2.2 million cases, followed by HIV infection, alcohol use disorders, smoking and diabetes. The number attributable to a factor depends on both its relative risk and how common it is. Horizontal bars show the uncertainty of the estimates.", "credit": "Matteelli A et al., PLOS Glob Public Health 2024;4:e0003306, Figure 2. CC BY 4.0.", "w": 1400, "h": 491}]}
 ```
+
+### Reading RATIONS closely
+
+**What was the intervention?** Every patient with TB in both groups received 1,200 kcal and 52 g of protein a day for 6 months. The difference was in household contacts: only the intervention group received an extra 750 kcal, 23 g of protein and micronutrients a day ([Bhargava 2023](https://doi.org/10.1016/s0140-6736%2823%2901231-x)). The unit of randomisation was the TB unit, 28 in all, with 2,800 index patients.
+
+**Who took part?** About a third of contacts (34.2%) were undernourished at the start. Among adults, 36.8% had a BMI below 18.5 kg/m². HIV prevalence in the population was low.
+
+**What changed in the body?** The between-group difference in weight gain at 6 months was only 0.7 kg in adults and 0.4 kg at ages 6 to 17. That is modest, so the benefit may not come from weight alone. The trial was not designed to find the mechanism.
+
+**Limits to state when citing it:**
+
+- It was open-label, because food cannot be concealed. Independent medical staff ascertained the outcome.
+- Food eaten was not measured directly. Control households may have shared the patient's ration, which would shrink the difference.
+- The 48% figure for microbiologically confirmed pulmonary TB comes from a post-hoc sensitivity analysis.
+- It may not apply where undernutrition is rare or HIV is common. Before using it in Viet Nam, first assess the nutrition of contacts locally.
+
+No harm from the food was reported.
 
 ### 3. Lung injury and exposure
 

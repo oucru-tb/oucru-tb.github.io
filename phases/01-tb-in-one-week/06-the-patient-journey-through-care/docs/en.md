@@ -67,6 +67,17 @@ The authors' conclusion follows directly: delay is reduced by health education, 
 
 *Source: Liu Y et al. Factors associated with tuberculosis patient delay: a meta-analysis. 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/)*
 
+### The care cascade points to the step that needs fixing
+
+A care cascade shows how many people remain after each step, from falling ill to being alive without recurrence. Most TB programmes routinely record only two steps: starting treatment and completing it. The earlier steps have to be estimated from other data ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)).
+
+Two examples show that the weakest step differs between countries ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
+
+- **Zambia, 2018:** 73.1% of all losses happened before the person was tested. The priority is active case finding and more places to give a sample.
+- **Madagascar, 2017:** 47.5% of all losses happened after the person reached a facility but before diagnosis. The priority is a more sensitive test and a fuller diagnostic work-up.
+
+Three common reasons for losing people between diagnosis and treatment are transfer between facilities without a shared identifier, contact details that cannot be read, and paper registers. Laboratory and clinic staff can improve all three directly. Lesson 14-02 explains how to build and read a cascade.
+
 ## See it in practice
 
 ```case
@@ -90,6 +101,7 @@ The authors' conclusion follows directly: delay is reduced by health education, 
 - Repeated non-TB antibiotic courses are a common cause of delay.
 - Learn the WHO outcome definitions: they are how programmes measure success.
 - Support that fits people's lives prevents loss to follow-up.
+- The step that loses the most people differs between settings, so look at local data before choosing an intervention.
 
 ## Check yourself
 
@@ -113,10 +125,10 @@ The authors' conclusion follows directly: delay is reduced by health education, 
 - WHO. Definitions and reporting framework for tuberculosis. 2021 update. [WHO](https://www.who.int/publications/i/item/9789241505345)
 - Subbaraman R et al. The tuberculosis cascade of care in India's public sector. *PLoS Med* 2016. [PMID 27780217](https://pubmed.ncbi.nlm.nih.gov/27780217/) · [DOI](https://doi.org/10.1371/journal.pmed.1002149)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Faust L et al. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Liu Y et al. Factors associated with tuberculosis patient delay: a meta-analysis. *Front Public Health* 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/) · [DOI](https://doi.org/10.3389/fpubh.2026.1832410) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13407767/)
-- Faust L et al. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)

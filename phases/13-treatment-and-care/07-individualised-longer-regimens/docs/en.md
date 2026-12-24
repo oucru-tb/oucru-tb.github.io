@@ -53,6 +53,28 @@ Observational data cannot settle dose or duration. That is why these regimens ar
 {"items": [{"kind": "image", "src": "media/reinforced-core-regimen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068452/", "title": "Adding drugs to bedaquiline, linezolid and clofazimine: benefit not shown", "note": "Each row is one way to reinforce the regimen in people for whom a fluoroquinolone was unlikely to work. The estimates lie to the right of zero, but every confidence interval crosses zero. These are observational data analysed to emulate a trial.", "credit": "Zeng C et al., IJTLD Open 2025;2:269-275, Figure 1. CC BY 4.0.", "w": 750, "h": 198}]}
 ```
 
+### When the strain is resistant to bedaquiline
+
+Every shorter regimen now recommended depends on bedaquiline, so resistance to it removes several options at once. [Abadie 2026](https://doi.org/10.1097/coh.0000000000001003) cite a retrospective South African study of 82 people with bedaquiline-resistant TB, matched to people with susceptible strains.
+
+- Median time to sustained culture conversion was 175 days, against 32 days in the controls.
+- At 18 months only 52% were alive and free of TB.
+- 78% had taken bedaquiline before.
+- People who still received bedaquiline despite resistance had a lower risk of death (adjusted hazard ratio 0.74; 95% confidence interval 0.62 to 0.88).
+
+The last result is observational, so it does not prove that bedaquiline helps once the bacteria are resistant. An expert committee may consider keeping it, but **should not count it among the four drugs likely to be effective**.
+
+### Interactions with antiretroviral drugs
+
+Dolutegravir interacts little with drugs for resistant TB. When HIV is resistant to dolutegravir, patients often have to move to a protease inhibitor, and interactions become important ([Abadie 2026](https://doi.org/10.1097/coh.0000000000001003)):
+
+| TB drug | With a protease inhibitor | Action |
+| --- | --- | --- |
+| Bedaquiline | Concentration rises, up to twofold with lopinavir/ritonavir | Monthly ECG and liver enzymes |
+| Delamanid | Its QT-prolonging metabolite rises | Monthly ECG |
+| Pretomanid | Concentration falls by about 17% with lopinavir/ritonavir | No dose change; ECG monitoring |
+| Moxifloxacin | Concentration may fall | Monthly ECG |
+
 ### The rule that never changes
 
 Never add a single drug to a failing regimen. If a regimen is failing, the resistant population has already been selected; adding one drug gives it a new target to select against. Rebuild the whole regimen with at least four likely-effective drugs, or none.
@@ -84,6 +106,7 @@ What not to do: add linezolid to the current regimen. What to do: treat this as 
 - WHO operational handbook on tuberculosis, Module 4: treatment — drug-resistant tuberculosis treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Ahmad N et al. Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis. *Lancet* 2018. [PMID 30215381](https://pubmed.ncbi.nlm.nih.gov/30215381/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31644-1)
 - Nyang'wa BT et al. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+- Abadie M et al. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
 
 ### Recent reviews
 

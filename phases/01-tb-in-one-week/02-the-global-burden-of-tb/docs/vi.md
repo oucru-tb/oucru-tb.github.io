@@ -45,7 +45,7 @@ Có ba điểm cần nắm khi đọc các con số này:
 
 ### Số liệu năm 2024 và những khoảng trống bên trong
 
-Một bài tổng quan năm 2026 trên Lancet Microbe, dựa trên Báo cáo Lao toàn cầu năm 2025 của WHO, cung cấp bức tranh cập nhật nhất.
+Một bài tổng quan năm 2026 trên Lancet Microbe, dựa trên Báo cáo Lao toàn cầu năm 2025 của WHO, trình bày số liệu của năm 2024. Các số liệu này dùng để so sánh với năm 2025 ở phần trên.
 
 | Chỉ số, năm 2024 | Số liệu |
 | --- | --- |
@@ -71,7 +71,28 @@ Một bài tổng quan năm 2026 trên Lancet Microbe, dựa trên Báo cáo Lao
 
 Tám quốc gia có gánh nặng lao cao nhất chiếm khoảng hai phần ba số ca mắc mới trên toàn cầu.
 
-*Nguồn: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+*Nguồn: Zenner D và cộng sự. State of the global tuberculosis epidemic. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+
+### Trẻ em, kháng thuốc và khác biệt giữa các khu vực
+
+**Trẻ em.** Năm 2024, khoảng 1,1 triệu trẻ dưới 15 tuổi mắc lao, chiếm khoảng 11% số ca mới mắc. Mỗi năm có 170.000 đến 200.000 trẻ tử vong do lao, nhiều trẻ chưa từng được chẩn đoán hoặc điều trị ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Lao ở trẻ em thường có ít vi khuẩn và trẻ khó khạc đờm, nên số ca báo cáo thấp hơn số mắc thực tế.
+
+**Lao kháng thuốc.** Bốn quốc gia Ấn Độ, Trung Quốc, Philippines và Nga chiếm hơn một nửa số ca lao đa kháng thuốc hoặc kháng rifampicin. Tỷ lệ điều trị thành công là khoảng 71% ở nhóm này, so với khoảng 88% ở lao nhạy cảm thuốc ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
+
+**Khác biệt theo khu vực của WHO** ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)):
+
+| Khu vực | Đặc điểm chính | Yếu tố thúc đẩy dịch |
+| --- | --- | --- |
+| Châu Phi | Tỷ suất mới mắc cao nhất | Nhiễm HIV, suy dinh dưỡng, năng lực xét nghiệm hạn chế |
+| Đông Nam Á | Số ca tuyệt đối lớn nhất, gần một nửa toàn cầu | Suy dinh dưỡng, chi phí thảm họa, y tế tư nhân phân mảnh |
+| Tây Thái Bình Dương | Mức độ không đồng đều giữa các quốc gia | Đô thị hóa, già hóa dân số, di cư |
+| Đông Địa Trung Hải | Gánh nặng thay đổi, bị ảnh hưởng bởi xung đột | Di dời dân cư, gián đoạn điều trị |
+| Châu Âu | Số ca thấp, tỷ lệ kháng thuốc cao nhất | Nhóm dễ tổn thương, chẩn đoán muộn |
+| Châu Mỹ | Tỷ trọng thấp, một số quốc gia đang tăng | Bất bình đẳng xã hội, trại giam, đô thị đông đúc |
+
+**Yếu tố nguy cơ ở cấp quần thể.** Suy dinh dưỡng đứng đầu, liên quan đến khoảng 2,2 triệu ca mới mỗi năm, tương đương khoảng một phần năm gánh nặng toàn cầu ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Bài 03-09 trình bày bằng chứng về can thiệp dinh dưỡng.
+
+**Phụ thuộc tài trợ.** Tại các quốc gia thu nhập thấp, nguồn tài trợ quốc tế chiếm khoảng 62% kinh phí chống lao. Trong 17 quốc gia có gánh nặng cao nhận tài trợ được khảo sát, nhiều hoạt động như sàng lọc, chẩn đoán và điều trị dự phòng đã bị gián đoạn vừa hoặc nặng trong năm 2025 ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
 
 ## Trong thực tế
 
@@ -89,6 +110,7 @@ Tám quốc gia có gánh nặng lao cao nhất chiếm khoảng hai phần ba s
 - Khoảng một trong năm người bệnh lao không được chẩn đoán hoặc báo cáo.
 - Chưa đến một nửa người bệnh kháng rifampicin được điều trị.
 - Tiến độ từ năm 2015 đến nay còn cách xa mục tiêu của Chiến lược chấm dứt bệnh lao.
+- Suy dinh dưỡng là yếu tố nguy cơ hàng đầu, liên quan đến khoảng 2,2 triệu ca mới mỗi năm.
 
 ## Tự kiểm tra
 
@@ -111,9 +133,4 @@ Tám quốc gia có gánh nặng lao cao nhất chiếm khoảng hai phần ba s
 
 - [Báo cáo Lao toàn cầu 2026 của WHO](https://www.who.int/publications/i/item/9789240126480)
 - [Tờ thông tin Báo cáo Lao toàn cầu 2026](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)
-
-### Tổng quan gần đây
-
-> Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
-
 - Zenner D và cộng sự. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)

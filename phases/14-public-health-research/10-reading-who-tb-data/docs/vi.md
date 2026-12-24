@@ -54,6 +54,19 @@ Một trình tự dùng được:
 6. **Kết cục điều trị**, và mẫu số mà chúng sử dụng.
 7. **Kinh phí và chi phí thảm họa**, cho biết chương trình đang làm việc với nguồn lực nào (bài 14-01 và 14-12).
 
+### Ví dụ: khi điều tra thực tế làm thay đổi con số ước tính
+
+Điều tra tỷ lệ hiện mắc quốc gia thường cho kết quả cao hơn số ước tính trước đó ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
+
+| Quốc gia | Ước tính trong báo cáo năm 2015 của WHO, trên 100.000 dân | Kết quả điều tra quốc gia, trên 100.000 dân |
+| --- | --- | --- |
+| Ấn Độ | 195 (131 đến 271) | 312 (286 đến 337), điều tra năm 2019 đến 2021 |
+| Nam Phi | 696 (390 đến 1.088) | 737 (580 đến 890), điều tra năm 2018 |
+
+Tại Ấn Độ, hai khoảng ước tính không giao nhau. Tại Nam Phi, kết quả điều tra nằm trong khoảng của ước tính cũ. Người đọc chỉ nhận ra khác biệt này khi xem cả khoảng ước tính. Số liệu của Ấn Độ tăng lên không có nghĩa là dịch lao nặng hơn, mà phản ánh phép đo tốt hơn.
+
+WHO và nghiên cứu Gánh nặng bệnh tật toàn cầu dùng phương pháp khác nhau, nên hai bộ số liệu có thể khác nhau. Cả hai cùng cho thấy tử vong do lao giảm chậm hơn mục tiêu ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Khi viết báo cáo, nên dùng một nguồn xuyên suốt và ghi rõ năm của số liệu.
+
 ### Số liệu cấp dưới quốc gia, và lập luận trung thực cho chúng
 
 Các chương trình lập kế hoạch ở cấp huyện, và đó cũng là nơi số liệu yếu nhất. **Các ước tính cấp dưới quốc gia đáng tin cậy thì khó có được, nhất là ở cấp huyện, cộng đồng hoặc phường xã**, và việc xác định độ chính xác của chúng cũng như đưa chúng vào lập kế hoạch vẫn là thách thức, điều này đặt ra những câu hỏi hợp lý về tính hữu ích ([Alba 2024](https://doi.org/10.1186/s44263-024-00110-0)).

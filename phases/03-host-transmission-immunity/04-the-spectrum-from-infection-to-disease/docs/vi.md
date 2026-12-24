@@ -59,6 +59,26 @@ Một tổng quan phạm vi đưa ra con số cho phần của phổ bệnh mà 
 
 Kết luận của các tác giả mang tính chương trình. Chừng nào lao không triệu chứng còn nằm ngoài khung kiểm soát bệnh lao, ước tính gánh nặng sẽ sai, điều trị sẽ muộn, và một phần lây truyền sẽ không được nhìn thấy. Đây là lý do thực tiễn khiến mô hình phổ bệnh quan trọng, chứ không chỉ là một chỉnh sửa về mặt khái niệm.
 
+### "Không triệu chứng" được định nghĩa như thế nào
+
+Tỷ lệ lao không triệu chứng thay đổi nhiều giữa các nghiên cứu vì định nghĩa khác nhau. Một phân tích gộp dữ liệu từng cá nhân từ các điều tra tỷ lệ hiện mắc cho thấy rõ điều này ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)):
+
+| Tiêu chí ở người mắc lao có bằng chứng vi khuẩn học | Tỷ lệ |
+| --- | --- |
+| Không ho kéo dài từ 2 tuần trở lên | 82,8% |
+| Không ho | 62,5% |
+| Không có triệu chứng nào trong bốn triệu chứng của WHO (ho, sốt, ra mồ hôi đêm, sụt cân) | 27,7% |
+
+Trong nhóm không ho, 23,1% vẫn có kết quả soi đờm dương tính. Như vậy khi đọc một con số về lao không triệu chứng, cần hỏi nghiên cứu đã dùng tiêu chí nào trong ba tiêu chí trên.
+
+**Về thuật ngữ.** Năm 2025, WHO chính thức dùng thuật ngữ "lao không triệu chứng" (asymptomatic TB) cho người có bằng chứng vi khuẩn học nhưng không có triệu chứng nào theo định nghĩa của WHO. Thuật ngữ "lao cận lâm sàng" vẫn phổ biến trong nghiên cứu và có thể bao gồm cả người có triệu chứng nhẹ. Một đồng thuận quốc tế năm 2024 không sử dụng thuật ngữ "lao khởi phát" (incipient TB) vì chưa thống nhất được định nghĩa ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+**Về khả năng lây truyền.** Bằng chứng hiện có là gián tiếp. Vi khuẩn sống được tìm thấy trong khí dung khi nói và khi thở bình thường. Các mô hình ước tính hơn một phần ba số lần lây truyền có thể xuất phát từ người chưa có triệu chứng. Tuy nhiên chưa có nghiên cứu nào chứng minh trực tiếp sự lây truyền từ nhóm này ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+**Về diễn tiến.** Khoảng 20% đến 30% số người mắc lao không triệu chứng có thể tự thoái lui. Một tỷ lệ tương tự tiến triển thành bệnh có triệu chứng trong 1 đến 2 năm. Những người còn lại ổn định hoặc dao động giữa hai trạng thái ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+**Về cách phát hiện.** Các tác giả đề nghị quy trình hai bước ở nơi có gánh nặng cao: chụp X-quang ngực có phần mềm hỗ trợ đọc phim, sau đó xét nghiệm phân tử cho người có hình ảnh bất thường. Gộp mẫu đờm giúp giảm chi phí ở nơi có tỷ lệ mắc thấp đến trung bình, nhưng kém lợi ích khi tỷ lệ mắc cao vì nhiều nhóm mẫu phải xét nghiệm lại ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
 ## Trong thực tế
 
 ```media
@@ -84,6 +104,7 @@ Kết luận của các tác giả mang tính chương trình. Chừng nào lao 
 - TST hay IGRA dương tính cho thấy trí nhớ miễn dịch, không chứng minh vi khuẩn còn sống.
 - Bệnh thường xuất hiện trong vòng hai năm sau nhiễm.
 - Luôn loại trừ bệnh trước khi điều trị dự phòng.
+- Tỷ lệ lao không triệu chứng phụ thuộc vào định nghĩa: 82,8% không ho kéo dài, nhưng chỉ 27,7% không có triệu chứng nào theo WHO.
 
 ## Tự kiểm tra
 
@@ -110,11 +131,11 @@ Kết luận của các tác giả mang tính chương trình. Chừng nào lao 
 - Behr MA, Edelstein PH, Ramakrishnan L. Revisiting the timetable of tuberculosis. *BMJ* 2018. [PMID 30139910](https://pubmed.ncbi.nlm.nih.gov/30139910/) · [DOI](https://doi.org/10.1136/bmj.k2738)
 - Lin PL và cộng sự. Sterilization of granulomas is common in active and latent tuberculosis despite within-host variability in bacterial killing. *Nat Med* 2014. [PMID 24336248](https://pubmed.ncbi.nlm.nih.gov/24336248/) · [DOI](https://doi.org/10.1038/nm.3412)
 - Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection: a re-estimation using mathematical modelling. *PLoS Med* 2016. [PMID 27780211](https://pubmed.ncbi.nlm.nih.gov/27780211/) · [DOI](https://doi.org/10.1371/journal.pmed.1002152)
+- Duarte BB và cộng sự. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
+- Araújo-Pereira M và cộng sự. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Duarte BB và cộng sự. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
 - Saraiva M và cộng sự. The host immune response to Mycobacterium tuberculosis determining protection or disease progression. *Nat Immunol* 2026. [PMID 42151479](https://pubmed.ncbi.nlm.nih.gov/42151479/) · [DOI](https://doi.org/10.1038/s41590-026-02529-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619501/)
-- Araújo-Pereira M và cộng sự. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)

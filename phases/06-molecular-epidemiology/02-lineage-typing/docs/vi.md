@@ -51,7 +51,7 @@ Sự tương ứng là gần đúng chứ không chính xác. Beijing tương �
 Sự khác biệt theo dòng đã được mô tả ở khả năng lây truyền, kháng thuốc, thành phần vỏ tế bào, cách diễn giải chẩn đoán và giám sát hệ gen ([Valencia-Trujillo 2026](https://doi.org/10.3390/pathogens15111168)). Một số ví dụ cụ thể đáng biết:
 
 - **Dòng 2** liên quan đến khả năng lây truyền cao hơn và sự lan rộng của các chủng lao đa kháng (MDR-TB) ở nhiều bối cảnh.
-- **Dòng 1** ở một số loạt nghiên cứu có liên quan đến tỷ lệ lao ngoài phổi cao hơn.
+- **Dòng 1** có liên quan đến tỷ lệ lao ngoài phổi cao hơn, nhất là lao xương, trong một phân tích trên hơn 12.000 người bệnh ở 8 quốc gia ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
 - **Dòng 4** phân bố địa lý rộng nhất, và chính điều đó là một đặc điểm: dòng này đi theo quá trình bành trướng của người châu Âu.
 
 Hai điểm thận trọng áp dụng cho tất cả những nhận định trên. Thứ nhất, **đây là các mối liên quan ở cấp quần thể**, đo trên hàng nghìn người bệnh, và không dự đoán được điều gì sẽ xảy ra với một cá nhân. Thứ hai, dòng vi khuẩn **bị nhiễu bởi yếu tố địa lý, quần thể vật chủ và hệ thống y tế**, vì các dòng không phân bố ngẫu nhiên. Một nghiên cứu tìm thấy kết cục xấu hơn với dòng 2 ở một quốc gia thì chưa tách được bản thân chủng vi khuẩn khỏi mọi yếu tố khác biệt khác ở nơi dòng 2 lưu hành.
@@ -61,6 +61,24 @@ Một ứng dụng thực tế không bị nhiễu: dòng vi khuẩn ảnh hư�
 ```media
 {"items": [{"kind": "image", "src": "media/vietnam-lineages-map.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830128/", "title": "Cây phát sinh loài của 287 chủng tại Việt Nam (A) và tỷ lệ các dòng theo địa phương (B)", "note": "Màu xanh là dòng 2, màu hồng là dòng 1, màu đỏ là dòng 4. Dòng 2 chiếm ưu thế ở mọi địa phương được lấy mẫu. Các chủng đến từ thử nghiệm VQUIN MDR, tức hộ gia đình của người bệnh lao đa kháng thuốc, nên không đại diện cho mọi ca lao tại Việt Nam.", "credit": "Solomon OE et al., Sci Rep 2026;16:41088, Figure 4. CC BY 4.0.", "w": 1400, "h": 724}]}
 ```
+
+### Dòng phụ Beijing và tái phát: một đoàn hệ tại Hà Nội
+
+Trong cùng họ Beijing, các dòng phụ cũng có thể khác nhau. [Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040) theo dõi người mới mắc lao phổi có soi đờm dương tính tại Hà Nội, tuyển từ năm 2007 đến năm 2009. Trong 413 người có kết quả định type, 36,8% nhiễm chủng Beijing cổ (ancient), 21,3% nhiễm chủng Beijing hiện đại (modern).
+
+| Nhóm chủng | Tái phát trong 16 tháng sau điều trị | Tỷ số nguy cơ hiệu chỉnh (khoảng tin cậy 95%) |
+| --- | --- | --- |
+| Không thuộc Beijing | 6/165 (3,6%) | Nhóm so sánh |
+| Beijing cổ | 13/143 (9,1%) | Không có ý nghĩa thống kê |
+| Beijing hiện đại | 9/80 (11,3%) | 3,29 (1,17 đến 9,27) |
+
+**Thất bại điều trị cho kết quả khác.** Sau khi hiệu chỉnh, yếu tố liên quan là kháng rifampicin (tỷ số chênh 6,64; khoảng tin cậy 95% từ 1,48 đến 29,73), không phải dòng phụ Beijing.
+
+Cần đọc các số liệu này một cách thận trọng:
+
+- Chỉ có 30 ca tái phát, nên khoảng tin cậy rất rộng. Khác biệt giữa Beijing cổ và Beijing hiện đại không có ý nghĩa thống kê.
+- Nghiên cứu không phân biệt được tái phát do chủng cũ với tái nhiễm.
+- Người bệnh dùng phác đồ 8 tháng, chỉ có rifampicin trong 2 tháng đầu. Kết quả có thể không áp dụng cho phác đồ 6 tháng hiện nay.
 
 ## Trong thực tế
 
@@ -75,6 +93,7 @@ Câu trả lời trung thực là dòng vi khuẩn cho biết chủng nằm ở 
 - Ba hệ thống đặt tên cùng tồn tại gồm họ spoligotype, số hiệu dòng và tên theo vùng, và chúng chỉ tương ứng với nhau một cách gần đúng.
 - Dòng vi khuẩn có liên quan đến lây truyền, kiểu kháng thuốc và hiệu năng chẩn đoán ở cấp quần thể, nhưng bị nhiễu bởi yếu tố địa lý và quần thể vật chủ.
 - Dòng vi khuẩn không làm thay đổi xử trí một người bệnh cụ thể; kết quả kháng sinh đồ thì có.
+- Trong một đoàn hệ tại Hà Nội, chủng Beijing hiện đại liên quan đến tái phát, nhưng không liên quan độc lập đến thất bại điều trị.
 
 ## Tự kiểm tra
 
@@ -103,3 +122,4 @@ Câu trả lời trung thực là dòng vi khuẩn cho biết chủng nằm ở 
 
 - Valencia-Trujillo D và cộng sự. Lineage Diversity in the Mycobacterium tuberculosis Complex: Implications for Transmission, Diagnosis, Drug Resistance, and Genomic Surveillance. *Pathogens* 2026. [PMID 43093074](https://pubmed.ncbi.nlm.nih.gov/43093074/) · [DOI](https://doi.org/10.3390/pathogens15111168)
 - Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)
+- Goig GA và cộng sự. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)

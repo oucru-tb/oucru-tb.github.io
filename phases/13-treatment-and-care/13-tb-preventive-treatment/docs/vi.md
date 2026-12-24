@@ -51,11 +51,20 @@ TST và IGRA xác định tình trạng mẫn cảm miễn dịch, không phải
 
 Người tiếp xúc với ca MDR/RR-TB không thể dùng phác đồ dự phòng nền rifamycin và mong nó hiệu quả. Levofloxacin là lựa chọn, nhưng hãy đọc kỹ các thử nghiệm.
 
-**VQUIN**, thử nghiệm mù đôi có đối chứng giả dược tại Việt Nam, phân ngẫu nhiên 2.041 người tiếp xúc hộ gia đình của ca kháng rifampicin hoặc lao đa kháng (MDR-TB) vào nhóm uống levofloxacin hàng ngày trong sáu tháng hoặc giả dược. Lao được khẳng định xảy ra ở 6 người (0,6%) nhóm levofloxacin và 11 người (1,1%) nhóm giả dược (tỷ số tỷ lệ mới mắc 0,55; KTC 95% 0,19 đến 1,62). **Khác biệt không có ý nghĩa thống kê.** Biến cố bất lợi ở bất kỳ mức độ nào gặp nhiều hơn hẳn ở nhóm levofloxacin (31,9% so với 13,0%), dù biến cố độ 3 hoặc 4 thì tương đương, và không ghi nhận kháng fluoroquinolone mắc phải.
+**VQUIN**, thử nghiệm mù đôi có đối chứng giả dược tại Việt Nam, phân ngẫu nhiên 2.041 người tiếp xúc hộ gia đình của ca kháng rifampicin hoặc lao đa kháng (MDR-TB) vào nhóm uống levofloxacin hàng ngày trong sáu tháng hoặc giả dược. Lao được khẳng định xảy ra ở 6 người (0,6%) nhóm levofloxacin và 11 người (1,1%) nhóm giả dược (tỷ số tỷ lệ mới mắc 0,55; khoảng tin cậy 95% từ 0,19 đến 1,62). **Khác biệt không có ý nghĩa thống kê.** Biến cố bất lợi ở bất kỳ mức độ nào gặp nhiều hơn hẳn ở nhóm levofloxacin (31,9% so với 13,0%), dù biến cố độ 3 hoặc 4 thì tương đương, và không ghi nhận kháng fluoroquinolone mắc phải.
 
 **TB-CHAMP**, thực hiện ở trẻ em tại khu vực Nam Phi, cũng không đạt ý nghĩa thống kê khi đứng riêng.
 
 Khuyến cáo năm 2024 của WHO về dự phòng bằng levofloxacin cho một số đối tượng tiếp xúc dựa trên hai thử nghiệm xét chung, không dựa trên từng thử nghiệm riêng lẻ. Hãy nói thật điều đó khi bàn với gia đình người bệnh: lợi ích kỳ vọng là có thật nhưng khiêm tốn, bằng chứng chưa dứt khoát, và khoảng một phần ba số người sẽ gặp tác dụng phụ nào đó. Lựa chọn cũng phụ thuộc tính nhạy fluoroquinolone của nguồn lây.
+
+### Vì sao VQUIN không có ý nghĩa thống kê
+
+Khi tính cỡ mẫu, [Fox 2024](https://doi.org/10.1056/nejmoa2314325) dự kiến 3% nhóm giả dược sẽ mắc lao và levofloxacin giảm được 70%. Thực tế chỉ 1,1% nhóm giả dược mắc lao. Số ca quá ít nên khoảng tin cậy rất rộng, từ giảm 81% đến tăng 62%. Kết quả này **chưa chứng minh được hiệu quả**, và cũng **không chứng minh thuốc vô hiệu**.
+
+Hai điểm khác có ích cho thực hành:
+
+- Khoảng một phần ba người dùng levofloxacin không hoàn thành điều trị, dù phần lớn biến cố bất lợi chỉ ở độ 1 hoặc 2, chủ yếu về cơ xương khớp.
+- Người có phản ứng da với tuberculin từ 10 mm trở lên mới được nhận vào thử nghiệm, trừ người nhiễm HIV hoặc rất gầy. Kết quả vì vậy áp dụng cho người đã nhiễm lao, không phải mọi người tiếp xúc.
 
 ### Điều trị dự phòng không làm được gì
 

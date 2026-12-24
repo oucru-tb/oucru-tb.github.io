@@ -54,6 +54,19 @@ A workable order:
 6. **Outcomes**, and the denominator they use.
 7. **Funding and catastrophic costs**, which say what the programme is working with (lessons 14-01 and 14-12).
 
+### Example: when a survey changes the estimate
+
+National prevalence surveys usually come in above the earlier estimate ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
+
+| Country | Estimate in the 2015 WHO report, per 100,000 | National survey result, per 100,000 |
+| --- | --- | --- |
+| India | 195 (131 to 271) | 312 (286 to 337), 2019 to 2021 survey |
+| South Africa | 696 (390 to 1,088) | 737 (580 to 890), 2018 survey |
+
+In India the two ranges do not overlap. In South Africa the survey result falls inside the old range. You only see this difference when you read the ranges. India's higher figure does not mean the epidemic grew; it reflects a better measurement.
+
+WHO and the Global Burden of Disease study use different methods, so their figures can differ. Both show deaths from TB falling more slowly than the targets require ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). In a report, use one source throughout and state the year of the data.
+
 ### Subnational numbers, and the honest case for them
 
 Programmes plan at district level, and that is where the data are weakest. **Reliable subnational estimates are hard to obtain, especially at district, community or ward level**, and establishing their accuracy and getting them used in planning remains a challenge, which raises reasonable questions about their usefulness ([Alba 2024](https://doi.org/10.1186/s44263-024-00110-0)).

@@ -101,6 +101,41 @@ Một lưu ý khi đọc các nghiên cứu về u hạt. Các mô hình nuôi c
 
 *Nguồn: Mastrostefano E và cộng sự. Granuloma-like structures in tuberculosis: a critical review. 2026. [PMID 42905457](https://pubmed.ncbi.nlm.nih.gov/42905457/) · Lyu J và cộng sự. Understanding the development of tuberculous granulomas. 2025. [PMID 39717773](https://pubmed.ncbi.nlm.nih.gov/39717773/)*
 
+### U hạt có thực sự là hàng rào bảo vệ không?
+
+Quan niệm kinh điển coi u hạt là bức tường nhốt vi khuẩn. Bằng chứng hiện nay cho thấy vai trò của u hạt thay đổi theo giai đoạn ([Pagán 2018](https://doi.org/10.1146/annurev-immunol-032712-100022), [Ramakrishnan 2012](https://doi.org/10.1038/nri3211)).
+
+| Giai đoạn | Có lợi cho vi khuẩn | Có lợi cho vật chủ |
+| --- | --- | --- |
+| Sớm, trước khi có tế bào T | Đại thực bào mới đến nuốt tế bào chết chứa vi khuẩn và bị nhiễm tiếp | |
+| Có miễn dịch thích ứng | Đại thực bào nhiễm khuẩn đáp ứng kém với IFN-γ | Đại thực bào diệt khuẩn mạnh hơn; nhiều u hạt trở nên vô khuẩn |
+| Hoại tử | Vi khuẩn nhân lên ngoài tế bào và thoát ra đường thở | |
+
+**Đại thực bào dạng biểu mô có thể làm chậm việc loại trừ vi khuẩn.** Các tế bào này gắn chặt với nhau nhờ E-cadherin. Ở cá ngựa vằn, khi phá vỡ liên kết này, u hạt trở nên lỏng lẻo, bạch cầu trung tính vào được nhiều hơn, vi khuẩn bị diệt nhiều hơn và vật chủ sống lâu hơn. Kết quả này chưa được chứng minh ở người.
+
+### Vì sao trung tâm u hạt bị hoại tử?
+
+Có ít nhất ba con đường dẫn tới hoại tử ([Pagán 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)):
+
+1. **Quá ít TNF.** Vi khuẩn nhân lên không kiểm soát trong đại thực bào và làm tế bào vỡ.
+2. **Quá nhiều TNF.** Ty thể sinh quá nhiều gốc oxy hoạt động. Các gốc này diệt vi khuẩn nhưng cũng làm đại thực bào chết theo con đường hoại tử có chương trình.
+3. **Thiếu đại thực bào mới.** Tế bào chết theo chương trình không được dọn kịp nên chuyển sang hoại tử.
+
+Vi khuẩn còn kích thích tạo mạch máu mới quanh u hạt, giúp duy trì sự phát triển trong vùng hoại tử. Ức chế tạo mạch làm giảm vi khuẩn trong mô hình thực nghiệm và là một hướng nghiên cứu điều trị.
+
+Hoại tử không phải đặc điểm chung của mọi u hạt. U hạt trong bệnh phong và bệnh Crohn hiếm khi hoại tử, u hạt trong sarcoidosis chỉ đôi khi hoại tử. Phần lớn các dòng chuột nhiễm *M. tuberculosis* cũng không tạo u hạt hoại tử.
+
+### Hạch trung thất: nơi vi khuẩn tồn tại nhưng ít được chú ý
+
+U hạt không chỉ hình thành trong phổi. Hạch trung thất gần như luôn bị nhiễm ở khỉ thí nghiệm ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)).
+
+- **Nhiễm hạch rất phổ biến sau nhiễm lao.** Trong 517 người mới chuyển dương phản ứng tuberculin ở quần đảo Faroe, 333 người (64%) có viêm hạch rốn phổi: 78% ở trẻ em và 56% ở người lớn. Chỉ khoảng 10% tiến triển thành bệnh lao.
+- **Nhiều vi khuẩn cùng vào hạch.** Phần lớn u hạt phổi bắt đầu từ một vi khuẩn, còn phần lớn hạch chứa từ hai vi khuẩn khác nhau trở lên.
+- **Tái hoạt có thể bắt đầu từ hạch.** Ở khỉ nhiễm lao tiềm ẩn được gây đồng nhiễm SIV, một số u hạt phổi mới mang vi khuẩn xuất phát từ hạch, không phải từ u hạt phổi cũ.
+- **Thuốc tác dụng kém hơn trong hạch.** Sau một đợt điều trị ngắn trên khỉ, số vi khuẩn giảm 55 lần ở hạch, so với 181 lần ở u hạt phổi. Trong một nghiên cứu ở người, nồng độ rifampicin là 6,95 µg/ml trong máu nhưng chỉ 0,03 µg/g trong hạch bã đậu.
+
+Số liệu nồng độ thuốc ở người đến từ một nghiên cứu duy nhất năm 1985, nên cần được xác nhận thêm.
+
 ## Trong thực tế
 
 ```media
@@ -129,6 +164,8 @@ Một lưu ý khi đọc các nghiên cứu về u hạt. Các mô hình nuôi c
 - U hạt có nhiều dạng: bã đậu, không hoại tử, giàu bạch cầu trung tính, vôi hóa, xơ hóa và dạng hang.
 - Hang chứa nhiều vi khuẩn nhất và là nguồn lây chính; tổn thương kín chứa ít vi khuẩn, thường không nuôi cấy được.
 - Chất bã đậu thiếu oxy tạo điều kiện cho vi khuẩn tồn lưu không nhân lên, dung nạp thuốc, và thuốc thấm vào không đồng đều; đây là lý do điều trị kéo dài nhiều tháng.
+- Vai trò của u hạt thay đổi theo giai đoạn: ở giai đoạn sớm giúp vi khuẩn lan sang đại thực bào mới, khi có miễn dịch thích ứng thì nhiều u hạt trở nên vô khuẩn.
+- Hạch trung thất là nơi vi khuẩn tồn tại lâu dài, có thể là nguồn tái hoạt và là nơi thuốc thấm kém.
 
 ## Tự kiểm tra
 
@@ -165,6 +202,8 @@ Một lưu ý khi đọc các nghiên cứu về u hạt. Các mô hình nuôi c
 - Clay H, Volkman HE, Ramakrishnan L. Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and macrophage death. *Immunity* 2008;29:283–94. [PMID 18691913](https://pubmed.ncbi.nlm.nih.gov/18691913/) · [DOI](https://doi.org/10.1016/j.immuni.2008.06.011)
 - Lin PL et al. Tumor necrosis factor neutralization results in disseminated disease in acute and latent *Mycobacterium tuberculosis* infection with normal granuloma structure in a cynomolgus macaque model. *Arthritis Rheum* 2010;62:340–50. [PMID 20112395](https://pubmed.ncbi.nlm.nih.gov/20112395/) · [DOI](https://doi.org/10.1002/art.27271)
 - [Atlas granuloma (u hạt) lao, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022): hình ảnh mô đa kênh để khám phá.
+- Pagán AJ và cộng sự. The Formation and Function of Granulomas. *Annu Rev Immunol* 2018. [PMID 29400999](https://pubmed.ncbi.nlm.nih.gov/29400999/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-100022)
+- Ganchua SKC và cộng sự. Lymph nodes—The neglected battlefield in tuberculosis. *PLoS Pathog* 2020. [PMID 32790739](https://pubmed.ncbi.nlm.nih.gov/32790739/) · [DOI](https://doi.org/10.1371/journal.ppat.1008632)
 
 ### Tổng quan gần đây
 

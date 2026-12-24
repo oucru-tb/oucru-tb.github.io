@@ -33,6 +33,24 @@ Có ba hệ quả, và đó là chỗ những thử nghiệm này hay bị đọ
 {"items": [{"kind": "image", "src": "media/non-inferiority-outcomes.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3113981/", "title": "Năm kết quả có thể gặp của một thử nghiệm không thua kém", "note": "Đường nét đứt là biên không thua kém, đường liền là không có khác biệt. Chỉ cần nhìn đầu trái của khoảng tin cậy: không vượt sang trái đường nét đứt là không thua kém. Dòng thứ tư đáng chú ý: thuốc mới vừa không thua kém vừa thực sự kém hơn.", "credit": "Schumi J and Wittes JT, Trials 2011;12:106, Figure 2. CC BY 2.0.", "w": 600, "h": 384}]}
 ```
 
+### Ví dụ: đọc kết quả của TB-PRACTECAL
+
+TB-PRACTECAL so sánh phác đồ BPaLM 24 tuần với điều trị chuẩn 9 đến 20 tháng, với biên không thua kém 12 điểm phần trăm ([Nyang'wa 2022](https://doi.org/10.1056/nejmoa2117166)). Tiêu chí đánh giá chính là kết cục bất lợi gộp: tử vong, thất bại, ngừng điều trị, mất theo dõi hoặc tái phát.
+
+| Quần thể phân tích | BPaLM | Điều trị chuẩn | Chênh lệch nguy cơ (khoảng tin cậy 96,6%) |
+| --- | --- | --- | --- |
+| Theo ý định điều trị có điều chỉnh | 11% | 48% | −37 điểm (−53 đến −22) |
+| Theo đề cương | 4% | 12% | −9 điểm (−22 đến 4) |
+
+Cả hai phân tích đều đạt tiêu chuẩn không thua kém. Tuy nhiên hai con số chênh nhau rất nhiều, và lý do nằm ở **thành phần của tiêu chí gộp**. Phần lớn kết cục bất lợi ở nhóm chuẩn là **ngừng điều trị sớm** (28 người, trong đó 17 người do biến cố bất lợi), không phải thất bại vi sinh.
+
+Vì vậy cách nói đúng là: BPaLM tốt hơn chủ yếu vì người bệnh dung nạp và hoàn thành được điều trị. Bằng chứng về khả năng diệt khuẩn mạnh hơn yếu hơn nhiều. Các tác giả cũng nêu rằng thiết kế nhãn mở có thể ảnh hưởng đến quyết định ngừng điều trị.
+
+Hai chi tiết khác giúp đọc bài báo:
+
+- **Khoảng tin cậy 96,6%** thay cho 95% là để bù cho nhiều phép so sánh và thiết kế thích ứng.
+- **Thử nghiệm dừng tuyển sớm vì hiệu quả.** Thử nghiệm dừng sớm có xu hướng ước tính lợi ích cao hơn thực tế.
+
 ### Thế nào được tính là một ca bệnh
 
 Các thử nghiệm hiệu lực vắc xin xưa nay dùng **lao có triệu chứng được xác nhận vi khuẩn học** làm tiêu chí đánh giá chính, phát hiện bằng cách tìm ca bệnh khởi động từ triệu chứng ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X), [Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
@@ -112,3 +130,4 @@ Vấn đề là phần mất dấu theo dõi, không phải biên. Trong thử n
 - White RG và cộng sự. Evidence required to evaluate the use of bacteriologically confirmed asymptomatic tuberculosis disease as a primary endpoint in prevention of tuberculosis disease vaccine licensure trials. *Lancet Respir Med* 2025. [PMID 40618773](https://pubmed.ncbi.nlm.nih.gov/40618773/) · [DOI](https://doi.org/10.1016/S2213-2600%2825%2900164-X)
 - Ruhwald M và cộng sự. Symptom-agnostic endpoints in tuberculosis vaccine efficacy trials. *Lancet Glob Health* 2026. [PMID 42822494](https://pubmed.ncbi.nlm.nih.gov/42822494/) · [DOI](https://doi.org/10.1016/j.langlo.2026.104079)
 - McClean MCW và cộng sự. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)
+- Nyang'wa BT và cộng sự. A 24-Week, All-Oral Regimen for Rifampin-Resistant Tuberculosis. *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/nejmoa2117166)

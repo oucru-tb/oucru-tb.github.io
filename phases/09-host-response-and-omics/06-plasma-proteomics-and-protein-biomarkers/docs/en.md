@@ -51,6 +51,12 @@ Correlation between transcript level and the corresponding plasma protein is mod
 pre-test-probability
 ```
 
+### C-reactive protein: accuracy depends on the population
+
+According to [Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580), pooled sensitivity of C-reactive protein is 74 to 86% and specificity 67 to 68%. In people with HIV, one review reported 93% sensitivity but only 59% specificity. It is the only protein biomarker with an existing point-of-care device that uses finger-prick blood.
+
+Most other proteins and multi-protein panels are at an earlier stage. Their performance usually falls when moving from case-control designs to studies of a single consecutive group, and is also lower in children. Many proteins decline during treatment, but evidence that they predict long-term outcome is scarce and inconsistent.
+
 ## See it in practice
 
 - **Ask what the comparator was, again.** Acute-phase proteins rise in any inflammation, so a panel validated against healthy controls tells you little.
@@ -87,6 +93,7 @@ pre-test-probability
 - Weiner J et al. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
 - Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+- Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
 
 ### Recent reviews
 

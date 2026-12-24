@@ -130,6 +130,32 @@
     "en": "Efflux and uncharacterised mechanisms account for part of the gap, so a negative isoniazid genotype carries less weight.",
     "vi": "Bơm đẩy thuốc và các cơ chế chưa được mô tả giải thích một phần khoảng trống này, nên kết quả kiểu gen âm tính với isoniazid có giá trị thấp hơn."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In the Japanese trial of NAT2-guided isoniazid dosing, why read the 0% versus 77.8% liver injury result with care?",
+    "vi": "Trong thử nghiệm chỉnh liều isoniazid theo kiểu gen NAT2 tại Nhật Bản, vì sao cần thận trọng với kết quả 0% so với 77,8% tổn thương gan?"
+   },
+   "options": {
+    "en": [
+     "It was not randomised",
+     "Only 16 slow acetylators took part, so the estimate is very imprecise",
+     "Patients did not take isoniazid",
+     "Liver injury was not measured"
+    ],
+    "vi": [
+     "Thử nghiệm không phân nhóm ngẫu nhiên",
+     "Chỉ có 16 người acetyl hóa chậm, nên ước lượng rất kém chính xác",
+     "Người bệnh không dùng isoniazid",
+     "Tổn thương gan không được đo"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A large difference in a very small group can change a lot when a bigger study repeats it.",
+    "vi": "Chênh lệch lớn trên một nhóm rất nhỏ có thể thay đổi nhiều khi lặp lại ở nghiên cứu lớn hơn."
+   }
   }
  ]
 }

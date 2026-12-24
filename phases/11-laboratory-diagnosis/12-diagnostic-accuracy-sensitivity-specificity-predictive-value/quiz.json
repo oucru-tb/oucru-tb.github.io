@@ -54,6 +54,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "A new test shows 80% sensitivity against Xpert but 68% against culture. The most likely reason is…",
+    "vi": "Một xét nghiệm mới có độ nhạy 80% khi so với Xpert nhưng 68% khi so với nuôi cấy. Lý do hợp lý nhất là gì?"
+   },
+   "options": {
+    "en": [
+     "The test works better in some laboratories",
+     "Xpert misses the hardest cases, so they are not counted as missed",
+     "Culture has too many false positives",
+     "Prevalence changed"
+    ],
+    "vi": [
+     "Xét nghiệm tốt hơn ở một số phòng xét nghiệm",
+     "Xpert bỏ sót các ca khó nhất, nên những ca này không bị tính là bỏ sót",
+     "Nuôi cấy có quá nhiều dương tính giả",
+     "Tỷ lệ hiện mắc đã thay đổi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A weaker reference standard makes a new test look better than it is.",
+    "vi": "Tiêu chuẩn tham chiếu kém nhạy hơn làm xét nghiệm mới có vẻ tốt hơn thực tế."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "A negative Xpert in a child with strong clinical signs of TB means…",

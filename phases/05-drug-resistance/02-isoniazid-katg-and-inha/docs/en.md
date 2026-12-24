@@ -83,11 +83,28 @@ Two stages of the same phase 2 trial measured early bactericidal activity direct
 | *inhA* | 10 to 15 mg/kg | Bactericidal activity similar to the standard dose in drug-susceptible disease ([Wasserman 2020](https://doi.org/10.1164/rccm.202002-0264ed)) |
 | *katG* | 15 and 20 mg/kg | Negligible activity, except in a few slow acetylators with the highest drug concentrations ([Gausi 2024](https://doi.org/10.1164/rccm.202311-2004oc)) |
 
-Isoniazid was about 10-fold less potent against *katG*-mutated than *inhA*-mutated strains ([Gausi 2024](https://doi.org/10.1164/rccm.202311-2004oc)). The mutation therefore has to be known before high-dose isoniazid is considered. Reading 13-10 says more about NAT2 genotype.
+Isoniazid was about 10-fold less potent against *katG*-mutated than *inhA*-mutated strains ([Gausi 2024](https://doi.org/10.1164/rccm.202311-2004oc)). The mutation therefore has to be known before high-dose isoniazid is considered.
 
 ### An *ahpC* mutation does not always mean resistance
 
 Many molecular assays, including Xpert MTB/XDR, examine the region upstream of *ahpC* as an indirect marker of isoniazid resistance. Mutations there compensate for lost *katG* function; they do not cause resistance. The *ahpC* c-54t mutation in particular can occur in isolates that remain isoniazid-susceptible and gives **systematic false-resistant results** ([Szél 2025](https://doi.org/10.1128/aac.00265-25)). When a report shows only an *ahpC* mutation, look for an accompanying *katG* mutation or do phenotypic testing.
+
+### The patient's NAT2 gene sets how much isoniazid is in the blood
+
+The liver enzyme N-acetyltransferase 2 (NAT2) inactivates isoniazid. People with two decreased-function alleles clear the drug slowly; people with two fully functional alleles clear it fast. A 2026 review summarises the difference ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)):
+
+| Measure | Fast acetylators | Slow acetylators |
+| --- | --- | --- |
+| Median half-life | about 1.2 hours | about 3.3 hours |
+| 24-hour area under the curve, geometric mean | 19.5 µg·h/mL | 40.4 µg·h/mL |
+| Main risk | too little drug | drug-induced liver injury |
+
+- **Treatment failure.** In a meta-analysis of 13 trials, fast acetylators had 2.0 times the risk of microbiological failure (95% CI 1.5 to 2.7) and 2.0 times the risk of acquired resistance (95% CI 1.1 to 3.4). The association with relapse was weaker and unclear.
+- **Liver injury.** The odds in slow acetylators were about 3 times higher (3.15; 95% CI 2.58 to 3.84).
+
+A randomised trial in 172 Japanese patients adjusted the dose by genotype. Among slow acetylators, liver injury occurred in 0% with adjusted dosing and 77.8% with the standard dose. Among fast acetylators, early failure at week 8 was 15% against 39.5%. Only 16 slow acetylators took part, so the estimate is very imprecise ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)).
+
+The two bodies that write pharmacogenetic guidance, CPIC and DPWG, do not yet give NAT2-based isoniazid doses for TB ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). Dosing in Vietnam still follows national guidance. NAT2 genotype helps explain why two patients with the same strain and the same dose can have different results. Reading 13-10 covers measuring drug levels in blood.
 
 ## See it in practice
 
@@ -104,6 +121,7 @@ Read it this way: isoniazid resistance is likely to be low level, so the isolate
 - A negative isoniazid genotype is weaker reassurance than a negative rifampicin genotype, because 10 to 15% of resistance is not explained by the two known genes.
 - High-dose isoniazid is active in people against *inhA*-mutated strains but has negligible activity against *katG*-mutated strains.
 - Bacteria can also tolerate isoniazid through CinA without carrying any resistance mutation.
+- Fast acetylators (NAT2) have low isoniazid exposure and more failure; slow acetylators have more liver injury. Neither CPIC nor DPWG yet gives genotype-based doses for TB.
 
 ## Check yourself
 
@@ -140,3 +158,4 @@ Read it this way: isoniazid resistance is likely to be low level, so the isolate
 - Wasserman S, Furin J. Clarity with INHindsight: High-Dose Isoniazid for Drug-Resistant Tuberculosis with *inhA* Mutations. *Am J Respir Crit Care Med* 2020. [PMID 32078783](https://pubmed.ncbi.nlm.nih.gov/32078783/) · [DOI](https://doi.org/10.1164/rccm.202002-0264ed)
 - Gausi K et al. High-Dose Isoniazid Lacks EARLY Bactericidal Activity against Isoniazid-resistant Tuberculosis Mediated by katG Mutations: A Randomized Phase II Clinical Trial. *Am J Respir Crit Care Med* 2024. [PMID 38564365](https://pubmed.ncbi.nlm.nih.gov/38564365/) · [DOI](https://doi.org/10.1164/rccm.202311-2004oc)
 - Szél V et al. The *ahpC* c-54t compensatory mutation is not always a valid surrogate for isoniazid resistance in *Mycobacterium tuberculosis*. *Antimicrob Agents Chemother* 2025. [PMID 40261011](https://pubmed.ncbi.nlm.nih.gov/40261011/) · [DOI](https://doi.org/10.1128/aac.00265-25)
+- Miyahara R et al. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)

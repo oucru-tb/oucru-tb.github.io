@@ -68,6 +68,10 @@ Nếu không tăng được lượng DNA *M. tuberculosis*, bạn có thể bỏ
 
 Giải trình tự trực tiếp nghĩa là giải trình tự mọi thứ trong mẫu. Nếu pipeline không loại các read không phải vi khuẩn lao, một số sẽ gióng vào bộ gen tham chiếu một cách tồi tệ và tạo ra biến thể không có thật. Goig và cộng sự cho thấy chỉ nhiễm tạp nhẹ cũng đủ sinh ra hàng trăm SNP dương tính giả và âm tính giả. Bài 04-04 bàn về chuyện này.
 
+### Vì sao giải trình tự thẳng từ bệnh phẩm vẫn khó
+
+Giải trình tự không qua nuôi cấy loại bỏ thời gian chờ vi khuẩn mọc và loại bỏ sai lệch do chọn lọc trong môi trường nuôi cấy. Trở ngại chính là phần lớn đoạn đọc thuộc về người bệnh và hệ vi khuẩn thường trú. Độ sâu trên hệ gen *M. tuberculosis* vì vậy có thể không đủ để gọi biến thể đáng tin, kể cả ở mẫu có tải lượng vi khuẩn cao ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)). Hướng khắc phục gồm cải thiện bước ly giải tế bào, làm giàu chọn lọc DNA vi khuẩn lao hoặc loại bớt DNA người, rồi lọc các đoạn đọc còn lẫn khi phân tích.
+
 ## Trong thực tế
 
 - **Quyết định theo từng mẫu, không theo cả phòng xét nghiệm.** Mức độ soi đã có sẵn trên phiếu. Hãy dùng nó.

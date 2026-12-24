@@ -36,13 +36,19 @@ Mọi trường hợp khác — có hang, lao kê, AFB dương tính, lao màng 
 
 SHINE phân ngẫu nhiên 1.204 trẻ dưới 16 tuổi bị lao không nặng, có triệu chứng, giả định nhạy thuốc, vào nhóm bốn tháng hoặc sáu tháng điều trị chuẩn. 11% có HIV; khoảng 14% được khẳng định vi sinh.
 
-- Kết cục không thuận lợi ở tuần 72: **16/573 (3%) ở nhóm bốn tháng so với 18/575 (3%) ở nhóm sáu tháng**; chênh lệch hiệu chỉnh −0,3 điểm phần trăm (KTC 95% −1,9 đến 1,3). Không thua kém (Non-inferiority) được chứng minh.
+- Kết cục không thuận lợi ở tuần 72: **16/573 (3%) ở nhóm bốn tháng so với 18/575 (3%) ở nhóm sáu tháng**; chênh lệch hiệu chỉnh −0,3 điểm phần trăm (khoảng tin cậy 95% từ −1,9 đến 1,3). Không thua kém (Non-inferiority) được chứng minh.
 - biến cố bất lợi tương đương; nhóm bốn tháng ít hơn ở nửa sau của điều trị, đúng như mong đợi khi dùng ít thuốc hơn.
 - Kết quả giữ nguyên ở trẻ có HIV và ở trẻ được khẳng định vi sinh, dù hai phân nhóm này nhỏ.
 
 ### Vì sao điều này quan trọng hơn chuyện bốn tháng
 
 Ý sâu hơn là **thời gian điều trị nên theo tải lượng vi khuẩn, chứ không theo nhãn chẩn đoán**. Lao trẻ em là nơi đầu tiên kiểm chứng được điều này một cách rõ ràng, vì bệnh paucibacillary ở đó vừa phổ biến vừa định nghĩa được. Logic tương tự đang được thử ở người lớn có tổn thương tối thiểu.
+
+### Trẻ lớn và trẻ mắc lao kháng thuốc
+
+Phác đồ 4 tháng có rifapentine và moxifloxacin được khuyến cáo có điều kiện cho người từ 12 tuổi ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). Phác đồ này khác với phác đồ 4 tháng của SHINE: dùng thuốc khác và không giới hạn ở thể không nặng.
+
+Với lao kháng rifampicin, BPaLM không dùng cho trẻ dưới 12 tuổi ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). BDLLfxC là lựa chọn 6 tháng cho trẻ em. WHO khuyến cáo phác đồ này cho mọi lứa tuổi. Thử nghiệm BEAT-TB nhận trẻ từ 6 tuổi ([Conradie 2026](https://doi.org/10.1056/NEJMoa2503687)), nên bằng chứng ở trẻ nhỏ hơn là gián tiếp.
 
 ### Chẩn đoán vẫn là phần khó
 
@@ -83,6 +89,8 @@ Một bé gái 4 tuổi ho ba tuần, có tiền sử tiếp xúc với bố (la
 - Turkova A và cộng sự. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 - Marais BJ và cộng sự. The natural history of childhood intra-thoracic tuberculosis: a critical review of literature from the pre-chemotherapy era. *Int J Tuberc Lung Dis* 2004. [PMID 15141729](https://pubmed.ncbi.nlm.nih.gov/15141729/)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Marais BJ và cộng sự. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)
+- Conradie F và cộng sự. A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis. *N Engl J Med* 2026. [PMID 42341301](https://pubmed.ncbi.nlm.nih.gov/42341301/) · [DOI](https://doi.org/10.1056/NEJMoa2503687)
 
 ### Tổng quan gần đây
 

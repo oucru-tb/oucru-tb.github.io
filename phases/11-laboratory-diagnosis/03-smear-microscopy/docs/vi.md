@@ -30,6 +30,10 @@ Hai phương pháp nhuộm chiếm ưu thế:
 
 Theo tổng quan hệ thống (systematic review), soi huỳnh quang nhạy hơn Ziehl-Neelsen thường khoảng 10% với độ đặc hiệu tương đương, và độ phóng đại thấp hơn cho phép đọc một tiêu bản trong một phần tư thời gian. Chính các bộ đèn LED huỳnh quang giá rẻ đã làm cho cách này khả thi ngoài phạm vi phòng xét nghiệm tham chiếu, và WHO nay khuyến cáo dùng huỳnh quang LED thay cho soi kính thường.
 
+### Vì sao đèn LED phù hợp với tuyến cơ sở
+
+Kính hiển vi huỳnh quang dùng đèn LED cho độ tương phản tốt hơn, tiêu thụ ít điện, cần ít bảo dưỡng và không cần phòng tối ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). Phương pháp này vẫn kém nhạy hơn nuôi cấy và xét nghiệm phân tử. Nguyên nhân nằm ở ngưỡng phát hiện: soi kính cần khoảng 5.000 đến 10.000 vi khuẩn trong một mililít, còn nuôi cấy chỉ cần khoảng 100 vi khuẩn ([Horne 2026](https://doi.org/10.1002/14651858.cd016396)).
+
 ### Smear trực tiếp và smear cô đặc
 
 Smear trực tiếp được làm từ đờm ngay khi đến. Smear cô đặc được làm sau khi khử tạp và ly tâm, dồn vi khuẩn từ vài mililit vào một cặn lắng. Cô đặc làm tăng độ nhạy nhưng cần máy ly tâm có cốc kín và phòng xét nghiệm mức nguy cơ trung bình.
@@ -116,10 +120,11 @@ Vì vậy WHO khuyến cáo dùng một xét nghiệm phân tử nhanh làm xét
 - Steingart KR và cộng sự. Fluorescence versus conventional nhuộm soi đờm microscopy for tuberculosis: a systematic review. *Lancet Infect Dis* 2006. [PMID 16931408](https://pubmed.ncbi.nlm.nih.gov/16931408/) · [DOI](https://doi.org/10.1016/S1473-3099(06)70578-3)
 - Davis JL và cộng sự. Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2013. [PMID 23099183](https://pubmed.ncbi.nlm.nih.gov/23099183/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70232-3)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
+- Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Hänscheid T và cộng sự. Fluorescent acid-fast stains for diagnosing mycobacteria and beyond: back to the future? *Lancet Microbe* 2025. [PMID 41135557](https://pubmed.ncbi.nlm.nih.gov/41135557/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101233)
-- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

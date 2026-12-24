@@ -54,6 +54,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "A report finds no mutation linked to bedaquiline resistance. What is the best wording?",
+    "vi": "Báo cáo không tìm thấy đột biến liên quan đến kháng bedaquiline. Cách ghi nào đúng nhất?"
+   },
+   "options": {
+    "en": [
+     "Susceptible to bedaquiline",
+     "No mutation associated with bedaquiline resistance detected; resistance is not excluded",
+     "Bedaquiline resistant",
+     "Bedaquiline cannot be tested"
+    ],
+    "vi": [
+     "Nhạy với bedaquiline",
+     "Không phát hiện đột biến liên quan đến kháng bedaquiline; chưa loại trừ được kháng thuốc",
+     "Kháng bedaquiline",
+     "Không thể xét nghiệm bedaquiline"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In one 2025 evaluation the WHO catalogue detected about half of bedaquiline-resistant isolates.",
+    "vi": "Trong một đánh giá năm 2025, danh mục WHO chỉ phát hiện khoảng một nửa số chủng kháng bedaquiline."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "A grade 1 gyrA mutation at 35% frequency most likely indicates…",

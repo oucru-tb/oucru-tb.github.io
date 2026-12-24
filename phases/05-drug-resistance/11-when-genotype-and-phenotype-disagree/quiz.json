@@ -104,6 +104,32 @@
     "en": "It risks treatment failure, acquired resistance and ongoing transmission. The opposite error costs unnecessary second-line toxicity.",
     "vi": "Sai lầm này dẫn đến nguy cơ thất bại điều trị, mắc phải thêm kháng thuốc và tiếp tục lây truyền. Sai lầm ngược lại gây độc tính thuốc hàng hai không cần thiết."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Xpert reports rifampicin resistance, the strain is isoniazid-susceptible, and culture reports rifampicin susceptible. What is the most useful step?",
+    "vi": "Xpert báo kháng rifampicin, chủng vẫn nhạy isoniazid, nuôi cấy báo nhạy rifampicin. Bước nào hữu ích nhất?"
+   },
+   "options": {
+    "en": [
+     "Ignore the Xpert result",
+     "Repeat culture until the two agree",
+     "Conclude the samples were swapped",
+     "Sequence rpoB to name the mutation"
+    ],
+    "vi": [
+     "Bỏ qua kết quả Xpert",
+     "Lặp lại nuôi cấy cho đến khi hai kết quả khớp nhau",
+     "Kết luận mẫu bị nhầm",
+     "Giải trình tự rpoB để biết tên đột biến"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "Borderline mutations such as L430P are more common in rifampicin-monoresistant strains and often test susceptible at the critical concentration.",
+    "vi": "Đột biến mức ranh giới như L430P gặp nhiều hơn ở chủng chỉ kháng rifampicin và thường cho kết quả nhạy tại nồng độ tới hạn."
+   }
   }
  ]
 }

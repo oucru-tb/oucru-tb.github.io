@@ -1,0 +1,109 @@
+{
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A first seizure and a ring-enhancing brain lesion, no fever. Is tuberculoma still possible?",
+    "vi": "Co giật lần đầu, có tổn thương não ngấm thuốc dạng vòng, không sốt. Có còn nghĩ đến u lao không?"
+   },
+   "options": {
+    "en": [
+     "No, TB always causes fever",
+     "Yes, constitutional symptoms may be absent",
+     "Only if the sputum smear is positive",
+     "Only in people with HIV"
+    ],
+    "vi": [
+     "Không, lao luôn gây sốt",
+     "Có, triệu chứng toàn thân có thể không có",
+     "Chỉ khi soi đờm dương tính",
+     "Chỉ ở người nhiễm HIV"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A tuberculoma can present with seizures alone. Absence of fever does not exclude it.",
+    "vi": "U lao có thể chỉ biểu hiện bằng co giật. Không sốt không loại trừ được."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which MRI feature points most to a solid caseating tuberculoma?",
+    "vi": "Đặc điểm cộng hưởng từ nào gợi ý nhất u lao hoại tử bã đậu dạng đặc?"
+   },
+   "options": {
+    "en": [
+     "A thin-walled cyst with a scolex",
+     "Markedly low T2 signal with disc or ring enhancement",
+     "No enhancement and normal T2",
+     "A lesion confined to the ventricles"
+    ],
+    "vi": [
+     "Nang thành mỏng có đầu sán",
+     "Tín hiệu T2 giảm rõ, ngấm thuốc dạng đĩa hoặc vòng",
+     "Không ngấm thuốc và T2 bình thường",
+     "Tổn thương chỉ nằm trong não thất"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Solid caseation is markedly dark on T2. A scolex points to neurocysticercosis.",
+    "vi": "Hoại tử bã đậu dạng đặc giảm tín hiệu rõ trên T2. Đầu sán gợi ý ấu trùng sán dây lợn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Week 7: the mass is larger although every dose was taken. What do you do?",
+    "vi": "Tuần thứ 7, khối to hơn dù người bệnh dùng thuốc đều. Bạn làm gì?"
+   },
+   "options": {
+    "en": [
+     "Stop all TB drugs",
+     "Look for resistance and other diagnoses, and continue TB drugs",
+     "Declare failure without further tests",
+     "Add one new TB drug only"
+    ],
+    "vi": [
+     "Ngừng toàn bộ thuốc lao",
+     "Tìm kháng thuốc và chẩn đoán khác, tiếp tục thuốc lao",
+     "Kết luận thất bại, không cần xét nghiệm thêm",
+     "Chỉ thêm một thuốc lao mới"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A paradoxical reaction is likely, but resistance and a wrong diagnosis must be excluded. Never add a single drug to a regimen that may be failing.",
+    "vi": "Có thể là phản ứng nghịch lý, nhưng phải loại trừ kháng thuốc và chẩn đoán sai. Không thêm một thuốc đơn lẻ vào phác đồ có thể đang thất bại."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "After 12 months a small calcified nodule without enhancement remains in a well patient. What does it mean?",
+    "vi": "Sau 12 tháng, người bệnh khỏe, còn một nốt nhỏ vôi hóa không ngấm thuốc. Điều đó có nghĩa gì?"
+   },
+   "options": {
+    "en": [
+     "Living bacilli are certainly present",
+     "It fits a scar and does not by itself require more treatment",
+     "The diagnosis was wrong",
+     "Surgery is mandatory"
+    ],
+    "vi": [
+     "Chắc chắn còn vi khuẩn sống",
+     "Phù hợp với sẹo, không tự nó đòi hỏi điều trị thêm",
+     "Chẩn đoán ban đầu sai",
+     "Bắt buộc phải mổ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Residual lesions are common after treatment, and relapse was uncommon in the pooled reports.",
+    "vi": "Tổn thương còn lại rất thường gặp sau điều trị, trong khi tái phát ít gặp trong tổng quan các báo cáo."
+   }
+  }
+ ],
+ "lesson": "12-13"
+}

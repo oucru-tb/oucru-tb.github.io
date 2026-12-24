@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "Why is a node aspirate placed only in formalin a problem?",
+    "vi": "Vì sao bệnh phẩm hạch chỉ ngâm trong formol là một vấn đề?"
+   },
+   "options": {
+    "en": [
+     "It dissolves",
+     "It can no longer be cultured, so there is no susceptibility result",
+     "Granulomas disappear",
+     "It becomes infectious"
+    ],
+    "vi": [
+     "Mẫu bị tan",
+     "Không còn nuôi cấy được nên không có kháng sinh đồ",
+     "U hạt biến mất",
+     "Mẫu dễ lây hơn"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Divide the sample: formalin for histology, saline for Xpert and culture.",
+    "vi": "Cần chia mẫu: formol cho mô bệnh học, nước muối sinh lý cho Xpert và nuôi cấy."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Which node group is most often involved?",

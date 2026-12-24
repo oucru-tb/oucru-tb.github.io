@@ -64,6 +64,18 @@ Cùng một bộ chủng sẽ cho ra những cây khác nhau tùy theo thứ đ�
 
 **Cần loại các gen kháng thuốc khỏi bộ trình tự dùng để dựng cây lây truyền.** Những gen này chịu chọn lọc mạnh, nên sự giống nhau ở các vị trí đó phản ánh áp lực thuốc chung chứ không phải tổ tiên chung, và việc giữ chúng lại sẽ kéo các chủng kháng thuốc không liên quan xích lại gần nhau.
 
+### Từ hình dạng cây đến tốc độ lây truyền
+
+Có ba cách rút ra thông tin lây truyền từ dữ liệu hệ gen ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
+
+| Phương pháp | Đo gì | Hạn chế |
+| --- | --- | --- |
+| Phân cụm theo ngưỡng SNP | Tỷ lệ chủng nằm trong cụm | Thay đổi theo đồng hồ phân tử và mật độ lấy mẫu |
+| Chiều dài nhánh tận | Thời gian từ lần lây truyền quan sát được gần nhất đến khi lấy mẫu | Cùng hạn chế như trên |
+| Mô hình động học phát sinh loài (phylodynamics) | Tốc độ lây truyền và số lây nhiễm hiệu quả | Cần giả định rõ về tiến hóa, lấy mẫu và lây truyền |
+
+Hai phương pháp đầu dễ thực hiện nhưng không nên dùng để so sánh trực tiếp giữa các dòng hoặc giữa các địa bàn. Một địa bàn giải trình tự 80% số ca sẽ có tỷ lệ phân cụm cao hơn địa bàn chỉ giải trình tự 10%, ngay cả khi mức lây truyền như nhau.
+
 ## Trong thực tế
 
 Một bản thảo trình bày cây trong đó 12 chủng từ một huyện tạo thành một nhánh với giá trị bootstrap 100%, và kết luận rằng đang có một ổ dịch.
@@ -77,6 +89,7 @@ Những câu hỏi cần đặt trước khi chấp nhận kết luận đó. Ba
 - Chiều dài nhánh là số thay thế, trừ khi cây được ghi rõ là theo thang thời gian.
 - Giá trị hỗ trợ áp dụng cho từng nút một và không nói gì về mức độ quan hệ gần gũi.
 - Loại các gen kháng thuốc khỏi cây lây truyền, và luôn hỏi bao nhiêu phần trăm ca bệnh đã được lấy mẫu.
+- Tỷ lệ phân cụm và chiều dài nhánh tận phụ thuộc vào mật độ lấy mẫu, nên không so sánh trực tiếp được giữa các địa bàn.
 
 ## Tự kiểm tra
 

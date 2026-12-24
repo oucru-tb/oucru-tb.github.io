@@ -61,6 +61,18 @@ Các nghiên cứu thuần tập lớn trên người tiếp xúc đã bắt đ�
 - **Nhóm không chuyển dương là nhóm đo lường được.** RePORT-India xác định khoảng 6% đến 8% người tiếp xúc vẫn âm tính với xét nghiệm dù phơi nhiễm kéo dài.
 - **Các xét nghiệm tiên lượng đã gần đạt mục tiêu.** Hồ sơ sản phẩm mục tiêu của WHO cho một xét nghiệm tiên lượng lao yêu cầu độ nhạy và độ đặc hiệu tối thiểu 75%. Các tổ hợp cytokine đo trong dịch nổi của xét nghiệm IGRA, như IP-10 kết hợp CCL19, hoặc IL-8 kết hợp IL-10 và CCL3, đã vượt 80% ở cả hai chỉ số. Các dấu ấn chuyển hóa cho kết quả thấp hơn. Tuy nhiên chưa có phương pháp nào được triển khai thực tế ở nơi hạn chế nguồn lực.
 
+### Nguy cơ tiến triển tập trung vào những tháng đầu
+
+Các nghiên cứu theo dõi người tiếp xúc cho biết khi nào và ở ai nguy cơ mắc bệnh cao nhất ([Araújo-Pereira 2026](https://doi.org/10.1093/cid/ciag125)).
+
+- **Người tiếp xúc gần có tỷ suất mắc lao cao gấp 8 đến 16 lần** so với dân số chung. Khoảng 30% đến 70% người tiếp xúc gần bị nhiễm lao.
+- **Trẻ dưới 5 tuổi có nguy cơ cao và tiến triển nhanh.** Một phân tích gộp trên hơn 130.000 trẻ em ở 34 quốc gia cho thấy 19% trẻ dưới 5 tuổi đã nhiễm lao mắc bệnh trong vòng 2 năm. Trong số đó, 83% mắc bệnh trong 90 ngày đầu sau phơi nhiễm. Điều trị dự phòng làm giảm 91% nguy cơ. Vì vậy trẻ tiếp xúc cần được đánh giá ngay, không chờ đến lần khám sau.
+- **IGRA hoặc phản ứng da Mantoux dương tính dự báo kém.** Người có kết quả dương tính có nguy cơ cao hơn (tỷ số nguy cơ 1,61 với IGRA và 1,72 với phản ứng da), nhưng chỉ khoảng 2,5% đến 2,7% mắc bệnh trong 2 năm.
+- **IGRA âm tính không loại trừ hoàn toàn nguy cơ.** Trong hơn 60.000 người tiếp xúc có IGRA âm tính ở Singapore, 150 người vẫn mắc lao. Các yếu tố liên quan là đái tháo đường, ca chỉ điểm có soi đờm dương tính và phơi nhiễm tại ký túc xá hoặc nhà dưỡng lão.
+- **IGRA chuyển từ dương tính sang âm tính là thường gặp.** Hiện tượng này không chứng minh vi khuẩn đã bị loại trừ.
+
+Phần lớn ca bệnh trong cộng đồng xảy ra ở người không có tiền sử tiếp xúc gần được ghi nhận. Do đó điều tra người tiếp xúc là cần thiết nhưng không thay thế được phát hiện ca bệnh trong cộng đồng.
+
 ## Trong thực tế
 
 ```media
@@ -81,13 +93,15 @@ Các nghiên cứu thuần tập lớn trên người tiếp xúc đã bắt đ�
 - Phần lớn người nhiễm lao không mắc bệnh. Nguy cơ cao nhất ở giai đoạn sớm sau nhiễm và ở người suy giảm miễn dịch.
 - Lao cận lâm sàng (subclinical TB) khá phổ biến và vẫn có thể lây.
 - Bệnh lao không được điều trị thường dẫn đến tử vong.
+- Ở trẻ dưới 5 tuổi đã nhiễm lao, 83% số ca bệnh xuất hiện trong 90 ngày đầu sau phơi nhiễm. Trẻ tiếp xúc cần được đánh giá ngay.
 
 ## Tự kiểm tra
 
 ```reveal
 [
  {"q": "Một người 30 tuổi khỏe mạnh có IGRA dương tính và X-quang ngực bình thường. Khả năng cao nhất là trạng thái nào?", "a": "Nhiễm lao nhưng chưa mắc bệnh. Có thể chỉ định điều trị dự phòng tùy theo yếu tố nguy cơ và quy định quốc gia."},
- {"q": "Vì sao người mới tiếp xúc là đối tượng ưu tiên để khám?", "a": "Phần lớn trường hợp tiến triển thành bệnh xảy ra trong 2 năm sau khi nhiễm."}
+ {"q": "Vì sao người mới tiếp xúc là đối tượng ưu tiên để khám?", "a": "Phần lớn trường hợp tiến triển thành bệnh xảy ra trong 2 năm sau khi nhiễm."},
+ {"q": "Một người tiếp xúc có IGRA âm tính hỏi mình còn cần theo dõi không. Trả lời thế nào?", "a": "Vẫn cần. IGRA âm tính làm nguy cơ thấp hơn nhưng không loại trừ. Người mắc đái tháo đường hoặc tiếp xúc với ca bệnh có soi đờm dương tính cần được dặn dò triệu chứng và hẹn khám lại."}
 ]
 ```
 
@@ -105,11 +119,11 @@ Các nghiên cứu thuần tập lớn trên người tiếp xúc đã bắt đ�
 - Drain PK và cộng sự. Incipient and subclinical tuberculosis. *Clin Microbiol Rev* 2018. [PMID 30021818](https://pubmed.ncbi.nlm.nih.gov/30021818/) · [DOI](https://doi.org/10.1128/CMR.00021-18)
 - Tiemersma EW và cộng sự. Natural history of tuberculosis. *PLoS One* 2011. [PMID 21483732](https://pubmed.ncbi.nlm.nih.gov/21483732/) · [DOI](https://doi.org/10.1371/journal.pone.0017601)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Araújo-Pereira M và cộng sự. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Duarte BB và cộng sự. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
-- Araújo-Pereira M và cộng sự. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)
 - Warner DF và cộng sự. Mycobacterium tuberculosis biology, pathogenicity and interaction with the host. *Nat Rev Microbiol* 2025. [PMID 40588584](https://pubmed.ncbi.nlm.nih.gov/40588584/) · [DOI](https://doi.org/10.1038/s41579-025-01201-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/)

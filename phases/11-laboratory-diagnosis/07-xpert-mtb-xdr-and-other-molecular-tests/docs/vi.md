@@ -38,7 +38,7 @@ Hãy chú ý sự ghép đôi trong bảng: vùng promoter *inhA* xuất hiện 
 
 ### Vị trí của nó trong chuỗi xét nghiệm
 
-1. Hoặc xét nghiệm nhanh khác (Xpert Ultra) cho mọi người nghi lao: có phải lao không, và rifampicin có kháng không?
+1. Xpert Ultra hoặc xét nghiệm phân tử nhanh khác cho mọi người nghi lao: có phải lao không, và rifampicin có kháng không?
 2. Xpert MTB/XDR, tốt nhất là làm phản xạ tự động, khi đã khẳng định lao: tình trạng isoniazid và fluoroquinolone.
 3. Nuôi cấy kèm kháng sinh đồ kiểu hình hoặc giải trình tự cho các thuốc mà bộ xét nghiệm đóng hộp chưa bao phủ, nhất là bedaquiline, linezolid và clofazimine.
 
@@ -49,6 +49,27 @@ Khoảng trống ở bước 3 là giới hạn hiện nay. Chưa có bộ xét 
 - **Truenat MTB, MTB Plus và MTB-RIF Dx** (Molbio): PCR trên chip chạy bằng pin, thiết kế cho phòng xét nghiệm tuyến ngoại vi nơi điện không ổn định. WHO khuyến cáo Truenat làm xét nghiệm chẩn đoán đầu tiên, với độ chính xác tương đương Xpert.
 - **Khuếch đại đẳng nhiệt vòng lặp (TB-LAMP)**: không cần máy luân nhiệt và đọc bằng mắt. WHO xếp nó vào vị trí có thể thay thế nhuộm soi, không phải là test kháng thuốc.
 - **NAAT tự động mức phức tạp trung bình** (ví dụ Abbott RealTime MTB RIF/INH, Roche cobas MTB-RIF/INH, Hain FluoroType): máy công suất lớn cho phòng xét nghiệm tham chiếu, phát hiện kháng rifampicin và isoniazid.
+
+### Xét nghiệm khuếch đại acid nucleic gần nơi chăm sóc
+
+Đây là nhóm xét nghiệm mới, dùng thiết bị nhỏ chạy bằng pin và có thể do nhân viên y tế có kỹ năng cơ bản thực hiện. Tháng 3 năm 2026, WHO [khuyến cáo nhóm xét nghiệm này](https://www.who.int/news/item/24-03-2026-who-recommends-new-diagnostic-tools-to-help-end-tb) để phát hiện lao ban đầu ở tuyến cơ sở. Tổng quan Cochrane của [Horne 2026](https://doi.org/10.1002/14651858.cd016396) đánh giá độ chính xác trên đờm. Cả 5 nghiên cứu với 3.291 người đều dùng một sản phẩm duy nhất là MiniDock MTB.
+
+| Đối tượng | Độ nhạy so với nuôi cấy | Độ đặc hiệu |
+| --- | --- | --- |
+| Tất cả | 85,4% (82,2 đến 88,1) | 97,6% (96,9 đến 98,1) |
+| Người nhiễm HIV | 79,2% (68,7 đến 86,9) | 96,7% (94,6 đến 98,1) |
+| Soi đờm âm tính, nuôi cấy dương tính | 66,7% (58,8 đến 73,7) | 97,7% (97,0 đến 98,3) |
+
+Số trong ngoặc là khoảng tin cậy 95%. So sánh trực tiếp trên cùng người bệnh cho thấy:
+
+- **So với Xpert Ultra:** độ nhạy thấp hơn khoảng 7,5 điểm phần trăm (85,6% so với 93,1%), độ đặc hiệu tương đương.
+- **So với soi đờm:** độ nhạy cao hơn 22 điểm phần trăm (86,7% so với 64,7%), độ đặc hiệu thấp hơn khoảng 2 điểm phần trăm.
+
+Ví dụ, trong 1.000 người có triệu chứng mà 100 người thực sự mắc lao, xét nghiệm bỏ sót 15 người và báo dương tính giả ở 22 người.
+
+Cần lưu ý ba giới hạn. Phần lớn nghiên cứu thực hiện xét nghiệm tại phòng xét nghiệm, chưa phải tại tuyến cơ sở. Dữ liệu ở trẻ em gần như chưa có. Xét nghiệm này không phát hiện kháng rifampicin, nên người có kết quả dương tính vẫn cần xét nghiệm kháng thuốc.
+
+WHO cũng khuyến cáo dùng **mẫu phết lưỡi** cho người lớn và trẻ vị thành niên không khạc được đờm, và **gộp mẫu đờm** của nhiều người khi nguồn lực rất hạn chế. Độ nhạy trên mẫu phết lưỡi thấp hơn trên đờm và phụ thuộc nhiều vào tải lượng vi khuẩn ([Walzl 2026](https://doi.org/10.1016/j.lanmic.2026.101435)). Vì vậy đờm vẫn là bệnh phẩm ưu tiên khi lấy được.
 
 ### Đọc cẩn thận kết quả kháng thuốc phân tử
 
@@ -86,6 +107,7 @@ Ba thói quen ngăn được hầu hết sai lầm:
 - Lao kháng isoniazid còn nhạy rifampicin rất phổ biến và vô hình với test chỉ xét rifampicin.
 - Truenat, TB-LAMP và NAAT mức phức tạp trung bình phục vụ các vai trò khác nhau; chỉ một số báo cáo kháng thuốc.
 - Chưa bộ xét nghiệm đóng hộp nào bao phủ bedaquiline. Vẫn cần phương pháp dựa trên nuôi cấy hoặc giải trình tự.
+- Xét nghiệm phân tử gần nơi chăm sóc nhạy hơn soi đờm nhưng kém nhạy hơn Xpert Ultra, và không phát hiện kháng thuốc.
 
 ## Tự kiểm tra
 
@@ -114,11 +136,11 @@ Ba thói quen ngăn được hầu hết sai lầm:
 - Pillay S và cộng sự. Xpert MTB/XDR for detection of pulmonary tuberculosis and resistance to isoniazid, fluoroquinolones, ethionamide, and amikacin. *Cochrane Database Syst Rev* 2022. [PMID 35583175](https://pubmed.ncbi.nlm.nih.gov/35583175/) · [DOI](https://doi.org/10.1002/14651858.CD014841.pub2)
 - Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13650977/)
+- Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Walzl G và cộng sự. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Nguyen TM và cộng sự. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
-- Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13650977/)

@@ -41,6 +41,35 @@
 | **Tỷ số chênh (odds ratio)** | Tỷ số giữa odds của kết cục ở hai nhóm. Dùng nhiều trong nghiên cứu bệnh chứng; xấp xỉ nguy cơ tương đối khi bệnh hiếm gặp. |
 | **Nhạy cảm chéo (collateral sensitivity)** | Hiện tượng kháng một thuốc làm tăng nhạy cảm với thuốc khác. |
 | **Dung nạp thuốc** | Trạng thái vi khuẩn sống sót lâu hơn khi tiếp xúc với thuốc mà nồng độ ức chế tối thiểu không tăng. |
+| **Lao màng não (tuberculous meningitis, TBM)** | Lao ở màng não và dịch não tủy. Cần điều trị ngay khi nghi ngờ mạnh, không chờ nuôi cấy. |
+| **Lao hệ thần kinh trung ương (CNS-TB)** | Tên chung cho lao màng não, u lao não, áp xe lao não và lao tủy sống. |
+| **U lao (tuberculoma)** | Khối u hạt do lao, thường gặp trong não. Không phải ung thư. |
+| **Tràn dịch màng phổi do lao (TPE)** | Dịch trong khoang màng phổi do lao, thường giàu lympho và ít vi khuẩn. |
+| **Lao hạch (TBLA, LNTB)** | Lao ở hạch bạch huyết, hay gặp nhất ở cổ. |
+| **Lao cột sống (STB, Pott's disease)** | Lao ở đốt sống và đĩa đệm. Có thể gây gù và liệt. |
+| **Lao xương khớp (OATB)** | Lao ở xương hoặc khớp. Hướng dẫn của Bộ Y tế điều trị 12 tháng. |
+| **Lao màng bụng (TBP)** | Lao ở phúc mạc, thường gây báng bụng. Dễ nhầm với ung thư di căn màng bụng. |
+| **Lao ruột (ITB)** | Lao ở ruột, thường ở hồi manh tràng. Cần phân biệt với bệnh Crohn. |
+| **Lao kê (miliary TB)** | Lao lan theo đường máu, tạo nhiều nốt nhỏ ở phổi và cơ quan khác. |
+| **Lao tiết niệu sinh dục (UGTB, GUTB)** | Lao ở thận, đường tiểu hoặc cơ quan sinh dục. |
+| **Lao da (CTB)** | Nhóm tổn thương da do lao, gồm lupus lao, lao cóc và lao da lan từ hạch hoặc xương. |
+| **Lao mắt (OTB)** | Lao ở mắt, thường là viêm màng bồ đào. IGRA dương tính đơn thuần không đủ để chẩn đoán. |
+| **Phản ứng nghịch lý (paradoxical reaction)** | Tổn thương nặng lên hoặc mới xuất hiện do viêm, dù thuốc lao có hiệu lực. |
+| **Hội chứng viêm phục hồi miễn dịch dạng bộc lộ (unmasking IRIS)** | Lao chưa được chẩn đoán lộ rõ kèm viêm mạnh sau khi bắt đầu thuốc kháng virus. |
+| **Adenosine deaminase (ADA)** | Enzyme tăng trong dịch màng do lao. Hỗ trợ chẩn đoán, không khẳng định được. |
+| **Tỷ số khả dĩ (likelihood ratio)** | Mức độ một kết quả xét nghiệm làm tăng hoặc giảm khả năng mắc bệnh so với trước xét nghiệm. |
+| **Tiêu chuẩn tham chiếu tổng hợp (composite reference standard)** | Quy tắc kết hợp nhiều căn cứ để xác định ai có bệnh khi không có xét nghiệm hoàn hảo. |
+| **Phổ bệnh (disease spectrum)** | Dải trạng thái từ nhiễm lao, bệnh chưa có triệu chứng đến bệnh rõ. |
+| **Chuỗi chăm sóc (care cascade)** | Các bước từ phát hiện đến khỏi bệnh; dùng để thấy người bệnh bị mất dấu ở bước nào. |
+| **Siêu lây nhiễm, còn gọi là siêu lây lan (superspreading)** | Hiện tượng một số ít người bệnh gây ra phần lớn các ca lây. |
+| **Tương tác át chế gen (epistasis)** | Tác động của một đột biến phụ thuộc vào đột biến khác trong cùng bộ gen. |
+| **Tự thực bào, còn gọi là tự thực (autophagy)** | Quá trình tế bào bao gói và tiêu hủy thành phần bên trong, kể cả vi khuẩn. |
+| **Kiểu gen NAT2** | Quyết định tốc độ acetyl hóa isoniazid. Người acetyl hóa nhanh thải thuốc nhanh; người acetyl hóa chậm có nồng độ cao hơn và dễ gặp độc tính hơn. |
+| **Lao không triệu chứng (asymptomatic TB)** | Bệnh lao có bằng chứng vi khuẩn hoặc hình ảnh ở người không khai triệu chứng khi sàng lọc. Khác với nhiễm lao. |
+| **Ngưỡng điều trị (therapeutic threshold)** | Mức khả năng mắc bệnh mà từ đó lợi ích của điều trị ngay lớn hơn tác hại của việc điều trị nhầm. |
+| **Tính lặp lại (reproducibility)** | Mức độ cho kết quả giống nhau khi làm lại xét nghiệm hoặc phân tích. |
+| **Chi phí thích nghi (fitness cost)** | Mức giảm khả năng mọc hoặc lây truyền của vi khuẩn do một đột biến kháng thuốc gây ra. |
+| **Đoạn chèn IS6110** | Đoạn DNA di động đặc trưng của phức hợp vi khuẩn lao, dùng để phát hiện và định kiểu. |
 
 ## Nguồn tham khảo
 

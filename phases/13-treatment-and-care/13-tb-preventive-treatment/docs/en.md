@@ -57,6 +57,15 @@ A contact of a person with MDR/RR-TB cannot be given a rifamycin-based preventiv
 
 WHO's 2024 recommendation for levofloxacin preventive treatment in selected contacts rests on the two trials considered together, not on either alone. Be honest about that when you discuss it with a family: the expected benefit is real but modest, the evidence is not decisive, and about a third of people will have some side effect. The choice also depends on the source case's fluoroquinolone susceptibility.
 
+### Why VQUIN was not statistically significant
+
+In planning the sample size, [Fox 2024](https://doi.org/10.1056/nejmoa2314325) expected 3% of the placebo group to develop TB and levofloxacin to prevent 70% of cases. In fact only 1.1% of the placebo group did. With so few cases the confidence interval is very wide, from an 81% reduction to a 62% increase. The result **does not prove that the drug works**, and it **does not prove that it fails**.
+
+Two other points matter in practice:
+
+- About a third of people given levofloxacin did not complete it, although most adverse events were grade 1 or 2, mainly musculoskeletal.
+- Only people with a tuberculin reaction of 10 mm or more were enrolled, except those with HIV or severe underweight. The result therefore applies to people who are infected, not to every contact.
+
 ### What preventive treatment cannot do
 
 It does not protect against reinfection. In a high-transmission setting, a person completing TPT can be infected again the following year. That is why TPT is a complement to finding and treating infectious cases, not a substitute for it.

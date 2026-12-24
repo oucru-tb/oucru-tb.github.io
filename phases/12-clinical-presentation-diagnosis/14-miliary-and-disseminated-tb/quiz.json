@@ -1,0 +1,109 @@
+{
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Six weeks of fever on an anti-TNF drug, with a normal chest film. Is miliary TB excluded?",
+    "vi": "Sốt sáu tuần khi dùng thuốc kháng yếu tố hoại tử u, phim ngực bình thường. Đã loại trừ lao kê chưa?"
+   },
+   "options": {
+    "en": [
+     "Yes, the film would be abnormal",
+     "No, the pattern can take weeks to appear",
+     "Yes, if sputum is also negative",
+     "Yes, if there is no cough"
+    ],
+    "vi": [
+     "Rồi, nếu có bệnh thì phim phải bất thường",
+     "Chưa, hình ảnh có thể cần vài tuần mới xuất hiện",
+     "Rồi, nếu đờm cũng âm tính",
+     "Rồi, nếu không ho"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The miliary pattern may need 2 to 6 weeks to appear. High-resolution CT is more sensitive.",
+    "vi": "Hình hạt kê có thể cần 2 đến 6 tuần mới xuất hiện. Chụp cắt lớp vi tính độ phân giải cao nhạy hơn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why consider lumbar puncture in miliary TB without neurological signs?",
+    "vi": "Vì sao nên cân nhắc chọc dịch não tủy ở người mắc lao kê chưa có dấu hiệu thần kinh?"
+   },
+   "options": {
+    "en": [
+     "To lower fever",
+     "Meningitis may be present and changes duration and corticosteroid use",
+     "It replaces sputum testing",
+     "It is needed only in children"
+    ],
+    "vi": [
+     "Để hạ sốt",
+     "Lao màng não có thể đi kèm và làm thay đổi thời gian điều trị cùng việc dùng corticosteroid",
+     "Để thay cho xét nghiệm đờm",
+     "Chỉ cần ở trẻ em"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Meningitis accompanies miliary TB in 10 to 30% of adults, and treatment then lasts 12 months.",
+    "vi": "Lao màng não đi kèm ở 10 đến 30% người lớn mắc lao kê, khi đó thời gian điều trị là 12 tháng."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which sign, found with dilated pupils, strongly suggests miliary TB?",
+    "vi": "Dấu hiệu nào khi soi đáy mắt gợi ý mạnh lao kê?"
+   },
+   "options": {
+    "en": [
+     "Cataract",
+     "Choroidal tubercles",
+     "Myopia",
+     "Arcus senilis"
+    ],
+    "vi": [
+     "Đục thủy tinh thể",
+     "Củ lao hắc mạc",
+     "Cận thị",
+     "Cung giác mạc tuổi già"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "They occur in only a minority, so their absence excludes nothing, but their presence is a strong clue.",
+    "vi": "Chỉ một số ít người bệnh có dấu hiệu này, nên không thấy thì không loại trừ được; nhưng khi thấy thì rất gợi ý."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "An HIV inpatient with CD4 40 is deteriorating with suspected disseminated TB. What is best?",
+    "vi": "Người nhiễm HIV nằm viện, CD4 40, đang nặng lên, nghi lao lan tỏa. Cách xử trí nào tốt nhất?"
+   },
+   "options": {
+    "en": [
+     "Wait for blood culture",
+     "Collect sputum and urine LAM quickly, start TB treatment, keep looking for other causes",
+     "Treat and stop investigating",
+     "Wait for a tuberculin test"
+    ],
+    "vi": [
+     "Chờ kết quả cấy máu",
+     "Lấy nhanh đờm và nước tiểu làm LAM, bắt đầu thuốc lao, tiếp tục tìm nguyên nhân khác",
+     "Điều trị rồi ngừng tìm nguyên nhân",
+     "Chờ phản ứng tuberculin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Delays beyond 4 days were associated with higher mortality in bloodstream infection. Empirical treatment runs alongside investigation.",
+    "vi": "Chậm điều trị quá 4 ngày đi kèm tử vong cao hơn ở người có vi khuẩn lao trong máu. Điều trị theo kinh nghiệm phải đi cùng việc tiếp tục chẩn đoán."
+   }
+  }
+ ],
+ "lesson": "12-14"
+}

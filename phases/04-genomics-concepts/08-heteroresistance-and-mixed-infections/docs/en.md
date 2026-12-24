@@ -66,6 +66,17 @@ A mixed call at 3 to 10% in a single gene, with no supporting evidence, is more 
 snp-distance
 ```
 
+### From patient to data: four rounds of sampling
+
+The population seen in the data is what remains after several rounds of selection ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)):
+
+1. Sputum does not represent all the bacteria in the patient, because different lesions can hold different populations.
+2. The cultured isolate probably does not represent the population in sputum.
+3. The DNA that is sequenced may not represent the culture.
+4. The pipeline reports only variants above its own detection limit.
+
+A resistant population of 1% or more is considered clinically relevant, while whole-genome pipelines usually set detection limits at 10% or higher. A result of "no heteroresistance detected" therefore does not exclude a minority resistant population. The ability to recognise mixed infection also depends on the ratio of the two strains and on the number of SNPs that separate them.
+
 ## See it in practice
 
 - **Report the allele fraction, always.** "*rv0678* frameshift, 42% of 88 reads" is interpretable. "*rv0678* frameshift detected" is not.
@@ -86,6 +97,7 @@ snp-distance
 - Heterozygous resistance variants persisted or became fixed in 85% of patients with sequential isolates; new resistance emerged in 3%.
 - Low-frequency variants could be seen before emergent resistance in only one case, so predicting emergence from sequence remains unsolved.
 - Index hopping, contamination and misalignment must be excluded before a mixed call is called biological.
+- A resistant population of 1% is already clinically relevant, but whole-genome sequencing usually detects only about 10% or more.
 
 ## Key terms
 

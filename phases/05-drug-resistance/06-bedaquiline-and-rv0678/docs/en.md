@@ -80,7 +80,25 @@ This matters for Vietnam. In that dataset just over half of the lineage 1.1.1.1 
 
 ### Bedaquiline resistance is often a modest shift
 
-In South Africa the median minimum inhibitory concentration was 0.25 mg/L in isolates with a disrupted MmpR5 protein, against 0.06 mg/L in wild type, and the two distributions overlapped. Truncated protein was present in 66% of bedaquiline-resistant isolates ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)). The authors recommend reporting the minimum inhibitory concentration rather than only "susceptible" or "resistant".
+In South Africa the median minimum inhibitory concentration was 0.25 mg/L in isolates with a disrupted MmpR5 protein, against 0.06 mg/L in wild type, and the two distributions overlapped. A truncated protein or an interrupted promoter was found in 21 of 32 bedaquiline-resistant isolates (66%). Compared with their closest relative on the tree, truncated isolates had a 4.2-fold higher minimum inhibitory concentration (median) ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)). The authors recommend reporting the minimum inhibitory concentration rather than only "susceptible" or "resistant".
+
+The full text of this study adds four points that help when reading a report ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)):
+
+- **A truncated protein does not always mean a "resistant" result.** Of 77 truncated isolates with a measurement, 51 (66%) were classed as resistant at the 0.25 mg/L cut-off and 26 (34%) as susceptible. Many sit right at the cut-off, so a two-way result wavers.
+- **Some mutations are IS6110 insertions.** Among 505 isolates, this element interrupted the gene in 12 and the promoter in 4. A pipeline that looks only for single-nucleotide changes will miss them.
+- **Resistance arose many times independently.** There were 31 different mutations, and 53 of 64 mutated isolates (83%) acquired theirs independently. The study saw no resistant strain spreading widely in South Africa in 2019 to 2020.
+- **Losing the pump makes bacteria more susceptible.** Four isolates with truncated MmpL5 had a median minimum inhibitory concentration of only 0.008 mg/L. This fits the section "When one mutation cancels another" above, but rests on four isolates, and none had both genes broken.
+
+### What bedaquiline resistance means for the patient
+
+A retrospective South African study compared 82 patients with bedaquiline-resistant TB with matched controls whose strains were bedaquiline-susceptible (cited in [Abadie 2026](https://doi.org/10.1097/COH.0000000000001003)):
+
+- Median time to sustained sputum culture conversion was **175 days**, against **32 days** in controls.
+- At 18 months only 52% of patients with bedaquiline resistance were alive and free of TB.
+- 78% had taken bedaquiline before, so the others may have been infected with a resistant strain from the start.
+- Continued bedaquiline use went with lower mortality (adjusted hazard ratio 0.74; 95% CI 0.62 to 0.88). This is observational, so it does not prove the drug still works and is **not a treatment recommendation**.
+
+Newer drugs of the same class (TBAJ-587, TBAJ-876) are in trials. Their ability to restore efficacy once bacteria are bedaquiline-resistant has not been shown ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)).
 
 ## See it in practice
 
@@ -98,6 +116,8 @@ The mirror case: a patient failing a bedaquiline regimen with **no** mutation in
 - Thirteen specific mmpR5 mutations are significantly associated with resistance; these are the ones to act on.
 - Genotype and phenotype must be combined for bedaquiline. A clean genotype is not reassurance.
 - Read an Rv0678 mutation together with *mmpL5* and *mmpS5*: when the pump is already broken, the mutation may not cause resistance.
+- A third of isolates with truncated MmpR5 were still classed as susceptible at 0.25 mg/L, because the minimum inhibitory concentration sits near the cut-off.
+- A pipeline must also look for IS6110 insertions in Rv0678.
 
 ## Check yourself
 
@@ -133,4 +153,6 @@ The mirror case: a patient failing a bedaquiline regimen with **no** mutation in
 - Xiong Z et al. Structure and assembly of the MmpL5/MmpS5 efflux transporter from Mycobacterium tuberculosis. *Nat Commun* 2025. [PMID 40442140](https://pubmed.ncbi.nlm.nih.gov/40442140/) · [DOI](https://doi.org/10.1038/s41467-025-60365-5)
 - Vargas R et al. Role of Epistasis in Amikacin, Kanamycin, Bedaquiline, and Clofazimine Resistance in Mycobacterium tuberculosis Complex. *Antimicrob Agents Chemother* 2021. [PMID 34460306](https://pubmed.ncbi.nlm.nih.gov/34460306/) · [DOI](https://doi.org/10.1128/aac.01164-21)
 - Nguyen QH et al. Multi-drug resistance and compensatory mutations in Mycobacterium tuberculosis in Vietnam. *Trop Med Int Health* 2025. [PMID 40078052](https://pubmed.ncbi.nlm.nih.gov/40078052/) · [DOI](https://doi.org/10.1111/tmi.14104)
-- Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3) (abstract only read so far)
+- Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
+- Abadie M, Kay A. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/COH.0000000000001003)
+- Marais BJ et al. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)

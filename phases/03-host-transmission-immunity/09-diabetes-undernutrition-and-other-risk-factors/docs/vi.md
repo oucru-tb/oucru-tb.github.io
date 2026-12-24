@@ -1,6 +1,6 @@
 # Đái tháo đường, thiếu dinh dưỡng và các yếu tố nguy cơ khác
 
-> Thử nghiệm lao quan trọng nhất thập kỷ qua thử nghiệm cái ăn, không phải thuốc.
+> Một trong những thử nghiệm lao quan trọng nhất thập kỷ qua đánh giá thực phẩm, không phải thuốc.
 
 **Giai đoạn:** 03 Vật chủ, lây truyền và miễn dịch
 **Loại bài:** Kiến thức
@@ -28,17 +28,34 @@ Các yếu tố nguy cơ tiến triển từ nhiễm sang bệnh không phải m
 
 ### 2. Chuyển hóa và dinh dưỡng
 
-**Đái tháo đường.** Một tổng quan hệ thống (systematic review) 13 nghiên cứu quan sát, trên hơn 1,7 triệu người tham gia và 17.698 ca lao, tìm thấy nguy cơ tương đối (relative risk) là **3,11** (KTC 95% 2,27 đến 4,26) trong các nghiên cứu thuần tập (cohort study). Các nghiên cứu bệnh chứng (case-control study) không đồng nhất, tỷ số chênh (odds ratio) từ 1,16 đến 7,83. Đây là một nguy cơ tương đối vừa phải gắn với một bệnh rất phổ biến, nên tác động ở mức quần thể là lớn.
+**Đái tháo đường.** Một tổng quan hệ thống (systematic review) 13 nghiên cứu quan sát, trên hơn 1,7 triệu người tham gia và 17.698 ca lao, tìm thấy nguy cơ tương đối (relative risk) là **3,11** (khoảng tin cậy 95% từ 2,27 đến 4,26) trong các nghiên cứu thuần tập (cohort study). Các nghiên cứu bệnh chứng (case-control study) không đồng nhất, tỷ số chênh (odds ratio) từ 1,16 đến 7,83. Đây là một nguy cơ tương đối vừa phải gắn với một bệnh rất phổ biến, nên tác động ở mức quần thể là lớn.
 
-**Thiếu dinh dưỡng.** Mối liên hệ với chỉ số khối cơ thể (BMI) sạch sẽ đến bất ngờ. Qua sáu nghiên cứu thuần tập ở các bối cảnh khác nhau, tỷ lệ mới mắc lao giảm theo **log tuyến tính** với BMI trong khoảng 18,5 đến 30 kg/m², trung bình **giảm 13,8% số ca mới mắc cho mỗi đơn vị BMI** (KTC 95% 13,4 đến 14,2). Dưới 18,5 và trên 30 thì mối liên hệ kém chắc chắn hơn.
+**Thiếu dinh dưỡng.** Mối liên quan với chỉ số khối cơ thể (BMI) khá nhất quán giữa các nghiên cứu. Qua sáu nghiên cứu thuần tập ở các bối cảnh khác nhau, tỷ lệ mới mắc lao giảm theo **log tuyến tính** với BMI trong khoảng 18,5 đến 30 kg/m², trung bình **giảm 13,8% số ca mới mắc cho mỗi đơn vị BMI** (khoảng tin cậy 95% từ 13,4 đến 14,2). Dưới 18,5 và trên 30 thì mối liên hệ kém chắc chắn hơn.
 
-Thử nghiệm RATIONS sau đó kiểm tra xem mối liên hệ này có phải nhân quả không. Tại Jharkhand, Ấn Độ, người sống cùng nhà với người bệnh lao phổi được phân nhóm ngẫu nhiên theo cụm để nhận hoặc không nhận khẩu phần ăn hằng tháng. Trong 10.345 người tiếp xúc, 218 người mắc lao trong 21.869 người-năm theo dõi. Can thiệp làm giảm **39% số ca lao mọi thể** (IRR hiệu chỉnh 0,61; KTC 95% 0,43 đến 0,85) và **48% số ca lao phổi có khẳng định vi sinh**. Cần hỗ trợ khoảng 30 hộ gia đình để ngăn được một ca bệnh. Một đính chính cho bài báo đã được đăng năm 2024.
+Thử nghiệm RATIONS sau đó kiểm tra xem mối liên hệ này có phải nhân quả không. Tại Jharkhand, Ấn Độ, người sống cùng nhà với người bệnh lao phổi được phân nhóm ngẫu nhiên theo cụm để nhận hoặc không nhận khẩu phần ăn hằng tháng. Trong 10.345 người tiếp xúc, 218 người mắc lao trong 21.869 người-năm theo dõi. Can thiệp làm giảm **39% số ca lao mọi thể** (tỷ số tỷ lệ mới mắc hiệu chỉnh 0,61; khoảng tin cậy 95% từ 0,43 đến 0,85) và **48% số ca lao phổi có khẳng định vi sinh**. Cần hỗ trợ khoảng 30 hộ gia đình để ngăn được một ca bệnh. Một đính chính cho bài báo đã được đăng năm 2024.
 
-Đó là một trong những kết quả quan trọng nhất của lĩnh vực lao trong thập kỷ qua, và nó nói về cái ăn chứ không phải thuốc.
+Đó là một trong những kết quả quan trọng nhất của lĩnh vực lao trong thập kỷ qua, và can thiệp ở đây là thực phẩm chứ không phải thuốc.
 
 ```media
 {"items": [{"kind": "image", "src": "media/risk-attributable.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11218967/", "title": "Số ca lao trên toàn cầu quy cho năm yếu tố nguy cơ, năm 2022", "note": "Thiếu dinh dưỡng đứng đầu với khoảng 2,2 triệu ca, tiếp theo là nhiễm HIV, rối loạn sử dụng rượu, hút thuốc lá và đái tháo đường. Số ca quy cho một yếu tố phụ thuộc cả vào nguy cơ tương đối lẫn mức độ phổ biến của yếu tố đó. Thanh ngang là khoảng bất định của ước tính.", "credit": "Matteelli A et al., PLOS Glob Public Health 2024;4:e0003306, Figure 2. CC BY 4.0.", "w": 1400, "h": 491}]}
 ```
+
+### Đọc kỹ thử nghiệm RATIONS
+
+**Can thiệp là gì?** Mọi người bệnh lao ở cả hai nhóm đều nhận khẩu phần 1.200 kcal và 52 g protein mỗi ngày trong 6 tháng. Khác biệt nằm ở người tiếp xúc trong hộ gia đình: chỉ nhóm can thiệp nhận thêm 750 kcal, 23 g protein và vi chất mỗi ngày ([Bhargava 2023](https://doi.org/10.1016/s0140-6736%2823%2901231-x)). Đơn vị phân nhóm ngẫu nhiên là 28 đơn vị chống lao, với 2.800 người bệnh chỉ điểm.
+
+**Người tham gia là ai?** Khoảng một phần ba số người tiếp xúc (34,2%) thiếu dinh dưỡng khi bắt đầu nghiên cứu. Ở người lớn, tỷ lệ BMI dưới 18,5 kg/m² là 36,8%. Tỷ lệ nhiễm HIV trong quần thể thấp.
+
+**Cơ thể thay đổi ra sao?** Mức chênh lệch tăng cân giữa hai nhóm sau 6 tháng chỉ là 0,7 kg ở người lớn và 0,4 kg ở nhóm 6 đến 17 tuổi. Mức tăng này không lớn, nên lợi ích có thể không chỉ đến từ cân nặng. Thử nghiệm không được thiết kế để xác định cơ chế.
+
+**Những hạn chế cần nêu khi trích dẫn:**
+
+- Nghiên cứu không làm mù, vì không thể che giấu việc nhận thực phẩm. Tuy nhiên, nhân viên y tế độc lập thực hiện việc xác định ca bệnh.
+- Nghiên cứu không đo trực tiếp lượng thực phẩm đã ăn. Gia đình ở nhóm chứng có thể đã chia sẻ khẩu phần của người bệnh, làm giảm khác biệt giữa hai nhóm.
+- Kết quả 48% đối với lao phổi có khẳng định vi sinh đến từ phân tích độ nhạy bổ sung sau khi thiết kế nghiên cứu.
+- Kết quả có thể không áp dụng cho nơi ít thiếu dinh dưỡng hoặc có tỷ lệ nhiễm HIV cao. Khi vận dụng tại Việt Nam, trước hết cần đánh giá tình trạng dinh dưỡng của người tiếp xúc tại địa bàn.
+
+Không ghi nhận tác hại nào do can thiệp thực phẩm.
 
 ### 3. Tổn thương phổi và phơi nhiễm
 

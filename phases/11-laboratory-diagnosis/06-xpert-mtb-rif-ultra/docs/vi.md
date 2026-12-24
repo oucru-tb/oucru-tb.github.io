@@ -32,6 +32,26 @@ Xpert là xét nghiệm PCR thời gian thực tự động dạng hộp. Bệnh
 {"items": [{"kind": "image", "src": "media/xpert-ultra-melt.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5574709/", "title": "Ultra nhận biết đột biến rpoB bằng nhiệt độ nóng chảy của đầu dò", "note": "Khung A là chủng hoang dại: bốn đỉnh màu nằm ở vị trí chuẩn. Ở các khung B đến G, mũi tên chỉ đỉnh đã lệch khỏi vị trí đó vì đầu dò gắn với trình tự có đột biến. Vị trí đỉnh lệch gợi ý vùng có đột biến.", "credit": "Chakravorty S et al., mBio 2017;8:e00812-17, Figure 2. CC BY 4.0.", "w": 760, "h": 402}]}
 ```
 
+### Ultra phát hiện tốt đến đâu
+
+Tổng quan Cochrane năm 2025 so sánh Ultra trên đờm với nuôi cấy ở người lớn và vị thành niên:
+
+| Nhóm người bệnh | Độ nhạy | Độ đặc hiệu |
+| --- | --- | --- |
+| Tất cả | 90,7% (88,2 đến 92,7) | 94,8% (92,8 đến 96,3) |
+| Người nhiễm HIV | 87,7% | 95,3% |
+| Soi đờm âm tính, nuôi cấy dương tính | 80,7% | 94,0% |
+| Có tiền sử mắc lao | 84,8% (78,2 đến 89,7) | 86,2% (78,9 đến 91,3) |
+| Phát hiện kháng rifampicin | 95,8% (93,2 đến 97,4) | 98,3% (97,0 đến 99,0) |
+
+*Số trong ngoặc là khoảng tin cậy 95%.*
+
+Bảng này dẫn đến hai kết luận thực hành. Thứ nhất, ở người soi đờm âm tính, cứ 5 người mắc lao thì Ultra bỏ sót khoảng 1 người. Kết quả âm tính không loại trừ lao khi nghi ngờ lâm sàng còn cao. Thứ hai, độ đặc hiệu giảm rõ ở người từng mắc lao. Ở nhóm này, kết quả dương tính có thể đến từ ADN của vi khuẩn đã chết.
+
+### Vì sao không dùng Ultra để theo dõi điều trị
+
+Ultra phát hiện ADN của cả vi khuẩn sống và vi khuẩn đã chết. Kết quả có thể còn dương tính dù điều trị đang có hiệu quả. Theo dõi đáp ứng điều trị cần dựa vào soi đờm và nuôi cấy.
+
 ## Trong thực tế
 
 ```match
@@ -49,6 +69,68 @@ Xpert là xét nghiệm PCR thời gian thực tự động dạng hộp. Bệnh
  "s3": {"text": "Nguồn lây mắc lao nhạy cảm. Trẻ bắt đầu phác đồ 4 tháng cho lao không nặng nếu đủ tiêu chuẩn.", "end": "Trace được coi là dương tính ở trẻ em; tìm thông tin kháng thuốc từ nguồn lây."}}}
 ```
 
+### Xử trí kết quả "trace"
+
+Trong tổng quan Cochrane năm 2025, chỉ 38,8% kết quả "trace" là dương tính thật khi đối chiếu với tiêu chuẩn vi sinh. Nuôi cấy cũng bỏ sót lao ở người có ít vi khuẩn, nên con số này không có nghĩa là hơn 60% kết quả "trace" là sai. Con số này cho thấy cần đọc "trace" cùng với đối tượng và bối cảnh.
+
+| Đối tượng | Cách hiểu theo Quyết định 162/QĐ-BYT |
+| --- | --- |
+| Trẻ em, người nhiễm HIV, bệnh phẩm ngoài phổi | Coi là có bằng chứng vi khuẩn học |
+| Người lớn khác | Làm lại Ultra trên mẫu mới, kết hợp lâm sàng và X-quang |
+| Người đã điều trị lao trong 5 năm gần đây | Thận trọng: cả hai lần đều có thể là "trace" do ADN của vi khuẩn đã chết |
+
+Ở mọi nhóm, "trace" không cho biết tình trạng kháng rifampicin. Cần tìm thông tin này bằng mẫu khác, nuôi cấy hoặc kháng sinh đồ của nguồn lây.
+
+### Khi nào nghi ngờ kết quả kháng rifampicin
+
+Với độ nhạy 95,8% và độ đặc hiệu 98,3%, giá trị của kết quả "phát hiện kháng rifampicin" phụ thuộc vào tỷ lệ kháng trong nhóm được xét nghiệm:
+
+| Tỷ lệ kháng rifampicin trong nhóm | Xác suất kết quả "kháng" là đúng |
+| --- | --- |
+| 2% | Khoảng 54% |
+| 10% | Khoảng 86% |
+| 15% | Khoảng 91% |
+
+*Tính từ độ nhạy và độ đặc hiệu của tổng quan Cochrane.*
+
+Vì vậy, ở người chưa từng điều trị lao và không có yếu tố nguy cơ kháng thuốc, kết quả kháng nên được xác nhận trên mẫu thứ hai. Trong khi chờ, không trì hoãn điều trị ở người bệnh nặng. Với người từng điều trị lao hoặc tiếp xúc với người mắc lao kháng thuốc, kết quả kháng đáng tin cậy hơn nhiều.
+
+### Đột biến ranh giới ở *rpoB*: khi Xpert và nuôi cấy trái ngược nhau
+
+Một số đột biến *rpoB* chỉ làm nồng độ ức chế tối thiểu của rifampicin tăng đến sát điểm cắt. Các ví dụ thường gặp là L430P, D435Y, H445L và L452P. Xpert phát hiện được đột biến, nhưng kháng sinh đồ kiểu hình có thể trả lời "nhạy" (Mukhtar và Aspatwar, 2026).
+
+Tổng quan này trích dẫn các số liệu sau:
+
+- Tại Nam Phi, L430P gặp ở 32 trên 230 chủng chỉ kháng rifampicin (13,9%), nhưng chỉ ở 10 trên 889 chủng đa kháng (1,1%). Trong 10 chủng L430P được làm kháng sinh đồ, 7 chủng cho kết quả nhạy.
+- Tại California, 16 trên 3.330 chủng có kết quả trái ngược giữa hai phương pháp. Năm người bệnh đã thất bại điều trị hoặc tái phát.
+
+Vì vậy kết quả "Xpert kháng, nuôi cấy nhạy" không có nghĩa là Xpert sai. Bước tiếp theo là giải trình tự *rpoB* để biết đột biến cụ thể, rồi hội chẩn về phác đồ.
+
+### "Trace" khi xét nghiệm người không có triệu chứng
+
+Giá trị của "trace" giảm mạnh khi xét nghiệm mở rộng cho cả người không có triệu chứng. Trong một nghiên cứu tại Nam Phi, xét nghiệm được làm cho mọi người thuộc nhóm nguy cơ, và 71% người tham gia nhiễm HIV. Khoảng 90% kết quả "trace" là dương tính giả. Các tác giả tổng quan khuyên xác nhận bằng nuôi cấy trong bối cảnh này (Meintjes và Maartens, 2024).
+
+### Ultra và xét nghiệm gần nơi khám
+
+Từ năm 2024, WHO định nghĩa thêm nhóm xét nghiệm khuếch đại axit nucleic gần nơi chăm sóc (near point-of-care). Thiết bị chạy bằng pin và không đòi hỏi hạ tầng đặc biệt. Tổng quan Cochrane năm 2026 tìm được 5 nghiên cứu với 3.291 người, đều về một sản phẩm là MiniDock:
+
+| Tiêu chí | MiniDock | Xpert Ultra |
+| --- | --- | --- |
+| Độ nhạy khi so sánh trực tiếp | 85,6% | 93,1% |
+| Độ đặc hiệu khi so sánh trực tiếp | 97,6% | 97,3% |
+| Phát hiện kháng rifampicin | Không | Có |
+
+Độ nhạy của MiniDock còn 79,2% ở người nhiễm HIV và 66,7% ở người soi đờm âm tính. So với soi đờm, MiniDock phát hiện nhiều hơn 22 điểm phần trăm. Xét nghiệm này phù hợp để thay soi đờm ở nơi chưa có Ultra. Người có kết quả dương tính vẫn cần được xét nghiệm kháng rifampicin. Bằng chứng còn hạn chế, vì phần lớn nghiên cứu được làm trong phòng xét nghiệm và chưa có số liệu cho trẻ em (Horne và cộng sự, 2026).
+
+### Những lỗi trước khi máy chạy
+
+Phần lớn chất lượng của kết quả được quyết định trước khi hộp xét nghiệm vào máy:
+
+- Bệnh phẩm là nước bọt chứa ít vi khuẩn. Hãy hướng dẫn người bệnh khạc sâu và kiểm tra bệnh phẩm khi nhận.
+- Thuốc thử xử lý mẫu cần đủ thời gian để hóa lỏng đờm và làm giảm khả năng sống của vi khuẩn. Quy trình là 15 phút ở nhiệt độ phòng, sau đó chuyển 2 mL vào hộp.
+- Kết quả lỗi hoặc không hợp lệ không phải kết quả âm tính. Cần làm lại xét nghiệm.
+- Nhãn phải khớp giữa ống bệnh phẩm, hộp xét nghiệm và phiếu yêu cầu.
+
 Lưu ý thực hành:
 
 - Kết quả kháng rifampicin với MTB mức **rất thấp** có thể cần xác nhận ở nơi tỷ lệ thấp, vì có thể có kết quả kháng giả.
@@ -64,6 +146,9 @@ Lưu ý thực hành:
 - Hai dòng kết quả: phát hiện MTB kèm mức độ, và kháng rifampicin.
 - Trace = phát hiện MTB ở mức rất thấp; rifampicin luôn không xác định.
 - Trace được coi là dương tính ở trẻ em, người nhiễm HIV và bệnh phẩm ngoài phổi; cần thận trọng ở người từng mắc lao.
+- Kết quả âm tính không loại trừ lao, nhất là khi soi đờm âm tính. Ultra bỏ sót khoảng 1 trên 5 người bệnh ở nhóm này.
+- Không dùng Ultra để theo dõi điều trị, vì xét nghiệm phát hiện cả ADN của vi khuẩn đã chết.
+- Khi Xpert báo kháng mà nuôi cấy báo nhạy, hãy nghĩ đến đột biến *rpoB* ranh giới và giải trình tự.
 - Kháng rifampicin nghĩa là bắt đầu phác đồ lao đa kháng và gửi xét nghiệm thêm.
 
 ## Tự kiểm tra
@@ -88,11 +173,14 @@ Lưu ý thực hành:
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất, trên Nền tảng chia sẻ kiến thức về lao. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Zifodya JS và cộng sự. Xpert Ultra versus Xpert MTB/RIF. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Horne DJ và cộng sự. Xpert MTB/RIF Ultra assay for pulmonary tuberculosis and rifampicin resistance in adults and adolescents. *Cochrane Database Syst Rev* 2025. [PMID 40728034](https://pubmed.ncbi.nlm.nih.gov/40728034/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12305759/)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [DOI](https://doi.org/10.1016/j.tube.2026.102812)
+- Meintjes G, Maartens G. HIV-associated tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
+- Horne DJ và cộng sự. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Horne DJ và cộng sự. Xpert MTB/RIF Ultra assay for pulmonary tuberculosis and rifampicin resistance in adults and adolescents. *Cochrane Database Syst Rev* 2025. [PMID 40728034](https://pubmed.ncbi.nlm.nih.gov/40728034/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12305759/)
 - Kay AW và cộng sự. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12548016/)
 - Kohli M và cộng sự. Low-complexity automated nucleic acid amplification tests for extrapulmonary tuberculosis and rifampicin resistance in adults and adolescents. *Cochrane Database Syst Rev* 2025. [PMID 40757508](https://pubmed.ncbi.nlm.nih.gov/40757508/) · [DOI](https://doi.org/10.1002/14651858.CD012768.pub4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12320217/)

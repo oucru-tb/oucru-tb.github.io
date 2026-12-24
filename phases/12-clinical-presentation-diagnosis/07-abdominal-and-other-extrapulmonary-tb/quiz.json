@@ -80,6 +80,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "Ascitic adenosine deaminase is high. Which statement is correct?",
+    "vi": "Adenosine deaminase trong dịch báng tăng cao. Nhận định nào đúng?"
+   },
+   "options": {
+    "en": [
+     "Cancer is excluded",
+     "It supports TB, but cancer can also raise it",
+     "Drug resistance is excluded",
+     "No further tests are needed"
+    ],
+    "vi": [
+     "Đã loại trừ ung thư",
+     "Ủng hộ lao, nhưng ung thư cũng có thể làm tăng",
+     "Đã loại trừ kháng thuốc",
+     "Không cần xét nghiệm thêm"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Peritoneal carcinomatosis and lymphoma cause false positives, so cytology and often biopsy are needed.",
+    "vi": "Ung thư di căn màng bụng và u lympho gây dương tính giả, nên cần tế bào học và thường cần sinh thiết."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "What makes a diagnostic trial of antitubercular treatment acceptable?",

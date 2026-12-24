@@ -59,6 +59,33 @@ Hai hệ quả khi đọc dữ liệu cụm:
 - **Một cụm lớn không có nghĩa là một chuỗi lây truyền dài.** Nó có thể là một sự kiện siêu lây lan duy nhất, và đây là vấn đề hoàn toàn khác đối với công tác kiểm soát.
 - **Phần lớn ca bệnh không tạo ra lây truyền tiếp theo**, nên một chủng đứng riêng trên cây là kết quả thường gặp, không phải thất bại của hệ thống giám sát.
 
+### Mức độ không đồng đều, tính bằng con số
+
+Tổng quan của [Brown 2026](https://doi.org/10.1016/s1473-3099%2826%2900168-4) tập hợp các nghiên cứu đo trực tiếp mức độ không đồng đều.
+
+| Nguồn dữ liệu | Kết quả |
+| --- | --- |
+| Chuột lang tiếp xúc không khí buồng bệnh, Hoa Kỳ | 7 người bệnh gây ra 35 trên 48 ca nhiễm nuôi cấy được (73%) |
+| Chuột lang, nghiên cứu tiếp theo tại Hoa Kỳ | 53 trên 61 người bệnh (87%) không gây ca nhiễm nào; một người bệnh gây ra 14 ca nhiễm |
+| Giải trình tự độ sâu rất cao trong một vụ dịch lớn | 2 người bệnh liên quan đến 36 trên 48 ca thứ phát (khoảng 75%) |
+| Điều tra người tiếp xúc | khoảng 10% ca nguồn gây ra khoảng 75% ca nhiễm |
+| Phân bố kích thước cụm qua nhiều vụ dịch | 2 đến 31% ca nguồn gây ra 80% lây truyền |
+
+Khoảng 2 đến 31% rất rộng, một phần vì mỗi phương pháp đo một đại lượng khác nhau. Điều tra người tiếp xúc đếm **người nhiễm**. Phân tích cụm bằng hệ gen chỉ đếm **người đã phát bệnh**, nên kết quả phản ánh cả khả năng lây của ca nguồn lẫn tính cảm nhiễm của người tiếp xúc.
+
+### Những sai lệch cần nhớ khi suy ra siêu lây lan từ cụm
+
+- **Sai lệch phát hiện.** Cụm lớn dễ được phát hiện và được điều tra kỹ hơn cụm nhỏ.
+- **Thiếu dữ liệu.** Ở nơi gánh nặng cao, hiếm khi giải trình tự được mọi ca bệnh trong một mạng lưới lây truyền.
+- **Ít biến thể.** Các chủng trong cùng một vụ dịch thường gần như giống hệt nhau, nên khó xác định ai lây cho ai.
+- **Bỏ sót người nhiễm chưa phát bệnh.** Những người này không có chủng vi khuẩn để giải trình tự.
+
+### Vì sao phần lớn lây truyền không xảy ra trong hộ gia đình
+
+Ở nơi gánh nặng cao, đa số ca bệnh có liên hệ về hệ gen không có tiếp xúc gần đã biết. Mô hình toán học đưa ra một cách giải thích là **bão hòa người tiếp xúc (contact saturation)**. Người bệnh nhanh chóng làm nhiễm những người sống cùng, và tiếp xúc thêm trong nhà không tạo thêm ca nhiễm mới. Người có khả năng lây cao, thời gian lây dài và mạng lưới tiếp xúc rộng tiếp tục làm nhiễm nhiều người ngoài hộ gia đình. Cách giải thích này có thể góp phần lý giải vì sao các thử nghiệm lớn về sàng lọc người tiếp xúc trong hộ gia đình chưa cho thấy hiệu quả dịch tễ đáng kể.
+
+Hiện chưa dự đoán được chắc chắn ai là người siêu lây lan. Người có hang lao và xét nghiệm đờm dương tính mức cao vẫn có thể gây ít ca nhiễm, nếu mạng lưới tiếp xúc nhỏ hoặc người tiếp xúc ít cảm nhiễm.
+
 ### Vì sao một cụm chỉ là giả thuyết
 
 Hai chủng gần nhau phù hợp với lây truyền trực tiếp, với lây truyền qua một trung gian chưa được lấy mẫu, hoặc với việc cả hai người bệnh đã nhiễm từ cùng một nguồn nhiều năm trước. Hệ gen học xếp hạng các khả năng này; nó không chọn giữa chúng. Đó là nội dung của bài 06-06.
@@ -76,6 +103,7 @@ Trước khi ghi công cho can thiệp, cần hỏi phương pháp đã thay đ�
 - 142 nghiên cứu từ 1994 đến 2024 kết hợp di truyền học với vị trí, và giải trình tự đã thay thế các phương pháp định type độ phân giải thấp từ năm 2020.
 - Siêu lây lan nghĩa là phần lớn ca nhiễm thứ phát đến từ ít người, còn phần lớn người bệnh không lây cho ai; một cụm lớn có thể là một sự kiện chứ không phải một chuỗi.
 - Một cụm là giả thuyết về lây truyền, không phải bằng chứng của lây truyền.
+- Tùy phương pháp đo, 2 đến 31% ca nguồn gây ra 80% lây truyền; cụm hệ gen bỏ sót người nhiễm chưa phát bệnh.
 
 ## Tự kiểm tra
 

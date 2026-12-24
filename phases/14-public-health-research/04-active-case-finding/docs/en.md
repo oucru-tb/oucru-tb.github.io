@@ -29,6 +29,26 @@ If most transmission happens before symptoms, then a system triggered by symptom
 {"items": [{"kind": "image", "src": "media/asymptomatic-duration-countries.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579670/", "title": "Time with bacteriologically positive TB before diagnosis, estimated in 11 countries", "note": "Red is the period without symptoms. In Viet Nam it is estimated at about half a year, and the total time before detection at 21 months (95% credible interval 18 to 24). A system that waits for patients to come cannot shorten the red part. These are model results.", "credit": "Ku CC et al., BMC Med 2021;19:298, Figure 2. CC BY 4.0.", "w": 778, "h": 517}]}
 ```
 
+### Asymptomatic TB: the figure depends on the definition
+
+In 2025 WHO adopted the term **asymptomatic TB** for people with bacteriologically confirmed pulmonary TB and no cough, fever, night sweats or weight loss. Many earlier studies used "subclinical TB" more broadly, including people with mild symptoms ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+An individual participant data meta-analysis of prevalence surveys, cited by [Duarte 2026](https://doi.org/10.1093/cid/ciag150), shows how much the definition matters:
+
+| Definition | Share of bacteriologically confirmed cases |
+| --- | --- |
+| No cough lasting 2 weeks or more | 82.8% |
+| No cough at all | 62.5% |
+| None of the four WHO symptoms | 27.7% |
+
+Among those without cough, 23.1% were smear-positive.
+
+**Natural course.** Over 1 to 2 years about 20 to 30% progress to symptomatic TB, and a similar share regress spontaneously.
+
+**The role in transmission is still uncertain.** Models give very different shares of transmission from this group, from over one third to a large majority. The authors stress that transmission from people without symptoms **has not been directly demonstrated**. The 80% figure above is a model estimate, not a direct measurement.
+
+**The proposed screening pathway** has two steps: portable chest X-ray with computer-aided detection, then a confirmatory molecular test.
+
 ### The Viet Nam trial
 
 A community-wide active case finding intervention run for four years **reduced tuberculosis prevalence by 44% compared with the non-intervention group, with a prevalence ratio of 0.56 (95% confidence interval 0.40 to 0.78, p < 0.001)** ([Coleman 2024](https://doi.org/10.3390/tropicalmed9090214)).
@@ -70,7 +90,7 @@ Symptom screening will miss subclinical disease, which may be half of prevalent 
 
 ## Take it away
 
-- Subclinical disease may be half of prevalent cases, and an estimated 80% of transmission occurs before symptoms appear, so a symptom-triggered system cannot stop transmission.
+- Subclinical disease may be half of prevalent cases, and models estimate that up to 80% of transmission occurs before symptoms appear. Direct transmission from this group has not been demonstrated, but a system triggered only by symptoms certainly misses many cases.
 - A four-year community-wide intervention in rural Viet Nam reduced prevalence by 44%, prevalence ratio 0.56 (0.40 to 0.78).
 - ZAMSTAR, using mobile clinics and smear microscopy, showed no effect; design and test sensitivity decide whether active case finding works.
 - WHO recommends community-wide active case finding in high-incidence settings, but uptake is lacking in the communities that would benefit most.
@@ -80,7 +100,7 @@ Symptom screening will miss subclinical disease, which may be half of prevalent 
 
 ```quiz
 [
- {"q": "Why can a symptom-triggered health system not stop transmission?", "options": ["Symptoms are hard to describe", "An estimated 80% of transmission occurs before symptoms appear, and subclinical disease may be half of prevalent cases", "Patients hide symptoms", "Symptoms appear too early"], "answer": 1, "explain": "People with subclinical disease do not feel ill, so they do not seek care, but they are infectious."},
+ {"q": "Why can a symptom-triggered health system not stop transmission?", "options": ["Symptoms are hard to describe", "Models estimate that up to 80% of transmission occurs before symptoms appear, and subclinical disease may be half of prevalent cases", "Patients hide symptoms", "Symptoms appear too early"], "answer": 1, "explain": "People with subclinical disease do not feel ill, so they do not seek care, but they are infectious."},
  {"q": "What did the four-year community-wide intervention in rural Viet Nam achieve?", "options": ["No measurable effect", "A 44% reduction in prevalence, prevalence ratio 0.56 (95% confidence interval 0.40 to 0.78)", "A 10% reduction in mortality only", "An increase in notifications with no prevalence change"], "answer": 1, "explain": "It demonstrated that population-wide active case finding reduces transmission in the modern era."},
  {"q": "Why did ZAMSTAR show no difference between intervention and comparison communities?", "options": ["The communities were identical", "It used mobile clinics rather than door-to-door screening, and smear microscopy, which excluded the majority of cases", "It ran for too long", "It screened children only"], "answer": 1, "explain": "An active case finding programme is only as good as the test it uses."},
  {"q": "Why does screening benefit sit more in transmission averted than in deaths averted?", "options": ["Screening cannot detect severe disease", "Screening preferentially finds people with longer disease courses, who have lower mortality but cause more transmission", "Deaths are not counted", "Transmission is easier to measure"], "answer": 1, "explain": "This is a length-biased sampling effect built into any screening programme."}
@@ -103,3 +123,4 @@ Symptom screening will miss subclinical disease, which may be half of prevalent 
 
 - Coleman M et al. Community-Wide Active Case Finding for Tuberculosis: Time to Use the Evidence We Have. *Trop Med Infect Dis* 2024. [PMID 39330903](https://pubmed.ncbi.nlm.nih.gov/39330903/) · [DOI](https://doi.org/10.3390/tropicalmed9090214)
 - Kendall EA, Dowdy DW. The health impact of identifying a person with tuberculosis through systematic screening. *Lancet Infect Dis* 2025. [PMID 40409325](https://pubmed.ncbi.nlm.nih.gov/40409325/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900214-2)
+- Duarte BB et al. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150)

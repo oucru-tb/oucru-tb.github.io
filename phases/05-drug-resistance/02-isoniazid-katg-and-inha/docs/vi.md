@@ -83,11 +83,28 @@ Hai giai đoạn của cùng một thử nghiệm pha 2 đã đo trực tiếp h
 | *inhA* | 10 đến 15 mg/kg | Có hoạt tính diệt khuẩn, tương đương liều chuẩn ở người bệnh nhiễm chủng nhạy thuốc ([Wasserman 2020](https://doi.org/10.1164/rccm.202002-0264ed)) |
 | *katG* | 15 và 20 mg/kg | Hầu như không có hoạt tính, trừ một số ít người acetyl hóa chậm có nồng độ thuốc cao nhất ([Gausi 2024](https://doi.org/10.1164/rccm.202311-2004oc)) |
 
-Hiệu lực của isoniazid với chủng mang đột biến *katG* thấp hơn khoảng 10 lần so với chủng mang đột biến *inhA* ([Gausi 2024](https://doi.org/10.1164/rccm.202311-2004oc)). Vì vậy, cần biết tên đột biến trước khi cân nhắc isoniazid liều cao. Bài 13-10 trình bày thêm về kiểu gen NAT2.
+Hiệu lực của isoniazid với chủng mang đột biến *katG* thấp hơn khoảng 10 lần so với chủng mang đột biến *inhA* ([Gausi 2024](https://doi.org/10.1164/rccm.202311-2004oc)). Vì vậy, cần biết tên đột biến trước khi cân nhắc isoniazid liều cao.
 
 ### Đột biến *ahpC* không phải lúc nào cũng có nghĩa là kháng thuốc
 
 Nhiều xét nghiệm phân tử, gồm cả Xpert MTB/XDR, khảo sát vùng trước gen *ahpC* như một dấu hiệu gián tiếp của kháng isoniazid. Đột biến ở vùng này bù lại phần chức năng mà *katG* đã mất; bản thân đột biến không gây kháng thuốc. Riêng đột biến *ahpC* c-54t có thể có mặt ở chủng vẫn nhạy isoniazid và cho **kết quả kháng giả có hệ thống** ([Szél 2025](https://doi.org/10.1128/aac.00265-25)). Khi phiếu kết quả chỉ có đột biến *ahpC*, cần tìm đột biến *katG* đi kèm hoặc làm kháng sinh đồ kiểu hình.
+
+### Gen NAT2 của người bệnh quyết định lượng isoniazid trong máu
+
+Enzyme N-acetyltransferase 2 (NAT2) ở gan bất hoạt isoniazid. Người mang hai alen giảm chức năng thải thuốc chậm, người mang hai alen chức năng đầy đủ thải thuốc nhanh. Một tổng quan năm 2026 tóm tắt sự khác biệt như sau ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)):
+
+| Chỉ số | Acetyl hóa nhanh | Acetyl hóa chậm |
+| --- | --- | --- |
+| Thời gian bán thải, trung vị | khoảng 1,2 giờ | khoảng 3,3 giờ |
+| Diện tích dưới đường cong 24 giờ, trung bình nhân | 19,5 µg·giờ/mL | 40,4 µg·giờ/mL |
+| Nguy cơ chính | thiếu thuốc | tổn thương gan do thuốc |
+
+- **Nguy cơ thất bại điều trị.** Phân tích gộp 13 thử nghiệm cho thấy người acetyl hóa nhanh có nguy cơ thất bại về vi khuẩn học cao gấp 2,0 lần (KTC 95% 1,5 đến 2,7) và nguy cơ kháng thuốc mắc phải cao gấp 2,0 lần (KTC 95% 1,1 đến 3,4). Mối liên quan với tái phát yếu hơn và không rõ ràng.
+- **Nguy cơ tổn thương gan.** Tỷ số chênh của người acetyl hóa chậm so với các nhóm khác là 3,15 (KTC 95% 2,58 đến 3,84).
+
+Một thử nghiệm ngẫu nhiên trên 172 người bệnh Nhật Bản đã chỉnh liều theo kiểu gen. Ở nhóm acetyl hóa chậm, tổn thương gan gặp ở 0% khi chỉnh liều và 77,8% khi dùng liều chuẩn. Ở nhóm acetyl hóa nhanh, thất bại sớm tại tuần 8 là 15% so với 39,5%. Thử nghiệm chỉ có 16 người acetyl hóa chậm, nên ước lượng rất kém chính xác ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)).
+
+Hai tổ chức soạn khuyến cáo dược di truyền là CPIC và DPWG hiện chưa có khuyến cáo liều isoniazid theo NAT2 cho bệnh lao ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). Liều dùng tại Việt Nam vẫn theo hướng dẫn quốc gia. Kiểu gen NAT2 giúp giải thích vì sao hai người bệnh nhiễm cùng một chủng, dùng cùng một liều, lại có kết quả khác nhau. Bài 13-10 trình bày cách đo nồng độ thuốc trong máu.
 
 ## Trong thực tế
 
@@ -104,6 +121,7 @@ Cách đọc: kháng isoniazid nhiều khả năng ở mức thấp, nên đây 
 - Kết quả kiểu gen âm tính với isoniazid ít đáng tin hơn kết quả âm tính với rifampicin, vì 10 đến 15% trường hợp kháng thuốc không giải thích được bằng hai gen đã biết.
 - Isoniazid liều cao có hoạt tính trên người với chủng mang đột biến *inhA*, nhưng hầu như không có hoạt tính với chủng mang đột biến *katG*.
 - Vi khuẩn còn có thể dung nạp isoniazid nhờ CinA mà không mang đột biến kháng thuốc nào.
+- Người acetyl hóa nhanh (NAT2) có nồng độ isoniazid thấp và nguy cơ thất bại cao hơn; người acetyl hóa chậm có nguy cơ tổn thương gan cao hơn. Chưa có khuyến cáo liều theo kiểu gen cho bệnh lao từ CPIC hay DPWG.
 
 ## Tự kiểm tra
 
@@ -140,3 +158,4 @@ Cách đọc: kháng isoniazid nhiều khả năng ở mức thấp, nên đây 
 - Wasserman S, Furin J. Clarity with INHindsight: High-Dose Isoniazid for Drug-Resistant Tuberculosis with *inhA* Mutations. *Am J Respir Crit Care Med* 2020. [PMID 32078783](https://pubmed.ncbi.nlm.nih.gov/32078783/) · [DOI](https://doi.org/10.1164/rccm.202002-0264ed)
 - Gausi K và cộng sự. High-Dose Isoniazid Lacks EARLY Bactericidal Activity against Isoniazid-resistant Tuberculosis Mediated by katG Mutations: A Randomized Phase II Clinical Trial. *Am J Respir Crit Care Med* 2024. [PMID 38564365](https://pubmed.ncbi.nlm.nih.gov/38564365/) · [DOI](https://doi.org/10.1164/rccm.202311-2004oc)
 - Szél V và cộng sự. The *ahpC* c-54t compensatory mutation is not always a valid surrogate for isoniazid resistance in *Mycobacterium tuberculosis*. *Antimicrob Agents Chemother* 2025. [PMID 40261011](https://pubmed.ncbi.nlm.nih.gov/40261011/) · [DOI](https://doi.org/10.1128/aac.00265-25)
+- Miyahara R và cộng sự. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)

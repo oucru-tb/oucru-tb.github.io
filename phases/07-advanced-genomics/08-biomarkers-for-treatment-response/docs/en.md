@@ -56,6 +56,27 @@ And the conclusion that governs all of them: **across all use cases, no biomarke
 
 That phrase is worth unpacking. Head-to-head, because comparing published figures from different studies compares populations as much as markers. Representative, because a case-control design with clear-cut cases and healthy controls will flatter any marker.
 
+### A close reading of the two main results
+
+The full text of [McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306) groups biomarkers by the question a trial asks.
+
+| Group | Question | Biomarkers | Result |
+| --- | --- | --- | --- |
+| Early microbiological response | Does bacterial load fall in the first days? | 45 | Mean sample size 40 people per study |
+| Interim microbiological outcome | Is culture negative at week 8? | 93 | Sensitivity 27 to 100%, specificity 18 to 88% |
+| Long-term clinical outcome, measured during treatment | Is the patient cured without relapse? | 293 | None usable for prediction |
+| Long-term clinical outcome, measured before treatment | Who is at risk of failure, recurrence or death? | 247 | All biomarkers that met the threshold were proteins |
+
+**Why no on-treatment biomarker was accepted.** Twelve met the threshold numerically. But they compared the same person before and after treatment. That shows the patient changed during treatment; it does not separate those who will be cured from those who will fail.
+
+**Why the baseline biomarkers are still not ready.** Every study in this group was retrospective. One marker of recurrence, chitinase, with 97% sensitivity and 82% specificity, came from a matched case-control design with only 34 people who had a recurrence. Another was assessed in a population in which 30 of 81 people had a poor outcome, far more than in an ordinary trial. No study used a biomarker value to change drugs or treatment duration.
+
+**Overall quality.** About 80% of studies were at high risk of bias. Only four biomarkers were assessed by more than one study against the same outcome at the same time point.
+
+### Why treatment outcome is harder to predict than diagnosis
+
+[Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580) give a statistical reason. Failure and relapse are uncommon, so studies need large samples to have enough statistical power. Most existing studies fall short. Among biomarker classes, transcriptomic signatures have the strongest evidence: several studies show moderate discrimination of unfavourable outcomes, usually better later in treatment.
+
 ### What transcriptomics can do here
 
 The same RISK6 signature from lesson 07-06 is used for treatment monitoring, and the review of it reports partial normalisation of the signature during effective therapy ([Mamudi 2026](https://doi.org/10.3390/pathogens15050489)). That is a real signal, and it is not the same as a validated outcome predictor. The honest statement is that the signature tracks response while the question that matters, who will relapse, remains unanswered.
@@ -82,6 +103,7 @@ The appeal is obvious: faster, applicable to patients without sputum, and contin
 - The failure of on-treatment markers is attributed mainly to biases in sampling strategy, not to biology.
 - An umbrella review of 46 systematic reviews found no biomarker consistently meeting WHO accuracy thresholds in any use case.
 - Prospective head-to-head studies in representative populations are what the field needs; published accuracy from case-control designs flatters every marker.
+- A biomarker that compares the same person before and after treatment shows response; it does not predict who will be cured.
 
 ## Check yourself
 

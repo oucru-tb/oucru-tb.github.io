@@ -54,6 +54,23 @@ That last observation reframed latent infection from a binary state into a spect
 ]
 ```
 
+### Where each class of biomarker stands
+
+[Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580) bring together 46 systematic reviews and rank biomarkers by the maturity of evidence for **detecting disease**.
+
+| Biomarker class | State of the evidence | Main limitation |
+| --- | --- | --- |
+| Host proteins, led by C-reactive protein | Most mature; pooled sensitivity 74 to 86%, specificity 67 to 68% | Poor specificity against people with symptoms of other diseases |
+| Host transcriptomic signatures | Strong; sensitivity about 80 to 90%, specificity 60 to 70% | Lower specificity in people with HIV; no commercial product |
+| Next-generation urine lipoarabinomannan | Strong; sensitivity 71% in people with HIV, 58% in people without | Lot-to-lot variability |
+| Immune cell phenotype | Weak to moderate | Needs a specialist laboratory |
+| Bacterial DNA in blood | Weak | Very low concentration limits sensitivity |
+| Metabolites, microRNA, breath | Early stage | Little independent validation |
+
+There is a general pattern. Host markers tend to be **sensitive but not specific**, because many diseases switch on the same inflammatory pathways. Bacterial markers tend to be **specific but not sensitive**, because their concentration in blood and urine is low.
+
+The reviews of disease detection drew almost entirely on people with symptoms. None reported accuracy separately for people without symptoms.
+
 ## See it in practice
 
 - **A host signature is not a TB test in the ordinary sense.** It does not detect *M. tuberculosis*. It detects the body reacting to something, and the specificity comes from which genes move and by how much.
@@ -88,10 +105,10 @@ That last observation reframed latent infection from a binary state into a spect
 - Berry MPR et al. An interferon-inducible neutrophil-driven blood transcriptional signature in human tuberculosis. *Nature* 2010. [PMID 20725040](https://pubmed.ncbi.nlm.nih.gov/20725040/) · [DOI](https://doi.org/10.1038/nature09247)
 - Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+- Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Shaw JA, Walzl G. Host Biomarkers in Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41997732](https://pubmed.ncbi.nlm.nih.gov/41997732/) · [DOI](https://doi.org/10.1101/cshperspect.a041833) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847526/)
-- Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)

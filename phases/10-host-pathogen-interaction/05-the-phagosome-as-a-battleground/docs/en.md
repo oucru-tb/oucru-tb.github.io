@@ -36,6 +36,19 @@ What happens in that compartment decides the infection, and it also decides whet
 {"items": [{"kind": "image", "src": "media/macrophage-fate-pathways.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "What can happen to a macrophage after it takes up M. tuberculosis", "note": "Bacterial factors are in red-brown, host factors in blue. ESX-1 appears on many branches: it damages the phagosome membrane and the plasma membrane and is linked to several kinds of cell death. Membrane damage also triggers autophagy, which mostly protects the host.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 4. CC BY 4.0.", "w": 800, "h": 719}]}
 ```
 
+### Two routes for recruiting macrophages
+
+The bacteria need new macrophages to keep growing. Work in zebrafish describes two routes, one after the other ([Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)).
+
+| Stage | Bacterial factor | Host factor |
+| --- | --- | --- |
+| Just after entry | Phenolic glycolipid | CCL2 |
+| Granuloma formation | ESX-1 and ESAT-6 | MMP9 from epithelium |
+
+Both host factors have supporting evidence in people. MMP9 is raised in epithelium around lung granulomas, and high MMP9 accompanies more severe TB meningitis.
+
+**The type I interferon signal.** When ESAT-6 makes the phagosome membrane leaky, bacterial DNA reaches the cytosol and triggers DNA sensing, which raises type I interferon. Mice lacking the receptor for it are better protected, and in people a type I interferon signature goes with active TB.
+
 ### Why membrane integrity is the pivot
 
 If the phagosome holds, the bacterium is contained in a hostile but sealed box. If it is damaged, the contents meet the cytosol, cytosolic sensing and cell death pathways engage, and the balance shifts.
@@ -88,6 +101,8 @@ This is the cell-biological explanation of things you already know clinically:
 - Jani C et al. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
 - Kalam H et al. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
 - Penn BH et al. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
+- Cambier CJ et al. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
+- Russell DG et al. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 
 ### Recent reviews
 

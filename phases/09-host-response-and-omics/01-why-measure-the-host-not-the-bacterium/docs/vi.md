@@ -54,6 +54,23 @@ Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạn
 ]
 ```
 
+### Các nhóm dấu ấn đang ở giai đoạn nào
+
+[Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580) tổng hợp 46 tổng quan hệ thống và xếp các dấu ấn theo mức trưởng thành của bằng chứng về **phát hiện bệnh**.
+
+| Nhóm dấu ấn | Tình trạng bằng chứng | Hạn chế chính |
+| --- | --- | --- |
+| Protein của ký chủ, tiêu biểu là C-reactive protein | Trưởng thành nhất; độ nhạy gộp 74 đến 86%, độ đặc hiệu 67 đến 68% | Đặc hiệu kém khi so với người có triệu chứng của bệnh khác |
+| Chữ ký phiên mã của ký chủ | Mạnh; độ nhạy khoảng 80 đến 90%, độ đặc hiệu 60 đến 70% | Đặc hiệu thấp hơn ở người nhiễm HIV; chưa có sản phẩm thương mại |
+| Lipoarabinomannan trong nước tiểu, thế hệ mới | Mạnh; độ nhạy 71% ở người nhiễm HIV, 58% ở người không nhiễm HIV | Chất lượng không đồng nhất giữa các lô |
+| Kiểu hình tế bào miễn dịch | Yếu đến trung bình | Cần phòng xét nghiệm chuyên sâu |
+| DNA vi khuẩn trong máu | Yếu | Nồng độ rất thấp nên độ nhạy hạn chế |
+| Chất chuyển hóa, microRNA, hơi thở | Giai đoạn sớm | Ít được kiểm định độc lập |
+
+Có một quy luật chung. Dấu ấn của ký chủ thường **nhạy nhưng kém đặc hiệu**, vì nhiều bệnh cùng hoạt hóa các con đường viêm giống nhau. Dấu ấn của vi khuẩn thường **đặc hiệu nhưng kém nhạy**, vì nồng độ trong máu và nước tiểu thấp.
+
+Các tổng quan về phát hiện bệnh gần như chỉ đánh giá người có triệu chứng. Không tổng quan nào báo cáo riêng độ chính xác ở người chưa có triệu chứng.
+
 ## Trong thực tế
 
 - **Chữ ký ký chủ không phải xét nghiệm lao theo nghĩa thông thường.** Nó không phát hiện *M. tuberculosis*. Chữ ký phát hiện cơ thể đang phản ứng với một thứ gì đó, và tính đặc hiệu đến từ việc gen nào thay đổi và thay đổi bao nhiêu.
@@ -88,10 +105,10 @@ Chính quan sát cuối cùng đó đã biến lao tiềm ẩn từ một trạn
 - Berry MPR và cộng sự. An interferon-inducible neutrophil-driven blood transcriptional signature in human tuberculosis. *Nature* 2010. [PMID 20725040](https://pubmed.ncbi.nlm.nih.gov/20725040/) · [DOI](https://doi.org/10.1038/nature09247)
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE và cộng sự. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+- Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Shaw JA, Walzl G. Host Biomarkers in Tuberculosis. *Cold Spring Harb Perspect Med* 2026. [PMID 41997732](https://pubmed.ncbi.nlm.nih.gov/41997732/) · [DOI](https://doi.org/10.1101/cshperspect.a041833) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13847526/)
-- Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)

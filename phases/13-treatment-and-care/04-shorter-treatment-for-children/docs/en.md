@@ -44,6 +44,12 @@ SHINE randomised 1,204 children under 16 with non-severe, symptomatic, presumed 
 
 The deeper point is that **treatment duration should track bacterial burden, not diagnosis label**. Childhood TB was the first place this could be tested cleanly, because paucibacillary disease is common and definable there. The same logic is now being tested in adults with minimal disease.
 
+### Older children and children with drug-resistant TB
+
+The 4-month regimen with rifapentine and moxifloxacin is conditionally recommended from the age of 12 ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). It is not the SHINE regimen: the drugs differ and it is not limited to non-severe disease.
+
+For rifampicin-resistant TB, BPaLM is not used under the age of 12 ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). BDLLfxC is the 6-month option for children. WHO recommends it for all ages. BEAT-TB enrolled children from 6 years of age ([Conradie 2026](https://doi.org/10.1056/NEJMoa2503687)), so the evidence in younger children is indirect.
+
 ### Diagnosis remains the hard part
 
 Shortening treatment presupposes you know what you are treating. In children, bacteriological confirmation succeeds in a minority: respiratory samples are hard to get, and the bacillary load is low. Stool Xpert Ultra, gastric aspirate, induced sputum and nasopharyngeal aspirate all help, and WHO treatment decision algorithms let you start treatment without confirmation. But a child treated on clinical grounds for "non-severe TB" who actually has something else will look like a treatment success either way. Keep the diagnosis under review.
@@ -83,6 +89,8 @@ This is non-severe intrathoracic TB. She is eligible for four months of treatmen
 - Turkova A et al. Shorter treatment for nonsevere tuberculosis in African and Indian children (SHINE). *N Engl J Med* 2022. [PMID 35263517](https://pubmed.ncbi.nlm.nih.gov/35263517/) · [DOI](https://doi.org/10.1056/NEJMoa2104535)
 - Marais BJ et al. The natural history of childhood intra-thoracic tuberculosis: a critical review of literature from the pre-chemotherapy era. *Int J Tuberc Lung Dis* 2004. [PMID 15141729](https://pubmed.ncbi.nlm.nih.gov/15141729/)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Marais BJ et al. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)
+- Conradie F et al. A Pragmatic Trial of a 6-Month Strategy for Rifampicin-Resistant Tuberculosis. *N Engl J Med* 2026. [PMID 42341301](https://pubmed.ncbi.nlm.nih.gov/42341301/) · [DOI](https://doi.org/10.1056/NEJMoa2503687)
 
 ### Recent reviews
 

@@ -55,6 +55,25 @@ So in this series, when the phenotypic methods disagreed, the genotype was right
 4. **Check the allele fraction.** A low fraction points to heteroresistance.
 5. **Decide which error is worse for this patient.** Treating a resistant strain as susceptible risks failure, acquired resistance and transmission. Treating a susceptible strain as resistant risks months of unnecessary second-line toxicity. For rifampicin, the first error is usually the more serious.
 
+### More data on rifampicin discordance
+
+A 2026 systematic review gathers the studies on borderline *rpoB* mutations ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Three of the original studies stand out:
+
+- **South Africa.** L430P was found in 32 of 230 rifampicin-monoresistant isolates (13.9%) but in only 10 of 889 multidrug-resistant ones (1.1%). Of 10 L430P isolates tested by culture, 7 were susceptible at the critical concentration of 0.5 µg/mL.
+- **California.** Among 3,330 isolates, 16 had different molecular and culture results. Five patients had failed treatment or relapsed.
+- **Bangladesh.** Borderline mutations were in transmission clusters about as often as common ones (35.6% against 34.5%).
+
+So when a strain is **resistant to rifampicin alone and still susceptible to isoniazid**, a borderline mutation is more likely. A "susceptible" culture result in that setting should be checked against the mutation name.
+
+### Bedaquiline discordance follows a different pattern
+
+With bedaquiline, results disagree in both directions. In the South African study ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)):
+
+- **Abnormal genotype, susceptible phenotype.** 26 of 77 isolates with truncated MmpR5 (34%) were classed as susceptible, because the minimum inhibitory concentration sits near the 0.25 mg/L cut-off.
+- **No mutation, resistant phenotype.** 8 of 32 bedaquiline-resistant isolates (25%) had no *mmpR5* mutation. The other candidate genes did not explain them either.
+
+For rifampicin, sequencing all of *rpoB* therefore usually settles the disagreement. For bedaquiline, the minimum inhibitory concentration has to be measured.
+
 ## See it in practice
 
 Xpert reports rifampicin resistance. MGIT reports susceptible. Sequencing finds *rpoB* L452P.
@@ -68,6 +87,8 @@ L452P is a disputed mutation, and in the series above it was the commonest findi
 - In a 265-isolate series, 11.7% of isolates were discordant between two culture methods, the discrepancy persisted on retesting in 59%, and all 10 sequenced discordant isolates carried a resistance-associated *rpoB* mutation.
 - L452P recurred in that series and is one of the named disputed mutations.
 - Resolve discordance by naming the mutation, measuring the MIC and checking the allele fraction, then weigh which error harms this patient more.
+- In one South African study L430P was more common in rifampicin-monoresistant (13.9%) than in multidrug-resistant isolates (1.1%).
+- Bedaquiline results disagree in both directions, so the minimum inhibitory concentration has to be measured.
 
 ## Check yourself
 
@@ -96,3 +117,5 @@ L452P is a disputed mutation, and in the series above it was the commonest findi
 
 - Chen Y-L et al. Phenotypic discordance in rifampicin resistance detection among Mycobacterium tuberculosis isolates from China: insights from whole-genome sequencing and a structured literature review. *Microbiol Spectr* 2026. [PMID 42405793](https://pubmed.ncbi.nlm.nih.gov/42405793/) · [DOI](https://doi.org/10.1128/spectrum.03261-25)
 - Soidah S et al. Beyond Hotspot Mutations: Diagnostic Relevance of High Frequency, Low Frequency, and Disputed rpoB Variants in Rifampicin-Resistant Mycobacterium tuberculosis. *Pathogens* 2025. [PMID 41599000](https://pubmed.ncbi.nlm.nih.gov/41599000/) · [DOI](https://doi.org/10.3390/pathogens15010016)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)
+- Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)

@@ -51,6 +51,15 @@ The table above answers only the first question: where the drug binds. A drug ca
 
 Susceptibility testing measures only the first two layers. The other three help explain why a patient infected with a susceptible strain can take every dose and still relapse.
 
+### Macrophages take part in how drugs work
+
+Most tubercle bacilli live inside macrophages. The state of that cell shapes drug effect in two directions.
+
+- **The cell helps the drug.** Isoniazid and pyrazinamide switch on autophagy in mouse macrophages infected with *M. tuberculosis*. This does not happen when the strain carries a *katG* mutation (isoniazid resistance) or a *pncA* mutation (pyrazinamide resistance). In fruit flies lacking the autophagy gene *atg7* and infected with *M. marinum*, the drugs no longer protected the animal ([Kim 2012](https://doi.org/10.1016/j.chom.2012.03.008)).
+- **The cell blunts the drug.** Activated macrophages taken from mouse lung hold bacteria that are less susceptible to isoniazid and rifampicin than those in resting macrophages. Bacteria under immune stress slow down, and so tolerate drugs better ([Russell 2025](https://doi.org/10.1038/s41577-024-01124-3)).
+
+The two findings do not contradict each other, because they measure different stages and different cell states. Both come from cells and animals, and are not a basis for changing a patient's treatment. Reading 03-02 covers macrophage types in more detail.
+
 ## See it in practice
 
 - **Prodrugs** (isoniazid, pyrazinamide, pretomanid, delamanid, ethionamide) need bacterial activation; mutations in the activating enzyme (katG, pncA, ddn, ethA) cause resistance.
@@ -64,6 +73,7 @@ Susceptibility testing measures only the first two layers. The other three help 
 - Different bacterial populations explain multi-drug, multi-month treatment.
 - Tolerance and resistance are different.
 - Understanding a drug takes five layers: target, concentration inside the bacterium, bacterial state, concentration at the lesion, and the patient. Susceptibility testing measures only the first two.
+- Macrophages can help drugs through autophagy and can also make bacteria drug-tolerant; the evidence so far comes from cells and animals.
 
 ## Check yourself
 
@@ -90,6 +100,8 @@ Susceptibility testing measures only the first two layers. The other three help 
 - Prideaux B et al. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
 - Strydom N et al. Tuberculosis drugs' distribution and emergence of resistance in patient's lung lesions: A mechanistic model and tool for regimen and dose optimization. *PLoS Med* 2019. [PMID 30939136](https://pubmed.ncbi.nlm.nih.gov/30939136/) · [DOI](https://doi.org/10.1371/journal.pmed.1002773)
 - Krug S et al. Inhibition of host PARP1 contributes to the anti-inflammatory and antitubercular activity of pyrazinamide. *Nat Commun* 2023. [PMID 38071218](https://pubmed.ncbi.nlm.nih.gov/38071218/) · [DOI](https://doi.org/10.1038/s41467-023-43937-1)
+- Kim JJ et al. Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action. *Cell Host Microbe* 2012. [PMID 22607799](https://pubmed.ncbi.nlm.nih.gov/22607799/) · [DOI](https://doi.org/10.1016/j.chom.2012.03.008)
+- Russell DG et al. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 
 ### Recent reviews
 

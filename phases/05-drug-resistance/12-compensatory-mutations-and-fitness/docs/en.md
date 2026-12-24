@@ -77,7 +77,32 @@ The strains date from 2009 and were selected by resistance pattern, so these fig
 
 ### Host immunity is part of the calculation
 
-Fitness always refers to a particular environment. Low-fitness *rpoB* mutations are more common in advanced HIV infection, possibly because immune pressure is weaker ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). A mutant that "loses" in the test tube can still cause disease in someone with weakened immunity.
+Fitness always refers to a particular environment. Low-fitness *rpoB* mutations are more common in advanced HIV infection, possibly because immune pressure is weaker ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Causation has not been shown, and a study in Uganda did not find this difference; reading 05-03 gives the numbers. A mutant that "loses" in the test tube can still cause disease in someone with weakened immunity.
+
+### The strain's genetic background sets the price of resistance
+
+The same resistance mutation can cost different lineages different amounts. The review by Goig cites a study from the country of Georgia ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)):
+
+- In **lineage 2**, some multidrug-resistant genotypes transmitted as well as susceptible strains of the same lineage. These genotypes carried S450L and compensatory mutations in RNA polymerase.
+- In **lineage 4**, multidrug resistance always came with reduced transmission.
+
+Compensatory mutations also go with a larger number of resistance mutations. The authors suggest that compensation lets bacteria grow better inside the patient, giving more chances to accumulate resistance ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Another hypothesis is that lineage 2 mutates faster, but experiments testing it have given contradictory results.
+
+As for order, isoniazid resistance usually appears before rifampicin resistance. For other drugs the order is harder to predict ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
+
+### Beijing genotype and recurrence in Hanoi
+
+A study followed 430 people with new pulmonary TB in Hanoi, recruited from 2007 to 2009 ([Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040)):
+
+| Genotype | Recurrence during follow-up |
+| --- | --- |
+| Modern Beijing | 9 of 80 (11.3%) |
+| Ancient Beijing | 13 of 143 (9.1%) |
+| Non-Beijing | 6 of 165 (3.6%) |
+
+After adjusting for drug resistance, modern Beijing was still associated with recurrence (hazard ratio 3.29; 95% CI 1.17 to 9.27). Rifampicin resistance was associated with **treatment failure** (adjusted odds ratio 6.64; 95% CI 1.48 to 29.73).
+
+These figures need care. Recurrences were few, so the intervals are wide. The study did not separate relapse with the old strain from infection with a new one. The regimen then lasted 8 months with rifampicin only in the first 2, unlike today's regimen.
 
 ## See it in practice
 
@@ -94,6 +119,7 @@ Read it this way. The patient has primary multidrug-resistant TB: they were infe
 - A compensatory mutation does not change the regimen; it changes the priority given to contact investigation.
 - NusG mutations also compensate for rifampicin resistance; checking only *rpoA* and *rpoC* is not enough.
 - In a 2009 strain collection from Vietnam, 19.5% of multidrug-resistant strains carried compensatory mutations, more often in Beijing genotypes.
+- The price of resistance depends on lineage: in Georgia some multidrug-resistant lineage 2 strains transmitted as well as susceptible ones, while lineage 4 transmitted less.
 
 ## Check yourself
 
@@ -128,4 +154,5 @@ Read it this way. The patient has primary multidrug-resistant TB: they were infe
 - Bastolla U et al. Fitness Effect of the Isoniazid Resistance Mutation S315T of the Catalase-Peroxidase Enzyme KatG of Mycobacterium tuberculosis. *Genome Biol Evol* 2025. [PMID 40580943](https://pubmed.ncbi.nlm.nih.gov/40580943/) · [DOI](https://doi.org/10.1093/gbe/evaf120)
 - Nguyen QH et al. Multi-drug resistance and compensatory mutations in Mycobacterium tuberculosis in Vietnam. *Trop Med Int Health* 2025. [PMID 40078052](https://pubmed.ncbi.nlm.nih.gov/40078052/) · [DOI](https://doi.org/10.1111/tmi.14104)
 - Silcocks M et al. Evolution and transmission of antibiotic resistance is driven by Beijing lineage *Mycobacterium tuberculosis* in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
-- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812) (abstract only read so far)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)
+- Hang NTL et al. Sublineages of Mycobacterium tuberculosis Beijing genotype strains and unfavorable outcomes of anti-tuberculosis treatment. *Tuberculosis (Edinb)* 2015. [PMID 25732626](https://pubmed.ncbi.nlm.nih.gov/25732626/) · [DOI](https://doi.org/10.1016/j.tube.2015.02.040)

@@ -67,6 +67,17 @@ Kết luận của nhóm tác giả đi thẳng từ các kết quả trên: mu�
 
 *Nguồn: Liu Y và cộng sự. Factors associated with tuberculosis patient delay: a meta-analysis. 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/)*
 
+### Chuỗi chăm sóc giúp xác định đúng khâu cần can thiệp
+
+Chuỗi chăm sóc biểu thị số người còn lại sau mỗi bước, từ khi mắc bệnh đến khi sống không tái phát. Đa số chương trình chống lao chỉ ghi nhận thường quy hai bước là bắt đầu điều trị và hoàn thành điều trị. Các bước trước đó phải ước tính từ nguồn số liệu khác ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)).
+
+Hai ví dụ cho thấy khâu mất dấu nhiều nhất khác nhau giữa các quốc gia ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
+
+- **Zambia, năm 2018:** 73,1% tổng số mất mát xảy ra trước khi người bệnh được làm xét nghiệm. Ưu tiên là phát hiện ca bệnh chủ động và mở rộng nơi lấy mẫu.
+- **Madagascar, năm 2017:** 47,5% tổng số mất mát xảy ra sau khi người bệnh đã đến cơ sở y tế nhưng chưa được chẩn đoán. Ưu tiên là xét nghiệm nhạy hơn và quy trình chẩn đoán đầy đủ hơn.
+
+Ba nguyên nhân thường gặp làm người bệnh mất dấu giữa chẩn đoán và điều trị là chuyển cơ sở nhưng không có mã định danh thống nhất, thông tin liên lạc không đọc được và sổ sách trên giấy. Đây là những khâu mà nhân viên phòng xét nghiệm và phòng khám có thể cải thiện trực tiếp. Bài 14-02 trình bày chi tiết cách xây dựng và đọc chuỗi chăm sóc.
+
 ## Trong thực tế
 
 ```case
@@ -90,6 +101,7 @@ Kết luận của nhóm tác giả đi thẳng từ các kết quả trên: mu�
 - Dùng nhiều đợt kháng sinh không đặc hiệu là nguyên nhân chậm trễ thường gặp.
 - Cần nắm vững định nghĩa kết quả điều trị của WHO, vì đó là cách chương trình đo lường thành công.
 - Hình thức hỗ trợ phù hợp với điều kiện sống của người bệnh giúp ngăn tình trạng bỏ điều trị.
+- Khâu làm mất dấu nhiều người bệnh nhất khác nhau giữa các địa phương, nên cần xem số liệu tại chỗ trước khi chọn can thiệp.
 
 ## Tự kiểm tra
 
@@ -113,10 +125,10 @@ Kết luận của nhóm tác giả đi thẳng từ các kết quả trên: mu�
 - WHO. Definitions and reporting framework for tuberculosis. Bản cập nhật 2021. [WHO](https://www.who.int/publications/i/item/9789241505345)
 - Subbaraman R và cộng sự. The tuberculosis cascade of care in India's public sector. *PLoS Med* 2016. [PMID 27780217](https://pubmed.ncbi.nlm.nih.gov/27780217/) · [DOI](https://doi.org/10.1371/journal.pmed.1002149)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Faust L và cộng sự. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Liu Y và cộng sự. Factors associated with tuberculosis patient delay: a meta-analysis. *Front Public Health* 2026. [PMID 42523815](https://pubmed.ncbi.nlm.nih.gov/42523815/) · [DOI](https://doi.org/10.3389/fpubh.2026.1832410) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13407767/)
-- Faust L và cộng sự. Improving measurement of tuberculosis care cascades to enhance people-centred care. *Lancet Infect Dis* 2023. [PMID 37652066](https://pubmed.ncbi.nlm.nih.gov/37652066/) · [DOI](https://doi.org/10.1016/S1473-3099%2823%2900375-4)

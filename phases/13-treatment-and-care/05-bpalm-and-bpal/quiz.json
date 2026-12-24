@@ -54,6 +54,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "In ZeNix, which linezolid schedule best balanced efficacy and toxicity?",
+    "vi": "Trong thử nghiệm ZeNix, cách dùng linezolid nào cân bằng tốt nhất giữa hiệu quả và độc tính?"
+   },
+   "options": {
+    "en": [
+     "1,200 mg for 26 weeks",
+     "1,200 mg for 9 weeks",
+     "600 mg for 26 weeks",
+     "600 mg for 9 weeks"
+    ],
+    "vi": [
+     "1.200 mg trong 26 tuần",
+     "1.200 mg trong 9 tuần",
+     "600 mg trong 26 tuần",
+     "600 mg trong 9 tuần"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "91% had a favourable outcome and only 2% had myelosuppression.",
+    "vi": "91% có kết cục thuận lợi và chỉ 2% bị ức chế tủy xương."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "Fluoroquinolone resistance is detected during BPaLM. What changes?",

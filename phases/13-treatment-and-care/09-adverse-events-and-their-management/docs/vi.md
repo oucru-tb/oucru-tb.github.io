@@ -45,6 +45,25 @@
 {"items": [{"kind": "image", "src": "media/antituberculosis-drug-liver-injury.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/", "title": "Cơ chế có thể gây tổn thương gan của isoniazid (INH), rifampicin (RIF) và pyrazinamide (PYZ)", "note": "Theo dõi nhánh isoniazid bên trái: enzyme NAT2 quyết định tốc độ chuyển hóa, còn rifampicin đẩy thêm isoniazid về phía hydrazine. Vì cả ba thuốc cùng dẫn đến một kết cục, cần cho dùng lại từng thuốc một. Các cơ chế này chưa được hiểu đầy đủ.", "credit": "Kumar R et al., World J Hepatol 2025;17:106618, Figure 1. CC BY-NC 4.0.", "w": 771, "h": 411}]}
 ```
 
+### Cho dùng lại thuốc sau tổn thương gan
+
+Tuyên bố của Hội Lồng ngực Hoa Kỳ đưa ra trình tự sau ([Saukkonen 2006](https://doi.org/10.1164/rccm.200510-1666st)):
+
+1. Ngừng thuốc khi men gan ALT trên 5 lần giới hạn trên bình thường, hoặc trên 3 lần kèm vàng da hoặc triệu chứng viêm gan. Xét nghiệm viêm gan virus A, B, C; hỏi về rượu và các thuốc độc gan khác; tìm bệnh đường mật.
+2. Nếu cần tiếp tục điều trị lao trong lúc chờ, dùng ít nhất ba thuốc ít độc gan.
+3. Khi ALT xuống **dưới 2 lần** giới hạn trên, dùng lại rifampicin, có hoặc không kèm ethambutol.
+4. Sau **3 đến 7 ngày**, dùng lại isoniazid rồi kiểm tra ALT.
+5. Nếu triệu chứng tái diễn hoặc ALT tăng, ngừng thuốc vừa thêm vào sau cùng.
+6. Nếu tổn thương gan nặng hoặc kéo dài và người bệnh đã dung nạp rifampicin cùng isoniazid, **không thử lại pyrazinamide**. Khi đó kéo dài điều trị đến 9 tháng.
+
+Rifampicin được dùng lại trước vì là thuốc quan trọng nhất của phác đồ và ít khi gây tổn thương tế bào gan khi dùng đơn độc.
+
+Tuyên bố này ra đời năm 2006, và trình tự dùng lại thuốc dựa chủ yếu vào ý kiến chuyên gia. Khi hướng dẫn quốc gia có quy định khác, hãy theo hướng dẫn quốc gia.
+
+### Vì sao có người dễ tổn thương gan hơn
+
+Người chuyển hóa isoniazid chậm do gen *NAT2* có nồng độ thuốc cao hơn. Hai phân tích gộp cho thấy nguy cơ tổn thương gan ở nhóm này cao hơn khoảng 3 lần, tính theo tỷ số chênh (3,15; khoảng tin cậy 95% từ 2,58 đến 3,84 trong một phân tích) ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). Bài 13-10 trình bày việc chỉnh liều theo kiểu gen.
+
 ### Kéo dài QT trong các phác đồ lao kháng thuốc hiện nay
 
 Bedaquiline, delamanid, clofazimine và các fluoroquinolone đều kéo dài khoảng QT, và phác đồ hiện nay phối hợp nhiều thuốc trong số đó. Quy tắc thực hành: làm điện tâm đồ nền, chỉnh kali, magie và canxi, biết người bệnh còn dùng thuốc kéo dài QT nào khác, và dùng QTcF chứ không dùng QT chưa hiệu chỉnh. Hãy hành động khi QTcF trên 500 ms được khẳng định.
@@ -67,7 +86,7 @@ Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm li�
 
 - Biến cố bất lợi dẫn tới gián đoạn điều trị, và gián đoạn dẫn tới kháng thuốc.
 - Hãy nhớ độc tính đặc trưng của từng thuốc: ethambutol với mắt, linezolid với tủy và thần kinh, cycloserine với tâm thần, bedaquiline với QT.
-- Với tổn thương gan do thuốc: ngừng, loại trừ nguyên nhân khác, rồi cho lại từng thuốc một.
+- Với tổn thương gan do thuốc: ngừng, loại trừ nguyên nhân khác, chờ ALT dưới 2 lần giới hạn trên, rồi cho lại từng thuốc, bắt đầu bằng rifampicin.
 - Hãy đếm số thuốc kéo dài QT trong phác đồ; chỉnh điện giải; dùng QTcF.
 - Báo cáo biến cố bất lợi nghiêm trọng qua aDSM, để chương trình khác biết.
 
@@ -84,6 +103,7 @@ Cả hai đều do linezolid. Thiếu máu thường hồi phục khi giảm li�
 - Sổ tay thực hành của WHO về lao, Mô-đun 4: điều trị lao kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Saukkonen JJ và cộng sự. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
 - Conradie F và cộng sự. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)
+- Miyahara R và cộng sự. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
 
 ### Tổng quan gần đây
 

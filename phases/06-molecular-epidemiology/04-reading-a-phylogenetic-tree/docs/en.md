@@ -64,6 +64,18 @@ The same isolates give different trees depending on what is compared:
 
 **Resistance genes should be excluded from the alignment used to build a transmission tree.** They are under strong selection, so similarity at those positions reflects shared drug pressure rather than shared ancestry, and including them pulls unrelated resistant strains together.
 
+### From tree shape to transmission rate
+
+There are three ways to get transmission information out of genomes ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
+
+| Method | What it measures | Limits |
+| --- | --- | --- |
+| Clustering at a SNP threshold | Share of strains in a cluster | Changes with the molecular clock and sampling density |
+| Terminal branch length | Time from the last observed transmission to sampling | Same limits |
+| Phylodynamic modelling | Transmission rate and effective reproductive number | Needs explicit assumptions about evolution, sampling and transmission |
+
+The first two are simple but should not be used for direct comparison between lineages or settings. A district that sequences 80% of its cases will show more clustering than one that sequences 10%, even if transmission is the same.
+
 ## See it in practice
 
 A manuscript shows a tree in which 12 isolates from one district form a clade with 100% bootstrap support, and concludes there is an ongoing outbreak.
@@ -77,6 +89,7 @@ Questions to ask before accepting that. What fraction of district cases were seq
 - Branch length is substitutions unless the tree is explicitly time-scaled.
 - Support values apply to one node at a time and say nothing about relatedness.
 - Exclude resistance genes from transmission trees, and always ask what fraction of cases was sampled.
+- Clustering rate and terminal branch length depend on sampling density, so they cannot be compared directly between settings.
 
 ## Check yourself
 

@@ -36,15 +36,21 @@ The first step is an estimate, not a count. That is what makes a cascade differe
 
 ### Reading real cascades
 
-Two published examples ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
+Figure 1 of [Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4) shows four cascades from two countries. The estimated number of people with disease at step 1 is set at 100%.
 
-**Zambia, all forms, with step 1 as the WHO incidence estimate:** reaching a diagnostic centre 66%, diagnosed 57%, registered and started 52%, completed 46%, recurrence-free survival 45%.
+| Step | Zambia 2018, all forms | Zambia 2018, rifampicin-resistant | Madagascar 2017, all forms | Madagascar 2017, multidrug-resistant |
+| --- | --- | --- | --- | --- |
+| Accessed testing | 59.8% | 52.3% | 83% | 66% |
+| Diagnosed | 55.4% | 36.0% | 57% | 7% |
+| Registered and started treatment | 50.3% | 29.3% | 52% | 5% |
+| Completed treatment | 45.1% | 22.8% | 46% | 2% |
+| Alive without recurrence at 1 year | Not evaluated | Not evaluated | 45% | 2% |
 
-**Zambia, rifampicin-resistant disease:** 59.8% accessed testing, 55.4% diagnosed, 50.3% notified and started, 45.1% completed.
+The table shows three things.
 
-**Madagascar, multidrug-resistant disease:** the cascade falls to 36.0%, then 29.3%, then 22.8% completing treatment.
-
-Two lessons come out of the shape. First, the **largest single loss is usually before diagnosis**: in the Zambian all-forms cascade a third of people never reached a diagnostic centre. Second, **drug-resistant cascades are shorter at every step**, so the losses compound; in Madagascar fewer than a quarter of people with multidrug-resistant disease completed treatment.
+- **Most people are lost before treatment.** In Zambia about 40% of people with TB never accessed a test. In Madagascar the largest loss falls between accessing a test and being diagnosed.
+- **Drug-resistant cascades lose more people.** In Madagascar 66% of people with multidrug-resistant TB reached a diagnostic centre, but only 7% were diagnosed as having multidrug-resistant TB.
+- **Two countries can end at the same place and need different interventions.** Completion was 45.1% in Zambia and 46% in Madagascar. Zambia needs to bring people to testing. Madagascar needs to fix diagnosis.
 
 A treatment success rate of 85% calculated on step 4 would hide almost all of this.
 
@@ -61,6 +67,29 @@ The authors, who estimated cascades in India, Madagascar, Nigeria, Peru, South A
 - **Under-reporting from fragmented and privatised health systems.**
 - **Heterogeneity of tuberculosis tests**, so "diagnosed" does not mean the same thing everywhere.
 - **No post-treatment follow-up**, which makes the last step, recurrence-free survival, largely unmeasured.
+
+### Where the losses fall: a comparison between countries
+
+Another way to read a cascade is to set the total number of people lost at 100% and ask what share each gap contributes ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4), Figure 2).
+
+| Country, year | Before testing | Between testing and diagnosis | Between diagnosis and treatment | During treatment |
+| --- | --- | --- | --- | --- |
+| India, 2013 | 46.2% | 18.7% | 12.8% | 11.9% |
+| Madagascar, 2017 | 30.9% | 47.5% | 8.6% | 12.5% |
+| South Africa, 2020 | 38.2% | 9.9% | 14.0% | 37.9% |
+| Zambia, 2018 | 73.1% | 8.1% | 9.6% | 9.1% |
+
+In Zambia almost three quarters of all losses come before testing. In South Africa losses during treatment nearly equal losses before testing. No single package of interventions fits every country. For India, step 2 onwards covers the public sector only.
+
+### Two cautions about step 1 and step 3
+
+**Step 1 is often too low.** National prevalence surveys usually push the estimate up. In India the 2019 to 2021 survey found 312 cases per 100,000 people, against a WHO estimate of 195 per 100,000 in 2015. If true burden is higher than the estimate, true losses are higher than reported ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)).
+
+**Step 3 can be too high.** In some countries more than 50% of pulmonary notifications rest on clinical or X-ray findings alone, and some of those people may not have TB ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)).
+
+### Why one more year of follow-up matters
+
+About 91% of recurrences happen in the first year after treatment ends. The authors therefore ask for at least one year of follow-up for everyone, and propose "alive without recurrence and without post-TB lung disease" as the final step of the cascade ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)). Follow-up does three things: it measures durable cure, finds recurrence early, and keeps people in care for other conditions. Lesson 13-15 covers post-TB lung disease.
 
 ### The prevention cascade
 
@@ -91,19 +120,21 @@ Without the cascade, the comparison is meaningless. If the first district diagno
 ## Take it away
 
 - A care cascade shows the proportion reaching each milestone from population burden to recurrence-free survival; the gaps are the people lost.
-- The largest loss is usually before diagnosis: in Zambia a third never reached a diagnostic centre.
-- Losses compound in drug-resistant disease: in Madagascar fewer than a quarter of people with multidrug-resistant disease completed treatment.
+- Most losses come before treatment: in Zambia about 40% of people with TB never accessed a test.
+- Losses are heavier in drug-resistant disease: in Madagascar only 7% of people with multidrug-resistant TB were diagnosed and 2% completed treatment.
 - Measurement is blocked by missing burden surveys, paper records, private-sector under-reporting, test heterogeneity and absent post-treatment follow-up.
 - Poverty, catastrophic costs, homelessness, incarceration, stigma and access barriers determine where people are lost, though much of that evidence is observational.
+- The largest gap differs between countries, so interventions must follow local data.
+- About 91% of recurrences occur in the first year after treatment, which is why at least one more year of follow-up is proposed.
 
 ## Check yourself
 
 ```quiz
 [
- {"q": "In the Zambian all-forms cascade, where was the largest single loss?", "options": ["Between starting and completing treatment", "Before diagnosis: a third never reached a diagnostic centre", "After treatment completion", "At registration"], "answer": 1, "explain": "66% reached a diagnostic centre, so a third were lost before that step."},
+ {"q": "In the 2018 Zambian all-forms cascade, where was the largest single loss?", "options": ["Between starting and completing treatment", "Before testing: about 40% never accessed a test", "After treatment completion", "At registration"], "answer": 1, "explain": "59.8% accessed testing, so about 40% were lost before that step."},
  {"q": "Why can a treatment success rate of 85% be misleading?", "options": ["It is always wrong", "It is calculated on people who started treatment, so it excludes everyone lost before that step", "It includes people never diagnosed", "It measures recurrence"], "answer": 1, "explain": "The cascade puts the undiagnosed and unregistered back into the denominator."},
  {"q": "Why is the last cascade step largely unmeasured?", "options": ["It is not important", "There is no post-treatment follow-up, so recurrence-free survival is rarely captured", "It duplicates step 5", "Laboratories do not report it"], "answer": 1, "explain": "Follow-up after treatment ends is one of the named measurement gaps."},
- {"q": "What does the Madagascar multidrug-resistant cascade show?", "options": ["Resistant and susceptible cascades are similar", "Losses compound: 36.0%, then 29.3%, then 22.8% completing treatment", "Everyone diagnosed completes treatment", "Diagnosis is the only problem"], "answer": 1, "explain": "Drug-resistant cascades are shorter at every step, so fewer than a quarter complete."}
+ {"q": "What does the Madagascar multidrug-resistant cascade show?", "options": ["Resistant and susceptible cascades are similar", "66% reached a diagnostic centre, but only 7% were diagnosed and 2% completed treatment", "Everyone diagnosed completes treatment", "Diagnosis is the only problem"], "answer": 1, "explain": "The largest loss is at diagnosis: most people reached a facility but were not identified as having multidrug-resistant TB."}
 ]
 ```
 

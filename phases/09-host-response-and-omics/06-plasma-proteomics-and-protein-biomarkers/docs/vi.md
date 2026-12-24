@@ -51,6 +51,12 @@ Tương quan giữa mức transcript và protein tương ứng trong huyết tư
 pre-test-probability
 ```
 
+### C-reactive protein: độ chính xác thay đổi theo quần thể
+
+Theo [Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580), độ nhạy gộp của C-reactive protein là 74 đến 86% và độ đặc hiệu là 67 đến 68%. Ở người nhiễm HIV, một tổng quan ghi nhận độ nhạy 93% nhưng độ đặc hiệu chỉ 59%. Đây là dấu ấn protein duy nhất đã có thiết bị đo tại chỗ bằng máu mao mạch đầu ngón tay.
+
+Phần lớn các protein khác và các bộ nhiều protein còn ở giai đoạn sớm hơn. Hiệu năng của chúng thường thấp hơn khi chuyển từ thiết kế bệnh chứng sang nghiên cứu trên một nhóm người bệnh liên tiếp, và cũng thấp hơn ở trẻ em. Khi theo dõi điều trị, nhiều protein giảm dần, nhưng bằng chứng về khả năng dự đoán kết cục dài hạn còn ít và không nhất quán.
+
 ## Trong thực tế
 
 - **Lại hỏi nhóm so sánh là ai.** Protein pha cấp tăng trong mọi tình trạng viêm, nên một panel thẩm định so với người khỏe thì nói được rất ít.
@@ -87,6 +93,7 @@ pre-test-probability
 - Weiner J và cộng sự. Metabolite changes in blood predict the onset of tuberculosis. *Nat Commun* 2018. [PMID 30523338](https://pubmed.ncbi.nlm.nih.gov/30523338/) · [DOI](https://doi.org/10.1038/s41467-018-07635-7)
 - Sweeney TE và cộng sự. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Gupta RK, Turner CT và cộng sự. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
+- Mann T và cộng sự. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
 
 ### Tổng quan gần đây
 

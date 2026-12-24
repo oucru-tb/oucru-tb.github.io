@@ -57,6 +57,12 @@ A high false positive rate is taken especially seriously. It means patients with
 - **DST**: a reference strain (for example *M. tuberculosis* H37Rv) in each batch, participation in an international proficiency scheme.
 - **Sequencing**: a defined coverage threshold per target, and negative controls run through the whole workflow to catch index hopping and contamination.
 
+### Reproducibility: the link between quality control and accuracy
+
+**Reproducibility** is whether a test gives the same result when repeated on the same sample. [Banoo 2006](https://doi.org/10.1038/nrmicro1570) recommend assessing it for one operator over repeated runs, between operators, and between reagent lots. For tests read by eye, such as LF-LAM or smear, agreement between two independent readers should also be measured.
+
+High reproducibility does not mean the result is right. A laboratory can misread in the same way every time. External quality assessment is therefore needed even when internal controls always pass.
+
 ### Indicators that are worth watching
 
 A short set, reviewed monthly, catches most problems: smear positivity rate, culture contamination rate, culture positivity rate, Xpert error/invalid rate, rifampicin resistance rate, and turnaround time. Each one is a number whose *change* matters more than its absolute value.
@@ -112,6 +118,7 @@ A short set, reviewed monthly, catches most problems: smear positivity rate, cul
 - WHO operational handbook on tuberculosis, Module 3: diagnosis. Latest edition. [WHO](https://www.who.int/publications/b/72768)
 - Dave PV et al. Proficiency panel testing: a reliable tool in external quality assessment of sputum smear microscopy services in Gujarat, India. *Indian J Tuberc* 2011. [PMID 21941950](https://pubmed.ncbi.nlm.nih.gov/21941950/)
 - Chang E et al. External quality assessment of sputum smear microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)
+- Banoo S et al. Evaluation of diagnostic tests for infectious diseases: general principles. *Nat Rev Microbiol* 2006. [PMID 17366684](https://pubmed.ncbi.nlm.nih.gov/17366684/) · [DOI](https://doi.org/10.1038/nrmicro1570)
 
 ### Recent reviews
 

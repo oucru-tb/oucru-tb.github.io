@@ -50,7 +50,7 @@ Trong **Lao màng não**, đa hình đó gắn với mức tập trung tế bào
 
 ### Kiểu gen vi khuẩn cũng quan trọng, và riêng ở Việt Nam
 
-Caws và cộng sự cho thấy kiểu gen ký chủ và kiểu gen vi khuẩn cùng ảnh hưởng tới việc nhiễm trùng có trở thành lan tỏa hay không. Silcocks và cộng sự cho thấy quá trình tiến hóa và lan truyền kháng kháng sinh ở Việt Nam do lineage Beijing dẫn dắt, còn Huyen, Hang và cộng sự nối genotype Beijing cùng các sublineage của nó với tái phát và với kết cục điều trị không thuận lợi.
+Caws và cộng sự cho thấy kiểu gen ký chủ và kiểu gen vi khuẩn cùng ảnh hưởng tới việc nhiễm trùng có trở thành lan tỏa hay không. Silcocks và cộng sự cho thấy quá trình tiến hóa và lan truyền kháng kháng sinh ở Việt Nam do lineage Beijing dẫn dắt, còn Huyen và cộng sự ghi nhận mối liên quan giữa chủng Beijing với tái phát. Trong đoàn hệ tại Hà Nội của [Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040), chỉ dòng phụ Beijing hiện đại liên quan đến tái phát (tỷ số nguy cơ hiệu chỉnh 3,29; khoảng tin cậy 95% từ 1,17 đến 9,27). Dòng phụ Beijing cổ không có mối liên quan này, và cả hai dòng phụ đều không liên quan độc lập đến thất bại điều trị.
 
 Vậy là cả hai phía đều đang có vai trò, và một nghiên cứu chỉ giải trình tự một phía là đang ước lượng hiệu ứng chính trong khi tương tác vẫn nằm đó mà không được đo.
 

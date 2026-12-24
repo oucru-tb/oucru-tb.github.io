@@ -60,6 +60,24 @@ Các sách giáo khoa thường nói đến "đại thực bào" như một lo�
 
 Hệ quả thực tiễn là liệu pháp nhắm vào vật chủ không phải một can thiệp đồng nhất. Việc đẩy đại thực bào theo hướng đường phân hoặc theo hướng chết theo chương trình chỉ có tác dụng nếu can thiệp đó tác động đúng dòng tế bào đang mang vi khuẩn ở giai đoạn bệnh tương ứng.
 
+### Vi khuẩn chọn đại thực bào để xâm nhập
+
+*M. tuberculosis* không mang những yếu tố độc lực kinh điển như vỏ polysaccharide, độc tố hay roi. Vi khuẩn dựa vào khả năng điều khiển đại thực bào ([Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)). Trong mô hình cá ngựa vằn, quá trình này gồm hai bước:
+
+1. **Che giấu.** Lipid bề mặt PDIM che các phân tử mà thụ thể Toll thường nhận diện. Nhờ đó, vi khuẩn không thu hút những đại thực bào có khả năng diệt khuẩn mạnh.
+2. **Thu hút.** Một lipid khác là phenolic glycolipid làm vật chủ tiết CCL2. Chất này thu hút những đại thực bào để vi khuẩn nhân lên được. Các tế bào này sau đó mang vi khuẩn qua biểu mô vào mô sâu.
+
+Không phải chủng nào cũng tạo được phenolic glycolipid. Lipid này có ở nhiều chủng W-Beijing từng gây ổ dịch tại Bắc Mỹ, nhưng không bắt buộc đối với độc lực.
+
+### Hai kiểu chết tế bào, hai hệ quả
+
+| Kiểu chết | Màng tế bào | Hệ quả đối với vi khuẩn |
+| --- | --- | --- |
+| Chết theo chương trình | Còn nguyên | Vi khuẩn bị giữ trong xác tế bào và được đại thực bào mới nuốt vào |
+| Hoại tử | Vỡ | Vi khuẩn ra ngoài tế bào và nhân lên rất nhanh trong chất bã đậu |
+
+Chết theo chương trình không phải lúc nào cũng có lợi cho vật chủ. Trong u hạt sớm, đại thực bào mới đến nuốt tế bào chết và trở thành nơi nhân lên tiếp theo của vi khuẩn. ESX-1 vừa gây chết tế bào vừa thu hút đại thực bào mới thông qua enzyme MMP9 của biểu mô xung quanh.
+
 ## Trong thực tế
 
 - Vùng ESX-1 (RD1) không có ở BCG, một lý do khiến BCG giảm độc lực, và là nguồn kháng nguyên của IGRA (03-07).
@@ -75,6 +93,7 @@ Hệ quả thực tiễn là liệu pháp nhắm vào vật chủ không phải 
 - *M. tuberculosis* sống và nhân lên trong đại thực bào bằng cách ngăn thể thực bào trưởng thành và dùng ESX-1.
 - Đại thực bào được hoạt hóa (qua IFN-γ từ tế bào T) tiêu diệt vi khuẩn tốt hơn.
 - Đại thực bào nhiễm khuẩn chết do hoại tử giúp vi khuẩn lan rộng; đây là khởi đầu của u hạt.
+- Trong mô hình cá ngựa vằn, vi khuẩn dùng PDIM để tránh đại thực bào diệt khuẩn mạnh và dùng phenolic glycolipid để thu hút đại thực bào thuận lợi cho nhân lên.
 
 ## Tự kiểm tra
 
@@ -96,10 +115,10 @@ Hệ quả thực tiễn là liệu pháp nhắm vào vật chủ không phải 
 ## Đọc thêm
 
 - Cambier CJ, Falkow S, Ramakrishnan L. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
+- Russell DG và cộng sự. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Russell DG và cộng sự. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 - Lösslein AK, Henneke P. Macrophage Differentiation and Metabolic Adaptation in Mycobacterial Infections. *Annu Rev Immunol* 2025. [PMID 40014665](https://pubmed.ncbi.nlm.nih.gov/40014665/) · [DOI](https://doi.org/10.1146/annurev-immunol-082323-120757)

@@ -1,0 +1,109 @@
+{
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "A red-brown plaque has spread for years and scars in the centre. What is most useful?",
+    "vi": "Mảng nâu đỏ lan nhiều năm, giữa bị teo. Việc nào có ích nhất?"
+   },
+   "options": {
+    "en": [
+     "Another antifungal cream",
+     "A biopsy for histology, culture and molecular testing",
+     "A strong corticosteroid cream",
+     "Reassurance"
+    ],
+    "vi": [
+     "Đổi thuốc bôi chống nấm",
+     "Sinh thiết làm mô bệnh học, nuôi cấy và xét nghiệm phân tử",
+     "Bôi corticosteroid mạnh",
+     "Trấn an người bệnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "A chronic lesion that resists treatment needs tissue. Keep one piece out of formalin.",
+    "vi": "Tổn thương mạn tính không đáp ứng điều trị cần có mô. Phải giữ một mảnh không ngâm formol."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "What is scrofuloderma?",
+    "vi": "Scrofuloderma là gì?"
+   },
+   "options": {
+    "en": [
+     "A viral wart",
+     "TB spreading to skin from a node, bone or joint beneath",
+     "A drug rash",
+     "An immune reaction without a TB focus"
+    ],
+    "vi": [
+     "Mụn cóc do virus",
+     "Lao từ hạch, xương hoặc khớp bên dưới lan ra da",
+     "Phát ban do thuốc",
+     "Phản ứng miễn dịch không có ổ lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "It lies over the deeper focus, most often in the neck. If bone is involved, treatment is longer.",
+    "vi": "Tổn thương nằm trên ổ lao sâu, thường ở cổ. Nếu ổ ở xương thì thời gian điều trị dài hơn."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Skin biopsy shows granulomas and acid-fast bacilli. Which diseases besides TB must be considered?",
+    "vi": "Sinh thiết da có u hạt và vi khuẩn kháng acid. Ngoài lao, cần nghĩ đến bệnh nào?"
+   },
+   "options": {
+    "en": [
+     "Psoriasis and eczema",
+     "Leprosy and nontuberculous mycobacterial infection",
+     "Urticaria",
+     "Vitiligo"
+    ],
+    "vi": [
+     "Vảy nến và chàm",
+     "Bệnh phong và nhiễm mycobacteria không lao",
+     "Mày đay",
+     "Bạch biến"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Both can show the same picture. Examine nerves and identify the organism.",
+    "vi": "Cả hai có thể cho cùng hình ảnh. Cần khám thần kinh và định danh vi khuẩn."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Skin lesions have not improved after six weeks of correct TB treatment. What next?",
+    "vi": "Tổn thương da không đỡ sau sáu tuần điều trị lao đúng phác đồ. Làm gì tiếp?"
+   },
+   "options": {
+    "en": [
+     "Continue unchanged for a year",
+     "Review the diagnosis, resistance, adherence and nontuberculous mycobacteria",
+     "Add isoniazid cream",
+     "Stop and discharge"
+    ],
+    "vi": [
+     "Dùng tiếp không đổi trong một năm",
+     "Xem lại chẩn đoán, kháng thuốc, việc dùng thuốc và mycobacteria không lao",
+     "Bôi thêm isoniazid",
+     "Ngừng và cho về"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Improvement is expected within 4 to 6 weeks, so its absence is a signal.",
+    "vi": "Tổn thương thường cải thiện trong 4 đến 6 tuần, nên không cải thiện là một tín hiệu cảnh báo."
+   }
+  }
+ ],
+ "lesson": "12-16"
+}

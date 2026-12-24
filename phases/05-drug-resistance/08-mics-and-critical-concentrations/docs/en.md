@@ -64,6 +64,18 @@ Read that last row carefully. A test that detects fewer than half of truly resis
 
 Drug susceptibility testing has historically been developed years after a drug reaches patients. A framework paper argues for building susceptibility testing into drug development itself, with early-stage resistance profiling and ECOFFs defined before wide rollout, and for structured partnerships between drug developers, diagnostic manufacturers, regulators, funders and policymakers ([Saluzzo 2026](https://doi.org/10.1016/S1473-3099%2825%2900547-X)). The gap this closes is the one seen with bedaquiline: resistance emerging in programmes before any routine test existed to detect it.
 
+### Two examples where the cut-off decides the result
+
+**Bedaquiline.** Among 1,961 isolates in the CRyPTIC dataset, the median minimum inhibitory concentration was 0.06 mg/L in isolates with no truncated protein and 0.25 mg/L in those with truncated MmpR5. The epidemiological cut-off is also 0.25 mg/L. So 34% of isolates with truncated MmpR5 were classed as susceptible, although their inhibitory concentration had risen ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)).
+
+**Ethambutol.** A Chinese study measured 159 multidrug-resistant isolates on Sensititre plates. Of 50 isolates at 4 µg/mL, 47 carried mutations in the associated genes. With a cut-off of 4 µg/mL they count as susceptible; with 2 µg/mL they count as resistant, and agreement with genotype improves ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)).
+
+Both examples lead to the same habit: when a value sits at the cut-off or one step from it, report the value and the mutation name with it.
+
+### The minimum inhibitory concentration is only half of the comparison
+
+The other half is the drug concentration in the patient. At the same isoniazid dose, the area under the curve in fast acetylators is about half that in slow acetylators (19.5 against 40.4 µg·h/mL) ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). A borderline minimum inhibitory concentration therefore means different things in two patients. Reading 05-02 covers the NAT2 gene and reading 13-10 covers measuring drug levels.
+
 ## See it in practice
 
 Two isolates are both reported "moxifloxacin resistant" by a critical-concentration method. Sequencing shows one carries *gyrA* A90V and the other D94G. MIC testing gives 1 µg/mL and 8 µg/mL.
@@ -77,6 +89,7 @@ The first may still respond to high-dose moxifloxacin; the second will not. The 
 - Borderline resistance means above wild type but near the critical concentration, which is where phenotypic and genotypic results disagree most.
 - The Sensititre MYCOTB plate performs well for rifampicin and isoniazid (sensitivity about 0.98) but poorly for cycloserine (pooled sensitivity 0.436).
 - New drugs reach patients before susceptibility tests exist; building test development into drug development is the proposed fix.
+- When a value sits at the cut-off, moving the cut-off one step can flip the conclusion; bedaquiline and ethambutol are two examples.
 
 ## Check yourself
 
@@ -105,3 +118,6 @@ The first may still respond to high-dose moxifloxacin; the second will not. The 
 
 - D DR et al. MIC-based tuberculosis drug susceptibility testing using Sensititre MYCOTB: a diagnostic accuracy meta-analysis. *J Clin Microbiol* 2026. [PMID 42623427](https://pubmed.ncbi.nlm.nih.gov/42623427/) · [DOI](https://doi.org/10.1128/jcm.00813-26)
 - Saluzzo F et al. Future-proofing tuberculosis therapy: framework for concurrent drug and resistance testing development. *Lancet Infect Dis* 2026. [PMID 42223242](https://pubmed.ncbi.nlm.nih.gov/42223242/) · [DOI](https://doi.org/10.1016/S1473-3099%2825%2900547-X)
+- Roberts LW et al. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
+- Li MC et al. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)
+- Miyahara R et al. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)

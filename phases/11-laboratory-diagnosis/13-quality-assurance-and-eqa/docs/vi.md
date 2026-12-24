@@ -52,10 +52,16 @@ Tỷ lệ dương tính giả cao được xem xét đặc biệt nghiêm túc. 
 
 ### Ngoài soi kính
 
-- **Nuôi cấy (nuôi cấy)**: tỷ lệ nhiễm tạp (theo cả hai chiều), thời gian phát hiện, và tỷ lệ chủng dương tính được định danh đúng.
+- **Nuôi cấy**: tỷ lệ nhiễm tạp (theo cả hai chiều), thời gian phát hiện, và tỷ lệ chủng dương tính được định danh đúng.
 - **Test phân tử**: tỷ lệ lỗi và không hợp lệ theo từng mô-đun, chứng dương ngoại kiểm, theo dõi mô-đun hỏng.
 - **Kháng sinh đồ**: chạy một chủng tham chiếu (ví dụ *M. tuberculosis* H37Rv) trong mỗi lô, tham gia chương trình kiểm tra năng lực quốc tế.
 - **Giải trình tự**: ngưỡng độ bao phủ xác định cho từng đích, và chứng âm chạy qua toàn bộ quy trình để phát hiện nhảy chỉ mục và nhiễm bẩn.
+
+### Tính lặp lại: khái niệm nối kiểm soát chất lượng với độ chính xác
+
+**Tính lặp lại (reproducibility)** cho biết xét nghiệm có cho cùng kết quả khi làm lại trên cùng mẫu hay không. [Banoo 2006](https://doi.org/10.1038/nrmicro1570) khuyến nghị đánh giá tính lặp lại giữa các lần làm của cùng một người, giữa những người làm khác nhau và giữa các lô thuốc thử. Với xét nghiệm đọc bằng mắt như LF-LAM hoặc soi đờm, cần đo thêm mức đồng thuận giữa hai người đọc độc lập.
+
+Tính lặp lại cao không có nghĩa là kết quả đúng. Một phòng xét nghiệm có thể đọc sai theo cùng một cách trong mọi lần. Vì vậy ngoại kiểm vẫn cần thiết dù nội kiểm luôn đạt.
 
 ### Những chỉ số đáng theo dõi
 
@@ -112,6 +118,7 @@ Một bộ chỉ số ngắn, xem lại hằng tháng, bắt được phần l�
 - Sổ tay thực hành của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/72768)
 - Dave PV và cộng sự. Proficiency panel testing: a reliable tool in external quality assessment of nhuộm soi đờm microscopy services in Gujarat, India. *Indian J Tuberc* 2011. [PMID 21941950](https://pubmed.ncbi.nlm.nih.gov/21941950/)
 - Chang E và cộng sự. External quality assessment of nhuộm soi đờm microscopy in tuberculosis laboratories in Sughd, Tajikistan. *Cent Asian J Glob Health* 2015. [PMID 29138725](https://pubmed.ncbi.nlm.nih.gov/29138725/) · [DOI](https://doi.org/10.5195/cajgh.2015.230)
+- Banoo S và cộng sự. Evaluation of diagnostic tests for infectious diseases: general principles. *Nat Rev Microbiol* 2006. [PMID 17366684](https://pubmed.ncbi.nlm.nih.gov/17366684/) · [DOI](https://doi.org/10.1038/nrmicro1570)
 
 ### Tổng quan gần đây
 

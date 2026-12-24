@@ -50,6 +50,27 @@ The gap at step 3 is the current frontier. No cartridge covers bedaquiline, the 
 - **Loop-mediated isothermal amplification (TB-LAMP)**: needs no thermal cycler and reads visually. WHO positions it as a possible replacement for smear microscopy, not as a resistance test.
 - **Moderate-complexity automated NAATs** (for example Abbott RealTime MTB RIF/INH, Roche cobas MTB-RIF/INH, Hain FluoroType): high-throughput platforms for reference laboratories, detecting rifampicin and isoniazid resistance.
 
+### Near point-of-care nucleic acid amplification tests
+
+This is a new class of test that uses a small battery-powered device and can be run by health workers with basic skills. In March 2026 WHO [recommended the class](https://www.who.int/news/item/24-03-2026-who-recommends-new-diagnostic-tools-to-help-end-tb) for initial detection of tuberculosis at peripheral level. The Cochrane review by [Horne 2026](https://doi.org/10.1002/14651858.cd016396) assessed its accuracy on sputum. All 5 studies, with 3,291 participants, used a single product, MiniDock MTB.
+
+| Group | Sensitivity against culture | Specificity |
+| --- | --- | --- |
+| Everyone | 85.4% (82.2 to 88.1) | 97.6% (96.9 to 98.1) |
+| People with HIV | 79.2% (68.7 to 86.9) | 96.7% (94.6 to 98.1) |
+| Smear-negative, culture-positive | 66.7% (58.8 to 73.7) | 97.7% (97.0 to 98.3) |
+
+Brackets give 95% confidence intervals. Head-to-head comparisons in the same patients showed:
+
+- **Against Xpert Ultra:** sensitivity about 7.5 percentage points lower (85.6% versus 93.1%), similar specificity.
+- **Against smear microscopy:** sensitivity 22 percentage points higher (86.7% versus 64.7%), specificity about 2 percentage points lower.
+
+For example, among 1,000 people with symptoms of whom 100 have tuberculosis, the test misses 15 and gives 22 false positives.
+
+Three limits matter. Most studies ran the test in laboratories, not at peripheral sites. There are almost no data in children. The test does not detect rifampicin resistance, so anyone who tests positive still needs resistance testing.
+
+WHO also recommends **tongue swabs** for adults and adolescents who cannot produce sputum, and **pooling of sputum** from several people when resources are very limited. Sensitivity on tongue swabs is lower than on sputum and depends strongly on bacterial load ([Walzl 2026](https://doi.org/10.1016/j.lanmic.2026.101435)). Sputum remains the preferred specimen when it can be obtained.
+
 ### Reading a molecular resistance result carefully
 
 Three habits prevent most errors:
@@ -86,6 +107,7 @@ Three habits prevent most errors:
 - Isoniazid-resistant, rifampicin-susceptible TB is common and invisible to a rifampicin-only test.
 - Truenat, TB-LAMP and moderate-complexity NAATs fill different niches; only some report resistance.
 - No cartridge covers bedaquiline. Culture-based or sequencing methods are still required.
+- Near point-of-care molecular tests are more sensitive than smear but less sensitive than Xpert Ultra, and do not detect drug resistance.
 
 ## Check yourself
 
@@ -114,11 +136,11 @@ Three habits prevent most errors:
 - Pillay S et al. Xpert MTB/XDR for detection of pulmonary tuberculosis and resistance to isoniazid, fluoroquinolones, ethionamide, and amikacin. *Cochrane Database Syst Rev* 2022. [PMID 35583175](https://pubmed.ncbi.nlm.nih.gov/35583175/) · [DOI](https://doi.org/10.1002/14651858.CD014841.pub2)
 - Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13650977/)
+- Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Nguyen TM et al. Molecular diagnostic tests for isoniazid-resistant tuberculosis: a scoping review. *Lancet Microbe* 2026. [PMID 41871590](https://pubmed.ncbi.nlm.nih.gov/41871590/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101362)
-- Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.CD016396) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13650977/)

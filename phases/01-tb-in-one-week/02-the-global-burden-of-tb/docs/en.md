@@ -71,7 +71,28 @@ A 2026 Lancet Microbe review, drawing on the WHO Global Tuberculosis Report 2025
 
 The eight highest-burden countries together accounted for about two-thirds of global incidence.
 
-*Source: Global tuberculosis epidemiology. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+*Source: Zenner D et al. State of the global tuberculosis epidemic. Lancet Microbe 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/)*
+
+### Children, drug resistance and differences between regions
+
+**Children.** In 2024 about 1.1 million children under 15 fell ill, around 11% of new cases. An estimated 170,000 to 200,000 children die of TB each year, many never diagnosed or treated ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Childhood TB carries few bacilli and children rarely cough up sputum, so notifications sit below the true number.
+
+**Drug-resistant TB.** India, China, the Philippines and Russia account for more than half of multidrug-resistant or rifampicin-resistant cases. Treatment success is about 71% in this group, against about 88% in drug-susceptible TB ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
+
+**Differences between WHO regions** ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)):
+
+| Region | Main feature | What drives the epidemic |
+| --- | --- | --- |
+| Africa | Highest incidence rates | HIV, undernutrition, limited laboratories |
+| South-East Asia | Largest number of cases, nearly half the world total | Undernutrition, catastrophic costs, fragmented private care |
+| Western Pacific | Marked differences between countries | Urbanisation, ageing, migration |
+| Eastern Mediterranean | Variable burden, affected by conflict | Displacement, interrupted treatment |
+| Europe | Low incidence, highest proportion of drug resistance | Vulnerable groups, late diagnosis |
+| Americas | Small share, rising in some countries | Social inequality, prisons, crowded cities |
+
+**Risk factors at population level.** Undernutrition ranks first, linked to about 2.2 million new cases a year, roughly one fifth of the global burden ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)). Lesson 03-09 covers the evidence for nutritional support.
+
+**Dependence on donors.** In low-income countries donor money makes up about 62% of TB programme resources. Among 17 surveyed high-burden countries receiving donor support, many services such as screening, diagnosis and preventive treatment were moderately or severely disrupted in 2025 ([Zenner 2026](https://doi.org/10.1016/j.lanmic.2026.101433)).
 
 ## See it in practice
 
@@ -89,6 +110,7 @@ The eight highest-burden countries together accounted for about two-thirds of gl
 - Roughly one in five people with TB is never diagnosed or reported.
 - Fewer than half of people with RR-TB start treatment.
 - Progress since 2015 is far behind End TB targets.
+- Undernutrition is the leading risk factor, linked to about 2.2 million new cases a year.
 
 ## Check yourself
 
@@ -111,9 +133,4 @@ The eight highest-burden countries together accounted for about two-thirds of gl
 
 - [WHO Global TB Report 2026](https://www.who.int/publications/i/item/9789240126480)
 - [Global TB Report 2026 information sheet](https://cdn.who.int/media/docs/default-source/hq-tuberculosis/global-tb-report-2026_information-sheet.pdf)
-
-### Recent reviews
-
-> Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
-
 - Zenner D et al. State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges. *Lancet Microbe* 2026. [PMID 42526488](https://pubmed.ncbi.nlm.nih.gov/42526488/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101433)

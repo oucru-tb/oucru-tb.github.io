@@ -104,6 +104,32 @@
     "en": "This is the information a categorical report discards, and the reason for giving the number alongside the label.",
     "vi": "Đây chính là thông tin mà báo cáo theo phân loại làm mất, và là lý do cần ghi con số bên cạnh nhãn phân loại."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Of 50 isolates with an ethambutol minimum inhibitory concentration of 4 µg/mL, 47 carried mutations in associated genes. What does this suggest?",
+    "vi": "Trong 50 chủng có nồng độ ức chế tối thiểu của ethambutol bằng 4 µg/mL, 47 chủng mang đột biến ở gen liên quan. Kết quả này gợi ý điều gì?"
+   },
+   "options": {
+    "en": [
+     "The isolates are fully susceptible",
+     "The measurement failed",
+     "A cut-off of 4 µg/mL may miss low-level resistance",
+     "The mutations are unrelated to ethambutol"
+    ],
+    "vi": [
+     "Các chủng này hoàn toàn nhạy thuốc",
+     "Phép đo bị lỗi",
+     "Ngưỡng 4 µg/mL có thể bỏ sót kháng mức thấp",
+     "Đột biến không liên quan đến ethambutol"
+    ]
+   },
+   "answer": 2,
+   "explain": {
+    "en": "With a cut-off of 2 µg/mL, phenotype agrees better with genotype.",
+    "vi": "Với ngưỡng 2 µg/mL, kết quả kiểu hình khớp với kiểu gen hơn."
+   }
   }
  ]
 }

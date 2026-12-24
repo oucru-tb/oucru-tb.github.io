@@ -59,6 +59,26 @@ A scoping review puts numbers on the part of the spectrum that symptom screening
 
 The conclusion the authors draw is a programmatic one. As long as asymptomatic TB sits outside the control framework, burden estimates are wrong, treatment is late, and a share of transmission is invisible. This is the practical reason the spectrum model matters, and not only a conceptual refinement.
 
+### What "without symptoms" means
+
+The share of asymptomatic TB varies between studies because definitions vary. An individual participant data meta-analysis of prevalence surveys makes this plain ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)):
+
+| Criterion, in people with bacteriologically confirmed TB | Share |
+| --- | --- |
+| No cough lasting 2 weeks or more | 82.8% |
+| No cough at all | 62.5% |
+| None of the four WHO symptoms (cough, fever, night sweats, weight loss) | 27.7% |
+
+Among those without cough, 23.1% were still smear-positive. When you read a figure for asymptomatic TB, ask which of the three criteria the study used.
+
+**Terms.** In 2025 WHO formally adopted "asymptomatic TB" for people with bacteriological confirmation and none of the WHO-defined symptoms. "Subclinical TB" remains common in research and may include people with mild symptoms. A 2024 international consensus left out "incipient TB" because its definition could not be agreed ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+**Transmission.** The evidence is indirect. Live bacteria are found in aerosols during speech and quiet breathing. Models estimate that more than a third of transmission events may come from people before symptoms begin. No study has directly demonstrated transmission from this group ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+**Course.** Some 20% to 30% of people with asymptomatic TB may regress spontaneously. A similar share progress to symptomatic disease within 1 to 2 years. The rest stay stable or move between states ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
+**Detection.** The authors propose two steps for high-burden settings: chest X-ray with computer-aided reading, then a molecular test for people with an abnormal film. Pooling sputum saves money where prevalence is low to moderate, but helps less where it is high because many pools need retesting ([Duarte 2026](https://doi.org/10.1093/cid/ciag150)).
+
 ## See it in practice
 
 ```media
@@ -84,6 +104,7 @@ The conclusion the authors draw is a programmatic one. As long as asymptomatic T
 - A positive TST or IGRA shows immune memory, not that bacteria are alive.
 - Disease usually develops within two years of infection.
 - Always rule out disease before giving preventive treatment.
+- The share of asymptomatic TB depends on the definition: 82.8% have no prolonged cough, but only 27.7% have none of the WHO symptoms.
 
 ## Check yourself
 
@@ -110,11 +131,11 @@ The conclusion the authors draw is a programmatic one. As long as asymptomatic T
 - Behr MA, Edelstein PH, Ramakrishnan L. Revisiting the timetable of tuberculosis. *BMJ* 2018. [PMID 30139910](https://pubmed.ncbi.nlm.nih.gov/30139910/) · [DOI](https://doi.org/10.1136/bmj.k2738)
 - Lin PL et al. Sterilization of granulomas is common in active and latent tuberculosis despite within-host variability in bacterial killing. *Nat Med* 2014. [PMID 24336248](https://pubmed.ncbi.nlm.nih.gov/24336248/) · [DOI](https://doi.org/10.1038/nm.3412)
 - Houben RMGJ, Dodd PJ. The global burden of latent tuberculosis infection: a re-estimation using mathematical modelling. *PLoS Med* 2016. [PMID 27780211](https://pubmed.ncbi.nlm.nih.gov/27780211/) · [DOI](https://doi.org/10.1371/journal.pmed.1002152)
+- Duarte BB et al. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
+- Araújo-Pereira M et al. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- Duarte BB et al. Asymptomatic Tuberculosis Across the Disease Spectrum: A Scoping Review of Epidemiology, Diagnosis, and Public Health Implications. *Clin Infect Dis* 2026. [PMID 41974031](https://pubmed.ncbi.nlm.nih.gov/41974031/) · [DOI](https://doi.org/10.1093/cid/ciag150) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075819/)
 - Saraiva M et al. The host immune response to Mycobacterium tuberculosis determining protection or disease progression. *Nat Immunol* 2026. [PMID 42151479](https://pubmed.ncbi.nlm.nih.gov/42151479/) · [DOI](https://doi.org/10.1038/s41590-026-02529-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619501/)
-- Araújo-Pereira M et al. From Exposure to Disease: Predicting Tuberculosis Progression. *Clin Infect Dis* 2026. [PMID 41974032](https://pubmed.ncbi.nlm.nih.gov/41974032/) · [DOI](https://doi.org/10.1093/cid/ciag125) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13075818/)

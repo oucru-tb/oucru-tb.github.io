@@ -51,6 +51,25 @@ Two ways to improve the arithmetic without a better test:
 pre-test-probability
 ```
 
+### Where things stand in 2026
+
+The review by [Walzl 2026](https://doi.org/10.1016/j.lanmic.2026.101435) shows that readiness differs by use.
+
+| Use | Result so far |
+| --- | --- |
+| Predicting disease within 6 to 9 months | Signatures such as RISK11 and Sweeney3 met WHO requirements in prospective studies of household contacts |
+| Predicting disease over the long term | No signature meets the requirement |
+| Triage of people with symptoms, whole blood | Area under the curve 0.80 to 0.95 depending on cohort; most signatures missed the earlier WHO threshold when measured by microfluidic quantitative PCR |
+| Triage with a finger-prick strip | A three-protein strip (C-reactive protein, IP-10, serum amyloid A) met the minimum threshold in symptomatic adults in Africa and Asia |
+
+Three points add to the four steps above:
+
+- **A multi-gene signature is not necessarily better than one gene.** In an individual participant data meta-analysis, single transcripts such as *BATF2*, *FCGR1A/B*, *GBP2* and *SERPING1* predicted progression over 12 months as well as multi-gene signatures.
+- **The three-gene Xpert MTB Host Response cartridge** has reached triage-level performance as a prototype. Specificity varies by setting, data in children and in people with HIV are scarce, and performance in both groups appeared lower.
+- **WHO revised its target product profiles for screening in 2025.** They now separate single-step from multistep screening. In a multistep pathway each test may have a lower threshold as long as the pathway as a whole meets the target. A biomarker rejected under the old standard may therefore deserve another look.
+
+WHO has not yet recommended any transcriptomic signature.
+
 ## See it in practice
 
 - **Name the use case in one sentence before anything else.** "A triage test for adults with cough attending a district clinic, used before Xpert." Everything else follows from that sentence.
@@ -86,11 +105,11 @@ pre-test-probability
 - Gupta RK, Turner CT et al. Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis. *Lancet Respir Med* 2020. [PMID 31958400](https://pubmed.ncbi.nlm.nih.gov/31958400/) · [DOI](https://doi.org/10.1016/S2213-2600(19)30282-6)
 - Sweeney TE et al. Genome-wide expression for diagnosis of pulmonary tuberculosis: a multicohort analysis. *Lancet Respir Med* 2016. [PMID 26907218](https://pubmed.ncbi.nlm.nih.gov/26907218/) · [DOI](https://doi.org/10.1016/S2213-2600(16)00048-5)
 - Zak DE et al. A blood RNA signature for tuberculosis disease risk: a prospective cohort study. *Lancet* 2016. [PMID 27017310](https://pubmed.ncbi.nlm.nih.gov/27017310/) · [DOI](https://doi.org/10.1016/S0140-6736(15)01316-1)
+- Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Gillespie SH et al. Developing biomarker assays to accelerate tuberculosis drug development: defining target product profiles. *Lancet Microbe* 2024. [PMID 38735303](https://pubmed.ncbi.nlm.nih.gov/38735303/) · [DOI](https://doi.org/10.1016/S2666-5247%2824%2900085-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13482786/)
-- Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
 - Quispe-Vicuña C et al. Diagnostic Accuracy of the Three-Gene Host-Response Test in Blood for Tuberculosis: A Systematic Review. *Int J Microbiol* 2026. [PMID 42999489](https://pubmed.ncbi.nlm.nih.gov/42999489/) · [DOI](https://doi.org/10.1155/ijm/3402245) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13743860/)

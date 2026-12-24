@@ -40,6 +40,42 @@ Hai thử nghiệm ngẫu nhiên đã đặt đúng câu hỏi cần thiết.
 {"items": [{"kind": "image", "src": "media/stamp-mortality.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6078909/", "title": "Tử vong trong 56 ngày ở thử nghiệm STAMP", "note": "Biểu đồ A là toàn bộ người tham gia: khác biệt chưa có ý nghĩa thống kê (p = 0,086). Biểu đồ B (CD4 dưới 100) và D (hemoglobin dưới 8 g/dL) là hai nhóm bệnh nặng, nơi đường đỏ của nhóm can thiệp tách xuống dưới. Lợi ích rõ hơn ở nhóm nguy cơ cao.", "credit": "Gupta-Wright A et al., Lancet 2018;392:292-301, Figure 3. CC BY 4.0.", "w": 756, "h": 867}]}
 ```
 
+### Đọc kỹ thử nghiệm LAM-RCT
+
+[Peter 2016](https://doi.org/10.1016/s0140-6736%2815%2901092-2) phân ngẫu nhiên 2.659 người bệnh nội trú nhiễm HIV có triệu chứng nghi lao tại mười bệnh viện ở bốn nước châu Phi. Phân tích chính gồm 2.528 người.
+
+| Kết quả | Nhóm có LF-LAM | Nhóm chứng |
+| --- | --- | --- |
+| Tử vong ở tuần thứ 8 | 261 trên 1.257 (21%) | 317 trên 1.271 (25%) |
+
+Mức giảm tuyệt đối là 4 điểm phần trăm (khoảng tin cậy 95% từ 1 đến 7). Tính ra cần xét nghiệm khoảng 25 người để tránh một ca tử vong. Tỷ số nguy cơ hiệu chỉnh là 0,83 (từ 0,73 đến 0,96).
+
+Khi đọc kết quả cần lưu ý ba điểm. Thử nghiệm không làm mù. Trong số người được sàng lọc, 29% đã được điều trị lao theo kinh nghiệm trước khi vào nghiên cứu và bị loại. Thử nghiệm dùng thẻ đọc cũ và chỉ coi mức 2 trở lên của thẻ này là dương tính.
+
+### Độ nhạy theo số lượng CD4
+
+[Meintjes 2024](https://doi.org/10.1056/nejmra2308181) tổng hợp độ nhạy của LF-LAM theo mức suy giảm miễn dịch:
+
+| CD4 (tế bào/mm³) | Độ nhạy |
+| --- | --- |
+| Trên 200 | 16% |
+| 101 đến 199 | 24% |
+| Từ 100 trở xuống | 54% |
+
+Độ nhạy cũng cao hơn ở người bệnh nội trú (52%) so với ngoại trú (29%). Các con số này giải thích vì sao khuyến cáo ưu tiên người có CD4 thấp và người bệnh nặng.
+
+### Thế hệ xét nghiệm mới
+
+FujiLAM nhạy hơn nhưng chưa ổn định giữa các lô sản xuất. Trong nghiên cứu tại bốn nước châu Phi, độ nhạy là 60% so với 40% của Alere LAM. Trong nghiên cứu tại bảy nước, độ nhạy là 54,4% và độ đặc hiệu chỉ 85,2%. Phiên bản thứ hai có độ đặc hiệu gộp 95% (từ 92 đến 96) nhưng độ nhạy gộp 56% với khoảng tin cậy rất rộng, từ 33 đến 76% ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). WHO chưa khuyến cáo FujiLAM.
+
+### Kết quả âm tính không đủ để ngừng điều trị
+
+[Boyles 2026](https://doi.org/10.1016/s1473-3099%2826%2900351-8) áp dụng khái niệm **ngưỡng điều trị (therapeutic threshold)**, tức xác suất mắc bệnh mà từ đó lợi ích của điều trị vượt quá nguy cơ. Ở người bệnh nội trú có HIV tiến triển và bệnh nặng, khoảng 40 đến 50% mắc lao. Với xác suất trước xét nghiệm 50% và tỷ số khả dĩ âm tính 0,6, một kết quả LF-LAM âm tính chỉ hạ xác suất xuống khoảng 38%. Mức này vẫn cao hơn nhiều so với ngưỡng điều trị, được ước tính có thể chỉ khoảng 5%.
+
+Trong thử nghiệm ATLAS ở người nhiễm HIV có nhiễm khuẩn huyết, 51,6% được chẩn đoán mắc lao. Điều trị ngay làm giảm tử vong ở nhóm này, nhưng không làm giảm tử vong chung của toàn bộ người tham gia. LF-LAM kết hợp Xpert đờm bỏ sót 17 trên 54 người có vi khuẩn lao trong máu (32%).
+
+Nhóm tác giả đề nghị cân nhắc điều trị theo kinh nghiệm sớm, song song với xét nghiệm và đánh giá lại. Đây là quan điểm của nhóm tác giả. Hướng dẫn hiện hành của WHO chỉ khuyến cáo điều trị theo kinh nghiệm khi người bệnh không đáp ứng sau 3 đến 5 ngày dùng kháng sinh phổ rộng.
+
 ### Theo WHO, ai nên được làm xét nghiệm
 
 LF-LAM được khuyến cáo cho người nhiễm HIV có:
@@ -88,6 +124,7 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 - Thử nghiệm LAM-RCT cho thấy giảm tử vong sau 8 tuần ở người bệnh nội trú nhiễm HIV có triệu chứng nghi lao. Thử nghiệm STAMP sàng lọc mọi người bệnh nội trú nhiễm HIV và không thấy giảm tử vong chung có ý nghĩa thống kê, chỉ có tín hiệu ở các phân nhóm nguy cơ cao. Bằng chứng về tử vong này ủng hộ việc dùng LF-LAM dù độ chính xác chỉ ở mức vừa phải.
 - Kết quả dương tính nghĩa là bắt đầu điều trị và tiếp tục tìm bằng chứng khẳng định, không phải ngừng xét nghiệm.
 - Giá trị của nó nằm ở chỗ không cần đờm, không cần máy và không cần phòng xét nghiệm.
+- Ở người bệnh nặng có HIV tiến triển, LF-LAM âm tính không loại trừ lao vì xác suất mắc lao sau xét nghiệm vẫn còn cao.
 
 ## Tự kiểm tra
 
@@ -116,6 +153,9 @@ Từ mức 1 trở lên trên thẻ tham chiếu hiện hành được tính là
 - Gupta-Wright A và cộng sự. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
 - Bjerrum S và cộng sự. Lateral flow urine lipoarabinomannan assay for detecting active tuberculosis in people living with HIV. *Cochrane Database Syst Rev* 2019. [PMID 31633805](https://pubmed.ncbi.nlm.nih.gov/31633805/) · [DOI](https://doi.org/10.1002/14651858.CD011420.pub3)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Boyles T và cộng sự. Empiric tuberculosis treatment in hospitalised adults with advanced HIV disease in Africa: applying the therapeutic threshold to clinical practice. *Lancet Infect Dis* 2026. [PMID 42508442](https://pubmed.ncbi.nlm.nih.gov/42508442/) · [DOI](https://doi.org/10.1016/s1473-3099%2826%2900351-8)
+- Meintjes G và cộng sự. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/nejmra2308181)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 
 ### Tổng quan gần đây
 

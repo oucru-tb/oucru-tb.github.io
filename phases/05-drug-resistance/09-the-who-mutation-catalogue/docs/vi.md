@@ -69,6 +69,20 @@ Quy luật chung từ cả hai tổng quan nhất quán và đáng ghi nhớ: **
 - Danh mục không xếp loại được một đột biến chưa ai từng thấy. Biến thể mới mặc định rơi vào mức 3.
 - Danh mục không cho biết nồng độ ức chế tối thiểu (minimum inhibitory concentration) cao hơn ngưỡng phân định bao nhiêu, vốn là nội dung của bài 05-08.
 
+### Vì sao nhiều đột biến mãi ở mức 3
+
+Muốn xếp loại một đột biến, cần đủ số chủng mang đột biến đó. Dữ liệu Rv0678 (*mmpR5*) tại Nam Phi cho thấy vì sao điều kiện này khó đạt. Nghiên cứu tìm thấy 73 biến thể khác nhau của gen ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)):
+
+| Số chủng mang biến thể | Số biến thể | Tỷ lệ |
+| --- | --- | --- |
+| Chỉ 1 chủng | 48 | 66% |
+| Đúng 2 chủng | 10 | 14% |
+| Từ 3 chủng trở lên | 15 | 21% |
+
+Với một biến thể chỉ gặp một lần, phương pháp thống kê không thể tách tác dụng của đột biến khỏi tình cờ. Một hướng bổ sung là xếp nhóm theo hậu quả trên protein, ví dụ gộp mọi đột biến làm cắt cụt protein. Cách gộp này cho thấy nồng độ ức chế tối thiểu tăng rõ, nhưng chính các tác giả chưa khuyến cáo dùng dự đoán cắt cụt protein để diễn giải trực tiếp trên lâm sàng ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)).
+
+Gen *embB* là trường hợp ngược lại. Trong nghiên cứu trên 159 chủng tại Trung Quốc, sáu đột biến liên quan có ý nghĩa thống kê với kháng ethambutol (M306I, M306L, M306V, G406A, G406D, Q497R) đều đã ở mức 1 trong danh mục ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)). Đột biến lặp lại nhiều thì sớm đủ bằng chứng.
+
 ## Trong thực tế
 
 Một phiếu kết quả ghi *katG* S315T (mức 1), *gyrA* A90V (mức 1) và *pncA* V139A (mức 3), kèm phiên bản danh mục và phiên bản quy trình phân tích.
@@ -82,6 +96,7 @@ Hành động theo hai kết quả mức 1. Với kết quả mức 3, cần ghi
 - Độ nhạy gộp giữa các công cụ khoảng 0,93 nói chung, 0,96 với rifampicin, 0,93 với isoniazid và 0,86 với pyrazinamide.
 - Công cụ dựa trên quy tắc và công cụ học máy cho kết quả tương đương (0,920 so với 0,899) trong một so sánh mang tính thăm dò.
 - Danh mục xếp loại từng đột biến riêng lẻ, nên tương tác gen và biến thể mới nằm ngoài phạm vi của nó.
+- Trong 73 biến thể Rv0678 tại Nam Phi, 66% chỉ gặp ở một chủng; đó là lý do nhiều biến thể của gen này khó thoát khỏi mức 3.
 
 ## Tự kiểm tra
 
@@ -110,3 +125,5 @@ Hành động theo hai kết quả mức 1. Với kết quả mức 3, cần ghi
 
 - Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Peng B và cộng sự. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)
+- Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)
+- Li MC và cộng sự. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)

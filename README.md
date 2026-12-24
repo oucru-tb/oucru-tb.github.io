@@ -4,7 +4,7 @@
 
 A free, bilingual (English and Vietnamese) knowledge library on tuberculosis for bioinformaticians, microbiologists and clinicians. It runs from the biology of *M. tuberculosis* through the laboratory and the clinic to public health. This is a knowledge course: no programming is needed.
 
-> 171 readings · 15 phases · about 150 hours · English and Vietnamese
+> 177 readings · 15 phases · about 160 hours · English and Vietnamese
 
 **Status:** early draft. 27 readings are written in both languages (all of Phase 01, the immunology core of Phase 03 and pilot readings). Every written lesson cites PubMed-indexed papers or official WHO documents; the rest are planned. See [ROADMAP.md](ROADMAP.md).
 
@@ -20,7 +20,7 @@ Everyone starts with the same shared core, phases 00 to 03, then follows the rea
 
 | Role | Who it is for | Readings | Path |
 | --- | --- | --- | --- |
-| TB physician | Doctors who diagnose and treat TB in TB, respiratory, infectious disease, HIV or paediatric clinics, from district to provincial level. | 59 | [tb-physician.json](learning-paths/tb-physician.json) |
+| TB physician | Doctors who diagnose and treat TB in TB, respiratory, infectious disease, HIV or paediatric clinics, from district to provincial level. | 85 | [tb-physician.json](learning-paths/tb-physician.json) |
 | TB laboratory scientist | Microbiologists and laboratory technicians working in TB culture, molecular or reference laboratories. | 52 | [lab-scientist.json](learning-paths/lab-scientist.json) |
 | Genomics bioinformatician | Bioinformaticians and data scientists who analyse M. tuberculosis sequencing data for resistance, surveillance or research. | 63 | [genomics-bioinformatician.json](learning-paths/genomics-bioinformatician.json) |
 | Immunology and cell biology researcher | Laboratory scientists and PhD students studying host–pathogen interaction, immune responses, biomarkers or vaccines. | 37 | [immunology-researcher.json](learning-paths/immunology-researcher.json) |

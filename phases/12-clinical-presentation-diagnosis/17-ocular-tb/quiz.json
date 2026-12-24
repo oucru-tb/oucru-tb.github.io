@@ -1,0 +1,109 @@
+{
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Someone with uveitis has a positive IGRA. What does that prove?",
+    "vi": "Người viêm màng bồ đào có IGRA dương tính. Điều đó chứng minh gì?"
+   },
+   "options": {
+    "en": [
+     "Ocular TB",
+     "TB infection, not that the eye disease is TB",
+     "Active pulmonary TB",
+     "Syphilis is excluded"
+    ],
+    "vi": [
+     "Lao mắt",
+     "Có nhiễm lao, không chứng minh bệnh ở mắt là do lao",
+     "Lao phổi đang hoạt động",
+     "Đã loại trừ giang mai"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Infection is common where TB is endemic. The eye pattern and other evidence are needed.",
+    "vi": "Nhiễm lao rất phổ biến ở vùng dịch tễ. Cần dạng bệnh ở mắt và bằng chứng khác."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which test does everyone with uveitis need, whatever the TB results?",
+    "vi": "Mọi người viêm màng bồ đào cần xét nghiệm nào, bất kể kết quả lao?"
+   },
+   "options": {
+    "en": [
+     "Vitreous culture",
+     "Syphilis serology",
+     "Bone marrow biopsy",
+     "Audiometry"
+    ],
+    "vi": [
+     "Cấy dịch kính",
+     "Huyết thanh giang mai",
+     "Sinh thiết tủy xương",
+     "Đo thính lực"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Syphilis can mimic many patterns and needs different treatment.",
+    "vi": "Giang mai có thể giống nhiều dạng viêm và cần điều trị khác."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why is ethambutol a particular concern in ocular TB?",
+    "vi": "Vì sao ethambutol cần được cân nhắc riêng trong lao mắt?"
+   },
+   "options": {
+    "en": [
+     "It does not reach the lungs",
+     "Optic nerve toxicity is hard to detect when vision is already reduced",
+     "It raises eye pressure in everyone",
+     "It cannot be taken with food"
+    ],
+    "vi": [
+     "Thuốc không tới phổi",
+     "Khó phát hiện độc tính thần kinh thị giác khi thị lực đã giảm",
+     "Thuốc làm tăng nhãn áp ở mọi người",
+     "Không uống cùng thức ăn được"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The BTS considers replacement with a fluoroquinolone reasonable after specialist discussion.",
+    "vi": "Hội Lồng ngực Anh cho rằng thay bằng fluoroquinolone là hợp lý sau khi hội chẩn chuyên khoa."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Occlusive retinal vasculitis with strong suspicion of TB. Which treatment follows the BTS statement?",
+    "vi": "Viêm mạch võng mạc gây tắc, nghi lao cao. Điều trị nào theo tuyên bố của Hội Lồng ngực Anh?"
+   },
+   "options": {
+    "en": [
+     "Corticosteroids alone",
+     "TB drugs plus high-dose corticosteroids",
+     "Anti-TNF drug alone",
+     "Observation"
+    ],
+    "vi": [
+     "Corticosteroid đơn độc",
+     "Thuốc lao kèm corticosteroid liều cao",
+     "Thuốc kháng yếu tố hoại tử u đơn độc",
+     "Chỉ theo dõi"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Corticosteroids limit damage while TB drugs treat the cause. This is consensus advice, not trial evidence.",
+    "vi": "Corticosteroid hạn chế tổn thương, thuốc lao chữa nguyên nhân. Đây là đồng thuận chuyên gia, chưa có thử nghiệm."
+   }
+  }
+ ],
+ "lesson": "12-17"
+}

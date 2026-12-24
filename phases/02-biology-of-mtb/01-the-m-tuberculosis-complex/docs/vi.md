@@ -69,6 +69,15 @@ Phức hợp MTBC hiện được chia thành mười dòng thích nghi với ng
 
 Điểm này có ý nghĩa với Việt Nam vì cả L1, L2 và L4 đều lưu hành trong nước. Vì vậy trong các nghiên cứu tại Việt Nam, dòng vi khuẩn là một biến số cần được xét đến chứ không phải một hằng số.
 
+### Loài nào thực sự gây bệnh lao lây từ động vật sang người
+
+Mỗi năm thế giới có khoảng 140.000 người mắc lao lây từ động vật ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). *M. bovis* thường được coi là nguyên nhân duy nhất, nhưng nhận định này không đúng ở mọi khu vực.
+
+- **Ở Nam Á, *M. orygis* là loài gây bệnh chủ yếu.** Trong các nghiên cứu trên người bệnh có nguồn gốc Nam Á, *M. orygis* được tìm thấy thường xuyên hơn, còn *M. bovis* hiếm gặp.
+- **Lây truyền *M. bovis* từ người sang người hiếm xảy ra.** Phần lớn người bệnh nhiễm trực tiếp từ động vật hoặc sữa chưa tiệt trùng. Vì vậy, điều tra nguồn lây cần bắt đầu từ đàn vật nuôi và thực phẩm.
+
+Hệ quả đối với phòng xét nghiệm là một xét nghiệm chỉ phân biệt *M. tuberculosis* với *M. bovis* sẽ bỏ sót *M. orygis*. Để định danh chắc chắn cần các vùng khác biệt đặc hiệu hoặc giải trình tự toàn bộ hệ gen.
+
 ## Trong thực tế
 
 - Các xét nghiệm phân tử như Xpert phát hiện cả phức hợp MTBC chứ không riêng *M. tuberculosis*. Khi nghi ngờ *M. bovis*, cần định danh đến loài bằng giải trình tự toàn bộ hệ gen hoặc PCR đặc hiệu, vì pyrazinamide không có tác dụng trên loài này.
@@ -81,6 +90,7 @@ Phức hợp MTBC hiện được chia thành mười dòng thích nghi với ng
 - *M. tuberculosis* và *M. africanum* gây lao ở người; *M. bovis* lây từ động vật và kháng pyrazinamide.
 - Vùng khác biệt giúp phân biệt các thành viên; BCG thiếu RD1.
 - NTM nằm ngoài phức hợp và được xử trí khác.
+- Ở Nam Á, *M. orygis* chứ không phải *M. bovis* là nguyên nhân chính của bệnh lao lây từ động vật sang người.
 
 ## Tự kiểm tra
 

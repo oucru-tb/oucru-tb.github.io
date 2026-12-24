@@ -30,6 +30,10 @@ Two stains dominate:
 
 Fluorescence microscopy is, on systematic review, about 10% more sensitive than conventional Ziehl-Neelsen with similar specificity, and the lower magnification means a slide can be screened in a quarter of the time. The arrival of inexpensive LED fluorescence modules is what made this practical outside reference laboratories, and WHO now recommends LED fluorescence in place of conventional microscopy.
 
+### Why LED suits peripheral laboratories
+
+LED fluorescence microscopes give better contrast, use little power, need little maintenance and do not need a darkroom ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). They remain less sensitive than culture and molecular tests. The reason is the detection limit: microscopy needs about 5,000 to 10,000 bacteria per millilitre, culture only about 100 ([Horne 2026](https://doi.org/10.1002/14651858.cd016396)).
+
 ### Direct versus concentrated smears
 
 A direct smear is made from sputum as it arrives. A concentrated smear is made after decontamination and centrifugation, which packs the bacilli from several millilitres into one deposit. Concentration adds sensitivity but needs a centrifuge with sealed buckets and a moderate-risk laboratory.
@@ -116,10 +120,11 @@ This is why WHO recommends a rapid molecular test as the **initial** diagnostic 
 - Steingart KR et al. Fluorescence versus conventional sputum smear microscopy for tuberculosis: a systematic review. *Lancet Infect Dis* 2006. [PMID 16931408](https://pubmed.ncbi.nlm.nih.gov/16931408/) · [DOI](https://doi.org/10.1016/S1473-3099(06)70578-3)
 - Davis JL et al. Diagnostic accuracy of same-day microscopy versus standard microscopy for pulmonary tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2013. [PMID 23099183](https://pubmed.ncbi.nlm.nih.gov/23099183/) · [DOI](https://doi.org/10.1016/S1473-3099(12)70232-3)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
+- Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Hänscheid T et al. Fluorescent acid-fast stains for diagnosing mycobacteria and beyond: back to the future? *Lancet Microbe* 2025. [PMID 41135557](https://pubmed.ncbi.nlm.nih.gov/41135557/) · [DOI](https://doi.org/10.1016/j.lanmic.2025.101233)
-- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

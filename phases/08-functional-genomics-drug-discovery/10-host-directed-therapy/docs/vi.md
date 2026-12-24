@@ -32,7 +32,7 @@ Cho nhầm loại sẽ gây hại. **Phân biệt tổn thương do suy giảm m
 
 ### Thực tế được khuyến cáo những gì
 
-Với bệnh lao, điều trị hướng vật chủ được hướng dẫn khuyến cáo chỉ giới hạn ở **corticosteroid bổ trợ trong lao màng não và trong hội chứng viêm phục hồi miễn dịch liên quan đến lao ở người nhiễm HIV** ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). Mọi biện pháp khác vẫn đang trong giai đoạn nghiên cứu.
+Với bệnh lao, điều trị hướng vật chủ được hướng dẫn khuyến cáo chủ yếu là **corticosteroid bổ trợ trong lao màng não và trong hội chứng viêm phục hồi miễn dịch liên quan đến lao ở người nhiễm HIV**; một số hướng dẫn thêm lao màng ngoài tim ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). Mọi biện pháp khác vẫn đang trong giai đoạn nghiên cứu.
 
 Ngay cả khuyến cáo đó cũng đang được xem lại. Một thử nghiệm gần đây trên **520 người lớn mắc lao màng não và HIV tại Việt Nam và Indonesia không cho thấy lợi ích có ý nghĩa thống kê của corticosteroid bổ trợ**, phù hợp với một phân tích gộp (meta-analysis) cho nguy cơ tương đối (relative risk) **0,90 (khoảng tin cậy 95% từ 0,77 đến 1,05)** ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). Hội Lâm sàng AIDS châu Âu vẫn khuyến cáo bắt đầu corticosteroid ở nhóm này, còn hướng dẫn thực hành lâm sàng năm 2025 về lao màng não để quyết định cho bác sĩ điều trị ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)).
 
@@ -45,12 +45,33 @@ Hai thuốc chống viêm khác đã được thử nghiệm trong lao màng nã
 
 Với phản ứng viêm nghịch thường ở người không nhiễm HIV, các loạt ca bệnh ủng hộ dùng corticosteroid và các thuốc chống viêm khác; với bệnh không đáp ứng corticosteroid hoặc khi cần hạn chế corticosteroid, có thể cân nhắc **thuốc đối kháng TNF, thuốc đối kháng thụ thể interleukin-1 và thalidomide** ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)).
 
+### Từng thể bệnh cần được xem xét riêng
+
+[van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019) tổng hợp bằng chứng về corticosteroid theo từng thể bệnh.
+
+| Tình huống | Bằng chứng |
+| --- | --- |
+| Lao màng não, không nhiễm HIV | Được khuyến cáo; dexamethasone 0,3 mg/kg với độ I, 0,4 mg/kg với độ II và III, giảm liều dần trong 6 đến 8 tuần |
+| Dự phòng IRIS lao khi bắt đầu thuốc kháng virus | Giảm khoảng 30% số trường hợp IRIS ở người có CD4 rất thấp |
+| Lao lan tỏa ở người nhiễm HIV nằm viện | Prednisone không cải thiện sống còn trong thử nghiệm trên 732 người bệnh (mới công bố dưới dạng tóm tắt hội nghị) |
+| Lao màng ngoài tim | Giảm viêm màng ngoài tim co thắt (4,4% so với 7,8%; tỷ số nguy cơ 0,56), nhưng tăng nguy cơ ung thư ở người nhiễm HIV |
+| Lao phổi | Không giảm tử vong, không cải thiện đáp ứng vi sinh; không được khuyến cáo |
+| Lao màng phổi | Không được khuyến cáo thường quy |
+
+Hội Lồng ngực Hoa Kỳ khuyến cáo và WHO gợi ý dùng corticosteroid cho lao màng ngoài tim. Đây là thể bệnh thứ ba có hướng dẫn, ngoài lao màng não và IRIS.
+
+### Thuốc sinh học khi corticosteroid không đủ
+
+Ở phản ứng viêm nghịch thường không đáp ứng với corticosteroid, dữ liệu về infliximab chỉ đến từ các nghiên cứu quan sát cỡ nhỏ. Tại Ấn Độ, 30 người bệnh dùng infliximab bị khuyết tật ít hơn 60 người đối chứng được ghép cặp theo điểm xu hướng. Tại Pháp, 14 trên 18 người bệnh (78%) cải thiện sau một năm. Chưa có thử nghiệm ngẫu nhiên.
+
+Với thuốc tăng cường miễn dịch, interferon-gamma dạng khí dung có liên quan với âm hóa đờm nhanh hơn ở lao phổi có hang, còn dạng tiêm dưới da thì không. Rosuvastatin không có hiệu quả vi sinh hoặc lâm sàng. Atorvastatin có vẻ rút ngắn thời gian âm hóa nuôi cấy trong thử nghiệm nhỏ.
+
 ### Các ứng viên tái định hướng
 
 | Ứng viên | Cơ chế | Bằng chứng |
 | --- | --- | --- |
 | Metformin | Hoạt hóa AMPK, ức chế tín hiệu mTORC1, gây tự thực, điều hòa gốc oxy hóa phản ứng từ ty thể, giảm đáp ứng viêm quá mức | Bằng chứng lâm sàng đầu tiên trên hai nhóm nghiên cứu cho thấy thuốc tăng cường hiệu quả điều trị; các nghiên cứu hồi cứu cho thấy giảm tỷ lệ mắc lao hoạt động ở người đái tháo đường týp 2, phụ thuộc liều; giảm tái phát ở người bệnh đái tháo đường sau ba năm theo dõi; nhưng một thử nghiệm ngẫu nhiên cho **kết quả không đồng nhất**, ảnh hưởng không nhất quán lên chuyển đổi nuôi cấy đờm |
-| Statin | Điều hòa miễn dịch và chống viêm; simvastatin giảm tải lượng vi khuẩn trong đại thực bào người và chuột thông qua tự thực và trưởng thành thể thực bào; vi khuẩn nội bào phụ thuộc vào chuyển hóa cholesterol của vật chủ | Tiền lâm sàng |
+| Statin | Điều hòa miễn dịch và chống viêm; simvastatin giảm tải lượng vi khuẩn trong đại thực bào người và chuột thông qua tự thực và trưởng thành thể thực bào; vi khuẩn nội bào phụ thuộc vào chuyển hóa cholesterol của vật chủ | Chủ yếu tiền lâm sàng; các thử nghiệm nhỏ cho kết quả không thống nhất |
 | Vitamin D | Cảm ứng cathelicidin | Các thử nghiệm không cho thấy cải thiện có ý nghĩa; lợi ích có thể chỉ giới hạn ở người thiếu vitamin D nặng hoặc mang một số kiểu gen thụ thể vitamin D |
 | Doxycycline | Ức chế rộng matrix metalloproteinase, giảm MMP-1 và MMP-9 trong mô phổi nhiễm khuẩn | Thử nghiệm giai đoạn 2 tại Nam Phi nhằm hạn chế tổn thương mô |
 | Thuốc chống viêm không steroid | Ức chế cyclooxygenase, giảm prostaglandin E2; ibuprofen làm giảm tải lượng vi khuẩn ở phổi chuột | Prostaglandin E2 có tác dụng hai mặt, nên thời điểm và liều cần được tối ưu hóa cẩn thận |
@@ -91,7 +112,7 @@ Câu trả lời theo hướng dẫn xưa nay là có, nhưng thử nghiệm g�
 
 - Điều trị hướng vật chủ tác động lên đáp ứng của vật chủ, không chọn lọc ra chủng vi khuẩn kháng thuốc, và thường dùng thuốc tái định hướng đã biết độ an toàn.
 - Lựa chọn phụ thuộc vào việc vấn đề là viêm quá mức hay miễn dịch không đủ, và phân biệt hai tình trạng này là việc khó.
-- Hướng dẫn chỉ khuyến cáo dùng corticosteroid trong lao màng não và trong hội chứng viêm phục hồi miễn dịch liên quan đến lao ở người nhiễm HIV; một thử nghiệm gần đây tại Việt Nam và Indonesia không thấy lợi ích có ý nghĩa ở nhóm sau, và kiểu gen LTA4H không xác định được ai có thể bỏ corticosteroid một cách an toàn.
+- Hướng dẫn khuyến cáo corticosteroid chủ yếu trong lao màng não và trong hội chứng viêm phục hồi miễn dịch liên quan đến lao ở người nhiễm HIV. Ở người mắc lao màng não đồng nhiễm HIV, một thử nghiệm gần đây tại Việt Nam và Indonesia không thấy lợi ích có ý nghĩa thống kê, và kiểu gen LTA4H không xác định được ai có thể bỏ corticosteroid một cách an toàn.
 - Ức chế điểm kiểm soát miễn dịch có thể gây tái hoạt động bệnh qua rối loạn điều hòa TNF, hoạt hóa matrix metalloproteinase và làm tan rã u hạt; đáp ứng miễn dịch nhiều hơn không có nghĩa là tốt hơn.
 - Suy dinh dưỡng là yếu tố nguy cơ quy thuộc quần thể lớn nhất của bệnh lao, vượt cả HIV và đái tháo đường ở hầu hết các nơi có gánh nặng bệnh cao.
 

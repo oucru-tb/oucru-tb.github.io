@@ -36,6 +36,19 @@
 {"items": [{"kind": "image", "src": "media/macrophage-fate-pathways.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618155/", "title": "Các hướng diễn tiến của đại thực bào sau khi thực bào M. tuberculosis", "note": "Chữ nâu đỏ là yếu tố của vi khuẩn, chữ xanh là yếu tố của ký chủ. ESX-1 xuất hiện ở nhiều nhánh: làm tổn thương màng phagosome, màng tế bào và liên quan đến nhiều kiểu chết tế bào. Tổn thương màng cũng khởi động tự thực, là đáp ứng chủ yếu có lợi cho ký chủ.", "credit": "Warner DF et al., Nat Rev Microbiol 2025;23:788-804, Figure 4. CC BY 4.0.", "w": 800, "h": 719}]}
 ```
 
+### Hai con đường thu hút đại thực bào
+
+Vi khuẩn cần đại thực bào mới để tiếp tục nhân lên. Các nghiên cứu trên cá ngựa vằn mô tả hai con đường nối tiếp nhau ([Cambier 2014](https://doi.org/10.1016/j.cell.2014.11.024)).
+
+| Giai đoạn | Yếu tố của vi khuẩn | Yếu tố của vật chủ |
+| --- | --- | --- |
+| Mới xâm nhập | Phenolic glycolipid | CCL2 |
+| Hình thành u hạt | ESX-1 và ESAT-6 | MMP9 từ biểu mô |
+
+Cả hai yếu tố của vật chủ đều có bằng chứng liên quan ở người. MMP9 tăng trong biểu mô quanh u hạt phổi, và nồng độ MMP9 cao đi kèm lao màng não nặng hơn.
+
+**Tín hiệu interferon type I.** Khi ESAT-6 làm màng phagosome tăng tính thấm, DNA vi khuẩn lọt vào bào tương và kích hoạt con đường nhận diện DNA. Kết quả là tăng sản xuất interferon type I. Chuột thiếu thụ thể của interferon này được bảo vệ tốt hơn, và ở người, dấu ấn interferon type I gắn với bệnh lao đang hoạt động.
+
 ### Vì sao toàn vẹn màng là bản lề
 
 Nếu phagosome còn nguyên, vi khuẩn bị nhốt trong một chiếc hộp thù địch nhưng kín. Nếu màng bị tổn thương, nội dung bên trong gặp bào tương, các con đường cảm nhận bào tương và chết tế bào khởi động, và cán cân dịch chuyển.
@@ -88,6 +101,8 @@ Sàng lọc của Jani và cộng sự ở bài 10-04 xác định VPS18 là c�
 - Jani C và cộng sự. VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages. *Sci Adv* 2025. [PMID 39888996](https://pubmed.ncbi.nlm.nih.gov/39888996/) · [DOI](https://doi.org/10.1126/sciadv.adr6166)
 - Kalam H và cộng sự. Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence. *Cell Host Microbe* 2023. [PMID 37269834](https://pubmed.ncbi.nlm.nih.gov/37269834/) · [DOI](https://doi.org/10.1016/j.chom.2023.05.009)
 - Penn BH và cộng sự. An Mtb-human protein-protein interaction map identifies a switch between host antiviral and antibacterial responses. *Mol Cell* 2018. [PMID 30118682](https://pubmed.ncbi.nlm.nih.gov/30118682/) · [DOI](https://doi.org/10.1016/j.molcel.2018.07.010)
+- Cambier CJ và cộng sự. Host evasion and exploitation schemes of Mycobacterium tuberculosis. *Cell* 2014. [PMID 25525872](https://pubmed.ncbi.nlm.nih.gov/25525872/) · [DOI](https://doi.org/10.1016/j.cell.2014.11.024)
+- Russell DG và cộng sự. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 
 ### Tổng quan gần đây
 

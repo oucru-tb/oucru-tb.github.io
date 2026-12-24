@@ -57,6 +57,24 @@ Conventional interferonopathies are autoinflammatory diseases driven by type I i
 - **What remains unclear.** How type I interferons exacerbate TB mechanistically is still poorly understood. The framework is a way of organising the observations, and the author presents it as a hypothesis worth testing rather than a settled account.
 - **Why it is worth knowing clinically.** If the harm comes from suppression of interleukin-1 and interferon γ responses, then blocking type I interferon signalling, or restoring those two arms, becomes a candidate host-directed therapy. That is a different target from the TNF-directed interventions used in paradoxical reactions.
 
+### The original evidence on TNF blockers and TB
+
+[Keane 2001](https://doi.org/10.1056/nejmoa011110) analysed 70 cases of TB after infliximab reported to the US drug regulator.
+
+| Feature | Result |
+| --- | --- |
+| Time from first dose to TB | Median 12 weeks (range 1 to 52) |
+| TB after three or fewer infusions | 48 people |
+| Extrapulmonary TB | 40 cases, more than half; 17 of them disseminated |
+| Also taking another immunosuppressant | 55 people |
+| Deaths | 12, at least 4 directly related to TB |
+
+In people without HIV, extrapulmonary TB makes up only about 18% and disseminated TB under 2%. The estimated rate in US patients with rheumatoid arthritis was 24.4 per 100,000 treated with infliximab in a year, against a background of 6.2 per 100,000 per year (95% CI 0.6 to 34.0).
+
+**Read these figures for what they are.** Voluntary reports miss cases and have no comparison group, so the authors called the association strong but not proven. Only 9 TB cases were reported with etanercept over the same period, although similar numbers of people took each drug. The gap may reflect how the drugs bind TNF, or where each was used.
+
+**The clinical consequences** still stand: look for TB infection before starting, do not rely only on the tuberculin test because it can be falsely negative in immunosuppressed people, and think of extrapulmonary TB when a patient has fever or weight loss in the first months.
+
 ## See it in practice
 
 - **Before biologics.** Screen for TB infection (IGRA or TST plus symptoms and X-ray) before anti-TNF drugs and other biologics, and offer preventive treatment if positive.
@@ -71,6 +89,7 @@ Conventional interferonopathies are autoinflammatory diseases driven by type I i
 - IL-1 and type I interferon pull in opposite directions.
 - Human granulomas are full of regulatory signals such as PD-L1 and IDO1.
 - Screen for TB infection before immunosuppressive biologics.
+- TB after infliximab tends to appear within about 12 weeks, and more than half is extrapulmonary.
 
 ## Check yourself
 

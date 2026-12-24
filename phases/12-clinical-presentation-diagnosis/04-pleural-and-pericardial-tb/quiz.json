@@ -130,6 +130,32 @@
     "en": "It is cheap, it adds cases, and a positive result gives you a susceptibility test too.",
     "vi": "Nó rẻ, nó phát hiện thêm ca bệnh, và kết quả dương tính còn cho bạn thêm một kết quả kháng sinh đồ."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "A patient with suspected pericardial TB has low blood pressure, distended neck veins and a large effusion. What comes first?",
+    "vi": "Người bệnh nghi lao màng ngoài tim có huyết áp thấp, tĩnh mạch cổ nổi và tràn dịch lượng nhiều. Làm gì trước?"
+   },
+   "options": {
+    "en": [
+     "Wait for the culture",
+     "Urgent drainage of the pericardium",
+     "A diuretic and review next week",
+     "A tuberculin test"
+    ],
+    "vi": [
+     "Chờ nuôi cấy",
+     "Dẫn lưu màng ngoài tim cấp cứu",
+     "Lợi tiểu và hẹn khám tuần sau",
+     "Phản ứng tuberculin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "This is tamponade. Drainage saves life and also provides the specimen.",
+    "vi": "Đây là chèn ép tim. Dẫn lưu cứu sống người bệnh và đồng thời lấy được bệnh phẩm."
+   }
   }
  ]
 }

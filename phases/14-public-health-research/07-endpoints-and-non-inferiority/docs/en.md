@@ -33,6 +33,24 @@ Three consequences follow, and they are where such trials are misread:
 {"items": [{"kind": "image", "src": "media/non-inferiority-outcomes.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3113981/", "title": "Five possible results of a non-inferiority trial", "note": "The dashed line is the non-inferiority margin and the solid line is no difference. Look only at the left end of the interval: if it does not cross the dashed line, the drug is non-inferior. Note the fourth row: a new drug can be non-inferior and still truly worse.", "credit": "Schumi J and Wittes JT, Trials 2011;12:106, Figure 2. CC BY 2.0.", "w": 600, "h": 384}]}
 ```
 
+### Worked example: reading TB-PRACTECAL
+
+TB-PRACTECAL compared 24 weeks of BPaLM with 9 to 20 months of standard care, with a non-inferiority margin of 12 percentage points ([Nyang'wa 2022](https://doi.org/10.1056/nejmoa2117166)). The primary endpoint was a composite unfavourable outcome: death, failure, treatment discontinuation, loss to follow-up or recurrence.
+
+| Analysis population | BPaLM | Standard care | Risk difference (96.6% confidence interval) |
+| --- | --- | --- | --- |
+| Modified intention-to-treat | 11% | 48% | −37 points (−53 to −22) |
+| Per-protocol | 4% | 12% | −9 points (−22 to 4) |
+
+Both analyses meet the non-inferiority criterion. But the two figures are far apart, and the reason lies in the **components of the composite**. Most unfavourable outcomes in the standard group were **early treatment discontinuations** (28 people, 17 of them for adverse events), not microbiological failure.
+
+The accurate reading is that BPaLM did better mainly because patients could tolerate and complete it. Evidence of stronger bacterial killing is much weaker. The authors also note that the open-label design may have influenced decisions to stop treatment.
+
+Two other details help in reading the paper:
+
+- **The 96.6% confidence interval**, not 95%, allows for multiple comparisons and an adaptive design.
+- **Enrolment stopped early for benefit.** Trials stopped early tend to overestimate the benefit.
+
 ### What counts as a case
 
 Vaccine efficacy trials traditionally use **bacteriologically confirmed symptomatic tuberculosis** as the primary endpoint, detected by symptom-triggered case finding ([White 2025](https://doi.org/10.1016/S2213-2600%2825%2900164-X), [Ruhwald 2026](https://doi.org/10.1016/j.langlo.2026.104079)).
@@ -112,3 +130,4 @@ The loss to follow-up is the problem, not the margin. In a non-inferiority trial
 - White RG et al. Evidence required to evaluate the use of bacteriologically confirmed asymptomatic tuberculosis disease as a primary endpoint in prevention of tuberculosis disease vaccine licensure trials. *Lancet Respir Med* 2025. [PMID 40618773](https://pubmed.ncbi.nlm.nih.gov/40618773/) · [DOI](https://doi.org/10.1016/S2213-2600%2825%2900164-X)
 - Ruhwald M et al. Symptom-agnostic endpoints in tuberculosis vaccine efficacy trials. *Lancet Glob Health* 2026. [PMID 42822494](https://pubmed.ncbi.nlm.nih.gov/42822494/) · [DOI](https://doi.org/10.1016/j.langlo.2026.104079)
 - McClean MCW et al. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)
+- Nyang'wa BT et al. A 24-Week, All-Oral Regimen for Rifampin-Resistant Tuberculosis. *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/nejmoa2117166)

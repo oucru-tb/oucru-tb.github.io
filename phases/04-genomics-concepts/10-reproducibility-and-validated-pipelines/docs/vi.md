@@ -66,6 +66,24 @@ Tám vùng có tỷ lệ mắc lao thấp đang giải trình tự thường quy
 - Kết quả được dùng cho quyết định lâm sàng, xử lý ổ dịch, phát hiện ca bệnh chủ động có trọng tâm, quản lý người tiếp xúc, **phát hiện tạp nhiễm chéo trong phòng xét nghiệm**, và theo dõi xu hướng dài hạn.
 - Việc đánh giá chủ yếu **dựa trên quy trình**: các chương trình đo xem quy trình có chạy hay không, chứ chưa đo được hiệu quả y tế công cộng. Các chỉ số đo hiệu quả vẫn đang được đề xuất.
 
+### Ba tầng thẩm định
+
+[Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5) đề xuất thẩm định giải trình tự toàn hệ gen theo ba tầng. Mỗi tầng trả lời một câu hỏi khác nhau.
+
+| Tầng | Câu hỏi | Cách làm |
+| --- | --- | --- |
+| Thẩm định kỹ thuật | Quy trình có gọi đúng biến thể không? | Chạy quy trình trên các chủng đã có hệ gen hoàn chỉnh, tính tỷ lệ dương tính giả và âm tính giả |
+| Ngoại kiểm chất lượng | Các phòng xét nghiệm có cho cùng kết quả không? | Gửi cùng một bộ mẫu DNA đến nhiều phòng xét nghiệm, ví dụ chương trình hằng năm của Viện Y tế Công cộng và Môi trường Quốc gia Hà Lan |
+| Thẩm định theo mục đích sử dụng | Kết quả có đúng cho câu hỏi đặt ra không? | Dự đoán kháng thuốc: so với kháng sinh đồ kiểu hình. Lây truyền: so với các cặp người bệnh đã biết liên hệ dịch tễ |
+
+Một quy trình đạt yêu cầu cho mục đích này chưa chắc đạt cho mục đích khác. Dự đoán kháng thuốc chỉ cần đúng tại một số vị trí đã biết, còn phân tích lây truyền cần đúng trên toàn hệ gen.
+
+Trong dữ liệu của liên minh CRyPTIC trên hơn 10.000 chủng, dự đoán còn nhạy cảm đạt độ nhạy 99% với rifampicin và isoniazid, và từ 93 đến 96% với ethambutol và pyrazinamide. Dự đoán kém chắc chắn hơn khi gặp đột biến hiếm hoặc mới, nhất là với các thuốc có đột biến kháng nằm rải rác khắp gen như *pncA* (pyrazinamide) và *ethA* (ethionamide).
+
+### Phiếu kết quả cho người không chuyên về hệ gen
+
+Các nghiên cứu về thiết kế phiếu kết quả khuyến nghị tránh viết tắt, làm nổi bật thông tin quan trọng và đặt câu kết luận tóm tắt ở vị trí dễ thấy. Tiêu chuẩn ISO 15189:2012 yêu cầu ghi thông tin định danh người bệnh, chi tiết xét nghiệm và tên phòng xét nghiệm.
+
 ## Trong thực tế
 
 - **Ghi bốn thông tin kèm mọi kết quả:** tên và phiên bản quy trình phân tích, mã số hệ gen tham chiếu, sơ đồ che vùng lặp, và phiên bản danh mục đột biến. Thiếu các thông tin này thì kết quả không tái lập được.
@@ -80,6 +98,7 @@ Tám vùng có tỷ lệ mắc lao thấp đang giải trình tự thường quy
 - Độ nhạy gộp với rifampicin và isoniazid khoảng 88 đến 95% tùy công cụ, nhưng các công cụ bất đồng đáng kể về pyrazinamide và ethambutol, và còn quá ít dữ liệu với các thuốc mới.
 - Độ đặc hiệu giảm khi tỷ lệ kháng thuốc của quần thể thẩm định tăng, nên các con số công bố không chuyển nguyên vẹn sang một bối cảnh khác.
 - Tiếp nhận công nghệ giải trình tự không đồng nghĩa với tích hợp; trong một tổng quan khu vực, không nước nào đã tích hợp chính thức giám sát hệ gen vào chương trình quốc gia.
+- Thẩm định gồm ba tầng: kỹ thuật, ngoại kiểm chất lượng và theo mục đích sử dụng. Đạt ở tầng này không bảo đảm đạt ở tầng khác.
 
 ## Tự kiểm tra
 
@@ -109,3 +128,4 @@ Tám vùng có tỷ lệ mắc lao thấp đang giải trình tự thường quy
 - Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Denholm JT và cộng sự. Whole genome sequencing for Mycobacterium tuberculosis in public health responses: a review of current practice and enablers in select low-incidence jurisdictions. *BMC Public Health* 2026. [PMID 41840620](https://pubmed.ncbi.nlm.nih.gov/41840620/) · [DOI](https://doi.org/10.1186/s12889-026-26979-0)
 - Baiceanu D và cộng sự. Multidrug-Resistant Tuberculosis in Central and Eastern Europe: Implementation and Maturity of Whole-Genome Sequencing for Surveillance. *Diseases* 2026. [PMID 42187884](https://pubmed.ncbi.nlm.nih.gov/42187884/) · [DOI](https://doi.org/10.3390/diseases14050172)
+- Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)

@@ -41,6 +41,18 @@ The practical answer in most reference laboratories is **both**: one liquid tube
 
 The tube contains a fluorescent indicator quenched by dissolved oxygen. As mycobacteria grow, they consume oxygen, the quenching falls away, and the tube fluoresces. The instrument reads every hour and flags the tube when growth is detected. A flagged tube is not yet a result: it must be checked by acid-fast smear and identified, because contaminants also consume oxygen.
 
+### Automated liquid culture systems
+
+Automated systems differ in the signal they use to detect growth ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)).
+
+| System | Signal |
+| --- | --- |
+| BACTEC MGIT 960 | Oxygen consumption makes an indicator fluoresce |
+| BacT/ALERT MP | Carbon dioxide production changes the colour of a sensor |
+| VersaTREK | Oxygen consumption changes the pressure in the bottle |
+
+All three show only that something is growing. Deciding whether it is *M. tuberculosis*, a nontuberculous mycobacterium or a contaminant is a separate step (lesson 11-05).
+
 ### What culture is used for today
 
 1. **Species identification** when the smear is positive but the picture is unusual, and in all NTM work.
@@ -101,10 +113,10 @@ The tube contains a fluorescent indicator quenched by dissolved oxygen. As mycob
 - Cruciani M et al. Meta-analysis of BACTEC MGIT 960 and BACTEC 460 TB, with or without solid media, for detection of mycobacteria. *J Clin Microbiol* 2004. [PMID 15131224](https://pubmed.ncbi.nlm.nih.gov/15131224/) · [DOI](https://doi.org/10.1128/JCM.42.5.2321-2325.2004)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Conceição EC et al. Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis. *Microb Genom* 2025. [PMID 41277813](https://pubmed.ncbi.nlm.nih.gov/41277813/) · [DOI](https://doi.org/10.1099/mgen.0.001565) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/)
-- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

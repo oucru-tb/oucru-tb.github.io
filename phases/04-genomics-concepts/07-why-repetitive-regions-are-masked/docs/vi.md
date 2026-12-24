@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Mở bất kỳ pipeline phân tích *M. tuberculosis* nào, bạn sẽ thấy một file liệt kê các tọa độ bộ gen cần bỏ qua. Thường là 150 đến 300 kilobase, khoảng 3 đến 7% bộ gen, bị vứt đi trước khi phân tích bất cứ thứ gì.
+Mở bất kỳ pipeline phân tích *M. tuberculosis* nào, bạn sẽ thấy một file liệt kê các tọa độ bộ gen cần bỏ qua. Thường là 150 đến 300 kilobase, khoảng 3 đến 7% bộ gen, bị loại trước khi phân tích. Một số tổng quan ước tính tỷ lệ này lên đến khoảng 10% ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)).
 
 Không ai giải thích điều này trong báo cáo. Bác sĩ chỉ thấy hồ sơ kháng thuốc; danh sách vùng bị che nằm sâu trong một file cấu hình. Hiểu trong đó có gì, và tại sao, là một phần của việc hiểu một báo cáo hệ gen nói được và không nói được điều gì.
 

@@ -73,6 +73,22 @@ A compound's value therefore depends on what it can be combined with. SQ109 show
 
 Priorities named in the reviews ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442), [Cross 2025](https://doi.org/10.1097/QCO.0000000000001156)): simplifying regimens further, host-directed therapy, and **tools for predicting and monitoring treatment response**, which is the biomarker problem of lesson 07-08. Continued optimisation of combinations, dosing and safety is called essential for durable, scalable options.
 
+### Testing regimens from an early stage
+
+Tuberculosis drug development is moving from evaluating single drugs to evaluating regimens. New compounds go straight into combinations, often in platform or adaptive trials ([Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442)). The reason is that efficacy depends on synergy, suppression of resistance and the ability to shorten treatment. None of these can be judged by testing one drug alone.
+
+Two examples show that strong early activity is not enough:
+
+- **BPaMZ** (bedaquiline, pretomanid, moxifloxacin, pyrazinamide) had strong early bactericidal activity. Later studies found more adverse events, in particular a risk of liver toxicity when pretomanid is combined with pyrazinamide.
+- **SQ109** has given mixed efficacy signals.
+
+### What this pipeline does not yet solve
+
+- **Bedaquiline resistance.** Next-generation diarylquinolines have not been shown to restore efficacy against strains already resistant to bedaquiline. No regimen supported by phase 3 evidence is available for these patients.
+- **A core role.** Many compounds are likely to serve only as companion drugs.
+- **Groups excluded from trials.** Data are lacking for children, pregnant women and people with HIV. BPaLM is not recommended in pregnancy because safety data on pretomanid are lacking. Pretomanid is not approved for children under 12.
+- **Severe extrapulmonary disease.** BPaLM and its variants are not recommended for central nervous system, bone or disseminated tuberculosis.
+
 ## See it in practice
 
 A colleague says a new DprE1 inhibitor is about to replace the current regimen.

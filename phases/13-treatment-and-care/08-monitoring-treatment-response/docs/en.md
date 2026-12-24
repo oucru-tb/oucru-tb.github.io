@@ -39,6 +39,10 @@ The important caveat comes from a systematic review of sputum monitoring: **two-
 
 So culture conversion is useful for the individual as reassurance and for the programme as a monitoring indicator, but it cannot be used to decide that an individual is cured, nor to shorten their treatment.
 
+### Biomarkers in place of culture: ready yet?
+
+No. [McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306) reviewed 678 biomarkers from 41 studies against WHO criteria. No biomarker measured **during treatment** met the minimum threshold for predicting long-term outcome. Culture remains the reference test, although it is slow and predicts relapse only moderately.
+
 ### What monitoring schedule looks like
 
 - **Drug-susceptible TB:** sputum smear or culture at the end of the intensive phase, and at the end of treatment; weight at every visit, with dose adjusted when weight bands change.
@@ -92,10 +96,10 @@ This is a smear that is detecting dead bacilli. The culture is the test that mat
 - Horne DJ et al. Sputum monitoring during tuberculosis treatment for predicting outcome: systematic review and meta-analysis. *Lancet Infect Dis* 2010. [PMID 20510279](https://pubmed.ncbi.nlm.nih.gov/20510279/) · [DOI](https://doi.org/10.1016/S1473-3099(10)70071-2)
 - Mitchison DA. The action of antituberculosis drugs in short-course chemotherapy. *Tubercle* 1985. [PMID 3931319](https://pubmed.ncbi.nlm.nih.gov/3931319/) · [DOI](https://doi.org/10.1016/0041-3879(85)90040-6)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- McClean MCW et al. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
-- McClean MCW et al. The biomarker landscape for measuring treatment effect in tuberculosis clinical trials: a systematic review. *Int J Infect Dis* 2026. [PMID 43132382](https://pubmed.ncbi.nlm.nih.gov/43132382/) · [DOI](https://doi.org/10.1016/j.ijid.2026.109306)
 - Gillespie SH, Sabiiti W. Tuberculosis molecular bacterial load assay in the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 39705386](https://pubmed.ncbi.nlm.nih.gov/39705386/) · [DOI](https://doi.org/10.1097/QCO.0000000000001084)

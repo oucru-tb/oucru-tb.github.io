@@ -62,11 +62,40 @@ Một bài tổng quan hiện hành đưa ra các con số mà bác sĩ lâm sà
 | 101–199 | 24% | 20% |
 | ≤ 100 | 54% | 46% |
 
-**Hội chứng viêm phục hồi miễn dịch nghịch thường gặp và phần lớn qua khỏi.** Trong một phân tích gộp (meta-analysis), hội chứng này xảy ra ở 18% người bệnh lao đồng nhiễm HIV khi bắt đầu điều trị kháng retrovirus, thường trong vòng một đến hai tuần sau khi bắt đầu hoặc bắt đầu lại thuốc. 25% phải nhập viện và 2% tử vong do hội chứng này. Thể tổn thương hệ thần kinh trung ương là thể nguy hiểm nhất. Prednisone rút ngắn thời gian nằm viện và giảm nhu cầu can thiệp thủ thuật.
+**Hội chứng viêm phục hồi miễn dịch nghịch thường gặp và phần lớn qua khỏi.** Trong một phân tích gộp (meta-analysis), hội chứng này xảy ra ở 18% người bệnh lao đồng nhiễm HIV khi bắt đầu điều trị kháng retrovirus (một phân tích gộp khác ghi nhận 15,7%; xem bài 03-11), thường trong vòng một đến hai tuần sau khi bắt đầu hoặc bắt đầu lại thuốc. 25% phải nhập viện và 2% tử vong do hội chứng này. Thể tổn thương hệ thần kinh trung ương là thể nguy hiểm nhất. Prednisone rút ngắn thời gian nằm viện và giảm nhu cầu can thiệp thủ thuật.
 
 **Sự đánh đổi về thời điểm là rõ ràng.** Bắt đầu điều trị kháng retrovirus ở khoảng tuần thứ hai thay vì tuần thứ tám sau khi bắt đầu điều trị lao làm tăng gấp đôi nguy cơ hội chứng viêm phục hồi miễn dịch, nhưng tỷ lệ tử vong lại thấp hơn khi bắt đầu sớm ở người có CD4 thấp. Các yếu tố nguy cơ khác của hội chứng này gồm CD4 thấp, tải lượng virus cao và lao ngoài phổi.
 
 **Tương tác thuốc.** Mọi phác đồ kháng retrovirus được ưu tiên hiện nay đều chứa ít nhất một thuốc có tương tác đáng kể trên lâm sàng với rifampicin và rifapentine. Dolutegravir có thể dùng liều 50 mg hai lần mỗi ngày để bù lại tác dụng cảm ứng enzyme của rifampicin. Rifabutin không gây vấn đề này nhưng khó tiếp cận ở các nước gánh nặng cao. Efavirenz không có tương tác đáng kể nhưng không còn được ưu tiên, do độc tính và hàng rào di truyền kháng thuốc thấp.
+
+### Bệnh cảnh nặng ở người bệnh nội trú
+
+Người nhiễm HIV nhập viện vì lao thường có bệnh toàn thân, không chỉ có tổn thương phổi ([Meintjes 2024](https://doi.org/10.1056/nejmra2308181)).
+
+- **Nhiễm lao huyết.** Ở các nước gánh nặng cao, gần một nửa số người bệnh nội trú mắc lao và HIV có vi khuẩn lao trong máu. Trong một nghiên cứu tại Uganda, 24% người nhiễm HIV nhập viện vì nhiễm khuẩn huyết nặng có cấy máu mọc *M. tuberculosis*.
+- **X-quang ngực bình thường** ở 8 đến 29% người có cấy đờm dương tính.
+- **Chẩn đoán bị bỏ sót.** Trong các nghiên cứu tử thiết, gần 50% người mắc lao chưa được chẩn đoán khi tử vong.
+- **Phối hợp xét nghiệm.** Xpert đờm kết hợp LAM nước tiểu phát hiện 71% số ca ở người bệnh nội trú không chọn lọc. Độ nhạy riêng của LAM nước tiểu là 52% ở người bệnh nội trú và 29% ở người bệnh ngoại trú.
+
+**Điều trị theo kinh nghiệm cho mọi người có CD4 thấp không làm giảm tử vong.** Các thử nghiệm về cách làm này đều không cho thấy lợi ích. Quyết định điều trị vì vậy cần dựa trên khám lâm sàng và xét nghiệm của từng người bệnh. Ngược lại, khi bệnh nặng và nghi ngờ lao cao, không nên chờ kết quả nuôi cấy.
+
+**Điều trị kháng virus sớm có lợi nhất ở nhóm CD4 rất thấp.** Bắt đầu thuốc ở khoảng tuần thứ hai làm giảm 29% tử vong ở người có CD4 dưới 50 tế bào/µL. Nguy cơ mắc lao vẫn cao hơn cộng đồng khoảng 4 lần ngay cả khi CD4 đã vượt 700 tế bào/µL trong một nghiên cứu tại Nam Phi, dù kết quả này có thể chịu ảnh hưởng của sai lệch phát hiện.
+
+### Lao kháng thuốc ở người nhiễm HIV
+
+Các phác đồ ngắn hoàn toàn bằng thuốc uống có hiệu quả tương tự ở người nhiễm và không nhiễm HIV trong những thử nghiệm tuyển đủ người nhiễm HIV ([Abadie 2026](https://doi.org/10.1097/coh.0000000000001003)).
+
+| Thử nghiệm | Tỷ lệ người nhiễm HIV | Nhận xét |
+| --- | --- | --- |
+| BEAT-TB, Nam Phi | 51% | Phác đồ 6 tháng không kém hơn điều trị chuẩn; kết cục không khác nhau theo HIV |
+| endTB | 14% | Ba phác đồ 9 tháng không kém hơn điều trị chuẩn |
+| endTB-Q | Chỉ 4 người | Không kết luận được cho người nhiễm HIV |
+
+Có ba vấn đề cần theo dõi:
+
+- **Kháng bedaquiline.** Trong một nghiên cứu hồi cứu trên 82 người bệnh mang chủng kháng bedaquiline tại Nam Phi, thời gian trung vị đến khi nuôi cấy chuyển âm bền vững là 175 ngày, so với 32 ngày ở nhóm chứng.
+- **Kháng dolutegravir** buộc phải chuyển sang thuốc ức chế protease tăng cường ritonavir. Lopinavir kết hợp ritonavir có thể làm nồng độ bedaquiline tăng tới 2 lần. Khi phải dùng cùng nhau, cần theo dõi điện tâm đồ và men gan hằng tháng.
+- **Độc tính của linezolid** chồng lên nguy cơ sẵn có về ức chế tủy xương và bệnh thần kinh ngoại biên ở người nhiễm HIV.
 
 ## Trong thực tế
 
@@ -81,6 +110,7 @@ Một bài tổng quan hiện hành đưa ra các con số mà bác sĩ lâm sà
 - CD4 thấp gây lao không điển hình, ngoài phổi và AFB âm tính.
 - Dùng LF-LAM và Xpert, và coi trace là dương tính.
 - Xét nghiệm HIV cho mọi người bệnh lao; sàng lọc lao cho mọi người nhiễm HIV; điều trị dự phòng và ARV.
+- Ở người bệnh nội trú nhiễm HIV, phối hợp Xpert đờm và LAM nước tiểu; X-quang ngực bình thường không loại trừ lao.
 
 ## Tự kiểm tra
 
@@ -103,11 +133,12 @@ Một bài tổng quan hiện hành đưa ra các con số mà bác sĩ lâm sà
 
 - WHO consolidated guidelines on tuberculosis, Module 6: tuberculosis and comorbidities (HIV). Ấn bản mới nhất. [WHO](https://www.who.int/publications/b/63875)
 - Bruchfeld J, Correia-Neves M, Källenius G. Tuberculosis and HIV coinfection. *Cold Spring Harb Perspect Med* 2015. [PMID 25722472](https://pubmed.ncbi.nlm.nih.gov/25722472/) · [DOI](https://doi.org/10.1101/cshperspect.a017871)
+- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
+- Abadie M và cộng sự. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Sossen B và cộng sự. Tuberculosis and HIV coinfection: Progress and challenges towards reducing incidence and mortality. *Int J Infect Dis* 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/) · [DOI](https://doi.org/10.1016/j.ijid.2025.107876)
-- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
 - Kumar M và cộng sự. Immunopathogenesis of TB-HIV Co-Infection: Mechanisms of Dual Immune Suppression and Viral-Bacterial Synergy. *Virology* 2026. [PMID 42679600](https://pubmed.ncbi.nlm.nih.gov/42679600/) · [DOI](https://doi.org/10.1016/j.virol.2026.111054)

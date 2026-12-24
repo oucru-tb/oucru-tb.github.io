@@ -76,6 +76,22 @@ Một tổng quan hệ thống (systematic review) và phân tích gộp từ 35
 - **Phương pháp định kiểu làm thay đổi kết quả.** Giải trình tự toàn bộ hệ gen cho tỷ lệ 47%, trong khi các phương pháp định kiểu độ phân giải thấp cho 31%. Vì vậy các nghiên cứu cũ dùng spoligotyping và MIRU-VNTR ước tính thấp hơn tỷ lệ Beijing thực tế. Khi so sánh hai bài báo về tỷ lệ Beijing, điều cần kiểm tra đầu tiên là phương pháp định kiểu.
 - **Đỉnh theo thời gian là 48% trong giai đoạn 2014–2018, giảm còn 42% trong giai đoạn 2019–2024.** Các tác giả cho rằng thay đổi này nhiều khả năng do gián đoạn dịch vụ chống lao trong đại dịch COVID-19, chứ không phải do thay đổi thực sự của vi khuẩn.
 
+### Dòng 1: dòng gây nhiều ca bệnh nhất nhưng ít được nghiên cứu
+
+Khi tính theo số ca bệnh trên toàn cầu, dòng 1 đứng đầu, tiếp theo là dòng 4, dòng 2 và dòng 3 ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Dòng 1 chiếm ưu thế ở Ấn Độ và Philippines, hai nước có gánh nặng bệnh lao rất lớn. Phần lớn hiểu biết về bệnh lao lại đến từ các chủng dòng 2 và dòng 4. Dòng 1 cũng lưu hành ở Việt Nam, nên những khác biệt sau đây cần được lưu ý.
+
+| Đặc điểm của dòng 1 | Bằng chứng | Mức chắc chắn |
+| --- | --- | --- |
+| Còn nguyên vùng TbD1 | Hệ gen học | Chắc chắn, là dấu ấn phân loại |
+| Độc lực thấp hơn | Mô hình thực nghiệm | Chưa suy trực tiếp ra người bệnh |
+| Lao ngoài phổi nhiều hơn, nhất là lao xương | Hơn 12.000 người bệnh ở 8 quốc gia; protein EsxM dạng tổ tiên giúp vi khuẩn lan tới xương trong mô hình cá ngựa vằn | Mối liên quan ở cấp quần thể, có cơ chế thực nghiệm hỗ trợ |
+| Nồng độ ức chế tối thiểu của pretomanid cao hơn, nhạy cảm hơn với bedaquiline | Thử nghiệm in vitro | Chưa rõ ý nghĩa lâm sàng |
+| Lây truyền chậm hơn trong mỗi đơn vị thời gian nhưng thời gian lây dài hơn | Mô hình động học phát sinh loài (phylodynamics) | Phụ thuộc giả định của mô hình |
+
+Hai đặc điểm ở hàng cuối bù trừ cho nhau, nên số lây nhiễm hiệu quả (effective reproductive number) của dòng 1 gần tương đương các dòng khác. Thời gian lây kéo dài dẫn tới giả thuyết rằng dòng 1 gây nhiều ca lao không triệu chứng hơn. Giả thuyết này chưa được chứng minh.
+
+**Sự tương hợp giữa dòng vi khuẩn và quần thể người.** Một phân tích trên hơn 5.000 ca bệnh và 28.000 người tiếp xúc tại New York, Amsterdam và Hamburg ủng hộ giả thuyết mỗi dòng lây hiệu quả hơn trong quần thể đã sống lâu dài cùng dòng đó. Tuy nhiên, di cư và thói quen giao tiếp trong cùng cộng đồng cũng có thể tạo ra kết quả tương tự.
+
 ## Trong thực tế
 
 - Dòng ghi trên phiếu giải trình tự cho biết chủng vi khuẩn nằm ở đâu trên cây phả hệ. Riêng thông tin này không làm thay đổi phác đồ. Phần dự đoán kháng thuốc trên cùng phiếu mới là căn cứ để thay đổi điều trị.
@@ -88,6 +104,7 @@ Một tổng quan hệ thống (systematic review) và phân tích gộp từ 35
 - Phân bố địa lý của các dòng đi theo những đợt di cư cổ xưa của loài người, không theo biên giới quốc gia hiện nay.
 - Dòng 2 nhiều lần được ghi nhận liên quan đến lao đa kháng thuốc. Chưa rõ tốc độ đột biến cao hơn có phải là nguyên nhân hay không, vì các nghiên cứu thực nghiệm cho kết quả trái ngược nhau.
 - Riêng thông tin về dòng không làm thay đổi điều trị. Thông tin này phục vụ dịch tễ học, không phải căn cứ kê đơn.
+- Dòng 1 gây nhiều ca lao nhất trên toàn cầu và liên quan đến lao ngoài phổi, nhất là lao xương, nhưng ít được nghiên cứu hơn dòng 2 và dòng 4.
 
 ## Tự kiểm tra
 
@@ -114,6 +131,7 @@ Một tổng quan hệ thống (systematic review) và phân tích gộp từ 35
 - Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
 - Castro RAD và cộng sự. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
 - Hershberg R và cộng sự. High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography. *PLoS Biol* 2008. [PMID 19090620](https://pubmed.ncbi.nlm.nih.gov/19090620/) · [DOI](https://doi.org/10.1371/journal.pbio.0060311)
+- Goig GA và cộng sự. Ecology, global diversity and evolutionary mechanisms in the Mycobacterium tuberculosis complex. *Nat Rev Microbiol* 2025. [PMID 40133503](https://pubmed.ncbi.nlm.nih.gov/40133503/) · [DOI](https://doi.org/10.1038/s41579-025-01159-w)
 
 ### Tổng quan gần đây
 

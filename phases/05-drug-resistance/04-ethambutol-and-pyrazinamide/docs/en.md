@@ -91,6 +91,34 @@ A single mutation usually raises the minimum inhibitory concentration only modes
 {"items": [{"kind": "image", "src": "media/embb-ethambutol-inhibition.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305291/", "title": "EmbB adds arabinose to the cell wall, and ethambutol blocks the step", "note": "Part A shows where arabinogalactan sits in the wall. In part B, look at the NV12 band on the chromatogram: it appears when EmbB is present and fades when ethambutol is added. A fainter band means the enzyme made less product.", "credit": "Zhang L et al., Protein Cell 2020;11:505-517, Figure 1. CC BY 4.0.", "w": 750, "h": 312}]}
 ```
 
+### Each *embB* mutation raises the inhibitory concentration by a different amount
+
+The full text of the study of 159 multidrug-resistant isolates from China gives the minimum inhibitory concentration for each mutation ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)):
+
+| *embB* mutation | Isolates | Median minimum inhibitory concentration (µg/mL) |
+| --- | --- | --- |
+| M306V | 31 | 8 |
+| M306I | 26 | 4 |
+| G406A | 10 | 8 |
+| Q497R | 9 | 8 |
+| G406D | 5 | 4 |
+
+The study called values above 2 µg/mL resistant, so M306I sits right next to the cut-off. Two isolates with M306I were still classed as susceptible, at 2 µg/mL.
+
+How much is sequenced also changes the result:
+
+| Region examined | Sensitivity | Specificity |
+| --- | --- | --- |
+| embB300-500 | 86.8% | 95.6% |
+| All of *embB* | 91.2% | 88.9% |
+| All of *embB* plus the *embC*-*embA* intergenic region | 95.6% | 84.4% |
+
+Looking more widely finds more resistant isolates, at the price of more false-resistant results. A *ubiA* mutation on its own was seen only in susceptible isolates, so it should not be read as ethambutol resistance by itself ([Li 2025](https://doi.org/10.1186/s12866-025-03821-y)). All isolates were multidrug-resistant, so these proportions do not apply to TB patients in general.
+
+### Pyrazinamide may need help from the host cell
+
+Pyrazinamide has almost no activity at neutral pH in a test tube. Yet in mouse macrophages cultured at neutral pH it still triggered autophagy and reduced bacterial numbers. This did not happen with a resistant *pncA* mutant ([Kim 2012](https://doi.org/10.1016/j.chom.2012.03.008)). The authors propose that autophagy moves bacteria into more acidic compartments, where the drug works well. These are cell data and have not been confirmed in people.
+
 ## See it in practice
 
 A sequencing report on a multidrug-resistant isolate gives: *pncA* W68R (uncertain significance), *embB* M306V.
@@ -110,6 +138,7 @@ What this supports:
 - embB306 substitutions also mark a strain under drug pressure, independent of ethambutol itself.
 - Pyrazinoic acid binds PanD and triggers its degradation; *panD* and *clpC1* mutations cause resistance but are far rarer than *pncA* mutations.
 - High-level ethambutol resistance usually takes several mutations together.
+- *embB* M306V had a median minimum inhibitory concentration of 8 µg/mL but M306I only 4 µg/mL, next to the cut-off; the mutation name helps predict when laboratories will disagree.
 
 ## Check yourself
 
@@ -148,4 +177,5 @@ What this supports:
 - Blanc L et al. Impact of immunopathology on the antituberculous activity of pyrazinamide. *J Exp Med* 2018. [PMID 30018074](https://pubmed.ncbi.nlm.nih.gov/30018074/) · [DOI](https://doi.org/10.1084/jem.20180518)
 - Sarathy JP, Dartois V. Caseum: a Niche for Mycobacterium tuberculosis Drug-Tolerant Persisters. *Clin Microbiol Rev* 2020. [PMID 32238365](https://pubmed.ncbi.nlm.nih.gov/32238365/) · [DOI](https://doi.org/10.1128/cmr.00159-19)
 - Zhang L et al. Structures of cell wall arabinosyltransferases with the anti-tuberculosis drug ethambutol. *Science* 2020. [PMID 32327601](https://pubmed.ncbi.nlm.nih.gov/32327601/) · [DOI](https://doi.org/10.1126/science.aba9102) (abstract only read so far)
-- Li MC et al. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y) (abstract only read so far)
+- Li MC et al. The implications of mutations in multiple genes associated with ethambutol resistance among multidrug-resistant tuberculosis isolates from China. *BMC Microbiol* 2025. [PMID 40025456](https://pubmed.ncbi.nlm.nih.gov/40025456/) · [DOI](https://doi.org/10.1186/s12866-025-03821-y)
+- Kim JJ et al. Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action. *Cell Host Microbe* 2012. [PMID 22607799](https://pubmed.ncbi.nlm.nih.gov/22607799/) · [DOI](https://doi.org/10.1016/j.chom.2012.03.008)

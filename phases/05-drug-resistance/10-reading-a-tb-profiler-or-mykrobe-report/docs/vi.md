@@ -34,9 +34,58 @@ Các mức trong danh mục WHO, rút gọn:
 
 Thường chỉ mức 1 và 2 được báo cáo là kháng thuốc.
 
+### Quy tắc bổ sung: khi đột biến không có trong bảng
+
+Danh mục của WHO không chỉ là một bảng tra. Danh mục còn có các quy tắc bổ sung, áp dụng cho cả đột biến chưa từng được liệt kê. Theo ấn bản 2, các đột biến sau được xếp mức 2:
+
+- Mọi đột biến làm thay đổi protein trong vùng xác định kháng rifampicin của *rpoB* (codon 426 đến 452).
+- Đột biến làm mất chức năng, ví dụ lệch khung hoặc tạo mã kết thúc sớm, ở *katG* (isoniazid), *pncA* (pyrazinamide), *Rv0678* và *pepQ* (bedaquiline và clofazimine), các gen hoạt hóa delamanid và pretomanid, *ethA* (ethionamide), *gid* (streptomycin) và *tlyA* (capreomycin).
+
+Có một ngoại lệ quan trọng. *Rv0678* điều hòa bơm đẩy thuốc mà gen *mmpL5* mã hóa một phần. Khi *mmpL5* cũng mất chức năng, bơm không hoạt động và đột biến *Rv0678* không gây kháng. Hiện tượng một gen che lấp tác động của gen khác gọi là tương tác át chế gen (epistasis).
+
+Bỏ qua các quy tắc này sẽ bỏ sót kháng thuốc. Laurent và cộng sự (2025) nhấn mạnh rằng mọi phần của danh mục đều phải được áp dụng khi đánh giá công cụ dự đoán. Vì vậy cần xem báo cáo ghi rõ ấn bản danh mục và phiên bản phần mềm nào. Ấn bản 3 (2026) cũng yêu cầu dùng kèm các quy tắc bổ sung.
+
+### Không phát hiện đột biến có nghĩa là gì
+
+Độ nhạy của dự đoán khác nhau nhiều giữa các thuốc:
+
+| Thuốc | Độ nhạy khi dùng danh mục WHO ấn bản 2 | Nguồn |
+| --- | --- | --- |
+| Rifampicin | 99% | Laurent và cộng sự, 2025: TB-Profiler 6.3.0, dữ liệu từ Trung Quốc |
+| Levofloxacin | 95% | Như trên |
+| Isoniazid | 89% | Như trên |
+| Pyrazinamide | 81% | Như trên |
+| Bedaquiline | 49,4% (độ đặc hiệu 98,7%) | Adlard và cộng sự, 2025 |
+
+Với rifampicin, không phát hiện đột biến là bằng chứng mạnh rằng thuốc còn tác dụng. Với bedaquiline, khoảng một nửa số chủng kháng không được phát hiện trong nghiên cứu nêu trên. Phiếu kết quả nên viết "không phát hiện đột biến liên quan đến kháng bedaquiline", không viết "nhạy với bedaquiline".
+
+### Ngưỡng tần suất làm thay đổi kết quả
+
+Các đột biến trong ấn bản 2 được phân mức dựa trên biến thể chiếm từ 75% số đoạn đọc trở lên. Khi Adlard và cộng sự hạ ngưỡng này xuống 25%, độ nhạy với bedaquiline tăng thêm 10,2 điểm phần trăm. Như vậy một phần kháng bedaquiline nằm ở quần thể thiểu số và có thể bị phần mềm lọc bỏ. Khi người bệnh đáp ứng kém mà báo cáo không ghi đột biến, hãy hỏi nhóm tin sinh học về ngưỡng tần suất đã dùng và độ phủ tại các gen của thuốc mới.
+
 ```vn
-{"en": "Vietnamese cohorts have shown that the strain matters for what happens after treatment ends. In a prospective cohort in southern Viet Nam, **relapse was strongly associated with the Beijing genotype** and with isoniazid resistance, after adjustment. A separate cohort in Hanoi found the modern Beijing sublineage associated with recurrence within 16 months.\n\nWhen you read a resistance report here, the lineage line is not decoration. It belongs in the conversation about follow-up.", "vi": "Các đoàn hệ ở Việt Nam đã cho thấy chủng vi khuẩn có ý nghĩa với những gì xảy ra sau khi kết thúc điều trị. Trong một đoàn hệ tiến cứu ở miền Nam Việt Nam, **tái phát gắn chặt với genotype Beijing** và với kháng isoniazid, sau khi đã hiệu chỉnh. Một đoàn hệ khác ở Hà Nội tìm thấy phân dòng Beijing hiện đại liên quan với tái phát trong vòng 16 tháng.\n\nKhi bạn đọc một phiếu kết quả kháng thuốc ở đây, dòng ghi lineage không phải để trang trí. Nó thuộc về cuộc trao đổi về việc theo dõi sau điều trị."}
+{"en": "Vietnamese cohorts have shown that the strain matters for what happens after treatment ends. In a prospective cohort in southern Viet Nam, **relapse was strongly associated with the Beijing genotype** and with isoniazid resistance, after adjustment. A separate cohort in Hanoi found the modern Beijing sublineage associated with recurrence within 16 months.\n\nWhen you read a resistance report here, the lineage line is not decoration. It belongs in the conversation about follow-up.", "vi": "Các đoàn hệ ở Việt Nam đã cho thấy chủng vi khuẩn có ý nghĩa với những gì xảy ra sau khi kết thúc điều trị. Trong một đoàn hệ tiến cứu ở miền Nam Việt Nam, **tái phát gắn chặt với genotype Beijing** và với kháng isoniazid, sau khi đã hiệu chỉnh. Một đoàn hệ khác ở Hà Nội theo dõi 430 người bệnh mới. Trong 16 tháng sau điều trị, tái phát gặp ở 11,3% người nhiễm phân dòng Beijing hiện đại, 9,1% ở phân dòng Beijing cổ và 3,6% ở các chủng khác. Sau hiệu chỉnh, nguy cơ tái phát ở phân dòng hiện đại cao gấp 3,29 lần so với chủng không phải Beijing (khoảng tin cậy 95% từ 1,17 đến 9,27). Các người bệnh này dùng phác đồ 8 tháng trước đây, nên con số có thể khác với phác đồ hiện nay.\n\nKhi bạn đọc một phiếu kết quả kháng thuốc ở đây, dòng ghi lineage không phải để trang trí. Nó thuộc về cuộc trao đổi về việc theo dõi sau điều trị."}
 ```
+
+### Cùng là mất chức năng *Rv0678*, kết quả kiểu hình có thể khác nhau
+
+Đột biến làm mất chức năng *Rv0678* không phải lúc nào cũng cho kết quả kháng trên kháng sinh đồ. Roberts và cộng sự (2024) phân tích 505 chủng tại Nam Phi và đối chiếu với một bộ dữ liệu lớn có nồng độ ức chế tối thiểu:
+
+- Trong 32 chủng kháng bedaquiline, 21 chủng (66%) có gen *Rv0678* bị cắt ngắn hoặc bị gián đoạn ở vùng khởi động.
+- Ở bộ dữ liệu đối chiếu, 51 trên 77 chủng có gen bị cắt ngắn (66%) được xếp là kháng. Số còn lại (34%) được xếp là nhạy.
+- Nồng độ ức chế tối thiểu trung vị là 0,25 mg/L ở chủng có gen bị gián đoạn và 0,06 mg/L ở chủng có gen nguyên vẹn.
+
+Giá trị 0,25 mg/L trùng đúng điểm cắt phân biệt nhạy và kháng. Vì vậy một thay đổi nhỏ khi làm xét nghiệm cũng đủ chuyển kết quả từ "kháng" sang "nhạy". Khi báo cáo gen và kháng sinh đồ không khớp nhau, hãy hỏi giá trị nồng độ ức chế tối thiểu, không chỉ hỏi kết luận nhạy hay kháng.
+
+Nghiên cứu này còn cho thấy một điểm mù của phần mềm. Một số chủng mất chức năng *Rv0678* do đoạn chèn IS6110. Quy trình tìm biến thể thông thường có thể bỏ sót loại thay đổi này. Các chủng có *mmpL5* bị cắt ngắn đều nhạy với bedaquiline, phù hợp với ngoại lệ đã nêu ở trên.
+
+### Những nguồn sai khác cần hỏi nhóm tin sinh học
+
+- **Đoạn đọc ngoại nhiễm.** ADN của vi khuẩn khác có thể tạo ra biến thể giả và làm thay đổi tần suất. Đoạn đọc không thuộc MTBC cần được lọc trước khi tìm biến thể.
+- **Đặc điểm riêng của chủng tham chiếu.** H37Rv thuộc dòng 4 và mang một số biến thể riêng. *gyrA* S95T là ví dụ thường gặp: thay đổi này có ở hầu hết các chủng khác và không gây kháng fluoroquinolone.
+- **Giới hạn phát hiện quần thể thiểu số.** Các quy trình đặt ngưỡng rất khác nhau, từ 10% đến 75%. Mẫu nuôi cấy cũng có thể không đại diện cho toàn bộ quần thể vi khuẩn trong đờm.
+
+Ba điểm này được nêu trong tổng quan của Meehan và cộng sự (2019).
 
 ## Trong thực tế
 
@@ -47,7 +96,7 @@ Báo cáo ví dụ (giả định):
 | Độ phủ trung vị | 74x |
 | Đoạn đọc gióng vào MTBC | 98,2% |
 | Dòng | lineage2.2.1 (Bắc Kinh) |
-| Phân loại kháng thuốc | Lao tiền siêu kháng (XDR-TB) |
+| Phân loại kháng thuốc | Lao tiền siêu kháng (pre-XDR-TB) |
 
 | Thuốc | Gen | Thay đổi | Tần suất | Mức WHO |
 | --- | --- | --- | --- | --- |
@@ -55,7 +104,7 @@ Báo cáo ví dụ (giả định):
 | Isoniazid | *katG* | p.Ser315Thr | 1,00 | 1 |
 | Ethambutol | *embB* | p.Met306Val | 1,00 | 1 |
 | Fluoroquinolone | *gyrA* | p.Asp94Gly | 0,35 | 1 |
-| Bedaquiline | *Rv0678* | c.138_139insG | 0,12 | 3 |
+| Bedaquiline | *Rv0678* | c.138_139insG | 0,12 | 2, theo quy tắc bổ sung |
 
 ```case
 {"title": "Diễn giải báo cáo", "start": "s1", "steps": {
@@ -65,10 +114,11 @@ Báo cáo ví dụ (giả định):
  "s2": {"text": "Đột biến gyrA D94G có tần suất 0,35. Điều này nhiều khả năng có nghĩa là gì?", "choices": [
   {"label": "Lỗi giải trình tự, bỏ qua", "feedback": "Một đột biến mức 1 ở tần suất 35% với độ phủ tốt khó có thể là nhiễu.", "correct": false},
   {"label": "Kháng dị thể: hỗn hợp vi khuẩn nhạy và kháng fluoroquinolone", "next": "s3"}]},
- "s3": {"text": "Kháng dị thể có thể trở thành kháng hoàn toàn khi điều trị, nên được xử trí như kháng. Còn đoạn chèn Rv0678 ở 12%, mức 3 thì sao?", "choices": [
-  {"label": "Báo cáo là kháng bedaquiline đã xác nhận", "feedback": "Mức 3 là chưa rõ ý nghĩa, và 12% là quần thể thiểu số. Cần ghi chú, không kết luận kháng.", "correct": false},
-  {"label": "Ghi chú là chưa chắc chắn và đề nghị kháng sinh đồ kiểu hình với bedaquiline", "next": "s4"}]},
- "s4": {"text": "Tóm tắt cho bác sĩ: lao tiền siêu kháng (kháng rifampicin, isoniazid và fluoroquinolone, kháng fluoroquinolone ở dạng quần thể hỗn hợp). Có một thay đổi liên quan đến bedaquiline chưa rõ ý nghĩa; đã đề nghị kháng sinh đồ kiểu hình. Dòng 2 (Bắc Kinh).", "end": "Chất lượng → dòng → đột biến có phân loại → tần suất → tóm tắt kèm độ tin cậy."}}}
+ "s3": {"text": "Kháng dị thể có thể trở thành kháng hoàn toàn khi điều trị, nên được xử trí như kháng. Còn đoạn chèn gây lệch khung Rv0678 ở tần suất 12% thì sao?", "choices": [
+  {"label": "Bỏ qua, vì đột biến này không có tên trong bảng tra", "feedback": "Danh mục WHO có quy tắc bổ sung: đột biến làm mất chức năng Rv0678 được xếp mức 2, dù từng đột biến riêng lẻ không có trong bảng.", "correct": false},
+  {"label": "Báo cáo là kháng bedaquiline đã xác nhận", "feedback": "Mức 2 là bằng chứng tạm thời, và 12% là quần thể thiểu số. Cần báo cáo kèm mức độ chắc chắn và xác nhận bằng kháng sinh đồ kiểu hình.", "correct": false},
+  {"label": "Báo cáo là liên quan đến kháng bedaquiline, mức tạm thời, ở quần thể thiểu số; kiểm tra gen mmpL5 và đề nghị kháng sinh đồ kiểu hình", "next": "s4"}]},
+ "s4": {"text": "Tóm tắt cho bác sĩ: lao tiền siêu kháng (kháng rifampicin, isoniazid và fluoroquinolone, kháng fluoroquinolone ở dạng quần thể hỗn hợp). Có đột biến lệch khung Rv0678 ở khoảng 12% quần thể, liên quan đến kháng bedaquiline và clofazimine ở mức bằng chứng tạm thời; đã đề nghị kháng sinh đồ kiểu hình. Dòng 2 (Bắc Kinh).", "end": "Chất lượng → dòng → đột biến có phân loại → tần suất → tóm tắt kèm độ tin cậy."}}}
 ```
 
 ## Ý chính
@@ -76,7 +126,9 @@ Báo cáo ví dụ (giả định):
 - Kiểm tra chất lượng trước khi tin bất kỳ kết quả nào.
 - Dùng phân loại WHO: chỉ các mức "liên quan đến kháng thuốc" mới được báo cáo là kháng.
 - Tần suất từ khoảng 10% đến 90% gợi ý kháng dị thể hoặc đồng nhiễm.
-- Rv0678 và các gen của thuốc mới thường có biến thể chưa rõ ý nghĩa: cần xác nhận bằng kháng sinh đồ kiểu hình.
+- Đột biến làm mất chức năng *Rv0678* được xếp mức 2 theo quy tắc bổ sung của WHO. Nhiều biến thể khác ở gen của thuốc mới vẫn chưa rõ ý nghĩa. Cả hai trường hợp đều cần kháng sinh đồ kiểu hình.
+- Mất chức năng *Rv0678* thường đưa nồng độ ức chế tối thiểu lên sát điểm cắt, nên kết quả gen và kiểu hình có thể không khớp.
+- Không phát hiện đột biến không đồng nghĩa với còn nhạy, nhất là với bedaquiline.
 - Chuyển kết quả thành việc bác sĩ nên làm và mức độ chắc chắn.
 
 ## Tự kiểm tra
@@ -103,6 +155,10 @@ Báo cáo ví dụ (giả định):
 - Hunt M và cộng sự. Antibiotic resistance prediction for Mycobacterium tuberculosis from genome sequence data with Mykrobe. *Wellcome Open Res* 2019. [PMID 32055708](https://pubmed.ncbi.nlm.nih.gov/32055708/) · [DOI](https://doi.org/10.12688/wellcomeopenres.15603.1)
 - Huyen MNT và cộng sự. Tuberculosis relapse in Vietnam is significantly associated with Mycobacterium tuberculosis Beijing genotype infections. *J Infect Dis* 2013. [PMID 23408848](https://pubmed.ncbi.nlm.nih.gov/23408848/) · [DOI](https://doi.org/10.1093/infdis/jit048)
 - Hang NTL và cộng sự. Sublineages of Mycobacterium tuberculosis Beijing genotype strains and unfavorable outcomes of anti-tuberculosis treatment. *Tuberculosis (Edinb)* 2015. [PMID 25732626](https://pubmed.ncbi.nlm.nih.gov/25732626/) · [DOI](https://doi.org/10.1016/j.tube.2015.02.040)
+- Adlard D và cộng sự. An improved catalogue for whole-genome sequencing prediction of bedaquiline resistance in Mycobacterium tuberculosis using a reproducible algorithmic approach. *Microb Genom* 2025. [DOI](https://doi.org/10.1099/mgen.0.001429) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12177157/)
+- Laurent S và cộng sự. All parts of the WHO Mycobacterium tuberculosis mutation catalog need to be applied when evaluating its performance. *Microbiol Spectr* 2025. [DOI](https://doi.org/10.1128/spectrum.02157-24) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054046/)
+- Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [DOI](https://doi.org/10.1016/S2666-5247%2824%2900053-3)
+- Meehan CJ và cộng sự. Whole genome sequencing of Mycobacterium tuberculosis: current standards and open issues. *Nat Rev Microbiol* 2019. [PMID 31209399](https://pubmed.ncbi.nlm.nih.gov/31209399/) · [DOI](https://doi.org/10.1038/s41579-019-0214-5)
 
 ### Tổng quan gần đây
 

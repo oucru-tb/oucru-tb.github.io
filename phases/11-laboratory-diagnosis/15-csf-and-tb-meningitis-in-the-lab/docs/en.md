@@ -53,6 +53,34 @@ Both are decided before the sample reaches the bench, which is why laboratory an
 - **Culture remains the reference standard**, and is the only route to a full phenotypic susceptibility result, but it reports weeks after the decision had to be made. It is for confirming, for susceptibility and for the record, not for the initial choice.
 - **Biochemistry supports but does not confirm.** A lymphocyte-predominant pleocytosis with high protein and low CSF:plasma glucose is characteristic, not diagnostic.
 
+### Sensitivity of each test on cerebrospinal fluid
+
+[Huynh 2022](https://doi.org/10.1016/s1474-4422%2821%2900435-x) review the tests used on cerebrospinal fluid. Sensitivity varies with the reference standard and from study to study.
+
+| Test | Sensitivity | Note |
+| --- | --- | --- |
+| Ziehl-Neelsen smear | about 30% in a study of 618 patients | Modified staining for intracellular bacteria did not raise it |
+| Xpert Ultra | about 70%; 44 to 77% depending on the study | A negative result does not exclude tuberculous meningitis |
+| Adenosine deaminase | 89% (84 to 92), specificity 91% | Cut-offs ranged from 6 to 16 IU/L; not a confirmatory test |
+| First-generation LF-LAM | 22 to 24% | Too low to use alone |
+
+### The case definition used in research
+
+Because bacteria are not found in most cases, [Marais 2010](https://doi.org/10.1016/s1473-3099%2810%2970138-9) set out a uniform definition with four levels. A case is **definite** when acid-fast bacilli, a positive culture or a positive commercial nucleic acid amplification test is found in cerebrospinal fluid. All other cases are scored.
+
+| Group | Criteria and points | Maximum |
+| --- | --- | --- |
+| Clinical | Symptoms for more than 5 days: 4. Systemic symptoms suggesting tuberculosis: 2. Close contact with pulmonary tuberculosis within a year, or a positive infection test (children under 10 only): 2. Focal deficit: 1. Cranial nerve palsy: 1. Altered consciousness: 1 | 6 |
+| Cerebrospinal fluid | Clear: 1. Cells 10 to 500/µL: 1. Lymphocytes above 50%: 1. Protein above 1 g/L: 1. Glucose ratio below 50% or glucose below 2.2 mmol/L: 1 | 4 |
+| Brain imaging | Hydrocephalus: 1. Basal meningeal enhancement: 2. Tuberculoma: 2. Infarct: 1. Pre-contrast basal hyperdensity: 2 | 6 |
+| Tuberculosis elsewhere | Chest radiograph suggesting tuberculosis: 2, miliary: 4. Imaging evidence outside the central nervous system: 2. Bacteria found in another specimen: 4. Positive molecular test on another specimen: 4 | 4 |
+
+- **Probable:** 12 points or more with brain imaging, 10 or more without. At least 2 points must come from cerebrospinal fluid or imaging.
+- **Possible:** 6 to 11 points with imaging, 6 to 9 without.
+- **Not tuberculous meningitis:** another diagnosis has been established.
+
+The score was designed to make studies comparable. It was not designed to decide treatment for an individual patient. When tuberculous meningitis is suspected, do not wait for enough points before treating.
+
 ### Why TB meningitis is a research priority for laboratories
 
 The gap between what the clinician needs on day one and what the laboratory can deliver on day one is wider in TB meningitis than anywhere else in TB. That gap is why work continues on larger-volume processing, on more sensitive amplification, on sequencing directly from CSF, and on host-response markers. Any laboratory that handles CSF for TB sits at exactly this frontier.
@@ -117,6 +145,8 @@ CSF is handled with the same care as other potentially infectious material, and 
 - Wilkinson RJ et al. Tuberculous meningitis. *Nat Rev Neurol* 2017. [PMID 28884751](https://pubmed.ncbi.nlm.nih.gov/28884751/) · [DOI](https://doi.org/10.1038/nrneurol.2017.120)
 - Zifodya JS et al. Xpert Ultra versus Xpert MTB/RIF for pulmonary tuberculosis and rifampicin resistance in adults with presumptive pulmonary tuberculosis. *Cochrane Database Syst Rev* 2021. [PMID 33616229](https://pubmed.ncbi.nlm.nih.gov/33616229/) · [DOI](https://doi.org/10.1002/14651858.CD009593.pub5)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
+- Marais S et al. Tuberculous meningitis: a uniform case definition for use in clinical research. *Lancet Infect Dis* 2010. [PMID 20822958](https://pubmed.ncbi.nlm.nih.gov/20822958/) · [DOI](https://doi.org/10.1016/s1473-3099%2810%2970138-9)
+- Huynh J et al. Tuberculous meningitis: progress and remaining questions. *Lancet Neurol* 2022. [PMID 35429482](https://pubmed.ncbi.nlm.nih.gov/35429482/) · [DOI](https://doi.org/10.1016/s1474-4422%2821%2900435-x)
 
 ### Recent reviews
 

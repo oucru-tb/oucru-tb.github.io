@@ -1,0 +1,109 @@
+{
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Hoarse for two months, sputum positive for TB, a growth on the vocal fold. Is biopsy still needed?",
+    "vi": "Khàn tiếng hai tháng, đờm dương tính với lao, có khối sùi ở dây thanh. Có cần sinh thiết không?"
+   },
+   "options": {
+    "en": [
+     "No, TB explains everything",
+     "Yes, cancer can coexist and look the same",
+     "Only after six months",
+     "Only if there is fever"
+    ],
+    "vi": [
+     "Không, lao đã giải thích tất cả",
+     "Có, ung thư có thể cùng tồn tại và trông giống nhau",
+     "Chỉ sau sáu tháng",
+     "Chỉ khi có sốt"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Positive sputum proves pulmonary TB, not that the laryngeal growth is TB.",
+    "vi": "Đờm dương tính chứng minh lao phổi, không chứng minh khối ở thanh quản là lao."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which feature of chronic ear discharge most suggests TB?",
+    "vi": "Dấu hiệu nào ở người chảy tai mạn gợi ý lao nhất?"
+   },
+   "options": {
+    "en": [
+     "Rapid cure with antibiotics",
+     "Painless discharge resisting antibiotics, with facial palsy",
+     "Itching only",
+     "Discharge after swimming that settles in two days"
+    ],
+    "vi": [
+     "Khỏi nhanh khi dùng kháng sinh",
+     "Chảy tai không đau, không đỡ với kháng sinh, kèm liệt mặt",
+     "Chỉ ngứa",
+     "Chảy tai sau bơi, hết sau hai ngày"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Take granulation tissue, because stains of the discharge are usually negative.",
+    "vi": "Cần lấy mô hạt, vì nhuộm dịch tai thường âm tính."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Breast biopsy shows granulomas. What must happen before corticosteroids?",
+    "vi": "Sinh thiết vú có u hạt. Cần làm gì trước khi dùng corticosteroid?"
+   },
+   "options": {
+    "en": [
+     "Nothing",
+     "Test tissue for TB and look for TB elsewhere",
+     "Mastectomy",
+     "A second mammogram only"
+    ],
+    "vi": [
+     "Không cần gì",
+     "Xét nghiệm lao trên mô và tìm lao nơi khác",
+     "Cắt toàn bộ vú",
+     "Chỉ chụp lại nhũ ảnh"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "TB and idiopathic granulomatous mastitis look alike, but their treatments differ.",
+    "vi": "Lao và viêm vú u hạt vô căn trông giống nhau nhưng điều trị khác nhau."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Week two of rifampicin: shock, low sodium, high potassium. What first?",
+    "vi": "Tuần thứ hai dùng rifampicin: sốc, natri thấp, kali cao. Làm gì trước?"
+   },
+   "options": {
+    "en": [
+     "Wait for cortisol",
+     "Hydrocortisone and saline at once, after taking blood",
+     "Give an antiemetic and review tomorrow",
+     "Add another TB drug"
+    ],
+    "vi": [
+     "Chờ kết quả cortisol",
+     "Lấy máu rồi tiêm hydrocortisone và truyền muối ngay",
+     "Cho thuốc chống nôn, hẹn khám ngày mai",
+     "Thêm một thuốc lao"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Rifampicin speeds cortisol clearance and can precipitate adrenal crisis when reserve is low.",
+    "vi": "Rifampicin làm tăng chuyển hóa cortisol và có thể gây cơn suy thượng thận cấp khi dự trữ thấp."
+   }
+  }
+ ],
+ "lesson": "12-18"
+}

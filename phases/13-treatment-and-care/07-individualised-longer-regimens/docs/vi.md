@@ -53,6 +53,28 @@ Dữ liệu quan sát không thể quyết định liều hay thời gian. Vì v
 {"items": [{"kind": "image", "src": "media/reinforced-core-regimen.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068452/", "title": "Thêm thuốc vào bộ ba bedaquiline, linezolid và clofazimine: chưa chứng minh được lợi ích", "note": "Mỗi dòng là một cách tăng cường phác đồ ở người mà fluoroquinolone nhiều khả năng không còn hiệu quả. Các ước lượng nằm bên phải số 0, nhưng mọi khoảng tin cậy đều cắt số 0. Đây là số liệu quan sát, phân tích theo cách mô phỏng một thử nghiệm.", "credit": "Zeng C et al., IJTLD Open 2025;2:269-275, Figure 1. CC BY 4.0.", "w": 750, "h": 198}]}
 ```
 
+### Khi chủng kháng bedaquiline
+
+Mọi phác đồ ngắn được khuyến cáo hiện nay đều dựa vào bedaquiline, nên kháng bedaquiline làm mất cùng lúc nhiều lựa chọn. [Abadie 2026](https://doi.org/10.1097/coh.0000000000001003) dẫn một nghiên cứu hồi cứu tại Nam Phi trên 82 người mắc lao kháng bedaquiline, ghép cặp với người còn nhạy.
+
+- Thời gian trung vị đến khi nuôi cấy âm tính bền vững là 175 ngày, so với 32 ngày ở nhóm chứng.
+- Sau 18 tháng, chỉ 52% còn sống và không mắc lao.
+- 78% đã từng dùng bedaquiline.
+- Người vẫn được dùng bedaquiline dù đã kháng có nguy cơ tử vong thấp hơn (tỷ số nguy cơ hiệu chỉnh 0,74; khoảng tin cậy 95% từ 0,62 đến 0,88).
+
+Kết quả cuối cùng là số liệu quan sát, nên chưa chứng minh được bedaquiline có lợi khi vi khuẩn đã kháng. Hội đồng chuyên môn có thể cân nhắc giữ thuốc, nhưng **không tính bedaquiline vào bốn thuốc còn khả năng tác dụng**.
+
+### Tương tác với thuốc kháng virus
+
+Dolutegravir ít tương tác với các thuốc chống lao kháng thuốc. Khi HIV kháng dolutegravir, người bệnh thường phải chuyển sang thuốc ức chế protease, và tương tác trở nên đáng kể ([Abadie 2026](https://doi.org/10.1097/coh.0000000000001003)):
+
+| Thuốc chống lao | Khi dùng cùng thuốc ức chế protease | Xử trí |
+| --- | --- | --- |
+| Bedaquiline | Nồng độ tăng, tới 2 lần với lopinavir/ritonavir | Điện tâm đồ và men gan hằng tháng |
+| Delamanid | Chất chuyển hóa kéo dài QT tăng | Điện tâm đồ hằng tháng |
+| Pretomanid | Nồng độ giảm khoảng 17% với lopinavir/ritonavir | Không cần chỉnh liều; theo dõi điện tâm đồ |
+| Moxifloxacin | Nồng độ có thể giảm | Theo dõi điện tâm đồ hằng tháng |
+
 ### Quy tắc không bao giờ thay đổi
 
 Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại. Nếu phác đồ đang thất bại thì quần thể kháng thuốc đã được chọn lọc rồi; thêm một thuốc chỉ cho nó một đích mới để chọn lọc tiếp. Hãy xây lại cả phác đồ với ít nhất bốn thuốc nhiều khả năng còn tác dụng, hoặc không làm gì cả.
@@ -84,6 +106,7 @@ Việc không nên làm: thêm linezolid vào phác đồ hiện tại. Việc n
 - Sổ tay thực hành của WHO về lao, Mô-đun 4: điều trị lao kháng thuốc. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Ahmad N và cộng sự. Treatment correlates of successful outcomes in pulmonary multidrug-resistant tuberculosis: an individual patient data meta-analysis. *Lancet* 2018. [PMID 30215381](https://pubmed.ncbi.nlm.nih.gov/30215381/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31644-1)
 - Nyang'wa BT và cộng sự. A 24-week, all-oral regimen for rifampin-resistant tuberculosis (TB-PRACTECAL). *N Engl J Med* 2022. [PMID 36546625](https://pubmed.ncbi.nlm.nih.gov/36546625/) · [DOI](https://doi.org/10.1056/NEJMoa2117166)
+- Abadie M và cộng sự. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
 
 ### Tổng quan gần đây
 

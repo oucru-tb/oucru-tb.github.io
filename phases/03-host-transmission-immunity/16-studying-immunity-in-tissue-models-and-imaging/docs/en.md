@@ -48,6 +48,24 @@ How to use this when reading a paper. A finding is a statement about the model a
 
 *Source: Nangpal P et al. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential. 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/)*
 
+### Which granuloma does each model reproduce?
+
+The most important difference between models is whether they form necrotic granulomas, because necrosis drives lung damage and transmission ([Pagán 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)).
+
+| Host and pathogen | Necrotic granulomas |
+| --- | --- |
+| Humans and macaques with *M. tuberculosis* | Yes |
+| Zebrafish and goldfish with *M. marinum* | Yes |
+| Most mouse strains with *M. tuberculosis* | No |
+| Certain mouse strains with immune defects | Yes |
+| Leopard frogs and medaka with *M. marinum* | No |
+
+The same pathogen can make two kinds of granuloma in two hosts. Results on necrosis, cavitation or drug penetration from ordinary mice therefore do not carry straight over to people.
+
+Zebrafish larvae have no adaptive immunity yet still form granulomas with epithelioid macrophages. The first steps of granuloma formation therefore need only innate immunity, contrary to the older view that T cells are required.
+
+**Macaques and thoracic nodes.** PET-CT in macaques can follow lymph nodes as well as lung. Imaging does not fully mirror bacterial status, though: 96.3% of strongly FDG-avid nodes held live bacteria, but so did 40 of 240 nodes not visible on PET ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)).
+
 ## See it in practice
 
 **Explore real images.** The [CyCIF TB Granulomas Atlas (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) lets you zoom through multiplexed images of TB granulomas in your browser. Try this:

@@ -130,6 +130,32 @@
     "en": "It is an epidemiological observation, not a genetic link. The two genes are unrelated.",
     "vi": "Đây là một quan sát dịch tễ học, không phải mối liên hệ di truyền. Hai gen này không liên quan đến nhau."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In Bangladesh, 35.6% of borderline rpoB mutations were in transmission clusters, against 34.5% of common ones. Which conclusion fits?",
+    "vi": "Tại Bangladesh, đột biến rpoB mức ranh giới nằm trong cụm lây truyền với tỷ lệ 35,6%, so với 34,5% ở đột biến thường gặp. Kết luận nào phù hợp?"
+   },
+   "options": {
+    "en": [
+     "Borderline mutations do not cause resistance",
+     "Borderline mutations transmit twice as well",
+     "Borderline mutations need not be detected",
+     "Strains with borderline mutations still transmit at a similar rate"
+    ],
+    "vi": [
+     "Đột biến mức ranh giới không gây kháng thuốc",
+     "Đột biến mức ranh giới lây mạnh gấp đôi",
+     "Không cần phát hiện đột biến mức ranh giới",
+     "Chủng mang đột biến mức ranh giới vẫn lây truyền ở mức tương đương"
+    ]
+   },
+   "answer": 3,
+   "explain": {
+    "en": "The two proportions are almost equal, so these strains cannot be expected to disappear by themselves.",
+    "vi": "Hai tỷ lệ gần như bằng nhau, nên không thể trông chờ các chủng này tự biến mất."
+   }
   }
  ]
 }

@@ -101,6 +101,41 @@ A caution for anyone reading granuloma experiments. Cell line monolayers such as
 
 *Sources: Mastrostefano E et al. Granuloma-like structures in tuberculosis: a critical review. 2026. [PMID 42905457](https://pubmed.ncbi.nlm.nih.gov/42905457/) · Lyu J et al. Understanding the development of tuberculous granulomas. 2025. [PMID 39717773](https://pubmed.ncbi.nlm.nih.gov/39717773/)*
 
+### Is the granuloma really a protective wall?
+
+The classic view is a wall that locks bacteria in. Current evidence shows its role changes by stage ([Pagán 2018](https://doi.org/10.1146/annurev-immunol-032712-100022), [Ramakrishnan 2012](https://doi.org/10.1038/nri3211)).
+
+| Stage | Helps the bacteria | Helps the host |
+| --- | --- | --- |
+| Early, before T cells | New macrophages engulf dead infected cells and become infected | |
+| Adaptive immunity present | Infected macrophages respond poorly to IFN-γ | Macrophages kill better; many granulomas become sterile |
+| Necrosis | Bacteria multiply outside cells and escape into the airway | |
+
+**Epithelioid macrophages may slow clearance.** These cells are locked together by E-cadherin. In zebrafish, breaking that link loosens the granuloma, lets in more neutrophils, kills more bacteria and prolongs survival. This has not been shown in humans.
+
+### Why does the centre become necrotic?
+
+At least three routes lead to necrosis ([Pagán 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)):
+
+1. **Too little TNF.** Bacteria multiply unchecked inside macrophages until the cells burst.
+2. **Too much TNF.** Mitochondria make excess reactive oxygen, which kills bacteria but also kills the macrophage by programmed necrosis.
+3. **Too few new macrophages.** Apoptotic cells are not cleared in time and turn necrotic.
+
+The bacteria also stimulate new blood vessels around the granuloma, which supports growth in the necrotic area. Blocking this reduces bacteria in experimental models and is a line of treatment research.
+
+Necrosis is not a feature of every granuloma. Granulomas in leprosy and Crohn disease rarely necrose, and those in sarcoidosis do so only occasionally. Most mouse strains infected with *M. tuberculosis* do not form necrotic granulomas either.
+
+### Thoracic lymph nodes: where bacteria persist with little attention
+
+Granulomas do not form only in the lung. In experimental macaques the thoracic lymph nodes are almost always infected ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)).
+
+- **Node involvement is very common after infection.** Of 517 tuberculin converters in the Faroe Islands, 333 (64%) had hilar lymphadenitis: 78% of children and 56% of adults. Only about 10% went on to TB disease.
+- **Several bacteria reach each node.** Most lung granulomas start from one bacterium, while most nodes contain two or more distinct ones.
+- **Reactivation can start in a node.** In latently infected macaques given SIV, some new lung granulomas carried bacteria that came from lymph nodes and not from old lung granulomas.
+- **Drugs work less well in nodes.** After a short course in macaques, bacterial numbers fell 55-fold in nodes against 181-fold in lung granulomas. In one human study rifampicin was 6.95 µg/ml in blood but only 0.03 µg/g in caseous nodes.
+
+The human drug levels come from a single 1985 study and need confirmation.
+
 ## See it in practice
 
 ```media
@@ -129,6 +164,8 @@ A caution for anyone reading granuloma experiments. Cell line monolayers such as
 - Granulomas come in several types: caseous, non-necrotising, neutrophil-rich, mineralised, fibrotic and cavitary.
 - Cavities hold the most bacteria and drive transmission; closed lesions hold few, often non-culturable bacilli.
 - Hypoxic caseum breeds drug-tolerant, non-replicating bacilli and drugs penetrate it unevenly, which is why treatment lasts months.
+- The granuloma changes role by stage: early on it helps bacteria spread to new macrophages; once adaptive immunity arrives, many become sterile.
+- Thoracic lymph nodes harbour bacteria long term, can be a source of reactivation, and are poorly penetrated by drugs.
 
 ## Check yourself
 
@@ -165,6 +202,8 @@ A caution for anyone reading granuloma experiments. Cell line monolayers such as
 - Clay H, Volkman HE, Ramakrishnan L. Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and macrophage death. *Immunity* 2008;29:283–94. [PMID 18691913](https://pubmed.ncbi.nlm.nih.gov/18691913/) · [DOI](https://doi.org/10.1016/j.immuni.2008.06.011)
 - Lin PL et al. Tumor necrosis factor neutralization results in disseminated disease in acute and latent *Mycobacterium tuberculosis* infection with normal granuloma structure in a cynomolgus macaque model. *Arthritis Rheum* 2010;62:340–50. [PMID 20112395](https://pubmed.ncbi.nlm.nih.gov/20112395/) · [DOI](https://doi.org/10.1002/art.27271)
 - [TB Granulomas Atlas, CyCIF.org (2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022): multiplexed tissue images to explore.
+- Pagán AJ et al. The Formation and Function of Granulomas. *Annu Rev Immunol* 2018. [PMID 29400999](https://pubmed.ncbi.nlm.nih.gov/29400999/) · [DOI](https://doi.org/10.1146/annurev-immunol-032712-100022)
+- Ganchua SKC et al. Lymph nodes—The neglected battlefield in tuberculosis. *PLoS Pathog* 2020. [PMID 32790739](https://pubmed.ncbi.nlm.nih.gov/32790739/) · [DOI](https://doi.org/10.1371/journal.ppat.1008632)
 
 ### Recent reviews
 

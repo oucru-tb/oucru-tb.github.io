@@ -11,7 +11,7 @@
 
 ## The problem
 
-Open any *M. tuberculosis* analysis pipeline and you will find a file listing genome coordinates to be ignored. Typically 150 to 300 kilobases, around 3 to 7% of the genome, is thrown away before anything is analysed.
+Open any *M. tuberculosis* analysis pipeline and you will find a file listing genome coordinates to be ignored. Typically 150 to 300 kilobases, around 3 to 7% of the genome, is discarded before analysis. Some reviews put the share at about 10% ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)).
 
 Nobody explains this in the report. The clinician sees a resistance profile; the masked list is buried in a configuration file. Understanding what is in it, and why, is part of understanding what a genomic report can and cannot say.
 

@@ -24,7 +24,7 @@ Khi nuôi cấy mọc, câu hỏi đầu tiên không phải "loài nào" mà l�
 | Phương pháp | Dựa vào | Thời gian | Ghi chú |
 | --- | --- | --- | --- |
 | Test sắc ký miễn dịch MPT64 | Một protein do MTBC tiết ra | 15 phút | Rẻ, đơn giản, dùng rất rộng rãi |
-| Probe phân tử hoặc Kể cả line probe assay (PCR) | Các đích ADN đặc hiệu MTBC | Vài giờ | Cũng cho biết một số loài NTM |
+| Đầu dò phân tử hoặc PCR, kể cả thử nghiệm lai đầu dò (line probe assay) | Các đích ADN đặc hiệu MTBC | Vài giờ | Cũng cho biết một số loài NTM |
 | Đặc điểm mọc và sinh hóa | Tốc độ, sắc tố, tạo thừng, nitrate, niacin | Vài tuần | Phần lớn mang tính lịch sử; quá chậm và dễ sai |
 
 Phân tích gộp (meta-analysis) các xét nghiệm thương mại dựa trên MPT64 cho thấy độ nhạy và độ đặc hiệu cao khi định danh MTBC từ nuôi cấy, vì vậy chúng là bước đầu tiên thường quy ở phần lớn phòng xét nghiệm.
@@ -37,6 +37,10 @@ Hai lưu ý về MPT64:
 ```media
 {"items": [{"kind": "image", "src": "media/mpt64-false-positive.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12977626/", "title": "Xét nghiệm MPT64 dương tính giả do nhiễm Staphylococcus aureus", "note": "Mũi tên chỉ vạch mờ ở vị trí T. Các ống nuôi cấy này chỉ có Staphylococcus aureus, không có vi khuẩn lao. Vì vậy cần nhuộm soi ống dương tính để xác nhận có trực khuẩn kháng acid trước khi đọc kết quả MPT64.", "credit": "Kochan M et al., J Clin Microbiol 2026;64:e0171125, Figure 1. CC BY 4.0.", "w": 617, "h": 293}]}
 ```
+
+### Định danh bằng khối phổ MALDI-TOF
+
+Khối phổ MALDI-TOF nhận biết vi khuẩn qua phổ protein ribosome. Phương pháp cho kết quả nhanh và phân biệt đáng tin cậy phức hợp *M. tuberculosis* với các loài vi khuẩn lao không điển hình ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). Phương pháp có hai giới hạn: cần chủng đã mọc trong nuôi cấy và không cho biết tình trạng kháng thuốc.
 
 ### Những dấu hiệu trước khi có kết quả định danh
 
@@ -112,6 +116,7 @@ Bệnh phổi do NTM được chẩn đoán dựa trên kết hợp tiêu chuẩ
 - Hướng dẫn hợp nhất của WHO về lao, Mô-đun 3: chẩn đoán. Ấn bản mới nhất. [WHO](https://www.who.int/publications/i/item/9789240089488)
 - Yin X và cộng sự. Commercial MPT64-based tests for rapid identification of Mycobacterium tuberculosis complex: a meta-analysis. *J Infect* 2013. [PMID 23796870](https://pubmed.ncbi.nlm.nih.gov/23796870/) · [DOI](https://doi.org/10.1016/j.jinf.2013.06.009)
 - Daley CL và cộng sự. Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline. *Clin Infect Dis* 2020. [PMID 32628747](https://pubmed.ncbi.nlm.nih.gov/32628747/) · [DOI](https://doi.org/10.1093/cid/ciaa241)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 
 ### Tổng quan gần đây
 

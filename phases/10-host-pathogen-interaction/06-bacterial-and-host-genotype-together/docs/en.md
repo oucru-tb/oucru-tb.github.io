@@ -50,7 +50,7 @@ In **tuberculous meningitis**, that polymorphism was associated with inflammator
 
 ### Bacterial genotype matters too, and in Viet Nam specifically
 
-Caws and colleagues showed that host and bacterial genotype together influenced whether infection became disseminated. Silcocks and colleagues showed that the evolution and transmission of antibiotic resistance in Viet Nam is driven by the Beijing lineage, and Huyen and Hang and their colleagues linked Beijing genotype and its sublineages to relapse and to unfavourable treatment outcomes.
+Caws and colleagues showed that host and bacterial genotype together influenced whether infection became disseminated. Silcocks and colleagues showed that the evolution and transmission of antibiotic resistance in Viet Nam is driven by the Beijing lineage, and Huyen and colleagues linked the Beijing genotype to relapse. In the Hanoi cohort of [Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040), only the modern Beijing sublineage was associated with recurrence (adjusted hazard ratio 3.29; 95% CI 1.17 to 9.27). The ancient sublineage was not, and neither sublineage was independently associated with treatment failure.
 
 So the two sides are both doing work, and a study that genotypes only one of them is estimating a main effect while the interaction sits unmeasured.
 

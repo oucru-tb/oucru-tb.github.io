@@ -56,6 +56,27 @@ Và kết luận chi phối tất cả: **trên mọi tình huống sử dụng,
 
 Cụm từ đó đáng được giải thích. So sánh trực tiếp, vì đối chiếu các con số đã công bố từ những nghiên cứu khác nhau là so sánh quần thể không kém gì so sánh dấu ấn. Đại diện, vì một thiết kế bệnh chứng với ca bệnh rõ ràng và người chứng khỏe mạnh sẽ làm đẹp cho bất kỳ dấu ấn nào.
 
+### Đọc kỹ hai kết quả chính
+
+Toàn văn của [McClean 2026](https://doi.org/10.1016/j.ijid.2026.109306) chia các dấu ấn theo loại câu hỏi mà thử nghiệm đặt ra.
+
+| Nhóm | Câu hỏi | Số dấu ấn | Kết quả |
+| --- | --- | --- | --- |
+| Đáp ứng vi sinh sớm | Tải lượng vi khuẩn có giảm trong những ngày đầu không? | 45 | Cỡ mẫu trung bình 40 người mỗi nghiên cứu |
+| Kết cục vi sinh trung gian | Nuôi cấy có âm tính ở tuần thứ 8 không? | 93 | Độ nhạy từ 27 đến 100%, độ đặc hiệu từ 18 đến 88% |
+| Kết cục lâm sàng dài hạn, đo trong điều trị | Người bệnh có khỏi và không tái phát không? | 293 | Không dấu ấn nào dùng được để dự đoán |
+| Kết cục lâm sàng dài hạn, đo trước điều trị | Ai có nguy cơ thất bại, tái phát hoặc tử vong? | 247 | Các dấu ấn đạt ngưỡng đều là protein |
+
+**Vì sao không dấu ấn đo trong điều trị nào được công nhận.** Mười hai dấu ấn đạt ngưỡng về mặt con số. Tuy nhiên, các dấu ấn này so sánh cùng một người trước và sau điều trị. Kết quả chỉ cho thấy người bệnh đã thay đổi trong quá trình điều trị, không phân biệt được người sẽ khỏi với người sẽ thất bại.
+
+**Vì sao các dấu ấn ban đầu vẫn chưa dùng được.** Tất cả nghiên cứu ở nhóm này đều hồi cứu. Một dấu ấn cho tái phát là chitinase, với độ nhạy 97% và độ đặc hiệu 82%, được đánh giá theo thiết kế bệnh chứng bắt cặp chỉ có 34 người tái phát. Một dấu ấn khác được đánh giá trên quần thể có 30 trên 81 người gặp kết cục xấu, cao hơn nhiều so với một thử nghiệm thông thường. Chưa nghiên cứu nào dùng giá trị dấu ấn để thay đổi thuốc hoặc thời gian điều trị.
+
+**Chất lượng chung.** Khoảng 80% số nghiên cứu có nguy cơ sai lệch cao. Chỉ bốn dấu ấn được nhiều nghiên cứu đánh giá với cùng một kết cục tại cùng một thời điểm.
+
+### Vì sao kết cục điều trị khó dự đoán hơn chẩn đoán
+
+[Mann 2026](https://doi.org/10.1016/j.lanmic.2026.101580) nêu một nguyên nhân thuộc về thống kê. Thất bại và tái phát là biến cố ít gặp, nên nghiên cứu cần cỡ mẫu lớn để đủ lực thống kê (statistical power). Phần lớn nghiên cứu hiện có không đạt cỡ mẫu này. Trong các nhóm dấu ấn, chữ ký phiên mã có bằng chứng mạnh nhất: nhiều nghiên cứu cho thấy khả năng phân biệt kết cục xấu ở mức trung bình, và khả năng này thường cao hơn ở giai đoạn muộn của điều trị.
+
 ### Phiên mã học làm được gì ở đây
 
 Chính chỉ dấu RISK6 của bài 07-06 cũng được dùng để theo dõi điều trị, và bài tổng quan về nó ghi nhận chỉ dấu bình thường hóa một phần trong quá trình điều trị hiệu quả ([Mamudi 2026](https://doi.org/10.3390/pathogens15050489)). Đó là một tín hiệu thật, và nó không đồng nghĩa với một công cụ dự đoán kết cục đã được thẩm định. Phát biểu trung thực là chỉ dấu bám theo đáp ứng điều trị, còn câu hỏi quan trọng, ai sẽ tái phát, thì vẫn chưa có lời giải.
@@ -82,6 +103,7 @@ Sức hấp dẫn rất rõ: nhanh hơn, dùng được cho người bệnh khô
 - Thất bại của các dấu ấn đo trong điều trị chủ yếu do sai lệch trong chiến lược lấy mẫu, không phải do sinh học.
 - Một tổng quan bao trùm 46 tổng quan hệ thống ghi nhận không dấu ấn nào đạt ổn định ngưỡng độ chính xác của WHO ở bất kỳ tình huống sử dụng nào.
 - Điều lĩnh vực này cần là nghiên cứu tiến cứu so sánh trực tiếp trên quần thể đại diện; độ chính xác công bố từ thiết kế bệnh chứng làm đẹp cho mọi dấu ấn.
+- Dấu ấn so sánh cùng một người trước và sau điều trị cho thấy có đáp ứng, nhưng không dự đoán được ai sẽ khỏi.
 
 ## Tự kiểm tra
 

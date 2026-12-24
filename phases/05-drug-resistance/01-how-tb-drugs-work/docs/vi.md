@@ -51,6 +51,15 @@ Bảng ở trên chỉ trả lời câu hỏi đầu tiên: thuốc gắn vào �
 
 Kháng sinh đồ chỉ đo được hai lớp đầu. Ba lớp còn lại góp phần giải thích vì sao có người bệnh nhiễm chủng nhạy thuốc, uống thuốc đủ mà vẫn tái phát.
 
+### Đại thực bào cũng tham gia vào tác dụng của thuốc
+
+Phần lớn vi khuẩn lao sống trong đại thực bào. Trạng thái của tế bào này ảnh hưởng đến tác dụng của thuốc theo hai hướng.
+
+- **Tế bào hỗ trợ thuốc.** Isoniazid và pyrazinamide kích hoạt quá trình tự thực bào (autophagy) ở đại thực bào chuột nhiễm *M. tuberculosis*. Hiện tượng này không xảy ra khi chủng vi khuẩn mang đột biến *katG* kháng isoniazid hoặc *pncA* kháng pyrazinamide. Ở ruồi giấm thiếu gen tự thực bào *atg7* và nhiễm *M. marinum*, thuốc không còn bảo vệ được con vật ([Kim 2012](https://doi.org/10.1016/j.chom.2012.03.008)).
+- **Tế bào làm thuốc kém tác dụng.** Đại thực bào đã hoạt hóa, tách từ phổi chuột, chứa vi khuẩn kém nhạy với isoniazid và rifampicin hơn so với đại thực bào ở trạng thái nghỉ. Vi khuẩn chịu áp lực miễn dịch thì chậm nhân lên, và vì vậy dung nạp thuốc tốt hơn ([Russell 2025](https://doi.org/10.1038/s41577-024-01124-3)).
+
+Hai kết quả này không mâu thuẫn, vì chúng đo hai giai đoạn và hai trạng thái tế bào khác nhau. Cả hai đều là dữ liệu trên tế bào và động vật, chưa phải cơ sở để thay đổi điều trị cho người bệnh. Bài 03-02 trình bày kỹ hơn về các loại đại thực bào.
+
 ## Trong thực tế
 
 - **Tiền thuốc** (isoniazid, pyrazinamide, pretomanid, delamanid, ethionamide) cần vi khuẩn hoạt hóa; đột biến ở enzyme hoạt hóa (katG, pncA, ddn, ethA) gây kháng thuốc.
@@ -64,6 +73,7 @@ Kháng sinh đồ chỉ đo được hai lớp đầu. Ba lớp còn lại góp 
 - Các quần thể vi khuẩn khác nhau giải thích vì sao cần nhiều thuốc trong nhiều tháng.
 - Dung nạp và kháng thuốc là hai khái niệm khác nhau.
 - Hiểu một thuốc cần đủ năm lớp: đích, nồng độ trong vi khuẩn, trạng thái vi khuẩn, nồng độ tại tổn thương và đặc điểm người bệnh. Kháng sinh đồ chỉ đo hai lớp đầu.
+- Đại thực bào vừa có thể hỗ trợ thuốc qua tự thực bào, vừa có thể làm vi khuẩn dung nạp thuốc; bằng chứng hiện có đến từ tế bào và động vật.
 
 ## Tự kiểm tra
 
@@ -90,6 +100,8 @@ Kháng sinh đồ chỉ đo được hai lớp đầu. Ba lớp còn lại góp 
 - Prideaux B và cộng sự. The association between sterilizing activity and drug distribution into tuberculosis lesions. *Nat Med* 2015. [PMID 26343800](https://pubmed.ncbi.nlm.nih.gov/26343800/) · [DOI](https://doi.org/10.1038/nm.3937)
 - Strydom N và cộng sự. Tuberculosis drugs' distribution and emergence of resistance in patient's lung lesions: A mechanistic model and tool for regimen and dose optimization. *PLoS Med* 2019. [PMID 30939136](https://pubmed.ncbi.nlm.nih.gov/30939136/) · [DOI](https://doi.org/10.1371/journal.pmed.1002773)
 - Krug S và cộng sự. Inhibition of host PARP1 contributes to the anti-inflammatory and antitubercular activity of pyrazinamide. *Nat Commun* 2023. [PMID 38071218](https://pubmed.ncbi.nlm.nih.gov/38071218/) · [DOI](https://doi.org/10.1038/s41467-023-43937-1)
+- Kim JJ và cộng sự. Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action. *Cell Host Microbe* 2012. [PMID 22607799](https://pubmed.ncbi.nlm.nih.gov/22607799/) · [DOI](https://doi.org/10.1016/j.chom.2012.03.008)
+- Russell DG và cộng sự. How macrophage heterogeneity affects tuberculosis disease and therapy. *Nat Rev Immunol* 2025. [PMID 39774813](https://pubmed.ncbi.nlm.nih.gov/39774813/) · [DOI](https://doi.org/10.1038/s41577-024-01124-3)
 
 ### Tổng quan gần đây
 

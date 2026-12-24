@@ -130,6 +130,32 @@
     "en": "An rpoC substitution alone means little; alongside rpoB S450L it means a fit, transmissible resistant strain.",
     "vi": "Một thay thế ở rpoC đứng riêng thì ít ý nghĩa; đi cùng rpoB S450L thì có nghĩa là một chủng kháng thuốc có khả năng sinh tồn tốt và lây truyền được."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "In Georgia, multidrug resistance in lineage 4 always came with reduced transmission, but some lineage 2 genotypes were unaffected. Which explanation fits best?",
+    "vi": "Tại Georgia, lao đa kháng dòng 4 luôn đi kèm giảm lây truyền, còn một số kiểu gen dòng 2 thì không. Cách giải thích nào phù hợp nhất?"
+   },
+   "options": {
+    "en": [
+     "The cost of a resistance mutation depends on genetic background and compensatory mutations",
+     "Lineage 4 cannot become resistant",
+     "Lineage 2 carries no resistance mutations",
+     "S450L occurs only in lineage 4"
+    ],
+    "vi": [
+     "Cái giá của đột biến kháng thuốc phụ thuộc vào nền di truyền và đột biến bù trừ",
+     "Dòng 4 không thể kháng thuốc",
+     "Dòng 2 không mang đột biến kháng thuốc",
+     "S450L chỉ có ở dòng 4"
+    ]
+   },
+   "answer": 0,
+   "explain": {
+    "en": "This is epistasis: the effect of a mutation changes with the genetic variants already present.",
+    "vi": "Đây là tương tác gen: tác dụng của một đột biến thay đổi theo các biến thể di truyền có sẵn."
+   }
   }
  ]
 }

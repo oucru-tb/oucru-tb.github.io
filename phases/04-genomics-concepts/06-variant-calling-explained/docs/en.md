@@ -69,6 +69,16 @@ So roughly one true variant in seven to eight is missed, even in careful hands. 
 snp
 ```
 
+### Where analysis pipelines differ
+
+No pipeline is accepted as the gold standard for the *M. tuberculosis* complex ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)). Beyond thresholds for depth and allele fraction, pipelines differ in steps that are rarely mentioned:
+
+- **Duplicate removal.** This can have a large effect on the variants found and on allele fractions.
+- **Local realignment around indels.** This reduces false-positive SNPs caused by mapping artefacts, but is rarely used in tuberculosis pipelines.
+- **Detection limit for minority populations.** Proposed limits range from 10% to 75% and depend strongly on depth.
+
+Tuberculosis genomes have little diversity and accumulate mutations slowly. A few falsely called SNPs can therefore change a conclusion about transmission, or cause a relapse to be labelled a reinfection.
+
 ## See it in practice
 
 - **Read the depth and the allele fraction, not just the variant.** "*rpoB* S450L detected" means something different at 60 reads and 95% than at 11 reads and 38%.

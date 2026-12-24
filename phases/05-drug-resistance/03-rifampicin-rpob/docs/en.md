@@ -68,7 +68,21 @@ In a study of pretreatment isolates, patients who later relapsed had a mean rifa
 
 ### When immunity is weak, unfit mutants can survive
 
-A 2026 systematic review of 21 studies found that low-fitness *rpoB* mutations other than S450L were more common in advanced HIV infection, especially at codons 430, 435, 441 and 445. The authors propose that weakened immunity relaxes the selection against these strains ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). This is a hypothesis explaining an association. In practice, borderline mutations deserve a closer search in people with HIV.
+A 2026 systematic review of 21 studies found that low-fitness *rpoB* mutations other than S450L were more common in advanced HIV infection, especially at codons 430, 435, 441 and 445. The authors propose that weakened immunity relaxes the selection against these strains ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)).
+
+The original studies in this review do not fully agree:
+
+- In 312 genomes of drug-resistant strains from nine countries, low-fitness variants were found in 72.3% of people with HIV and 51.4% of those without. The adjusted odds ratio was 4.58 (95% CI 1.69 to 12.44).
+- A small study in Ethiopia pointed the same way (80.0% against 14.3%).
+- A study in Uganda found **no** significant difference.
+
+The authors state that causation has not been shown ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). In practice, borderline mutations deserve a closer search in people with HIV.
+
+### Borderline mutations still transmit
+
+Poor fitness in the laboratory does not mean a strain will disappear by itself. Among 394 multidrug-resistant isolates from Bangladesh, borderline *rpoB* mutations were found in transmission clusters about as often as common ones: 35.6% against 34.5% (Lempens and colleagues, cited in [Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)).
+
+In Ho Chi Minh City, a study of 200 people with both TB and HIV found that 16 of 18 rifampicin-resistant isolates (88.9%) carried a mutation in the RRDR (Mai and colleagues, cited in [Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). The other two are a reminder that tests covering only this region can miss resistance. The sample is small, so the proportion does not represent the whole country.
 
 ## See it in practice
 
@@ -87,6 +101,7 @@ The mirror case is worse: a true I491F strain reported as susceptible by Xpert, 
 - A report that names the nucleotide change resolves ambiguities that "resistance detected" cannot.
 - S450L makes RNA polymerase pause too often; mutations in *nusG*, not only in *rpoA* and *rpoC*, can compensate.
 - Rifampicin-susceptible strains still differ in tolerance and in minimum inhibitory concentration, and the latter is associated with relapse.
+- Low-fitness *rpoB* mutations are more common with HIV in some studies, but causation is unproven; borderline strains still transmit.
 
 ## Check yourself
 
@@ -118,4 +133,4 @@ The mirror case is worse: a true I491F strain reported as susceptible by Xpert, 
 - Eckartt KA et al. Compensatory evolution in NusG improves fitness of drug-resistant M. tuberculosis. *Nature* 2024. [PMID 38509362](https://pubmed.ncbi.nlm.nih.gov/38509362/) · [DOI](https://doi.org/10.1038/s41586-024-07206-5)
 - Vijay S et al. Rifampicin tolerance and growth fitness among isoniazid-resistant clinical *Mycobacterium tuberculosis* isolates from a longitudinal study. *Elife* 2024. [PMID 39250422](https://pubmed.ncbi.nlm.nih.gov/39250422/) · [DOI](https://doi.org/10.7554/elife.93243)
 - Colangeli R et al. Bacterial Factors That Predict Relapse after Tuberculosis Therapy. *N Engl J Med* 2018. [PMID 30157391](https://pubmed.ncbi.nlm.nih.gov/30157391/) · [DOI](https://doi.org/10.1056/nejmoa1715849)
-- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812) (abstract only read so far)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)

@@ -56,6 +56,24 @@ Các bệnh lý interferon điển hình là nhóm bệnh tự viêm do interfer
 - **Điều còn chưa rõ.** Cơ chế cụ thể interferon type I làm bệnh lao nặng lên vẫn chưa được hiểu đầy đủ. Khung lý thuyết này là một cách sắp xếp các quan sát, và tác giả trình bày nó như một giả thuyết cần kiểm chứng, không phải một kết luận đã được xác lập.
 - **Ý nghĩa trên lâm sàng.** Nếu tổn thương bắt nguồn từ việc ức chế các đáp ứng interleukin-1 và interferon γ, thì chặn tín hiệu interferon type I, hoặc phục hồi hai nhánh đáp ứng đó, là hướng điều trị nhắm vào vật chủ đáng xem xét. Đây là một đích tác động khác với các can thiệp nhắm vào TNF đang dùng trong phản ứng nghịch thường.
 
+### Bằng chứng gốc về thuốc ức chế TNF và bệnh lao
+
+[Keane 2001](https://doi.org/10.1056/nejmoa011110) phân tích 70 ca lao sau điều trị infliximab được báo cáo cho cơ quan quản lý thuốc Hoa Kỳ.
+
+| Đặc điểm | Kết quả |
+| --- | --- |
+| Thời gian từ khi bắt đầu thuốc đến khi mắc lao | Trung vị 12 tuần (từ 1 đến 52 tuần) |
+| Mắc lao sau ba lần truyền hoặc ít hơn | 48 người |
+| Lao ngoài phổi | 40 ca, tức hơn một nửa; trong đó 17 ca lao lan tràn |
+| Dùng thêm thuốc ức chế miễn dịch khác | 55 người |
+| Tử vong | 12 người, ít nhất 4 ca liên quan trực tiếp đến lao |
+
+Ở người không nhiễm HIV, lao ngoài phổi chỉ chiếm khoảng 18% và lao lan tràn chiếm dưới 2%. Tỷ lệ ước tính ở người viêm khớp dạng thấp tại Hoa Kỳ là 24,4 ca trên 100.000 người dùng infliximab trong một năm, so với tỷ lệ nền 6,2 ca trên 100.000 người mỗi năm (khoảng tin cậy 95% từ 0,6 đến 34,0).
+
+**Cần đọc số liệu này đúng mức.** Báo cáo tự nguyện thường bỏ sót ca bệnh và không có nhóm so sánh, nên các tác giả kết luận mối liên quan là mạnh nhưng chưa được chứng minh. Trong cùng thời gian chỉ có 9 ca lao được báo cáo ở người dùng etanercept, dù số người dùng hai thuốc tương đương. Khác biệt này có thể do cơ chế gắn TNF khác nhau, nhưng cũng có thể do nơi sử dụng thuốc khác nhau.
+
+**Hệ quả lâm sàng** vẫn còn nguyên giá trị: tìm nhiễm lao tiềm ẩn trước khi dùng thuốc, không dựa hoàn toàn vào phản ứng tuberculin vì kết quả có thể âm tính giả ở người suy giảm miễn dịch, và nghĩ đến lao ngoài phổi khi người bệnh sốt hoặc sụt cân trong những tháng đầu.
+
 ## Trong thực tế
 
 - **Trước thuốc sinh học.** Sàng lọc nhiễm lao (IGRA hoặc TST cùng triệu chứng và X-quang) trước khi dùng thuốc kháng TNF và các thuốc sinh học khác, và điều trị dự phòng nếu dương tính.
@@ -70,6 +88,7 @@ Các bệnh lý interferon điển hình là nhóm bệnh tự viêm do interfer
 - IL-1 và interferon type I kéo theo hai hướng ngược nhau.
 - U hạt người chứa nhiều tín hiệu điều hòa như PD-L1 và IDO1.
 - Sàng lọc nhiễm lao trước khi dùng thuốc sinh học ức chế miễn dịch.
+- Lao sau infliximab thường xuất hiện trong khoảng 12 tuần đầu và hơn một nửa là lao ngoài phổi.
 
 ## Tự kiểm tra
 

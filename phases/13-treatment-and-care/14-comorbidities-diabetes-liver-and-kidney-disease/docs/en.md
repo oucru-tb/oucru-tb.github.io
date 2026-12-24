@@ -41,6 +41,12 @@ Isoniazid, rifampicin and pyrazinamide are all hepatotoxic; pyrazinamide most of
 - Monitor liver tests frequently, not on a fixed calendar but according to how close to the margin the person is.
 - In acute hepatitis, defer treatment unless TB is life-threatening; if it is, use a non-hepatotoxic combination until the liver recovers.
 
+### Choosing a regimen in pre-existing liver disease
+
+The American Thoracic Society statement advises keeping isoniazid, and rifampicin above all, wherever possible, even with liver disease, because these drugs decide whether treatment works ([Saukkonen 2006](https://doi.org/10.1164/rccm.200510-1666st)). When baseline ALT is more than 3 times the upper limit of normal and TB is not the cause, one option leaves out pyrazinamide: isoniazid and rifampicin for 9 months, with ethambutol until susceptibility results are known.
+
+During treatment, some experts stop drugs at smaller rises in liver enzymes than usual when the patient has cirrhosis or encephalopathy. Lesson 13-09 covers restarting.
+
 ### Kidney disease
 
 Isoniazid and rifampicin are cleared mainly by the liver and need no adjustment. **Ethambutol and pyrazinamide** metabolites accumulate in renal impairment and are usually given three times weekly rather than daily when the glomerular filtration rate is low. Levofloxacin also needs interval adjustment. In people on haemodialysis, drugs are given after dialysis so they are not removed.

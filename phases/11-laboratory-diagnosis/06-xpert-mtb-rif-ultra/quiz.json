@@ -54,6 +54,32 @@
    }
   },
   {
+   "stage": "check",
+   "q": {
+    "en": "Why is Xpert Ultra not used to monitor treatment response?",
+    "vi": "Vì sao không dùng Xpert Ultra để theo dõi đáp ứng điều trị?"
+   },
+   "options": {
+    "en": [
+     "It is too slow",
+     "It detects DNA from dead bacilli as well as living ones",
+     "It only works on children",
+     "It cannot detect rifampicin resistance"
+    ],
+    "vi": [
+     "Xét nghiệm quá chậm",
+     "Xét nghiệm phát hiện ADN của cả vi khuẩn sống và vi khuẩn đã chết",
+     "Xét nghiệm chỉ dùng cho trẻ em",
+     "Xét nghiệm không phát hiện được kháng rifampicin"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The result can stay positive while treatment is working. Smear and culture are used instead.",
+    "vi": "Kết quả có thể còn dương tính dù điều trị đang có hiệu quả. Cần dùng soi đờm và nuôi cấy."
+   }
+  },
+  {
    "stage": "post",
    "q": {
     "en": "A trace result in a child with symptoms should be…",

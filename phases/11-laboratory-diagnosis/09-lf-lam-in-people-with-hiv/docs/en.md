@@ -40,6 +40,42 @@ This is unusual in TB diagnostics: most tests are judged on accuracy alone, and 
 {"items": [{"kind": "image", "src": "media/stamp-mortality.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6078909/", "title": "Deaths over 56 days in the STAMP trial", "note": "Chart A is everyone in the trial: the difference is not statistically significant (p = 0.086). Charts B (CD4 below 100) and D (haemoglobin below 8 g/dL) are the sicker groups, where the red intervention line falls below. The benefit is clearer in high-risk patients.", "credit": "Gupta-Wright A et al., Lancet 2018;392:292-301, Figure 3. CC BY 4.0.", "w": 756, "h": 867}]}
 ```
 
+### A close reading of LAM-RCT
+
+[Peter 2016](https://doi.org/10.1016/s0140-6736%2815%2901092-2) randomised 2,659 hospital inpatients with HIV and symptoms of tuberculosis at ten hospitals in four African countries. The main analysis included 2,528.
+
+| Outcome | LF-LAM group | Control group |
+| --- | --- | --- |
+| Death by week 8 | 261 of 1,257 (21%) | 317 of 1,271 (25%) |
+
+The absolute reduction was 4 percentage points (95% confidence interval 1 to 7). That is about 25 people tested to prevent one death. The adjusted risk ratio was 0.83 (0.73 to 0.96).
+
+Three points matter when reading it. The trial was not blinded. Of those screened, 29% had already started empirical treatment and were excluded. The trial used the old reference card and counted only grade 2 or higher on that card as positive.
+
+### Sensitivity by CD4 count
+
+[Meintjes 2024](https://doi.org/10.1056/nejmra2308181) set out the sensitivity of LF-LAM by degree of immunosuppression:
+
+| CD4 (cells/mm³) | Sensitivity |
+| --- | --- |
+| Above 200 | 16% |
+| 101 to 199 | 24% |
+| 100 or below | 54% |
+
+Sensitivity is also higher in inpatients (52%) than in outpatients (29%). These figures explain why recommendations give priority to people with low CD4 counts and severe illness.
+
+### Newer assays
+
+FujiLAM is more sensitive but varies between production lots. In a study in four African countries its sensitivity was 60%, against 40% for Alere LAM. In a seven-country study sensitivity was 54.4% and specificity only 85.2%. The second version has a pooled specificity of 95% (92 to 96), but a pooled sensitivity of 56% with a very wide interval, 33 to 76% ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)). WHO has not recommended FujiLAM.
+
+### A negative result is not enough to withhold treatment
+
+[Boyles 2026](https://doi.org/10.1016/s1473-3099%2826%2900351-8) apply the **therapeutic threshold**, the probability of disease above which the benefit of treatment exceeds its risk. Among severely ill inpatients with advanced HIV, about 40 to 50% have tuberculosis. With a pre-test probability of 50% and a negative likelihood ratio of 0.6, a negative LF-LAM lowers the probability only to about 38%. That is still far above the threshold, which may be as low as 5%.
+
+In the ATLAS trial, in people with HIV and sepsis, 51.6% were diagnosed with tuberculosis. Immediate treatment reduced deaths in that group but not in all participants taken together. LF-LAM plus sputum Xpert missed 17 of 54 people with tuberculosis in the blood (32%).
+
+The authors propose considering early empirical treatment, in parallel with testing and reassessment. This is their opinion. Current WHO guidance recommends empirical treatment only when there is no response to 3 to 5 days of broad-spectrum antibiotics.
+
 ### Who should be tested, per WHO
 
 LF-LAM is recommended for people living with HIV who have:
@@ -88,6 +124,7 @@ Grade 1 and above on the current reference card counts as positive. Two cautions
 - LAM-RCT showed lower 8-week mortality in inpatients with HIV and TB symptoms. STAMP, which screened all inpatients with HIV, showed no significant overall reduction, only signals in high-risk subgroups. This mortality evidence supports its use despite modest accuracy.
 - A positive result means start treatment and keep seeking confirmation, not stop testing.
 - Its value is that it needs no sputum, no instrument and no laboratory.
+- In severely ill people with advanced HIV, a negative LF-LAM does not exclude tuberculosis, because the post-test probability stays high.
 
 ## Check yourself
 
@@ -116,6 +153,9 @@ Grade 1 and above on the current reference card counts as positive. Two cautions
 - Gupta-Wright A et al. Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP). *Lancet* 2018. [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/S0140-6736(18)31267-4)
 - Bjerrum S et al. Lateral flow urine lipoarabinomannan assay for detecting active tuberculosis in people living with HIV. *Cochrane Database Syst Rev* 2019. [PMID 31633805](https://pubmed.ncbi.nlm.nih.gov/31633805/) · [DOI](https://doi.org/10.1002/14651858.CD011420.pub3)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Boyles T et al. Empiric tuberculosis treatment in hospitalised adults with advanced HIV disease in Africa: applying the therapeutic threshold to clinical practice. *Lancet Infect Dis* 2026. [PMID 42508442](https://pubmed.ncbi.nlm.nih.gov/42508442/) · [DOI](https://doi.org/10.1016/s1473-3099%2826%2900351-8)
+- Meintjes G et al. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/nejmra2308181)
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 
 ### Recent reviews
 

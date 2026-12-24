@@ -29,6 +29,20 @@ The reason is arithmetic. Smear misses about half of pulmonary TB and all resist
 4. **TB not detected, but clinical suspicion persists** → do not stop. Repeat on a better specimen, send culture, consider other specimen types, and consider treating on clinical grounds in a seriously ill patient.
 5. **Culture and DST in parallel** for everyone where resources allow, and always in previously treated patients and treatment failures.
 
+### Recent changes in the choice of first test
+
+The principle of the algorithm has not changed, but step 1 has more options ([Walzl 2026](https://doi.org/10.1016/j.lanmic.2026.101435), [Horne 2026](https://doi.org/10.1002/14651858.cd016396)).
+
+| Situation | Option |
+| --- | --- |
+| District level or above, sputum available | Xpert Ultra or Truenat |
+| Peripheral level without an Xpert machine | A near point-of-care molecular test; sensitivity about 7.5 percentage points below Xpert Ultra |
+| Adults and adolescents who cannot produce sputum | Tongue swab, under the WHO recommendation of [March 2026](https://www.who.int/news/item/24-03-2026-who-recommends-new-diagnostic-tools-to-help-end-tb) |
+| Very limited resources | Pooled sputum |
+| People with HIV who have symptoms or severe illness | Molecular test and LF-LAM in parallel |
+
+Near point-of-care tests do not report rifampicin resistance. If one is used at step 1, a positive result must be linked at once to a resistance test at step 2.
+
 ### Where the algorithm branches
 
 | Group | Change to the sequence |
@@ -110,6 +124,8 @@ An algorithm encodes the pre-test probability of each step. The same Xpert resul
 - Kay AW et al. Xpert MTB/RIF Ultra assay for tuberculosis disease and rifampicin resistance in children. *Cochrane Database Syst Rev* 2025. [PMID 41128098](https://pubmed.ncbi.nlm.nih.gov/41128098/) · [DOI](https://doi.org/10.1002/14651858.CD013359.pub4)
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
+- Walzl G et al. Advances in tuberculosis diagnostics and biomarkers, 2020-26: scientific evidence, recommendations, gaps, and developmental priorities. *Lancet Microbe* 2026. [PMID 42526490](https://pubmed.ncbi.nlm.nih.gov/42526490/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101435)
+- Horne DJ et al. Near point-of-care nucleic acid amplification tests (NPOC-NAATs) using respiratory specimens for detection of pulmonary tuberculosis. *Cochrane Database Syst Rev* 2026. [PMID 42852683](https://pubmed.ncbi.nlm.nih.gov/42852683/) · [DOI](https://doi.org/10.1002/14651858.cd016396)
 
 ### Recent reviews
 

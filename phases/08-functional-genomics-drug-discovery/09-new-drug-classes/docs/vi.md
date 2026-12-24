@@ -43,6 +43,10 @@ Một tìm kiếm có hệ thống trong y văn xác định được tám oxazo
 
 Kết luận của bài tổng quan đáng nêu thẳng: **linezolid dự kiến vẫn là thuốc chủ lực**, với sự quan tâm trở lại dành cho việc theo dõi nồng độ thuốc ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)). Một nhóm thuốc có sáu chất cùng họ còn khả thi vẫn chưa thay thế được chất đầu tiên.
 
+### Hai oxazolidinone đi trước
+
+Theo [Marais 2026](https://doi.org/10.1016/j.lanmic.2026.101442), trong thử nghiệm PanACEA SUDOCU-01, sutezolid có hoạt tính diệt khuẩn mạnh và được dung nạp tốt hơn linezolid. Trong thử nghiệm DECODE-01, liều tối ưu của delpazolid được xác định là 1.200 mg mỗi ngày. Cả hai thuốc vẫn ở giai đoạn 2, nên chưa có dữ liệu cho thấy chúng thay thế được linezolid trong phác đồ.
+
 ### Theo dõi nồng độ thuốc trong điều trị như một lời giải khác
 
 Linezolid có **dược động học phức tạp và khác nhau giữa các người bệnh**, nên là ứng viên tốt cho việc theo dõi nồng độ thuốc và tối ưu hóa liều ([Chen 2024](https://doi.org/10.3390/pharmaceutics16060818)).
@@ -109,3 +113,4 @@ Sutezolid đã hoàn thành giai đoạn 2 sớm với độ an toàn tốt hơn
 
 - Chen RH và cộng sự. New Oxazolidinones for Tuberculosis: Are Novel Treatments on the Horizon? *Pharmaceutics* 2024. [PMID 38931939](https://pubmed.ncbi.nlm.nih.gov/38931939/) · [DOI](https://doi.org/10.3390/pharmaceutics16060818)
 - Cross GB. New drugs for the management of tuberculosis. *Curr Opin Infect Dis* 2025. [PMID 40990707](https://pubmed.ncbi.nlm.nih.gov/40990707/) · [DOI](https://doi.org/10.1097/QCO.0000000000001156)
+- Marais BJ và cộng sự. Advances in tuberculosis treatment: novel regimens, new drug pipelines, host-directed therapies, and updated management guidelines. *Lancet Microbe* 2026. [PMID 42526491](https://pubmed.ncbi.nlm.nih.gov/42526491/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101442)

@@ -64,6 +64,20 @@ The practical question for a laboratory is what proportion its methods can detec
 
 *Source: Liu S et al. Heteroresistance in Mycobacterium tuberculosis: from molecular mechanisms to advanced detection. 2026. [PMID 42558156](https://pubmed.ncbi.nlm.nih.gov/42558156/)*
 
+### HIV and mutations with a high fitness cost
+
+Mutations in *rpoB* do not all cost the bacterium the same. S450L barely affects growth and so dominates among strains that spread. Many others slow growth. A 2026 systematic review of 21 studies asked whether these less fit mutations persist more easily in patients with weakened immunity ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)).
+
+| Study | With HIV | Without HIV | Comment |
+| --- | --- | --- | --- |
+| 312 genomes from 9 countries | 72.3% carried a low-fitness *rpoB* mutation | 51.4% | Adjusted odds ratio 4.58 (95% CI 1.69 to 12.44) |
+| Ethiopia | 80.0% | 14.3% | p = 0.041; small sample |
+| Uganda | | | No statistically significant difference |
+
+The result suggests that when immunity is weak there is less pressure removing unfit strains. The evidence is thin and inconsistent, so it is not yet a rule.
+
+**What it means for testing.** Some of these are borderline mutations that raise the rifampicin MIC only slightly. L430P, for example, was found in 13.9% of rifampicin-monoresistant isolates but 1.1% of multidrug-resistant ones. Of 10 L430P isolates tested, 7 read as susceptible at 0.5 µg/ml. A "susceptible" phenotypic result therefore does not rule out a mutation that matters. Nor are these mutations dead ends: in Bangladesh, 35.6% of isolates with borderline mutations were in transmission clusters, against 34.5% of those with common mutations.
+
 ## See it in practice
 
 - **Monotherapy is not only one drug in a prescription.** Functional monotherapy happens when a regimen contains only one drug the strain is still susceptible to, or when only one drug reaches the lesion.
@@ -77,13 +91,15 @@ The practical question for a laboratory is what proportion its methods can detec
 - Never add a single drug to a failing regimen.
 - Within one patient, resistance to the same drug can arise in several competing clones before one prevails.
 - Lineage 2 strains acquired resistance faster in one laboratory study, but others did not confirm a higher mutation rate.
+- *rpoB* mutations with a high fitness cost may be more common in patients with HIV, but studies disagree.
 
 ## Check yourself
 
 ```reveal
 [
  {"q": "Why does adding a single new drug to a failing four-drug regimen cause resistance to the new drug?", "a": "Because the population is already resistant to the other three. The new drug is therefore functional monotherapy, and the rare mutants resistant to it are selected."},
- {"q": "A sequencing report shows katG S315T in 23% of reads. What does this mean?", "a": "Heteroresistance: a resistant subpopulation is present but has not yet taken over. Treat as resistant, and expect it to rise if the drug pressure continues."}
+ {"q": "A sequencing report shows katG S315T in 23% of reads. What does this mean?", "a": "Heteroresistance: a resistant subpopulation is present but has not yet taken over. Treat as resistant, and expect it to rise if the drug pressure continues."},
+ {"q": "Phenotypic testing reads rifampicin susceptible but sequencing finds rpoB L430P. Can the mutation be ignored?", "a": "No. L430P is a borderline mutation that raises the MIC only slightly. In one study 7 of 10 isolates with it read as susceptible at 0.5 µg/ml. Check it against the WHO mutation catalogue and seek expert advice before choosing the regimen."}
 ]
 ```
 
@@ -102,6 +118,7 @@ The practical question for a laboratory is what proportion its methods can detec
 - Ford CB et al. Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis. *Nat Genet* 2013. [PMID 23749189](https://pubmed.ncbi.nlm.nih.gov/23749189/) · [DOI](https://doi.org/10.1038/ng.2656)
 - Werngren J, Hoffner SE. Drug-susceptible Mycobacterium tuberculosis Beijing genotype does not develop mutation-conferred resistance to rifampin at an elevated rate. *J Clin Microbiol* 2003. [PMID 12682139](https://pubmed.ncbi.nlm.nih.gov/12682139/) · [DOI](https://doi.org/10.1128/JCM.41.4.1520-1524.2003)
 - Castro RAD et al. The Genetic Background Modulates the Evolution of Fluoroquinolone-Resistance in Mycobacterium tuberculosis. *Mol Biol Evol* 2020. [PMID 31532481](https://pubmed.ncbi.nlm.nih.gov/31532481/) · [DOI](https://doi.org/10.1093/molbev/msz214)
+- Mukhtar M et al. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)
 
 ### Recent reviews
 

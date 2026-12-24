@@ -4,27 +4,27 @@
   {
    "stage": "pre",
    "q": {
-    "en": "In the Zambian all-forms cascade, where was the largest single loss?",
-    "vi": "Trong chuỗi chăm sóc tất cả thể bệnh ở Zambia, mất mát lớn nhất ở bước nào?"
+    "en": "In the 2018 Zambian all-forms cascade, where was the largest single loss?",
+    "vi": "Trong chuỗi chăm sóc mọi thể lao ở Zambia năm 2018, mất mát lớn nhất ở bước nào?"
    },
    "options": {
     "en": [
      "Between starting and completing treatment",
-     "Before diagnosis: a third never reached a diagnostic centre",
+     "Before testing: about 40% never accessed a test",
      "After treatment completion",
      "At registration"
     ],
     "vi": [
      "Giữa bắt đầu và hoàn thành điều trị",
-     "Trước khi chẩn đoán: một phần ba chưa bao giờ đến được cơ sở chẩn đoán",
+     "Trước xét nghiệm: khoảng 40% không tiếp cận được xét nghiệm",
      "Sau khi hoàn thành điều trị",
      "Ở bước đăng ký"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "66% reached a diagnostic centre, so a third were lost before that step.",
-    "vi": "66% đến được cơ sở chẩn đoán, nên một phần ba mất đi trước bước đó."
+    "en": "59.8% accessed testing, so about 40% were lost before that step.",
+    "vi": "59,8% tiếp cận được xét nghiệm, nên khoảng 40% mất đi trước bước đó."
    }
   },
   {
@@ -88,21 +88,21 @@
    "options": {
     "en": [
      "Resistant and susceptible cascades are similar",
-     "Losses compound: 36.0%, then 29.3%, then 22.8% completing treatment",
+     "66% reached a diagnostic centre, but only 7% were diagnosed and 2% completed treatment",
      "Everyone diagnosed completes treatment",
      "Diagnosis is the only problem"
     ],
     "vi": [
      "Chuỗi của bệnh kháng thuốc và nhạy cảm thuốc tương tự nhau",
-     "Mất mát cộng dồn: 36,0%, rồi 29,3%, rồi 22,8% hoàn thành điều trị",
+     "66% đến được cơ sở chẩn đoán nhưng chỉ 7% được chẩn đoán và 2% hoàn thành điều trị",
      "Mọi người được chẩn đoán đều hoàn thành điều trị",
      "Chẩn đoán là vấn đề duy nhất"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Drug-resistant cascades are shorter at every step, so fewer than a quarter complete.",
-    "vi": "Chuỗi của bệnh kháng thuốc ngắn hơn ở mọi bước, nên chưa tới một phần tư hoàn thành điều trị."
+    "en": "The largest loss is at diagnosis: most people reached a facility but were not identified as having multidrug-resistant TB.",
+    "vi": "Mất mát lớn nhất nằm ở khâu chẩn đoán: phần lớn người bệnh đến được cơ sở y tế nhưng không được xác định là lao đa kháng thuốc."
    }
   }
  ]

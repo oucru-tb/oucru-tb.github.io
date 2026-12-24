@@ -11,7 +11,7 @@
 
 ## Đặt vấn đề
 
-Test phân tử trả lời trong hai giờ. Nuôi cấy (nuôi cấy) mất hai đến sáu tuần. Vậy vì sao mọi chương trình chống lao quốc gia vẫn duy trì phòng nuôi cấy?
+Test phân tử trả lời trong hai giờ. Nuôi cấy mất hai đến sáu tuần. Vậy vì sao mọi chương trình chống lao quốc gia vẫn duy trì phòng nuôi cấy?
 
 Vì nuôi cấy là phương pháp thường quy duy nhất cho bạn một **vi khuẩn còn sống**. Từ chủng đó bạn có thể đo độ nhạy cảm với bất kỳ thuốc nào, kể cả thuốc không có bộ xét nghiệm đóng hộp nào bao phủ; bạn có thể định danh loài; bạn có thể giải trình tự toàn bộ hệ gen; và bạn có thể nói còn vi khuẩn sống hay không ở tháng thứ 5. Không xét nghiệm phân tử nào làm được những việc đó.
 
@@ -40,6 +40,18 @@ Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu 
 ### MGIT hoạt động thế nào
 
 Ống chứa một chất chỉ thị huỳnh quang bị oxy hòa tan dập tắt. Khi mycobacteria mọc lên, chúng tiêu thụ oxy, hiện tượng dập tắt mất đi và ống phát huỳnh quang. Máy đọc mỗi giờ một lần và báo khi phát hiện có mọc. Ống được báo chưa phải là kết quả: phải kiểm tra bằng nhuộm kháng acid và định danh, vì vi khuẩn tạp cũng tiêu thụ oxy.
+
+### Các hệ thống nuôi cấy lỏng tự động
+
+Các hệ thống tự động khác nhau ở tín hiệu dùng để nhận biết vi khuẩn mọc ([Kisa 2026](https://doi.org/10.1007/s10096-026-05688-x)).
+
+| Hệ thống | Tín hiệu |
+| --- | --- |
+| BACTEC MGIT 960 | Vi khuẩn tiêu thụ oxy làm chất chỉ thị phát huỳnh quang |
+| BacT/ALERT MP | Vi khuẩn tạo CO₂ làm đổi màu cảm biến |
+| VersaTREK | Vi khuẩn tiêu thụ oxy làm thay đổi áp suất trong chai |
+
+Cả ba hệ thống chỉ cho biết có vi sinh vật mọc. Việc xác định đó là *M. tuberculosis*, vi khuẩn lao không điển hình hay tạp khuẩn cần một bước riêng (bài 11-05).
 
 ### Ngày nay nuôi cấy được dùng để làm gì
 
@@ -101,10 +113,10 @@ Câu trả lời thực tế ở phần lớn phòng xét nghiệm tham chiếu 
 - Cruciani M và cộng sự. Meta-analysis of BACTEC MGIT 960 and BACTEC 460 TB, with or without solid media, for detection of mycobacteria. *J Clin Microbiol* 2004. [PMID 15131224](https://pubmed.ncbi.nlm.nih.gov/15131224/) · [DOI](https://doi.org/10.1128/JCM.42.5.2321-2325.2004)
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
+- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
 - Conceição EC và cộng sự. Mycobacterium tuberculosis cultured in MGIT media for whole-genome sequencing application: a systematic literature review and meta-analysis. *Microb Genom* 2025. [PMID 41277813](https://pubmed.ncbi.nlm.nih.gov/41277813/) · [DOI](https://doi.org/10.1099/mgen.0.001565) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645293/)
-- Kisa O. Current laboratory diagnostics for tuberculosis: from conventional approaches to next-generation molecular and immunological technologies. *Eur J Clin Microbiol Infect Dis* 2026. [PMID 42836916](https://pubmed.ncbi.nlm.nih.gov/42836916/) · [DOI](https://doi.org/10.1007/s10096-026-05688-x)

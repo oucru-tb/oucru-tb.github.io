@@ -52,6 +52,15 @@ The conclusion drawn is that expanding contact tracing to these index patients c
 
 Note the wording: these are "up to" figures across studies, not pooled estimates, so they set an upper bound rather than an expected value.
 
+### Index cases do not all transmit equally
+
+Most people with TB infect nobody or very few others. A minority give rise to most secondary cases ([Brown 2026](https://doi.org/10.1016/s1473-3099%2826%2900168-4)). This is **superspreading**, and it has two consequences for contact investigation:
+
+- **The average hides the variation.** Most investigations will find no cases, while a few find many. One investigation with no yield does not show that the procedure is poor.
+- **The data are easily biased.** Large outbreaks are more likely to be noticed and investigated. Missed index cases or transmission links also distort the estimates.
+
+Most of the evidence comes from places with a low TB burden, so apply it to Viet Nam with care. Lesson 06-05 gives the detailed figures.
+
 ### Who does the work
 
 In most high-burden settings contact investigation is carried out by **community health workers**, who visit households, list contacts, screen them and refer those who need testing.
@@ -121,3 +130,4 @@ The yield data support it: up to 8.1% of contacts of paediatric index patients h
 
 - Madan A et al. TB yields from expanded contact tracing investigations. *Public Health Action* 2025. [PMID 40028636](https://pubmed.ncbi.nlm.nih.gov/40028636/) · [DOI](https://doi.org/10.5588/pha.24.0052)
 - Izhar MD et al. mHealth-supported tuberculosis contact investigation by community health workers in high-burden countries: a scoping review. *Glob Health Action* 2026. [PMID 42261846](https://pubmed.ncbi.nlm.nih.gov/42261846/) · [DOI](https://doi.org/10.1080/16549716.2026.2684132)
+- Brown TS et al. Understanding and exploiting superspreading to disrupt Mycobacterium tuberculosis transmission. *Lancet Infect Dis* 2026. [PMID 42134384](https://pubmed.ncbi.nlm.nih.gov/42134384/) · [DOI](https://doi.org/10.1016/s1473-3099%2826%2900168-4)

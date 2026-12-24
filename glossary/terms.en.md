@@ -41,6 +41,35 @@
 | **Odds ratio** | The ratio of the odds of an outcome between two groups. Common in case-control studies; approximates relative risk when the outcome is rare. |
 | **Collateral sensitivity** | Resistance to one drug that increases susceptibility to another. |
 | **Drug tolerance** | Bacteria survive drug exposure for longer without a rise in minimum inhibitory concentration. |
+| **TBM (tuberculous meningitis)** | TB of the meninges and cerebrospinal fluid. Treat on strong suspicion without waiting for culture. |
+| **CNS-TB** | Umbrella term for TB meningitis, tuberculoma, tuberculous brain abscess and spinal cord TB. |
+| **Tuberculoma** | A granulomatous mass caused by TB, often in the brain. Not a cancer. |
+| **TPE (tuberculous pleural effusion)** | Fluid in the pleural space caused by TB, usually lymphocytic with few bacilli. |
+| **TBLA, LNTB (lymph node TB)** | TB of lymph nodes, most often in the neck. |
+| **STB (spinal TB, Pott's disease)** | TB of vertebrae and discs. Can cause kyphosis and paralysis. |
+| **OATB (osteoarticular TB)** | TB of bone or joint. The Vietnamese guideline treats it for 12 months. |
+| **TBP (tuberculous peritonitis)** | TB of the peritoneum, usually with ascites. Easily mistaken for peritoneal carcinomatosis. |
+| **ITB (intestinal TB)** | TB of the bowel, usually ileocaecal. Must be separated from Crohn's disease. |
+| **Miliary TB** | Blood-borne TB producing many tiny nodules in lungs and other organs. |
+| **UGTB, GUTB (urogenital TB)** | TB of the kidneys, urinary tract or genital organs. |
+| **CTB (cutaneous TB)** | A group of skin lesions caused by TB, including lupus vulgaris, verrucosa cutis and scrofuloderma. |
+| **OTB (ocular TB)** | TB of the eye, usually uveitis. A positive IGRA alone does not establish it. |
+| **Paradoxical reaction** | Inflammatory worsening or new lesions despite effective TB drugs. |
+| **Unmasking IRIS** | Undiagnosed TB that becomes apparent, with marked inflammation, after antiretroviral therapy starts. |
+| **ADA (adenosine deaminase)** | An enzyme that rises in tuberculous effusions. Supports but does not confirm the diagnosis. |
+| **Likelihood ratio** | How much a test result raises or lowers the odds of disease. |
+| **Composite reference standard** | A rule combining several findings to define disease when no single test is perfect. |
+| **Disease spectrum** | The range from infection through asymptomatic disease to overt disease. |
+| **Care cascade** | The steps from detection to cure, used to see where patients are lost. |
+| **Superspreading** | A few patients causing most of the transmission. |
+| **Epistasis** | The effect of one mutation depends on another in the same genome. |
+| **Autophagy** | The process by which a cell encloses and digests its own contents, including bacteria. |
+| **NAT2 genotype** | Sets the speed of isoniazid acetylation. Fast acetylators clear the drug quickly; slow acetylators have higher levels and more toxicity. |
+| **Asymptomatic TB** | TB disease shown by bacteriology or imaging in someone who reports no symptoms at screening. Different from TB infection. |
+| **Therapeutic threshold** | The probability of disease above which treating now does more good than harm. |
+| **Reproducibility** | How consistently a test or analysis gives the same result when repeated. |
+| **Fitness cost** | The loss of growth or transmission that a resistance mutation causes. |
+| **IS6110 insertion** | A mobile DNA element characteristic of the M. tuberculosis complex, used for detection and typing. |
 
 ## Sources
 

@@ -1,0 +1,109 @@
+{
+ "questions": [
+  {
+   "stage": "pre",
+   "q": {
+    "en": "Urine has many white cells but routine culture is repeatedly negative. What should be added?",
+    "vi": "Nước tiểu có nhiều bạch cầu nhưng cấy thường nhiều lần không mọc. Cần làm thêm gì?"
+   },
+   "options": {
+    "en": [
+     "Another broad-spectrum antibiotic",
+     "Mycobacterial culture and Xpert on several morning samples",
+     "Nothing, the sample is contaminated",
+     "Urine LAM in everyone"
+    ],
+    "vi": [
+     "Thêm một kháng sinh phổ rộng",
+     "Nuôi cấy mycobacteria và Xpert trên nhiều mẫu buổi sáng",
+     "Không cần, mẫu bị nhiễm bẩn",
+     "LAM nước tiểu cho mọi người"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Sterile pyuria is a classic clue to urinary TB. Bacilli are shed intermittently, so several samples are needed.",
+    "vi": "Tiểu mủ vô khuẩn là manh mối kinh điển của lao tiết niệu. Vi khuẩn thải từng đợt nên cần nhiều mẫu."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Why repeat ultrasound some weeks into treatment for ureteric TB?",
+    "vi": "Vì sao phải siêu âm lại sau vài tuần điều trị lao niệu quản?"
+   },
+   "options": {
+    "en": [
+     "To measure drug levels",
+     "Healing can tighten a stricture and silently damage the kidney",
+     "To replace urine culture",
+     "It is needed only if there is pain"
+    ],
+    "vi": [
+     "Để đo nồng độ thuốc",
+     "Lành sẹo có thể làm hẹp nặng thêm và hỏng thận mà không đau",
+     "Để thay cho cấy nước tiểu",
+     "Chỉ cần khi có đau"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Early stenting or nephrostomy was linked to half the chance of nephrectomy in one retrospective study.",
+    "vi": "Trong một nghiên cứu hồi cứu, đặt ống thông hoặc dẫn lưu thận sớm giảm một nửa khả năng phải cắt thận."
+   }
+  },
+  {
+   "stage": "check",
+   "q": {
+    "en": "Which organ is involved most often in female genital TB?",
+    "vi": "Cơ quan nào hay bị nhất trong lao sinh dục nữ?"
+   },
+   "options": {
+    "en": [
+     "Cervix",
+     "Fallopian tubes",
+     "Vagina",
+     "Vulva"
+    ],
+    "vi": [
+     "Cổ tử cung",
+     "Vòi tử cung",
+     "Âm đạo",
+     "Âm hộ"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "The tubes are involved in 90 to 100%, usually on both sides, which explains the infertility.",
+    "vi": "Vòi tử cung bị ở 90 đến 100% người bệnh, thường cả hai bên, nên hay gây vô sinh."
+   }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "What did the trial of 9 versus 6 months in female genital TB show?",
+    "vi": "Thử nghiệm so sánh 9 tháng với 6 tháng trong lao sinh dục nữ cho kết quả gì?"
+   },
+   "options": {
+    "en": [
+     "9 months doubled the pregnancy rate",
+     "Similar response, relapse and pregnancy",
+     "6 months failed in most women",
+     "Neither regimen worked"
+    ],
+    "vi": [
+     "9 tháng làm tăng gấp đôi tỷ lệ có thai",
+     "Đáp ứng, tái phát và có thai tương tự nhau",
+     "6 tháng thất bại ở phần lớn phụ nữ",
+     "Cả hai đều không có hiệu quả"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "Complete response was 95.3% and 97.7%, and pregnancy 23.2% and 21.3%.",
+    "vi": "Đáp ứng hoàn toàn là 95,3% và 97,7%; có thai là 23,2% và 21,3%."
+   }
+  }
+ ],
+ "lesson": "12-15"
+}

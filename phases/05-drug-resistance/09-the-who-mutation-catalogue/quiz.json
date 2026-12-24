@@ -104,6 +104,32 @@
     "en": "Compensatory mutations are the clearest TB example, and they are the subject of lesson 05-12.",
     "vi": "Đột biến bù trừ là ví dụ rõ nhất trong bệnh lao, và đó là nội dung của bài 05-12."
    }
+  },
+  {
+   "stage": "post",
+   "q": {
+    "en": "Why are most Rv0678 variants hard to grade with confidence?",
+    "vi": "Vì sao phần lớn biến thể Rv0678 khó được xếp loại chắc chắn?"
+   },
+   "options": {
+    "en": [
+     "The gene has no link to resistance",
+     "Most variants are seen in only one or two isolates",
+     "The gene cannot be sequenced",
+     "WHO does not grade bedaquiline mutations"
+    ],
+    "vi": [
+     "Vì gen này không liên quan đến kháng thuốc",
+     "Vì phần lớn biến thể chỉ gặp ở một hoặc hai chủng",
+     "Vì gen này không giải trình tự được",
+     "Vì WHO không xếp loại đột biến với bedaquiline"
+    ]
+   },
+   "answer": 1,
+   "explain": {
+    "en": "In South Africa, 58 of 73 variants were seen in only one or two isolates.",
+    "vi": "Tại Nam Phi, 58 trong 73 biến thể chỉ gặp ở một hoặc hai chủng."
+   }
   }
  ]
 }

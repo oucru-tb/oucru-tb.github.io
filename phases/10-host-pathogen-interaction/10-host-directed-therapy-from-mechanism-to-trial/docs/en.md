@@ -25,12 +25,28 @@ So the target is not always killing bacteria faster. Often it is protecting the 
 
 | Mechanism | Example | Evidence level |
 | --- | --- | --- |
-| Enhancing macrophage killing | Metformin, via AMPK, mitochondrial reactive oxygen species and phagosome-lysosome fusion | Preclinical plus observational human data |
+| Enhancing macrophage killing | Metformin, via AMPK, mitochondrial reactive oxygen species and phagosome-lysosome fusion | Preclinical, observational human data, and one trial with no microbiological benefit |
 | Restoring the inflammatory balance | Anti-inflammatory or pro-inflammatory agents chosen by LTA4H genotype | Mechanism plus genotype-associated outcomes; a 2026 randomised trial did not support withholding dexamethasone by genotype |
 | Limiting tissue destruction | Phosphodiesterase inhibitors, matrix metalloproteinase inhibitors | Phase 2 |
 | Modulating metabolism | mTOR inhibition with everolimus | Phase 2 |
 
 **Metformin.** Singhal and colleagues showed metformin reduces intracellular Mtb growth in an AMPK-dependent manner, controls drug-resistant strains, increases mitochondrial reactive oxygen species and facilitates phagosome-lysosome fusion. In mice it reduced pathology and enhanced the efficacy of conventional drugs; in two human cohorts, metformin use was associated with better control and less severe disease. Note what that last clause is: an association in observational data from people taking metformin for diabetes.
+
+### Antituberculosis drugs also need the host cell
+
+[Kim 2012](https://doi.org/10.1016/j.chom.2012.03.008) showed that the line between a drug that kills bacteria and a host-directed drug is not sharp. In mouse macrophages infected with *M. tuberculosis*, isoniazid and pyrazinamide increased autophagy and promoted phagosome maturation. There are three steps:
+
+1. The bacteria convert the prodrug to its active form and generate hydroxyl radicals.
+2. The host cell produces more reactive oxygen species, in the cytoplasm and in mitochondria.
+3. Reactive oxygen species switch on autophagy.
+
+None of this happened when macrophages were infected with isoniazid-resistant *katG* mutants or pyrazinamide-resistant *pncA* mutants. The signal therefore starts with the action of the drug on the bacterium. Two bacteriostatic drugs, chloramphenicol and tetracycline, did not induce autophagy either.
+
+In fruit flies that lacked the autophagy gene *atg7* and were infected with *M. marinum*, antibiotic treatment did not rescue survival. This suggests that autophagy is needed for the drugs to work in a living animal. These data come from mouse cells and flies and have not been shown in patients.
+
+### Metformin: from mechanism to trial
+
+A trial in Indian tuberculosis patients without diabetes showed no effect of metformin on microbiological endpoints. Patients given metformin did have fewer cavities and less inflammation at week 8 ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). Once again, the choice of endpoint decides the conclusion.
 
 ### The trial that tested four at once
 
@@ -57,7 +73,7 @@ The interpretation is the point: two agents improved lung function recovery with
 - **Endpoint choice decides the answer.** Culture conversion would have called this trial negative.
 - **The p values are marginal and the trial is phase 2.** These are signals to take into phase 3, not conclusions.
 - **Harm is real.** Two of the four agents caused serious adverse events; adding drugs to a six-month regimen is not free.
-- **Observational human data on repurposed drugs are weak evidence.** The metformin association comes from people with diabetes, who differ in many ways from people without it.
+- **Observational human data on repurposed drugs are weak evidence.** The metformin association comes from people with diabetes, who differ in many ways from people without it; one randomised trial showed no microbiological benefit.
 
 ```reveal
 [
@@ -95,6 +111,7 @@ The interpretation is the point: two agents improved lung function recovery with
 - Wallis RS et al. Adjunctive host-directed therapies for pulmonary tuberculosis: a prospective, open-label, phase 2, randomised controlled trial. *Lancet Respir Med* 2021 (correction: *Lancet Respir Med* 2021;9:e55). [PMID 33740465](https://pubmed.ncbi.nlm.nih.gov/33740465/) · [DOI](https://doi.org/10.1016/S2213-2600(20)30448-3)
 - Singhal A et al. Metformin as adjunct antituberculosis therapy. *Sci Transl Med* 2014. [PMID 25411472](https://pubmed.ncbi.nlm.nih.gov/25411472/) · [DOI](https://doi.org/10.1126/scitranslmed.3009885)
 - Tobin DM et al. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Kim JJ et al. Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action. *Cell Host Microbe* 2012. [PMID 22607799](https://pubmed.ncbi.nlm.nih.gov/22607799/) · [DOI](https://doi.org/10.1016/j.chom.2012.03.008)
 
 ### Recent reviews
 

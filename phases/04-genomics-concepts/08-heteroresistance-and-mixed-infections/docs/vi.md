@@ -66,6 +66,17 @@ Một lần gọi hỗn hợp ở mức 3 đến 10% trong một gen duy nhất,
 snp-distance
 ```
 
+### Từ người bệnh đến dữ liệu: bốn lần lấy mẫu
+
+Quần thể vi khuẩn thấy được trong dữ liệu chỉ là phần còn lại sau nhiều lần chọn lọc ([Meehan 2019](https://doi.org/10.1038/s41579-019-0214-5)):
+
+1. Đờm không đại diện cho toàn bộ vi khuẩn trong người bệnh, vì các tổn thương khác nhau có thể chứa các quần thể khác nhau.
+2. Chủng nuôi cấy nhiều khả năng không đại diện cho quần thể trong đờm.
+3. DNA được giải trình tự có thể không đại diện cho chủng nuôi cấy.
+4. Quy trình phân tích chỉ báo các biến thể vượt quá giới hạn phát hiện của nó.
+
+Quần thể kháng thuốc từ 1% trở lên được coi là có ý nghĩa lâm sàng, trong khi giới hạn phát hiện của các quy trình giải trình tự toàn hệ gen thường từ 10% trở lên. Vì vậy, kết quả "không phát hiện kháng thuốc dị hợp" không loại trừ được quần thể kháng thuốc thiểu số. Khả năng nhận ra nhiễm hỗn hợp cũng phụ thuộc vào tỷ lệ giữa hai chủng và số đa hình đơn nucleotide khác nhau giữa chúng.
+
 ## Trong thực tế
 
 - **Luôn báo tỷ lệ allele.** "*rv0678* dịch khung, 42% của 88 read" là diễn giải được. "Phát hiện *rv0678* dịch khung" thì không.
@@ -86,6 +97,7 @@ snp-distance
 - Biến thể kháng thuốc dị hợp tồn tại dai dẳng hoặc trở thành cố định ở 85% người bệnh có chủng nhiều thời điểm; kháng thuốc mới xuất hiện ở 3%.
 - Chỉ ở một ca có thể thấy biến thể tần suất thấp trước khi kháng thuốc xuất hiện, nên việc dự đoán từ trình tự vẫn chưa giải quyết được.
 - Phải loại trừ index hopping, nhiễm tạp và gióng sai trước khi coi một lần gọi hỗn hợp là sinh học.
+- Quần thể kháng thuốc từ 1% đã có ý nghĩa lâm sàng, nhưng giải trình tự toàn hệ gen thường chỉ phát hiện từ khoảng 10% trở lên.
 
 ## Thuật ngữ chính
 

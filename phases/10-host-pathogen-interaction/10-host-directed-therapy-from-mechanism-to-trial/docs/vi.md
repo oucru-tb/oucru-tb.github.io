@@ -25,12 +25,28 @@ Vậy đích nhắm không phải lúc nào cũng là giết vi khuẩn nhanh h�
 
 | Cơ chế | Ví dụ | Mức bằng chứng |
 | --- | --- | --- |
-| Tăng khả năng diệt khuẩn của đại thực bào | Metformin, qua AMPK, gốc oxy hoạt động ở ty thể và hợp nhất phagosome với lysosome | Tiền lâm sàng cộng dữ liệu quan sát ở người |
+| Tăng khả năng diệt khuẩn của đại thực bào | Metformin, qua AMPK, gốc oxy hoạt động ở ty thể và hợp nhất phagosome với lysosome | Tiền lâm sàng, dữ liệu quan sát ở người và một thử nghiệm không cho thấy lợi ích vi sinh |
 | Khôi phục cán cân viêm | Thuốc chống viêm hoặc gây viêm chọn theo kiểu gen LTA4H | Cơ chế cộng kết cục gắn với kiểu gen; thử nghiệm ngẫu nhiên năm 2026 không ủng hộ việc bỏ dexamethasone theo kiểu gen |
 | Hạn chế phá hủy mô | Thuốc ức chế phosphodiesterase, ức chế matrix metalloproteinase | Pha 2 |
 | Điều chỉnh chuyển hóa | Ức chế mTOR bằng everolimus | Pha 2 |
 
 **Metformin.** Singhal và cộng sự cho thấy metformin làm giảm tăng trưởng Mtb nội bào theo cơ chế phụ thuộc AMPK, kiểm soát được cả chủng kháng thuốc, làm tăng gốc oxy hoạt động ở ty thể và thúc đẩy hợp nhất phagosome với lysosome. Trên chuột, nó giảm tổn thương bệnh lý và tăng hiệu lực của thuốc kinh điển; trên hai đoàn hệ người, việc dùng metformin gắn với kiểm soát bệnh tốt hơn và bệnh nhẹ hơn. Hãy chú ý vế cuối cùng là gì: một mối liên quan trong dữ liệu quan sát ở những người dùng metformin để trị đái tháo đường.
+
+### Thuốc kháng lao cũng cần tế bào ký chủ
+
+[Kim 2012](https://doi.org/10.1016/j.chom.2012.03.008) cho thấy ranh giới giữa thuốc diệt vi khuẩn và thuốc hướng ký chủ không hoàn toàn rõ. Trong đại thực bào chuột nhiễm *M. tuberculosis*, isoniazid và pyrazinamide làm tăng tự thực (autophagy) và thúc đẩy thể thực bào trưởng thành. Chuỗi tác động gồm ba bước:
+
+1. Vi khuẩn chuyển tiền thuốc thành dạng có hoạt tính và tạo ra gốc hydroxyl.
+2. Tế bào ký chủ tăng tạo gốc oxy hoạt động trong bào tương và trong ty thể.
+3. Gốc oxy hoạt động kích hoạt tự thực.
+
+Hiện tượng này không xảy ra khi đại thực bào nhiễm chủng kháng isoniazid do đột biến *katG* hoặc chủng kháng pyrazinamide do đột biến *pncA*. Như vậy, tín hiệu bắt nguồn từ tác động của thuốc lên vi khuẩn. Hai thuốc kìm khuẩn chloramphenicol và tetracycline cũng không gây tự thực.
+
+Trên ruồi giấm thiếu gen tự thực *atg7* và nhiễm *M. marinum*, điều trị kháng sinh không khôi phục được khả năng sống sót. Kết quả này gợi ý rằng tự thực cần cho hiệu quả của thuốc trong cơ thể sống. Đây là dữ liệu trên tế bào chuột và ruồi giấm, chưa được chứng minh ở người bệnh.
+
+### Metformin: từ cơ chế đến thử nghiệm
+
+Thử nghiệm ở người bệnh lao không mắc đái tháo đường tại Ấn Độ không cho thấy metformin có hiệu quả trên các tiêu chí vi sinh. Tuy nhiên, nhóm dùng metformin có ít hang lao hơn và ít viêm hơn ở tuần thứ 8 ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). Kết quả này một lần nữa cho thấy tiêu chí đánh giá quyết định kết luận.
 
 ### Thử nghiệm kiểm chứng bốn thuốc cùng lúc
 
@@ -76,7 +92,7 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 ## Ý chính
 
 - Điều trị hướng ký chủ nhắm tới rút ngắn điều trị, ngăn kháng thuốc và quan trọng nhất là hạn chế tổn thương phổi còn lại sau khi khỏi bệnh.
-- Metformin tăng khả năng diệt khuẩn của đại thực bào qua AMPK và cải thiện kết cục trên chuột, nhưng dữ liệu ủng hộ ở người là dữ liệu quan sát.
+- Metformin tăng khả năng diệt khuẩn của đại thực bào qua AMPK và cải thiện kết cục trên chuột, nhưng dữ liệu ủng hộ ở người là dữ liệu quan sát; một thử nghiệm ngẫu nhiên không cho thấy lợi ích vi sinh.
 - Trong một thử nghiệm ngẫu nhiên pha 2, CC-11050 và everolimus đều an toàn và mỗi thuốc giúp hồi phục FEV1 thêm khoảng 6% ở ngày 180, không ảnh hưởng nuôi cấy đờm; auranofin và ergocalciferol gây biến cố bất lợi nghiêm trọng.
 - Việc chọn tiêu chí đánh giá quyết định một liệu pháp bảo vệ phổi có vẻ hiệu quả hay không.
 - Kiểu gen có thể quyết định ai hưởng lợi từ thuốc chống viêm hỗ trợ, điều mà hiệu quả điều trị trung bình có thể che giấu.
@@ -95,6 +111,7 @@ Cách diễn giải mới là điều đáng nói: hai thuốc cải thiện h�
 - Wallis RS và cộng sự. Adjunctive host-directed therapies for pulmonary tuberculosis: a prospective, open-label, phase 2, randomised controlled trial. *Lancet Respir Med* 2021 (correction: *Lancet Respir Med* 2021;9:e55). [PMID 33740465](https://pubmed.ncbi.nlm.nih.gov/33740465/) · [DOI](https://doi.org/10.1016/S2213-2600(20)30448-3)
 - Singhal A và cộng sự. Metformin as adjunct antituberculosis therapy. *Sci Transl Med* 2014. [PMID 25411472](https://pubmed.ncbi.nlm.nih.gov/25411472/) · [DOI](https://doi.org/10.1126/scitranslmed.3009885)
 - Tobin DM và cộng sự. Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections. *Cell* 2012. [PMID 22304914](https://pubmed.ncbi.nlm.nih.gov/22304914/) · [DOI](https://doi.org/10.1016/j.cell.2011.12.023)
+- Kim JJ và cộng sự. Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action. *Cell Host Microbe* 2012. [PMID 22607799](https://pubmed.ncbi.nlm.nih.gov/22607799/) · [DOI](https://doi.org/10.1016/j.chom.2012.03.008)
 
 ### Tổng quan gần đây
 

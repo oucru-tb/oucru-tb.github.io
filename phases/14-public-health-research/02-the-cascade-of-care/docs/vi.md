@@ -36,15 +36,21 @@ Bước đầu tiên là một ước tính, không phải một con số đếm
 
 ### Đọc các chuỗi chăm sóc thực tế
 
-Hai ví dụ đã công bố ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)):
+Hình 1 của [Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4) trình bày bốn chuỗi chăm sóc ở hai quốc gia. Số người mắc bệnh ước tính ở bước 1 được lấy làm 100%.
 
-**Zambia, tất cả thể bệnh, lấy bước 1 là số mới mắc ước tính của WHO:** đến được cơ sở chẩn đoán 66%, được chẩn đoán 57%, được đăng ký và bắt đầu điều trị 52%, hoàn thành điều trị 46%, sống không tái phát 45%.
+| Bước | Zambia 2018, mọi thể lao | Zambia 2018, lao kháng rifampicin | Madagascar 2017, mọi thể lao | Madagascar 2017, lao đa kháng thuốc |
+| --- | --- | --- | --- | --- |
+| Tiếp cận được xét nghiệm | 59,8% | 52,3% | 83% | 66% |
+| Được chẩn đoán | 55,4% | 36,0% | 57% | 7% |
+| Được đăng ký và bắt đầu điều trị | 50,3% | 29,3% | 52% | 5% |
+| Hoàn thành điều trị | 45,1% | 22,8% | 46% | 2% |
+| Sống không tái phát sau 1 năm | Không đánh giá | Không đánh giá | 45% | 2% |
 
-**Zambia, bệnh kháng rifampicin:** 59,8% tiếp cận được xét nghiệm, 55,4% được chẩn đoán, 50,3% được thông báo và bắt đầu điều trị, 45,1% hoàn thành điều trị.
+Bảng số liệu cho thấy ba điều.
 
-**Madagascar, lao đa kháng thuốc (MDR-TB):** chuỗi tụt xuống 36,0%, rồi 29,3%, rồi 22,8% hoàn thành điều trị.
-
-Hình dạng của chuỗi cho thấy hai điều. Thứ nhất, **phần mất mát lớn nhất thường xảy ra trước khi chẩn đoán**: trong chuỗi tất cả thể bệnh ở Zambia, một phần ba số người chưa bao giờ đến được cơ sở chẩn đoán. Thứ hai, **chuỗi của bệnh kháng thuốc ngắn hơn ở mọi bước**, nên các mất mát cộng dồn lại; ở Madagascar, chưa tới một phần tư số người mắc lao đa kháng thuốc hoàn thành được điều trị.
+- **Phần lớn người bệnh bị mất dấu trước khi điều trị.** Ở Zambia, khoảng 40% số người mắc lao không tiếp cận được xét nghiệm. Ở Madagascar, mất mát lớn nhất nằm giữa bước tiếp cận xét nghiệm và bước chẩn đoán.
+- **Chuỗi chăm sóc lao kháng thuốc mất người bệnh nhiều hơn.** Tại Madagascar, 66% số người mắc lao đa kháng thuốc đến được cơ sở chẩn đoán nhưng chỉ 7% được chẩn đoán đúng là lao đa kháng thuốc.
+- **Hai quốc gia có kết quả cuối gần bằng nhau nhưng cần can thiệp khác nhau.** Tỷ lệ hoàn thành điều trị là 45,1% ở Zambia và 46% ở Madagascar. Zambia cần đưa người bệnh đến với xét nghiệm. Madagascar cần cải thiện khâu chẩn đoán.
 
 Một tỷ lệ điều trị thành công 85% tính trên bước 4 sẽ che gần như toàn bộ phần này.
 
@@ -61,6 +67,29 @@ Các tác giả, những người đã ước tính chuỗi chăm sóc ở Ấn 
 - **Báo cáo thiếu từ hệ thống y tế phân mảnh và tư nhân hóa.**
 - **Xét nghiệm lao không đồng nhất**, nên chữ "được chẩn đoán" không mang cùng một ý nghĩa ở mọi nơi.
 - **Không theo dõi sau điều trị**, khiến bước cuối, sống không tái phát, gần như không đo được.
+
+### Mất mát xảy ra ở khâu nào: so sánh giữa các quốc gia
+
+Một cách đọc khác là lấy tổng số người bị mất làm 100%, rồi xem mỗi khoảng trống chiếm bao nhiêu phần ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4), Hình 2).
+
+| Quốc gia, năm | Trước xét nghiệm | Giữa xét nghiệm và chẩn đoán | Giữa chẩn đoán và điều trị | Trong điều trị |
+| --- | --- | --- | --- | --- |
+| Ấn Độ, 2013 | 46,2% | 18,7% | 12,8% | 11,9% |
+| Madagascar, 2017 | 30,9% | 47,5% | 8,6% | 12,5% |
+| Nam Phi, 2020 | 38,2% | 9,9% | 14,0% | 37,9% |
+| Zambia, 2018 | 73,1% | 8,1% | 9,6% | 9,1% |
+
+Tại Zambia, gần ba phần tư tổng mất mát xảy ra trước xét nghiệm. Tại Nam Phi, mất mát trong điều trị gần bằng mất mát trước xét nghiệm. Vì vậy không thể áp dụng một gói can thiệp chung cho mọi quốc gia. Số liệu Ấn Độ từ bước 2 trở đi chỉ phản ánh khu vực y tế công.
+
+### Hai điểm cần thận trọng khi đọc bước 1 và bước 3
+
+**Bước 1 thường bị ước tính thấp.** Điều tra tỷ lệ hiện mắc quốc gia thường làm số ước tính tăng lên. Tại Ấn Độ, điều tra năm 2019 đến 2021 ghi nhận 312 ca trên 100.000 dân, trong khi ước tính của WHO năm 2015 là 195 ca trên 100.000 dân. Khi số người mắc bệnh thực tế cao hơn số ước tính, tỷ lệ mất mát cũng cao hơn tỷ lệ được báo cáo ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)).
+
+**Bước 3 có thể bị ước tính cao.** Ở một số quốc gia, trên 50% số ca lao phổi được báo cáo chỉ dựa vào lâm sàng hoặc X-quang. Một phần những người này có thể không mắc lao ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)).
+
+### Vì sao cần theo dõi thêm một năm sau điều trị
+
+Khoảng 91% số ca tái phát xảy ra trong năm đầu sau khi kết thúc điều trị. Vì vậy các tác giả đề nghị theo dõi mọi người bệnh ít nhất một năm và coi "sống không tái phát, không mắc bệnh phổi sau lao" là bước cuối của chuỗi chăm sóc ([Faust 2023](https://doi.org/10.1016/S1473-3099%2823%2900375-4)). Việc theo dõi này có ba lợi ích: đo được tỷ lệ khỏi bệnh bền vững, phát hiện sớm người tái phát và duy trì chăm sóc các bệnh đồng mắc. Bài 13-15 trình bày bệnh phổi sau lao.
 
 ### Chuỗi dự phòng
 
@@ -91,19 +120,21 @@ Nếu không có chuỗi chăm sóc thì phép so sánh này vô nghĩa. Nếu h
 ## Ý chính
 
 - Chuỗi chăm sóc cho thấy tỷ lệ người đạt từng mốc, từ gánh nặng bệnh trong quần thể đến sống không tái phát; các khoảng cách là số người mất đi.
-- Phần mất mát lớn nhất thường trước khi chẩn đoán: ở Zambia, một phần ba số người chưa bao giờ đến được cơ sở chẩn đoán.
-- Mất mát cộng dồn ở bệnh kháng thuốc: ở Madagascar, chưa tới một phần tư số người mắc lao đa kháng thuốc hoàn thành điều trị.
+- Phần lớn mất mát xảy ra trước khi điều trị: ở Zambia, khoảng 40% số người mắc lao không tiếp cận được xét nghiệm.
+- Mất mát nặng hơn ở lao kháng thuốc: tại Madagascar, chỉ 7% số người mắc lao đa kháng thuốc được chẩn đoán và 2% hoàn thành điều trị.
 - Việc đo lường bị cản trở do thiếu điều tra gánh nặng bệnh, hồ sơ giấy, báo cáo thiếu từ khu vực tư nhân, xét nghiệm không đồng nhất và không theo dõi sau điều trị.
 - Nghèo đói, chi phí thảm họa, vô gia cư, bị giam giữ, kỳ thị và các rào cản tiếp cận quyết định người bệnh mất đi ở đâu, dù phần lớn bằng chứng đó là quan sát.
+- Vị trí mất mát lớn nhất khác nhau giữa các quốc gia, nên can thiệp phải dựa trên số liệu tại chỗ.
+- Khoảng 91% số ca tái phát xảy ra trong năm đầu sau điều trị. Đây là lý do cần theo dõi thêm ít nhất một năm.
 
 ## Tự kiểm tra
 
 ```quiz
 [
- {"q": "Trong chuỗi chăm sóc tất cả thể bệnh ở Zambia, mất mát lớn nhất ở bước nào?", "options": ["Giữa bắt đầu và hoàn thành điều trị", "Trước khi chẩn đoán: một phần ba chưa bao giờ đến được cơ sở chẩn đoán", "Sau khi hoàn thành điều trị", "Ở bước đăng ký"], "answer": 1, "explain": "66% đến được cơ sở chẩn đoán, nên một phần ba mất đi trước bước đó."},
+ {"q": "Trong chuỗi chăm sóc mọi thể lao ở Zambia năm 2018, mất mát lớn nhất ở bước nào?", "options": ["Giữa bắt đầu và hoàn thành điều trị", "Trước xét nghiệm: khoảng 40% không tiếp cận được xét nghiệm", "Sau khi hoàn thành điều trị", "Ở bước đăng ký"], "answer": 1, "explain": "59,8% tiếp cận được xét nghiệm, nên khoảng 40% mất đi trước bước đó."},
  {"q": "Vì sao tỷ lệ điều trị thành công 85% có thể gây hiểu nhầm?", "options": ["Vì luôn sai", "Vì được tính trên những người đã bắt đầu điều trị, nên loại bỏ tất cả những người mất đi trước bước đó", "Vì bao gồm cả người chưa được chẩn đoán", "Vì đo tỷ lệ tái phát"], "answer": 1, "explain": "Chuỗi chăm sóc đưa những người chưa được chẩn đoán và chưa được đăng ký trở lại mẫu số."},
  {"q": "Vì sao bước cuối của chuỗi chăm sóc gần như không đo được?", "options": ["Vì không quan trọng", "Vì không có theo dõi sau điều trị, nên sống không tái phát hiếm khi được ghi nhận", "Vì trùng với bước 5", "Vì phòng xét nghiệm không báo cáo"], "answer": 1, "explain": "Theo dõi sau khi kết thúc điều trị là một trong những khoảng trống đo lường được nêu tên."},
- {"q": "Chuỗi chăm sóc lao đa kháng thuốc (MDR-TB) ở Madagascar cho thấy điều gì?", "options": ["Chuỗi của bệnh kháng thuốc và nhạy cảm thuốc tương tự nhau", "Mất mát cộng dồn: 36,0%, rồi 29,3%, rồi 22,8% hoàn thành điều trị", "Mọi người được chẩn đoán đều hoàn thành điều trị", "Chẩn đoán là vấn đề duy nhất"], "answer": 1, "explain": "Chuỗi của bệnh kháng thuốc ngắn hơn ở mọi bước, nên chưa tới một phần tư hoàn thành điều trị."}
+ {"q": "Chuỗi chăm sóc lao đa kháng thuốc (MDR-TB) ở Madagascar cho thấy điều gì?", "options": ["Chuỗi của bệnh kháng thuốc và nhạy cảm thuốc tương tự nhau", "66% đến được cơ sở chẩn đoán nhưng chỉ 7% được chẩn đoán và 2% hoàn thành điều trị", "Mọi người được chẩn đoán đều hoàn thành điều trị", "Chẩn đoán là vấn đề duy nhất"], "answer": 1, "explain": "Mất mát lớn nhất nằm ở khâu chẩn đoán: phần lớn người bệnh đến được cơ sở y tế nhưng không được xác định là lao đa kháng thuốc."}
 ]
 ```
 

@@ -4,7 +4,7 @@
 
 Kho tổng hợp tài liệu kiến thức miễn phí, song ngữ (tiếng Anh và tiếng Việt) về bệnh lao dành cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Nội dung đi từ sinh học của *M. tuberculosis*, qua phòng xét nghiệm và lâm sàng, đến y tế công cộng. Đây là kho tài liệu kiến thức: không cần lập trình.
 
-> 171 bài · 15 giai đoạn · khoảng 150 giờ · tiếng Anh và tiếng Việt
+> 177 bài · 15 giai đoạn · khoảng 160 giờ · tiếng Anh và tiếng Việt
 
 **Trạng thái:** bản nháp ban đầu. 27 bài đã được viết bằng cả hai ngôn ngữ (toàn bộ Giai đoạn 01, phần miễn dịch cốt lõi của Giai đoạn 03 và các bài thử nghiệm). Mọi bài đã viết đều trích dẫn bài báo có trên PubMed hoặc tài liệu chính thức của WHO; các bài còn lại đang lên kế hoạch. Xem [ROADMAP.md](ROADMAP.md).
 
@@ -20,7 +20,7 @@ Tất cả bắt đầu với phần lõi chung, Giai đoạn 00 đến 03, sau 
 
 | Vị trí công việc | Dành cho ai | Số bài | Lộ trình chi tiết |
 | --- | --- | --- | --- |
-| Bác sĩ điều trị lao | Bác sĩ chẩn đoán và điều trị lao tại phòng khám lao, hô hấp, bệnh nhiệt đới, HIV hoặc nhi, từ tuyến huyện đến tuyến tỉnh. | 59 | [tb-physician.json](learning-paths/tb-physician.json) |
+| Bác sĩ điều trị lao | Bác sĩ chẩn đoán và điều trị lao tại phòng khám lao, hô hấp, bệnh nhiệt đới, HIV hoặc nhi, từ tuyến huyện đến tuyến tỉnh. | 85 | [tb-physician.json](learning-paths/tb-physician.json) |
 | Cán bộ xét nghiệm vi sinh lao | Nhà vi sinh và kỹ thuật viên xét nghiệm làm việc tại phòng xét nghiệm nuôi cấy, sinh học phân tử hoặc phòng xét nghiệm lao tham chiếu. | 52 | [lab-scientist.json](learning-paths/lab-scientist.json) |
 | Chuyên viên tin sinh học hệ gen | Chuyên viên tin sinh học và khoa học dữ liệu phân tích dữ liệu sequencing (giải trình tự) vi khuẩn lao cho kháng thuốc, giám sát hoặc nghiên cứu. | 63 | [genomics-bioinformatician.json](learning-paths/genomics-bioinformatician.json) |
 | Nghiên cứu viên miễn dịch và sinh học tế bào | Nhà khoa học phòng thí nghiệm và nghiên cứu sinh nghiên cứu tương tác vật chủ và vi khuẩn, đáp ứng miễn dịch, biomarker (chỉ dấu sinh học) hoặc vắc-xin. | 37 | [immunology-researcher.json](learning-paths/immunology-researcher.json) |

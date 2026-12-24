@@ -77,7 +77,32 @@ Các chủng được thu thập từ năm 2009 và được chọn theo kiểu 
 
 ### Miễn dịch của người bệnh là một phần của phép tính
 
-Khả năng sinh tồn luôn gắn với một môi trường cụ thể. Các đột biến *rpoB* kém thích nghi gặp nhiều hơn ở người nhiễm HIV giai đoạn tiến triển, có thể vì áp lực miễn dịch đã yếu đi ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Một đột biến "thua" trong ống nghiệm vẫn có thể gây bệnh ở người suy giảm miễn dịch.
+Khả năng sinh tồn luôn gắn với một môi trường cụ thể. Các đột biến *rpoB* kém thích nghi gặp nhiều hơn ở người nhiễm HIV giai đoạn tiến triển, có thể vì áp lực miễn dịch đã yếu đi ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Quan hệ nhân quả chưa được chứng minh, và một nghiên cứu tại Uganda không thấy khác biệt này; số liệu cụ thể có ở bài 05-03. Một đột biến "thua" trong ống nghiệm vẫn có thể gây bệnh ở người suy giảm miễn dịch.
+
+### Nền di truyền của chủng quyết định cái giá của kháng thuốc
+
+Cùng một đột biến kháng thuốc có thể có cái giá khác nhau tùy dòng vi khuẩn. Tổng quan của Goig dẫn một nghiên cứu tại Georgia ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)):
+
+- Ở **dòng 2**, một số kiểu gen lao đa kháng lây truyền ngang với chủng nhạy thuốc cùng dòng. Các kiểu gen này mang S450L và có đột biến bù trừ ở RNA polymerase.
+- Ở **dòng 4**, lao đa kháng luôn đi kèm giảm khả năng lây truyền.
+
+Đột biến bù trừ còn đi kèm số lượng đột biến kháng thuốc nhiều hơn. Các tác giả cho rằng bù trừ giúp vi khuẩn nhân lên tốt hơn ngay trong cơ thể người bệnh, nhờ đó có thêm cơ hội tích lũy kháng thuốc ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)). Một giả thuyết khác là dòng 2 có tốc độ đột biến cao hơn, nhưng các thí nghiệm kiểm tra cho kết quả trái ngược nhau.
+
+Về thứ tự, kháng isoniazid thường xuất hiện trước kháng rifampicin. Với các thuốc khác, thứ tự khó dự đoán hơn ([Goig 2025](https://doi.org/10.1038/s41579-025-01159-w)).
+
+### Kiểu gen Bắc Kinh và tái phát tại Hà Nội
+
+Một nghiên cứu theo dõi 430 người bệnh lao phổi mới tại Hà Nội, thu nhận từ 2007 đến 2009 ([Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040)):
+
+| Kiểu gen | Tái phát trong thời gian theo dõi |
+| --- | --- |
+| Bắc Kinh hiện đại | 9 trong 80 (11,3%) |
+| Bắc Kinh cổ | 13 trong 143 (9,1%) |
+| Không phải Bắc Kinh | 6 trong 165 (3,6%) |
+
+Sau khi hiệu chỉnh theo kháng thuốc, kiểu gen Bắc Kinh hiện đại vẫn liên quan đến tái phát (tỷ số nguy cơ 3,29; KTC 95% 1,17 đến 9,27). Kháng rifampicin liên quan đến **thất bại điều trị** (tỷ số chênh hiệu chỉnh 6,64; KTC 95% 1,48 đến 29,73).
+
+Cần đọc các số liệu này thận trọng. Số ca tái phát ít, nên khoảng tin cậy rộng. Nghiên cứu không phân biệt tái phát do vi khuẩn cũ với nhiễm chủng mới. Phác đồ khi đó dài 8 tháng và chỉ có rifampicin trong 2 tháng đầu, khác với phác đồ hiện nay.
 
 ## Trong thực tế
 
@@ -94,6 +119,7 @@ Cách đọc như sau. Người bệnh mắc lao đa kháng tiên phát: họ đ
 - Đột biến bù trừ không làm thay đổi phác đồ; nó làm thay đổi mức ưu tiên dành cho điều tra người tiếp xúc.
 - Đột biến ở NusG cũng bù trừ cho kháng rifampicin; chỉ xét *rpoA* và *rpoC* là chưa đủ.
 - Trong một bộ chủng tại Việt Nam năm 2009, 19,5% chủng đa kháng mang đột biến bù trừ, nhiều hơn ở kiểu gen Bắc Kinh.
+- Cái giá của kháng thuốc phụ thuộc vào dòng vi khuẩn: tại Georgia, một số chủng đa kháng dòng 2 lây truyền ngang chủng nhạy, còn dòng 4 thì giảm.
 
 ## Tự kiểm tra
 
@@ -128,4 +154,5 @@ Cách đọc như sau. Người bệnh mắc lao đa kháng tiên phát: họ đ
 - Bastolla U và cộng sự. Fitness Effect of the Isoniazid Resistance Mutation S315T of the Catalase-Peroxidase Enzyme KatG of Mycobacterium tuberculosis. *Genome Biol Evol* 2025. [PMID 40580943](https://pubmed.ncbi.nlm.nih.gov/40580943/) · [DOI](https://doi.org/10.1093/gbe/evaf120)
 - Nguyen QH và cộng sự. Multi-drug resistance and compensatory mutations in Mycobacterium tuberculosis in Vietnam. *Trop Med Int Health* 2025. [PMID 40078052](https://pubmed.ncbi.nlm.nih.gov/40078052/) · [DOI](https://doi.org/10.1111/tmi.14104)
 - Silcocks M và cộng sự. Evolution and transmission of antibiotic resistance is driven by Beijing lineage *Mycobacterium tuberculosis* in Vietnam. *Microbiol Spectr* 2023. [PMID 37971428](https://pubmed.ncbi.nlm.nih.gov/37971428/) · [DOI](https://doi.org/10.1128/spectrum.02562-23)
-- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812) (mới đọc phần tóm tắt)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)
+- Hang NTL và cộng sự. Sublineages of Mycobacterium tuberculosis Beijing genotype strains and unfavorable outcomes of anti-tuberculosis treatment. *Tuberculosis (Edinb)* 2015. [PMID 25732626](https://pubmed.ncbi.nlm.nih.gov/25732626/) · [DOI](https://doi.org/10.1016/j.tube.2015.02.040)

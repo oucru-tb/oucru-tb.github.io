@@ -45,6 +45,25 @@ Do not reintroduce everything at once, and do not simply restart the same regime
 {"items": [{"kind": "image", "src": "media/antituberculosis-drug-liver-injury.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12149898/", "title": "Possible mechanisms of liver injury from isoniazid (INH), rifampicin (RIF) and pyrazinamide (PYZ)", "note": "Follow the isoniazid branch on the left: the enzyme NAT2 sets the pace of metabolism, and rifampicin pushes more isoniazid towards hydrazine. All three drugs lead to the same end, which is why they are reintroduced one at a time. The mechanisms are not fully understood.", "credit": "Kumar R et al., World J Hepatol 2025;17:106618, Figure 1. CC BY-NC 4.0.", "w": 771, "h": 411}]}
 ```
 
+### Restarting drugs after liver injury
+
+The American Thoracic Society statement sets out this sequence ([Saukkonen 2006](https://doi.org/10.1164/rccm.200510-1666st)):
+
+1. Stop when ALT exceeds 5 times the upper limit of normal, or 3 times with jaundice or hepatitis symptoms. Test for hepatitis A, B and C; ask about alcohol and other hepatotoxic drugs; look for biliary disease.
+2. If TB treatment must continue meanwhile, use at least three drugs with low liver toxicity.
+3. When ALT falls **below 2 times** the upper limit, restart rifampicin, with or without ethambutol.
+4. After **3 to 7 days**, restart isoniazid and recheck ALT.
+5. If symptoms return or ALT rises, stop the drug added last.
+6. If the injury was severe or prolonged and the patient tolerates rifampicin and isoniazid, **do not retry pyrazinamide**. Extend treatment to 9 months.
+
+Rifampicin comes back first because it is the most important drug in the regimen and only occasionally causes liver-cell injury by itself.
+
+The statement dates from 2006, and the restart sequence rests mainly on expert opinion. Where national guidance differs, follow national guidance.
+
+### Why some people are more prone to liver injury
+
+People who metabolise isoniazid slowly because of their *NAT2* gene have higher drug concentrations. Two meta-analyses found about threefold higher odds of liver injury in this group (odds ratio 3.15; 95% confidence interval 2.58 to 3.84 in one of them) ([Miyahara 2026](https://doi.org/10.1002/bcp.70931)). Lesson 13-10 covers dosing by genotype.
+
 ### QT prolongation in modern DR-TB regimens
 
 Bedaquiline, delamanid, clofazimine and the fluoroquinolones all prolong the QT interval, and modern regimens combine several of them. The practical rules: get a baseline ECG, correct potassium, magnesium and calcium, know the other QT-prolonging drugs the person takes, and use QTcF rather than an uncorrected QT. Act on a confirmed QTcF above 500 ms.
@@ -84,6 +103,7 @@ Both are linezolid. Anaemia is usually reversible on dose reduction or interrupt
 - WHO operational handbook on tuberculosis, Module 4: treatment — drug-resistant tuberculosis treatment. Latest edition. [WHO](https://www.who.int/publications/i/item/9789240107267)
 - Saukkonen JJ et al. An official ATS statement: hepatotoxicity of antituberculosis therapy. *Am J Respir Crit Care Med* 2006. [PMID 17021358](https://pubmed.ncbi.nlm.nih.gov/17021358/) · [DOI](https://doi.org/10.1164/rccm.200510-1666ST)
 - Conradie F et al. Bedaquiline-pretomanid-linezolid regimens for drug-resistant tuberculosis (ZeNix). *N Engl J Med* 2022. [PMID 36053506](https://pubmed.ncbi.nlm.nih.gov/36053506/) · [DOI](https://doi.org/10.1056/NEJMoa2119430)
+- Miyahara R et al. Implementation pathway of NAT2 genotype-guided isoniazid dosing in tuberculosis. *Br J Clin Pharmacol* 2026. [PMID 43069663](https://pubmed.ncbi.nlm.nih.gov/43069663/) · [DOI](https://doi.org/10.1002/bcp.70931)
 
 ### Recent reviews
 

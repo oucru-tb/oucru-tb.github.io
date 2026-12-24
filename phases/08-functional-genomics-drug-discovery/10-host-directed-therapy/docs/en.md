@@ -32,7 +32,7 @@ Giving the wrong one is harmful. **Distinguishing damage caused by immune defici
 
 ### What is actually recommended
 
-For tuberculosis, guideline-recommended host-directed therapy is limited to **adjuvant corticosteroids for tuberculous meningitis and for tuberculosis-associated immune reconstitution inflammatory syndrome in HIV-positive patients** ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). Everything else is investigational.
+For tuberculosis, guideline-recommended host-directed therapy is mainly **adjuvant corticosteroids for tuberculous meningitis and for tuberculosis-associated immune reconstitution inflammatory syndrome in HIV-positive patients**; some guidelines add pericardial tuberculosis ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). Everything else is investigational.
 
 Even that recommendation is under revision. A recent trial in **520 adults with tuberculous meningitis and HIV in Viet Nam and Indonesia showed no statistically significant benefit of adjuvant corticosteroids**, consistent with a meta-analysis giving a relative risk of **0.90 (95% confidence interval 0.77 to 1.05)** ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)). The European AIDS Clinical Society still recommends starting corticosteroids in this group, while the 2025 clinical practice guideline for tuberculous meningitis leaves the decision to the treating physician ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)).
 
@@ -45,12 +45,33 @@ Two other anti-inflammatory drugs have been tested in meningitis ([van Laarhoven
 
 For paradoxical inflammatory reactions in HIV-negative patients, case series support corticosteroids and other anti-inflammatory drugs; in steroid-refractory disease or where steroids should be spared, **TNF antagonists, interleukin-1 receptor antagonists and thalidomide** can be considered ([van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019)).
 
+### Each form of disease needs its own answer
+
+[van Laarhoven 2026](https://doi.org/10.1016/j.cmi.2026.11.019) summarise the evidence on corticosteroids by form of disease.
+
+| Situation | Evidence |
+| --- | --- |
+| Tuberculous meningitis without HIV | Recommended; dexamethasone 0.3 mg/kg for grade I, 0.4 mg/kg for grades II and III, tapered over 6 to 8 weeks |
+| Preventing TB-IRIS when starting antiretrovirals | About 30% fewer cases of IRIS in people with very low CD4 counts |
+| Disseminated TB in hospital inpatients with HIV | Prednisone did not improve survival in a trial of 732 patients (so far a conference abstract only) |
+| Pericardial tuberculosis | Less constrictive pericarditis (4.4% versus 7.8%; hazard ratio 0.56) but more cancers in people with HIV |
+| Pulmonary tuberculosis | No reduction in deaths or gain in microbiological response; not recommended |
+| Pleural tuberculosis | Not recommended routinely |
+
+The American Thoracic Society recommends, and WHO suggests, corticosteroids for pericardial tuberculosis. It is a third form with guideline support, besides meningitis and IRIS.
+
+### Biological drugs when corticosteroids are not enough
+
+For paradoxical reactions that do not respond to corticosteroids, evidence on infliximab comes only from small observational studies. In India, 30 patients given infliximab had less disability than 60 propensity-matched controls. In France, 14 of 18 patients (78%) had improved at one year. There is no randomised trial.
+
+Among drugs that boost immunity, aerosolised interferon-gamma was associated with faster smear conversion in cavitary disease; subcutaneous interferon-gamma was not. Rosuvastatin had no microbiological or clinical effect. Atorvastatin appeared to speed culture conversion in a small trial.
+
 ### The repurposed candidates
 
 | Candidate | Mechanism | Evidence |
 | --- | --- | --- |
 | Metformin | AMPK activation, mTORC1 suppression, autophagy induction, modulation of mitochondrial reactive oxygen species, reduced excessive inflammation | First clinical evidence across two cohorts showed it augments treatment; retrospective studies show lower active tuberculosis incidence in type 2 diabetes, dose-dependent; lower relapse in diabetic patients over three years; but a randomised trial gave **mixed results**, with inconsistent effects on sputum culture conversion |
-| Statins | Immunomodulatory and anti-inflammatory; simvastatin reduced bacterial burden in human macrophages and mice through autophagy and phagosome maturation; intracellular bacteria depend on host cholesterol metabolism | Preclinical |
+| Statins | Immunomodulatory and anti-inflammatory; simvastatin reduced bacterial burden in human macrophages and mice through autophagy and phagosome maturation; intracellular bacteria depend on host cholesterol metabolism | Mostly preclinical; small trials gave inconsistent results |
 | Vitamin D | Cathelicidin induction | Trials did not show significant improvement; benefit may be restricted to severe deficiency or certain vitamin D receptor genotypes |
 | Doxycycline | Broad matrix metalloproteinase inhibitor, reduces MMP-1 and MMP-9 in infected lung tissue | Phase 2 trial in South Africa to limit tissue damage |
 | NSAIDs | Cyclooxygenase inhibition, less prostaglandin E2; ibuprofen lowered lung bacterial burden in mice | Prostaglandin E2 has dual effects, so timing and dose need careful optimisation |
@@ -91,7 +112,7 @@ The guideline-recommended answer has been yes, but the recent trial in Viet Nam 
 
 - Host-directed therapy treats the host response, cannot select for bacterial resistance, and often uses repurposed drugs with known safety.
 - The choice depends on whether the problem is excessive inflammation or insufficient immunity, and telling them apart is difficult.
-- Guideline-recommended use is limited to corticosteroids in tuberculous meningitis and in tuberculosis-associated immune reconstitution syndrome in HIV; a recent trial in Viet Nam and Indonesia found no significant benefit in the latter group, and LTA4H genotype did not identify who could safely omit them.
+- Guidelines recommend corticosteroids mainly in tuberculous meningitis and in tuberculosis-associated immune reconstitution syndrome in HIV. In people with both tuberculous meningitis and HIV, a recent trial in Viet Nam and Indonesia found no statistically significant benefit, and LTA4H genotype did not identify who could safely omit them.
 - Checkpoint blockade can trigger reactivation through TNF dysregulation, matrix metalloproteinase activation and granuloma disintegration; more immune response is not better.
 - Undernutrition is the largest population-attributable risk factor for tuberculosis, exceeding HIV and diabetes in most high-burden settings.
 

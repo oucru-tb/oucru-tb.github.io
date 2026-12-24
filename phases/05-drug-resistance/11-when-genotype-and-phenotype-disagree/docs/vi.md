@@ -55,6 +55,25 @@ Như vậy, trong loạt nghiên cứu này, khi các phương pháp kiểu hìn
 4. **Kiểm tra tỷ lệ alen.** Tỷ lệ thấp gợi ý kháng thuốc không đồng nhất.
 5. **Quyết định sai lầm nào nặng hơn với người bệnh này.** Coi một chủng kháng thuốc là nhạy thuốc dẫn đến nguy cơ thất bại điều trị, mắc phải thêm kháng thuốc và lây truyền. Coi một chủng nhạy thuốc là kháng thuốc dẫn đến nhiều tháng chịu độc tính thuốc hàng hai không cần thiết. Với rifampicin, sai lầm thứ nhất thường nghiêm trọng hơn.
 
+### Thêm dữ liệu về bất đồng với rifampicin
+
+Một tổng quan hệ thống năm 2026 tập hợp các nghiên cứu về đột biến *rpoB* mức ranh giới ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Ba nghiên cứu gốc trong đó đáng chú ý:
+
+- **Nam Phi.** L430P gặp ở 32 trong 230 chủng chỉ kháng rifampicin (13,9%), nhưng chỉ ở 10 trong 889 chủng lao đa kháng (1,1%). Trong 10 chủng L430P được làm kháng sinh đồ, 7 chủng cho kết quả nhạy tại nồng độ tới hạn 0,5 µg/mL.
+- **California.** Trong 3.330 chủng, 16 chủng có kết quả phân tử và nuôi cấy khác nhau. Năm người bệnh thất bại điều trị hoặc tái phát.
+- **Bangladesh.** Đột biến mức ranh giới nằm trong cụm lây truyền với tỷ lệ tương đương đột biến thường gặp (35,6% so với 34,5%).
+
+Như vậy, khi một chủng **chỉ kháng rifampicin mà vẫn nhạy isoniazid**, khả năng gặp đột biến mức ranh giới cao hơn. Kết quả "nhạy" trên nuôi cấy ở trường hợp này cần được đối chiếu với tên đột biến.
+
+### Bất đồng với bedaquiline có quy luật khác
+
+Với bedaquiline, bất đồng xảy ra theo cả hai chiều. Trong nghiên cứu tại Nam Phi ([Roberts 2024](https://doi.org/10.1016/s2666-5247%2824%2900053-3)):
+
+- **Kiểu gen bất thường, kiểu hình nhạy.** 26 trong 77 chủng có MmpR5 bị cắt cụt (34%) được xếp là nhạy, vì nồng độ ức chế tối thiểu nằm sát ngưỡng 0,25 mg/L.
+- **Kiểu gen không có đột biến, kiểu hình kháng.** 8 trong 32 chủng kháng bedaquiline (25%) không có đột biến *mmpR5*. Các gen ứng viên khác cũng không giải thích được những chủng này.
+
+Vì vậy, với rifampicin, giải trình tự toàn bộ *rpoB* thường giải quyết được bất đồng. Với bedaquiline, cần đo nồng độ ức chế tối thiểu.
+
 ## Trong thực tế
 
 Xpert báo kháng rifampicin. MGIT báo nhạy. Giải trình tự tìm thấy *rpoB* L452P.
@@ -68,6 +87,8 @@ L452P là đột biến còn tranh cãi, và trong loạt nghiên cứu nêu tr�
 - Trong loạt 265 chủng, 11,7% bất đồng giữa hai phương pháp nuôi cấy, bất đồng vẫn tồn tại khi xét nghiệm lại ở 59%, và cả 10 chủng bất đồng được giải trình tự đều mang đột biến *rpoB* liên quan kháng thuốc.
 - L452P lặp lại trong loạt nghiên cứu đó và thuộc nhóm đột biến còn tranh cãi đã được nêu tên.
 - Xử lý bất đồng bằng cách nêu tên đột biến, đo MIC và kiểm tra tỷ lệ alen, rồi cân nhắc sai lầm nào gây hại hơn cho người bệnh này.
+- L430P gặp nhiều hơn ở chủng chỉ kháng rifampicin (13,9%) so với chủng lao đa kháng (1,1%) trong một nghiên cứu tại Nam Phi.
+- Bất đồng với bedaquiline xảy ra theo cả hai chiều, nên cần đo nồng độ ức chế tối thiểu.
 
 ## Tự kiểm tra
 
@@ -96,3 +117,5 @@ L452P là đột biến còn tranh cãi, và trong loạt nghiên cứu nêu tr�
 
 - Chen Y-L và cộng sự. Phenotypic discordance in rifampicin resistance detection among Mycobacterium tuberculosis isolates from China: insights from whole-genome sequencing and a structured literature review. *Microbiol Spectr* 2026. [PMID 42405793](https://pubmed.ncbi.nlm.nih.gov/42405793/) · [DOI](https://doi.org/10.1128/spectrum.03261-25)
 - Soidah S và cộng sự. Beyond Hotspot Mutations: Diagnostic Relevance of High Frequency, Low Frequency, and Disputed rpoB Variants in Rifampicin-Resistant Mycobacterium tuberculosis. *Pathogens* 2025. [PMID 41599000](https://pubmed.ncbi.nlm.nih.gov/41599000/) · [DOI](https://doi.org/10.3390/pathogens15010016)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)
+- Roberts LW và cộng sự. MmpR5 protein truncation and bedaquiline resistance in Mycobacterium tuberculosis isolates from South Africa: a genomic analysis. *Lancet Microbe* 2024. [PMID 38851206](https://pubmed.ncbi.nlm.nih.gov/38851206/) · [DOI](https://doi.org/10.1016/s2666-5247%2824%2900053-3)

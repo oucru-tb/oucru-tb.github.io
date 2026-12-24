@@ -62,11 +62,40 @@ A current review sets out the figures a clinician needs at the bedside ([Meintje
 | 101–199 | 24% | 20% |
 | ≤ 100 | 54% | 46% |
 
-**Paradoxical IRIS is common and mostly survivable.** In a meta-analysis it occurred in 18% of people with HIV-associated TB starting antiretroviral therapy, typically one to two weeks after starting or restarting it. 25% were hospitalised and 2% died of it. Central nervous system involvement is the most life-threatening form. Prednisone shortens hospital stay and reduces the need for therapeutic procedures.
+**Paradoxical IRIS is common and mostly survivable.** In a meta-analysis it occurred in 18% of people with HIV-associated TB starting antiretroviral therapy (another found 15.7%; see lesson 03-11), typically one to two weeks after starting or restarting it. 25% were hospitalised and 2% died of it. Central nervous system involvement is the most life-threatening form. Prednisone shortens hospital stay and reduces the need for therapeutic procedures.
 
 **The timing trade-off is explicit.** Starting antiretroviral therapy at about two weeks rather than eight weeks after TB treatment doubles the risk of IRIS, but mortality favours the earlier start in people with low CD4 counts. Other risk factors for IRIS are a low CD4 count, high viral load and extrapulmonary TB.
 
 **Drug interactions.** Every currently preferred antiretroviral regimen contains at least one drug with a clinically significant interaction with rifampicin and rifapentine. Dolutegravir can be given at 50 mg twice daily to overcome rifampicin induction. Rifabutin avoids the problem but is hard to obtain in high-burden countries. Efavirenz has no significant interaction but is no longer preferred, because of toxicity and a low genetic barrier to resistance.
+
+### Severe illness in hospital inpatients
+
+People with HIV admitted with TB often have systemic disease, not only lung disease ([Meintjes 2024](https://doi.org/10.1056/nejmra2308181)).
+
+- **Mycobacteraemia.** In high-burden countries almost half of inpatients with HIV-associated TB have *M. tuberculosis* in the blood. In a Ugandan study, 24% of people with HIV admitted with severe sepsis grew it from blood culture.
+- **Normal chest radiograph** in 8 to 29% of those with a positive sputum culture.
+- **Missed diagnosis.** In autopsy studies TB was undiagnosed at death in almost 50%.
+- **Combining tests.** Sputum Xpert plus urine LAM found 71% of cases in unselected inpatients. Urine LAM alone had a sensitivity of 52% in inpatients and 29% in outpatients.
+
+**Treating everyone with a low CD4 count empirically does not reduce deaths.** Trials of this approach showed no benefit. Decisions should rest on clinical assessment and tests in the individual patient. When illness is severe and suspicion high, however, do not wait for culture.
+
+**Early antiretroviral therapy helps most when CD4 is very low.** Starting at about week two cut mortality by 29% in people with CD4 below 50 cells/µL. In one South African study TB incidence was still about 4 times that of the community even with CD4 above 700 cells/µL, although ascertainment bias may have contributed.
+
+### Drug-resistant TB in people with HIV
+
+Short all-oral regimens work similarly with and without HIV in the trials that enrolled enough people with HIV ([Abadie 2026](https://doi.org/10.1097/coh.0000000000001003)).
+
+| Trial | Share with HIV | Comment |
+| --- | --- | --- |
+| BEAT-TB, South Africa | 51% | 6-month regimen non-inferior to standard care; outcomes did not differ by HIV |
+| endTB | 14% | Three 9-month regimens non-inferior to standard care |
+| endTB-Q | Only 4 people | No conclusion possible for people with HIV |
+
+Three problems to watch:
+
+- **Bedaquiline resistance.** In a retrospective study of 82 patients with bedaquiline-resistant TB in South Africa, median time to sustained culture conversion was 175 days, against 32 days in controls.
+- **Dolutegravir resistance** forces a switch to ritonavir-boosted protease inhibitors. Lopinavir with ritonavir can raise bedaquiline exposure up to 2-fold. If they must be combined, check the ECG and transaminases monthly.
+- **Linezolid toxicity** adds to an existing tendency to marrow suppression and peripheral neuropathy in people with HIV.
 
 ## See it in practice
 
@@ -81,6 +110,7 @@ A current review sets out the figures a clinician needs at the bedside ([Meintje
 - Low CD4 counts give atypical, extrapulmonary and smear-negative TB.
 - Use LF-LAM and Xpert, and treat trace as positive.
 - Test every TB patient for HIV; screen every HIV patient for TB; give TPT and ART.
+- In inpatients with HIV, combine sputum Xpert with urine LAM; a normal chest radiograph does not rule out TB.
 
 ## Check yourself
 
@@ -103,11 +133,12 @@ A current review sets out the figures a clinician needs at the bedside ([Meintje
 
 - WHO consolidated guidelines on tuberculosis, Module 6: tuberculosis and comorbidities (HIV). Latest edition. [WHO](https://www.who.int/publications/b/63875)
 - Bruchfeld J, Correia-Neves M, Källenius G. Tuberculosis and HIV coinfection. *Cold Spring Harb Perspect Med* 2015. [PMID 25722472](https://pubmed.ncbi.nlm.nih.gov/25722472/) · [DOI](https://doi.org/10.1101/cshperspect.a017871)
+- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
+- Abadie M et al. HIV-associated drug-resistant TB: expanded treatment options and emerging threats. *Curr Opin HIV AIDS* 2026. [PMID 41461035](https://pubmed.ncbi.nlm.nih.gov/41461035/) · [DOI](https://doi.org/10.1097/coh.0000000000001003)
 
 ### Recent reviews
 
 > Chosen from titles and abstracts, not yet read in full. Read the full text before citing one of these for a specific statement or figure.
 
 - Sossen B et al. Tuberculosis and HIV coinfection: Progress and challenges towards reducing incidence and mortality. *Int J Infect Dis* 2025. [PMID 40064284](https://pubmed.ncbi.nlm.nih.gov/40064284/) · [DOI](https://doi.org/10.1016/j.ijid.2025.107876)
-- Meintjes G, Maartens G. HIV-Associated Tuberculosis. *N Engl J Med* 2024. [PMID 39047241](https://pubmed.ncbi.nlm.nih.gov/39047241/) · [DOI](https://doi.org/10.1056/NEJMra2308181)
 - Kumar M et al. Immunopathogenesis of TB-HIV Co-Infection: Mechanisms of Dual Immune Suppression and Viral-Bacterial Synergy. *Virology* 2026. [PMID 42679600](https://pubmed.ncbi.nlm.nih.gov/42679600/) · [DOI](https://doi.org/10.1016/j.virol.2026.111054)

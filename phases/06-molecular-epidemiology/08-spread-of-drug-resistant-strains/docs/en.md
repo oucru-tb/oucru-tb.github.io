@@ -55,6 +55,10 @@ The apparent decline from 48% to 42% after 2018 is attributed by the authors to 
 
 For Vietnam and the region, the 63% Western Pacific figure is the relevant one: Beijing is the majority of what circulates, so finding it in a patient says little by itself.
 
+### Ancient and modern Beijing strains in Hanoi
+
+The Beijing family is not uniform. In a cohort of 430 people with new pulmonary TB in Hanoi ([Hang 2015](https://doi.org/10.1016/j.tube.2015.02.040)), isoniazid and streptomycin resistance were more common with **ancient** Beijing strains. Recurrence after treatment was associated with **modern** Beijing strains, and the association held after adjusting for resistance. A sublineage can therefore carry more resistance without being the one linked to recurrence. Reporting simply "Beijing" hides this. The detailed figures and limits are in lesson 06-02.
+
 ### Why resistant strains spread
 
 Three factors, in combination:

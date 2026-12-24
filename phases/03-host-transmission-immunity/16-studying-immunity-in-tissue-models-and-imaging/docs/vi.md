@@ -48,6 +48,24 @@ Cách vận dụng khi đọc một bài báo. Một kết quả vừa là phát
 
 *Nguồn: Nangpal P và cộng sự. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential. 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/)*
 
+### Mỗi mô hình tái hiện được loại u hạt nào?
+
+Khả năng tạo u hạt hoại tử là điểm khác biệt quan trọng nhất giữa các mô hình, vì hoại tử quyết định tổn thương phổi và lây truyền ([Pagán 2018](https://doi.org/10.1146/annurev-immunol-032712-100022)).
+
+| Vật chủ và tác nhân | U hạt hoại tử |
+| --- | --- |
+| Người, khỉ và *M. tuberculosis* | Có |
+| Cá ngựa vằn, cá vàng và *M. marinum* | Có |
+| Phần lớn các dòng chuột và *M. tuberculosis* | Không |
+| Một số dòng chuột có khiếm khuyết miễn dịch | Có |
+| Ếch báo, cá medaka và *M. marinum* | Không |
+
+Cùng một tác nhân có thể tạo hai loại u hạt ở hai vật chủ khác nhau. Vì vậy, kết quả về hoại tử, tạo hang hoặc khả năng thấm của thuốc ở chuột thông thường không áp dụng trực tiếp được cho người.
+
+Ấu trùng cá ngựa vằn chưa có miễn dịch thích ứng nhưng vẫn tạo được u hạt có đại thực bào dạng biểu mô. Phát hiện này cho thấy bước đầu hình thành u hạt chỉ cần miễn dịch bẩm sinh, trái với quan niệm trước đây rằng phải có tế bào T.
+
+**Khỉ và hạch trung thất.** PET-CT trên khỉ theo dõi được cả hạch, không chỉ phổi. Tuy nhiên, hình ảnh không phản ánh hoàn toàn tình trạng vi khuẩn: 96,3% hạch bắt FDG mạnh có vi khuẩn sống, nhưng 40 trong 240 hạch không phát hiện được trên PET cũng có vi khuẩn sống ([Ganchua 2020](https://doi.org/10.1371/journal.ppat.1008632)).
+
 ## Trong thực tế
 
 **Khám phá hình ảnh thật.** [Atlas u hạt lao CyCIF (CyCIF.org, 2022)](https://www.cycif.org/data/tuberculosis-granulomas-2022) cho phép phóng to hình ảnh đa kênh của u hạt lao ngay trên trình duyệt. Hãy thử:

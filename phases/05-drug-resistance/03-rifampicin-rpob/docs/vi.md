@@ -68,7 +68,21 @@ Trong một nghiên cứu trên các chủng lấy trước điều trị, ngư�
 
 ### Khi miễn dịch suy giảm, đột biến kém thích nghi có thể tồn tại
 
-Một tổng quan hệ thống năm 2026 trên 21 nghiên cứu cho thấy các đột biến *rpoB* kém thích nghi, ngoài S450L, gặp nhiều hơn ở người nhiễm HIV giai đoạn tiến triển, nhất là tại codon 430, 435, 441 và 445. Các tác giả cho rằng miễn dịch suy giảm làm yếu áp lực loại bỏ những chủng này ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Đây là giả thuyết giải thích một mối liên quan. Hệ quả thực hành là các đột biến mức ranh giới cần được tìm kỹ hơn ở người nhiễm HIV.
+Một tổng quan hệ thống năm 2026 trên 21 nghiên cứu cho thấy các đột biến *rpoB* kém thích nghi, ngoài S450L, gặp nhiều hơn ở người nhiễm HIV giai đoạn tiến triển, nhất là tại codon 430, 435, 441 và 445. Các tác giả cho rằng miễn dịch suy giảm làm yếu áp lực loại bỏ những chủng này ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)).
+
+Các nghiên cứu gốc trong tổng quan này không hoàn toàn thống nhất:
+
+- Trên 312 hệ gen của chủng kháng thuốc từ chín nước, biến thể kém thích nghi gặp ở 72,3% người nhiễm HIV và 51,4% người không nhiễm. Sau hiệu chỉnh, tỷ số chênh là 4,58 (KTC 95% 1,69 đến 12,44).
+- Một nghiên cứu nhỏ tại Ethiopia cho kết quả cùng chiều (80,0% so với 14,3%).
+- Một nghiên cứu tại Uganda **không** tìm thấy khác biệt có ý nghĩa thống kê.
+
+Các tác giả nêu rõ quan hệ nhân quả chưa được chứng minh ([Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Hệ quả thực hành là các đột biến mức ranh giới cần được tìm kỹ hơn ở người nhiễm HIV.
+
+### Đột biến mức ranh giới vẫn lây truyền
+
+Một đột biến kém thích nghi trong phòng xét nghiệm không có nghĩa là chủng đó sẽ tự biến mất. Trong 394 chủng lao đa kháng tại Bangladesh, đột biến *rpoB* mức ranh giới nằm trong các cụm lây truyền với tỷ lệ tương đương đột biến thường gặp: 35,6% so với 34,5% (nghiên cứu của Lempens, dẫn theo [Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)).
+
+Tại Thành phố Hồ Chí Minh, một nghiên cứu trên 200 người đồng nhiễm lao và HIV ghi nhận 16 trong 18 chủng kháng rifampicin (88,9%) mang đột biến trong vùng RRDR (nghiên cứu của Mai, dẫn theo [Mukhtar 2026](https://doi.org/10.1016/j.tube.2026.102812)). Hai chủng còn lại nhắc rằng xét nghiệm chỉ khảo sát vùng này có thể bỏ sót kháng thuốc. Cỡ mẫu nhỏ nên tỷ lệ này không đại diện cho cả nước.
 
 ## Trong thực tế
 
@@ -87,6 +101,7 @@ Tình huống ngược lại còn nặng hơn: một chủng mang I491F thật �
 - Phiếu kết quả nêu rõ thay đổi nucleotide giúp giải quyết những điểm chưa rõ mà câu "phát hiện kháng thuốc" không làm được.
 - Đột biến S450L làm RNA polymerase tạm dừng quá nhiều; đột biến ở *nusG*, không chỉ ở *rpoA* và *rpoC*, có thể bù lại.
 - Chủng nhạy rifampicin vẫn khác nhau về mức dung nạp và nồng độ ức chế tối thiểu, và khác biệt này liên quan với nguy cơ tái phát.
+- Đột biến *rpoB* kém thích nghi gặp nhiều hơn ở người nhiễm HIV trong một số nghiên cứu, nhưng quan hệ nhân quả chưa được chứng minh; các chủng mức ranh giới vẫn lây truyền.
 
 ## Tự kiểm tra
 
@@ -118,4 +133,4 @@ Tình huống ngược lại còn nặng hơn: một chủng mang I491F thật �
 - Eckartt KA và cộng sự. Compensatory evolution in NusG improves fitness of drug-resistant M. tuberculosis. *Nature* 2024. [PMID 38509362](https://pubmed.ncbi.nlm.nih.gov/38509362/) · [DOI](https://doi.org/10.1038/s41586-024-07206-5)
 - Vijay S và cộng sự. Rifampicin tolerance and growth fitness among isoniazid-resistant clinical *Mycobacterium tuberculosis* isolates from a longitudinal study. *Elife* 2024. [PMID 39250422](https://pubmed.ncbi.nlm.nih.gov/39250422/) · [DOI](https://doi.org/10.7554/elife.93243)
 - Colangeli R và cộng sự. Bacterial Factors That Predict Relapse after Tuberculosis Therapy. *N Engl J Med* 2018. [PMID 30157391](https://pubmed.ncbi.nlm.nih.gov/30157391/) · [DOI](https://doi.org/10.1056/nejmoa1715849)
-- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812) (mới đọc phần tóm tắt)
+- Mukhtar M, Aspatwar A. Low-fitness rpoB mutations in rifampicin-resistant Mycobacterium tuberculosis: Host immunity, compensatory evolution, and diagnostic challenges. *Tuberculosis (Edinb)* 2026. [PMID 42892239](https://pubmed.ncbi.nlm.nih.gov/42892239/) · [DOI](https://doi.org/10.1016/j.tube.2026.102812)

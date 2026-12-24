@@ -28,7 +28,7 @@ Thuật ngữ "ngủ đông (dormancy)" được dùng cho nhiều trạng thái
 
 **Regulon DosR.** Nitric oxide ở nồng độ thấp không độc cùng với oxy hạn chế sẽ bật một regulon gồm 48 gen và tắt hô hấp hiếu khí cùng sự tăng trưởng một cách có thể đảo ngược. Oxy và nitric oxide cạnh tranh nhau tại thứ nhiều khả năng là một oxidase tận cùng chứa heme, cảm nhận cả hai và truyền tín hiệu tới regulon. Đây là mối liên hệ sinh lý trực tiếp giữa đáp ứng miễn dịch và trạng thái không nhân lên của vi khuẩn: chính nitric oxide do đại thực bào sản xuất góp phần đưa vi khuẩn vào trạng thái ngủ đông thay vì tiêu diệt nó.
 
-**Đây là một phổ trạng thái, không phải một công tắc bật tắt.** Theo dõi từng tế bào bằng kính hiển vi ghi hình liên tục cho thấy tốc độ nhân lên và hoạt động ribosome khác nhau giữa các trực khuẩn ngay cả trong điều kiện nuôi cấy bình thường, và các yếu tố gây stress làm khác biệt này rõ rệt hơn. Trong phổi chuột nhiễm mạn tính có một quần thể con **không mọc nhưng vẫn hoạt động chuyển hóa**. Quần thể con đó không có ở chuột thiếu interferon-gamma và trở nên nổi bật sau khi điều trị isoniazid, và đây chính là cơ chế của hiện tượng tái phát sau điều trị.
+**Đây là một phổ trạng thái, không phải một công tắc bật tắt.** Theo dõi từng tế bào bằng kính hiển vi ghi hình liên tục cho thấy tốc độ nhân lên và hoạt động ribosome khác nhau giữa các trực khuẩn ngay cả trong điều kiện nuôi cấy bình thường, và các yếu tố gây stress làm khác biệt này rõ rệt hơn. Trong phổi chuột nhiễm mạn tính có một quần thể con **không mọc nhưng vẫn hoạt động chuyển hóa**. Quần thể con này gần như không có ở chuột thiếu interferon-gamma và vẫn còn sau khi điều trị isoniazid. Đây là một cơ chế có thể giải thích hiện tượng tái phát sau điều trị, nhưng chưa được chứng minh trực tiếp ở người.
 
 **Không phát hiện được bằng nuôi cấy thường quy.** Trong đờm của người bệnh chưa điều trị, từ 80 đến 99,99% số trực khuẩn còn khả năng mọc **chỉ** phát hiện được khi bổ sung yếu tố thúc đẩy hồi sinh (resuscitation-promoting factor). Các tế bào này không xuất hiện khi đếm khuẩn lạc theo quy trình thường quy, và tỷ lệ của chúng tăng lên trong quá trình hóa trị liệu.
 
@@ -69,6 +69,33 @@ Hai điểm thận trọng từ chính các tác giả, cần lưu ý khi sử d
 
 Hiểu theo cách đó, khung này giải thích được điều mà mô hình hai trạng thái không giải thích được: vì sao tái hoạt xảy ra ở một u hạt trong khi các u hạt khác trong cùng một phổi vẫn được kiềm chế.
 
+### Đo từng tế bào: bao nhiêu trực khuẩn còn mọc lại được
+
+Đếm khuẩn lạc chỉ cho biết số trực khuẩn mọc được, không cho biết các trực khuẩn còn lại đã chết hay chưa. [Manina 2015](https://doi.org/10.1016/j.chom.2014.11.016) gắn protein huỳnh quang vào vùng khởi động của gen ARN ribosome, rồi theo dõi từng trực khuẩn dưới kính hiển vi khi điều kiện nuôi cấy thuận lợi trở lại.
+
+| Điều kiện | Kết quả |
+| --- | --- |
+| Nuôi cấy pha dừng | Chỉ 14% trực khuẩn mọc lại |
+| Phổi chuột, nhiễm cấp | 75% mọc lại |
+| Phổi chuột, nhiễm mạn | 5% mọc lại, sau thời gian tiềm phục dài hơn |
+| Chuột thiếu interferon-gamma | Gần như toàn bộ mọc lại |
+
+**Sau khi dùng isoniazid in vitro**, 32% trực khuẩn bị ly giải, 42% mất tính toàn vẹn của màng và 26% còn nguyên vẹn. Trong số trực khuẩn ban đầu, chỉ 0,3% mọc lại. Khoảng 2,1% không mọc nhưng vẫn hoạt động chuyển hóa, và 23,6% không mọc và không có dấu hiệu hoạt động.
+
+Có hai điểm cần rút ra. Thứ nhất, số trực khuẩn không mọc nhưng còn hoạt động chuyển hóa nhiều hơn số mọc lại được khoảng bảy lần, nên đếm khuẩn lạc ước tính thấp số trực khuẩn còn sống. Thứ hai, phần lớn trực khuẩn sống sót đến từ nhóm **đang phân chia** trước khi dùng thuốc, vì nhóm không phân chia chỉ chiếm khoảng 4% quần thể. Vì vậy, quan niệm cho rằng mọi trực khuẩn tồn lưu đều đã ngủ đông từ trước là không chính xác.
+
+Các số liệu này thu được từ nuôi cấy và chuột. Chưa có phép đo tương đương trong tổn thương phổi ở người.
+
+### Dung nạp thuốc có nhiều cơ chế, và có thể đi trước kháng thuốc
+
+Trạng thái không nhân lên chỉ là một trong các cơ chế dung nạp thuốc ([Datta 2024](https://doi.org/10.1111/febs.17142)).
+
+- **Bơm đẩy thuốc.** Các gen mã hóa bơm đẩy chiếm khoảng 2,5% số gen của vi khuẩn. Khi vi khuẩn ở trong đại thực bào, các bơm này tăng hoạt động ngay cả ở trực khuẩn đang phân chia. Chất ức chế bơm như verapamil làm giảm dung nạp trong phòng thí nghiệm và trên chuột, nhưng chưa được dùng trong lâm sàng.
+- **Thay đổi oxy hóa khử trong đại thực bào.** Môi trường acid của phagolysosome tạo ra những nhóm trực khuẩn có trạng thái oxy hóa khử khác nhau. Trong mô hình thực nghiệm, chloroquine ngăn quá trình acid hóa này và làm vi khuẩn nhạy cảm hơn với thuốc.
+- **Tính thấm của vách tế bào.** Lớp mycolic acid làm chậm quá trình thuốc đi vào tế bào.
+
+Quần thể dung nạp sống sót lâu hơn dưới tác dụng của thuốc, nên có thêm thời gian để đột biến kháng thuốc xuất hiện. Vì vậy, dung nạp có thể là bước đi trước kháng thuốc. Các phương pháp tác động lên ký chủ nêu trên là hướng nghiên cứu, không phải chỉ định điều trị.
+
 ## Trong thực tế
 
 - **Nuôi cấy âm tính không có nghĩa là hết vi khuẩn.** Nuôi cấy âm ở tháng thứ hai là chỉ dấu tiên lượng tốt, không phải bằng chứng đã tiệt khuẩn.
@@ -89,6 +116,7 @@ Hiểu theo cách đó, khung này giải thích được điều mà mô hình 
 - Mô hình Wayne cho thấy hai giai đoạn không nhân lên khác biệt, với mức nhạy cảm thuốc khác nhau.
 - Nitric oxide và thiếu oxy cùng nhau cảm ứng regulon DosR và dừng tăng trưởng một cách đảo ngược được.
 - Phần lớn quần thể còn sống trong đờm vô hình với nuôi cấy thường quy và chỉ mọc khi có yếu tố hồi sinh.
+- Sau isoniazid in vitro, số trực khuẩn không mọc nhưng còn hoạt động chuyển hóa nhiều hơn số mọc lại được khoảng bảy lần.
 
 ## Thuật ngữ chính
 
@@ -104,11 +132,11 @@ Hiểu theo cách đó, khung này giải thích được điều mà mô hình 
 - Voskuil MI và cộng sự. Inhibition of respiration by nitric oxide induces a Mycobacterium tuberculosis dormancy program. *J Exp Med* 2003. [PMID 12953092](https://pubmed.ncbi.nlm.nih.gov/12953092/) · [DOI](https://doi.org/10.1084/jem.20030205)
 - Manina G, Dhar N, McKinney JD. Stress and host immunity amplify Mycobacterium tuberculosis phenotypic heterogeneity and induce nongrowing metabolically active forms. *Cell Host Microbe* 2015. [PMID 25543231](https://pubmed.ncbi.nlm.nih.gov/25543231/) · [DOI](https://doi.org/10.1016/j.chom.2014.11.016)
 - Mukamolova GV và cộng sự. Resuscitation-promoting factors reveal an occult population of tubercle bacilli in sputum. *Am J Respir Crit Care Med* 2010. [PMID 19875686](https://pubmed.ncbi.nlm.nih.gov/19875686/) · [DOI](https://doi.org/10.1164/rccm.200905-0661OC)
+- Datta D và cộng sự. Actionable mechanisms of drug tolerance and resistance in Mycobacterium tuberculosis. *FEBS J* 2024. [PMID 38676952](https://pubmed.ncbi.nlm.nih.gov/38676952/) · [DOI](https://doi.org/10.1111/febs.17142)
 
 ### Tổng quan gần đây
 
 > Chọn theo tiêu đề và tóm tắt, chưa đọc toàn văn. Hãy đọc toàn văn trước khi trích dẫn cho một câu hoặc một con số cụ thể.
 
-- Datta D và cộng sự. Actionable mechanisms of drug tolerance and resistance in Mycobacterium tuberculosis. *FEBS J* 2024. [PMID 38676952](https://pubmed.ncbi.nlm.nih.gov/38676952/) · [DOI](https://doi.org/10.1111/febs.17142)
 - Garcia LS và cộng sự. Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments. *APMIS* 2026. [PMID 41806111](https://pubmed.ncbi.nlm.nih.gov/41806111/) · [DOI](https://doi.org/10.1111/apm.70166) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12974664/)
 - Zhang L và cộng sự. From Bacterial Persistence to Granuloma Failure: Mechanisms of LTBI Reactivation as a Framework for Tuberculosis Prevention and Treatment. *Antibiotics (Basel)* 2026. [PMID 43090087](https://pubmed.ncbi.nlm.nih.gov/43090087/) · [DOI](https://doi.org/10.3390/antibiotics15111048) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13799164/)
