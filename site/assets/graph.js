@@ -26,7 +26,7 @@
       focusHint: 'Đang bật "chỉ hiện quanh nút đang chọn": chọn một nút thì sơ đồ sẽ chỉ giữ nút đó và các nút nối với nó.',
       ids: 'Mã định danh', lessons: 'Bài đọc', rels: 'Quan hệ', source: 'Nguồn',
       note: 'Ghi chú', refs: 'Tài liệu', checked: 'Đã đối chiếu bản gốc', unchecked: 'Chưa đối chiếu bản gốc',
-      takenFrom: 'Trích từ bài đọc', fromAbstract: 'chỉ đọc được phần tóm tắt', nodes: 'nút', edges: 'quan hệ', refsN: 'tài liệu',
+      takenFrom: 'Trích từ bài đọc', takenPaper: 'Trích thẳng từ bài báo · bài đọc', evidence: 'Bằng chứng từ', fromAbstract: 'chỉ đọc được phần tóm tắt', nodes: 'nút', edges: 'quan hệ', refsN: 'tài liệu',
       from: 'Từ', to: 'Đến', rel: 'Quan hệ', drag: 'Kéo để sắp xếp lại.', close: 'Đóng'
     },
     en: {
@@ -38,7 +38,7 @@
       focusHint: '"Show only around the selected node" is on: pick a node and the map keeps only that node and its neighbours.',
       ids: 'Identifiers', lessons: 'Readings', rels: 'Relations', source: 'Source',
       note: 'Note', refs: 'References', checked: 'Checked against the source', unchecked: 'Not checked against the source',
-      takenFrom: 'Taken from the reading', fromAbstract: 'abstract only', nodes: 'nodes', edges: 'relations', refsN: 'references',
+      takenFrom: 'Taken from the reading', takenPaper: 'Taken directly from the paper · reading', evidence: 'Evidence from', fromAbstract: 'abstract only', nodes: 'nodes', edges: 'relations', refsN: 'references',
       from: 'From', to: 'To', rel: 'Relation', drag: 'Drag to rearrange.', close: 'Close'
     }
   };
@@ -47,7 +47,8 @@
   var COLOR = {
     drug: '#0b7a83', gene: '#d42a5b', mutation: '#b4530a', mechanism: '#6b3fa0',
     concept: '#2f6f3e', method: '#1f5fa8', lineage: '#8a6d1f', phenotype: '#a3253f',
-    hostgene: '#0f766e'
+    hostgene: '#0f766e', cell: '#3b82c4', mediator: '#c2489a', bacterial: '#7a4b1e',
+    structure: '#d97706', risk: '#5b6470', vaccine: '#16a34a', model: '#8b911a'
   };
 
   var state = { gid: G[0].id, sel: null, hidden: {}, q: '', view: 'map', focus: false };
@@ -161,9 +162,10 @@
       esc(rel) + ' <button type="button" class="kg-jump" data-id="' + esc(other.id) + '">' + esc(L(other.label)) + '</button></p>';
     var note = L(e.note);
     if (note) h += '<p class="kg-note">' + esc(note) + '</p>';
+    if (L(e.evidence)) h += '<p class="kg-evi">' + esc(t('evidence')) + ': <b>' + esc(L(e.evidence)) + '</b></p>';
     h += '<p class="kg-prov"><span class="kg-flag ' + (e.checked_against_source ? 'ok' : 'warn') + '">' +
       esc(e.checked_against_source ? t('checked') : t('unchecked')) + '</span> ' +
-      esc(t('takenFrom')) + ' ' + (e.lessons || []).map(function (id) {
+      esc(t(e.taken_from === 'bai-bao' ? 'takenPaper' : 'takenFrom')) + ' ' + (e.lessons || []).map(function (id) {
         return '<a href="#/lesson/' + esc(id) + '">' + esc(id) + '</a>';
       }).join(', ') + '</p>';
     if ((e.cites || []).length) {
@@ -240,7 +242,8 @@
       esc(t('source')) + '</th></tr></thead><tbody>' + rows.map(function (e) {
         var a = nodeById(g, e.source), b = nodeById(g, e.target);
         return '<tr><td>' + esc(L(a.label)) + '</td><td>' + esc(L(g.rel_types[e.rel])) + '</td><td>' +
-          esc(L(b.label)) + '</td><td>' + esc(L(e.note)) + '</td><td>' +
+          esc(L(b.label)) + '</td><td>' + esc(L(e.note)) +
+          (L(e.evidence) ? '<p class="kg-evi">' + esc(t('evidence')) + ': <b>' + esc(L(e.evidence)) + '</b></p>' : '') + '</td><td>' +
           (e.cites || []).map(function (k) { return refHtml(g, k); }).join('<br>') +
           '<br><span class="kg-flag ' + (e.checked_against_source ? 'ok' : 'warn') + '">' +
           esc(e.checked_against_source ? t('checked') : t('unchecked')) + '</span></td></tr>';
@@ -625,7 +628,11 @@
       });
     }
     var sel = $('#kg-graph');
-    if (sel) sel.addEventListener('change', function () { state.gid = sel.value; state.sel = null; render(); });
+    if (sel) sel.addEventListener('change', function () { 
+      // Mỗi giai đoạn có loại nút riêng, nên đổi giai đoạn thì bỏ hết bộ lọc cũ.
+      state.gid = sel.value; state.sel = null; state.hidden = {}; state.q = '';
+      render();
+    });
     $$('.kg-kind-chip').forEach(function (el) {
       el.addEventListener('click', function () {
         var k = el.dataset.kind;
@@ -659,6 +666,11 @@
   function route() {
     addNav();
     if ((location.hash || '').indexOf('#/graph') !== 0) { sim = null; return; }
+    // Địa chỉ dạng #/graph/phase-03 mở thẳng đồ thị của giai đoạn đó.
+    var want = (location.hash || '').split('/')[2];
+    if (want && want !== state.gid && G.some(function (x) { return x.id === want; })) {
+      state.gid = want; state.sel = null; state.hidden = {}; state.q = '';
+    }
     render();
     window.scrollTo(0, 0);
   }

@@ -177,3 +177,9 @@
 /* Lăn chuột để phóng to, kéo nền để di chuyển sơ đồ. */
 #kg-svg { cursor: default; }
 #kg-svg.kg-panning { cursor: grabbing; }
+
+/* Bằng chứng đến từ người, động vật hay ống nghiệm. */
+.kg-evi { margin: 4px 0; font-size: 0.82rem; opacity: 0.85; }
+
+/* Tên giai đoạn dài không được đẩy trang rộng ra trên điện thoại. */
+#kg-graph { max-width: 100%; }

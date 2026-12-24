@@ -1,7 +1,7 @@
 # Đồ thị kiến thức
 
 Thư mục này chứa dữ liệu đồ thị kiến thức của khóa học, mỗi giai đoạn một tệp
-JSON (`phase-05.json`, sau này thêm `phase-06.json`...). Tệp `scripts/build_graph.py`
+JSON (hiện có `phase-03.json` và `phase-05.json`). Tệp `scripts/build_graph.py`
 đọc toàn bộ tệp trong thư mục, kiểm tra tính hợp lệ rồi sinh ra
 `site/assets/graph-data.js` để trang web đọc trực tiếp, không cần máy chủ.
 
@@ -15,17 +15,25 @@ xuất xứ.
 
 ## Nguồn gốc dữ liệu: điều quan trọng nhất
 
+Hai đồ thị được dựng theo hai cách khác nhau:
+
+- **Phase 03** (`taken_from: "bai-bao"`): quan hệ được trích thẳng từ bài báo,
+  bài đọc chỉ làm khung khái niệm. Mỗi quan hệ có thêm trường `evidence` cho biết
+  bằng chứng đến từ người, động vật, ống nghiệm hay là nhận định trong bài tổng
+  quan. Chi tiết ở `bien-ban-phase-03.md`. Bài 03-06 và 03-10 chưa được đưa vào.
+- **Phase 05** (`taken_from: "bai-doc"`): cách làm được mô tả ngay dưới đây.
+
 Quan hệ trong `phase-05.json` được trích từ **bài đọc của khóa học**, sau đó
 được đối chiếu với toàn văn bài báo gốc. Mỗi quan hệ mang bốn trường về xuất xứ:
 
 | Trường | Ý nghĩa |
 | --- | --- |
-| `taken_from` | Nguồn trực tiếp của ý. Hiện mọi quan hệ đều là `"bai-doc"`. |
+| `taken_from` | Nguồn trực tiếp của ý: `"bai-doc"` hoặc `"bai-bao"`. |
 | `cites` | Danh sách khóa tài liệu mà **bài đọc** dẫn cho ý đó, tra trong khối `refs`. |
 | `checked_against_source` | `true` khi câu ghi chú đã được đối chiếu với toàn văn bài báo. |
 | `checked_by` | Người (hoặc công cụ) đã đối chiếu và ngày đối chiếu. |
 
-Ngày 24/12/2026 toàn bộ đồ thị đã được đối chiếu với bài báo gốc: lấy toàn văn 60
+Ngày 24/12/2026 toàn bộ đồ thị phase 05 đã được đối chiếu với bài báo gốc: lấy toàn văn 60
 trong 70 bài (PubMed Central, Europe PMC và các bản PDF đã tải trong dự án), đọc
 từng lượt trích dẫn rồi phân loại thành xác nhận, đúng ý chính nhưng lệch chi
 tiết, không tìm thấy, hoặc mâu thuẫn. Kết quả: **186 trong 198 quan hệ mang cờ
@@ -111,8 +119,10 @@ Một quan hệ:
 }
 ```
 
-Chín loại nút hiện dùng: `drug`, `gene`, `mutation`, `mechanism`, `concept`,
-`method`, `lineage`, `phenotype`, `hostgene`. Hai mươi mốt loại quan hệ được liệt
+Đồ thị phase 05 dùng chín loại nút: `drug`, `gene`, `mutation`, `mechanism`, `concept`,
+`method`, `lineage`, `phenotype`, `hostgene`. Phase 03 thêm bảy loại: `cell`,
+`mediator`, `bacterial`, `structure`, `risk`, `vaccine`, `model`. Loại nút mới cần
+được thêm màu trong biến `COLOR` của `site/assets/graph.js`. Các loại quan hệ được liệt
 kê đầy đủ trong khối `rel_types` của tệp JSON.
 
 ## Thêm một giai đoạn mới
@@ -131,7 +141,7 @@ kê đầy đủ trong khối `rel_types` của tệp JSON.
 
 ## Những điểm cần ghi nhớ
 
-- Đồ thị là bản tóm tắt có cấu trúc của bài đọc, không thay thế bài đọc.
-- 186 trong 198 quan hệ đã được đối chiếu với toàn văn; 12 quan hệ còn lại cần người duyệt kiểm tra.
+- Đồ thị không thay thế bài đọc.
+- Ở phase 05, 186 trong 198 quan hệ đã được đối chiếu với toàn văn; 12 quan hệ còn lại cần người duyệt kiểm tra.
 - Việc đối chiếu do mô hình thực hiện, câu trích đã được kiểm tra là khớp nguyên văn với tệp nguồn, nhưng vẫn nên được người duyệt xem lại.
 - Không đưa bản toàn văn của bài báo có bản quyền vào kho mã này.
