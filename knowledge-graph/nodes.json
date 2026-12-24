@@ -1,0 +1,1043 @@
+{
+"topics": {
+ "B": {
+  "en": "Bacterial biology and lineages",
+  "vi": "Sinh học và dòng vi khuẩn",
+  "color": [
+   "#f47230",
+   "#e76624"
+  ]
+ },
+ "G": {
+  "en": "Genomics and molecular epidemiology",
+  "vi": "Hệ gen và dịch tễ học phân tử",
+  "color": [
+   "#ec4647",
+   "#eb6263"
+  ]
+ },
+ "R": {
+  "en": "Drug resistance",
+  "vi": "Kháng thuốc",
+  "color": [
+   "#257de0",
+   "#338ced"
+  ]
+ },
+ "L": {
+  "en": "Laboratory diagnosis",
+  "vi": "Xét nghiệm chẩn đoán",
+  "color": [
+   "#f2a600",
+   "#d28e05"
+  ]
+ },
+ "C": {
+  "en": "Clinical forms and risk factors",
+  "vi": "Thể bệnh và yếu tố nguy cơ",
+  "color": [
+   "#6a4ce2",
+   "#9887ef"
+  ]
+ },
+ "P": {
+  "en": "Public health",
+  "vi": "Y tế công cộng",
+  "color": [
+   "#ee7fac",
+   "#e24d8b"
+  ]
+ },
+ "T": {
+  "en": "Treatment and new drugs",
+  "vi": "Điều trị và thuốc mới",
+  "color": [
+   "#008a17",
+   "#0aac23"
+  ]
+ },
+ "H": {
+  "en": "Host response and immunity",
+  "vi": "Miễn dịch và đáp ứng của vật chủ",
+  "color": [
+   "#00b894",
+   "#00a888"
+  ]
+ }
+},
+"node_types": {
+ "drug": {
+  "en": "Drug or intervention",
+  "vi": "Thuốc hoặc can thiệp"
+ },
+ "gene": {
+  "en": "Gene or protein",
+  "vi": "Gen hoặc protein"
+ },
+ "mechanism": {
+  "en": "Mechanism",
+  "vi": "Cơ chế"
+ },
+ "concept": {
+  "en": "Concept",
+  "vi": "Khái niệm"
+ },
+ "method": {
+  "en": "Test or tool",
+  "vi": "Xét nghiệm hoặc công cụ"
+ },
+ "phenotype": {
+  "en": "Disease form, state or outcome",
+  "vi": "Thể bệnh, trạng thái hoặc kết cục"
+ },
+ "hostgene": {
+  "en": "Human gene",
+  "vi": "Gen của người"
+ },
+ "cell": {
+  "en": "Cell",
+  "vi": "Tế bào"
+ },
+ "mediator": {
+  "en": "Cytokine or mediator",
+  "vi": "Cytokin hoặc chất trung gian"
+ },
+ "bacterial": {
+  "en": "Bacterium or bacterial factor",
+  "vi": "Vi khuẩn hoặc yếu tố của vi khuẩn"
+ },
+ "structure": {
+  "en": "Tissue structure",
+  "vi": "Cấu trúc mô"
+ },
+ "risk": {
+  "en": "Risk factor",
+  "vi": "Yếu tố nguy cơ"
+ },
+ "vaccine": {
+  "en": "Vaccine",
+  "vi": "Vaccine"
+ },
+ "model": {
+  "en": "Study model",
+  "vi": "Mô hình nghiên cứu"
+ },
+ "mutation": {
+  "en": "Mutation",
+  "vi": "Đột biến"
+ },
+ "lineage": {
+  "en": "Lineage",
+  "vi": "Dòng vi khuẩn"
+ },
+ "regimen": {
+  "en": "Regimen",
+  "vi": "Phác đồ"
+ },
+ "trial": {
+  "en": "Trial",
+  "vi": "Thử nghiệm lâm sàng"
+ },
+ "specimen": {
+  "en": "Specimen",
+  "vi": "Bệnh phẩm"
+ },
+ "program": {
+  "en": "Programme or service",
+  "vi": "Hoạt động chương trình"
+ },
+ "metric": {
+  "en": "Indicator",
+  "vi": "Chỉ số"
+ },
+ "resource": {
+  "en": "Data resource",
+  "vi": "Nguồn dữ liệu"
+ },
+ "place": {
+  "en": "Place",
+  "vi": "Địa điểm"
+ }
+},
+"rel_types": {
+ "targets": {
+  "en": "targets",
+  "vi": "tác động lên đích"
+ },
+ "activated_by": {
+  "en": "activated by",
+  "vi": "được hoạt hóa bởi"
+ },
+ "exports": {
+  "en": "exports",
+  "vi": "bơm ra ngoài"
+ },
+ "located_in": {
+  "en": "located in",
+  "vi": "nằm trong"
+ },
+ "confers": {
+  "en": "confers resistance to",
+  "vi": "gây kháng"
+ },
+ "no_resistance": {
+  "en": "does not confer resistance to",
+  "vi": "không gây kháng"
+ },
+ "cross_res": {
+  "en": "cross-resistance with",
+  "vi": "kháng chéo với"
+ },
+ "compensates": {
+  "en": "compensates for",
+  "vi": "bù trừ cho"
+ },
+ "masks": {
+  "en": "masks the effect of",
+  "vi": "làm mất tác dụng của"
+ },
+ "regulates": {
+  "en": "regulates",
+  "vi": "điều hòa"
+ },
+ "graded_by": {
+  "en": "graded by",
+  "vi": "được xếp loại bởi"
+ },
+ "uses": {
+  "en": "uses",
+  "vi": "sử dụng"
+ },
+ "mechanism": {
+  "en": "acts through",
+  "vi": "thông qua cơ chế"
+ },
+ "defines": {
+  "en": "defines",
+  "vi": "xác định"
+ },
+ "associated": {
+  "en": "associated with",
+  "vi": "liên quan với"
+ },
+ "modulates": {
+  "en": "modulates",
+  "vi": "ảnh hưởng đến"
+ },
+ "causes": {
+  "en": "causes",
+  "vi": "gây ra"
+ },
+ "enriched_in": {
+  "en": "enriched in",
+  "vi": "thường gặp hơn ở"
+ },
+ "outside": {
+  "en": "lies outside",
+  "vi": "nằm ngoài"
+ },
+ "activates": {
+  "en": "activates",
+  "vi": "hoạt hóa"
+ },
+ "inhibits": {
+  "en": "inhibits",
+  "vi": "ức chế"
+ },
+ "produces": {
+  "en": "produces",
+  "vi": "sản xuất"
+ },
+ "recognizes": {
+  "en": "recognises",
+  "vi": "nhận diện"
+ },
+ "recruits": {
+  "en": "recruits",
+  "vi": "huy động"
+ },
+ "infects": {
+  "en": "infects",
+  "vi": "xâm nhập và phát triển trong"
+ },
+ "promotes": {
+  "en": "promotes",
+  "vi": "thúc đẩy"
+ },
+ "limits": {
+  "en": "limits",
+  "vi": "hạn chế"
+ },
+ "contains": {
+  "en": "contains",
+  "vi": "có chứa"
+ },
+ "part_of": {
+  "en": "is part of",
+  "vi": "thuộc về"
+ },
+ "secretes": {
+  "en": "secretes",
+  "vi": "tiết ra"
+ },
+ "increases_risk": {
+  "en": "raises the risk of",
+  "vi": "làm tăng nguy cơ"
+ },
+ "decreases_risk": {
+  "en": "lowers the risk of",
+  "vi": "làm giảm nguy cơ"
+ },
+ "progresses_to": {
+  "en": "can progress to",
+  "vi": "có thể tiến triển thành"
+ },
+ "predicts": {
+  "en": "predicts",
+  "vi": "dự báo"
+ },
+ "not_predict": {
+  "en": "is not shown to predict",
+  "vi": "chưa dự báo được"
+ },
+ "required_for": {
+  "en": "is required for",
+  "vi": "cần thiết cho"
+ },
+ "treats": {
+  "en": "is used to treat",
+  "vi": "được dùng để điều trị"
+ },
+ "prevents": {
+  "en": "helps prevent",
+  "vi": "giúp phòng ngừa"
+ },
+ "no_effect": {
+  "en": "shows no effect on",
+  "vi": "không cho thấy tác động lên"
+ },
+ "no_effect_full": {
+  "en": "does not fully remove the risk of",
+  "vi": "không xóa hết nguy cơ"
+ },
+ "models": {
+  "en": "models",
+  "vi": "mô phỏng"
+ },
+ "not_model": {
+  "en": "does not reproduce",
+  "vi": "không tái hiện được"
+ },
+ "penetrates": {
+  "en": "penetrates well into",
+  "vi": "thấm tốt vào"
+ },
+ "poor_penetrates": {
+  "en": "penetrates poorly into",
+  "vi": "thấm kém vào"
+ },
+ "detects": {
+  "en": "detects",
+  "vi": "phát hiện"
+ },
+ "misses": {
+  "en": "misses",
+  "vi": "bỏ sót"
+ },
+ "measures": {
+  "en": "measures",
+  "vi": "đo lường"
+ },
+ "used_on": {
+  "en": "is used on",
+  "vi": "được dùng trên"
+ },
+ "recommended_for": {
+  "en": "is recommended for",
+  "vi": "được khuyến cáo cho"
+ },
+ "not_recommended": {
+  "en": "is not recommended for",
+  "vi": "không được khuyến cáo cho"
+ },
+ "evaluated_in": {
+  "en": "is evaluated in",
+  "vi": "được đánh giá trong"
+ },
+ "noninferior": {
+  "en": "is non-inferior to",
+  "vi": "không kém hơn"
+ },
+ "not_noninferior": {
+  "en": "is not shown non-inferior to",
+  "vi": "chưa chứng minh được là không kém hơn"
+ },
+ "better_than": {
+  "en": "outperforms",
+  "vi": "tốt hơn"
+ },
+ "improves": {
+  "en": "improves",
+  "vi": "cải thiện"
+ },
+ "reduces": {
+  "en": "reduces",
+  "vi": "làm giảm"
+ },
+ "limited_by": {
+  "en": "is limited by",
+  "vi": "bị hạn chế bởi"
+ },
+ "interacts": {
+  "en": "interacts with",
+  "vi": "tương tác với"
+ },
+ "distinguishes": {
+  "en": "helps distinguish",
+  "vi": "giúp phân biệt"
+ },
+ "confused_with": {
+  "en": "can be mistaken for",
+  "vi": "dễ nhầm với"
+ },
+ "found_in": {
+  "en": "is found in",
+  "vi": "gặp ở"
+ }
+},
+"nodes": [
+{"id": "bact:arabinogalactan", "type": "bacterial", "topic": "B", "label": {"en": "Arabinogalactan", "vi": "Arabinogalactan"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-03", "13-10"], "note": {"en": "", "vi": ""}},
+{"id": "bact:cellwall", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterial cell envelope", "vi": "Vỏ tế bào vi khuẩn lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-03", "08-05", "11-03"], "note": {"en": "", "vi": ""}},
+{"id": "bact:cholesterol", "type": "bacterial", "topic": "B", "label": {"en": "Cholesterol and lipid use", "vi": "Sử dụng cholesterol và lipid"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-07", "08-03", "08-05", "10-02", "10-03"], "note": {"en": "", "vi": ""}},
+{"id": "bact:esx1", "type": "bacterial", "topic": "B", "label": {"en": "ESX-1 secretion system", "vi": "Hệ tiết ESX-1"}, "short": "ESX-1", "ids": {}, "aliases": [], "lessons": ["02-09", "02-10", "03-02", "03-03", "03-05", "03-14", "10-04", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "bact:esx5", "type": "bacterial", "topic": "B", "label": {"en": "ESX-5 secretion system", "vi": "Hệ thống tiết ESX-5"}, "short": "", "ids": {}, "aliases": ["ESX-5", "type VII secretion"], "lessons": ["02-05"], "note": {"en": "", "vi": ""}},
+{"id": "bact:h37rv", "type": "bacterial", "topic": "B", "label": {"en": "H37Rv reference strain and genome", "vi": "Chủng và hệ gen tham chiếu H37Rv"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-04", "04-03", "04-05", "04-09", "06-01"], "note": {"en": "", "vi": ""}},
+{"id": "bact:is6110", "type": "bacterial", "topic": "B", "label": {"en": "IS6110 insertion sequence", "vi": "Trình tự chèn IS6110"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-06", "04-07", "06-01", "07-03", "11-06"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mabscessus", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium abscessus", "vi": "Mycobacterium abscessus"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-01", "11-05", "12-12"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mac", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium avium complex", "vi": "Phức hợp Mycobacterium avium"}, "short": "", "ids": {}, "aliases": ["MAC"], "lessons": ["02-12", "11-05", "12-12"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mafricanum", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium africanum", "vi": "Mycobacterium africanum"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-01", "06-02"], "note": {"en": "", "vi": ""}},
+{"id": "bact:manlam", "type": "bacterial", "topic": "B", "label": {"en": "Mannose-capped lipoarabinomannan", "vi": "Lipoarabinomannan có đầu mannose (ManLAM)"}, "short": "ManLAM", "ids": {}, "aliases": [], "lessons": ["02-03", "03-05", "11-09"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mbovis", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium bovis", "vi": "Mycobacterium bovis"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-01", "06-01"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mcaprae", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium caprae", "vi": "Mycobacterium caprae"}, "short": "", "ids": {}, "aliases": ["M. caprae", "La2"], "lessons": ["02-01"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mkansasii", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium kansasii", "vi": "Mycobacterium kansasii"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-12", "12-12"], "note": {"en": "", "vi": ""}},
+{"id": "bact:morygis", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium orygis", "vi": "Mycobacterium orygis"}, "short": "", "ids": {}, "aliases": ["M. orygis", "La3"], "lessons": ["02-01"], "note": {"en": "", "vi": ""}},
+{"id": "bact:msmeg", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium smegmatis", "vi": "Mycobacterium smegmatis"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-06"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mtb", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium tuberculosis", "vi": "Mycobacterium tuberculosis (vi khuẩn lao)"}, "short": "Mtb", "ids": {}, "aliases": ["vi khuẩn lao", "MTB", "Mtb", "trực khuẩn lao"], "lessons": ["02-05", "02-07", "02-08", "03-02", "03-03", "03-05", "03-08", "03-13", "03-14", "04-04", "04-12", "06-09", "07-02", "07-09", "08-03", "08-06", "09-04", "09-07", "09-08", "10-01", "10-02", "10-03", "10-04", "10-09", "10-10", "11-04", "12-05", "13-08"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mtbc", "type": "bacterial", "topic": "B", "label": {"en": "M. tuberculosis complex", "vi": "Phức hợp Mycobacterium tuberculosis"}, "short": "", "ids": {}, "aliases": ["MTBC"], "lessons": ["02-01", "02-06", "02-10", "04-01", "06-02", "06-04", "07-03", "11-05"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mxenopi", "type": "bacterial", "topic": "B", "label": {"en": "Mycobacterium xenopi", "vi": "Mycobacterium xenopi"}, "short": "", "ids": {}, "aliases": ["M. xenopi"], "lessons": ["02-12"], "note": {"en": "", "vi": ""}},
+{"id": "bact:mycolic", "type": "bacterial", "topic": "B", "label": {"en": "Mycolic acids", "vi": "Acid mycolic"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-03", "08-03", "08-05", "09-04", "13-05"], "note": {"en": "", "vi": ""}},
+{"id": "bact:ntm", "type": "bacterial", "topic": "B", "label": {"en": "Nontuberculous mycobacteria", "vi": "Mycobacteria không lao (nontuberculous mycobacteria)"}, "short": "", "ids": {}, "aliases": ["NTM"], "lessons": ["02-12", "04-04", "04-07", "11-04", "11-05", "12-12"], "note": {"en": "", "vi": ""}},
+{"id": "bact:pdim", "type": "bacterial", "topic": "B", "label": {"en": "PDIM (phthiocerol dimycocerosate)", "vi": "PDIM (lipid phthiocerol dimycocerosate)"}, "short": "PDIM", "ids": {}, "aliases": [], "lessons": ["02-03", "02-09", "03-02", "09-04", "10-04"], "note": {"en": "", "vi": ""}},
+{"id": "bact:pe_ppe", "type": "bacterial", "topic": "B", "label": {"en": "PE/PPE gene family", "vi": "Họ gen PE/PPE"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-04", "02-05", "04-01", "04-07", "06-04", "07-03"], "note": {"en": "", "vi": ""}},
+{"id": "bact:pgl", "type": "bacterial", "topic": "B", "label": {"en": "Phenolic glycolipid", "vi": "Glycolipid phenol (phenolic glycolipid)"}, "short": "PGL", "ids": {}, "aliases": [], "lessons": ["02-03", "03-02", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "bact:rd1", "type": "bacterial", "topic": "B", "label": {"en": "RD1 region", "vi": "Vùng RD1"}, "short": "RD1", "ids": {}, "aliases": [], "lessons": ["02-09", "03-03", "03-07"], "note": {"en": "", "vi": ""}},
+{"id": "bact:rd9", "type": "bacterial", "topic": "B", "label": {"en": "Regions of difference (RD)", "vi": "Vùng khác biệt (region of difference)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-01", "02-05", "06-04", "07-03"], "note": {"en": "", "vi": ""}},
+{"id": "bact:tbd1", "type": "bacterial", "topic": "B", "label": {"en": "TbD1 region", "vi": "Vùng mất đoạn TbD1"}, "short": "", "ids": {}, "aliases": ["TbD1", "TB deletion 1"], "lessons": ["02-02"], "note": {"en": "", "vi": ""}},
+{"id": "concept:biofilm", "type": "concept", "topic": "B", "label": {"en": "Mycobacterial biofilm", "vi": "Màng sinh học mycobacteria"}, "short": "", "ids": {}, "aliases": ["biofilm", "pellicle"], "lessons": ["02-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:ergothioneine", "type": "concept", "topic": "B", "label": {"en": "Ergothioneine", "vi": "Ergothioneine (dẫn xuất histidine chống oxy hóa)"}, "short": "", "ids": {}, "aliases": ["ergothioneine"], "lessons": ["08-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:fitness", "type": "concept", "topic": "B", "label": {"en": "Fitness cost", "vi": "Chi phí thích nghi (fitness cost)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-11", "05-02", "05-12", "10-03", "11-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:persistence", "type": "concept", "topic": "B", "label": {"en": "Non-replicating persistence", "vi": "Trạng thái tồn lưu không nhân lên (non-replicating persistence)"}, "short": "NRP", "ids": {}, "aliases": [], "lessons": ["02-03", "02-07", "02-08", "03-03", "08-04", "09-09", "10-04", "13-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:redundancy", "type": "concept", "topic": "B", "label": {"en": "Functional redundancy", "vi": "Dư thừa chức năng (functional redundancy)"}, "short": "", "ids": {}, "aliases": ["genetic redundancy"], "lessons": ["08-03"], "note": {"en": "", "vi": ""}},
+{"id": "gene:cytbd", "type": "gene", "topic": "B", "label": {"en": "Cytochrome bd oxidase", "vi": "Cytochrome bd oxidase"}, "short": "", "ids": {}, "aliases": ["cydAB", "bd oxidase"], "lessons": ["02-07", "08-03", "10-03"], "note": {"en": "", "vi": ""}},
+{"id": "gene:dosR", "type": "gene", "topic": "B", "label": {"en": "dosR dormancy regulon", "vi": "Regulon dosR"}, "short": "", "ids": {"ncbi_gene": "888842", "locus": "Rv3133c"}, "aliases": ["devR"], "lessons": ["02-07", "02-08"], "note": {"en": "", "vi": ""}},
+{"id": "gene:esxA", "type": "gene", "topic": "B", "label": {"en": "ESAT-6 (esxA)", "vi": "ESAT-6 (gen esxA)"}, "short": "ESAT-6", "ids": {"locus": "Rv3875"}, "aliases": ["ESAT6"], "lessons": ["02-09", "03-02", "03-05", "03-07", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "gene:esxB", "type": "gene", "topic": "B", "label": {"en": "CFP-10 (esxB)", "vi": "CFP-10 (gen esxB)"}, "short": "CFP-10", "ids": {"locus": "Rv3874"}, "aliases": ["CFP10"], "lessons": ["03-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:icl1", "type": "gene", "topic": "B", "label": {"en": "Isocitrate lyases Icl1/Icl2", "vi": "Isocitrate lyase Icl1/Icl2"}, "short": "", "ids": {"ncbi_gene": "886291", "locus": "Rv0467"}, "aliases": ["icl", "icl1", "icl2"], "lessons": ["02-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:lpqN", "type": "gene", "topic": "B", "label": {"en": "lpqN (secreted virulence factor)", "vi": "lpqN (yếu tố độc lực được tiết ra)"}, "short": "", "ids": {"ncbi_gene": "887733", "locus": "Rv0583c"}, "aliases": ["LpqN"], "lessons": ["10-09"], "note": {"en": "", "vi": ""}},
+{"id": "gene:mce4", "type": "gene", "topic": "B", "label": {"en": "mce4 cholesterol import system", "vi": "Hệ thống nhập cholesterol mce4"}, "short": "", "ids": {}, "aliases": ["mce4"], "lessons": ["02-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:phoP", "type": "gene", "topic": "B", "label": {"en": "phoP (PhoPR regulator)", "vi": "phoP (hệ điều hòa PhoPR)"}, "short": "", "ids": {"ncbi_gene": "888772", "locus": "Rv0757"}, "aliases": [], "lessons": ["02-06"], "note": {"en": "", "vi": ""}},
+{"id": "gene:ppe18", "type": "gene", "topic": "B", "label": {"en": "ppe18 (PPE18 antigen gene)", "vi": "Gen ppe18 (mã hóa kháng nguyên PPE18)"}, "short": "", "ids": {"ncbi_gene": "886073", "locus": "Rv1196"}, "aliases": ["PPE18"], "lessons": ["02-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:ppe38", "type": "gene", "topic": "B", "label": {"en": "ppe38/71 locus", "vi": "Locus ppe38/71"}, "short": "", "ids": {"ncbi_gene": "888959", "locus": "Rv2352c"}, "aliases": ["ppe38", "ppe71", "ppe38-71"], "lessons": ["02-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:rpf", "type": "gene", "topic": "B", "label": {"en": "Resuscitation-promoting factors (Rpf)", "vi": "Yếu tố thúc đẩy hồi sinh (resuscitation-promoting factors)"}, "short": "", "ids": {}, "aliases": ["rpf", "Rpfs"], "lessons": ["02-08"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L1", "type": "lineage", "topic": "B", "label": {"en": "Lineage 1 (Indo-Oceanic)", "vi": "Dòng 1 (Ấn Độ Dương)"}, "short": "L1", "ids": {}, "aliases": [], "lessons": ["02-02", "02-04", "05-07", "06-04", "08-04"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L1_1_1_1", "type": "lineage", "topic": "B", "label": {"en": "Sublineage 1.1.1.1", "vi": "Phân dòng 1.1.1.1"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-06"], "note": {"en": "Endemic to Viet Nam; just over half of these isolates carry a disabling mmpL5 mutation.", "vi": "Lưu hành tại Việt Nam; hơn một nửa số chủng mang đột biến làm hỏng mmpL5."}},
+{"id": "lineage:L2", "type": "lineage", "topic": "B", "label": {"en": "Lineage 2 (East Asian, Beijing)", "vi": "Dòng 2 (Đông Á, Beijing)"}, "short": "L2", "ids": {}, "aliases": ["Beijing"], "lessons": ["02-01", "02-02", "02-06", "02-10", "02-11", "04-05", "05-10", "05-11", "05-12", "06-01", "06-02", "06-08", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L3", "type": "lineage", "topic": "B", "label": {"en": "Lineage 3 (Central Asian)", "vi": "Dòng 3 (Trung Á)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-02", "06-02"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L4", "type": "lineage", "topic": "B", "label": {"en": "Lineage 4 (Euro-American)", "vi": "Dòng 4 (Âu Mỹ)"}, "short": "L4", "ids": {}, "aliases": ["H37Rv"], "lessons": ["02-01", "02-04", "04-05", "05-10", "05-12"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L5L6", "type": "lineage", "topic": "B", "label": {"en": "Lineages 5 and 6 (West African)", "vi": "Dòng 5 và 6 (Tây Phi)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-01", "06-02"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L8L10", "type": "lineage", "topic": "B", "label": {"en": "Lineages 8 to 10", "vi": "Dòng 8 đến 10"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-02"], "note": {"en": "", "vi": ""}},
+{"id": "mech:mutation_rate", "type": "mechanism", "topic": "B", "label": {"en": "Mutation rate", "vi": "Tốc độ đột biến"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-02", "02-10", "06-03", "06-09"], "note": {"en": "", "vi": ""}},
+{"id": "mech:no_hgt", "type": "mechanism", "topic": "B", "label": {"en": "Clonal evolution without horizontal gene transfer", "vi": "Tiến hóa theo dòng, không có chuyển gen ngang"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-10", "04-09", "07-03"], "note": {"en": "", "vi": ""}},
+{"id": "mech:slow_growth", "type": "mechanism", "topic": "B", "label": {"en": "Slow growth", "vi": "Tốc độ nhân lên chậm"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-05"], "note": {"en": "", "vi": ""}},
+{"id": "concept:abm", "type": "concept", "topic": "G", "label": {"en": "Agent-based model", "vi": "Mô hình dựa trên tác nhân (agent-based model)"}, "short": "", "ids": {}, "aliases": ["ABM", "individual-based model"], "lessons": ["14-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:accession", "type": "concept", "topic": "G", "label": {"en": "Sequence accession numbers", "vi": "Mã truy cập dữ liệu trình tự"}, "short": "", "ids": {}, "aliases": ["accession number"], "lessons": ["04-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:accessory_genome", "type": "concept", "topic": "G", "label": {"en": "Accessory genome", "vi": "Hệ gen phụ (accessory genome)"}, "short": "", "ids": {}, "aliases": ["accessory genes", "dispensable genome"], "lessons": ["07-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:acquired_res", "type": "concept", "topic": "G", "label": {"en": "Acquired resistance", "vi": "Kháng thuốc mắc phải"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "01-07", "02-02", "02-08", "02-10", "02-11", "04-09", "08-06", "13-01", "13-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:allele_fraction", "type": "concept", "topic": "G", "label": {"en": "Allele fraction", "vi": "Tỷ lệ đoạn đọc mang đột biến (allele fraction)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-09", "05-05", "05-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:bact_het", "type": "concept", "topic": "G", "label": {"en": "Bacterial heterogeneity in models", "vi": "Tính không đồng nhất của vi khuẩn trong mô hình"}, "short": "", "ids": {}, "aliases": ["bacterial heterogeneity"], "lessons": ["14-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:close_ref", "type": "concept", "topic": "G", "label": {"en": "Closely matched reference genome", "vi": "Hệ gen tham chiếu gần với dòng được phân tích"}, "short": "", "ids": {}, "aliases": ["lineage-appropriate reference", "patient-specific reference"], "lessons": ["04-05", "04-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:cluster", "type": "concept", "topic": "G", "label": {"en": "Genomic transmission cluster", "vi": "Cụm lây truyền theo hệ gen"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-08", "02-02", "02-05", "02-06", "04-01", "04-02", "04-04", "04-05", "04-10", "04-11", "06-03", "06-04", "06-05", "06-06", "06-07", "06-09", "06-10", "14-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:community_inf", "type": "concept", "topic": "G", "label": {"en": "Community-acquired infection", "vi": "Nhiễm trùng mắc phải tại cộng đồng"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-06", "11-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:compartmental", "type": "concept", "topic": "G", "label": {"en": "Compartmental model", "vi": "Mô hình ngăn (compartmental model)"}, "short": "", "ids": {}, "aliases": ["SEIR model"], "lessons": ["14-09", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:contamination", "type": "concept", "topic": "G", "label": {"en": "Contamination of sequencing data", "vi": "Nhiễm chéo trong dữ liệu giải trình tự"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-02", "04-03", "04-04", "04-06", "04-07", "04-09", "04-10", "06-10", "07-02", "11-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:data_sharing", "type": "concept", "topic": "G", "label": {"en": "Sequence data sharing", "vi": "Chia sẻ dữ liệu giải trình tự"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-12", "07-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:dna_yield", "type": "concept", "topic": "G", "label": {"en": "DNA yield for sequencing", "vi": "Lượng DNA thu được cho giải trình tự"}, "short": "", "ids": {}, "aliases": ["low DNA input", "DNA quantity"], "lessons": ["04-01", "04-02", "04-03", "07-02"], "note": {"en": "", "vi": ""}},
+{"id": "concept:droplet", "type": "concept", "topic": "G", "label": {"en": "Droplet nuclei", "vi": "Hạt nhân giọt bắn (droplet nuclei)"}, "short": "droplet nuclei", "ids": {}, "aliases": [], "lessons": ["03-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:fair", "type": "concept", "topic": "G", "label": {"en": "FAIR data principles", "vi": "Nguyên tắc dữ liệu FAIR"}, "short": "", "ids": {}, "aliases": ["FAIR"], "lessons": ["04-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:followup", "type": "concept", "topic": "G", "label": {"en": "Duration of post-treatment follow-up", "vi": "Thời gian theo dõi sau điều trị"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:gene_conversion", "type": "concept", "topic": "G", "label": {"en": "Gene conversion", "vi": "Chuyển đổi gen (gene conversion)"}, "short": "", "ids": {}, "aliases": ["recombinational conversion"], "lessons": ["02-05", "04-07", "06-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:infectiousness", "type": "concept", "topic": "G", "label": {"en": "Infectiousness", "vi": "Khả năng lây nhiễm của người bệnh"}, "short": "infectiousness", "ids": {}, "aliases": [], "lessons": ["03-01", "03-16", "06-05", "06-08", "11-03", "12-18", "14-05", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "concept:mapq_filter", "type": "concept", "topic": "G", "label": {"en": "Mapping quality filtering", "vi": "Lọc theo chất lượng ánh xạ"}, "short": "", "ids": {}, "aliases": ["mapping quality threshold", "MQ filter"], "lessons": ["04-05"], "note": {"en": "", "vi": ""}},
+{"id": "concept:metadata", "type": "concept", "topic": "G", "label": {"en": "Pathogen genomic metadata", "vi": "Siêu dữ liệu hệ gen tác nhân gây bệnh"}, "short": "", "ids": {}, "aliases": ["metadata"], "lessons": ["04-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:mixed_infection", "type": "concept", "topic": "G", "label": {"en": "Mixed infection", "vi": "Nhiễm hỗn hợp nhiều chủng"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-01", "04-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:mol_clock", "type": "concept", "topic": "G", "label": {"en": "Molecular clock", "vi": "Đồng hồ phân tử"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-10", "04-07", "06-03", "06-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:outbreak", "type": "concept", "topic": "G", "label": {"en": "Tuberculosis outbreak", "vi": "Ổ dịch lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-06", "06-03", "06-05", "14-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:overfitting", "type": "concept", "topic": "G", "label": {"en": "Overfitting and poor generalisation", "vi": "Quá khớp (overfitting) và khả năng khái quát hóa kém"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-04", "14-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:pangenome", "type": "concept", "topic": "G", "label": {"en": "Pangenome", "vi": "Hệ gen toàn thể (pangenome)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-04", "04-05", "04-11", "07-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:primary_res", "type": "concept", "topic": "G", "label": {"en": "Transmitted (primary) resistance", "vi": "Kháng thuốc tiên phát do lây truyền"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-04", "01-07", "06-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:randomisation", "type": "concept", "topic": "G", "label": {"en": "Randomisation of samples", "vi": "Ngẫu nhiên hóa mẫu nghiên cứu"}, "short": "", "ids": {}, "aliases": ["randomization"], "lessons": ["10-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:recent_tx", "type": "concept", "topic": "G", "label": {"en": "Recent transmission", "vi": "Lây truyền gần đây"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-02", "06-03", "06-06", "06-07", "06-09", "06-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:ref_bias", "type": "concept", "topic": "G", "label": {"en": "Reference genome bias", "vi": "Sai lệch do hệ gen tham chiếu"}, "short": "", "ids": {}, "aliases": ["reference bias", "divergence from reference genome"], "lessons": ["04-05"], "note": {"en": "", "vi": ""}},
+{"id": "concept:relapse_reinf", "type": "concept", "topic": "G", "label": {"en": "Relapse versus reinfection", "vi": "Tái phát và tái nhiễm"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-06", "04-10", "06-03", "06-06", "06-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:sampling_bias", "type": "concept", "topic": "G", "label": {"en": "Incomplete sampling", "vi": "Thu mẫu không đầy đủ"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-04", "06-05", "07-09", "10-03", "14-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:seq_depth", "type": "concept", "topic": "G", "label": {"en": "Sequencing depth and coverage", "vi": "Độ sâu và độ bao phủ giải trình tự"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-04", "04-01", "04-04", "04-06", "04-09", "04-10", "11-11"], "note": {"en": "", "vi": ""}},
+{"id": "concept:snp_threshold", "type": "concept", "topic": "G", "label": {"en": "SNP distance threshold", "vi": "Ngưỡng khoảng cách SNP"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-10", "04-10", "06-03", "06-06", "06-07", "06-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:structural_variant", "type": "concept", "topic": "G", "label": {"en": "Structural variants", "vi": "Biến thể cấu trúc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-06", "04-02", "04-05", "04-06", "04-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:subnat_model", "type": "concept", "topic": "G", "label": {"en": "Subnational TB burden model", "vi": "Mô hình ước tính gánh nặng lao dưới cấp quốc gia"}, "short": "", "ids": {}, "aliases": ["subnational estimates"], "lessons": ["14-09", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:superspreading", "type": "concept", "topic": "G", "label": {"en": "Superspreading", "vi": "Hiện tượng siêu lây nhiễm"}, "short": "superspreading", "ids": {}, "aliases": [], "lessons": ["03-01", "06-05", "14-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:surveillance", "type": "concept", "topic": "G", "label": {"en": "Genomic surveillance", "vi": "Giám sát dựa trên hệ gen"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-10", "04-12", "06-10", "07-01", "07-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:transmission", "type": "concept", "topic": "G", "label": {"en": "Airborne transmission", "vi": "Lây truyền qua không khí"}, "short": "transmission", "ids": {}, "aliases": [], "lessons": ["01-02", "01-05", "01-07", "02-02", "02-10", "03-01", "03-04", "03-09", "06-04", "06-06", "06-07", "06-08", "06-09", "06-10", "12-01", "12-11", "13-13", "14-04", "14-05", "14-07", "14-09", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L2_ancient", "type": "lineage", "topic": "G", "label": {"en": "Ancient (atypical) Beijing sublineage", "vi": "Phân dòng Beijing cổ"}, "short": "", "ids": {}, "aliases": ["ancient Beijing"], "lessons": ["06-08"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L2_modern", "type": "lineage", "topic": "G", "label": {"en": "Modern (typical) Beijing sublineage", "vi": "Phân dòng Beijing hiện đại"}, "short": "", "ids": {}, "aliases": ["modern Beijing"], "lessons": ["06-02", "06-08"], "note": {"en": "", "vi": ""}},
+{"id": "lineage:L4_2_2_2", "type": "lineage", "topic": "G", "label": {"en": "Sublineage 4.2.2.2", "vi": "Phân dòng 4.2.2.2"}, "short": "", "ids": {}, "aliases": ["L4.2.2.2"], "lessons": ["06-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:assembly", "type": "method", "topic": "G", "label": {"en": "Genome assembly", "vi": "Lắp ráp hệ gen"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-04", "02-05", "04-07", "06-04", "07-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:cad", "type": "method", "topic": "G", "label": {"en": "Computer-aided detection for chest X-ray", "vi": "Phần mềm hỗ trợ phát hiện lao trên X-quang ngực"}, "short": "", "ids": {}, "aliases": ["CAD"], "lessons": ["07-07", "07-10", "11-14", "12-02", "12-11", "14-04", "14-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:contact_epi", "type": "method", "topic": "G", "label": {"en": "Epidemiological contact data", "vi": "Dữ liệu dịch tễ về người tiếp xúc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:direct_wgs", "type": "method", "topic": "G", "label": {"en": "Sequencing directly from sputum", "vi": "Giải trình tự trực tiếp từ đờm"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-01", "04-02", "04-03", "04-06", "04-09", "04-10", "04-11"], "note": {"en": "", "vi": ""}},
+{"id": "method:dna_kit", "type": "method", "topic": "G", "label": {"en": "Simplified commercial DNA extraction", "vi": "Tách chiết DNA đơn giản bằng bộ kit thương mại"}, "short": "", "ids": {}, "aliases": ["commercial extraction kit"], "lessons": ["04-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:geospatial", "type": "method", "topic": "G", "label": {"en": "Spatial (geographic) analysis of cases", "vi": "Phân tích không gian (địa lý) ca bệnh"}, "short": "", "ids": {}, "aliases": ["spatial analysis"], "lessons": ["06-05", "06-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:hybrid_capture", "type": "method", "topic": "G", "label": {"en": "Hybrid capture enrichment", "vi": "Làm giàu DNA bằng lai bắt giữ (hybrid capture)"}, "short": "", "ids": {}, "aliases": ["target capture", "bait capture"], "lessons": ["04-01", "04-02", "04-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:illumina", "type": "method", "topic": "G", "label": {"en": "Short-read (Illumina) sequencing", "vi": "Giải trình tự đoạn đọc ngắn (Illumina)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-01", "04-07", "07-02", "07-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:kraken", "type": "method", "topic": "G", "label": {"en": "Taxonomic read classification", "vi": "Phân loại đoạn đọc theo loài"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:masking", "type": "method", "topic": "G", "label": {"en": "Masking of repetitive regions", "vi": "Loại bỏ vùng lặp khi phân tích"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-03", "04-07", "04-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:mech_lysis", "type": "method", "topic": "G", "label": {"en": "Mechanical lysis of mycobacteria", "vi": "Ly giải cơ học vi khuẩn lao"}, "short": "", "ids": {}, "aliases": ["bead beating", "high-speed homogenisation"], "lessons": ["04-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:miru", "type": "method", "topic": "G", "label": {"en": "MIRU-VNTR typing", "vi": "Định típ MIRU-VNTR"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-06", "06-01", "06-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:ml_dst", "type": "method", "topic": "G", "label": {"en": "Machine learning resistance prediction", "vi": "Dự đoán kháng thuốc bằng học máy"}, "short": "", "ids": {}, "aliases": ["ML", "AI"], "lessons": ["02-04", "07-04", "07-05"], "note": {"en": "", "vi": ""}},
+{"id": "method:mngs", "type": "method", "topic": "G", "label": {"en": "Metagenomic next-generation sequencing", "vi": "Giải trình tự metagenomic (mNGS)"}, "short": "", "ids": {}, "aliases": ["mNGS", "shotgun metagenomics"], "lessons": ["04-01", "04-02", "07-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:mykrobe", "type": "method", "topic": "G", "label": {"en": "Mykrobe", "vi": "Mykrobe"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-06", "04-10", "05-10", "07-04", "07-09", "07-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:nanopore", "type": "method", "topic": "G", "label": {"en": "Nanopore sequencing", "vi": "Giải trình tự nanopore"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-01", "07-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:phylodynamics", "type": "method", "topic": "G", "label": {"en": "Phylodynamics", "vi": "Động học phát sinh chủng loại (phylodynamics)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-04", "06-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:phylogeny", "type": "method", "topic": "G", "label": {"en": "Phylogenetic tree", "vi": "Cây phát sinh chủng loại"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-04", "04-07", "06-01", "06-04", "06-07", "07-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:pipeline", "type": "method", "topic": "G", "label": {"en": "Validated bioinformatics pipeline", "vi": "Quy trình tin sinh học đã được thẩm định"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-03", "04-04", "04-05", "04-09", "06-03", "07-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:ref_mapping", "type": "method", "topic": "G", "label": {"en": "Reference mapping", "vi": "Gióng hàng với hệ gen tham chiếu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-01", "04-03", "04-05", "04-06", "04-07", "04-11", "06-04", "07-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:rflp", "type": "method", "topic": "G", "label": {"en": "IS6110 RFLP typing", "vi": "Định típ IS6110-RFLP"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-06", "06-01"], "note": {"en": "", "vi": ""}},
+{"id": "method:snp_typing", "type": "method", "topic": "G", "label": {"en": "SNP-based lineage typing", "vi": "Xác định dòng vi khuẩn dựa trên SNP"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-01", "06-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:spoligo", "type": "method", "topic": "G", "label": {"en": "Spoligotyping", "vi": "Spoligotyping"}, "short": "", "ids": {}, "aliases": ["spoligotype"], "lessons": ["02-06", "06-01", "06-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:tbprofiler", "type": "method", "topic": "G", "label": {"en": "TB-Profiler", "vi": "TB-Profiler"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-01", "04-06", "04-09", "04-10", "05-09", "05-10", "07-04", "07-05", "07-09", "07-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:tngs", "type": "method", "topic": "G", "label": {"en": "Targeted next-generation sequencing", "vi": "Giải trình tự gen đích thế hệ mới"}, "short": "", "ids": {}, "aliases": ["tNGS", "targeted NGS"], "lessons": ["04-01", "04-02", "04-08", "04-11", "04-12", "07-01", "11-05", "11-11"], "note": {"en": "", "vi": ""}},
+{"id": "method:transcluster", "type": "method", "topic": "G", "label": {"en": "Probabilistic transmission clustering", "vi": "Phân cụm lây truyền theo xác suất"}, "short": "", "ids": {}, "aliases": ["transcluster"], "lessons": ["06-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:variant_calling", "type": "method", "topic": "G", "label": {"en": "Variant calling", "vi": "Xác định biến thể"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-03", "04-04", "04-05", "04-06", "04-07", "04-08", "04-09", "06-01", "06-09", "07-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:wgs", "type": "method", "topic": "G", "label": {"en": "Whole-genome sequencing", "vi": "Giải trình tự toàn bộ hệ gen"}, "short": "WGS", "ids": {}, "aliases": ["WGS"], "lessons": ["01-08", "02-04", "02-06", "04-02", "04-03", "04-04", "04-06", "04-08", "04-10", "04-11", "05-05", "05-06", "05-09", "05-10", "05-11", "05-12", "06-01", "06-02", "06-03", "06-05", "06-06", "06-08", "06-09", "06-10", "07-01", "07-04", "07-05", "07-09", "07-10", "11-11", "14-01"], "note": {"en": "", "vi": ""}},
+{"id": "method:who_cat", "type": "method", "topic": "G", "label": {"en": "WHO mutation catalogue", "vi": "Danh mục đột biến của WHO"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-11", "05-09", "05-10", "07-01", "07-02", "11-11"], "note": {"en": "Third edition, 2026. The step that turns a mutation into a clinical statement.", "vi": "Ấn bản thứ ba, năm 2026. Đây là bước biến một đột biến thành kết luận lâm sàng."}},
+{"id": "metric:mapping_rate", "type": "metric", "topic": "G", "label": {"en": "Read mapping rate", "vi": "Tỷ lệ đoạn đọc ánh xạ được"}, "short": "", "ids": {}, "aliases": ["mapping efficiency", "mapped percentage"], "lessons": ["04-04"], "note": {"en": "", "vi": ""}},
+{"id": "metric:purity_ratio", "type": "metric", "topic": "G", "label": {"en": "Spectrophotometric DNA purity ratios", "vi": "Tỷ số độ tinh sạch DNA đo quang phổ"}, "short": "", "ids": {}, "aliases": ["A260/A230", "A260/280"], "lessons": ["04-03"], "note": {"en": "", "vi": ""}},
+{"id": "res:cryptic", "type": "resource", "topic": "G", "label": {"en": "CRyPTIC data set", "vi": "Bộ dữ liệu CRyPTIC"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-05"], "note": {"en": "", "vi": ""}},
+{"id": "res:ena", "type": "resource", "topic": "G", "label": {"en": "ENA/SRA sequence archives", "vi": "Kho dữ liệu trình tự ENA/SRA"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-12", "07-09"], "note": {"en": "", "vi": ""}},
+{"id": "res:nextstrain", "type": "resource", "topic": "G", "label": {"en": "Nextstrain", "vi": "Nextstrain"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-09"], "note": {"en": "", "vi": ""}},
+{"id": "res:sitvit", "type": "resource", "topic": "G", "label": {"en": "SITVIT/SpolDB genotyping databases", "vi": "Cơ sở dữ liệu kiểu gen SITVIT/SpolDB"}, "short": "", "ids": {}, "aliases": ["SITVIT", "SpolDB", "SITVITEXTEND"], "lessons": ["07-09"], "note": {"en": "", "vi": ""}},
+{"id": "risk:contact", "type": "risk", "topic": "G", "label": {"en": "Household contact", "vi": "Tiếp xúc trong hộ gia đình"}, "short": "contact", "ids": {}, "aliases": [], "lessons": ["01-04", "01-05", "03-04", "06-06", "12-03", "12-08", "13-13", "14-03", "14-09"], "note": {"en": "", "vi": ""}},
+{"id": "risk:recent", "type": "risk", "topic": "G", "label": {"en": "Recent infection", "vi": "Mới nhiễm lao"}, "short": "recent infection", "ids": {}, "aliases": [], "lessons": ["01-02", "03-04", "12-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:borderline", "type": "concept", "topic": "R", "label": {"en": "Borderline resistance", "vi": "Kháng thuốc mức ranh giới"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-03", "05-08", "05-11", "07-01", "11-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:collateral", "type": "concept", "topic": "R", "label": {"en": "Collateral sensitivity", "vi": "Nhạy cảm chéo (collateral sensitivity)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-02", "08-02"], "note": {"en": "Resistance to one drug that increases susceptibility to another.", "vi": "Kháng một thuốc lại làm tăng nhạy cảm với một thuốc khác."}},
+{"id": "concept:compensation", "type": "concept", "topic": "R", "label": {"en": "Compensatory mutation", "vi": "Đột biến bù trừ"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-10", "02-11", "05-12", "06-08", "07-05"], "note": {"en": "", "vi": ""}},
+{"id": "concept:crossres", "type": "concept", "topic": "R", "label": {"en": "Cross-resistance", "vi": "Kháng chéo"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-02", "05-05", "05-06", "05-07"], "note": {"en": "", "vi": ""}},
+{"id": "concept:epistasis", "type": "concept", "topic": "R", "label": {"en": "Epistasis", "vi": "Tương tác át chế giữa các gen (epistasis)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-11", "05-06", "05-09", "05-10", "05-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:grade3", "type": "concept", "topic": "R", "label": {"en": "Grade 3, uncertain significance", "vi": "Mức 3, ý nghĩa chưa rõ"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-07", "05-09", "05-10"], "note": {"en": "Not susceptible and not resistant: the evidence is insufficient.", "vi": "Không phải nhạy cảm, cũng không phải kháng: bằng chứng chưa đủ."}},
+{"id": "concept:hetero", "type": "concept", "topic": "R", "label": {"en": "Heteroresistance", "vi": "Kháng thuốc dị thể (heteroresistance)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-11", "04-01", "04-02", "04-03", "04-05", "04-08", "04-09", "05-05", "05-10", "07-01", "07-02", "07-05", "11-11"], "note": {"en": "Resistant and susceptible bacteria coexist in the same patient.", "vi": "Vi khuẩn kháng thuốc và vi khuẩn nhạy cảm cùng tồn tại trong một người bệnh."}},
+{"id": "concept:lof_rule", "type": "concept", "topic": "R", "label": {"en": "Loss-of-function rule", "vi": "Quy tắc đối với đột biến mất chức năng"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-10", "07-02"], "note": {"en": "An additional WHO catalogue rule that grades unlisted loss-of-function mutations.", "vi": "Quy tắc bổ sung của danh mục WHO, dùng để xếp loại các đột biến mất chức năng chưa có trong bảng."}},
+{"id": "concept:rrdr", "type": "concept", "topic": "R", "label": {"en": "Rifampicin resistance determining region", "vi": "Vùng quyết định kháng rifampicin (RRDR)"}, "short": "RRDR", "ids": {}, "aliases": ["RRDR", "81 bp region"], "lessons": ["05-03"], "note": {"en": "Codons 426 to 452 of rpoB in M. tuberculosis numbering.", "vi": "Codon 426 đến 452 của rpoB theo cách đánh số của M. tuberculosis."}},
+{"id": "concept:tolerance", "type": "concept", "topic": "R", "label": {"en": "Drug tolerance and persisters", "vi": "Dung nạp thuốc và vi khuẩn dai dẳng (persister)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "02-03", "02-07", "02-08", "05-01", "05-02", "05-05", "05-06", "08-06", "13-01"], "note": {"en": "Survival without any change in the minimum inhibitory concentration.", "vi": "Vi khuẩn sống sót mà nồng độ ức chế tối thiểu không thay đổi."}},
+{"id": "gene:Rv0678", "type": "gene", "topic": "R", "label": {"en": "Rv0678 / mmpR5 (efflux repressor)", "vi": "Rv0678 hay mmpR5 (protein kìm hãm bơm đẩy thuốc)"}, "short": "Rv0678", "ids": {"locus": "Rv0678", "uniprot": "I6Y8F7"}, "aliases": ["mmpR5", "MmpR5"], "lessons": ["04-08", "04-11", "05-06", "05-08", "05-09", "05-10", "05-11", "07-01", "07-05", "08-08", "08-09"], "note": {"en": "Repressor of the MmpS5-MmpL5 pump; loss of function raises bedaquiline and clofazimine MICs.", "vi": "Kìm hãm bơm MmpS5-MmpL5; mất chức năng làm tăng nồng độ ức chế tối thiểu của bedaquiline và clofazimine."}},
+{"id": "gene:Rv2073c", "type": "gene", "topic": "R", "label": {"en": "Rv2073c (backup reductase)", "vi": "Rv2073c (enzyme khử dự phòng)"}, "short": "Rv2073c", "ids": {"locus": "Rv2073c", "uniprot": "P9WGR3"}, "aliases": [], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:ahpC", "type": "gene", "topic": "R", "label": {"en": "ahpC (alkyl hydroperoxide reductase)", "vi": "ahpC (enzyme alkyl hydroperoxide reductase)"}, "short": "ahpC", "ids": {"locus": "Rv2428", "uniprot": "P9WQB7"}, "aliases": ["AhpC"], "lessons": ["05-02", "11-08"], "note": {"en": "Compensates for lost katG function; used as an indirect marker by some assays.", "vi": "Bù trừ cho việc mất chức năng katG; một số xét nghiệm dùng làm dấu hiệu gián tiếp."}},
+{"id": "gene:atpE", "type": "gene", "topic": "R", "label": {"en": "atpE (ATP synthase subunit c)", "vi": "atpE (tiểu đơn vị c của ATP synthase)"}, "short": "atpE", "ids": {"locus": "Rv1305", "uniprot": "P9WPS1"}, "aliases": ["AtpE"], "lessons": ["05-01", "05-06", "08-08", "08-09", "13-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:cinA", "type": "gene", "topic": "R", "label": {"en": "cinA (CinA)", "vi": "cinA (protein CinA)"}, "short": "cinA", "ids": {"locus": "Rv1901", "uniprot": "P9WPE3"}, "aliases": ["CinA"], "lessons": ["05-01", "05-02"], "note": {"en": "Cleaves drug-NAD adducts and makes the bacterium drug-tolerant without any resistance mutation.", "vi": "Cắt phức hợp thuốc gắn NAD, làm vi khuẩn dung nạp thuốc mà không mang đột biến kháng thuốc nào."}},
+{"id": "gene:clpC1", "type": "gene", "topic": "R", "label": {"en": "clpC1 (ClpC1 unfoldase)", "vi": "clpC1 (enzyme ClpC1)"}, "short": "clpC1", "ids": {"locus": "Rv3596c", "uniprot": "P9WPC9"}, "aliases": ["ClpC1"], "lessons": ["05-04"], "note": {"en": "", "vi": ""}},
+{"id": "gene:ddn", "type": "gene", "topic": "R", "label": {"en": "ddn (deazaflavin-dependent nitroreductase)", "vi": "ddn (enzyme nitroreductase phụ thuộc deazaflavin)"}, "short": "ddn", "ids": {"locus": "Rv3547", "uniprot": "P9WP15"}, "aliases": ["Ddn"], "lessons": ["05-07", "07-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:dprE2", "type": "gene", "topic": "R", "label": {"en": "dprE2 (DprE2 reductase)", "vi": "dprE2 (enzyme khử DprE2)"}, "short": "dprE2", "ids": {"locus": "Rv3791", "uniprot": "P9WGS9"}, "aliases": ["DprE2"], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:embA", "type": "gene", "topic": "R", "label": {"en": "embA (arabinosyltransferase A)", "vi": "embA (enzyme arabinosyltransferase A)"}, "short": "embA", "ids": {"locus": "Rv3794", "uniprot": "P9WNL9"}, "aliases": ["EmbA"], "lessons": ["05-04"], "note": {"en": "", "vi": ""}},
+{"id": "gene:embB", "type": "gene", "topic": "R", "label": {"en": "embB (arabinosyltransferase B)", "vi": "embB (enzyme arabinosyltransferase B)"}, "short": "embB", "ids": {"locus": "Rv3795", "uniprot": "P9WNL7"}, "aliases": ["EmbB"], "lessons": ["05-01", "05-04", "08-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:embC", "type": "gene", "topic": "R", "label": {"en": "embC (arabinosyltransferase C)", "vi": "embC (enzyme arabinosyltransferase C)"}, "short": "embC", "ids": {"locus": "Rv3793", "uniprot": "P9WNL5"}, "aliases": ["EmbC"], "lessons": ["05-04"], "note": {"en": "", "vi": ""}},
+{"id": "gene:erm41", "type": "gene", "topic": "R", "label": {"en": "erm(41) (inducible macrolide resistance gene)", "vi": "Gen erm(41) (kháng macrolide cảm ứng)"}, "short": "", "ids": {}, "aliases": ["erm41"], "lessons": ["12-12"], "note": {"en": "", "vi": ""}},
+{"id": "gene:ethA", "type": "gene", "topic": "R", "label": {"en": "ethA (ethionamide activator)", "vi": "ethA (enzyme hoạt hóa ethionamide)"}, "short": "ethA", "ids": {"locus": "Rv3854c", "uniprot": "P9WNF9"}, "aliases": ["EthA"], "lessons": ["05-02", "05-10"], "note": {"en": "", "vi": ""}},
+{"id": "gene:fabG1", "type": "gene", "topic": "R", "label": {"en": "fabG1-inhA promoter", "vi": "Vùng khởi động (promoter) fabG1-inhA"}, "short": "fabG1", "ids": {"locus": "Rv1483", "uniprot": "P9WGT3"}, "aliases": ["mabA", "inhA promoter"], "lessons": ["05-02", "11-07"], "note": {"en": "Promoter region whose mutations raise InhA production.", "vi": "Vùng khởi động; đột biến ở đây làm tăng sản xuất InhA."}},
+{"id": "gene:fbiA", "type": "gene", "topic": "R", "label": {"en": "fbiA (F420 biosynthesis)", "vi": "fbiA (tổng hợp F420)"}, "short": "fbiA", "ids": {"locus": "Rv3261", "uniprot": "P9WP81"}, "aliases": ["FbiA"], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:fbiB", "type": "gene", "topic": "R", "label": {"en": "fbiB (F420 biosynthesis)", "vi": "fbiB (tổng hợp F420)"}, "short": "fbiB", "ids": {"locus": "Rv3262", "uniprot": "P9WP79"}, "aliases": ["FbiB"], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:fbiC", "type": "gene", "topic": "R", "label": {"en": "fbiC (F420 biosynthesis)", "vi": "fbiC (tổng hợp F420)"}, "short": "fbiC", "ids": {"locus": "Rv1173", "uniprot": "P9WP77"}, "aliases": ["FbiC"], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:fbiD", "type": "gene", "topic": "R", "label": {"en": "fbiD (F420 biosynthesis)", "vi": "fbiD (tổng hợp F420)"}, "short": "fbiD", "ids": {"locus": "Rv2983", "uniprot": "P9WP83"}, "aliases": ["FbiD"], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:fgd1", "type": "gene", "topic": "R", "label": {"en": "fgd1 (F420-dependent dehydrogenase)", "vi": "fgd1 (enzyme khử phụ thuộc F420)"}, "short": "fgd1", "ids": {"locus": "Rv0407", "uniprot": "P9WNE1"}, "aliases": ["Fgd1"], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:gyrA", "type": "gene", "topic": "R", "label": {"en": "gyrA (DNA gyrase subunit A)", "vi": "gyrA (tiểu đơn vị A của DNA gyrase)"}, "short": "gyrA", "ids": {"locus": "Rv0006", "uniprot": "P9WG47"}, "aliases": ["GyrA"], "lessons": ["02-11", "05-05", "05-10", "08-05", "11-08"], "note": {"en": "", "vi": ""}},
+{"id": "gene:gyrB", "type": "gene", "topic": "R", "label": {"en": "gyrB (DNA gyrase subunit B)", "vi": "gyrB (tiểu đơn vị B của DNA gyrase)"}, "short": "gyrB", "ids": {"locus": "Rv0005", "uniprot": "P9WG45"}, "aliases": ["GyrB"], "lessons": ["05-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:inhA", "type": "gene", "topic": "R", "label": {"en": "inhA (enoyl-ACP reductase)", "vi": "inhA (enzyme enoyl-ACP reductase)"}, "short": "inhA", "ids": {"locus": "Rv1484", "uniprot": "P9WGR1"}, "aliases": ["InhA"], "lessons": ["05-01", "05-02", "08-03"], "note": {"en": "Target of activated isoniazid and of ethionamide; part of mycolic acid synthesis.", "vi": "Đích tác động của isoniazid đã hoạt hóa và của ethionamide; tham gia tổng hợp acid mycolic."}},
+{"id": "gene:katG", "type": "gene", "topic": "R", "label": {"en": "katG (catalase-peroxidase)", "vi": "katG (enzyme catalase-peroxidase)"}, "short": "katG", "ids": {"locus": "Rv1908c", "uniprot": "P9WIE5"}, "aliases": ["KatG"], "lessons": ["05-01", "05-02", "11-08"], "note": {"en": "Activates isoniazid and protects the bacterium from the oxidative burst.", "vi": "Hoạt hóa isoniazid, đồng thời bảo vệ vi khuẩn trước các gốc oxy hóa của đại thực bào."}},
+{"id": "gene:mfpA", "type": "gene", "topic": "R", "label": {"en": "mfpA (pentapeptide repeat protein)", "vi": "mfpA (protein MfpA)"}, "short": "mfpA", "ids": {"locus": "Rv3361c", "uniprot": "I6YBX3"}, "aliases": ["MfpA"], "lessons": ["05-05"], "note": {"en": "Mimics DNA and inhibits gyrase; an intrinsic defence, leaving no gyrA or gyrB mutation.", "vi": "Bắt chước hình dạng DNA và ức chế gyrase; là cơ chế bảo vệ sẵn có, không để lại đột biến ở gyrA hay gyrB."}},
+{"id": "gene:mmpL5", "type": "gene", "topic": "R", "label": {"en": "mmpL5 (efflux pump)", "vi": "mmpL5 (bơm đẩy thuốc)"}, "short": "mmpL5", "ids": {"locus": "Rv0676c", "uniprot": "P9WJV1"}, "aliases": ["MmpL5"], "lessons": ["05-06", "05-10", "08-09"], "note": {"en": "", "vi": ""}},
+{"id": "gene:mmpS5", "type": "gene", "topic": "R", "label": {"en": "mmpS5 (efflux pump partner)", "vi": "mmpS5 (thành phần phụ của bơm đẩy thuốc)"}, "short": "mmpS5", "ids": {"locus": "Rv0677c", "uniprot": "P9WJS7"}, "aliases": ["MmpS5"], "lessons": ["05-06"], "note": {"en": "", "vi": ""}},
+{"id": "gene:nusG", "type": "gene", "topic": "R", "label": {"en": "nusG (transcription factor NusG)", "vi": "nusG (yếu tố phiên mã NusG)"}, "short": "nusG", "ids": {"locus": "Rv0639", "uniprot": "P9WIU9"}, "aliases": ["NusG"], "lessons": ["05-12"], "note": {"en": "", "vi": ""}},
+{"id": "gene:panD", "type": "gene", "topic": "R", "label": {"en": "panD (aspartate decarboxylase)", "vi": "panD (enzyme aspartate decarboxylase)"}, "short": "panD", "ids": {"locus": "Rv3601c", "uniprot": "P9WIL3"}, "aliases": ["PanD"], "lessons": ["05-04"], "note": {"en": "", "vi": ""}},
+{"id": "gene:pepQ", "type": "gene", "topic": "R", "label": {"en": "pepQ (cytoplasmic peptidase)", "vi": "pepQ (enzyme peptidase trong bào tương)"}, "short": "pepQ", "ids": {"locus": "Rv2535c", "uniprot": "I6YDN6"}, "aliases": ["PepQ"], "lessons": ["05-06"], "note": {"en": "", "vi": ""}},
+{"id": "gene:pncA", "type": "gene", "topic": "R", "label": {"en": "pncA (pyrazinamidase)", "vi": "pncA (enzyme pyrazinamidase)"}, "short": "pncA", "ids": {"locus": "Rv2043c", "uniprot": "I6XD65"}, "aliases": ["PncA"], "lessons": ["05-01", "05-04", "05-09"], "note": {"en": "Activates pyrazinamide; loss-of-function mutations occur across the whole gene.", "vi": "Hoạt hóa pyrazinamide; đột biến làm mất chức năng nằm rải rác trên toàn bộ gen."}},
+{"id": "gene:rplC", "type": "gene", "topic": "R", "label": {"en": "rplC (ribosomal protein L3)", "vi": "rplC (protein ribosome L3)"}, "short": "rplC", "ids": {"locus": "Rv0701", "uniprot": "P9WH87"}, "aliases": ["RplC"], "lessons": ["05-01", "05-07"], "note": {"en": "", "vi": ""}},
+{"id": "gene:rpoA", "type": "gene", "topic": "R", "label": {"en": "rpoA (RNA polymerase alpha subunit)", "vi": "rpoA (tiểu đơn vị alpha của RNA polymerase)"}, "short": "rpoA", "ids": {"locus": "Rv3457c", "uniprot": "P9WGZ1"}, "aliases": ["RpoA"], "lessons": ["05-12"], "note": {"en": "", "vi": ""}},
+{"id": "gene:rpoB", "type": "gene", "topic": "R", "label": {"en": "rpoB (RNA polymerase beta subunit)", "vi": "rpoB (tiểu đơn vị beta của RNA polymerase)"}, "short": "rpoB", "ids": {"locus": "Rv0667", "uniprot": "P9WGY9"}, "aliases": ["RpoB"], "lessons": ["05-01", "05-03", "08-02", "08-05", "11-08"], "note": {"en": "Rifampicin binding site; almost all resistance sits in the 81 bp RRDR.", "vi": "Vị trí gắn của rifampicin; gần như toàn bộ đột biến kháng thuốc nằm trong đoạn 81 cặp base."}},
+{"id": "gene:rpoC", "type": "gene", "topic": "R", "label": {"en": "rpoC (RNA polymerase beta-prime subunit)", "vi": "rpoC (tiểu đơn vị beta-prime của RNA polymerase)"}, "short": "rpoC", "ids": {"locus": "Rv0668", "uniprot": "P9WGY7"}, "aliases": ["RpoC"], "lessons": ["05-11", "05-12", "11-06"], "note": {"en": "", "vi": ""}},
+{"id": "gene:rpsA", "type": "gene", "topic": "R", "label": {"en": "rpsA (ribosomal protein S1)", "vi": "rpsA (protein ribosome S1)"}, "short": "rpsA", "ids": {"locus": "Rv1630", "uniprot": "P9WH43"}, "aliases": ["RpsA"], "lessons": ["05-04"], "note": {"en": "", "vi": ""}},
+{"id": "gene:rrl", "type": "gene", "topic": "R", "label": {"en": "rrl (23S ribosomal RNA)", "vi": "rrl (RNA ribosome 23S)"}, "short": "rrl", "ids": {"locus": "MTB000020"}, "aliases": ["23S rRNA"], "lessons": ["05-07"], "note": {"en": "Locus identifier not held in UniProt because the gene is an RNA; reviewer to confirm.", "vi": "Gen mã hóa RNA nên không có mã UniProt; người duyệt cần đối chiếu lại mã vùng gen."}},
+{"id": "gene:rrs", "type": "gene", "topic": "R", "label": {"en": "rrs (16S ribosomal RNA)", "vi": "Gen rrs (RNA ribosome 16S)"}, "short": "", "ids": {"ncbi_gene": "2700429"}, "aliases": ["16S", "rrs"], "lessons": ["04-04"], "note": {"en": "", "vi": ""}},
+{"id": "gene:sodA", "type": "gene", "topic": "R", "label": {"en": "sodA (superoxide dismutase)", "vi": "sodA (enzyme superoxide dismutase)"}, "short": "sodA", "ids": {"locus": "Rv3846", "uniprot": "P9WGE7"}, "aliases": ["SodA"], "lessons": ["05-02", "05-12"], "note": {"en": "", "vi": ""}},
+{"id": "gene:ubiA", "type": "gene", "topic": "R", "label": {"en": "ubiA (Rv3806c)", "vi": "ubiA (Rv3806c)"}, "short": "ubiA", "ids": {"locus": "Rv3806c", "uniprot": "P9WFR5"}, "aliases": ["Rv3806c"], "lessons": ["05-04"], "note": {"en": "A ubiA mutation alone was seen only in ethambutol-susceptible isolates.", "vi": "Đột biến ubiA đơn độc chỉ gặp ở các chủng còn nhạy cảm với ethambutol."}},
+{"id": "gene:whiB7", "type": "gene", "topic": "R", "label": {"en": "whiB7 (antibiotic resistance regulator)", "vi": "whiB7 (gen điều hòa kháng kháng sinh)"}, "short": "", "ids": {"ncbi_gene": "3205083", "locus": "Rv3197A"}, "aliases": ["whiB7"], "lessons": ["02-04", "06-04"], "note": {"en": "", "vi": ""}},
+{"id": "mech:activation", "type": "mechanism", "topic": "R", "label": {"en": "Prodrug activation", "vi": "Hoạt hóa tiền chất"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-01", "05-02", "05-07"], "note": {"en": "A bacterial enzyme converts the drug to its active form.", "vi": "Một enzyme của vi khuẩn chuyển thuốc sang dạng có hoạt tính."}},
+{"id": "mech:adduct_cleavage", "type": "mechanism", "topic": "R", "label": {"en": "Cleavage of the drug-NAD adduct", "vi": "Cắt phức hợp thuốc gắn NAD"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-01", "05-02"], "note": {"en": "", "vi": ""}},
+{"id": "mech:efflux", "type": "mechanism", "topic": "R", "label": {"en": "Efflux", "vi": "Bơm đẩy thuốc ra ngoài tế bào"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-08", "02-11", "05-01", "05-06"], "note": {"en": "", "vi": ""}},
+{"id": "mech:monotherapy", "type": "mechanism", "topic": "R", "label": {"en": "Functional monotherapy", "vi": "Đơn trị liệu trên thực tế"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "13-01"], "note": {"en": "", "vi": ""}},
+{"id": "mech:no_release", "type": "mechanism", "topic": "R", "label": {"en": "Nitric oxide release and respiratory chain inhibition", "vi": "Giải phóng nitric oxide và ức chế chuỗi hô hấp"}, "short": "NO", "ids": {}, "aliases": ["nitric oxide", "terminal oxidase"], "lessons": ["05-07"], "note": {"en": "Activated pretomanid releases nitric oxide and inhibits both terminal oxidases of the respiratory chain.", "vi": "Pretomanid sau khi được hoạt hóa sẽ giải phóng nitric oxide và ức chế cả hai oxidase tận cùng của chuỗi hô hấp."}},
+{"id": "mech:ros", "type": "mechanism", "topic": "R", "label": {"en": "Reactive oxygen species", "vi": "Các gốc oxy hoạt động"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-07", "03-03", "05-02", "05-05", "10-10"], "note": {"en": "", "vi": ""}},
+{"id": "mech:selection", "type": "mechanism", "topic": "R", "label": {"en": "Selection of resistant mutants", "vi": "Chọn lọc vi khuẩn đột biến kháng thuốc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-10", "02-11"], "note": {"en": "", "vi": ""}},
+{"id": "mech:target_change", "type": "mechanism", "topic": "R", "label": {"en": "Target alteration", "vi": "Thay đổi đích tác động"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-01", "05-03", "05-04", "05-05"], "note": {"en": "", "vi": ""}},
+{"id": "mech:target_degradation", "type": "mechanism", "topic": "R", "label": {"en": "Target degradation", "vi": "Phân hủy đích tác động"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-04"], "note": {"en": "Pyrazinoic acid makes the bacterium degrade PanD through ClpC1-ClpP.", "vi": "Acid pyrazinoic khiến vi khuẩn tự phân hủy PanD thông qua hệ ClpC1-ClpP."}},
+{"id": "mech:target_overexpr", "type": "mechanism", "topic": "R", "label": {"en": "Target overproduction", "vi": "Tăng sản xuất đích tác động"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-02"], "note": {"en": "", "vi": ""}},
+{"id": "mut:Rv0678_lof", "type": "mutation", "topic": "R", "label": {"en": "Rv0678 loss of function", "vi": "Rv0678 mất chức năng"}, "short": "Rv0678 LoF", "ids": {}, "aliases": ["frameshift", "truncation", "IS6110 insertion"], "lessons": ["05-06", "05-08", "05-09", "05-10", "05-11", "08-02"], "note": {"en": "Frameshifts, insertions, deletions and stop codons anywhere in the gene.", "vi": "Gồm đột biến lệch khung, chèn đoạn, mất đoạn và mã kết thúc sớm ở bất kỳ vị trí nào trong gen."}},
+{"id": "mut:ahpC_c54t", "type": "mutation", "topic": "R", "label": {"en": "ahpC c-54t", "vi": "ahpC c-54t"}, "short": "c-54t", "ids": {}, "aliases": [], "lessons": ["05-02"], "note": {"en": "Compensatory, not resistance-causing; a systematic source of false-resistant results.", "vi": "Đột biến bù trừ, không gây kháng thuốc; là nguồn gây kết quả kháng thuốc giả một cách hệ thống."}},
+{"id": "mut:ddn_S78Y", "type": "mutation", "topic": "R", "label": {"en": "ddn S78Y", "vi": "ddn S78Y"}, "short": "S78Y", "ids": {}, "aliases": [], "lessons": ["05-07"], "note": {"en": "Found in a Vietnamese Beijing-family isolate never exposed to pretomanid.", "vi": "Tìm thấy ở một chủng thuộc họ Beijing phân lập tại Việt Nam, chưa từng tiếp xúc pretomanid."}},
+{"id": "mut:embB_G406A", "type": "mutation", "topic": "R", "label": {"en": "embB G406A", "vi": "embB G406A"}, "short": "G406A", "ids": {}, "aliases": [], "lessons": ["05-04", "05-09"], "note": {"en": "", "vi": ""}},
+{"id": "mut:embB_G406D", "type": "mutation", "topic": "R", "label": {"en": "embB G406D", "vi": "embB G406D"}, "short": "G406D", "ids": {}, "aliases": [], "lessons": ["05-04", "05-09"], "note": {"en": "", "vi": ""}},
+{"id": "mut:embB_M306I", "type": "mutation", "topic": "R", "label": {"en": "embB M306I", "vi": "embB M306I"}, "short": "M306I", "ids": {}, "aliases": [], "lessons": ["05-04", "05-08", "05-09"], "note": {"en": "", "vi": ""}},
+{"id": "mut:embB_M306V", "type": "mutation", "topic": "R", "label": {"en": "embB M306V", "vi": "embB M306V"}, "short": "M306V", "ids": {}, "aliases": [], "lessons": ["05-04", "05-08", "05-09", "05-10"], "note": {"en": "", "vi": ""}},
+{"id": "mut:embB_Q445R", "type": "mutation", "topic": "R", "label": {"en": "embB Q445R", "vi": "embB Q445R"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-05"], "note": {"en": "", "vi": ""}},
+{"id": "mut:embB_Q497R", "type": "mutation", "topic": "R", "label": {"en": "embB Q497R", "vi": "embB Q497R"}, "short": "Q497R", "ids": {}, "aliases": [], "lessons": ["05-04", "05-09"], "note": {"en": "", "vi": ""}},
+{"id": "mut:gyrA_A90V", "type": "mutation", "topic": "R", "label": {"en": "gyrA A90V", "vi": "gyrA A90V"}, "short": "A90V", "ids": {}, "aliases": [], "lessons": ["05-05", "05-08", "05-09"], "note": {"en": "Low to moderate resistance; moxifloxacin may keep activity where levofloxacin does not.", "vi": "Kháng mức độ thấp đến trung bình; moxifloxacin có thể còn hiệu lực trong khi levofloxacin thì không."}},
+{"id": "mut:gyrA_D94G", "type": "mutation", "topic": "R", "label": {"en": "gyrA D94G", "vi": "gyrA D94G"}, "short": "D94G", "ids": {}, "aliases": ["Asp94Gly"], "lessons": ["05-05", "05-08", "05-10"], "note": {"en": "Commonest fluoroquinolone mutation; high-level resistance with wide cross-resistance.", "vi": "Đột biến kháng fluoroquinolone thường gặp nhất; kháng mức độ cao và kháng chéo rộng."}},
+{"id": "mut:gyrA_S91P", "type": "mutation", "topic": "R", "label": {"en": "gyrA S91P", "vi": "gyrA S91P"}, "short": "S91P", "ids": {}, "aliases": [], "lessons": ["05-05"], "note": {"en": "", "vi": ""}},
+{"id": "mut:gyrA_S95T", "type": "mutation", "topic": "R", "label": {"en": "gyrA S95T (phylogenetic)", "vi": "gyrA S95T (đột biến theo dòng, không gây kháng thuốc)"}, "short": "S95T", "ids": {}, "aliases": [], "lessons": ["05-10"], "note": {"en": "Present in most strains other than H37Rv; does not cause resistance.", "vi": "Có ở phần lớn các chủng khác H37Rv; không gây kháng thuốc."}},
+{"id": "mut:gyrB_N538D", "type": "mutation", "topic": "R", "label": {"en": "gyrB N538D", "vi": "gyrB N538D"}, "short": "N538D", "ids": {}, "aliases": ["E540V"], "lessons": ["05-05"], "note": {"en": "", "vi": ""}},
+{"id": "mut:inhA_c15T", "type": "mutation", "topic": "R", "label": {"en": "inhA promoter C-15T", "vi": "Đột biến C-15T ở vùng khởi động inhA"}, "short": "C-15T", "ids": {}, "aliases": ["c.-15C>T", "c.-777C>T", "fabG1 c-15t"], "lessons": ["05-02", "11-07"], "note": {"en": "Raises InhA production; low-level isoniazid resistance with ethionamide cross-resistance.", "vi": "Làm tăng sản xuất InhA; kháng isoniazid mức độ thấp và kháng chéo với ethionamide."}},
+{"id": "mut:katG_S315T", "type": "mutation", "topic": "R", "label": {"en": "katG S315T", "vi": "katG S315T"}, "short": "S315T", "ids": {}, "aliases": ["Ser315Thr"], "lessons": ["05-02", "05-09", "05-10", "05-12", "11-07"], "note": {"en": "Commonest isoniazid resistance mutation; high-level resistance, catalase largely preserved.", "vi": "Đột biến kháng isoniazid thường gặp nhất; kháng mức độ cao, hoạt tính catalase phần lớn được giữ lại."}},
+{"id": "mut:pncA_lof", "type": "mutation", "topic": "R", "label": {"en": "pncA loss of function", "vi": "pncA mất chức năng"}, "short": "pncA LoF", "ids": {}, "aliases": ["frameshift", "premature stop", "pncA promoter"], "lessons": ["05-04", "05-09", "05-10"], "note": {"en": "Any change that destroys enzyme function, anywhere in the gene or its promoter.", "vi": "Bất kỳ thay đổi nào làm hỏng chức năng enzyme, ở bất kỳ vị trí nào trong gen hoặc vùng khởi động."}},
+{"id": "mut:rplC_C154R", "type": "mutation", "topic": "R", "label": {"en": "rplC C154R", "vi": "rplC C154R"}, "short": "C154R", "ids": {}, "aliases": [], "lessons": ["05-07"], "note": {"en": "Commonest linezolid resistance mutation.", "vi": "Đột biến kháng linezolid thường gặp nhất."}},
+{"id": "mut:rpoB_D435V", "type": "mutation", "topic": "R", "label": {"en": "rpoB D435V", "vi": "rpoB D435V"}, "short": "D435V", "ids": {}, "aliases": [], "lessons": ["05-03"], "note": {"en": "", "vi": ""}},
+{"id": "mut:rpoB_H445Y", "type": "mutation", "topic": "R", "label": {"en": "rpoB H445Y", "vi": "rpoB H445Y"}, "short": "H445Y", "ids": {}, "aliases": ["H445D"], "lessons": ["05-03"], "note": {"en": "", "vi": ""}},
+{"id": "mut:rpoB_I491F", "type": "mutation", "topic": "R", "label": {"en": "rpoB I491F", "vi": "rpoB I491F"}, "short": "I491F", "ids": {}, "aliases": [], "lessons": ["05-03", "05-11"], "note": {"en": "Lies outside the RRDR, so hotspot assays such as Xpert report susceptible.", "vi": "Nằm ngoài vùng RRDR nên các xét nghiệm chỉ đọc vùng này, như Xpert, báo kết quả nhạy cảm."}},
+{"id": "mut:rpoB_L430P", "type": "mutation", "topic": "R", "label": {"en": "rpoB L430P", "vi": "rpoB L430P"}, "short": "L430P", "ids": {}, "aliases": [], "lessons": ["05-03", "05-11", "05-12", "11-06"], "note": {"en": "Borderline mutation; often reported susceptible by culture at the critical concentration.", "vi": "Đột biến ranh giới; nuôi cấy ở nồng độ tới hạn thường trả về kết quả nhạy cảm."}},
+{"id": "mut:rpoB_L452P", "type": "mutation", "topic": "R", "label": {"en": "rpoB L452P", "vi": "rpoB L452P"}, "short": "L452P", "ids": {}, "aliases": [], "lessons": ["05-03", "05-11"], "note": {"en": "", "vi": ""}},
+{"id": "mut:rpoB_S450L", "type": "mutation", "topic": "R", "label": {"en": "rpoB S450L", "vi": "rpoB S450L"}, "short": "S450L", "ids": {}, "aliases": ["S531L", "Ser450Leu"], "lessons": ["02-10", "05-03", "05-10", "05-12", "08-02"], "note": {"en": "Commonest rifampicin resistance mutation worldwide; high-level resistance.", "vi": "Đột biến kháng rifampicin phổ biến nhất thế giới; kháng mức độ cao."}},
+{"id": "mut:rpoC_E49G", "type": "mutation", "topic": "R", "label": {"en": "rpoC E49G", "vi": "rpoC E49G"}, "short": "E49G", "ids": {}, "aliases": ["Glu49Gly"], "lessons": ["05-11", "05-12"], "note": {"en": "", "vi": ""}},
+{"id": "mut:rpoC_K71N", "type": "mutation", "topic": "R", "label": {"en": "rpoC K71N", "vi": "rpoC K71N"}, "short": "K71N", "ids": {}, "aliases": ["Lys71Asn"], "lessons": ["05-11", "05-12"], "note": {"en": "", "vi": ""}},
+{"id": "mut:rrl_G2576T", "type": "mutation", "topic": "R", "label": {"en": "rrl G2576T", "vi": "rrl G2576T"}, "short": "G2576T", "ids": {}, "aliases": ["G2061T"], "lessons": ["05-07"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:bdq_r", "type": "phenotype", "topic": "R", "label": {"en": "Bedaquiline-resistant TB", "vi": "Lao kháng bedaquiline"}, "short": "", "ids": {}, "aliases": ["bedaquiline resistance"], "lessons": ["04-08", "07-05", "08-02", "13-05", "13-07"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:drtb", "type": "phenotype", "topic": "R", "label": {"en": "Drug-resistant TB", "vi": "Lao kháng thuốc"}, "short": "", "ids": {}, "aliases": ["DR-TB"], "lessons": ["06-08"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:hr", "type": "phenotype", "topic": "R", "label": {"en": "Isoniazid-resistant TB", "vi": "Lao kháng isoniazid"}, "short": "Hr-TB", "ids": {}, "aliases": ["Hr-TB"], "lessons": ["02-10", "05-02", "06-08", "07-01", "07-04", "07-05", "11-07", "11-08", "11-10", "11-11", "11-15", "13-02"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:macrolide_r", "type": "phenotype", "topic": "R", "label": {"en": "Clarithromycin (macrolide) resistance in M. abscessus", "vi": "M. abscessus kháng clarithromycin (macrolide)"}, "short": "", "ids": {}, "aliases": ["CLR resistance"], "lessons": ["12-12"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:mdr", "type": "phenotype", "topic": "R", "label": {"en": "Multidrug-resistant TB", "vi": "Lao đa kháng thuốc"}, "short": "MDR-TB", "ids": {}, "aliases": ["MDR-TB", "MDR"], "lessons": ["01-07", "01-08", "02-02", "02-03", "02-10", "02-11", "02-12", "03-09", "05-03", "05-06", "05-12", "06-02", "06-08", "08-09", "11-07", "11-10", "13-02", "13-14", "13-15", "14-05", "14-09", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:prexdr", "type": "phenotype", "topic": "R", "label": {"en": "Pre-XDR-TB", "vi": "Lao tiền siêu kháng thuốc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-07", "05-05", "05-10", "13-05", "13-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:rr", "type": "phenotype", "topic": "R", "label": {"en": "Rifampicin-resistant TB", "vi": "Lao kháng rifampicin"}, "short": "RR-TB", "ids": {}, "aliases": ["RR-TB"], "lessons": ["01-04", "01-07", "04-06", "04-09", "04-10", "04-11", "05-03", "05-10", "06-02", "06-08", "06-10", "07-01", "07-02", "07-04", "07-05", "07-10", "08-02", "11-06", "11-07", "11-08", "11-10", "11-11", "11-12", "13-05", "13-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:xdr", "type": "phenotype", "topic": "R", "label": {"en": "XDR-TB", "vi": "Lao siêu kháng thuốc"}, "short": "", "ids": {}, "aliases": ["XDR"], "lessons": ["01-07", "05-05", "05-07", "05-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:breakpoint", "type": "concept", "topic": "L", "label": {"en": "Clinical breakpoint", "vi": "Ngưỡng lâm sàng (clinical breakpoint)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:cad_threshold", "type": "concept", "topic": "L", "label": {"en": "Local calibration of CAD threshold", "vi": "Hiệu chỉnh ngưỡng của phần mềm đọc X-quang theo từng nơi"}, "short": "", "ids": {}, "aliases": ["CAD threshold"], "lessons": ["07-07"], "note": {"en": "", "vi": ""}},
+{"id": "concept:cc", "type": "concept", "topic": "L", "label": {"en": "Critical concentration", "vi": "Nồng độ tới hạn"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:culture_contam", "type": "concept", "topic": "L", "label": {"en": "Culture contamination", "vi": "Tạp nhiễm trong nuôi cấy"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-10", "11-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:ecoff", "type": "concept", "topic": "L", "label": {"en": "Epidemiological cut-off", "vi": "Ngưỡng phân biệt chủng hoang dại (epidemiological cut-off)"}, "short": "ECOFF", "ids": {}, "aliases": ["ECOFF"], "lessons": ["05-08", "11-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:lab_error", "type": "concept", "topic": "L", "label": {"en": "Laboratory technical and reading errors", "vi": "Sai sót kỹ thuật và đọc kết quả xét nghiệm"}, "short": "", "ids": {}, "aliases": ["false negative error", "false positive error"], "lessons": ["11-13"], "note": {"en": "", "vi": ""}},
+{"id": "concept:lab_qa", "type": "concept", "topic": "L", "label": {"en": "Laboratory quality assurance", "vi": "Bảo đảm chất lượng phòng xét nghiệm"}, "short": "", "ids": {}, "aliases": ["quality assurance", "QA"], "lessons": ["11-13"], "note": {"en": "", "vi": ""}},
+{"id": "concept:lai", "type": "concept", "topic": "L", "label": {"en": "Laboratory-acquired infection", "vi": "Nhiễm trùng mắc phải tại phòng xét nghiệm"}, "short": "", "ids": {}, "aliases": ["LAI"], "lessons": ["11-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:mic", "type": "concept", "topic": "L", "label": {"en": "Minimum inhibitory concentration", "vi": "Nồng độ ức chế tối thiểu (minimum inhibitory concentration)"}, "short": "MIC", "ids": {}, "aliases": ["MIC"], "lessons": ["02-11", "05-04", "05-05", "05-07", "05-08", "11-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:paucibacillary", "type": "concept", "topic": "L", "label": {"en": "Paucibacillary disease", "vi": "Thể bệnh ít vi khuẩn"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-11", "09-10", "11-02", "11-03", "11-07", "11-08", "11-11", "12-07", "12-08", "12-11", "13-04", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:ppv", "type": "concept", "topic": "L", "label": {"en": "Predictive values and prevalence", "vi": "Giá trị dự báo và tỷ lệ hiện mắc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-10", "09-02", "11-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:ref_standard", "type": "concept", "topic": "L", "label": {"en": "Imperfect reference standard", "vi": "Tiêu chuẩn tham chiếu không hoàn hảo"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-12", "11-14", "13-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:sensitivity", "type": "concept", "topic": "L", "label": {"en": "Diagnostic sensitivity", "vi": "Độ nhạy"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-04", "01-06", "01-08", "04-03", "04-10", "07-05", "07-10", "11-09", "11-12", "11-13"], "note": {"en": "", "vi": ""}},
+{"id": "concept:specificity", "type": "concept", "topic": "L", "label": {"en": "Diagnostic specificity", "vi": "Độ đặc hiệu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-10", "07-06", "07-10", "09-02", "11-12", "11-14"], "note": {"en": "", "vi": ""}},
+{"id": "concept:spectrum_bias", "type": "concept", "topic": "L", "label": {"en": "Spectrum bias in accuracy studies", "vi": "Sai lệch phổ bệnh trong nghiên cứu độ chính xác"}, "short": "", "ids": {}, "aliases": ["spectrum bias"], "lessons": ["07-07", "09-02"], "note": {"en": "", "vi": ""}},
+{"id": "concept:tat", "type": "concept", "topic": "L", "label": {"en": "Turnaround time", "vi": "Thời gian trả kết quả"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-08", "04-02", "04-03", "04-10", "06-10", "07-01", "07-07", "07-10", "11-04", "11-08", "11-15", "14-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:trace", "type": "concept", "topic": "L", "label": {"en": "Ultra trace result", "vi": "Kết quả vết (trace) của Ultra"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-06", "11-12", "12-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:ada", "type": "method", "topic": "L", "label": {"en": "Adenosine deaminase (ADA)", "vi": "Adenosine deaminase (ADA)"}, "short": "", "ids": {}, "aliases": ["ADA"], "lessons": ["12-04", "12-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:bmd", "type": "method", "topic": "L", "label": {"en": "Broth microdilution MIC testing", "vi": "Vi pha loãng trong môi trường lỏng"}, "short": "", "ids": {}, "aliases": ["BMD", "broth microdilution"], "lessons": ["11-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:cough_aero", "type": "method", "topic": "L", "label": {"en": "Cough aerosol sampling", "vi": "Lấy mẫu khí dung khi ho"}, "short": "CASS", "ids": {}, "aliases": [], "lessons": ["03-01"], "note": {"en": "", "vi": ""}},
+{"id": "method:cpc", "type": "method", "topic": "L", "label": {"en": "Cetylpyridinium chloride sputum preservation", "vi": "Bảo quản đờm bằng cetylpyridinium chloride"}, "short": "", "ids": {}, "aliases": ["CPC"], "lessons": ["11-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:csf", "type": "method", "topic": "L", "label": {"en": "CSF analysis", "vi": "Xét nghiệm dịch não tủy"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-12"], "note": {"en": "", "vi": ""}},
+{"id": "method:culture", "type": "method", "topic": "L", "label": {"en": "Mycobacterial culture", "vi": "Nuôi cấy vi khuẩn lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-08", "04-02", "04-04", "04-08", "04-11", "07-10", "11-02", "11-03", "11-04", "11-05", "11-06", "11-11", "11-15", "12-05", "12-07", "12-15", "12-16", "12-18", "13-02", "13-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:eqa", "type": "method", "topic": "L", "label": {"en": "External quality assessment", "vi": "Ngoại kiểm"}, "short": "", "ids": {}, "aliases": ["EQA"], "lessons": ["11-13"], "note": {"en": "", "vi": ""}},
+{"id": "method:fluor_smear", "type": "method", "topic": "L", "label": {"en": "LED fluorescence microscopy", "vi": "Soi huỳnh quang đèn LED"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:fujilam", "type": "method", "topic": "L", "label": {"en": "FujiLAM (Fujifilm SILVAMP TB LAM)", "vi": "Xét nghiệm FujiLAM"}, "short": "", "ids": {}, "aliases": ["SILVAMP TB LAM", "FujiLAM"], "lessons": ["11-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:igra", "type": "method", "topic": "L", "label": {"en": "Interferon gamma release assay", "vi": "Xét nghiệm giải phóng interferon gamma (IGRA)"}, "short": "IGRA", "ids": {}, "aliases": ["QuantiFERON", "T-SPOT", "IGRA", "T-SPOT.TB"], "lessons": ["01-05", "03-04", "03-07", "06-03", "09-02", "09-05", "11-01", "12-07", "12-17", "13-14", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:iqc", "type": "method", "topic": "L", "label": {"en": "Internal quality control", "vi": "Nội kiểm"}, "short": "", "ids": {}, "aliases": ["IQC"], "lessons": ["11-13"], "note": {"en": "", "vi": ""}},
+{"id": "method:lam", "type": "method", "topic": "L", "label": {"en": "Urine LF-LAM", "vi": "Xét nghiệm LF-LAM nước tiểu"}, "short": "LF-LAM", "ids": {}, "aliases": [], "lessons": ["03-08", "09-01", "11-09", "11-14", "12-01", "12-09", "12-14", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "method:lj", "type": "method", "topic": "L", "label": {"en": "Lowenstein-Jensen culture", "vi": "Nuôi cấy môi trường Lowenstein-Jensen"}, "short": "LJ", "ids": {}, "aliases": [], "lessons": ["05-11", "11-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:lpa", "type": "method", "topic": "L", "label": {"en": "Line probe assay", "vi": "Xét nghiệm lai (line probe assay)"}, "short": "LPA", "ids": {}, "aliases": ["LPA", "Hain"], "lessons": ["01-04", "02-12", "04-06", "05-05", "11-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:maldi", "type": "method", "topic": "L", "label": {"en": "MALDI-TOF", "vi": "MALDI-TOF"}, "short": "", "ids": {}, "aliases": ["MALDI"], "lessons": ["02-12", "11-04", "11-05"], "note": {"en": "", "vi": ""}},
+{"id": "method:mgit", "type": "method", "topic": "L", "label": {"en": "MGIT 960 culture", "vi": "Nuôi cấy MGIT 960"}, "short": "MGIT", "ids": {}, "aliases": [], "lessons": ["05-03", "05-05", "05-11", "09-10", "11-02", "11-04", "11-06", "11-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:mpt64", "type": "method", "topic": "L", "label": {"en": "MPT64 antigen test", "vi": "Xét nghiệm kháng nguyên MPT64"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-04", "11-05"], "note": {"en": "", "vi": ""}},
+{"id": "method:mycotb", "type": "method", "topic": "L", "label": {"en": "Sensititre MYCOTB plate", "vi": "Bản Sensititre MYCOTB"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-04", "05-08", "11-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:npoc", "type": "method", "topic": "L", "label": {"en": "Near point-of-care NAAT", "vi": "Xét nghiệm khuếch đại acid nucleic gần điểm chăm sóc"}, "short": "", "ids": {}, "aliases": ["NPOC-NAAT", "MiniDock"], "lessons": ["11-02", "11-03", "11-06", "11-07", "11-12", "11-14", "14-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:ocular_pcr", "type": "method", "topic": "L", "label": {"en": "PCR testing of intraocular fluid", "vi": "Xét nghiệm PCR dịch nội nhãn"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-17"], "note": {"en": "", "vi": ""}},
+{"id": "method:pdst", "type": "method", "topic": "L", "label": {"en": "Phenotypic drug susceptibility testing", "vi": "Kháng sinh đồ kiểu hình"}, "short": "", "ids": {}, "aliases": ["pDST", "DST", "kháng sinh đồ"], "lessons": ["02-11", "04-10", "11-04", "11-08", "11-10", "11-13", "13-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:saline_wash", "type": "method", "topic": "L", "label": {"en": "Saline wash before DNA extraction", "vi": "Rửa bằng nước muối trước khi tách chiết DNA"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:sameday", "type": "method", "topic": "L", "label": {"en": "Same-day (front-loaded) sputum microscopy", "vi": "Soi đờm lấy mẫu trong cùng một ngày"}, "short": "", "ids": {}, "aliases": ["front-loaded microscopy", "spot-spot"], "lessons": ["11-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:serology", "type": "method", "topic": "L", "label": {"en": "Commercial antibody serology", "vi": "Xét nghiệm huyết thanh tìm kháng thể"}, "short": "serology", "ids": {}, "aliases": [], "lessons": ["03-14"], "note": {"en": "", "vi": ""}},
+{"id": "method:smear", "type": "method", "topic": "L", "label": {"en": "Sputum smear microscopy", "vi": "Soi đờm trực tiếp"}, "short": "smear", "ids": {}, "aliases": ["AFB", "soi đờm"], "lessons": ["01-04", "01-06", "02-03", "03-01", "03-04", "11-03", "11-04", "11-06", "11-12", "11-13", "11-14", "11-15", "12-01", "12-02", "12-03", "12-09", "12-11", "12-15", "12-16", "13-08", "14-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:tda", "type": "method", "topic": "L", "label": {"en": "Treatment decision algorithm for childhood TB", "vi": "Thuật toán quyết định điều trị lao ở trẻ em"}, "short": "", "ids": {}, "aliases": ["TDA"], "lessons": ["11-14", "12-08", "13-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:thoracoscopy", "type": "method", "topic": "L", "label": {"en": "Medical thoracoscopy (pleuroscopy)", "vi": "Nội soi màng phổi"}, "short": "", "ids": {}, "aliases": ["thoracoscopy", "pleuroscopy"], "lessons": ["12-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:truenat", "type": "method", "topic": "L", "label": {"en": "Truenat", "vi": "Truenat"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:tst", "type": "method", "topic": "L", "label": {"en": "Tuberculin skin test", "vi": "Phản ứng Mantoux (tuberculin skin test)"}, "short": "TST", "ids": {}, "aliases": ["TST", "tuberculin", "Mantoux"], "lessons": ["01-01", "03-04", "03-07", "11-01"], "note": {"en": "", "vi": ""}},
+{"id": "method:ultra", "type": "method", "topic": "L", "label": {"en": "Xpert MTB/RIF Ultra", "vi": "Xpert MTB/RIF Ultra"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02", "11-03", "11-06", "11-07", "11-09", "11-12", "11-14", "11-15", "13-04", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:xpert", "type": "method", "topic": "L", "label": {"en": "Xpert MTB/RIF", "vi": "Xpert MTB/RIF"}, "short": "", "ids": {}, "aliases": ["GeneXpert", "Ultra"], "lessons": ["01-04", "01-08", "03-01", "03-08", "05-03", "05-11", "06-07", "07-07", "11-02", "11-06", "11-08", "11-12", "11-15", "12-01", "12-04", "12-05", "12-07", "12-15", "13-15", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:xpert_xdr", "type": "method", "topic": "L", "label": {"en": "Xpert MTB/XDR", "vi": "Xpert MTB/XDR"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-02", "11-07"], "note": {"en": "", "vi": ""}},
+{"id": "risk:ppe_failure", "type": "risk", "topic": "L", "label": {"en": "Ineffective use of protective equipment or containment", "vi": "Sử dụng không hiệu quả phương tiện bảo hộ hoặc biện pháp ngăn chặn"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-01"], "note": {"en": "", "vi": ""}},
+{"id": "risk:sharps", "type": "risk", "topic": "L", "label": {"en": "Needlestick and sharps injury", "vi": "Tổn thương do kim đâm và vật sắc nhọn"}, "short": "", "ids": {}, "aliases": ["needlestick injury"], "lessons": ["11-01"], "note": {"en": "", "vi": ""}},
+{"id": "risk:spec_mishandling", "type": "risk", "topic": "L", "label": {"en": "Improper specimen handling", "vi": "Thao tác bệnh phẩm không đúng cách"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-01"], "note": {"en": "", "vi": ""}},
+{"id": "spec:blood", "type": "specimen", "topic": "L", "label": {"en": "Blood", "vi": "Máu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-06", "08-04", "09-10"], "note": {"en": "", "vi": ""}},
+{"id": "spec:bloody", "type": "specimen", "topic": "L", "label": {"en": "Blood-stained sputum", "vi": "Đờm lẫn máu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02"], "note": {"en": "", "vi": ""}},
+{"id": "spec:csf", "type": "specimen", "topic": "L", "label": {"en": "Cerebrospinal fluid", "vi": "Dịch não tủy"}, "short": "", "ids": {}, "aliases": ["CSF"], "lessons": ["11-15", "12-03", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "spec:gastric", "type": "specimen", "topic": "L", "label": {"en": "Gastric aspirate", "vi": "Dịch dạ dày"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02"], "note": {"en": "", "vi": ""}},
+{"id": "spec:induced", "type": "specimen", "topic": "L", "label": {"en": "Induced sputum", "vi": "Đờm gây khạc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02"], "note": {"en": "", "vi": ""}},
+{"id": "spec:npa", "type": "specimen", "topic": "L", "label": {"en": "Nasopharyngeal aspirate", "vi": "Dịch hút mũi họng"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02"], "note": {"en": "", "vi": ""}},
+{"id": "spec:salivary", "type": "specimen", "topic": "L", "label": {"en": "Salivary sputum sample", "vi": "Mẫu đờm lẫn nước bọt"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02"], "note": {"en": "", "vi": ""}},
+{"id": "spec:sputum", "type": "specimen", "topic": "L", "label": {"en": "Sputum", "vi": "Đờm"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-02", "04-11", "07-01", "11-08", "11-11", "12-11"], "note": {"en": "", "vi": ""}},
+{"id": "spec:stool", "type": "specimen", "topic": "L", "label": {"en": "Stool", "vi": "Phân"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02", "11-14", "12-08"], "note": {"en": "", "vi": ""}},
+{"id": "spec:tongue", "type": "specimen", "topic": "L", "label": {"en": "Tongue swab", "vi": "Mẫu phết lưỡi"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-02", "11-07"], "note": {"en": "", "vi": ""}},
+{"id": "spec:urine", "type": "specimen", "topic": "L", "label": {"en": "Urine", "vi": "Nước tiểu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-04", "11-09", "12-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:clinical_dx", "type": "concept", "topic": "C", "label": {"en": "Clinically diagnosed (bacteriologically unconfirmed) TB", "vi": "Lao chẩn đoán lâm sàng, không có bằng chứng vi khuẩn học"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-08", "06-05"], "note": {"en": "", "vi": ""}},
+{"id": "method:biopsy", "type": "method", "topic": "C", "label": {"en": "Biopsy and histopathology", "vi": "Sinh thiết và mô bệnh học"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-04", "12-05", "12-07", "12-15", "12-16", "12-18"], "note": {"en": "", "vi": ""}},
+{"id": "method:cots", "type": "method", "topic": "C", "label": {"en": "COTS calculator for tubercular uveitis", "vi": "Công cụ tính điểm COTS cho viêm màng bồ đào do lao"}, "short": "", "ids": {}, "aliases": ["Collaborative Ocular Tuberculosis Study calculator"], "lessons": ["12-17"], "note": {"en": "", "vi": ""}},
+{"id": "method:ct", "type": "method", "topic": "C", "label": {"en": "CT imaging", "vi": "Chụp cắt lớp vi tính"}, "short": "", "ids": {}, "aliases": ["CT", "CLVT"], "lessons": ["02-12", "12-02", "12-07", "12-12", "12-13", "12-14", "12-17", "12-18"], "note": {"en": "", "vi": ""}},
+{"id": "method:cxr", "type": "method", "topic": "C", "label": {"en": "Chest X-ray", "vi": "X-quang ngực"}, "short": "", "ids": {}, "aliases": ["CXR", "chest radiograph", "X-quang phổi", "X quang"], "lessons": ["01-04", "02-12", "06-07", "07-07", "12-01", "12-02", "12-08", "12-09", "12-11", "12-14", "12-17", "14-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:fna", "type": "method", "topic": "C", "label": {"en": "Fine-needle aspiration", "vi": "Chọc hút bằng kim nhỏ"}, "short": "", "ids": {}, "aliases": ["FNA"], "lessons": ["12-05"], "note": {"en": "", "vi": ""}},
+{"id": "method:mri", "type": "method", "topic": "C", "label": {"en": "MRI", "vi": "Chụp cộng hưởng từ"}, "short": "", "ids": {}, "aliases": ["MRI"], "lessons": ["12-06", "12-13"], "note": {"en": "", "vi": ""}},
+{"id": "method:petct", "type": "method", "topic": "C", "label": {"en": "PET-CT imaging", "vi": "Chụp PET-CT"}, "short": "PET-CT", "ids": {}, "aliases": [], "lessons": ["03-16", "12-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:spirometry", "type": "method", "topic": "C", "label": {"en": "Spirometry", "vi": "Đo hô hấp ký"}, "short": "", "ids": {}, "aliases": ["lung function testing"], "lessons": ["12-12", "13-15"], "note": {"en": "", "vi": ""}},
+{"id": "method:ultrasound", "type": "method", "topic": "C", "label": {"en": "Ultrasound (including FASH)", "vi": "Siêu âm (gồm siêu âm FASH)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-05"], "note": {"en": "", "vi": ""}},
+{"id": "method:ureter_drainage", "type": "method", "topic": "C", "label": {"en": "Early ureteric stenting or nephrostomy", "vi": "Đặt ống thông niệu quản hoặc mở thận ra da sớm"}, "short": "", "ids": {}, "aliases": ["double J stent", "nephrostomy"], "lessons": ["12-15"], "note": {"en": "", "vi": ""}},
+{"id": "method:w4ss", "type": "method", "topic": "C", "label": {"en": "WHO four-symptom screen", "vi": "Sàng lọc bốn triệu chứng của WHO"}, "short": "", "ids": {}, "aliases": ["W4SS"], "lessons": ["01-05", "12-01", "12-10", "12-11", "14-04"], "note": {"en": "", "vi": ""}},
+{"id": "metric:fev1", "type": "metric", "topic": "C", "label": {"en": "Lung function (FEV1)", "vi": "Chức năng phổi (FEV1)"}, "short": "", "ids": {}, "aliases": ["FEV1"], "lessons": ["10-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:abdominal", "type": "phenotype", "topic": "C", "label": {"en": "Abdominal TB", "vi": "Lao ổ bụng"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-07"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:active", "type": "phenotype", "topic": "C", "label": {"en": "TB disease", "vi": "Bệnh lao"}, "short": "active TB", "ids": {}, "aliases": [], "lessons": ["01-02", "01-03", "01-04", "01-05", "02-01", "02-12", "03-01", "03-03", "03-04", "03-05", "03-07", "03-08", "03-09", "03-12", "03-13", "03-15", "03-16", "07-06", "07-07", "07-10", "08-03", "08-04", "08-09", "08-10", "09-01", "09-04", "09-05", "09-06", "09-07", "09-09", "09-10", "10-01", "11-01", "11-04", "11-09", "12-01", "12-02", "12-04", "12-08", "12-09", "12-10", "12-11", "12-12", "12-14", "13-04", "13-10", "13-11", "13-13", "13-14", "13-15", "14-01", "14-02", "14-03", "14-04", "14-05", "14-07", "14-08", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:adrenal", "type": "phenotype", "topic": "C", "label": {"en": "Adrenal TB", "vi": "Lao tuyến thượng thận"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-18"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:adrenal_insuff", "type": "phenotype", "topic": "C", "label": {"en": "Adrenal insufficiency", "vi": "Suy thượng thận"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-18"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:adverse_preg", "type": "phenotype", "topic": "C", "label": {"en": "Adverse pregnancy and perinatal outcomes", "vi": "Kết cục thai kỳ và chu sinh bất lợi"}, "short": "", "ids": {}, "aliases": ["preterm birth", "low birth weight", "stillbirth"], "lessons": ["12-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:advhiv", "type": "phenotype", "topic": "C", "label": {"en": "Advanced HIV disease", "vi": "Bệnh HIV tiến triển"}, "short": "", "ids": {}, "aliases": ["AHD"], "lessons": ["09-01", "11-09", "12-14"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:brain_tumour", "type": "phenotype", "topic": "C", "label": {"en": "Brain neoplasm", "vi": "U não"}, "short": "", "ids": {}, "aliases": ["brain tumour", "neoplasm", "glioma"], "lessons": ["12-13"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:breast", "type": "phenotype", "topic": "C", "label": {"en": "Breast TB", "vi": "Lao vú"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-18"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:childtb", "type": "phenotype", "topic": "C", "label": {"en": "TB in children", "vi": "Lao ở trẻ em"}, "short": "", "ids": {}, "aliases": ["paediatric TB", "lao trẻ em", "lao nhi"], "lessons": ["01-02", "01-03", "11-01", "11-02", "11-06", "11-14", "12-08", "12-10", "13-04", "13-06", "13-15", "14-01"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:cnstb", "type": "phenotype", "topic": "C", "label": {"en": "Central nervous system TB", "vi": "Lao hệ thần kinh trung ương"}, "short": "CNS TB", "ids": {}, "aliases": [], "lessons": ["03-07", "03-13", "13-05", "13-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:congenital", "type": "phenotype", "topic": "C", "label": {"en": "Congenital and neonatal TB", "vi": "Lao bẩm sinh và lao sơ sinh"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:constrictive", "type": "phenotype", "topic": "C", "label": {"en": "Constrictive pericarditis", "vi": "Viêm màng ngoài tim co thắt"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-10", "12-04"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:cpa", "type": "phenotype", "topic": "C", "label": {"en": "Chronic pulmonary aspergillosis", "vi": "Bệnh nấm Aspergillus phổi mạn tính"}, "short": "", "ids": {}, "aliases": ["CPA", "aspergilloma"], "lessons": ["12-12", "13-15"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:crohn", "type": "phenotype", "topic": "C", "label": {"en": "Crohn's disease", "vi": "Bệnh Crohn"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-07"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:cutaneous", "type": "phenotype", "topic": "C", "label": {"en": "Cutaneous TB", "vi": "Lao da"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-16"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:death", "type": "phenotype", "topic": "C", "label": {"en": "Death from TB", "vi": "Tử vong do lao"}, "short": "death", "ids": {}, "aliases": [], "lessons": ["01-05", "01-06", "01-07", "03-08", "03-09", "03-11", "03-13", "09-07", "11-09", "12-03", "12-14", "13-07", "13-11", "13-12", "13-14", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ear", "type": "phenotype", "topic": "C", "label": {"en": "Ear TB (tuberculous otitis media)", "vi": "Lao tai (viêm tai giữa do lao)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-18"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:eptb", "type": "phenotype", "topic": "C", "label": {"en": "Extrapulmonary or disseminated TB", "vi": "Lao ngoài phổi, lao lan tỏa"}, "short": "EPTB", "ids": {}, "aliases": ["EPTB", "lao ngoài phổi"], "lessons": ["01-03", "02-02", "03-03", "03-09", "03-11", "03-15", "04-02", "06-04", "07-02", "08-10", "11-07", "12-01", "12-04", "12-07", "12-09", "12-14", "12-17", "13-04", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:gutb", "type": "phenotype", "topic": "C", "label": {"en": "Urogenital TB", "vi": "Lao tiết niệu - sinh dục"}, "short": "", "ids": {}, "aliases": ["GUTB"], "lessons": ["12-15"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:hyponatraemia", "type": "phenotype", "topic": "C", "label": {"en": "Hyponatraemia", "vi": "Hạ natri máu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-15", "12-03", "12-18", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:infertility", "type": "phenotype", "topic": "C", "label": {"en": "Infertility", "vi": "Vô sinh"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-15"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:iris", "type": "phenotype", "topic": "C", "label": {"en": "Paradoxical TB-IRIS", "vi": "Hội chứng viêm phục hồi miễn dịch do lao, thể nghịch lý"}, "short": "TB-IRIS", "ids": {}, "aliases": ["IRIS"], "lessons": ["03-08", "03-11", "08-10", "10-10", "12-09", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:iris_unmask", "type": "phenotype", "topic": "C", "label": {"en": "Unmasking TB-IRIS", "vi": "Hội chứng viêm phục hồi miễn dịch do lao, thể bộc lộ (unmasking)"}, "short": "unmasking", "ids": {}, "aliases": ["IRIS"], "lessons": ["03-11"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:joint", "type": "phenotype", "topic": "C", "label": {"en": "Bone and joint TB", "vi": "Lao xương khớp"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-06", "12-16"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:kyphosis", "type": "phenotype", "topic": "C", "label": {"en": "Spinal kyphotic deformity", "vi": "Biến dạng gù cột sống"}, "short": "", "ids": {}, "aliases": ["kyphosis", "gibbus", "gù"], "lessons": ["12-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:laryngeal", "type": "phenotype", "topic": "C", "label": {"en": "Laryngeal TB", "vi": "Lao thanh quản"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-18"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:lntb", "type": "phenotype", "topic": "C", "label": {"en": "Lymph node TB", "vi": "Lao hạch"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-05", "12-16"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:malignancy", "type": "phenotype", "topic": "C", "label": {"en": "Cancer (malignancy)", "vi": "Ung thư"}, "short": "", "ids": {}, "aliases": ["carcinoma", "neoplasm"], "lessons": ["12-18"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:miliary", "type": "phenotype", "topic": "C", "label": {"en": "Miliary TB", "vi": "Lao kê"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-08", "12-14"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:nephrectomy", "type": "phenotype", "topic": "C", "label": {"en": "Nephrectomy (loss of a kidney)", "vi": "Cắt thận"}, "short": "", "ids": {}, "aliases": ["kidney loss"], "lessons": ["12-15"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:nontb_infection", "type": "phenotype", "topic": "C", "label": {"en": "Infections other than TB", "vi": "Nhiễm trùng không do lao"}, "short": "non-TB infection", "ids": {}, "aliases": [], "lessons": ["03-15", "09-02", "09-08", "12-03", "12-04", "12-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ntmpd", "type": "phenotype", "topic": "C", "label": {"en": "NTM pulmonary disease", "vi": "Bệnh phổi do mycobacteria không lao"}, "short": "", "ids": {}, "aliases": ["NTM-PD"], "lessons": ["02-12", "11-05", "12-12"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ocular", "type": "phenotype", "topic": "C", "label": {"en": "Ocular TB", "vi": "Lao mắt"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-17"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:paraplegia", "type": "phenotype", "topic": "C", "label": {"en": "Paralysis or paraplegia", "vi": "Liệt hai chi dưới"}, "short": "", "ids": {}, "aliases": ["paraplegia", "paralysis", "Pott paraplegia"], "lessons": ["12-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:pericardial", "type": "phenotype", "topic": "C", "label": {"en": "Pericardial TB", "vi": "Lao màng ngoài tim"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-04"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:pleural", "type": "phenotype", "topic": "C", "label": {"en": "Pleural TB", "vi": "Lao màng phổi"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-04", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:pr", "type": "phenotype", "topic": "C", "label": {"en": "Paradoxical reaction", "vi": "Phản ứng nghịch lý"}, "short": "PR", "ids": {}, "aliases": [], "lessons": ["03-11", "12-03", "12-05", "12-13", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ptb", "type": "phenotype", "topic": "C", "label": {"en": "Pulmonary TB", "vi": "Lao phổi"}, "short": "", "ids": {}, "aliases": ["PTB"], "lessons": ["01-04", "01-05", "02-01", "09-02", "09-04", "09-10", "11-03", "11-05", "11-12", "11-13", "12-02", "12-06", "12-11", "12-12", "13-01", "13-03", "13-15", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:sarcoid", "type": "phenotype", "topic": "C", "label": {"en": "Sarcoidosis", "vi": "Bệnh sarcoid"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-01", "09-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:skin_scc", "type": "phenotype", "topic": "C", "label": {"en": "Skin squamous cell carcinoma", "vi": "Ung thư biểu mô tế bào vảy của da"}, "short": "", "ids": {}, "aliases": ["squamous cell carcinoma"], "lessons": ["12-16"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:spinal", "type": "phenotype", "topic": "C", "label": {"en": "Spinal TB", "vi": "Lao cột sống"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:stroke", "type": "phenotype", "topic": "C", "label": {"en": "Stroke and infarction in TBM", "vi": "Nhồi máu não trong lao màng não"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-10", "12-13", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:subclinical", "type": "phenotype", "topic": "C", "label": {"en": "Asymptomatic (subclinical) TB", "vi": "Lao không triệu chứng, lao cận lâm sàng (subclinical TB)"}, "short": "subclinical", "ids": {}, "aliases": [], "lessons": ["01-04", "01-05", "03-01", "03-03", "03-04", "03-11", "03-16", "07-07", "09-07", "11-04", "12-01", "12-11", "14-04", "14-07", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:tamponade", "type": "phenotype", "topic": "C", "label": {"en": "Cardiac tamponade", "vi": "Chèn ép tim"}, "short": "", "ids": {}, "aliases": ["tamponade", "chèn ép tim cấp"], "lessons": ["12-04"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:tbm", "type": "phenotype", "topic": "C", "label": {"en": "Tuberculous meningitis", "vi": "Lao màng não"}, "short": "", "ids": {}, "aliases": ["TBM", "viêm màng não do lao"], "lessons": ["08-10", "10-10", "11-15", "12-03", "12-08", "12-13", "12-14", "13-12", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:tuberculoma", "type": "phenotype", "topic": "C", "label": {"en": "Brain tuberculoma", "vi": "U lao trong não"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-03", "12-13", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:zoonotic", "type": "phenotype", "topic": "C", "label": {"en": "Zoonotic TB", "vi": "Bệnh lao lây từ động vật sang người"}, "short": "", "ids": {}, "aliases": ["zoonotic tuberculosis"], "lessons": ["02-01"], "note": {"en": "", "vi": ""}},
+{"id": "risk:antitnf", "type": "risk", "topic": "C", "label": {"en": "Anti-TNF therapy", "vi": "Điều trị bằng thuốc kháng TNF"}, "short": "anti-TNF", "ids": {}, "aliases": [], "lessons": ["02-12", "03-03", "03-04", "03-09", "12-14"], "note": {"en": "", "vi": ""}},
+{"id": "risk:cd4low", "type": "risk", "topic": "C", "label": {"en": "Low CD4 count", "vi": "Số lượng tế bào CD4 thấp"}, "short": "low CD4", "ids": {}, "aliases": [], "lessons": ["03-08", "03-11", "11-02", "11-09", "12-01", "12-02", "12-09", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "risk:cough", "type": "risk", "topic": "C", "label": {"en": "Cough (frequency and strength)", "vi": "Ho (tần suất và cường độ)"}, "short": "cough", "ids": {}, "aliases": [], "lessons": ["02-03", "03-01", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "risk:dm", "type": "risk", "topic": "C", "label": {"en": "Diabetes", "vi": "Đái tháo đường"}, "short": "diabetes", "ids": {}, "aliases": ["tiểu đường", "DM", "đái tháo đường"], "lessons": ["01-02", "01-05", "03-04", "03-09", "13-08", "13-10", "13-14"], "note": {"en": "", "vi": ""}},
+{"id": "risk:hiv", "type": "risk", "topic": "C", "label": {"en": "HIV infection", "vi": "Nhiễm HIV"}, "short": "HIV", "ids": {}, "aliases": ["AIDS", "HIV"], "lessons": ["01-02", "01-03", "01-05", "01-06", "02-01", "02-11", "03-01", "03-07", "03-08", "03-09", "09-01", "09-02", "09-10", "11-03", "11-14", "12-01", "12-02", "12-06", "12-09", "12-13", "12-14", "13-02", "13-04", "13-08", "13-11", "14-06", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "risk:pd1block", "type": "risk", "topic": "C", "label": {"en": "PD-1 blockade", "vi": "Điều trị ức chế PD-1"}, "short": "anti-PD-1", "ids": {}, "aliases": [], "lessons": ["03-13", "08-10"], "note": {"en": "", "vi": ""}},
+{"id": "risk:poor_glycaemia", "type": "risk", "topic": "C", "label": {"en": "Poor glycaemic control", "vi": "Kiểm soát đường huyết kém"}, "short": "", "ids": {}, "aliases": ["uncontrolled hyperglycaemia", "high HbA1c"], "lessons": ["13-14"], "note": {"en": "", "vi": ""}},
+{"id": "risk:pregnancy", "type": "risk", "topic": "C", "label": {"en": "Pregnancy and postpartum", "vi": "Thai kỳ và sau sinh"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-06", "12-10", "13-13"], "note": {"en": "", "vi": ""}},
+{"id": "risk:prevtb", "type": "risk", "topic": "C", "label": {"en": "Previous TB", "vi": "Tiền sử mắc lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-06", "11-06", "11-12", "11-14", "13-15", "14-01"], "note": {"en": "", "vi": ""}},
+{"id": "risk:undernut", "type": "risk", "topic": "C", "label": {"en": "Undernutrition or low BMI", "vi": "Suy dinh dưỡng, chỉ số khối cơ thể thấp"}, "short": "undernutrition", "ids": {}, "aliases": ["suy dinh dưỡng"], "lessons": ["01-02", "01-05", "01-06", "01-07", "03-04", "03-09", "08-10", "12-01", "12-14", "13-02", "14-01"], "note": {"en": "", "vi": ""}},
+{"id": "risk:youngage", "type": "risk", "topic": "C", "label": {"en": "Age under 5 years", "vi": "Trẻ dưới 5 tuổi"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-02", "01-05", "12-08", "13-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:adaptive_trial", "type": "concept", "topic": "P", "label": {"en": "Adaptive (MAMS) trial design", "vi": "Thiết kế thử nghiệm thích ứng (MAMS)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:benefit_sharing", "type": "concept", "topic": "P", "label": {"en": "Access and benefit sharing", "vi": "Chia sẻ lợi ích từ dữ liệu"}, "short": "", "ids": {}, "aliases": ["benefit sharing"], "lessons": ["04-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:data_capture", "type": "concept", "topic": "P", "label": {"en": "Lack of electronic data capture", "vi": "Thiếu ghi nhận dữ liệu điện tử"}, "short": "", "ids": {}, "aliases": ["paper-based records"], "lessons": ["14-02"], "note": {"en": "", "vi": ""}},
+{"id": "concept:delay", "type": "concept", "topic": "P", "label": {"en": "Diagnostic delay", "vi": "Chậm trễ chẩn đoán"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-06", "01-07", "11-09", "12-09", "12-10", "12-14", "13-15", "14-02", "14-11", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:depression", "type": "concept", "topic": "P", "label": {"en": "Depression and mental health", "vi": "Trầm cảm và sức khỏe tâm thần"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-03", "13-16", "14-05", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "concept:equity", "type": "concept", "topic": "P", "label": {"en": "Human rights and equity", "vi": "Quyền con người và công bằng y tế"}, "short": "", "ids": {}, "aliases": [], "lessons": ["04-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:health_workforce", "type": "concept", "topic": "P", "label": {"en": "Health workforce shortage", "vi": "Thiếu nhân lực y tế"}, "short": "", "ids": {}, "aliases": ["limited staffing", "manpower"], "lessons": ["14-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:missing", "type": "concept", "topic": "P", "label": {"en": "Missing people with TB", "vi": "Người bệnh lao chưa được phát hiện"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-06", "14-01", "14-02", "14-03", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:modelling", "type": "concept", "topic": "P", "label": {"en": "Transmission modelling", "vi": "Mô hình hóa lây truyền"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:stigma", "type": "concept", "topic": "P", "label": {"en": "Stigma", "vi": "Kỳ thị"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-04", "01-06", "04-12", "13-16", "14-02", "14-03", "14-05", "14-11", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "drug:food", "type": "drug", "topic": "P", "label": {"en": "Nutritional supplementation", "vi": "Bổ sung dinh dưỡng"}, "short": "nutrition", "ids": {}, "aliases": [], "lessons": ["03-08", "03-09", "08-10", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "metric:cascade", "type": "metric", "topic": "P", "label": {"en": "Care cascade", "vi": "Chuỗi chăm sóc (care cascade)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-06", "01-08", "11-03", "14-02"], "note": {"en": "", "vi": ""}},
+{"id": "metric:catastrophic", "type": "metric", "topic": "P", "label": {"en": "Catastrophic costs", "vi": "Chi phí thảm họa"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-02", "01-03", "14-01", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "metric:cost_effect", "type": "metric", "topic": "P", "label": {"en": "Cost-effectiveness", "vi": "Hiệu quả chi phí"}, "short": "", "ids": {}, "aliases": ["ICER"], "lessons": ["04-12"], "note": {"en": "", "vi": ""}},
+{"id": "metric:endpoint", "type": "metric", "topic": "P", "label": {"en": "Composite unfavourable outcome", "vi": "Tiêu chí gộp về kết cục không thuận lợi"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-08", "13-02", "13-08"], "note": {"en": "", "vi": ""}},
+{"id": "metric:incidence", "type": "metric", "topic": "P", "label": {"en": "TB incidence", "vi": "Tỷ lệ mắc lao mới"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-03", "06-08", "14-02", "14-10", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "metric:mortality", "type": "metric", "topic": "P", "label": {"en": "TB mortality", "vi": "Tỷ lệ tử vong do lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-03", "08-10", "11-09", "11-15", "12-09", "12-14", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "metric:notification", "type": "metric", "topic": "P", "label": {"en": "Case notification", "vi": "Số ca bệnh được báo cáo"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-01", "14-10"], "note": {"en": "", "vi": ""}},
+{"id": "metric:prevalence", "type": "metric", "topic": "P", "label": {"en": "TB prevalence", "vi": "Tỷ lệ hiện mắc lao"}, "short": "", "ids": {}, "aliases": ["disease prevalence"], "lessons": ["12-11"], "note": {"en": "", "vi": ""}},
+{"id": "metric:prevsurvey", "type": "metric", "topic": "P", "label": {"en": "Prevalence survey", "vi": "Điều tra tỷ lệ hiện mắc lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-10"], "note": {"en": "", "vi": ""}},
+{"id": "metric:tx_coverage", "type": "metric", "topic": "P", "label": {"en": "TB treatment coverage", "vi": "Độ bao phủ điều trị lao"}, "short": "", "ids": {}, "aliases": ["case detection rate"], "lessons": ["14-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:allcause_death", "type": "phenotype", "topic": "P", "label": {"en": "All-cause mortality", "vi": "Tử vong do mọi nguyên nhân"}, "short": "", "ids": {}, "aliases": ["all-cause death"], "lessons": ["12-09", "13-15"], "note": {"en": "", "vi": ""}},
+{"id": "place:vn", "type": "place", "topic": "P", "label": {"en": "Viet Nam", "vi": "Việt Nam"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-04"], "note": {"en": "", "vi": ""}},
+{"id": "place:wpr", "type": "place", "topic": "P", "label": {"en": "Western Pacific Region", "vi": "Khu vực Tây Thái Bình Dương"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-08"], "note": {"en": "", "vi": ""}},
+{"id": "prog:acf", "type": "program", "topic": "P", "label": {"en": "Active case finding", "vi": "Phát hiện ca bệnh chủ động"}, "short": "", "ids": {}, "aliases": ["ACF"], "lessons": ["01-03", "01-04", "01-06", "06-07", "06-10", "07-07", "12-11", "13-14", "14-04", "14-07", "14-09"], "note": {"en": "", "vi": ""}},
+{"id": "prog:community", "type": "program", "topic": "P", "label": {"en": "Community health workers and community support", "vi": "Nhân viên y tế và hỗ trợ tại cộng đồng"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-16", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "prog:contact", "type": "program", "topic": "P", "label": {"en": "Contact investigation", "vi": "Điều tra người tiếp xúc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-03", "06-07", "14-03"], "note": {"en": "", "vi": ""}},
+{"id": "prog:endtb", "type": "program", "topic": "P", "label": {"en": "End TB Strategy", "vi": "Chiến lược chấm dứt bệnh lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-03"], "note": {"en": "", "vi": ""}},
+{"id": "prog:ipc", "type": "program", "topic": "P", "label": {"en": "Infection prevention and control", "vi": "Kiểm soát lây nhiễm lao"}, "short": "", "ids": {}, "aliases": ["IPC", "KSNK"], "lessons": ["06-08", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "prog:isolation", "type": "program", "topic": "P", "label": {"en": "Respiratory isolation", "vi": "Cách ly hô hấp"}, "short": "", "ids": {}, "aliases": ["home isolation"], "lessons": ["14-05", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "prog:ntp", "type": "program", "topic": "P", "label": {"en": "National TB programme", "vi": "Chương trình Chống lao Quốc gia"}, "short": "", "ids": {}, "aliases": ["NTP", "CTCLQG"], "lessons": ["01-04", "14-01"], "note": {"en": "", "vi": ""}},
+{"id": "prog:ppm", "type": "program", "topic": "P", "label": {"en": "Public-private mix", "vi": "Phối hợp y tế công - tư"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-01"], "note": {"en": "", "vi": ""}},
+{"id": "prog:psychosocial", "type": "program", "topic": "P", "label": {"en": "Psychosocial interventions", "vi": "Can thiệp tâm lý xã hội"}, "short": "", "ids": {}, "aliases": ["psychological support", "psychoeducation"], "lessons": ["13-16", "14-02"], "note": {"en": "", "vi": ""}},
+{"id": "prog:screen", "type": "program", "topic": "P", "label": {"en": "TB screening", "vi": "Sàng lọc lao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-08", "07-07", "07-10", "09-06", "11-09", "11-14", "12-02", "12-08", "12-09", "12-11", "14-04"], "note": {"en": "", "vi": ""}},
+{"id": "prog:socialprot", "type": "program", "topic": "P", "label": {"en": "Social protection", "vi": "An sinh xã hội"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-04", "13-16", "14-11", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "prog:sx_agnostic", "type": "program", "topic": "P", "label": {"en": "Symptom-agnostic screening", "vi": "Sàng lọc không phụ thuộc triệu chứng"}, "short": "", "ids": {}, "aliases": ["universal testing regardless of symptoms"], "lessons": ["14-07"], "note": {"en": "", "vi": ""}},
+{"id": "prog:uvgi", "type": "program", "topic": "P", "label": {"en": "Upper-room germicidal ultraviolet", "vi": "Đèn tia cực tím diệt khuẩn tầng trên phòng"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-05"], "note": {"en": "", "vi": ""}},
+{"id": "prog:ventilation", "type": "program", "topic": "P", "label": {"en": "Ventilation", "vi": "Thông khí"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-05"], "note": {"en": "", "vi": ""}},
+{"id": "prog:vot", "type": "program", "topic": "P", "label": {"en": "Video-observed therapy", "vi": "Điều trị có giám sát qua video"}, "short": "", "ids": {}, "aliases": ["VOT", "video-supported therapy"], "lessons": ["13-16"], "note": {"en": "", "vi": ""}},
+{"id": "risk:airpollution", "type": "risk", "topic": "P", "label": {"en": "Indoor and outdoor air pollution", "vi": "Ô nhiễm không khí trong nhà và ngoài trời"}, "short": "air pollution", "ids": {}, "aliases": [], "lessons": ["01-02", "03-09"], "note": {"en": "", "vi": ""}},
+{"id": "risk:alcohol", "type": "risk", "topic": "P", "label": {"en": "Harmful alcohol use", "vi": "Uống rượu ở mức có hại"}, "short": "alcohol", "ids": {}, "aliases": [], "lessons": ["01-06", "03-01", "03-09", "14-02"], "note": {"en": "", "vi": ""}},
+{"id": "risk:druguse", "type": "risk", "topic": "P", "label": {"en": "Illicit drug use", "vi": "Sử dụng ma túy"}, "short": "", "ids": {}, "aliases": ["substance use", "people who use drugs"], "lessons": ["14-01", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "risk:hcw", "type": "risk", "topic": "P", "label": {"en": "Healthcare work (occupational exposure)", "vi": "Làm việc trong cơ sở y tế (phơi nhiễm nghề nghiệp)"}, "short": "", "ids": {}, "aliases": ["healthcare workers"], "lessons": ["14-05"], "note": {"en": "", "vi": ""}},
+{"id": "risk:incarceration", "type": "risk", "topic": "P", "label": {"en": "Incarceration", "vi": "Môi trường trại giam"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-07", "14-01", "14-02", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "risk:poverty", "type": "risk", "topic": "P", "label": {"en": "Crowding and poverty", "vi": "Nghèo đói và nơi ở đông đúc"}, "short": "poverty", "ids": {}, "aliases": [], "lessons": ["01-02", "03-01", "13-16", "14-01", "14-02", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "risk:silica", "type": "risk", "topic": "P", "label": {"en": "Silica dust exposure", "vi": "Phơi nhiễm bụi silic"}, "short": "silica", "ids": {}, "aliases": [], "lessons": ["03-09"], "note": {"en": "", "vi": ""}},
+{"id": "risk:smoking", "type": "risk", "topic": "P", "label": {"en": "Smoking", "vi": "Hút thuốc lá"}, "short": "smoking", "ids": {}, "aliases": [], "lessons": ["03-09", "12-18", "13-15"], "note": {"en": "", "vi": ""}},
+{"id": "trial:act3", "type": "trial", "topic": "P", "label": {"en": "ACT3 (community-wide screening, Viet Nam)", "vi": "ACT3 (sàng lọc toàn cộng đồng tại Việt Nam)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-04", "14-07"], "note": {"en": "", "vi": ""}},
+{"id": "vac:bcg", "type": "vaccine", "topic": "P", "label": {"en": "BCG vaccine", "vi": "Vaccine BCG"}, "short": "BCG", "ids": {}, "aliases": ["BCG"], "lessons": ["02-09", "03-02", "03-07", "03-15", "09-02", "09-08", "11-01", "12-16", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "vac:bcg_revac", "type": "vaccine", "topic": "P", "label": {"en": "BCG revaccination", "vi": "Tiêm nhắc lại BCG"}, "short": "BCG revaccination", "ids": {}, "aliases": [], "lessons": ["03-12", "09-05", "09-08"], "note": {"en": "", "vi": ""}},
+{"id": "vac:h4", "type": "vaccine", "topic": "P", "label": {"en": "H4:IC31 vaccine", "vi": "Vaccine H4:IC31"}, "short": "H4:IC31", "ids": {}, "aliases": [], "lessons": ["03-12", "09-05"], "note": {"en": "", "vi": ""}},
+{"id": "vac:m72", "type": "vaccine", "topic": "P", "label": {"en": "M72/AS01E vaccine", "vi": "Vaccine M72/AS01E"}, "short": "M72/AS01E", "ids": {}, "aliases": [], "lessons": ["02-05", "03-12", "03-15", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "vac:mtbvac", "type": "vaccine", "topic": "P", "label": {"en": "MTBVAC", "vi": "MTBVAC"}, "short": "", "ids": {}, "aliases": [], "lessons": ["14-08"], "note": {"en": "", "vi": ""}},
+{"id": "vac:mva85a", "type": "vaccine", "topic": "P", "label": {"en": "MVA85A vaccine", "vi": "Vaccine MVA85A"}, "short": "MVA85A", "ids": {}, "aliases": [], "lessons": ["03-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:adherence", "type": "concept", "topic": "T", "label": {"en": "Treatment adherence", "vi": "Tuân thủ điều trị"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-07", "08-09", "13-02", "13-03", "13-16", "14-12"], "note": {"en": "", "vi": ""}},
+{"id": "concept:bottleneck", "type": "concept", "topic": "T", "label": {"en": "Infection bottleneck (stochastic loss of library mutants)", "vi": "Hiện tượng thắt cổ chai quần thể (bottleneck)"}, "short": "", "ids": {}, "aliases": ["population bottleneck"], "lessons": ["10-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:combo", "type": "concept", "topic": "T", "label": {"en": "Combination therapy", "vi": "Điều trị phối hợp thuốc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "13-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:essentiality", "type": "concept", "topic": "T", "label": {"en": "Gene essentiality", "vi": "Tính thiết yếu của gen"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-04", "08-01", "08-03", "10-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:long_acting", "type": "concept", "topic": "T", "label": {"en": "Long-acting injectable formulations", "vi": "Thuốc tiêm tác dụng kéo dài"}, "short": "", "ids": {}, "aliases": ["LAI (long-acting injectable)"], "lessons": ["08-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:pheno_screen", "type": "concept", "topic": "T", "label": {"en": "Phenotypic compound screening", "vi": "Sàng lọc hợp chất theo kiểu hình"}, "short": "", "ids": {}, "aliases": ["phenotypic screen"], "lessons": ["08-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:pipeline_drugs", "type": "concept", "topic": "T", "label": {"en": "TB drug pipeline", "vi": "Các thuốc lao đang phát triển"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-06", "09-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:scaffold_hop", "type": "concept", "topic": "T", "label": {"en": "Scaffold hopping", "vi": "Biến đổi khung phân tử (scaffold hopping)"}, "short": "", "ids": {}, "aliases": ["scaffold hopping"], "lessons": ["08-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:sterilising", "type": "concept", "topic": "T", "label": {"en": "Bactericidal and sterilising activity", "vi": "Tác dụng diệt khuẩn và tiệt khuẩn"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-01"], "note": {"en": "", "vi": ""}},
+{"id": "concept:stratification", "type": "concept", "topic": "T", "label": {"en": "Patient stratification by host and pathogen factors", "vi": "Phân tầng người bệnh theo yếu tố vật chủ và vi khuẩn"}, "short": "", "ids": {}, "aliases": ["risk stratification"], "lessons": ["14-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:vulnerability", "type": "concept", "topic": "T", "label": {"en": "Target vulnerability", "vi": "Mức độ dễ tổn thương của đích thuốc"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-01", "08-02"], "note": {"en": "", "vi": ""}},
+{"id": "concept:weightgain", "type": "concept", "topic": "T", "label": {"en": "Weight gain during treatment", "vi": "Tăng cân trong quá trình điều trị"}, "short": "", "ids": {}, "aliases": ["bodyweight gain"], "lessons": ["13-08"], "note": {"en": "", "vi": ""}},
+{"id": "drug:amk", "type": "drug", "topic": "T", "label": {"en": "Amikacin", "vi": "Amikacin"}, "short": "", "ids": {}, "aliases": ["Am", "AMK"], "lessons": ["12-12", "13-07"], "note": {"en": "", "vi": ""}},
+{"id": "drug:art", "type": "drug", "topic": "T", "label": {"en": "Antiretroviral therapy", "vi": "Điều trị kháng retrovirus"}, "short": "ART", "ids": {}, "aliases": ["ARV", "ART"], "lessons": ["03-04", "03-08", "03-11", "12-09", "12-12", "13-03", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "drug:aspirin", "type": "drug", "topic": "T", "label": {"en": "Aspirin", "vi": "Aspirin"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-10"], "note": {"en": "", "vi": ""}},
+{"id": "drug:bdq", "type": "drug", "topic": "T", "label": {"en": "Bedaquiline", "vi": "Bedaquiline"}, "short": "Bdq", "ids": {"chembl": "CHEMBL376488", "atc": "J04AK05"}, "aliases": ["B", "BDQ", "TMC207"], "lessons": ["01-01", "01-07", "01-08", "03-08", "05-01", "05-06", "05-08", "05-10", "08-08", "08-09", "09-09", "13-01", "13-04", "13-05", "13-07"], "note": {"en": "ATP synthase inhibitor; backbone of all-oral six-month regimens.", "vi": "Thuốc ức chế ATP synthase; nền tảng của các phác đồ uống hoàn toàn trong sáu tháng."}},
+{"id": "drug:btz043", "type": "drug", "topic": "T", "label": {"en": "BTZ-043", "vi": "BTZ-043"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01"], "note": {"en": "", "vi": ""}},
+{"id": "drug:cc11050", "type": "drug", "topic": "T", "label": {"en": "CC-11050 (PDE4 inhibitor)", "vi": "CC-11050 (thuốc ức chế PDE4)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["10-10"], "note": {"en": "", "vi": ""}},
+{"id": "drug:cfz", "type": "drug", "topic": "T", "label": {"en": "Clofazimine", "vi": "Clofazimine"}, "short": "Cfz", "ids": {"chembl": "CHEMBL1292", "atc": "J04BA01"}, "aliases": ["CFZ", "C"], "lessons": ["05-01", "05-06", "05-07", "08-08", "13-05", "13-07"], "note": {"en": "Slow-acting sterilising drug; exported by the same pump as bedaquiline.", "vi": "Thuốc tác dụng chậm, có tính triệt khuẩn; bị bơm đẩy ra ngoài cùng bơm với bedaquiline."}},
+{"id": "drug:d1mt", "type": "drug", "topic": "T", "label": {"en": "D-1-methyltryptophan (IDO inhibitor)", "vi": "D-1-methyltryptophan (chất ức chế IDO)"}, "short": "", "ids": {}, "aliases": ["D1MT", "indoximod"], "lessons": ["09-07"], "note": {"en": "", "vi": ""}},
+{"id": "drug:delpazolid", "type": "drug", "topic": "T", "label": {"en": "Delpazolid", "vi": "Delpazolid"}, "short": "", "ids": {}, "aliases": ["oxazolidinone"], "lessons": ["08-09"], "note": {"en": "", "vi": ""}},
+{"id": "drug:dexamethasone", "type": "drug", "topic": "T", "label": {"en": "Dexamethasone", "vi": "Dexamethasone"}, "short": "dexamethasone", "ids": {}, "aliases": [], "lessons": ["03-08", "03-11", "03-13", "10-01", "10-10", "12-03", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "drug:dlm", "type": "drug", "topic": "T", "label": {"en": "Delamanid", "vi": "Delamanid"}, "short": "Dlm", "ids": {"chembl": "CHEMBL218650", "atc": "J04AK06"}, "aliases": ["DLM", "OPC-67683"], "lessons": ["05-07", "07-05", "13-06"], "note": {"en": "Nitroimidazole prodrug sharing the pretomanid activation pathway.", "vi": "Tiền chất nhóm nitroimidazole, dùng chung đường hoạt hóa với pretomanid."}},
+{"id": "drug:dtg", "type": "drug", "topic": "T", "label": {"en": "Dolutegravir", "vi": "Dolutegravir"}, "short": "", "ids": {}, "aliases": ["DTG"], "lessons": ["13-03", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "drug:efv", "type": "drug", "topic": "T", "label": {"en": "Efavirenz", "vi": "Efavirenz"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-13"], "note": {"en": "", "vi": ""}},
+{"id": "drug:emb", "type": "drug", "topic": "T", "label": {"en": "Ethambutol", "vi": "Ethambutol"}, "short": "E", "ids": {"chembl": "CHEMBL44884", "atc": "J04AK02"}, "aliases": ["EMB", "E"], "lessons": ["02-03", "05-01", "05-04", "07-05", "08-05", "13-07", "13-10", "13-12"], "note": {"en": "Companion drug that protects rifampicin and isoniazid from resistance.", "vi": "Thuốc đi kèm, vai trò chính là bảo vệ rifampicin và isoniazid khỏi bị kháng."}},
+{"id": "drug:eto", "type": "drug", "topic": "T", "label": {"en": "Ethionamide", "vi": "Ethionamide"}, "short": "Eto", "ids": {"chembl": "CHEMBL1441", "atc": "J04AD03"}, "aliases": ["ETO", "prothionamide"], "lessons": ["05-02", "13-07"], "note": {"en": "Prodrug activated by EthA that inhibits the same target as isoniazid.", "vi": "Tiền chất được EthA hoạt hóa, ức chế cùng đích tác động với isoniazid."}},
+{"id": "drug:everolimus", "type": "drug", "topic": "T", "label": {"en": "Everolimus", "vi": "Everolimus"}, "short": "", "ids": {}, "aliases": [], "lessons": ["10-10"], "note": {"en": "", "vi": ""}},
+{"id": "drug:ganfeborole", "type": "drug", "topic": "T", "label": {"en": "Ganfeborole", "vi": "Ganfeborole"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "08-02"], "note": {"en": "", "vi": ""}},
+{"id": "drug:hdt", "type": "drug", "topic": "T", "label": {"en": "Host-directed therapy", "vi": "Liệu pháp hướng đích vật chủ (host-directed therapy)"}, "short": "", "ids": {}, "aliases": ["HDT"], "lessons": ["10-04", "10-10"], "note": {"en": "", "vi": ""}},
+{"id": "drug:infliximab", "type": "drug", "topic": "T", "label": {"en": "Infliximab", "vi": "Infliximab"}, "short": "infliximab", "ids": {}, "aliases": [], "lessons": ["03-11", "03-13", "12-14"], "note": {"en": "", "vi": ""}},
+{"id": "drug:inh", "type": "drug", "topic": "T", "label": {"en": "Isoniazid", "vi": "Isoniazid"}, "short": "H", "ids": {"chembl": "CHEMBL64", "atc": "J04AC01"}, "aliases": ["INH", "H"], "lessons": ["02-03", "05-01", "05-02", "05-04", "05-08", "09-09", "10-10", "11-15", "13-01", "13-02", "13-09", "13-10", "13-12", "13-13"], "note": {"en": "First-line prodrug, activated by KatG; strongest early bactericidal activity.", "vi": "Thuốc hàng một, là tiền chất được KatG hoạt hóa; diệt khuẩn mạnh nhất trong những ngày đầu điều trị."}},
+{"id": "drug:lfx", "type": "drug", "topic": "T", "label": {"en": "Levofloxacin", "vi": "Levofloxacin"}, "short": "Lfx", "ids": {"chembl": "CHEMBL33"}, "aliases": ["LFX"], "lessons": ["01-07", "05-05", "08-05", "08-09", "12-03", "13-12", "13-13"], "note": {"en": "Group A fluoroquinolone, core of regimens for drug-resistant TB.", "vi": "Fluoroquinolone nhóm A, thuốc nòng cốt trong phác đồ lao kháng thuốc."}},
+{"id": "drug:lzd", "type": "drug", "topic": "T", "label": {"en": "Linezolid", "vi": "Linezolid"}, "short": "Lzd", "ids": {"chembl": "CHEMBL126", "atc": "J01XX08"}, "aliases": ["LZD", "L"], "lessons": ["05-01", "05-07", "08-08", "08-09", "13-05", "13-07", "13-09"], "note": {"en": "Oxazolidinone; effective but limited by myelosuppression and neuropathy.", "vi": "Thuốc nhóm oxazolidinone; hiệu lực tốt nhưng bị giới hạn bởi ức chế tủy xương và tổn thương thần kinh ngoại biên."}},
+{"id": "drug:mero", "type": "drug", "topic": "T", "label": {"en": "Meropenem-clavulanate", "vi": "Meropenem-clavulanat"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-07"], "note": {"en": "", "vi": ""}},
+{"id": "drug:metformin", "type": "drug", "topic": "T", "label": {"en": "Metformin", "vi": "Metformin"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-10", "10-04", "10-10"], "note": {"en": "", "vi": ""}},
+{"id": "drug:mfx", "type": "drug", "topic": "T", "label": {"en": "Moxifloxacin", "vi": "Moxifloxacin"}, "short": "Mfx", "ids": {"chembl": "CHEMBL32", "atc": "J01MA14"}, "aliases": ["MFX"], "lessons": ["03-03", "05-05", "05-08", "05-10", "09-09", "13-03"], "note": {"en": "Group A fluoroquinolone; part of BPaLM.", "vi": "Fluoroquinolone nhóm A; thành phần của phác đồ BPaLM."}},
+{"id": "drug:pa", "type": "drug", "topic": "T", "label": {"en": "Pretomanid", "vi": "Pretomanid"}, "short": "Pa", "ids": {"chembl": "CHEMBL227875", "atc": "J04AK08"}, "aliases": ["PA-824", "Pa"], "lessons": ["05-01", "05-07", "08-09", "13-05"], "note": {"en": "Nitroimidazole prodrug; part of BPaLM.", "vi": "Tiền chất nhóm nitroimidazole; thành phần của phác đồ BPaLM."}},
+{"id": "drug:prednisone", "type": "drug", "topic": "T", "label": {"en": "Prednisone", "vi": "Prednisone"}, "short": "prednisone", "ids": {}, "aliases": [], "lessons": ["03-11", "03-13", "08-10", "10-10", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "drug:pza", "type": "drug", "topic": "T", "label": {"en": "Pyrazinamide", "vi": "Pyrazinamide"}, "short": "Z", "ids": {"chembl": "CHEMBL614", "atc": "J04AK01"}, "aliases": ["PZA", "Z"], "lessons": ["03-03", "05-01", "05-04", "05-09", "07-04", "10-04", "10-10", "13-01", "13-06", "13-09", "13-12"], "note": {"en": "Prodrug activated by PncA; sterilises in acidic sites and shortens treatment.", "vi": "Tiền chất được PncA hoạt hóa; có tác dụng triệt khuẩn trong môi trường toan và giúp rút ngắn thời gian điều trị."}},
+{"id": "drug:rif", "type": "drug", "topic": "T", "label": {"en": "Rifampicin", "vi": "Rifampicin"}, "short": "R", "ids": {"chembl": "CHEMBL374478", "atc": "J04AB02"}, "aliases": ["R", "RIF", "rifampin"], "lessons": ["03-03", "03-08", "05-01", "05-03", "05-08", "05-09", "05-11", "08-05", "12-03", "13-01", "13-02", "13-03", "13-11", "13-12", "13-13", "13-14"], "note": {"en": "Sterilising backbone of first-line treatment; resistance defines the DR-TB pathway.", "vi": "Thuốc nền tảng có tác dụng triệt khuẩn trong phác đồ hàng một; kháng rifampicin xác định hướng điều trị lao kháng thuốc."}},
+{"id": "drug:rpt", "type": "drug", "topic": "T", "label": {"en": "Rifapentine", "vi": "Rifapentine"}, "short": "", "ids": {}, "aliases": ["RPT", "P"], "lessons": ["13-03", "13-11"], "note": {"en": "", "vi": ""}},
+{"id": "drug:sm", "type": "drug", "topic": "T", "label": {"en": "Streptomycin", "vi": "Streptomycin"}, "short": "", "ids": {}, "aliases": ["S", "SM"], "lessons": ["01-01"], "note": {"en": "", "vi": ""}},
+{"id": "drug:steroid", "type": "drug", "topic": "T", "label": {"en": "Corticosteroids", "vi": "Corticosteroid"}, "short": "", "ids": {}, "aliases": ["prednisolone"], "lessons": ["08-10", "10-10", "12-03", "12-04", "12-13", "13-11", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "drug:surgery", "type": "drug", "topic": "T", "label": {"en": "Surgery", "vi": "Phẫu thuật"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "12-06", "12-13", "12-18"], "note": {"en": "", "vi": ""}},
+{"id": "drug:sutezolid", "type": "drug", "topic": "T", "label": {"en": "Sutezolid", "vi": "Sutezolid"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-09"], "note": {"en": "", "vi": ""}},
+{"id": "drug:tbaj876", "type": "drug", "topic": "T", "label": {"en": "Sorfequiline (TBAJ-876)", "vi": "Sorfequiline (TBAJ-876)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "08-08"], "note": {"en": "", "vi": ""}},
+{"id": "drug:tbtx", "type": "drug", "topic": "T", "label": {"en": "Effective TB treatment", "vi": "Điều trị lao hiệu quả"}, "short": "TB treatment", "ids": {}, "aliases": [], "lessons": ["03-01", "03-03", "03-04", "03-11", "03-12", "06-08", "07-06", "07-08", "09-01", "09-06", "10-10", "11-15", "12-05", "12-06", "12-17", "12-18", "14-05", "14-06", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "drug:telacebec", "type": "drug", "topic": "T", "label": {"en": "Telacebec (Q203)", "vi": "Telacebec (Q203)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-08"], "note": {"en": "", "vi": ""}},
+{"id": "drug:tpt", "type": "drug", "topic": "T", "label": {"en": "TB preventive treatment", "vi": "Điều trị dự phòng lao"}, "short": "TPT", "ids": {}, "aliases": ["TPT", "điều trị lao tiềm ẩn"], "lessons": ["01-03", "01-04", "01-05", "03-04", "03-07", "03-08", "12-08", "12-10", "13-13", "14-02", "14-03"], "note": {"en": "", "vi": ""}},
+{"id": "drug:vitb6", "type": "drug", "topic": "T", "label": {"en": "Pyridoxine (vitamin B6)", "vi": "Pyridoxine (vitamin B6)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-10", "13-02"], "note": {"en": "", "vi": ""}},
+{"id": "drug:vitd", "type": "drug", "topic": "T", "label": {"en": "Vitamin D", "vi": "Vitamin D"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "gene:aars", "type": "gene", "topic": "T", "label": {"en": "Aminoacyl-tRNA synthetases", "vi": "Aminoacyl-tRNA synthetase (enzyme gắn amino acid vào tRNA)"}, "short": "", "ids": {}, "aliases": ["tRNA synthetase"], "lessons": ["08-02"], "note": {"en": "", "vi": ""}},
+{"id": "gene:cyp125", "type": "gene", "topic": "T", "label": {"en": "CYP125A1 (cytochrome P450 125)", "vi": "CYP125A1 (cytochrome P450 125)"}, "short": "", "ids": {"ncbi_gene": "887782", "locus": "Rv3545c"}, "aliases": ["cyp125", "CYP125"], "lessons": ["08-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:dprE1", "type": "gene", "topic": "T", "label": {"en": "DprE1", "vi": "DprE1"}, "short": "", "ids": {"ncbi_gene": "886125", "locus": "Rv3790"}, "aliases": [], "lessons": ["01-01"], "note": {"en": "", "vi": ""}},
+{"id": "gene:leuRS", "type": "gene", "topic": "T", "label": {"en": "Leucyl-tRNA synthetase", "vi": "Leucyl-tRNA synthetase"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-01", "08-02"], "note": {"en": "", "vi": ""}},
+{"id": "gene:mmpL3", "type": "gene", "topic": "T", "label": {"en": "MmpL3", "vi": "MmpL3"}, "short": "", "ids": {"ncbi_gene": "886752", "locus": "Rv0206c"}, "aliases": [], "lessons": ["08-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:pks13", "type": "gene", "topic": "T", "label": {"en": "pks13 (polyketide synthase 13)", "vi": "pks13 (polyketide synthase 13)"}, "short": "", "ids": {"ncbi_gene": "886133", "locus": "Rv3800c"}, "aliases": ["Pks13"], "lessons": ["08-05"], "note": {"en": "", "vi": ""}},
+{"id": "gene:qcrB", "type": "gene", "topic": "T", "label": {"en": "qcrB (cytochrome bc1 subunit)", "vi": "qcrB (tiểu đơn vị cytochrome bc1)"}, "short": "", "ids": {"ncbi_gene": "887400", "locus": "Rv2196"}, "aliases": ["QcrB"], "lessons": ["08-08"], "note": {"en": "", "vi": ""}},
+{"id": "host:NAT2", "type": "hostgene", "topic": "T", "label": {"en": "NAT2 (human N-acetyltransferase 2)", "vi": "NAT2 (enzyme N-acetyltransferase 2 của người)"}, "short": "NAT2", "ids": {"hgnc": "7646", "ncbi_gene": "10"}, "aliases": ["N-acetyltransferase 2"], "lessons": ["05-02", "05-08", "13-09", "13-10"], "note": {"en": "Liver enzyme that inactivates isoniazid; genotype sets blood exposure.", "vi": "Enzyme gan bất hoạt isoniazid; kiểu gen quyết định nồng độ thuốc trong máu."}},
+{"id": "method:base_editing", "type": "method", "topic": "T", "label": {"en": "Base editing", "vi": "Chỉnh sửa base (base editing)"}, "short": "", "ids": {}, "aliases": ["cytosine base editor"], "lessons": ["08-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:crispri", "type": "method", "topic": "T", "label": {"en": "CRISPR interference", "vi": "Ức chế biểu hiện gen bằng CRISPR (CRISPRi)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-04", "08-01", "08-03"], "note": {"en": "", "vi": ""}},
+{"id": "method:hfs", "type": "method", "topic": "T", "label": {"en": "Hollow-fibre system", "vi": "Hệ sợi rỗng (hollow-fibre system)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:hts", "type": "method", "topic": "T", "label": {"en": "High-throughput screening", "vi": "Sàng lọc thông lượng cao"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-06"], "note": {"en": "", "vi": ""}},
+{"id": "method:orbit", "type": "method", "topic": "T", "label": {"en": "ORBIT recombineering", "vi": "ORBIT (kỹ thuật tái tổ hợp kết hợp integrase Bxb1)"}, "short": "", "ids": {}, "aliases": ["ORBIT"], "lessons": ["08-01"], "note": {"en": "", "vi": ""}},
+{"id": "method:tdm", "type": "method", "topic": "T", "label": {"en": "Therapeutic drug monitoring", "vi": "Theo dõi nồng độ thuốc trong máu"}, "short": "", "ids": {}, "aliases": ["TDM"], "lessons": ["08-09", "13-08", "13-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:tnseq", "type": "method", "topic": "T", "label": {"en": "Transposon sequencing (Tn-seq)", "vi": "Giải trình tự đột biến chèn transposon (Tn-seq)"}, "short": "", "ids": {}, "aliases": ["TnSeq", "Tn-Seq"], "lessons": ["02-04", "08-01", "10-03"], "note": {"en": "", "vi": ""}},
+{"id": "metric:auc", "type": "metric", "topic": "T", "label": {"en": "AUC/MIC exposure", "vi": "Mức phơi nhiễm thuốc AUC/MIC"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-07", "13-03", "13-10"], "note": {"en": "", "vi": ""}},
+{"id": "metric:cultconv", "type": "metric", "topic": "T", "label": {"en": "Culture conversion", "vi": "Âm hóa nuôi cấy"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-08", "08-10", "09-06", "10-10", "13-03", "13-05", "13-08", "13-14"], "note": {"en": "", "vi": ""}},
+{"id": "metric:pdi", "type": "metric", "topic": "T", "label": {"en": "Bacterial load markers (MBLA, RS ratio)", "vi": "Chỉ dấu tải lượng vi khuẩn (MBLA, tỷ số RS)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-08"], "note": {"en": "", "vi": ""}},
+{"id": "model:c3heb", "type": "model", "topic": "T", "label": {"en": "C3HeB/FeJ mouse", "vi": "Chuột C3HeB/FeJ"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-07", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "model:guineapig", "type": "model", "topic": "T", "label": {"en": "Guinea pig model", "vi": "Mô hình chuột lang"}, "short": "", "ids": {}, "aliases": [], "lessons": ["06-05", "08-04", "08-07", "14-05"], "note": {"en": "", "vi": ""}},
+{"id": "model:rabbit", "type": "model", "topic": "T", "label": {"en": "Rabbit model", "vi": "Mô hình thỏ"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-03"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:cure", "type": "phenotype", "topic": "T", "label": {"en": "Treatment success", "vi": "Điều trị thành công"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-06", "01-07", "08-07", "13-03", "13-07", "13-08", "13-10", "13-11", "13-16", "14-01", "14-02", "14-06", "14-11"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ds", "type": "phenotype", "topic": "T", "label": {"en": "Drug-susceptible TB", "vi": "Lao nhạy cảm thuốc"}, "short": "", "ids": {}, "aliases": ["DS-TB"], "lessons": ["01-01", "13-02"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:failure", "type": "phenotype", "topic": "T", "label": {"en": "Treatment failure", "vi": "Điều trị thất bại"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-08", "02-11", "04-08", "06-02", "06-08", "07-08", "12-13", "13-02", "13-08", "13-14"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:liver", "type": "phenotype", "topic": "T", "label": {"en": "Drug-induced liver injury", "vi": "Tổn thương gan do thuốc"}, "short": "", "ids": {}, "aliases": ["DILI", "viêm gan do thuốc"], "lessons": ["05-02", "08-09", "12-17", "13-06", "13-09", "13-13", "13-14"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ltfu", "type": "phenotype", "topic": "T", "label": {"en": "Loss to follow-up", "vi": "Bỏ trị"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-06", "13-16", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:mito", "type": "phenotype", "topic": "T", "label": {"en": "Mitochondrial toxicity", "vi": "Độc tính trên ty thể"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-07", "08-09"], "note": {"en": "Myelosuppression and peripheral neuropathy from linezolid.", "vi": "Ức chế tủy xương và tổn thương thần kinh ngoại biên do linezolid."}},
+{"id": "pheno:myelosup", "type": "phenotype", "topic": "T", "label": {"en": "Myelosuppression", "vi": "Ức chế tủy xương"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-08", "08-09", "13-09", "13-10"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:neuropathy", "type": "phenotype", "topic": "T", "label": {"en": "Peripheral neuropathy", "vi": "Bệnh thần kinh ngoại biên"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-10", "13-02", "13-05"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:optic", "type": "phenotype", "topic": "T", "label": {"en": "Optic neuropathy", "vi": "Viêm thần kinh thị giác"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-07"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ptld", "type": "phenotype", "topic": "T", "label": {"en": "Post-TB lung disease", "vi": "Bệnh phổi sau lao"}, "short": "", "ids": {}, "aliases": ["PTLD", "di chứng sau lao"], "lessons": ["01-07", "06-08", "08-07", "12-12", "13-15"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:qt", "type": "phenotype", "topic": "T", "label": {"en": "QT prolongation", "vi": "Kéo dài khoảng QT"}, "short": "", "ids": {}, "aliases": ["QTc"], "lessons": ["08-08", "08-09", "13-05"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:relapse", "type": "phenotype", "topic": "T", "label": {"en": "Relapse", "vi": "Tái phát"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-08", "06-02", "06-08", "07-08", "08-06", "12-02", "12-12", "12-17", "13-01", "13-03", "13-08", "13-14", "14-06", "14-07"], "note": {"en": "", "vi": ""}},
+{"id": "prog:adsm", "type": "program", "topic": "T", "label": {"en": "Active TB drug-safety monitoring and management (aDSM)", "vi": "Theo dõi và xử trí chủ động an toàn thuốc lao (aDSM)"}, "short": "", "ids": {}, "aliases": ["aDSM", "pharmacovigilance"], "lessons": ["13-09"], "note": {"en": "", "vi": ""}},
+{"id": "prog:consilium", "type": "program", "topic": "T", "label": {"en": "Multidisciplinary TB advisory committee (consilium)", "vi": "Hội đồng tư vấn lao đa chuyên khoa"}, "short": "", "ids": {}, "aliases": ["TB Consilium", "consilia"], "lessons": ["01-08"], "note": {"en": "", "vi": ""}},
+{"id": "prog:digital", "type": "program", "topic": "T", "label": {"en": "Digital adherence technologies", "vi": "Công nghệ số hỗ trợ tuân thủ điều trị"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-16"], "note": {"en": "", "vi": ""}},
+{"id": "prog:dot", "type": "program", "topic": "T", "label": {"en": "Directly observed treatment", "vi": "Điều trị có kiểm soát trực tiếp"}, "short": "", "ids": {}, "aliases": ["DOT", "DOTS"], "lessons": ["01-07", "13-16"], "note": {"en": "", "vi": ""}},
+{"id": "prog:pcc", "type": "program", "topic": "T", "label": {"en": "Person-centred care", "vi": "Chăm sóc lấy người bệnh làm trung tâm"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-16"], "note": {"en": "", "vi": ""}},
+{"id": "prog:rehab", "type": "program", "topic": "T", "label": {"en": "Pulmonary rehabilitation", "vi": "Phục hồi chức năng hô hấp"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-15"], "note": {"en": "", "vi": ""}},
+{"id": "reg:1hp", "type": "regimen", "topic": "T", "label": {"en": "1HP", "vi": "1HP"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-13"], "note": {"en": "", "vi": ""}},
+{"id": "reg:3hp", "type": "regimen", "topic": "T", "label": {"en": "3HP", "vi": "3HP"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-13", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "reg:3hr", "type": "regimen", "topic": "T", "label": {"en": "3HR", "vi": "3HR"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-14"], "note": {"en": "", "vi": ""}},
+{"id": "reg:4r", "type": "regimen", "topic": "T", "label": {"en": "4R", "vi": "4R"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-13"], "note": {"en": "", "vi": ""}},
+{"id": "reg:6h", "type": "regimen", "topic": "T", "label": {"en": "Isoniazid preventive therapy (6H/9H)", "vi": "Dự phòng bằng isoniazid (6H/9H)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-01", "12-10", "13-13", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "reg:6lfx", "type": "regimen", "topic": "T", "label": {"en": "6Lfx", "vi": "6Lfx"}, "short": "", "ids": {}, "aliases": [], "lessons": ["01-04", "13-13", "14-05"], "note": {"en": "", "vi": ""}},
+{"id": "reg:9mo", "type": "regimen", "topic": "T", "label": {"en": "9-month all-oral regimens", "vi": "Phác đồ 9 tháng thuốc uống toàn bộ"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-06"], "note": {"en": "", "vi": ""}},
+{"id": "reg:bdlc", "type": "regimen", "topic": "T", "label": {"en": "BDLC (endTB-Q regimen)", "vi": "Phác đồ BDLC (thử nghiệm endTB-Q)"}, "short": "", "ids": {}, "aliases": ["bedaquiline, delamanid, linezolid, clofazimine"], "lessons": ["13-06"], "note": {"en": "", "vi": ""}},
+{"id": "reg:bdllfxc", "type": "regimen", "topic": "T", "label": {"en": "BDLLfxC", "vi": "BDLLfxC"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-06"], "note": {"en": "", "vi": ""}},
+{"id": "reg:bpal", "type": "regimen", "topic": "T", "label": {"en": "BPaL", "vi": "BPaL"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-05", "13-06", "13-09"], "note": {"en": "", "vi": ""}},
+{"id": "reg:bpalm", "type": "regimen", "topic": "T", "label": {"en": "BPaLM", "vi": "BPaLM"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-09", "13-05", "13-07", "14-07"], "note": {"en": "", "vi": ""}},
+{"id": "reg:child4m", "type": "regimen", "topic": "T", "label": {"en": "2HRZ(E)/2HR for children (4 months)", "vi": "2HRZ(E)/2HR cho trẻ em (4 tháng)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-08", "13-04"], "note": {"en": "", "vi": ""}},
+{"id": "reg:hpmz", "type": "regimen", "topic": "T", "label": {"en": "HPMZ (4-month regimen)", "vi": "HPMZ (phác đồ 4 tháng)"}, "short": "", "ids": {}, "aliases": ["2HPMZ/2HPM"], "lessons": ["08-08", "13-03", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "reg:hrtx", "type": "regimen", "topic": "T", "label": {"en": "Regimen for isoniazid-resistant TB (6(H)REZ-Lfx)", "vi": "Phác đồ cho lao kháng isoniazid (6(H)REZ-Lfx)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["11-07"], "note": {"en": "", "vi": ""}},
+{"id": "reg:hrze", "type": "regimen", "topic": "T", "label": {"en": "2HRZE/4HR (6-month regimen)", "vi": "2HRZE/4HR (phác đồ 6 tháng)"}, "short": "", "ids": {}, "aliases": ["RIPE", "6 tháng"], "lessons": ["01-01", "02-12", "08-08", "12-04", "12-05", "12-07", "12-08", "12-12", "12-15", "12-16", "13-01", "13-02", "13-03", "13-04"], "note": {"en": "", "vi": ""}},
+{"id": "reg:longer", "type": "regimen", "topic": "T", "label": {"en": "Individualised longer regimen", "vi": "Phác đồ dài hạn cá thể hóa"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-05", "13-06", "13-07", "14-07"], "note": {"en": "", "vi": ""}},
+{"id": "reg:tbm_int", "type": "regimen", "topic": "T", "label": {"en": "Intensified TBM treatment", "vi": "Phác đồ tăng cường cho lao màng não"}, "short": "", "ids": {}, "aliases": [], "lessons": ["12-03", "13-12"], "note": {"en": "", "vi": ""}},
+{"id": "res:mtbtndb", "type": "resource", "topic": "T", "label": {"en": "MtbTnDB transposon sequencing database", "vi": "Cơ sở dữ liệu giải trình tự transposon MtbTnDB"}, "short": "", "ids": {}, "aliases": ["MtbTnDB"], "lessons": ["08-01"], "note": {"en": "", "vi": ""}},
+{"id": "risk:ckd", "type": "risk", "topic": "T", "label": {"en": "Chronic kidney disease", "vi": "Bệnh thận mạn"}, "short": "", "ids": {}, "aliases": ["CKD"], "lessons": ["13-10", "13-14"], "note": {"en": "", "vi": ""}},
+{"id": "risk:liverdis", "type": "risk", "topic": "T", "label": {"en": "Chronic liver disease", "vi": "Bệnh gan mạn"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-14"], "note": {"en": "", "vi": ""}},
+{"id": "trial:beattb", "type": "trial", "topic": "T", "label": {"en": "BEAT-Tuberculosis", "vi": "BEAT-Tuberculosis"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-06"], "note": {"en": "", "vi": ""}},
+{"id": "trial:endtb", "type": "trial", "topic": "T", "label": {"en": "endTB", "vi": "endTB"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-06"], "note": {"en": "", "vi": ""}},
+{"id": "trial:nixtb", "type": "trial", "topic": "T", "label": {"en": "Nix-TB", "vi": "Nix-TB"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-05"], "note": {"en": "", "vi": ""}},
+{"id": "trial:shine", "type": "trial", "topic": "T", "label": {"en": "SHINE", "vi": "SHINE"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-04"], "note": {"en": "", "vi": ""}},
+{"id": "trial:study31", "type": "trial", "topic": "T", "label": {"en": "Study 31/A5349", "vi": "Study 31/A5349"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-03", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "trial:vquin", "type": "trial", "topic": "T", "label": {"en": "V-QUIN", "vi": "V-QUIN"}, "short": "", "ids": {}, "aliases": [], "lessons": ["13-13"], "note": {"en": "", "vi": ""}},
+{"id": "trial:zenix", "type": "trial", "topic": "T", "label": {"en": "ZeNix", "vi": "ZeNix"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-08", "13-05"], "note": {"en": "", "vi": ""}},
+{"id": "cell:am", "type": "cell", "topic": "H", "label": {"en": "Alveolar macrophage", "vi": "Đại thực bào phế nang"}, "short": "AM", "ids": {}, "aliases": ["đại thực bào phổi"], "lessons": ["03-02", "03-05", "03-15", "09-08", "10-02"], "note": {"en": "", "vi": ""}},
+{"id": "cell:bcell", "type": "cell", "topic": "H", "label": {"en": "B cell", "vi": "Tế bào B"}, "short": "B cell", "ids": {}, "aliases": [], "lessons": ["03-14", "03-15"], "note": {"en": "", "vi": ""}},
+{"id": "cell:cd4", "type": "cell", "topic": "H", "label": {"en": "CD4+ T cell", "vi": "Tế bào T CD4+"}, "short": "CD4", "ids": {}, "aliases": [], "lessons": ["03-05", "03-08", "03-12", "03-15", "09-05"], "note": {"en": "", "vi": ""}},
+{"id": "cell:cd4_act", "type": "cell", "topic": "H", "label": {"en": "Activated HLA-DR+ CD4+ T cell", "vi": "Tế bào T CD4+ hoạt hóa mang HLA-DR"}, "short": "HLA-DR+ CD4", "ids": {}, "aliases": [], "lessons": ["03-12"], "note": {"en": "", "vi": ""}},
+{"id": "cell:cd8", "type": "cell", "topic": "H", "label": {"en": "CD8+ T cell", "vi": "Tế bào T CD8+"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-08"], "note": {"en": "", "vi": ""}},
+{"id": "cell:dc", "type": "cell", "topic": "H", "label": {"en": "Dendritic cell", "vi": "Tế bào đuôi gai (dendritic cell)"}, "short": "DC", "ids": {}, "aliases": [], "lessons": ["03-05", "03-08", "03-09", "03-14"], "note": {"en": "", "vi": ""}},
+{"id": "cell:epithelioid", "type": "cell", "topic": "H", "label": {"en": "Epithelioid macrophage", "vi": "Đại thực bào dạng biểu mô (epithelioid macrophage)"}, "short": "epithelioid", "ids": {}, "aliases": [], "lessons": ["03-03"], "note": {"en": "", "vi": ""}},
+{"id": "cell:foamy", "type": "cell", "topic": "H", "label": {"en": "Foamy macrophage", "vi": "Đại thực bào bọt"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "cell:hsc", "type": "cell", "topic": "H", "label": {"en": "Haematopoietic stem cell", "vi": "Tế bào gốc tạo máu"}, "short": "HSC", "ids": {}, "aliases": [], "lessons": ["03-15"], "note": {"en": "", "vi": ""}},
+{"id": "cell:im", "type": "cell", "topic": "H", "label": {"en": "Interstitial or monocyte-derived macrophage", "vi": "Đại thực bào mô kẽ, nguồn gốc bạch cầu đơn nhân"}, "short": "IM", "ids": {}, "aliases": [], "lessons": ["03-02", "10-02"], "note": {"en": "", "vi": ""}},
+{"id": "cell:macrophage", "type": "cell", "topic": "H", "label": {"en": "Macrophage (general)", "vi": "Đại thực bào"}, "short": "macrophage", "ids": {}, "aliases": [], "lessons": ["03-02", "03-03", "03-04", "03-05", "03-08", "03-14", "03-15"], "note": {"en": "", "vi": ""}},
+{"id": "cell:mast", "type": "cell", "topic": "H", "label": {"en": "Mast cell", "vi": "Tế bào mast"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "cell:monocyte", "type": "cell", "topic": "H", "label": {"en": "Monocyte", "vi": "Bạch cầu đơn nhân"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-08"], "note": {"en": "", "vi": ""}},
+{"id": "cell:neutrophil", "type": "cell", "topic": "H", "label": {"en": "Neutrophil", "vi": "Bạch cầu trung tính"}, "short": "neutrophil", "ids": {}, "aliases": [], "lessons": ["03-05", "03-14", "03-15", "09-04"], "note": {"en": "", "vi": ""}},
+{"id": "cell:nk", "type": "cell", "topic": "H", "label": {"en": "NK cell", "vi": "Tế bào NK"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-04", "09-05", "09-09"], "note": {"en": "", "vi": ""}},
+{"id": "cell:pdc", "type": "cell", "topic": "H", "label": {"en": "Plasmacytoid dendritic cell", "vi": "Tế bào đuôi gai dạng tương bào (plasmacytoid dendritic cell)"}, "short": "", "ids": {}, "aliases": ["pDC"], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "cell:th17", "type": "cell", "topic": "H", "label": {"en": "Th17 cell", "vi": "Tế bào Th17"}, "short": "Th17", "ids": {}, "aliases": [], "lessons": ["03-04", "03-12", "03-13", "09-04", "09-05"], "note": {"en": "", "vi": ""}},
+{"id": "cell:treg", "type": "cell", "topic": "H", "label": {"en": "Regulatory T cell", "vi": "Tế bào T điều hòa (regulatory T cell)"}, "short": "Treg", "ids": {}, "aliases": [], "lessons": ["03-13", "09-04", "09-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:batch_correction", "type": "concept", "topic": "H", "label": {"en": "Computational batch effect correction", "vi": "Hiệu chỉnh hiệu ứng lô bằng thuật toán"}, "short": "", "ids": {}, "aliases": ["ComBat", "batch correction"], "lessons": ["09-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:batch_effect", "type": "concept", "topic": "H", "label": {"en": "Batch effect", "vi": "Hiệu ứng lô (batch effect)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-01", "09-03", "10-02", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:batch_randomisation", "type": "concept", "topic": "H", "label": {"en": "Randomised allocation of samples to batches", "vi": "Phân ngẫu nhiên mẫu vào các lô"}, "short": "", "ids": {}, "aliases": ["sample randomisation"], "lessons": ["09-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:confounding", "type": "concept", "topic": "H", "label": {"en": "Confounding", "vi": "Yếu tố gây nhiễu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-03", "09-07", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "concept:cop", "type": "concept", "topic": "H", "label": {"en": "Correlate of protection", "vi": "Chỉ dấu tương quan với bảo vệ (correlate of protection)"}, "short": "CoP", "ids": {}, "aliases": [], "lessons": ["03-12", "03-14"], "note": {"en": "", "vi": ""}},
+{"id": "concept:gran_control", "type": "concept", "topic": "H", "label": {"en": "Bacterial control within a granuloma", "vi": "Kiểm soát vi khuẩn trong u hạt"}, "short": "", "ids": {}, "aliases": ["granuloma sterilisation"], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:gran_persistence", "type": "concept", "topic": "H", "label": {"en": "Bacterial persistence within a granuloma", "vi": "Vi khuẩn tồn tại dai dẳng trong u hạt"}, "short": "", "ids": {}, "aliases": ["permissive granuloma"], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:host_genetics", "type": "concept", "topic": "H", "label": {"en": "Host genetic variation", "vi": "Khác biệt di truyền của vật chủ"}, "short": "host genetics", "ids": {}, "aliases": [], "lessons": ["03-16", "08-03", "10-03", "14-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:ifn_signature", "type": "concept", "topic": "H", "label": {"en": "Interferon-inducible blood signature", "vi": "Dấu ấn biểu hiện gen cảm ứng interferon trong máu"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-01", "09-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:incipient", "type": "concept", "topic": "H", "label": {"en": "Incipient TB", "vi": "Lao giai đoạn sớm chưa biểu hiện (incipient TB)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-02", "09-06"], "note": {"en": "", "vi": ""}},
+{"id": "concept:lesion_het", "type": "concept", "topic": "H", "label": {"en": "Heterogeneity between granulomas", "vi": "Tính không đồng nhất giữa các u hạt"}, "short": "heterogeneity", "ids": {}, "aliases": [], "lessons": ["03-04", "09-04"], "note": {"en": "", "vi": ""}},
+{"id": "concept:ratio_reference", "type": "concept", "topic": "H", "label": {"en": "Ratio-based scaling to a common reference material", "vi": "Định lượng theo tỷ số với vật liệu tham chiếu chung"}, "short": "", "ids": {}, "aliases": ["reference-ratio profiling"], "lessons": ["09-03"], "note": {"en": "", "vi": ""}},
+{"id": "concept:tpp", "type": "concept", "topic": "H", "label": {"en": "WHO target product profile", "vi": "Hồ sơ sản phẩm mục tiêu của WHO"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-10", "09-06", "09-10"], "note": {"en": "", "vi": ""}},
+{"id": "concept:trained", "type": "concept", "topic": "H", "label": {"en": "Trained immunity", "vi": "Miễn dịch huấn luyện (trained immunity)"}, "short": "trained immunity", "ids": {}, "aliases": [], "lessons": ["03-12", "03-15", "09-08"], "note": {"en": "", "vi": ""}},
+{"id": "concept:tx_biomarker", "type": "concept", "topic": "H", "label": {"en": "Treatment response biomarker", "vi": "Dấu ấn sinh học đánh giá đáp ứng điều trị"}, "short": "", "ids": {}, "aliases": ["treatment monitoring biomarker"], "lessons": ["07-08", "14-07"], "note": {"en": "", "vi": ""}},
+{"id": "host:CBL", "type": "hostgene", "topic": "H", "label": {"en": "CBL (host ubiquitin ligase)", "vi": "CBL (men ubiquitin ligase của vật chủ)"}, "short": "", "ids": {"ncbi_gene": "867"}, "aliases": ["Cbl", "CBL ubiquitin ligase"], "lessons": ["10-01", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "host:CYBB", "type": "hostgene", "topic": "H", "label": {"en": "CYBB", "vi": "CYBB (tiểu đơn vị của NADPH oxidase)"}, "short": "CYBB", "ids": {"hgnc": "2578", "ncbi_gene": "1536"}, "aliases": [], "lessons": ["03-02", "03-05"], "note": {"en": "", "vi": ""}},
+{"id": "host:LTA4H", "type": "hostgene", "topic": "H", "label": {"en": "LTA4H (leukotriene A4 hydrolase)", "vi": "LTA4H (enzyme leukotriene A4 hydrolase)"}, "short": "LTA4H", "ids": {"hgnc": "6710", "ncbi_gene": "4048"}, "aliases": [], "lessons": ["03-03", "03-13", "10-01", "10-10"], "note": {"en": "", "vi": ""}},
+{"id": "host:MMGT1", "type": "hostgene", "topic": "H", "label": {"en": "MMGT1 (membrane magnesium transporter 1)", "vi": "MMGT1 (chất vận chuyển magnesium màng 1)"}, "short": "", "ids": {"ncbi_gene": "93380"}, "aliases": ["MMGT1"], "lessons": ["10-04"], "note": {"en": "", "vi": ""}},
+{"id": "host:NOD2", "type": "hostgene", "topic": "H", "label": {"en": "NOD2 receptor", "vi": "Thụ thể NOD2"}, "short": "", "ids": {"ncbi_gene": "64127"}, "aliases": ["nucleotide-binding oligomerization domain 2"], "lessons": ["09-08"], "note": {"en": "", "vi": ""}},
+{"id": "host:SIRT3", "type": "hostgene", "topic": "H", "label": {"en": "SIRT3 (sirtuin 3)", "vi": "SIRT3 (sirtuin 3)"}, "short": "", "ids": {"ncbi_gene": "23410"}, "aliases": [], "lessons": ["10-09"], "note": {"en": "", "vi": ""}},
+{"id": "host:VPS18", "type": "hostgene", "topic": "H", "label": {"en": "VPS18 (HOPS/CORVET component)", "vi": "VPS18 (thành phần phức hợp HOPS/CORVET)"}, "short": "", "ids": {"ncbi_gene": "57617"}, "aliases": ["VPS18"], "lessons": ["10-04", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "mech:autophagy", "type": "mechanism", "topic": "H", "label": {"en": "Host cell autophagy", "vi": "Tự thực bào của tế bào chủ"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-09", "03-02", "03-05", "05-01", "05-04", "08-10", "10-10"], "note": {"en": "", "vi": ""}},
+{"id": "mech:epigenetic", "type": "mechanism", "topic": "H", "label": {"en": "Epigenetic reprogramming", "vi": "Tái lập trình biểu sinh"}, "short": "epigenetic", "ids": {}, "aliases": [], "lessons": ["03-15", "09-08"], "note": {"en": "", "vi": ""}},
+{"id": "mech:ferroptosis", "type": "mechanism", "topic": "H", "label": {"en": "Ferroptosis", "vi": "Chết tế bào phụ thuộc sắt (ferroptosis)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["10-01"], "note": {"en": "", "vi": ""}},
+{"id": "mech:glycolysis", "type": "mechanism", "topic": "H", "label": {"en": "Aerobic glycolysis in macrophages", "vi": "Đường phân hiếu khí ở đại thực bào"}, "short": "glycolysis", "ids": {}, "aliases": [], "lessons": ["03-02", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "mech:hypoxia", "type": "mechanism", "topic": "H", "label": {"en": "Lesion hypoxia", "vi": "Thiếu oxy trong tổn thương"}, "short": "hypoxia", "ids": {}, "aliases": [], "lessons": ["02-03", "02-08", "03-03", "08-03"], "note": {"en": "", "vi": ""}},
+{"id": "mech:necrosis", "type": "mechanism", "topic": "H", "label": {"en": "Macrophage necrosis", "vi": "Hoại tử đại thực bào"}, "short": "necrosis", "ids": {}, "aliases": [], "lessons": ["03-02", "03-03", "03-05", "03-13", "03-14", "10-04"], "note": {"en": "", "vi": ""}},
+{"id": "mech:net", "type": "mechanism", "topic": "H", "label": {"en": "Neutrophil extracellular traps", "vi": "Bẫy ngoại bào của bạch cầu trung tính (NET)"}, "short": "NET", "ids": {}, "aliases": ["NETosis"], "lessons": ["03-05", "03-13", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "mech:phago_arrest", "type": "mechanism", "topic": "H", "label": {"en": "Block of phagosome maturation", "vi": "Ngăn thể thực bào trưởng thành"}, "short": "phagosome arrest", "ids": {}, "aliases": [], "lessons": ["03-02", "10-02"], "note": {"en": "", "vi": ""}},
+{"id": "mech:phago_rupture", "type": "mechanism", "topic": "H", "label": {"en": "Phagosome membrane damage", "vi": "Tổn thương màng thể thực bào"}, "short": "rupture", "ids": {}, "aliases": [], "lessons": ["02-03", "02-09", "03-02", "10-04", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "mech:phagosome", "type": "mechanism", "topic": "H", "label": {"en": "Phagosome maturation", "vi": "Quá trình trưởng thành của phagosome"}, "short": "", "ids": {}, "aliases": [], "lessons": ["02-03", "10-01", "10-10"], "note": {"en": "", "vi": ""}},
+{"id": "med:antibody", "type": "mediator", "topic": "H", "label": {"en": "Antibody against M. tuberculosis", "vi": "Kháng thể kháng vi khuẩn lao"}, "short": "antibody", "ids": {}, "aliases": [], "lessons": ["03-04", "03-12", "03-14"], "note": {"en": "", "vi": ""}},
+{"id": "med:ccl2", "type": "mediator", "topic": "H", "label": {"en": "CCL2 (chemokine)", "vi": "CCL2 (chemokin)"}, "short": "CCL2", "ids": {"hgnc": "10618", "ncbi_gene": "6347"}, "aliases": [], "lessons": ["03-02"], "note": {"en": "", "vi": ""}},
+{"id": "med:cd137", "type": "mediator", "topic": "H", "label": {"en": "CD137 (4-1BB) immune checkpoint", "vi": "CD137 (4-1BB), điểm kiểm soát miễn dịch"}, "short": "", "ids": {}, "aliases": ["4-1BB", "TNFRSF9", "sCD137"], "lessons": ["09-05"], "note": {"en": "", "vi": ""}},
+{"id": "med:cgas", "type": "mediator", "topic": "H", "label": {"en": "cGAS-STING pathway", "vi": "Đường tín hiệu cGAS-STING"}, "short": "cGAS-STING", "ids": {}, "aliases": [], "lessons": ["02-09", "03-05", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "med:clr", "type": "mediator", "topic": "H", "label": {"en": "C-type lectin receptors", "vi": "Thụ thể lectin týp C"}, "short": "CLR", "ids": {}, "aliases": [], "lessons": ["03-05"], "note": {"en": "", "vi": ""}},
+{"id": "med:fc", "type": "mediator", "topic": "H", "label": {"en": "Antibody Fc glycosylation", "vi": "Mức gắn đường (glycosyl hóa) ở vùng Fc của kháng thể"}, "short": "Fc", "ids": {}, "aliases": [], "lessons": ["03-14"], "note": {"en": "", "vi": ""}},
+{"id": "med:ido1", "type": "mediator", "topic": "H", "label": {"en": "IDO1 (indoleamine 2,3-dioxygenase)", "vi": "IDO1 (indoleamine 2,3-dioxygenase)"}, "short": "IDO1", "ids": {"hgnc": "6059", "ncbi_gene": "3620"}, "aliases": [], "lessons": ["03-03", "03-13", "09-07", "09-09"], "note": {"en": "", "vi": ""}},
+{"id": "med:ifn1", "type": "mediator", "topic": "H", "label": {"en": "Type I interferon", "vi": "Interferon týp I"}, "short": "IFN-I", "ids": {}, "aliases": [], "lessons": ["03-05", "03-13", "07-06", "09-04", "09-10", "10-04", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "med:ifng", "type": "mediator", "topic": "H", "label": {"en": "Interferon gamma", "vi": "Interferon gamma"}, "short": "IFN-γ", "ids": {"hgnc": "5438", "ncbi_gene": "3458"}, "aliases": ["IFN-γ", "IFN gamma"], "lessons": ["02-07", "02-08", "03-02", "03-05", "03-09", "03-12", "03-13", "03-15", "12-10"], "note": {"en": "", "vi": ""}},
+{"id": "med:il1", "type": "mediator", "topic": "H", "label": {"en": "Interleukin-1", "vi": "Interleukin-1"}, "short": "IL-1", "ids": {}, "aliases": [], "lessons": ["03-13", "03-14", "09-08"], "note": {"en": "", "vi": ""}},
+{"id": "med:il10", "type": "mediator", "topic": "H", "label": {"en": "Interleukin-10", "vi": "Interleukin-10"}, "short": "IL-10", "ids": {"hgnc": "5962", "ncbi_gene": "3586"}, "aliases": [], "lessons": ["03-05", "03-08", "03-14"], "note": {"en": "", "vi": ""}},
+{"id": "med:il17", "type": "mediator", "topic": "H", "label": {"en": "Interleukin-17", "vi": "Interleukin-17"}, "short": "IL-17", "ids": {"hgnc": "5981", "ncbi_gene": "3605"}, "aliases": [], "lessons": ["03-12", "03-13", "03-14"], "note": {"en": "", "vi": ""}},
+{"id": "med:ip10", "type": "mediator", "topic": "H", "label": {"en": "IP-10 (CXCL10)", "vi": "IP-10 (CXCL10)"}, "short": "", "ids": {}, "aliases": ["CXCL10", "interferon gamma-induced protein 10"], "lessons": ["09-06"], "note": {"en": "", "vi": ""}},
+{"id": "med:kyn_trp", "type": "mediator", "topic": "H", "label": {"en": "Kynurenine-to-tryptophan ratio", "vi": "Tỷ số kynurenine trên tryptophan"}, "short": "", "ids": {}, "aliases": ["Kyn/Trp ratio", "K/T ratio", "kynurenine"], "lessons": ["09-07"], "note": {"en": "", "vi": ""}},
+{"id": "med:mmp8", "type": "mediator", "topic": "H", "label": {"en": "MMP-8 (matrix metalloproteinase 8)", "vi": "MMP-8 (metalloproteinase nền 8)"}, "short": "", "ids": {}, "aliases": ["matrix metalloproteinase-8"], "lessons": ["09-06"], "note": {"en": "", "vi": ""}},
+{"id": "med:mmp9", "type": "mediator", "topic": "H", "label": {"en": "MMP9 (matrix metalloproteinase 9)", "vi": "MMP9 (enzyme phân hủy chất nền)"}, "short": "MMP9", "ids": {"hgnc": "7176", "ncbi_gene": "4318"}, "aliases": [], "lessons": ["02-09", "03-02", "03-05", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "med:no", "type": "mediator", "topic": "H", "label": {"en": "Nitric oxide", "vi": "Nitric oxide"}, "short": "NO", "ids": {}, "aliases": [], "lessons": ["02-08", "03-05", "10-02"], "note": {"en": "", "vi": ""}},
+{"id": "med:nrf2", "type": "mediator", "topic": "H", "label": {"en": "NRF2 antioxidant programme", "vi": "Chương trình chống oxy hóa NRF2"}, "short": "NRF2", "ids": {"hgnc": "7782", "ncbi_gene": "4780"}, "aliases": [], "lessons": ["03-02"], "note": {"en": "", "vi": ""}},
+{"id": "med:pdl1", "type": "mediator", "topic": "H", "label": {"en": "PD-1/PD-L1 checkpoint", "vi": "Điểm kiểm soát miễn dịch PD-1/PD-L1"}, "short": "PD-L1", "ids": {"hgnc": "17635", "ncbi_gene": "29126"}, "aliases": ["CD274", "PD-L1"], "lessons": ["03-13", "09-04", "09-07", "09-09"], "note": {"en": "", "vi": ""}},
+{"id": "med:pge2", "type": "mediator", "topic": "H", "label": {"en": "Prostaglandin E2", "vi": "Prostaglandin E2"}, "short": "PGE2", "ids": {}, "aliases": [], "lessons": ["03-05", "03-13", "03-14"], "note": {"en": "", "vi": ""}},
+{"id": "med:tlr2", "type": "mediator", "topic": "H", "label": {"en": "TLR2", "vi": "TLR2 (thụ thể giống Toll 2)"}, "short": "TLR2", "ids": {"hgnc": "11848", "ncbi_gene": "7097"}, "aliases": [], "lessons": ["02-01", "03-02"], "note": {"en": "", "vi": ""}},
+{"id": "med:tnf", "type": "mediator", "topic": "H", "label": {"en": "TNF", "vi": "TNF (yếu tố hoại tử khối u)"}, "short": "TNF", "ids": {"hgnc": "11892", "ncbi_gene": "7124"}, "aliases": ["TNF-α", "TNF alpha", "yếu tố hoại tử u"], "lessons": ["03-02", "03-03", "03-08", "03-09", "03-11", "03-13", "03-16", "10-04", "13-14"], "note": {"en": "", "vi": ""}},
+{"id": "med:trem2", "type": "mediator", "topic": "H", "label": {"en": "TREM2 (triggering receptor on myeloid cells 2)", "vi": "Thụ thể TREM2"}, "short": "", "ids": {}, "aliases": ["TREM2"], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:crp", "type": "method", "topic": "H", "label": {"en": "C-reactive protein", "vi": "Protein phản ứng C (CRP)"}, "short": "", "ids": {}, "aliases": ["CRP"], "lessons": ["09-01", "09-02", "09-06", "09-10"], "note": {"en": "", "vi": ""}},
+{"id": "method:cytometry", "type": "method", "topic": "H", "label": {"en": "Flow and mass cytometry", "vi": "Đo tế bào dòng chảy và đo khối phổ tế bào"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-05"], "note": {"en": "", "vi": ""}},
+{"id": "method:dual_rnaseq", "type": "method", "topic": "H", "label": {"en": "Dual RNA-seq", "vi": "Giải trình tự RNA đồng thời của vi khuẩn và vật chủ (dual RNA-seq)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["10-02"], "note": {"en": "", "vi": ""}},
+{"id": "method:lcms", "type": "method", "topic": "H", "label": {"en": "Liquid chromatography-mass spectrometry", "vi": "Sắc ký lỏng khối phổ (LC-MS)"}, "short": "", "ids": {}, "aliases": ["LC-MS", "LC-MS/MS"], "lessons": ["08-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:lipidomics", "type": "method", "topic": "H", "label": {"en": "Lipidomics", "vi": "Phân tích hệ lipid (lipidomics)"}, "short": "", "ids": {}, "aliases": ["lipidomic profiling"], "lessons": ["08-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:metabolomics", "type": "method", "topic": "H", "label": {"en": "Metabolomics", "vi": "Phân tích hệ chuyển hóa"}, "short": "", "ids": {}, "aliases": [], "lessons": ["08-04", "09-07"], "note": {"en": "", "vi": ""}},
+{"id": "method:multiomics", "type": "method", "topic": "H", "label": {"en": "Multi-omics integration", "vi": "Tích hợp dữ liệu đa omics"}, "short": "", "ids": {}, "aliases": [], "lessons": ["09-03", "10-09"], "note": {"en": "", "vi": ""}},
+{"id": "method:protein_sig", "type": "method", "topic": "H", "label": {"en": "Host blood multi-protein signature", "vi": "Dấu ấn đa protein trong máu vật chủ"}, "short": "", "ids": {}, "aliases": ["protein biomarker signature"], "lessons": ["09-06"], "note": {"en": "", "vi": ""}},
+{"id": "method:proteomics", "type": "method", "topic": "H", "label": {"en": "Proteomics", "vi": "Phân tích hệ protein"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-08", "13-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:risk6", "type": "method", "topic": "H", "label": {"en": "RISK6 six-gene blood signature", "vi": "Dấu ấn phiên mã máu sáu gen RISK6"}, "short": "", "ids": {}, "aliases": ["RISK6"], "lessons": ["07-06"], "note": {"en": "", "vi": ""}},
+{"id": "method:rna_sig", "type": "method", "topic": "H", "label": {"en": "Blood RNA signature", "vi": "Dấu ấn RNA trong máu (blood RNA signature)"}, "short": "RNA signature", "ids": {}, "aliases": ["RNA signature", "chữ ký gen"], "lessons": ["03-04", "03-12", "07-06", "07-08", "07-10", "09-01", "09-02", "09-03", "09-06", "09-10", "13-08"], "note": {"en": "", "vi": ""}},
+{"id": "method:scrna", "type": "method", "topic": "H", "label": {"en": "Single-cell RNA sequencing", "vi": "Giải trình tự RNA đơn bào"}, "short": "", "ids": {}, "aliases": ["scRNA-seq"], "lessons": ["09-04"], "note": {"en": "", "vi": ""}},
+{"id": "method:xpert_hr", "type": "method", "topic": "H", "label": {"en": "Xpert MTB-HR (3-gene host response)", "vi": "Xpert MTB-HR (đáp ứng của người bệnh, 3 gen)"}, "short": "", "ids": {}, "aliases": [], "lessons": ["07-06", "09-01", "09-02", "09-10"], "note": {"en": "", "vi": ""}},
+{"id": "model:gls", "type": "model", "topic": "H", "label": {"en": "In vitro granuloma-like structure", "vi": "Cấu trúc giống u hạt trong ống nghiệm (granuloma-like structure)"}, "short": "GLS", "ids": {}, "aliases": [], "lessons": ["03-16"], "note": {"en": "", "vi": ""}},
+{"id": "model:macaque", "type": "model", "topic": "H", "label": {"en": "Macaque model", "vi": "Mô hình khỉ"}, "short": "macaque", "ids": {}, "aliases": [], "lessons": ["03-04", "08-07", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "model:mouse", "type": "model", "topic": "H", "label": {"en": "Mouse model", "vi": "Mô hình chuột nhắt"}, "short": "mouse", "ids": {}, "aliases": [], "lessons": ["03-16", "08-04", "08-07"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:cleared", "type": "phenotype", "topic": "H", "label": {"en": "Clearance of infection", "vi": "Loại bỏ được vi khuẩn"}, "short": "clearance", "ids": {}, "aliases": [], "lessons": ["03-04", "03-07"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:ltbi", "type": "phenotype", "topic": "H", "label": {"en": "TB infection (latent TB)", "vi": "Nhiễm lao, lao tiềm ẩn"}, "short": "LTBI", "ids": {}, "aliases": ["LTBI", "lao tiềm ẩn", "nhiễm lao"], "lessons": ["01-01", "01-05", "03-01", "03-04", "03-07", "03-12", "03-14", "04-02", "08-07", "09-04", "09-05", "09-08", "09-09", "11-01", "12-17", "14-03"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:msmd", "type": "phenotype", "topic": "H", "label": {"en": "Mendelian susceptibility to mycobacterial disease", "vi": "Tính mẫn cảm di truyền kiểu Mendel với bệnh do mycobacteria (MSMD)"}, "short": "MSMD", "ids": {}, "aliases": [], "lessons": ["03-02"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:resister", "type": "phenotype", "topic": "H", "label": {"en": "Resister (persistently TST/IGRA negative)", "vi": "Người đề kháng (resister)"}, "short": "resister", "ids": {}, "aliases": [], "lessons": ["03-04"], "note": {"en": "", "vi": ""}},
+{"id": "pheno:tissue_damage", "type": "phenotype", "topic": "H", "label": {"en": "Lung tissue destruction", "vi": "Phá hủy mô phổi"}, "short": "tissue damage", "ids": {}, "aliases": [], "lessons": ["03-05", "03-11", "03-12", "03-13", "03-14", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "struct:caseum", "type": "structure", "topic": "H", "label": {"en": "Caseum", "vi": "Chất bã đậu (caseum)"}, "short": "caseum", "ids": {}, "aliases": [], "lessons": ["03-03", "03-16", "10-03"], "note": {"en": "", "vi": ""}},
+{"id": "struct:cavity", "type": "structure", "topic": "H", "label": {"en": "Lung cavity", "vi": "Hang lao"}, "short": "cavity", "ids": {}, "aliases": [], "lessons": ["01-01", "03-01", "03-03", "03-05", "03-16", "04-08", "12-01", "12-02", "12-12", "13-03", "13-15", "14-06"], "note": {"en": "", "vi": ""}},
+{"id": "struct:granuloma", "type": "structure", "topic": "H", "label": {"en": "Granuloma", "vi": "U hạt lao"}, "short": "granuloma", "ids": {}, "aliases": [], "lessons": ["02-03", "02-07", "02-09", "03-02", "03-03", "03-04", "03-08", "03-13", "03-16", "09-04", "09-05", "09-07", "09-09"], "note": {"en": "", "vi": ""}},
+{"id": "struct:ibalt", "type": "structure", "topic": "H", "label": {"en": "Inducible bronchus-associated lymphoid tissue (iBALT)", "vi": "Mô lympho liên quan phế quản cảm ứng (iBALT)"}, "short": "iBALT", "ids": {}, "aliases": [], "lessons": ["03-03", "03-14", "09-09"], "note": {"en": "", "vi": ""}},
+{"id": "struct:ln", "type": "structure", "topic": "H", "label": {"en": "Lung-draining lymph node", "vi": "Hạch bạch huyết dẫn lưu của phổi"}, "short": "lymph node", "ids": {}, "aliases": [], "lessons": ["03-03", "12-05"], "note": {"en": "", "vi": ""}},
+{"id": "struct:necrotic_gran", "type": "structure", "topic": "H", "label": {"en": "Necrotising (caseous) granuloma", "vi": "U hạt hoại tử bã đậu"}, "short": "necrotising", "ids": {}, "aliases": [], "lessons": ["03-01", "03-02", "03-03", "03-16", "08-07", "09-09", "10-01"], "note": {"en": "", "vi": ""}},
+{"id": "vac:bcg_iv", "type": "vaccine", "topic": "H", "label": {"en": "Intravenous BCG", "vi": "BCG tiêm tĩnh mạch"}, "short": "IV BCG", "ids": {}, "aliases": [], "lessons": ["03-13", "03-15"], "note": {"en": "", "vi": ""}}
+]
+}
