@@ -75,6 +75,29 @@ Cả hóa dược truyền thống lẫn các phương pháp **mô phỏng trên
 - **Phối hợp an toàn** với các thuốc khác trong phác đồ, vì bệnh lao không bao giờ điều trị bằng một thuốc.
 - **Chịu được dùng kéo dài nhiều tháng**, nên một mức độc tính chấp nhận được với đợt điều trị năm ngày có thể không chấp nhận được ở đây.
 
+### Phễu lọc, với số liệu thật
+
+Cách hiểu rõ nhất về quá trình đi từ sàng lọc tới hợp chất dẫn đường là nhìn số hợp chất còn lại sau mỗi bước. Một nghiên cứu sàng lọc nhắm con đường tái sử dụng trehalose của Mtb cho thấy đầy đủ các bước đó ([Vande Voorde và cộng sự 2026](https://doi.org/10.3390/antibiotics15080743)).
+
+Phép chọn lọc được thiết kế để con đường cần nghiên cứu trở thành điều kiện sống còn: vi khuẩn được nuôi trong môi trường tối thiểu chỉ có trehalose làm nguồn carbon, nên chỉ hợp chất nào chặn được việc thu nhận trehalose mới ngăn được vi khuẩn mọc. Chỉ thị là phản ứng khử resazurin, đổi màu khi tế bào còn hoạt động chuyển hóa.
+
+| Bước | Số hợp chất còn lại |
+| --- | --- |
+| Sàng lọc ban đầu trên *M. smegmatis* | 50.000 |
+| Ức chế mọc trên 50 phần trăm | 168, tỷ lệ 0,34 phần trăm |
+| Còn chọn lọc sau sàng lọc đối chứng với glucose và môi trường giàu | 57 |
+| Mua lại và khẳng định được trên *M. smegmatis* | 39 |
+| Khẳng định được trên Mtb | 23 |
+| Không độc với tế bào người | 13 |
+| Vừa mạnh, với nồng độ ức chế 50 phần trăm từ 3 tới 10 micromol, vừa không độc | 6 |
+| Giảm được tải lượng vi khuẩn nội bào trên 1 log10 khi dùng đơn độc | 9 |
+
+Hãy để ý tới **sàng lọc đối chứng** ở bước thứ ba. Hợp chất nào ức chế vi khuẩn mọc trong mọi môi trường đều bị loại, vì đó là chất độc chung chứ không phải chất ức chế con đường đang quan tâm. Nếu bỏ bước này, danh sách kết quả sẽ gồm phần lớn là chất độc tế bào.
+
+Một bước khẳng định khác cũng đáng chú ý. Nhóm nghiên cứu so sánh chủng hoang dại, chủng mất gen vận chuyển LpqY-SugABC do chèn transposon, và chủng được bổ trợ gen trở lại. Mất gen vận chuyển làm vi khuẩn bị isoniazid, rifampicin và bedaquiline giết nhanh hơn, nhưng không làm thay đổi tác dụng của moxifloxacin. Đó là bằng chứng di truyền cho thấy con đường này đúng là liên quan tới khả năng chịu thuốc, và là lý do để tiếp tục theo đuổi các hợp chất đã tìm được.
+
+Tuy vậy, 6 hợp chất vừa mạnh vừa không độc trong ống nghiệm vẫn còn rất xa một thuốc. Chúng chưa có dữ liệu dược động học, chưa thử trên động vật, và nồng độ ức chế ở mức micromol là quá cao so với yêu cầu của một hợp chất dẫn đường.
+
 ## Trong thực tế
 
 Một hợp chất cho hoạt tính rất tốt trên *M. tuberculosis* trong môi trường lỏng nhưng không có tác dụng trong mô hình đại thực bào nhiễm khuẩn.
@@ -88,6 +111,8 @@ Các cách giải thích có khả năng nhất là thuốc không vào được
 - Bốn mức độ chạy từ thay thế dị vòng, đơn giản và thành công nhất, đến thay đổi toàn diện về hình dạng.
 - Cách này đã mang lại dược động học tốt hơn, hiệu lực cao hơn, độc tính thấp hơn và khả năng né kháng thuốc trong các chương trình nghiên cứu thuốc lao.
 - Một hợp chất chống lao còn phải vượt lớp vỏ, đến được u hạt, tác động lên vi khuẩn phát triển chậm và chịu được dùng kéo dài nhiều tháng trong phác đồ phối hợp.
+- Sàng lọc 50.000 hợp chất chỉ còn 23 hợp chất khẳng định được trên Mtb, và 6 hợp chất vừa mạnh vừa không độc với tế bào người.
+- Sàng lọc đối chứng trong môi trường khác là bước loại bỏ chất độc tế bào chung, nếu thiếu thì danh sách kết quả gần như vô dụng.
 
 ## Tự kiểm tra
 
@@ -115,3 +140,4 @@ Các cách giải thích có khả năng nhất là thuốc không vào được
 ## Đọc thêm
 
 - Kovar O và cộng sự. Scaffold Hopping in Tuberculosis Drug Discovery: Principles, Applications, and Case Studies. *J Med Chem* 2025. [PMID 41055946](https://pubmed.ncbi.nlm.nih.gov/41055946/) · [DOI](https://doi.org/10.1021/acs.jmedchem.5c01100)
+- Vande Voorde R và cộng sự. A trehalose-based phenotypic screen identifies candidate inhibitors of Mycobacterium tuberculosis recycling pathway. *Antibiotics (Basel)* 2026. [PMID 42650667](https://pubmed.ncbi.nlm.nih.gov/42650667/) · [DOI](https://doi.org/10.3390/antibiotics15080743) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13509902/)

@@ -60,6 +60,20 @@ The field's response is to widen the toolbox: **Cas12-family systems** expand pr
 
 They are complementary. A transposon screen generates a list; CRISPR interference ranks it by vulnerability; recombineering builds the precise mutant needed to test a mechanism.
 
+### Vulnerability changes with the strain
+
+Everything above assumes vulnerability is a fixed property of a gene. It is not. A genome-scale CRISPR interference screen shows that drug resistance mutations themselves change how vulnerable other pathways are ([Wang et al 2026](https://doi.org/10.1038/s41467-026-73952-x)).
+
+The authors built five isogenic drug-resistant strains, each carrying a clinically common resistance mutation: RpoB S450L for rifampicin, RplC C154R for linezolid, GyrA D94Y for levofloxacin, and AtpE A63P and a frameshift in Rv0678 for bedaquiline. Each was screened with a library of 22,996 guide RNAs targeting 3,991 protein-coding genes, grown alongside its drug-susceptible parent as an internal control.
+
+The number of genes that became more vulnerable than in the susceptible parent was 278 in the AtpE bedaquiline-resistant strain, 272 in the rifampicin-resistant strain, 245 in the Rv0678 bedaquiline-resistant strain, 205 in the levofloxacin-resistant strain and 137 in the linezolid-resistant strain. Of these, 254 genes were vulnerable in one strain only, while 12 were vulnerable in all five.
+
+Two points matter in practice.
+
+First, the functional categories affected were much the same in every resistant strain, namely protein synthesis, nucleotide metabolism, respiration and amino acid metabolism, but **their ranking differed**. Protein synthesis was the most vulnerable category in three strains, nucleotide metabolism in the AtpE bedaquiline-resistant strain, and amino acid metabolism in the rifampicin-resistant strain. The enzymes that charge amino acids onto tRNA were more vulnerable in most resistant strains, so the authors propose them as high-value targets.
+
+Second, two mutations conferring resistance to the same drug need not have the same consequences. The two bedaquiline-resistant strains, one with a target mutation in AtpE and one with an Rv0678 mutation, had different vulnerability profiles. In other words, **resistance is not one uniform state**, and a new drug aimed at a weakness that comes with resistance has to be tested against the resistant genotype it is meant for.
+
 ## See it in practice
 
 A CRISPR interference screen finds that knocking down gene A by 50% stops growth, while gene B requires 95% knockdown before any effect appears.
@@ -77,6 +91,8 @@ Both genes are essential, and gene A is the better drug target. A compound again
 - It measures vulnerability, how far activity must fall before growth suffers, which ranks targets rather than merely listing them.
 - CRISPR activation has progressed far more slowly, because activation domains are context-dependent in mycobacteria.
 - PAM accessibility, guide specificity, delivery and editing toxicity remain the barriers, and Cas12-family and miniature effectors are the response.
+- Resistance mutations change how vulnerable other pathways are, so vulnerability is not a fixed property of a gene.
+- tRNA synthetases were more vulnerable in most resistant strains, while the two bedaquiline resistance mechanisms gave different profiles.
 
 ## Check yourself
 
@@ -105,3 +121,4 @@ Both genes are essential, and gene A is the better drug target. A compound again
 
 - Wei W et al. CRISPR-Cas gene regulation in mycobacteria: From single-gene targeting to dynamic network rewiring. *Eng Microbiol* 2026. [PMID 43068270](https://pubmed.ncbi.nlm.nih.gov/43068270/) · [DOI](https://doi.org/10.1016/j.engmic.2026.100309)
 - Stamilla A et al. Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools. *Microbiologyopen* 2025. [PMID 41423823](https://pubmed.ncbi.nlm.nih.gov/41423823/) · [DOI](https://doi.org/10.1002/mbo3.70206)
+- Wang X et al. Genome scale CRISPRi reveals both shared and strain-specific vulnerabilities in genetically diverse drug-resistant Mycobacterium tuberculosis. *Nat Commun* 2026. [PMID 42248880](https://pubmed.ncbi.nlm.nih.gov/42248880/) · [DOI](https://doi.org/10.1038/s41467-026-73952-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13402693/)

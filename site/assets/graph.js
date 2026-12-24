@@ -82,82 +82,30 @@
     return keep;
   }
 
-  /* ---------- bố cục: lò xo và lực đẩy, chạy nguội dần ---------- */
-  function layout(nodes, edges, w, h) {
-    var pos = {};
-    nodes.forEach(function (n, i) {
-      var a = (i / nodes.length) * Math.PI * 2;
-      pos[n.id] = { x: w / 2 + Math.cos(a) * w * 0.33, y: h / 2 + Math.sin(a) * h * 0.33, vx: 0, vy: 0 };
-    });
-    var deg = {};
-    edges.forEach(function (e) { deg[e.source] = (deg[e.source] || 0) + 1; deg[e.target] = (deg[e.target] || 0) + 1; });
-    return { pos: pos, deg: deg, alpha: 1 };
-  }
-  function tick(st, nodes, edges, w, h) {
-    var pos = st.pos, i, j, a, b, dx, dy, d, f;
-    for (i = 0; i < nodes.length; i++) {
-      a = pos[nodes[i].id];
-      for (j = i + 1; j < nodes.length; j++) {
-        b = pos[nodes[j].id];
-        dx = b.x - a.x; dy = b.y - a.y;
-        d = Math.sqrt(dx * dx + dy * dy) || 0.01;
-        if (d > 360) continue;
-        f = 3400 / (d * d);
-        dx /= d; dy /= d;
-        a.vx -= dx * f; a.vy -= dy * f;
-        b.vx += dx * f; b.vy += dy * f;
-      }
-    }
-    edges.forEach(function (e) {
-      a = pos[e.source]; b = pos[e.target];
-      if (!a || !b) return;
-      dx = b.x - a.x; dy = b.y - a.y;
-      d = Math.sqrt(dx * dx + dy * dy) || 0.01;
-      f = (d - 110) * 0.016;
-      dx /= d; dy /= d;
-      a.vx += dx * f; a.vy += dy * f;
-      b.vx -= dx * f; b.vy -= dy * f;
-    });
+  /* ---------- bố cục ----------
+     Toạ độ của từng nút đã được scripts/build_graph.py tính sẵn và lưu trong
+     graph-data.js, nên trang không chạy mô phỏng lực nữa. Ở đây chỉ việc trải
+     các nút đang hiện ra vừa khung hình. */
+  function place(nodes, w, h) {
+    var pad = 46, x0 = 1, x1 = 0, y0 = 1, y1 = 0, pos = {};
     nodes.forEach(function (n) {
-      var p = pos[n.id];
-      p.vx += (w / 2 - p.x) * 0.0016;
-      p.vy += (h / 2 - p.y) * 0.0016;
-      if (n.id === st.dragging) { p.vx = 0; p.vy = 0; return; }
-      p.x += p.vx * st.alpha; p.y += p.vy * st.alpha;
-      p.vx *= 0.82; p.vy *= 0.82;
-      p.x = Math.max(48, Math.min(w - 48, p.x));
-      p.y = Math.max(26, Math.min(h - 28, p.y));
+      var x = typeof n.x === 'number' ? n.x : Math.random();
+      var y = typeof n.y === 'number' ? n.y : Math.random();
+      if (x < x0) x0 = x;
+      if (x > x1) x1 = x;
+      if (y < y0) y0 = y;
+      if (y > y1) y1 = y;
     });
-    st.alpha *= 0.985;
-  }
-
-  /* ---------- vẽ ---------- */
-  function draw(svg, st, nodes, edges) {
-    var pos = st.pos, out = [];
-    edges.forEach(function (e) {
-      var a = pos[e.source], b = pos[e.target];
-      if (!a || !b) return;
-      var on = state.sel && (e.source === state.sel || e.target === state.sel);
-      out.push('<line class="kg-link' + (on ? ' on' : '') + '" x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1) +
-        '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1) + '"></line>');
-    });
+    var sx = (x1 - x0) || 1, sy = (y1 - y0) || 1;
     nodes.forEach(function (n) {
-      var p = pos[n.id];
-      var r = 6 + Math.min(7, (st.deg[n.id] || 0));
-      var on = state.sel === n.id;
-      var label = n.short || L(n.label);
-      if (label.length > 22) label = label.slice(0, 21) + '…';
-      // Khi sơ đồ đông nút, chỉ ghi tên những nút nhiều quan hệ và nút đang chọn,
-      // để nhãn không chồng lên nhau. Di chuột hoặc bấm vào nút vẫn xem được tên.
-      var show = on || nodes.length <= 45 || (st.deg[n.id] || 0) >= 5;
-      out.push('<g class="kg-node' + (on ? ' on' : '') + (show ? '' : ' kg-quiet') +
-        '" data-id="' + esc(n.id) + '" transform="translate(' +
-        p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')" tabindex="0" role="button" aria-label="' + esc(L(n.label)) + '">' +
-        '<circle r="' + r + '" fill="' + (COLOR[n.type] || '#555') + '"></circle>' +
-        '<title>' + esc(L(n.label)) + '</title>' +
-        '<text y="' + (r + 12) + '">' + esc(label) + '</text></g>');
+      var x = typeof n.x === 'number' ? n.x : 0.5;
+      var y = typeof n.y === 'number' ? n.y : 0.5;
+      pos[n.id] = {
+        x: pad + (x - x0) / sx * (w - 2 * pad),
+        y: pad * 0.6 + (y - y0) / sy * (h - 1.2 * pad)
+      };
     });
-    svg.innerHTML = out.join('');
+    return pos;
   }
 
   function idsHtml(n) {
@@ -245,11 +193,14 @@
     var g = graph();
     panel(g);
     if (state.focus) { render(); return; }
+    if (!sim) return;
     $$('#kg-svg .kg-node').forEach(function (el) {
       el.classList.toggle('on', el.dataset.id === id);
+      el.classList.toggle('kg-quiet', !(el.dataset.id === id || el.dataset.loud === '1'));
     });
-    $$('#kg-svg .kg-link').forEach(function (el) { el.classList.remove('on'); });
-    if (sim) draw($('#kg-svg'), sim, sim.nodes, sim.edges);
+    sim.lines.forEach(function (ln) {
+      ln.el.classList.toggle('on', ln.a === id || ln.b === id);
+    });
   }
 
   function tableHtml(g) {
@@ -325,71 +276,126 @@
     var hgt = Math.max(420, Math.min(680, Math.round(window.innerHeight * 0.68)));
     svg.setAttribute('viewBox', '0 0 ' + w + ' ' + hgt);
     svg.style.height = hgt + 'px';
-    if (!nodes.length) { svg.innerHTML = ''; return; }
-    var st = layout(nodes, edges, w, hgt);
-    st.nodes = nodes; st.edges = edges; st.w = w; st.h = hgt;
-    sim = st;
-    var steps = 0;
-    (function loop() {
-      if (sim !== st || !document.body.contains(svg)) return;
-      for (var k = 0; k < 2; k++) tick(st, nodes, edges, w, hgt);
-      draw(svg, st, nodes, edges);
-      steps++;
-      if (st.alpha > 0.02 && steps < 700) requestAnimationFrame(loop);
-      else bindNodes(svg, st);
-    })();
-    bindNodes(svg, st);
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    sim = null;
+    if (!nodes.length) return;
+
+    var pos = place(nodes, w, hgt);
+    var deg = {};
+    edges.forEach(function (e) { deg[e.source] = (deg[e.source] || 0) + 1; deg[e.target] = (deg[e.target] || 0) + 1; });
+
+    var NS = 'http://www.w3.org/2000/svg';
+    var frag = document.createDocumentFragment();
+    var lines = [], byNode = {};
+    edges.forEach(function (e) {
+      var a = pos[e.source], b = pos[e.target];
+      if (!a || !b) return;
+      var ln = document.createElementNS(NS, 'line');
+      ln.setAttribute('class', 'kg-link');
+      ln.setAttribute('x1', a.x.toFixed(1)); ln.setAttribute('y1', a.y.toFixed(1));
+      ln.setAttribute('x2', b.x.toFixed(1)); ln.setAttribute('y2', b.y.toFixed(1));
+      frag.appendChild(ln);
+      var rec = { el: ln, a: e.source, b: e.target };
+      lines.push(rec);
+      (byNode[e.source] = byNode[e.source] || []).push(rec);
+      (byNode[e.target] = byNode[e.target] || []).push(rec);
+    });
+
+    var groups = {};
+    nodes.forEach(function (n) {
+      var p = pos[n.id];
+      var r = 6 + Math.min(7, (deg[n.id] || 0));
+      var loud = nodes.length <= 45 || (deg[n.id] || 0) >= 5;
+      var gEl = document.createElementNS(NS, 'g');
+      gEl.setAttribute('class', 'kg-node' + (loud ? '' : ' kg-quiet'));
+      gEl.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ')');
+      gEl.setAttribute('tabindex', '0');
+      gEl.setAttribute('role', 'button');
+      gEl.setAttribute('aria-label', L(n.label));
+      gEl.dataset.id = n.id;
+      gEl.dataset.loud = loud ? '1' : '0';
+      var c = document.createElementNS(NS, 'circle');
+      c.setAttribute('r', r);
+      c.setAttribute('fill', COLOR[n.type] || '#555');
+      gEl.appendChild(c);
+      var ti = document.createElementNS(NS, 'title');
+      ti.textContent = L(n.label);
+      gEl.appendChild(ti);
+      var tx = document.createElementNS(NS, 'text');
+      tx.setAttribute('y', r + 12);
+      var label = n.short || L(n.label);
+      tx.textContent = label.length > 22 ? label.slice(0, 21) + '…' : label;
+      gEl.appendChild(tx);
+      frag.appendChild(gEl);
+      groups[n.id] = gEl;
+    });
+    svg.appendChild(frag);
+    sim = { svg: svg, pos: pos, lines: lines, byNode: byNode, groups: groups, w: w, h: hgt };
+    bindNodes(svg);
+    if (state.sel && groups[state.sel]) select(state.sel);
   }
 
-  function bindNodes(svg, st) {
-    svg.onclick = function (ev) {
-      var g = ev.target.closest ? ev.target.closest('.kg-node') : null;
-      if (g) select(g.dataset.id);
-    };
-    svg.onkeydown = function (ev) {
+  function moveNode(id, x, y) {
+    var p = sim.pos[id];
+    p.x = x; p.y = y;
+    sim.groups[id].setAttribute('transform', 'translate(' + x.toFixed(1) + ',' + y.toFixed(1) + ')');
+    (sim.byNode[id] || []).forEach(function (ln) {
+      if (ln.a === id) { ln.el.setAttribute('x1', x.toFixed(1)); ln.el.setAttribute('y1', y.toFixed(1)); }
+      if (ln.b === id) { ln.el.setAttribute('x2', x.toFixed(1)); ln.el.setAttribute('y2', y.toFixed(1)); }
+    });
+  }
+
+  function bindNodes(svg) {
+    var drag = null, frame = 0, pending = null;
+    svg.addEventListener('click', function (ev) {
+      var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
+      if (el) select(el.dataset.id);
+    });
+    svg.addEventListener('keydown', function (ev) {
       if (ev.key !== 'Enter' && ev.key !== ' ') return;
-      var g = ev.target.closest ? ev.target.closest('.kg-node') : null;
-      if (g) { ev.preventDefault(); select(g.dataset.id); }
-    };
-    var drag = null;
-    svg.onpointerdown = function (ev) {
-      var g = ev.target.closest ? ev.target.closest('.kg-node') : null;
-      if (!g) return;
-      drag = g.dataset.id;
-      st.dragging = drag;
+      var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
+      if (el) { ev.preventDefault(); select(el.dataset.id); }
+    });
+    svg.addEventListener('pointerdown', function (ev) {
+      var el = ev.target.closest ? ev.target.closest('.kg-node') : null;
+      if (!el) return;
+      drag = el.dataset.id;
       svg.setPointerCapture(ev.pointerId);
-    };
-    svg.onpointermove = function (ev) {
-      if (!drag) return;
+    });
+    svg.addEventListener('pointermove', function (ev) {
+      if (!drag || !sim) return;
       var r = svg.getBoundingClientRect();
-      var p = st.pos[drag];
-      p.x = (ev.clientX - r.left) / r.width * st.w;
-      p.y = (ev.clientY - r.top) / r.height * st.h;
-      st.alpha = Math.max(st.alpha, 0.35);
-      draw(svg, st, st.nodes, st.edges);
-    };
-    svg.onpointerup = svg.onpointercancel = function () {
-      drag = null; st.dragging = null;
-      if (st.alpha > 0.02) {
-        (function loop() {
-          if (sim !== st) return;
-          tick(st, st.nodes, st.edges, st.w, st.h);
-          draw(svg, st, st.nodes, st.edges);
-          if (st.alpha > 0.02) requestAnimationFrame(loop);
-        })();
+      pending = [(ev.clientX - r.left) / r.width * sim.w, (ev.clientY - r.top) / r.height * sim.h];
+      if (frame) return;
+      frame = requestAnimationFrame(function () {
+        frame = 0;
+        if (drag && pending) moveNode(drag, pending[0], pending[1]);
+      });
+    });
+    function stop(ev) {
+      drag = null; pending = null;
+      if (frame) { cancelAnimationFrame(frame); frame = 0; }
+      if (ev && ev.pointerId !== undefined && svg.hasPointerCapture && svg.hasPointerCapture(ev.pointerId)) {
+        svg.releasePointerCapture(ev.pointerId);
       }
-    };
+    }
+    svg.addEventListener('pointerup', stop);
+    svg.addEventListener('pointercancel', stop);
   }
 
   function wire(g) {
     var q = $('#kg-q');
     if (q) {
+      var timer = 0;
       q.addEventListener('input', function () {
         state.q = q.value;
-        var at = q.selectionStart;
-        render();
-        var q2 = $('#kg-q');
-        if (q2) { q2.focus(); try { q2.setSelectionRange(at, at); } catch (e) {} }
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          var at = q.selectionStart;
+          render();
+          var q2 = $('#kg-q');
+          if (q2) { q2.focus(); try { q2.setSelectionRange(at, at); } catch (e) {} }
+        }, 220);
       });
     }
     var sel = $('#kg-graph');

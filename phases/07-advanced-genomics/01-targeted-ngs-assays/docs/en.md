@@ -59,6 +59,27 @@ The same review lists the practical requirements, and none of them is the sequen
 
 Both platforms are in use. Illumina and Nanopore workflows differ in turnaround and in direct-from-sample performance, which is the subject of lesson 07-02.
 
+### A self-designed panel, with the full numbers
+
+The commercial kits endorsed by WHO cover only six to ten drugs. One national reference laboratory designed a broader panel of its own and published all of its validation data, which makes it a good example for understanding what the method can do ([Rosendal et al 2026](https://doi.org/10.1080/22221751.2026.2627072)).
+
+The panel has **30 amplicons targeting 19 genomic regions, covering resistance to 20 drugs**, run directly on 71 smear-positive clinical samples, mostly sputum, and sequenced on a MinION.
+
+The comparison:
+
+| Against | Agreement including undetermined results | Agreement excluding them |
+| --- | --- | --- |
+| Phenotypic drug susceptibility testing, first-line drugs | 88 percent | 97 percent |
+| Whole genome sequencing, all drugs | 92 percent | 99.5 percent |
+
+About 10 percent of results fell into the **undetermined** category, meaning at least one position of interest lacked 10-fold read depth. This is the thing to remember when reading a tNGS report: high agreement is usually calculated after those have been removed, so the proportion of undetermined results has to be read alongside it.
+
+The gains in time and cost are clear. The whole workflow, from sample arrival to results for 20 drugs, takes **five days**, against 2 to 15 weeks for phenotypic testing or whole genome sequencing that has to wait for culture. The estimated cost is 40 to 100 euros per sample against about 250 euros for whole genome sequencing.
+
+A core limitation of any targeted panel shows up in this very study. One sample that was phenotypically ethambutol-resistant was called susceptible by the panel, because the main mutation sat in *embA*, a gene **not included in the panel**. Whole genome sequencing found it. In other words, a panel sees only what it was designed to look at, and any resistance mechanism outside the target list is invisible.
+
+The study also included no smear-negative samples, so it does not answer the question that matters most in the field, which is how low a bacterial load the method still works at.
+
 ## See it in practice
 
 A patient with rifampicin resistance on Xpert needs a regimen chosen now. Targeted sequencing on the same sputum returns, in days, a panel covering isoniazid, fluoroquinolones, bedaquiline, linezolid and clofazimine.
@@ -72,6 +93,9 @@ The fluoroquinolone and isoniazid results can be acted on with confidence. A bed
 - Pooled sensitivity was 94.1% and specificity 98.1%, with accuracy similar on primary samples and culture isolates.
 - Per-drug performance varies widely, from 99.1% sensitivity for rifampicin to 76.5% for capreomycin, and data are limited for bedaquiline, pretomanid and linezolid.
 - The hard requirements are bioinformatics, quality assurance, standardised reporting and network design, not the sequencer.
+- A 30-amplicon panel covering 20 drugs agreed with phenotypic testing for first-line drugs in 97 percent of cases, within five days instead of weeks.
+- High agreement is usually computed after removing undetermined results, so that proportion must be read too.
+- A panel sees only the genes it targets: one ethambutol-resistant sample was missed because the mutation lay in a gene not on the panel.
 
 ## Check yourself
 
@@ -100,3 +124,4 @@ The fluoroquinolone and isoniazid results can be acted on with confidence. A bed
 
 - Jung S. Targeted Next-Generation Sequencing in Drug-Resistant Tuberculosis: WHO Guidance and Practical Implementation Priorities. *Biomedicines* 2026. [PMID 41595629](https://pubmed.ncbi.nlm.nih.gov/41595629/) · [DOI](https://doi.org/10.3390/biomedicines14010093)
 - Schwab TC et al. Targeted next-generation sequencing to diagnose drug-resistant tuberculosis: a systematic review and meta-analysis. *Lancet Infect Dis* 2024. [PMID 38795712](https://pubmed.ncbi.nlm.nih.gov/38795712/) · [DOI](https://doi.org/10.1016/S1473-3099%2824%2900263-9)
+- Rosendal E et al. Rapid drug resistance prediction in positive Mycobacterium tuberculosis clinical samples using an extensive targeted next-generation sequencing panel. *Emerg Microbes Infect* 2026. [PMID 41631669](https://pubmed.ncbi.nlm.nih.gov/41631669/) · [DOI](https://doi.org/10.1080/22221751.2026.2627072) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12903939/)

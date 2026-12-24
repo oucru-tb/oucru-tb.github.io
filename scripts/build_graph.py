@@ -8,6 +8,8 @@ sửa knowledge-graph/*.json:
     python3 scripts/build_graph.py
 """
 import json
+import math
+import random
 import sys
 from pathlib import Path
 
@@ -38,12 +40,84 @@ def check(g, where):
     return problems
 
 
+def layout(g, iters=900, seed=7):
+    """Tính sẵn vị trí các nút, lưu vào tệp dữ liệu.
+
+    Dùng thuật toán Fruchterman-Reingold, chỉ dùng thư viện chuẩn của Python để
+    chạy được trên mọi máy. Trước đây trình duyệt phải chạy mô phỏng lực cho hơn
+    một trăm nút ngay khi mở trang, rất nặng; tính sẵn ở đây một lần thì trang
+    chỉ còn việc vẽ. Toạ độ ghi theo thang 0 đến 1 để trang tự co giãn theo
+    khung hình.
+    """
+    rnd = random.Random(seed)
+    nodes = g["nodes"]
+    idx = {n["id"]: i for i, n in enumerate(nodes)}
+    k = len(nodes)
+    if k < 2:
+        for n in nodes:
+            n["x"] = n["y"] = 0.5
+        return
+    px = [0.0] * k
+    py = [0.0] * k
+    for i in range(k):
+        a = 2 * math.pi * i / k
+        px[i] = 0.5 + 0.4 * math.cos(a) + rnd.uniform(-0.01, 0.01)
+        py[i] = 0.5 + 0.4 * math.sin(a) + rnd.uniform(-0.01, 0.01)
+    edges = [(idx[e["source"]], idx[e["target"]]) for e in g["edges"]]
+    dist = 1.15 * math.sqrt(1.0 / k)   # khoảng cách mong muốn giữa hai nút
+    temp = 0.12
+    cool = temp / (iters + 1)
+    for _ in range(iters):
+        dx = [0.0] * k
+        dy = [0.0] * k
+        for i in range(k - 1):
+            xi, yi = px[i], py[i]
+            for j in range(i + 1, k):
+                ux = xi - px[j]
+                uy = yi - py[j]
+                d2 = ux * ux + uy * uy
+                if d2 < 1e-9:
+                    ux, uy, d2 = rnd.uniform(-1e-3, 1e-3), rnd.uniform(-1e-3, 1e-3), 1e-6
+                d = math.sqrt(d2)
+                f = dist * dist / d2    # lực đẩy k^2/d, chia thêm d để chuẩn hoá véc tơ
+                dx[i] += ux * f
+                dy[i] += uy * f
+                dx[j] -= ux * f
+                dy[j] -= uy * f
+        for a, b in edges:
+            ux = px[a] - px[b]
+            uy = py[a] - py[b]
+            d = math.sqrt(ux * ux + uy * uy) or 1e-6
+            f = d / dist                # lực hút d^2/k, chia thêm d để chuẩn hoá
+            dx[a] -= ux * f
+            dy[a] -= uy * f
+            dx[b] += ux * f
+            dy[b] += uy * f
+        for i in range(k):
+            d = math.sqrt(dx[i] * dx[i] + dy[i] * dy[i]) or 1e-9
+            lim = min(d, temp)
+            px[i] += dx[i] / d * lim
+            py[i] += dy[i] / d * lim
+        temp -= cool
+    x0, x1 = min(px), max(px)
+    y0, y1 = min(py), max(py)
+    # Co giãn đều theo cả hai chiều để không làm méo hình dạng của đồ thị.
+    scale = 1.0 / max(x1 - x0, y1 - y0, 1e-6)
+    ox = (1.0 - (x1 - x0) * scale) / 2
+    oy = (1.0 - (y1 - y0) * scale) / 2
+    for n, x, y in zip(nodes, px, py):
+        n["x"] = round((x - x0) * scale + ox, 4)
+        n["y"] = round((y - y0) * scale + oy, 4)
+
+
 def main():
     graphs = []
     problems = []
     for f in sorted(SRC.glob("*.json")):
         g = json.loads(f.read_text(encoding="utf-8"))
         problems += check(g, f.name)
+        if not problems:
+            layout(g)
         graphs.append(g)
     if problems:
         for line in problems:

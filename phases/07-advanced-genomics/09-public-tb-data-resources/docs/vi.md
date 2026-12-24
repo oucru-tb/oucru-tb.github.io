@@ -58,6 +58,20 @@ Với một chương trình, điều đó gợi ý hai thói quen: nộp dữ li
 - **Trích dẫn nguồn**, cả cơ sở dữ liệu lẫn bài báo mô tả nó.
 - **Đừng cho rằng không thấy nghĩa là không có.** Một biến thể không có trong cơ sở dữ liệu có thể chỉ đơn giản là chưa từng được giải trình tự ở nơi đó.
 
+### Một nguồn dữ liệu tự cập nhật trông như thế nào
+
+Nextstrain là ví dụ cụ thể cho thấy một nguồn dữ liệu mở vận hành ra sao khi được tự động hóa ([Andrews và cộng sự 2026](https://doi.org/10.1093/bioinformatics/btag705)). Nền tảng này duy trì phân tích phát sinh chủng loài cho 22 tác nhân gây bệnh, trong đó *M. tuberculosis* là vi khuẩn duy nhất, còn lại là virus. Phân tích về bệnh lao được cập nhật hàng tuần, dựng một cây duy nhất từ khoảng 1.100 mẫu, và lấy dữ liệu từ kho lưu trữ dữ liệu đọc thô.
+
+Quy trình cho bệnh lao khác với quy trình cho virus ở chỗ nó bắt đầu từ dữ liệu đọc thô chứ không phải từ trình tự hệ gen đã lắp ráp. Các bước lần lượt là: tải siêu dữ liệu của toàn bộ mẫu *M. tuberculosis* có dữ liệu Illumina trong kho lưu trữ, hiện khoảng 170.000 mẫu; chọn ra khoảng 1.000 mẫu đại diện; chỉ tải dữ liệu đọc của riêng nhóm đó; gióng hàng với hệ gen tham chiếu; che các vị trí đã biết là khó định kiểu gen ở *M. tuberculosis* (bài 04-07); dựng cây hợp lý cực đại; và chạy TB-Profiler để gán dòng cùng dự đoán kháng thuốc cho từng mẫu.
+
+**Hai điểm trong quy trình này đáng ghi nhớ khi dùng bất kỳ nguồn dữ liệu công khai nào.**
+
+Thứ nhất, **thứ hiển thị trên trang là một mẫu chọn ra, không phải toàn bộ dữ liệu**. Khoảng 1.000 mẫu trên khoảng 170.000 mẫu sẵn có là một tỷ lệ nhỏ, và nhóm tác giả nêu rõ lý do kỹ thuật: số lượng đột biến ở vi khuẩn lớn hơn nhiều so với virus, nên hiển thị hàng nghìn mẫu sẽ rất chậm. Cách chọn mẫu quyết định bức tranh mà người xem nhìn thấy, đúng như nguyên tắc về khung lấy mẫu ở trên.
+
+Thứ hai, **cách một cơ sở dữ liệu cho phép truy cập quyết định nó có dùng được cho việc tự động hóa hay không**. Nhóm tác giả nói thẳng rằng họ dựa vào các kho lưu trữ công khai có giao diện lập trình ứng dụng, vì cơ sở dữ liệu cần đăng nhập hoặc chỉ cho tải thủ công qua giao diện đồ họa thì mỗi lần cập nhật đều phải có người thao tác. Đó là khác biệt giữa một nguồn dữ liệu tra cứu được và một nguồn dữ liệu giám sát được.
+
+Nền tảng này cũng gắn tên người nộp dữ liệu vào siêu dữ liệu và hiển thị trên giao diện, kèm điều kiện sử dụng với những dữ liệu có giới hạn chia sẻ. Ghi công người tạo ra dữ liệu là một phần của việc dùng lại dữ liệu, không phải phép lịch sự thêm vào.
+
 ## Trong thực tế
 
 Một chủng mới mang biến thể không có trong bất kỳ danh mục kháng thuốc nào.
@@ -71,6 +85,8 @@ Việc cần kiểm tra đầu tiên là biến thể đó có xuất hiện tro
 - Hệ sinh thái phần mềm đi kèm gồm SpolPred2, SpoTyping, Galru, TBDB, TB-Annotator, tbvar và TB Portals.
 - Dữ liệu công khai mang theo sai lệch lấy mẫu của bộ sưu tập gốc, nên phải kiểm tra bộ sưu tập đó là gì trước khi dùng lại.
 - Việc đưa giải trình tự vào giám sát thường quy vẫn còn hạn chế, và nộp dữ liệu sớm kèm siêu dữ liệu dùng được là điều làm thay đổi tình hình đó.
+- Phân tích lao tự cập nhật của Nextstrain chỉ dựng cây từ khoảng 1.000 trong số khoảng 170.000 mẫu có dữ liệu đọc, nên thứ hiển thị là một mẫu chọn ra.
+- Cơ sở dữ liệu có giao diện lập trình ứng dụng thì tự động hóa được; cơ sở dữ liệu chỉ cho tải thủ công thì mỗi lần cập nhật đều cần người thao tác.
 
 ## Tự kiểm tra
 
@@ -99,3 +115,4 @@ Việc cần kiểm tra đầu tiên là biến thể đó có xuất hiện tro
 
 - Couvin D và cộng sự. Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools. *FEMS Microbiol Rev* 2025. [PMID 40287399](https://pubmed.ncbi.nlm.nih.gov/40287399/) · [DOI](https://doi.org/10.1093/femsre/fuaf017)
 - Mboowa G. Reimagining Tuberculosis Control in the Era of Genomics: The Case for Global Investment in Mycobacterium tuberculosis Genomic Surveillance. *Pathogens* 2025. [PMID 41156587](https://pubmed.ncbi.nlm.nih.gov/41156587/) · [DOI](https://doi.org/10.3390/pathogens14100975)
+- Andrews KR và cộng sự. Nextstrain automates real-time phylogenetic analysis of open data for endemic and emerging pathogens. *Bioinformatics* 2026. [PMID 42788655](https://pubmed.ncbi.nlm.nih.gov/42788655/) · [DOI](https://doi.org/10.1093/bioinformatics/btag705) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13661271/)

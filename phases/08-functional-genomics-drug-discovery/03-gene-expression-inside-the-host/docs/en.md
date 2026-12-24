@@ -63,6 +63,18 @@ It also explains a pattern in transposon data. A gene may appear dispensable in 
 - Expression data from broth describes a state the organism is not in during treatment.
 - A transcriptional response is a shift between programmes, not the switching on of one gene, because sigma factors act on many genes at once.
 
+### In the lung, the bacterium is not dormant
+
+The picture of a shift to lipid catabolism and slower replication is a summary of many studies, most of them in macrophages or sputum. A study that measured bacterial gene expression directly in rabbit lungs shows the picture needs to be stated more precisely ([Bhargavi et al 2026](https://doi.org/10.3389/fimmu.2026.1875227)).
+
+Rabbits were infected with strain HN878 by aerosol, and at four weeks the lungs held solid granulomas with dense cellular infiltrate and a bacterial load of about 7 log10 colony-forming units. Bacterial RNA was extracted from lung homogenate and compared with RNA from the same strain grown in broth. Of 1,118 transcripts changed at least 1.5-fold, 575 were up and 543 down, and 107 still changed at a 3-fold threshold.
+
+The surprise is in the direction. **Genes of the DosR regulon, associated with hypoxia-driven dormancy, were down-regulated**, including *hspX*, *narK2*, *sigF* and *whiB1*. At the same time, genes for protein synthesis, cell envelope remodelling and transport were up. The authors conclude that in acute infection the bacteria in the lung are metabolically active and replicating, rather than moving in a straight line toward dormancy.
+
+Lipid metabolism is likewise not simply increased. Mycolic acid synthesis and fatty acid elongation genes including *kasA*, *kasB* and *inhA* were down-regulated, while mycolic acid modification enzymes stayed level or rose. In the PDIM pathway, *pks12*, *pks13* and *ppsA* were up but *fadD26* was down, which the authors read as partial activation rather than genuinely increased PDIM synthesis. In other words, the bacteria cut the biosynthesis that pays for growth and keep the part that remodels the envelope.
+
+One limit, stated by the authors, applies to every study of this kind: RNA extracted from a whole lung pools every lesion and hides the differences between granulomas. What is measured is an average over bacterial populations sitting in very different microenvironments.
+
 ## See it in practice
 
 A compound inhibits its purified enzyme target completely in vitro, but has no effect on bacterial growth.
@@ -76,6 +88,8 @@ Redundancy is the first thing to check: does the organism have a second enzyme c
 - Inside the host the organism shifts toward lipid catabolism, induces stress responses and slows replication.
 - Complete redundancy does not survive evolution, but partial overlap does, and it provides the phenotypic plasticity to adapt to heterogeneous host niches.
 - A redundant target can be fully inhibited with no effect on growth, so redundancy must be checked before committing to a target.
+- In acute rabbit lung infection the DosR genes fall while protein synthesis genes rise, so the bacteria are active rather than dormant.
+- RNA from a whole lung averages over many microenvironments and hides the differences between granulomas.
 
 ## Check yourself
 
@@ -104,3 +118,4 @@ Redundancy is the first thing to check: does the organism have a second enzyme c
 
 - Hazra N, Mukhopadhyay J. Recent advances in mycobacterial transcription: insights beyond the general pathway. *J Bacteriol* 2025. [PMID 40552809](https://pubmed.ncbi.nlm.nih.gov/40552809/) · [DOI](https://doi.org/10.1128/jb.00154-25)
 - Silva M et al. Essential redundancies fuel Mycobacterium tuberculosis adaptation to the host. *PLoS Pathog* 2025. [PMID 41348814](https://pubmed.ncbi.nlm.nih.gov/41348814/) · [DOI](https://doi.org/10.1371/journal.ppat.1013749)
+- Bhargavi G et al. Genome-wide transcriptional landscape of Mycobacterium tuberculosis during acute lung infection. *Front Immunol* 2026. [PMID 42729219](https://pubmed.ncbi.nlm.nih.gov/42729219/) · [DOI](https://doi.org/10.3389/fimmu.2026.1875227) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13561785/)

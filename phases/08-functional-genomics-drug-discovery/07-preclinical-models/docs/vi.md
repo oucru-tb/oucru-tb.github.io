@@ -64,6 +64,18 @@ Khỏi bệnh không phải tiêu chí duy nhất. Hơn một nửa số ngườ
 4. Dùng trong bao lâu, ở mức phơi nhiễm nào, và mức đó có giống mức ở người không?
 5. Một kiểu gen vật chủ hay nhiều kiểu gen?
 
+### Mô hình trong ống nghiệm cũng có cạm bẫy riêng
+
+Danh sách mô hình ở trên thiên về mô hình động vật, nhưng một mô hình trong ống nghiệm đã được cơ quan quản lý chấp nhận cũng đóng vai trò quan trọng trong phát triển thuốc lao. **Hệ sợi rỗng (hollow fiber system)** nuôi vi khuẩn trong khoang ngoài mao mạch của một hộp lọc, trong khi thuốc được bơm vào khoang trong mao mạch theo đúng đường cong nồng độ theo thời gian ở người. Nhờ đó đánh giá được mối liên hệ giữa dược động học và tác dụng diệt khuẩn mà không cần động vật, và Cơ quan Dược phẩm châu Âu đã thẩm định hệ này để hỗ trợ phát triển thuốc lao.
+
+Một nghiên cứu kiểm tra điều kiện kỹ thuật của hệ này cho thấy kết quả phụ thuộc vào một yếu tố ít ai nghĩ tới: **chất liệu của sợi lọc** ([Sanz-García và cộng sự 2026](https://doi.org/10.1016/j.isci.2026.115292)). Nhóm nghiên cứu thử mười thuốc chống lao gồm bedaquiline, clarithromycin, delamanid, ethambutol, isoniazid, linezolid, moxifloxacin, pretomanid, rifampicin và rifapentine, cùng phác đồ ba thuốc BPaL, trên ba loại sợi thường dùng là polysulfone, polyvinylidene fluoride và cellulose.
+
+Kết quả rất khác nhau giữa các thuốc. Ethambutol và linezolid đạt yêu cầu trên cả ba loại sợi. Isoniazid đạt trên polysulfone và cellulose nhưng không đạt trên polyvinylidene fluoride. Clarithromycin và moxifloxacin chỉ đạt trên polysulfone. Rifampicin và rifapentine chỉ dùng được với cellulose. Pretomanid và delamanid không đạt trên loại sợi nào. Bedaquiline không đạt trên polysulfone và polyvinylidene fluoride. Nói chung, thuốc càng ưa nước thì càng dễ tương thích, còn thuốc ưa mỡ thì gắn vào sợi hoặc không qua được màng bán thấm.
+
+Điểm thứ hai còn quan trọng hơn cho người đọc một bài báo dùng hệ này. Phần lớn nghiên cứu chỉ báo cáo nồng độ thuốc ở khoang trong mao mạch, trong khi **vi khuẩn nằm ở khoang ngoài mao mạch**, và nồng độ ở hai khoang không giống nhau. Nhóm tác giả coi việc đo nồng độ ở khoang ngoài mao mạch là bước kiểm tra bắt buộc, và khuyến cáo mọi nghiên cứu phải làm kiểm tra tương thích giữa thuốc và sợi, khi chưa có vi khuẩn, rồi mới chạy thí nghiệm chính.
+
+Đây là ví dụ cho một nguyên tắc chung: mỗi mô hình có một tập cạm bẫy kỹ thuật riêng, và người đọc phải biết mô hình đó có thể sai ở đâu trước khi tin vào con số nó đưa ra.
+
 ## Trong thực tế
 
 Một hợp chất làm sạch vi khuẩn trong phổi chuột BALB/c sau bốn tuần.
@@ -77,6 +89,8 @@ Một hợp chất làm sạch vi khuẩn trong phổi chuột BALB/c sau bốn 
 - Chuột C3HeB/FeJ và chuột lang tạo được lõi hoại tử; tính nhạy cảm của C3HeB/FeJ nằm ở locus sst1 và gen *Ipr1* trong đó.
 - Quần thể chuột tham chiếu di truyền cho phép lập bản đồ locus tính trạng số lượng cho các kiểu hình bệnh lao, và cho thấy tác dụng của thuốc phụ thuộc kiểu gen vật chủ.
 - Hơn một nửa số người đã khỏi bệnh có bệnh phổi sau lao, với khoảng 155 triệu người từng mắc lao năm 2020, nên tổn thương mô là một tiêu chí bên cạnh tải lượng vi khuẩn.
+- Hệ sợi rỗng đã được Cơ quan Dược phẩm châu Âu thẩm định, nhưng mức tương thích giữa thuốc và chất liệu sợi khác nhau rất nhiều giữa các thuốc.
+- Vi khuẩn nằm ở khoang ngoài mao mạch, nên nồng độ thuốc phải được đo ở chính khoang đó, không phải chỉ ở khoang trong mao mạch.
 
 ## Tự kiểm tra
 
@@ -106,3 +120,4 @@ Một hợp chất làm sạch vi khuẩn trong phổi chuột BALB/c sau bốn 
 - Nangpal P và cộng sự. Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential and impediments. *Front Cell Infect Microbiol* 2025. [PMID 40406522](https://pubmed.ncbi.nlm.nih.gov/40406522/) · [DOI](https://doi.org/10.3389/fcimb.2025.1572547)
 - Meade RK, Smith CM. Immunological roads diverged: mapping tuberculosis outcomes in mice. *Trends Microbiol* 2025. [PMID 39034171](https://pubmed.ncbi.nlm.nih.gov/39034171/) · [DOI](https://doi.org/10.1016/j.tim.2024.06.007)
 - Ofori-Anyinam B và cộng sự. Post-TB lung disease: pathogenesis, host-directed therapies, and the C3HeB/FeJ model for pre-clinical advances. *Infect Immun* 2026. [PMID 41661106](https://pubmed.ncbi.nlm.nih.gov/41661106/) · [DOI](https://doi.org/10.1128/iai.00523-24)
+- Sanz-García F và cộng sự. An assay toolkit for anti-tuberculosis drugs in the hollow fiber system. *iScience* 2026. [PMID 41940336](https://pubmed.ncbi.nlm.nih.gov/41940336/) · [DOI](https://doi.org/10.1016/j.isci.2026.115292) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13049661/)

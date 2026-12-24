@@ -66,6 +66,20 @@ Version updates deserve emphasis. A vendor can change the model, and a threshold
 
 Computed tomography analysis, point-of-care ultrasound interpretation, cough and stethoscope sound analysis, clinical risk models and genomic resistance prediction are all being developed. The review's assessment is the same for all of them: promising but heterogeneous, and most require further independent validation and prospective evaluation.
 
+### A real-world implementation assessment in Tanzania
+
+Numbers from a validation paper are one thing; how the software behaves inside a routine programme is another. A retrospective analysis of screening data from 11,923 people at Tanzania's mobile vans shows that gap ([Mzurikwao et al 2026](https://doi.org/10.1186/s12879-026-13460-x)). The vans carried a digital X-ray unit, CAD4TB version 6 and GeneXpert, which the programme uses as the confirmatory test in the field.
+
+**Most of the study's findings are about workflow, not about the algorithm.** The intended protocol was that the operator reads the film first, checks it against the software, and refers only suggestive cases for GeneXpert. Practice differed: one van recorded no X-ray readings in its register, and two others sent everyone screened for GeneXpert regardless of what the film or the score said. The data also contained negative scores, corresponding to images that were not chest X-rays being uploaded into the software.
+
+**Comparing human readers with the confirmatory test shows why an assistive tool is wanted.** At the two vans with all three data types, operators flagged 818 people as suggestive, of whom only 15 were GeneXpert-positive. As a share of everyone screened at those two vans, the human readers flagged 12 percent, the software at a score of 30 flagged 0.63 percent, and 0.69 percent were GeneXpert-positive. The readers here were experienced radiographers rather than radiologists, and the authors state that as part of the context.
+
+**The threshold behaved exactly as theory predicts.** At the manufacturer's default of 50, 8 of the 47 GeneXpert-positive cases fell below the threshold. At 30, 43 of 47 positives fell above it, or 91.5 percent.
+
+**But this study cannot establish which threshold is right, and the authors say so plainly.** Because GeneXpert was not applied to everyone under the same rule, the sample carries verification bias, no unbiased ROC curve could be constructed, and neither sensitivity nor specificity could be calculated. There were only 47 confirmed cases in total, too few for any performance figure to stand. The authors classify their paper as an implementation assessment rather than a diagnostic accuracy study, and call for a prospective, protocol-adherent study to set a national threshold.
+
+This is the point to take away when reading about a new tool: the quality of routine data decides whether a question can be answered at all, and a study that states its own limits honestly remains useful, as long as it is not cited as though it had proven a threshold.
+
 ## See it in practice
 
 A programme buys a product advertised at 95% sensitivity and deploys it at the vendor's default threshold.
@@ -79,6 +93,9 @@ Two assumptions in that sentence are unsafe. The 95% probably comes from an enri
 - Sensitivity is comparable to human readers, but varies by product, population and imaging conditions, so local calibration is necessary.
 - Vendor datasets enriched for obvious disease inflate reported accuracy; independent validation on real-world images is the corrective.
 - Implementation in low- and middle-income countries has increased case detection and shortened turnaround, and finds disease regardless of symptoms.
+- In a Tanzanian implementation assessment, operators flagged 818 people as suggestive but only 15 were confirmed positive.
+- The default threshold of 50 missed 8 of 47 confirmed positives, while a threshold of 30 kept 43 of 47.
+- When the confirmatory test is not applied to everyone under the same rule, sensitivity and specificity cannot be calculated, so no threshold can be set from those data.
 
 ## Check yourself
 
@@ -107,3 +124,4 @@ Two assumptions in that sentence are unsafe. The 95% probably comes from an enri
 
 - Nguyen HTT et al. Artificial Intelligence for Tuberculosis Screening and Detection: From Evidence to Policy and Implementation. *Diagnostics (Basel)* 2026. [PMID 42072753](https://pubmed.ncbi.nlm.nih.gov/42072753/) · [DOI](https://doi.org/10.3390/diagnostics16081127)
 - Vijayan S et al. Artificial intelligence-assisted chest X-ray for tuberculosis case finding in low- and middle-income countries: implementation experiences and impact. *BJR Open* 2026. [PMID 41908062](https://pubmed.ncbi.nlm.nih.gov/41908062/) · [DOI](https://doi.org/10.1093/bjro/tzag007)
+- Mzurikwao D et al. Artificial intelligence on chest X-ray for tuberculosis screening in Tanzania: a multicentre evaluation. *BMC Infect Dis* 2026. [PMID 42070033](https://pubmed.ncbi.nlm.nih.gov/42070033/) · [DOI](https://doi.org/10.1186/s12879-026-13460-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13289455/)

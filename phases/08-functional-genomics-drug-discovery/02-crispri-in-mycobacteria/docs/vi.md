@@ -60,6 +60,20 @@ Hướng ứng phó của lĩnh vực này là mở rộng bộ công cụ: **c�
 
 Các công cụ này bổ sung cho nhau. Sàng lọc transposon tạo ra một danh sách; CRISPR can thiệp xếp thứ tự danh sách đó theo mức dễ tổn thương; tái tổ hợp tạo ra thể đột biến chính xác cần có để kiểm chứng một cơ chế.
 
+### Mức dễ tổn thương thay đổi theo chủng
+
+Mọi lập luận ở trên đều giả định mức dễ tổn thương là một tính chất cố định của gen. Thực tế không phải vậy. Một sàng lọc CRISPR can thiệp trên toàn hệ gen cho thấy chính các đột biến gây kháng thuốc cũng làm thay đổi mức dễ tổn thương của những con đường khác ([Wang và cộng sự 2026](https://doi.org/10.1038/s41467-026-73952-x)).
+
+Nhóm nghiên cứu dựng năm chủng kháng thuốc cùng nền di truyền, mỗi chủng mang một đột biến kháng thuốc thường gặp trên lâm sàng: RpoB S450L kháng rifampicin, RplC C154R kháng linezolid, GyrA D94Y kháng levofloxacin, AtpE A63P và Rv0678 lệch khung kháng bedaquiline. Mỗi chủng được sàng lọc bằng thư viện gồm 22.996 RNA dẫn đường nhắm 3.991 gen mã hóa protein, nuôi song song với chủng nhạy thuốc cùng gốc làm đối chứng nội bộ.
+
+Số gen trở nên dễ tổn thương hơn so với chủng nhạy thuốc là 278 ở chủng kháng bedaquiline do AtpE, 272 ở chủng kháng rifampicin, 245 ở chủng kháng bedaquiline do Rv0678, 205 ở chủng kháng levofloxacin và 137 ở chủng kháng linezolid. Trong đó 254 gen chỉ dễ tổn thương ở một chủng, còn 12 gen dễ tổn thương ở cả năm chủng.
+
+Hai điểm có giá trị thực tiễn.
+
+Thứ nhất, các nhóm chức năng bị ảnh hưởng gần như giống nhau ở mọi chủng kháng thuốc, gồm tổng hợp protein, chuyển hóa nucleotide, hô hấp và chuyển hóa acid amin; nhưng **thứ tự ưu tiên thì khác nhau**. Tổng hợp protein là nhóm dễ tổn thương nhất ở ba chủng, chuyển hóa nucleotide ở chủng kháng bedaquiline do AtpE, và chuyển hóa acid amin ở chủng kháng rifampicin. Riêng nhóm enzyme gắn acid amin vào tRNA thì dễ tổn thương hơn ở hầu hết các chủng kháng thuốc, nên nhóm tác giả đề xuất đây là nhóm đích tác dụng đáng giá.
+
+Thứ hai, hai đột biến cùng gây kháng một thuốc không nhất thiết cho cùng hậu quả. Hai chủng kháng bedaquiline, một do đột biến đích AtpE và một do đột biến Rv0678, có hồ sơ dễ tổn thương khác nhau. Nói cách khác, **kháng thuốc không phải một trạng thái đồng nhất**, và một thuốc mới nhắm vào điểm yếu đi kèm kháng thuốc cần được thử trên đúng kiểu gen kháng thuốc mà nó nhắm tới.
+
 ## Trong thực tế
 
 Một sàng lọc CRISPR can thiệp cho thấy giảm biểu hiện gen A đi 50% là vi khuẩn ngừng phát triển, trong khi gen B phải giảm tới 95% mới thấy ảnh hưởng.
@@ -77,6 +91,8 @@ Cả hai gen đều thiết yếu, và gen A là đích tác dụng tốt hơn. 
 - Nó đo mức dễ tổn thương, tức hoạt tính phải giảm đến đâu thì vi khuẩn mới chịu ảnh hưởng, nhờ đó xếp thứ tự đích tác dụng chứ không chỉ liệt kê.
 - CRISPR hoạt hóa tiến triển chậm hơn nhiều, vì các vùng hoạt hóa phụ thuộc bối cảnh ở mycobacteria.
 - Khả năng tiếp cận PAM, tính đặc hiệu của RNA dẫn đường, cách đưa vào và độc tính khi chỉnh sửa vẫn là rào cản, và họ Cas12 cùng các enzyme thu nhỏ là hướng ứng phó.
+- Đột biến kháng thuốc làm thay đổi mức dễ tổn thương của các con đường khác, nên mức dễ tổn thương không phải tính chất cố định của gen.
+- Enzyme gắn acid amin vào tRNA dễ tổn thương hơn ở hầu hết các chủng kháng thuốc, còn hai cơ chế kháng bedaquiline lại cho hồ sơ khác nhau.
 
 ## Tự kiểm tra
 
@@ -105,3 +121,4 @@ Cả hai gen đều thiết yếu, và gen A là đích tác dụng tốt hơn. 
 
 - Wei W và cộng sự. CRISPR-Cas gen regulation in mycobacteria: From single-gen targeting to dynamic network rewiring. *Eng Microbiol* 2026. [PMID 43068270](https://pubmed.ncbi.nlm.nih.gov/43068270/) · [DOI](https://doi.org/10.1016/j.engmic.2026.100309)
 - Stamilla A và cộng sự. Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools. *Microbiologyopen* 2025. [PMID 41423823](https://pubmed.ncbi.nlm.nih.gov/41423823/) · [DOI](https://doi.org/10.1002/mbo3.70206)
+- Wang X và cộng sự. Genome scale CRISPRi reveals both shared and strain-specific vulnerabilities in genetically diverse drug-resistant Mycobacterium tuberculosis. *Nat Commun* 2026. [PMID 42248880](https://pubmed.ncbi.nlm.nih.gov/42248880/) · [DOI](https://doi.org/10.1038/s41467-026-73952-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13402693/)

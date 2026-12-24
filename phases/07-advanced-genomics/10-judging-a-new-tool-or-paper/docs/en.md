@@ -90,6 +90,16 @@ Suppose the claim is entirely true. What would your programme do differently? A 
 
 For contrast, note what the better papers in this phase did: pre-registration on PROSPERO, PRISMA-compliant reporting, formal risk-of-bias assessment with QUADAS-2 or AMSTAR-2, meta-regression to identify the sources of variation, and explicit statements of what the data could not support. The umbrella review's own conclusion, that no biomarker consistently met WHO thresholds, is an example of a paper reporting a negative finding clearly.
 
+### Running the checklist on a real paper
+
+Take an implementation assessment of chest X-ray software in Tanzania as the example ([Mzurikwao et al 2026](https://doi.org/10.1186/s12879-026-13460-x)). The paper analyses screening data from 11,923 people at mobile vans, comparing software scores, operator readings of the films and molecular test results.
+
+Working through the checklist, the answers run as follows. The **use case** is community screening, and the evaluation sits in exactly that setting. The **population** is people who actually came for screening rather than a case-control group, which is a strength. The **comparator** is present twice over: human readers and a molecular test. But at the design question the decisive problem appears: the confirmatory test was **not applied to everyone under the same rule**, being done only for suggestive cases at some sites and for everyone at others. Sensitivity and specificity therefore cannot be calculated, even though the paper holds the raw numbers. There were only 47 confirmed positives in total, so by the sample size arithmetic above, any sensitivity estimate carries a very wide confidence interval.
+
+What is notable is that the authors raise every one of these points themselves, classify their own paper as an implementation assessment rather than an accuracy study, and state that the score of 30 they observed is not a proposed threshold for the national programme.
+
+That is what an honest paper looks like. The risk lies not in the paper but in how it gets cited: the figure of 91.5 percent in it is easy to quote onward as though it were a validated sensitivity. **When reading, separate what a paper measured from what others will say it proved.**
+
 ## See it in practice
 
 A colleague forwards a preprint: a new model predicts bedaquiline resistance with 96% accuracy.
@@ -103,6 +113,8 @@ Run the checklist. Which use case: it is a resistance prediction, so the relevan
 - Resistance prevalence drives specificity, so published accuracy does not transfer between settings.
 - A tool with no named comparator has demonstrated nothing; the comparator should be the test already in use.
 - The last question is what decision would change, because accuracy that changes no decision has no clinical value.
+- A study can hold all the raw numbers and still not yield a sensitivity, if the confirmatory test was not applied to everyone under the same rule.
+- When reading, separate what a paper measured from what others will say it proved.
 
 ## Check yourself
 
@@ -132,3 +144,4 @@ Run the checklist. Which use case: it is a resistance prediction, so the relevan
 - Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
 - Mann T et al. Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews. *Lancet Microbe* 2026. [PMID 43044621](https://pubmed.ncbi.nlm.nih.gov/43044621/) · [DOI](https://doi.org/10.1016/j.lanmic.2026.101580)
 - Banoo S et al. Evaluation of diagnostic tests for infectious diseases: general principles. *Nat Rev Microbiol* 2006. [PMID 17366684](https://pubmed.ncbi.nlm.nih.gov/17366684/) · [DOI](https://doi.org/10.1038/nrmicro1570)
+- Mzurikwao D et al. Artificial intelligence on chest X-ray for tuberculosis screening in Tanzania: a multicentre evaluation. *BMC Infect Dis* 2026. [PMID 42070033](https://pubmed.ncbi.nlm.nih.gov/42070033/) · [DOI](https://doi.org/10.1186/s12879-026-13460-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13289455/)

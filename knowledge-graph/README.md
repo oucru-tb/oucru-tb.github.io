@@ -123,7 +123,10 @@ kê đầy đủ trong khối `rel_types` của tệp JSON.
 3. Lệnh này kiểm tra: mã nút trùng nhau, loại nút hoặc loại quan hệ chưa khai
    báo, quan hệ trỏ tới nút không tồn tại, khóa tài liệu không có trong `refs`.
    Nếu có lỗi, lệnh dừng và báo rõ dòng sai.
-4. Lệnh ghi lại `site/assets/graph-data.js`. Trang web tự thêm mục chọn giai
+4. Lệnh tính sẵn vị trí của từng nút (thuật toán Fruchterman-Reingold, chỉ dùng
+   thư viện chuẩn của Python) và ghi vào hai trường `x`, `y` theo thang 0 đến 1.
+   Nhờ vậy trình duyệt không phải chạy mô phỏng lực khi mở trang.
+5. Lệnh ghi lại `site/assets/graph-data.js`. Trang web tự thêm mục chọn giai
    đoạn khi có từ hai đồ thị trở lên.
 
 ## Những điểm cần ghi nhớ

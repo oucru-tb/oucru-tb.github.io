@@ -64,6 +64,22 @@ Biểu hiện có điều kiện đáng được nhấn mạnh. Một gen thiế
 
 Thư viện gộp đo khả năng sinh tồn trong cạnh tranh. **Thư viện sắp xếp theo ô**, trong đó mỗi thể đột biến nằm riêng trong một giếng, cho phép đo riêng từng kiểu hình, kể cả những kiểu hình không thấy được trong cạnh tranh gộp như thay đổi hình thái hay thay đổi mức nhạy cảm thuốc ([Winkler 2023](https://doi.org/10.1111/mmi.15103)).
 
+### Khi tất cả các sàng lọc được gộp vào một chỗ
+
+Hàng chục sàng lọc transposon đã được công bố, mỗi nghiên cứu dùng một cách phân tích riêng, nên gần như không so sánh được với nhau. Một nhóm nghiên cứu đã gom chúng lại thành một cơ sở dữ liệu duy nhất, **MtbTnDB** ([Jinich và cộng sự 2025](https://doi.org/10.1111/mmi.15370)).
+
+Cơ sở dữ liệu này gồm 158 phép so sánh giữa một điều kiện thí nghiệm và một điều kiện đối chứng, lấy từ 21 công bố và từ cơ sở dữ liệu FLUTE. Trong đó có 47 sàng lọc trong môi trường nuôi cấy, trải trên nhiều nguồn carbon, nhiều điều kiện áp lực gồm kháng sinh, thiếu oxy, pH toan, áp lực nitơ, thiếu sắt và thiếu acid amin; 109 sàng lọc trong cơ thể chuột; và hai sàng lọc trên đại thực bào và tế bào đuôi gai. Toàn bộ dữ liệu thô được phân tích lại bằng cùng một phương pháp thống kê là phép lấy mẫu hoán vị trong công cụ TRANSIT, để mọi sàng lọc đều so sánh được với nhau.
+
+Việc chuẩn hóa này cho thấy ba điều mà người đọc từng sàng lọc riêng lẻ không thấy được.
+
+**Phân tích lại cho kết quả khác.** So với kết luận trong bài báo gốc, khoảng 2 phần trăm số kết luận về tính thiết yếu theo điều kiện thay đổi, một nửa theo chiều này và một nửa theo chiều kia. Một sàng lọc trên chuột có tới 403 gen được gọi là thiết yếu trong bài báo gốc nhưng không còn được gọi như vậy sau khi phân tích lại.
+
+**Hiệu ứng lô có thật và nhìn thấy được.** Khi giảm chiều dữ liệu, các sàng lọc tách thành hai cụm. Một cụm gần như chỉ gồm các sàng lọc của một nghiên cứu, kể cả phần làm trên chuột C57BL/6 là dòng chuột cũng có mặt trong các nghiên cứu khác. So sánh cho thấy tải lượng vi khuẩn ở cùng thời điểm sau gây nhiễm chênh nhau gần mười lần giữa hai nghiên cứu dùng cùng thư viện và cùng dòng chuột mua từ cùng một nơi.
+
+**Tính thiết yếu theo điều kiện phân bố rất lệch.** Có 2.285 gen không được gọi là thiết yếu theo điều kiện trong bất kỳ sàng lọc nào. Ở đầu kia, các gen tổng hợp PDIM xuất hiện trong ít nhất 76 sàng lọc, nhưng chính nhóm tác giả cảnh báo đây nhiều khả năng là dương tính giả, vì mất gen tổng hợp PDIM lại là lợi thế trong môi trường nuôi cấy nên các gen này dễ bị mất khỏi thư viện.
+
+Cơ sở dữ liệu còn có chế độ tra cứu theo tính thiết yếu đồng hành, tức là tìm các cặp gen có hồ sơ giống nhau trên toàn bộ sàng lọc. Gen cùng nằm trong một vùng hệ gen thường có hồ sơ giống nhau, và các cụm gen có hồ sơ giống nhau thường thuộc cùng nhóm chức năng, nên đây là một cách đoán chức năng cho các gen còn chưa rõ chức năng.
+
 ## Trong thực tế
 
 Một sàng lọc transposon trong môi trường lỏng tiêu chuẩn báo cáo 600 gen thiết yếu. Một đồng nghiệp đề xuất lấy cả 600 gen làm đích tác dụng của thuốc.
@@ -77,6 +93,8 @@ Thiết yếu trong môi trường lỏng không giống thiết yếu trong cơ
 - Giải trình tự vị trí chèn transposon ước tính mức đóng góp của từng gen vào khả năng sinh tồn bằng cách so sánh độ phong phú của thể đột biến trước và sau chọn lọc.
 - TraDIS, Tn-seq, INSeq và HITS cùng chung một ý tưởng và chỉ khác nhau ở transposon và cách chuẩn bị thư viện.
 - Tính thiết yếu luôn gắn với điều kiện, và các hệ biểu hiện có điều kiện cuối cùng đã giúp nghiên cứu được các gen thiết yếu, nhóm đích tác dụng đáng quan tâm nhất.
+- Cơ sở dữ liệu MtbTnDB gộp 158 phép so sánh từ các sàng lọc transposon và phân tích lại bằng cùng một phương pháp, nhờ đó so sánh được giữa các điều kiện.
+- Phân tích lại làm đổi khoảng 2 phần trăm kết luận về tính thiết yếu, và hiệu ứng lô giữa các nghiên cứu lớn tới mức nhìn thấy được khi giảm chiều dữ liệu.
 
 ## Tự kiểm tra
 
@@ -106,3 +124,4 @@ Thiết yếu trong môi trường lỏng không giống thiết yếu trong cơ
 - Stamilla A và cộng sự. Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools. *Microbiologyopen* 2025. [PMID 41423823](https://pubmed.ncbi.nlm.nih.gov/41423823/) · [DOI](https://doi.org/10.1002/mbo3.70206)
 - Nolan LM và cộng sự. Throwing a spotlight on genomic dark matter: The power and potential of transposon-insertion sequencing. *J Biol Chem* 2025. [PMID 40378959](https://pubmed.ncbi.nlm.nih.gov/40378959/) · [DOI](https://doi.org/10.1016/j.jbc.2025.110231)
 - Winkler KR và cộng sự. High-throughput functional genomics: A (myco)bacterial perspective. *Mol Microbiol* 2023. [PMID 37278255](https://pubmed.ncbi.nlm.nih.gov/37278255/) · [DOI](https://doi.org/10.1111/mmi.15103)
+- Jinich A và cộng sự. The Mycobacterium tuberculosis transposon sequencing database (MtbTnDB): a large-scale guide to genetic conditional essentiality. *Mol Microbiol* 2025. [PMID 40527579](https://pubmed.ncbi.nlm.nih.gov/40527579/) · [DOI](https://doi.org/10.1111/mmi.15370) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12242109/)

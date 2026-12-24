@@ -69,6 +69,20 @@ Bài tổng quan về học máy nói rõ những gì còn thiếu, và danh sá
 
 Một mô hình báo cáo độ chính xác xuất sắc trên phần dữ liệu tách ra từ chính bộ huấn luyện của nó gần như chưa chứng minh được gì về khả năng dùng trên lâm sàng.
 
+### Tổng quan hệ thống về các mô hình đã công bố
+
+Một tổng quan hệ thống đã rà soát các mô hình học máy dự đoán kháng thuốc từ dữ liệu giải trình tự toàn hệ gen, gồm 15 nghiên cứu với 20 mô hình khác nhau ([Areeya và cộng sự 2026](https://doi.org/10.1186/s12879-026-14318-y)). Bức tranh rút ra giúp người đọc biết cần chờ đợi điều gì.
+
+**Với isoniazid và rifampicin, gần như mô hình nào cũng tốt.** Trong số các mô hình có báo cáo độ nhạy, 13 trên 18 mô hình đạt độ nhạy từ 90 phần trăm trở lên với isoniazid, và 16 trên 17 mô hình đạt mức đó với rifampicin. Mô hình tốt nhất đạt diện tích dưới đường cong 97,9 phần trăm với isoniazid và 99,1 phần trăm với rifampicin. Điều này hợp lý, vì cơ chế kháng hai thuốc này tập trung ở ít gen và đã được mô tả kỹ.
+
+**Với pyrazinamide thì khoảng cách giữa các mô hình mở rộng ra.** Độ nhạy báo cáo thấp nhất chỉ 56 phần trăm. Các mô hình đơn giản hoặc tuyến tính kém hẳn so với mô hình tăng cường gradient chạy trên toàn hệ gen và mô hình học sâu có cơ chế chú ý. Nguyên nhân nằm ở sinh học: đột biến kháng pyrazinamide rải rác khắp gen *pncA*, không tập trung thành điểm nóng.
+
+**Mô hình đơn giản vẫn có chỗ đứng.** Hồi quy logistic vẫn cạnh tranh được với mạng học sâu ở nhiều thuốc, với ưu thế lớn về khả năng diễn giải, và là lựa chọn hợp lý khi dữ liệu vừa phải hoặc khi không có năng lực tính toán.
+
+Nhóm tác giả nêu một điểm thực hành quan trọng: **hai loại sai không tương đương nhau**. Bỏ sót kháng thuốc dẫn tới điều trị bằng phác đồ không hiệu quả, thất bại điều trị và lan truyền tiếp. Gọi nhầm nhạy cảm thành kháng dẫn tới dùng thuốc hàng hai, vốn độc hơn, đắt hơn và thường kém hiệu lực hơn. Vì vậy ngưỡng quyết định nên được tối ưu riêng cho từng thuốc, chứ không mặc định lấy mốc xác suất 0,5.
+
+Tổng quan này cũng có giới hạn, và chính nhóm tác giả nêu rõ: các mô hình được huấn luyện trên những bộ dữ liệu khác nhau, với phân bố lineage khác nhau và cách thẩm định khác nhau, nên **không xếp hạng trực tiếp được giữa các mô hình**. Nhóm tác giả cũng không đánh giá nguy cơ sai lệch của từng nghiên cứu, và việc chọn lọc nghiên cứu do một người thực hiện.
+
 ## Trong thực tế
 
 Một mô hình mới báo cáo độ chính xác 99% khi dự đoán kháng pyrazinamide.
@@ -82,6 +96,9 @@ Ba câu hỏi quyết định điều này có ý nghĩa hay không. Mô hình �
 - Pyrazinamide vẫn là thuốc khó nhất, với độ nhạy dao động từ 56% đến 98% giữa các mô hình.
 - Độ nhạy gộp là 0,920 với công cụ dựa trên quy tắc, 0,899 với công cụ học máy và 0,951 với công cụ lai, nên học máy chưa rõ ràng vượt qua quy tắc biên soạn.
 - Tỷ lệ kháng rifampicin là yếu tố dự báo chính của việc giảm độ đặc hiệu, nên độ chính xác đã công bố không chuyển sang bối cảnh khác được.
+- Với isoniazid và rifampicin, gần như mô hình nào cũng đạt độ nhạy từ 90 phần trăm trở lên; với pyrazinamide, độ nhạy báo cáo có khi chỉ 56 phần trăm.
+- Bỏ sót kháng thuốc và gọi nhầm thành kháng gây hậu quả khác nhau, nên ngưỡng quyết định phải tối ưu riêng cho từng thuốc.
+- Các mô hình được huấn luyện và thẩm định trên những bộ dữ liệu khác nhau nên không xếp hạng trực tiếp được với nhau.
 
 ## Tự kiểm tra
 
@@ -111,3 +128,4 @@ Ba câu hỏi quyết định điều này có ý nghĩa hay không. Mô hình �
 - Areeya HB và cộng sự. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)
 - Peng B và cộng sự. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)
 - Dewaele K và cộng sự. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Areeya HB và cộng sự. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13846143/)

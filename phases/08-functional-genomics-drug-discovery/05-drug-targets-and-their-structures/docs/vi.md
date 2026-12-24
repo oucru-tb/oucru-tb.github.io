@@ -75,6 +75,20 @@ Cũng các bài tổng quan đó đề cập ba chiến lược khác: **peptide
 5. Đã có cấu trúc chưa, và có túi gắn không?
 6. Hợp chất có đến được đích không?
 
+### Một túi gắn thật sự trông như thế nào
+
+Câu "có túi gắn hay không" nghe đơn giản, nhưng cấu trúc thật thì phức tạp hơn. Một phân tích gộp 21 cấu trúc tinh thể của họ enzyme **cytochrome P450 CYP125** cho thấy điều đó ([Masinga và cộng sự 2025](https://doi.org/10.3390/ijms26178531)). CYP125A1 tham gia chuyển hóa cholesterol của Mtb, và cholesterol là nguồn carbon quan trọng của vi khuẩn trong đại thực bào, nên enzyme này từ lâu được coi là đích tác dụng.
+
+Trong 21 cấu trúc, 71 phần trăm ở dạng đóng, tức có gắn phối tử cùng với nhân heme, phần còn lại ở dạng mở chỉ có heme.
+
+**Hình dạng của khoang quyết định chất nào là cơ chất.** Khoang hoạt động của CYP125A1 có dạng như một khe thư, được lót bằng các acid amin kỵ nước, rồi thu hẹp dần thành hình phễu khi tiến về phía nhân heme. Vì hình dạng đó, cholesterol và cholest-4-en-3-one là cơ chất, nhờ có chuỗi alkyl bên dài luồn xuống phần phễu hẹp và chạm tới nguyên tử sắt của heme, còn androstenedione thì không, vì thiếu chuỗi đó.
+
+**Khoang co lại khi có phối tử gắn vào.** Diện tích bề mặt trung bình giảm khoảng 69 angstrom vuông và thể tích giảm khoảng 82 angstrom khối khi chuyển từ dạng mở sang dạng đóng. Điều này ngược với các enzyme P450 chuyển hóa thuốc ở người: CYP3A4 nở rộng rất nhiều khi gắn ketoconazole hoặc erythromycin. Khác biệt đó chính là cơ sở để thiết kế chất ức chế gắn được vào enzyme của vi khuẩn mà không gắn vào enzyme tương ứng của người.
+
+**Độ linh động cũng là một thông số.** Sai khác bình phương trung bình giữa 19 cấu trúc CYP125A1 chỉ khoảng 0,6 angstrom, nên enzyme này khá cứng so với một số P450 khác như CYP102A1 với 4,4 angstrom. Một đích cứng dễ thiết kế thuốc hơn một đích đổi hình dạng mạnh theo từng phối tử.
+
+Điều cần rút ra cho người đọc một bài báo về đích tác dụng: câu hỏi không dừng ở "đã có cấu trúc chưa", mà là cấu trúc đó cho biết gì về hình dạng khoang, mức co giãn khi gắn phối tử, và mức khác biệt so với protein tương ứng ở người.
+
 ## Trong thực tế
 
 Một bài báo đề xuất một enzyme mới làm đích tác dụng vì xóa gen đó làm chết vi khuẩn trong môi trường nuôi cấy.
@@ -88,6 +102,8 @@ Một bài báo đề xuất một enzyme mới làm đích tác dụng vì xóa
 - Các đột biến kháng thuốc ở giai đoạn 05 nằm đúng ở những vị trí tạo thành túi gắn thuốc: Ser531, His526 và Asp516 ở RpoB, Ser94 và Tyr158 ở InhA, Met306 ở EmbB.
 - Các đích hiện nay tập trung ở tổng hợp vách tế bào, sao chép và phiên mã acid nucleic, và chuyển hóa năng lượng.
 - Peptide kháng khuẩn, điều trị hướng vật chủ và đưa thuốc bằng hạt nano là những chiến lược chính ngoài phân tử nhỏ thông thường.
+- Hình dạng khoang hoạt động quyết định chất nào là cơ chất: khoang hình khe thư thu hẹp thành phễu của CYP125A1 chỉ nhận phân tử có chuỗi bên dài.
+- Khoang của CYP125A1 co lại khi gắn phối tử, ngược với enzyme P450 chuyển hóa thuốc ở người, và đó là cơ sở để thiết kế chất ức chế chọn lọc.
 
 ## Tự kiểm tra
 
@@ -116,3 +132,4 @@ Một bài báo đề xuất một enzyme mới làm đích tác dụng vì xóa
 
 - Zhang Y và cộng sự. Progress of anti-tuberculosis drug targets and novel therapeutic strategies. *Front Microbiol* 2025. [PMID 40980328](https://pubmed.ncbi.nlm.nih.gov/40980328/) · [DOI](https://doi.org/10.3389/fmicb.2025.1637254)
 - Zhang X và cộng sự. The progress of Mycobacterium tuberculosis drug targets. *Front Med (Lausanne)* 2024. [PMID 39497852](https://pubmed.ncbi.nlm.nih.gov/39497852/) · [DOI](https://doi.org/10.3389/fmed.2024.1455715)
+- Masinga N, Nelson DR, Syed K. Structure-function analysis of Mycobacterium tuberculosis drug target cytochrome P450 125 (CYP125) enzyme family. *Int J Mol Sci* 2025. [PMID 40943450](https://pubmed.ncbi.nlm.nih.gov/40943450/) · [DOI](https://doi.org/10.3390/ijms26178531) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12429392/)

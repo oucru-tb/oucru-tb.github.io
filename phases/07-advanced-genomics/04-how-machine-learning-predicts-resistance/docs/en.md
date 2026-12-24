@@ -69,6 +69,20 @@ The machine learning review is explicit about what is missing, and the list is a
 
 A model reporting excellent accuracy on a held-out split of its own training data has demonstrated almost nothing about clinical use.
 
+### A systematic review of the published models
+
+A systematic review surveyed machine learning models predicting resistance from whole genome sequencing data, covering 15 studies and 20 distinct models ([Areeya et al 2026](https://doi.org/10.1186/s12879-026-14318-y)). The picture it gives tells a reader what to expect.
+
+**For isoniazid and rifampicin, almost any model does well.** Among models reporting sensitivity, 13 of 18 reached 90 percent or more for isoniazid, and 16 of 17 reached that for rifampicin. The best model reached an area under the curve of 97.9 percent for isoniazid and 99.1 percent for rifampicin. This makes sense, since resistance to these two drugs is concentrated in a few well-characterised genes.
+
+**For pyrazinamide the spread between models widens.** The lowest reported sensitivity was 56 percent. Simple or purely linear approaches fell well behind genome-wide gradient boosting and attention-based deep networks. The reason is biological: pyrazinamide resistance mutations are scattered across *pncA* rather than concentrated in hotspots.
+
+**Simple models still have a place.** Logistic regression remained competitive with deep networks for several drugs, with a clear advantage in interpretability, and is a reasonable choice with moderate datasets or limited computing capacity.
+
+The authors make one practical point that matters: **the two kinds of error are not equivalent**. Missing resistance leads to an ineffective regimen, treatment failure and continued transmission. Calling a susceptible isolate resistant leads to second-line drugs that are more toxic, more expensive and often less effective. Decision thresholds should therefore be optimised per drug rather than left at a default probability of 0.5.
+
+The review states its own limits: the models were trained on different datasets, with different lineage distributions and different validation designs, so **they cannot be ranked directly against each other**. The authors did not assess risk of bias in the included studies, and study selection was done by a single reviewer.
+
 ## See it in practice
 
 A new model reports 99% accuracy for predicting pyrazinamide resistance.
@@ -82,6 +96,9 @@ Three questions settle whether this matters. Was it validated on an independent 
 - Pyrazinamide remains the hardest drug, with sensitivity ranging from 56% to 98% across models.
 - Pooled sensitivity was 0.920 for rule-based, 0.899 for machine learning and 0.951 for hybrid tools, so learning has not clearly beaten curated rules.
 - Rifampicin resistance prevalence was the dominant predictor of reduced specificity, so published accuracy does not transfer between settings.
+- For isoniazid and rifampicin almost every model reaches 90 percent sensitivity or more; for pyrazinamide reported sensitivity falls as low as 56 percent.
+- Missing resistance and falsely calling resistance have different consequences, so thresholds should be optimised per drug.
+- The models were trained and validated on different datasets, so they cannot be ranked directly against each other.
 
 ## Check yourself
 
@@ -111,3 +128,4 @@ Three questions settle whether this matters. Was it validated on an independent 
 - Areeya HB et al. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y)
 - Peng B et al. Algorithmic Determinants of Performance Heterogeneity in Whole-Genome Sequencing-Based Prediction of Drug Resistance in Mycobacterium tuberculosis: A Systematic Review and Meta-Analysis. *Microorganisms* 2026. [PMID 42655168](https://pubmed.ncbi.nlm.nih.gov/42655168/) · [DOI](https://doi.org/10.3390/microorganisms14081824)
 - Dewaele K et al. Open-access genomic drug resistance prediction tools for Mycobacterium tuberculosis: a systematic review and meta-analysis. *J Clin Microbiol* 2026. [PMID 42506927](https://pubmed.ncbi.nlm.nih.gov/42506927/) · [DOI](https://doi.org/10.1128/jcm.00321-26)
+- Areeya HB et al. Machine learning models for whole genome based prediction of drug resistance in Mycobacterium tuberculosis: a systematic review. *BMC Infect Dis* 2026. [PMID 43150308](https://pubmed.ncbi.nlm.nih.gov/43150308/) · [DOI](https://doi.org/10.1186/s12879-026-14318-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13846143/)
