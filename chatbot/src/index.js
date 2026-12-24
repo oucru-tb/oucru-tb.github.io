@@ -1,6 +1,6 @@
 import { DurableObject } from 'cloudflare:workers';
 import Anthropic from '@anthropic-ai/sdk';
-import { buildRequest, readReply, validate } from './logic.js';
+import { bucket, buildRequest, graphDoc, readReply, validate } from './logic.js';
 
 /* The Worker only checks the caller and passes the question on. The Durable
    Object does the rest, for two reasons:
@@ -100,14 +100,16 @@ export class Desk extends DurableObject {
     this.hit(ipKey, 2 * HOUR);
     this.hit(dayKey, 48 * HOUR);
 
-    const docs = (await Promise.all(q.ids.map((id) => this.doc(id, q.lang)))).filter(Boolean);
+    const [found, relations] = await Promise.all([Promise.all(q.ids.map((id) => this.doc(id, q.lang))), this.relations(q.edges, q.lang)]);
+    const docs = found.filter(Boolean);
+    if (relations.length) docs.push(graphDoc(relations, q.lang));
     if (!docs.length) return fail(502, 'site');
 
     const t0 = Date.now();
     try {
       const msg = await this.client().messages.create(buildRequest(env, q, docs));
       const out = readReply(msg, q, docs);
-      console.log(JSON.stringify({ ev: 'ask', status: out.status, stop: msg.stop_reason, in: msg.usage.input_tokens, out: msg.usage.output_tokens, ms: Date.now() - t0 }));
+      console.log(JSON.stringify({ ev: 'ask', status: out.status, relations: relations.length, stop: msg.stop_reason, in: msg.usage.input_tokens, out: msg.usage.output_tokens, ms: Date.now() - t0 }));
       return { status: 200, body: out };
     } catch (e) {
       const kind = claudeError(e);
@@ -131,13 +133,21 @@ export class Desk extends DurableObject {
     } catch { return null; }
   }
 
+  /* Relations of the knowledge graph, from the site like the readings. One that
+     is missing is skipped, and the readings still answer the question. */
+  async relations(ids, lang) {
+    const files = new Map(await Promise.all([...new Set(ids.map(bucket))].map(async (b) => [b, await this.doc(b, lang)])));
+    return ids.map((id) => files.get(bucket(id))?.relations?.[id]).filter(Boolean);
+  }
+
   /* For setup: open /health in a browser. Asks Claude for the model's record,
      which costs nothing and proves both the key and the location work. */
   async health() {
     if (this.lastHealth && this.lastHealth.until > Date.now()) return this.lastHealth.body;
     const env = this.env;
-    const body = { access_code: env.ACCESS_CODE ? 'ok' : 'missing', api_key: env.ANTHROPIC_API_KEY ? 'ok' : 'missing', site: 'ok', claude: 'not_checked', runs_in: 'unknown', model: env.MODEL };
+    const body = { access_code: env.ACCESS_CODE ? 'ok' : 'missing', api_key: env.ANTHROPIC_API_KEY ? 'ok' : 'missing', site: 'ok', graph: 'ok', claude: 'not_checked', runs_in: 'unknown', model: env.MODEL };
     if (!(await this.doc('01-01', 'vi'))) body.site = 'no_reading_files';
+    if (!(await this.doc('graph-e', 'vi'))) body.graph = 'no_graph_files';
     try {
       const t = await (await fetch('https://www.cloudflare.com/cdn-cgi/trace')).text();
       body.runs_in = `${/^loc=(.*)$/m.exec(t)?.[1]} (${/^colo=(.*)$/m.exec(t)?.[1]})`;

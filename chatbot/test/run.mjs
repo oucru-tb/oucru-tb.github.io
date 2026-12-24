@@ -6,7 +6,7 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { readReply, validate, isDose, looksPersonal } from '../src/logic.js';
+import { bucket, buildRequest, graphDoc, readReply, validate, isDose, looksPersonal } from '../src/logic.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), site = path.join(here, '../../site');
 let n = 0;
@@ -40,6 +40,30 @@ await ok('input checks', () => {
   assert.equal(validate({ question: 'abc', ids: ['../../x', 'http://a'] }).error, 'bad_request');
   assert.equal(validate({ question: 'x'.repeat(501), ids: ['01-01'] }).error, 'too_long');
 });
+const rel = { from: 'katG S315T', rel: 'gây kháng', to: 'Isoniazid', note: 'Diễn giải của máy.', lessons: ['05-02'], conflict: 1, sources: [{ quote: 'katG S315T confers resistance', authors: 'A', title: 'B', journal: 'C', year: 2020, pmid: '1' }] };
+const withGraph = [...docs, graphDoc([rel], 'vi')];
+const gcite = { type: 'content_block_location', document_index: 1, start_block_index: 0, end_block_index: 1, cited_text: '' };
+await ok('relations: ids, files and dose questions', () => {
+  const v = (question, edges) => validate({ question, ids: ['01-01'], edges }).edges;
+  assert.deepEqual(v('Gen nào gây kháng?', ['e120', 'p03e012', 'e120', '../x', 'p3e1', 7]), ['e120', 'p03e012']);
+  assert.equal(v('Gen nào gây kháng?', Array.from({ length: 60 }, (_, i) => 'e' + (100 + i))).length, 24);
+  assert.deepEqual(v('Liều isoniazid là bao nhiêu?', ['e120']), []); assert.deepEqual(v('Gen nào gây kháng?', undefined), []);
+  assert.equal(validate({ question: 'Gen nào gây kháng?', ids: [], edges: ['e120'] }).error, undefined);
+  assert.equal(bucket('e120'), 'graph-e'); assert.equal(bucket('p03e012'), 'graph-p03');
+});
+await ok('relations: the request is unchanged without them', () => {
+  const env = { MODEL: 'm', EFFORT: 'medium' }, a = buildRequest(env, { ...q('abc'), lang: 'vi' }, docs), b = buildRequest(env, { ...q('abc'), lang: 'vi' }, withGraph);
+  assert.ok(!a.system.includes('knowledge graph')); assert.ok(b.system.includes('knowledge graph'));
+  assert.match(b.messages[0].content[1].source.content[0].text, /katG S315T → gây kháng → Isoniazid.*"katG S315T confers resistance".*Có tranh luận/);
+});
+await ok('relations: cited with the words of the paper', () => {
+  const r = readReply(msg([{ type: 'text', text: 'katG S315T gây kháng isoniazid.', citations: [gcite] }]), q('Đột biến nào?'), withGraph);
+  assert.equal(r.status, 'ok'); assert.deepEqual(r.quotes, [{ n: 1, relation: rel }]); assert.ok(!r.related.some((x) => x.id === 'graph'));
+});
+await ok('relations: a dose in the reply leaves only the words of the paper', () => {
+  const r = readReply(msg([{ type: 'text', text: 'Dùng 300 mg.', citations: [gcite] }]), q('Thuốc nào?'), withGraph);
+  assert.equal(r.status, 'dose'); assert.ok(!JSON.stringify(r).includes('Diễn giải của máy')); assert.equal(r.quotes[0].relation.sources[0].quote, rel.sources[0].quote);
+});
 
 /* ---- whole Worker ---- */
 const seen = []; let mode = 'ok';
@@ -64,7 +88,7 @@ const web = http.createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 }).listen(8792);
 
-const vars = { SITE_URL: 'http://127.0.0.1:8792', ALLOWED_ORIGINS: 'http://127.0.0.1:8792', ANTHROPIC_BASE_URL: 'http://127.0.0.1:8791', ANTHROPIC_API_KEY: 'test-key', ACCESS_CODE: 'mã thử', MAX_PER_IP_HOUR: process.env.KEEP ? '1000' : '6' };
+const vars = { SITE_URL: 'http://127.0.0.1:8792', ALLOWED_ORIGINS: 'http://127.0.0.1:8792', ANTHROPIC_BASE_URL: 'http://127.0.0.1:8791', ANTHROPIC_API_KEY: 'test-key', ACCESS_CODE: 'mã thử', MAX_PER_IP_HOUR: process.env.KEEP ? '1000' : '7' };
 fs.rmSync(path.join(here, '../.wrangler/test'), { recursive: true, force: true });
 const wr = spawn('npx', ['wrangler', 'dev', '--port', '8790', '--persist-to', '.wrangler/test', ...Object.entries(vars).flatMap(([k, v]) => ['--var', `${k}:${v}`])], { cwd: path.join(here, '..'), detached: true, env: { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1' } });
 let out = ''; wr.stdout.on('data', (d) => (out += d)); wr.stderr.on('data', (d) => (out += d));
@@ -75,7 +99,7 @@ const good = { question: 'Vì sao phải phối hợp nhiều thuốc?', ids: ['
 try {
   for (let i = 0; ; i++) { try { await fetch(base + '/x'); break; } catch (e) { if (i > 60) throw new Error(out); await new Promise((r) => setTimeout(r, 500)); } }
   if (process.env.KEEP) { console.log('ready'); await new Promise(() => {}); }
-  await ok('health reports key, code, site and Claude', async () => { const h = await (await fetch(base + '/health')).json(); assert.equal(h.claude, 'ok'); assert.equal(h.site, 'ok'); assert.equal(h.api_key, 'ok'); });
+  await ok('health reports key, code, site and Claude', async () => { const h = await (await fetch(base + '/health')).json(); assert.equal(h.claude, 'ok'); assert.equal(h.site, 'ok'); assert.equal(h.graph, 'ok'); assert.equal(h.api_key, 'ok'); });
   await ok('another website is refused', async () => assert.equal((await ask(good, { origin: 'https://evil.example' })).s, 403));
   await ok('a wrong code is refused', async () => assert.equal((await ask(good, { 'x-access-code': 'sai' })).b.error, 'code'));
   await ok('a question comes back with the original passage', async () => {
@@ -85,6 +109,11 @@ try {
   });
   await ok('Claude gets no tools and no text from the browser but the question', () => {
     const r = seen.at(-1); assert.equal(r.tools, undefined); assert.equal(r.model, 'claude-haiku-5-5'); assert.ok(!JSON.stringify(r).includes('chèn thêm')); assert.equal(r.messages[0].content.length, 3);
+  });
+  await ok('relations are loaded from the site by id', async () => {
+    const r = await ask({ question: 'Đột biến nào gây kháng bedaquiline?', ids: ['05-06'], edges: ['e092', 'p08e053', 'e999'], lang: 'vi' });
+    assert.equal(r.s, 200, JSON.stringify(r.b)); const c = seen.at(-1).messages[0].content; assert.equal(c.length, 3);
+    assert.equal(c[1].source.content.length, 2); assert.match(c[1].source.content[0].text, /atpE.*gây kháng.*Bedaquiline.*Câu trích/);
   });
   await ok('Claude refusing the location or the key balance is named', async () => {
     mode = 'forbidden'; assert.equal((await ask(good)).b.error, 'forbidden'); mode = 'credit'; assert.equal((await ask(good)).b.error, 'credit'); mode = 'ok';

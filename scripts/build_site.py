@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 import ask_files
+import ask_graph
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -220,6 +221,7 @@ def main():
             for lang in ("vi", "en"):
                 asks.append((f"page-{key}", lang, title_of(page[lang], key), "draft", page[lang]))
     print(f"wrote {ask_files.write(SITE / 'assets' / 'ask', asks)} text files for the question box")
+    print(f"wrote {ask_graph.write(SITE / 'assets' / 'graph-data.js', SITE / 'assets' / 'ask')} graph relations for the question box")
     n = sum(len(p["lessons"]) for p in phases)
     w = sum(1 for p in phases for l in p["lessons"] if l["status"]["en"] != "planned")
     print(f"wrote {out.relative_to(ROOT)}: {len(phases)} phases, {n} lessons, {w} published, {hidden} written but hidden")

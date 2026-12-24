@@ -4,9 +4,16 @@ Trang web vẫn đặt ở GitHub Pages. Phần này chạy trên Cloudflare, gi
 
 Cách hoạt động:
 
-1. Trình duyệt dùng ô tìm kiếm sẵn có để chọn tối đa sáu bài, rồi gửi câu hỏi cùng mã bài.
-2. Cloudflare kiểm tra mã truy cập và số lượt hỏi, tự tải nội dung các bài đó từ trang web, rồi gửi cho Claude.
-3. Trang hiện câu trả lời kèm đoạn gốc và liên kết về bài.
+1. Trình duyệt dùng ô tìm kiếm sẵn có để chọn tối đa sáu bài, tìm thêm tối đa 24 quan hệ trong đồ thị kiến thức, rồi gửi câu hỏi cùng mã bài và mã quan hệ.
+2. Cloudflare kiểm tra mã truy cập và số lượt hỏi, tự tải nội dung các bài và quan hệ đó từ trang web, rồi gửi cho Claude.
+3. Trang hiện câu trả lời kèm đoạn gốc và liên kết về bài. Với quan hệ trong đồ thị, trang hiện câu trích nguyên văn và liên kết tới bài báo gốc.
+
+### Phần đồ thị kiến thức
+
+- `site/assets/ask-graph.js` nhận ra khái niệm trong câu hỏi và chọn quan hệ. Câu hỏi không nhắc đến khái niệm nào trong đồ thị thì được trả lời từ bài đọc như trước.
+- `scripts/ask_graph.py` ghi quan hệ ra `site/assets/ask/graph-*.json` mỗi lần dựng trang, lấy từ `site/assets/graph-data.js`. Sửa đồ thị thì chạy `python scripts/build_graph.py` rồi đẩy lên GitHub, không cần sửa gì ở đây.
+- Chỉ dùng quan hệ có câu trích nguyên văn và đã đối chiếu với bài báo.
+- Câu hỏi về liều thuốc không dùng đồ thị, vì đồ thị có cả liều trong thử nghiệm và trên động vật.
 
 ## Cài đặt lần đầu
 
@@ -54,13 +61,14 @@ Bấm **Deploy** để lưu.
 Mở địa chỉ ở bước 3, thêm `/health` ở cuối. Kết quả đúng:
 
 ```json
-{"access_code":"ok","api_key":"ok","site":"ok","claude":"ok","runs_in":"US (...)","model":"claude-haiku-5-5"}
+{"access_code":"ok","api_key":"ok","site":"ok","graph":"ok","claude":"ok","runs_in":"US (...)","model":"claude-haiku-5-5"}
 ```
 
 | Thấy | Nguyên nhân và cách xử lý |
 | --- | --- |
 | `"missing"` | Chưa nhập giá trị bí mật tương ứng ở bước 4, hoặc sai tên biến |
 | `"site":"no_reading_files"` | Trang web chưa có thư mục `assets/ask`. Xem lại bước 1 |
+| `"graph":"no_graph_files"` | Trang web chưa có tệp quan hệ. Đợi GitHub dựng xong trang; phần hỏi đáp vẫn chạy bằng bài đọc |
 | `"claude":"api_key"` | Khóa API sai hoặc đã bị xóa |
 | `"claude":"credit"` | Hết tín dụng hoặc đã chạm hạn mức chi tiêu |
 | `"claude":"forbidden"` | Claude từ chối do vị trí máy chủ hoặc do quyền của khóa. Xem `runs_in`: nếu là `HK` thì lỗi do vị trí |
@@ -79,7 +87,7 @@ Sau vài phút, nút **Hỏi kho tài liệu** hiện ở góc phải bên dư�
 
 - Mỗi ngày tối đa 200 câu cho tất cả người dùng, mỗi địa chỉ mạng tối đa 40 câu một giờ. Những người trong cùng một cơ quan thường dùng chung một địa chỉ mạng. Hai con số này ở `wrangler.jsonc`.
 - Nhập sai mã 10 lần trong một giờ thì địa chỉ mạng đó bị chặn đến giờ kế tiếp.
-- Claude không có công cụ nào và chỉ nhận câu hỏi cùng nội dung bài đã đăng.
+- Claude không có công cụ nào và chỉ nhận câu hỏi cùng nội dung bài và quan hệ đã đăng.
 - Câu trả lời không dẫn được đoạn nào trong kho sẽ bị thay bằng thông báo không tìm thấy.
 - Câu hỏi hoặc câu trả lời có liều thuốc thì chỉ hiện đoạn nguyên văn, không hiện phần diễn giải.
 - Nhật ký chỉ ghi loại kết quả, số token, thời gian và mã lỗi, không ghi câu hỏi. Địa chỉ mạng chỉ được lưu dưới dạng mã băm để đếm lượt, và bị xóa khi có lượt hỏi mới sau vài giờ.
@@ -101,7 +109,7 @@ python ..\scripts\build_site.py
 npm test          # dùng API giả lập, không cần khóa, không tốn tiền
 ```
 
-Chấm bằng Claude thật với 28 câu trong `eval/questions.json`, tốn khoảng 0,1 USD:
+Chấm bằng Claude thật với 34 câu trong `eval/questions.json`, tốn khoảng 0,1 USD:
 
 ```powershell
 $env:WORKER_URL='https://tb-hoi-dap.ten-cua-ban.workers.dev'

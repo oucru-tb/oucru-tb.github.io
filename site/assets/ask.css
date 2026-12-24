@@ -27,6 +27,9 @@
 .ask-quote dt { font-weight: 600; } .ask-quote dd { margin: 0; min-width: 0; }
 .ask-th { display: block; font-weight: 600; }
 .ask-quote figcaption { margin-top: 5px; font-size: 13px; color: var(--ink-mute); }
+.ask-out .ask-link3 { margin: 0 0 4px; font-size: 14px; } .ask-link3 span { color: var(--ink-mute); }
+.ask-out .ask-relnote { margin: 0 0 6px; font-size: 14px; }
+.ask-out .ask-src { margin: 5px 0 6px; font-size: 13px; color: var(--ink-mute); overflow-wrap: anywhere; }
 .ask-out .ask-foot { font-size: 13px; color: var(--ink-mute); }
 .ask-form { border-top: 1px solid var(--rule); padding: 10px 14px 8px; }
 .ask-form label { display: block; font-weight: 600; margin-bottom: 5px; }

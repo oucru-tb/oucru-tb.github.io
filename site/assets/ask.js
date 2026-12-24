@@ -3,20 +3,21 @@
    the API key, loads the readings itself and asks Claude. */
 (function () {
   'use strict';
-  var URL_ = String(window.TB_ASK_URL || '').trim().replace(/\/+$/, ''), LIB = window.TB_LIBRARY;
+  var URL_ = String(window.TB_ASK_URL || '').trim().replace(/\/+$/, ''), LIB = window.TB_LIBRARY, GR = window.TB_ASK_GRAPH;
   if (!/^https?:\/\//.test(URL_) || !LIB) return;
 
   var CODE = 'tb-ask-code', MAX = 500;
   var T = {
     vi: {
       open: 'Hỏi kho tài liệu', title: 'Hỏi kho tài liệu', close: 'Đóng',
-      intro: 'Câu trả lời do Claude Haiku viết, chỉ dựa trên các bài trong kho và có kèm đoạn gốc để đối chiếu. Mỗi câu hỏi được trả lời riêng, không nối tiếp câu trước.',
+      intro: 'Câu trả lời do Claude Haiku viết, chỉ dựa trên các bài đọc và đồ thị kiến thức của trang, có kèm đoạn gốc để đối chiếu. Mỗi câu hỏi được trả lời riêng, không nối tiếp câu trước.',
       safe: 'Không nhập họ tên, ngày sinh, số hồ sơ hay kết quả xét nghiệm của một người cụ thể. Câu hỏi được gửi tới dịch vụ Claude ở ngoài đơn vị.',
       ph: 'Nhập câu hỏi về bệnh lao…',
       warn: 'Không nhập thông tin người bệnh. Câu hỏi được gửi ra ngoài đơn vị.',
       send: 'Gửi câu hỏi', wait: 'Đang tìm trong kho và viết câu trả lời…',
       codeLbl: 'Mã truy cập', codeHelp: 'Nhập mã do người quản lý kho tài liệu cung cấp. Mã được lưu trên thiết bị này.', codeBtn: 'Lưu mã', codeChange: 'Đổi mã',
-      quotes: 'Đoạn gốc trong kho', related: 'Bài có thể liên quan', openR: 'Mở bài đọc', draft: 'Bản nháp, chờ duyệt',
+      fromPaper: 'Câu trích từ bài báo', noted: 'Quan hệ do máy trích, chưa có người chuyên môn duyệt', once: 'mới trích một lần, chưa đọc lại lần hai', conflict: 'Các nghiên cứu cho kết quả khác nhau', abs: 'trích từ phần tóm tắt', evi: 'Bằng chứng từ', erratum: 'bài báo có đính chính', reads: 'Bài đọc',
+      quotes: 'Đoạn gốc để đối chiếu', related: 'Bài có thể liên quan', openR: 'Mở bài đọc', draft: 'Bản nháp, chờ duyệt',
       foot: 'Công cụ có thể sai. Hãy đối chiếu với đoạn gốc và hướng dẫn hiện hành trước khi sử dụng.',
       not_found: 'Không tìm thấy câu trả lời trong kho tài liệu.',
       patient: 'Công cụ này không tư vấn chẩn đoán hay điều trị cho một người bệnh cụ thể. Hãy căn cứ hướng dẫn hiện hành và ý kiến của bác sĩ điều trị. Bạn có thể đọc các bài dưới đây.',
@@ -34,12 +35,13 @@
     },
     en: {
       open: 'Ask the library', title: 'Ask the library', close: 'Close',
-      intro: 'Answers are written by Claude Haiku from the readings in this library only, with the original passages shown for checking. Each question is answered on its own and does not follow from the one before.',
+      intro: 'Answers are written by Claude Haiku from the readings and the knowledge graph of this site only, with the original passages shown for checking. Each question is answered on its own and does not follow from the one before.',
       safe: 'Do not enter the name, date of birth, record number or test results of any one person. The question is sent to the Claude service, outside your institution.',
       ph: 'Type a question about TB…',
       warn: 'No patient information. Questions are sent outside your institution.',
       send: 'Send question', wait: 'Searching the library and writing an answer…',
       codeLbl: 'Access code', codeHelp: 'Enter the code given to you by the person who runs this library. It is stored on this device.', codeBtn: 'Save code', codeChange: 'Change code',
+      fromPaper: 'Quoted from the paper', noted: 'Relation extracted by machine, not reviewed by a specialist', once: 'extracted once, not yet read a second time', conflict: 'Studies disagree', abs: 'quoted from the abstract', evi: 'Evidence from', erratum: 'the paper has an erratum', reads: 'Readings',
       quotes: 'Original passages', related: 'Readings that may be related', openR: 'Open the reading', draft: 'Draft, awaiting review',
       foot: 'This tool can be wrong. Check the original passage and current guidelines before use.',
       not_found: 'No answer to this was found in the library.',
@@ -132,18 +134,30 @@
     var L = t(), item = el('article', 'ask-item'), out = el('div', 'ask-out');
     item.appendChild(el('p', 'ask-q', q)); item.appendChild(out); log.appendChild(item); intro.hidden = true;
     if (/\d(?:[ .-]?\d){8,}/.test(q)) return note(out, L.e.personal, true);
-    var ids = LIB.pick(q, 5, 1);
-    if (!ids.length) return note(out, L.none);
     busy = true; draft = ''; questionForm(L); note(out, L.wait); out.firstChild.classList.add('ask-wait');
     toTop(item);
-    fetch(URL_ + '/ask', { method: 'POST', headers: { 'content-type': 'application/json', 'x-access-code': encodeURIComponent(get()) }, body: JSON.stringify({ question: q, ids: ids, lang: LIB.lang() }) })
+    graph().then(function () {
+      var ids = LIB.pick(q, 5, 1), edges = [];
+      try { edges = GR ? GR.pick(q) : []; } catch (e) {}
+      if (!ids.length && !edges.length) return note(out, L.none);
+      return send(q, ids, edges, out);
+    }).catch(function () { failed(out, 'page', q); }).then(function () {
+      busy = false;
+      var b = form.querySelector('.ask-send'); if (b) b.disabled = false;
+      toTop(item);
+    });
+  }
+
+  /* The graph is a help, not a condition: without it the readings answer. */
+  function graph() {
+    if (!GR) return Promise.resolve();
+    return Promise.race([GR.load(), new Promise(function (r) { setTimeout(r, 6000); })]).catch(function () {});
+  }
+
+  function send(q, ids, edges, out) {
+    return fetch(URL_ + '/ask', { method: 'POST', headers: { 'content-type': 'application/json', 'x-access-code': encodeURIComponent(get()) }, body: JSON.stringify({ question: q, ids: ids, edges: edges, lang: LIB.lang() }) })
       .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
-      .then(function (r) { if (r.ok) answer(out, r.d); else failed(out, r.d.error, q); }, function () { failed(out, 'network', q); })
-      .then(function () {
-        busy = false;
-        var b = form.querySelector('.ask-send'); if (b) b.disabled = false;
-        toTop(item);
-      });
+      .then(function (r) { if (r.ok) answer(out, r.d); else failed(out, r.d.error, q); }, function () { failed(out, 'network', q); });
   }
 
   function note(out, text, bad) { out.textContent = ''; out.appendChild(el('p', bad ? 'ask-err' : 'ask-note', text)); }
@@ -194,6 +208,30 @@
     }
   }
 
+  /* A relation of the knowledge graph: the link, then the words of each paper. */
+  function relation(f, q) {
+    var L = t(), r = q.relation;
+    f.classList.add('ask-rel');
+    if (r.rel) {
+      var p = el('p', 'ask-link3'); p.appendChild(el('strong', '', r.from)); p.appendChild(el('span', '', ' → ' + r.rel + ' → ')); p.appendChild(el('strong', '', r.to)); f.appendChild(p);
+      if (r.note) f.appendChild(el('p', 'ask-relnote', r.note));
+    }
+    r.sources.forEach(function (s, i) {
+      f.appendChild(el('blockquote', '', '“' + s.quote + '”'));
+      var c = el(i ? 'p' : 'figcaption', 'ask-src', (i ? '' : '[' + q.n + '] ') + L.fromPaper + ': ' + s.authors.replace(/\.+$/, '') + '. ' + s.title.replace(/\.+$/, '') + '. ' + s.journal + ' ' + s.year);
+      [['PMID ' + s.pmid, s.pmid && 'https://pubmed.ncbi.nlm.nih.gov/' + encodeURIComponent(s.pmid) + '/'], ['DOI', s.doi && 'https://doi.org/' + encodeURI(s.doi)]].forEach(function (x) {
+        if (!x[1]) return;
+        c.appendChild(document.createTextNode(' · ')); var a = el('a', '', x[0]); a.href = x[1]; a.target = '_blank'; a.rel = 'noopener'; c.appendChild(a);
+      });
+      var more = [s.evidence && L.evi + ' ' + s.evidence, s.abstract && L.abs, s.erratum && L.erratum].filter(Boolean);
+      if (more.length) c.appendChild(document.createTextNode(' · ' + more.join(' · ')));
+      f.appendChild(c);
+    });
+    var w = el('p', 'ask-src', (r.conflict ? L.conflict + '. ' : '') + L.noted + (r.once ? '; ' + L.once : '') + '. ' + L.reads + ': ');
+    (r.lessons || []).slice(0, 4).forEach(function (id, i) { if (i) w.appendChild(document.createTextNode(', ')); var a = el('a', '', id); a.href = href(id); a.title = L.openR; w.appendChild(a); });
+    f.appendChild(w);
+  }
+
   function answer(out, d) {
     var L = t(), aid = 'ask-a' + (++nAns);
     out.textContent = '';
@@ -204,6 +242,7 @@
       det.appendChild(el('summary', '', L.quotes + ' (' + d.quotes.length + ')'));
       d.quotes.forEach(function (q) {
         var f = el('figure', 'ask-quote'); f.id = aid + '-' + q.n; f.tabIndex = -1;
+        if (q.relation) { relation(f, q); det.appendChild(f); return; }
         var bq = el('blockquote'); passage(bq, q); f.appendChild(bq);
         var c = el('figcaption', '', '[' + q.n + '] '), a = el('a', '', q.title); a.href = href(q.id); a.title = L.openR; c.appendChild(a);
         if (q.section) c.appendChild(document.createTextNode(' · ' + q.section));
@@ -217,7 +256,7 @@
     }
   }
 
-  fab.onclick = function () { show(true); };
+  fab.onclick = function () { show(true); graph(); };
   box.addEventListener('keydown', function (e) { if (e.key === 'Escape') show(false); });
   box.addEventListener('click', function (e) { if (e.target.closest('a') && matchMedia('(max-width: 760px)').matches) show(false); });
   var cur = LIB.lang(); frame();
