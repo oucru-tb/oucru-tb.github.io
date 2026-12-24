@@ -26,11 +26,11 @@ Copy a reading's folder and fill it in. Every reading ships in **English and Vie
 **Prerequisites:** 02-01
 **Time:** ~60 minutes
 **Guideline version:** WHO consolidated guidelines, Module 4, 2025 (clinical readings only)
-**Status:** Planned | Draft | Reviewed
+**Status:** Planned | Draft
 **Reviewer:** name, once signed off
 ```
 
-`Status` drives the website and roadmap: `Planned` shows a placeholder, `Draft` shows the reading with a "awaiting review" badge, `Reviewed` shows it as final.
+`Status` drives the website and roadmap: `Planned` shows a placeholder, `Draft` shows the reading with an "AI-written, not reviewed" badge. A line in `reviews.txt` marks it as reviewed.
 
 ## Sections, in order
 

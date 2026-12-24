@@ -6,7 +6,7 @@
 2. Follow [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md). Write `docs/en.md` and `docs/vi.md` together.
 3. Set `**Status:** Draft` in both files and fill `quiz.json`.
 4. Run `python scripts/build_site.py`, open `site/index.html` in a browser and check the reading, its quiz and its interactive blocks.
-5. Ask a reviewer from [REVIEWERS.md](REVIEWERS.md) to check content. After sign-off, set `**Status:** Reviewed` and add their name.
+5. Ask a reviewer from [REVIEWERS.md](REVIEWERS.md) to check content. After sign-off, add a line to [reviews.txt](reviews.txt). If the content changes later, delete the line until it is reviewed again.
 6. Update the EN, VI and Reviewed columns in `ROADMAP.md`.
 
 ## Style
@@ -22,7 +22,7 @@
 2. Làm theo [LESSON_TEMPLATE.vi.md](LESSON_TEMPLATE.vi.md), viết đồng thời `docs/en.md` và `docs/vi.md`.
 3. Đặt `**Trạng thái:** Bản nháp` và điền `quiz.json`.
 4. Chạy `python scripts/build_site.py`, mở `site/index.html` để kiểm tra.
-5. Nhờ người duyệt trong [REVIEWERS.md](REVIEWERS.md) kiểm tra. Sau khi duyệt, đặt `**Trạng thái:** Đã duyệt`.
+5. Nhờ người duyệt trong [REVIEWERS.md](REVIEWERS.md) kiểm tra. Sau khi duyệt, thêm một dòng vào [reviews.txt](reviews.txt). Nếu nội dung thay đổi về sau, xóa dòng đó cho đến khi bài được duyệt lại.
 
 ## Terminology rule for Vietnamese text
 

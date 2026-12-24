@@ -27,7 +27,7 @@ Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu t�
 
 **Mọi bài đều có cùng các phần**: Đặt vấn đề, Khái niệm, Trong thực tế, Ý chính, Tự kiểm tra, Thuật ngữ chính và Đọc thêm. Thuật ngữ chính tự động trở thành thẻ ghi nhớ.
 
-**Nhãn trạng thái.** Nhãn "Bản nháp, chờ duyệt" nghĩa là bài đã được viết nhưng chưa có người duyệt ký duyệt. Cần đọc các bài này một cách thận trọng và báo lại nếu phát hiện sai sót.
+**Nhãn trạng thái.** Nhãn "AI soạn, chưa duyệt" nghĩa là bài do AI soạn và chưa được người có chuyên môn duyệt. Cần đọc các bài này một cách thận trọng và góp ý nếu phát hiện sai sót. Bài có nhãn "Đã duyệt" ghi rõ người duyệt và ngày duyệt ngay dưới tên bài.
 
 ## Trong thực tế
 
@@ -76,7 +76,7 @@ Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện
 | Thuật ngữ | Cách hiểu thường gặp | Nghĩa đúng |
 | --- | --- | --- |
 | Lộ trình | Một kho tài liệu riêng | Thứ tự giai đoạn khuyến nghị cho vai trò của bạn, bên cạnh phần lõi chung |
-| Bản nháp | Chưa hoàn chỉnh | Bài đã viết, đang chờ người duyệt ký duyệt |
+| AI soạn, chưa duyệt | Bài chưa hoàn chỉnh | Bài đã viết đầy đủ bằng AI, đang chờ người có chuyên môn duyệt |
 
 ## Đọc thêm
 

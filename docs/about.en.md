@@ -2,7 +2,7 @@
 
 Tuberculosis from Scratch is the OUCRU TB knowledge library: a free, bilingual reference for bioinformaticians, microbiologists and clinicians. It is a knowledge resource with interactive quizzes, cases and flashcards, and no programming.
 
-Readings are written by the team and checked by group-leader reviewers before they are marked Reviewed. Draft readings are shown with a badge.
+Readings are written by AI. Those no expert has checked yet carry the badge "AI-written, not reviewed"; reviewed readings name the reviewer and the date.
 
 This library is for education. It does not replace national or local guidelines or clinical judgement.
 

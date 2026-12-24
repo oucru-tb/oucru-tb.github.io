@@ -2,7 +2,7 @@
 
 Bệnh lao từ cơ bản là kho tổng hợp tài liệu kiến thức về bệnh lao của OUCRU: chương trình song ngữ miễn phí cho chuyên gia tin sinh học, vi sinh và bác sĩ lâm sàng. Đây là tài liệu kiến thức với câu hỏi, ca bệnh và thẻ ghi nhớ tương tác, không có lập trình.
 
-Các bài do nhóm biên soạn và được trưởng nhóm duyệt trước khi chuyển sang trạng thái Đã duyệt. Bài nháp được gắn nhãn.
+Các bài do AI soạn. Bài chưa được người có chuyên môn duyệt mang nhãn "AI soạn, chưa duyệt"; bài đã duyệt ghi rõ người duyệt và ngày duyệt.
 
 Kho tài liệu chỉ nhằm mục đích giáo dục, không thay thế hướng dẫn quốc gia, hướng dẫn tại cơ sở hay đánh giá lâm sàng.
 

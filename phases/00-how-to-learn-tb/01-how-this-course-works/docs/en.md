@@ -27,7 +27,7 @@ Bioinformaticians, microbiologists and clinicians start from very different plac
 
 **Every lesson has the same sections**: The problem, The concept, See it in practice, Take it away, Check yourself, Key terms and Further reading. Key terms become flashcards automatically.
 
-**Status badges.** "Draft, awaiting review" means the lesson is written but not yet signed off by a reviewer. Treat drafts with care, and report errors.
+**Status badges.** "AI-written, not reviewed" means that AI wrote the reading and no expert has signed it off yet. Treat these readings with care, and report errors. "Reviewed" readings show the reviewer and the date under the title.
 
 ## See it in practice
 
@@ -76,7 +76,7 @@ Try each interactive component below. They appear throughout the library.
 | Term | What people often say | What it actually means |
 | --- | --- | --- |
 | Track | A separate library | A recommended order of phases for your role, on top of the shared core |
-| Draft | Unfinished | Written lesson awaiting reviewer sign-off |
+| AI-written, not reviewed | Unfinished | A complete reading written by AI that still awaits expert sign-off |
 
 ## Further reading
 

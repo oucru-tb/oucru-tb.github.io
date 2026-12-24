@@ -40,7 +40,7 @@
       mine: 'Góp ý của tôi', export: 'Xuất ra file CSV', clear: 'Xóa hết', none: 'Chưa có góp ý nào.',
       count: function (n) { return n + ' góp ý đã lưu trong trình duyệt này'; },
       rvTitle: 'Duyệt bài này',
-      rvIntro: 'Dành cho chuyên gia được phân công duyệt. Xác nhận của bạn được gửi tới ban biên tập cùng với tên và đơn vị.',
+      rvIntro: 'Dành cho chuyên gia được phân công duyệt. Xác nhận được gửi tới ban biên tập. Khi bài được đánh dấu đã duyệt, họ tên, đơn vị và ngày duyệt sẽ hiện công khai trên trang.',
       rvBtn: 'Duyệt bài này',
       rvName: 'Họ và tên người duyệt',
       rvRole: 'Chức danh và đơn vị',
@@ -64,7 +64,7 @@
       mine: 'My feedback', export: 'Export as CSV', clear: 'Clear all', none: 'No feedback saved yet.',
       count: function (n) { return n + ' saved in this browser'; },
       rvTitle: 'Review this reading',
-      rvIntro: 'For the expert assigned to review. Your sign-off is sent to the editorial team with your name and affiliation.',
+      rvIntro: 'For the expert assigned to review. Your sign-off goes to the editorial team. Once the reading is marked as reviewed, your name, affiliation and the date are shown publicly on the page.',
       rvBtn: 'Review this reading',
       rvName: 'Reviewer name',
       rvRole: 'Role and affiliation',
@@ -260,6 +260,13 @@
     return m ? m[1] : '';
   }
 
+  // The line the editor pastes into reviews.txt to mark the reading as reviewed.
+  function reviewLine(id, name, role) {
+    var d = new Date(), two = function (n) { return (n < 10 ? '0' : '') + n; };
+    var cell = function (s) { return s.replace(/[|\s]+/g, ' ').trim(); };
+    return [id, two(d.getDate()) + '/' + two(d.getMonth() + 1) + '/' + d.getFullYear(), cell(name), cell(role)].join(' | ');
+  }
+
   function openReview() {
     var w = where(), id = lessonId();
     modal.innerHTML = '<div class="fb-box" role="dialog" aria-modal="true" aria-labelledby="rv-h"><h3 id="rv-h">' + esc(t('rvTitle')) + '</h3>' +
@@ -291,7 +298,7 @@
       if (vi > 0 && !msg) { status.textContent = t('rvNeedMsg'); status.className = 'fb-status bad'; return; }
       var rec = {
         at: new Date().toISOString(),
-        passage: 'DUYỆT BÀI · ' + role,
+        passage: vi === 0 && id ? reviewLine(id, name, role) : 'DUYỆT BÀI · ' + role,
         lesson: lessonId() || w.page,
         title: w.title,
         type: 'Duyệt bài: ' + verdict,

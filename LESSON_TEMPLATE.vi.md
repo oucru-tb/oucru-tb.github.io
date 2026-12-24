@@ -26,7 +26,7 @@ Sao chép một thư mục bài đọc và điền nội dung. Mỗi bài phải
 **Bài cần đọc trước:** 02-01
 **Thời gian:** ~60 phút
 **Phiên bản hướng dẫn:** Hướng dẫn hợp nhất của WHO, Mô-đun 4, 2025 (chỉ bài lâm sàng)
-**Trạng thái:** Đang lên kế hoạch | Bản nháp | Đã duyệt
+**Trạng thái:** Đang lên kế hoạch | Bản nháp
 **Người duyệt:** tên, sau khi duyệt
 ```
 

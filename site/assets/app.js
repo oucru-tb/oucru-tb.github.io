@@ -22,7 +22,10 @@
       tracksTitle: 'Tracks by job role', tracksLead: 'Everyone starts with the same shared core, phases 00 to 03, then follows the readings chosen for their job.',
       curriculum: 'Curriculum', all: 'View all phases',
       written: 'written', yours: 'completed by you', phase: 'Phase', lesson: 'Reading',
-      planned: 'Planned', draft: 'Draft, awaiting review', reviewed: 'Reviewed',
+      planned: 'Planned', draft: 'AI-written, not reviewed', reviewed: 'Reviewed',
+      draftNote: 'AI wrote this reading and no expert has reviewed it yet. Check the original sources before you rely on it.',
+      reviewedBy: 'Reviewed by', reviewedOn: 'on',
+      report: 'Found a mistake? Select the passage, then choose Feedback.',
       plannedTitle: 'This reading is planned', plannedText: 'It has not been written yet.',
       viMissing: 'The Vietnamese version of this reading is not written yet, so the English version is shown.',
       enMissing: 'The English version of this reading is not written yet, so the Vietnamese version is shown.',
@@ -51,7 +54,10 @@
       tracksTitle: 'Lộ trình theo vị trí công việc', tracksLead: 'Tất cả bắt đầu với phần lõi chung, Giai đoạn 00 đến 03, sau đó đọc các bài được chọn cho công việc của mình.',
       curriculum: 'Chương trình', all: 'Xem tất cả giai đoạn',
       written: 'đã viết', yours: 'bạn đã hoàn thành', phase: 'Giai đoạn', lesson: 'Bài',
-      planned: 'Kế hoạch', draft: 'Bản nháp, chờ duyệt', reviewed: 'Đã duyệt',
+      planned: 'Kế hoạch', draft: 'AI soạn, chưa duyệt', reviewed: 'Đã duyệt',
+      draftNote: 'Bài do AI soạn và chưa được người có chuyên môn duyệt. Cần đối chiếu với tài liệu gốc trước khi áp dụng.',
+      reviewedBy: 'Người duyệt:', reviewedOn: 'ngày duyệt',
+      report: 'Nếu thấy chỗ sai, hãy bôi đen đoạn đó rồi chọn Góp ý.',
       plannedTitle: 'Bài đọc này đang được lên kế hoạch', plannedText: 'Bài chưa được viết.',
       viMissing: 'Bản tiếng Việt của bài này chưa được viết, nên đang hiển thị bản tiếng Anh.',
       enMissing: 'Bản tiếng Anh của bài này chưa được viết, nên đang hiển thị bản tiếng Việt.',
@@ -448,6 +454,12 @@
   var main = $('#main');
   function setTitle(s) { document.title = (s ? s + ' | ' : '') + (lang === 'vi' ? 'Bệnh lao từ cơ bản' : 'Tuberculosis from Scratch'); }
   function statusChip(st) { return '<span class="chip ' + (st === 'reviewed' ? 'ok' : st === 'draft' ? 'blue' : '') + '">' + esc(t(st)) + '</span>'; }
+  function reviewNote(l, st) {
+    if (st === 'planned') return '';
+    var r = l.review, ok = st === 'reviewed' && r;
+    var who = ok ? t('reviewedBy') + ' ' + r.by + ', ' + r.role + (lang === 'vi' ? '; ' : ' ') + t('reviewedOn') + ' ' + r.date.split('-').reverse().join('/') + '.' : t('draftNote');
+    return '<p class="review-note' + (ok ? ' ok' : '') + '">' + esc(who) + ' <span class="review-report">' + esc(t('report')) + '</span></p>';
+  }
   function phaseStats(p) {
     var n = p.lessons.length, w = p.lessons.filter(function (l) { return isWritten(l); }).length, m = p.lessons.filter(function (l) { return done[l.id]; }).length;
     return { n: n, w: w, m: m };
@@ -561,7 +573,7 @@
     h += '<h1>' + esc(parts.title || L(l.title)) + '</h1><div class="meta"><span class="chip blue">' + esc(t('type')[l.type]) + '</span><span class="chip">' + l.mins + ' ' + t('minutes') + '</span>' + statusChip(l.status[use]) + ((parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn'] || '[').charAt(0) !== '[' ? '<span class="chip">' + esc(parts.meta['Guideline version'] || parts.meta['Phiên bản hướng dẫn']) + '</span>' : '') + '</div>';
     var pre = parts.meta['Prerequisites'] || parts.meta['Bài cần học trước'];
     if (pre && !/^\[/.test(pre)) h += '<p class="muted prereq" style="font-size:13px">' + esc(lang === 'vi' ? 'Cần đọc trước: ' : 'Prerequisites: ') + esc(pre).replace(/\b(\d\d-\d\d)\b/g, function (m) { return byId[m] ? '<a href="#/lesson/' + m + '">' + m + ' ' + esc(L(byId[m].title)) + '</a>' : m; }) + '</p>';
-    h += note;
+    h += reviewNote(l, l.status[use]) + note;
     if (!anyWritten(l)) {
       var inTracks = Object.keys(D.paths).filter(function (k) { return trackLessons(D.paths[k]).indexOf(l) >= 0; });
       var ready = p.lessons.filter(function (x) { return anyWritten(x); });

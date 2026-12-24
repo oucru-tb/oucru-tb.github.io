@@ -525,3 +525,9 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .hero-credit { margin: 10px 0 0; font-size: 11.5px; color: var(--ink-soft); text-align: right; }
 @media (max-width: 420px) { .hero-tile img { height: 72px; } .hero-tile figcaption { font-size: 12.5px; } }
 @media (max-width: 600px) { .chip { white-space: normal; max-width: 100%; } }
+
+/* review status under the title of a reading */
+.review-note { margin: 12px 0 18px; padding: 8px 14px; border-left: 4px solid var(--warn); background: var(--warn-tint); font-size: 14.5px; line-height: 1.55; }
+.review-note.ok { border-color: var(--ok); background: var(--tint); }
+.review-report { color: var(--ink-mute); }
+@media print { .review-report { display: none; } }

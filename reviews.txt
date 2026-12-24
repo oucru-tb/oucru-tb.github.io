@@ -1,0 +1,17 @@
+# BÀI ĐÃ DUYỆT / REVIEWED READINGS
+#
+# Mỗi dòng là một bài đã được người có chuyên môn duyệt (cả bản tiếng Việt và tiếng Anh):
+#
+#   mã bài | ngày duyệt | người duyệt | chức danh và đơn vị
+#
+# Ví dụ (dòng bắt đầu bằng dấu # không có tác dụng):
+#   05-03 | 24/12/2026 | Họ và tên | Chức danh, đơn vị
+#
+# Đánh dấu đã duyệt: thêm một dòng ở cuối tệp. Bỏ duyệt: xóa dòng đó.
+# Bài không có trong danh sách sẽ hiện "AI soạn, chưa duyệt".
+# Nếu nội dung chuyên môn của bài thay đổi sau khi duyệt, hãy xóa dòng của bài cho đến khi được duyệt lại.
+# Viết sai mẫu thì trang web giữ nguyên bản cũ, và GitHub báo dòng cần sửa ở mục Actions.
+#
+# One reading per line: reading id | date (DD/MM/YYYY) | reviewer | role and affiliation.
+# Add a line to mark a reading as reviewed, delete it to undo.
+
