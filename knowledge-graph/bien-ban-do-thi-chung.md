@@ -215,6 +215,18 @@ Người dùng tải lên 22 tệp PDF trong danh sách 43 bài cần toàn văn
 
 21 bài trong danh sách 43 bài vẫn chưa có toàn văn, trong đó 14 bài thuộc nhóm Nature.
 
+## Nối các cặp quan hệ trái chiều (25/12/2026)
+
+Rà toàn bộ đồ thị tìm những cặp quan hệ nối cùng một cặp khái niệm nhưng mang hai loại quan hệ ngược nhau (`models` và `not_model`, `detects` và `misses`, `predicts` và `not_predict`, `promotes` và `limits`). Tìm được 10 cặp, trong đó 5 cặp đã có trường `see_also`; 5 cặp còn lại nay đã được nối hai chiều:
+
+- `p03e035` và `p03e082`: TNF vừa thúc đẩy vừa hạn chế hoại tử đại thực bào.
+- `p03e091` và `p10e145`: cấu trúc giống u hạt trong ống nghiệm tái hiện được giai đoạn sớm nhưng không tái hiện được động học và độ bền của u hạt.
+- `p03e094` và `p10e131`: quần thể chuột đa dạng di truyền tái hiện được khác biệt di truyền của vật chủ, còn từng dòng chuột thuần thì không.
+- `p08e022` và `p10e148`: mô hình chuột nhắt vừa mô phỏng được vừa không mô phỏng được bệnh lao, tùy đặc điểm.
+- `p10e096` và `p10e100`: biến thể vùng khởi động LTA4H dự báo đáp ứng dexamethasone trong một số nghiên cứu nhưng không dự báo được trong thử nghiệm pha 3.
+
+Người đọc gặp một quan hệ trong cặp sẽ thấy đường dẫn sang quan hệ kia.
+
 ## Danh sách quan hệ mới và câu trích
 
 Phần dưới đây ghi lại nội dung ở lần trích đầu tiên. Với các quan hệ đã sửa sau
