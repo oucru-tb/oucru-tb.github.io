@@ -6,7 +6,8 @@
    - thêm một mục "Đồ thị" trỏ tới trang danh sách công cụ (#/graph-tools),
    - hiện một thanh con để chuyển qua lại giữa các công cụ.
 
-   Mọi địa chỉ cũ (#/graph, #/mutations, #/gaps, #/check, #/paths) giữ nguyên,
+   Mọi địa chỉ cũ (#/graph, #/mutations, #/gaps, #/paths) giữ nguyên; #/check nay
+   chuyển về trang công cụ, vì phần kiểm chứng chỉ còn trong khung hỏi đáp,
    nên các liên kết đã đặt trong bài đọc hay đã gửi đi không bị hỏng. */
 (function () {
   'use strict';
@@ -29,9 +30,6 @@
     { href: '#/mutations', re: /^#\/mutations(\/|$)/,
       vi: ['Đột biến', 'Tra một gen hoặc một đột biến để xem WHO xếp vào nhóm nào đối với từng thuốc.'],
       en: ['Mutations', 'Look up a gene or mutation and see how WHO grades it for each drug.'] },
-    { href: '#/check', re: /^#\/check(\/|$)/,
-      vi: ['Kiểm chứng', 'Gõ một câu khẳng định, xem đồ thị ủng hộ, nói ngược lại hay không có dữ liệu.'],
-      en: ['Check a claim', 'Type a statement and see whether the graph supports it, opposes it, or holds nothing.'] },
     { href: '#/paths', re: /^#\/paths(\/|$)/,
       vi: ['Đường đi', 'Nối hai khái niệm qua hai hoặc ba bước, mỗi bước kèm câu trích của bài báo.'],
       en: ['Paths', 'Join two concepts in two or three steps, each with the paper quotation.'] },
@@ -42,14 +40,22 @@
 
   var T = {
     vi: { nav: 'Đồ thị', title: 'Công cụ đồ thị kiến thức',
-      lead: 'Năm công cụ dùng chung một đồ thị kiến thức, trong đó mỗi quan hệ đều kèm câu trích nguyên văn của bài báo. Bản đồ và tra cứu đột biến là nơi xem dữ liệu; kiểm chứng, đường đi và chỗ trống là nơi dùng dữ liệu đó để trả lời một câu hỏi cụ thể.',
+      lead: 'Bốn công cụ dùng chung một đồ thị kiến thức, trong đó mỗi quan hệ đều kèm câu trích nguyên văn của bài báo. Bản đồ và tra cứu đột biến là nơi xem dữ liệu; đường đi và chỗ trống là nơi dùng dữ liệu đó để trả lời một câu hỏi cụ thể.',
       all: 'Công cụ đồ thị', open: 'Mở' },
     en: { nav: 'Graph', title: 'Knowledge graph tools',
-      lead: 'Five tools over one knowledge graph in which every relation carries the words of its paper. The map and the mutation lookup show the data; the claim check, the paths and the gaps put it to work on a question.',
+      lead: 'Four tools over one knowledge graph in which every relation carries the words of its paper. The map and the mutation lookup show the data; the paths and the gaps put it to work on a question.',
       all: 'Graph tools', open: 'Open' }
   };
   function t(k) { var v = T[lang()][k]; return v === undefined ? T.en[k] : v; }
   function app(a) { return a[lang()] || a.en; }
+
+  /* Trang Kiểm chứng đã bỏ; địa chỉ cũ đưa về trang công cụ để liên kết không hỏng. */
+  function redirectOld() {
+    if (/^#\/check(\/|$)/.test(location.hash || '')) { location.replace(HUB); return true; }
+    return false;
+  }
+  window.addEventListener('hashchange', redirectOld);
+  redirectOld();
 
   function hubHere() { return (location.hash || '').indexOf(HUB) === 0; }
   function inside() { return hubHere() || APPS.some(function (a) { return a.re.test(location.hash || ''); }); }

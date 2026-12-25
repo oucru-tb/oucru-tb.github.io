@@ -82,7 +82,8 @@
     ['recommended_for', 'not_recommended'], ['noninferior', 'not_noninferior'],
     ['limits', 'promotes'], ['inhibits', 'activates'], ['inhibits', 'promotes'],
     ['activates', 'no_effect'], ['improves', 'no_effect'], ['reduces', 'promotes'],
-    ['penetrates', 'poor_penetrates'], ['treats', 'not_recommended'], ['required_for', 'no_effect']
+    ['penetrates', 'poor_penetrates'], ['treats', 'not_recommended'], ['required_for', 'no_effect'],
+    ['promotes', 'no_effect'], ['promotes', 'no_effect_full'], ['reduces', 'no_effect'], ['reduces', 'no_effect_full'], ['treats', 'no_effect'], ['treats', 'no_effect_full'], ['predicts', 'no_effect'], ['causes', 'no_effect'], ['limits', 'no_effect'], ['inhibits', 'no_effect'], ['detects', 'no_effect'], ['cross_res', 'no_resistance'], ['improves', 'no_effect_full'], ['improves', 'not_noninferior']
   ];
   function opposites(rel) {
     var out = [];
@@ -365,12 +366,17 @@
 
   /* Câu hỏi hay câu khẳng định. Khung hỏi đáp dùng hàm này để biết khi nào nên
      tra thẳng trong đồ thị thay vì hỏi Claude. */
-  var ASK = /(^| )(gi|nao|sao|the nao|bao nhieu|bao lau|khi nao|o dau|ai|lieu|co phai|phai khong|khong\?|vi sao|ra sao|cach nao|lam sao)( |$)|(^| )(what|how|why|which|when|who|where|whose|whether|does|do|did|is|are|was|were|can|could|should|would|will|may|might)( |$)/;
+  /* Từ để hỏi tiếng Việt phải so khớp khi còn dấu: bỏ dấu thì "não" thành "nao",
+     trùng với "nào", nên câu "viêm màng não" sẽ bị nhận nhầm là câu hỏi. */
+  var ASK_VI = /(^|[^a-zà-ỹ])(gì|nào|sao|thế nào|bao nhiêu|bao lâu|khi nào|ở đâu|ai|liệu|có phải|phải không|vì sao|ra sao|cách nào|làm sao)([^a-zà-ỹ]|$)/;
+  /* Từ để hỏi tiếng Anh cũng so khớp khi còn dấu, vì bỏ dấu thì "cần" thành "can". */
+  var ASK_EN = /(^|[^a-zà-ỹ])(what|how|why|which|when|who|where|whose|whether|does|do|did|is|are|was|were|can|could|should|would|will|may|might)([^a-zà-ỹ]|$)/;
   function looksLikeClaim(text) {
     var s = String(text || '').trim();
     if (!s || /\?\s*$/.test(s)) return false;
+    var low = ' ' + s.toLowerCase() + ' ';
+    if (ASK_VI.test(low) || ASK_EN.test(low)) return false;
     var b = ' ' + bare(s).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
-    if (ASK.test(b)) return false;
     return b.trim().split(' ').length >= 4;
   }
 
@@ -386,38 +392,9 @@
       return { out: out, html: resultHtml(out), verdict: out.verdict, rows: out.rows.length };
     });
   }
-  window.TB_VERIFY = { looksLikeClaim: looksLikeClaim, check: api, href: '#/check' };
+  /* Trang Kiểm chứng đã bỏ theo yêu cầu; tệp này nay chỉ còn là phần tính toán
+     cho khung hỏi đáp. Các hàm dựng giao diện bên trên giữ lại để khung hỏi đáp
+     dùng chung cách trình bày kết quả, không còn tự mở trang riêng. */
+  window.TB_VERIFY = { looksLikeClaim: looksLikeClaim, check: api };
 
-  /* ---------- gắn vào thanh điều hướng và địa chỉ ---------- */
-  function here() { return /^#\/check(\/|$)/.test(location.hash || ''); }
-  function route() {
-    if (!here()) return;
-    if (!G) {
-      if (window.TB_GRAPH && window.TB_ASK_GRAPH) {
-        window.TB_ASK_GRAPH.load().then(function () { prepare(window.TB_GRAPH); route(); });
-        return;
-      }
-      $('#main').innerHTML = '<p class="kg-empty">' + esc(t('loading')) + '</p>';
-      if (loading) return;
-      loading = true;
-      var go = window.TB_ASK_GRAPH ? window.TB_ASK_GRAPH.load() : Promise.reject();
-      go.then(function (ok) {
-        loading = false;
-        if (!ok || !window.TB_GRAPH) throw new Error('no graph');
-        prepare(window.TB_GRAPH);
-        route();
-      }).catch(function () {
-        loading = false;
-        if (here()) $('#main').innerHTML = '<p class="kg-empty">' + esc(t('fail')) + '</p>';
-      });
-      return;
-    }
-    render();
-    window.scrollTo(0, 0);
-  }
-
-  window.addEventListener('hashchange', function () { setTimeout(route, 0); });
-  $$('.lang-switch button').forEach(function (b) { b.addEventListener('click', function () { setTimeout(route, 0); }); });
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(route, 0); });
-  else setTimeout(route, 0);
 })();

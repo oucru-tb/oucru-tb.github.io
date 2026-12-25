@@ -13,8 +13,8 @@
       intro: 'Câu trả lời do Claude Haiku viết, chỉ dựa trên các bài đọc và đồ thị kiến thức của trang, có kèm đoạn gốc để đối chiếu. Mỗi câu hỏi được trả lời riêng, không nối tiếp câu trước.',
       safe: 'Không nhập họ tên, ngày sinh, số hồ sơ hay kết quả xét nghiệm của một người cụ thể. Câu hỏi được gửi tới dịch vụ Claude ở ngoài đơn vị.',
       ph: 'Nhập câu hỏi, hoặc một câu khẳng định để kiểm chứng…',
-      fromGraph: 'Đây là một câu khẳng định, nên trang tra thẳng trong đồ thị kiến thức trước. Phần này không qua Claude:',
-      openCheck: 'Mở trang Kiểm chứng', fromReadings: 'Claude trả lời cùng câu này từ các bài đọc:',
+      fromGraph: 'Đây là một câu khẳng định, nên câu này được tra thẳng trong đồ thị kiến thức trước. Phần dưới đây không qua Claude:',
+      fromReadings: 'Claude trả lời cùng câu này từ các bài đọc:',
       warn: 'Không nhập thông tin người bệnh. Câu hỏi được gửi ra ngoài đơn vị.',
       send: 'Gửi câu hỏi', wait: 'Đang tìm trong kho và viết câu trả lời…',
       codeLbl: 'Mã truy cập', codeHelp: 'Nhập mã do người quản lý kho tài liệu cung cấp. Mã được lưu trên thiết bị này.', codeBtn: 'Lưu mã', codeChange: 'Đổi mã',
@@ -43,7 +43,7 @@
       safe: 'Do not enter the name, date of birth, record number or test results of any one person. The question is sent to the Claude service, outside your institution.',
       ph: 'Type a question, or a claim to check…',
       fromGraph: 'This is a statement, so the graph is searched first. This part does not go through Claude:',
-      openCheck: 'Open the claim check page', fromReadings: 'Claude answers the same sentence from the readings:',
+      fromReadings: 'Claude answers the same sentence from the readings:',
       warn: 'No patient information. Questions are sent outside your institution.',
       send: 'Send question', wait: 'Searching the library and writing an answer…',
       codeLbl: 'Access code', codeHelp: 'Enter the code given to you by the person who runs this library. It is stored on this device.', codeBtn: 'Save code', codeChange: 'Change code',
@@ -191,10 +191,6 @@
     var box = el('div', 'ask-verdict');
     box.innerHTML = r.html;
     out.appendChild(box);
-    var row = el('p', 'ask-after');
-    var a = el('a', 'ask-link2', L.openCheck); a.href = '#/check';
-    row.appendChild(a);
-    out.appendChild(row);
     out.appendChild(el('p', 'ask-sub ask-second', L.fromReadings));
     var sub = el('div');
     out.appendChild(sub);

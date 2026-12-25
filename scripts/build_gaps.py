@@ -53,6 +53,20 @@ OPPOSITE = [
     ("penetrates", "poor_penetrates"),
     ("treats", "not_recommended"),
     ("required_for", "no_effect"),
+    ("promotes", "no_effect"),
+    ("promotes", "no_effect_full"),
+    ("reduces", "no_effect"),
+    ("reduces", "no_effect_full"),
+    ("treats", "no_effect"),
+    ("treats", "no_effect_full"),
+    ("predicts", "no_effect"),
+    ("causes", "no_effect"),
+    ("limits", "no_effect"),
+    ("inhibits", "no_effect"),
+    ("detects", "no_effect"),
+    ("cross_res", "no_resistance"),
+    ("improves", "no_effect_full"),
+    ("improves", "not_noninferior"),
 ]
 OPP = {tuple(sorted(p)) for p in OPPOSITE}
 

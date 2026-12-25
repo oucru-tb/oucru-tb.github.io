@@ -16,7 +16,7 @@ và 807 tài liệu. Toàn bộ do mô hình ngôn ngữ thực hiện.
 ## Giới hạn
 
 - 264 quan hệ có câu trích lấy từ phần tóm tắt vì không có toàn văn; 2160 quan hệ trích từ toàn văn.
-- 54 quan hệ được đánh dấu `human_check`: câu trích đúng nhưng khái niệm ở một đầu rộng hoặc hẹp hơn bằng chứng, cần người chuyên môn xem lại.
+- 57 quan hệ được đánh dấu `human_check`: câu trích đúng nhưng khái niệm ở một đầu rộng hoặc hẹp hơn bằng chứng, cần người chuyên môn xem lại.
 - Mọi quan hệ nay đều đã được đọc lại lần hai và đều có câu trích đã đối chiếu, nhưng vẫn chưa có người chuyên môn duyệt.
 - Các thuốc mới thêm chưa có mã ChEMBL vì dịch vụ tra cứu không phản hồi.
 
@@ -231,6 +231,11 @@ Hai quan hệ sau được sửa thêm:
 
 - `p03e318` (số lượng CD4 thấp và bệnh lao, theo Bucsan 2019 trên khỉ): loại quan hệ đổi từ `not_predict` sang `no_effect`, ghi chú nêu rõ đây là thí nghiệm cạn kiệt CD4 bằng kháng thể trên khỉ nhiễm lao tiềm ẩn, không mâu thuẫn với nguy cơ tăng ở người trong `p03e123`. Hai quan hệ đã nối `see_also`. Đánh dấu `human_check` vì nút đích `pheno:active` rộng hơn bằng chứng, có thể cần nút riêng cho tái hoạt lao.
 - `p09e056` (dấu ấn RNA trong máu và lao giai đoạn khởi phát): câu trích cũ nói độ chính xác giảm dần và không đạt ngưỡng của WHO trong 2 năm, tức ngược với loại quan hệ `predicts` và trùng ý `p10e162`. Thay bằng câu trong phần Interpretation của chính bài đó: dấu ấn phản ánh nguy cơ ngắn hạn và chỉ vượt ngưỡng của WHO khi áp dụng cho khoảng 3 đến 6 tháng.
+
+## Hai cặp trái chiều bề ngoài (25/12/2026)
+
+- `p03e143` và `p10e099` (dexamethasone và tử vong): không mâu thuẫn, mà khác quần thể. `p03e143` là thử nghiệm ACT HIV trên 520 người lớn viêm màng não lao **có HIV** tại Việt Nam và Indonesia, không thấy lợi ích. `p10e099` là phân tích gộp dữ liệu từng bệnh nhân của 1.149 người lớn Việt Nam, **chủ yếu không nhiễm HIV**, thấy giảm tử vong. Đã nối `see_also` hai chiều, ghi rõ quần thể trong ghi chú, và đánh dấu `human_check` hỏi có nên tách nút theo tình trạng HIV.
+- `p03e053` và `p03e333` (bẫy ngoại bào của bạch cầu trung tính và vi khuẩn lao): cùng chiều, chỉ khác mức bằng chứng. Bài tổng quan nói bẫy ngoại bào không trực tiếp diệt vi khuẩn; số liệu trên chuột C3HeB/FeJ cho thấy bẫy ngoại bào còn giúp vi khuẩn phát triển. Đã nối `see_also` hai chiều và ghi rõ trong ghi chú.
 
 ## Danh sách quan hệ mới và câu trích
 
