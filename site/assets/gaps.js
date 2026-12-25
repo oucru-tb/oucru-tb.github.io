@@ -256,21 +256,7 @@
 
   /* ---------- gắn vào thanh điều hướng và địa chỉ ---------- */
   function here() { return /^#\/gaps(\/|$)/.test(location.hash || ''); }
-  function addNav() {
-    var nav = $('#nav');
-    if (!nav) return;
-    var a = $('#nav a.gp-nav');
-    if (!a) {
-      a = document.createElement('a');
-      a.className = 'gp-nav';
-      a.href = '#/gaps';
-      nav.appendChild(a);
-    }
-    a.textContent = t('nav');
-    a.className = 'gp-nav' + (here() ? ' active' : '');
-  }
   function route() {
-    addNav();
     if (!here()) return;
     if (!D) {
       if (window.TB_GAPS) D = window.TB_GAPS;

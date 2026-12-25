@@ -8,6 +8,15 @@ Cách hoạt động:
 2. Cloudflare kiểm tra mã truy cập và số lượt hỏi, tự tải nội dung các bài và quan hệ đó từ trang web, rồi gửi cho Claude.
 3. Trang hiện câu trả lời kèm đoạn gốc và liên kết về bài. Với quan hệ trong đồ thị, trang hiện câu trích nguyên văn và liên kết tới bài báo gốc.
 
+### Đánh dấu phần không có nguồn
+
+Claude dẫn đoạn gốc cho từng ý trong câu trả lời. Phần nào Claude không dẫn được
+đoạn nào thì phần đó do mô hình tự viết. `src/logic.js` bọc phần đó trong hai dấu
+`⟪ ⟫` và trả về số lần xuất hiện ở trường `unsourced`; `site/assets/ask.js` hiện
+phần đó với gạch chân mờ, kèm một dòng nhắc người đọc kiểm tra kỹ. Câu trả lời
+không dẫn được đoạn nào từ đầu đến cuối vẫn bị thay bằng thông báo không tìm thấy
+như trước.
+
 ### Phần đồ thị kiến thức
 
 - `site/assets/ask-graph.js` nhận ra khái niệm trong câu hỏi và chọn quan hệ. Câu hỏi không nhắc đến khái niệm nào trong đồ thị thì được trả lời từ bài đọc như trước.

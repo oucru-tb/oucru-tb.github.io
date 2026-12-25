@@ -283,21 +283,7 @@
 
   /* ---------- gắn vào thanh điều hướng và địa chỉ ---------- */
   function here() { return /^#\/paths(\/|$)/.test(location.hash || ''); }
-  function addNav() {
-    var nav = $('#nav');
-    if (!nav) return;
-    var a = $('#nav a.pt-nav');
-    if (!a) {
-      a = document.createElement('a');
-      a.className = 'pt-nav';
-      a.href = '#/paths';
-      nav.appendChild(a);
-    }
-    a.textContent = t('nav');
-    a.className = 'pt-nav' + (here() ? ' active' : '');
-  }
   function route() {
-    addNav();
     if (!here()) return;
     if (!G) {
       $('#main').innerHTML = '<p class="kg-empty">' + esc(t('loading')) + '</p>';

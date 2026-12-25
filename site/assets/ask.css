@@ -46,3 +46,5 @@
 .ask-link { background: none; border: 0; padding: 6px 0; font: 13px var(--font-body); color: var(--ink-mute); text-decoration: underline; cursor: pointer; }
 @media (max-width: 760px) { .ask-box { inset: 0; width: 100%; height: 100dvh; border: 0; border-radius: 0; } }
 @media print { .ask-fab, .ask-box { display: none; } }
+/* Phần câu trả lời không dẫn được đoạn gốc: do mô hình viết thêm. */
+.ask-guess { text-decoration: underline dotted var(--ink-mute); text-underline-offset: 3px; color: var(--ink-soft); }

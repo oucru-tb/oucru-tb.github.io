@@ -104,6 +104,9 @@ const DOSE_Q = /(^|[^\p{L}])(liều|liều lượng|dose|doses|dosage|dosing|mg|
 const DOSE_A = /\d\s*(mg|mcg|µg|g|viên|tablets?)(?![\p{L}])(?!\s*\/\s*(l|ml|dl|lít)(?![\p{L}]))/iu;
 export const isDose = (question, answer) => DOSE_Q.test(question.normalize('NFC')) || DOSE_A.test(answer);
 
+/* At least two words: punctuation or a blank line is not a statement. */
+const WORDS = /\p{L}[\p{L}\p{N}]*(\s|\s*[-,;:]\s*)\p{L}/u;
+
 export function readReply(msg, q, docs) {
   const related = docs.filter((d) => !d.graph).map(source);
   if (msg.stop_reason === 'refusal') return { status: 'declined', related };
@@ -132,16 +135,29 @@ export function readReply(msg, q, docs) {
         if (!marks.includes(seen.get(key))) marks.push(seen.get(key));
       }
     }
-    const text = b.text.replace(/[⟦⟧]/g, '');
+    const text = b.text.replace(/[⟦⟧⟪⟫]/g, '');
     /* Keep the mark next to the words it supports, before any line break. */
     const tail = marks.length ? /\s*$/.exec(text)[0] : '';
-    answer += text.slice(0, text.length - tail.length) + marks.map((n) => `⟦${n}⟧`).join('') + tail;
+    const body = text.slice(0, text.length - tail.length);
+    /* A run of words that Claude did not tie to a passage is the model's own
+       writing. It is wrapped in ⟪ ⟫ so that the page can mark it as such. */
+    if (marks.length || !WORDS.test(body)) {
+      answer += body + marks.map((n) => `⟦${n}⟧`).join('') + tail;
+    } else {
+      /* Spaces and line breaks stay outside the marks, so the page still
+         lays the answer out in the same paragraphs. */
+      const [, lead, core, trail] = /^(\s*)([\s\S]*?)(\s*)$/.exec(body);
+      answer += lead + '⟪' + core + '⟫' + trail + tail;
+    }
   }
+  /* Two uncited blocks in a row are one run. */
+  answer = answer.replace(/⟫(\s*)⟪/g, '$1');
   /* No passage behind the reply means it is not from the library. */
   if (!quotes.length) return { status: 'not_found', related };
   /* Of a relation, only the words of the paper are verbatim: the rest goes too. */
   if (isDose(q.question, answer)) {
     return { status: 'dose', quotes: quotes.map((x) => (x.relation ? { n: x.n, relation: { sources: x.relation.sources, lessons: x.relation.lessons } } : x)), related };
   }
-  return { status: 'ok', answer: answer.trim(), truncated: msg.stop_reason === 'max_tokens', quotes, related };
+  const unsourced = (answer.match(/⟪/g) || []).length;
+  return { status: 'ok', answer: answer.trim(), truncated: msg.stop_reason === 'max_tokens', unsourced, quotes, related };
 }

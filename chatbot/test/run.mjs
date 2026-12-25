@@ -20,7 +20,7 @@ const q = (question) => ({ question, ids: ['13-13'], lang: 'vi' });
 await ok('a reply with no citation counts as not found', () => assert.equal(readReply(msg([{ type: 'text', text: 'Theo hiểu biết của tôi…' }]), q('Lao là gì?'), docs).status, 'not_found'));
 await ok('thinking blocks are skipped, marks sit before line breaks', () => {
   const r = readReply(msg([{ type: 'thinking', thinking: '' }, { type: 'text', text: 'Câu một.\n', citations: [cite(1)] }, { type: 'text', text: 'Câu hai.' }]), q('Lao là gì?'), docs);
-  assert.equal(r.answer, 'Câu một.⟦1⟧\nCâu hai.'); assert.equal(r.quotes[0].section, 'Mục 1'); assert.equal(r.quotes[0].text, 'Đoạn một.');
+  assert.equal(r.answer, 'Câu một.⟦1⟧\n⟪Câu hai.⟫'); assert.equal(r.quotes[0].section, 'Mục 1'); assert.equal(r.quotes[0].text, 'Đoạn một.');
 });
 await ok('a dose in the reply removes the paraphrase and keeps the passage', () => {
   const r = readReply(msg([{ type: 'text', text: 'Dùng 300 mg mỗi ngày.', citations: [cite(2)] }]), q('Isoniazid dùng thế nào?'), docs);
@@ -29,6 +29,20 @@ await ok('a dose in the reply removes the paraphrase and keeps the passage', () 
 await ok('dose detection', () => {
   for (const s of ['Liều isoniazid là bao nhiêu?', 'liều dùng linezolid', 'What is the dose of rifapentine?', 'lieu dung isoniazid']) assert.ok(isDose(s, ''), s);
   for (const s of ['Trị liệu ngắn hạn là gì?', 'Tài liệu nào nói về lao?', 'Vật liệu nào?']) assert.ok(!isDose(s, 'CRP ngưỡng 5 mg/L; 1,0 µg/mL'), s);
+});
+await ok('words with no citation are marked as the model\u2019s own', () => {
+  const r = readReply(msg([{ type: 'text', text: 'Câu có nguồn.', citations: [cite(1)] }, { type: 'text', text: ' Câu này mô hình tự viết.' }]), q('Lao là gì?'), docs);
+  assert.equal(r.answer, 'Câu có nguồn.⟦1⟧ ⟪Câu này mô hình tự viết.⟫');
+  assert.equal(r.unsourced, 1);
+});
+await ok('two uncited blocks in a row are one run, punctuation is not', () => {
+  const r = readReply(msg([{ type: 'text', text: 'Có nguồn.', citations: [cite(1)] }, { type: 'text', text: ' Phần một.' }, { type: 'text', text: ' Phần hai.' }, { type: 'text', text: ' ' }]), q('Lao là gì?'), docs);
+  assert.equal(r.answer, 'Có nguồn.⟦1⟧ ⟪Phần một. Phần hai.⟫');
+  assert.equal(r.unsourced, 1);
+});
+await ok('an answer cited throughout has nothing marked', () => {
+  const r = readReply(msg([{ type: 'text', text: 'Một câu.', citations: [cite(1)] }]), q('Lao là gì?'), docs);
+  assert.equal(r.unsourced, 0); assert.ok(!/[⟪⟫]/.test(r.answer));
 });
 await ok('markers and refusals', () => {
   assert.equal(readReply(msg([{ type: 'text', text: 'PATIENT_ADVICE' }]), q('abc'), docs).status, 'patient');

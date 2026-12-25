@@ -364,21 +364,7 @@
 
   /* ---------- gắn vào thanh điều hướng và địa chỉ ---------- */
   function here() { return /^#\/check(\/|$)/.test(location.hash || ''); }
-  function addNav() {
-    var nav = $('#nav');
-    if (!nav) return;
-    var a = $('#nav a.vf-nav');
-    if (!a) {
-      a = document.createElement('a');
-      a.className = 'vf-nav';
-      a.href = '#/check';
-      nav.appendChild(a);
-    }
-    a.textContent = t('nav');
-    a.className = 'vf-nav' + (here() ? ' active' : '');
-  }
   function route() {
-    addNav();
     if (!here()) return;
     if (!G) {
       if (window.TB_GRAPH && window.TB_ASK_GRAPH) {

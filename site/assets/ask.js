@@ -17,6 +17,8 @@
       send: 'Gửi câu hỏi', wait: 'Đang tìm trong kho và viết câu trả lời…',
       codeLbl: 'Mã truy cập', codeHelp: 'Nhập mã do người quản lý kho tài liệu cung cấp. Mã được lưu trên thiết bị này.', codeBtn: 'Lưu mã', codeChange: 'Đổi mã',
       fromPaper: 'Câu trích từ bài báo', noted: 'Quan hệ do máy trích, chưa có người chuyên môn duyệt', once: 'mới trích một lần, chưa đọc lại lần hai', conflict: 'Các nghiên cứu cho kết quả khác nhau', abs: 'trích từ phần tóm tắt', evi: 'Bằng chứng từ', erratum: 'bài báo có đính chính', reads: 'Bài đọc',
+      guessTip: 'Phần này do mô hình viết thêm, không dẫn được đoạn gốc trong kho.',
+      guessNote: 'Phần gạch chân mờ là do mô hình viết thêm: kho tài liệu và đồ thị không có đoạn nào nói ý đó. Hãy kiểm tra kỹ phần này.',
       quotes: 'Đoạn gốc để đối chiếu', related: 'Bài có thể liên quan', openR: 'Mở bài đọc', draft: 'AI soạn, chưa duyệt',
       foot: 'Công cụ có thể sai. Hãy đối chiếu với đoạn gốc và hướng dẫn hiện hành trước khi sử dụng.',
       not_found: 'Không tìm thấy câu trả lời trong kho tài liệu.',
@@ -42,6 +44,8 @@
       send: 'Send question', wait: 'Searching the library and writing an answer…',
       codeLbl: 'Access code', codeHelp: 'Enter the code given to you by the person who runs this library. It is stored on this device.', codeBtn: 'Save code', codeChange: 'Change code',
       fromPaper: 'Quoted from the paper', noted: 'Relation extracted by machine, not reviewed by a specialist', once: 'extracted once, not yet read a second time', conflict: 'Studies disagree', abs: 'quoted from the abstract', evi: 'Evidence from', erratum: 'the paper has an erratum', reads: 'Readings',
+      guessTip: 'The model wrote this itself; no passage in the library backs it.',
+      guessNote: 'The faintly underlined words are the model\u2019s own: no passage in the library or the graph says this. Check them with care.',
       quotes: 'Original passages', related: 'Readings that may be related', openR: 'Open the reading', draft: 'AI-written, not reviewed',
       foot: 'This tool can be wrong. Check the original passage and current guidelines before use.',
       not_found: 'No answer to this was found in the library.',
@@ -183,7 +187,7 @@
   /* Model text is only ever added as text nodes. Handles paragraphs, short
      lists, bold and the ⟦n⟧ marks that point at a passage. */
   function rich(parent, text, aid) {
-    var list = null;
+    var list = null, st = { guess: false };
     /* A table row that the model copied as it stands. */
     text = text.replace(/ *\| */g, '; ');
     text.split(/\n+/).forEach(function (ln) {
@@ -191,19 +195,27 @@
       var m = /^\s*(?:[-*•]|\d+[.)])\s+(.*)$/.exec(ln), host;
       if (m) { var tag = /^\s*\d/.test(ln) ? 'ol' : 'ul'; if (!list || list.localName !== tag) { list = el(tag); parent.appendChild(list); } host = el('li'); list.appendChild(host); ln = m[1]; }
       else { list = null; host = el('p'); parent.appendChild(host); ln = ln.replace(/^#+\s*/, ''); }
-      inline(host, ln, aid);
+      inline(host, ln, aid, st);
     });
   }
 
-  function inline(host, text, aid) {
-    text.split(/(\*\*(?:[^*]|\*(?!\*))+\*\*|⟦\d+⟧)/).forEach(function (s) {
+  /* ⟪ ⟫ wrap the words Claude did not tie to a passage: the model's own
+     writing. They are shown apart, so a reader sees what has no source. */
+  function inline(host, text, aid, st) {
+    st = st || { guess: false };
+    var box = host;
+    var open = function () { if (st.guess && box === host) { box = el('span', 'ask-guess'); box.title = t().guessTip; host.appendChild(box); } };
+    open();
+    text.split(/(\*\*(?:[^*]|\*(?!\*))+\*\*|⟦\d+⟧|⟪|⟫)/).forEach(function (s) {
       var c = /^⟦(\d+)⟧$/.exec(s), b = /^\*\*([\s\S]+)\*\*$/.exec(s);
+      if (s === '⟪') { st.guess = true; open(); return; }
+      if (s === '⟫') { st.guess = false; box = host; return; }
       if (c) {
         var k = el('button', 'ask-cite', c[1]); k.type = 'button'; k.setAttribute('aria-label', t().quotes + ' ' + c[1]);
         k.onclick = function () { var x = document.getElementById(aid + '-' + c[1]); if (!x) return; x.closest('details').open = true; x.scrollIntoView({ block: 'nearest' }); x.focus(); };
-        host.appendChild(k);
-      } else if (b) { var g = el('strong'); host.appendChild(g); inline(g, b[1], aid); }
-      else if (s) host.appendChild(document.createTextNode(s));
+        box.appendChild(k);
+      } else if (b) { var g = el('strong'); box.appendChild(g); inline(g, b[1], aid, { guess: false }); }
+      else if (s) box.appendChild(document.createTextNode(s));
     });
   }
 
@@ -247,7 +259,11 @@
   function answer(out, d) {
     var L = t(), aid = 'ask-a' + (++nAns);
     out.textContent = '';
-    if (d.status === 'ok') { rich(out, d.answer, aid); if (d.truncated) out.appendChild(el('p', 'ask-note', L.truncated)); }
+    if (d.status === 'ok') {
+      rich(out, d.answer, aid);
+      if (d.unsourced) out.appendChild(el('p', 'ask-note', L.guessNote));
+      if (d.truncated) out.appendChild(el('p', 'ask-note', L.truncated));
+    }
     else out.appendChild(el('p', 'ask-note', L[d.status] || L.not_found));
     if (d.quotes) {
       var det = el('details', 'ask-quotes'); det.open = d.status === 'dose';
