@@ -1,8 +1,8 @@
 # Biên bản đồ thị kiến thức chung, phase 01 đến 14
 
-Ngày lập: 24/12/2026. Cập nhật lần ba ngày 25/12/2026 sau đợt đào sâu các bài về
-sinh học phân tử, sinh học tế bào và omics. Đồ thị có 970 khái niệm, 2428 quan hệ
-và 807 tài liệu. Toàn bộ do mô hình ngôn ngữ thực hiện.
+Ngày lập: 24/12/2026. Cập nhật lần bốn ngày 25/12/2026 sau đợt đối chiếu các
+quan hệ chỉ có câu trích từ tóm tắt với toàn văn bài báo. Đồ thị có 970 khái niệm,
+2426 quan hệ và 807 tài liệu. Toàn bộ do mô hình ngôn ngữ thực hiện.
 **Chưa có người chuyên môn nào duyệt.**
 
 ## Cách làm
@@ -15,8 +15,8 @@ và 807 tài liệu. Toàn bộ do mô hình ngôn ngữ thực hiện.
 
 ## Giới hạn
 
-- 878 quan hệ có câu trích lấy từ phần tóm tắt vì không có toàn văn mở; 1549 quan hệ trích từ toàn văn.
-- 92 quan hệ được đánh dấu `human_check`: câu trích đúng nhưng khái niệm ở một đầu rộng hoặc hẹp hơn bằng chứng, cần người chuyên môn xem lại.
+- 317 quan hệ có câu trích lấy từ phần tóm tắt vì không có toàn văn mở; 2108 quan hệ trích từ toàn văn.
+- 54 quan hệ được đánh dấu `human_check`: câu trích đúng nhưng khái niệm ở một đầu rộng hoặc hẹp hơn bằng chứng, cần người chuyên môn xem lại.
 - Mọi quan hệ nay đều đã được đọc lại lần hai và đều có câu trích đã đối chiếu, nhưng vẫn chưa có người chuyên môn duyệt.
 - Các thuốc mới thêm chưa có mã ChEMBL vì dịch vụ tra cứu không phản hồi.
 
@@ -186,6 +186,19 @@ minh, còn 175 quan hệ vào đồ thị. 18 quan hệ được sửa sau khi �
 
 Hai quan hệ về đột biến bù trừ rpoC không tìm được tài liệu chứng minh nên được thay bằng
 rpoC L516P (Trauner 2021) và rpoC V483G (Auganova 2023).
+
+## Đối chiếu với toàn văn (25/12/2026)
+
+404 bài báo đứng sau 878 quan hệ chỉ có câu trích từ tóm tắt đã được rà lại:
+
+- 269 bài lấy được toàn văn mở trên PubMed Central (efetch, Europe PMC hoặc trang bài báo), 4 bài lấy từ tệp PDF người dùng tải lên.
+- 549 câu trích được chương trình tìm thấy nguyên văn trong toàn văn, nên `check.kind` được nâng từ `abstract` lên `fulltext`.
+- 72 câu trích không tìm thấy trong toàn văn: bản toàn văn mà nhà xuất bản cho tải không chứa phần tóm tắt. Các câu này vẫn đã được đối chiếu với tóm tắt gốc, nên giữ `kind: abstract`.
+- 51 quan hệ đang đánh dấu `human_check` có toàn văn đã được đọc lại: 36 quan hệ thay bằng câu trích chính xác hơn lấy từ toàn văn và gỡ dấu, 13 quan hệ vẫn cần người chuyên môn, 2 quan hệ bị bỏ vì toàn văn cho thấy sai.
+- Hai quan hệ bị bỏ: `p02e059` (toàn văn Silva 2025 không gắn cytochrome bd oxidase với trạng thái không nhân lên) và `p08e173` (toàn văn Voskuil 2003 không nhắc tới cytochrome bd; cảm biến được đề xuất là cytochrome c oxidase aa3).
+- Quan hệ đã được đọc đối chiếu với toàn văn mang trường `ft_checked`.
+
+100 bài còn lại không có bản mở và không có trong tệp đã tải lên; danh sách 43 bài thuộc nhóm tạp chí hàng đầu nằm ở `bai-can-toan-van.md`.
 
 ## Danh sách quan hệ mới và câu trích
 
