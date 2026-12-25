@@ -39,6 +39,14 @@
   "pmid": "35679308",
   "doi": "10.1371/journal.pone.0269601"
  },
+ "abel2018": {
+  "authors": "Abel L et al.",
+  "title": "Genetics of human susceptibility to active and latent tuberculosis: present knowledge and future perspectives",
+  "journal": "Lancet Infect Dis",
+  "year": 2018,
+  "pmid": "29111156",
+  "doi": "10.1016/S1473-3099(17)30623-0"
+ },
  "abid2024": {
   "authors": "Abid W et al.",
   "title": "Imaging of musculoskeletal tuberculosis",
@@ -47,6 +55,30 @@
   "pmid": "38231262",
   "doi": "10.1007/s00256-023-04556-5"
  },
+ "abrahams2016": {
+  "authors": "Abrahams KA, Chung CW, Ghidelli-Disse S, et al.",
+  "title": "Identification of KasA as the cellular target of an anti-tubercular scaffold",
+  "journal": "Nat Commun",
+  "year": 2016,
+  "pmid": "27581223",
+  "doi": "10.1038/ncomms12581"
+ },
+ "adams2011": {
+  "authors": "Adams KN, Takaki K, Connolly LE, et al.",
+  "title": "Drug tolerance in replicating mycobacteria mediated by a macrophage-induced efflux mechanism",
+  "journal": "Cell",
+  "year": 2011,
+  "pmid": "21376383",
+  "doi": "10.1016/j.cell.2011.02.022"
+ },
+ "adekambi2015": {
+  "authors": "Adekambi T, Ibegbu CC, Cagle S, Kalokhe AS, Wang YF, Hu Y, Day CL, Ray SM, Rengarajan J",
+  "title": "Biomarkers on patient T cells diagnose active tuberculosis and monitor treatment response",
+  "journal": "J Clin Invest",
+  "year": 2015,
+  "pmid": "25822019",
+  "doi": "10.1172/JCI77990"
+ },
  "adlard2025": {
   "authors": "Adlard D et al.",
   "title": "An improved catalogue for whole-genome sequencing prediction of bedaquiline resistance in Mycobacterium tuberculosis",
@@ -54,6 +86,14 @@
   "year": 2025,
   "pmid": "40531177",
   "doi": "10.1099/mgen.0.001429"
+ },
+ "aggarwal2017": {
+  "authors": "Aggarwal A, Parai MK, Shetty N, et al.",
+  "title": "Development of a novel lead that targets M. tuberculosis polyketide synthase 13",
+  "journal": "Cell",
+  "year": 2017,
+  "pmid": "28669536",
+  "doi": "10.1016/j.cell.2017.06.025"
  },
  "ahmed2026": {
   "authors": "Ahmed SFM et al.",
@@ -86,6 +126,14 @@
   "year": 2024,
   "pmid": "39681955",
   "doi": "10.1186/s44263-024-00110-0"
+ },
+ "aldridge2012": {
+  "authors": "Aldridge BB, Fernandez-Suarez M, Heller D, Ambravaneswaran V, Irimia D, Toner M, Fortune SM",
+  "title": "Asymmetry and aging of mycobacterial cells lead to variable growth and antibiotic susceptibility",
+  "journal": "Science",
+  "year": 2012,
+  "pmid": "22174129",
+  "doi": "10.1126/science.1216166"
  },
  "alfarafisa2026": {
   "authors": "Alfarafisa NM et al.",
@@ -127,6 +175,38 @@
   "pmid": "42813385",
   "doi": "10.1093/infdis/jiag431"
  },
+ "almeida2007": {
+  "authors": "Almeida D, Nuermberger E, Tyagi S, Bishai WR, Grosset J",
+  "title": "In vivo validation of the mutant selection window hypothesis with moxifloxacin in a murine model of tuberculosis",
+  "journal": "Antimicrob Agents Chemother",
+  "year": 2007,
+  "pmid": "17938193",
+  "doi": "10.1128/AAC.01123-07"
+ },
+ "alonso2011": {
+  "authors": "Alonso H, Aguilo JI, Samper S, Caminero JA, Campos-Herrero MI, Gicquel B, Brosch R, Martín C, Otal I",
+  "title": "Deciphering the role of IS6110 in a highly transmissible Mycobacterium tuberculosis Beijing strain, GC1237",
+  "journal": "Tuberculosis (Edinb)",
+  "year": 2011,
+  "pmid": "21256084",
+  "doi": "10.1016/j.tube.2010.12.007"
+ },
+ "amaral2019": {
+  "authors": "Amaral EP, Costa DL, Namasivayam S, Riteau N, Kamenyeva O, Mittereder L, Mayer-Barber KD, Andrade BB, Sher A",
+  "title": "A major role for ferroptosis in Mycobacterium tuberculosis-induced cell death and tissue necrosis",
+  "journal": "J Exp Med",
+  "year": 2019,
+  "pmid": "30787033",
+  "doi": "10.1084/jem.20181776"
+ },
+ "amst2022": {
+  "authors": "Antimycobacterial Susceptibility Testing Group",
+  "title": "Updating the approaches to define susceptibility and resistance to anti-tuberculosis agents: implications for diagnosis and treatment",
+  "journal": "Eur Respir J",
+  "year": 2022,
+  "pmid": "35422426",
+  "doi": "10.1183/13993003.00166-2022"
+ },
  "andrews2026": {
   "authors": "Andrews KR et al.",
   "title": "Nextstrain automates real-time phylogenetic analysis of open data for endemic and emerging pathogens",
@@ -134,6 +214,22 @@
   "year": 2026,
   "pmid": "42788655",
   "doi": "10.1093/bioinformatics/btag705"
+ },
+ "andries2005": {
+  "authors": "Andries K, Verhasselt P, Guillemont J, et al.",
+  "title": "A diarylquinoline drug active on the ATP synthase of Mycobacterium tuberculosis",
+  "journal": "Science",
+  "year": 2005,
+  "pmid": "15591164",
+  "doi": "10.1126/science.1106753"
+ },
+ "antoine2021": {
+  "authors": "Antoine R, Gaudin C, Hartkoorn RC",
+  "title": "Intragenic distribution of IS6110 in clinical Mycobacterium tuberculosis strains: bioinformatic evidence for gene disruption leading to underdiagnosed antibiotic resistance",
+  "journal": "Microbiol Spectr",
+  "year": 2021,
+  "pmid": "34287057",
+  "doi": "10.1128/Spectrum.00019-21"
  },
  "apriani2026": {
   "authors": "Apriani L et al.",
@@ -159,6 +255,22 @@
   "pmid": "43150308",
   "doi": "10.1186/s12879-026-14318-y"
  },
+ "argelaguet2020": {
+  "authors": "Argelaguet R et al.",
+  "title": "MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data",
+  "journal": "Genome Biol",
+  "year": 2020,
+  "pmid": "32393329",
+  "doi": "10.1186/s13059-020-02015-1"
+ },
+ "arts2016": {
+  "authors": "Arts RJ, Novakovic B, Ter Horst R, Carvalho A, et al.",
+  "title": "Glutaminolysis and Fumarate Accumulation Integrate Immunometabolic and Epigenetic Programs in Trained Immunity",
+  "journal": "Cell Metab",
+  "year": 2016,
+  "pmid": "27866838",
+  "doi": "10.1016/j.cmet.2016.10.008"
+ },
  "arts2018": {
   "authors": "Arts RJW et al.",
   "title": "BCG Vaccination Protects against Experimental Viral Infection in Humans through the Induction of Cytokines Associated with Trained Immunity",
@@ -175,6 +287,14 @@
   "pmid": "38827149",
   "doi": "10.3389/fmicb.2024.1384791"
  },
+ "ates2015": {
+  "authors": "Ates LS, Ummels R, Commandeur S, et al.",
+  "title": "Essential role of the ESX-5 secretion system in outer membrane permeability of pathogenic mycobacteria",
+  "journal": "PLoS Genet",
+  "year": 2015,
+  "pmid": "25938982",
+  "doi": "10.1371/journal.pgen.1005190"
+ },
  "ates2018": {
   "authors": "Ates LS et al.",
   "title": "RD5-mediated lack of PE_PGRS and PPE-MPTR export in BCG vaccine strains results in strong reduction of antigenic repertoire but little impact on protection",
@@ -183,6 +303,46 @@
   "pmid": "29912964",
   "doi": "10.1371/journal.ppat.1007139"
  },
+ "ates2018b": {
+  "authors": "Ates LS, Dippenaar A, Ummels R, et al.",
+  "title": "Mutations in ppe38 block PE_PGRS secretion and increase virulence of Mycobacterium tuberculosis",
+  "journal": "Nat Microbiol",
+  "year": 2018,
+  "pmid": "29335553",
+  "doi": "10.1038/s41564-017-0090-6"
+ },
+ "auganova2023": {
+  "authors": "Auganova D et al.",
+  "title": "Genomic characterization of drug-resistant Mycobacterium tuberculosis L2/Beijing isolates from Astana, Kazakhstan",
+  "journal": "Antibiotics (Basel)",
+  "year": 2023,
+  "pmid": "37887224",
+  "doi": "10.3390/antibiotics12101523"
+ },
+ "augenstreich2017": {
+  "authors": "Augenstreich J, Arbues A, Simeone R, et al.",
+  "title": "ESX-1 and phthiocerol dimycocerosates of Mycobacterium tuberculosis act in concert to cause phagosomal rupture and host cell apoptosis",
+  "journal": "Cell Microbiol",
+  "year": 2017,
+  "pmid": "28095608",
+  "doi": "10.1111/cmi.12726"
+ },
+ "aylan2023": {
+  "authors": "Aylan B, Bernard EM, Pellegrino E, et al.",
+  "title": "ATG7 and ATG14 restrict cytosolic and phagosomal Mycobacterium tuberculosis replication in human macrophages",
+  "journal": "Nat Microbiol",
+  "year": 2023,
+  "pmid": "36959508",
+  "doi": "10.1038/s41564-023-01335-9"
+ },
+ "babunovic2022": {
+  "authors": "Babunovic GH, DeJesus MA, Bosch B, et al.",
+  "title": "CRISPR Interference Reveals That All-Trans-Retinoic Acid Promotes Macrophage Control of Mycobacterium tuberculosis by Limiting Bacterial Access to Cholesterol and Propionyl Coenzyme A",
+  "journal": "mBio",
+  "year": 2022,
+  "pmid": "35038923",
+  "doi": "10.1128/mbio.03683-21"
+ },
  "bagheri2026": {
   "authors": "Bagheri B et al.",
   "title": "Is it tuberculosis or chronic pulmonary aspergillosis? Diagnostic challenges, consequences of misdiagnosis, and potential solutions in resource-limited settings",
@@ -190,6 +350,14 @@
   "year": 2026,
   "pmid": "42975123",
   "doi": "10.1128/cmr.00195-24"
+ },
+ "bai2017": {
+  "authors": "Bai X, Stitzel JA, Bai A, et al.",
+  "title": "Nicotine Impairs Macrophage Control of Mycobacterium tuberculosis",
+  "journal": "Am J Respir Cell Mol Biol",
+  "year": 2017,
+  "pmid": "28398760",
+  "doi": "10.1165/rcmb.2016-0270OC"
  },
  "baiceanu2026": {
   "authors": "Baiceanu D et al.",
@@ -215,6 +383,14 @@
   "pmid": "42622428",
   "doi": "10.1128/spectrum.01402-26"
  },
+ "ballinger2019": {
+  "authors": "Ballinger E, Mosior J, Hartman T, et al.",
+  "title": "Opposing reactions in coenzyme A metabolism sensitize Mycobacterium tuberculosis to enzyme inhibition",
+  "journal": "Science",
+  "year": 2019,
+  "pmid": "30705156",
+  "doi": "10.1126/science.aau8959"
+ },
  "banoo2006": {
   "authors": "Banoo S et al.",
   "title": "Evaluation of diagnostic tests for infectious diseases: general principles",
@@ -223,6 +399,14 @@
   "pmid": "17366684",
   "doi": "10.1038/nrmicro1570"
  },
+ "barber2012": {
+  "authors": "Barber DL, Andrade BB, Sereti I, Sher A",
+  "title": "Immune reconstitution inflammatory syndrome: the trouble with immunity when you had none",
+  "journal": "Nat Rev Microbiol",
+  "year": 2012,
+  "pmid": "22230950",
+  "doi": "10.1038/nrmicro2712"
+ },
  "barber2019": {
   "authors": "Barber DL et al.",
   "title": "Tuberculosis following PD-1 blockade for cancer immunotherapy",
@@ -230,6 +414,14 @@
   "year": 2019,
   "pmid": "30651320",
   "doi": "10.1126/scitranslmed.aat2702"
+ },
+ "barczak2017": {
+  "authors": "Barczak AK, Avraham R, Singh S, et al.",
+  "title": "Systematic, multiparametric analysis of Mycobacterium tuberculosis intracellular infection offers insight into coordinated virulence",
+  "journal": "PLoS Pathog",
+  "year": 2017,
+  "pmid": "28505176",
+  "doi": "10.1371/journal.ppat.1006363"
  },
  "barr2020": {
   "authors": "Barr DA et al.",
@@ -263,6 +455,14 @@
   "pmid": "35260883",
   "doi": "10.1093/jac/dkac070"
  },
+ "batt2012": {
+  "authors": "Batt SM, Jabeen T, Bhowruth V, et al.",
+  "title": "Structural basis of inhibition of Mycobacterium tuberculosis DprE1 by benzothiazinone inhibitors",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2012,
+  "pmid": "22733761",
+  "doi": "10.1073/pnas.1205735109"
+ },
  "bausch2024": {
   "authors": "Bausch K et al.",
   "title": "Genitourinary Tuberculosis: A Brief Manual for Urologists on Diagnosis and Treatment from the European Association of Urology Urological Infections Panel",
@@ -270,6 +470,14 @@
   "year": 2024,
   "pmid": "37541917",
   "doi": "10.1016/j.euf.2023.07.006"
+ },
+ "beckwith2020": {
+  "authors": "Beckwith KS, Beckwith MS, Ullmann S, Saetra RS, Kim H, Marstad A, Asberg SE, Strand TA, Haug M, Niederweis M, Stenmark HA, Flo TH",
+  "title": "Plasma membrane damage causes NLRP3 activation and pyroptosis during Mycobacterium tuberculosis infection",
+  "journal": "Nat Commun",
+  "year": 2020,
+  "pmid": "32385301",
+  "doi": "10.1038/s41467-020-16143-6"
  },
  "behr2018": {
   "authors": "Behr MA et al.",
@@ -287,6 +495,30 @@
   "pmid": "40910469",
   "doi": "10.7554/eLife.97870"
  },
+ "belisle1997": {
+  "authors": "Belisle JT, Vissa VD, Sievert T, Takayama K, Brennan PJ, Besra GS",
+  "title": "Role of the major antigen of Mycobacterium tuberculosis in cell wall biogenesis",
+  "journal": "Science",
+  "year": 1997,
+  "pmid": "9162010",
+  "doi": "10.1126/science.276.5317.1420"
+ },
+ "bell2018": {
+  "authors": "Bell LCK, Noursadeghi M",
+  "title": "Pathogenesis of HIV-1 and Mycobacterium tuberculosis co-infection",
+  "journal": "Nat Rev Microbiol",
+  "year": 2018,
+  "pmid": "29109555",
+  "doi": "10.1038/nrmicro.2017.128"
+ },
+ "bernut2014": {
+  "authors": "Bernut A et al.",
+  "title": "Mycobacterium abscessus cording prevents phagocytosis and promotes abscess formation",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2014,
+  "pmid": "24567393",
+  "doi": "10.1073/pnas.1321390111"
+ },
  "berry2010": {
   "authors": "Berry MP et al.",
   "title": "An interferon-inducible neutrophil-driven blood transcriptional signature in human tuberculosis",
@@ -294,6 +526,22 @@
   "year": 2010,
   "pmid": "20725040",
   "doi": "10.1038/nature09247"
+ },
+ "beste2013": {
+  "authors": "Beste DJV, Nöh K, Niedenführ S, et al.",
+  "title": "13C-flux spectral analysis of host-pathogen metabolism reveals a mixed diet for intracellular Mycobacterium tuberculosis",
+  "journal": "Chem Biol",
+  "year": 2013,
+  "pmid": "23911587",
+  "doi": "10.1016/j.chembiol.2013.06.012"
+ },
+ "betin2019": {
+  "authors": "Betin V et al.",
+  "title": "Hybridization-based capture of pathogen mRNA enables paired host-pathogen transcriptional analysis",
+  "journal": "Sci Rep",
+  "year": 2019,
+  "pmid": "31848386",
+  "doi": "10.1038/s41598-019-55633-6"
  },
  "bhargava2023": {
   "authors": "Bhargava A et al.",
@@ -303,6 +551,14 @@
   "pmid": "37567200",
   "doi": "10.1016/S0140-6736(23)01231-X"
  },
+ "bhargava2023b": {
+  "authors": "Bhargava A, Bhargava M, Meher A, Teja GS, et al.",
+  "title": "Nutritional support for adult patients with microbiologically confirmed pulmonary tuberculosis: outcomes in a programmatic cohort nested within the RATIONS trial in Jharkhand, India",
+  "journal": "Lancet Glob Health",
+  "year": 2023,
+  "pmid": "37567210",
+  "doi": "10.1016/S2214-109X(23)00324-8"
+ },
  "bhargavi2026": {
   "authors": "Bhargavi G et al.",
   "title": "Genome-wide transcriptional landscape of Mycobacterium tuberculosis during acute lung infection",
@@ -310,6 +566,14 @@
   "year": 2026,
   "pmid": "42729219",
   "doi": "10.3389/fimmu.2026.1875227"
+ },
+ "bhaskar2014": {
+  "authors": "Bhaskar A, Chawla M, Mehta M, Parikh P, Chandra P, Bhave D, Kumar D, Carroll KS, Singh A",
+  "title": "Reengineering redox sensitive GFP to measure mycothiol redox potential of Mycobacterium tuberculosis during infection",
+  "journal": "PLoS Pathog",
+  "year": 2014,
+  "pmid": "24497832",
+  "doi": "10.1371/journal.ppat.1003902"
  },
  "binqamar2026": {
   "authors": "Bin Qamar RA et al.",
@@ -367,6 +631,14 @@
   "pmid": "30018074",
   "doi": "10.1084/jem.20180518"
  },
+ "blower2016": {
+  "authors": "Blower TR, Williamson BH, Kerns RJ, Berger JM",
+  "title": "Crystal structure and stability of gyrase-fluoroquinolone cleaved complexes from Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2016,
+  "pmid": "26792525",
+  "doi": "10.1073/pnas.1525047113"
+ },
  "boccia2026": {
   "authors": "Boccia D et al.",
   "title": "Towards universal social protection for people affected by tuberculosis in the Western Pacific Region: a social protection baseline assessment and policy entry points",
@@ -374,6 +646,22 @@
   "year": 2026,
   "pmid": "41821111",
   "doi": "10.1186/s41182-025-00887-2"
+ },
+ "boeree2017": {
+  "authors": "Boeree MJ, Heinrich N, Aarnoutse R, Diacon AH, Dawson R, Rehal S, Kibiki GS, Churchyard G, Sanne I, Ntinginya NE, Minja LT, Hunt RD, Charalambous S, Hanekom M, Semvua HH, Mpagama SG, Manyama C, Mtafya B, Reither K, Wallis RS, Venter A, Narunsky K, Mekota A, Henne S, Colbers A, van Balen GP, Gillespie SH, Phillips PPJ, Hoelscher M",
+  "title": "High-dose rifampicin, moxifloxacin, and SQ109 for treating tuberculosis: a multi-arm, multi-stage randomised controlled trial",
+  "journal": "Lancet Infect Dis",
+  "year": 2017,
+  "pmid": "28100438",
+  "doi": "10.1016/S1473-3099(16)30274-2"
+ },
+ "boissonDupuis2018": {
+  "authors": "Boisson-Dupuis S et al.",
+  "title": "Tuberculosis and impaired IL-23-dependent IFN-gamma immunity in humans homozygous for a common TYK2 missense variant",
+  "journal": "Sci Immunol",
+  "year": 2018,
+  "pmid": "30578352",
+  "doi": "10.1126/sciimmunol.aau8714"
  },
  "bomanji2026": {
   "authors": "Bomanji JB et al.",
@@ -383,6 +671,30 @@
   "pmid": "41912289",
   "doi": "10.1101/cshperspect.a041827"
  },
+ "bos2014": {
+  "authors": "Bos KI, Harkins KM, Herbig A, et al.",
+  "title": "Pre-Columbian mycobacterial genomes reveal seals as a source of New World human tuberculosis",
+  "journal": "Nature",
+  "year": 2014,
+  "pmid": "25141181",
+  "doi": "10.1038/nature13591"
+ },
+ "bosch2021": {
+  "authors": "Bosch B et al.",
+  "title": "Genome-wide gene expression tuning reveals diverse vulnerabilities of M. tuberculosis",
+  "journal": "Cell",
+  "year": 2021,
+  "pmid": "34297925",
+  "doi": "10.1016/j.cell.2021.06.033"
+ },
+ "boshoff2003": {
+  "authors": "Boshoff HIM, Reed MB, Barry CE, Mizrahi V",
+  "title": "DnaE2 polymerase contributes to in vivo survival and the emergence of drug resistance in Mycobacterium tuberculosis",
+  "journal": "Cell",
+  "year": 2003,
+  "pmid": "12705867",
+  "doi": "10.1016/s0092-8674(03)00270-8"
+ },
  "bossuyt2015": {
   "authors": "Bossuyt PM et al.",
   "title": "STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies",
@@ -390,6 +702,14 @@
   "year": 2015,
   "pmid": "26511519",
   "doi": "10.1136/bmj.h5527"
+ },
+ "bottai2020": {
+  "authors": "Bottai D, Frigui W, Sayes F, et al.",
+  "title": "TbD1 deletion as a driver of the evolutionary success of modern epidemic Mycobacterium tuberculosis lineages",
+  "journal": "Nat Commun",
+  "year": 2020,
+  "pmid": "32019932",
+  "doi": "10.1038/s41467-020-14508-5"
  },
  "bouziyane2020": {
   "authors": "Bouziyane A et al.",
@@ -415,6 +735,14 @@
   "pmid": "42777746",
   "doi": "10.1016/j.lanmic.2026.101523"
  },
+ "braverman2016": {
+  "authors": "Braverman J, Sogi KM, Benjamin D, Nomura DK, et al.",
+  "title": "HIF-1alpha Is an Essential Mediator of IFN-gamma-Dependent Immunity to Mycobacterium tuberculosis",
+  "journal": "J Immunol",
+  "year": 2016,
+  "pmid": "27430718",
+  "doi": "10.4049/jimmunol.1600266"
+ },
  "brites2015": {
   "authors": "Brites D, Gagneux S",
   "title": "Co-evolution of Mycobacterium tuberculosis and Homo sapiens",
@@ -422,6 +750,14 @@
   "year": 2015,
   "pmid": "25703549",
   "doi": "10.1111/imr.12264"
+ },
+ "bromley2024": {
+  "authors": "Bromley JD, Ganchua SKC, Nyquist SK, et al.",
+  "title": "CD4+ T cells re-wire granuloma cellularity and regulatory networks to promote immunomodulation following Mtb reinfection.",
+  "journal": "Immunity",
+  "year": 2024,
+  "pmid": "39214090",
+  "doi": "10.1016/j.immuni.2024.08.002"
  },
  "brooks2026": {
   "authors": "Brooks MB et al.",
@@ -446,6 +782,30 @@
   "year": 2026,
   "pmid": "42134384",
   "doi": "10.1016/S1473-3099(26)00168-4"
+ },
+ "bryant2016": {
+  "authors": "Bryant JM et al.",
+  "title": "Emergence and spread of a human-transmissible multidrug-resistant nontuberculous mycobacterium",
+  "journal": "Science",
+  "year": 2016,
+  "pmid": "27846606",
+  "doi": "10.1126/science.aaf8156"
+ },
+ "bryant2021": {
+  "authors": "Bryant JM et al.",
+  "title": "Stepwise pathogenic evolution of Mycobacterium abscessus",
+  "journal": "Science",
+  "year": 2021,
+  "pmid": "33926925",
+  "doi": "10.1126/science.abb8699"
+ },
+ "bucsan2019": {
+  "authors": "Bucsan AN, Chatterjee A, Singh DK, et al.",
+  "title": "Mechanisms of reactivation of latent tuberculosis infection due to SIV coinfection",
+  "journal": "J Clin Invest",
+  "year": 2019,
+  "pmid": "31479428",
+  "doi": "10.1172/JCI125810"
  },
  "bui2024": {
   "authors": "Bui VL et al.",
@@ -472,6 +832,30 @@
   "pmid": "42665896",
   "doi": "10.5588/ijtld.25.0744"
  },
+ "bussi2024": {
+  "authors": "Bussi C, Lai R, Athanasiadi N, Gutierrez MG",
+  "title": "Physiologic medium renders human iPSC-derived macrophages permissive for M. tuberculosis by rewiring organelle function and metabolism",
+  "journal": "mBio",
+  "year": 2024,
+  "pmid": "38984828",
+  "doi": "10.1128/mbio.00353-24"
+ },
+ "bustamante2014": {
+  "authors": "Bustamante J et al.",
+  "title": "Mendelian susceptibility to mycobacterial disease: genetic, immunological, and clinical features of inborn errors of IFN-γ immunity",
+  "journal": "Semin Immunol",
+  "year": 2014,
+  "pmid": "25453225",
+  "doi": "10.1016/j.smim.2014.09.008"
+ },
+ "button2013": {
+  "authors": "Button KS, Ioannidis JPA, Mokrysz C, Nosek BA, Flint J, Robinson ESJ, Munafo MR",
+  "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+  "journal": "Nat Rev Neurosci",
+  "year": 2013,
+  "pmid": "23571845",
+  "doi": "10.1038/nrn3475"
+ },
  "cadena2017": {
   "authors": "Cadena AM et al.",
   "title": "Heterogeneity in tuberculosis",
@@ -488,6 +872,22 @@
   "pmid": "25525872",
   "doi": "10.1016/j.cell.2014.11.024"
  },
+ "camus2002": {
+  "authors": "Camus JC, Pryor MJ, Medigue C, Cole ST",
+  "title": "Re-annotation of the genome sequence of Mycobacterium tuberculosis H37Rv",
+  "journal": "Microbiology (Reading)",
+  "year": 2002,
+  "pmid": "12368430",
+  "doi": "10.1099/00221287-148-10-2967"
+ },
+ "cantini2021": {
+  "authors": "Cantini L et al.",
+  "title": "Benchmarking joint multi-omics dimensionality reduction approaches for the study of cancer",
+  "journal": "Nat Commun",
+  "year": 2021,
+  "pmid": "33402734",
+  "doi": "10.1038/s41467-020-20430-7"
+ },
  "carandang2025": {
   "authors": "Carandang THDC et al.",
   "title": "Diagnostic accuracy of nanopore sequencing for detecting Mycobacterium tuberculosis and drug-resistant strains: a systematic review and meta-analysis",
@@ -496,6 +896,22 @@
   "pmid": "40185766",
   "doi": "10.1038/s41598-025-90089-x",
   "erratum": true
+ },
+ "carey2018": {
+  "authors": "Carey AF et al.",
+  "title": "TnSeq of Mycobacterium tuberculosis clinical isolates reveals strain-specific antibiotic liabilities",
+  "journal": "PLoS Pathog",
+  "year": 2018,
+  "pmid": "29505613",
+  "doi": "10.1371/journal.ppat.1006939"
+ },
+ "carow2019": {
+  "authors": "Carow B, Hauling T, Qian X, Kramnik I, Nilsson M, Rottenberg ME",
+  "title": "Spatial and temporal localization of immune transcripts defines hallmarks and diversity in the tuberculosis granuloma.",
+  "journal": "Nat Commun",
+  "year": 2019,
+  "pmid": "31015452",
+  "doi": "10.1038/s41467-019-09816-4"
  },
  "carratalacastro2025": {
   "authors": "Carratalà-Castro L et al.",
@@ -529,6 +945,14 @@
   "pmid": "41169614",
   "doi": "10.3389/fmolb.2025.1688882"
  },
+ "cavaleri2015": {
+  "authors": "Cavaleri M, Manolis E",
+  "title": "Hollow fiber system model for tuberculosis: the European Medicines Agency experience",
+  "journal": "Clin Infect Dis",
+  "year": 2015,
+  "pmid": "26224766",
+  "doi": "10.1093/cid/civ484"
+ },
  "caws2008": {
   "authors": "Caws M et al.",
   "title": "The influence of host and bacterial genotype on the development of disseminated disease with Mycobacterium tuberculosis",
@@ -536,6 +960,14 @@
   "year": 2008,
   "pmid": "18369480",
   "doi": "10.1371/journal.ppat.1000034"
+ },
+ "cevik2024": {
+  "authors": "Cevik M, Thompson LC, Upton C, Rolla VC, Malahleha M, Mmbaga B, Conradie F, Crook AM, Sun E, Spigelman M, Sloan DJ, Gillespie SH; SimpliciTB Consortium",
+  "title": "Bedaquiline-pretomanid-moxifloxacin-pyrazinamide for drug-sensitive and drug-resistant pulmonary tuberculosis treatment: a phase 2c, open-label, multicentre, partially randomised controlled trial",
+  "journal": "Lancet Infect Dis",
+  "year": 2024,
+  "pmid": "38768617",
+  "doi": "10.1016/S1473-3099(24)00223-8"
  },
  "chai2026": {
   "authors": "Chai Q et al.",
@@ -553,6 +985,14 @@
   "pmid": "42007724",
   "doi": "10.1128/cmr.00353-25"
  },
+ "chandra2022": {
+  "authors": "Chandra P, Grigsby SJ, Philips JA",
+  "title": "Immune evasion and provocation by Mycobacterium tuberculosis",
+  "journal": "Nat Rev Microbiol",
+  "year": 2022,
+  "pmid": "35879556",
+  "doi": "10.1038/s41579-022-00763-4"
+ },
  "chang2015": {
   "authors": "Chang E et al.",
   "title": "External Quality Assessment of Sputum Smear Microscopy in Tuberculosis Laboratories in Sughd, Tajikistan",
@@ -560,6 +1000,22 @@
   "year": 2015,
   "pmid": "29138725",
   "doi": "10.5195/cajgh.2015.230"
+ },
+ "charitou2025": {
+  "authors": "Charitou V, Izquierdo Lafuente B, Habjan E, Kuijl C, Willemse JJ, Bitter W, Speer A",
+  "title": "PPE51 modulates membrane integrity in Mycobacterium marinum",
+  "journal": "mBio",
+  "year": 2025,
+  "pmid": "40980894",
+  "doi": "10.1128/mbio.01044-25"
+ },
+ "chen2013": {
+  "authors": "Chen CY, Yao S, Huang D, Wei H, Sicard H, Zeng G, Jomaa H, Larsen MH, Jacobs WR, Wang R, Letvin N, Shen Y, Qiu L, Shen L, Chen ZW",
+  "title": "Phosphoantigen/IL2 expansion and differentiation of Vgamma2Vdelta2 T cells increase resistance to tuberculosis in nonhuman primates",
+  "journal": "PLoS Pathog",
+  "year": 2013,
+  "pmid": "23966854",
+  "doi": "10.1371/journal.ppat.1003501"
  },
  "chen2022": {
   "authors": "Chen J et al.",
@@ -617,6 +1073,30 @@
   "pmid": "42983344",
   "doi": "10.1186/s12879-026-14174-w"
  },
+ "cheng2014": {
+  "authors": "Cheng SC, Quintin J, Cramer RA, Shepardson KM, et al.",
+  "title": "mTOR- and HIF-1alpha-mediated aerobic glycolysis as metabolic basis for trained immunity",
+  "journal": "Science",
+  "year": 2014,
+  "pmid": "25258083",
+  "doi": "10.1126/science.1250684"
+ },
+ "chengalroyen2016": {
+  "authors": "Chengalroyen MD, Beukes GM, Gordhan BG, et al.",
+  "title": "Detection and quantification of differentially culturable tubercle bacteria in sputum from patients with tuberculosis",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2016,
+  "pmid": "27387272",
+  "doi": "10.1164/rccm.201604-0769OC"
+ },
+ "chew2025": {
+  "authors": "Chew KL et al.",
+  "title": "Whole-genome phylogenetic analysis of Mycobacterium avium complex from clinical respiratory samples",
+  "journal": "Microbiol Spectr",
+  "year": 2025,
+  "pmid": "39792017",
+  "doi": "10.1128/spectrum.01600-24"
+ },
  "cheyne2026": {
   "authors": "Cheyne A et al.",
   "title": "Metabolomics profiling reveals changes in peptidoglycan and redox metabolism between ancient and modern Mycobacterium tuberculosis",
@@ -632,6 +1112,30 @@
   "year": 2025,
   "pmid": "39733063",
   "doi": "10.1007/s40265-024-02131-3"
+ },
+ "chineroms2019": {
+  "authors": "Chiner-Oms A, Berney M, Boinett C, et al.",
+  "title": "Genome-wide mutational biases fuel transcriptional diversity in the Mycobacterium tuberculosis complex",
+  "journal": "Nat Commun",
+  "year": 2019,
+  "pmid": "31488832",
+  "doi": "10.1038/s41467-019-11948-6"
+ },
+ "chineroms2019b": {
+  "authors": "Chiner-Oms A, Sanchez-Buso L, Corander J, et al.",
+  "title": "Genomic determinants of speciation and spread of the Mycobacterium tuberculosis complex",
+  "journal": "Sci Adv",
+  "year": 2019,
+  "pmid": "31448322",
+  "doi": "10.1126/sciadv.aaw3307"
+ },
+ "chitale2022": {
+  "authors": "Chitale P, Lemenze AD, Fogarty EC, et al.",
+  "title": "A comprehensive update to the Mycobacterium tuberculosis H37Rv reference genome",
+  "journal": "Nat Commun",
+  "year": 2022,
+  "pmid": "36400796",
+  "doi": "10.1038/s41467-022-34853-x"
  },
  "choi2021": {
   "authors": "Choi H et al.",
@@ -649,6 +1153,14 @@
   "pmid": "37468869",
   "doi": "10.1186/s12876-023-02887-0"
  },
+ "christophe2009": {
+  "authors": "Christophe T, Jackson M, Jeon HK, et al.",
+  "title": "High content screening identifies decaprenyl-phosphoribose 2' epimerase as a target for intracellular antimycobacterial inhibitors",
+  "journal": "PLoS Pathog",
+  "year": 2009,
+  "pmid": "19876393",
+  "doi": "10.1371/journal.ppat.1000645"
+ },
  "church2024": {
   "authors": "Church EC et al.",
   "title": "Oral swabs with a rapid molecular diagnostic test for pulmonary tuberculosis in adults and children: a systematic review",
@@ -657,6 +1169,14 @@
   "pmid": "38097297",
   "doi": "10.1016/S2214-109X(23)00469-2"
  },
+ "cirovic2020": {
+  "authors": "Cirovic B, de Bree LCJ, Groh L, et al.",
+  "title": "BCG Vaccination in Humans Elicits Trained Immunity via the Hematopoietic Progenitor Compartment",
+  "journal": "Cell Host Microbe",
+  "year": 2020,
+  "pmid": "32544459",
+  "doi": "10.1016/j.chom.2020.05.014"
+ },
  "clay2008": {
   "authors": "Clay H et al.",
   "title": "Tumor necrosis factor signaling mediates resistance to mycobacteria by inhibiting bacterial growth and macrophage death",
@@ -664,6 +1184,22 @@
   "year": 2008,
   "pmid": "18691913",
   "doi": "10.1016/j.immuni.2008.06.011"
+ },
+ "cobat2009": {
+  "authors": "Cobat A et al.",
+  "title": "Two loci control tuberculin skin test reactivity in an area hyperendemic for tuberculosis",
+  "journal": "J Exp Med",
+  "year": 2009,
+  "pmid": "19901083",
+  "doi": "10.1084/jem.20090892"
+ },
+ "cole1998": {
+  "authors": "Cole ST, Brosch R, Parkhill J, et al.",
+  "title": "Deciphering the biology of Mycobacterium tuberculosis from the complete genome sequence",
+  "journal": "Nature",
+  "year": 1998,
+  "pmid": "9634230",
+  "doi": "10.1038/31159"
  },
  "coleman2024": {
   "authors": "Coleman M et al.",
@@ -705,6 +1241,14 @@
   "pmid": "41037490",
   "doi": "10.1093/infdis/jiaf510"
  },
+ "comas2012": {
+  "authors": "Comas I, Borrell S, Roetzer A, et al.",
+  "title": "Whole-genome sequencing of rifampicin-resistant Mycobacterium tuberculosis strains identifies compensatory mutations in RNA polymerase genes",
+  "journal": "Nat Genet",
+  "year": 2012,
+  "pmid": "22179134",
+  "doi": "10.1038/ng.1038"
+ },
  "comas2013": {
   "authors": "Comas I et al.",
   "title": "Out-of-Africa migration and Neolithic coexpansion of Mycobacterium tuberculosis with modern humans",
@@ -745,6 +1289,38 @@
   "pmid": "36053506",
   "doi": "10.1056/NEJMoa2119430"
  },
+ "cooper2009": {
+  "authors": "Cooper AM",
+  "title": "Cell-mediated immune responses in tuberculosis",
+  "journal": "Annu Rev Immunol",
+  "year": 2009,
+  "pmid": "19302046",
+  "doi": "10.1146/annurev.immunol.021908.132703"
+ },
+ "cooper2026": {
+  "authors": "Cooper AM, Pearl JE",
+  "title": "The Mouse Model of Tuberculosis: Uses and Abuses",
+  "journal": "Cold Spring Harb Perspect Med",
+  "year": 2026,
+  "pmid": "42045063",
+  "doi": "10.1101/cshperspect.a041820"
+ },
+ "cortes2013": {
+  "authors": "Cortes T, Schubert OT, Rose G, et al.",
+  "title": "Genome-wide mapping of transcriptional start sites defines an extensive leaderless transcriptome in Mycobacterium tuberculosis",
+  "journal": "Cell Rep",
+  "year": 2013,
+  "pmid": "24268774",
+  "doi": "10.1016/j.celrep.2013.10.031"
+ },
+ "coscolla2021": {
+  "authors": "Coscolla M, Gagneux S, Menardo F, et al.",
+  "title": "Phylogenomics of Mycobacterium africanum reveals a new lineage and a complex evolutionary history",
+  "journal": "Microb Genom",
+  "year": 2021,
+  "pmid": "33555243",
+  "doi": "10.1099/mgen.0.000477"
+ },
  "couvin2025": {
   "authors": "Couvin D et al.",
   "title": "Molecular typing of Mycobacterium tuberculosis: a review of current methods, databases, softwares, and analytical tools",
@@ -760,6 +1336,30 @@
   "year": 2018,
   "pmid": "29340235",
   "doi": "10.7717/peerj.4218"
+ },
+ "cronan2016": {
+  "authors": "Cronan MR, Beerman RW, Rosenberg AF, et al.",
+  "title": "Macrophage Epithelial Reprogramming Underlies Mycobacterial Granuloma Formation and Promotes Infection",
+  "journal": "Immunity",
+  "year": 2016,
+  "pmid": "27760340",
+  "doi": "10.1016/j.immuni.2016.09.014"
+ },
+ "cronan2021": {
+  "authors": "Cronan MR, Hughes EJ, Brewer WJ, et al.",
+  "title": "A non-canonical type 2 immune response coordinates tuberculous granuloma formation and epithelialization",
+  "journal": "Cell",
+  "year": 2021,
+  "pmid": "33761328",
+  "doi": "10.1016/j.cell.2021.02.046"
+ },
+ "cross2023": {
+  "authors": "Cross GB, Sari IP, Kityo C, Lu Q, Pokharkar Y, Moorakonda RB, Thi HN, Do Q, Dalay VB, Gutierrez E, Balanag VM, Castillo RJ, Mugerwa H, Fanusi F, Kwan P, Chew KL, Paton NI; ROSETTA trial team",
+  "title": "Rosuvastatin adjunctive therapy for rifampicin-susceptible pulmonary tuberculosis: a phase 2b, randomised, open-label, multicentre trial",
+  "journal": "Lancet Infect Dis",
+  "year": 2023,
+  "pmid": "36966799",
+  "doi": "10.1016/S1473-3099(23)00067-1"
  },
  "cross2025": {
   "authors": "Cross GB",
@@ -801,6 +1401,14 @@
   "pmid": "38699716",
   "doi": "10.1016/j.heliyon.2024.e29779"
  },
+ "dahl2003": {
+  "authors": "Dahl JL, Kraus CN, Boshoff HI, et al.",
+  "title": "The role of RelMtb-mediated adaptation to stationary phase in long-term persistence of Mycobacterium tuberculosis in mice",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2003,
+  "pmid": "12897239",
+  "doi": "10.1073/pnas.1631248100"
+ },
  "daley2020": {
   "authors": "Daley CL et al.",
   "title": "Treatment of Nontuberculous Mycobacterial Pulmonary Disease: An Official ATS/ERS/ESCMID/IDSA Clinical Practice Guideline",
@@ -809,6 +1417,14 @@
   "pmid": "32628747",
   "doi": "10.1093/cid/ciaa241",
   "erratum": true
+ },
+ "dallenga2017": {
+  "authors": "Dallenga T, Repnik U, Corleis B, Eich J, Reimer R, Griffiths GW, Schaible UE",
+  "title": "M. tuberculosis-Induced Necrosis of Infected Neutrophils Promotes Bacterial Growth Following Phagocytosis by Macrophages",
+  "journal": "Cell Host Microbe",
+  "year": 2017,
+  "pmid": "29024644",
+  "doi": "10.1016/j.chom.2017.09.003"
  },
  "daniel2006": {
   "authors": "Daniel TM",
@@ -842,6 +1458,14 @@
   "pmid": "31894150",
   "doi": "10.1038/s41586-019-1817-8"
  },
+ "dartois2014": {
+  "authors": "Dartois V",
+  "title": "The path of anti-tuberculosis drugs: from blood to lesions to mycobacterial cells",
+  "journal": "Nat Rev Microbiol",
+  "year": 2014,
+  "pmid": "24487820",
+  "doi": "10.1038/nrmicro3200"
+ },
  "dartois2025": {
   "authors": "Dartois VA et al.",
   "title": "Strategies for shortening tuberculosis therapy",
@@ -849,6 +1473,14 @@
   "year": 2025,
   "pmid": "40514466",
   "doi": "10.1038/s41591-025-03742-3"
+ },
+ "dashian2025": {
+  "authors": "Dashian MA et al.",
+  "title": "Genetic Susceptibility to Tuberculosis and the Utility of Polygenic Scores in Population Stratification",
+  "journal": "Int J Mol Sci",
+  "year": 2025,
+  "pmid": "41096810",
+  "doi": "10.3390/ijms26199544"
  },
  "dasilva2026": {
   "authors": "da Silva KE et al.",
@@ -898,6 +1530,22 @@
   "pmid": "40953688",
   "doi": "10.1016/j.ijid.2025.108065"
  },
+ "dawson2025": {
+  "authors": "Dawson R, Diacon AH, De Jager V, Narunsky K, Moodley VM, Stinson KW, Liu Y, Zheng B, Hafkin J",
+  "title": "Safety, pharmacokinetics, and early bactericidal activity of quabodepistat in combination with delamanid, bedaquiline, or both in adults with pulmonary tuberculosis: a randomised, active-controlled, open-label trial",
+  "journal": "Lancet Infect Dis",
+  "year": 2025,
+  "pmid": "39612928",
+  "doi": "10.1016/S1473-3099(24)00601-7"
+ },
+ "dedrick2019": {
+  "authors": "Dedrick RM et al.",
+  "title": "Engineered bacteriophages for treatment of a patient with a disseminated drug-resistant Mycobacterium abscessus",
+  "journal": "Nat Med",
+  "year": 2019,
+  "pmid": "31068712",
+  "doi": "10.1038/s41591-019-0437-z"
+ },
  "dejesus2017": {
   "authors": "DeJesus MA et al.",
   "title": "Comprehensive Essentiality Analysis of the Mycobacterium tuberculosis Genome via Saturating Transposon Mutagenesis",
@@ -913,6 +1561,14 @@
   "year": 2026,
   "pmid": "41840620",
   "doi": "10.1186/s12889-026-26979-0"
+ },
+ "denisenko2020": {
+  "authors": "Denisenko E, Guo BB, Jones M, Hou R, de Kock L, Lassmann T, Poppe D, Clement O, Simmons RK, Lister R, Forrest ARR",
+  "title": "Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows",
+  "journal": "Genome Biol",
+  "year": 2020,
+  "pmid": "32487174",
+  "doi": "10.1186/s13059-020-02048-6"
  },
  "dewaele2026": {
   "authors": "Dewaele K et al.",
@@ -938,6 +1594,30 @@
   "pmid": "14582908",
   "doi": "10.1183/09031936.03.00017103a"
  },
+ "diacon2024": {
+  "authors": "Diacon AH, Barry CE, Carlton A, et al.",
+  "title": "A first-in-class leucyl-tRNA synthetase inhibitor, ganfeborole, for rifampicin-susceptible tuberculosis: a phase 2a open-label, randomized trial",
+  "journal": "Nat Med",
+  "year": 2024,
+  "pmid": "38365949",
+  "doi": "10.1038/s41591-024-02829-7"
+ },
+ "diedrich2020": {
+  "authors": "Diedrich CR, Rutledge T, Maiello P, et al.",
+  "title": "SIV and Mycobacterium tuberculosis synergy within the granuloma accelerates the reactivation pattern of latent tuberculosis",
+  "journal": "PLoS Pathog",
+  "year": 2020,
+  "pmid": "32730321",
+  "doi": "10.1371/journal.ppat.1008413"
+ },
+ "dinardo2020": {
+  "authors": "DiNardo AR, Rajapakshe K, Nishiguchi T, Grimm SL, et al.",
+  "title": "DNA hypermethylation during tuberculosis dampens host immune responsiveness",
+  "journal": "J Clin Invest",
+  "year": 2020,
+  "pmid": "32125282",
+  "doi": "10.1172/JCI134622"
+ },
  "ding2026": {
   "authors": "Ding X et al.",
   "title": "Epigenetic reprogramming in tuberculosis: mechanisms of immune evasion and host-directed therapies",
@@ -945,6 +1625,14 @@
   "year": 2026,
   "pmid": "42055141",
   "doi": "10.1016/j.bcp.2026.118010"
+ },
+ "diriba2023": {
+  "authors": "Diriba G et al.",
+  "title": "Epidemiology of extensively drug-resistant tuberculosis among patients with multidrug-resistant tuberculosis: a systematic review and meta-analysis",
+  "journal": "Int J Infect Dis",
+  "year": 2023,
+  "pmid": "37072053",
+  "doi": "10.1016/j.ijid.2023.04.392"
  },
  "diricks2026": {
   "authors": "Diricks M et al.",
@@ -954,6 +1642,22 @@
   "pmid": "43114175",
   "doi": "10.1186/s12879-026-14016-9"
  },
+ "disratthakit2016": {
+  "authors": "Disratthakit A et al.",
+  "title": "Role of gyrB mutations in pre-extensively and extensively drug-resistant tuberculosis in Thai clinical isolates",
+  "journal": "Antimicrob Agents Chemother",
+  "year": 2016,
+  "pmid": "27297489",
+  "doi": "10.1128/AAC.00539-16"
+ },
+ "divangahi2021": {
+  "authors": "Divangahi M, Aaby P, Khader SA, Barreiro LB, et al.",
+  "title": "Trained immunity, tolerance, priming and differentiation: distinct immunological processes",
+  "journal": "Nat Immunol",
+  "year": 2021,
+  "pmid": "33293712",
+  "doi": "10.1038/s41590-020-00845-6"
+ },
  "djaout2026": {
   "authors": "Djaout K et al.",
   "title": "Exploiting DprE2 pathway redundancy to enhance potency and overcome resistance to pretomanid in Mycobacterium tuberculosis",
@@ -961,6 +1665,14 @@
   "year": 2026,
   "pmid": "42218329",
   "doi": "10.1038/s44259-026-00201-y"
+ },
+ "dong2025": {
+  "authors": "Dong J et al.",
+  "title": "Comparative in vitro drug susceptibility study of five oxazolidinones against Mycobacterium tuberculosis in Hainan, China",
+  "journal": "Pathogens",
+  "year": 2025,
+  "pmid": "40137704",
+  "doi": "10.3390/pathogens14030218"
  },
  "donovan2020": {
   "authors": "Donovan J et al.",
@@ -987,6 +1699,14 @@
   "doi": "10.1016/S1473-3099(25)00364-0",
   "erratum": true
  },
+ "donovan2026b": {
+  "authors": "Donovan J, Duc Bang N, Dong HKT, Ho DTN, Nguyen TAT, Nguyen TTH, Lam HBN, Phung VKN, Nguyen TT, Nguyen HHH, Pham KNO, Do DAT, Nguyen TMT, Dang TMH, Nguyen HL, Nguyen VVC, Hoang TH, Tran DD, Phung KL, Ramakrishnan L, Le THN, Nguyen TTT, Wolbers M, Kestelyn E, Geskus RB, Nguyen HP, Thwaites GE",
+  "title": "Genotype-stratified adjunctive dexamethasone for tuberculous meningitis in HIV-negative adults: a randomized controlled phase 3 trial",
+  "journal": "Nat Med",
+  "year": 2026,
+  "pmid": "41540106",
+  "doi": "10.1038/s41591-025-04138-z"
+ },
  "dorman2021": {
   "authors": "Dorman SE et al.",
   "title": "Four-Month Rifapentine Regimens with or without Moxifloxacin for Tuberculosis",
@@ -1011,6 +1731,14 @@
   "pmid": "41974031",
   "doi": "10.1093/cid/ciag150"
  },
+ "duffy2020": {
+  "authors": "Duffy SC, Srinivasan S, Schilling MA, et al.",
+  "title": "Reconsidering Mycobacterium bovis as a proxy for zoonotic tuberculosis: a molecular epidemiological surveillance study",
+  "journal": "Lancet Microbe",
+  "year": 2020,
+  "pmid": "32642742",
+  "doi": "10.1016/S2666-5247(20)30038-0"
+ },
  "dutt2026": {
   "authors": "Dutt TS et al.",
   "title": "B cells and iBALT in TB immunity & pathogenesis",
@@ -1026,6 +1754,22 @@
   "year": 2024,
   "pmid": "38509362",
   "doi": "10.1038/s41586-024-07206-5"
+ },
+ "eckold2023": {
+  "authors": "Eckold C, van Doorn CLR, Ruslami R, et al.",
+  "title": "Impaired resolution of blood transcriptomes through tuberculosis treatment with diabetes comorbidity",
+  "journal": "Clin Transl Med",
+  "year": 2023,
+  "pmid": "37649224",
+  "doi": "10.1002/ctm2.1375"
+ },
+ "edoo2026": {
+  "authors": "Edoo Z, Grosse C, Maitre T, Frita R, Chauffour A, Willand N, Pieren M, Baulard AR",
+  "title": "Alpibectir-Ethionamide combination (AlpE) for the treatment of tuberculosis",
+  "journal": "Nat Commun",
+  "year": 2026,
+  "pmid": "41946736",
+  "doi": "10.1038/s41467-026-71460-6"
  },
  "ekusaisebatta2026": {
   "authors": "Ekusai-Sebatta D et al.",
@@ -1043,6 +1787,14 @@
   "pmid": "25418686",
   "doi": "10.1186/s13059-014-0490-3"
  },
+ "elkington2011": {
+  "authors": "Elkington P, Shiomi T, Breen R, et al.",
+  "title": "MMP-1 drives immunopathology in human tuberculosis and transgenic mice",
+  "journal": "J Clin Invest",
+  "year": 2011,
+  "pmid": "21519144",
+  "doi": "10.1172/JCI45666"
+ },
  "ellinger2026": {
   "authors": "Ellinger L et al.",
   "title": "Epigenetic Crosstalk Between BCG-Infected Macrophages and Naive Monocytes: Potential Role of the Extracellular Vesicles",
@@ -1059,6 +1811,22 @@
   "pmid": "38109277",
   "doi": "10.7554/eLife.82469"
  },
+ "eoh2013": {
+  "authors": "Eoh H, Rhee KY",
+  "title": "Multifunctional essentiality of succinate metabolism in adaptation to hypoxia in Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2013,
+  "pmid": "23576728",
+  "doi": "10.1073/pnas.1219375110"
+ },
+ "eoh2014": {
+  "authors": "Eoh H, Rhee KY",
+  "title": "Methylcitrate cycle defines the bactericidal essentiality of isocitrate lyase for survival of Mycobacterium tuberculosis on fatty acids",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2014,
+  "pmid": "24639517",
+  "doi": "10.1073/pnas.1400390111"
+ },
  "ernst2012": {
   "authors": "Ernst JD",
   "title": "The immunological life cycle of tuberculosis",
@@ -1067,6 +1835,14 @@
   "pmid": "22790178",
   "doi": "10.1038/nri3259"
  },
+ "errington2021": {
+  "authors": "Errington TM, Mathur M, Soderberg CK, Denis A, Perfito N, Iorns E, Nosek BA",
+  "title": "Investigating the replicability of preclinical cancer biology",
+  "journal": "eLife",
+  "year": 2021,
+  "pmid": "34874005",
+  "doi": "10.7554/eLife.71601"
+ },
  "esaulova2021": {
   "authors": "Esaulova E et al.",
   "title": "The immune landscape in tuberculosis reveals populations linked to disease and latency",
@@ -1074,6 +1850,22 @@
   "year": 2021,
   "pmid": "33340449",
   "doi": "10.1016/j.chom.2020.11.013"
+ },
+ "esmail2016": {
+  "authors": "Esmail H, Lai RP, Lesosky M, et al.",
+  "title": "Characterization of progressive HIV-associated tuberculosis using 2-deoxy-2-[18F]fluoro-D-glucose positron emission and computed tomography",
+  "journal": "Nat Med",
+  "year": 2016,
+  "pmid": "27595321",
+  "doi": "10.1038/nm.4161"
+ },
+ "esmail2018": {
+  "authors": "Esmail H, Lai RP, Lesosky M, Wilkinson KA, Graham CM, Horswell S, Coussens AK, Barry CE, O'Garra A, Wilkinson RJ",
+  "title": "Complement pathway gene activation and rising circulating immune complexes characterize early disease in HIV-associated tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2018,
+  "pmid": "29339504",
+  "doi": "10.1073/pnas.1711853115"
  },
  "fan2026": {
   "authors": "Fan Z et al.",
@@ -1107,6 +1899,14 @@
   "pmid": "39913089",
   "doi": "10.1590/S1677-5538.IBJU.2024.0590"
  },
+ "fishbein2015": {
+  "authors": "Fishbein S, van Wyk N, Warren RM, Sampson SL",
+  "title": "Phylogeny to function: PE/PPE protein evolution and impact on Mycobacterium tuberculosis pathogenicity",
+  "journal": "Mol Microbiol",
+  "year": 2015,
+  "pmid": "25727695",
+  "doi": "10.1111/mmi.12981"
+ },
  "fletcher2016": {
   "authors": "Fletcher HA et al.",
   "title": "T-cell activation is an immune correlate of risk in BCG vaccinated infants",
@@ -1114,6 +1914,14 @@
   "year": 2016,
   "pmid": "27068708",
   "doi": "10.1038/ncomms11290"
+ },
+ "flynn1993": {
+  "authors": "Flynn JL et al.",
+  "title": "An essential role for interferon gamma in resistance to Mycobacterium tuberculosis infection",
+  "journal": "J Exp Med",
+  "year": 1993,
+  "pmid": "7504064",
+  "doi": "10.1084/jem.178.6.2249"
  },
  "fontanilla2011": {
   "authors": "Fontanilla JM et al.",
@@ -1123,6 +1931,14 @@
   "pmid": "21865192",
   "doi": "10.1093/cid/cir454"
  },
+ "ford2011": {
+  "authors": "Ford CB, Lin PL, Chase MR, et al.",
+  "title": "Use of whole genome sequencing to estimate the mutation rate of Mycobacterium tuberculosis during latent infection",
+  "journal": "Nat Genet",
+  "year": 2011,
+  "pmid": "21516081",
+  "doi": "10.1038/ng.811"
+ },
  "ford2013": {
   "authors": "Ford CB et al.",
   "title": "Mycobacterium tuberculosis mutation rate estimates from different lineages predict substantial differences in the emergence of drug-resistant tuberculosis",
@@ -1130,6 +1946,30 @@
   "year": 2013,
   "pmid": "23749189",
   "doi": "10.1038/ng.2656"
+ },
+ "foreman2016": {
+  "authors": "Foreman TW, Mehra S, LoBato DN, et al.",
+  "title": "CD4+ T-cell-independent mechanisms suppress reactivation of latent tuberculosis in a macaque model of HIV coinfection",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2016,
+  "pmid": "27601645",
+  "doi": "10.1073/pnas.1611987113"
+ },
+ "fortune2005": {
+  "authors": "Fortune SM, Jaeger A, Sarracino DA, et al.",
+  "title": "Mutually dependent secretion of proteins required for mycobacterial virulence",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2005,
+  "pmid": "16030141",
+  "doi": "10.1073/pnas.0504922102"
+ },
+ "fossati2025": {
+  "authors": "Fossati A, Wambi P, Jaganath D, Calderon R, Castro R, Mohapatra A, McKetney J, Luiz J, Nerurkar R, Nkereuwem E, Franke MF, Mousavian Z, Collins JM, Sigal GB, Segal MR, Kampman B, Wobudeya E, Cattamanchi A, Ernst JD, Zar HJ, Swaney DL",
+  "title": "Plasma proteomics for biomarker discovery in childhood tuberculosis",
+  "journal": "Nat Commun",
+  "year": 2025,
+  "pmid": "40683862",
+  "doi": "10.1038/s41467-025-61515-5"
  },
  "franco2024": {
   "authors": "Franco JV et al.",
@@ -1146,6 +1986,14 @@
   "year": 2024,
   "pmid": "38860538",
   "doi": "10.1002/14651858.CD015890.pub2"
+ },
+ "freschi2021": {
+  "authors": "Freschi L, Vargas R, Husain A, et al.",
+  "title": "Population structure, biogeography and transmissibility of Mycobacterium tuberculosis",
+  "journal": "Nat Commun",
+  "year": 2021,
+  "pmid": "34671035",
+  "doi": "10.1038/s41467-021-26248-1"
  },
  "fu2026": {
   "authors": "Fu A et al.",
@@ -1179,6 +2027,22 @@
   "pmid": "39445833",
   "doi": "10.1128/jcm.00786-24"
  },
+ "gagneux2006": {
+  "authors": "Gagneux S, Long CD, Small PM, Van T, Schoolnik GK, Bohannan BJM",
+  "title": "The competitive cost of antibiotic resistance in Mycobacterium tuberculosis",
+  "journal": "Science",
+  "year": 2006,
+  "pmid": "16809538",
+  "doi": "10.1126/science.1124410"
+ },
+ "gagneux2006b": {
+  "authors": "Gagneux S, DeRiemer K, Van T, et al.",
+  "title": "Variable host-pathogen compatibility in Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2006,
+  "pmid": "16477032",
+  "doi": "10.1073/pnas.0511240103"
+ },
  "gan2024": {
   "authors": "Gan J et al.",
   "title": "Surgical treatment of spinal tuberculosis: an updated review",
@@ -1203,6 +2067,14 @@
   "pmid": "42687039",
   "doi": "10.1038/s41589-026-02317-8"
  },
+ "garaybaquero2020": {
+  "authors": "Garay-Baquero DJ, White CH, Walker NF, Tebruegge M, Schiff HF, Ugarte-Gil C, Morris-Jones S, Marshall BG, Manousopoulou A, Adamson J, Vallejo AF, Bielecka MK, Wilkinson RJ, Tezera LB, Woelk CH, Garbis SD, Elkington P",
+  "title": "Comprehensive plasma proteomic profiling reveals biomarkers for active tuberculosis",
+  "journal": "JCI Insight",
+  "year": 2020,
+  "pmid": "32780727",
+  "doi": "10.1172/jci.insight.137427"
+ },
  "garcia2026": {
   "authors": "Garcia LS et al.",
   "title": "Biofilm Associated Persistence and Drug Tolerance in Mycobacteria Within Host Microenvironments",
@@ -1218,6 +2090,54 @@
   "year": 2026,
   "pmid": "42251028",
   "doi": "10.1038/s41467-026-73869-5"
+ },
+ "garrabou2007": {
+  "authors": "Garrabou G, Soriano A, López S, et al.",
+  "title": "Reversible inhibition of mitochondrial protein synthesis during linezolid-related hyperlactatemia",
+  "journal": "Antimicrob Agents Chemother",
+  "year": 2007,
+  "pmid": "17194826",
+  "doi": "10.1128/AAC.01190-06"
+ },
+ "garton2008": {
+  "authors": "Garton NJ et al.",
+  "title": "Cytological and transcript analyses reveal fat and lazy persister-like bacilli in tuberculous sputum",
+  "journal": "PLoS Med",
+  "year": 2008,
+  "pmid": "18384229",
+  "doi": "10.1371/journal.pmed.0050075"
+ },
+ "gatti2024": {
+  "authors": "Gatti DM et al.",
+  "title": "Systems genetics uncover new loci containing functional gene candidates in Mycobacterium tuberculosis-infected Diversity Outbred mice",
+  "journal": "PLoS Pathog",
+  "year": 2024,
+  "pmid": "38861581",
+  "doi": "10.1371/journal.ppat.1011915"
+ },
+ "gautam2018": {
+  "authors": "Gautam US, Foreman TW, Bucsan AN, Veatch AV, et al.",
+  "title": "In vivo inhibition of tryptophan catabolism reorganizes the tuberculoma and augments immune-mediated control of Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2018,
+  "pmid": "29255022",
+  "doi": "10.1073/pnas.1711373114"
+ },
+ "geldmacher2010": {
+  "authors": "Geldmacher C, Ngwenyama N, Schuetz A, et al.",
+  "title": "Preferential infection and depletion of Mycobacterium tuberculosis-specific CD4 T cells after HIV-1 infection",
+  "journal": "J Exp Med",
+  "year": 2010,
+  "pmid": "21115690",
+  "doi": "10.1084/jem.20100090"
+ },
+ "gern2021": {
+  "authors": "Gern BH, Adams KN, Plumlee CR, et al.",
+  "title": "TGFbeta restricts expansion, survival, and function of T cells within the tuberculous granuloma",
+  "journal": "Cell Host Microbe",
+  "year": 2021,
+  "pmid": "33711270",
+  "doi": "10.1016/j.chom.2021.02.005"
  },
  "ghafari2026": {
   "authors": "Ghafari N et al.",
@@ -1251,6 +2171,14 @@
   "pmid": "39705386",
   "doi": "10.1097/QCO.0000000000001084"
  },
+ "gleeson2016": {
+  "authors": "Gleeson LE, Sheedy FJ, Palsson-McDermott EM, Triglia D, et al.",
+  "title": "Cutting Edge: Mycobacterium tuberculosis Induces Aerobic Glycolysis in Human Alveolar Macrophages That Is Required for Control of Intracellular Bacillary Replication",
+  "journal": "J Immunol",
+  "year": 2016,
+  "pmid": "26873991",
+  "doi": "10.4049/jimmunol.1501612"
+ },
  "goig2020": {
   "authors": "Goig GA et al.",
   "title": "Contaminant DNA in bacterial sequencing experiments is a major source of false genetic variability",
@@ -1266,6 +2194,14 @@
   "year": 2025,
   "pmid": "40133503",
   "doi": "10.1038/s41579-025-01159-w"
+ },
+ "gold2010": {
+  "authors": "Gold MC, Cerri S, Smyk-Pearson S, Cansler ME, Vogt TM, Delepine J, Winata E, Swarbrick GM, Chua WJ, Yu YY, Lantz O, Cook MS, Null MD, Jacoby DB, Harriff MJ, Lewinsohn DA, Hansen TH, Lewinsohn DM",
+  "title": "Human mucosal associated invariant T cells detect bacterially infected cells",
+  "journal": "PLoS Biol",
+  "year": 2010,
+  "pmid": "20613858",
+  "doi": "10.1371/journal.pbio.1000407"
  },
  "gombe2026": {
   "authors": "Gombe JO et al.",
@@ -1291,6 +2227,14 @@
   "pmid": "32245967",
   "doi": "10.1038/s41467-020-15516-1"
  },
+ "gould2006": {
+  "authors": "Gould TA, van de Langemheen H, Muñoz-Elías EJ, McKinney JD, Sacchettini JC",
+  "title": "Dual role of isocitrate lyase 1 in the glyoxylate and methylcitrate cycles in Mycobacterium tuberculosis",
+  "journal": "Mol Microbiol",
+  "year": 2006,
+  "pmid": "16879647",
+  "doi": "10.1111/j.1365-2958.2006.05297.x"
+ },
  "gramminger2025": {
   "authors": "Gramminger C, Biedermann T",
   "title": "Recognising cutaneous tuberculosis",
@@ -1314,6 +2258,22 @@
   "year": 2025,
   "pmid": "41046860",
   "doi": "10.1016/j.lanmic.2025.101186"
+ },
+ "griffith2022": {
+  "authors": "Griffith DE, Daley CL",
+  "title": "Treatment of Mycobacterium abscessus Pulmonary Disease",
+  "journal": "Chest",
+  "year": 2022,
+  "pmid": "34314673",
+  "doi": "10.1016/j.chest.2021.07.035"
+ },
+ "grzegorzewicz2012": {
+  "authors": "Grzegorzewicz AE, Pham H, Gundi VAKB, et al.",
+  "title": "Inhibition of mycolic acid transport across the Mycobacterium tuberculosis plasma membrane",
+  "journal": "Nat Chem Biol",
+  "year": 2012,
+  "pmid": "22344175",
+  "doi": "10.1038/nchembio.794"
  },
  "guglielmetti2019": {
   "authors": "Guglielmetti L et al.",
@@ -1347,6 +2307,14 @@
   "pmid": "33299175",
   "doi": "10.1038/s41586-020-3004-3"
  },
+ "gupta2010": {
+  "authors": "Gupta R, Lavollay M, Mainardi JL, Arthur M, Bishai WR, Lamichhane G",
+  "title": "The Mycobacterium tuberculosis protein LdtMt2 is a nonclassical transpeptidase required for virulence and resistance to amoxicillin",
+  "journal": "Nat Med",
+  "year": 2010,
+  "pmid": "20305661",
+  "doi": "10.1038/nm.2120"
+ },
  "gupta2020": {
   "authors": "Gupta RK et al.",
   "title": "Concise whole blood transcriptional signatures for incipient tuberculosis: a systematic review and patient-level pooled meta-analysis",
@@ -1371,6 +2339,22 @@
   "pmid": "30032978",
   "doi": "10.1016/S0140-6736(18)31267-4"
  },
+ "hamilton2025": {
+  "authors": "Hamilton F, Schurz H, Yates TA, Gilchrist JJ, Moller M, Naranbhai V, Ghazal P, Timpson NJ, Parks T, Pollara G",
+  "title": "Altered IL-6 signalling and risk of tuberculosis: a multi-ancestry mendelian randomisation study",
+  "journal": "Lancet Microbe",
+  "year": 2025,
+  "pmid": "39579785",
+  "doi": "10.1016/S2666-5247(24)00162-9"
+ },
+ "han2017": {
+  "authors": "Han K, Jeng EE, Hess GT, et al.",
+  "title": "Synergistic drug combinations for cancer identified in a CRISPR screen for pairwise genetic interactions",
+  "journal": "Nat Biotechnol",
+  "year": 2017,
+  "pmid": "28319085",
+  "doi": "10.1038/nbt.3834"
+ },
  "hang2015": {
   "authors": "Hang NTL et al.",
   "title": "Sublineages of Mycobacterium tuberculosis Beijing genotype strains and unfavorable outcomes of anti-tuberculosis treatment",
@@ -1386,6 +2370,14 @@
   "year": 2025,
   "pmid": "41135557",
   "doi": "10.1016/j.lanmic.2025.101233"
+ },
+ "harari2011": {
+  "authors": "Harari A, Rozot V, Bellutti Enders F, Perreau M, Stalder JM, Nicod LP, Cavassini M, Calandra T, Blanchet CL, Jaton K, Faouzi M, Day CL, Hanekom WA, Bart PA, Pantaleo G",
+  "title": "Dominant TNF-alpha+ Mycobacterium tuberculosis-specific CD4+ T cell responses discriminate between latent infection and active disease",
+  "journal": "Nat Med",
+  "year": 2011,
+  "pmid": "21336285",
+  "doi": "10.1038/nm.2299"
  },
  "hawkey2005": {
   "authors": "Hawkey CR et al.",
@@ -1411,6 +2403,14 @@
   "pmid": "26760084",
   "doi": "10.1056/NEJMoa1507062"
  },
+ "heinrich2025b": {
+  "authors": "Heinrich N, de Jager V, Dreisbach J, Gross-Demel P, Schultz S, Gerbach S, Kloss F, Dawson R, Narunsky K, Diacon AH, Hoelscher M; PanACEA-TB consortium",
+  "title": "Safety, bactericidal activity, and pharmacokinetics of the antituberculosis drug candidate BTZ-043 in South Africa (PanACEA-BTZ-043-02): an open-label, dose-expansion, randomised, controlled, phase 1b/2a trial",
+  "journal": "Lancet Microbe",
+  "year": 2025,
+  "pmid": "39793592",
+  "doi": "10.1016/j.lanmic.2024.07.015"
+ },
  "hermans2024": {
   "authors": "Hermans SM et al.",
   "title": "Post-tuberculosis treatment paradoxical reactions",
@@ -1418,6 +2418,14 @@
   "year": 2024,
   "pmid": "38955990",
   "doi": "10.1007/s15010-024-02310-0"
+ },
+ "hershberg2008": {
+  "authors": "Hershberg R, Lipatov M, Small PM, et al.",
+  "title": "High functional diversity in Mycobacterium tuberculosis driven by genetic drift and human demography",
+  "journal": "PLoS Biol",
+  "year": 2008,
+  "pmid": "19090620",
+  "doi": "10.1371/journal.pbio.0060311"
  },
  "hilligan2025": {
   "authors": "Hilligan KL et al.",
@@ -1443,6 +2451,22 @@
   "pmid": "28778186",
   "doi": "10.1186/s12879-017-2642-z"
  },
+ "holt2018": {
+  "authors": "Holt KE, McAdam P, Thai PVK, et al.",
+  "title": "Frequent transmission of the Mycobacterium tuberculosis Beijing lineage and positive selection for the EsxW Beijing variant in Vietnam",
+  "journal": "Nat Genet",
+  "year": 2018,
+  "pmid": "29785015",
+  "doi": "10.1038/s41588-018-0117-9"
+ },
+ "homolka2010": {
+  "authors": "Homolka S, Niemann S, Russell DG, Rohde KH",
+  "title": "Functional genetic diversity among Mycobacterium tuberculosis complex clinical isolates: delineation of conserved core and lineage-specific transcriptomes during intracellular survival",
+  "journal": "PLoS Pathog",
+  "year": 2010,
+  "pmid": "20628579",
+  "doi": "10.1371/journal.ppat.1000988"
+ },
  "horne2010": {
   "authors": "Horne DJ et al.",
   "title": "Sputum monitoring during tuberculosis treatment for predicting outcome: systematic review and meta-analysis",
@@ -1467,6 +2491,14 @@
   "pmid": "42852683",
   "doi": "10.1002/14651858.CD016396"
  },
+ "hornung2008": {
+  "authors": "Hornung V, Bauernfeind F, Halle A, et al.",
+  "title": "Silica crystals and aluminum salts activate the NALP3 inflammasome through phagosomal destabilization",
+  "journal": "Nat Immunol",
+  "year": 2008,
+  "pmid": "18604214",
+  "doi": "10.1038/ni.1631"
+ },
  "houben2016": {
   "authors": "Houben RM, Dodd PJ",
   "title": "The Global Burden of Latent Tuberculosis Infection: A Re-estimation Using Mathematical Modelling",
@@ -1483,6 +2515,14 @@
   "pmid": "42388496",
   "doi": "10.3389/fmed.2026.1797878"
  },
+ "huang2018": {
+  "authors": "Huang L, Nazarova EV, Tan S, Liu Y, Russell DG",
+  "title": "Growth of Mycobacterium tuberculosis in vivo segregates with host macrophage metabolism and ontogeny",
+  "journal": "J Exp Med",
+  "year": 2018,
+  "pmid": "29500179",
+  "doi": "10.1084/jem.20172020"
+ },
  "huang2026": {
   "authors": "Huang CC et al.",
   "title": "Quantifying within-household tuberculosis transmission: a systematic review and prospective cohort study",
@@ -1490,6 +2530,22 @@
   "year": 2026,
   "pmid": "41964650",
   "doi": "10.1093/ije/dyag042"
+ },
+ "hugonnet2009": {
+  "authors": "Hugonnet JE, Tremblay LW, Boshoff HI, Barry CE, Blanchard JS",
+  "title": "Meropenem-clavulanate is effective against extensively drug-resistant Mycobacterium tuberculosis",
+  "journal": "Science",
+  "year": 2009,
+  "pmid": "19251630",
+  "doi": "10.1126/science.1167498"
+ },
+ "huyen2013": {
+  "authors": "Huyen MNT et al.",
+  "title": "Tuberculosis relapse in Vietnam is significantly associated with Mycobacterium tuberculosis Beijing genotype infections",
+  "journal": "The Journal of Infectious Diseases",
+  "year": 2013,
+  "pmid": "23408848",
+  "doi": "10.1093/infdis/jit048"
  },
  "huynh2022": {
   "authors": "Huynh J et al.",
@@ -1524,6 +2580,14 @@
   "pmid": "40656496",
   "doi": "10.25259/SNI_1131_2024"
  },
+ "ioerger2010": {
+  "authors": "Ioerger TR, Feng Y, Ganesula K, et al.",
+  "title": "Variation among genome sequences of H37Rv strains of Mycobacterium tuberculosis from multiple laboratories",
+  "journal": "J Bacteriol",
+  "year": 2010,
+  "pmid": "20472797",
+  "doi": "10.1128/JB.00166-10"
+ },
  "irwin2016": {
   "authors": "Irwin SM et al.",
   "title": "Bedaquiline and pyrazinamide treatment responses are affected by pulmonary lesion heterogeneity in Mycobacterium tuberculosis infected C3HeB/FeJ mice",
@@ -1531,6 +2595,14 @@
   "year": 2016,
   "pmid": "27227164",
   "doi": "10.1021/acsinfecdis.5b00127"
+ },
+ "ishikawa2009": {
+  "authors": "Ishikawa E, Ishikawa T, Morita YS, Toyonaga K, Yamada H, Takeuchi O, Kinoshita T, Akira S, Yoshikai Y, Yamasaki S",
+  "title": "Direct recognition of the mycobacterial glycolipid, trehalose dimycolate, by C-type lectin Mincle",
+  "journal": "J Exp Med",
+  "year": 2009,
+  "pmid": "20008526",
+  "doi": "10.1084/jem.20091750"
  },
  "isiguzo2020": {
   "authors": "Isiguzo G et al.",
@@ -1564,6 +2636,14 @@
   "pmid": "42261846",
   "doi": "10.1080/16549716.2026.2684132"
  },
+ "jambo2014": {
+  "authors": "Jambo KC, Banda DH, Kankwatira AM, et al.",
+  "title": "Small alveolar macrophages are infected preferentially by HIV and exhibit impaired phagocytic function",
+  "journal": "Mucosal Immunol",
+  "year": 2014,
+  "pmid": "24472847",
+  "doi": "10.1038/mi.2013.127"
+ },
  "jani2025": {
   "authors": "Jani C et al.",
   "title": "VPS18 contributes to phagosome membrane integrity in Mycobacterium tuberculosis-infected macrophages",
@@ -1571,6 +2651,14 @@
   "year": 2025,
   "pmid": "39888996",
   "doi": "10.1126/sciadv.adr6166"
+ },
+ "janssen2025": {
+  "authors": "Janssen S, Upton C, de Jager VR, van Niekerk C, Dawson R, Hutchings J, Kim J, Choi J, Nam K, Sun E, Diacon AH",
+  "title": "Telacebec, a Potent Agent in the Fight against Tuberculosis: Findings from a Randomized, Phase 2 Clinical Trial and Beyond",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2025,
+  "pmid": "40116781",
+  "doi": "10.1164/rccm.202408-1632OC"
  },
  "jeon2008": {
   "authors": "Jeon CY, Murray MB",
@@ -1595,6 +2683,30 @@
   "year": 2025,
   "pmid": "40527579",
   "doi": "10.1111/mmi.15370"
+ },
+ "johansen2020": {
+  "authors": "Johansen MD, Herrmann JL, Kremer L",
+  "title": "Non-tuberculous mycobacteria and the rise of Mycobacterium abscessus",
+  "journal": "Nat Rev Microbiol",
+  "year": 2020,
+  "pmid": "32086501",
+  "doi": "10.1038/s41579-020-0331-1"
+ },
+ "johnson2019": {
+  "authors": "Johnson EO, LaVerriere E, Office E, et al.",
+  "title": "Large-scale chemical-genetics yields new M. tuberculosis inhibitor classes",
+  "journal": "Nature",
+  "year": 2019,
+  "pmid": "31217586",
+  "doi": "10.1038/s41586-019-1315-z"
+ },
+ "joosten2010": {
+  "authors": "Joosten SA, van Meijgaarden KE, van Weeren PC, Kazi F, Geluk A, Savage ND, Drijfhout JW, Flower DR, Hanekom WA, Klein MR, Ottenhoff TH",
+  "title": "Mycobacterium tuberculosis peptides presented by HLA-E molecules are targets for human CD8 T-cells with cytotoxic as well as regulatory activity",
+  "journal": "PLoS Pathog",
+  "year": 2010,
+  "pmid": "20195504",
+  "doi": "10.1371/journal.ppat.1000782"
  },
  "jouet2021": {
   "authors": "Jouet A et al.",
@@ -1629,6 +2741,22 @@
   "pmid": "42353667",
   "doi": "10.3390/antibiotics15060543"
  },
+ "kaforou2013": {
+  "authors": "Kaforou M, Wright VJ, Oni T, et al.",
+  "title": "Detection of tuberculosis in HIV-infected and -uninfected African adults using whole blood RNA expression signatures: a case-control study",
+  "journal": "PLoS Med",
+  "year": 2013,
+  "pmid": "24167453",
+  "doi": "10.1371/journal.pmed.1001538"
+ },
+ "kagina2010": {
+  "authors": "Kagina BM, Abel B, Scriba TJ, Hughes EJ, Keyser A, Soares A, Gamieldien H, Sidibana M, Hatherill M, Gelderbloem S, Mahomed H, Hawkridge A, Hussey G, Kaplan G, Hanekom WA",
+  "title": "Specific T cell frequency and cytokine expression profile do not correlate with protection against tuberculosis after bacillus Calmette-Guerin vaccination of newborns",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2010,
+  "pmid": "20558627",
+  "doi": "10.1164/rccm.201003-0334OC"
+ },
  "kalam2023": {
   "authors": "Kalam H et al.",
   "title": "Identification of host regulators of Mycobacterium tuberculosis phenotypes uncovers a role for the MMGT1-GPR156 lipid droplet axis in persistence",
@@ -1636,6 +2764,22 @@
   "year": 2023,
   "pmid": "37269834",
   "doi": "10.1016/j.chom.2023.05.009"
+ },
+ "kalsdorf2009": {
+  "authors": "Kalsdorf B, Scriba TJ, Wood K, et al.",
+  "title": "HIV-1 infection impairs the bronchoalveolar T-cell response to mycobacteria",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2009,
+  "pmid": "19797156",
+  "doi": "10.1164/rccm.200907-1011OC"
+ },
+ "kang2005": {
+  "authors": "Kang PB, Azad AK, Torrelles JB, et al.",
+  "title": "The human macrophage mannose receptor directs Mycobacterium tuberculosis lipoarabinomannan-mediated phagosome biogenesis",
+  "journal": "J Exp Med",
+  "year": 2005,
+  "pmid": "16203868",
+  "doi": "10.1084/jem.20051239"
  },
  "kaufmann2018": {
   "authors": "Kaufmann E et al.",
@@ -1701,6 +2845,30 @@
   "pmid": "42538628",
   "doi": "10.5588/ijtld.25.0793"
  },
+ "kerner2021": {
+  "authors": "Kerner G et al.",
+  "title": "Human ancient DNA analyses reveal the high burden of tuberculosis in Europeans over the last 2,000 years",
+  "journal": "Am J Hum Genet",
+  "year": 2021,
+  "pmid": "33667394",
+  "doi": "10.1016/j.ajhg.2021.02.009"
+ },
+ "khader2007": {
+  "authors": "Khader SA, Bell GK, Pearl JE, et al.",
+  "title": "IL-23 and IL-17 in the establishment of protective pulmonary CD4+ T cell responses after vaccination and during Mycobacterium tuberculosis challenge",
+  "journal": "Nat Immunol",
+  "year": 2007,
+  "pmid": "17351619",
+  "doi": "10.1038/ni1449"
+ },
+ "khan2020": {
+  "authors": "Khan N, Downey J, Sanz J, et al.",
+  "title": "M. tuberculosis Reprograms Hematopoietic Stem Cells to Limit Myelopoiesis and Impair Trained Immunity",
+  "journal": "Cell",
+  "year": 2020,
+  "pmid": "33125891",
+  "doi": "10.1016/j.cell.2020.09.062"
+ },
  "khanna2019": {
   "authors": "Khanna K, Sabharwal S",
   "title": "Spinal tuberculosis: a comprehensive review for the modern spine surgeon",
@@ -1709,6 +2877,22 @@
   "pmid": "31102727",
   "doi": "10.1016/j.spinee.2019.05.002"
  },
+ "khosravi2025": {
+  "authors": "Ahmad Khosravi N et al.",
+  "title": "Investigation of delamanid, bedaquiline, and linezolid resistance rates and related gene mutations in multidrug-resistant Mycobacterium tuberculosis in regional tuberculosis reference laboratories of Iran",
+  "journal": "BMC Microbiol",
+  "year": 2025,
+  "pmid": "40817101",
+  "doi": "10.1186/s12866-025-04213-y"
+ },
+ "kim2010": {
+  "authors": "Kim MJ, Wainwright HC, Locketz M, Bekker LG, et al.",
+  "title": "Caseation of human tuberculosis granulomas correlates with elevated host lipid metabolism",
+  "journal": "EMBO Mol Med",
+  "year": 2010,
+  "pmid": "20597103",
+  "doi": "10.1002/emmm.201000079"
+ },
  "kim2012": {
   "authors": "Kim JJ et al.",
   "title": "Host cell autophagy activated by antibiotics is required for their effective antimycobacterial drug action",
@@ -1716,6 +2900,14 @@
   "year": 2012,
   "pmid": "22607799",
   "doi": "10.1016/j.chom.2012.03.008"
+ },
+ "kimmey2015": {
+  "authors": "Kimmey JM, Huynh JP, Weiss LA, Park S, Kambal A, Debnath J, Virgin HW, Stallings CL",
+  "title": "Unique role for ATG5 in neutrophil-mediated immunopathology during M. tuberculosis infection",
+  "journal": "Nature",
+  "year": 2015,
+  "pmid": "26649827",
+  "doi": "10.1038/nature16451"
  },
  "kisa2026": {
   "authors": "Kisa O",
@@ -1732,6 +2924,14 @@
   "year": 2012,
   "pmid": "22988082",
   "doi": "10.1073/pnas.1202870109"
+ },
+ "knight2018": {
+  "authors": "Knight M, Braverman J, Asfaha K, Gronert K, Stanley S",
+  "title": "Lipid droplet formation in Mycobacterium tuberculosis infected macrophages requires IFN-γ/HIF-1α signaling and supports host defense",
+  "journal": "PLoS Pathog",
+  "year": 2018,
+  "pmid": "29370315",
+  "doi": "10.1371/journal.ppat.1006874"
  },
  "kohl2018": {
   "authors": "Kohl TA et al.",
@@ -1757,6 +2957,14 @@
   "pmid": "35379660",
   "doi": "10.1136/bmjresp-2022-001225"
  },
+ "koul2014": {
+  "authors": "Koul A, Vranckx L, Dhar N, et al.",
+  "title": "Delayed bactericidal response of Mycobacterium tuberculosis to bedaquiline involves remodelling of bacterial metabolism",
+  "journal": "Nat Commun",
+  "year": 2014,
+  "pmid": "24569628",
+  "doi": "10.1038/ncomms4369"
+ },
  "kovar2025": {
   "authors": "Kovar O et al.",
   "title": "Scaffold Hopping in Tuberculosis Drug Discovery: Principles, Applications, and Case Studies",
@@ -1764,6 +2972,14 @@
   "year": 2025,
   "pmid": "41055946",
   "doi": "10.1021/acs.jmedchem.5c01100"
+ },
+ "kramnik2000": {
+  "authors": "Kramnik I, Dietrich WF, Demant P, Bloom BR",
+  "title": "Genetic control of resistance to experimental infection with virulent Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2000,
+  "pmid": "10890913",
+  "doi": "10.1073/pnas.150227197"
  },
  "krapp2008": {
   "authors": "Krapp F et al.",
@@ -1789,6 +3005,14 @@
   "pmid": "40196129",
   "doi": "10.3389/fimmu.2025.1575133"
  },
+ "kumar2019": {
+  "authors": "Kumar NP, Fukutani KF, Shruthi BS, et al.",
+  "title": "Persistent inflammation during anti-tuberculosis treatment with diabetes comorbidity",
+  "journal": "eLife",
+  "year": 2019,
+  "pmid": "31271354",
+  "doi": "10.7554/eLife.46477"
+ },
  "kumar2025": {
   "authors": "Kumar R et al.",
   "title": "Acute liver failure from anti-tuberculosis drug-induced liver injury: An update",
@@ -1812,6 +3036,46 @@
   "year": 2025,
   "pmid": "40675768",
   "doi": "10.1183/13993003.00315-2025"
+ },
+ "ladel1997": {
+  "authors": "Ladel CH, Blum C, Dreher A, Reifenberg K, Kopf M, Kaufmann SH",
+  "title": "Lethal tuberculosis in interleukin-6-deficient mutant mice",
+  "journal": "Infect Immun",
+  "year": 1997,
+  "pmid": "9353074",
+  "doi": "10.1128/iai.65.11.4843-4849.1997"
+ },
+ "lai2015": {
+  "authors": "Lai RPJ, Meintjes G, Wilkinson KA, et al.",
+  "title": "HIV-tuberculosis-associated immune reconstitution inflammatory syndrome is characterized by Toll-like receptor and inflammasome signalling",
+  "journal": "Nat Commun",
+  "year": 2015,
+  "pmid": "26399326",
+  "doi": "10.1038/ncomms9451"
+ },
+ "lai2020": {
+  "authors": "Lai Y, Babunovic GH, Cui L, et al.",
+  "title": "Illuminating Host-Mycobacterial Interactions with Genome-wide CRISPR Knockout and CRISPRi Screens",
+  "journal": "Cell Syst",
+  "year": 2020,
+  "pmid": "32970993",
+  "doi": "10.1016/j.cels.2020.08.010"
+ },
+ "lai2021": {
+  "authors": "Lai RPJ, Cortes T, Marais S, et al.",
+  "title": "Transcriptomic Characterization of Tuberculous Sputum Reveals a Host Warburg Effect and Microbial Cholesterol Catabolism",
+  "journal": "mBio",
+  "year": 2021,
+  "pmid": "34872348",
+  "doi": "10.1128/mBio.01766-21"
+ },
+ "lamont2026": {
+  "authors": "Lamont EI, Jones RM, Assadi J, et al.",
+  "title": "Transcript-Capture sequencing enriches mRNA of Mycobacterium tuberculosis from host samples",
+  "journal": "NAR Mol Med",
+  "year": 2026,
+  "pmid": "41522880",
+  "doi": "10.1093/narmme/ugaf045"
  },
  "lamprecht2016": {
   "authors": "Lamprecht DA et al.",
@@ -1893,6 +3157,30 @@
   "pmid": "43152855",
   "doi": "10.1099/mgen.0.001829"
  },
+ "lewinsohn2026": {
+  "authors": "Lewinsohn DA et al.",
+  "title": "Immunodominant Tuberculosis Antigens Recognized by Human CD4+ and CD8+ T Cells",
+  "journal": "Cold Spring Harb Perspect Med",
+  "year": 2026,
+  "pmid": "41997731",
+  "doi": "10.1101/cshperspect.a041816"
+ },
+ "li2020": {
+  "authors": "Li B et al.",
+  "title": "Glycopeptidolipid Genotype Correlates With the Severity of Mycobacterium abscessus Lung Disease",
+  "journal": "J Infect Dis",
+  "year": 2020,
+  "pmid": "32176786",
+  "doi": "10.1093/infdis/jiz475"
+ },
+ "li2022": {
+  "authors": "Li S et al.",
+  "title": "CRISPRi chemical genetics and comparative genomics identify genes mediating drug potency in Mycobacterium tuberculosis",
+  "journal": "Nat Microbiol",
+  "year": 2022,
+  "pmid": "35637331",
+  "doi": "10.1038/s41564-022-01130-y"
+ },
  "li2025": {
   "authors": "Li H, Li H",
   "title": "Different antibody isotypes against tuberculosis: what we know and what we need to know",
@@ -1916,6 +3204,14 @@
   "year": 2025,
   "pmid": "40853278",
   "doi": "10.1128/iai.00063-25"
+ },
+ "lieberman2016": {
+  "authors": "Lieberman TD, Wilson D, Misra R, et al.",
+  "title": "Genomic diversity in autopsy samples reveals within-host dissemination of HIV-associated Mycobacterium tuberculosis",
+  "journal": "Nat Med",
+  "year": 2016,
+  "pmid": "27798613",
+  "doi": "10.1038/nm.4205"
  },
  "lima2026": {
   "authors": "Lima T et al.",
@@ -1941,6 +3237,22 @@
   "pmid": "24336248",
   "doi": "10.1038/nm.3412"
  },
+ "lin2017": {
+  "authors": "Lin W, Mandal S, Degen D, et al.",
+  "title": "Structural basis of Mycobacterium tuberculosis transcription and transcription inhibition",
+  "journal": "Mol Cell",
+  "year": 2017,
+  "pmid": "28392175",
+  "doi": "10.1016/j.molcel.2017.03.001"
+ },
+ "lin2018": {
+  "authors": "Lin W, Das K, Degen D, et al.",
+  "title": "Structural basis of transcription inhibition by fidaxomicin (lipiarmycin A3)",
+  "journal": "Mol Cell",
+  "year": 2018,
+  "pmid": "29606590",
+  "doi": "10.1016/j.molcel.2018.02.026"
+ },
  "lin2022": {
   "authors": "Lin M et al.",
   "title": "Systematic evaluation of line probe assays for the diagnosis of tuberculosis and drug-resistant tuberculosis",
@@ -1964,6 +3276,22 @@
   "year": 2026,
   "pmid": "42759526",
   "doi": "10.1016/S2213-2600(26)00219-5"
+ },
+ "liu2006": {
+  "authors": "Liu PT, Stenger S, Li H, Wenzel L, Tan BH, Krutzik SR, Ochoa MT, Schauber J, Wu K, Meinken C, Kamen DL, Wagner M, Bals R, Steinmeyer A, Zügel U, Gallo RL, Eisenberg D, Hewison M, Hollis BW, Adams JS, Bloom BR, Modlin RL",
+  "title": "Toll-like receptor triggering of a vitamin D-mediated human antimicrobial response",
+  "journal": "Science",
+  "year": 2006,
+  "pmid": "16497887",
+  "doi": "10.1126/science.1123933"
+ },
+ "liu2014": {
+  "authors": "Liu F, Yang M, Wang X, et al.",
+  "title": "Acetylome analysis reveals diverse functions of lysine acetylation in Mycobacterium tuberculosis",
+  "journal": "Mol Cell Proteomics",
+  "year": 2014,
+  "pmid": "25180227",
+  "doi": "10.1074/mcp.M114.041962"
  },
  "liu2024": {
   "authors": "Liu A",
@@ -1989,6 +3317,14 @@
   "pmid": "42558156",
   "doi": "10.3389/fcimb.2026.1894646"
  },
+ "loiseau2020": {
+  "authors": "Loiseau C, Menardo F, Aseffa A, et al.",
+  "title": "An African origin for Mycobacterium bovis",
+  "journal": "Evol Med Public Health",
+  "year": 2020,
+  "pmid": "32211193",
+  "doi": "10.1093/emph/eoaa005"
+ },
  "longactinginjectablewo2026": {
   "authors": "Long-acting Injectable Workshop Group et al.",
   "title": "Long-acting injectables for global health: drug development considerations and applications in malaria and tuberculosis",
@@ -2005,6 +3341,14 @@
   "pmid": "40014665",
   "doi": "10.1146/annurev-immunol-082323-120757"
  },
+ "lu2015": {
+  "authors": "Lu P, Heineke MH, Koul A, Andries K, Cook GM, Lill H, van Spanning R, Bald D",
+  "title": "The cytochrome bd-type quinol oxidase is important for survival of Mycobacterium smegmatis under peroxide and antibiotic-induced stress",
+  "journal": "Sci Rep",
+  "year": 2015,
+  "pmid": "26015371",
+  "doi": "10.1038/srep10333"
+ },
  "lu2016": {
   "authors": "Lu LL et al.",
   "title": "A Functional Role for Antibodies in Tuberculosis",
@@ -2012,6 +3356,14 @@
   "year": 2016,
   "pmid": "27667685",
   "doi": "10.1016/j.cell.2016.08.072"
+ },
+ "luo2024": {
+  "authors": "Luo Y et al.",
+  "title": "Paired analysis of host and pathogen genomes identifies determinants of human tuberculosis",
+  "journal": "Nature Communications",
+  "year": 2024,
+  "pmid": "39613754",
+  "doi": "10.1038/s41467-024-54741-w"
  },
  "lyu2024": {
   "authors": "Lyu J et al.",
@@ -2053,6 +3405,14 @@
   "pmid": "41519136",
   "doi": "10.1016/S2214-109X(25)00431-0"
  },
+ "makarov2009": {
+  "authors": "Makarov V, Manina G, Mikusova K, et al.",
+  "title": "Benzothiazinones kill Mycobacterium tuberculosis by blocking arabinan synthesis",
+  "journal": "Science",
+  "year": 2009,
+  "pmid": "19299584",
+  "doi": "10.1126/science.1171583"
+ },
  "maleki2025": {
   "authors": "Maleki MR, Moaddab SR",
   "title": "The growing impact of nontuberculous mycobacteria: A multidisciplinary review of ecology, pathogenesis, diagnosis, and treatment",
@@ -2077,6 +3437,14 @@
   "pmid": "37404246",
   "doi": "10.1016/j.jdin.2023.05.001"
  },
+ "mamuda2026": {
+  "authors": "Mamuda K et al.",
+  "title": "Frequency, genetic mechanisms and factors associated with fluoroquinolone (pre-XDR) and aminoglycoside resistance among multidrug-resistant tuberculosis cases in Northwestern Nigeria",
+  "journal": "BMC Infect Dis",
+  "year": 2026,
+  "pmid": "41896764",
+  "doi": "10.1186/s12879-026-13191-z"
+ },
  "mamudi2026": {
   "authors": "Mamudi C et al.",
   "title": "RISK6 as a Translational Host Transcriptomic Signature for Tuberculosis Diagnosis, Treatment Monitoring, and Risk Stratification",
@@ -2093,6 +3461,22 @@
   "pmid": "25543231",
   "doi": "10.1016/j.chom.2014.11.016"
  },
+ "manjunatha2006": {
+  "authors": "Manjunatha UH, Boshoff H, Dowd CS, et al.",
+  "title": "Identification of a nitroimidazo-oxazine-specific protein involved in PA-824 resistance in Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2006,
+  "pmid": "16387854",
+  "doi": "10.1073/pnas.0508392103"
+ },
+ "mann2025": {
+  "authors": "Mann T, Minnies S, Gupta RK, et al.",
+  "title": "Blood RNA biomarkers and C-reactive protein for triage of adult patients with tuberculosis lymphadenitis and pericarditis in South Africa: a single-centre, prospective, observational, diagnostic accuracy study.",
+  "journal": "Lancet Microbe",
+  "year": 2025,
+  "pmid": "40675164",
+  "doi": "10.1016/j.lanmic.2025.101153"
+ },
  "mann2026": {
   "authors": "Mann T et al.",
   "title": "Biomarkers for tuberculosis detection, progression, and treatment optimisation: an umbrella review of systematic reviews",
@@ -2100,6 +3484,22 @@
   "year": 2026,
   "pmid": "43044621",
   "doi": "10.1016/j.lanmic.2026.101580"
+ },
+ "manson2017": {
+  "authors": "Manson AL, Cohen KA, Abeel T, et al.",
+  "title": "Genomic analysis of globally diverse Mycobacterium tuberculosis strains provides insights into the emergence and spread of multidrug resistance",
+  "journal": "Nat Genet",
+  "year": 2017,
+  "pmid": "28092681",
+  "doi": "10.1038/ng.3767"
+ },
+ "manzanillo2013": {
+  "authors": "Manzanillo PS, Ayres JS, Watson RO, Collins AC, Souza G, Rae CS, Schneider DS, Nakamura K, Shiloh MU, Cox JS",
+  "title": "The ubiquitin ligase parkin mediates resistance to intracellular pathogens",
+  "journal": "Nature",
+  "year": 2013,
+  "pmid": "24005326",
+  "doi": "10.1038/nature12566"
  },
  "marais2004": {
   "authors": "Marais BJ et al.",
@@ -2158,6 +3558,30 @@
   "pmid": "31577876",
   "doi": "10.1056/NEJMoa1902129"
  },
+ "martin2012": {
+  "authors": "Martin CJ, Booty MG, Rosebrock TR, Nunes-Alves C, Desjardins DM, Keren I, Fortune SM, Remold HG, Behar SM",
+  "title": "Efferocytosis is an innate antibacterial mechanism",
+  "journal": "Cell Host Microbe",
+  "year": 2012,
+  "pmid": "22980326",
+  "doi": "10.1016/j.chom.2012.06.010"
+ },
+ "martin2017": {
+  "authors": "Martin CJ, Cadena AM, Leung VW, et al.",
+  "title": "Digitally Barcoding Mycobacterium tuberculosis Reveals In Vivo Infection Dynamics in the Macaque Model of Tuberculosis",
+  "journal": "mBio",
+  "year": 2017,
+  "pmid": "28487426",
+  "doi": "10.1128/mBio.00312-17"
+ },
+ "martineau2011": {
+  "authors": "Martineau AR, Timms PM, Bothamley GH, Hanifa Y, Islam K, Claxton AP, Packe GE, Wilkinson RJ, Eldridge SM, Griffiths CJ",
+  "title": "High-dose vitamin D3 during intensive-phase antimicrobial treatment of pulmonary tuberculosis: a double-blind randomised controlled trial",
+  "journal": "Lancet",
+  "year": 2011,
+  "pmid": "21215445",
+  "doi": "10.1016/S0140-6736(10)61889-2"
+ },
  "martinez2022": {
   "authors": "Martinez L et al.",
   "title": "Infant BCG vaccination and risk of pulmonary and extrapulmonary tuberculosis throughout the life course: a systematic review and individual participant data meta-analysis",
@@ -2205,6 +3629,14 @@
   "year": 2024,
   "pmid": "38954723",
   "doi": "10.1371/journal.pgph.0003306"
+ },
+ "maurer2014": {
+  "authors": "Maurer FP et al.",
+  "title": "Erm(41)-dependent inducible resistance to azithromycin and clarithromycin in clinical isolates of Mycobacterium abscessus",
+  "journal": "J Antimicrob Chemother",
+  "year": 2014,
+  "pmid": "24500188",
+  "doi": "10.1093/jac/dku007"
  },
  "mave2025": {
   "authors": "Mave V et al.",
@@ -2270,6 +3702,14 @@
   "pmid": "17627889",
   "doi": "10.1016/j.tube.2007.05.010"
  },
+ "mckinney2000": {
+  "authors": "McKinney JD, Höner zu Bentrup K, Muñoz-Elías EJ, Miczak A, Chen B, Chan WT, Swenson D, Sacchettini JC, Jacobs WR, Russell DG",
+  "title": "Persistence of Mycobacterium tuberculosis in macrophages and mice requires the glyoxylate shunt enzyme isocitrate lyase",
+  "journal": "Nature",
+  "year": 2000,
+  "pmid": "10963599",
+  "doi": "10.1038/35021074"
+ },
  "mcnally2023": {
   "authors": "McNally E et al.",
   "title": "The tuberculous pleural effusion",
@@ -2301,6 +3741,30 @@
   "year": 2025,
   "pmid": "40127662",
   "doi": "10.1016/S2213-2600(24)00429-6"
+ },
+ "mehra2015": {
+  "authors": "Mehra S, Foreman TW, Didier PJ, et al.",
+  "title": "The DosR regulon modulates adaptive immunity and is essential for Mycobacterium tuberculosis persistence",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2015,
+  "pmid": "25730547",
+  "doi": "10.1164/rccm.201408-1502OC"
+ },
+ "mehta2013": {
+  "authors": "Mehta AJ, Yeligar SM, Elon L, Brown LA, Guidot DM",
+  "title": "Alcoholism causes alveolar macrophage zinc deficiency and immune dysfunction",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2013,
+  "pmid": "23805851",
+  "doi": "10.1164/rccm.201301-0061OC"
+ },
+ "mehta2022": {
+  "authors": "Mehta K et al.",
+  "title": "Pharmacogenetic variability and the probability of site of action target attainment during tuberculosis meningitis treatment: a physiologically based pharmacokinetic modeling and simulations study",
+  "journal": "Tuberculosis (Edinb)",
+  "year": 2022,
+  "pmid": "36375279",
+  "doi": "10.1016/j.tube.2022.102271"
  },
  "meintjes2008": {
   "authors": "Meintjes G et al.",
@@ -2350,6 +3814,22 @@
   "pmid": "30067931",
   "doi": "10.1056/NEJMoa1714283"
  },
+ "merker2015": {
+  "authors": "Merker M, Blin C, Mona S, et al.",
+  "title": "Evolutionary history and global spread of the Mycobacterium tuberculosis Beijing lineage",
+  "journal": "Nat Genet",
+  "year": 2015,
+  "pmid": "25599400",
+  "doi": "10.1038/ng.3195"
+ },
+ "merker2020": {
+  "authors": "Merker M et al.",
+  "title": "Phylogenetically informative mutations in genes implicated in antibiotic resistance in Mycobacterium tuberculosis complex",
+  "journal": "Genome Med",
+  "year": 2020,
+  "pmid": "32143680",
+  "doi": "10.1186/s13073-020-00726-5"
+ },
  "mesganaw2026": {
   "authors": "Mesganaw B et al.",
   "title": "Quality of tuberculosis diagnostic laboratories in Ethiopia assessed through External Quality Assessment components: a systematic review",
@@ -2373,6 +3853,30 @@
   "year": 2024,
   "pmid": "38653035",
   "doi": "10.1016/j.mib.2024.102478"
+ },
+ "michelucci2013": {
+  "authors": "Michelucci A, Cordes T, Ghelfi J, Pailot A, et al.",
+  "title": "Immune-responsive gene 1 protein links metabolism to immunity by catalyzing itaconic acid production",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2013,
+  "pmid": "23610393",
+  "doi": "10.1073/pnas.1218599110"
+ },
+ "miow2021": {
+  "authors": "Miow QH, Vallejo AF, Wang Y, Hong JM, Bai C, Teo FS, Wang AD, Loh HR, Tan TZ, Ding Y, Paton NI, Singhal A, Elkington PT, Friedland JS, Ong CW",
+  "title": "Doxycycline host-directed therapy in human pulmonary tuberculosis",
+  "journal": "J Clin Invest",
+  "year": 2021,
+  "pmid": "34128838",
+  "doi": "10.1172/JCI141895"
+ },
+ "mittal2018": {
+  "authors": "Mittal E, Skowyra ML, Uwase G, Tinaztepe E, Mehra A, Köster S, Hanson PI, Philips JA",
+  "title": "Mycobacterium tuberculosis Type VII Secretion System Effectors Differentially Impact the ESCRT Endomembrane Damage Response",
+  "journal": "mBio",
+  "year": 2018,
+  "pmid": "30482832",
+  "doi": "10.1128/mBio.01765-18"
  },
  "miyahara2026": {
   "authors": "Miyahara R et al.",
@@ -2398,6 +3902,14 @@
   "pmid": "38921765",
   "doi": "10.3390/pathogens13060467"
  },
+ "moreirateixeira2020": {
+  "authors": "Moreira-Teixeira L, Stimpson PJ, Stavropoulos E, et al.",
+  "title": "Type I IFN exacerbates disease in tuberculosis-susceptible mice by inducing neutrophil-mediated lung inflammation and NETosis",
+  "journal": "Nat Commun",
+  "year": 2020,
+  "pmid": "33149141",
+  "doi": "10.1038/s41467-020-19412-6"
+ },
  "morishita2026": {
   "authors": "Morishita F et al.",
   "title": "Tuberculosis epidemiology and programmatic progress in the WHO Western Pacific Region, 2010-2024: an analysis of surveillance data",
@@ -2406,6 +3918,22 @@
   "pmid": "42581387",
   "doi": "10.1186/s41182-026-00971-1",
   "erratum": true
+ },
+ "morreale2022": {
+  "authors": "Morreale FE, Kleine S, Leodolter J, et al.",
+  "title": "BacPROTACs mediate targeted protein degradation in bacteria",
+  "journal": "Cell",
+  "year": 2022,
+  "pmid": "35662409",
+  "doi": "10.1016/j.cell.2022.05.009"
+ },
+ "mousavian2026": {
+  "authors": "Mousavian Z et al.",
+  "title": "A multi-omics study reveals pathway-level insights and predictive biomarkers in pediatric TB",
+  "journal": "Clin Proteomics",
+  "year": 2026,
+  "pmid": "42260364",
+  "doi": "10.1186/s12014-026-09614-3"
  },
  "mukamolova2010": {
   "authors": "Mukamolova GV et al.",
@@ -2422,6 +3950,14 @@
   "year": 2026,
   "pmid": "42892239",
   "doi": "10.1016/j.tube.2026.102812"
+ },
+ "mulenga2021": {
+  "authors": "Mulenga H, Musvosvi M, Mendelsohn SC, et al.",
+  "title": "Longitudinal Dynamics of a Blood Transcriptomic Signature of Tuberculosis",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2021,
+  "pmid": "34520313",
+  "doi": "10.1164/rccm.202103-0548OC"
  },
  "muller2010": {
   "authors": "Müller M et al.",
@@ -2455,6 +3991,14 @@
   "pmid": "40969435",
   "doi": "10.3389/fmicb.2025.1665685"
  },
+ "musvosvi2023": {
+  "authors": "Musvosvi M, Huang H, Wang C, et al.",
+  "title": "T cell receptor repertoires associated with control and disease progression following Mycobacterium tuberculosis infection",
+  "journal": "Nat Med",
+  "year": 2023,
+  "pmid": "36604540",
+  "doi": "10.1038/s41591-022-02110-9"
+ },
  "mutoh2026": {
   "authors": "Mutoh Y et al.",
   "title": "Diagnostic utility of quantitative interferon-gamma release assays in elderly patients with tuberculosis",
@@ -2462,6 +4006,14 @@
   "year": 2026,
   "pmid": "41665373",
   "doi": "10.1128/spectrum.02763-25"
+ },
+ "muzondiwa2021": {
+  "authors": "Muzondiwa D et al.",
+  "title": "The epistatic landscape of antibiotic resistance of different clades of Mycobacterium tuberculosis",
+  "journal": "Antibiotics (Basel)",
+  "year": 2021,
+  "pmid": "34356778",
+  "doi": "10.3390/antibiotics10070857"
  },
  "mvubu2025": {
   "authors": "Mvubu NE",
@@ -2479,6 +4031,22 @@
   "pmid": "42070033",
   "doi": "10.1186/s12879-026-13460-x"
  },
+ "nair2018": {
+  "authors": "Nair S, Huynh JP, Lampropoulou V, Loginicheva E, et al.",
+  "title": "Irg1 expression in myeloid cells prevents immunopathology during M. tuberculosis infection",
+  "journal": "J Exp Med",
+  "year": 2018,
+  "pmid": "29511063",
+  "doi": "10.1084/jem.20180118"
+ },
+ "namouchi2012": {
+  "authors": "Namouchi A, Didelot X, Schöck U, Gicquel B, Rocha EPC",
+  "title": "After the bottleneck: genome-wide diversification of the Mycobacterium tuberculosis complex by mutation, recombination, and natural selection",
+  "journal": "Genome Res",
+  "year": 2012,
+  "pmid": "22377718",
+  "doi": "10.1101/gr.129544.111"
+ },
  "nangpal2025": {
   "authors": "Nangpal P et al.",
   "title": "Model systems to study Mycobacterium tuberculosis infections: an overview of scientific potential and impediments",
@@ -2486,6 +4054,14 @@
   "year": 2025,
   "pmid": "40406522",
   "doi": "10.3389/fcimb.2025.1572547"
+ },
+ "napier2015": {
+  "authors": "Napier RJ, Norris BA, Swimm A, Giver CR, Harris WAC, Laval J, Napier BA, Patel G, Crump R, Peng Z, Bornmann W, Pulendran B, Buller RM, Weiss DS, Tirouvanziam R, Waller EK, Kalman D",
+  "title": "Low doses of imatinib induce myelopoiesis and enhance host anti-microbial immunity",
+  "journal": "PLoS Pathog",
+  "year": 2015,
+  "pmid": "25822986",
+  "doi": "10.1371/journal.ppat.1004770"
  },
  "naqvi2026": {
   "authors": "Naqvi KF et al.",
@@ -2511,6 +4087,14 @@
   "pmid": "41256867",
   "doi": "10.3389/fimmu.2025.1682269"
  },
+ "nathan2021": {
+  "authors": "Nathan A, Beynor JI, Baglaenko Y, et al.",
+  "title": "Multimodally profiling memory T cells from a tuberculosis cohort identifies cell state associations with demographics, environment and disease",
+  "journal": "Nat Immunol",
+  "year": 2021,
+  "pmid": "34031617",
+  "doi": "10.1038/s41590-021-00933-1"
+ },
  "nathavitharana2017": {
   "authors": "Nathavitharana RR et al.",
   "title": "Accuracy of line probe assays for the diagnosis of pulmonary and multidrug-resistant tuberculosis: a systematic review and meta-analysis",
@@ -2535,6 +4119,14 @@
   "pmid": "39401315",
   "doi": "10.1093/cid/ciae496"
  },
+ "nazarova2017": {
+  "authors": "Nazarova EV, Montague CR, La T, Wilburn KM, Sukumar N, Lee W, Caldwell S, Russell DG, VanderVen BC",
+  "title": "Rv3723/LucA coordinates fatty acid and cholesterol uptake in Mycobacterium tuberculosis",
+  "journal": "eLife",
+  "year": 2017,
+  "pmid": "28708968",
+  "doi": "10.7554/eLife.26969"
+ },
  "negretepaz2025": {
   "authors": "Negrete-Paz AM et al.",
   "title": "Beyond H37Rv: Mycobacterium tuberculosis pangenome structure and applications",
@@ -2558,6 +4150,14 @@
   "year": 2020,
   "pmid": "32132681",
   "doi": "10.1038/s41577-020-0285-6"
+ },
+ "ngabonziza2020": {
+  "authors": "Ngabonziza JCS, Loiseau C, Marceau M, et al.",
+  "title": "A sister lineage of the Mycobacterium tuberculosis complex discovered in the African Great Lakes region",
+  "journal": "Nat Commun",
+  "year": 2020,
+  "pmid": "32518235",
+  "doi": "10.1038/s41467-020-16626-6"
  },
  "nguyen2020": {
   "authors": "Nguyen HV et al.",
@@ -2665,6 +4265,14 @@
   "pmid": "37980911",
   "doi": "10.1016/S2213-2600(23)00389-2"
  },
+ "oehlers2015": {
+  "authors": "Oehlers SH, Cronan MR, Scott NR, et al.",
+  "title": "Interception of host angiogenic signalling limits mycobacterial growth",
+  "journal": "Nature",
+  "year": 2015,
+  "pmid": "25470057",
+  "doi": "10.1038/nature13967"
+ },
  "oforianyinam2024": {
   "authors": "Ofori-Anyinam B et al.",
   "title": "Catalase activity deficiency sensitizes multidrug-resistant Mycobacterium tuberculosis to the ATP synthase inhibitor bedaquiline",
@@ -2689,6 +4297,14 @@
   "pmid": "23516984",
   "doi": "10.1146/annurev-immunol-032712-095939"
  },
+ "ogishi2022": {
+  "authors": "Ogishi M et al.",
+  "title": "Impaired IL-23-dependent induction of IFN-gamma underlies mycobacterial disease in patients with inherited TYK2 deficiency",
+  "journal": "J Exp Med",
+  "year": 2022,
+  "pmid": "36094518",
+  "doi": "10.1084/jem.20220094"
+ },
  "oh2025": {
   "authors": "Oh KH et al.",
   "title": "Progress and challenges in tuberculosis preventive treatment in the Western Pacific Region: a situational analysis of seven high tuberculosis burden countries",
@@ -2697,6 +4313,14 @@
   "pmid": "40890887",
   "doi": "10.1186/s41182-025-00805-6"
  },
+ "olawoye2025": {
+  "authors": "Olawoye IB et al.",
+  "title": "Genomic Epidemiology of Mycobacterium abscessus on the Island of Montreal Is Not Suggestive of Health Care-Associated Person-to-Person Transmission",
+  "journal": "J Infect Dis",
+  "year": 2025,
+  "pmid": "39189818",
+  "doi": "10.1093/infdis/jiae407"
+ },
  "olbrich2025": {
   "authors": "Olbrich L et al.",
   "title": "Diagnostic accuracy of the WHO tuberculosis treatment decision algorithms for children with presumptive tuberculosis: An individual participant data meta-analysis",
@@ -2704,6 +4328,14 @@
   "year": 2025,
   "pmid": "41252347",
   "doi": "10.1371/journal.pmed.1004610"
+ },
+ "ong2015": {
+  "authors": "Ong CWM, Elkington PT, Brilha S, et al.",
+  "title": "Neutrophil-Derived MMP-8 Drives AMPK-Dependent Matrix Destruction in Human Pulmonary Tuberculosis",
+  "journal": "PLoS Pathog",
+  "year": 2015,
+  "pmid": "25996154",
+  "doi": "10.1371/journal.ppat.1004917"
  },
  "pagan2018": {
   "authors": "Pagán AJ, Ramakrishnan L",
@@ -2720,6 +4352,14 @@
   "year": 2016,
   "pmid": "27784885",
   "doi": "10.1038/nrdp.2016.76"
+ },
+ "palittapongarnpim2024": {
+  "authors": "Palittapongarnpim P et al.",
+  "title": "Genomic interactions between Mycobacterium tuberculosis and humans",
+  "journal": "Annual Review of Genomics and Human Genetics",
+  "year": 2024,
+  "pmid": "38640230",
+  "doi": "10.1146/annurev-genom-021623-101844"
  },
  "palma2019": {
   "authors": "Palma RM et al.",
@@ -2746,6 +4386,14 @@
   "doi": "10.1073/pnas.0711159105",
   "erratum": true
  },
+ "paton2023": {
+  "authors": "Paton NI, Cousins C, Suresh C, Burhan E, Chew KL, Dalay VB, Lu Q, Kusmiati T, Balanag VM, Lee SL, Ruslami R, Nunn AJ, Crook AM; TRUNCATE-TB Trial Team",
+  "title": "Treatment Strategy for Rifampin-Susceptible Tuberculosis",
+  "journal": "N Engl J Med",
+  "year": 2023,
+  "pmid": "36808186",
+  "doi": "10.1056/NEJMoa2212537"
+ },
  "pattamapaspong2024": {
   "authors": "Pattamapaspong N et al.",
   "title": "Imaging of thoracic tuberculosis: pulmonary and extrapulmonary",
@@ -2753,6 +4401,14 @@
   "year": 2024,
   "pmid": "39363908",
   "doi": "10.1093/bjro/tzae031"
+ },
+ "peek2018": {
+  "authors": "Peek J, Lilic M, Montiel D, et al.",
+  "title": "Rifamycin congeners kanglemycins are active against rifampicin-resistant bacteria via a distinct mechanism",
+  "journal": "Nat Commun",
+  "year": 2018,
+  "pmid": "30297823",
+  "doi": "10.1038/s41467-018-06587-2"
  },
  "peetluk2020": {
   "authors": "Peetluk LS et al.",
@@ -2778,6 +4434,30 @@
   "pmid": "30118682",
   "doi": "10.1016/j.molcel.2018.07.010"
  },
+ "pennnicholson2019": {
+  "authors": "Penn-Nicholson A, Hraha T, Thompson EG, Sterling D, Mbandi SK, Wall KM, Fisher M, Suliman S, Shankar S, Hanekom WA, Janjic N, Hatherill M, Kaufmann SHE, Sutherland J, Walzl G, De Groote MA, Ochsner U, Zak DE, Scriba TJ",
+  "title": "Discovery and validation of a prognostic proteomic signature for tuberculosis progression: A prospective cohort study",
+  "journal": "PLoS Med",
+  "year": 2019,
+  "pmid": "30990820",
+  "doi": "10.1371/journal.pmed.1002781"
+ },
+ "pennnicholson2020": {
+  "authors": "Penn-Nicholson A, Mbandi SK, Thompson E, et al.",
+  "title": "RISK6, a 6-gene transcriptomic signature of TB disease risk, diagnosis and treatment response",
+  "journal": "Sci Rep",
+  "year": 2020,
+  "pmid": "32451443",
+  "doi": "10.1038/s41598-020-65043-8"
+ },
+ "pepperell2013": {
+  "authors": "Pepperell CS, Casto AM, Kitchen A, et al.",
+  "title": "The role of selection in shaping diversity of natural M. tuberculosis populations",
+  "journal": "PLoS Pathog",
+  "year": 2013,
+  "pmid": "23966858",
+  "doi": "10.1371/journal.ppat.1003543"
+ },
  "peter2016": {
   "authors": "Peter JG et al.",
   "title": "Effect on mortality of point-of-care, urine-based lipoarabinomannan testing to guide tuberculosis treatment initiation in HIV-positive hospital inpatients: a pragmatic, parallel-group, multicountry, open-label, randomised controlled trial",
@@ -2786,6 +4466,14 @@
   "pmid": "26970721",
   "doi": "10.1016/S0140-6736(15)01092-2"
  },
+ "pethe2013": {
+  "authors": "Pethe K, Bifani P, Jang J, et al.",
+  "title": "Discovery of Q203, a potent clinical candidate for the treatment of tuberculosis",
+  "journal": "Nat Med",
+  "year": 2013,
+  "pmid": "23913123",
+  "doi": "10.1038/nm.3262"
+ },
  "phelan2019": {
   "authors": "Phelan JE et al.",
   "title": "Integrating informatics tools and portable sequencing technology for rapid detection of resistance to anti-tuberculous drugs",
@@ -2793,6 +4481,14 @@
   "year": 2019,
   "pmid": "31234910",
   "doi": "10.1186/s13073-019-0650-x"
+ },
+ "phelan2023": {
+  "authors": "Phelan J, Gomez-Gonzalez PJ, Andreu N, et al.",
+  "title": "Genome-wide host-pathogen analyses reveal genetic interaction points in tuberculosis disease",
+  "journal": "Nat Commun",
+  "year": 2023,
+  "pmid": "36725857",
+  "doi": "10.1038/s41467-023-36282-w"
  },
  "phillips2026": {
   "authors": "Phillips PPJ et al.",
@@ -2818,6 +4514,14 @@
   "pmid": "31940480",
   "doi": "10.1016/j.celrep.2019.12.033"
  },
+ "pisu2021": {
+  "authors": "Pisu D et al.",
+  "title": "Single cell analysis of M. tuberculosis phenotype and macrophage lineages in the infected lung",
+  "journal": "J Exp Med",
+  "year": 2021,
+  "pmid": "34292313",
+  "doi": "10.1084/jem.20210615"
+ },
  "poonnoose2003": {
   "authors": "Poonnoose SI, Rajshekhar V",
   "title": "Rate of resolution of histologically verified intracranial tuberculomas",
@@ -2825,6 +4529,30 @@
   "year": 2003,
   "pmid": "14519219",
   "doi": "10.1227/01.neu.0000083553.25421.6f"
+ },
+ "popova2025": {
+  "authors": "Popova AV et al.",
+  "title": "Unraveling epistatic interactions between sites under drug-dependent selection in the Mycobacterium tuberculosis genome",
+  "journal": "Mol Biol Evol",
+  "year": 2025,
+  "pmid": "41099138",
+  "doi": "10.1093/molbev/msaf264"
+ },
+ "portevin2011": {
+  "authors": "Portevin D, Gagneux S, Comas I, Young D",
+  "title": "Human macrophage responses to clinical isolates from the Mycobacterium tuberculosis complex discriminate between ancient and modern lineages",
+  "journal": "PLoS Pathog",
+  "year": 2011,
+  "pmid": "21408618",
+  "doi": "10.1371/journal.ppat.1001307"
+ },
+ "preiss2015": {
+  "authors": "Preiss L, Langer JD, Yildiz Ö, et al.",
+  "title": "Structure of the mycobacterial ATP synthase Fo rotor ring in complex with the anti-TB drug bedaquiline",
+  "journal": "Sci Adv",
+  "year": 2015,
+  "pmid": "26601184",
+  "doi": "10.1126/sciadv.1500106"
  },
  "prevots2015": {
   "authors": "Prevots DR, Marras TK",
@@ -2841,6 +4569,30 @@
   "year": 2015,
   "pmid": "26343800",
   "doi": "10.1038/nm.3937"
+ },
+ "prisic2010": {
+  "authors": "Prisic S, Dankwa S, Schwartz D, et al.",
+  "title": "Extensive phosphorylation with overlapping specificity by Mycobacterium tuberculosis serine/threonine protein kinases",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2010,
+  "pmid": "20368441",
+  "doi": "10.1073/pnas.0913482107"
+ },
+ "puckett2014": {
+  "authors": "Puckett S, Trujillo C, Eoh H, et al.",
+  "title": "Inactivation of fructose-1,6-bisphosphate aldolase prevents optimal co-catabolism of glycolytic and gluconeogenic carbon substrates in Mycobacterium tuberculosis",
+  "journal": "PLoS Pathog",
+  "year": 2014,
+  "pmid": "24851864",
+  "doi": "10.1371/journal.ppat.1004144"
+ },
+ "puckett2017": {
+  "authors": "Puckett S, Trujillo C, Wang Z, et al.",
+  "title": "Glyoxylate detoxification is an essential function of malate synthase required for carbon assimilation in Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2017,
+  "pmid": "28265055",
+  "doi": "10.1073/pnas.1617655114"
  },
  "pym2002": {
   "authors": "Pym AS et al.",
@@ -2866,6 +4618,14 @@
   "pmid": "28270579",
   "doi": "10.1128/mBio.00148-17"
  },
+ "quinonez2022": {
+  "authors": "Quinonez CG, Lee JJ, Lim J, et al.",
+  "title": "The role of fatty acid metabolism in drug tolerance of Mycobacterium tuberculosis",
+  "journal": "mBio",
+  "year": 2022,
+  "pmid": "35012349",
+  "doi": "10.1128/mbio.03559-21"
+ },
  "radhakrishnan2026": {
   "authors": "Radhakrishnan SK, Sundaramurthy V",
   "title": "The lipid language of tuberculosis: Mycobacterium tuberculosis surface molecules in host interaction and drug resistance",
@@ -2881,6 +4641,14 @@
   "year": 2026,
   "pmid": "41652042",
   "doi": "10.1038/s44321-026-00378-9"
+ },
+ "ramage2009": {
+  "authors": "Ramage HR, Connolly LE, Cox JS",
+  "title": "Comprehensive functional analysis of Mycobacterium tuberculosis toxin-antitoxin systems: implications for pathogenesis, stress responses, and evolution",
+  "journal": "PLoS Genet",
+  "year": 2009,
+  "pmid": "20011113",
+  "doi": "10.1371/journal.pgen.1000767"
  },
  "ramakrishnan2012": {
   "authors": "Ramakrishnan L",
@@ -2922,6 +4690,14 @@
   "pmid": "42316360",
   "doi": "10.1186/s12879-026-13145-5"
  },
+ "redford2011": {
+  "authors": "Redford PS, Murray PJ, O'Garra A",
+  "title": "The role of IL-10 in immune regulation during M. tuberculosis infection",
+  "journal": "Mucosal Immunol",
+  "year": 2011,
+  "pmid": "21451501",
+  "doi": "10.1038/mi.2011.7"
+ },
  "redondo2026": {
   "authors": "Redondo JA et al.",
   "title": "Heterogeneity of bacterial host-pathogen interactions across biological scales",
@@ -2929,6 +4705,22 @@
   "year": 2026,
   "pmid": "41914736",
   "doi": "10.1128/msystems.01804-25"
+ },
+ "reed2004": {
+  "authors": "Reed MB, Domenech P, Manca C, et al.",
+  "title": "A glycolipid of hypervirulent tuberculosis strains that inhibits the innate immune response",
+  "journal": "Nature",
+  "year": 2004,
+  "pmid": "15343336",
+  "doi": "10.1038/nature02837"
+ },
+ "rego2017": {
+  "authors": "Rego EH, Audette RE, Rubin EJ",
+  "title": "Deletion of a mycobacterial divisome factor collapses single-cell phenotypic heterogeneity",
+  "journal": "Nature",
+  "year": 2017,
+  "pmid": "28569798",
+  "doi": "10.1038/nature22361"
  },
  "reichmann2026": {
   "authors": "Reichmann MT et al.",
@@ -2938,6 +4730,14 @@
   "pmid": "41499279",
   "doi": "10.7554/eLife.108175"
  },
+ "reiling2013": {
+  "authors": "Reiling N, Homolka S, Walter K, et al.",
+  "title": "Clade-specific virulence patterns of Mycobacterium tuberculosis complex strains in human primary macrophages and aerogenically infected mice",
+  "journal": "mBio",
+  "year": 2013,
+  "pmid": "23900170",
+  "doi": "10.1128/mBio.00250-13"
+ },
  "reis2016": {
   "authors": "Reis JG et al.",
   "title": "Factors Associated with Clinical and Topographical Features of Laryngeal Tuberculosis",
@@ -2945,6 +4745,22 @@
   "year": 2016,
   "pmid": "27077734",
   "doi": "10.1371/journal.pone.0153450"
+ },
+ "rengarajan2005": {
+  "authors": "Rengarajan J, Bloom BR, Rubin EJ",
+  "title": "Genome-wide requirements for Mycobacterium tuberculosis adaptation and survival in macrophages",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2005,
+  "pmid": "15928073",
+  "doi": "10.1073/pnas.0503272102"
+ },
+ "rifat2021": {
+  "authors": "Rifat D, Chen L, Kreiswirth BN, Nuermberger EL",
+  "title": "Genome-Wide Essentiality Analysis of Mycobacterium abscessus by Saturated Transposon Mutagenesis and Deep Sequencing",
+  "journal": "mBio",
+  "year": 2021,
+  "pmid": "34126767",
+  "doi": "10.1128/mBio.01049-21"
  },
  "roberts2024": {
   "authors": "Roberts LW et al.",
@@ -2962,6 +4778,30 @@
   "pmid": "43225500",
   "doi": "10.1016/j.isci.2026.118353"
  },
+ "roca2013": {
+  "authors": "Roca FJ, Ramakrishnan L",
+  "title": "TNF dually mediates resistance and susceptibility to mycobacteria via mitochondrial reactive oxygen species",
+  "journal": "Cell",
+  "year": 2013,
+  "pmid": "23582643",
+  "doi": "10.1016/j.cell.2013.03.022"
+ },
+ "roca2019": {
+  "authors": "Roca FJ, Whitworth LJ, Redmond S, Jones AA, Ramakrishnan L",
+  "title": "TNF Induces Pathogenic Programmed Macrophage Necrosis in Tuberculosis through a Mitochondrial-Lysosomal-Endoplasmic Reticulum Circuit",
+  "journal": "Cell",
+  "year": 2019,
+  "pmid": "31474371",
+  "doi": "10.1016/j.cell.2019.08.004"
+ },
+ "rock2017": {
+  "authors": "Rock JM et al.",
+  "title": "Programmable transcriptional repression in mycobacteria using an orthogonal CRISPR interference platform",
+  "journal": "Nat Microbiol",
+  "year": 2017,
+  "pmid": "28165460",
+  "doi": "10.1038/nmicrobiol.2016.274"
+ },
  "rodrigues2026": {
   "authors": "Rodrigues CS et al.",
   "title": "Addressing the challenges of tuberculosis in pregnancy and postpartum: a question-and-answer-based review",
@@ -2970,6 +4810,14 @@
   "pmid": "43017610",
   "doi": "10.36416/1806-3756/e20250341"
  },
+ "roelens2021": {
+  "authors": "Roelens M et al.",
+  "title": "Evidence-based definition for extensively drug-resistant tuberculosis",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2021,
+  "pmid": "34107231",
+  "doi": "10.1164/rccm.202009-3527OC"
+ },
  "romanowski2019": {
   "authors": "Romanowski K et al.",
   "title": "Long-term all-cause mortality in people treated for tuberculosis: a systematic review and meta-analysis",
@@ -2977,6 +4825,22 @@
   "year": 2019,
   "pmid": "31324519",
   "doi": "10.1016/S1473-3099(19)30309-3"
+ },
+ "ronacher2015": {
+  "authors": "Ronacher K, Joosten SA, van Crevel R, Dockrell HM, Walzl G, Ottenhoff THM",
+  "title": "Acquired immunodeficiencies and tuberculosis: focus on HIV/AIDS and diabetes mellitus",
+  "journal": "Immunol Rev",
+  "year": 2015,
+  "pmid": "25703556",
+  "doi": "10.1111/imr.12257"
+ },
+ "ronacher2017": {
+  "authors": "Ronacher K, van Crevel R, Critchley JA, et al.",
+  "title": "Defining a Research Agenda to Address the Converging Epidemics of Tuberculosis and Diabetes: Part 2: Underlying Biologic Mechanisms",
+  "journal": "Chest",
+  "year": 2017,
+  "pmid": "28434937",
+  "doi": "10.1016/j.chest.2017.02.032"
  },
  "rosendal2026": {
   "authors": "Rosendal E et al.",
@@ -3002,6 +4866,22 @@
   "pmid": "41877900",
   "doi": "10.2147/idr.s568121"
  },
+ "roychowdhury2015": {
+  "authors": "Roychowdhury T, Mandal S, Bhattacharya A",
+  "title": "Analysis of IS6110 insertion sites provide a glimpse into genome evolution of Mycobacterium tuberculosis",
+  "journal": "Sci Rep",
+  "year": 2015,
+  "pmid": "26215170",
+  "doi": "10.1038/srep12567"
+ },
+ "roychowdhury2018": {
+  "authors": "Roy Chowdhury R, Vallania F, Yang Q, Lopez Angel CJ, Darboe F, Penn-Nicholson A, Rozot V, Nemes E, Malherbe ST, Ronacher K, Walzl G, Hanekom W, Davis MM, Winter J, Chen X, Scriba TJ, Khatri P, Chien YH",
+  "title": "A multi-cohort study of the immune factors associated with M. tuberculosis infection outcomes",
+  "journal": "Nature",
+  "year": 2018,
+  "pmid": "30135583",
+  "doi": "10.1038/s41586-018-0439-x"
+ },
  "ruhwald2026": {
   "authors": "Ruhwald M et al.",
   "title": "Symptom-agnostic endpoints in tuberculosis vaccine efficacy trials",
@@ -3025,6 +4905,46 @@
   "year": 2025,
   "pmid": "39774813",
   "doi": "10.1038/s41577-024-01124-3"
+ },
+ "saeed2014": {
+  "authors": "Saeed S, Quintin J, Kerstens HH, Rao NA, et al.",
+  "title": "Epigenetic programming of monocyte-to-macrophage differentiation and trained innate immunity",
+  "journal": "Science",
+  "year": 2014,
+  "pmid": "25258085",
+  "doi": "10.1126/science.1251086"
+ },
+ "saetra2026": {
+  "authors": "Sætra RSR et al.",
+  "title": "NINJ1 mediates lysis of Mycobacterium tuberculosis-infected human macrophages",
+  "journal": "Science Advances",
+  "year": 2026,
+  "pmid": "43159496",
+  "doi": "10.1126/sciadv.aei8773"
+ },
+ "saeys2016": {
+  "authors": "Saeys Y, Van Gassen S, Lambrecht BN",
+  "title": "Computational flow cytometry: helping to make sense of high-dimensional immunology data",
+  "journal": "Nat Rev Immunol",
+  "year": 2016,
+  "pmid": "27320317",
+  "doi": "10.1038/nri.2016.56"
+ },
+ "safi2004": {
+  "authors": "Safi H, Barnes PF, Lakey DL, Shams H, Samten B, Vankayalapati R, Howard ST",
+  "title": "IS6110 functions as a mobile, monocyte-activated promoter in Mycobacterium tuberculosis",
+  "journal": "Mol Microbiol",
+  "year": 2004,
+  "pmid": "15130120",
+  "doi": "10.1111/j.1365-2958.2004.04037.x"
+ },
+ "safi2019": {
+  "authors": "Safi H, Gopal P, Lingaraju S, et al.",
+  "title": "Phase variation in Mycobacterium tuberculosis glpK produces transiently heritable drug tolerance",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2019,
+  "pmid": "31488707",
+  "doi": "10.1073/pnas.1907631116"
  },
  "sakarin2026": {
   "authors": "Sakarin I et al.",
@@ -3058,6 +4978,22 @@
   "pmid": "38850839",
   "doi": "10.1016/j.tube.2024.102522"
  },
+ "sani2010": {
+  "authors": "Sani M, Houben ENG, Geurtsen J, et al.",
+  "title": "Direct visualization by cryo-EM of the mycobacterial capsular layer: a labile structure containing ESX-1-secreted proteins",
+  "journal": "PLoS Pathog",
+  "year": 2010,
+  "pmid": "20221442",
+  "doi": "10.1371/journal.ppat.1000794"
+ },
+ "sanyal2026": {
+  "authors": "Sanyal P et al.",
+  "title": "Sec and Tat mediated secretion safeguards Mycobacterium tuberculosis membrane homeostasis",
+  "journal": "Mol Cell Proteomics",
+  "year": 2026,
+  "pmid": "41850656",
+  "doi": "10.1016/j.mcpro.2026.101555"
+ },
  "sanzgarcia2026": {
   "authors": "Sanz-García F et al.",
   "title": "An assay toolkit for anti-tuberculosis drugs in the hollow fiber system",
@@ -3073,6 +5009,14 @@
   "year": 2026,
   "pmid": "42151479",
   "doi": "10.1038/s41590-026-02529-z"
+ },
+ "sarathy2016": {
+  "authors": "Sarathy JP, Zuccotto F, Hsinpin H, et al.",
+  "title": "Prediction of drug penetration in tuberculosis lesions",
+  "journal": "ACS Infect Dis",
+  "year": 2016,
+  "pmid": "27626295",
+  "doi": "10.1021/acsinfecdis.6b00051"
  },
  "sarathy2018": {
   "authors": "Sarathy JP et al.",
@@ -3114,6 +5058,22 @@
   "pmid": "37714173",
   "doi": "10.1016/S2666-5247(23)00190-8"
  },
+ "sawyer2023": {
+  "authors": "Sawyer AJ, Patrick E, Edwards J, et al.",
+  "title": "Spatial mapping reveals granuloma diversity and histopathological superstructure in human tuberculosis.",
+  "journal": "J Exp Med",
+  "year": 2023,
+  "pmid": "36920308",
+  "doi": "10.1084/jem.20221392"
+ },
+ "sayes2012": {
+  "authors": "Sayes F, Sun L, Di Luca M, et al.",
+  "title": "Strong immunogenicity and cross-reactivity of Mycobacterium tuberculosis ESX-5 type VII secretion-encoded PE-PPE proteins predicts vaccine potential",
+  "journal": "Cell Host Microbe",
+  "year": 2012,
+  "pmid": "22520463",
+  "doi": "10.1016/j.chom.2012.03.003"
+ },
  "scanga2014": {
   "authors": "Scanga CA, Flynn JL",
   "title": "Modeling tuberculosis in nonhuman primates",
@@ -3138,6 +5098,22 @@
   "pmid": "32750539",
   "doi": "10.1016/j.cmi.2020.07.036"
  },
+ "schubert2013": {
+  "authors": "Schubert OT, Mouritsen J, Ludwig C, et al.",
+  "title": "The Mtb proteome library: a resource of assays to quantify the complete proteome of Mycobacterium tuberculosis",
+  "journal": "Cell Host Microbe",
+  "year": 2013,
+  "pmid": "23684311",
+  "doi": "10.1016/j.chom.2013.04.008"
+ },
+ "schubert2015": {
+  "authors": "Schubert OT, Ludwig C, Kogadeeva M, et al.",
+  "title": "Absolute proteome composition and dynamics during dormancy and resuscitation of Mycobacterium tuberculosis",
+  "journal": "Cell Host Microbe",
+  "year": 2015,
+  "pmid": "26094805",
+  "doi": "10.1016/j.chom.2015.06.001"
+ },
  "schulzmenger2025": {
   "authors": "Schulz-Menger J et al.",
   "title": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
@@ -3153,6 +5129,22 @@
   "year": 2024,
   "pmid": "38795712",
   "doi": "10.1016/S1473-3099(24)00263-9"
+ },
+ "scriba2017": {
+  "authors": "Scriba TJ, Penn-Nicholson A, Shankar S, et al.",
+  "title": "Sequential inflammatory processes define human progression from M. tuberculosis infection to tuberculosis disease",
+  "journal": "PLoS Pathog",
+  "year": 2017,
+  "pmid": "29145483",
+  "doi": "10.1371/journal.ppat.1006687"
+ },
+ "scriba2021": {
+  "authors": "Scriba TJ, Fiore-Gartland A, Penn-Nicholson A, et al.",
+  "title": "Biomarker-guided tuberculosis preventive therapy (CORTIS): a randomised controlled trial",
+  "journal": "Lancet Infect Dis",
+  "year": 2021,
+  "pmid": "33508224",
+  "doi": "10.1016/S1473-3099(20)30914-2"
  },
  "sepulcri2025": {
   "authors": "Sepulcri C et al.",
@@ -3219,6 +5211,22 @@
   "pmid": "27391900",
   "doi": "10.1016/j.ejogrb.2016.05.035"
  },
+ "sharma2023": {
+  "authors": "Sharma R, Hartman TE, Beites T, et al.",
+  "title": "Metabolically distinct roles of NAD synthetase and NAD kinase define the essentiality of NAD and NADP in Mycobacterium tuberculosis",
+  "journal": "mBio",
+  "year": 2023,
+  "pmid": "37350592",
+  "doi": "10.1128/mbio.00340-23"
+ },
+ "shitikov2019": {
+  "authors": "Shitikov E, Guliaev A, Bespyatykh J, Malakhova M, Kolchenko S, Smirnov G, Merker M, Niemann S, Mokrousov I, Ilina E, Govorun V",
+  "title": "The role of IS6110 in micro- and macroevolution of Mycobacterium tuberculosis lineage 2",
+  "journal": "Mol Phylogenet Evol",
+  "year": 2019,
+  "pmid": "31302224",
+  "doi": "10.1016/j.ympev.2019.106559"
+ },
  "shrestha2026": {
   "authors": "Shrestha P et al.",
   "title": "Catastrophic costs and impoverishment among tuberculosis-affected households in Nepal: results from a national patient cost survey",
@@ -3226,6 +5234,14 @@
   "year": 2026,
   "pmid": "42497305",
   "doi": "10.1093/heapol/czag095"
+ },
+ "siegrist2009": {
+  "authors": "Siegrist MS, Unnikrishnan M, McConnell MJ, Borowsky M, Cheng TY, Siddiqi N, Fortune SM, Moody DB, Rubin EJ",
+  "title": "Mycobacterial Esx-3 is required for mycobactin-mediated iron acquisition",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2009,
+  "pmid": "19846780",
+  "doi": "10.1073/pnas.0900589106"
  },
  "silcocks2023": {
   "authors": "Silcocks M et al.",
@@ -3251,6 +5267,38 @@
   "pmid": "39813501",
   "doi": "10.36416/1806-3756/e20240295"
  },
+ "simeone2015": {
+  "authors": "Simeone R, Sayes F, Song O, et al.",
+  "title": "Cytosolic access of Mycobacterium tuberculosis: critical impact of phagosomal acidification control and demonstration of occurrence in vivo",
+  "journal": "PLoS Pathog",
+  "year": 2015,
+  "pmid": "25658322",
+  "doi": "10.1371/journal.ppat.1004650"
+ },
+ "simmons2018": {
+  "authors": "Simmons JD et al.",
+  "title": "Immunological mechanisms of human resistance to persistent Mycobacterium tuberculosis infection",
+  "journal": "Nat Rev Immunol",
+  "year": 2018,
+  "pmid": "29895826",
+  "doi": "10.1038/s41577-018-0025-3"
+ },
+ "singh2008": {
+  "authors": "Singh R, Manjunatha U, Boshoff HI, et al.",
+  "title": "PA-824 kills nonreplicating Mycobacterium tuberculosis by intracellular NO release",
+  "journal": "Science",
+  "year": 2008,
+  "pmid": "19039139",
+  "doi": "10.1126/science.1164571"
+ },
+ "singh2021": {
+  "authors": "Singh A, Gaur M, Sharma V, Khanna P, Bothra A, Bhaduri A, Mondal AK, Dash D, Singh Y, Misra R",
+  "title": "Comparative genomic analysis of Mycobacteriaceae reveals horizontal gene transfer-mediated evolution of the CRISPR-Cas system in the Mycobacterium tuberculosis complex",
+  "journal": "mSystems",
+  "year": 2021,
+  "pmid": "33468705",
+  "doi": "10.1128/mSystems.00934-20"
+ },
  "singh2022": {
   "authors": "Singh A et al.",
   "title": "Fluoroquinolone heteroresistance, antimicrobial tolerance, and lethality enhancement",
@@ -3266,6 +5314,30 @@
   "year": 2014,
   "pmid": "25411472",
   "doi": "10.1126/scitranslmed.3009885"
+ },
+ "singhania2018": {
+  "authors": "Singhania A, Verma R, Graham CM, et al.",
+  "title": "A modular transcriptional signature identifies phenotypic heterogeneity of human tuberculosis infection",
+  "journal": "Nat Commun",
+  "year": 2018,
+  "pmid": "29921861",
+  "doi": "10.1038/s41467-018-04579-w"
+ },
+ "slight2013": {
+  "authors": "Slight SR, Rangel-Moreno J, Gopal R, et al.",
+  "title": "CXCR5+ T helper cells mediate protective immunity against tuberculosis.",
+  "journal": "J Clin Invest",
+  "year": 2013,
+  "pmid": "23281399",
+  "doi": "10.1172/JCI65728"
+ },
+ "smith2022": {
+  "authors": "Smith CM et al.",
+  "title": "Host-pathogen genetic interactions underlie tuberculosis susceptibility in genetically diverse mice",
+  "journal": "eLife",
+  "year": 2022,
+  "pmid": "35112666",
+  "doi": "10.7554/eLife.74419"
  },
  "smulan2021": {
   "authors": "Smulan LJ et al.",
@@ -3291,6 +5363,14 @@
   "pmid": "26870788",
   "doi": "10.1016/j.ebiom.2015.09.051"
  },
+ "sonnenkalb2025": {
+  "authors": "Sonnenkalb L, Trubenová B, Regoes RR, Merker M, Niemann S",
+  "title": "The mutant selection window of moxifloxacin and bedaquiline resistant Mycobacterium tuberculosis",
+  "journal": "J Infect",
+  "year": 2025,
+  "pmid": "40451520",
+  "doi": "10.1016/j.jinf.2025.106523"
+ },
  "sossen2025": {
   "authors": "Sossen B et al.",
   "title": "Tuberculosis and HIV coinfection: Progress and challenges towards reducing incidence and mortality",
@@ -3298,6 +5378,14 @@
   "year": 2025,
   "pmid": "40064284",
   "doi": "10.1016/j.ijid.2025.107876"
+ },
+ "soto2004": {
+  "authors": "Soto CY, Menéndez MC, Pérez E, Samper S, Gómez AB, García MJ, Martín C",
+  "title": "IS6110 mediates increased transcription of the phoP virulence gene in a multidrug-resistant clinical isolate responsible for tuberculosis outbreaks",
+  "journal": "J Clin Microbiol",
+  "year": 2004,
+  "pmid": "14715755",
+  "doi": "10.1128/JCM.42.1.212-219.2004"
  },
  "spies2026": {
   "authors": "Spies R et al.",
@@ -3307,6 +5395,14 @@
   "pmid": "42376242",
   "doi": "10.1016/j.lanwpc.2026.101906"
  },
+ "squair2021": {
+  "authors": "Squair JW, Gautier M, Kathe C, Anderson MA, James ND, Hutson TH, Hudelle R, Qaiser T, Matson KJE, Barraud Q, Levine AJ, La Manno G, Skinnider MA, Courtine G",
+  "title": "Confronting false discoveries in single-cell differential expression",
+  "journal": "Nat Commun",
+  "year": 2021,
+  "pmid": "34584091",
+  "doi": "10.1038/s41467-021-25960-2"
+ },
  "stamilla2025": {
   "authors": "Stamilla A et al.",
   "title": "Uncovering Insights Into the Biology of Mycobacterium tuberculosis Using Genetic Tools",
@@ -3314,6 +5410,14 @@
   "year": 2025,
   "pmid": "41423823",
   "doi": "10.1002/mbo3.70206"
+ },
+ "stein2026": {
+  "authors": "Stein CM et al.",
+  "title": "Human genetic variation associates with infection by derived Ugandan M. tuberculosis lineage",
+  "journal": "The Journal of Infectious Diseases",
+  "year": 2026,
+  "pmid": "41999581",
+  "doi": "10.1093/infdis/jiag218"
  },
  "steingart2006": {
   "authors": "Steingart KR et al.",
@@ -3340,6 +5444,14 @@
   "pmid": "30690464",
   "doi": "10.1093/molbev/msy242"
  },
+ "storey2003": {
+  "authors": "Storey JD, Tibshirani R",
+  "title": "Statistical significance for genomewide studies",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2003,
+  "pmid": "12883005",
+  "doi": "10.1073/pnas.1530509100"
+ },
  "story2019": {
   "authors": "Story A et al.",
   "title": "Smartphone-enabled video-observed versus directly observed treatment for tuberculosis: a multicentre, analyst-blinded, randomised, controlled superiority trial",
@@ -3347,6 +5459,14 @@
   "year": 2019,
   "pmid": "30799062",
   "doi": "10.1016/S0140-6736(18)32993-3"
+ },
+ "stucki2016": {
+  "authors": "Stucki D, Brites D, Jeljeli L, et al.",
+  "title": "Mycobacterium tuberculosis lineage 4 comprises globally distributed and geographically restricted sublineages",
+  "journal": "Nat Genet",
+  "year": 2016,
+  "pmid": "27798628",
+  "doi": "10.1038/ng.3704"
  },
  "subbaraman2016": {
   "authors": "Subbaraman R et al.",
@@ -3364,6 +5484,14 @@
   "pmid": "40089429",
   "doi": "10.1016/j.berh.2025.102057"
  },
+ "suliman2018": {
+  "authors": "Suliman S, Thompson EG, Sutherland J, et al.",
+  "title": "Four-Gene Pan-African Blood Signature Predicts Progression to Tuberculosis",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2018,
+  "pmid": "29624071",
+  "doi": "10.1164/rccm.201711-2340OC"
+ },
  "sun2020": {
   "authors": "Sun Q et al.",
   "title": "The molecular basis of pyrazinamide activity on Mycobacterium tuberculosis PanD",
@@ -3371,6 +5499,14 @@
   "year": 2020,
   "pmid": "31953389",
   "doi": "10.1038/s41467-019-14238-3"
+ },
+ "sun2025": {
+  "authors": "Sun Q, Li S, Ren W, Zhou Y, Yao C, Shi L, Liu A, Gao M, Pang Y",
+  "title": "Discovering Biomarkers for Asymptomatic Tuberculosis via Olink Proteomics and Machine Learning",
+  "journal": "J Proteome Res",
+  "year": 2025,
+  "pmid": "41056432",
+  "doi": "10.1021/acs.jproteome.5c00462"
  },
  "sundaram2026": {
   "authors": "Sundaram K et al.",
@@ -3387,6 +5523,22 @@
   "year": 2006,
   "pmid": "17005759",
   "doi": "10.1128/JCM.01392-06"
+ },
+ "supply2013": {
+  "authors": "Supply P, Marceau M, Mangenot S, et al.",
+  "title": "Genomic analysis of smooth tubercle bacilli provides insights into ancestry and pathoadaptation of Mycobacterium tuberculosis",
+  "journal": "Nat Genet",
+  "year": 2013,
+  "pmid": "23291586",
+  "doi": "10.1038/ng.2517"
+ },
+ "sutherland2022": {
+  "authors": "Sutherland JS, van der Spuy G, Gindeh A, et al.",
+  "title": "Diagnostic Accuracy of the Cepheid 3-gene Host Response Fingerstick Blood Test in a Prospective, Multi-site Study: Interim Results.",
+  "journal": "Clin Infect Dis",
+  "year": 2022,
+  "pmid": "34550342",
+  "doi": "10.1093/cid/ciab839"
  },
  "sweeney2016": {
   "authors": "Sweeney TE et al.",
@@ -3428,6 +5580,14 @@
   "pmid": "31661198",
   "doi": "10.1056/NEJMoa1909953"
  },
+ "tanaka2004": {
+  "authors": "Tanaka MM, Rosenberg NA, Small PM",
+  "title": "The control of copy number of IS6110 in Mycobacterium tuberculosis",
+  "journal": "Mol Biol Evol",
+  "year": 2004,
+  "pmid": "15317877",
+  "doi": "10.1093/molbev/msh234"
+ },
  "tavaziva2022": {
   "authors": "Tavaziva G et al.",
   "title": "Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy",
@@ -3451,6 +5611,22 @@
   "year": 2026,
   "pmid": "42875426",
   "doi": "10.1038/s41467-026-76814-8"
+ },
+ "thacker2020": {
+  "authors": "Thacker VV, Dhar N, Sharma K, et al.",
+  "title": "A lung-on-chip model of early Mycobacterium tuberculosis infection reveals an essential role for alveolar epithelial cells in controlling bacterial growth",
+  "journal": "eLife",
+  "year": 2020,
+  "pmid": "33228849",
+  "doi": "10.7554/eLife.59961"
+ },
+ "theriault2026": {
+  "authors": "Theriault ME et al.",
+  "title": "Utilization of a CRISPRi-based ex vivo challenge model to reveal temporally dependent gene essentiality in intracellular Mycobacterium tuberculosis",
+  "journal": "mBio",
+  "year": 2026,
+  "pmid": "42003616",
+  "doi": "10.1128/mbio.00610-26"
  },
  "theron2016": {
   "authors": "Theron G et al.",
@@ -3484,6 +5660,22 @@
   "pmid": "21483732",
   "doi": "10.1371/journal.pone.0017601"
  },
+ "tiwari2015": {
+  "authors": "Tiwari P, Arora G, Singh M, Kidwai S, Narayan OP, Singh R",
+  "title": "MazF ribonucleases promote Mycobacterium tuberculosis drug tolerance and virulence in guinea pigs",
+  "journal": "Nat Commun",
+  "year": 2015,
+  "pmid": "25608501",
+  "doi": "10.1038/ncomms7059"
+ },
+ "tobin2010": {
+  "authors": "Tobin DM, Vary JC, Ray JP, et al.",
+  "title": "The lta4h locus modulates susceptibility to mycobacterial infection in zebrafish and humans",
+  "journal": "Cell",
+  "year": 2010,
+  "pmid": "20211140",
+  "doi": "10.1016/j.cell.2010.02.013"
+ },
  "tobin2012": {
   "authors": "Tobin DM et al.",
   "title": "Host genotype-specific therapies can optimize the inflammatory response to mycobacterial infections",
@@ -3491,6 +5683,14 @@
   "year": 2012,
   "pmid": "22304914",
   "doi": "10.1016/j.cell.2011.12.023"
+ },
+ "tomlinson2014": {
+  "authors": "Tomlinson GS, Bell LCK, Walker NF, et al.",
+  "title": "HIV-1 infection of macrophages dysregulates innate immune responses to Mycobacterium tuberculosis by inhibition of interleukin-10",
+  "journal": "J Infect Dis",
+  "year": 2014,
+  "pmid": "24265436",
+  "doi": "10.1093/infdis/jit621"
  },
  "torracinta2025": {
   "authors": "Torracinta L et al.",
@@ -3516,6 +5716,30 @@
   "pmid": "40057344",
   "doi": "10.1016/S0140-6736(24)02479-6"
  },
+ "trauner2017": {
+  "authors": "Trauner A, Liu Q, Via LE, et al.",
+  "title": "The within-host population dynamics of Mycobacterium tuberculosis vary with treatment efficacy",
+  "journal": "Genome Biol",
+  "year": 2017,
+  "pmid": "28424085",
+  "doi": "10.1186/s13059-017-1196-0"
+ },
+ "trauner2021": {
+  "authors": "Trauner A et al.",
+  "title": "Expression dysregulation as a mediator of fitness costs in antibiotic resistance",
+  "journal": "Antimicrob Agents Chemother",
+  "year": 2021,
+  "pmid": "34228548",
+  "doi": "10.1128/AAC.00504-21"
+ },
+ "tufariello2016": {
+  "authors": "Tufariello JM, Chapman JR, Kerantzas CA, Wong KW, Vilchèze C, Jones CM, Cole LE, Tinaztepe E, Thompson V, Fenyö D, Niederweis M, Ueberheide B, Philips JA, Jacobs WR",
+  "title": "Separable roles for Mycobacterium tuberculosis ESX-3 effectors in iron acquisition and virulence",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2016,
+  "pmid": "26729876",
+  "doi": "10.1073/pnas.1523321113"
+ },
  "tulu2026": {
   "authors": "Tulu B et al.",
   "title": "Host- and pathogen-related determinants of pulmonary versus extrapulmonary tuberculosis",
@@ -3531,6 +5755,14 @@
   "year": 2022,
   "pmid": "35263517",
   "doi": "10.1056/NEJMoa2104535"
+ },
+ "turner2020": {
+  "authors": "Turner CT, Gupta RK, Tsaliki E, et al.",
+  "title": "Blood transcriptional biomarkers for active pulmonary tuberculosis in a high-burden setting: a prospective, observational, diagnostic accuracy study",
+  "journal": "Lancet Respir Med",
+  "year": 2020,
+  "pmid": "32178775",
+  "doi": "10.1016/S2213-2600(19)30469-2"
  },
  "tzelios2022": {
   "authors": "Tzelios C et al.",
@@ -3556,6 +5788,14 @@
   "pmid": "43093074",
   "doi": "10.3390/pathogens15111168"
  },
+ "vallerskog2010": {
+  "authors": "Vallerskog T, Martens GW, Kornfeld H",
+  "title": "Diabetic mice display a delayed adaptive immune response to Mycobacterium tuberculosis",
+  "journal": "J Immunol",
+  "year": 2010,
+  "pmid": "20421645",
+  "doi": "10.4049/jimmunol.1000304"
+ },
  "vance2025": {
   "authors": "Vance RE",
   "title": "Tuberculosis as an unconventional interferonopathy",
@@ -3571,6 +5811,14 @@
   "year": 2025,
   "pmid": "40155671",
   "doi": "10.1038/s41598-025-94646-2"
+ },
+ "vanderwel2007": {
+  "authors": "van der Wel N, Hava D, Houben D, et al.",
+  "title": "M. tuberculosis and M. leprae translocate from the phagolysosome to the cytosol in myeloid cells",
+  "journal": "Cell",
+  "year": 2007,
+  "pmid": "17604718",
+  "doi": "10.1016/j.cell.2007.05.059"
  },
  "vandeun2013": {
   "authors": "Van Deun A et al.",
@@ -3612,6 +5860,14 @@
   "pmid": "41563251",
   "doi": "10.1128/iai.00394-25"
  },
+ "vanrhijn2013": {
+  "authors": "Van Rhijn I, Kasmar A, de Jong A, Gras S, Bhati M, Doorenspleet ME, de Vries N, Godfrey DI, Altman JD, de Jager W, Rossjohn J, Moody DB",
+  "title": "A conserved human T cell population targets mycobacterial antigens presented by CD1b",
+  "journal": "Nat Immunol",
+  "year": 2013,
+  "pmid": "23727893",
+  "doi": "10.1038/ni.2630"
+ },
  "vargas2021": {
   "authors": "Vargas R et al.",
   "title": "Role of epistasis in amikacin, kanamycin, bedaquiline, and clofazimine resistance in Mycobacterium tuberculosis complex",
@@ -3628,6 +5884,30 @@
   "pmid": "42930499",
   "doi": "10.3390/idr18050108"
  },
+ "vergne2005": {
+  "authors": "Vergne I, Chua J, Lee HH, Lucas M, Belisle J, Deretic V",
+  "title": "Mechanism of phagolysosome biogenesis block by viable Mycobacterium tuberculosis",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2005,
+  "pmid": "15753315",
+  "doi": "10.1073/pnas.0409716102"
+ },
+ "via1997": {
+  "authors": "Via LE, Deretic D, Ulmer RJ, Hibler NS, Huber LA, Deretic V",
+  "title": "Arrest of mycobacterial phagosome maturation is caused by a block in vesicle fusion between stages controlled by rab5 and rab7",
+  "journal": "J Biol Chem",
+  "year": 1997,
+  "pmid": "9148954",
+  "doi": "10.1074/jbc.272.20.13326"
+ },
+ "via2008": {
+  "authors": "Via LE, Lin PL, Ray SM, et al.",
+  "title": "Tuberculous granulomas are hypoxic in guinea pigs, rabbits, and nonhuman primates",
+  "journal": "Infect Immun",
+  "year": 2008,
+  "pmid": "18347040",
+  "doi": "10.1128/IAI.01515-07"
+ },
  "vijayakumar2026": {
   "authors": "Vijayakumar K et al.",
   "title": "Exploiting RNA-Polymerase Fitness Costs in Rifampicin-Resistant Mycobacterium tuberculosis: A Real-World Genotype-Phenotype Mechanistic Study Using CRyPTIC Data",
@@ -3643,6 +5923,14 @@
   "year": 2026,
   "pmid": "41908062",
   "doi": "10.1093/bjro/tzag007"
+ },
+ "vilcheze2006": {
+  "authors": "Vilcheze C, Wang F, Arai M, et al.",
+  "title": "Transfer of a point mutation in Mycobacterium tuberculosis inhA resolves the target of isoniazid",
+  "journal": "Nat Med",
+  "year": 2006,
+  "pmid": "16906155",
+  "doi": "10.1038/nm1466"
  },
  "vilcheze2019": {
   "authors": "Vilcheze C, Jacobs WR",
@@ -3668,6 +5956,14 @@
   "pmid": "28275074",
   "doi": "10.1128/JCM.02483-16"
  },
+ "wakamoto2013": {
+  "authors": "Wakamoto Y, Dhar N, Chait R, et al.",
+  "title": "Dynamic persistence of antibiotic-stressed mycobacteria",
+  "journal": "Science",
+  "year": 2013,
+  "pmid": "23288538",
+  "doi": "10.1126/science.1229858"
+ },
  "walker2013": {
   "authors": "Walker TM et al.",
   "title": "Whole-genome sequencing to delineate Mycobacterium tuberculosis outbreaks: a retrospective observational study",
@@ -3692,6 +5988,14 @@
   "year": 2026,
   "pmid": "42045064",
   "doi": "10.1101/cshperspect.a041821"
+ },
+ "wallis2015": {
+  "authors": "Wallis RS, Hafner R",
+  "title": "Advancing host-directed therapy for tuberculosis",
+  "journal": "Nat Rev Immunol",
+  "year": 2015,
+  "pmid": "25765201",
+  "doi": "10.1038/nri3813"
  },
  "wallis2021": {
   "authors": "Wallis RS et al.",
@@ -3790,6 +6094,30 @@
   "pmid": "32078783",
   "doi": "10.1164/rccm.202002-0264ed"
  },
+ "watson2012": {
+  "authors": "Watson RO, Manzanillo PS, Cox JS",
+  "title": "Extracellular M. tuberculosis DNA targets bacteria for autophagy by activating the host DNA-sensing pathway",
+  "journal": "Cell",
+  "year": 2012,
+  "pmid": "22901810",
+  "doi": "10.1016/j.cell.2012.06.040"
+ },
+ "watson2015": {
+  "authors": "Watson RO, Bell SL, MacDuff DA, Kimmey JM, Diner EJ, Olivas J, Vance RE, Stallings CL, Virgin HW, Cox JS",
+  "title": "The Cytosolic Sensor cGAS Detects Mycobacterium tuberculosis DNA to Induce Type I Interferons and Activate Autophagy",
+  "journal": "Cell Host Microbe",
+  "year": 2015,
+  "pmid": "26048136",
+  "doi": "10.1016/j.chom.2015.05.004"
+ },
+ "wayne1996": {
+  "authors": "Wayne LG, Hayes LG",
+  "title": "An in vitro model for sequential study of shiftdown of Mycobacterium tuberculosis through two stages of nonreplicating persistence",
+  "journal": "Infect Immun",
+  "year": 1996,
+  "pmid": "8675308",
+  "doi": "10.1128/iai.64.6.2062-2069.1996"
+ },
  "wei2026": {
   "authors": "Wei W et al.",
   "title": "CRISPR-Cas gene regulation in mycobacteria: From single-gene targeting to dynamic network rewiring",
@@ -3839,6 +6167,14 @@
   "doi": "",
   "url": "https://iris.who.int/handle/10665/387952"
  },
+ "wieland2005": {
+  "authors": "Wieland CW, Florquin S, Chan ED, et al.",
+  "title": "Pulmonary Mycobacterium tuberculosis infection in leptin-deficient ob/ob mice",
+  "journal": "Int Immunol",
+  "year": 2005,
+  "pmid": "16141243",
+  "doi": "10.1093/intimm/dxh317"
+ },
  "wilkinson2016": {
   "authors": "Wilkinson MD et al.",
   "title": "The FAIR Guiding Principles for scientific data management and stewardship",
@@ -3855,6 +6191,22 @@
   "year": 2017,
   "pmid": "28884751",
   "doi": "10.1038/nrneurol.2017.120"
+ },
+ "willand2009": {
+  "authors": "Willand N, Dirié B, Carette X, et al.",
+  "title": "Synthetic EthR inhibitors boost antituberculous activity of ethionamide",
+  "journal": "Nat Med",
+  "year": 2009,
+  "pmid": "19412174",
+  "doi": "10.1038/nm.1950"
+ },
+ "wilson2008": {
+  "authors": "Wilson DN, Schluenzen F, Harms JM, et al.",
+  "title": "The oxazolidinone antibiotics perturb the ribosomal peptidyl-transferase center and effect tRNA positioning",
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2008,
+  "pmid": "18757750",
+  "doi": "10.1073/pnas.0804276105"
  },
  "winkler2023": {
   "authors": "Winkler KR et al.",
@@ -3985,6 +6337,14 @@
   "doi": "10.1016/S0140-6736(05)17702-2",
   "erratum": true
  },
+ "zeng2020": {
+  "authors": "Zeng J, Platig J, Cheng TY, et al.",
+  "title": "Protein kinases PknA and PknB independently and coordinately regulate essential Mycobacterium tuberculosis physiologies and antimicrobial susceptibility",
+  "journal": "PLoS Pathog",
+  "year": 2020,
+  "pmid": "32255801",
+  "doi": "10.1371/journal.ppat.1008452"
+ },
  "zenner2026": {
   "authors": "Zenner D et al.",
   "title": "State of the global tuberculosis epidemic: burden, progress towards WHO End TB Strategy targets and systemic challenges",
@@ -3992,6 +6352,22 @@
   "year": 2026,
   "pmid": "42526488",
   "doi": "10.1016/j.lanmic.2026.101433"
+ },
+ "zhang2013": {
+  "authors": "Zhang YJ et al.",
+  "title": "Tryptophan biosynthesis protects mycobacteria from CD4 T-cell-mediated killing",
+  "journal": "Cell",
+  "year": 2013,
+  "pmid": "24315099",
+  "doi": "10.1016/j.cell.2013.10.045"
+ },
+ "zhang2019": {
+  "authors": "Zhang B, Li J, Yang X, et al.",
+  "title": "Crystal structures of membrane transporter MmpL3, an anti-TB drug target",
+  "journal": "Cell",
+  "year": 2019,
+  "pmid": "30682372",
+  "doi": "10.1016/j.cell.2019.01.003"
  },
  "zhang2020": {
   "authors": "Zhang L et al.",
@@ -4065,6 +6441,14 @@
   "pmid": "42585900",
   "doi": "10.1016/j.jiph.2026.103329"
  },
+ "zheng2025": {
+  "authors": "Zheng W et al.",
+  "title": "Single-cell analysis reveals Mycobacterium tuberculosis ESX-1-mediated accumulation of permissive macrophages in infected mouse lungs",
+  "journal": "Sci Adv",
+  "year": 2025,
+  "pmid": "39813329",
+  "doi": "10.1126/sciadv.adq8158"
+ },
  "zhou2026": {
   "authors": "Zhou S et al.",
   "title": "Impact of Follow-Up Duration and Geographical Distribution of Whole-Genome Sequencing Studies on Estimates of Exogenous Reinfection in Recurrent Tuberculosis: A Systematic Review and Meta-Analysis",
@@ -4081,108 +6465,12 @@
   "pmid": "33616229",
   "doi": "10.1002/14651858.CD009593.pub5"
  },
- "mamuda2026": {
-  "authors": "Mamuda K et al.",
-  "title": "Frequency, genetic mechanisms and factors associated with fluoroquinolone (pre-XDR) and aminoglycoside resistance among multidrug-resistant tuberculosis cases in Northwestern Nigeria",
-  "journal": "BMC Infect Dis",
+ "zilinskas2026": {
+  "authors": "Zilinskas A et al.",
+  "title": "Mycobacterium tuberculosis suppresses protective Th17 responses during infection",
+  "journal": "eLife",
   "year": 2026,
-  "pmid": "41896764",
-  "doi": "10.1186/s12879-026-13191-z"
- },
- "disratthakit2016": {
-  "authors": "Disratthakit A et al.",
-  "title": "Role of gyrB mutations in pre-extensively and extensively drug-resistant tuberculosis in Thai clinical isolates",
-  "journal": "Antimicrob Agents Chemother",
-  "year": 2016,
-  "pmid": "27297489",
-  "doi": "10.1128/AAC.00539-16"
- },
- "khosravi2025": {
-  "authors": "Ahmad Khosravi N et al.",
-  "title": "Investigation of delamanid, bedaquiline, and linezolid resistance rates and related gene mutations in multidrug-resistant Mycobacterium tuberculosis in regional tuberculosis reference laboratories of Iran",
-  "journal": "BMC Microbiol",
-  "year": 2025,
-  "pmid": "40817101",
-  "doi": "10.1186/s12866-025-04213-y"
- },
- "trauner2021": {
-  "authors": "Trauner A et al.",
-  "title": "Expression dysregulation as a mediator of fitness costs in antibiotic resistance",
-  "journal": "Antimicrob Agents Chemother",
-  "year": 2021,
-  "pmid": "34228548",
-  "doi": "10.1128/AAC.00504-21"
- },
- "auganova2023": {
-  "authors": "Auganova D et al.",
-  "title": "Genomic characterization of drug-resistant Mycobacterium tuberculosis L2/Beijing isolates from Astana, Kazakhstan",
-  "journal": "Antibiotics (Basel)",
-  "year": 2023,
-  "pmid": "37887224",
-  "doi": "10.3390/antibiotics12101523"
- },
- "merker2020": {
-  "authors": "Merker M et al.",
-  "title": "Phylogenetically informative mutations in genes implicated in antibiotic resistance in Mycobacterium tuberculosis complex",
-  "journal": "Genome Med",
-  "year": 2020,
-  "pmid": "32143680",
-  "doi": "10.1186/s13073-020-00726-5"
- },
- "mehta2022": {
-  "authors": "Mehta K et al.",
-  "title": "Pharmacogenetic variability and the probability of site of action target attainment during tuberculosis meningitis treatment: a physiologically based pharmacokinetic modeling and simulations study",
-  "journal": "Tuberculosis (Edinb)",
-  "year": 2022,
-  "pmid": "36375279",
-  "doi": "10.1016/j.tube.2022.102271"
- },
- "popova2025": {
-  "authors": "Popova AV et al.",
-  "title": "Unraveling epistatic interactions between sites under drug-dependent selection in the Mycobacterium tuberculosis genome",
-  "journal": "Mol Biol Evol",
-  "year": 2025,
-  "pmid": "41099138",
-  "doi": "10.1093/molbev/msaf264"
- },
- "muzondiwa2021": {
-  "authors": "Muzondiwa D et al.",
-  "title": "The epistatic landscape of antibiotic resistance of different clades of Mycobacterium tuberculosis",
-  "journal": "Antibiotics (Basel)",
-  "year": 2021,
-  "pmid": "34356778",
-  "doi": "10.3390/antibiotics10070857"
- },
- "dong2025": {
-  "authors": "Dong J et al.",
-  "title": "Comparative in vitro drug susceptibility study of five oxazolidinones against Mycobacterium tuberculosis in Hainan, China",
-  "journal": "Pathogens",
-  "year": 2025,
-  "pmid": "40137704",
-  "doi": "10.3390/pathogens14030218"
- },
- "roelens2021": {
-  "authors": "Roelens M et al.",
-  "title": "Evidence-based definition for extensively drug-resistant tuberculosis",
-  "journal": "Am J Respir Crit Care Med",
-  "year": 2021,
-  "pmid": "34107231",
-  "doi": "10.1164/rccm.202009-3527OC"
- },
- "diriba2023": {
-  "authors": "Diriba G et al.",
-  "title": "Epidemiology of extensively drug-resistant tuberculosis among patients with multidrug-resistant tuberculosis: a systematic review and meta-analysis",
-  "journal": "Int J Infect Dis",
-  "year": 2023,
-  "pmid": "37072053",
-  "doi": "10.1016/j.ijid.2023.04.392"
- },
- "amst2022": {
-  "authors": "Antimycobacterial Susceptibility Testing Group",
-  "title": "Updating the approaches to define susceptibility and resistance to anti-tuberculosis agents: implications for diagnosis and treatment",
-  "journal": "Eur Respir J",
-  "year": 2022,
-  "pmid": "35422426",
-  "doi": "10.1183/13993003.00166-2022"
+  "pmid": "42924856",
+  "doi": "10.7554/eLife.110008"
  }
 }

@@ -1,8 +1,9 @@
 # Biên bản đồ thị kiến thức chung, phase 01 đến 14
 
-Ngày lập: 24/12/2026. Cập nhật lần hai cùng ngày sau khi đọc lại toàn bộ quan hệ
-còn thiếu bước kiểm tra. Đồ thị có 635 khái niệm, 1478 quan hệ và 521 tài liệu.
-Toàn bộ do mô hình ngôn ngữ thực hiện. **Chưa có người chuyên môn nào duyệt.**
+Ngày lập: 24/12/2026. Cập nhật lần ba ngày 25/12/2026 sau đợt đào sâu các bài về
+sinh học phân tử, sinh học tế bào và omics. Đồ thị có 970 khái niệm, 2428 quan hệ
+và 807 tài liệu. Toàn bộ do mô hình ngôn ngữ thực hiện.
+**Chưa có người chuyên môn nào duyệt.**
 
 ## Cách làm
 
@@ -10,12 +11,12 @@ Toàn bộ do mô hình ngôn ngữ thực hiện. **Chưa có người chuyên 
 2. Câu trích của mọi quan hệ mới được so khớp nguyên văn với tệp nguồn bằng chương trình. Con số trong câu ghi chú phải có trong câu trích.
 3. Phần lớn quan hệ mới được đọc lại lần hai, độc lập với lần trích, để tìm quan hệ sai chiều hoặc suy diễn quá câu trích.
 4. Các khái niệm trùng nhau giữa các phase được gộp về một mã. Quan hệ trùng nhau được gộp thành một, các nguồn thêm nằm trong trường `more`.
-5. Các bài báo có mã PubMed được tra tình trạng rút bài: không bài nào bị rút tại thời điểm tra.
+5. Các bài báo có mã PubMed được đối chiếu với bản ghi của NCBI (tiêu đề, tác giả đầu, năm) và được tra tình trạng rút bài: không bài nào bị rút tại thời điểm tra.
 
 ## Giới hạn
 
-- Thiếu các bài 03-06, 03-10, 10-05, 10-06, 10-07, 10-08: bước trích tự động bị bộ lọc an toàn dừng.
-- 88 quan hệ có câu trích lấy từ phần tóm tắt vì không có toàn văn mở.
+- 878 quan hệ có câu trích lấy từ phần tóm tắt vì không có toàn văn mở; 1549 quan hệ trích từ toàn văn.
+- 92 quan hệ được đánh dấu `human_check`: câu trích đúng nhưng khái niệm ở một đầu rộng hoặc hẹp hơn bằng chứng, cần người chuyên môn xem lại.
 - Mọi quan hệ nay đều đã được đọc lại lần hai và đều có câu trích đã đối chiếu, nhưng vẫn chưa có người chuyên môn duyệt.
 - Các thuốc mới thêm chưa có mã ChEMBL vì dịch vụ tra cứu không phản hồi.
 
@@ -142,6 +143,49 @@ cách xếp nhóm của WHO. Trang chỉ hiển thị 2.478 đột biến thuộ
 nhóm 5; nhóm 3 và nhóm 4 chiếm hơn 62.000 dòng nên không đưa lên để trang không
 nặng, và trang nói rõ điều này. Giấy phép dữ liệu: CC BY-NC-SA 3.0 IGO, chỉ dùng
 cho mục đích phi thương mại, có ghi nguồn và giữ nguyên giấy phép khi chia sẻ lại.
+
+## Đợt đào sâu sinh học phân tử, tế bào và omics (25/12/2026)
+
+Theo yêu cầu bổ sung chiều sâu cho các phần sinh học phân tử, sinh học tế bào, omics
+và các bệnh liên quan. Phạm vi gồm 44 bài học:
+
+- Phase 02 (sinh học của M. tuberculosis): cả 12 bài.
+- Phase 03 (miễn dịch và yếu tố nguy cơ): các bài 02, 03, 05, 08, 09, 13.
+- Phase 08 (hệ gen chức năng và phát triển thuốc): cả 10 bài.
+- Phase 09 (đáp ứng vật chủ và omics): cả 10 bài.
+- Phase 10 (tương tác vật chủ và mầm bệnh): các bài 01, 02, 03, 04, 09, 10.
+
+Kết quả: thêm 779 quan hệ, 374 khái niệm và 299 tài liệu. Đồ thị tăng từ 1478 lên
+2428 quan hệ.
+
+Cách làm:
+
+1. Ưu tiên bài nghiên cứu và bài tổng quan ở tạp chí hàng đầu: Nature, Science, Cell,
+   Nature Microbiology, Nature Immunology, Immunity, Nature Medicine, Cell Host and Microbe,
+   Nature Reviews, Lancet, New England Journal of Medicine, Journal of Experimental Medicine,
+   PNAS, eLife, PLoS Pathogens, Nature Communications. Một số chủ đề hẹp phải dùng bài kinh
+   điển ở tạp chí chuyên ngành vì không có bài tương đương ở các tạp chí trên.
+2. Câu trích của mọi quan hệ được chương trình so khớp nguyên văn với tóm tắt hoặc đoạn
+   toàn văn đã lưu. Quan hệ nào không khớp thì bị loại.
+3. Toàn bộ 299 mã PubMed mới được đối chiếu tự động với bản ghi của NCBI: tiêu đề, tác giả
+   đầu và năm đều khớp.
+4. Toàn bộ 779 quan hệ được đọc lại lần hai, độc lập với lần trích. Kết quả: bỏ 2 quan hệ,
+   sửa 181 quan hệ (loại quan hệ hoặc ghi chú vượt quá câu trích), đánh dấu 67 quan hệ để
+   người chuyên môn xem lại.
+5. Các bộ ba quan hệ trùng với quan hệ đã có được gộp, nguồn thêm nằm trong trường `more`.
+
+Danh sách đầy đủ 776 quan hệ của đợt này kèm câu trích nằm ở tệp
+`bien-ban-dao-sau-25-12-2026.md`.
+
+## Trích lại sáu bài trước đây bị thiếu (25/12/2026)
+
+Các bài 03-06, 03-10, 10-05, 10-06, 10-07 và 10-08 trước đây không trích được vì bước tự
+động bị dừng. Lần này trích lại theo đúng cách làm thông thường và không gặp trở ngại.
+Thu được 210 quan hệ; sau khi loại 28 bộ ba trùng và 7 quan hệ không được câu trích chứng
+minh, còn 175 quan hệ vào đồ thị. 18 quan hệ được sửa sau khi đọc lại lần hai.
+
+Hai quan hệ về đột biến bù trừ rpoC không tìm được tài liệu chứng minh nên được thay bằng
+rpoC L516P (Trauner 2021) và rpoC V483G (Auganova 2023).
 
 ## Danh sách quan hệ mới và câu trích
 
