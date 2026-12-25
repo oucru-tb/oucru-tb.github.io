@@ -227,6 +227,11 @@ Rà toàn bộ đồ thị tìm những cặp quan hệ nối cùng một cặp 
 
 Người đọc gặp một quan hệ trong cặp sẽ thấy đường dẫn sang quan hệ kia.
 
+Hai quan hệ sau được sửa thêm:
+
+- `p03e318` (số lượng CD4 thấp và bệnh lao, theo Bucsan 2019 trên khỉ): loại quan hệ đổi từ `not_predict` sang `no_effect`, ghi chú nêu rõ đây là thí nghiệm cạn kiệt CD4 bằng kháng thể trên khỉ nhiễm lao tiềm ẩn, không mâu thuẫn với nguy cơ tăng ở người trong `p03e123`. Hai quan hệ đã nối `see_also`. Đánh dấu `human_check` vì nút đích `pheno:active` rộng hơn bằng chứng, có thể cần nút riêng cho tái hoạt lao.
+- `p09e056` (dấu ấn RNA trong máu và lao giai đoạn khởi phát): câu trích cũ nói độ chính xác giảm dần và không đạt ngưỡng của WHO trong 2 năm, tức ngược với loại quan hệ `predicts` và trùng ý `p10e162`. Thay bằng câu trong phần Interpretation của chính bài đó: dấu ấn phản ánh nguy cơ ngắn hạn và chỉ vượt ngưỡng của WHO khi áp dụng cho khoảng 3 đến 6 tháng.
+
 ## Danh sách quan hệ mới và câu trích
 
 Phần dưới đây ghi lại nội dung ở lần trích đầu tiên. Với các quan hệ đã sửa sau
