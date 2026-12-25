@@ -1,0 +1,21 @@
+/* Chỗ trống trong đồ thị (assets/gaps.js). Lớp riêng bắt đầu bằng gp-; các lớp
+   kg-* dùng lại từ graph.css. */
+.gp-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 4px; }
+.gp-tabs .kg-btn { font-size: 0.92rem; }
+.gp-tabs .gp-on { background: var(--tint-strong); border-color: var(--blueprint); font-weight: 600; }
+.gp-rows { list-style: none; margin: 10px 0 0; padding: 0; }
+.gp-rows > li { padding: 14px 0; border-top: 1px solid var(--rule-soft); }
+.gp-rows > li:last-child { border-bottom: 1px solid var(--rule-soft); }
+.gp-rows p { margin: 5px 0; }
+.gp-pair { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; font-size: 1rem; }
+.gp-pair .kg-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex: none; }
+.gp-why { display: flex; flex-wrap: wrap; gap: 6px; }
+.gp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 8px; }
+.gp-side { padding: 10px 12px; border: 1px solid var(--rule-soft); border-radius: var(--radius); background: var(--card); min-width: 0; }
+.gp-side p { margin: 4px 0; font-size: 0.9rem; }
+.gp-side .kg-quote { font-size: 0.84rem; }
+.kg-flag.gp-ok { background: var(--tint-strong); color: var(--blueprint); }
+.gp-foot { margin: 18px 0 32px; }
+@media (max-width: 820px) {
+  .gp-two { grid-template-columns: 1fr; }
+}
