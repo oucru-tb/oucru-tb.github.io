@@ -1038,6 +1038,8 @@
 {"id": "struct:ibalt", "type": "structure", "topic": "H", "label": {"en": "Inducible bronchus-associated lymphoid tissue (iBALT)", "vi": "Mô lympho liên quan phế quản cảm ứng (iBALT)"}, "short": "iBALT", "ids": {}, "aliases": [], "lessons": ["03-03", "03-14", "09-09"], "note": {"en": "", "vi": ""}},
 {"id": "struct:ln", "type": "structure", "topic": "H", "label": {"en": "Lung-draining lymph node", "vi": "Hạch bạch huyết dẫn lưu của phổi"}, "short": "lymph node", "ids": {}, "aliases": [], "lessons": ["03-03", "12-05"], "note": {"en": "", "vi": ""}},
 {"id": "struct:necrotic_gran", "type": "structure", "topic": "H", "label": {"en": "Necrotising (caseous) granuloma", "vi": "U hạt hoại tử bã đậu"}, "short": "necrotising", "ids": {}, "aliases": [], "lessons": ["03-01", "03-02", "03-03", "03-16", "08-07", "09-09", "10-01"], "note": {"en": "", "vi": ""}},
-{"id": "vac:bcg_iv", "type": "vaccine", "topic": "H", "label": {"en": "Intravenous BCG", "vi": "BCG tiêm tĩnh mạch"}, "short": "IV BCG", "ids": {}, "aliases": [], "lessons": ["03-13", "03-15"], "note": {"en": "", "vi": ""}}
+{"id": "vac:bcg_iv", "type": "vaccine", "topic": "H", "label": {"en": "Intravenous BCG", "vi": "BCG tiêm tĩnh mạch"}, "short": "IV BCG", "ids": {}, "aliases": [], "lessons": ["03-13", "03-15"], "note": {"en": "", "vi": ""}},
+{"id": "mut:rpoC_L516P", "type": "mutation", "topic": "R", "label": {"en": "rpoC L516P", "vi": "rpoC L516P"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-12"], "note": {"en": "", "vi": ""}},
+{"id": "mut:rpoC_V483G", "type": "mutation", "topic": "R", "label": {"en": "rpoC V483G", "vi": "rpoC V483G"}, "short": "", "ids": {}, "aliases": [], "lessons": ["05-12"], "note": {"en": "", "vi": ""}}
 ]
 }

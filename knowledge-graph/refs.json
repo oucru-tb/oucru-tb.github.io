@@ -3832,11 +3832,12 @@
  },
  "who2026": {
   "authors": "WHO",
-  "title": "Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance, 3rd edition",
-  "journal": "World Health Organization",
+  "title": "Catalogue of mutations in Mycobacterium tuberculosis complex and their association with drug resistance, third edition",
+  "journal": "World Health Organization, Geneva",
   "year": 2026,
   "pmid": "",
-  "doi": ""
+  "doi": "",
+  "url": "https://iris.who.int/handle/10665/387952"
  },
  "wilkinson2016": {
   "authors": "Wilkinson MD et al.",
@@ -4079,5 +4080,109 @@
   "year": 2021,
   "pmid": "33616229",
   "doi": "10.1002/14651858.CD009593.pub5"
+ },
+ "mamuda2026": {
+  "authors": "Mamuda K et al.",
+  "title": "Frequency, genetic mechanisms and factors associated with fluoroquinolone (pre-XDR) and aminoglycoside resistance among multidrug-resistant tuberculosis cases in Northwestern Nigeria",
+  "journal": "BMC Infect Dis",
+  "year": 2026,
+  "pmid": "41896764",
+  "doi": "10.1186/s12879-026-13191-z"
+ },
+ "disratthakit2016": {
+  "authors": "Disratthakit A et al.",
+  "title": "Role of gyrB mutations in pre-extensively and extensively drug-resistant tuberculosis in Thai clinical isolates",
+  "journal": "Antimicrob Agents Chemother",
+  "year": 2016,
+  "pmid": "27297489",
+  "doi": "10.1128/AAC.00539-16"
+ },
+ "khosravi2025": {
+  "authors": "Ahmad Khosravi N et al.",
+  "title": "Investigation of delamanid, bedaquiline, and linezolid resistance rates and related gene mutations in multidrug-resistant Mycobacterium tuberculosis in regional tuberculosis reference laboratories of Iran",
+  "journal": "BMC Microbiol",
+  "year": 2025,
+  "pmid": "40817101",
+  "doi": "10.1186/s12866-025-04213-y"
+ },
+ "trauner2021": {
+  "authors": "Trauner A et al.",
+  "title": "Expression dysregulation as a mediator of fitness costs in antibiotic resistance",
+  "journal": "Antimicrob Agents Chemother",
+  "year": 2021,
+  "pmid": "34228548",
+  "doi": "10.1128/AAC.00504-21"
+ },
+ "auganova2023": {
+  "authors": "Auganova D et al.",
+  "title": "Genomic characterization of drug-resistant Mycobacterium tuberculosis L2/Beijing isolates from Astana, Kazakhstan",
+  "journal": "Antibiotics (Basel)",
+  "year": 2023,
+  "pmid": "37887224",
+  "doi": "10.3390/antibiotics12101523"
+ },
+ "merker2020": {
+  "authors": "Merker M et al.",
+  "title": "Phylogenetically informative mutations in genes implicated in antibiotic resistance in Mycobacterium tuberculosis complex",
+  "journal": "Genome Med",
+  "year": 2020,
+  "pmid": "32143680",
+  "doi": "10.1186/s13073-020-00726-5"
+ },
+ "mehta2022": {
+  "authors": "Mehta K et al.",
+  "title": "Pharmacogenetic variability and the probability of site of action target attainment during tuberculosis meningitis treatment: a physiologically based pharmacokinetic modeling and simulations study",
+  "journal": "Tuberculosis (Edinb)",
+  "year": 2022,
+  "pmid": "36375279",
+  "doi": "10.1016/j.tube.2022.102271"
+ },
+ "popova2025": {
+  "authors": "Popova AV et al.",
+  "title": "Unraveling epistatic interactions between sites under drug-dependent selection in the Mycobacterium tuberculosis genome",
+  "journal": "Mol Biol Evol",
+  "year": 2025,
+  "pmid": "41099138",
+  "doi": "10.1093/molbev/msaf264"
+ },
+ "muzondiwa2021": {
+  "authors": "Muzondiwa D et al.",
+  "title": "The epistatic landscape of antibiotic resistance of different clades of Mycobacterium tuberculosis",
+  "journal": "Antibiotics (Basel)",
+  "year": 2021,
+  "pmid": "34356778",
+  "doi": "10.3390/antibiotics10070857"
+ },
+ "dong2025": {
+  "authors": "Dong J et al.",
+  "title": "Comparative in vitro drug susceptibility study of five oxazolidinones against Mycobacterium tuberculosis in Hainan, China",
+  "journal": "Pathogens",
+  "year": 2025,
+  "pmid": "40137704",
+  "doi": "10.3390/pathogens14030218"
+ },
+ "roelens2021": {
+  "authors": "Roelens M et al.",
+  "title": "Evidence-based definition for extensively drug-resistant tuberculosis",
+  "journal": "Am J Respir Crit Care Med",
+  "year": 2021,
+  "pmid": "34107231",
+  "doi": "10.1164/rccm.202009-3527OC"
+ },
+ "diriba2023": {
+  "authors": "Diriba G et al.",
+  "title": "Epidemiology of extensively drug-resistant tuberculosis among patients with multidrug-resistant tuberculosis: a systematic review and meta-analysis",
+  "journal": "Int J Infect Dis",
+  "year": 2023,
+  "pmid": "37072053",
+  "doi": "10.1016/j.ijid.2023.04.392"
+ },
+ "amst2022": {
+  "authors": "Antimycobacterial Susceptibility Testing Group",
+  "title": "Updating the approaches to define susceptibility and resistance to anti-tuberculosis agents: implications for diagnosis and treatment",
+  "journal": "Eur Respir J",
+  "year": 2022,
+  "pmid": "35422426",
+  "doi": "10.1183/13993003.00166-2022"
  }
 }

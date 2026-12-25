@@ -34,7 +34,8 @@
       quote: 'Câu trích và tài liệu', evidence: 'Bằng chứng từ', unchecked: 'Chưa đối chiếu bản gốc', abstract: 'trích từ phần tóm tắt',
       second: 'Quan hệ này mới được trích một lần, chưa được đọc lại lần hai.', review: 'Các quan hệ do máy trích từ bài báo và bài đọc, chưa có người chuyên môn duyệt.',
       conflict: 'Các nghiên cứu cho kết quả khác nhau, cần đọc cùng bối cảnh.', missing: 'Chưa có trong đồ thị: bài', loading: 'Đang tải đồ thị…',
-      fail: 'Không tải được dữ liệu đồ thị (assets/graph-data.js).', mapLabel: 'Bản đồ các khái niệm. Dùng phím mũi tên để chuyển giữa các chấm, phím Enter để chọn.', other: 'Nguồn khác'
+      fail: 'Không tải được dữ liệu đồ thị (assets/graph-data.js).', mapLabel: 'Bản đồ các khái niệm. Dùng phím mũi tên để chuyển giữa các chấm, phím Enter để chọn.', other: 'Nguồn khác',
+      whoCat: 'Tra trong danh mục đột biến của WHO →'
     },
     en: {
       nav: 'Graph', title: 'Tuberculosis knowledge map',
@@ -47,7 +48,8 @@
       quote: 'Quotation and references', evidence: 'Evidence from', unchecked: 'Not checked against the source', abstract: 'quoted from the abstract',
       second: 'Extracted once; not yet given a second read.', review: 'Relations were extracted from the papers and readings by machine and have not been reviewed by a specialist.',
       conflict: 'Studies disagree here; read these in context.', missing: 'Not in the graph yet: readings', loading: 'Loading the graph…',
-      fail: 'Could not load the graph data (assets/graph-data.js).', mapLabel: 'Map of concepts. Use the arrow keys to move between dots and Enter to select.', other: 'Another source'
+      fail: 'Could not load the graph data (assets/graph-data.js).', mapLabel: 'Map of concepts. Use the arrow keys to move between dots and Enter to select.', other: 'Another source',
+      whoCat: 'Look this up in the WHO mutation catalogue →'
     }
   };
   function t(k) { return T[lang()][k] || T.en[k] || k; }
@@ -227,6 +229,11 @@
       '<h3>' + esc(L(n.label)) + '</h3><p class="kg-soft">' + esc(L(G.node_types[n.type])) + '</p>';
     if (L(n.note)) h += '<p>' + esc(L(n.note)) + '</p>';
     if (links.length) h += '<h4>' + esc(t('ids')) + '</h4><ul class="kg-ids">' + links.join('') + '</ul>';
+    // Nút gen và đột biến dẫn sang trang tra cứu danh mục đột biến của WHO.
+    if (n.type === 'mutation' || n.type === 'gene') {
+      h += '<p><a href="#/mutations/' + encodeURIComponent(n.label.en.split(' ')[0] === n.label.en ? n.label.en : n.label.en.split(' (')[0]) +
+        '">' + esc(t('whoCat')) + '</a></p>';
+    }
     h += '<h4>' + esc(t('lessons')) + '</h4><p>' + lessonLinks(n.lessons) + '</p>';
     h += '<h4 id="kg-prels">' + esc(t('rels')) + ' (' + num(rels.length) + ')</h4><ul class="kg-rels">' +
       rels.slice((state.ppage - 1) * PANEL_ROWS, state.ppage * PANEL_ROWS).map(function (e) {

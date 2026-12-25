@@ -13,6 +13,7 @@ Một đồ thị chung cho phase 01 đến 14. Mỗi khái niệm chỉ có m�
 | `bien-ban-do-thi-chung.md` | Cách làm, giới hạn, các điểm cần duyệt và câu trích của quan hệ mới |
 | `bien-ban-phase-03.md`, `bien-ban-doi-chieu-phase-05.md` | Biên bản của hai phase làm trước |
 | `../scripts/build_graph.py` | Kiểm tra dữ liệu, tính vị trí chấm, ghi `site/assets/graph-data.js` |
+| `../scripts/build_who_catalogue.py` | Chuyển danh mục đột biến của WHO thành `site/assets/who-cat-data.js` |
 
 ## Một quan hệ
 
@@ -27,7 +28,8 @@ Một đồ thị chung cho phase 01 đến 14. Mỗi khái niệm chỉ có m�
 | `checked_against_source`, `checked_by` | Đã đối chiếu với bài báo chưa, do ai làm |
 | `more` | Các nguồn khác cho cùng quan hệ |
 | `see_also` | Quan hệ trái chiều giữa cùng hai nút |
-| `second_read: false` | Chưa được đọc lại lần hai |
+| `second_read`, `second_read_by` | Đã được đọc lại lần hai chưa, do ai làm |
+| `human_check` | Người duyệt cần xem lại nút đầu hoặc nút cuối của quan hệ; nội dung ghi rõ lý do |
 | `term_check: true` | Có thuật ngữ cần người duyệt xác nhận |
 
 ## Sửa hoặc thêm quan hệ
@@ -39,6 +41,20 @@ Một đồ thị chung cho phase 01 đến 14. Mỗi khái niệm chỉ có m�
 4. Mở mục Đồ thị trên trang web để xem lại.
 
 Người duyệt xác nhận một quan hệ thì sửa `checked_against_source` và `checked_by`.
+
+## Danh mục đột biến của WHO
+
+Mục Đột biến trên trang web (`site/assets/who-cat.js`) tra cứu danh mục đột biến
+của WHO, ấn bản 3, năm 2026, Web Annex C (Simplified Graded Mutation List).
+
+- Tải tệp Excel của Web Annex C tại <https://iris.who.int/handle/10665/387952>.
+- Chạy `python scripts/build_who_catalogue.py duong-dan/annexC.xlsx`, lệnh này ghi
+  `site/assets/who-cat-data.js`. Cần thư viện `openpyxl`.
+- Tệp sinh ra chỉ giữ đột biến nhóm 1, nhóm 2 và nhóm 5 theo cột
+  `FINAL CONFIDENCE GRADING`. Nhóm 3 và nhóm 4 bị bỏ để trang không nặng.
+- Dữ liệu giữ nguyên như WHO công bố, không sửa cách xếp nhóm.
+- Giấy phép: CC BY-NC-SA 3.0 IGO. Chỉ dùng cho mục đích phi thương mại, phải ghi
+  nguồn và giữ nguyên giấy phép khi chia sẻ lại. Tệp Excel gốc không đưa vào repo.
 
 ## Những điểm cần ghi nhớ
 

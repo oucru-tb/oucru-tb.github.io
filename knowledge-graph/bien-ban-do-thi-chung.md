@@ -1,6 +1,7 @@
 # Biên bản đồ thị kiến thức chung, phase 01 đến 14
 
-Ngày lập: 24/12/2026. Đồ thị có 633 khái niệm, 1480 quan hệ và 508 tài liệu.
+Ngày lập: 24/12/2026. Cập nhật lần hai cùng ngày sau khi đọc lại toàn bộ quan hệ
+còn thiếu bước kiểm tra. Đồ thị có 635 khái niệm, 1478 quan hệ và 521 tài liệu.
 Toàn bộ do mô hình ngôn ngữ thực hiện. **Chưa có người chuyên môn nào duyệt.**
 
 ## Cách làm
@@ -14,9 +15,8 @@ Toàn bộ do mô hình ngôn ngữ thực hiện. **Chưa có người chuyên 
 ## Giới hạn
 
 - Thiếu các bài 03-06, 03-10, 10-05, 10-06, 10-07, 10-08: bước trích tự động bị bộ lọc an toàn dừng.
-- 290 quan hệ chưa được đọc lại lần hai vì bước đọc lại cũng bị dừng. Các quan hệ này mang `second_read: false`.
-- 12 quan hệ của phase 05 chưa đối chiếu được với bài báo gốc.
 - 88 quan hệ có câu trích lấy từ phần tóm tắt vì không có toàn văn mở.
+- Mọi quan hệ nay đều đã được đọc lại lần hai và đều có câu trích đã đối chiếu, nhưng vẫn chưa có người chuyên môn duyệt.
 - Các thuốc mới thêm chưa có mã ChEMBL vì dịch vụ tra cứu không phản hồi.
 
 ## Bài đọc đã được đối chiếu lại
@@ -78,22 +78,75 @@ Hai quan hệ trong mỗi cặp cùng nối một cặp khái niệm nhưng hư�
 - `p11e026`: Soi đờm trực tiếp | bỏ sót | Lao phổi. Soi đờm trực tiếp có độ nhạy tương đối thấp, trung bình 50% đến 60%.
 - `p11e125`: Soi đờm trực tiếp | phát hiện | Lao phổi. Soi đờm đơn giản, chi phí thấp, đặc biệt phù hợp với phòng xét nghiệm tuyến cơ sở để phát hiện nhanh các trường hợp lao phổi có khả năng lây.
 
-## Quan hệ phase 05 chưa đối chiếu được
+## Đọc lại lần hai 290 quan hệ (24/12/2026)
 
-- `e055`: gyrB N538D | nằm trong | gyrB (tiểu đơn vị B của DNA gyrase). Không bài nào trong kho nhắc tới gyrB N538D; cần kiểm tra lại đột biến này.
-- `e058`: rrl G2576T | nằm trong | rrl (RNA ribosome 23S). Không bài nào trong kho nhắc tới rrl G2576T; bài tổng quan chỉ nêu G2814T và G2270T.
-- `e095`: rrl G2576T | gây kháng | Linezolid. Không bài nào trong kho nhắc tới rrl G2576T; bài tổng quan chỉ nêu G2814T và G2270T.
-- `e110`: rpoC K71N | bù trừ cho | rpoB S450L. Chưa có bài nào trong kho khẳng định rpoC K71N bù trừ cho rpoB S450L; bài chen2026 chỉ xếp biến thể này là chưa rõ ý nghĩa.
-- `e111`: rpoC E49G | bù trừ cho | rpoB S450L. Chưa có bài nào trong kho khẳng định rpoC E49G bù trừ cho rpoB S450L.
-- `e121`: Phân dòng 1.1.1.1 | liên quan với | mmpL5 (bơm đẩy thuốc). Chưa có bài nào trong kho nối dưới dòng 1.1.1.1 với gen mmpL5.
-- `e136`: NAT2 (enzyme N-acetyltransferase 2 của người) | liên quan với | Nồng độ ức chế tối thiểu (minimum inhibitory concentration). Các bài về NAT2 trong kho không nối kiểu gen NAT2 với nồng độ ức chế tối thiểu; cần tìm tài liệu khác hoặc bỏ quan hệ này.
-- `e149`: Danh mục đột biến của WHO | được xếp loại bởi | katG S315T. Dẫn danh mục đột biến của WHO, cần người duyệt tra trực tiếp trong danh mục.
-- `e163`: Giải trình tự toàn bộ hệ gen | phát hiện | Tương tác át chế giữa các gen (epistasis). Chưa có bài nào trong kho cho thấy giải trình tự toàn bộ bộ gen phát hiện được tương tác gen; cần tài liệu khác.
-- `e171`: Linezolid | liên quan với | Nồng độ ức chế tối thiểu (minimum inhibitory concentration). Bài được dẫn nghiên cứu liều và kết quả điều trị, không nghiên cứu liên hệ với nồng độ ức chế tối thiểu.
-- `e179`: Linezolid | thường gặp hơn ở | Lao siêu kháng thuốc. Chưa đọc được toàn văn bài kaapu2026 và chưa có bài nào khác trong kho cho thấy kháng linezolid tập trung ở lao siêu kháng.
-- `e185`: Nồng độ ức chế tối thiểu (minimum inhibitory concentration) | xác định | Ngưỡng lâm sàng (clinical breakpoint). Chưa có bài nào trong kho định nghĩa ngưỡng lâm sàng dựa trên nồng độ ức chế tối thiểu và kết quả điều trị.
+290 quan hệ của phase 01, 02, 04 và 06 trước đây chỉ được trích một lần. Toàn bộ
+đã được đọc lại, mỗi quan hệ được so với đúng câu trích của nó, không dùng kiến
+thức ngoài để biện hộ. Kết quả: 255 quan hệ giữ nguyên, 33 quan hệ được sửa,
+2 quan hệ trùng nội dung được gộp (`p04e082` gộp vào `p04e062`, `p04e065` gộp
+vào `p02e042`). Không quan hệ nào phải bỏ. Các quan hệ đã đọc lại mang
+`second_read: true` và `second_read_by`.
+
+Những kiểu lỗi đã sửa:
+
+- Đổi loại quan hệ cho đúng mức bằng chứng: `p02e042`, `p02e063`, `p02e065`,
+  `p02e096`, `p02e101`, `p04e102`, `p06e005`, `p06e013`, `p06e018`.
+- Viết lại ghi chú vì nói quá câu trích, thêm bối cảnh không có trong câu trích,
+  hoặc dịch sai thuật ngữ: `p01e015`, `p01e019`, `p01e054`, `p01e069`,
+  `p04e016`, `p04e024`, `p04e025`, `p04e027`, `p04e032`, `p04e039`, `p04e055`,
+  `p04e064`, `p04e081`, `p04e088`, `p04e097`, `p04e106`, `p04e113`, `p04e122`.
+  Hai lỗi dịch đáng chú ý: "CPC" là cetylpyridinium chloride, chất bảo quản bệnh
+  phẩm, trước đây bị dịch thành môi trường nuôi cấy; "recall" trong bước gọi biến
+  thể là độ thu hồi của tin sinh học, không phải độ nhạy chẩn đoán trên người bệnh.
+
+### Chín quan hệ cần người duyệt xem lại nút đầu hoặc nút cuối
+
+Các quan hệ này mang trường `human_check`. Câu trích đúng, nhưng khái niệm ở một
+đầu rộng hơn hoặc hẹp hơn điều câu trích nói.
+
+- `p01e015`: câu trích chỉ nói về nghèo đói, nút nguồn gộp cả nơi ở đông đúc.
+- `p01e019`: câu trích nói lây truyền còn tiếp diễn, nút đích là lây truyền qua không khí.
+- `p01e054`: câu trích nói có uống rượu bia, nút nguồn là uống rượu ở mức có hại.
+- `p01e071`: câu trích nói lao kháng thuốc nói chung, nút nguồn là lao đa kháng.
+- `p02e059`: câu trích nói sống sót trong đại thực bào, nút đích là trạng thái không nhân lên.
+- `p02e087`: câu trích nói tiến hóa nội tại vật chủ, nút đích là chọn lọc đột biến kháng thuốc.
+- `p04e016`: câu trích nói biến thể thiểu số, nút đích là kháng thuốc dị thể.
+- `p04e067`: câu trích nói phân tích biến thể, nút đích là bước gióng hàng tham chiếu.
+- `p04e097`: câu trích nói nhiễm chéo tại phòng xét nghiệm, nút đích là nhiễm chéo trong dữ liệu giải trình tự.
+
+## Quan hệ phase 05 trước đây chưa đối chiếu được (đã xử lý 24/12/2026)
+
+Cả 12 quan hệ đã được tìm nguồn lại. Mỗi câu trích dưới đây lấy từ bản ghi
+PubMed hoặc toàn văn mở của bài báo được dẫn.
+
+| Mã | Xử lý |
+| --- | --- |
+| `e055` | Giữ. Nguồn mới: Mamuda 2026 (PMID 41896764) ghi nhận N538D trên gyrB ở chủng tiền siêu kháng; nguồn phụ Disratthakit 2016 (PMID 27297489) đo nồng độ ức chế tối thiểu tăng 8 đến 32 lần. |
+| `e058` | Giữ. Nguồn mới: Ahmad Khosravi 2025 (PMID 40817101) ghi nhận G2576T trên 23S rRNA. |
+| `e095` | Hạ từ "gây kháng" xuống "liên quan với", theo Ahmad Khosravi 2025; một phân tích gộp năm 2023 chưa xác nhận đột biến nào liên quan có ý nghĩa thống kê với kiểu hình kháng linezolid. |
+| `e110` | Đổi nút nguồn từ rpoC K71N sang rpoC L516P. Không tài liệu nào mô tả K71N là đột biến bù trừ. Nguồn mới: Trauner 2021 (PMID 34228548). |
+| `e111` | Đổi nút nguồn từ rpoC E49G sang rpoC V483G, theo Auganova 2023 (PMID 37887224). Hai nút rpoC K71N và rpoC E49G vẫn còn trong đồ thị với quan hệ "nằm trong gen rpoC". |
+| `e121` | Giữ, viết lại ghi chú theo Merker 2020 (PMID 32143680). Ghi chú cũ nói hơn một nửa số chủng phân dòng 1.1.1.1 mang đột biến và phân dòng này lưu hành tại Việt Nam; bài báo không nói hai ý đó. |
+| `e136` | Giữ, ghi chú mới theo Mehta 2022 (PMID 36375279): ở nồng độ ức chế tối thiểu 0,25 mg/L, chỉ 33% người acetyl hóa nhanh đạt đích tại hệ thần kinh trung ương với liều thông thường. |
+| `e149` | Xác nhận trực tiếp trong danh mục đột biến của WHO ấn bản 3: katG p.Ser315Thr xếp nhóm 1 đối với isoniazid. |
+| `e163` | Giữ, nguồn mới: Popova 2025 (PMID 41099138) phân tích hơn 11.000 chủng, tìm 15 cặp vị trí tương tác; nguồn phụ Muzondiwa 2021 (PMID 34356778). |
+| `e171` | Thay ghi chú về liều bằng dữ liệu nồng độ: Dong 2025 (PMID 40137704) đề xuất ngưỡng dịch tễ 1,0 microgam/mL cho linezolid. |
+| `e179` | Thay ghi chú bằng định nghĩa lao siêu kháng của Roelens 2021 (PMID 34107231); nguồn phụ Diriba 2023 (PMID 37072053) cho tỷ lệ kháng linezolid gộp 4%. |
+| `e185` | Viết lại: ngưỡng phân định được đặt từ phân bố nồng độ ức chế tối thiểu cùng dữ liệu dược động học, dược lực học và kết cục lâm sàng, theo Eur Respir J 2022 (PMID 35422426). |
+
+## Danh mục đột biến của WHO
+
+Trang web có thêm mục Đột biến, tra cứu theo danh mục đột biến của WHO ấn bản 3
+(tháng 11 năm 2026), Web Annex C. Dữ liệu lấy nguyên, không chỉnh sửa, giữ đúng
+cách xếp nhóm của WHO. Trang chỉ hiển thị 2.478 đột biến thuộc nhóm 1, nhóm 2 và
+nhóm 5; nhóm 3 và nhóm 4 chiếm hơn 62.000 dòng nên không đưa lên để trang không
+nặng, và trang nói rõ điều này. Giấy phép dữ liệu: CC BY-NC-SA 3.0 IGO, chỉ dùng
+cho mục đích phi thương mại, có ghi nguồn và giữ nguyên giấy phép khi chia sẻ lại.
 
 ## Danh sách quan hệ mới và câu trích
+
+Phần dưới đây ghi lại nội dung ở lần trích đầu tiên. Với các quan hệ đã sửa sau
+khi đọc lại lần hai, nội dung đúng nằm trong các tệp `phase-*.json`.
 
 Quan hệ của phase 03 và 05 đã có trong hai biên bản riêng. Dấu (*) là quan hệ chưa được đọc lại lần hai.
 
