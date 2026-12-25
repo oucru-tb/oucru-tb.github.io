@@ -50,3 +50,24 @@
 .vf-how { margin: 22px 0 32px; }
 .vf-how summary { cursor: pointer; font-weight: 600; }
 .vf-how p { margin: 8px 0 0; color: var(--ink-mute); }
+
+/* Suy luận nhiều bước (assets/path.js) */
+.pt-form { margin: 16px 0 6px; }
+.pt-fields { display: flex; flex-wrap: wrap; gap: 12px; }
+.pt-fields label { display: flex; flex-direction: column; gap: 5px; font-weight: 600; font-size: 0.92rem; flex: 1 1 240px; min-width: 0; }
+.pt-fields input, .pt-fields select { font: inherit; font-weight: 400; font-size: 1rem; padding: 9px 11px; border: 1px solid var(--rule); border-radius: 10px; background: var(--card); color: inherit; }
+.pt-fields label:last-child { flex: 0 1 160px; }
+.pt-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.pt-ex { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 0; }
+.pt-warn { margin: 20px 0 10px; padding: 12px 14px; border-radius: var(--radius); background: var(--warn-tint); }
+.pt-warn p { margin: 4px 0; font-size: 0.92rem; }
+.pt-path { margin: 22px 0 0; padding-top: 14px; border-top: 1px solid var(--rule); }
+.pt-path h2 { margin: 0 0 6px; font-size: 1.1rem; }
+.pt-chain { margin: 0 0 6px; font-size: 1rem; font-weight: 600; overflow-wrap: anywhere; }
+.pt-steps { list-style: none; margin: 12px 0 0; padding: 0; counter-reset: pt; }
+.pt-step { padding: 10px 0 10px 14px; margin: 0 0 10px; border-left: 3px solid var(--blueprint); }
+.pt-step p { margin: 5px 0; }
+.pt-link { font-size: 0.98rem; }
+.pt-n { display: inline-block; padding: 1px 8px; margin-right: 4px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; background: var(--tint-strong); color: var(--blueprint); }
+.pt-flags { display: flex; flex-wrap: wrap; gap: 6px; }
+.pt-foot { margin: 18px 0 32px; }
