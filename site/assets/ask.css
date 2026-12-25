@@ -48,3 +48,13 @@
 @media print { .ask-fab, .ask-box { display: none; } }
 /* Phần câu trả lời không dẫn được đoạn gốc: do mô hình viết thêm. */
 .ask-guess { text-decoration: underline dotted var(--ink-mute); text-underline-offset: 3px; color: var(--ink-soft); }
+/* Kết quả kiểm chứng lấy thẳng từ đồ thị, hiện ngay trong khung hỏi đáp. */
+.ask-verdict .vf-out { margin: 6px 0 0; font-size: 14px; }
+.ask-verdict .vf-verdict { font-size: 1.02rem; }
+.ask-verdict .vf-row { padding-left: 11px; margin-bottom: 10px; }
+.ask-verdict .kg-quote { margin: 6px 0; padding: 4px 0 4px 10px; border-left: 3px solid var(--rule); font-style: italic; }
+.ask-verdict .kg-ref, .ask-verdict .kg-evi, .ask-verdict .kg-soft { font-size: 13px; color: var(--ink-mute); overflow-wrap: anywhere; }
+.ask-verdict .vf-rows { margin-top: 10px; }
+.ask-after { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 12px 0 0; }
+.ask-link2 { font-size: 13px; }
+.ask-second { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--rule); }

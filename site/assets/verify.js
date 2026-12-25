@@ -362,6 +362,32 @@
     if (out) out.scrollIntoView({ block: 'nearest' });
   }
 
+
+  /* Câu hỏi hay câu khẳng định. Khung hỏi đáp dùng hàm này để biết khi nào nên
+     tra thẳng trong đồ thị thay vì hỏi Claude. */
+  var ASK = /(^| )(gi|nao|sao|the nao|bao nhieu|bao lau|khi nao|o dau|ai|lieu|co phai|phai khong|khong\?|vi sao|ra sao|cach nao|lam sao)( |$)|(^| )(what|how|why|which|when|who|where|whose|whether|does|do|did|is|are|was|were|can|could|should|would|will|may|might)( |$)/;
+  function looksLikeClaim(text) {
+    var s = String(text || '').trim();
+    if (!s || /\?\s*$/.test(s)) return false;
+    var b = ' ' + bare(s).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+    if (ASK.test(b)) return false;
+    return b.trim().split(' ').length >= 4;
+  }
+
+  /* Dùng cho khung hỏi đáp: tải đồ thị rồi trả về kết quả kiểm chứng. */
+  function api(text) {
+    var go = G ? Promise.resolve(true) : (window.TB_ASK_GRAPH ? window.TB_ASK_GRAPH.load() : Promise.reject());
+    return go.then(function (ok) {
+      if (!G) {
+        if (!ok || !window.TB_GRAPH) throw new Error('no graph');
+        prepare(window.TB_GRAPH);
+      }
+      var out = check(text);
+      return { out: out, html: resultHtml(out), verdict: out.verdict, rows: out.rows.length };
+    });
+  }
+  window.TB_VERIFY = { looksLikeClaim: looksLikeClaim, check: api, href: '#/check' };
+
   /* ---------- gắn vào thanh điều hướng và địa chỉ ---------- */
   function here() { return /^#\/check(\/|$)/.test(location.hash || ''); }
   function route() {
