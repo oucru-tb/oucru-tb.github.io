@@ -31,6 +31,32 @@ Bacilli reach the brain in the blood and form small inflammatory foci under the 
 | Exudate spreads down the spinal canal | Inflammation of cord and roots (myeloradiculopathy) | Common when looked for |
 | A Rich focus grows without rupturing | Tuberculoma | See [reading 12-13](#/lesson/12-13) |
 
+### Pathology: what the lesion looks like
+
+**To the naked eye.** A gelatinous exudate covers the base of the brain. It wraps the cranial nerves, the basilar artery and the perforating branches, which explains the palsies and infarcts in the table above. The brain is often swollen and congested.
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-basal-exudate.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2559826/", "title": "The base of the brain in a patient who died of TB meningitis", "note": "Gelatinous exudate covers the base, with oedema and congestion. Histology of the exudate showed granulomatous inflammation with Langhans giant cells.", "credit": "Komolafe MA et al., Cases J 2008;1:180, Figure 2. CC BY 2.0.", "w": 600, "h": 498}]}
+```
+
+**Under the microscope.** [Zaharie 2020](https://doi.org/10.1016/j.tube.2020.102016) studied brain tissue from 84 patients with central nervous system TB and described three types of granuloma:
+
+| Type of granuloma | Main feature |
+| --- | --- |
+| Non-necrotising | A cluster of inflammatory cells with no necrosis at its centre |
+| Necrotising, gummatous | Necrosis at the centre |
+| Necrotising, abscess type | A necrotic centre resembling an abscess |
+
+All three were present in every patient. The authors therefore suggest that they may be stages of one process rather than three diseases. This remains a hypothesis, because tissue shows a single moment in time.
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-granuloma-types.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7701168/", "title": "Meningitis and the three granuloma types in central nervous system TB", "note": "A: the meninges between cerebellum and brainstem are packed with inflammatory cells, and inflammation extends into the adjoining brain. B: non-necrotising granuloma. C: gummatous granuloma. D: abscess-type granuloma with a necrotic centre. Haematoxylin and eosin. Scale bars: 200 µm in A and D, 100 µm in B and C. Panels B and C come from the same child, aged 39 months.", "credit": "Zaharie SD et al., Data Brief 2020;33:106532, supplementary files. CC BY 4.0. Panels selected, assembled and lettered for this course.", "w": 968, "h": 808}]}
+```
+
+**Does a Rich focus always come first?** In the classical account, a Rich focus forms in the brain and then ruptures into the subarachnoid space. The same study found granulomas mainly in the leptomeninges. Lesions within the brain were fewer, and most were extensions of meningeal ones. In some patients, then, inflammation may begin in the meninges. The Rich focus is still a useful model, but it does not explain every case.
+
+**Which cell holds the bacilli?** In cultured human brain cells ([Rock 2005](https://doi.org/10.1086/498165)), *M. tuberculosis* mainly infects microglia, the resident macrophages of the brain. Infected cells release large amounts of cytokines and chemokines, and dexamethasone reduces that response. This fits with using corticosteroids to limit inflammation, although a cell experiment does not replace a clinical trial.
+
 ### How it presents
 
 The typical course is **subacute**, in three stages:
@@ -229,6 +255,7 @@ Paradoxical reaction is a **diagnosis of exclusion**. First review drug resistan
 - High-dose rifampicin did not improve survival in the large trials.
 - Dexamethasone lowers mortality but has not been shown to reduce disability in survivors.
 - When a patient worsens, look for hydrocephalus, infarction, hyponatraemia, seizures and paradoxical reaction before calling it treatment failure.
+- Exudate at the base of the brain and inflamed arteries explain most severe features. Under the microscope, necrotising and non-necrotising granulomas usually coexist in one patient.
 
 ## Check yourself
 
@@ -237,7 +264,8 @@ Paradoxical reaction is a **diagnosis of exclusion**. First review drug resistan
  {"q": "Why is Xpert Ultra about 90% sensitive in one analysis and below 50% in another?", "a": "The comparator differs. Culture misses the same low-burden cases, so sensitivity against culture looks high. Clinical diagnosis includes culture-negative cases, so sensitivity is lower. The second figure is closer to clinical reality."},
  {"q": "A patient becomes confused again in week 5 of treatment. What do you check first?", "a": "Brain imaging for hydrocephalus and infarction, serum sodium, seizures and liver enzymes. If these do not explain it, consider a paradoxical reaction and review possible drug resistance."},
  {"q": "Why should fluid not be restricted automatically in hyponatraemia?", "a": "Cerebral salt wasting is more frequent than inappropriate antidiuretic hormone secretion. The patient is then short of fluid, and restriction lowers brain perfusion."},
- {"q": "Can dexamethasone be omitted in an HIV-negative adult with the LTA4H CC genotype?", "a": "Not on current evidence. The genotype-stratified trial did not establish that placebo was non-inferior."}
+ {"q": "Can dexamethasone be omitted in an HIV-negative adult with the LTA4H CC genotype?", "a": "Not on current evidence. The genotype-stratified trial did not establish that placebo was non-inferior."},
+ {"q": "A brain tissue sample shows only non-necrotising granulomas. Does that exclude TB?", "a": "No. It is one of the three types seen in central nervous system TB, and the types usually coexist in one patient. A small fragment may miss the necrotic area. Combine it with Xpert, culture and evidence of TB elsewhere."}
 ]
 ```
 
@@ -251,6 +279,7 @@ Paradoxical reaction is a **diagnosis of exclusion**. First review drug resistan
 | Negative Xpert on CSF | TB excluded | Not enough evidence to exclude it |
 | Subacute | Mild | Slower onset, but high mortality |
 | Paradoxical reaction | Treatment failure | Immune-mediated worsening while treatment is working |
+| Non-necrotising granuloma | Not TB | A lesion that can occur in TB alongside necrotising granulomas |
 
 ## Further reading
 
@@ -277,6 +306,11 @@ Paradoxical reaction is a **diagnosis of exclusion**. First review drug resistan
 - Dahal P, Parajuli S. Magnetic resonance imaging findings in central nervous system tuberculosis: A pictorial review. *Heliyon* 2024. [PMID 38699716](https://pubmed.ncbi.nlm.nih.gov/38699716/) · [DOI](https://doi.org/10.1016/j.heliyon.2024.e29779) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063446/)
 - Qiu Y et al. Miliary Tuberculosis: A Comprehensive Review of Epidemiology, Clinical Manifestations, Diagnosis, Treatment, and Complications. *Infect Drug Resist* 2026. [PMID 42577908](https://pubmed.ncbi.nlm.nih.gov/42577908/) · [DOI](https://doi.org/10.2147/idr.s616761) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13455802/)
 - UCL Innovative Clinical Trials Unit. SURE trial results in children, presented at a conference in November 2025, not yet peer reviewed. [UCL](https://www.innovative-ctu.ucl.ac.uk/news/news-stories/2025/november/shorter-more-intensive-treatment-for-tb-meningitis-in-children-is-not-as-effective-as-the-standard-treatment)
+- Zaharie SD et al. The immunological architecture of granulomatous inflammation in central nervous system tuberculosis. *Tuberculosis (Edinb)* 2020. [PMID 33137697](https://pubmed.ncbi.nlm.nih.gov/33137697/) · [DOI](https://doi.org/10.1016/j.tube.2020.102016) (abstract only, not read in full)
+- Zaharie SD et al. Three-dimensional visualizations from a dataset of immunohistochemical stained serial sections of human brain tissue containing tuberculosis related granulomas. *Data Brief* 2020. [PMID 33294523](https://pubmed.ncbi.nlm.nih.gov/33294523/) · [DOI](https://doi.org/10.1016/j.dib.2020.106532) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7701168/)
+- Komolafe MA et al. Tuberculous meningitis presenting with unusual clinical features in Nigerians: Two case reports. *Cases J* 2008. [PMID 18816394](https://pubmed.ncbi.nlm.nih.gov/18816394/) · [DOI](https://doi.org/10.1186/1757-1626-1-180) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2559826/)
+- Rock RB et al. Mycobacterium tuberculosis-induced cytokine and chemokine expression by human microglia and astrocytes: effects of dexamethasone. *J Infect Dis* 2005. [PMID 16288367](https://pubmed.ncbi.nlm.nih.gov/16288367/) · [DOI](https://doi.org/10.1086/498165) (abstract only, not read in full)
+- Gross, microscopic and radiology images of central nervous system TB on PathologyOutlines. The images are copyrighted, so this reading only links to them. [PathologyOutlines](https://www.pathologyoutlines.com/topic/cnstuberculosis.html)
 
 ### Recent reviews
 

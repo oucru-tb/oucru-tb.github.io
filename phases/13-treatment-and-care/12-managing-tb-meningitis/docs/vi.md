@@ -82,6 +82,22 @@ Phần lớn tử vong và tàn tật trong lao màng não đến từ khối vi
 
 **Ý thức giảm dần trong lúc điều trị không phải là lý do để kết luận thuốc đang thất bại.** Hãy nghĩ đến não úng thủy, đột quỵ, natri, co giật và phản ứng nghịch thường trước khi nghĩ đến kháng thuốc.
 
+### Vì sao đột quỵ xảy ra dù thuốc lao có hiệu lực
+
+Đột quỵ trong lao màng não là hậu quả của viêm, không chỉ của số lượng vi khuẩn. [Lamb 2026](https://doi.org/10.1097/QCO.0000000000001194) tóm tắt ba con đường dẫn tới thiếu máu não:
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-ischaemia-mechanisms.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619132/", "title": "Ba con đường dẫn tới thiếu máu não trong lao màng não", "note": "Con đường thứ nhất: viêm và co thắt các động mạch nhỏ trên diện rộng. Con đường thứ hai: thành động mạch gần dịch rỉ nền não bị viêm và có thể tắc. Con đường thứ ba: dòng dịch não tủy giảm và phù não làm tăng áp lực nội sọ. Cả ba làm giảm tưới máu não.", "credit": "Lamb G et al., Curr Opin Infect Dis 2026;39:179-188, Figure 2. CC BY 4.0.", "w": 800, "h": 815}]}
+```
+
+Trong một nghiên cứu khám nghiệm tử thi 51 người bệnh ([Chatterjee 2015](https://doi.org/10.4103/0028-3886.170086)), 37 người có nhồi máu não, nhưng chỉ 27 người có ổ nhồi máu nhìn thấy bằng mắt thường. Các ổ lớn chủ yếu thuộc vùng động mạch não giữa. Các ổ chỉ thấy trên vi thể gặp nhiều hơn ở thân não và tiểu não.
+
+Những hiểu biết này có ba ý nghĩa khi điều trị:
+
+- **Nhồi máu không chỉ ở nhân nền.** Trong một đoàn hệ 90 người chụp cộng hưởng từ, chỉ 13% ổ nhồi máu nằm ở vùng kinh điển gồm đầu nhân đuôi, bao trong và phần trước trong của đồi thị.
+- **Giữ tưới máu não.** Xử trí não úng thủy và tránh thiếu dịch đều nhằm bảo vệ vùng não đang thiếu máu.
+- **Kiểm soát vi khuẩn không đồng nghĩa với kiểm soát viêm mạch.** Corticosteroid giảm tử vong nhưng chưa chứng minh giảm đột quỵ.
+
 ### Phản ứng nghịch thường: thường gặp và gây hậu quả
 
 [Carter 2026](https://doi.org/10.1016/j.jinf.2026.106778) theo dõi 229 người lớn không nhiễm HIV mắc lao hệ thần kinh trung ương tại 20 bệnh viện ở Anh. Trong 12 tháng đầu, 21% có phản ứng nghịch thường (khoảng tin cậy 95% từ 16 đến 27%).
@@ -141,6 +157,7 @@ Lao màng não được quản lý phối hợp: bác sĩ lâm sàng, phòng xé
 - Phần lớn các đợt xấu đi sớm là biến chứng: não úng thủy, đột quỵ, natri hoặc phản ứng nghịch thường, chứ không phải thuốc thất bại.
 - Lao màng não là ngoại lệ với việc dùng thuốc kháng virus sớm ở người nhiễm HIV; thời điểm phải thận trọng và theo hướng dẫn hiện hành.
 - Phản ứng nghịch thường gặp ở khoảng một phần năm người bệnh, thường khoảng 40 ngày sau khi bắt đầu điều trị.
+- Đột quỵ do viêm mạch, tắc mạch và giảm tưới máu não, nên có thể xảy ra dù thuốc lao có hiệu lực. Nhồi máu không chỉ nằm ở nhân nền.
 
 ## Tự kiểm tra
 
@@ -148,7 +165,8 @@ Lao màng não được quản lý phối hợp: bác sĩ lâm sàng, phòng xé
 [
  {"q": "Vì sao phác đồ tăng cường là một ý tưởng hấp dẫn, và vì sao nó không thành chuẩn mực?", "a": "Rifampicin thấm kém vào dịch não tủy, nên tăng liều kèm một fluoroquinolone nghe rất thuyết phục về mặt cơ chế. Một thử nghiệm ngẫu nhiên không tìm thấy lợi ích sống còn nói chung, nên nó không trở thành thường quy."},
  {"q": "Người bệnh xấu đi ở tuần thứ 2. Hãy kể những thứ bạn nghĩ đến trước khi nghĩ tới kháng thuốc.", "a": "Não úng thủy, đột quỵ, hạ natri máu, co giật, tăng áp lực nội sọ, phản ứng nghịch thường hoặc tuberculoma, độc tính thuốc, và tuân thủ."},
- {"q": "Vì sao không bắt đầu thuốc kháng virus sớm trong lao màng não?", "a": "Bắt đầu sớm chưa cho thấy lợi ích sống còn ở bối cảnh này và có nguy cơ gây phản ứng viêm bên trong một khoang kín, nơi phù nề không có chỗ để giãn ra."}
+ {"q": "Vì sao không bắt đầu thuốc kháng virus sớm trong lao màng não?", "a": "Bắt đầu sớm chưa cho thấy lợi ích sống còn ở bối cảnh này và có nguy cơ gây phản ứng viêm bên trong một khoang kín, nơi phù nề không có chỗ để giãn ra."},
+ {"q": "Người bệnh yếu nửa người mới xuất hiện, dù vi khuẩn nhạy với thuốc và người bệnh dùng thuốc đều. Cơ chế nào giải thích?", "a": "Động mạch ở gần dịch rỉ nền não bị viêm và tắc, các động mạch nhỏ co thắt, và tăng áp lực nội sọ làm giảm tưới máu. Các quá trình này có thể tiếp diễn khi thuốc lao vẫn có hiệu lực. Cần chụp não ngay để tìm nhồi máu và não úng thủy."}
 ]
 ```
 
@@ -172,6 +190,8 @@ Lao màng não được quản lý phối hợp: bác sĩ lâm sàng, phòng xé
 - Bộ Y tế. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024.
 - Gray RM và cộng sự. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
 - Carter EC và cộng sự. Incidence, risk factors and management of paradoxical reaction in central nervous system tuberculosis in the United Kingdom. *J Infect* 2026. [PMID 42242389](https://pubmed.ncbi.nlm.nih.gov/42242389/) · [DOI](https://doi.org/10.1016/j.jinf.2026.106778)
+- Lamb G và cộng sự. Ischaemia in tuberculous meningitis: Update on pathophysiology, clinical predictors and management. *Curr Opin Infect Dis* 2026. [PMID 42041120](https://pubmed.ncbi.nlm.nih.gov/42041120/) · [DOI](https://doi.org/10.1097/QCO.0000000000001194) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619132/)
+- Chatterjee D và cộng sự. Vascular complications of tuberculous meningitis: An autopsy study. *Neurol India* 2015. [PMID 26588628](https://pubmed.ncbi.nlm.nih.gov/26588628/) · [DOI](https://doi.org/10.4103/0028-3886.170086) (chưa đọc toàn văn, chỉ đọc tóm tắt)
 
 ### Tổng quan gần đây
 

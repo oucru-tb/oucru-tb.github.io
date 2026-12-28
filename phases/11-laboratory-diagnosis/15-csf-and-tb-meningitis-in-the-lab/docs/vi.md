@@ -85,9 +85,26 @@ Thang điểm này được xây dựng để các nghiên cứu so sánh đư�
 
 Khoảng cách giữa thứ bác sĩ cần trong ngày đầu tiên và thứ phòng xét nghiệm trả được trong ngày đầu tiên ở lao màng não rộng hơn bất kỳ chỗ nào khác trong bệnh lao. Chính khoảng cách đó là lý do người ta vẫn tiếp tục nghiên cứu về xử lý thể tích lớn, về khuếch đại nhạy hơn, về giải trình tự trực tiếp từ dịch não tủy, và về các dấu ấn đáp ứng của ký chủ. Bất kỳ phòng xét nghiệm nào xử lý dịch não tủy cho lao đều đang đứng đúng ở tuyến đầu này.
 
+### Khi bệnh phẩm là mô não hoặc màng não
+
+Sinh thiết não hiếm khi được làm chỉ để chẩn đoán lao màng não. Phòng xét nghiệm thường nhận mô khi phẫu thuật khối trong não hoặc khi khám nghiệm tử thi. Có ba việc cần làm đúng ngay từ đầu:
+
+1. **Chia mẫu trước khi cố định.** Một phần không ngâm formalin dành cho Xpert Ultra và nuôi cấy. Một phần ngâm formalin dành cho mô bệnh học. Xem [bài 11-02](#/lesson/11-02).
+2. **Làm cả mô bệnh học lẫn xét nghiệm tìm vi khuẩn.** Mô bệnh học cho biết có viêm hạt, hoại tử hay ung thư, nhưng không cho kháng sinh đồ.
+3. **Báo trước cho khoa giải phẫu bệnh là nghi lao** khi có yêu cầu sinh thiết lạnh (frozen section).
+
+Một nghiên cứu ở Zambia ([Siddiqi 2026](https://doi.org/10.1093/ofid/ofag394)) cho thấy vì sao cần làm cả hai loại xét nghiệm. Nhóm nghiên cứu lấy mẫu não qua kim ở 50 người trưởng thành đã tử vong có bệnh cảnh viêm màng não, rồi nghiền mô để chạy Xpert Ultra:
+
+- Mười người được xác định lao màng não. Sáu người trong số đó chỉ được phát hiện nhờ mẫu lấy sau tử vong.
+- Hai người dương tính ở mô não nhưng âm tính ở dịch não tủy.
+- Chỉ hai trong mười người có thay đổi trên mô bệnh học, và đó là viêm lympho bào không đặc hiệu, không có u hạt. Mẫu kim nhỏ có thể không trúng vùng tổn thương.
+- Một người được điều trị như u lao dựa trên hình ảnh, nhưng mô bệnh học cho thấy tế bào ung thư.
+
 ### An toàn sinh học
 
 Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có khả năng lây nhiễm khác, và mọi thao tác sinh khí dung, kể cả ly tâm ống không nắp và vortex, đều phải nằm trong tủ an toàn sinh học. Bài 11-01 nói đầy đủ về việc này.
+
+Với mô nghi lao, sinh thiết lạnh có một nguy cơ riêng. Lây nhiễm lao cho nhân viên đã được ghi nhận khi dùng bình xịt làm lạnh để đông nhanh khối mô, vì tia xịt tạo khí dung ([Lester 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC7455156/)). **Không xịt chất làm lạnh trực tiếp lên mô.** Khi nghi nhiễm trùng, nên ưu tiên phết tế bào thay cho cắt lạnh nếu vẫn trả lời được câu hỏi của phẫu thuật viên.
 
 ```vn
 {"en": "CSF work for TB meningitis in Viet Nam is done at scale, at Pham Ngoc Thach Hospital, the Hospital for Tropical Diseases and partner laboratories, and the clinical trials that shaped international practice relied on exactly this laboratory work.\n\nThe practical lesson from those studies is unglamorous and repeatable anywhere: the results came from large CSF volumes, careful concentration, and prolonged smear examination, not from a new instrument.", "vi": "Công việc xét nghiệm dịch não tủy cho lao màng não ở Việt Nam được làm ở quy mô lớn, tại Bệnh viện Phạm Ngọc Thạch, Bệnh viện Bệnh Nhiệt đới và các phòng xét nghiệm phối hợp, và chính những thử nghiệm lâm sàng định hình thực hành quốc tế đã dựa vào đúng công việc xét nghiệm này.\n\nĐiều rút ra trên thực tế từ các nghiên cứu đó thì không hào nhoáng và có thể lặp lại ở bất cứ đâu: kết quả đến từ thể tích dịch não tủy lớn, cô đặc cẩn thận và soi tiêu bản kéo dài, chứ không phải từ một máy móc mới."}
@@ -118,6 +135,7 @@ Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có kh
 - Xpert Ultra là xét nghiệm ban đầu được khuyến cáo trên dịch não tủy; dương tính gần như là kết luận, âm tính loại trừ được rất ít.
 - Nuôi cấy là tiêu chuẩn tham chiếu và là con đường duy nhất tới kháng sinh đồ kiểu hình đầy đủ, nhưng trả lời rất lâu sau quyết định lâm sàng.
 - Khi thể tích nhỏ, hãy thống nhất trước xem kết quả nào thực sự sẽ thay đổi xử trí.
+- Với mô não, chia mẫu trước khi ngâm formalin và làm cả mô bệnh học lẫn Xpert Ultra, nuôi cấy. Mô bệnh học không có u hạt không loại trừ lao.
 
 ## Tự kiểm tra
 
@@ -125,7 +143,8 @@ Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có kh
 [
  {"q": "Vì sao phải xét nghiệm cặn chứ không phải dịch nổi?", "a": "Ly tâm cô đặc vi khuẩn xuống cặn. Xét nghiệm dịch nổi là vứt bỏ chính bước cô đặc bạn vừa làm."},
  {"q": "Xpert Ultra âm tính trên dịch não tủy cho phép bạn kết luận gì?", "a": "Rất ít. Độ nhạy trên dịch não tủy bị giới hạn bởi tải lượng vi khuẩn thấp, nên kết quả âm tính không loại trừ lao màng não."},
- {"q": "Nếu chỉ có 0,5 mL dịch não tủy thì phản ứng đúng là gì?", "a": "Trao đổi với bác sĩ, thống nhất một hoặc hai xét nghiệm sẽ thay đổi xử trí, và đề nghị lấy lại mẫu lớn hơn ở nơi an toàn. Chia một thể tích nhỏ cho nhiều xét nghiệm thì không thu được gì."}
+ {"q": "Nếu chỉ có 0,5 mL dịch não tủy thì phản ứng đúng là gì?", "a": "Trao đổi với bác sĩ, thống nhất một hoặc hai xét nghiệm sẽ thay đổi xử trí, và đề nghị lấy lại mẫu lớn hơn ở nơi an toàn. Chia một thể tích nhỏ cho nhiều xét nghiệm thì không thu được gì."},
+ {"q": "Phẫu thuật viên gửi một mảnh mô não nghi lao và yêu cầu sinh thiết lạnh. Cần lưu ý gì?", "a": "Giữ lại một phần mô không ngâm formalin cho Xpert Ultra và nuôi cấy. Báo cho khoa giải phẫu bệnh là nghi lao, cân nhắc phết tế bào thay cho cắt lạnh, và không xịt chất làm lạnh lên mô vì có thể tạo khí dung chứa vi khuẩn."}
 ]
 ```
 
@@ -137,6 +156,7 @@ Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có kh
 | Cặn ly tâm | Phần bỏ đi ở đáy ống | Phần vật liệu đã cô đặc, nơi vi khuẩn nằm |
 | Trace (Ultra) | Dương tính yếu nên bỏ qua | Mức bán định lượng thấp nhất, diễn giải cùng bệnh cảnh lâm sàng |
 | Tiêu chuẩn tham chiếu | Xét nghiệm nên chờ | Nuôi cấy: xác định chắc chắn, nhưng quá chậm để hướng dẫn quyết định đầu tiên |
+| Sinh thiết lạnh (frozen section) | Đông lạnh giết được vi khuẩn lao | Cắt lát mô đông lạnh để trả lời nhanh trong mổ; mô vẫn có thể lây nhiễm |
 
 ## Đọc thêm
 
@@ -147,6 +167,9 @@ Dịch não tủy được xử lý cẩn trọng như mọi vật liệu có kh
 - Pai M và cộng sự. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Marais S và cộng sự. Tuberculous meningitis: a uniform case definition for use in clinical research. *Lancet Infect Dis* 2010. [PMID 20822958](https://pubmed.ncbi.nlm.nih.gov/20822958/) · [DOI](https://doi.org/10.1016/s1473-3099%2810%2970138-9)
 - Huynh J và cộng sự. Tuberculous meningitis: progress and remaining questions. *Lancet Neurol* 2022. [PMID 35429482](https://pubmed.ncbi.nlm.nih.gov/35429482/) · [DOI](https://doi.org/10.1016/s1474-4422%2821%2900435-x)
+- Siddiqi OK và cộng sự. Minimally Invasive Tissue Sampling for Postmortem Diagnosis of Tuberculous Meningitis in Zambian Adults. *Open Forum Infect Dis* 2026. [PMID 42568733](https://pubmed.ncbi.nlm.nih.gov/42568733/) · [DOI](https://doi.org/10.1093/ofid/ofag394) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13448058/)
+- Lester SC. Safety Precautions. *Diagnostic Pathology: Intraoperative Consultation* 2018. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7455156/)
+- Ảnh đại thể, vi thể và chẩn đoán hình ảnh của lao hệ thần kinh trung ương trên PathologyOutlines. Ảnh có bản quyền nên bài này chỉ dẫn liên kết. [PathologyOutlines](https://www.pathologyoutlines.com/topic/cnstuberculosis.html)
 
 ### Tổng quan gần đây
 

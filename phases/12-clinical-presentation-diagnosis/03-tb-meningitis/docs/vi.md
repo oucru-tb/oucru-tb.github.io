@@ -31,6 +31,32 @@ Vi khuẩn lao theo đường máu đến não và tạo những ổ viêm nhỏ
 | Dịch rỉ lan xuống ống sống | Viêm tủy và rễ thần kinh (myeloradiculopathy) | Gặp thường xuyên khi khám và chụp có chủ đích |
 | Ổ Rich không vỡ mà lớn dần | U lao não | Xem [bài 12-13](#/lesson/12-13) |
 
+### Giải phẫu bệnh: tổn thương trông như thế nào
+
+**Đại thể.** Dịch rỉ viêm dạng keo phủ mặt dưới của não. Lớp này bao lấy dây thần kinh sọ, động mạch nền và các nhánh xuyên, nên giải thích được liệt dây thần kinh sọ và nhồi máu trong bảng trên. Não thường phù và sung huyết.
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-basal-exudate.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2559826/", "title": "Mặt dưới của não ở một người bệnh tử vong do lao màng não", "note": "Dịch rỉ viêm dạng keo phủ vùng nền não, kèm phù não và sung huyết. Xét nghiệm mô học của dịch rỉ cho thấy viêm hạt có tế bào khổng lồ Langhans.", "credit": "Komolafe MA et al., Cases J 2008;1:180, Figure 2. CC BY 2.0.", "w": 600, "h": 498}]}
+```
+
+**Vi thể.** [Zaharie 2020](https://doi.org/10.1016/j.tube.2020.102016) nghiên cứu mô não của 84 người bệnh lao hệ thần kinh trung ương và mô tả ba loại u hạt:
+
+| Loại u hạt | Đặc điểm chính |
+| --- | --- |
+| Không hoại tử | Các tế bào viêm tụ thành ổ, trung tâm không hoại tử |
+| Hoại tử dạng gôm (gummatous) | Có hoại tử ở trung tâm |
+| Hoại tử dạng áp xe | Trung tâm hoại tử giống ổ áp xe |
+
+Cả ba loại cùng có mặt ở mỗi người bệnh. Vì vậy, các tác giả cho rằng đây có thể là các giai đoạn của cùng một quá trình, không phải ba bệnh khác nhau. Đây là giả thuyết, vì mô chỉ được lấy tại một thời điểm.
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-granuloma-types.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7701168/", "title": "Viêm màng não và ba loại u hạt trong lao hệ thần kinh trung ương", "note": "A: màng não giữa tiểu não và thân não dày đặc tế bào viêm, viêm lan sang nhu mô sát bên. B: u hạt không hoại tử. C: u hạt hoại tử dạng gôm. D: u hạt dạng áp xe, trung tâm hoại tử. Nhuộm hematoxylin và eosin. Thước đo: 200 µm ở A và D, 100 µm ở B và C. Hình B và C lấy từ cùng một trẻ 39 tháng tuổi.", "credit": "Zaharie SD et al., Data Brief 2020;33:106532, supplementary files. CC BY 4.0. Panels selected, assembled and lettered for this course.", "w": 968, "h": 808}]}
+```
+
+**Ổ Rich có luôn xuất hiện trước không?** Theo quan niệm kinh điển, ổ Rich trong não có trước rồi vỡ vào khoang dưới nhện. Nghiên cứu trên lại thấy u hạt nằm chủ yếu ở màng não mềm. Các ổ trong nhu mô ít hơn, và phần lớn là do tổn thương màng não lan vào. Như vậy, ở một số người bệnh, viêm có thể bắt đầu từ màng não. Mô hình ổ Rich vẫn hữu ích để hiểu bệnh, nhưng chưa giải thích được mọi trường hợp.
+
+**Tế bào nào chứa vi khuẩn?** Trong thực nghiệm trên tế bào não người nuôi cấy ([Rock 2005](https://doi.org/10.1086/498165)), vi khuẩn lao chủ yếu xâm nhập microglia, tức đại thực bào thường trú của não. Tế bào nhiễm khuẩn tiết nhiều cytokine và chemokine, và dexamethasone làm giảm đáp ứng này. Kết quả đó phù hợp với việc dùng corticosteroid để giảm viêm, nhưng thực nghiệm trên tế bào không thay thế được thử nghiệm lâm sàng.
+
 ### Biểu hiện lâm sàng
 
 Diễn tiến điển hình là **bán cấp**, gồm ba giai đoạn:
@@ -229,6 +255,7 @@ Phản ứng nghịch thường là **chẩn đoán loại trừ**. Trước h�
 - Rifampicin liều cao không cải thiện sống còn trong các thử nghiệm lớn.
 - Dexamethasone giảm tử vong nhưng chưa chứng minh giảm tàn tật ở người sống sót.
 - Khi người bệnh xấu đi, hãy tìm não úng thủy, nhồi máu, hạ natri máu, co giật và phản ứng nghịch thường trước khi kết luận thất bại điều trị.
+- Dịch rỉ viêm ở nền não và viêm động mạch giải thích phần lớn biểu hiện nặng. Trên vi thể, u hạt không hoại tử và u hạt hoại tử thường cùng có mặt ở một người bệnh.
 
 ## Tự kiểm tra
 
@@ -237,7 +264,8 @@ Phản ứng nghịch thường là **chẩn đoán loại trừ**. Trước h�
  {"q": "Vì sao Xpert Ultra có độ nhạy khoảng 90% trong nghiên cứu này nhưng dưới 50% trong nghiên cứu khác?", "a": "Vì tiêu chuẩn so sánh khác nhau. So với nuôi cấy, độ nhạy cao vì nuôi cấy cũng bỏ sót các ca ít vi khuẩn. So với chẩn đoán lâm sàng, những ca nuôi cấy âm tính được tính vào, nên độ nhạy thấp hơn. Con số thứ hai gần với thực tế lâm sàng hơn."},
  {"q": "Người bệnh đang điều trị tuần thứ 5 thì lú lẫn trở lại. Cần kiểm tra những gì trước tiên?", "a": "Chụp não tìm não úng thủy và nhồi máu, đo natri máu, tìm co giật và kiểm tra men gan. Nếu không có các nguyên nhân này, nghĩ đến phản ứng nghịch thường và rà soát lại khả năng kháng thuốc."},
  {"q": "Vì sao không nên tự động hạn chế dịch khi có hạ natri máu?", "a": "Vì mất muối do não thường gặp hơn hội chứng tiết hormon chống bài niệu không thích hợp. Khi đó người bệnh thiếu dịch, và hạn chế dịch làm giảm tưới máu não."},
- {"q": "Người không nhiễm HIV mang kiểu gen LTA4H CC có thể bỏ dexamethasone không?", "a": "Chưa có cơ sở. Thử nghiệm phân nhóm theo kiểu gen không chứng minh được giả dược không kém hơn dexamethasone."}
+ {"q": "Người không nhiễm HIV mang kiểu gen LTA4H CC có thể bỏ dexamethasone không?", "a": "Chưa có cơ sở. Thử nghiệm phân nhóm theo kiểu gen không chứng minh được giả dược không kém hơn dexamethasone."},
+ {"q": "Một mẫu mô não chỉ có u hạt không hoại tử. Có loại trừ được lao không?", "a": "Không. U hạt không hoại tử là một trong ba loại gặp trong lao hệ thần kinh trung ương, và các loại thường cùng có mặt ở một người bệnh. Mảnh mô nhỏ có thể không chứa vùng hoại tử. Cần kết hợp Xpert, nuôi cấy và bằng chứng lao ở nơi khác."}
 ]
 ```
 
@@ -251,6 +279,7 @@ Phản ứng nghịch thường là **chẩn đoán loại trừ**. Trước h�
 | Xpert dịch não tủy âm tính | Đã loại trừ lao | Chưa đủ bằng chứng để loại trừ |
 | Bán cấp | Nhẹ | Khởi phát chậm, nhưng tử vong cao |
 | Phản ứng nghịch thường | Thất bại điều trị | Nặng lên do đáp ứng miễn dịch trong khi điều trị vẫn có hiệu lực |
+| U hạt không hoại tử | Không phải lao | Một dạng tổn thương có thể gặp trong lao, bên cạnh u hạt hoại tử |
 
 ## Đọc thêm
 
@@ -277,6 +306,11 @@ Phản ứng nghịch thường là **chẩn đoán loại trừ**. Trước h�
 - Dahal P, Parajuli S. Magnetic resonance imaging findings in central nervous system tuberculosis: A pictorial review. *Heliyon* 2024. [PMID 38699716](https://pubmed.ncbi.nlm.nih.gov/38699716/) · [DOI](https://doi.org/10.1016/j.heliyon.2024.e29779) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063446/)
 - Qiu Y và cộng sự. Miliary Tuberculosis: A Comprehensive Review of Epidemiology, Clinical Manifestations, Diagnosis, Treatment, and Complications. *Infect Drug Resist* 2026. [PMID 42577908](https://pubmed.ncbi.nlm.nih.gov/42577908/) · [DOI](https://doi.org/10.2147/idr.s616761) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13455802/)
 - UCL Innovative Clinical Trials Unit. Kết quả thử nghiệm SURE ở trẻ em, trình bày tại hội nghị tháng 11 năm 2025, chưa đăng bình duyệt. [UCL](https://www.innovative-ctu.ucl.ac.uk/news/news-stories/2025/november/shorter-more-intensive-treatment-for-tb-meningitis-in-children-is-not-as-effective-as-the-standard-treatment)
+- Zaharie SD và cộng sự. The immunological architecture of granulomatous inflammation in central nervous system tuberculosis. *Tuberculosis (Edinb)* 2020. [PMID 33137697](https://pubmed.ncbi.nlm.nih.gov/33137697/) · [DOI](https://doi.org/10.1016/j.tube.2020.102016) (chưa đọc toàn văn, chỉ đọc tóm tắt)
+- Zaharie SD và cộng sự. Three-dimensional visualizations from a dataset of immunohistochemical stained serial sections of human brain tissue containing tuberculosis related granulomas. *Data Brief* 2020. [PMID 33294523](https://pubmed.ncbi.nlm.nih.gov/33294523/) · [DOI](https://doi.org/10.1016/j.dib.2020.106532) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7701168/)
+- Komolafe MA và cộng sự. Tuberculous meningitis presenting with unusual clinical features in Nigerians: Two case reports. *Cases J* 2008. [PMID 18816394](https://pubmed.ncbi.nlm.nih.gov/18816394/) · [DOI](https://doi.org/10.1186/1757-1626-1-180) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2559826/)
+- Rock RB và cộng sự. Mycobacterium tuberculosis-induced cytokine and chemokine expression by human microglia and astrocytes: effects of dexamethasone. *J Infect Dis* 2005. [PMID 16288367](https://pubmed.ncbi.nlm.nih.gov/16288367/) · [DOI](https://doi.org/10.1086/498165) (chưa đọc toàn văn, chỉ đọc tóm tắt)
+- Ảnh đại thể, vi thể và chẩn đoán hình ảnh của lao hệ thần kinh trung ương trên PathologyOutlines. Ảnh có bản quyền nên bài này chỉ dẫn liên kết. [PathologyOutlines](https://www.pathologyoutlines.com/topic/cnstuberculosis.html)
 
 ### Tổng quan gần đây
 

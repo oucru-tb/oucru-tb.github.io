@@ -27,6 +27,18 @@ A tuberculoma is a granulomatous mass in the brain. It grows from a small focus 
 
 It may stand alone or accompany meningitis. In a UK cohort of 229 people with CNS TB, 24% had mass lesions. About a third of patients have more than one. Adults tend to have them in the cerebral hemispheres, children in the cerebellum and brainstem.
 
+### Pathology of a tuberculoma
+
+A tuberculoma is made of many small granulomas that have merged. The centre may show caseous necrosis. Around it lie epithelioid cells, multinucleated giant cells and lymphocytes. Bacilli are usually few, so **a negative Ziehl-Neelsen stain does not exclude tuberculoma**.
+
+```media
+{"items": [{"kind": "image", "src": "media/tuberculoma-histology.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8274776/", "title": "Histology of a brain tuberculoma in a 26-year-old woman", "note": "A and B: epithelioid cells and giant cells form granulomas, some with central necrosis. C: a granuloma at higher magnification. D: Ziehl-Neelsen stain showing only a few acid-fast bacilli (arrows).", "credit": "Karthigeyan M et al., Am J Trop Med Hyg 2021;105:4-5, Figure 2. CC BY 4.0.", "w": 717, "h": 538}]}
+```
+
+This structure helps explain the MRI. In the patient shown, the solid caseous centre was dark on T2, while the inflamed rim enhanced as a ring.
+
+**A granuloma is not specific to TB.** Fungal infection and sarcoidosis also produce them. Two patients with neurosarcoidosis and necrotising granulomas were first diagnosed with TB ([Gros 2025](https://doi.org/10.3389/fimmu.2025.1653164)). Histology therefore has to be read together with tests for *M. tuberculosis* on the same tissue.
+
 ### Presentation
 
 | Site or mechanism | Presentation |
@@ -70,6 +82,19 @@ A lipid peak at 1.3 parts per million on MR spectroscopy supports tuberculoma. I
 ### How a tuberculous abscess differs
 
 A **tuberculous brain abscess** holds pus rich in bacilli, is usually larger than 3 cm and has several compartments. It is rarer than tuberculoma and tends to progress faster. Because it is large and full of pus it often needs drainage, and the pus is a good specimen.
+
+The two lesions look quite different under the microscope:
+
+| Feature | Tuberculoma | Tuberculous brain abscess |
+| --- | --- | --- |
+| Centre | Caseous necrosis, often solid | Pus |
+| Main cells | Epithelioid cells, lymphocytes | Neutrophils |
+| Typical granulomas | Present | No well-formed granulomas |
+| Bacilli | Few | Very many |
+
+```media
+{"items": [{"kind": "image", "src": "media/tuberculous-abscess-histology.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727890/", "title": "Histology of a tuberculous brain abscess in an 85-year-old woman", "note": "A: extensive necrosis (left) beside vascular granulation tissue rich in neutrophils (right). B: Ziehl-Neelsen stain with dense acid-fast bacilli, in red. Compare panel D of the tuberculoma figure above. This case was first thought to be brain metastases.", "credit": "Lee ACH, Tong WS, Infection 2026;54:3023-3025, Figures 3 and 4. CC BY 4.0. Two figures assembled and lettered for this course.", "w": 1242, "h": 440}]}
+```
 
 ### Find proof at the easiest site
 
@@ -145,6 +170,7 @@ In practice, give at least the national guideline duration. Then weigh the clini
 - Imaging suggests but does not prove. Cancer and neurocysticercosis are the key alternatives.
 - Growth after some weeks can be a paradoxical reaction. Exclude resistance, missed doses and a wrong diagnosis.
 - The national guideline uses 12 months. A residual lesion does not by itself prove active disease.
+- A tuberculoma has granulomas and few bacilli. A tuberculous abscess has pus, many neutrophils and very many bacilli.
 
 ## Check yourself
 
@@ -153,7 +179,8 @@ In practice, give at least the national guideline duration. Then weigh the clini
  {"q": "Does normal cerebrospinal fluid exclude tuberculoma?", "a": "No. An isolated tuberculoma lies within the brain and may leave the fluid unchanged."},
  {"q": "Why look at a brain scan before lumbar puncture in suspected tuberculoma?", "a": "A mass with midline shift, or one in the posterior fossa, can raise the risk of herniation when fluid pressure falls suddenly."},
  {"q": "After 12 months the patient is well but a small nodule remains. Must treatment be extended?", "a": "Not necessarily. Residual lesions are common and relapse is infrequent. Weigh the clinical state, enhancement and trend. Studies disagree, so seek a panel opinion if doubt remains."},
- {"q": "A woman at 30 weeks has a seizure, normal blood pressure and three weeks of headache. Why not stop at eclampsia?", "a": "Long headache and normal blood pressure are not typical of eclampsia. Image the brain to look for a mass, including tuberculoma."}
+ {"q": "A woman at 30 weeks has a seizure, normal blood pressure and three weeks of headache. Why not stop at eclampsia?", "a": "Long headache and normal blood pressure are not typical of eclampsia. Image the brain to look for a mass, including tuberculoma."},
+ {"q": "A brain biopsy shows necrotising granulomas but the Ziehl-Neelsen stain is negative. What do you conclude?", "a": "TB is still possible, because tuberculomas usually hold few bacilli. Fungal infection and sarcoidosis can also produce granulomas. Run Xpert and culture on tissue kept out of formalin, stain for fungi, and look for TB elsewhere."}
 ]
 ```
 
@@ -165,6 +192,7 @@ In practice, give at least the national guideline duration. Then weigh the clini
 | Tuberculous brain abscess | Another name for tuberculoma | A pus collection rich in TB bacilli, usually large and multiloculated |
 | Paradoxical reaction | Treatment failure | Inflammatory worsening despite effective drugs |
 | Ring enhancement | A sign unique to TB | A pattern seen in many infections and cancers |
+| Necrotising granuloma | Proof of TB | Suggests TB but also occurs in fungal infection and sarcoidosis |
 
 ## Further reading
 
@@ -178,3 +206,7 @@ In practice, give at least the national guideline duration. Then weigh the clini
 - Garg RK et al. Persistent Brain Tuberculomas after Standard Antituberculous Therapy: A Systematic Review of Radiological Persistence, Treatment Duration, and Clinical Outcomes. *Am J Trop Med Hyg* 2026. [PMID 42880238](https://pubmed.ncbi.nlm.nih.gov/42880238/) · [DOI](https://doi.org/10.4269/ajtmh.26-0427) (abstract only, not read in full)
 - Marais S et al. Presentation and outcome of patients with intracranial tuberculoma in a high HIV prevalence setting. *Int J Tuberc Lung Dis* 2020. [PMID 32127108](https://pubmed.ncbi.nlm.nih.gov/32127108/) · [DOI](https://doi.org/10.5588/ijtld.19.0386) (abstract only, not read in full)
 - Poonnoose SI, Rajshekhar V. Rate of resolution of histologically verified intracranial tuberculomas. *Neurosurgery* 2003. [PMID 14519219](https://pubmed.ncbi.nlm.nih.gov/14519219/) · [DOI](https://doi.org/10.1227/01.neu.0000083553.25421.6f) (abstract only, not read in full)
+- Karthigeyan M et al. Tuberculoma of Eloquent Brain. *Am J Trop Med Hyg* 2021. [PMID 33970890](https://pubmed.ncbi.nlm.nih.gov/33970890/) · [DOI](https://doi.org/10.4269/ajtmh.21-0290) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8274776/)
+- Lee ACH, Tong WS. Tuberculous brain abscess mimicking metastatic disease. *Infection* 2026. [PMID 42579067](https://pubmed.ncbi.nlm.nih.gov/42579067/) · [DOI](https://doi.org/10.1007/s15010-026-02916-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727890/)
+- Gros C et al. Case Report: Necrotizing granulomas in the central nervous system: sarcoidosis masquerading as neurotuberculosis. *Front Immunol* 2025. [PMID 41246339](https://pubmed.ncbi.nlm.nih.gov/41246339/) · [DOI](https://doi.org/10.3389/fimmu.2025.1653164) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12611859/)
+- Gross, microscopic and radiology images of central nervous system TB on PathologyOutlines. The images are copyrighted, so this reading only links to them. [PathologyOutlines](https://www.pathologyoutlines.com/topic/cnstuberculosis.html)

@@ -27,6 +27,18 @@ U lao là một khối u hạt trong nhu mô não. Nó hình thành từ ổ lao
 
 U lao có thể đơn độc hoặc đi kèm lao màng não. Trong một đoàn hệ 229 người mắc lao hệ thần kinh trung ương ở Anh, 24% có tổn thương dạng khối. Tổn thương nhiều ổ gặp ở khoảng một phần ba người bệnh. Người lớn thường bị ở bán cầu đại não, trẻ em thường bị ở tiểu não và thân não.
 
+### Giải phẫu bệnh của u lao
+
+U lao gồm nhiều u hạt nhỏ hợp lại. Ở giữa có thể là hoại tử bã đậu. Bao quanh là tế bào dạng biểu mô, tế bào khổng lồ nhiều nhân và lympho bào. Vi khuẩn thường ít, nên **nhuộm Ziehl-Neelsen âm tính không loại trừ u lao**.
+
+```media
+{"items": [{"kind": "image", "src": "media/tuberculoma-histology.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8274776/", "title": "Mô bệnh học của u lao não ở một phụ nữ 26 tuổi", "note": "A và B: các tế bào dạng biểu mô và tế bào khổng lồ tạo thành u hạt, một số u hạt có hoại tử ở trung tâm. C: u hạt ở độ phóng đại lớn hơn. D: nhuộm Ziehl-Neelsen, chỉ thấy vài trực khuẩn kháng cồn kháng toan (mũi tên).", "credit": "Karthigeyan M et al., Am J Trop Med Hyg 2021;105:4-5, Figure 2. CC BY 4.0.", "w": 717, "h": 538}]}
+```
+
+Cấu trúc này giúp hiểu hình ảnh cộng hưởng từ. Ở ca bệnh trong hình, trung tâm bã đậu đặc giảm tín hiệu trên T2, còn viền viêm xung quanh ngấm thuốc thành vòng.
+
+**U hạt không đặc hiệu cho lao.** Nhiễm nấm và bệnh sarcoid cũng tạo u hạt. Hai ca sarcoid thần kinh có u hạt hoại tử từng được chẩn đoán ban đầu là lao ([Gros 2025](https://doi.org/10.3389/fimmu.2025.1653164)). Vì vậy, kết quả mô bệnh học phải đi cùng xét nghiệm tìm vi khuẩn lao trên chính mẫu mô đó.
+
 ### Biểu hiện
 
 | Vị trí hoặc cơ chế | Biểu hiện |
@@ -70,6 +82,19 @@ Một người bệnh có thể có tổn thương ở nhiều giai đoạn tron
 ### Áp xe lao não khác u lao thế nào
 
 **Áp xe lao não** chứa mủ có nhiều vi khuẩn, thường lớn hơn 3 cm và có nhiều ngăn. Nó ít gặp hơn u lao và thường diễn tiến nhanh hơn. Vì khối lớn và chứa mủ, người bệnh hay cần dẫn lưu, và mủ là bệnh phẩm tốt để xét nghiệm.
+
+Hai tổn thương khác nhau rõ trên vi thể:
+
+| Đặc điểm | U lao | Áp xe lao não |
+| --- | --- | --- |
+| Trung tâm | Hoại tử bã đậu, thường đặc | Mủ |
+| Tế bào chiếm ưu thế | Tế bào dạng biểu mô, lympho bào | Bạch cầu đa nhân trung tính |
+| U hạt điển hình | Có | Không có u hạt hình thành rõ |
+| Số lượng vi khuẩn | Ít | Rất nhiều |
+
+```media
+{"items": [{"kind": "image", "src": "media/tuberculous-abscess-histology.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727890/", "title": "Mô bệnh học của áp xe lao não ở một phụ nữ 85 tuổi", "note": "A: hoại tử lan rộng (bên trái) cạnh mô hạt giàu mạch máu có nhiều bạch cầu đa nhân trung tính (bên phải). B: nhuộm Ziehl-Neelsen, trực khuẩn kháng cồn kháng toan dày đặc, màu đỏ. Hãy so sánh với phần D của hình u lao phía trên. Ban đầu, ca này được nghi là di căn não.", "credit": "Lee ACH, Tong WS, Infection 2026;54:3023-3025, Figures 3 and 4. CC BY 4.0. Two figures assembled and lettered for this course.", "w": 1242, "h": 440}]}
+```
 
 ### Lấy bằng chứng ở nơi dễ nhất
 
@@ -145,6 +170,7 @@ Trong thực hành, dùng ít nhất đủ thời gian của hướng dẫn qu�
 - Hình ảnh gợi ý nhưng không xác định. Ung thư và ấu trùng sán dây lợn là hai chẩn đoán phân biệt quan trọng.
 - Khối to lên sau vài tuần có thể là phản ứng nghịch lý. Phải loại trừ kháng thuốc, dùng thuốc không đều và chẩn đoán sai.
 - Hướng dẫn quốc gia dùng 12 tháng. Tổn thương còn trên phim không tự nó chứng minh bệnh còn hoạt động.
+- U lao có u hạt và ít vi khuẩn. Áp xe lao não có mủ, nhiều bạch cầu đa nhân trung tính và rất nhiều vi khuẩn.
 
 ## Tự kiểm tra
 
@@ -153,7 +179,8 @@ Trong thực hành, dùng ít nhất đủ thời gian của hướng dẫn qu�
  {"q": "Dịch não tủy bình thường có loại trừ u lao không?", "a": "Không. U lao đơn độc nằm trong nhu mô não và có thể không làm thay đổi dịch não tủy."},
  {"q": "Vì sao phải xem phim não trước khi chọc dịch não tủy ở người nghi u lao?", "a": "Khối gây lệch đường giữa hoặc khối ở hố sau có thể làm tăng nguy cơ tụt não khi áp lực dịch giảm đột ngột."},
  {"q": "Sau 12 tháng điều trị, người bệnh khỏe nhưng phim còn một nốt nhỏ. Có bắt buộc kéo dài thuốc không?", "a": "Không bắt buộc. Tổn thương còn lại rất thường gặp và tái phát ít. Cần xem lâm sàng, mức ngấm thuốc và xu hướng qua các phim. Các nghiên cứu chưa thống nhất, nên hội chẩn khi còn nghi ngờ."},
- {"q": "Một thai phụ co giật ở tuần 30, huyết áp bình thường, đau đầu đã ba tuần. Vì sao không nên dừng ở chẩn đoán sản giật?", "a": "Đau đầu kéo dài và huyết áp bình thường không điển hình cho sản giật. Cần chẩn đoán hình ảnh não để tìm khối, trong đó có u lao."}
+ {"q": "Một thai phụ co giật ở tuần 30, huyết áp bình thường, đau đầu đã ba tuần. Vì sao không nên dừng ở chẩn đoán sản giật?", "a": "Đau đầu kéo dài và huyết áp bình thường không điển hình cho sản giật. Cần chẩn đoán hình ảnh não để tìm khối, trong đó có u lao."},
+ {"q": "Mảnh sinh thiết não có u hạt hoại tử nhưng nhuộm Ziehl-Neelsen âm tính. Kết luận thế nào?", "a": "Lao vẫn có khả năng vì u lao thường chứa ít vi khuẩn. Tuy nhiên, nhiễm nấm và sarcoid cũng có thể tạo u hạt. Cần làm Xpert và nuôi cấy trên phần mô không ngâm formalin, nhuộm tìm nấm và tìm lao ở nơi khác."}
 ]
 ```
 
@@ -165,6 +192,7 @@ Trong thực hành, dùng ít nhất đủ thời gian của hướng dẫn qu�
 | Áp xe lao não | Tên khác của u lao | Ổ mủ có nhiều vi khuẩn lao, thường lớn và nhiều ngăn |
 | Phản ứng nghịch lý | Điều trị thất bại | Tổn thương nặng lên do viêm dù thuốc có hiệu lực |
 | Ngấm thuốc dạng vòng | Dấu hiệu riêng của lao | Hình ảnh gặp ở nhiều bệnh nhiễm trùng và ung thư |
+| U hạt hoại tử | Chắc chắn là lao | Gợi ý lao nhưng cũng gặp trong nhiễm nấm và sarcoid |
 
 ## Đọc thêm
 
@@ -178,3 +206,7 @@ Trong thực hành, dùng ít nhất đủ thời gian của hướng dẫn qu�
 - Garg RK và cộng sự. Persistent Brain Tuberculomas after Standard Antituberculous Therapy: A Systematic Review of Radiological Persistence, Treatment Duration, and Clinical Outcomes. *Am J Trop Med Hyg* 2026. [PMID 42880238](https://pubmed.ncbi.nlm.nih.gov/42880238/) · [DOI](https://doi.org/10.4269/ajtmh.26-0427) (chưa đọc toàn văn, chỉ đọc tóm tắt)
 - Marais S và cộng sự. Presentation and outcome of patients with intracranial tuberculoma in a high HIV prevalence setting. *Int J Tuberc Lung Dis* 2020. [PMID 32127108](https://pubmed.ncbi.nlm.nih.gov/32127108/) · [DOI](https://doi.org/10.5588/ijtld.19.0386) (chưa đọc toàn văn, chỉ đọc tóm tắt)
 - Poonnoose SI, Rajshekhar V. Rate of resolution of histologically verified intracranial tuberculomas. *Neurosurgery* 2003. [PMID 14519219](https://pubmed.ncbi.nlm.nih.gov/14519219/) · [DOI](https://doi.org/10.1227/01.neu.0000083553.25421.6f) (chưa đọc toàn văn, chỉ đọc tóm tắt)
+- Karthigeyan M và cộng sự. Tuberculoma of Eloquent Brain. *Am J Trop Med Hyg* 2021. [PMID 33970890](https://pubmed.ncbi.nlm.nih.gov/33970890/) · [DOI](https://doi.org/10.4269/ajtmh.21-0290) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8274776/)
+- Lee ACH, Tong WS. Tuberculous brain abscess mimicking metastatic disease. *Infection* 2026. [PMID 42579067](https://pubmed.ncbi.nlm.nih.gov/42579067/) · [DOI](https://doi.org/10.1007/s15010-026-02916-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13727890/)
+- Gros C và cộng sự. Case Report: Necrotizing granulomas in the central nervous system: sarcoidosis masquerading as neurotuberculosis. *Front Immunol* 2025. [PMID 41246339](https://pubmed.ncbi.nlm.nih.gov/41246339/) · [DOI](https://doi.org/10.3389/fimmu.2025.1653164) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12611859/)
+- Ảnh đại thể, vi thể và chẩn đoán hình ảnh của lao hệ thần kinh trung ương trên PathologyOutlines. Ảnh có bản quyền nên bài này chỉ dẫn liên kết. [PathologyOutlines](https://www.pathologyoutlines.com/topic/cnstuberculosis.html)

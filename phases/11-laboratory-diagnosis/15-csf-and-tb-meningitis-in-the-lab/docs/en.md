@@ -85,9 +85,26 @@ The score was designed to make studies comparable. It was not designed to decide
 
 The gap between what the clinician needs on day one and what the laboratory can deliver on day one is wider in TB meningitis than anywhere else in TB. That gap is why work continues on larger-volume processing, on more sensitive amplification, on sequencing directly from CSF, and on host-response markers. Any laboratory that handles CSF for TB sits at exactly this frontier.
 
+### When the specimen is brain or meningeal tissue
+
+Brain biopsy is rarely done just to diagnose TB meningitis. The laboratory usually receives tissue after surgery on a brain mass, or at autopsy. Three things have to be right from the start:
+
+1. **Divide the sample before fixation.** Keep one part out of formalin for Xpert Ultra and culture. Put another in formalin for histology. See [reading 11-02](#/lesson/11-02).
+2. **Do both histology and tests for the organism.** Histology shows granulomatous inflammation, necrosis or cancer, but gives no drug susceptibility result.
+3. **Tell the pathology department that TB is suspected** when a frozen section is requested.
+
+A study in Zambia ([Siddiqi 2026](https://doi.org/10.1093/ofid/ofag394)) shows why both kinds of test are needed. The team took needle samples of brain from 50 adults who had died with a meningitis syndrome, and ground the tissue to run Xpert Ultra:
+
+- Ten had confirmed TB meningitis. Six of them were found only through samples taken after death.
+- Two were positive in brain tissue but negative in CSF.
+- Only two of the ten had any change on histology, and it was non-specific lymphocytic inflammation without granulomas. A small needle sample can miss the lesion.
+- One person had been treated for a tuberculoma on imaging, but histology showed malignant cells.
+
 ### Biosafety
 
 CSF is handled with the same care as other potentially infectious material, and any procedure that generates aerosols, including centrifugation of uncapped tubes and vortexing, belongs in a biological safety cabinet. Lesson 11-01 covers this in full.
+
+Frozen sections of tissue with suspected TB carry a particular risk. Staff have been infected when an aerosol spray was used to freeze the block quickly, because the jet creates an aerosol ([Lester 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC7455156/)). **Do not spray coolant directly onto tissue.** When infection is suspected, prefer a cytology preparation to a frozen section if it can still answer the surgeon's question.
 
 ```vn
 {"en": "CSF work for TB meningitis in Viet Nam is done at scale, at Pham Ngoc Thach Hospital, the Hospital for Tropical Diseases and partner laboratories, and the clinical trials that shaped international practice relied on exactly this laboratory work.\n\nThe practical lesson from those studies is unglamorous and repeatable anywhere: the results came from large CSF volumes, careful concentration, and prolonged smear examination, not from a new instrument.", "vi": "Công việc xét nghiệm dịch não tủy cho lao màng não ở Việt Nam được làm ở quy mô lớn, tại Bệnh viện Phạm Ngọc Thạch, Bệnh viện Bệnh Nhiệt đới và các phòng xét nghiệm phối hợp, và chính những thử nghiệm lâm sàng định hình thực hành quốc tế đã dựa vào đúng công việc xét nghiệm này.\n\nĐiều rút ra trên thực tế từ các nghiên cứu đó thì không hào nhoáng và có thể lặp lại ở bất cứ đâu: kết quả đến từ thể tích dịch não tủy lớn, cô đặc cẩn thận và soi tiêu bản kéo dài, chứ không phải từ một máy móc mới."}
@@ -118,6 +135,7 @@ CSF is handled with the same care as other potentially infectious material, and 
 - Xpert Ultra is the recommended initial test on CSF; a positive is near-conclusive, a negative excludes little.
 - Culture is the reference standard and the only route to full phenotypic susceptibility, but it reports long after the clinical decision.
 - With a small volume, agree in advance which results will actually change management.
+- With brain tissue, divide the sample before formalin and do histology as well as Xpert Ultra and culture. Histology without granulomas does not exclude TB.
 
 ## Check yourself
 
@@ -125,7 +143,8 @@ CSF is handled with the same care as other potentially infectious material, and 
 [
  {"q": "Why test the pellet rather than the supernatant?", "a": "Centrifugation concentrates the organisms into the pellet. Testing the supernatant discards the concentration step you just performed."},
  {"q": "What does a negative Xpert Ultra on CSF allow you to conclude?", "a": "Very little. Sensitivity on CSF is limited by the low bacillary load, so a negative result does not exclude TB meningitis."},
- {"q": "If only 0.5 mL of CSF is available, what is the right response?", "a": "Speak to the clinician, agree which one or two tests will change management, and ask for a larger repeat sample where it is safe. Splitting a tiny volume across many tests yields nothing."}
+ {"q": "If only 0.5 mL of CSF is available, what is the right response?", "a": "Speak to the clinician, agree which one or two tests will change management, and ask for a larger repeat sample where it is safe. Splitting a tiny volume across many tests yields nothing."},
+ {"q": "A surgeon sends brain tissue with suspected TB and asks for a frozen section. What matters?", "a": "Keep part of the tissue out of formalin for Xpert Ultra and culture. Tell pathology that TB is suspected, consider a cytology preparation instead of a frozen section, and do not spray coolant onto the tissue, because it can create an infectious aerosol."}
 ]
 ```
 
@@ -137,6 +156,7 @@ CSF is handled with the same care as other potentially infectious material, and 
 | Pellet | Waste at the bottom | The concentrated material where the organisms are |
 | Trace (Ultra) | A weak positive to ignore | The lowest semi-quantitative category, interpreted with the clinical picture |
 | Reference standard | The test to wait for | Culture: definitive, but far too slow to guide the first decision |
+| Frozen section | Freezing kills TB bacilli | Slices of frozen tissue for a rapid answer during surgery; the tissue can still be infectious |
 
 ## Further reading
 
@@ -147,6 +167,9 @@ CSF is handled with the same care as other potentially infectious material, and 
 - Pai M et al. Tuberculosis. *Nat Rev Dis Primers* 2016. [PMID 27784885](https://pubmed.ncbi.nlm.nih.gov/27784885/) · [DOI](https://doi.org/10.1038/nrdp.2016.76)
 - Marais S et al. Tuberculous meningitis: a uniform case definition for use in clinical research. *Lancet Infect Dis* 2010. [PMID 20822958](https://pubmed.ncbi.nlm.nih.gov/20822958/) · [DOI](https://doi.org/10.1016/s1473-3099%2810%2970138-9)
 - Huynh J et al. Tuberculous meningitis: progress and remaining questions. *Lancet Neurol* 2022. [PMID 35429482](https://pubmed.ncbi.nlm.nih.gov/35429482/) · [DOI](https://doi.org/10.1016/s1474-4422%2821%2900435-x)
+- Siddiqi OK et al. Minimally Invasive Tissue Sampling for Postmortem Diagnosis of Tuberculous Meningitis in Zambian Adults. *Open Forum Infect Dis* 2026. [PMID 42568733](https://pubmed.ncbi.nlm.nih.gov/42568733/) · [DOI](https://doi.org/10.1093/ofid/ofag394) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13448058/)
+- Lester SC. Safety Precautions. *Diagnostic Pathology: Intraoperative Consultation* 2018. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7455156/)
+- Gross, microscopic and radiology images of central nervous system TB on PathologyOutlines. The images are copyrighted, so this reading only links to them. [PathologyOutlines](https://www.pathologyoutlines.com/topic/cnstuberculosis.html)
 
 ### Recent reviews
 

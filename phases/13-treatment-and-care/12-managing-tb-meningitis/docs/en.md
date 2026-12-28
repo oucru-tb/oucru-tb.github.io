@@ -82,6 +82,22 @@ Much of the death and disability in TB meningitis comes from the inflammatory ma
 
 **Falling consciousness during treatment is not a reason to assume the drugs are failing.** Think hydrocephalus, stroke, sodium, seizures and paradoxical reaction before you think resistance.
 
+### Why strokes happen even when the drugs work
+
+Stroke in TB meningitis is a consequence of inflammation, not only of the number of bacilli. [Lamb 2026](https://doi.org/10.1097/QCO.0000000000001194) summarises three routes to ischaemia:
+
+```media
+{"items": [{"kind": "image", "src": "media/tbm-ischaemia-mechanisms.jpg", "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619132/", "title": "Three routes to brain ischaemia in TB meningitis", "note": "First route: widespread inflammation and spasm of small arteries. Second route: arteries near the basal exudate become inflamed and may block. Third route: reduced CSF flow and oedema raise intracranial pressure. All three lower brain perfusion.", "credit": "Lamb G et al., Curr Opin Infect Dis 2026;39:179-188, Figure 2. CC BY 4.0.", "w": 800, "h": 815}]}
+```
+
+In an autopsy study of 51 patients ([Chatterjee 2015](https://doi.org/10.4103/0028-3886.170086)), 37 had brain infarcts, but only 27 had infarcts visible to the naked eye. The large ones lay mainly in middle cerebral artery territory. Those seen only under the microscope were more frequent in the brainstem and cerebellum.
+
+This matters for treatment in three ways:
+
+- **Infarcts are not confined to the basal ganglia.** In a cohort of 90 patients who had MRI, only 13% of infarcts lay in the classical zone: head of the caudate, internal capsule and anteromedial thalamus.
+- **Protect brain perfusion.** Treating hydrocephalus and avoiding fluid depletion both protect brain that is short of blood.
+- **Controlling the bacilli is not the same as controlling the vessels.** Corticosteroids lower mortality but have not been shown to reduce stroke.
+
 ### Paradoxical reaction: common and costly
 
 [Carter 2026](https://doi.org/10.1016/j.jinf.2026.106778) followed 229 adults without HIV who had central nervous system TB at 20 hospitals in the United Kingdom. In the first 12 months 21% had a paradoxical reaction (95% confidence interval 16 to 27%).
@@ -141,6 +157,7 @@ TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where
 - Most early deterioration is a complication, hydrocephalus, stroke, sodium or a paradoxical reaction, not drug failure.
 - TB meningitis is the exception to early antiretroviral therapy in HIV; timing is cautious and guided by current guidance.
 - A paradoxical reaction occurs in about one patient in five, typically around 40 days after treatment starts.
+- Stroke results from inflamed and blocked vessels and low perfusion, so it can happen while the drugs are working. Infarcts are not confined to the basal ganglia.
 
 ## Check yourself
 
@@ -148,7 +165,8 @@ TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where
 [
  {"q": "Why was intensified therapy an attractive idea, and why is it not standard?", "a": "Rifampicin penetrates the CSF poorly, so higher doses plus a fluoroquinolone looked mechanistically compelling. A randomised trial found no overall survival benefit, which is why it is not routine."},
  {"q": "A patient deteriorates at week 2. List what you consider before resistance.", "a": "Hydrocephalus, stroke, hyponatraemia, seizures, raised intracranial pressure, a paradoxical reaction or tuberculoma, drug toxicity, and adherence."},
- {"q": "Why is antiretroviral therapy not started early in TB meningitis?", "a": "Early initiation has not shown a survival benefit in this setting and risks an inflammatory reaction inside a closed space, where swelling cannot be accommodated."}
+ {"q": "Why is antiretroviral therapy not started early in TB meningitis?", "a": "Early initiation has not shown a survival benefit in this setting and risks an inflammatory reaction inside a closed space, where swelling cannot be accommodated."},
+ {"q": "A patient with drug-susceptible TB who takes every dose develops new weakness on one side. What mechanism explains it?", "a": "Arteries near the basal exudate become inflamed and block, small arteries go into spasm, and raised intracranial pressure lowers perfusion. These processes can continue while the TB drugs are effective. Image the brain at once for infarction and hydrocephalus."}
 ]
 ```
 
@@ -172,6 +190,8 @@ TB meningitis is managed jointly: clinician, laboratory, neurosurgery and, where
 - Bộ Y tế Việt Nam. *Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao*, ban hành kèm Quyết định số 162/QĐ-BYT ngày 19/01/2024. (Viet Nam national TB guideline)
 - Gray RM et al. An update on recent developments in the drug treatment of tuberculous meningitis. *Expert Opin Pharmacother* 2026. [PMID 42246499](https://pubmed.ncbi.nlm.nih.gov/42246499/) · [DOI](https://doi.org/10.1080/14656566.2026.2686440)
 - Carter EC et al. Incidence, risk factors and management of paradoxical reaction in central nervous system tuberculosis in the United Kingdom. *J Infect* 2026. [PMID 42242389](https://pubmed.ncbi.nlm.nih.gov/42242389/) · [DOI](https://doi.org/10.1016/j.jinf.2026.106778)
+- Lamb G et al. Ischaemia in tuberculous meningitis: Update on pathophysiology, clinical predictors and management. *Curr Opin Infect Dis* 2026. [PMID 42041120](https://pubmed.ncbi.nlm.nih.gov/42041120/) · [DOI](https://doi.org/10.1097/QCO.0000000000001194) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7619132/)
+- Chatterjee D et al. Vascular complications of tuberculous meningitis: An autopsy study. *Neurol India* 2015. [PMID 26588628](https://pubmed.ncbi.nlm.nih.gov/26588628/) · [DOI](https://doi.org/10.4103/0028-3886.170086) (abstract only, not read in full)
 
 ### Recent reviews
 
