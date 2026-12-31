@@ -41,3 +41,13 @@
 .pp-fields button span { color: var(--ink-mute); font-size: .82rem; }
 .pp-fields button[aria-pressed="true"] { background: var(--tint-strong); border-color: var(--blueprint); color: var(--blueprint); font-weight: 600; }
 .pp-foot + .pp-foot { margin-top: -20px; }
+.pp-up { margin: 44px 0 0; padding: 4px 22px 8px; border: 1px solid var(--rule-soft); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--card); }
+.prose .pp-up h2 { margin: 16px 0 6px; border: 0; padding: 0; outline: none; }
+.pp-up-note { font-size: .9rem; color: var(--ink-mute); margin: 0; }
+.prose .pp-up ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.prose .pp-up li { margin: 0; padding: 14px 0; border-top: 1px solid var(--rule-soft); overflow-wrap: anywhere; }
+.prose .pp-up li::before { content: none; }
+.pp-up li p { margin: 6px 0 0; }
+.pp-up a.pp-t { font-weight: 600; line-height: 1.5; }
+.pp-jump { border-color: var(--accent) !important; color: var(--ink); cursor: pointer; }
+.pp-jump:hover { background: var(--accent-tint) !important; }

@@ -272,14 +272,56 @@ def read_merged(papers, lessons, problems):
     return out
 
 
+def read_updates(papers, lessons, problems):
+    """Các đợt cập nhật trong papers/updates/NĂM-THÁNG-NGÀY.md, mới nhất trước. Mẫu ở README.md cùng thư mục."""
+    out, used = [], set()
+    for path in sorted((ROOT / "papers" / "updates").glob("20*.md"), reverse=True):
+        name, cur = f"papers/updates/{path.name}", None
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d", path.stem):
+            problems.append(f"{name}: tên tệp phải có dạng 2027-01-04.md")
+            continue
+        found = []
+        for n, line in enumerate(path.read_text(encoding="utf-8-sig").splitlines(), 1):
+            line, where = line.strip(), f"{name}, dòng {n}"
+            if not line:
+                continue
+            m = re.fullmatch(r"## *(\d+) *\| *(.+)", line)
+            if m:
+                cur = {"id": m.group(1), "l": [x.strip() for x in m.group(2).split(",") if x.strip()], "on": path.stem, "at": where}
+                found.append(cur)
+                wrong = [x for x in cur["l"] if x not in lessons]
+                if cur["id"] not in papers:
+                    problems.append(f"{where}: kho lưu trữ không có bài PMID {cur['id']}")
+                if wrong:
+                    problems.append(f"{where}: không có bài đọc '{', '.join(wrong)}'")
+                for x in cur["l"]:
+                    if (cur["id"], x) in used:
+                        problems.append(f"{where}: bài {cur['id']} đã có trong bài đọc {x}")
+                    used.add((cur["id"], x))
+            elif cur and line[:3] in ("vi:", "en:") and line[:2] not in cur:
+                cur[line[:2]] = line[3:].strip()
+            else:
+                problems.append(f"{where}: cần dòng '## PMID | mã bài đọc', 'vi: ...' hoặc 'en: ...'")
+        for x in found:
+            if not x.get("vi") or not x.get("en"):
+                problems.append(f"{x['at']}: thiếu phần vi hoặc en")
+            del x["at"]
+        out += found
+    return out
+
+
 def build(lessons, problems):
     """Trả về nội dung papers-data.js. build_site.py gọi hàm này."""
     papers = load_archive()
     merged = read_merged(papers, lessons, problems)
+    updates = read_updates(papers, lessons, problems)
+    for u in updates:
+        m = merged.setdefault(u["id"], {"l": [], "d": u["on"]})
+        m["l"] = sorted(set(m["l"]) | set(u["l"]))
     items = sorted(papers.values(), key=lambda x: (x["d"], x["s"] or 0), reverse=True)
     items = [dict(x, m=merged[x["id"]]) if x["id"] in merged else x for x in items]
     data = {"updated": UPDATED.read_text(encoding="utf-8").strip() if UPDATED.exists() else "",
-            "recent": RECENT, "sjr_year": SJR_YEAR, "items": items}
+            "recent": RECENT, "sjr_year": SJR_YEAR, "items": items, "updates": updates}
     return "window.TB_PAPERS=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n"
 
 

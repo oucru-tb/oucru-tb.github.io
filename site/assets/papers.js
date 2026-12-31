@@ -43,6 +43,8 @@
       sorts: { week: 'Tuần mới nhất trước', cites: 'Trích dẫn trung bình mỗi bài', sjr: 'Điểm SJR', field: 'Nhóm theo chuyên ngành' },
       fields: { 'public': 'Y tế công cộng và dịch tễ', clinical: 'Lâm sàng và điều trị', diagnosis: 'Chẩn đoán', drug: 'Dược lý và phát triển thuốc', resistance: 'Kháng thuốc', micro: 'Vi sinh', molecular: 'Sinh học phân tử', genomics: 'Hệ gen và tin sinh học', immunology: 'Miễn dịch và vắc-xin' },
       metric: '"Trích dẫn/bài" là số trích dẫn trung bình mỗi bài của tạp chí trong 2 năm (Cites / Doc. 2 years, SCImago {y}). Chỉ số này có cách tính gần với impact factor nhưng dùng dữ liệu Scopus, nên không trùng với impact factor chính thức của Clarivate. Với tạp chí đăng nhiều thư và xã luận như Lancet, chỉ số này thường thấp hơn impact factor nhiều; khi đó nên xem thêm điểm SJR. Chuyên ngành được xếp tự động theo từ khóa trong tên bài, tóm tắt và từ khóa của bài, mỗi bài thuộc tối đa hai chuyên ngành và có thể chưa chính xác.',
+      upTitle: 'Cập nhật từ bài báo mới', upJump: 'cập nhật mới', upOn: 'Cập nhật ngày',
+      upNote: 'Phần này bổ sung các nghiên cứu mới, không thay đổi nội dung bài đọc ở trên. Các tóm tắt do AI soạn từ phần tóm tắt (abstract) của bài báo, chưa dựa trên toàn văn. Hãy đọc bài gốc trước khi trích dẫn hoặc áp dụng.',
       foot: 'Tạp chí được chọn thuộc nhóm Q1 theo bảng xếp hạng SJR {y} và có điểm SJR từ 1,5 trở lên, cộng thêm một số tạp chí Q1 chuyên về nhiễm khuẩn, trừ nhà xuất bản MDPI và Frontiers. Trong mỗi tuần, bài ở tạp chí có điểm SJR cao hơn xếp trước. Loại bài được xác định tự động và có thể chưa chính xác. Nhóm Q1 nói về tạp chí, không thay cho việc đánh giá từng bài.'
     },
     en: {
@@ -60,6 +62,8 @@
       sorts: { week: 'Newest week first', cites: 'Average citations per paper', sjr: 'SJR score', field: 'Grouped by field' },
       fields: { 'public': 'Public health and epidemiology', clinical: 'Clinical care and treatment', diagnosis: 'Diagnosis', drug: 'Pharmacology and drug development', resistance: 'Drug resistance', micro: 'Microbiology', molecular: 'Molecular biology', genomics: 'Genomics and bioinformatics', immunology: 'Immunology and vaccines' },
       metric: '"Cites/paper" is the journal average over 2 years (Cites / Doc. 2 years, SCImago {y}). It is calculated much like the impact factor but from Scopus data, so it does not match the official Clarivate impact factor. For journals with many letters and editorials, such as the Lancet, it is often far below the impact factor; check the SJR score as well. Fields are assigned automatically from words in the title, abstract and keywords, up to two per paper, and may be wrong.',
+      upTitle: 'Updates from new papers', upJump: 'new updates', upOn: 'Updated on',
+      upNote: 'This section adds new studies and does not change the reading above. The summaries were written by AI from the paper abstracts, not the full text. Read the original paper before citing or applying it.',
       foot: 'Journals are Q1 in the SJR {y} ranking with an SJR score of 1.5 or more, plus some Q1 infectious disease journals, excluding MDPI and Frontiers. Within each week, papers in journals with a higher SJR score come first. Paper types are assigned automatically and may be wrong. Q1 describes the journal and does not replace appraisal of the paper.'
     }
   };
@@ -240,6 +244,38 @@
     });
     showLines();
   }
+
+  /* ---------- mục cập nhật ở cuối bài đọc ---------- */
+  var PAPER = {};
+  D.items.forEach(function (x) { PAPER[x.id] = x; });
+
+  function addLesson() {
+    var m = /^#\/lesson\/(\d\d-\d\d)/.exec(location.hash || ''), foot = $('#main .lesson-foot');
+    if (!m || !foot || $('#main .pp-up')) return;
+    var ups = (D.updates || []).filter(function (u) { return u.l.indexOf(m[1]) > -1 && PAPER[u.id]; });
+    if (!ups.length) return;
+    var el = document.createElement('section');
+    el.className = 'pp-up';
+    el.innerHTML = '<h2 id="pp-up" tabindex="-1">' + esc(t('upTitle')) + '</h2><p class="pp-up-note">' + esc(t('upNote')) + '</p><ul>' + ups.map(function (u) {
+      var x = PAPER[u.id];
+      return '<li><a class="pp-t" href="' + link(x) + '" target="_blank" rel="noopener">' + esc(x.t) + '</a>' +
+        '<p class="pp-meta">' + (x.x ? '<span class="chip pp-bad">' + esc(t('retracted')) + '</span>' : '') + (x.a ? esc(x.a) + (x.n > 1 ? ' ' + esc(t('etal')) : '') + ' · ' : '') + '<b>' + esc(x.j) + '</b> · ' + esc(t('upOn')) + ' ' + show(day(u.on), true) +
+        (x.doi ? ' · <a href="https://doi.org/' + esc(encodeURI(x.doi)) + '" target="_blank" rel="noopener">DOI</a>' : '') + '</p>' +
+        '<p>' + esc(u[lang()] || u.en) + '</p></li>';
+    }).join('') + '</ul>';
+    foot.parentNode.insertBefore(el, foot);
+    var meta = $('#main .prose .meta');
+    if (!meta) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip pp-jump';
+    b.textContent = ups.length + ' ' + t('upJump') + ' ↓';
+    b.addEventListener('click', function () { var h = $('#pp-up'); h.scrollIntoView(); h.focus({ preventScroll: true }); });
+    meta.appendChild(b);
+  }
+  /* app.js vẽ lại cả bài khi đổi ngôn ngữ hoặc bấm "Đánh dấu đã đọc", nên thêm lại mục này mỗi lần. */
+  new MutationObserver(addLesson).observe($('#main'), { childList: true });
+  addLesson();
 
   function route() {
     var u = unseen();
