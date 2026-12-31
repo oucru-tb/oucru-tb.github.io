@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "After TB treatment finishes",
-     "Within 2 weeks",
-     "At 8 weeks",
-     "At 6 months"
+     "After TB treatment ends",
+     "Within the first 2 weeks",
+     "From week 8 onwards",
+     "From month 6 onwards"
     ],
     "vi": [
-     "Sau khi kết thúc điều trị lao",
-     "Trong vòng 2 tuần",
-     "Ở tuần thứ 8",
-     "Ở tháng thứ 6"
+     "Sau khi xong điều trị lao",
+     "Trong vòng 2 tuần đầu",
+     "Từ tuần thứ 8 trở đi",
+     "Từ tháng thứ 6 trở đi"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Stop TB treatment",
-     "Exclude treatment failure, resistance, another infection and drug reaction",
-     "Stop ART",
-     "Start a new TB regimen"
+     "Stop TB treatment and observe for two weeks",
+     "Exclude failure, resistance and other infections",
+     "Stop ART until TB treatment has been completed",
+     "Start a new TB regimen of at least four drugs"
     ],
     "vi": [
-     "Ngừng điều trị lao",
-     "Loại trừ thất bại điều trị, kháng thuốc, nhiễm trùng khác và phản ứng thuốc",
-     "Ngừng ART",
-     "Bắt đầu phác đồ lao mới"
+     "Ngừng điều trị lao và theo dõi trong hai tuần",
+     "Loại trừ thất bại, kháng thuốc và nhiễm trùng khác",
+     "Ngừng ART cho đến khi hoàn thành điều trị lao",
+     "Bắt đầu phác đồ lao mới với ít nhất bốn thuốc"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "IRIS is a diagnosis of exclusion; most patients continue both treatments.",
-    "vi": "IRIS là chẩn đoán loại trừ; phần lớn người bệnh vẫn tiếp tục cả hai điều trị."
+    "en": "IRIS is a diagnosis of exclusion; most patients continue both treatments. A drug reaction must also be excluded.",
+    "vi": "IRIS là chẩn đoán loại trừ; phần lớn người bệnh vẫn tiếp tục cả hai điều trị. Cũng cần loại trừ phản ứng thuốc."
    }
   },
   {

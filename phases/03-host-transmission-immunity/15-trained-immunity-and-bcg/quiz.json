@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "Miliary and meningeal TB in children",
-     "Adult pulmonary TB",
-     "MDR-TB",
-     "Lymph node TB in adults"
+     "Cavitary pulmonary TB in adults",
+     "Multidrug-resistant TB at any age",
+     "Peripheral lymph node TB in adults"
     ],
     "vi": [
-     "Lao kê và Lao màng não ở trẻ em",
-     "Lao phổi người lớn",
-     "Lao đa kháng (MDR-TB)",
-     "Lao hạch ở người lớn"
+     "Lao kê và lao màng não ở trẻ em",
+     "Lao phổi có hang ở người lớn",
+     "Lao đa kháng thuốc ở mọi lứa tuổi",
+     "Lao hạch ngoại vi ở người lớn"
     ]
    },
    "answer": 0,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Antibodies",
-     "Epigenetic and metabolic reprogramming of innate cells",
-     "New T-cell receptors",
-     "Bacterial DNA"
+     "Long-lived antibodies in the serum",
+     "Epigenetic changes in innate cells",
+     "New receptors on memory T cells",
+     "Bacterial DNA in the host genome"
     ],
     "vi": [
-     "Kháng thể",
-     "Tái lập trình biểu sinh (epigenetic reprogramming) và chuyển hóa ở tế bào bẩm sinh",
-     "Thụ thể tế bào T mới",
-     "ADN vi khuẩn"
+     "Kháng thể tồn tại lâu dài trong huyết thanh",
+     "Thay đổi biểu sinh (epigenetic) ở tế bào bẩm sinh",
+     "Thụ thể mới xuất hiện trên bề mặt tế bào T nhớ",
+     "ADN vi khuẩn được gắn vào hệ gen của ký chủ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Netea et al. 2020.",
-    "vi": "Netea và cộng sự 2020."
+    "en": "Netea et al. 2020. These changes go together with metabolic reprogramming of the cells.",
+    "vi": "Netea và cộng sự 2020. Các thay đổi này đi kèm với tái lập trình chuyển hóa của tế bào."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "No effect",
+     "No difference from the usual skin injection",
      "More lung T cells and strong protection",
-     "Only antibody responses",
-     "It caused TB in all animals"
+     "Antibody responses only, with no T cells",
+     "TB disease in every vaccinated animal"
     ],
     "vi": [
-     "Không có tác dụng",
-     "Nhiều tế bào T ở phổi hơn và bảo vệ mạnh",
-     "Chỉ đáp ứng kháng thể",
-     "Gây lao ở mọi con"
+     "Không khác gì tiêm trong da thông thường",
+     "Tăng tế bào T ở phổi và bảo vệ mạnh",
+     "Chỉ có đáp ứng kháng thể, không có tế bào T",
+     "Gây bệnh lao ở tất cả các con khỉ được tiêm"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Yes, always positive",
-     "No, IGRA antigens are absent from BCG",
-     "Only in adults",
-     "Only after a booster"
+     "Yes, IGRA is always positive after BCG",
+     "No, BCG lacks the IGRA antigens",
+     "Yes, but only when BCG is given to adults",
+     "Yes, but only after a BCG booster"
     ],
     "vi": [
-     "Có, luôn dương tính",
-     "Không, kháng nguyên IGRA không có trong BCG",
-     "Chỉ ở người lớn",
-     "Chỉ sau khi tiêm nhắc"
+     "Có, IGRA luôn dương tính sau tiêm BCG",
+     "Không, BCG không có kháng nguyên của IGRA",
+     "Có, nhưng chỉ khi tiêm BCG lúc trưởng thành",
+     "Có, nhưng chỉ sau khi tiêm nhắc lại BCG"
     ]
    },
    "answer": 1,

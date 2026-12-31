@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Any hospital admission",
+     "Any cost of a hospital admission for TB",
      "TB costs above 20% of household income",
-     "Costs of MDR-TB drugs",
-     "Government spending on TB"
+     "The cost of buying drugs for MDR-TB",
+     "The government budget spent on TB"
     ],
     "vi": [
-     "Bất kỳ lần nhập viện nào",
-     "Chi phí do lao vượt 20% thu nhập hộ",
-     "Chi phí thuốc Lao đa kháng (MDR-TB)",
-     "Chi tiêu của nhà nước cho lao"
+     "Bất kỳ chi phí nào của một lần nằm viện vì lao",
+     "Chi phí do lao vượt 20% thu nhập của hộ",
+     "Chi phí mua thuốc điều trị lao đa kháng",
+     "Phần ngân sách nhà nước chi cho lao"
     ]
    },
    "answer": 1,

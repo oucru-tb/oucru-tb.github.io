@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "It falls log-linearly, about 14% per unit of BMI between 18.5 and 30",
-     "There is no relationship",
-     "It rises with BMI",
-     "It falls only below 18.5"
+     "It falls by about 14% per extra unit of BMI",
+     "There is no link, since only exposure matters",
+     "It rises by about 14% per extra unit of BMI",
+     "It falls only while BMI stays below 18.5"
     ],
     "vi": [
-     "Giảm theo log tuyến tính, khoảng 14% mỗi đơn vị BMI trong khoảng 18,5 đến 30",
-     "Không có mối liên hệ nào",
-     "Tăng theo BMI",
-     "Chỉ giảm khi dưới 18,5"
+     "Giảm khoảng 14% với mỗi đơn vị BMI tăng thêm",
+     "Không liên quan, vì lao chỉ phụ thuộc phơi nhiễm",
+     "Tăng khoảng 14% với mỗi đơn vị BMI tăng thêm",
+     "Chỉ giảm khi BMI còn ở dưới mức 18,5"
     ]
    },
    "answer": 0,
    "explain": {
-    "en": "An average 13.8% reduction per unit (95% CI 13.4 to 14.2) across six cohorts.",
-    "vi": "Trung bình giảm 13,8% mỗi đơn vị (KTC 95% 13,4 đến 14,2) qua sáu nghiên cứu thuần tập (cohort study)."
+    "en": "An average 13.8% reduction per unit (95% CI 13.4 to 14.2) across six cohorts. This holds for BMI between 18.5 and 30.",
+    "vi": "Trung bình giảm 13,8% mỗi đơn vị (KTC 95% 13,4 đến 14,2) qua sáu nghiên cứu thuần tập (cohort study). Mối liên quan này đúng trong khoảng BMI từ 18,5 đến 30."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Food rations for household contacts cut TB incidence by 39 to 48%",
-     "Vitamin D prevented TB",
-     "Nutrition had no effect",
-     "Supplementation only helped patients, not contacts"
+     "Food rations for household contacts cut TB by 39 to 48%",
+     "Vitamin D supplements prevented TB in household contacts",
+     "Nutritional support did not change the number of new cases",
+     "Food rations helped only patients and not their contacts"
     ],
     "vi": [
-     "Khẩu phần ăn cho người sống cùng nhà giảm 39 đến 48% số ca lao mới",
-     "Vitamin D phòng được lao",
-     "Dinh dưỡng không có tác dụng",
-     "Hỗ trợ chỉ giúp người bệnh, không giúp người tiếp xúc"
+     "Khẩu phần ăn cho người cùng nhà giảm 39 đến 48% ca lao mới",
+     "Bổ sung vitamin D phòng được lao ở người tiếp xúc",
+     "Hỗ trợ dinh dưỡng không làm thay đổi số ca lao mới",
+     "Khẩu phần ăn chỉ có lợi cho người bệnh, không cho người tiếp xúc"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Untreated HIV infection",
-     "Smoking",
+     "Untreated HIV",
+     "Heavy smoking",
      "Diabetes",
      "Alcohol use"
     ],
     "vi": [
-     "Nhiễm HIV chưa điều trị",
-     "Hút thuốc",
+     "HIV chưa điều trị",
+     "Hút thuốc lá",
      "Đái tháo đường",
-     "Uống rượu"
+     "Uống nhiều rượu"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "It is both a risk marker before treatment and a response marker during it",
-     "To calculate the dose of ethambutol only",
-     "It is a legal requirement",
-     "It replaces sputum monitoring"
+     "It shows both risk and response to treatment",
+     "It is needed only to calculate the ethambutol dose",
+     "It is a requirement of the health insurer",
+     "It can replace sputum tests during follow-up"
     ],
     "vi": [
-     "Nó vừa là chỉ dấu nguy cơ trước điều trị vừa là chỉ dấu đáp ứng trong điều trị",
-     "Chỉ để tính liều ethambutol",
-     "Đó là yêu cầu pháp lý",
-     "Nó thay thế việc theo dõi đờm"
+     "Cân nặng cho biết nguy cơ và cả đáp ứng điều trị",
+     "Cân nặng chỉ dùng để tính liều ethambutol",
+     "Ghi cân nặng là yêu cầu của bảo hiểm y tế",
+     "Cân nặng thay thế được xét nghiệm đờm theo dõi"
     ]
    },
    "answer": 0,

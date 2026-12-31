@@ -34,7 +34,7 @@ Bioinformaticians, microbiologists and clinicians start from very different plac
 Try each interactive component below. They appear throughout the library.
 
 ```quiz
-[{"q": "This is a quiz question. Which language versions does every lesson have?", "options": ["English only", "English and Vietnamese", "Vietnamese only"], "answer": 1, "explain": "Switch language with the EN / VI buttons at the top right."}]
+[{"q": "This is a quiz question. Which language versions does every lesson have?", "options": ["Mainly the English version", "English and Vietnamese", "Vietnamese version only"], "answer": 1, "explain": "Switch language with the EN / VI buttons at the top right."}]
 ```
 
 ```order

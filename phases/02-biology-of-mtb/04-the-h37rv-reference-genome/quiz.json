@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "A laboratory strain of lineage 4 whose genome is the standard reference",
-     "The ancestor of all MTBC strains",
-     "The most common clinical strain worldwide",
-     "A vaccine strain"
+     "A lineage 4 laboratory strain, used as reference genome",
+     "The ancestral strain from which all of the MTBC descended",
+     "The most common clinical strain in the world at present",
+     "A live vaccine strain that is used in place of BCG"
     ],
     "vi": [
-     "Chủng phòng thí nghiệm thuộc lineage 4, bộ gen của nó là bản tham chiếu chuẩn",
-     "Tổ tiên của mọi chủng MTBC",
-     "Chủng lâm sàng phổ biến nhất thế giới",
-     "Một chủng vắc-xin"
+     "Chủng lineage 4 trong phòng thí nghiệm, là bộ gen tham chiếu",
+     "Chủng tổ tiên từ đó sinh ra mọi thành viên khác của MTBC ngày nay",
+     "Chủng lâm sàng phổ biến nhất trên thế giới hiện nay",
+     "Chủng vắc-xin sống được dùng thay cho BCG"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The gene is read on the complementary strand",
-     "The gene is in the capsule",
-     "The gene is conserved",
+     "The gene is on the complementary strand",
+     "The gene codes for a capsule protein",
+     "The gene is conserved between species",
      "The gene is a candidate, not confirmed"
     ],
     "vi": [
      "Gene nằm trên mạch bổ sung",
-     "Gene nằm ở capsule",
-     "Gene được bảo tồn",
-     "Gene mới là ứng viên, chưa khẳng định"
+     "Gene mã hóa protein của capsule",
+     "Gene được bảo tồn giữa các loài",
+     "Gene ứng viên, chưa khẳng định"
     ]
    },
    "answer": 0,
@@ -88,15 +88,15 @@
    "options": {
     "en": [
      "Reads that do not match the reference are often discarded",
-     "Insertions are always silent",
-     "Mapping tools correct them automatically",
-     "Insertions do not affect resistance"
+     "Insertions are always silent, so they are not reported",
+     "Mapping tools correct insertions to fit the reference",
+     "Insertions are too short for the sequencer to read"
     ],
     "vi": [
-     "Các read không khớp bản tham chiếu thường bị loại bỏ",
-     "Đoạn chèn luôn là đột biến câm",
-     "Công cụ mapping tự sửa chúng",
-     "Đoạn chèn không ảnh hưởng đến kháng thuốc"
+     "Read không khớp bản tham chiếu thường bị loại bỏ",
+     "Đoạn chèn luôn là đột biến câm nên không được báo",
+     "Công cụ map read tự sửa đoạn chèn cho khớp",
+     "Đoạn chèn quá ngắn để máy giải trình tự đọc được"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Coordinates and gene names are defined against the reference",
-     "The reference determines the MIC",
-     "The reference changes the drug's mechanism",
-     "It does not matter"
+     "Coordinates and gene names are defined by it",
+     "It determines the MIC measured for each drug",
+     "It changes the mechanism of action of the drug",
+     "It indicates which regimen the patient needs"
     ],
     "vi": [
-     "Tọa độ và tên gene được định nghĩa theo bản tham chiếu",
-     "Bản tham chiếu quyết định MIC",
-     "Bản tham chiếu làm đổi cơ chế của thuốc",
-     "Không quan trọng"
+     "Tọa độ và tên gene được xác định theo nó",
+     "Nó quyết định giá trị MIC đo được ở mỗi thuốc",
+     "Nó làm thay đổi cơ chế tác dụng của thuốc",
+     "Nó cho biết phác đồ nào cần dùng cho người bệnh"
     ]
    },
    "answer": 0,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The gene does not exist",
-     "The gene is essential under the condition tested",
-     "The transposon avoids that region",
-     "The gene is dispensable"
+     "The gene is missing from the strain tested",
+     "The gene is essential in the condition tested",
+     "The transposon never inserts in that region",
+     "The bacterium does not need the gene to grow"
     ],
     "vi": [
-     "Gen đó không tồn tại",
-     "Gen đó thiết yếu trong điều kiện đã thử nghiệm",
-     "Transposon tránh vùng đó",
-     "Gen đó không cần thiết"
+     "Gen đó không tồn tại ở chủng đã thử nghiệm",
+     "Gen đó thiết yếu trong điều kiện thử nghiệm",
+     "Transposon không bao giờ chèn vào vùng đó",
+     "Vi khuẩn không cần gen đó để phát triển"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Broth experiments are unreliable",
-     "Essentiality is conditional: genes dispensable in broth may be required in a macrophage, and the reverse",
-     "Transposons are random",
-     "The genome is too large"
+     "Experiments done in broth always give the wrong result",
+     "A gene essential in broth may not be needed in the host",
+     "Transposons insert at random, so the list always changes",
+     "The genome is so large that few genes can be screened"
     ],
     "vi": [
-     "Vì thí nghiệm trong môi trường lỏng không đáng tin",
-     "Vì tính thiết yếu gắn với điều kiện: gen không cần trong môi trường lỏng có thể lại cần trong đại thực bào, và ngược lại",
-     "Vì transposon chèn ngẫu nhiên",
-     "Vì hệ gen quá lớn"
+     "Thí nghiệm trong môi trường lỏng luôn cho kết quả sai",
+     "Gen thiết yếu trong môi trường lỏng có thể không cần ở vật chủ",
+     "Transposon chèn ngẫu nhiên nên danh sách mỗi lần một khác",
+     "Hệ gen quá lớn nên mỗi lần chỉ sàng lọc được vài gen"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "They speed up growth",
-     "An essential gene cannot be deleted, so switching its expression down instead allows its function and target value to be assessed",
-     "They improve sequencing accuracy",
-     "They remove the need for transposons"
+     "They speed up growth, which shortens the experiments",
+     "They let an essential gene be studied without deleting it",
+     "They make sequencing of promoter regions more accurate",
+     "They help transposons insert into the essential genes"
     ],
     "vi": [
-     "Làm vi khuẩn mọc nhanh hơn",
-     "Gen thiết yếu không thể xóa, nên giảm biểu hiện thay vì tắt hẳn cho phép đánh giá chức năng và giá trị đích tác dụng của gen",
-     "Cải thiện độ chính xác giải trình tự",
-     "Loại bỏ nhu cầu dùng transposon"
+     "Chúng giúp vi khuẩn mọc nhanh, rút ngắn thời gian thí nghiệm",
+     "Chúng cho phép nghiên cứu gen thiết yếu mà không cần xóa gen",
+     "Chúng cải thiện độ chính xác khi giải trình tự vùng promoter",
+     "Chúng giúp transposon chèn được vào các gen thiết yếu"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Fitness in competition",
-     "Phenotypes of individual mutants, such as changes in morphology or drug susceptibility, that are invisible in a pooled competition",
-     "Gene essentiality",
-     "Insertion site location"
+     "How well all the mutants compete in a single flask",
+     "The phenotype of each single mutant, such as cell shape",
+     "Whether each gene is essential in one culture condition",
+     "The exact site of each insertion on the chromosome"
     ],
     "vi": [
-     "Khả năng sinh tồn trong cạnh tranh",
-     "Kiểu hình của từng thể đột biến riêng lẻ, như thay đổi hình thái hay mức nhạy cảm thuốc, vốn không thấy được khi nuôi cạnh tranh gộp",
-     "Tính thiết yếu của gen",
-     "Vị trí chèn"
+     "Khả năng cạnh tranh của mọi thể đột biến trong cùng một chai",
+     "Kiểu hình riêng của từng thể đột biến, như hình thái tế bào",
+     "Tính thiết yếu của mọi gen trong một điều kiện nuôi cấy",
+     "Vị trí chèn chính xác của transposon trên nhiễm sắc thể"
     ]
    },
    "answer": 1,

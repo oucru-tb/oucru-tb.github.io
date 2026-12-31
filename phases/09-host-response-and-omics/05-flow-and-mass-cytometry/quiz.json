@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Metal isotopes are detected by mass without spectral overlap, while fluorochromes emit in overlapping bands",
-     "Mass cytometry uses better antibodies",
-     "Flow cytometry cannot detect proteins",
-     "Mass cytometry runs faster"
+     "Metal isotopes are read by mass, so signals do not overlap",
+     "Mass cytometry uses antibodies with much higher affinity",
+     "Flow cytometry cannot detect proteins on the cell surface",
+     "Mass cytometry runs faster, so it can read more markers"
     ],
     "vi": [
-     "Đồng vị kim loại được phát hiện theo khối lượng, không chồng phổ, còn chất huỳnh quang phát xạ ở các dải chồng lên nhau",
-     "Mass cytometry dùng kháng thể tốt hơn",
-     "Flow cytometry không phát hiện được protein",
-     "Mass cytometry chạy nhanh hơn"
+     "Đồng vị kim loại được đo theo khối lượng nên không chồng phổ",
+     "Mass cytometry dùng kháng thể có ái lực cao hơn nhiều",
+     "Flow cytometry không phát hiện được protein trên bề mặt",
+     "Mass cytometry chạy nhanh hơn nên đo được nhiều dấu ấn hơn"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Mass cytometry",
+     "Mass cytometry (CyTOF)",
      "Flow cytometry with sorting",
      "Bulk RNA sequencing",
-     "Either, both recover cells"
+     "All three can recover cells"
     ],
     "vi": [
-     "Mass cytometry",
+     "Mass cytometry (CyTOF)",
      "Flow cytometry có sort",
      "Giải trình tự RNA bulk",
-     "Cái nào cũng được, cả hai đều thu lại tế bào"
+     "Cả ba đều thu lại được tế bào"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Real biological difference",
+     "A real biological difference between the two samples",
      "Different stimulation conditions and gating strategies",
-     "One used mass cytometry",
-     "Different patient consent forms"
+     "One laboratory counted far more cells than the other",
+     "The patients signed two different consent forms"
     ],
     "vi": [
-     "Khác biệt sinh học thật",
-     "Điều kiện kích thích và chiến lược gating khác nhau",
-     "Một bên dùng mass cytometry",
-     "Mẫu đồng thuận của người bệnh khác nhau"
+     "Khác biệt sinh học thật giữa hai lần lấy máu",
+     "Khác nhau về điều kiện kích thích và cách gating",
+     "Một bên đếm nhiều tế bào hơn hẳn bên kia",
+     "Người bệnh ký hai mẫu đồng thuận khác nhau"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Discover unexpected cell populations",
-     "Measure protein directly, including surface location, and recover the cells",
-     "Measure thousands of genes per cell",
-     "Avoid batch effects"
+     "Discover cell populations nobody expected to see",
+     "Measure protein directly and recover the live cells",
+     "Measure thousands of genes at once in each cell",
+     "Avoid batch effects between runs completely"
     ],
     "vi": [
-     "Khám phá quần thể tế bào không ngờ tới",
-     "Đo trực tiếp protein, kể cả vị trí trên bề mặt, và thu lại được tế bào",
-     "Đo hàng nghìn gene mỗi tế bào",
-     "Tránh được hiệu ứng lô"
+     "Khám phá những quần thể tế bào chưa ai ngờ tới",
+     "Đo trực tiếp protein và thu lại được tế bào sống",
+     "Đo hàng nghìn gene cùng lúc trong mỗi tế bào",
+     "Tránh hoàn toàn hiệu ứng lô giữa các lần chạy"
     ]
    },
    "answer": 1,

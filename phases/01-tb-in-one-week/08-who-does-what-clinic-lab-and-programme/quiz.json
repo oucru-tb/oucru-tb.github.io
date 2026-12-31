@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The sequencing lab",
+     "The sequencing laboratory",
      "The national TB programme",
-     "The patient",
+     "The patient and their family",
      "The drug manufacturer"
     ],
     "vi": [
-     "Phòng giải trình tự",
+     "Phòng xét nghiệm giải trình tự",
      "Chương trình chống lao quốc gia",
-     "Người bệnh",
-     "Nhà sản xuất thuốc"
+     "Người bệnh và gia đình họ",
+     "Công ty sản xuất thuốc lao"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "List all variants",
+     "List every variant that was found",
      "State the action and the confidence",
-     "Avoid drug names",
-     "Only show lineage"
+     "Avoid naming any of the drugs",
+     "Give only the lineage of the strain"
     ],
     "vi": [
-     "Liệt kê mọi biến thể",
+     "Liệt kê mọi biến thể tìm thấy",
      "Nêu hành động và độ tin cậy",
-     "Tránh tên thuốc",
-     "Chỉ ghi dòng"
+     "Không nhắc tới tên thuốc nào",
+     "Chỉ ghi dòng của chủng vi khuẩn"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "When the referral letter is signed",
-     "When the receiving facility confirms arrival and treatment",
-     "When the laboratory report is printed",
-     "At the end of the quarter"
+     "When the treating doctor signs the referral letter",
+     "When the receiving site confirms arrival and treatment",
+     "When the laboratory report is printed and handed over",
+     "When the case is counted in the quarterly report"
     ],
     "vi": [
-     "Khi giấy chuyển đã được ký",
-     "Khi nơi nhận xác nhận người bệnh đã đến và được điều trị",
-     "Khi phiếu xét nghiệm đã được in",
-     "Khi hết quý báo cáo"
+     "Khi giấy chuyển đã được bác sĩ điều trị ký",
+     "Khi nơi nhận xác nhận người bệnh đã được điều trị",
+     "Khi phiếu xét nghiệm đã in và giao cho người bệnh",
+     "Khi ca bệnh được tổng hợp vào báo cáo quý"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "For billing",
+     "To reconcile the bills between the two sides",
      "To check whether tests predict outcomes",
-     "To reduce sample numbers",
-     "It is not needed"
+     "To reduce the samples sent to the laboratory",
+     "To avoid following patients after treatment"
     ],
     "vi": [
-     "Để thanh toán",
-     "Để kiểm tra xét nghiệm có dự đoán đúng kết quả không",
-     "Để giảm số mẫu",
-     "Không cần thiết"
+     "Để hai bên đối chiếu và thanh toán chi phí",
+     "Để biết xét nghiệm có dự đoán đúng kết quả",
+     "Để giảm số mẫu gửi tới phòng xét nghiệm",
+     "Để khỏi phải theo dõi người bệnh sau điều trị"
     ]
    },
    "answer": 1,

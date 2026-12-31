@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "QC is done yearly, EQA monthly",
-     "QC validates a run inside the laboratory; EQA compares the laboratory with others from outside",
-     "QC is for molecular tests only",
-     "They are the same thing"
+     "QC is carried out yearly, whereas EQA is done monthly",
+     "QC checks runs from inside; EQA compares from outside",
+     "QC is only for molecular tests, and EQA is for smears",
+     "They are the same thing under names that vary by country"
     ],
     "vi": [
-     "QC làm hằng năm, EQA làm hằng tháng",
-     "QC xác nhận một lần chạy bên trong phòng xét nghiệm; EQA so sánh phòng xét nghiệm đó với nơi khác từ bên ngoài",
-     "QC chỉ dành cho test phân tử",
-     "Hai thứ là một"
+     "QC được làm hằng năm, còn EQA được làm hằng tháng",
+     "QC kiểm tra từ bên trong, còn EQA so sánh từ bên ngoài",
+     "QC chỉ dành cho test phân tử, còn EQA cho nhuộm soi",
+     "Hai thứ là một, chỉ khác tên gọi giữa các quốc gia"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Panels are expensive",
-     "It assesses only reading, not specimen quality, smear preparation or staining",
-     "Panels cannot be blinded",
-     "It takes too long"
+     "Panels are expensive and cannot reach every laboratory",
+     "It assesses only reading, and not how smears are prepared",
+     "Panels cannot be blinded, so readers always know the answer",
+     "It takes much more time than rechecking the slides does"
     ],
     "vi": [
-     "Bộ mẫu đắt tiền",
-     "Nó chỉ đánh giá việc đọc, không đánh giá chất lượng bệnh phẩm, cách làm tiêu bản hay nhuộm",
-     "Bộ mẫu không thể làm mù",
-     "Nó mất quá nhiều thời gian"
+     "Bộ mẫu đắt tiền nên không gửi được cho mọi phòng xét nghiệm",
+     "Nó chỉ đánh giá việc đọc, không đánh giá cách làm tiêu bản",
+     "Bộ mẫu không thể làm mù nên người đọc luôn biết đáp án",
+     "Nó mất quá nhiều thời gian so với việc đọc lại tiêu bản"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Blinded rechecking and on-site supervision cover what happens before the slide reaches the microscope.",
-    "vi": "Đọc lại mù và giám sát tại chỗ bao phủ những gì xảy ra trước khi tiêu bản lên kính hiển vi."
+    "en": "Blinded rechecking and on-site supervision cover what happens before the slide reaches the microscope. Specimen quality and staining are not assessed either.",
+    "vi": "Đọc lại mù và giám sát tại chỗ bao phủ những gì xảy ra trước khi tiêu bản lên kính hiển vi. Chất lượng bệnh phẩm và việc nhuộm cũng không được đánh giá."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "TB incidence has fallen",
-     "A quality signal until proven otherwise: investigate reading, staining and equipment",
-     "The population has changed",
-     "Better treatment coverage"
+     "TB incidence in the district has fallen",
+     "A quality signal: check reading, stain, equipment",
+     "The population has changed as people moved away",
+     "Better treatment coverage has left fewer cases"
     ],
     "vi": [
-     "Tỷ lệ mắc lao đã giảm",
-     "Là tín hiệu chất lượng cho đến khi chứng minh ngược lại: điều tra việc đọc, nhuộm và thiết bị",
-     "Dân cư đã thay đổi",
-     "Độ bao phủ điều trị tốt hơn"
+     "Tỷ lệ mắc lao trong huyện đã giảm nhờ chương trình",
+     "Tín hiệu về chất lượng: kiểm tra đọc, nhuộm, thiết bị",
+     "Dân cư đã thay đổi do người trẻ chuyển đi nơi khác",
+     "Độ bao phủ điều trị tốt hơn nên còn ít ca dương tính"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "A blank tube only",
-     "A reference strain such as M. tuberculosis H37Rv",
-     "A patient isolate from last week",
-     "No control is needed"
+     "A blank tube containing no bacteria",
+     "A reference strain such as H37Rv",
+     "A patient isolate from the week before",
+     "No control if the system is automated"
     ],
     "vi": [
-     "Chỉ cần một ống trắng",
-     "Một chủng tham chiếu như M. tuberculosis H37Rv",
+     "Chỉ cần một ống trắng không có vi khuẩn",
+     "Một chủng tham chiếu như H37Rv",
      "Một chủng người bệnh từ tuần trước",
-     "Không cần chứng nào"
+     "Không cần chứng nào nếu máy tự động"
     ]
    },
    "answer": 1,

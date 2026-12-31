@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "The drugs do not work",
-     "They had a lung-protective effect without changing bacterial clearance, which is what a host-directed adjunct is meant to do",
-     "The control arm was mistreated",
-     "Culture conversion was measured wrongly"
+     "The drugs do not work, as culture conversion is what counts",
+     "They protected the lung without changing bacterial clearance",
+     "The control arm was mistreated, so the comparison is invalid",
+     "Conversion was measured wrongly, as better lungs mean clearance"
     ],
     "vi": [
-     "Các thuốc này không hiệu quả",
-     "Chúng có tác dụng bảo vệ phổi mà không làm đổi việc làm sạch vi khuẩn, đúng là điều một thuốc hỗ trợ hướng ký chủ nhắm tới",
-     "Nhánh chứng bị điều trị sai",
-     "Chuyển âm nuôi cấy bị đo sai"
+     "Các thuốc này không hiệu quả, vì chuyển âm nuôi cấy là tiêu chí",
+     "Chúng bảo vệ phổi mà không làm đổi việc làm sạch vi khuẩn",
+     "Nhánh chứng bị điều trị sai nên so sánh không còn giá trị",
+     "Chuyển âm nuôi cấy bị đo sai, vì phổi tốt lên thì phải sạch"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Host-directed therapy acts on the patient, so bacteriological endpoints are often the wrong place to look for its effect.",
-    "vi": "Điều trị hướng ký chủ tác động lên người bệnh, nên tiêu chí vi sinh thường là chỗ sai để tìm tác dụng của nó."
+    "en": "Host-directed therapy acts on the patient, so bacteriological endpoints are often the wrong place to look for its effect. This is what a host-directed adjunct is meant to do.",
+    "vi": "Điều trị hướng ký chủ tác động lên người bệnh, nên tiêu chí vi sinh thường là chỗ sai để tìm tác dụng của nó. Đây đúng là điều một thuốc hỗ trợ hướng ký chủ nhắm tới."
    }
   },
   {
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "The sample size was small",
-     "It is observational and confounded by indication: the people taking metformin have diabetes, which itself alters TB outcome",
-     "Metformin is not absorbed",
-     "It was only studied in mice"
+     "Every one of the studies had fewer than one hundred people",
+     "The data are observational and confounded by diabetes",
+     "Oral metformin is not absorbed in people who have TB",
+     "It has been studied only in mice and never in people"
     ],
     "vi": [
-     "Cỡ mẫu nhỏ",
-     "Đó là dữ liệu quan sát và bị nhiễu do chỉ định: người dùng metformin đều mắc đái tháo đường, mà chính bệnh này đã làm thay đổi kết cục lao",
-     "Metformin không hấp thu được",
-     "Nó chỉ được nghiên cứu trên chuột"
+     "Cỡ mẫu của tất cả các nghiên cứu đều dưới một trăm người",
+     "Dữ liệu là quan sát, và đái tháo đường gây nhiễu kết quả",
+     "Metformin uống không hấp thu được ở người đang mắc lao",
+     "Thuốc mới được nghiên cứu trên chuột, chưa dùng ở người"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Confounding by indication is the characteristic weakness of repurposing evidence drawn from routine care.",
-    "vi": "Nhiễu do chỉ định là điểm yếu đặc trưng của bằng chứng tái định hướng thuốc rút từ chăm sóc thường quy."
+    "en": "Confounding by indication is the characteristic weakness of repurposing evidence drawn from routine care. This is confounding by indication: people taking metformin have diabetes, which itself alters TB outcome.",
+    "vi": "Nhiễu do chỉ định là điểm yếu đặc trưng của bằng chứng tái định hướng thuốc rút từ chăm sóc thường quy. Đây là nhiễu do chỉ định: người dùng metformin đều mắc đái tháo đường, bệnh vốn làm thay đổi kết cục lao."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Host-directed therapy is always unsafe",
-     "Adding an agent to a six-month regimen carries real risk, so benefit must be demonstrated, not assumed",
-     "Phase 2 trials are unreliable",
-     "The patients were too ill"
+     "Host-directed therapy is always unsafe and should be abandoned",
+     "Adding a drug carries real risk, so benefit must be shown",
+     "Phase 2 trials cannot be trusted for any judgement on safety",
+     "The patients were too ill, so the events were not drug-related"
     ],
     "vi": [
-     "Điều trị hướng ký chủ luôn không an toàn",
-     "Thêm một thuốc vào phác đồ sáu tháng mang rủi ro thật, nên lợi ích phải được chứng minh chứ không phải giả định",
-     "Thử nghiệm pha 2 không đáng tin",
-     "Người bệnh quá nặng"
+     "Điều trị hướng ký chủ luôn không an toàn và nên ngừng nghiên cứu",
+     "Thêm thuốc mang rủi ro thật, nên phải chứng minh được lợi ích",
+     "Thử nghiệm pha 2 không đáng tin khi đánh giá về độ an toàn",
+     "Người bệnh được chọn quá nặng nên biến cố không do thuốc"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It would show a large benefit",
-     "Opposite effects in different genotype groups could cancel out, giving an average effect near zero",
-     "It would be unethical",
-     "Genotype does not affect drug response"
+     "The average benefit would be very large in every genotype",
+     "Opposite effects could cancel, giving an average near zero",
+     "The trial would be unethical and could not be approved",
+     "Nothing would change, as genotype does not affect response"
     ],
     "vi": [
-     "Nó sẽ cho thấy lợi ích lớn",
-     "Hiệu ứng ngược chiều ở các nhóm kiểu gene khác nhau có thể triệt tiêu nhau, cho hiệu ứng trung bình gần bằng không",
-     "Nó sẽ vi phạm đạo đức",
-     "Kiểu gene không ảnh hưởng tới đáp ứng thuốc"
+     "Lợi ích trung bình sẽ rất lớn ở tất cả các nhóm kiểu gene",
+     "Hiệu ứng ngược chiều có thể triệt tiêu, trung bình gần không",
+     "Thử nghiệm sẽ vi phạm đạo đức và không được phép tiến hành",
+     "Kết quả không đổi, vì kiểu gene không ảnh hưởng tới thuốc"
     ]
    },
    "answer": 1,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "No effect",
-     "Higher risk of failure, death and relapse",
-     "Lower relapse risk",
-     "Only affects children"
+     "No effect if glucose is stable",
+     "More failure, death and relapse",
+     "A lower risk of later relapse",
+     "An effect in children only"
     ],
     "vi": [
-     "Không ảnh hưởng",
-     "Tăng nguy cơ thất bại, tử vong và tái phát",
-     "Giảm nguy cơ tái phát",
-     "Chỉ ảnh hưởng trẻ em"
+     "Không ảnh hưởng nếu đường huyết ổn định",
+     "Tăng thất bại, tử vong và tái phát",
+     "Giảm nguy cơ tái phát sau điều trị",
+     "Chỉ ảnh hưởng tới trẻ em mắc lao"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Isoniazid and rifampicin",
+     "Isoniazid, rifampicin and bedaquiline",
      "Ethambutol, pyrazinamide and levofloxacin",
-     "Only bedaquiline",
-     "None of them"
+     "Bedaquiline, linezolid and pretomanid",
+     "Rifapentine, moxifloxacin and isoniazid"
     ],
     "vi": [
-     "Isoniazid và rifampicin",
+     "Isoniazid, rifampicin và bedaquiline",
      "Ethambutol, pyrazinamide và levofloxacin",
-     "Chỉ bedaquiline",
-     "Không thuốc nào"
+     "Bedaquiline, linezolid và pretomanid",
+     "Rifapentine, moxifloxacin và isoniazid"
     ]
    },
    "answer": 1,
@@ -113,22 +113,22 @@
    },
    "options": {
     "en": [
-     "Only to calculate dose bands",
-     "It guides dosing and is also a monitoring and outcome measure",
-     "For statistics only",
-     "It is not necessary"
+     "Only to work out the dose band at the start",
+     "To adjust doses and to monitor the response",
+     "Only for the statistics in quarterly reports",
+     "To decide when isolation can be stopped"
     ],
     "vi": [
-     "Chỉ để tính dải liều",
-     "Nó định hướng liều và đồng thời là chỉ số theo dõi và kết cục",
-     "Chỉ để thống kê",
-     "Không cần thiết"
+     "Chỉ để tính dải liều khi bắt đầu điều trị",
+     "Để chỉnh liều và để theo dõi đáp ứng",
+     "Chỉ để thống kê trong báo cáo hằng quý",
+     "Để quyết định khi nào ngừng cách ly"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Low BMI predicts death during treatment and relapse afterwards.",
-    "vi": "BMI thấp dự báo tử vong trong điều trị và tái phát sau đó."
+    "en": "Low BMI predicts death during treatment and relapse afterwards. Weight is also an outcome measure.",
+    "vi": "BMI thấp dự báo tử vong trong điều trị và tái phát sau đó. Cân nặng còn là một chỉ số về kết cục."
    }
   }
  ]

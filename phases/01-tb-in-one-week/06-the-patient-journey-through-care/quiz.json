@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Cured only",
-     "Cured + treatment completed",
-     "Completed + transferred out",
-     "All patients started"
+     "Cured with a negative culture",
+     "Cured plus treatment completed",
+     "Completed plus transferred out",
+     "Everyone who started treatment"
     ],
     "vi": [
-     "Chỉ khỏi",
-     "Khỏi + hoàn thành điều trị",
-     "Hoàn thành + chuyển đi",
-     "Tất cả người bắt đầu điều trị"
+     "Khỏi, có nuôi cấy âm tính",
+     "Khỏi và hoàn thành điều trị",
+     "Hoàn thành và chuyển đi",
+     "Mọi người bắt đầu điều trị"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Too many Xpert machines",
-     "Repeated non-TB antibiotic courses without testing",
-     "Patients refusing care",
-     "BCG vaccination"
+     "Many Xpert machines but few staff to run them",
+     "Repeated antibiotic courses without TB testing",
+     "Patients refusing every test they are offered",
+     "BCG given at birth distorting the Xpert result"
     ],
     "vi": [
-     "Quá nhiều máy Xpert",
+     "Nhiều máy Xpert nhưng thiếu người vận hành",
      "Kê kháng sinh nhiều đợt mà không xét nghiệm lao",
-     "Người bệnh từ chối",
-     "Tiêm BCG"
+     "Người bệnh từ chối mọi xét nghiệm được chỉ định",
+     "Tiêm BCG lúc sinh làm sai kết quả Xpert"
     ]
    },
    "answer": 1,

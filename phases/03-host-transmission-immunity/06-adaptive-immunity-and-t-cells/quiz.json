@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Normal control",
-     "Rapid, fatal disease",
-     "No granulomas but survival",
-     "Faster clearance"
+     "Normal control of the infection",
+     "Rapid disease and death",
+     "No granulomas, but they survive",
+     "Faster clearance of the bacteria"
     ],
     "vi": [
-     "Kiểm soát bình thường",
-     "Bệnh nhanh, tử vong",
-     "Không có u hạt (granuloma) nhưng sống",
-     "Loại trừ nhanh hơn"
+     "Kiểm soát nhiễm như bình thường",
+     "Bệnh tiến triển nhanh và tử vong",
+     "Không có u hạt nhưng vẫn sống",
+     "Loại trừ vi khuẩn nhanh hơn"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Vaccine batch error only",
-     "An inborn error of IL-12/IFN-γ immunity or other immunodeficiency",
-     "Normal reaction",
-     "Isoniazid resistance"
+     "A production or storage fault in the vaccine batch",
+     "Immunodeficiency, such as an IL-12/IFN-γ defect",
+     "A normal reaction to a live vaccine",
+     "Infection with an isoniazid-resistant BCG"
     ],
     "vi": [
-     "Chỉ lỗi lô vắc-xin",
-     "Khiếm khuyết bẩm sinh miễn dịch IL-12/IFN-γ hoặc suy giảm miễn dịch khác",
-     "Phản ứng bình thường",
-     "Kháng isoniazid"
+     "Lỗi sản xuất hoặc bảo quản ở lô vắc-xin đã dùng",
+     "Suy giảm miễn dịch, như khiếm khuyết IL-12/IFN-γ",
+     "Phản ứng bình thường sau tiêm vắc-xin sống",
+     "Nhiễm một chủng BCG đã kháng với isoniazid"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It is never produced",
-     "It is necessary but not sufficient for control",
-     "It only measures B cells",
-     "It is too expensive"
+     "Infected people do not produce it",
+     "It is necessary but not sufficient",
+     "It reflects only B-cell activity",
+     "It is too expensive to measure widely"
     ],
     "vi": [
-     "Nó không bao giờ được sản xuất",
-     "Nó cần thiết nhưng không đủ để kiểm soát",
-     "Nó chỉ đo tế bào B",
-     "Quá đắt"
+     "Người nhiễm lao không sản xuất IFN-γ",
+     "Nó cần thiết nhưng chưa đủ để kiểm soát lao",
+     "Nó chỉ phản ánh hoạt động của tế bào B",
+     "Xét nghiệm đo nó quá đắt để dùng rộng rãi"
     ]
    },
    "answer": 1,

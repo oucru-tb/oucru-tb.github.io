@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "It detects bacterial DNA more sensitively than Xpert",
-     "It measures the immune reaction, which does not depend on how many bacilli are in the sample",
-     "It replaces the need for culture confirmation",
-     "It is unaffected by HIV"
+     "It detects bacterial DNA far better than Xpert does",
+     "It measures the immune reaction, not the bacteria",
+     "It replaces the need to confirm TB by culture",
+     "It is not affected when the patient has HIV"
     ],
     "vi": [
-     "Nó phát hiện DNA vi khuẩn nhạy hơn Xpert",
-     "Nó đo phản ứng miễn dịch, không phụ thuộc vào có bao nhiêu vi khuẩn trong mẫu",
-     "Nó thay thế được nhu cầu khẳng định bằng nuôi cấy",
-     "Nó không bị HIV ảnh hưởng"
+     "Nó phát hiện DNA vi khuẩn nhạy hơn nhiều so với Xpert",
+     "Nó đo phản ứng miễn dịch, không cần có nhiều vi khuẩn",
+     "Nó thay thế được việc khẳng định lao bằng nuôi cấy",
+     "Nó không bị ảnh hưởng khi người bệnh nhiễm HIV"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Their IGRA was falsely positive",
-     "Latent infection is a spectrum, and some of these people have subclinical disease",
-     "The signature is unreliable",
-     "They were co-infected with a virus"
+     "The IGRA results of these people were false positives",
+     "Some latently infected people have subclinical disease",
+     "The signature is unreliable and should be abandoned",
+     "These people were co-infected with some other virus"
     ],
     "vi": [
-     "IGRA của họ dương tính giả",
-     "Nhiễm lao tiềm ẩn là một phổ, và một số người trong đó đang có bệnh dưới lâm sàng",
-     "Chữ ký không đáng tin",
-     "Họ đồng nhiễm một virus"
+     "Kết quả IGRA của những người đó là dương tính giả",
+     "Một số người nhiễm tiềm ẩn đang có bệnh dưới lâm sàng",
+     "Chữ ký không đáng tin và không nên được dùng nữa",
+     "Những người đó đang đồng nhiễm một loại virus khác"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Healthy controls are hard to recruit",
-     "In a real clinic the comparison group is people with other illnesses causing the same symptoms, and interferon signatures are shared with many of them",
-     "Healthy controls have no RNA",
-     "Regulators do not accept case-control designs"
+     "Healthy people are hard to recruit, so groups are small",
+     "In a clinic, TB must be told apart from similar illnesses",
+     "Healthy blood has no RNA, so nothing can be compared",
+     "Regulators do not accept any case-control studies"
     ],
     "vi": [
-     "Khó tuyển người khỏe làm nhóm chứng",
-     "Ở phòng khám thật, nhóm so sánh là những người mắc bệnh khác cùng triệu chứng, và chữ ký interferon dùng chung với nhiều bệnh trong số đó",
-     "Người khỏe không có RNA",
-     "Cơ quan quản lý không chấp nhận thiết kế bệnh chứng"
+     "Người khỏe khó tuyển nên nhóm chứng thường quá nhỏ",
+     "Ở phòng khám phải phân biệt lao với bệnh có triệu chứng giống",
+     "Máu của người khỏe không có RNA nên không so sánh được",
+     "Cơ quan quản lý không chấp nhận các nghiên cứu bệnh chứng"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The clinically relevant question is discrimination against the differential diagnosis, not against health. The 86-transcript subset was derived precisely to address this.",
-    "vi": "Câu hỏi có ý nghĩa lâm sàng là phân biệt với chẩn đoán phân biệt, chứ không phải với người khỏe. Tập con 86 transcript được rút ra chính là để giải quyết điều này."
+    "en": "The clinically relevant question is discrimination against the differential diagnosis, not against health. The 86-transcript subset was derived precisely to address this. Interferon signatures are shared with many of those illnesses.",
+    "vi": "Câu hỏi có ý nghĩa lâm sàng là phân biệt với chẩn đoán phân biệt, chứ không phải với người khỏe. Tập con 86 transcript được rút ra chính là để giải quyết điều này. Chữ ký interferon có chung ở nhiều bệnh trong số đó."
    }
   }
  ]

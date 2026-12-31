@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The genes are different species",
-     "They are used in different populations for different decisions, with different comparators and thresholds",
-     "Triage tests are always better",
-     "Incipient TB does not exist"
+     "The two tests measure genes from two different species",
+     "Populations, decisions and thresholds are all different",
+     "Triage tests are always better, so the other is not needed",
+     "Incipient TB does not exist, so it cannot be detected"
     ],
     "vi": [
-     "Các gene thuộc loài khác nhau",
-     "Chúng dùng trên quần thể khác nhau cho quyết định khác nhau, với nhóm so sánh và ngưỡng khác nhau",
-     "Xét nghiệm phân loại luôn tốt hơn",
-     "Lao incipient không tồn tại"
+     "Hai loại xét nghiệm đo các gene thuộc hai loài khác nhau",
+     "Quần thể, quyết định và ngưỡng của hai mục đích khác nhau",
+     "Xét nghiệm phân loại luôn tốt hơn nên không cần loại kia",
+     "Lao incipient không tồn tại nên không thể phát hiện được"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "PCR cannot measure RNA",
-     "The measurement scale differs between platforms, so the threshold must be re-derived on the cartridge",
-     "Six genes is too many for a cartridge",
-     "Nothing is wrong"
+     "PCR cannot measure RNA, so the transfer is impossible",
+     "The scale has changed, so the threshold must be reset",
+     "Six genes is too many to measure on one cartridge",
+     "Nothing is wrong, as the same six genes are measured"
     ],
     "vi": [
-     "PCR không đo được RNA",
-     "Thang đo khác nhau giữa hai nền tảng, nên phải xác định lại ngưỡng trên cartridge",
-     "Sáu gene là quá nhiều cho một cartridge",
-     "Không có gì sai"
+     "PCR không đo được RNA nên không thể chuyển nền tảng",
+     "Thang đo đã thay đổi, nên phải xác định lại ngưỡng",
+     "Sáu gene là quá nhiều để đo trên một cartridge",
+     "Không có gì sai, vì vẫn đo đúng sáu gene đó"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Lower the threshold",
-     "Test a population with a higher pre-test probability, such as household contacts or people with HIV",
-     "Report sensitivity instead",
-     "Use a larger sample volume"
+     "Lower the threshold so that more people test positive",
+     "Test people at higher risk, such as household contacts",
+     "Report sensitivity in place of predictive value",
+     "Take a larger sample volume from every person tested"
     ],
     "vi": [
-     "Hạ ngưỡng xuống",
-     "Xét nghiệm trên quần thể có xác suất tiền nghiệm cao hơn, như người tiếp xúc hộ gia đình hoặc người nhiễm HIV",
-     "Báo cáo độ nhạy thay thế",
-     "Dùng thể tích mẫu lớn hơn"
+     "Hạ ngưỡng dương tính để có nhiều người dương tính hơn",
+     "Xét nghiệm nhóm có nguy cơ cao hơn, như người tiếp xúc",
+     "Báo cáo độ nhạy thay cho giá trị tiên đoán dương",
+     "Lấy thể tích mẫu lớn hơn ở mỗi người được xét nghiệm"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The model has been improved",
-     "The validation set has become part of the training, so the reported performance is optimistic",
-     "Nothing, this is standard practice",
-     "The model is now externally validated"
+     "The model has been improved and is now much more reliable",
+     "The validation set became training data, so results flatter",
+     "There is no problem, as this is now standard practice",
+     "The model has now been fully validated on external data"
     ],
     "vi": [
-     "Mô hình đã được cải thiện",
-     "Bộ thẩm định đã trở thành một phần của quá trình huấn luyện, nên hiệu năng báo cáo là lạc quan quá mức",
-     "Không sao cả, đây là cách làm chuẩn",
-     "Mô hình giờ đã được thẩm định ngoại"
+     "Mô hình đã được cải thiện và nay đáng tin cậy hơn hẳn trước",
+     "Bộ thẩm định đã thành dữ liệu huấn luyện, kết quả quá đẹp",
+     "Không có vấn đề gì, vì đây là cách làm chuẩn hiện nay",
+     "Mô hình nay đã được thẩm định ngoại một cách đầy đủ"
     ]
    },
    "answer": 1,

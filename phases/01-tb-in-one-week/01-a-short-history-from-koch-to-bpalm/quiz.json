@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "To reduce cost",
-     "To prevent selection of resistant mutants",
-     "Because each drug is weak",
-     "To shorten hospital stay"
+     "To reduce the cost of treatment",
+     "To prevent selection of resistance",
+     "To make up for poor gut absorption",
+     "To shorten the hospital stay"
     ],
     "vi": [
-     "Để giảm chi phí",
-     "Để ngăn chọn lọc chủng đột biến kháng",
-     "Vì mỗi thuốc đều yếu",
-     "Để rút ngắn thời gian nằm viện"
+     "Để giảm chi phí của cả đợt điều trị",
+     "Để ngăn chọn lọc chủng kháng thuốc",
+     "Để bù cho việc hấp thu kém ở ruột",
+     "Để rút ngắn thời gian nằm bệnh viện"
     ]
    },
    "answer": 1,

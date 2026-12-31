@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The genetic result is wrong",
-     "There is an unsampled case, an undisclosed contact, or a shared setting neither patient mentioned",
-     "The patients are unrelated",
-     "Transmission is proven"
+     "The genetic result is wrong, as spread needs known contact",
+     "There may be an unsampled case or an undisclosed contact",
+     "The patients are unrelated, and the investigation can stop",
+     "Direct transmission is proven, so nothing more is needed"
     ],
     "vi": [
-     "Kết quả di truyền sai",
-     "Có một ca chưa được lấy mẫu, một tiếp xúc chưa khai báo, hoặc một bối cảnh chung mà cả hai người bệnh đều không nhắc tới",
-     "Hai người bệnh không liên quan",
-     "Lây truyền đã được chứng minh"
+     "Kết quả di truyền sai, vì không có tiếp xúc thì không thể lây",
+     "Có thể còn ca chưa lấy mẫu hoặc tiếp xúc chưa được khai báo",
+     "Hai người bệnh không liên quan và có thể ngừng điều tra",
+     "Đã chứng minh lây trực tiếp, nên không cần điều tra thêm"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Contact known, no genetic link",
+     "Known contact without a genetic link",
      "Genetic link with a known contact",
-     "No contact, no genetic link",
-     "Any genetic link"
+     "Neither contact nor genetic link",
+     "Any genetic link, whatever the contact"
     ],
     "vi": [
      "Có tiếp xúc đã biết, không có liên hệ di truyền",
-     "Có liên hệ di truyền kèm một tiếp xúc đã biết",
-     "Không tiếp xúc, không liên hệ di truyền",
-     "Bất kỳ liên hệ di truyền nào"
+     "Có liên hệ di truyền và có tiếp xúc đã biết",
+     "Không có cả tiếp xúc lẫn liên hệ di truyền",
+     "Có liên hệ di truyền, không cần biết tiếp xúc"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Nothing; it is a coincidence",
-     "A shared setting such as a workplace, clinic, transport route or institution",
-     "Laboratory error",
-     "More sequencing of the same isolates"
+     "Nothing, because three districts can only be a coincidence",
+     "A shared setting, such as a workplace or a clinic",
+     "A laboratory error, since clusters stay in one district",
+     "A second round of sequencing of these same isolates"
     ],
     "vi": [
-     "Không cần tìm gì; đây là trùng hợp",
-     "Một bối cảnh chung như nơi làm việc, cơ sở y tế, tuyến đi lại hay một cơ sở tập trung",
-     "Lỗi phòng xét nghiệm",
-     "Giải trình tự thêm chính các chủng đó"
+     "Không cần tìm gì, vì các huyện khác nhau là trùng hợp",
+     "Một bối cảnh chung, như nơi làm việc hay cơ sở y tế",
+     "Lỗi phòng xét nghiệm, vì cụm phải nằm trong một huyện",
+     "Kết quả giải trình tự lần hai của chính các chủng đó"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It inflates the effect size",
-     "It misclassifies community-acquired cases as household transmission, biasing results toward the null",
-     "It excludes too many participants",
-     "It changes the sequencing result"
+     "It makes the intervention's effect look larger than it is",
+     "It counts community infections, which hides real effects",
+     "It excludes too many of the households from the study",
+     "It changes the sequencing results of the isolates"
     ],
     "vi": [
-     "Vì làm phóng đại độ lớn của hiệu quả",
-     "Vì phân loại nhầm ca nhiễm từ cộng đồng thành lây truyền trong hộ, kéo kết quả về phía không có tác dụng",
-     "Vì loại quá nhiều người tham gia",
-     "Vì làm thay đổi kết quả giải trình tự"
+     "Nó làm hiệu quả của can thiệp có vẻ lớn hơn thực tế",
+     "Nó tính nhầm ca nhiễm từ cộng đồng, làm mờ hiệu quả",
+     "Nó loại quá nhiều hộ gia đình ra khỏi nghiên cứu",
+     "Nó làm thay đổi kết quả giải trình tự của các chủng"
     ]
    },
    "answer": 1,

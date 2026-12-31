@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Those genes are definitely unchanged",
-     "Power is low at that read fraction, so absence of a detected change is weak evidence of no change",
-     "The experiment failed",
-     "Mtb has few expressed genes"
+     "Those genes are definitely unchanged during infection",
+     "Power is low, so this is weak evidence that nothing changed",
+     "The experiment failed, as bacterial reads should exceed 50%",
+     "Mtb expresses only about 40% of its genes during infection"
     ],
     "vi": [
-     "Những gene đó chắc chắn không thay đổi",
-     "Với tỷ lệ read như vậy lực thống kê rất thấp, nên việc không phát hiện thay đổi là bằng chứng yếu cho việc không có thay đổi",
-     "Thí nghiệm thất bại",
-     "Mtb có ít gene được biểu hiện"
+     "Những gene đó chắc chắn không thay đổi biểu hiện khi nhiễm",
+     "Lực thống kê thấp, nên đây là bằng chứng yếu cho việc không đổi",
+     "Thí nghiệm thất bại, vì tỷ lệ read vi khuẩn phải trên 50%",
+     "Mtb chỉ có khoảng 40% số gene được biểu hiện khi gây nhiễm"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Ribosomal RNA is twice as abundant",
-     "Human and bacterial ribosomal RNAs have different sequences and need different depletion probes",
-     "The first step always fails",
-     "It doubles the yield"
+     "Ribosomal RNA is twice as abundant in cells that are infected",
+     "Human and bacterial ribosomal RNAs need different probes",
+     "The first step always fails, so it has to be done over again",
+     "Doing it twice doubles the amount of messenger RNA recovered"
     ],
     "vi": [
-     "RNA ribosome dồi dào gấp đôi",
-     "RNA ribosome của người và của vi khuẩn có trình tự khác nhau và cần đầu dò loại bỏ khác nhau",
-     "Bước đầu luôn thất bại",
-     "Nó làm tăng gấp đôi sản lượng"
+     "RNA ribosome dồi dào gấp đôi trong tế bào đã bị nhiễm khuẩn",
+     "RNA ribosome của người và vi khuẩn cần đầu dò loại bỏ khác nhau",
+     "Bước đầu luôn thất bại, nên phải làm lại để loại bỏ phần còn sót",
+     "Làm hai lần giúp tăng gấp đôi lượng RNA thông tin thu được"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "New antibiotic targets",
-     "Molecular phenotypes of virulence-associated small non-coding RNAs",
-     "The bacterial genome sequence",
-     "Drug concentrations in tissue"
+     "New antibiotic targets that are ready for compound screening",
+     "Molecular phenotypes of small non-coding virulence RNAs",
+     "The complete genome sequence of the infecting strain",
+     "Drug concentrations reached in tissue and infected cells"
     ],
     "vi": [
-     "Các đích kháng sinh mới",
+     "Các đích kháng sinh mới đã sẵn sàng để sàng lọc hợp chất",
      "Kiểu hình phân tử của RNA nhỏ không mã hóa liên quan độc lực",
-     "Trình tự hệ gen vi khuẩn",
-     "Nồng độ thuốc trong mô"
+     "Trình tự toàn bộ hệ gen của chủng vi khuẩn gây nhiễm",
+     "Nồng độ thuốc đạt được trong mô và trong tế bào bị nhiễm"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Sorting damages RNA",
-     "Heavily and lightly infected cells sort differently, and cells that died are absent from the data entirely",
-     "Sorting is too slow",
-     "Sorted cells cannot be sequenced"
+     "Sorting breaks RNA in infected cells more than in healthy ones",
+     "Heavily infected cells sort differently, and dead ones are lost",
+     "Sorting is so slow that the bacteria multiply many times over",
+     "Cells that were sorted cannot be sequenced on short-read machines"
     ],
     "vi": [
-     "Sort làm hỏng RNA",
-     "Tế bào nhiễm nặng và nhiễm nhẹ sort khác nhau, còn tế bào đã chết thì hoàn toàn không có trong dữ liệu",
-     "Sort quá chậm",
-     "Tế bào đã sort không giải trình tự được"
+     "Sort làm đứt gãy RNA của tế bào nhiễm nhiều hơn tế bào lành",
+     "Tế bào nhiễm nặng và nhẹ sort khác nhau, tế bào chết bị mất",
+     "Sort quá chậm nên vi khuẩn nhân lên nhiều lần trong khi chờ",
+     "Tế bào đã sort không còn giải trình tự được bằng máy đọc ngắn"
     ]
    },
    "answer": 1,

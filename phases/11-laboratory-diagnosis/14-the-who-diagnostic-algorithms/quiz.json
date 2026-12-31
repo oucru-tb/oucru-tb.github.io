@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Smear microscopy",
-     "A rapid molecular diagnostic test",
-     "Chest radiography",
-     "Culture"
+     "Direct sputum smear microscopy",
+     "A rapid molecular test",
+     "A frontal chest radiograph",
+     "Culture in liquid medium"
     ],
     "vi": [
-     "Nhuộm soi",
-     "Một test phân tử chẩn đoán nhanh",
-     "X-quang ngực",
-     "Nuôi cấy"
+     "Nhuộm soi đờm trực tiếp",
+     "Xét nghiệm phân tử nhanh",
+     "Chụp X-quang ngực thẳng",
+     "Nuôi cấy môi trường lỏng"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Stop testing",
-     "Repeat on a better specimen, send culture, and reassess",
-     "Treat for pneumonia only",
-     "Wait six months"
+     "Stop testing, as TB has now been excluded",
+     "Repeat on a better specimen and send culture",
+     "Treat for pneumonia only and then discharge",
+     "Wait six months, then repeat the same test"
     ],
     "vi": [
-     "Ngừng xét nghiệm",
-     "Làm lại trên bệnh phẩm tốt hơn, gửi nuôi cấy, và đánh giá lại",
-     "Chỉ điều trị viêm phổi",
-     "Chờ sáu tháng"
+     "Ngừng xét nghiệm, vì lao đã được loại trừ",
+     "Làm lại trên mẫu tốt hơn và gửi nuôi cấy",
+     "Chỉ điều trị viêm phổi rồi cho người bệnh về",
+     "Chờ sáu tháng rồi làm lại cùng xét nghiệm đó"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A negative result does not exclude TB. Culture still finds cases that molecular tests miss.",
-    "vi": "Kết quả âm tính không loại trừ lao. Nuôi cấy vẫn tìm ra những ca mà test phân tử bỏ sót."
+    "en": "A negative result does not exclude TB. Culture still finds cases that molecular tests miss. The patient should also be reassessed.",
+    "vi": "Kết quả âm tính không loại trừ lao. Nuôi cấy vẫn tìm ra những ca mà test phân tử bỏ sót. Người bệnh cũng cần được đánh giá lại."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "It is cheaper",
-     "Otherwise the result arrives after the regimen has already been chosen and months lost",
-     "It is required by law",
-     "Laboratories prefer it"
+     "It is much cheaper than waiting for culture",
+     "Otherwise results come after the regimen is chosen",
+     "It is required by law in every country in the world",
+     "Laboratories prefer to run all samples in one batch"
     ],
     "vi": [
-     "Nó rẻ hơn",
-     "Nếu không, kết quả về đến nơi sau khi phác đồ đã được chọn và đã mất nhiều tháng",
-     "Luật bắt buộc",
-     "Phòng xét nghiệm thích như vậy"
+     "Nó rẻ hơn nhiều so với chờ kết quả nuôi cấy",
+     "Nếu không, kết quả sẽ về sau khi đã chọn phác đồ",
+     "Luật ở mọi quốc gia đều bắt buộc phải làm như vậy",
+     "Phòng xét nghiệm thích gom mẫu để làm một lần"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Treating with an ineffective regimen amplifies resistance and harms the patient. Reflex testing on the same specimen prevents the delay.",
-    "vi": "Điều trị bằng phác đồ không hiệu quả làm khuếch đại kháng thuốc và gây hại cho người bệnh. Xét nghiệm phản xạ trên cùng mẫu tránh được sự chậm trễ."
+    "en": "Treating with an ineffective regimen amplifies resistance and harms the patient. Reflex testing on the same specimen prevents the delay. By then, months may have been lost.",
+    "vi": "Điều trị bằng phác đồ không hiệu quả làm khuếch đại kháng thuốc và gây hại cho người bệnh. Xét nghiệm phản xạ trên cùng mẫu tránh được sự chậm trễ. Khi đó người bệnh có thể đã mất nhiều tháng."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "No change",
-     "Add urine LF-LAM, do not wait for sputum, and treat early",
-     "Use smear microscopy first",
-     "Skip resistance testing"
+     "No change: wait for sputum results before treatment",
+     "Add urine LF-LAM and treat early without sputum",
+     "Use smear first, as Xpert is unreliable in this group",
+     "Skip resistance testing so that treatment is quicker"
     ],
     "vi": [
-     "Không thay đổi",
-     "Thêm LF-LAM nước tiểu, không chờ đờm, và điều trị sớm",
-     "Dùng nhuộm soi trước",
-     "Bỏ qua xét nghiệm kháng thuốc"
+     "Không thay đổi: vẫn chờ kết quả đờm rồi mới điều trị",
+     "Thêm LF-LAM nước tiểu và điều trị sớm, không chờ đờm",
+     "Dùng nhuộm soi trước, vì Xpert không đáng tin ở nhóm này",
+     "Bỏ qua xét nghiệm kháng thuốc để điều trị nhanh hơn"
     ]
    },
    "answer": 1,
@@ -113,22 +113,22 @@
    },
    "options": {
     "en": [
-     "Screening is done by nurses",
-     "Screening uses sensitive triage tools in a lower-prevalence population, then a confirmatory test",
-     "Screening is optional",
-     "Diagnosis does not need confirmation"
+     "Screening is done by nurses and diagnosis by doctors",
+     "Screening uses a sensitive tool first, then confirms",
+     "Screening is optional, but diagnosis is required by law",
+     "Screening needs confirmation, but diagnosis never does"
     ],
     "vi": [
-     "Sàng lọc do điều dưỡng làm",
-     "Sàng lọc dùng công cụ phân loại nhạy trên quần thể có tỷ lệ mắc thấp hơn, rồi mới đến test khẳng định",
-     "Sàng lọc là tùy chọn",
-     "Chẩn đoán không cần khẳng định"
+     "Sàng lọc do điều dưỡng làm, còn chẩn đoán do bác sĩ làm",
+     "Sàng lọc dùng công cụ nhạy trước, rồi mới đến test khẳng định",
+     "Sàng lọc là tùy chọn, còn chẩn đoán là bắt buộc theo luật",
+     "Sàng lọc cần được khẳng định, còn chẩn đoán thì không bao giờ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Symptoms, radiography, computer-aided detection and CRP triage first; the confirmatory molecular test follows. Pre-test probability differs between the two tasks.",
-    "vi": "Triệu chứng, X-quang, phát hiện có hỗ trợ máy tính và CRP để phân loại trước; test phân tử khẳng định đi sau. Xác suất tiền nghiệm khác nhau giữa hai nhiệm vụ."
+    "en": "Symptoms, radiography, computer-aided detection and CRP triage first; the confirmatory molecular test follows. Pre-test probability differs between the two tasks. The screened population also has a lower prevalence.",
+    "vi": "Triệu chứng, X-quang, phát hiện có hỗ trợ máy tính và CRP để phân loại trước; test phân tử khẳng định đi sau. Xác suất tiền nghiệm khác nhau giữa hai nhiệm vụ. Quần thể được sàng lọc cũng có tỷ lệ mắc thấp hơn."
    }
   }
  ]

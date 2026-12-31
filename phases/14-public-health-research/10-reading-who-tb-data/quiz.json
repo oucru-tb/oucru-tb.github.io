@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Population growth",
-     "A change of diagnostic, which raises notifications without any change in the epidemic",
-     "Seasonal variation",
-     "Laboratory error"
+     "Population growth between two reports",
+     "A change in the diagnostic test",
+     "Seasonal variation within the year",
+     "Errors made in the laboratory"
     ],
     "vi": [
-     "Dân số tăng",
-     "Thay đổi xét nghiệm, làm tăng số thông báo mà dịch tễ không hề thay đổi",
-     "Biến thiên theo mùa",
-     "Sai sót xét nghiệm"
+     "Dân số tăng giữa hai kỳ báo cáo",
+     "Thay đổi xét nghiệm chẩn đoán",
+     "Biến thiên theo mùa trong năm",
+     "Sai sót của phòng xét nghiệm"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A programme adopting a molecular test will notify more cases from the same epidemic.",
-    "vi": "Một chương trình chuyển sang xét nghiệm sinh học phân tử sẽ thông báo nhiều ca hơn từ cùng một tình hình dịch."
+    "en": "A programme adopting a molecular test will notify more cases from the same epidemic. Notifications then rise without any change in the epidemic.",
+    "vi": "Một chương trình chuyển sang xét nghiệm sinh học phân tử sẽ thông báo nhiều ca hơn từ cùng một tình hình dịch. Khi đó số thông báo tăng mà dịch tễ không hề thay đổi."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "None; they are published figures",
-     "Systematically comparing them against programmatic data and improving the model when they disagree",
-     "Publishing them annually",
-     "Replacing them with surveys"
+     "None, as they are already published figures",
+     "Checking them against programme data",
+     "Publishing them in the annual national report",
+     "Replacing them with surveys in each province"
     ],
     "vi": [
-     "Không có; đó là các con số đã được công bố",
-     "So sánh chúng một cách có hệ thống với số liệu chương trình và cải tiến mô hình khi hai bên không khớp",
-     "Công bố chúng hằng năm",
-     "Thay chúng bằng các cuộc điều tra"
+     "Không có, vì đó là các con số đã được công bố",
+     "So sánh với số liệu chương trình và sửa mô hình",
+     "Công bố chúng hằng năm trong báo cáo quốc gia",
+     "Thay chúng bằng các cuộc điều tra ở từng tỉnh"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The standard proposed is usefulness under stated limitations, not accuracy.",
-    "vi": "Chuẩn mực được đề xuất là tính hữu ích trong khuôn khổ các hạn chế đã nêu, không phải độ chính xác."
+    "en": "The standard proposed is usefulness under stated limitations, not accuracy. The model must be improved when the two disagree.",
+    "vi": "Chuẩn mực được đề xuất là tính hữu ích trong khuôn khổ các hạn chế đã nêu, không phải độ chính xác. Mô hình phải được cải tiến khi hai bên không khớp."
    }
   },
   {
@@ -87,15 +87,15 @@
    },
    "options": {
     "en": [
-     "Because estimates are always too high",
-     "Because that gap is the definition of the missing people with tuberculosis",
-     "Because notifications are always delayed",
-     "Because incidence includes infection"
+     "Because estimates are always set too high",
+     "Because it represents the people missed",
+     "Because notifications always lag by a year",
+     "Because incidence also counts infection"
     ],
     "vi": [
-     "Vì ước tính luôn quá cao",
-     "Vì khoảng cách đó chính là định nghĩa của những người mắc lao còn bị bỏ sót",
-     "Vì số thông báo luôn bị chậm",
+     "Vì các ước tính luôn được đưa ra quá cao",
+     "Vì đó chính là những người còn bị bỏ sót",
+     "Vì số thông báo luôn chậm một năm",
      "Vì số mới mắc bao gồm cả nhiễm lao"
     ]
    },

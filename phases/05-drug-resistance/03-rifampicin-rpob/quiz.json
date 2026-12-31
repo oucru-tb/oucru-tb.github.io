@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Throughout rpoB",
-     "In an 81 base-pair region of rpoB called the RRDR",
-     "In katG",
-     "In the promoter of rpoB"
+     "Spread evenly along the whole rpoB gene",
+     "In an 81 base-pair region of rpoB (RRDR)",
+     "In the katG gene and its promoter region",
+     "In the promoter region upstream of rpoB"
     ],
     "vi": [
-     "Rải khắp gen rpoB",
-     "Trong vùng 81 cặp base của rpoB gọi là RRDR",
-     "Trong gen katG",
-     "Trong vùng khởi động của rpoB"
+     "Rải đều trên toàn bộ chiều dài gen rpoB",
+     "Trong một vùng 81 cặp base của rpoB (RRDR)",
+     "Trong gen katG và vùng khởi động của nó",
+     "Trong vùng khởi động nằm trước gen rpoB"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Rifampicin resistant",
-     "Rifampicin susceptible, because I491F lies outside the region the assay examines",
-     "Invalid result",
-     "Indeterminate"
+     "Resistant, because the assay detects every rpoB mutation",
+     "Susceptible, because I491F lies outside the region examined",
+     "Invalid, because the probes cannot bind to the DNA at all",
+     "Indeterminate, because I491F only partly weakens the signal"
     ],
     "vi": [
-     "Kháng rifampicin",
-     "Nhạy rifampicin, vì I491F nằm ngoài vùng mà xét nghiệm khảo sát",
-     "Kết quả không hợp lệ",
-     "Kết quả không xác định"
+     "Kháng rifampicin, vì mọi đột biến rpoB đều được phát hiện",
+     "Nhạy rifampicin, vì I491F nằm ngoài vùng được khảo sát",
+     "Kết quả không hợp lệ, vì mẫu dò không gắn được vào ADN",
+     "Không xác định, vì I491F chỉ làm tín hiệu yếu đi một phần"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Two different mutations",
-     "The same mutation in M. tuberculosis and E. coli numbering",
-     "A mutation in rpoB and one in katG",
-     "Two codons of the same gene"
+     "Two different mutations within the rpoB gene",
+     "One mutation under two numbering systems",
+     "One mutation in rpoB and another one in katG",
+     "Two mutations that always occur together"
     ],
     "vi": [
-     "Hai đột biến khác nhau",
-     "Cùng một đột biến theo cách đánh số của M. tuberculosis và của E. coli",
+     "Hai đột biến khác nhau trong gen rpoB",
+     "Cùng một đột biến theo hai cách đánh số",
      "Một đột biến ở rpoB và một ở katG",
-     "Hai codon của cùng một gen"
+     "Hai đột biến luôn xuất hiện cùng nhau"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Older literature uses E. coli numbering. Check which system a paper or report is using before comparing.",
-    "vi": "Y văn cũ dùng cách đánh số của E. coli. Cần kiểm tra bài báo hoặc phiếu kết quả dùng hệ nào trước khi so sánh."
+    "en": "Older literature uses E. coli numbering. Check which system a paper or report is using before comparing. S450L uses M. tuberculosis numbering and S531L uses E. coli numbering.",
+    "vi": "Y văn cũ dùng cách đánh số của E. coli. Cần kiểm tra bài báo hoặc phiếu kết quả dùng hệ nào trước khi so sánh. S450L theo cách đánh số của M. tuberculosis, S531L theo E. coli."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "They pump rifampicin out",
-     "They reduce the excessive pausing of RNA polymerase",
-     "They destroy rifampicin",
-     "They restore susceptibility"
+     "They pump rifampicin out of the cell faster",
+     "They reduce excessive RNA polymerase pausing",
+     "They produce an enzyme that destroys rifampicin",
+     "They restore susceptibility to rifampicin"
     ],
     "vi": [
-     "Bơm rifampicin ra ngoài",
-     "Làm giảm tình trạng RNA polymerase tạm dừng quá mức",
-     "Phá hủy rifampicin",
-     "Khôi phục tính nhạy thuốc"
+     "Bơm rifampicin ra ngoài tế bào nhanh hơn",
+     "Giúp RNA polymerase bớt tạm dừng quá mức",
+     "Tạo ra enzyme phá hủy rifampicin",
+     "Khôi phục tính nhạy cảm với rifampicin"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "rpoB mutations also cause isoniazid resistance",
-     "Rifampicin resistance almost always arises after isoniazid resistance is already present",
-     "Rifampicin and isoniazid share a target",
-     "WHO has no test for isoniazid"
+     "rpoB mutations also cause isoniazid resistance directly",
+     "It usually arises after isoniazid resistance",
+     "Rifampicin and isoniazid both act on the same enzyme",
+     "WHO has not recommended any test for isoniazid resistance"
     ],
     "vi": [
-     "Đột biến rpoB cũng gây kháng isoniazid",
-     "Kháng rifampicin gần như luôn xuất hiện khi đã có sẵn kháng isoniazid",
-     "Rifampicin và isoniazid có chung đích tác động",
-     "WHO không có xét nghiệm cho isoniazid"
+     "Đột biến ở rpoB cũng trực tiếp gây kháng isoniazid",
+     "Kháng rifampicin thường đến sau kháng isoniazid",
+     "Rifampicin và isoniazid cùng tác động lên một enzyme",
+     "WHO chưa khuyến cáo xét nghiệm nào cho kháng isoniazid"
     ]
    },
    "answer": 1,
@@ -139,16 +139,16 @@
    },
    "options": {
     "en": [
-     "Borderline mutations do not cause resistance",
-     "Borderline mutations transmit twice as well",
-     "Borderline mutations need not be detected",
-     "Strains with borderline mutations still transmit at a similar rate"
+     "Strains with borderline mutations are not truly resistant",
+     "Strains with borderline mutations transmit twice as well",
+     "Strains with borderline mutations need not be detected",
+     "Strains with borderline mutations transmit about as well"
     ],
     "vi": [
-     "Đột biến mức ranh giới không gây kháng thuốc",
-     "Đột biến mức ranh giới lây mạnh gấp đôi",
-     "Không cần phát hiện đột biến mức ranh giới",
-     "Chủng mang đột biến mức ranh giới vẫn lây truyền ở mức tương đương"
+     "Chủng mang đột biến ranh giới không gây kháng thuốc",
+     "Chủng mang đột biến ranh giới lây mạnh gấp đôi",
+     "Chủng mang đột biến ranh giới không cần phát hiện",
+     "Chủng mang đột biến ranh giới vẫn lây tương đương"
     ]
    },
    "answer": 3,

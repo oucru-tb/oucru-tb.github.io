@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Live bacteria are present",
+     "Live bacteria in the body",
      "T-cell memory of TB antigens",
-     "Active disease",
-     "Drug resistance"
+     "Active TB disease",
+     "Drug-resistant bacteria"
     ],
     "vi": [
-     "Có vi khuẩn sống",
-     "Trí nhớ tế bào T với kháng nguyên lao",
-     "Bệnh hoạt động",
-     "Kháng thuốc"
+     "Vi khuẩn sống trong cơ thể",
+     "Trí nhớ tế bào T với lao",
+     "Bệnh lao đang hoạt động",
+     "Vi khuẩn lao kháng thuốc"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Infection without bacteria",
+     "Infection in which no bacteria can be found at all",
      "Detectable disease without recognised symptoms",
-     "Extrapulmonary TB",
-     "TB after treatment"
+     "Extrapulmonary TB with only mild, brief symptoms",
+     "Lung damage remaining after TB is cured"
     ],
     "vi": [
-     "Nhiễm mà không có vi khuẩn",
-     "Bệnh phát hiện được nhưng không có triệu chứng được nhận biết",
-     "Lao ngoài phổi",
-     "Lao sau điều trị"
+     "Nhiễm lao nhưng không tìm được vi khuẩn ở đâu cả",
+     "Phát hiện được bệnh nhưng không có triệu chứng",
+     "Lao ngoài phổi chỉ có triệu chứng nhẹ, thoáng qua",
+     "Di chứng ở phổi sau khi điều trị khỏi"
     ]
    },
    "answer": 1,
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "Within about 2 years",
-     "After 20 years",
-     "Only in old age",
-     "Never in adults"
+     "After about 20 years",
+     "After the age of 65",
+     "Within the first 2 weeks"
     ],
     "vi": [
      "Trong khoảng 2 năm",
-     "Sau 20 năm",
-     "Chỉ khi về già",
-     "Không bao giờ ở người lớn"
+     "Sau khoảng 20 năm",
+     "Khi đã ngoài 65 tuổi",
+     "Ngay trong 2 tuần đầu"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "All behave the same",
-     "Follow different paths; some sterilize",
-     "All contain the same bacterial load",
-     "Never sterilize"
+     "All follow the same course to the end",
+     "Follow different paths; some sterilise",
+     "All hold the same number of bacteria",
+     "Never clear the bacteria inside them"
     ],
     "vi": [
-     "Đều giống nhau",
-     "Đi theo những hướng khác nhau; một số được vô khuẩn hóa",
-     "Có cùng tải lượng vi khuẩn",
-     "Không bao giờ vô khuẩn hóa"
+     "Đều tiến triển theo cùng một hướng như nhau",
+     "Tiến triển khác nhau, một số hết vi khuẩn",
+     "Có tải lượng vi khuẩn bằng nhau",
+     "Không bao giờ hết vi khuẩn bên trong"
     ]
    },
    "answer": 1,

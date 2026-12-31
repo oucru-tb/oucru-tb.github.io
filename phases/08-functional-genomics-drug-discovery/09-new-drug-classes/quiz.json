@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "All reached phase 3",
-     "All except posizolid and eperezolid gave positive preclinical outcomes; sutezolid and delpazolid completed early phase 2",
-     "None gave positive results",
-     "All replaced linezolid"
+     "All eight reached phase 3 and now await approval",
+     "Six did well in preclinical work, and two did not",
+     "None of the eight gave positive preclinical results",
+     "All eight have replaced linezolid in regimens"
     ],
     "vi": [
-     "Tất cả đều đến giai đoạn 3",
-     "Tất cả trừ posizolid và eperezolid đều cho kết quả tiền lâm sàng tích cực; sutezolid và delpazolid hoàn thành giai đoạn 2 sớm",
-     "Không chất nào cho kết quả tích cực",
-     "Tất cả đều thay thế được linezolid"
+     "Tất cả đều vào tới giai đoạn 3 và chờ được phê duyệt",
+     "Sáu chất có kết quả tiền lâm sàng tốt, hai chất thì không",
+     "Không chất nào cho kết quả tiền lâm sàng tích cực",
+     "Tất cả đều đã thay thế linezolid trong các phác đồ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Two of eight failed before reaching people; the rest are spread across preclinical and early clinical stages.",
-    "vi": "Hai trong tám chất thất bại trước khi đến được người bệnh; số còn lại trải trên các giai đoạn tiền lâm sàng và lâm sàng sớm."
+    "en": "Two of eight failed before reaching people; the rest are spread across preclinical and early clinical stages. The two that failed were posizolid and eperezolid; sutezolid and delpazolid completed early phase 2.",
+    "vi": "Hai trong tám chất thất bại trước khi đến được người bệnh; số còn lại trải trên các giai đoạn tiền lâm sàng và lâm sàng sớm. Hai chất không đạt là posizolid và eperezolid; sutezolid và delpazolid đã hoàn thành giai đoạn 2 sớm."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Stopping monitoring altogether",
-     "Moving from measuring trough concentrations to detect toxicity, to proactive monitoring for dose optimisation",
-     "Monitoring only in children",
-     "Measuring peak rather than trough levels"
+     "Stopping it, as drug levels are unrelated to toxicity",
+     "Monitoring to optimise the dose, not only to find toxicity",
+     "Monitoring only children, as adults tolerate it well",
+     "Measuring only peak levels, as troughs carry no meaning"
     ],
     "vi": [
-     "Ngừng theo dõi hoàn toàn",
-     "Chuyển từ đo nồng độ đáy để phát hiện độc tính sang theo dõi chủ động nhằm tối ưu hóa liều",
-     "Chỉ theo dõi ở trẻ em",
-     "Đo nồng độ đỉnh thay vì nồng độ đáy"
+     "Ngừng theo dõi, vì nồng độ không liên quan tới độc tính",
+     "Theo dõi chủ động để tối ưu liều, không chỉ tìm độc tính",
+     "Chỉ theo dõi ở trẻ em, vì người lớn dung nạp thuốc tốt",
+     "Chỉ đo nồng độ đỉnh, vì nồng độ đáy không có ý nghĩa"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "The drug is no longer made",
-     "Resistance via Rv0678 mutations is expected to increase with expanded use, and outcomes of bedaquiline-resistant disease are poor",
-     "It only affects children",
-     "Resistance is reversible"
+     "The drug is no longer produced in many countries",
+     "It will grow with wider use, and outcomes are poor",
+     "It affects only children who have severe TB",
+     "It spreads to other bacteria on a plasmid"
     ],
     "vi": [
-     "Vì thuốc không còn được sản xuất",
-     "Vì kháng thuốc qua đột biến Rv0678 dự kiến tăng khi thuốc được dùng rộng rãi hơn, và kết cục của bệnh kháng bedaquiline kém",
-     "Vì chỉ ảnh hưởng đến trẻ em",
-     "Vì kháng thuốc có thể đảo ngược"
+     "Vì thuốc không còn được sản xuất ở nhiều nước",
+     "Vì kháng thuốc sẽ tăng khi dùng rộng, kết cục lại kém",
+     "Vì kháng thuốc chỉ xảy ra ở trẻ em mắc lao nặng",
+     "Vì kháng thuốc lan sang vi khuẩn khác qua plasmid"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This is why stewardship and continued development of new classes are both needed.",
-    "vi": "Đó là lý do cần cả quản lý sử dụng thuốc lẫn tiếp tục phát triển các nhóm thuốc mới."
+    "en": "This is why stewardship and continued development of new classes are both needed. This resistance usually comes through mutations in Rv0678.",
+    "vi": "Đó là lý do cần cả quản lý sử dụng thuốc lẫn tiếp tục phát triển các nhóm thuốc mới. Kháng thuốc này thường qua đột biến ở Rv0678."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "A higher cure rate with a new drug",
-     "That four months of standard treatment was as effective as six in children with non-severe, smear-negative, drug-susceptible disease, improving adherence",
-     "That children need longer treatment",
-     "That linezolid can be removed"
+     "That adding a new drug raises the cure rate in children",
+     "That 4 months is as good as 6 in children with mild TB",
+     "That children need longer treatment than adults to stay well",
+     "That linezolid can be left out of regimens for children"
     ],
     "vi": [
-     "Tỷ lệ khỏi bệnh cao hơn nhờ một thuốc mới",
-     "Rằng bốn tháng điều trị chuẩn có hiệu quả tương đương sáu tháng ở trẻ em mắc lao không nặng, soi đờm âm tính, nhạy cảm thuốc, nhờ đó cải thiện tuân thủ điều trị",
-     "Rằng trẻ em cần điều trị dài hơn",
-     "Rằng có thể bỏ linezolid"
+     "Rằng thêm một thuốc mới làm tăng tỷ lệ khỏi bệnh ở trẻ em",
+     "Rằng 4 tháng tốt như 6 tháng ở trẻ em mắc lao không nặng",
+     "Rằng trẻ em cần điều trị dài hơn người lớn để không tái phát",
+     "Rằng có thể bỏ linezolid khỏi phác đồ điều trị cho trẻ em"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Shortening is a form of success distinct from raising the cure rate.",
-    "vi": "Rút ngắn điều trị là một dạng thành công khác với việc tăng tỷ lệ khỏi bệnh."
+    "en": "Shortening is a form of success distinct from raising the cure rate. This applies to drug-susceptible, smear-negative disease; the shorter course improves adherence.",
+    "vi": "Rút ngắn điều trị là một dạng thành công khác với việc tăng tỷ lệ khỏi bệnh. Kết quả này áp dụng cho lao nhạy cảm thuốc, soi đờm âm tính; phác đồ ngắn hơn giúp trẻ tuân thủ tốt hơn."
    }
   }
  ]

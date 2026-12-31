@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "It is given before other drugs",
-     "It is inactive until KatG activates it inside the bacterium",
-     "It is a precursor of rifampicin",
-     "It only works in children"
+     "It is given before the other drugs in the regimen",
+     "It becomes active only after KatG has activated it",
+     "It is a precursor used in making rifampicin",
+     "It works only for prevention and not for treatment"
     ],
     "vi": [
-     "Vì được dùng trước các thuốc khác",
-     "Vì chưa có hoạt tính cho đến khi KatG hoạt hóa nó bên trong vi khuẩn",
-     "Vì là tiền chất của rifampicin",
-     "Vì chỉ có tác dụng ở trẻ em"
+     "Vì được dùng trước các thuốc khác trong phác đồ",
+     "Vì chỉ có hoạt tính sau khi được KatG hoạt hóa",
+     "Vì là tiền chất dùng để tổng hợp rifampicin",
+     "Vì chỉ có tác dụng dự phòng, không điều trị được"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "It makes the bacterium grow faster",
-     "It blocks drug activation while preserving catalase activity, so the fitness cost is small",
-     "It is transmitted on a plasmid",
-     "It only occurs in lineage 2"
+     "The mutation makes the bacterium divide twice as fast",
+     "It blocks drug activation but keeps catalase activity",
+     "It passes from one bacterium to another on a plasmid",
+     "It occurs only in lineage 2, the most transmissible one"
     ],
     "vi": [
-     "Vì làm vi khuẩn phát triển nhanh hơn",
-     "Vì chặn bước hoạt hóa thuốc nhưng giữ hoạt tính catalase, nên ít thiệt hại cho khả năng sinh tồn",
-     "Vì được truyền qua plasmid",
-     "Vì chỉ xuất hiện ở dòng 2"
+     "Vì đột biến này làm vi khuẩn nhân lên nhanh gấp đôi",
+     "Vì chặn hoạt hóa thuốc mà vẫn giữ hoạt tính catalase",
+     "Vì được truyền giữa các vi khuẩn qua plasmid",
+     "Vì chỉ xuất hiện ở dòng 2, dòng lây lan mạnh nhất"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Losing KatG entirely would leave the bacterium defenceless against the oxidative burst; S315T avoids that trade-off.",
-    "vi": "Mất hoàn toàn KatG sẽ khiến vi khuẩn không chống đỡ được đợt bùng nổ oxy hóa; S315T tránh được sự đánh đổi đó."
+    "en": "Losing KatG entirely would leave the bacterium defenceless against the oxidative burst; S315T avoids that trade-off. The fitness cost is therefore small.",
+    "vi": "Mất hoàn toàn KatG sẽ khiến vi khuẩn không chống đỡ được đợt bùng nổ oxy hóa; S315T tránh được sự đánh đổi đó. Nhờ vậy vi khuẩn ít bị thiệt hại về khả năng sinh tồn."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Strains with katG mutations",
-     "Strains with inhA mutations",
-     "Both equally",
-     "Neither"
+     "Only katG-mutated strains",
+     "Only inhA-mutated strains",
+     "Both types equally well",
+     "Neither of the two types"
     ],
     "vi": [
-     "Chủng mang đột biến katG",
-     "Chủng mang đột biến inhA",
-     "Cả hai như nhau",
-     "Không chủng nào"
+     "Chỉ chủng có đột biến katG",
+     "Chỉ chủng có đột biến inhA",
+     "Cả hai loại chủng như nhau",
+     "Không loại chủng nào"
     ]
    },
    "answer": 1,
@@ -113,22 +113,22 @@
    },
    "options": {
     "en": [
-     "Isoniazid susceptibility is certain",
-     "Reassuring but weaker than the same result for rifampicin, since 10 to 15% of resistance is unexplained by katG and inhA",
-     "The test failed",
-     "The isolate must be retested by sequencing"
+     "Certainly susceptible, as all resistance mechanisms are known",
+     "Reassuring, but weaker than the same result for rifampicin",
+     "Of no value, because the genotypic test must have failed",
+     "Probably resistant, so isoniazid should be dropped at once"
     ],
     "vi": [
-     "Chắc chắn chủng còn nhạy isoniazid",
-     "Đáng tin nhưng kém chắc chắn hơn kết quả tương tự với rifampicin, vì 10 đến 15% trường hợp kháng thuốc không giải thích được bằng katG và inhA",
-     "Xét nghiệm đã thất bại",
-     "Phải giải trình tự lại chủng này"
+     "Chắc chắn nhạy, vì mọi cơ chế kháng isoniazid đều đã biết",
+     "Đáng tin, nhưng kém chắc chắn hơn kết quả với rifampicin",
+     "Không có giá trị, vì xét nghiệm kiểu gen đã thất bại",
+     "Có thể kháng ở mức cao, nên cần bỏ isoniazid khỏi phác đồ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Efflux and uncharacterised mechanisms account for part of the gap, so a negative isoniazid genotype carries less weight.",
-    "vi": "Bơm đẩy thuốc và các cơ chế chưa được mô tả giải thích một phần khoảng trống này, nên kết quả kiểu gen âm tính với isoniazid có giá trị thấp hơn."
+    "en": "Efflux and uncharacterised mechanisms account for part of the gap, so a negative isoniazid genotype carries less weight. About 10 to 15% of isoniazid resistance is not explained by katG and inhA.",
+    "vi": "Bơm đẩy thuốc và các cơ chế chưa được mô tả giải thích một phần khoảng trống này, nên kết quả kiểu gen âm tính với isoniazid có giá trị thấp hơn. Khoảng 10 đến 15% trường hợp kháng isoniazid không giải thích được bằng katG và inhA."
    }
   },
   {
@@ -139,16 +139,16 @@
    },
    "options": {
     "en": [
-     "It was not randomised",
-     "Only 16 slow acetylators took part, so the estimate is very imprecise",
-     "Patients did not take isoniazid",
-     "Liver injury was not measured"
+     "Patients were not randomly assigned to groups",
+     "Only 16 were slow acetylators, so it is imprecise",
+     "Patients in both groups did not take isoniazid",
+     "Liver injury was reported only by patients"
     ],
     "vi": [
-     "Thử nghiệm không phân nhóm ngẫu nhiên",
-     "Chỉ có 16 người acetyl hóa chậm, nên ước lượng rất kém chính xác",
-     "Người bệnh không dùng isoniazid",
-     "Tổn thương gan không được đo"
+     "Người bệnh không được phân nhóm ngẫu nhiên",
+     "Chỉ có 16 người acetyl hóa chậm, nên kém chính xác",
+     "Người bệnh ở cả hai nhóm không dùng isoniazid",
+     "Tổn thương gan chỉ do người bệnh tự báo cáo"
     ]
    },
    "answer": 1,

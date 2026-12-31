@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Substitutions spread evenly across the genome",
-     "Insertions and deletions, concentrated in homopolymers",
-     "Loss of the ends of the genome",
-     "Random dropout of entire genes"
+     "Base substitutions, spread evenly over the genome",
+     "Insertions and deletions, mostly in homopolymers",
+     "Lost sequence, always at the two ends of the genome",
+     "Loss of whole genes, occurring at random in each run"
     ],
     "vi": [
-     "Lỗi thay thế base rải đều khắp bộ gen",
+     "Lỗi thay thế base, rải đều khắp bộ gen",
      "Lỗi thêm và mất base, tập trung ở homopolymer",
-     "Mất hai đầu bộ gen",
-     "Mất ngẫu nhiên nguyên gene"
+     "Mất trình tự, luôn nằm ở hai đầu của bộ gen",
+     "Mất nguyên gene, xảy ra ngẫu nhiên ở mỗi lần chạy"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Long reads averaging 50 kb at 12-fold depth",
-     "Short reads at 60-fold depth",
-     "Long reads averaging 100 kb at 8-fold depth",
-     "Any run that produced an assembly"
+     "Long reads of 50 kb at 12-fold depth",
+     "Short reads of 150 bases at 60-fold depth",
+     "Long reads of 100 kb at 8-fold depth",
+     "Any run that produced a full assembly"
     ],
     "vi": [
      "Long read trung bình 50 kb, độ sâu 12 lần",
-     "Short read, độ sâu 60 lần",
+     "Short read 150 base, độ sâu 60 lần",
      "Long read trung bình 100 kb, độ sâu 8 lần",
-     "Bất kỳ lần chạy nào tạo ra được bản lắp ráp"
+     "Bất kỳ lần chạy nào lắp ráp được bộ gen"
     ]
    },
    "answer": 1,

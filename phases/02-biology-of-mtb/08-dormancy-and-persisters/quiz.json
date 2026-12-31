@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Two distinct stages of non-replicating persistence under gradual oxygen depletion",
-     "That M. tuberculosis forms spores",
-     "That hypoxia kills the bacterium immediately",
-     "That culture media are unnecessary"
+     "Two stages of non-replication as oxygen slowly falls",
+     "M. tuberculosis forms spores when starved of nutrients",
+     "Hypoxia kills the whole bacterial population at once",
+     "The bacterium can grow without any culture medium"
     ],
     "vi": [
-     "Hai giai đoạn tồn tại không nhân lên khác biệt khi oxy giảm từ từ",
-     "Rằng M. tuberculosis tạo bào tử",
-     "Rằng thiếu oxy giết vi khuẩn ngay lập tức",
-     "Rằng không cần môi trường nuôi cấy"
+     "Hai giai đoạn ngừng nhân lên khi oxy giảm dần",
+     "M. tuberculosis tạo bào tử khi thiếu dinh dưỡng",
+     "Thiếu oxy giết chết toàn bộ vi khuẩn ngay lập tức",
+     "Vi khuẩn mọc được mà không cần môi trường nuôi cấy"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Low oxygen together with low, non-toxic nitric oxide",
-     "High glucose",
-     "Isoniazid exposure",
-     "Acid pH alone"
+     "Low oxygen and non-toxic levels of nitric oxide",
+     "A high glucose concentration in the medium",
+     "Exposure to isoniazid at bactericidal levels",
+     "Acid pH alone, while oxygen remains plentiful"
     ],
     "vi": [
-     "Oxy thấp cùng với nitric oxide nồng độ thấp không độc",
-     "Glucose cao",
-     "Phơi nhiễm isoniazid",
-     "Chỉ riêng pH acid"
+     "Oxy thấp và nitric oxide ở nồng độ không độc",
+     "Nồng độ glucose cao trong môi trường nuôi cấy",
+     "Tiếp xúc với isoniazid ở nồng độ diệt khuẩn",
+     "pH acid đơn thuần, khi oxy vẫn đầy đủ"
     ]
    },
    "answer": 0,
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "80 to 99.99% in most samples",
-     "Under 1%",
-     "Exactly half",
-     "None"
+     "Under 1% in most samples",
+     "Exactly 50% in every sample",
+     "0%, as they were not needed"
     ],
     "vi": [
      "80 đến 99,99% ở phần lớn mẫu",
-     "Dưới 1%",
-     "Đúng một nửa",
-     "Không có"
+     "Dưới 1% ở phần lớn mẫu",
+     "Đúng 50% ở mọi mẫu",
+     "0%, không cần yếu tố này"
     ]
    },
    "answer": 0,
@@ -88,15 +88,15 @@
    "options": {
     "en": [
      "Tolerance is a physiological state with no resistance mutation",
-     "They are the same thing",
-     "Tolerance is always inherited",
-     "Resistance disappears after treatment"
+     "None; they are two names for exactly the same phenomenon",
+     "Tolerance is always inherited, whereas resistance is not",
+     "Resistance vanishes when drugs stop, whereas tolerance does not"
     ],
     "vi": [
-     "Dung nạp là một trạng thái sinh lý, không có đột biến kháng thuốc",
-     "Hai thứ là một",
-     "Dung nạp luôn di truyền",
-     "Kháng thuốc biến mất sau điều trị"
+     "Dung nạp là trạng thái sinh lý, không có đột biến kháng",
+     "Không khác nhau, chỉ là hai tên gọi của cùng hiện tượng",
+     "Dung nạp luôn di truyền, còn kháng thuốc thì không",
+     "Kháng thuốc tự mất khi ngừng thuốc, dung nạp thì không"
     ]
    },
    "answer": 0,
@@ -114,15 +114,15 @@
    "options": {
     "en": [
      "Non-growing but metabolically active bacilli",
-     "Rapidly dividing bacilli",
-     "Spore-forming bacilli",
-     "Extracellular bacilli only"
+     "Rapidly dividing and drug-resistant bacilli",
+     "Spore-forming bacilli in necrotic areas",
+     "Bacilli found only outside the cells"
     ],
     "vi": [
-     "Trực khuẩn không mọc nhưng còn hoạt động chuyển hóa",
-     "Trực khuẩn phân chia nhanh",
-     "Trực khuẩn tạo bào tử",
-     "Chỉ trực khuẩn ngoại bào"
+     "Trực khuẩn không mọc nhưng còn chuyển hóa",
+     "Trực khuẩn phân chia nhanh và kháng thuốc",
+     "Trực khuẩn tạo bào tử trong ổ hoại tử",
+     "Trực khuẩn chỉ nằm ngoài tế bào"
     ]
    },
    "answer": 0,

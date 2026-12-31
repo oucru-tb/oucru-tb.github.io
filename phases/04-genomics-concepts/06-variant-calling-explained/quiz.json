@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Single nucleotide substitutions",
-     "Structural variants such as a new IS6110 insertion",
-     "Synonymous changes",
-     "Changes in GC-poor regions"
+     "Single nucleotide changes in coding regions",
+     "Structural variants, such as a new IS6110",
+     "Synonymous changes that keep the amino acid",
+     "Changes in regions with a low GC content"
     ],
     "vi": [
-     "Thay thế đơn nucleotide",
-     "Biến thể cấu trúc như một đoạn chèn IS6110 mới",
-     "Thay đổi đồng nghĩa",
-     "Thay đổi ở vùng nghèo GC"
+     "Thay thế một nucleotide ở vùng mã hóa",
+     "Biến thể cấu trúc, như đoạn chèn IS6110 mới",
+     "Thay đổi đồng nghĩa không đổi acid amin",
+     "Thay đổi ở vùng có hàm lượng GC thấp"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The fraction is too high",
-     "One read in five is a single read; pure sequencing error gives the same picture",
-     "Depth 5 is excellent",
-     "Nothing, this is a normal call"
+     "A 20% fraction is too high for a real variant",
+     "Only one read supports it, just like a sequencing error",
+     "A depth of 5 is too high, so the caller reports too much",
+     "There is no problem, and this is a reliable call"
     ],
     "vi": [
-     "Tỷ lệ quá cao",
-     "Một phần năm của năm read là một read; lỗi giải trình tự thuần túy cũng cho hình ảnh y hệt",
-     "Độ sâu 5 là rất tốt",
-     "Không có gì, đây là lần gọi bình thường"
+     "Tỷ lệ 20% quá cao đối với một biến thể thật",
+     "Chỉ có một read ủng hộ, giống hệt lỗi giải trình tự",
+     "Độ sâu 5 lần quá cao nên công cụ gọi thừa biến thể",
+     "Không có vấn đề gì, đây là lần gọi đáng tin cậy"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is not in H37Rv",
-     "Resistance often arises by frameshift or deletion, the variants short reads call least reliably",
-     "It is too short to map",
-     "It is only relevant for rifampicin"
+     "katG is absent from H37Rv, so no reads can ever be mapped to it",
+     "It often mutates by indel, which short reads call poorly",
+     "katG is so short that almost no reads ever cover the gene",
+     "katG concerns only rifampicin, so it is often misread"
     ],
     "vi": [
-     "Nó không có trong H37Rv",
-     "Kháng thuốc thường phát sinh qua dịch khung hoặc mất đoạn, loại biến thể short read gọi kém tin cậy nhất",
-     "Nó quá ngắn để gióng",
-     "Nó chỉ liên quan tới rifampicin"
+     "katG không có trong H37Rv nên không thể map được read nào vào gene này",
+     "Kháng thuốc hay do indel, loại mà short read gọi kém",
+     "katG quá ngắn nên hầu như không có read nào phủ lên gene",
+     "katG chỉ liên quan tới rifampicin nên hay bị đọc nhầm"
     ]
    },
    "answer": 1,

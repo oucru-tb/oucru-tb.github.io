@@ -11,14 +11,14 @@
     "en": [
      "Time above MIC",
      "AUC/MIC",
-     "Trough concentration",
-     "Half-life alone"
+     "Trough level",
+     "Half-life"
     ],
     "vi": [
      "Thời gian trên MIC",
      "AUC/MIC",
      "Nồng độ đáy",
-     "Chỉ thời gian bán thải"
+     "Thời gian bán thải"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "They have higher isoniazid exposure",
-     "They have lower isoniazid exposure at the same dose",
-     "They cannot take rifampicin",
-     "They always develop hepatitis"
+     "Their isoniazid exposure is higher at the same dose",
+     "Their isoniazid exposure is lower at the same dose",
+     "They cannot take rifampicin due to an interaction",
+     "They always develop hepatitis at standard doses"
     ],
     "vi": [
-     "Họ có phơi nhiễm isoniazid cao hơn",
+     "Họ có phơi nhiễm isoniazid cao hơn ở cùng liều",
      "Họ có phơi nhiễm isoniazid thấp hơn ở cùng liều",
-     "Họ không dùng được rifampicin",
-     "Họ luôn bị viêm gan"
+     "Họ không dùng được rifampicin vì tương tác thuốc",
+     "Họ luôn bị viêm gan khi dùng isoniazid liều chuẩn"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Every patient at month 1",
-     "Slow culture conversion with good adherence and a fully susceptible strain",
-     "Any patient with a cough",
-     "Patients who dislike tablets"
+     "Every patient, at the end of the first month",
+     "Slow conversion with good adherence",
+     "Any patient who still coughs after two months",
+     "Patients who dislike taking many tablets a day"
     ],
     "vi": [
-     "Mọi người bệnh ở tháng 1",
-     "Chuyển âm chậm dù tuân thủ tốt và chủng còn nhạy hoàn toàn",
-     "Bất kỳ người bệnh nào còn ho",
-     "Người bệnh không thích uống viên"
+     "Mọi người bệnh, vào cuối tháng điều trị đầu tiên",
+     "Chuyển âm chậm dù tuân thủ tốt, chủng nhạy cảm",
+     "Bất kỳ người bệnh nào còn ho sau hai tháng",
+     "Người bệnh không thích uống nhiều viên mỗi ngày"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Reduced absorption, so increase the dose",
-     "Delayed absorption, which usually does not need a dose increase",
-     "Resistance",
-     "Laboratory error"
+     "Reduced absorption; increase the dose",
+     "Delayed absorption; dose is usually fine",
+     "Drug resistance; change the regimen",
+     "Laboratory error; discard the result"
     ],
     "vi": [
-     "Hấp thu giảm, nên tăng liều",
+     "Hấp thu giảm, nên cần tăng liều",
      "Hấp thu chậm, thường không cần tăng liều",
-     "Kháng thuốc",
-     "Lỗi phòng xét nghiệm"
+     "Kháng thuốc, nên cần đổi phác đồ",
+     "Lỗi phòng xét nghiệm, nên bỏ kết quả"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "They change every year",
-     "They come from observational data and modelling, not randomised trials of dose adjustment",
-     "They apply only to children",
-     "They are only valid for linezolid"
+     "They change every year with each new guideline",
+     "They come from observation, not randomised trials",
+     "They apply only to children under 15 years old",
+     "They are valid for linezolid and no other drug"
     ],
     "vi": [
-     "Chúng thay đổi mỗi năm",
-     "Chúng đến từ dữ liệu quan sát và mô hình, không từ thử nghiệm ngẫu nhiên về chỉnh liều",
-     "Chỉ áp dụng cho trẻ em",
-     "Chỉ đúng với linezolid"
+     "Chúng thay đổi mỗi năm theo từng hướng dẫn mới",
+     "Chúng dựa trên quan sát, không từ thử nghiệm ngẫu nhiên",
+     "Chúng chỉ áp dụng được cho trẻ em dưới 15 tuổi",
+     "Chúng chỉ đúng với linezolid, không với thuốc khác"
     ]
    },
    "answer": 1,

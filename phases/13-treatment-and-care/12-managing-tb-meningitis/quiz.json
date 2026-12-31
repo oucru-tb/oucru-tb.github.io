@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Improved survival",
-     "No overall survival benefit",
-     "Shorter treatment was possible",
-     "It replaced steroids"
+     "Survival improved at every stage of disease",
+     "There was no overall survival benefit",
+     "Treatment could be shortened to six months",
+     "It could take the place of corticosteroids"
     ],
     "vi": [
-     "Cải thiện sống còn",
+     "Sống còn cải thiện ở mọi giai đoạn bệnh",
      "Không có lợi ích sống còn nói chung",
-     "Có thể rút ngắn điều trị",
-     "Nó thay thế corticosteroid"
+     "Có thể rút ngắn điều trị xuống sáu tháng",
+     "Phác đồ mạnh thay thế được corticosteroid"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Drug resistance",
-     "Complications such as hydrocephalus, stroke or hyponatraemia",
-     "Stopping all drugs",
-     "A second infection"
+     "Drug resistance that calls for a new regimen",
+     "A complication such as hydrocephalus",
+     "Drug toxicity that means stopping all drugs",
+     "A second infection acquired in the hospital"
     ],
     "vi": [
-     "Kháng thuốc",
-     "Biến chứng như não úng thủy, đột quỵ hoặc hạ natri máu",
-     "Ngừng mọi thuốc",
-     "Một nhiễm trùng thứ hai"
+     "Vi khuẩn kháng thuốc, cần đổi phác đồ ngay",
+     "Biến chứng như não úng thủy, hạ natri máu",
+     "Độc tính của thuốc, cần ngừng mọi thuốc",
+     "Một nhiễm trùng thứ hai mắc trong bệnh viện"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Most early deterioration in TB meningitis is a complication of the inflammatory process, not drug failure.",
-    "vi": "Phần lớn các đợt xấu đi sớm trong Lao màng não là biến chứng của quá trình viêm, không phải thuốc thất bại."
+    "en": "Most early deterioration in TB meningitis is a complication of the inflammatory process, not drug failure. Stroke and hyponatraemia are also among these complications.",
+    "vi": "Phần lớn các đợt xấu đi sớm trong Lao màng não là biến chứng của quá trình viêm, không phải thuốc thất bại. Đột quỵ và hạ natri máu cũng nằm trong nhóm biến chứng này."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Start even earlier",
-     "Timing is cautious; early initiation has not shown benefit here",
-     "Antiretrovirals are contraindicated",
-     "Timing is identical"
+     "Start even earlier, within the first week",
+     "Be cautious, as starting early shows no benefit",
+     "Antiretrovirals are contraindicated in meningitis",
+     "The timing is identical to other forms of TB"
     ],
     "vi": [
-     "Bắt đầu còn sớm hơn",
-     "Thời điểm phải thận trọng; bắt đầu sớm chưa cho thấy lợi ích ở đây",
-     "Chống chỉ định thuốc kháng virus",
-     "Thời điểm giống hệt nhau"
+     "Bắt đầu còn sớm hơn, ngay trong tuần đầu tiên",
+     "Phải thận trọng, vì bắt đầu sớm chưa thấy lợi ích",
+     "Chống chỉ định thuốc kháng virus trong lao màng não",
+     "Thời điểm giống hệt như với các thể lao khác"
     ]
    },
    "answer": 1,

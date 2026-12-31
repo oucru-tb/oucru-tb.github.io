@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The laboratory rounds the number",
-     "MICs are measured on a doubling dilution series, so the value is one of the tested concentrations",
-     "0.3 is below the limit of detection",
-     "Only whole numbers are used"
+     "The laboratory always rounds results to the nearest integer",
+     "MICs come from a doubling dilution series, which skips 0.3",
+     "A value of 0.3 is below the detection limit of all assays",
+     "A level of 0.3 is too low to inhibit any bacterial strain"
     ],
     "vi": [
-     "Vì phòng xét nghiệm làm tròn số",
-     "Vì MIC được đo trên dãy pha loãng gấp đôi, nên giá trị là một trong các nồng độ đã thử",
-     "Vì 0,3 nằm dưới ngưỡng phát hiện",
-     "Vì chỉ dùng số nguyên"
+     "Phòng xét nghiệm luôn làm tròn kết quả tới số nguyên gần nhất",
+     "MIC đo trên dãy pha loãng gấp đôi, không có nồng độ 0,3",
+     "Giá trị 0,3 nằm dưới ngưỡng phát hiện của mọi xét nghiệm",
+     "Nồng độ 0,3 quá thấp để ức chế bất kỳ chủng vi khuẩn nào"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Whether treatment will fail",
-     "Whether the strain has changed from wild type",
-     "The safe dose for the patient",
-     "The critical concentration of the assay"
+     "Whether treatment will succeed or fail",
+     "Whether the strain differs from wild type",
+     "The safe dose of the drug for the patient",
+     "The drug level reached in the blood"
     ],
     "vi": [
-     "Điều trị có thất bại hay không",
-     "Chủng đã thay đổi so với hoang dại hay chưa",
-     "Liều an toàn cho người bệnh",
-     "Nồng độ tới hạn (critical concentration) của xét nghiệm"
+     "Người bệnh sẽ khỏi hay thất bại điều trị",
+     "Chủng đã khác chủng hoang dại hay chưa",
+     "Liều thuốc an toàn cho người bệnh",
+     "Nồng độ thuốc đạt được trong máu"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Cycloserine resistance is rare",
-     "A susceptible result for cycloserine on this plate does not exclude resistance",
-     "The plate should not be used at all",
-     "Cycloserine should always be given"
+     "Cycloserine resistance is rare and needs no testing",
+     "A susceptible result does not exclude resistance",
+     "The plate should not be used for any drug at all",
+     "A resistant result is usually a false positive"
     ],
     "vi": [
-     "Kháng cycloserine hiếm gặp",
-     "Kết quả nhạy cycloserine trên phiến này không loại trừ được kháng thuốc",
-     "Hoàn toàn không nên dùng phiến này",
-     "Luôn luôn nên dùng cycloserine"
+     "Kháng cycloserine hiếm gặp, nên không cần xét nghiệm",
+     "Kết quả nhạy trên phiến này không loại trừ được kháng",
+     "Không nên dùng phiến này cho bất kỳ thuốc nào",
+     "Kết quả kháng trên phiến này thường là dương tính giả"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It does not; both are resistant",
-     "The first may respond to a higher dose, the second will not",
-     "The second is a laboratory error",
-     "Only the first needs a regimen change"
+     "It does not matter, as both are reported as resistant",
+     "A higher dose may still work for the 1 µg/mL strain",
+     "The 8 µg/mL strain must be the result of a laboratory error",
+     "Only the patient with the 1 µg/mL strain needs a change"
     ],
     "vi": [
-     "Không quan trọng; cả hai đều kháng thuốc",
-     "Chủng thứ nhất có thể đáp ứng với liều cao hơn, chủng thứ hai thì không",
-     "Chủng thứ hai là lỗi xét nghiệm",
-     "Chỉ chủng thứ nhất cần đổi phác đồ"
+     "Không có ý nghĩa gì, vì cả hai đều được báo cáo là kháng",
+     "Liều cao hơn có thể có tác dụng với chủng 1 µg/mL",
+     "Chủng 8 µg/mL chắc chắn là kết quả của lỗi xét nghiệm",
+     "Chỉ người mang chủng 1 µg/mL mới cần đổi phác đồ"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "The isolates are fully susceptible",
-     "The measurement failed",
+     "All 50 isolates are fully susceptible to ethambutol",
+     "The measurement failed, as the two must always agree",
      "A cut-off of 4 µg/mL may miss low-level resistance",
-     "The mutations are unrelated to ethambutol"
+     "The mutations found are unrelated to ethambutol"
     ],
     "vi": [
-     "Các chủng này hoàn toàn nhạy thuốc",
-     "Phép đo bị lỗi",
-     "Ngưỡng 4 µg/mL có thể bỏ sót kháng mức thấp",
-     "Đột biến không liên quan đến ethambutol"
+     "Cả 50 chủng này đều hoàn toàn nhạy với ethambutol",
+     "Phép đo bị lỗi vì kiểu gen và kiểu hình phải trùng nhau",
+     "Ngưỡng 4 µg/mL có thể bỏ sót kháng thuốc mức thấp",
+     "Các đột biến tìm thấy không liên quan tới ethambutol"
     ]
    },
    "answer": 2,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Missing a pleural effusion",
-     "Reading old fibrotic scarring as active disease",
-     "Over-calling hilar nodes",
-     "Missing a miliary pattern"
+     "Missing a small pleural effusion",
+     "Reading old scarring as active disease",
+     "Mistaking hilar vessels for large nodes",
+     "Missing an early miliary pattern"
     ],
     "vi": [
-     "Bỏ sót tràn dịch màng phổi",
+     "Bỏ sót tràn dịch màng phổi lượng ít",
      "Đọc sẹo xơ cũ thành bệnh đang hoạt động",
-     "Đánh giá quá hạch rốn phổi",
-     "Bỏ sót hình ảnh kê"
+     "Nhầm mạch máu rốn phổi với hạch to",
+     "Bỏ sót hình ảnh kê ở giai đoạn sớm"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It is more reliable",
-     "It is often atypical or normal despite culture-positive TB",
-     "It always shows cavities",
-     "It always shows a miliary pattern"
+     "It is more reliable, as lesions are widespread",
+     "It is often atypical, or even normal",
+     "It always shows cavities in both upper lobes",
+     "It always shows a diffuse miliary pattern"
     ],
     "vi": [
-     "Nó đáng tin hơn",
-     "Nó thường không điển hình hoặc bình thường dù nuôi cấy dương tính",
-     "Nó luôn có hang",
-     "Nó luôn có hình ảnh kê"
+     "Nó đáng tin hơn, vì tổn thương thường lan rộng",
+     "Nó thường không điển hình hoặc bình thường",
+     "Nó luôn có hang ở thùy trên của cả hai phổi",
+     "Nó luôn có hình ảnh kê lan tỏa hai bên phổi"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "As a confirmatory diagnostic test",
-     "As a screening and triage tool in people aged 15 and over, with confirmatory testing after",
-     "As a replacement for molecular testing",
-     "As a tool for children only"
+     "A confirmatory test, enough to start treatment",
+     "A screening and triage tool from the age of 15",
+     "A replacement for molecular tests without Xpert",
+     "A tool only for children, who rarely give sputum"
     ],
     "vi": [
-     "Là test chẩn đoán khẳng định",
-     "Là công cụ sàng lọc và phân loại ở người từ 15 tuổi trở lên, sau đó vẫn phải làm test khẳng định",
-     "Là thứ thay thế cho test phân tử",
-     "Là công cụ chỉ dành cho trẻ em"
+     "Test chẩn đoán khẳng định, đủ để bắt đầu điều trị",
+     "Công cụ sàng lọc và phân loại ở người từ 15 tuổi",
+     "Thứ thay thế cho test phân tử ở nơi thiếu máy Xpert",
+     "Công cụ chỉ dành cho trẻ em, nhóm khó lấy được đờm"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "It can take the place of human reading for triage where readers are scarce, but everyone above threshold still needs a molecular test.",
-    "vi": "Nó có thể thay người đọc trong khâu phân loại ở nơi thiếu người đọc, nhưng mọi người trên ngưỡng vẫn cần test phân tử."
+    "en": "It can take the place of human reading for triage where readers are scarce, but everyone above threshold still needs a molecular test. Confirmatory testing is still needed afterwards.",
+    "vi": "Nó có thể thay người đọc trong khâu phân loại ở nơi thiếu người đọc, nhưng mọi người trên ngưỡng vẫn cần test phân tử. Sau đó vẫn phải làm test khẳng định."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Sensitivity rises",
-     "Fewer people are referred for confirmatory testing, and more cases are missed",
-     "Specificity falls",
-     "Nothing changes"
+     "Sensitivity rises, so fewer cases are missed",
+     "Fewer people are tested, but more cases are missed",
+     "Specificity falls, so false positives increase",
+     "Nothing changes, as the software recalibrates itself"
     ],
     "vi": [
-     "Độ nhạy tăng",
-     "Ít người được chuyển làm test khẳng định hơn, và nhiều ca bị bỏ sót hơn",
-     "Độ đặc hiệu giảm",
-     "Không có gì thay đổi"
+     "Độ nhạy tăng, nên bỏ sót ít ca bệnh hơn",
+     "Ít người phải làm test hơn, nhưng bỏ sót nhiều hơn",
+     "Độ đặc hiệu giảm, nên có nhiều dương tính giả hơn",
+     "Không có gì thay đổi, vì phần mềm tự hiệu chỉnh"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Upper lobe cavitation",
-     "Hilar or mediastinal lymphadenopathy",
+     "Cavitation in the upper lobes",
+     "Hilar or mediastinal nodes",
      "Bilateral pleural effusions",
-     "Apical fibrosis"
+     "Fibrosis at the lung apices"
     ],
     "vi": [
-     "Hang thùy trên",
+     "Hang ở thùy trên",
      "Hạch rốn phổi hoặc trung thất",
      "Tràn dịch màng phổi hai bên",
-     "Xơ hóa vùng đỉnh"
+     "Xơ hóa ở vùng đỉnh phổi"
     ]
    },
    "answer": 1,

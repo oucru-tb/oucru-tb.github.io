@@ -11,14 +11,14 @@
     "en": [
      "Low risk",
      "Moderate risk",
-     "High risk (TB-containment)",
-     "It depends on the number of specimens per day"
+     "High risk",
+     "Cannot be ranked"
     ],
     "vi": [
      "Nguy cơ thấp",
-     "Nguy cơ trung bình",
-     "Nguy cơ phòng lưu giữ lao (cao)",
-     "Tùy số lượng bệnh phẩm mỗi ngày"
+     "Nguy cơ vừa",
+     "Nguy cơ cao",
+     "Chưa xếp loại được"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Cultured bacteria are more virulent",
-     "A positive culture holds far more bacilli, and the manipulations involved aerosolise them",
-     "Culture media are corrosive",
+     "Cultured bacteria are more virulent than those in sputum",
+     "A positive tube holds far more bacilli and yields aerosol",
+     "Culture media are corrosive and cause burns when spilt",
      "Cultures are usually handled by less experienced staff"
     ],
     "vi": [
-     "Vi khuẩn nuôi cấy độc lực cao hơn",
-     "Ống nuôi cấy dương tính chứa nhiều vi khuẩn hơn rất nhiều, và các thao tác liên quan làm chúng bay thành aerosol",
-     "Môi trường nuôi cấy có tính ăn mòn",
-     "Nuôi cấy thường do nhân viên ít kinh nghiệm xử lý"
+     "Vi khuẩn nuôi cấy có độc lực cao hơn vi khuẩn trong đờm",
+     "Ống dương tính chứa nhiều vi khuẩn hơn và dễ tạo aerosol",
+     "Môi trường nuôi cấy có tính ăn mòn và gây bỏng khi bắn ra",
+     "Nuôi cấy thường do nhân viên ít kinh nghiệm hơn thực hiện"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "First: it is the most reliable protection",
-     "Second, after engineering controls",
-     "Last: it protects one person and only if worn correctly",
-     "It is not part of the hierarchy"
+     "First: it is the most reliable form of protection",
+     "Second: it comes right after engineering controls",
+     "Last: it protects one person, if worn correctly",
+     "Nowhere: it is personal equipment and not a control"
     ],
     "vi": [
      "Đầu tiên: đây là biện pháp bảo vệ đáng tin cậy nhất",
-     "Thứ hai, sau kiểm soát kỹ thuật",
-     "Cuối cùng: nó chỉ bảo vệ một người và chỉ khi đeo đúng cách",
-     "Nó không thuộc thứ bậc này"
+     "Thứ hai: ngay sau các biện pháp kiểm soát kỹ thuật",
+     "Cuối cùng: chỉ bảo vệ một người, nếu đeo đúng cách",
+     "Không thuộc thứ bậc này: nó chỉ là trang bị cá nhân"
     ]
    },
    "answer": 2,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Nothing: the cabinet handles it",
-     "The aerosol generated has not had time to settle; wait 15 to 20 minutes",
-     "Vortexing is never allowed",
-     "The tube should have been opened outside the cabinet"
+     "Nothing: the cabinet removes aerosol immediately",
+     "Aerosol has not settled; wait 15 to 20 minutes",
+     "Vortexing a TB specimen is never allowed",
+     "The tube should be opened outside the cabinet"
     ],
     "vi": [
-     "Không sai: tủ an toàn xử lý được",
-     "Aerosol vừa sinh ra chưa kịp lắng; cần chờ 15 đến 20 phút",
-     "Không bao giờ được vortex",
-     "Lẽ ra phải mở ống bên ngoài tủ"
+     "Không sai: tủ an toàn hút hết aerosol ngay lập tức",
+     "Aerosol chưa kịp lắng; cần chờ 15 đến 20 phút",
+     "Không bao giờ được vortex bệnh phẩm nghi lao",
+     "Lẽ ra phải mở ống ở bên ngoài tủ an toàn"
     ]
    },
    "answer": 1,

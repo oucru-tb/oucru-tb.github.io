@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "A mobile insertion sequence specific to the MTBC",
-     "A resistance gene",
-     "A ribosomal RNA gene",
+     "A mobile insertion sequence unique to MTBC",
+     "A resistance gene on the chromosome",
+     "A ribosomal RNA gene used to identify species",
      "A plasmid carried by M. tuberculosis"
     ],
     "vi": [
-     "Một trình tự chèn di động chỉ có ở MTBC",
-     "Một gene kháng thuốc",
-     "Một gene RNA ribosome",
-     "Một plasmid mà M. tuberculosis mang"
+     "Trình tự chèn di động chỉ có ở MTBC",
+     "Gene kháng thuốc nằm trên nhiễm sắc thể",
+     "Gene RNA ribosome dùng để định danh loài",
+     "Plasmid mà vi khuẩn lao mang theo"
     ]
    },
    "answer": 0,
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "Unrelated strains can share a pattern by chance",
-     "The stain does not work",
-     "PCR fails below six copies",
-     "Low-copy strains are always NTM"
+     "The stain does not work when there are few bands",
+     "The PCR step fails when there are under six copies",
+     "Strains with few copies are always NTM, not TB"
     ],
     "vi": [
-     "Các chủng không liên quan có thể trùng mẫu hình do ngẫu nhiên",
-     "Thuốc nhuộm không hoạt động",
-     "PCR hỏng khi dưới sáu bản sao",
-     "Chủng ít bản sao luôn là NTM"
+     "Các chủng không liên quan có thể tình cờ trùng mẫu",
+     "Thuốc nhuộm không bắt màu khi có ít băng",
+     "Phản ứng PCR hỏng khi có dưới sáu bản sao",
+     "Chủng có ít bản sao đều là NTM chứ không phải lao"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "A 24-locus set, with a 15-locus subset carrying most of the resolution",
-     "Abandoning PCR-based typing",
-     "Using IS6110 alone",
-     "A 43-spacer spoligotype"
+     "A 24-locus set, of which 15 give most of the resolution",
+     "Dropping PCR-based typing in favour of whole-genome sequencing",
+     "Using IS6110 RFLP alone as the only standard method",
+     "Using 43-spacer spoligotypes instead of counting repeats"
     ],
     "vi": [
-     "Bộ 24 locus, với bộ con 15 locus giữ phần lớn khả năng phân biệt",
-     "Từ bỏ định type dựa trên PCR",
-     "Chỉ dùng IS6110",
-     "Spoligotype 43 spacer"
+     "Bộ 24 locus, trong đó 15 locus đủ cho phần lớn việc phân biệt",
+     "Bỏ định type bằng PCR và chuyển sang giải trình tự toàn bộ",
+     "Chỉ dùng IS6110 RFLP làm phương pháp chuẩn duy nhất",
+     "Dùng spoligotype 43 spacer thay cho việc đếm số lần lặp"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "No, insertions can change expression of neighbouring genes",
-     "Yes, it never affects phenotype",
-     "Yes, it only sits in intergenic deserts",
-     "No, it codes for a toxin"
+     "No, it can change expression of nearby genes",
+     "Yes, it has never been seen to affect phenotype",
+     "Yes, it inserts only into gaps between genes",
+     "No, it codes for a toxin that kills macrophages"
     ],
     "vi": [
-     "Không, các đoạn chèn có thể làm đổi biểu hiện của gene lân cận",
-     "Có, nó không bao giờ ảnh hưởng kiểu hình",
-     "Có, nó chỉ nằm ở vùng trống giữa các gene",
-     "Không, nó mã hóa một độc tố"
+     "Không, nó có thể đổi biểu hiện của gene lân cận",
+     "Có, vì chưa bao giờ thấy nó ảnh hưởng kiểu hình",
+     "Có, vì nó chỉ chèn vào vùng trống giữa các gene",
+     "Không, vì nó mã hóa một độc tố giết đại thực bào"
     ]
    },
    "answer": 0,

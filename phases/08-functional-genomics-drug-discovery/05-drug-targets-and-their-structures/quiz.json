@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "It has no human homologue at all",
-     "Drugs acting on it disrupt cell wall integrity without having to enter the cytoplasm, avoiding the permeability barrier",
-     "It is the most abundant protein",
-     "It is outside the bacterium"
+     "It has no human homologue, so its inhibitors are never toxic",
+     "Drugs can act on it without having to enter the cytoplasm",
+     "It is the most abundant protein, so drugs bind it easily",
+     "It lies outside the bacterium, free in the infected tissue"
     ],
     "vi": [
-     "Vì hoàn toàn không có protein tương đồng ở người",
-     "Vì thuốc tác động lên nó phá vỡ tính toàn vẹn vách tế bào mà không cần vào bào tương, nhờ đó né được hàng rào thấm",
-     "Vì đây là protein có nhiều nhất",
-     "Vì nó nằm ngoài vi khuẩn"
+     "Nó không có protein tương đồng ở người nên thuốc không độc",
+     "Thuốc tác động lên nó mà không cần vào tới bào tương",
+     "Nó là protein có nhiều nhất nên thuốc dễ gắn vào",
+     "Nó nằm bên ngoài vi khuẩn, tự do trong mô bị nhiễm"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "They are mutation hotspots by chance",
-     "They line the rifampicin binding pocket, so changing them abolishes binding while the enzyme still works",
-     "They are outside the gene",
-     "They affect drug efflux"
+     "They are mutation hotspots that formed purely by chance",
+     "They line the rifampicin pocket, and the enzyme still works",
+     "They lie outside the gene, so changes there do no harm",
+     "They control the pump that removes rifampicin from the cell"
     ],
     "vi": [
-     "Vì tình cờ là điểm nóng đột biến",
-     "Vì chúng tạo thành thành túi gắn rifampicin, nên thay đổi chúng làm mất khả năng gắn thuốc trong khi enzyme vẫn hoạt động",
-     "Vì nằm ngoài gen",
-     "Vì ảnh hưởng đến bơm đẩy thuốc"
+     "Đó là các điểm nóng đột biến hình thành do ngẫu nhiên",
+     "Đó là nơi rifampicin gắn vào, và enzyme vẫn hoạt động",
+     "Đó là các vị trí nằm ngoài gen nên không gây hại",
+     "Đó là nơi điều khiển bơm đẩy rifampicin khỏi tế bào"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Cell wall synthesis; that the envelope can be breached",
-     "Energy metabolism, by inhibiting ATP synthase; that this step is not redundant",
+     "Cell wall synthesis; that drugs can cross the envelope",
+     "Energy metabolism; that this step has no backup",
      "Nucleic acid replication; that gyrase is essential",
-     "Protein synthesis"
+     "Protein synthesis; that the ribosome is vulnerable"
     ],
     "vi": [
-     "Tổng hợp vách tế bào; cho thấy có thể xuyên qua lớp vỏ",
-     "Chuyển hóa năng lượng, bằng cách ức chế ATP synthase; cho thấy bước này không có dự phòng chức năng",
-     "Sao chép acid nucleic; cho thấy gyrase là thiết yếu",
-     "Tổng hợp protein"
+     "Tổng hợp vách tế bào; cho thấy thuốc xuyên được lớp vỏ",
+     "Chuyển hóa năng lượng; cho thấy bước này không có dự phòng",
+     "Sao chép acid nucleic; cho thấy gyrase là enzyme thiết yếu",
+     "Tổng hợp protein; cho thấy ribosome dễ bị thuốc tấn công"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Redundancy is the reason many fully inhibited targets have no effect, so a drug that works tells you the step has no alternative.",
-    "vi": "Dự phòng chức năng là lý do nhiều đích bị ức chế hoàn toàn mà không có tác dụng, nên một thuốc có hiệu lực cho thấy bước đó không có đường thay thế."
+    "en": "Redundancy is the reason many fully inhibited targets have no effect, so a drug that works tells you the step has no alternative. Bedaquiline inhibits ATP synthase.",
+    "vi": "Dự phòng chức năng là lý do nhiều đích bị ức chế hoàn toàn mà không có tác dụng, nên một thuốc có hiệu lực cho thấy bước đó không có đường thay thế. Bedaquiline ức chế ATP synthase."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "That the protein is a good drug target",
-     "Essentiality under one condition only; vulnerability, redundancy, pocket and reachability all remain to be checked",
-     "That no resistance can arise",
-     "That the compound will work"
+     "That the protein is a good target for a new drug",
+     "That the gene is essential under one condition only",
+     "That resistance to drugs against it cannot arise",
+     "That a compound inhibiting it will work in patients"
     ],
     "vi": [
-     "Rằng protein đó là đích tác dụng tốt",
-     "Chỉ xác lập tính thiết yếu trong một điều kiện; mức dễ tổn thương, dự phòng chức năng, túi gắn và khả năng tiếp cận đều còn phải kiểm tra",
-     "Rằng không thể phát sinh kháng thuốc",
-     "Rằng hợp chất sẽ có hiệu lực"
+     "Rằng protein đó là đích tác dụng tốt cho thuốc mới",
+     "Rằng gen đó thiết yếu trong một điều kiện nhất định",
+     "Rằng vi khuẩn không thể kháng thuốc nhắm vào đích đó",
+     "Rằng hợp chất ức chế nó sẽ có hiệu lực ở người bệnh"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Knockout lethality is the first of six filters, not a conclusion.",
-    "vi": "Chết khi xóa gen là bộ lọc đầu tiên trong sáu bộ lọc, không phải một kết luận."
+    "en": "Knockout lethality is the first of six filters, not a conclusion. Vulnerability, redundancy, a binding pocket and reachability all remain to be checked.",
+    "vi": "Chết khi xóa gen là bộ lọc đầu tiên trong sáu bộ lọc, không phải một kết luận. Mức dễ tổn thương, dự phòng chức năng, túi gắn và khả năng tiếp cận vẫn phải kiểm tra."
    }
   }
  ]

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "SITVIT",
+     "SITVIT2",
      "TB Portals",
      "SpoTyping",
-     "A sequence read archive"
+     "Sequence Read Archive"
     ],
     "vi": [
-     "SITVIT",
+     "SITVIT2",
      "TB Portals",
      "SpoTyping",
-     "Một kho lưu trữ dữ liệu đọc"
+     "Sequence Read Archive"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Whether a patient is infectious",
-     "Whether the type you are looking at is locally novel or globally common",
-     "Which drug to use",
-     "The patient's outcome"
+     "Whether this patient is infecting other people now",
+     "Whether this strain type is rare or globally common",
+     "Which drugs should be chosen for this patient",
+     "Whether this patient will be cured or fail treatment"
     ],
     "vi": [
-     "Người bệnh có khả năng lây không",
-     "Kiểu bạn đang nhìn là mới ở địa phương hay phổ biến trên toàn cầu",
-     "Nên dùng thuốc nào",
-     "Kết cục của người bệnh"
+     "Người bệnh này có đang lây cho người khác hay không",
+     "Kiểu chủng này hiếm hay phổ biến trên toàn cầu",
+     "Thuốc nào nên được chọn cho người bệnh này",
+     "Người bệnh này sẽ khỏi hay thất bại điều trị"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "To cite it correctly",
-     "Because a referral-laboratory collection is enriched for resistance and unusual strains, and reuse inherits that bias",
-     "Because of copyright",
-     "Because the files may be corrupted"
+     "To cite its name and year of publication correctly",
+     "Its sampling frame passes its bias on to your results",
+     "Most public collections are protected by copyright",
+     "Files downloaded from public archives are often corrupted"
     ],
     "vi": [
-     "Để trích dẫn cho đúng",
-     "Vì bộ sưu tập của phòng xét nghiệm tuyến cuối giàu chủng kháng thuốc và chủng bất thường, và dùng lại là thừa hưởng luôn sai lệch đó",
-     "Vì vấn đề bản quyền",
-     "Vì tệp có thể bị hỏng"
+     "Để trích dẫn đúng tên và năm công bố của bộ sưu tập",
+     "Vì cách lấy mẫu của nó tạo ra sai lệch cho kết quả mới",
+     "Vì phần lớn bộ dữ liệu công khai bị giữ bản quyền",
+     "Vì tệp tải về từ kho công khai thường bị hỏng"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Surveillance, referral, outbreak and research collections have different sampling frames.",
-    "vi": "Bộ sưu tập từ giám sát, tuyến cuối, vụ dịch và nghiên cứu có khung lấy mẫu khác nhau."
+    "en": "Surveillance, referral, outbreak and research collections have different sampling frames. For example, referral-laboratory collections are enriched for resistant strains.",
+    "vi": "Bộ sưu tập từ giám sát, tuyến cuối, vụ dịch và nghiên cứu có khung lấy mẫu khác nhau. Ví dụ, bộ sưu tập của phòng xét nghiệm tuyến cuối thường giàu chủng kháng thuốc."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "It confers susceptibility",
-     "It may be genuinely rare, merely uncurated, or an artefact; the report says uncertain and a phenotypic test follows",
-     "It confers resistance",
-     "The catalogue is wrong"
+     "The strain is susceptible; the report states no resistance",
+     "Its meaning is uncertain; say so and test the phenotype",
+     "The strain is resistant; the report advises a new regimen",
+     "The catalogue is wrong; the report should use another one"
     ],
     "vi": [
-     "Nghĩa là còn nhạy cảm",
-     "Có thể thực sự hiếm, có thể chỉ là chưa được biên soạn, hoặc là sai sót kỹ thuật; phiếu kết quả ghi là chưa rõ và tiếp theo làm xét nghiệm kiểu hình",
-     "Nghĩa là kháng thuốc",
-     "Nghĩa là danh mục sai"
+     "Chủng nhạy cảm; phiếu kết quả ghi là không có kháng thuốc",
+     "Ý nghĩa chưa rõ; ghi như vậy và làm xét nghiệm kiểu hình",
+     "Chủng kháng thuốc; phiếu kết quả khuyến cáo đổi phác đồ",
+     "Danh mục sai; phiếu kết quả nên dựa vào danh mục khác"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Absence from a database is not absence from the world; it may never have been sequenced in that setting.",
-    "vi": "Không có trong cơ sở dữ liệu không có nghĩa là không tồn tại; có thể nó chưa từng được giải trình tự ở nơi đó."
+    "en": "Absence from a database is not absence from the world; it may never have been sequenced in that setting. The variant may be genuinely rare, not yet curated, or an artefact.",
+    "vi": "Không có trong cơ sở dữ liệu không có nghĩa là không tồn tại; có thể nó chưa từng được giải trình tự ở nơi đó. Biến thể có thể thực sự hiếm, chưa được biên soạn, hoặc là sai sót kỹ thuật."
    }
   }
  ]

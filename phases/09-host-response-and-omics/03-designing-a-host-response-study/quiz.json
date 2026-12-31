@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Blood donors are too young",
-     "The comparison does not match the clinical question, which is distinguishing TB from other causes of the same symptoms",
-     "Donors have been screened for HIV",
-     "Donor blood is anticoagulated"
+     "Blood donors are usually much younger than TB patients",
+     "The clinical question is TB versus other illness, not health",
+     "Donors are screened for HIV, so they cannot serve as controls",
+     "Donor blood holds an anticoagulant that destroys its RNA"
     ],
     "vi": [
-     "Người hiến máu quá trẻ",
-     "So sánh này không khớp câu hỏi lâm sàng, vốn là phân biệt lao với các nguyên nhân khác gây cùng triệu chứng",
-     "Người hiến máu đã được sàng lọc HIV",
-     "Máu hiến đã chống đông"
+     "Người hiến máu thường trẻ hơn người bệnh lao nhiều tuổi",
+     "Câu hỏi lâm sàng là phân biệt lao với bệnh khác, không phải với người khỏe",
+     "Người hiến máu đã được sàng lọc HIV nên quá khỏe mạnh để làm nhóm chứng",
+     "Máu hiến có chất chống đông làm hỏng toàn bộ RNA trong mẫu"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It is valid after ComBat correction",
-     "Disease and batch are confounded, so the signature cannot be attributed to disease",
-     "It is valid if the batches used the same reagent lot",
-     "It only needs a larger sample size"
+     "It is valid once ComBat has corrected the batch effect",
+     "Disease and batch are confounded, so it proves nothing",
+     "It is valid if both runs used the same reagent lot",
+     "It will be valid once more samples are added to both runs"
     ],
     "vi": [
-     "Nó hợp lệ sau khi hiệu chỉnh bằng ComBat",
-     "Bệnh và lô gây nhiễu cho nhau, nên không thể quy chữ ký đó cho bệnh",
-     "Nó hợp lệ nếu hai lô dùng cùng lô hóa chất",
-     "Chỉ cần tăng cỡ mẫu là đủ"
+     "Nó hợp lệ sau khi hiệu chỉnh hiệu ứng lô bằng ComBat",
+     "Bệnh và lô gây nhiễu cho nhau, nên không quy được cho bệnh",
+     "Nó hợp lệ nếu hai lần chạy dùng cùng một lô hóa chất",
+     "Nó sẽ hợp lệ khi có thêm nhiều mẫu ở cả hai lần chạy máy"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is cheaper",
-     "Each person serves as their own control, removing between-person variation",
-     "It needs fewer time points",
-     "It avoids the need for ethics approval"
+     "It costs less, as only one group has to be recruited",
+     "Each person is their own control, removing variation",
+     "It needs fewer time points than a cross-sectional study",
+     "It needs no ethics approval for the later samples"
     ],
     "vi": [
-     "Rẻ hơn",
-     "Mỗi người tự làm chứng cho chính mình, loại bỏ biến thiên giữa các cá thể",
-     "Cần ít thời điểm lấy mẫu hơn",
-     "Tránh được việc phải xin phê duyệt đạo đức"
+     "Chi phí thấp hơn vì chỉ cần tuyển một nhóm người bệnh",
+     "Mỗi người tự làm chứng cho mình, loại bỏ khác biệt cá thể",
+     "Cần ít thời điểm lấy mẫu hơn so với nghiên cứu cắt ngang",
+     "Không phải xin phê duyệt đạo đức cho lần lấy mẫu sau"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The external data were mislabelled",
-     "The model learned site-specific features, including technical ones, rather than generalisable biology",
-     "The external cohort was too large",
-     "AUC is not a valid measure"
+     "Most samples in the external data were mislabelled",
+     "The model learned features specific to its own site",
+     "The external cohort was so large that it hid the signal",
+     "AUC is not a valid measure for external data"
     ],
     "vi": [
-     "Dữ liệu ngoại bị gán nhãn sai",
-     "Mô hình đã học các đặc trưng riêng của điểm nghiên cứu, gồm cả yếu tố kỹ thuật, chứ không phải sinh học khái quát hóa được",
-     "Đoàn hệ ngoại quá lớn",
-     "AUC không phải thước đo hợp lệ"
+     "Dữ liệu ngoại bị gán nhãn sai ở phần lớn các mẫu",
+     "Mô hình đã học đặc trưng riêng của điểm nghiên cứu",
+     "Đoàn hệ ngoại quá lớn nên làm loãng tín hiệu thật",
+     "AUC không phải là thước đo hợp lệ cho dữ liệu ngoại"
     ]
    },
    "answer": 1,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Read it",
-     "Cite it without resolving it yourself in PubMed",
-     "Search for it",
-     "Share it with a colleague after checking"
+     "Read its abstract before reading the full text",
+     "Cite it before checking it yourself in PubMed",
+     "Search PubMed for it by author and year",
+     "Share it with a colleague after checking it"
     ],
     "vi": [
-     "Đọc nó",
-     "Trích dẫn mà chưa tự tra lại trên PubMed",
-     "Tìm kiếm nó",
-     "Chia sẻ với đồng nghiệp sau khi đã kiểm tra"
+     "Đọc phần tóm tắt trước khi đọc toàn văn",
+     "Trích dẫn khi chưa tự tra lại trên PubMed",
+     "Tìm nó trên PubMed bằng tên tác giả và năm",
+     "Gửi cho đồng nghiệp sau khi đã kiểm tra"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Guidelines are secret",
-     "Training data has a cutoff and TB guidance changes faster",
-     "Models cannot read tables",
-     "Guidelines are too long"
+     "Guidelines are confidential, so models never see them",
+     "Training data has a cutoff, and guidance changes fast",
+     "Guidelines use many tables, which models cannot read",
+     "Guidelines are too long, so models learn only the start"
     ],
     "vi": [
-     "Vì hướng dẫn là tài liệu mật",
-     "Vì dữ liệu huấn luyện có mốc cắt còn hướng dẫn về lao thay đổi nhanh hơn",
-     "Vì mô hình không đọc được bảng",
-     "Vì hướng dẫn quá dài"
+     "Hướng dẫn là tài liệu mật nên mô hình không được đọc",
+     "Dữ liệu huấn luyện có mốc cắt, còn hướng dẫn đổi nhanh",
+     "Hướng dẫn có nhiều bảng mà mô hình không đọc được",
+     "Hướng dẫn quá dài nên mô hình chỉ học phần mở đầu"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "'Just give me the answer'",
-     "'What is the strongest argument that this conclusion is wrong?'",
-     "'Make it shorter'",
-     "'Are you sure?'"
+     "'Give me the shortest answer, with no explanation at all'",
+     "'What is the strongest argument against this conclusion?'",
+     "'Can you rewrite this so that it is shorter and clearer?'",
+     "'Are you completely sure about the answer you gave?'"
     ],
     "vi": [
-     "'Cho tôi đáp án thôi'",
+     "'Cho tôi đáp án ngắn nhất, không cần giải thích gì thêm'",
      "'Lập luận mạnh nhất cho rằng kết luận này sai là gì?'",
-     "'Viết ngắn lại'",
-     "'Bạn có chắc không?'"
+     "'Viết lại phần này ngắn hơn và dễ đọc hơn được không?'",
+     "'Bạn có chắc chắn hoàn toàn về câu trả lời này không?'"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Clinical questions",
+     "General clinical questions",
      "Identifiable patient data",
-     "Terminology questions",
+     "Questions about terminology",
      "Requests for practice questions"
     ],
     "vi": [
-     "Câu hỏi lâm sàng",
-     "Dữ liệu định danh được của người bệnh",
-     "Câu hỏi về thuật ngữ",
-     "Yêu cầu tạo câu hỏi luyện tập"
+     "Câu hỏi lâm sàng ở mức khái quát",
+     "Dữ liệu định danh của người bệnh",
+     "Câu hỏi về nghĩa của thuật ngữ",
+     "Yêu cầu soạn câu hỏi luyện tập"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Follow it",
-     "Check lesson 13-06 and the current Module 4 guidance before acting",
-     "Stop using models",
-     "Ask the model again"
+     "Follow it, because BPaLM is a WHO-recommended regimen",
+     "Check lesson 13-06 and the current Module 4 first",
+     "Stop using models for every question on treatment",
+     "Ask the model again and follow it if it repeats itself"
     ],
     "vi": [
-     "Làm theo",
-     "Kiểm tra bài 13-06 và hướng dẫn Mô-đun 4 hiện hành trước khi hành động",
-     "Ngừng dùng mô hình",
-     "Hỏi lại mô hình"
+     "Làm theo, vì BPaLM là phác đồ được WHO khuyến cáo",
+     "Kiểm tra bài 13-06 và Mô-đun 4 hiện hành trước đã",
+     "Ngừng dùng mô hình cho mọi câu hỏi về điều trị",
+     "Hỏi lại mô hình và làm theo nếu câu trả lời không đổi"
     ]
    },
    "answer": 1,

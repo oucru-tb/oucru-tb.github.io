@@ -149,7 +149,7 @@ On this table Ultra is better. But the table holds only if all 1,000 people are 
 ```quiz
 [
  {"q": "A test with 90% sensitivity and 98% specificity is used where prevalence is 1%. Roughly what is the PPV?", "options": ["About 98%", "About 90%", "About 30%", "About 1%"], "answer": 2, "explain": "Per 10,000 people: 90 true positives and about 198 false positives, so PPV ≈ 90/288 ≈ 31%."},
- {"q": "Which value is least affected by prevalence?", "options": ["PPV", "NPV", "Specificity", "Number of false positives"], "answer": 2, "explain": "Specificity is a property of the test among people without disease."}
+ {"q": "Which value is least affected by prevalence?", "options": ["Positive predictive value", "Negative predictive value", "Specificity", "Number of false positives"], "answer": 2, "explain": "Specificity is a property of the test among people without disease."}
 ]
 ```
 

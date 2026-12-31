@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Final",
+     "Reviewed and in its final form",
      "Written but not yet reviewed",
-     "Not written",
-     "Only in English"
+     "Listed but not yet written",
+     "Available only in English"
     ],
     "vi": [
-     "Bản cuối",
+     "Đã duyệt xong và là bản cuối",
      "Đã viết nhưng chưa được duyệt",
-     "Chưa viết",
-     "Chỉ có tiếng Anh"
+     "Mới có tên, chưa viết nội dung",
+     "Mới có bản tiếng Anh"
     ]
    },
    "answer": 1,

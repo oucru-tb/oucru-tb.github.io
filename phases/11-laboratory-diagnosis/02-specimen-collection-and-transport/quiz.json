@@ -9,15 +9,15 @@
    },
    "options": {
     "en": [
-     "It is clear and watery",
-     "It is mucoid or mucopurulent and at least a few millilitres",
-     "It was collected in the afternoon",
-     "It arrived warm"
+     "It is clear, watery and over 10 mL",
+     "It is mucoid or mucopurulent, a few mL",
+     "It was collected in the afternoon after food",
+     "It reached the laboratory while still warm"
     ],
     "vi": [
-     "Trong và loãng",
-     "Nhầy hoặc nhầy mủ và được ít nhất vài mililit",
-     "Được lấy vào buổi chiều",
+     "Trong, loãng và được trên 10 mL",
+     "Nhầy hoặc nhầy mủ, được vài mililit",
+     "Được lấy vào buổi chiều, sau khi ăn",
      "Đến phòng xét nghiệm khi còn ấm"
     ]
    },
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It is more sensitive",
-     "It performs about as well and far fewer patients are lost before diagnosis",
-     "It needs no patient instruction",
-     "It allows culture to be skipped"
+     "It is much more sensitive, with two samples in one day",
+     "It performs about as well, and fewer patients are lost",
+     "Patients no longer need to be told how to produce sputum",
+     "It allows culture to be skipped in all suspected cases"
     ],
     "vi": [
-     "Nó nhạy hơn",
-     "Hiệu quả tương đương mà ít người bệnh bị mất dấu trước khi có chẩn đoán hơn nhiều",
-     "Không cần hướng dẫn người bệnh",
-     "Nó cho phép bỏ qua nuôi cấy"
+     "Độ nhạy cao hơn hẳn vì đờm được lấy hai lần trong một ngày",
+     "Hiệu quả tương đương mà ít người bệnh bị mất dấu hơn",
+     "Không cần hướng dẫn người bệnh cách khạc đờm đúng nữa",
+     "Nó cho phép bỏ qua nuôi cấy ở mọi người bệnh nghi lao"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "A throat swab",
+     "Throat swab",
      "Induced sputum",
-     "A blood culture",
-     "A second attempt at coughing"
+     "Blood culture",
+     "Coughing again"
     ],
     "vi": [
      "Phết họng",
      "Đờm cảm ứng",
      "Cấy máu",
-     "Thử ho lại lần nữa"
+     "Thử ho lại"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The DNA degrades completely",
-     "Contaminating flora overgrow, so cultures are lost to contamination",
-     "The pot cracks",
-     "The specimen becomes non-infectious"
+     "The DNA degrades completely, so Xpert is negative",
+     "Contaminating flora overgrow and spoil the culture",
+     "The pot cracks, and the specimen leaks out of it",
+     "The specimen is no longer infectious or culturable"
     ],
     "vi": [
-     "ADN bị phân hủy hoàn toàn",
-     "Vi khuẩn tạp mọc lấn, nên ống nuôi cấy bị bỏ vì nhiễm tạp",
-     "Cốc bị nứt",
-     "Bệnh phẩm hết khả năng lây"
+     "ADN bị phân hủy hoàn toàn nên Xpert luôn âm tính",
+     "Vi khuẩn tạp mọc lấn, làm hỏng ống nuôi cấy",
+     "Cốc đựng bị nứt nên bệnh phẩm rò rỉ ra ngoài",
+     "Bệnh phẩm hết khả năng lây nên không cấy được"
     ]
    },
    "answer": 1,

@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It was non-inferior as well",
+     "It was also non-inferior to the standard",
      "It failed to show non-inferiority",
      "It was superior to the standard regimen",
-     "It was stopped for toxicity"
+     "It was stopped early for liver toxicity"
     ],
     "vi": [
-     "Cũng không thua kém",
-     "Không chứng minh được non-inferiority",
-     "Vượt trội so với phác đồ chuẩn",
-     "Bị dừng vì độc tính"
+     "Cũng không thua kém phác đồ chuẩn sáu tháng",
+     "Không chứng minh được tính không thua kém",
+     "Vượt trội so với phác đồ chuẩn sáu tháng",
+     "Bị dừng sớm vì độc tính gan nghiêm trọng"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Yes, the regimen covers all forms of TB",
+     "Yes, it covers all forms of TB",
      "No, bone and joint TB is excluded",
-     "Yes, but for six months",
-     "Only if they are under 12"
+     "Yes, but extended to six months",
+     "Only if they are under 12 years old"
     ],
     "vi": [
      "Được, phác đồ dùng cho mọi thể lao",
-     "Không, lao xương khớp bị loại trừ",
-     "Được, nhưng kéo dài sáu tháng",
-     "Chỉ khi dưới 12 tuổi"
+     "Không, vì lao xương khớp bị loại trừ",
+     "Được, nhưng phải kéo dài sáu tháng",
+     "Chỉ khi người bệnh dưới 12 tuổi"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Because moxifloxacin is one of the four drugs and carries the regimen",
+     "Because moxifloxacin is one of its four drugs",
      "Because fluoroquinolones interact with rifapentine",
      "Because it changes the dose of pyrazinamide",
-     "Because WHO requires DST for all drugs before any treatment"
+     "Because all drugs must be tested before treatment"
     ],
     "vi": [
-     "Vì moxifloxacin là một trong bốn thuốc và gánh phác đồ",
-     "Vì fluoroquinolone tương tác với rifapentine",
-     "Vì nó làm đổi liều pyrazinamide",
-     "Vì WHO yêu cầu kháng sinh đồ mọi thuốc trước mọi điều trị"
+     "Vì moxifloxacin là một trong bốn thuốc của phác đồ",
+     "Vì fluoroquinolone tương tác mạnh với rifapentine",
+     "Vì kết quả này làm thay đổi liều pyrazinamide",
+     "Vì phải có kháng sinh đồ của mọi thuốc mới được điều trị"
     ]
    },
    "answer": 0,
@@ -113,14 +113,14 @@
    },
    "options": {
     "en": [
-     "Fluoroquinolones have no role in TB",
-     "Rifamycin exposure sets how short treatment can be",
-     "Shorter treatment is always safe if adherence is good",
-     "Relapse is unrelated to regimen composition"
+     "Fluoroquinolones have no role in TB treatment",
+     "Rifamycin exposure limits how short it can be",
+     "Shorter treatment is always safe if adhered to",
+     "Relapse is unrelated to the drugs in a regimen"
     ],
     "vi": [
-     "Fluoroquinolone không có vai trò trong lao",
-     "Mức phơi nhiễm rifamycin quyết định có rút ngắn được đến đâu",
+     "Fluoroquinolone không có vai trò trong điều trị lao",
+     "Phơi nhiễm rifamycin quyết định mức rút ngắn được",
      "Điều trị ngắn luôn an toàn nếu tuân thủ tốt",
      "Tái phát không liên quan tới thành phần phác đồ"
     ]

@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "It removes resistance mutations",
-     "It raises the M. tuberculosis DNA fraction from under 1% to over 95%",
-     "It shortens the genome",
-     "It kills contaminating human cells only"
+     "It removes resistance mutations that cause noise",
+     "It makes the DNA almost purely M. tuberculosis",
+     "It shortens the genome and makes it easier to read",
+     "It corrects sequencing errors in the repeat regions"
     ],
     "vi": [
-     "Nó loại bỏ các đột biến kháng thuốc",
-     "Nó nâng tỷ lệ DNA M. tuberculosis từ dưới 1% lên trên 95%",
-     "Nó rút ngắn bộ gen",
-     "Nó chỉ giết tế bào người gây nhiễm tạp"
+     "Nó loại bỏ các đột biến kháng thuốc gây nhiễu",
+     "Nó làm DNA vi khuẩn lao gần như thuần nhất",
+     "Nó làm bộ gen vi khuẩn ngắn lại, dễ đọc hơn",
+     "Nó sửa các lỗi giải trình tự ở vùng lặp"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Culture is an amplifier: weeks of growth turn a handful of bacilli into a nearly pure, abundant DNA source.",
-    "vi": "Nuôi cấy là bộ khuếch đại: vài tuần mọc biến một nhúm trực khuẩn thành nguồn DNA dồi dào và gần như thuần."
+    "en": "Culture is an amplifier: weeks of growth turn a handful of bacilli into a nearly pure, abundant DNA source. The M. tuberculosis fraction rises from under 1% to over 95%.",
+    "vi": "Nuôi cấy là bộ khuếch đại: vài tuần mọc biến một nhúm trực khuẩn thành nguồn DNA dồi dào và gần như thuần. Tỷ lệ DNA M. tuberculosis tăng từ dưới 1% lên trên 95%."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It destroys resistance mutations",
-     "It selectively favours some subpopulations, distorting a mixed infection",
-     "It introduces human DNA",
-     "It shortens read length"
+     "It destroys resistance mutations already in the sample",
+     "It favours some subpopulations and distorts a mixture",
+     "It adds human DNA to the sample from the culture medium",
+     "It breaks up the DNA, so the reads become much shorter"
     ],
     "vi": [
-     "Nó phá hủy các đột biến kháng thuốc",
-     "Nó chọn lọc ưu ái một số quần thể, làm méo một nhiễm trùng hỗn hợp",
-     "Nó đưa thêm DNA người vào",
-     "Nó làm read ngắn lại"
+     "Nó phá hủy các đột biến kháng thuốc có sẵn trong mẫu",
+     "Nó ưu ái một số quần thể, làm méo nhiễm trùng hỗn hợp",
+     "Nó đưa thêm DNA người từ môi trường nuôi cấy vào mẫu",
+     "Nó cắt nhỏ DNA nên các read thu được ngắn hơn hẳn"
     ]
    },
    "answer": 1,
@@ -63,14 +63,14 @@
     "en": [
      "Susceptible to all drugs tested",
      "Insufficient data; culture pending",
-     "Resistant, pending confirmation",
-     "No report is needed"
+     "Resistant; confirmation is pending",
+     "No report issued and no reason given"
     ],
     "vi": [
      "Nhạy cảm với tất cả các thuốc đã xét",
      "Không đủ dữ liệu; đang chờ nuôi cấy",
-     "Kháng thuốc, chờ xác nhận",
-     "Không cần trả kết quả"
+     "Kháng thuốc; đang chờ xác nhận lại",
+     "Không trả kết quả và không ghi lý do"
     ]
    },
    "answer": 1,
@@ -89,14 +89,14 @@
     "en": [
      "Smear-negative sputum from a child",
      "Smear 3+ sputum from an adult",
-     "Cerebrospinal fluid",
-     "Pleural fluid"
+     "CSF from a TB meningitis case",
+     "Pleural fluid from an adult"
     ],
     "vi": [
      "Đờm soi âm tính từ một trẻ em",
-     "Đờm soi 3+ từ một người lớn",
-     "Dịch não tủy",
-     "Dịch màng phổi"
+     "Đờm soi AFB 3+ từ một người lớn",
+     "Dịch não tủy từ ca lao màng não",
+     "Dịch màng phổi từ một người lớn"
     ]
    },
    "answer": 1,

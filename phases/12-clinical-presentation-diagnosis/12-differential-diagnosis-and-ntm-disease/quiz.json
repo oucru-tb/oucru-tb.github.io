@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "A laboratory error",
+     "An error in the laboratory",
      "Nontuberculous mycobacteria",
-     "Rifampicin resistance",
-     "Treatment failure"
+     "Rifampicin-resistant TB",
+     "Failure of TB treatment"
     ],
     "vi": [
-     "Lỗi phòng xét nghiệm",
-     "Nontuberculous mycobacteria",
-     "Kháng rifampicin",
-     "Thất bại điều trị"
+     "Lỗi của phòng xét nghiệm",
+     "Mycobacteria không lao",
+     "Lao kháng rifampicin",
+     "Thất bại điều trị lao"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Relapse",
-     "Post-TB lung disease or another structural cause",
-     "Drug resistance",
-     "Reinfection"
+     "Relapse with the original strain",
+     "Structural lung disease after TB",
+     "TB that has become resistant",
+     "Reinfection with a new strain"
     ],
     "vi": [
-     "Tái phát",
-     "Bệnh phổi sau lao hoặc một nguyên nhân cấu trúc khác",
-     "Kháng thuốc",
-     "Tái nhiễm"
+     "Lao tái phát từ chủng cũ",
+     "Bệnh phổi cấu trúc sau lao",
+     "Lao đã trở nên kháng thuốc",
+     "Tái nhiễm một chủng lao mới"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "One positive culture",
-     "Combined clinical, radiological and microbiological criteria with repeated isolation",
-     "A positive smear",
-     "A negative Xpert alone"
+     "One positive culture, with or without symptoms",
+     "Clinical and imaging criteria, repeated isolation",
+     "One positive smear with a lesion on the film",
+     "A negative Xpert in a person with symptoms"
     ],
     "vi": [
-     "Một lần cấy dương tính",
-     "Kết hợp tiêu chí lâm sàng, hình ảnh và vi sinh kèm phân lập lặp lại",
-     "Một lần soi dương tính",
-     "Chỉ cần Xpert âm tính"
+     "Một lần cấy dương tính, bất kể có triệu chứng hay không",
+     "Kết hợp lâm sàng, hình ảnh và phân lập lặp lại",
+     "Một lần soi dương tính kèm tổn thương trên phim",
+     "Xpert âm tính ở người có triệu chứng hô hấp"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Treating and hoping",
-     "A stated expected response and a date on which it will be judged",
-     "Using a longer regimen",
-     "Adding a fluoroquinolone"
+     "Treating and hoping that the patient improves",
+     "Stating the expected response and a review date",
+     "Using a longer regimen to be sure that it works",
+     "Adding a fluoroquinolone for broader coverage"
     ],
     "vi": [
-     "Cứ điều trị rồi hy vọng",
-     "Nêu rõ đáp ứng mong đợi và ngày sẽ đánh giá",
-     "Dùng phác đồ dài hơn",
-     "Thêm một fluoroquinolone"
+     "Cứ điều trị và hy vọng người bệnh sẽ khá lên",
+     "Nêu trước đáp ứng mong đợi và ngày đánh giá",
+     "Dùng phác đồ dài hơn để chắc chắn có tác dụng",
+     "Thêm một fluoroquinolone để bao phủ rộng hơn"
     ]
    },
    "answer": 1,

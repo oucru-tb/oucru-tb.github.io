@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "It is faster",
-     "It covers far more drugs, including bedaquiline and linezolid, and names the exact variant",
-     "It needs no laboratory",
-     "It measures viability"
+     "It gives faster results and can be run in any district",
+     "It covers more drugs and names the exact variant",
+     "It needs neither a laboratory nor any trained staff",
+     "It measures viable bacteria, so it replaces culture"
     ],
     "vi": [
-     "Nó nhanh hơn",
-     "Nó bao phủ nhiều thuốc hơn hẳn, gồm cả bedaquiline và linezolid, và gọi tên chính xác biến thể",
-     "Nó không cần phòng xét nghiệm",
-     "Nó đo được khả năng sống"
+     "Nó cho kết quả nhanh hơn và làm được ở tuyến huyện",
+     "Nó bao phủ nhiều thuốc hơn và gọi tên chính xác biến thể",
+     "Nó không cần phòng xét nghiệm hay nhân viên chuyên môn",
+     "Nó đo được vi khuẩn còn sống nên thay được nuôi cấy"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Breadth and detail, not speed. A cartridge is still faster.",
-    "vi": "Là độ rộng và chi tiết, không phải tốc độ. Hộp test vẫn nhanh hơn."
+    "en": "Breadth and detail, not speed. A cartridge is still faster. The drugs covered include bedaquiline and linezolid.",
+    "vi": "Là độ rộng và chi tiết, không phải tốc độ. Hộp test vẫn nhanh hơn. Danh sách thuốc gồm cả bedaquiline và linezolid."
    }
   },
   {
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "It shortens turnaround",
-     "It makes minority resistant subpopulations (heteroresistance) detectable",
-     "It reduces cost",
-     "It removes the need for a catalogue"
+     "It shortens the turnaround time to a single day",
+     "It makes a resistant minority population visible",
+     "It reduces the cost of the test for each patient",
+     "It allows results to be read without a catalogue"
     ],
     "vi": [
-     "Nó rút ngắn thời gian trả kết quả",
-     "Nó giúp phát hiện được quần thể kháng thuốc thiểu số (heteroresistance)",
-     "Nó giảm chi phí",
-     "Nó loại bỏ nhu cầu có danh mục"
+     "Nó rút ngắn thời gian trả kết quả xuống còn một ngày",
+     "Nó giúp phát hiện quần thể kháng thuốc thiểu số",
+     "Nó làm giảm chi phí xét nghiệm cho mỗi người bệnh",
+     "Nó giúp đọc kết quả mà không cần danh mục đột biến"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "With a thousand reads at a position, a variant in 5% of the population becomes visible.",
-    "vi": "Với một nghìn lượt đọc tại một vị trí, biến thể có ở 5% quần thể trở nên nhìn thấy được."
+    "en": "With a thousand reads at a position, a variant in 5% of the population becomes visible. This is called heteroresistance.",
+    "vi": "Với một nghìn lượt đọc tại một vị trí, biến thể có ở 5% quần thể trở nên nhìn thấy được. Hiện tượng này gọi là heteroresistance."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "As resistant",
-     "As susceptible",
-     "As a variant of uncertain significance, naming the gene and its drug association",
-     "It should be omitted"
+     "As resistant, since any mutation in the gene is suspect",
+     "As susceptible, since the catalogue does not list it",
+     "As of uncertain significance, naming the gene and drug",
+     "Leave it out of the report, so as not to confuse anyone"
     ],
     "vi": [
-     "Là kháng",
-     "Là nhạy",
-     "Là biến thể chưa rõ ý nghĩa, có nêu tên gen và thuốc liên quan",
-     "Nên bỏ qua không báo"
+     "Là kháng, vì mọi đột biến ở gen kháng thuốc đều đáng ngờ",
+     "Là nhạy, vì danh mục không coi biến thể này là kháng",
+     "Là chưa rõ ý nghĩa, có nêu tên gen và thuốc liên quan",
+     "Bỏ khỏi báo cáo, để bác sĩ không bị nhầm lẫn khi đọc"
     ]
    },
    "answer": 2,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Averages are hard to compute",
-     "A paucibacillary specimen may give deep coverage at one target and almost none at another",
-     "Clinicians prefer tables",
-     "The catalogue requires it"
+     "Averages are hard to compute when a panel has many genes",
+     "Depth may be high at one target and almost nil at another",
+     "Clinicians prefer reading a table to reading one number",
+     "The WHO mutation catalogue lays down this way of reporting"
     ],
     "vi": [
-     "Số trung bình khó tính",
-     "Mẫu ít vi khuẩn có thể cho độ sâu lớn ở một đích và gần như không có ở đích khác",
-     "Bác sĩ thích bảng biểu hơn",
-     "Danh mục yêu cầu như vậy"
+     "Số trung bình khó tính khi có quá nhiều gen trong bảng",
+     "Độ sâu có thể lớn ở đích này nhưng gần như không có ở đích kia",
+     "Bác sĩ thích đọc kết quả ở dạng bảng hơn là một con số",
+     "Danh mục đột biến của WHO quy định phải trình bày như vậy"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "An average hides exactly the gene where the result cannot be trusted.",
-    "vi": "Số trung bình che đi đúng cái gen mà kết quả không thể tin được."
+    "en": "An average hides exactly the gene where the result cannot be trusted. This is common in paucibacillary specimens.",
+    "vi": "Số trung bình che đi đúng cái gen mà kết quả không thể tin được. Điều này hay gặp ở mẫu có ít vi khuẩn."
    }
   },
   {
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Detecting rpoB mutations",
-     "Confirming whether viable bacilli remain during treatment",
-     "Naming a gyrA variant",
-     "Detecting heteroresistance"
+     "Detecting rpoB mutations in sputum",
+     "Confirming whether live bacilli remain",
+     "Naming the exact variant in gyrA",
+     "Detecting mixed resistant populations"
     ],
     "vi": [
-     "Phát hiện đột biến rpoB",
-     "Khẳng định còn vi khuẩn sống hay không trong quá trình điều trị",
-     "Gọi tên biến thể gyrA",
-     "Phát hiện heteroresistance"
+     "Phát hiện đột biến rpoB trong đờm",
+     "Khẳng định còn vi khuẩn sống hay không",
+     "Gọi tên chính xác biến thể gyrA",
+     "Phát hiện quần thể kháng hỗn hợp"
     ]
    },
    "answer": 1,

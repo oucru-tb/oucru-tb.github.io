@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Cost against speed",
-     "Killing contaminating flora against killing mycobacteria too",
-     "Safety against sensitivity",
-     "Solid against liquid media"
+     "Lower cost against a longer processing time",
+     "Killing contaminants but also some mycobacteria",
+     "More safety for staff against less specificity",
+     "Better solid cultures against worse liquid ones"
     ],
     "vi": [
-     "Chi phí và tốc độ",
-     "Diệt vi khuẩn tạp và đồng thời giết cả mycobacteria",
-     "An toàn và độ nhạy",
-     "Môi trường đặc và lỏng"
+     "Giảm chi phí nhưng kéo dài thời gian xử lý mẫu",
+     "Diệt vi khuẩn tạp nhưng cũng giết cả mycobacteria",
+     "An toàn hơn cho nhân viên nhưng kém đặc hiệu hơn",
+     "Tốt cho môi trường đặc nhưng hại môi trường lỏng"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Excellent technique",
-     "Over-decontamination, with loss of mycobacteria",
-     "A broken incubator",
-     "Specimens are being refrigerated"
+     "Excellent technique that needs no change",
+     "Harsh decontamination that kills mycobacteria",
+     "A broken incubator in which nothing grows",
+     "Specimens that were refrigerated for too long"
     ],
     "vi": [
-     "Kỹ thuật xuất sắc",
+     "Kỹ thuật xuất sắc, không cần thay đổi gì",
      "Khử tạp quá mạnh, làm mất mycobacteria",
-     "Tủ ấm hỏng",
-     "Bệnh phẩm đang được bảo quản lạnh"
+     "Tủ ấm hỏng nên không vi khuẩn nào mọc",
+     "Bệnh phẩm được bảo quản lạnh quá lâu"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is cheaper",
-     "It detects more isolates and detects them faster",
-     "It cannot be contaminated",
-     "It identifies species automatically"
+     "It is cheaper and needs no equipment",
+     "It detects more isolates, and faster",
+     "It can never become contaminated",
+     "It identifies each species automatically"
     ],
     "vi": [
-     "Rẻ hơn",
-     "Phát hiện được nhiều chủng hơn và nhanh hơn",
-     "Không thể bị nhiễm tạp",
-     "Tự động định danh loài"
+     "Rẻ hơn và không cần thiết bị",
+     "Phát hiện nhiều chủng hơn, nhanh hơn",
+     "Không bao giờ bị nhiễm vi khuẩn tạp",
+     "Tự động định danh được từng loài"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Report TB",
-     "Make an acid-fast smear from the tube and identify the organism",
-     "Discard it as too fast to be TB",
-     "Start treatment immediately"
+     "Report TB and register a culture-positive case",
+     "Do an acid-fast smear and identify the organism",
+     "Discard the tube, as growth is too fast for TB",
+     "Start TB treatment on that same day"
     ],
     "vi": [
-     "Báo cáo là lao",
-     "Làm tiêu bản kháng acid từ ống và định danh vi khuẩn",
-     "Loại bỏ vì mọc nhanh quá nên không thể là lao",
-     "Bắt đầu điều trị ngay"
+     "Báo cáo là lao và ghi nhận ca bệnh dương tính",
+     "Nhuộm kháng acid từ ống và định danh vi khuẩn",
+     "Loại bỏ ống vì mọc quá nhanh, không thể là lao",
+     "Bắt đầu điều trị lao ngay trong ngày hôm đó"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Detecting rifampicin resistance",
-     "Confirming that viable bacteria are still present at month 5",
-     "Detecting M. tuberculosis in sputum",
-     "Identifying lineage"
+     "Detecting rifampicin resistance before treatment",
+     "Confirming viable bacteria at month 5",
+     "Detecting M. tuberculosis in a sputum sample",
+     "Identifying the lineage of the strain"
     ],
     "vi": [
-     "Phát hiện kháng rifampicin",
+     "Phát hiện kháng rifampicin trước khi điều trị",
      "Khẳng định còn vi khuẩn sống ở tháng thứ 5",
-     "Phát hiện M. tuberculosis trong đờm",
-     "Xác định lineage"
+     "Phát hiện M. tuberculosis trong mẫu đờm",
+     "Xác định lineage của chủng gây bệnh"
     ]
    },
    "answer": 1,

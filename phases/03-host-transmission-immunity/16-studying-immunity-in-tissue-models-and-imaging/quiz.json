@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "Zebrafish larvae with M. marinum",
-     "Mouse spleen",
-     "Human blood",
-     "Guinea pig serum"
+     "Mouse spleen infected with TB",
+     "Whole blood from infected people",
+     "Serum from vaccinated guinea pigs"
     ],
     "vi": [
      "Ấu trùng cá ngựa vằn nhiễm M. marinum",
-     "Lách chuột",
-     "Máu người",
-     "Huyết thanh chuột lang"
+     "Lách chuột nhắt nhiễm vi khuẩn lao",
+     "Máu toàn phần của người nhiễm lao",
+     "Huyết thanh chuột lang đã tiêm BCG"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Faster culture",
-     "Many markers on one section to map cell neighbourhoods",
-     "Drug levels",
-     "Bacterial genome sequence"
+     "A shorter culture time from the same tissue sample",
+     "Many markers on one section, showing where cells sit",
+     "The level of each drug in every part of the lesion",
+     "The whole genome sequence of the bacteria in the tissue"
     ],
     "vi": [
-     "Nuôi cấy nhanh hơn",
-     "Nhiều dấu ấn trên một lát cắt để vẽ bản đồ khu phố tế bào",
-     "Nồng độ thuốc",
-     "Trình tự hệ gen vi khuẩn"
+     "Rút ngắn thời gian nuôi cấy từ cùng một mẫu mô",
+     "Nhiều dấu ấn trên một lát cắt, cho thấy vị trí tế bào",
+     "Nồng độ của từng thuốc trong mỗi vùng tổn thương",
+     "Trình tự toàn bộ hệ gen của vi khuẩn trong mô"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is not real disease",
+     "The tissue does not come from real disease",
      "Selection bias and a single time point",
-     "It has no granulomas",
-     "It cannot be stained"
+     "Granulomas are lost during the operation",
+     "Routine methods cannot stain the tissue"
     ],
     "vi": [
-     "Không phải bệnh thật",
-     "Thiên lệch chọn mẫu và chỉ một thời điểm",
-     "Không có u hạt (granuloma)",
-     "Không nhuộm được"
+     "Mô lấy ra không phải từ người mắc bệnh thật",
+     "Thiên lệch chọn mẫu và chỉ có một thời điểm",
+     "Mô không còn u hạt sau khi phẫu thuật",
+     "Mô không nhuộm được bằng kỹ thuật thường quy"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Form human-like necrotic granulomas",
-     "Do not form human-like necrotic granulomas",
-     "Cannot be infected",
-     "Are immune to TB"
+     "Form necrotic granulomas like humans",
+     "Do not form human-like necrotic lesions",
+     "Cannot be infected by the airborne route",
+     "Are fully and naturally immune to TB"
     ],
     "vi": [
-     "Tạo u hạt hoại tử giống người",
+     "Tạo u hạt hoại tử giống như ở người",
      "Không tạo u hạt hoại tử giống người",
-     "Không nhiễm được",
-     "Miễn dịch với lao"
+     "Không thể nhiễm vi khuẩn lao qua đường thở",
+     "Có miễn dịch tự nhiên hoàn toàn với lao"
     ]
    },
    "answer": 1,

@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Sequencing is less accurate for susceptibility",
-     "Catalogues list known resistance mutations; an unlisted variant is not proof of no resistance",
-     "Susceptibility is not in the genome",
-     "It is not weaker"
+     "Sequencing reads susceptible genes less accurately than resistant ones",
+     "Catalogues list only known mutations; finding none does not prove susceptibility",
+     "Susceptibility is decided by proteins and is not recorded in the genome at all",
+     "They are equally strong, because both come from the same mutation catalogue"
     ],
     "vi": [
-     "Giải trình tự kém chính xác hơn với tính nhạy",
-     "Danh mục liệt kê các đột biến kháng đã biết; biến thể không có trong danh mục không chứng minh là không kháng",
-     "Tính nhạy không nằm trong bộ gen",
-     "Nó không yếu hơn"
+     "Giải trình tự đọc các gen nhạy cảm kém chính xác hơn các gen kháng",
+     "Danh mục chỉ có các đột biến đã biết; không thấy đột biến chưa chứng minh là nhạy",
+     "Tính nhạy cảm với thuốc do protein quyết định và không được ghi trong bộ gen",
+     "Hai dự đoán mạnh như nhau, vì cả hai đều lấy từ cùng một danh mục đột biến"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Service coverage in the population",
-     "Sequencing read depth at a position",
-     "The area of the specimen examined",
-     "Insurance cover"
+     "The share of people a service reaches",
+     "The number of reads over a genome position",
+     "The area of the slide examined",
+     "The share of costs paid by insurance"
     ],
     "vi": [
-     "Độ bao phủ dịch vụ trong quần thể",
-     "Độ sâu đọc tại một vị trí",
-     "Diện tích bệnh phẩm được khảo sát",
-     "Bảo hiểm chi trả"
+     "Tỷ lệ người dân được dịch vụ phục vụ",
+     "Số read phủ lên một vị trí trong hệ gen",
+     "Diện tích tiêu bản được soi",
+     "Phần chi phí được bảo hiểm chi trả"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "'The patient is resistant'",
-     "'A katG S315T mutation was found' plus the interpretation separately",
-     "'Resistance confirmed'",
-     "'The test was positive'"
+     "'The patient is isoniazid resistant', with no method given",
+     "'katG S315T was found', with the interpretation separate",
+     "'Resistance confirmed', with advice to change regimen",
+     "'The test was positive', leaving clinicians to interpret it"
     ],
     "vi": [
-     "'Người bệnh kháng thuốc'",
-     "'Phát hiện đột biến katG S315T', rồi nêu diễn giải riêng",
-     "'Đã khẳng định kháng thuốc'",
-     "'Xét nghiệm dương tính'"
+     "'Người bệnh kháng isoniazid', không cần nêu phương pháp",
+     "'Phát hiện katG S315T', phần diễn giải nêu riêng",
+     "'Đã khẳng định kháng thuốc', kèm khuyến cáo đổi phác đồ",
+     "'Xét nghiệm dương tính', để bác sĩ tự diễn giải"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Which machine is broken",
-     "What does the patient need, given a borderline mutation",
-     "Which laboratory to blame",
-     "Whether to repeat both tests indefinitely"
+     "Which of the two machines is faulty and needs recalibration",
+     "What the patient needs, given a borderline mutation",
+     "Which laboratory should be held responsible",
+     "How many times both tests should be repeated"
     ],
     "vi": [
-     "Máy nào hỏng",
-     "Người bệnh cần gì, khi có một đột biến ranh giới",
-     "Đổ lỗi cho phòng xét nghiệm nào",
-     "Có nên lặp lại cả hai xét nghiệm mãi không"
+     "Máy nào đang hỏng và cần được hiệu chuẩn lại",
+     "Người bệnh cần gì khi có đột biến ranh giới",
+     "Phòng xét nghiệm nào phải chịu trách nhiệm",
+     "Cần lặp lại cả hai xét nghiệm bao nhiêu lần"
     ]
    },
    "answer": 1,

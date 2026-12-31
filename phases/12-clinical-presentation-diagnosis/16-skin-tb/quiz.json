@@ -8,22 +8,22 @@
    },
    "options": {
     "en": [
-     "Another antifungal cream",
-     "A biopsy for histology, culture and molecular testing",
-     "A strong corticosteroid cream",
-     "Reassurance"
+     "Changing to a different antifungal cream",
+     "A biopsy for histology and for culture",
+     "A strong corticosteroid cream for a month",
+     "Reassurance, as the lesion is benign"
     ],
     "vi": [
-     "Đổi thuốc bôi chống nấm",
-     "Sinh thiết làm mô bệnh học, nuôi cấy và xét nghiệm phân tử",
-     "Bôi corticosteroid mạnh",
-     "Trấn an người bệnh"
+     "Đổi sang một loại thuốc bôi chống nấm khác",
+     "Sinh thiết làm mô bệnh học và nuôi cấy",
+     "Bôi corticosteroid mạnh trong bốn tuần",
+     "Trấn an, vì tổn thương lành tính và tự khỏi"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A chronic lesion that resists treatment needs tissue. Keep one piece out of formalin.",
-    "vi": "Tổn thương mạn tính không đáp ứng điều trị cần có mô. Phải giữ một mảnh không ngâm formol."
+    "en": "A chronic lesion that resists treatment needs tissue. Keep one piece out of formalin. The biopsy should also have molecular testing.",
+    "vi": "Tổn thương mạn tính không đáp ứng điều trị cần có mô. Phải giữ một mảnh không ngâm formol. Mẫu sinh thiết cũng nên được làm xét nghiệm phân tử."
    }
   },
   {
@@ -34,16 +34,16 @@
    },
    "options": {
     "en": [
-     "A viral wart",
-     "TB spreading to skin from a node, bone or joint beneath",
-     "A drug rash",
-     "An immune reaction without a TB focus"
+     "A viral wart growing on an old TB scar",
+     "TB reaching the skin from a node or bone",
+     "An allergic rash caused by the TB drugs",
+     "An immune skin reaction with no TB focus"
     ],
     "vi": [
-     "Mụn cóc do virus",
-     "Lao từ hạch, xương hoặc khớp bên dưới lan ra da",
-     "Phát ban do thuốc",
-     "Phản ứng miễn dịch không có ổ lao"
+     "Mụn cóc do virus mọc trên nền sẹo lao cũ",
+     "Lao từ hạch hoặc xương bên dưới lan ra da",
+     "Phát ban do dị ứng với thuốc điều trị lao",
+     "Phản ứng miễn dịch ở da, không có ổ lao"
     ]
    },
    "answer": 1,
@@ -60,16 +60,16 @@
    },
    "options": {
     "en": [
-     "Psoriasis and eczema",
-     "Leprosy and nontuberculous mycobacterial infection",
-     "Urticaria",
-     "Vitiligo"
+     "Psoriasis and widespread chronic eczema",
+     "Leprosy and nontuberculous mycobacteria",
+     "Urticaria and contact dermatitis",
+     "Vitiligo and lupus erythematosus"
     ],
     "vi": [
-     "Vảy nến và chàm",
-     "Bệnh phong và nhiễm mycobacteria không lao",
-     "Mày đay",
-     "Bạch biến"
+     "Vảy nến và chàm thể mạn tính lan rộng",
+     "Bệnh phong và mycobacteria không lao",
+     "Mày đay và viêm da tiếp xúc",
+     "Bạch biến và lupus ban đỏ"
     ]
    },
    "answer": 1,
@@ -86,22 +86,22 @@
    },
    "options": {
     "en": [
-     "Continue unchanged for a year",
-     "Review the diagnosis, resistance, adherence and nontuberculous mycobacteria",
-     "Add isoniazid cream",
-     "Stop and discharge"
+     "Continue unchanged for a year, then reassess",
+     "Review the diagnosis, resistance and adherence",
+     "Add isoniazid cream on top of the skin lesions",
+     "Stop and discharge, as this cannot be TB"
     ],
     "vi": [
-     "Dùng tiếp không đổi trong một năm",
-     "Xem lại chẩn đoán, kháng thuốc, việc dùng thuốc và mycobacteria không lao",
-     "Bôi thêm isoniazid",
-     "Ngừng và cho về"
+     "Dùng tiếp không đổi trong một năm rồi đánh giá",
+     "Xem lại chẩn đoán, kháng thuốc và việc dùng thuốc",
+     "Bôi thêm isoniazid tại chỗ lên vùng tổn thương",
+     "Ngừng thuốc và cho về, vì bệnh không phải do lao"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Improvement is expected within 4 to 6 weeks, so its absence is a signal.",
-    "vi": "Tổn thương thường cải thiện trong 4 đến 6 tuần, nên không cải thiện là một tín hiệu cảnh báo."
+    "en": "Improvement is expected within 4 to 6 weeks, so its absence is a signal. Nontuberculous mycobacteria should also be considered.",
+    "vi": "Tổn thương thường cải thiện trong 4 đến 6 tuần, nên không cải thiện là một tín hiệu cảnh báo. Cần nghĩ tới cả mycobacteria không lao."
    }
   }
  ],

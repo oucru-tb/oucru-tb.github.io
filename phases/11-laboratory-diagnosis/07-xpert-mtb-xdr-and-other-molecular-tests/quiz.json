@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Rifampicin and pyrazinamide",
-     "Isoniazid, fluoroquinolones, ethionamide and amikacin",
-     "Bedaquiline and linezolid",
-     "All first-line and second-line drugs"
+     "Rifampicin, pyrazinamide, ethambutol and isoniazid",
+     "Isoniazid, fluoroquinolones, ethionamide, amikacin",
+     "Bedaquiline, linezolid, pretomanid and delamanid",
+     "All of the first-line and second-line drugs"
     ],
     "vi": [
-     "Rifampicin và pyrazinamide",
-     "Isoniazid, fluoroquinolone, ethionamide và amikacin",
-     "Bedaquiline và linezolid",
-     "Toàn bộ thuốc hàng một và hàng hai"
+     "Rifampicin, pyrazinamide, ethambutol và isoniazid",
+     "Isoniazid, fluoroquinolone, ethionamide, amikacin",
+     "Bedaquiline, linezolid, pretomanid và delamanid",
+     "Toàn bộ các thuốc hàng một và thuốc hàng hai"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "High-level isoniazid resistance only",
-     "Lower-level isoniazid resistance plus likely ethionamide cross-resistance",
-     "Fluoroquinolone resistance",
-     "No clinical consequence"
+     "High-level isoniazid resistance, with no other drug affected",
+     "Low-level isoniazid and probable ethionamide resistance",
+     "Fluoroquinolone resistance, so the regimen has to change",
+     "No clinical consequence, as the mutation is in a promoter"
     ],
     "vi": [
-     "Chỉ kháng isoniazid mức cao",
-     "Kháng isoniazid mức thấp hơn kèm nhiều khả năng kháng chéo ethionamide",
-     "Kháng fluoroquinolone",
-     "Không có hệ quả lâm sàng"
+     "Kháng isoniazid mức cao, không ảnh hưởng thuốc nào khác",
+     "Kháng isoniazid mức thấp, có thể kháng chéo ethionamide",
+     "Kháng fluoroquinolone, cần thay thuốc trong phác đồ",
+     "Không có hệ quả lâm sàng, vì đột biến nằm ở promoter"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is very rare",
-     "The usual initial rapid test reports only rifampicin",
-     "It causes no symptoms",
-     "Culture cannot detect it"
+     "It is very rare across the world",
+     "The first test covers only rifampicin",
+     "It causes no symptoms in the patient",
+     "Culture is unable to detect this form"
     ],
     "vi": [
-     "Nó rất hiếm",
-     "Test nhanh đầu tay thông thường chỉ báo cáo rifampicin",
-     "Nó không gây triệu chứng",
-     "Nuôi cấy không phát hiện được"
+     "Nó rất hiếm gặp trên thế giới",
+     "Test nhanh đầu tay chỉ báo rifampicin",
+     "Nó không gây triệu chứng ở người bệnh",
+     "Nuôi cấy không phát hiện được dạng này"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It detects more drugs",
-     "It is battery-operated and chip-based, so it tolerates unreliable power",
-     "It needs no specimen",
-     "It is a culture method"
+     "It detects resistance to far more drugs than Xpert",
+     "It runs on a battery, so it tolerates unreliable power",
+     "It needs no sputum specimen, only a drop of blood",
+     "It is a culture method, so it shows viable bacteria"
     ],
     "vi": [
-     "Nó phát hiện nhiều thuốc hơn",
-     "Nó chạy bằng pin và dùng chip, nên chịu được điện không ổn định",
-     "Nó không cần bệnh phẩm",
-     "Nó là phương pháp nuôi cấy"
+     "Nó phát hiện kháng nhiều thuốc hơn hẳn so với Xpert",
+     "Nó chạy bằng pin, nên chịu được điện không ổn định",
+     "Nó không cần bệnh phẩm đờm, chỉ cần lấy một giọt máu",
+     "Nó là phương pháp nuôi cấy nên cho biết vi khuẩn còn sống"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "The strain is fully susceptible",
-     "No mutation was found in the regions covered; resistance outside the panel is not excluded",
-     "The test failed",
-     "Treatment can be shortened"
+     "The strain is fully susceptible to every drug in use",
+     "None in the regions tested; resistance is still possible",
+     "The test failed and must be repeated on a new sample",
+     "Treatment can be shortened, as the outlook is better"
     ],
     "vi": [
-     "Chủng nhạy cảm hoàn toàn",
-     "Không tìm thấy đột biến ở các vùng được bao phủ; không loại trừ kháng thuốc ngoài bảng xét",
-     "Xét nghiệm hỏng",
-     "Có thể rút ngắn điều trị"
+     "Chủng nhạy cảm hoàn toàn với mọi thuốc đang dùng",
+     "Không thấy đột biến ở vùng được xét; vẫn có thể kháng",
+     "Xét nghiệm hỏng và phải làm lại trên một mẫu mới",
+     "Có thể rút ngắn điều trị vì tiên lượng tốt hơn"
     ]
    },
    "answer": 1,

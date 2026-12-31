@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "There is no meaningful recombination, so branches never merge",
-     "Because all strains are identical",
-     "Because the genome is small",
-     "Because WHO defines it that way"
+     "There is almost no recombination, so branches never merge",
+     "All strains are identical, so the tree has only one shape",
+     "The genome is small enough for every position to be read",
+     "WHO has set the order in which the branches must appear"
     ],
     "vi": [
-     "Không có tái tổ hợp đáng kể, nên các nhánh không bao giờ nhập lại",
-     "Vì mọi chủng đều giống hệt nhau",
-     "Vì bộ gen nhỏ",
-     "Vì WHO định nghĩa như vậy"
+     "Hầu như không có tái tổ hợp, nên các nhánh không nhập lại",
+     "Mọi chủng đều giống hệt nhau nên cây luôn có một dạng",
+     "Bộ gen nhỏ nên có thể đọc hết mọi vị trí của nó",
+     "WHO đã quy định sẵn thứ tự các nhánh của cây"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "By chromosomal mutations arising and being selected in each patient",
-     "By acquiring resistance plasmids",
-     "By transduction from NTM",
-     "By conjugation with E. coli"
+     "Chromosomal mutations are selected within patients",
+     "Resistance plasmids are acquired from gut bacteria",
+     "Resistance genes arrive from NTM through phages",
+     "Conjugation with E. coli takes place inside the airways"
     ],
     "vi": [
-     "Bằng đột biến trên nhiễm sắc thể xuất hiện và được chọn lọc ở từng người bệnh",
-     "Bằng cách nhận plasmid kháng thuốc",
-     "Bằng tải nạp từ NTM",
-     "Bằng tiếp hợp với E. coli"
+     "Đột biến nhiễm sắc thể được chọn lọc trong người bệnh",
+     "Nhận plasmid mang gene kháng thuốc từ vi khuẩn đường ruột",
+     "Nhận gene kháng từ NTM qua phage (tải nạp)",
+     "Tiếp hợp với E. coli khi cùng cư trú trong đường hô hấp"
     ]
    },
    "answer": 0,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "A mutation restoring fitness lost to a resistance mutation",
-     "A second resistance mutation in the same gene",
-     "A silent mutation with no effect",
-     "A mutation caused by the drug itself"
+     "A mutation that restores fitness lost to resistance",
+     "A second resistance mutation within the same gene",
+     "A silent mutation with no effect on the bacterium",
+     "A mutation that the drug itself causes in the DNA"
     ],
     "vi": [
-     "Đột biến khôi phục độ khỏe đã mất vì đột biến kháng thuốc",
-     "Đột biến kháng thuốc thứ hai trong cùng gene",
-     "Đột biến câm, không có tác dụng gì",
-     "Đột biến do chính thuốc gây ra"
+     "Đột biến khôi phục độ khỏe đã mất do kháng thuốc",
+     "Đột biến kháng thuốc thứ hai trong cùng một gene",
+     "Đột biến câm, không ảnh hưởng gì tới vi khuẩn",
+     "Đột biến do chính thuốc chống lao gây ra trên DNA"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Reduced purifying selection and drift make much of it functionally consequential",
-     "All diversity is adaptive",
-     "There is almost no diversity",
-     "Diversity comes from plasmids"
+     "Weak selection and drift make much of it functionally relevant",
+     "Every difference between strains is the result of adaptation",
+     "There is almost no diversity, as strains are nearly identical",
+     "Most diversity comes from plasmids exchanged between strains"
     ],
     "vi": [
-     "Chọn lọc thanh lọc yếu và trôi dạt khiến phần lớn đa dạng có hệ quả chức năng",
-     "Mọi đa dạng đều là thích nghi",
-     "Gần như không có đa dạng",
-     "Đa dạng đến từ plasmid"
+     "Chọn lọc yếu và trôi dạt khiến phần lớn có hệ quả chức năng",
+     "Mọi khác biệt giữa các chủng đều là kết quả của thích nghi",
+     "Gần như không có đa dạng vì các chủng giống hệt nhau",
+     "Phần lớn đa dạng đến từ plasmid trao đổi giữa các chủng"
     ]
    },
    "answer": 0,
@@ -115,14 +115,14 @@
     "en": [
      "Contamination or mixed infection",
      "Recombination with another strain",
-     "A new lineage",
-     "Plasmid acquisition"
+     "The discovery of a new lineage",
+     "The recent uptake of a plasmid"
     ],
     "vi": [
      "Tạp nhiễm hoặc nhiễm hỗn hợp",
-     "Tái tổ hợp với chủng khác",
-     "Một lineage mới",
-     "Nhận plasmid"
+     "Tái tổ hợp với một chủng khác",
+     "Một lineage mới được phát hiện",
+     "Chủng này mới nhận một plasmid"
     ]
    },
    "answer": 0,

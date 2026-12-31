@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "Active TB disease",
-     "Immune memory of TB infection",
-     "Drug resistance",
-     "Recent BCG only"
+     "Immune memory of TB",
+     "Drug-resistant TB",
+     "A recent BCG vaccination"
     ],
     "vi": [
-     "Bệnh lao hoạt động",
-     "Trí nhớ miễn dịch của nhiễm lao",
-     "Kháng thuốc",
-     "Chỉ mới tiêm BCG"
+     "Bệnh lao đang hoạt động",
+     "Trí nhớ miễn dịch với lao",
+     "Vi khuẩn lao kháng thuốc",
+     "Mới tiêm BCG gần đây"
     ]
    },
    "answer": 1,
@@ -36,15 +36,15 @@
    "options": {
     "en": [
      "Within 2 years of infection",
-     "After 20 years",
-     "Only in old age",
-     "Only during pregnancy"
+     "About 20 years after infection",
+     "When the person reaches old age",
+     "During a later pregnancy"
     ],
     "vi": [
      "Trong 2 năm sau nhiễm",
-     "Sau 20 năm",
-     "Chỉ ở tuổi già",
-     "Chỉ khi mang thai"
+     "Sau 20 năm nhiễm",
+     "Khi người nhiễm về già",
+     "Khi người nhiễm mang thai"
     ]
    },
    "answer": 0,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Infection without bacteria",
+     "Infection after all the bacteria are cleared",
      "Confirmed disease without reported symptoms",
-     "A lab error",
-     "Only seen in children"
+     "A false positive caused by a laboratory error",
+     "A mild form seen only in children under 5"
     ],
     "vi": [
-     "Nhiễm lao không có vi khuẩn",
-     "Bệnh được xác nhận nhưng không báo cáo triệu chứng",
-     "Lỗi xét nghiệm",
-     "Chỉ gặp ở trẻ em"
+     "Nhiễm lao mà cơ thể đã loại bỏ hết vi khuẩn",
+     "Bệnh đã xác nhận nhưng không có triệu chứng",
+     "Kết quả dương tính giả do lỗi phòng xét nghiệm",
+     "Thể lao nhẹ chỉ gặp ở trẻ em dưới 5 tuổi"
     ]
    },
    "answer": 1,

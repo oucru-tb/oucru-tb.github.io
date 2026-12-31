@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "As susceptible",
-     "As resistant",
-     "As uncertain: the evidence is insufficient, so susceptibility is undetermined by sequencing",
-     "As a sequencing error"
+     "As susceptible, since resistance is not proven",
+     "As resistant, so as to keep the patient safe",
+     "As uncertain, because the evidence is insufficient",
+     "As a sequencing error that need not be reported"
     ],
     "vi": [
-     "Là nhạy thuốc",
-     "Là kháng thuốc",
-     "Là chưa rõ: bằng chứng chưa đủ, nên giải trình tự chưa xác định được tính nhạy cảm",
-     "Là lỗi giải trình tự"
+     "Là nhạy thuốc, vì chưa chứng minh được là kháng",
+     "Là kháng thuốc, để bảo đảm an toàn cho người bệnh",
+     "Là chưa rõ, vì bằng chứng chưa đủ để kết luận",
+     "Là lỗi giải trình tự, nên không cần ghi báo cáo"
     ]
    },
    "answer": 2,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Both can be acted on equally",
-     "Rifampicin prediction is good enough to act on; pyrazinamide needs more caution and often phenotypic confirmation",
-     "Neither should be used",
-     "The difference is not meaningful"
+     "Predictions for both drugs can be acted on in the same way",
+     "Rifampicin can be acted on; pyrazinamide needs checking",
+     "Sequencing results should not be used for either of these drugs",
+     "Pyrazinamide is more reliable, because pncA is shorter than rpoB"
     ],
     "vi": [
-     "Có thể hành động theo cả hai như nhau",
-     "Dự đoán rifampicin đủ tốt để hành động theo; pyrazinamide cần thận trọng hơn và thường phải khẳng định bằng kiểu hình",
-     "Không nên dùng cả hai",
-     "Khác biệt này không có ý nghĩa"
+     "Có thể hành động ngay theo dự đoán của cả hai thuốc như nhau",
+     "Kết quả rifampicin dùng được; pyrazinamide cần khẳng định",
+     "Không nên dùng kết quả giải trình tự của cả hai thuốc này",
+     "Pyrazinamide đáng tin hơn, vì gen pncA ngắn hơn gen rpoB"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "For audit paperwork only",
-     "Because mutations move between grades across editions, so the same reads can give a different call",
-     "Because editions change the sequencing method",
-     "It is not necessary"
+     "Only to complete the paperwork for an audit",
+     "A mutation's grade can change between editions",
+     "Each edition needs a different type of sequencer",
+     "Each new edition deletes all previous mutations"
     ],
     "vi": [
-     "Chỉ để phục vụ hồ sơ kiểm tra",
-     "Vì các đột biến chuyển mức giữa các phiên bản, nên cùng một dữ liệu đọc có thể cho kết luận khác",
-     "Vì phiên bản khác nhau làm thay đổi phương pháp giải trình tự",
-     "Không cần thiết"
+     "Chỉ để hoàn thiện hồ sơ khi có đoàn kiểm tra",
+     "Vì một đột biến có thể đổi mức giữa các phiên bản",
+     "Vì mỗi phiên bản cần một loại máy giải trình tự",
+     "Vì phiên bản mới xóa hết các đột biến đã có"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Two mutations in the same codon; the catalogue cannot read them",
-     "Two mutations together behaving differently from either alone; the catalogue grades mutations individually",
-     "A mutation in a non-coding region",
-     "A sequencing artefact"
+     "Two mutations in one codon; the catalogue cannot read such codons",
+     "Two mutations that interact; the catalogue grades each one alone",
+     "A mutation in non-coding DNA; the catalogue covers only genes",
+     "A sequencing artefact; the catalogue has no means to filter it"
     ],
     "vi": [
-     "Hai đột biến trong cùng một codon; danh mục không đọc được",
-     "Hai đột biến cùng tồn tại cho tác dụng khác với từng đột biến riêng; danh mục xếp loại từng đột biến một",
-     "Đột biến ở vùng không mã hóa",
-     "Một sai lệch kỹ thuật khi giải trình tự"
+     "Hai đột biến cùng một codon; danh mục không đọc được codon này",
+     "Hai đột biến ảnh hưởng lẫn nhau; danh mục chỉ xét từng đột biến",
+     "Đột biến ở vùng không mã hóa; danh mục chỉ có vùng mã hóa",
+     "Sai lệch kỹ thuật khi giải trình tự; danh mục không lọc được"
     ]
    },
    "answer": 1,
@@ -113,15 +113,15 @@
    },
    "options": {
     "en": [
-     "The gene has no link to resistance",
-     "Most variants are seen in only one or two isolates",
-     "The gene cannot be sequenced",
-     "WHO does not grade bedaquiline mutations"
+     "The gene has no known link to resistance",
+     "Most variants occur in only one or two isolates",
+     "The gene cannot be sequenced by any method",
+     "WHO does not grade mutations for bedaquiline"
     ],
     "vi": [
-     "Vì gen này không liên quan đến kháng thuốc",
-     "Vì phần lớn biến thể chỉ gặp ở một hoặc hai chủng",
-     "Vì gen này không giải trình tự được",
+     "Vì gen này không liên quan tới kháng thuốc",
+     "Vì phần lớn biến thể chỉ gặp ở một, hai chủng",
+     "Vì gen này không thể giải trình tự được",
      "Vì WHO không xếp loại đột biến với bedaquiline"
     ]
    },

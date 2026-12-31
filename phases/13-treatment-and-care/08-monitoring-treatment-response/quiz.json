@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "It is too expensive",
-     "It detects DNA from dead bacilli for months",
+     "It is too expensive to repeat monthly",
+     "It also detects DNA from dead bacilli",
      "It cannot detect rifampicin resistance",
-     "It needs culture first"
+     "It needs a positive culture beforehand"
     ],
     "vi": [
-     "Vì quá đắt",
-     "Vì nó phát hiện DNA của vi khuẩn chết trong nhiều tháng",
+     "Vì quá đắt để làm lại hằng tháng",
+     "Vì nó phát hiện cả DNA của vi khuẩn chết",
      "Vì không phát hiện được kháng rifampicin",
-     "Vì phải nuôi cấy trước"
+     "Vì phải nuôi cấy trước khi làm xét nghiệm"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "One negative culture",
-     "Two consecutive negative cultures at least 30 days apart",
-     "A negative smear plus a negative culture",
-     "Three negative cultures in one week"
+     "One negative culture after two months of treatment",
+     "Two negative cultures in a row, 30 days apart",
+     "One negative smear plus one negative culture",
+     "Three negative cultures within the same week"
     ],
     "vi": [
-     "Một lần nuôi cấy âm tính",
-     "Hai lần nuôi cấy âm tính liên tiếp cách nhau ít nhất 30 ngày",
-     "Một AFB âm cộng một nuôi cấy âm",
-     "Ba lần nuôi cấy âm trong một tuần"
+     "Một lần nuôi cấy âm tính sau hai tháng điều trị",
+     "Hai lần cấy âm liên tiếp, cách ít nhất 30 ngày",
+     "Một lần soi âm tính cộng một lần cấy âm tính",
+     "Ba lần nuôi cấy âm tính trong cùng một tuần"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Almost perfectly",
-     "Only modestly; most people who relapse had converted",
-     "Not at all",
-     "Better in children than adults"
+     "Almost perfectly, so it can confirm cure",
+     "Only modestly; most who relapse had converted",
+     "Not at all, so there is no need to track it",
+     "Well in children, but badly in cavitary disease"
     ],
     "vi": [
-     "Gần như hoàn hảo",
-     "Chỉ ở mức vừa phải; phần lớn người tái phát đều đã chuyển âm",
-     "Không dự báo được gì",
-     "Tốt hơn ở trẻ em so với người lớn"
+     "Gần như hoàn hảo, nên dùng để xác nhận đã khỏi",
+     "Chỉ vừa phải; đa số người tái phát đã chuyển âm",
+     "Không dự báo được gì, nên không cần theo dõi",
+     "Tốt ở trẻ em nhưng kém ở người lớn có hang"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Smoking, alcohol and diabetes",
-     "Non-adherence, malabsorption and the wrong diagnosis",
-     "HIV, pregnancy and age",
-     "Smear grade, X-ray extent and weight"
+     "Smoking, alcohol use and diabetes",
+     "Missed doses, malabsorption, wrong diagnosis",
+     "HIV infection, pregnancy and older age",
+     "Smear grade, X-ray extent and body weight"
     ],
     "vi": [
-     "Hút thuốc, rượu và đái tháo đường",
-     "Không tuân thủ, kém hấp thu và chẩn đoán sai",
-     "HIV, thai kỳ và tuổi",
-     "Mức AFB, mức tổn thương X-quang và cân nặng"
+     "Hút thuốc, uống rượu và đái tháo đường",
+     "Bỏ thuốc, kém hấp thu và chẩn đoán sai",
+     "Nhiễm HIV, đang mang thai và tuổi cao",
+     "Mức AFB, mức tổn thương và cân nặng"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Treatment has failed",
-     "Usually residual scarring, not active disease",
-     "The patient needs another six months",
-     "The culture must be wrong"
+     "Treatment has failed and must be changed",
+     "Usually scarring rather than active disease",
+     "The patient needs six more months of drugs",
+     "The cultures must be wrong and need repeating"
     ],
     "vi": [
-     "Điều trị thất bại",
-     "Thường là sẹo tồn dư, không phải bệnh đang hoạt động",
-     "Người bệnh cần thêm sáu tháng",
-     "Nuôi cấy chắc chắn sai"
+     "Điều trị thất bại, cần đổi phác đồ",
+     "Thường là sẹo, không phải bệnh hoạt động",
+     "Người bệnh cần điều trị thêm sáu tháng",
+     "Nuôi cấy chắc chắn sai, cần làm lại"
     ]
    },
    "answer": 1,

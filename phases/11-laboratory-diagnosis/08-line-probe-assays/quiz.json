@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The test failed",
-     "The sequence differs from wild type: a resistance finding",
-     "The organism is susceptible",
-     "There was not enough DNA"
+     "The test failed: repeat it on a new strip",
+     "The sequence is not wild type: resistance",
+     "The organism is susceptible: no mutation",
+     "Too little DNA: another specimen is needed"
     ],
     "vi": [
-     "Xét nghiệm hỏng",
-     "Trình tự khác với hoang dại: là một phát hiện kháng thuốc",
-     "Vi khuẩn nhạy cảm",
-     "Không đủ ADN"
+     "Xét nghiệm hỏng: phải làm lại trên thanh mới",
+     "Trình tự khác hoang dại: gợi ý kháng thuốc",
+     "Vi khuẩn nhạy cảm: không có đột biến nào",
+     "Không đủ ADN: cần lấy thêm bệnh phẩm"
     ]
    },
    "answer": 1,
@@ -37,14 +37,14 @@
     "en": [
      "Rifampicin only",
      "Rifampicin and isoniazid",
-     "Fluoroquinolones and injectables",
+     "Quinolones and injectables",
      "All first- and second-line drugs"
     ],
     "vi": [
      "Chỉ rifampicin",
      "Rifampicin và isoniazid",
      "Fluoroquinolone và thuốc tiêm",
-     "Toàn bộ thuốc hàng một và hàng hai"
+     "Mọi thuốc hàng một và hàng hai"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "They need urine",
-     "They are validated on smear-positive specimens and cultures, not smear-negative specimens",
-     "They need fresh blood",
-     "They cannot use culture isolates"
+     "They need morning urine, which is hard to get if very ill",
+     "They are not validated on smear-negative specimens",
+     "They need fresh blood processed within the first hour",
+     "They cannot be used on isolates grown in culture"
     ],
     "vi": [
-     "Chúng cần nước tiểu",
-     "Chúng được thẩm định trên bệnh phẩm nhuộm soi dương và nuôi cấy, không phải bệnh phẩm nhuộm soi âm",
-     "Chúng cần máu tươi",
-     "Chúng không dùng được chủng đã nuôi cấy"
+     "Chúng cần nước tiểu buổi sáng, khó lấy ở người bệnh nặng",
+     "Chúng không được thẩm định cho bệnh phẩm soi âm tính",
+     "Chúng cần máu tươi được xử lý trong vòng một giờ đầu",
+     "Chúng không dùng được cho chủng đã mọc trên nuôi cấy"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This is why Xpert displaced LPAs at the periphery: it works on smear-negative sputum too.",
-    "vi": "Vì vậy Xpert đã thay LPA ở tuyến ngoại vi: nó làm được cả trên đờm smear âm."
+    "en": "This is why Xpert displaced LPAs at the periphery: it works on smear-negative sputum too. They are validated on smear-positive specimens and on cultures.",
+    "vi": "Vì vậy Xpert đã thay LPA ở tuyến ngoại vi: nó làm được cả trên đờm smear âm. Chúng được thẩm định trên bệnh phẩm nhuộm soi dương và trên nuôi cấy."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Report resistance",
-     "Consider a mixed population or an artefact and repeat the test",
-     "Report susceptible",
-     "Report the test as invalid without comment"
+     "Report resistance, as a MUT band alone is enough",
+     "Suspect a mixed population or artefact, and repeat",
+     "Report susceptible, as all WT bands are present",
+     "Report as invalid, with no further comment"
     ],
     "vi": [
-     "Báo kháng thuốc",
-     "Nghĩ đến quần thể hỗn hợp hoặc nhiễu và làm lại xét nghiệm",
-     "Báo nhạy cảm",
-     "Báo xét nghiệm không hợp lệ mà không giải thích"
+     "Báo kháng thuốc, vì chỉ cần có vạch MUT là đủ",
+     "Nghĩ đến quần thể hỗn hợp hoặc nhiễu và làm lại",
+     "Báo nhạy cảm, vì tất cả các vạch WT vẫn còn",
+     "Báo không hợp lệ mà không cần giải thích gì thêm"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "To protect staff from the bacteria",
-     "To prevent amplicon carry-over causing false positives",
-     "To keep strips at the right temperature",
-     "To separate TB from NTM work"
+     "To protect staff from live bacteria in the samples",
+     "To stop amplicon carry-over causing false positives",
+     "To keep strips at the right temperature as they hybridise",
+     "To keep TB work apart from work on NTM isolates"
     ],
     "vi": [
-     "Để bảo vệ nhân viên khỏi vi khuẩn",
-     "Để tránh sản phẩm khuếch đại lọt sang gây dương tính giả",
-     "Để giữ thanh ở đúng nhiệt độ",
-     "Để tách công việc lao khỏi công việc NTM"
+     "Để bảo vệ nhân viên khỏi vi khuẩn còn sống trong mẫu",
+     "Để sản phẩm khuếch đại không lọt sang gây dương tính giả",
+     "Để giữ các thanh ở đúng nhiệt độ trong khi lai đầu dò",
+     "Để tách riêng công việc lao khỏi công việc về NTM"
     ]
    },
    "answer": 1,

@@ -11,13 +11,13 @@
     "en": [
      "Nine",
      "None",
-     "All nine baseline markers also met it",
+     "Forty-one",
      "More than fifty"
     ],
     "vi": [
      "Chín",
-     "Không có dấu ấn nào",
-     "Cả chín dấu ấn phân tầng ban đầu đều đạt",
+     "Không",
+     "Bốn mươi mốt",
      "Hơn năm mươi"
     ]
    },
@@ -36,15 +36,15 @@
    "options": {
     "en": [
      "The biology of treatment response",
-     "Biases in sampling strategies",
-     "Laboratory error",
-     "Insufficient funding"
+     "Biases in how samples were taken",
+     "Errors made in the laboratory",
+     "A lack of research funding"
     ],
     "vi": [
-     "Bản chất sinh học của đáp ứng điều trị",
-     "Sai lệch trong chiến lược lấy mẫu",
-     "Lỗi phòng xét nghiệm",
-     "Thiếu kinh phí"
+     "Bản chất của đáp ứng điều trị",
+     "Sai lệch trong cách lấy mẫu",
+     "Lỗi khi đo mẫu ở phòng xét nghiệm",
+     "Thiếu kinh phí cho nghiên cứu"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Treatment monitoring for all classes",
-     "Detection: host proteins, host transcriptomics and pathogen antigens; progression: host transcriptomics for short-term risk",
-     "Progression: pathogen antigens",
-     "Evidence was equally strong everywhere"
+     "Treatment monitoring, for every class of marker reviewed",
+     "Detecting disease, and predicting short-term progression",
+     "Predicting progression, using antigens from the pathogen",
+     "Equally strong for detection, progression and monitoring"
     ],
     "vi": [
-     "Theo dõi điều trị, với mọi nhóm dấu ấn",
-     "Phát hiện bệnh: protein vật chủ, phiên mã vật chủ và kháng nguyên tác nhân; tiến triển: phiên mã vật chủ cho nguy cơ ngắn hạn",
-     "Tiến triển: kháng nguyên của tác nhân",
-     "Bằng chứng mạnh như nhau ở mọi chỗ"
+     "Theo dõi điều trị, với mọi nhóm dấu ấn được xem xét",
+     "Phát hiện bệnh, và dự báo nguy cơ tiến triển ngắn hạn",
+     "Dự báo tiến triển, nhờ các kháng nguyên của vi khuẩn",
+     "Mạnh như nhau ở phát hiện, tiến triển và theo dõi"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "For treatment monitoring, evidence for predicting clinical outcomes was scarce.",
-    "vi": "Với theo dõi điều trị, bằng chứng về dự đoán kết cục lâm sàng còn ít."
+    "en": "For treatment monitoring, evidence for predicting clinical outcomes was scarce. For detection these were host proteins, host transcriptomics and pathogen antigens; for progression, host transcriptomics.",
+    "vi": "Với theo dõi điều trị, bằng chứng về dự đoán kết cục lâm sàng còn ít. Với phát hiện bệnh, đó là protein và phiên mã vật chủ cùng kháng nguyên của vi khuẩn; với tiến triển, đó là phiên mã vật chủ."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "They are cheaper",
-     "Comparing published figures compares populations as much as markers, and case-control designs flatter every marker",
-     "They are required by regulators",
-     "They produce higher accuracy"
+     "They are cheaper and faster than case-control studies",
+     "Published figures come from populations that differ",
+     "Regulators accept no other type of study design",
+     "This design always produces higher accuracy figures"
     ],
     "vi": [
-     "Vì rẻ hơn",
-     "Vì đối chiếu các con số đã công bố là so sánh quần thể không kém gì so sánh dấu ấn, và thiết kế bệnh chứng làm đẹp cho mọi dấu ấn",
-     "Vì cơ quan quản lý yêu cầu",
-     "Vì cho độ chính xác cao hơn"
+     "Vì rẻ và nhanh hơn so với nghiên cứu bệnh chứng",
+     "Vì so các số đã công bố là so cả quần thể khác nhau",
+     "Vì cơ quan quản lý chỉ chấp nhận loại thiết kế này",
+     "Vì thiết kế này luôn cho độ chính xác cao hơn"
     ]
    },
    "answer": 1,

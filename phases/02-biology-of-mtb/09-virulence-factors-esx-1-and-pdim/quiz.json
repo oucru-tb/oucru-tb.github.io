@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Part of the ESX-1 secretion system plus ESAT-6 and CFP-10",
-     "The mycolic acid synthase",
-     "The rpoB gene",
-     "A plasmid replication origin"
+     "Part of ESX-1, plus ESAT-6 and CFP-10",
+     "The enzymes that make mycolic acids",
+     "The rpoB gene, the target of rifampicin",
+     "The replication origin of a plasmid"
     ],
     "vi": [
-     "Một phần hệ thống tiết ESX-1 cùng ESAT-6 và CFP-10",
-     "Enzyme tổng hợp mycolic acid",
-     "Gene rpoB",
-     "Điểm khởi đầu sao chép plasmid"
+     "Một phần ESX-1, cùng ESAT-6 và CFP-10",
+     "Các enzyme tổng hợp mycolic acid",
+     "Gene rpoB, đích tác dụng của rifampicin",
+     "Điểm khởi đầu sao chép của plasmid"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Partial reversal of attenuation, with ESAT-6 and CFP-10 secreted",
-     "Nothing changed",
-     "The strain died",
-     "It became fully virulent"
+     "Virulence partly returned, with ESAT-6 secreted",
+     "Neither virulence nor protein secretion changed",
+     "The strain died because ESAT-6 was toxic to it",
+     "Virulence fully returned, equal to clinical strains"
     ],
     "vi": [
-     "Độc lực hồi phục một phần, có tiết ESAT-6 và CFP-10",
-     "Không có gì thay đổi",
-     "Chủng chết",
-     "Nó trở nên độc lực hoàn toàn"
+     "Độc lực hồi phục một phần, có tiết ESAT-6",
+     "Không có gì thay đổi về độc lực và sự tiết protein",
+     "Chủng vắc-xin chết vì ESAT-6 độc với chính nó",
+     "Độc lực hồi phục hoàn toàn, ngang chủng lâm sàng"
     ]
    },
    "answer": 0,
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "BCG lacks RD1, which encodes the IGRA antigens",
-     "IGRA measures antibodies",
-     "BCG is killed before injection",
-     "IGRA only works in adults"
+     "IGRA measures antibodies, but BCG induces only T cells",
+     "BCG is killed before injection, so it gives no response",
+     "IGRA is for adults only, whereas BCG is given to infants"
     ],
     "vi": [
-     "BCG không có RD1, nơi mã hóa các kháng nguyên dùng trong IGRA",
-     "IGRA đo kháng thể",
-     "BCG bị giết trước khi tiêm",
-     "IGRA chỉ dùng được cho người lớn"
+     "BCG thiếu RD1, vùng mã hóa kháng nguyên của IGRA",
+     "IGRA đo kháng thể, còn BCG chỉ tạo tế bào T",
+     "BCG đã bị bất hoạt trước khi tiêm nên không tạo đáp ứng",
+     "IGRA chỉ dùng cho người lớn, còn BCG tiêm ở trẻ"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Phagosomal escape and host cell exit",
-     "Resistance to isoniazid",
-     "Acid-fast staining only",
-     "Ribosome assembly"
+     "Escape from the phagosome and host cell",
+     "High-level resistance to isoniazid",
+     "The acid-fast staining property alone",
+     "Ribosome assembly in the bacterium"
     ],
     "vi": [
-     "Thoát khỏi phagosome và ra khỏi tế bào ký chủ",
-     "Kháng isoniazid",
-     "Chỉ là tính acid-fast",
-     "Lắp ráp ribosome"
+     "Thoát khỏi phagosome và tế bào ký chủ",
+     "Kháng isoniazid ở mức độ cao",
+     "Tính chất bắt màu acid-fast đơn thuần",
+     "Lắp ráp ribosome trong vi khuẩn"
     ]
    },
    "answer": 0,

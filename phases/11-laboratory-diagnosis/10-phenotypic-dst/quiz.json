@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The drug concentration achieved in blood",
+     "The peak drug level reached in blood",
      "The MIC distribution of wild-type strains",
-     "The maximum tolerated dose",
-     "The concentration inside a granuloma"
+     "The highest dose that patients tolerate",
+     "The drug level measured in a granuloma"
     ],
     "vi": [
-     "Nồng độ thuốc đạt được trong máu",
+     "Nồng độ thuốc đỉnh đạt được trong máu",
      "Phân bố MIC của các chủng hoang dại",
-     "Liều dung nạp tối đa",
-     "Nồng độ bên trong u hạt (granuloma)"
+     "Liều tối đa mà người bệnh dung nạp được",
+     "Nồng độ thuốc đo được trong u hạt"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Any growth occurs",
-     "At least 1% of the population grows at the critical concentration",
-     "The MIC exceeds the blood level",
-     "Growth is faster than the control"
+     "Any colony at all grows on the drug tube",
+     "At least 1% grows at the critical concentration",
+     "The MIC is above the peak drug level in blood",
+     "Growth is faster than in the control tube"
     ],
     "vi": [
-     "Có bất kỳ sự mọc nào",
-     "Ít nhất 1% quần thể mọc được ở nồng độ tới hạn (critical concentration)",
-     "MIC vượt nồng độ trong máu",
-     "Mọc nhanh hơn ống chứng"
+     "Có bất kỳ khuẩn lạc nào mọc trên ống có thuốc",
+     "Ít nhất 1% quần thể mọc ở nồng độ tới hạn",
+     "MIC vượt nồng độ đỉnh của thuốc trong máu",
+     "Vi khuẩn mọc nhanh hơn so với ống chứng"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The drug is unstable in light",
-     "It needs acid pH, which also suppresses mycobacterial growth",
-     "There is no critical concentration",
-     "It is only active in humans"
+     "The drug breaks down in light during incubation",
+     "It needs acid pH, which also suppresses growth",
+     "No critical concentration has ever been defined",
+     "The drug is active only inside the human body"
     ],
     "vi": [
-     "Thuốc không bền dưới ánh sáng",
-     "Nó cần pH acid, mà pH đó cũng ức chế mycobacteria mọc",
-     "Không có nồng độ tới hạn (critical concentration)",
-     "Nó chỉ có tác dụng trong cơ thể người"
+     "Thuốc không bền dưới ánh sáng và mất tác dụng khi ủ",
+     "Nó cần pH acid, mà pH đó cũng ức chế vi khuẩn mọc",
+     "Chưa ai xác định được nồng độ tới hạn cho thuốc này",
+     "Thuốc chỉ có tác dụng khi ở trong cơ thể người"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Disc diffusion",
+     "Disc diffusion on Middlebrook 7H11",
      "Broth microdilution in Middlebrook 7H9",
-     "The proportion method on LJ",
-     "Etest on 7H11"
+     "The proportion method on LJ medium",
+     "Etest strips on Middlebrook 7H11"
     ],
     "vi": [
-     "Khuếch tán đĩa",
-     "Vi pha loãng trong canh thang Middlebrook 7H9",
-     "Phương pháp tỷ lệ trên LJ",
-     "Etest trên 7H11"
+     "Khuếch tán đĩa trên môi trường 7H11",
+     "Vi pha loãng trong canh thang 7H9",
+     "Phương pháp tỷ lệ trên môi trường LJ",
+     "Etest trên môi trường thạch 7H11"
     ]
    },
    "answer": 1,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "It speeds up replication",
-     "A sigma factor acts on many genes, so whole programmes of expression can be switched at once",
-     "It increases GC content",
-     "It stabilises the ribosome"
+     "It lets the bacteria divide faster inside macrophages",
+     "One sigma factor can switch many genes at the same time",
+     "It raises GC content, which makes the genome stable",
+     "It protects ribosomes from decay when oxygen is low"
     ],
     "vi": [
-     "Vì làm vi khuẩn nhân lên nhanh hơn",
-     "Vì một yếu tố sigma tác động lên nhiều gen, nên có thể chuyển cả một chương trình biểu hiện cùng lúc",
-     "Vì làm tăng hàm lượng GC",
-     "Vì làm ổn định ribosome"
+     "Nó giúp vi khuẩn nhân lên nhanh hơn trong đại thực bào",
+     "Một yếu tố sigma chuyển được nhiều gen cùng một lúc",
+     "Nó làm tăng hàm lượng GC nên hệ gen ổn định hơn",
+     "Nó bảo vệ ribosome khỏi bị phân hủy khi thiếu oxy"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "It is too costly in energy",
-     "One of two fully overlapping genes would accumulate mutations until it was lost; what persists is partial overlap",
-     "Bacteria have small genomes",
-     "Redundant genes are always deleted"
+     "Keeping two identical genes costs the cell too much energy",
+     "One of the two gathers mutations until its function is lost",
+     "Bacterial genomes are too small to hold any repeated genes",
+     "Bacteria always delete the second copy right after doubling"
     ],
     "vi": [
-     "Vì quá tốn năng lượng",
-     "Vì trong hai gen trùng lặp hoàn toàn, một gen sẽ tích lũy đột biến cho đến khi mất chức năng; thứ tồn tại được là trùng lặp một phần",
-     "Vì hệ gen vi khuẩn nhỏ",
-     "Vì gen dư thừa luôn bị xóa"
+     "Giữ hai gen giống nhau tốn quá nhiều năng lượng của tế bào",
+     "Một trong hai gen sẽ tích lũy đột biến rồi mất chức năng",
+     "Hệ gen vi khuẩn quá nhỏ nên không chứa được gen lặp lại",
+     "Vi khuẩn luôn xóa ngay gen thứ hai sau khi nhân đôi"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Partial overlap, with divergent secondary functions, is what provides phenotypic plasticity.",
-    "vi": "Trùng lặp một phần, với các chức năng phụ khác nhau, mới là thứ mang lại tính mềm dẻo kiểu hình."
+    "en": "Partial overlap, with divergent secondary functions, is what provides phenotypic plasticity. What persists over time is partial overlap.",
+    "vi": "Trùng lặp một phần, với các chức năng phụ khác nhau, mới là thứ mang lại tính mềm dẻo kiểu hình. Thứ tồn tại được lâu dài là trùng lặp một phần."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The assay was wrong",
-     "Whether the target is redundant, with a second enzyme covering the same step",
-     "Whether the strain is resistant",
-     "Whether the compound degraded"
+     "Whether the assay on the purified protein was wrong",
+     "Whether a second enzyme covers the very same step",
+     "Whether the test strain was already resistant to it",
+     "Whether the compound had degraded during storage"
     ],
     "vi": [
-     "Xét nghiệm bị sai",
-     "Đích đó có dự phòng chức năng không, tức có enzyme thứ hai đảm nhiệm cùng bước đó không",
-     "Chủng có kháng thuốc không",
-     "Hợp chất có bị phân hủy không"
+     "Phép đo trên protein tinh khiết có cho kết quả sai không",
+     "Có enzyme thứ hai đảm nhiệm cùng bước đó hay không",
+     "Chủng dùng để thử có kháng sẵn hợp chất hay không",
+     "Hợp chất có bị phân hủy trong quá trình bảo quản không"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The transposon avoids it",
-     "A redundant partner covers for it, so only a double disruption reveals the essentiality",
-     "Sequencing depth was too low",
-     "The gene is too short"
+     "The transposon avoids it because of its sequence",
+     "A redundant partner gene takes over its function",
+     "Sequencing was too shallow to show the insertions",
+     "The gene is so short that insertions are rare"
     ],
     "vi": [
-     "Vì transposon tránh gen đó",
-     "Vì gen đối tác có chức năng dự phòng gánh thay, nên chỉ khi phá cả hai mới lộ ra tính thiết yếu",
-     "Vì độ sâu giải trình tự quá thấp",
-     "Vì gen quá ngắn"
+     "Transposon tránh gen đó vì trình tự không phù hợp",
+     "Một gen dự phòng gánh thay chức năng của nó",
+     "Độ sâu giải trình tự quá thấp để thấy vị trí chèn",
+     "Gen đó quá ngắn nên ít khi có transposon chèn vào"
     ]
    },
    "answer": 1,

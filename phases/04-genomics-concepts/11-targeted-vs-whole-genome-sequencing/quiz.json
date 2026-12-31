@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The strain is susceptible to bedaquiline",
-     "No resistance variant was found in the loci the panel covers",
-     "The run failed",
-     "Phenotypic testing is unnecessary"
+     "The strain is susceptible at every treatment dose",
+     "No resistance variant was found in the loci covered",
+     "The run failed, so a new sample must be collected",
+     "Phenotypic testing is now completely unnecessary"
     ],
     "vi": [
-     "Chủng này nhạy cảm với bedaquiline",
-     "Không tìm thấy biến thể kháng thuốc trong các vị trí mà bộ đích bao phủ",
-     "Lần chạy thất bại",
-     "Không cần làm xét nghiệm kiểu hình"
+     "Chủng nhạy với bedaquiline ở mọi nồng độ điều trị",
+     "Không có biến thể kháng ở các vị trí bộ đích phủ",
+     "Lần chạy thất bại nên cần lấy mẫu và làm lại",
+     "Không cần làm thêm xét nghiệm kiểu hình nữa"
     ]
    },
    "answer": 1,
@@ -37,13 +37,13 @@
     "en": [
      "Targeted sequencing",
      "Whole-genome sequencing",
-     "Either, equally well",
-     "Phenotypic drug susceptibility testing"
+     "Xpert MTB/XDR on all six",
+     "Phenotypic susceptibility tests"
     ],
     "vi": [
      "Giải trình tự có đích",
      "Giải trình tự toàn bộ hệ gen",
-     "Cả hai đều tương đương",
+     "Xpert MTB/XDR cho cả sáu ca",
      "Kháng sinh đồ kiểu hình"
     ]
    },
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "pncA is unusually long",
-     "Pyrazinamide resistance mutations are scattered across the gene",
-     "pncA has many repeats",
-     "The catalogue requires it"
+     "pncA is unusually long compared with other genes",
+     "Resistance mutations are scattered across the gene",
+     "pncA has many repeats, so no site can be chosen",
+     "The hotspot of pncA moves from lineage to lineage"
     ],
     "vi": [
-     "Gene pncA dài bất thường",
-     "Các đột biến kháng pyrazinamide rải rác khắp gene",
-     "Gene pncA có nhiều đoạn lặp",
-     "Danh mục đột biến yêu cầu như vậy"
+     "Gene pncA dài bất thường so với các gene kháng khác",
+     "Đột biến kháng pyrazinamide nằm rải rác khắp gene",
+     "Gene pncA có nhiều đoạn lặp nên khó chọn vị trí",
+     "Vùng nóng của pncA thay đổi theo từng lineage"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Before any other test",
-     "After a rapid amplification test, before whole-genome sequencing or phenotypic testing",
-     "Only for surveillance",
-     "As a replacement for phenotypic testing in all cases"
+     "Before all other tests, including rapid molecular tests",
+     "After a rapid amplification test, before whole-genome work",
+     "Only in surveillance, and never for individual patients",
+     "As a full replacement for phenotypic testing in every case"
     ],
     "vi": [
-     "Trước mọi xét nghiệm khác",
-     "Sau xét nghiệm khuếch đại nhanh, trước giải trình tự toàn bộ hệ gen hoặc xét nghiệm kiểu hình",
-     "Chỉ dùng để giám sát dịch tễ",
-     "Thay thế hoàn toàn xét nghiệm kiểu hình trong mọi trường hợp"
+     "Trước mọi xét nghiệm khác, kể cả xét nghiệm phân tử nhanh",
+     "Sau xét nghiệm khuếch đại nhanh, trước giải trình tự toàn bộ",
+     "Chỉ dùng trong giám sát dịch tễ, không dùng cho người bệnh",
+     "Thay thế hoàn toàn xét nghiệm kiểu hình ở mọi trường hợp"
     ]
    },
    "answer": 1,

@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Only levofloxacin is affected",
-     "High-level resistance with broad cross-resistance, so both levofloxacin and moxifloxacin are compromised",
-     "Only moxifloxacin is affected",
-     "No clinical effect"
+     "Only levofloxacin is affected; moxifloxacin can replace it",
+     "High-level resistance affecting levofloxacin and moxifloxacin",
+     "Only moxifloxacin is affected; levofloxacin can replace it",
+     "Very low-level resistance, with no meaning for treatment"
     ],
     "vi": [
-     "Chỉ levofloxacin bị ảnh hưởng",
-     "Kháng mức cao kèm kháng chéo rộng, nên cả levofloxacin và moxifloxacin đều bị ảnh hưởng",
-     "Chỉ moxifloxacin bị ảnh hưởng",
-     "Không có ý nghĩa lâm sàng"
+     "Chỉ levofloxacin bị ảnh hưởng, có thể đổi sang moxifloxacin",
+     "Kháng mức cao, ảnh hưởng cả levofloxacin và moxifloxacin",
+     "Chỉ moxifloxacin bị ảnh hưởng, có thể đổi sang levofloxacin",
+     "Kháng mức rất thấp, không có ý nghĩa đối với điều trị"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The sequencing is wrong",
-     "Phenotypic testing reports the dominant population, so a minority resistant subpopulation is invisible",
-     "The mutation is silent",
-     "The drug concentration was too high"
+     "The sequencing is wrong; fractions under 50% are errors",
+     "Phenotypic testing reflects only the dominant population",
+     "The mutation is silent, so it does not cause resistance",
+     "The drug concentration in the phenotypic test was too low"
     ],
     "vi": [
-     "Vì kết quả giải trình tự sai",
-     "Vì xét nghiệm kiểu hình phản ánh quần thể chiếm ưu thế, nên quần thể kháng thuốc thiểu số không nhìn thấy được",
-     "Vì đột biến là đột biến câm",
-     "Vì nồng độ thuốc quá cao"
+     "Giải trình tự sai, vì tỷ lệ allele dưới 50% luôn là lỗi",
+     "Xét nghiệm kiểu hình chỉ phản ánh quần thể chiếm đa số",
+     "Đột biến đó là đột biến câm nên không gây kháng thuốc",
+     "Nồng độ thuốc trong xét nghiệm kiểu hình quá thấp"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The position where the drug binds",
-     "The stability of the drug, gyrase and DNA complex",
-     "The size of the molecule",
-     "The number of gyrase genes"
+     "The position where the drug binds gyrase",
+     "The stability of the drug-gyrase-DNA complex",
+     "The size of the fluoroquinolone molecule",
+     "The number of gyrase gene copies present"
     ],
     "vi": [
-     "Vị trí thuốc gắn vào",
+     "Vị trí thuốc gắn vào enzyme gyrase",
      "Độ bền của phức hợp thuốc, gyrase và ADN",
-     "Kích thước phân tử",
-     "Số lượng gen gyrase"
+     "Kích thước của phân tử fluoroquinolone",
+     "Số bản sao gen gyrase trong vi khuẩn"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Tolerance is inherited, resistance is not",
-     "In tolerance the minimum inhibitory concentration is unchanged; the bacteria simply are not killed",
-     "Tolerance only affects fluoroquinolones",
-     "They are the same thing"
+     "Tolerance is passed on to later generations; resistance is not",
+     "Tolerance leaves the MIC unchanged; bacteria just are not killed",
+     "Tolerance occurs only with fluoroquinolones, resistance with all",
+     "There is no difference, because both raise the MIC equally"
     ],
     "vi": [
-     "Dung nạp thuốc di truyền được, kháng thuốc thì không",
-     "Trong dung nạp thuốc, nồng độ ức chế tối thiểu (minimum inhibitory concentration) không thay đổi; vi khuẩn chỉ đơn giản là không bị giết",
-     "Dung nạp thuốc chỉ xảy ra với fluoroquinolone",
-     "Hai khái niệm này giống nhau"
+     "Dung nạp di truyền được qua các thế hệ, kháng thuốc thì không",
+     "Dung nạp không làm MIC thay đổi; vi khuẩn chỉ không bị giết",
+     "Dung nạp chỉ có với fluoroquinolone, kháng thuốc với mọi thuốc",
+     "Không khác nhau, vì cả hai đều làm MIC tăng lên như nhau"
     ]
    },
    "answer": 1,

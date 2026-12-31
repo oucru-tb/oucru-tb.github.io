@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The model architecture",
-     "The threshold chosen for the abnormality score",
-     "The radiographer",
-     "The vendor's accuracy claim"
+     "The architecture of the neural network",
+     "The threshold set for the abnormality score",
+     "The skill of the radiographer on duty",
+     "The accuracy that the vendor has claimed"
     ],
     "vi": [
-     "Kiến trúc của mô hình",
+     "Kiến trúc và số lớp của mạng nơ-ron",
      "Ngưỡng được chọn cho điểm bất thường",
-     "Kỹ thuật viên chụp phim",
-     "Con số độ chính xác nhà sản xuất công bố"
+     "Tay nghề của kỹ thuật viên chụp phim",
+     "Độ chính xác mà nhà sản xuất công bố"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Everyone, including children",
-     "People aged 15 years and over, for screening and triage in specific contexts",
-     "Only people with symptoms",
-     "Only in low-incidence settings"
+     "All ages, including young children, in any setting",
+     "People aged 15 and over, for screening and triage",
+     "Only people who already have clear TB symptoms",
+     "Only people who live in low-incidence settings"
     ],
     "vi": [
-     "Mọi đối tượng, kể cả trẻ em",
-     "Người từ 15 tuổi trở lên, để sàng lọc và phân loại trong những bối cảnh cụ thể",
-     "Chỉ người có triệu chứng",
-     "Chỉ ở nơi tỷ lệ mắc thấp"
+     "Mọi lứa tuổi, kể cả trẻ nhỏ, trong mọi hoàn cảnh",
+     "Người từ 15 tuổi trở lên, để sàng lọc và phân loại",
+     "Chỉ người đã có triệu chứng nghi lao rõ rệt",
+     "Chỉ người sống ở nơi có tỷ lệ mắc lao thấp"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The software is poorly built",
-     "Curated or enriched datasets contain more radiographically obvious disease and better imaging conditions than a routine screening population",
-     "Radiologists disagree",
-     "The images are too small"
+     "The software is badly written and fails on real machines",
+     "Curated datasets hold more obvious disease than real life",
+     "Radiologists often disagree with one another on the images",
+     "Images from the field are too small for software to read"
     ],
     "vi": [
-     "Vì phần mềm được xây dựng kém",
-     "Vì bộ dữ liệu được tuyển chọn hoặc làm giàu chứa nhiều ca bệnh rõ trên phim và điều kiện chụp tốt hơn so với quần thể sàng lọc thường quy",
-     "Vì các bác sĩ chẩn đoán hình ảnh bất đồng",
-     "Vì ảnh quá nhỏ"
+     "Phần mềm được viết kém nên chạy sai trên máy thực tế",
+     "Ca bệnh trong dữ liệu tuyển chọn rõ hơn so với thực tế",
+     "Các bác sĩ chẩn đoán hình ảnh thường bất đồng với nhau",
+     "Ảnh chụp ngoài thực tế quá nhỏ để phần mềm đọc được"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Regulations require it",
-     "The model has changed, so a threshold calibrated against the old version may no longer mean what it meant",
-     "The images change",
-     "It does not need recalibration"
+     "Regulations require this to be repeated every year",
+     "The model has changed, so the old threshold may not hold",
+     "Images from newer machines have a higher resolution",
+     "Thresholds expire by themselves after a period of use"
     ],
     "vi": [
-     "Vì quy định bắt buộc",
-     "Vì mô hình đã thay đổi, nên ngưỡng hiệu chỉnh theo phiên bản cũ có thể không còn mang ý nghĩa như trước",
-     "Vì ảnh thay đổi",
-     "Không cần hiệu chỉnh lại"
+     "Vì quy định bắt buộc phải làm lại mỗi năm một lần",
+     "Vì mô hình đã đổi, ngưỡng cũ có thể mang nghĩa khác",
+     "Vì phim chụp bằng máy mới có độ phân giải cao hơn",
+     "Vì ngưỡng tự mất hiệu lực sau một thời gian sử dụng"
     ]
    },
    "answer": 1,

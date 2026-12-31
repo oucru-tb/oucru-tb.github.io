@@ -9,15 +9,15 @@
    },
    "options": {
     "en": [
-     "TB only",
+     "TB and TB/HIV",
      "TB and MDR/RR-TB",
-     "HIV only",
-     "None"
+     "TB/HIV only",
+     "None of them"
     ],
     "vi": [
-     "Chỉ lao",
-     "Lao và lao đa kháng/kháng rifampicin",
-     "Chỉ HIV",
+     "Lao và đồng nhiễm lao/HIV",
+     "Lao và lao đa kháng",
+     "Chỉ đồng nhiễm lao/HIV",
      "Không danh sách nào"
     ]
    },
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Tuberculin skin test",
+     "Tuberculin test",
      "Sputum Xpert",
-     "IGRA",
-     "Symptom questionnaire only"
+     "Blood IGRA",
+     "Symptom questions"
     ],
     "vi": [
-     "Phản ứng da tuberculin",
+     "Tiêm tuberculin",
      "Xpert đờm",
-     "IGRA",
-     "Chỉ bảng hỏi triệu chứng"
+     "IGRA máu",
+     "Hỏi triệu chứng"
     ]
    },
    "answer": 1,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Is it realistic?",
-     "Is it adequate for this specific claim, and what is the known mismatch?",
-     "Is it cheap?",
-     "Has it been used before?"
+     "Is it realistic, matching human TB in every respect?",
+     "Is it adequate for this claim, and where does it differ?",
+     "Is it cheap and easy enough to set up in the laboratory?",
+     "Has it already been used in many previous studies?"
     ],
     "vi": [
-     "Nó có thực tế không?",
-     "Nó có đủ cho tuyên bố cụ thể này không, và điểm không khớp đã biết là gì?",
-     "Nó có rẻ không?",
-     "Nó đã từng được dùng chưa?"
+     "Nó có giống bệnh lao ở người về mọi mặt hay không?",
+     "Nó có đủ cho tuyên bố này không, và lệch ở điểm nào?",
+     "Nó có rẻ và dễ triển khai ở phòng thí nghiệm không?",
+     "Nó đã được dùng trong nhiều nghiên cứu trước chưa?"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "The mice are larger",
-     "Carrying sst1, they form necrotic hypoxic lesions, so drug penetration into caseum can be assessed",
-     "They are resistant to all drugs",
-     "They are cheaper than C57BL/6"
+     "The mice are larger, so more blood can be drawn for drug levels",
+     "They form necrotic lesions, so drug entry into caseum is testable",
+     "They resist all drugs, which suits them to testing new agents",
+     "They are cheaper than C57BL/6, so samples can be much larger"
     ],
     "vi": [
-     "Chuột này to hơn",
-     "Mang sst1 nên tạo tổn thương hoại tử thiếu oxy, cho phép đánh giá mức thấm thuốc vào chất bã đậu",
-     "Chúng kháng mọi loại thuốc",
-     "Chúng rẻ hơn C57BL/6"
+     "Chuột này to hơn nên lấy được nhiều máu để đo nồng độ thuốc",
+     "Chúng có tổn thương hoại tử, nên đo được thuốc thấm vào bã đậu",
+     "Chúng kháng mọi loại thuốc nên phù hợp để thử thuốc hoàn toàn mới",
+     "Chúng rẻ hơn C57BL/6 nên dùng được cỡ mẫu lớn hơn nhiều"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Penetration into necrotic lesions cannot be studied in a model that does not form them.",
-    "vi": "Không thể nghiên cứu mức thấm vào tổn thương hoại tử trên một mô hình không tạo ra tổn thương đó."
+    "en": "Penetration into necrotic lesions cannot be studied in a model that does not form them. These lesions are hypoxic and form because the mice carry sst1.",
+    "vi": "Không thể nghiên cứu mức thấm vào tổn thương hoại tử trên một mô hình không tạo ra tổn thương đó. Các tổn thương này thiếu oxy và hình thành do chuột mang sst1."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "They are easier to image",
-     "They form the full range of granulomas including controlling and permissive ones, and individual lesions can be tracked and sampled with bacterial counts",
-     "They are genetically identical",
-     "Their blood is similar to humans"
+     "They are easier to image, with large lungs that stay still",
+     "They form all types of granuloma, each of which can be tracked",
+     "They are genetically identical, so results vary very little",
+     "Their blood is like human blood, so no tissue is needed"
     ],
     "vi": [
-     "Chúng dễ chụp hình hơn",
-     "Chúng tạo đủ dải u hạt gồm cả loại kiểm soát được lẫn loại dung túng, và từng tổn thương có thể theo dõi và lấy mẫu kèm đếm vi khuẩn",
-     "Chúng giống hệt nhau về di truyền",
-     "Máu của chúng giống người"
+     "Chúng dễ chụp hình hơn vì phổi lớn và đứng yên khi chụp",
+     "Chúng tạo đủ các loại u hạt, và từng tổn thương theo dõi được",
+     "Chúng giống hệt nhau về di truyền nên kết quả ít dao động",
+     "Máu của chúng giống máu người nên không cần lấy mẫu mô"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The whole point of that study was variation between lesions, which requires a model that generates that variation.",
-    "vi": "Toàn bộ ý nghĩa của nghiên cứu đó là sự khác biệt giữa các tổn thương, nên cần một mô hình tạo ra được sự khác biệt ấy."
+    "en": "The whole point of that study was variation between lesions, which requires a model that generates that variation. Granulomas include controlling and permissive ones, and can be sampled with bacterial counts.",
+    "vi": "Toàn bộ ý nghĩa của nghiên cứu đó là sự khác biệt giữa các tổn thương, nên cần một mô hình tạo ra được sự khác biệt ấy. U hạt gồm cả loại kiểm soát được lẫn loại dung túng, và được lấy mẫu kèm đếm vi khuẩn."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "The gene does not matter in TB",
-     "No effect was detected in that model, at that dose, route and time point; necrotic-lesion settings remain untested",
-     "The experiment was wrong",
-     "The gene is essential"
+     "The gene does not matter in TB, either in humans or in mice",
+     "No effect was seen, but only in that model and those conditions",
+     "The experiment was wrong and must be repeated with more mice",
+     "The gene is essential, so the mice must have compensated for it"
     ],
     "vi": [
-     "Gene này không có vai trò gì trong lao",
-     "Không phát hiện được tác dụng trong mô hình đó, ở liều, đường gây nhiễm và thời điểm đó; bối cảnh tổn thương hoại tử vẫn chưa được kiểm chứng",
-     "Thí nghiệm bị sai",
-     "Gene này là thiết yếu"
+     "Gene này không có vai trò gì trong bệnh lao ở người lẫn ở chuột",
+     "Không thấy tác dụng trong mô hình và điều kiện đó mà thôi",
+     "Thí nghiệm bị sai và phải được làm lại với nhiều chuột hơn",
+     "Gene này là thiết yếu nên chuột phải dùng gene khác bù vào"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Negative results are bounded by the model and the conditions, and should be reported that way.",
-    "vi": "Kết quả âm tính bị giới hạn bởi mô hình và điều kiện, và nên được báo cáo đúng như vậy."
+    "en": "Negative results are bounded by the model and the conditions, and should be reported that way. Conditions include dose, route and time point; necrotic-lesion settings remain untested.",
+    "vi": "Kết quả âm tính bị giới hạn bởi mô hình và điều kiện, và nên được báo cáo đúng như vậy. Điều kiện gồm liều, đường gây nhiễm và thời điểm; bối cảnh tổn thương hoại tử vẫn chưa được kiểm chứng."
    }
   }
  ]

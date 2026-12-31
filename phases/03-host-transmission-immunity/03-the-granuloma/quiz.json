@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Bacteria only",
+     "Clumps of rapidly multiplying bacteria",
      "Organised immune cells around bacteria",
-     "Scar tissue only",
-     "Blood vessels"
+     "Dense scar tissue without living cells",
+     "New blood vessels around a bronchus"
     ],
     "vi": [
-     "Chỉ vi khuẩn",
+     "Các đám vi khuẩn lao đang nhân lên rất nhanh",
      "Tế bào miễn dịch có tổ chức quanh vi khuẩn",
-     "Chỉ mô sẹo",
-     "Mạch máu"
+     "Mô sẹo dày đặc không còn tế bào sống",
+     "Mạch máu tân sinh quanh phế quản"
     ]
    },
    "answer": 1,
@@ -36,15 +36,15 @@
    "options": {
     "en": [
      "Calcified Ghon focus",
-     "Cavity",
+     "Lung cavity",
      "Non-caseating granuloma",
      "Enlarged lymph node"
     ],
     "vi": [
      "Ổ Ghon vôi hóa",
-     "Hang",
-     "U hạt (granuloma) không bã đậu",
-     "Hạch to"
+     "Hang lao ở phổi",
+     "U hạt không bã đậu",
+     "Hạch trung thất to"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Evolve in lock-step",
+     "Evolve in step with each other",
      "Evolve largely independently",
-     "All calcify together",
-     "All cavitate together"
+     "All calcify at the same time",
+     "All cavitate within a few weeks"
     ],
     "vi": [
-     "Tiến triển đồng loạt",
+     "Tiến triển đồng loạt như nhau",
      "Tiến triển phần lớn độc lập",
-     "Cùng vôi hóa",
-     "Cùng tạo hang"
+     "Cùng vôi hóa một thời điểm",
+     "Cùng tạo hang sau vài tuần"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The lymphoid cuff",
-     "The centre and the macrophages lining the necrotic rim",
-     "The fibrotic edge",
-     "Evenly everywhere"
+     "The outer cuff of lymphocytes and B cells",
+     "The centre and the macrophages at its rim",
+     "The fibrotic edge and nearby healthy lung",
+     "Spread evenly through the granuloma"
     ],
     "vi": [
-     "Vòng tế bào lympho",
-     "Trung tâm và lớp đại thực bào lót rìa hoại tử",
-     "Viền xơ",
-     "Phân bố đều khắp nơi"
+     "Vòng tế bào lympho bao quanh phía ngoài u hạt",
+     "Trung tâm và lớp đại thực bào sát rìa hoại tử",
+     "Viền xơ và mô phổi lành xung quanh",
+     "Phân bố đều trong toàn bộ u hạt"
     ]
    },
    "answer": 1,
@@ -139,16 +139,16 @@
    },
    "options": {
     "en": [
-     "Anti-TNF drugs interact with rifampicin",
-     "TNF helps macrophages control the bacilli; blocking it raises the risk of reactivation",
-     "Anti-TNF drugs cause false-positive IGRA",
-     "To check lung function"
+     "Anti-TNF drugs cancel the effect of rifampicin",
+     "Blocking TNF raises the risk of TB reactivation",
+     "Anti-TNF drugs cause lasting false-positive IGRAs",
+     "Anti-TNF drugs reduce lung function in people with TB"
     ],
     "vi": [
-     "Thuốc kháng TNF tương tác với rifampicin",
-     "TNF giúp đại thực bào kiểm soát vi khuẩn lao; ức chế TNF làm tăng nguy cơ tái hoạt",
-     "Thuốc kháng TNF gây IGRA dương tính giả",
-     "Để kiểm tra chức năng phổi"
+     "Thuốc kháng TNF làm mất tác dụng của rifampicin",
+     "Ức chế TNF làm tăng nguy cơ tái hoạt nhiễm lao",
+     "Thuốc kháng TNF gây IGRA dương tính giả kéo dài",
+     "Thuốc kháng TNF làm giảm chức năng phổi ở người lao"
     ]
    },
    "answer": 1,

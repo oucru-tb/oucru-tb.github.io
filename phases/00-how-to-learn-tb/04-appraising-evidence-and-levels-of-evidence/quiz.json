@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "One is fraudulent",
-     "They studied different populations with different disease spectrum",
-     "The test is useless",
-     "One used the wrong statistics"
+     "One of the two studies fabricated its data",
+     "The two populations had a different disease spectrum",
+     "The test gives random results and is of no use",
+     "One study calculated sensitivity with the wrong formula"
     ],
     "vi": [
-     "Một bài gian lận",
-     "Hai bài nghiên cứu quần thể khác nhau với phổ bệnh khác nhau",
-     "Xét nghiệm vô dụng",
-     "Một bài dùng sai thống kê"
+     "Một trong hai nghiên cứu đã làm giả số liệu",
+     "Hai quần thể nghiên cứu có phổ bệnh khác nhau",
+     "Xét nghiệm cho kết quả ngẫu nhiên nên không dùng được",
+     "Một nghiên cứu đã tính độ nhạy bằng sai công thức"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The quality of one paper",
-     "Certainty in the evidence for an outcome, across studies",
-     "The journal's impact factor",
-     "The authors' expertise"
+     "The methodological quality of each single paper",
+     "The certainty of the evidence for each outcome",
+     "The standing and impact factor of the journal",
+     "The expertise of the guideline's author group"
     ],
     "vi": [
-     "Chất lượng của một bài báo",
-     "Mức chắc chắn của bằng chứng cho một kết cục, trên nhiều nghiên cứu",
-     "Chỉ số ảnh hưởng của tạp chí",
-     "Chuyên môn của tác giả"
+     "Chất lượng phương pháp của từng bài báo riêng lẻ",
+     "Độ chắc chắn của bằng chứng cho từng kết cục",
+     "Uy tín và chỉ số ảnh hưởng của tạp chí đăng bài",
+     "Trình độ chuyên môn của nhóm tác giả hướng dẫn"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Equally effective",
-     "Not worse than the comparator by more than a pre-specified margin",
-     "Superior",
-     "Safer"
+     "Proven to be exactly as effective as the comparator",
+     "Not worse than the comparator by more than a set margin",
+     "More effective than the comparator by a set margin",
+     "Safer than the comparator, though less effective"
     ],
     "vi": [
-     "Hiệu quả ngang nhau",
-     "Không kém nhóm so sánh quá một ngưỡng đã định trước",
-     "Vượt trội",
-     "An toàn hơn"
+     "Hiệu quả đã được chứng minh là ngang bằng nhóm so sánh",
+     "Không kém nhóm so sánh quá một ngưỡng định trước",
+     "Hiệu quả vượt trội so với nhóm so sánh",
+     "An toàn hơn nhóm so sánh dù hiệu quả thấp hơn"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Sensitivity falls",
-     "Positive predictive value falls sharply; most positives are false",
-     "Specificity rises",
-     "Nothing changes"
+     "Sensitivity falls sharply; many true cases are missed",
+     "Positive predictive value falls; most positives are false",
+     "Specificity rises; most positives are true cases",
+     "Nothing changes, because the test itself is the same"
     ],
     "vi": [
-     "Độ nhạy giảm",
-     "Giá trị tiên đoán dương giảm mạnh; phần lớn ca dương là dương tính giả",
-     "Độ đặc hiệu tăng",
-     "Không có gì thay đổi"
+     "Độ nhạy giảm mạnh; rất nhiều ca lao trong cộng đồng bị bỏ sót",
+     "Giá trị tiên đoán dương giảm mạnh; đa số ca dương là giả",
+     "Độ đặc hiệu tăng lên; hầu hết ca dương là lao thật",
+     "Không có gì thay đổi, vì xét nghiệm vẫn như cũ"
     ]
    },
    "answer": 1,

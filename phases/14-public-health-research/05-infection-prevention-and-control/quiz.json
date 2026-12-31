@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "First, because it is most reliable",
-     "Last, after administrative and environmental measures, because it protects only the wearer and only when worn and fitted",
-     "It is not part of the hierarchy",
-     "Alongside ventilation"
+     "First, because it is the most reliable measure",
+     "Last, because it protects only its wearer",
+     "Outside it, because it is a personal choice",
+     "Level with ventilation, as both filter air"
     ],
     "vi": [
-     "Đầu tiên, vì đáng tin cậy nhất",
-     "Cuối cùng, sau biện pháp hành chính và môi trường, vì chỉ bảo vệ người đeo và chỉ khi được đeo đúng và vừa khít",
-     "Không thuộc thứ bậc này",
-     "Ngang hàng với thông khí"
+     "Đầu tiên, vì đây là biện pháp đáng tin cậy nhất",
+     "Cuối cùng, vì chỉ bảo vệ người đeo đúng cách",
+     "Không thuộc thứ bậc này, vì là lựa chọn cá nhân",
+     "Ngang hàng với thông khí, vì cùng lọc không khí"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Ventilation acts on everyone in the room at once.",
-    "vi": "Thông khí tác động lên mọi người trong phòng cùng lúc."
+    "en": "Ventilation acts on everyone in the room at once. Administrative and environmental measures come first.",
+    "vi": "Thông khí tác động lên mọi người trong phòng cùng lúc. Các biện pháp hành chính và môi trường đứng trước."
    }
   },
   {
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Isolation halved transmission",
-     "Treatment in a sanatorium versus at home did not affect tuberculosis incidence among contacts",
-     "Isolation increased mortality",
-     "Home treatment doubled incidence in contacts"
+     "Isolation cut transmission by one half",
+     "TB incidence in contacts did not differ",
+     "Isolation increased deaths among patients",
+     "Home treatment doubled TB in contacts"
     ],
     "vi": [
-     "Cách ly làm giảm một nửa lây truyền",
-     "Điều trị tại viện điều dưỡng so với tại nhà không ảnh hưởng đến số mới mắc lao ở người tiếp xúc",
-     "Cách ly làm tăng tử vong",
-     "Điều trị tại nhà làm tăng gấp đôi số mới mắc ở người tiếp xúc"
+     "Cách ly làm giảm một nửa số ca lây truyền",
+     "Số mới mắc lao ở người tiếp xúc không khác nhau",
+     "Cách ly làm tăng tử vong ở người bệnh",
+     "Điều trị tại nhà tăng gấp đôi ca mới ở người tiếp xúc"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "It is the only direct comparison in a systematic review of 17 studies.",
-    "vi": "Đây là phép so sánh trực tiếp duy nhất trong một tổng quan hệ thống (systematic review) trên 17 nghiên cứu."
+    "en": "It is the only direct comparison in a systematic review of 17 studies. The trial compared treatment in a sanatorium with treatment at home.",
+    "vi": "Đây là phép so sánh trực tiếp duy nhất trong một tổng quan hệ thống (systematic review) trên 17 nghiên cứu. Thử nghiệm so sánh điều trị tại viện điều dưỡng với điều trị tại nhà."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "They used no data",
-     "They relied on various assumptions, and isolation was implemented alongside other interventions",
-     "They only studied children",
-     "They were never published"
+     "They used no real data for calibration",
+     "They rest on assumptions and mixed measures",
+     "They studied only children, who rarely transmit",
+     "They were never published in any journal"
     ],
     "vi": [
-     "Vì không dùng số liệu nào",
-     "Vì dựa trên nhiều giả định, và cách ly được triển khai cùng lúc với các can thiệp khác",
-     "Vì chỉ nghiên cứu ở trẻ em",
-     "Vì chưa bao giờ được công bố"
+     "Vì không dùng số liệu thực tế nào để hiệu chỉnh",
+     "Vì dựa trên giả định, và cách ly đi kèm can thiệp khác",
+     "Vì chỉ nghiên cứu ở trẻ em, nhóm ít lây bệnh",
+     "Vì chưa bao giờ được công bố trên tạp chí khoa học"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The separate contribution of isolation cannot be read off a co-implemented package.",
-    "vi": "Không thể tách riêng phần đóng góp của cách ly từ một gói can thiệp triển khai đồng thời."
+    "en": "The separate contribution of isolation cannot be read off a co-implemented package. Isolation was implemented alongside other interventions.",
+    "vi": "Không thể tách riêng phần đóng góp của cách ly từ một gói can thiệp triển khai đồng thời. Cách ly được triển khai cùng lúc với các can thiệp khác."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "None were found",
-     "Effects on employment, education, food and housing security and mental health, compounded in marginalised groups",
-     "Only financial costs",
-     "Only increased mortality"
+     "No harms of any importance were found",
+     "Harm to work, schooling and mental health",
+     "Only the financial costs to hospitals",
+     "Only higher mortality in older people"
     ],
     "vi": [
-     "Không tìm thấy tác hại nào",
-     "Ảnh hưởng đến việc làm, học hành, an ninh lương thực và nhà ở, và sức khỏe tâm thần, nặng hơn ở các nhóm yếu thế",
-     "Chỉ có chi phí tài chính",
-     "Chỉ có tăng tử vong"
+     "Không tìm thấy tác hại nào đáng kể",
+     "Ảnh hưởng việc làm, học hành và tâm thần",
+     "Chỉ có chi phí tài chính cho bệnh viện",
+     "Chỉ có tăng tử vong ở người cao tuổi"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Guidance should weigh these against the reduction in community transmission.",
-    "vi": "Hướng dẫn cần cân nhắc những điều này so với mức giảm lây truyền trong cộng đồng."
+    "en": "Guidance should weigh these against the reduction in community transmission. Food and housing security were also affected, more so in marginalised groups.",
+    "vi": "Hướng dẫn cần cân nhắc những điều này so với mức giảm lây truyền trong cộng đồng. An ninh lương thực và nhà ở cũng bị ảnh hưởng, nặng hơn ở các nhóm yếu thế."
    }
   }
  ]

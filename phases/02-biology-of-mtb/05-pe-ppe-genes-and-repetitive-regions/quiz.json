@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Repeats make read mapping ambiguous and produce false variants",
-     "The genes are not transcribed",
-     "They contain no mutations",
-     "Sequencing chemistry fails there"
+     "Repeats make reads map wrongly and create false variants",
+     "These genes are never transcribed, so they do not matter",
+     "These regions are identical in all strains, with no mutations",
+     "The sequencing chemistry breaks down at these regions"
     ],
     "vi": [
-     "Vùng lặp làm việc map read mơ hồ và tạo biến thể giả",
-     "Các gene này không được phiên mã",
-     "Chúng không chứa đột biến nào",
-     "Hóa chất giải trình tự hỏng ở đó"
+     "Trình tự lặp khiến read map sai chỗ, tạo biến thể giả",
+     "Các gene này không được phiên mã nên không có ý nghĩa",
+     "Các vùng này giống hệt nhau ở mọi chủng, không có đột biến",
+     "Hóa chất giải trình tự bị phân hủy khi gặp vùng này"
     ]
    },
    "answer": 0,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "No, the resistance determinants are elsewhere",
-     "Yes, rpoB sits inside a PE gene",
-     "Yes, it removes katG",
-     "Only for Ultra assays"
+     "No, the resistance genes lie elsewhere",
+     "Yes, because rpoB sits inside a PE gene",
+     "Yes, because the step also removes katG",
+     "Only when the Ultra assay is used"
     ],
     "vi": [
-     "Không, các yếu tố kháng thuốc nằm ở chỗ khác",
-     "Có, rpoB nằm trong một gene PE",
-     "Có, nó xóa mất katG",
-     "Chỉ với xét nghiệm Ultra"
+     "Không, các gene kháng thuốc nằm ở chỗ khác",
+     "Có, vì rpoB nằm bên trong một gene PE",
+     "Có, vì bước này xóa luôn vùng katG",
+     "Chỉ ảnh hưởng khi dùng xét nghiệm Ultra"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The antigenic repertoire changed but protection did not improve",
-     "Protection improved markedly",
-     "The strain became virulent",
-     "Nothing could be measured"
+     "Antigens changed, but protection did not improve",
+     "Protection improved markedly in both of the models",
+     "The vaccine strain regained virulence and caused disease",
+     "The vaccine strain failed to grow, so there was no result"
     ],
     "vi": [
-     "Tập hợp kháng nguyên thay đổi nhưng khả năng bảo vệ không cải thiện",
-     "Khả năng bảo vệ cải thiện rõ rệt",
-     "Chủng trở nên có độc lực",
-     "Không đo được gì"
+     "Kháng nguyên thay đổi nhưng bảo vệ không cải thiện",
+     "Khả năng bảo vệ cải thiện rõ rệt ở cả hai mô hình",
+     "Chủng vắc-xin có lại độc lực và gây bệnh ở chuột",
+     "Chủng vắc-xin không mọc được nên không có kết quả"
     ]
    },
    "answer": 0,
@@ -116,13 +116,13 @@
      "Choosing antigens for a vaccine",
      "Reporting isoniazid resistance",
      "Measuring culture time to positivity",
-     "Counting smear grade"
+     "Reading the smear grade"
     ],
     "vi": [
-     "Chọn kháng nguyên cho vắc-xin",
-     "Báo cáo kháng isoniazid",
-     "Đo thời gian dương tính của nuôi cấy",
-     "Đếm mức độ AFB khi soi"
+     "Chọn kháng nguyên làm vắc-xin",
+     "Báo cáo tình trạng kháng isoniazid",
+     "Đo thời gian nuôi cấy dương tính",
+     "Đọc mức độ AFB trên tiêu bản"
     ]
    },
    "answer": 0,

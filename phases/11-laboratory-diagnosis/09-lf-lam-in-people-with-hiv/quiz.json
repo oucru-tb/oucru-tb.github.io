@@ -10,14 +10,14 @@
    "options": {
     "en": [
      "Mycobacterial DNA in sputum",
-     "A mycobacterial cell-wall lipoglycan in urine",
-     "Antibodies in blood",
+     "A cell-wall lipoglycan in urine",
+     "Antibodies against TB in serum",
      "Interferon gamma in whole blood"
     ],
     "vi": [
-     "ADN mycobacteria trong đờm",
-     "Một lipoglycan vách tế bào mycobacteria trong nước tiểu",
-     "Kháng thể trong máu",
+     "ADN mycobacteria trong mẫu đờm",
+     "Lipoglycan vách vi khuẩn trong nước tiểu",
+     "Kháng thể kháng lao trong huyết thanh",
      "Interferon gamma trong máu toàn phần"
     ]
    },
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "95%",
-     "40%, rising as CD4 falls",
-     "70% regardless of CD4",
-     "Under 10%"
+     "95%, regardless of CD4",
+     "40%, higher as CD4 falls",
+     "70%, lower as CD4 falls",
+     "Under 10%, regardless of CD4"
     ],
     "vi": [
-     "95%",
-     "40%, và tăng lên khi CD4 giảm",
-     "70% bất kể CD4",
-     "Dưới 10%"
+     "95%, bất kể CD4",
+     "40%, cao hơn khi CD4 giảm",
+     "70%, thấp hơn khi CD4 giảm",
+     "Dưới 10%, bất kể CD4"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "It is cheap",
-     "A randomised trial (LAM-RCT) showed lower mortality when it guided treatment in inpatients with HIV",
-     "It replaces culture",
-     "It detects drug resistance"
+     "It is cheaper than any other test and gives same-hour results",
+     "A randomised trial found lower mortality when it was used",
+     "It can replace culture in people with advanced HIV disease",
+     "It detects rifampicin resistance directly from a urine sample"
     ],
     "vi": [
-     "Nó rẻ",
-     "Một thử nghiệm ngẫu nhiên (LAM-RCT) cho thấy tử vong giảm khi dùng xét nghiệm này để định hướng điều trị cho người bệnh nội trú nhiễm HIV",
-     "Nó thay thế được nuôi cấy",
-     "Nó phát hiện kháng thuốc"
+     "Nó rẻ hơn mọi xét nghiệm khác và cho kết quả trong một giờ",
+     "Một thử nghiệm ngẫu nhiên thấy nó giúp giảm tử vong",
+     "Nó thay thế được nuôi cấy ở người nhiễm HIV giai đoạn cuối",
+     "Nó phát hiện được kháng rifampicin ngay từ mẫu nước tiểu"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Very few TB diagnostics have randomised mortality evidence. In STAMP the overall reduction was not significant; lower mortality was seen only in high-risk subgroups.",
-    "vi": "Rất ít xét nghiệm chẩn đoán lao có bằng chứng về tử vong từ thử nghiệm ngẫu nhiên. Trong STAMP, mức giảm chung không có ý nghĩa thống kê; tử vong chỉ thấp hơn ở các phân nhóm nguy cơ cao."
+    "en": "Very few TB diagnostics have randomised mortality evidence. In STAMP the overall reduction was not significant; lower mortality was seen only in high-risk subgroups. That trial was LAM-RCT, in inpatients with HIV.",
+    "vi": "Rất ít xét nghiệm chẩn đoán lao có bằng chứng về tử vong từ thử nghiệm ngẫu nhiên. Trong STAMP, mức giảm chung không có ý nghĩa thống kê; tử vong chỉ thấp hơn ở các phân nhóm nguy cơ cao. Thử nghiệm đó là LAM-RCT, ở người bệnh nội trú nhiễm HIV."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Seriously ill inpatient with HIV",
-     "HIV-negative adult with chronic cough",
-     "HIV-positive outpatient with CD4 of 60",
-     "HIV-positive inpatient with CD4 of 150 and TB symptoms"
+     "HIV-positive inpatient who is seriously ill",
+     "HIV-negative adult who has a chronic cough",
+     "HIV-positive outpatient with a CD4 of 60",
+     "HIV-positive inpatient, CD4 150, TB symptoms"
     ],
     "vi": [
-     "Người bệnh nội trú nhiễm HIV, bệnh nặng",
+     "Người bệnh nội trú nhiễm HIV, đang bệnh nặng",
      "Người lớn không nhiễm HIV, ho kéo dài",
-     "Người bệnh ngoại trú nhiễm HIV, CD4 60",
-     "Người bệnh nội trú nhiễm HIV, CD4 150, có triệu chứng lao"
+     "Người bệnh ngoại trú nhiễm HIV, CD4 là 60",
+     "Người nội trú nhiễm HIV, CD4 150, nghi lao"
     ]
    },
    "answer": 1,
@@ -113,22 +113,22 @@
    },
    "options": {
     "en": [
-     "Stop further testing",
-     "Start TB treatment and continue seeking microbiological confirmation and resistance data",
-     "Repeat it in a week",
-     "Treat for NTM"
+     "Stop further testing, as the diagnosis is now certain",
+     "Start TB treatment and keep seeking microbiological proof",
+     "Repeat it in a week before deciding on any treatment",
+     "Treat for NTM, as LAM is found only in those species"
     ],
     "vi": [
-     "Ngừng các xét nghiệm khác",
-     "Bắt đầu điều trị lao và tiếp tục tìm bằng chứng vi sinh và dữ liệu kháng thuốc",
-     "Làm lại sau một tuần",
-     "Điều trị NTM"
+     "Ngừng các xét nghiệm khác, vì chẩn đoán đã chắc chắn",
+     "Bắt đầu điều trị lao và tiếp tục tìm bằng chứng vi sinh",
+     "Làm lại sau một tuần rồi mới quyết định điều trị",
+     "Điều trị NTM, vì LAM chỉ có ở mycobacteria không lao"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Specificity is around 90%, and the regimen still needs resistance information. Treatment starts, testing continues.",
-    "vi": "Độ đặc hiệu khoảng 90%, và phác đồ vẫn cần thông tin kháng thuốc. Điều trị bắt đầu, xét nghiệm vẫn tiếp tục."
+    "en": "Specificity is around 90%, and the regimen still needs resistance information. Treatment starts, testing continues. Resistance data are still needed.",
+    "vi": "Độ đặc hiệu khoảng 90%, và phác đồ vẫn cần thông tin kháng thuốc. Điều trị bắt đầu, xét nghiệm vẫn tiếp tục. Vẫn cần có dữ liệu kháng thuốc."
    }
   }
  ]

@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "It is rare",
-     "It changes behaviour, such as delaying care, even when no discrimination actually occurs",
-     "It only affects health workers",
-     "It disappears after diagnosis"
+     "It is rare in places where TB is common",
+     "It changes behaviour without any incident",
+     "It affects only the staff who care for TB",
+     "It disappears as soon as TB is diagnosed"
     ],
     "vi": [
-     "Vì hiếm gặp",
-     "Vì nó làm thay đổi hành vi, chẳng hạn trì hoãn đi khám, ngay cả khi không có sự phân biệt đối xử nào xảy ra",
-     "Vì chỉ ảnh hưởng đến nhân viên y tế",
-     "Vì biến mất sau khi được chẩn đoán"
+     "Vì hiếm gặp ở những nơi có nhiều bệnh lao",
+     "Vì nó đổi hành vi dù không có sự việc nào xảy ra",
+     "Vì chỉ ảnh hưởng đến nhân viên y tế chăm sóc lao",
+     "Vì nó biến mất ngay sau khi được chẩn đoán"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "There is no incident to record, only a person who did not come.",
-    "vi": "Không có sự việc nào để ghi nhận, chỉ có một người đã không đến khám."
+    "en": "There is no incident to record, only a person who did not come. One example is delaying care.",
+    "vi": "Không có sự việc nào để ghi nhận, chỉ có một người đã không đến khám. Một ví dụ là trì hoãn đi khám."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "They are cheaper",
-     "Applying them to everyone rather than only to known cases stops the measure marking out the individual",
-     "They replace treatment",
-     "They are invisible"
+     "They are cheap enough for every facility",
+     "They apply to all, so no one is singled out",
+     "They can take the place of treatment itself",
+     "They are invisible to patients and visitors"
     ],
     "vi": [
-     "Vì rẻ hơn",
-     "Vì áp dụng cho mọi người thay vì chỉ cho ca bệnh đã biết nên biện pháp đó không đánh dấu riêng một cá nhân",
-     "Vì thay thế được điều trị",
-     "Vì không ai nhìn thấy"
+     "Vì rẻ hơn nên áp dụng được ở mọi cơ sở",
+     "Vì áp dụng cho mọi người, không đánh dấu riêng ai",
+     "Vì thay thế được việc điều trị cho người bệnh",
+     "Vì không ai nhìn thấy các biện pháp này"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "That patients repay treatment costs",
-     "That if a person accepts a restriction for the public good, the public supports them with income, food, housing and transport",
-     "That contacts be told the index patient's name",
-     "That treatment be compulsory"
+     "That patients repay the cost of treatment",
+     "That the public supports those restricted",
+     "That contacts be told who the patient is",
+     "That treatment be compulsory for everyone"
     ],
     "vi": [
      "Rằng người bệnh phải hoàn trả chi phí điều trị",
-     "Rằng nếu một người chấp nhận hạn chế vì lợi ích chung thì cộng đồng phải hỗ trợ họ về thu nhập, lương thực, chỗ ở và đi lại",
-     "Rằng phải cho người tiếp xúc biết tên ca chỉ điểm",
-     "Rằng điều trị phải là bắt buộc"
+     "Rằng cộng đồng phải hỗ trợ người chịu hạn chế",
+     "Rằng người tiếp xúc được biết tên ca chỉ điểm",
+     "Rằng điều trị là bắt buộc với mọi người bệnh"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This is why social protection is an ethical obligation and not only an economic measure.",
-    "vi": "Đó là lý do bảo trợ xã hội là nghĩa vụ đạo đức chứ không chỉ là một biện pháp kinh tế."
+    "en": "This is why social protection is an ethical obligation and not only an economic measure. People who accept a restriction for the public good need support with income, food, housing and transport.",
+    "vi": "Đó là lý do bảo trợ xã hội là nghĩa vụ đạo đức chứ không chỉ là một biện pháp kinh tế. Người chấp nhận hạn chế vì lợi ích chung cần được hỗ trợ về thu nhập, lương thực, chỗ ở và đi lại."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "None; it concerns only bacteria",
-     "Linking two isolates can establish transmission between two people, which is information about their relationship",
-     "It replaces consent",
+     "None, as the data concern only the bacteria",
+     "It can reveal a link between two people",
+     "It replaces the need for a patient's consent",
      "It makes contact investigation unnecessary"
     ],
     "vi": [
-     "Không có; dữ liệu này chỉ liên quan đến vi khuẩn",
-     "Việc nối hai mẫu phân lập có thể xác lập lây truyền giữa hai người, đó là thông tin về mối quan hệ của họ",
-     "Nó thay thế cho việc lấy đồng thuận",
-     "Nó khiến điều tra người tiếp xúc trở nên không cần thiết"
+     "Không có, vì dữ liệu này chỉ liên quan đến vi khuẩn",
+     "Nó có thể tiết lộ mối liên hệ giữa hai người",
+     "Nó thay thế cho việc lấy đồng thuận của người bệnh",
+     "Nó khiến điều tra người tiếp xúc không còn cần thiết"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Consent and data governance should state who may see a link and what it may be used for.",
-    "vi": "Việc lấy đồng thuận và quản trị dữ liệu cần nêu rõ ai được xem mối liên hệ đó và được dùng vào việc gì."
+    "en": "Consent and data governance should state who may see a link and what it may be used for. Linking two isolates can establish transmission between two people.",
+    "vi": "Việc lấy đồng thuận và quản trị dữ liệu cần nêu rõ ai được xem mối liên hệ đó và được dùng vào việc gì. Nối hai mẫu phân lập có thể xác lập lây truyền giữa hai người."
    }
   }
  ]

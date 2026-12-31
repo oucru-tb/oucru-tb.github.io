@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "By the allele fraction alone",
-     "By whether mixed calls are confined to resistance genes or scattered across lineage-defining positions",
-     "By the depth of coverage",
-     "They cannot be distinguished"
+     "By whether the variant's allele fraction exceeds 50%",
+     "By whether mixed calls sit in resistance genes or genome-wide",
+     "By whether the mean depth of coverage reaches 100-fold or more",
+     "There is no way to tell them apart from sequencing data alone"
     ],
     "vi": [
-     "Chỉ dựa vào tỷ lệ allele",
-     "Dựa vào việc gọi hỗn hợp chỉ ở gene kháng thuốc hay rải rác ở các vị trí định danh lineage",
-     "Dựa vào độ sâu bao phủ",
-     "Không thể phân biệt được"
+     "Xem tỷ lệ allele của biến thể có vượt quá 50% hay không",
+     "Xem vị trí hỗn hợp chỉ ở gene kháng hay rải khắp bộ gen",
+     "Xem độ sâu bao phủ trung bình có đạt ít nhất 100 lần không",
+     "Không có cách nào phân biệt được bằng dữ liệu giải trình tự"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "They disappeared in most patients",
-     "They persisted or became fixed in 85% of patients with sequential isolates",
-     "They were all artefacts",
-     "They halved in frequency each month"
+     "They disappeared in most patients within months",
+     "They persisted or became fixed in 85% of patients",
+     "All proved to be artefacts when tests were repeated",
+     "Their frequency halved with every month of treatment"
     ],
     "vi": [
-     "Chúng biến mất ở phần lớn người bệnh",
-     "Chúng tồn tại dai dẳng hoặc trở thành cố định ở 85% người bệnh có chủng nhiều thời điểm",
-     "Tất cả đều là lỗi kỹ thuật",
-     "Tần suất của chúng giảm một nửa mỗi tháng"
+     "Biến mất ở phần lớn người bệnh sau vài tháng",
+     "Tồn tại dai dẳng hoặc cố định ở 85% người bệnh",
+     "Đều được chứng minh là lỗi kỹ thuật khi làm lại",
+     "Tần suất giảm một nửa sau mỗi tháng điều trị"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Culture kills resistant bacteria",
-     "Weeks of growth in a drug-free bottle is a selective step that changes the proportions",
-     "Culture adds mutations",
-     "Culture removes the resistance gene"
+     "Resistant bacteria all die when grown in the bottle",
+     "Strains grow unequally, so the proportions change",
+     "Culture creates many additional resistance mutations",
+     "Culture makes the bacteria lose their resistance genes"
     ],
     "vi": [
-     "Nuôi cấy giết vi khuẩn kháng thuốc",
-     "Nhiều tuần mọc trong chai không có thuốc là một bước chọn lọc làm thay đổi tỷ lệ",
-     "Nuôi cấy thêm đột biến vào",
-     "Nuôi cấy loại bỏ gene kháng thuốc"
+     "Vi khuẩn kháng thuốc đều chết khi nuôi cấy trong chai",
+     "Vi khuẩn mọc không đều nên tỷ lệ các quần thể thay đổi",
+     "Nuôi cấy tạo thêm nhiều đột biến kháng thuốc mới",
+     "Nuôi cấy làm vi khuẩn mất hẳn các gene kháng thuốc"
     ]
    },
    "answer": 1,

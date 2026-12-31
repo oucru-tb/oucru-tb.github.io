@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "A negative recommendation against their use",
-     "Recommended for all adults",
-     "Recommended only in children",
-     "No position has been taken"
+     "It recommends against their use",
+     "It recommends them for all adults",
+     "It recommends them only for children",
+     "It has not taken any position"
     ],
     "vi": [
-     "Khuyến cáo phản đối việc sử dụng",
-     "Khuyến cáo dùng cho mọi người lớn",
+     "Khuyến cáo không sử dụng",
+     "Khuyến cáo dùng cho người lớn",
      "Chỉ khuyến cáo dùng cho trẻ em",
-     "Chưa có lập trường nào"
+     "Chưa đưa ra lập trường nào"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Antibody function, Fc receptor engagement and glycosylation",
-     "Total antibody titre",
-     "The number of B cells",
-     "Antibody in sputum only"
+     "Function, Fc receptor binding and glycosylation",
+     "The total titre of IgG antibody in the serum",
+     "The number of B cells in the peripheral blood",
+     "The amount of antibody secreted into sputum"
     ],
     "vi": [
-     "Chức năng kháng thể, khả năng gắn thụ thể Fc và kiểu glycosyl hóa",
-     "Tổng hiệu giá kháng thể",
-     "Số lượng tế bào B",
-     "Chỉ đo kháng thể trong đờm"
+     "Chức năng, khả năng gắn thụ thể Fc và glycosyl hóa",
+     "Tổng hiệu giá kháng thể IgG trong huyết thanh",
+     "Số lượng tế bào B lưu hành trong máu ngoại vi",
+     "Lượng kháng thể tiết ra trong đờm người bệnh"
     ]
    },
    "answer": 0,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Drive macrophage functions including killing of intracellular bacteria",
-     "Neutralise free bacilli in blood",
-     "Cross the blood-brain barrier",
-     "Bind rifampicin"
+     "Help macrophages kill intracellular bacteria",
+     "Neutralise free bacilli in the bloodstream",
+     "Cross the blood-brain barrier into the CSF",
+     "Bind rifampicin and carry it into cells"
     ],
     "vi": [
-     "Thúc đẩy các chức năng đại thực bào, gồm cả diệt vi khuẩn nội bào",
+     "Giúp đại thực bào diệt vi khuẩn nội bào",
      "Trung hòa trực khuẩn tự do trong máu",
-     "Đi qua hàng rào máu não",
-     "Gắn với rifampicin"
+     "Đi qua hàng rào máu não vào dịch não tủy",
+     "Gắn với rifampicin để đưa thuốc vào tế bào"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "No, not yet",
-     "Yes, it replaced IGRA",
-     "Yes, it is now a triage test",
-     "Yes, a vaccine is licensed"
+     "No, it is still at the research stage",
+     "Yes, it has replaced IGRA in many countries",
+     "Yes, it is now used as a triage test",
+     "Yes, an antibody-based vaccine is licensed"
     ],
     "vi": [
-     "Chưa",
-     "Rồi, nó đã thay thế IGRA",
-     "Rồi, nó đang là xét nghiệm sàng lọc",
-     "Rồi, đã có vắc-xin được cấp phép"
+     "Chưa, hiện vẫn ở giai đoạn nghiên cứu",
+     "Rồi, nó đã thay thế IGRA ở nhiều nước",
+     "Rồi, nó đang được dùng để sàng lọc lao",
+     "Rồi, đã có vắc-xin dựa trên kháng thể"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Almost everyone has it, so it cannot separate infection from disease",
-     "Antibodies disappear within days",
-     "The antigens are unstable",
-     "Laboratories cannot measure it"
+     "Almost everyone has it, so it cannot tell infection from disease",
+     "Antibodies vanish within days of exposure, so they are easily missed",
+     "TB antigens are unstable in hot climates, so the assays often fail",
+     "Laboratories in these countries lack the equipment to measure it"
     ],
     "vi": [
-     "Gần như ai cũng có, nên không tách được nhiễm với bệnh",
-     "Kháng thể biến mất trong vài ngày",
-     "Kháng nguyên không bền",
-     "Phòng xét nghiệm không đo được"
+     "Gần như ai cũng có, nên không phân biệt được bệnh với nhiễm",
+     "Kháng thể biến mất vài ngày sau phơi nhiễm nên khó phát hiện",
+     "Kháng nguyên lao không bền ở khí hậu nóng nên xét nghiệm hỏng",
+     "Phòng xét nghiệm ở các nước này không đủ thiết bị để đo"
     ]
    },
    "answer": 0,

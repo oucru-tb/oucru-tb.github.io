@@ -12,13 +12,13 @@
      "Neutrophil",
      "Macrophage",
      "Red blood cell",
-     "Epithelial goblet cell"
+     "Goblet cell"
     ],
     "vi": [
      "Bạch cầu trung tính",
      "Đại thực bào",
      "Hồng cầu",
-     "Tế bào hình đài biểu mô"
+     "Tế bào hình đài"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Resist rifampicin",
+     "Pump rifampicin out of the cell",
      "Escape the phagosome and spread",
-     "Form spores",
-     "Grow faster in culture"
+     "Form spores to survive outside the body",
+     "Grow faster on solid media"
     ],
     "vi": [
-     "Kháng rifampicin",
-     "Thoát khỏi thể thực bào và lan rộng",
-     "Tạo bào tử",
-     "Mọc nhanh hơn khi nuôi cấy"
+     "Bơm rifampicin ra ngoài tế bào",
+     "Thoát khỏi phagosome và lan rộng",
+     "Tạo bào tử để sống ngoài cơ thể",
+     "Mọc nhanh hơn trên môi trường đặc"
     ]
    },
    "answer": 1,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "A chest CT",
+     "Do a chest CT in everyone",
      "Exclude active TB disease",
-     "An IGRA in everyone",
-     "Liver biopsy"
+     "Do an IGRA in everyone",
+     "Do a liver biopsy if over 35"
     ],
     "vi": [
-     "Chụp CT ngực",
+     "Chụp CT ngực cho mọi người",
      "Loại trừ bệnh lao hoạt động",
      "Làm IGRA cho mọi người",
-     "Sinh thiết gan"
+     "Sinh thiết gan nếu trên 35 tuổi"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "They are far more effective",
-     "Similar effectiveness but much better completion",
-     "They prevent reinfection",
-     "They need no monitoring"
+     "They are far more effective at prevention",
+     "They work as well and are completed more often",
+     "They prevent reinfection for many years",
+     "They need no monitoring for side effects"
     ],
     "vi": [
-     "Vì hiệu quả hơn rất nhiều",
-     "Hiệu quả tương đương nhưng tỷ lệ hoàn thành tốt hơn nhiều",
-     "Vì ngăn được tái nhiễm",
-     "Vì không cần theo dõi"
+     "Vì hiệu quả phòng bệnh cao hơn rất nhiều",
+     "Vì hiệu quả tương đương, dễ hoàn thành hơn",
+     "Vì ngăn được tái nhiễm trong nhiều năm",
+     "Vì không cần theo dõi tác dụng phụ"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Yes, always",
-     "No; TPT can be offered without it",
+     "Yes, a positive result is always needed",
+     "No, TPT can be offered without either",
      "Only if the source case is smear-positive",
-     "Only if over 5 years old"
+     "Only if the child has had BCG vaccine"
     ],
     "vi": [
-     "Có, luôn luôn",
-     "Không; có thể cho TPT mà không cần",
-     "Chỉ khi nguồn lây AFB dương tính",
-     "Chỉ khi trên 5 tuổi"
+     "Có, luôn phải có kết quả dương tính",
+     "Không, có thể cho TPT mà không cần",
+     "Chỉ cần khi nguồn lây AFB dương tính",
+     "Chỉ cần khi trẻ đã tiêm vắc xin BCG"
     ]
    },
    "answer": 1,
@@ -90,13 +90,13 @@
      "Isoniazid",
      "Rifampicin",
      "Levofloxacin",
-     "No preventive treatment is possible"
+     "No drug at all"
     ],
     "vi": [
      "Isoniazid",
      "Rifampicin",
      "Levofloxacin",
-     "Không thể dự phòng được"
+     "Không có thuốc nào"
     ]
    },
    "answer": 2,
@@ -114,15 +114,15 @@
    "options": {
     "en": [
      "Reduce progression to disease",
-     "Prevent reinfection after completion",
+     "Prevent reinfection afterwards",
      "Be given to people with HIV",
-     "Be shortened below six months"
+     "Be shorter than six months"
     ],
     "vi": [
      "Giảm nguy cơ tiến triển thành bệnh",
      "Ngăn tái nhiễm sau khi hoàn thành",
-     "Dùng cho người có HIV",
-     "Rút ngắn dưới sáu tháng"
+     "Dùng được cho người nhiễm HIV",
+     "Rút ngắn xuống dưới sáu tháng"
     ]
    },
    "answer": 1,

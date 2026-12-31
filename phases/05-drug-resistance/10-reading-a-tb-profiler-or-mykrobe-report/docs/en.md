@@ -136,7 +136,7 @@ Example report (synthetic):
 ```quiz
 [
  {"q": "Many reads do not map to MTBC. What is a likely cause?", "options": ["High-level resistance", "Contamination or NTM", "Lineage 4", "Too much depth"], "answer": 1, "explain": "Unmapped reads often come from contaminating organisms, human DNA or NTM."},
- {"q": "Two different lineages are called in one sample. This suggests…", "options": ["A new lineage", "Mixed infection or contamination", "Drug resistance", "Nothing important"], "answer": 1, "explain": "One person can carry two strains, or a lab cross-contamination occurred."}
+ {"q": "Two different lineages are called in one sample. This suggests…", "options": ["A new lineage of M. tuberculosis", "Mixed infection or contamination", "A strain resistant to several drugs", "Recombination between two lineages"], "answer": 1, "explain": "One person can carry two strains, or a lab cross-contamination occurred."}
 ]
 ```
 

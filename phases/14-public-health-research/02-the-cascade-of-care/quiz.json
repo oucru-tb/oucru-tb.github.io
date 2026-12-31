@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "Between starting and completing treatment",
-     "Before testing: about 40% never accessed a test",
-     "After treatment completion",
-     "At registration"
+     "Before testing, about 40% of people",
+     "After completing treatment, through relapse",
+     "Between diagnosis and registration"
     ],
     "vi": [
-     "Giữa bắt đầu và hoàn thành điều trị",
-     "Trước xét nghiệm: khoảng 40% không tiếp cận được xét nghiệm",
-     "Sau khi hoàn thành điều trị",
-     "Ở bước đăng ký"
+     "Giữa lúc bắt đầu và lúc hoàn thành điều trị",
+     "Trước xét nghiệm, khoảng 40% số người",
+     "Sau khi hoàn thành điều trị, do tái phát",
+     "Giữa chẩn đoán và đăng ký điều trị"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It is always wrong",
-     "It is calculated on people who started treatment, so it excludes everyone lost before that step",
-     "It includes people never diagnosed",
-     "It measures recurrence"
+     "The calculation always gives a wrong result",
+     "It leaves out people lost before treatment",
+     "It includes people who were never diagnosed",
+     "It really measures the rate of recurrence"
     ],
     "vi": [
-     "Vì luôn sai",
-     "Vì được tính trên những người đã bắt đầu điều trị, nên loại bỏ tất cả những người mất đi trước bước đó",
+     "Vì cách tính này luôn cho kết quả sai",
+     "Vì không tính những người mất trước điều trị",
      "Vì bao gồm cả người chưa được chẩn đoán",
-     "Vì đo tỷ lệ tái phát"
+     "Vì thực ra nó đo tỷ lệ tái phát"
     ]
    },
    "answer": 1,
@@ -61,15 +61,15 @@
    },
    "options": {
     "en": [
-     "It is not important",
-     "There is no post-treatment follow-up, so recurrence-free survival is rarely captured",
-     "It duplicates step 5",
-     "Laboratories do not report it"
+     "It does not matter to the programme",
+     "There is no follow-up after treatment",
+     "It is an exact duplicate of step 5",
+     "Laboratories do not report the result"
     ],
     "vi": [
-     "Vì không quan trọng",
-     "Vì không có theo dõi sau điều trị, nên sống không tái phát hiếm khi được ghi nhận",
-     "Vì trùng với bước 5",
+     "Vì không quan trọng với chương trình",
+     "Vì không có theo dõi sau điều trị",
+     "Vì trùng hoàn toàn với bước thứ 5",
      "Vì phòng xét nghiệm không báo cáo"
     ]
    },
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Resistant and susceptible cascades are similar",
-     "66% reached a diagnostic centre, but only 7% were diagnosed and 2% completed treatment",
-     "Everyone diagnosed completes treatment",
-     "Diagnosis is the only problem"
+     "Resistant and susceptible cascades look alike",
+     "66% reached a centre, but 7% were diagnosed",
+     "Everyone who is diagnosed completes treatment",
+     "Most people are lost after starting treatment"
     ],
     "vi": [
-     "Chuỗi của bệnh kháng thuốc và nhạy cảm thuốc tương tự nhau",
-     "66% đến được cơ sở chẩn đoán nhưng chỉ 7% được chẩn đoán và 2% hoàn thành điều trị",
+     "Chuỗi của lao kháng thuốc và nhạy cảm tương tự nhau",
+     "66% đến được cơ sở, nhưng chỉ 7% được chẩn đoán",
      "Mọi người được chẩn đoán đều hoàn thành điều trị",
-     "Chẩn đoán là vấn đề duy nhất"
+     "Phần lớn người bệnh mất đi sau khi bắt đầu điều trị"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The largest loss is at diagnosis: most people reached a facility but were not identified as having multidrug-resistant TB.",
-    "vi": "Mất mát lớn nhất nằm ở khâu chẩn đoán: phần lớn người bệnh đến được cơ sở y tế nhưng không được xác định là lao đa kháng thuốc."
+    "en": "The largest loss is at diagnosis: most people reached a facility but were not identified as having multidrug-resistant TB. Only 2% completed treatment.",
+    "vi": "Mất mát lớn nhất nằm ở khâu chẩn đoán: phần lớn người bệnh đến được cơ sở y tế nhưng không được xác định là lao đa kháng thuốc. Chỉ 2% hoàn thành điều trị."
    }
   }
  ]

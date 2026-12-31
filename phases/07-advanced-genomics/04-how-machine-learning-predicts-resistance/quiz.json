@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Machine learning clearly outperforms catalogues",
-     "Machine learning has not clearly beaten curated rules for first-line drugs, and hybrids look most promising",
-     "Rule-based tools should be abandoned",
-     "The comparison proves hybrids are best"
+     "Machine learning clearly beats catalogues for every drug tested",
+     "Machine learning is not clearly better; hybrids look promising",
+     "Rule-based tools are outdated and should be abandoned",
+     "Hybrid tools are now conclusively proven to be the best"
     ],
     "vi": [
-     "Học máy rõ ràng vượt trội so với danh mục đột biến",
-     "Học máy chưa rõ ràng vượt qua quy tắc biên soạn với thuốc hàng một, và công cụ lai có vẻ hứa hẹn nhất",
-     "Nên bỏ hẳn công cụ dựa trên quy tắc",
-     "So sánh này chứng minh công cụ lai là tốt nhất"
+     "Học máy vượt trội rõ ràng so với danh mục ở mọi thuốc đã xét",
+     "Học máy chưa hơn rõ rệt; công cụ lai có vẻ hứa hẹn nhất",
+     "Nên bỏ hẳn công cụ dựa trên quy tắc vì đã lỗi thời",
+     "Đã chứng minh dứt khoát rằng công cụ lai là tốt nhất"
     ]
    },
    "answer": 1,
@@ -37,20 +37,20 @@
     "en": [
      "Rifampicin",
      "Isoniazid",
-     "Pyrazinamide, with sensitivity ranging from 56% to 98% across models",
+     "Pyrazinamide",
      "Ethambutol"
     ],
     "vi": [
      "Rifampicin",
      "Isoniazid",
-     "Pyrazinamide, với độ nhạy dao động từ 56% đến 98% giữa các mô hình",
+     "Pyrazinamide",
      "Ethambutol"
     ]
    },
    "answer": 2,
    "explain": {
-    "en": "Pooled sensitivity for pyrazinamide across tools was also the lowest, at 0.860.",
-    "vi": "Độ nhạy gộp cho pyrazinamide qua các công cụ cũng thấp nhất, ở mức 0,860."
+    "en": "Pooled sensitivity for pyrazinamide across tools was also the lowest, at 0.860. Sensitivity for pyrazinamide ranged from 56% to 98% across models.",
+    "vi": "Độ nhạy gộp cho pyrazinamide qua các công cụ cũng thấp nhất, ở mức 0,860. Độ nhạy với pyrazinamide dao động từ 56% đến 98% giữa các mô hình."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "The tools are faulty",
-     "The same tool performs differently depending on the setting it is used in, so published accuracy does not automatically transfer",
-     "Rifampicin should not be tested",
-     "Specificity does not matter"
+     "The tools are faulty and must be rewritten entirely",
+     "The same tool performs differently in each setting",
+     "Rifampicin should not be tested where resistance is common",
+     "Specificity matters much less than a tool's sensitivity"
     ],
     "vi": [
-     "Các công cụ bị lỗi",
-     "Cùng một công cụ cho kết quả khác nhau tùy bối cảnh sử dụng, nên độ chính xác đã công bố không tự động chuyển sang được",
-     "Không nên xét nghiệm rifampicin",
-     "Độ đặc hiệu không quan trọng"
+     "Các công cụ bị lỗi và cần được viết lại từ đầu",
+     "Cùng một công cụ cho kết quả khác nhau tùy bối cảnh",
+     "Không nên xét nghiệm rifampicin ở nơi có nhiều kháng thuốc",
+     "Độ đặc hiệu không quan trọng bằng độ nhạy của công cụ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A referral centre with high resistance prevalence and a low-prevalence community setting are not the same validation environment.",
-    "vi": "Một cơ sở tuyến cuối có tỷ lệ kháng thuốc cao và một cơ sở cộng đồng tỷ lệ thấp không phải cùng một môi trường thẩm định."
+    "en": "A referral centre with high resistance prevalence and a low-prevalence community setting are not the same validation environment. Published accuracy therefore does not automatically transfer elsewhere.",
+    "vi": "Một cơ sở tuyến cuối có tỷ lệ kháng thuốc cao và một cơ sở cộng đồng tỷ lệ thấp không phải cùng một môi trường thẩm định. Vì vậy độ chính xác đã công bố không tự động áp dụng được cho nơi khác."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "That it is ready for deployment",
-     "Almost nothing; external validation, benchmarking against clinical tools and prospective validation are still required",
-     "That the catalogue is obsolete",
-     "That the drug is easy to predict"
+     "The model is ready to be deployed in clinical practice",
+     "Almost nothing; external validation is still required",
+     "The mutation catalogue is obsolete and can be replaced",
+     "This resistance is easy to predict in every population"
     ],
     "vi": [
-     "Rằng mô hình đã sẵn sàng triển khai",
-     "Gần như chưa chứng minh được gì; vẫn cần thẩm định ngoại, so sánh với công cụ lâm sàng và thẩm định tiến cứu",
-     "Rằng danh mục đột biến đã lỗi thời",
-     "Rằng thuốc đó dễ dự đoán"
+     "Mô hình đã sẵn sàng để triển khai trong thực hành lâm sàng",
+     "Gần như chưa chứng minh được gì; vẫn cần thẩm định ngoại",
+     "Danh mục đột biến đã lỗi thời và có thể được thay thế",
+     "Kháng thuốc này dễ dự đoán ở mọi quần thể người bệnh"
     ]
    },
    "answer": 1,

@@ -8,16 +8,16 @@
    },
    "options": {
     "en": [
-     "No, TB explains everything",
-     "Yes, cancer can coexist and look the same",
-     "Only after six months",
-     "Only if there is fever"
+     "No, because TB explains everything",
+     "Yes, because cancer may coexist",
+     "Only after six months of treatment",
+     "Only if there is prolonged fever"
     ],
     "vi": [
-     "Không, lao đã giải thích tất cả",
-     "Có, ung thư có thể cùng tồn tại và trông giống nhau",
-     "Chỉ sau sáu tháng",
-     "Chỉ khi có sốt"
+     "Không, vì lao đã giải thích được tất cả",
+     "Có, vì ung thư có thể cùng tồn tại",
+     "Chỉ sau khi điều trị đủ sáu tháng",
+     "Chỉ khi người bệnh sốt kéo dài"
     ]
    },
    "answer": 1,
@@ -34,16 +34,16 @@
    },
    "options": {
     "en": [
-     "Rapid cure with antibiotics",
-     "Painless discharge resisting antibiotics, with facial palsy",
-     "Itching only",
-     "Discharge after swimming that settles in two days"
+     "Rapid cure after a few days of antibiotics",
+     "Painless, antibiotic-resistant, with facial palsy",
+     "Prolonged itching of the canal, no discharge",
+     "Discharge after swimming that clears in two days"
     ],
     "vi": [
-     "Khỏi nhanh khi dùng kháng sinh",
-     "Chảy tai không đau, không đỡ với kháng sinh, kèm liệt mặt",
-     "Chỉ ngứa",
-     "Chảy tai sau bơi, hết sau hai ngày"
+     "Khỏi nhanh sau vài ngày dùng kháng sinh thường",
+     "Chảy tai không đau, kháng sinh không đỡ, liệt mặt",
+     "Ngứa ống tai kéo dài mà không chảy dịch",
+     "Chảy tai sau khi bơi, tự hết sau hai ngày"
     ]
    },
    "answer": 1,
@@ -60,16 +60,16 @@
    },
    "options": {
     "en": [
-     "Nothing",
-     "Test tissue for TB and look for TB elsewhere",
-     "Mastectomy",
-     "A second mammogram only"
+     "Nothing, as granulomas make the diagnosis",
+     "Test tissue for TB and look for other foci",
+     "A mastectomy in order to exclude cancer",
+     "A second mammogram after one month only"
     ],
     "vi": [
-     "Không cần gì",
-     "Xét nghiệm lao trên mô và tìm lao nơi khác",
-     "Cắt toàn bộ vú",
-     "Chỉ chụp lại nhũ ảnh"
+     "Không cần gì, vì u hạt là đủ chẩn đoán",
+     "Xét nghiệm lao trên mô và tìm ổ lao khác",
+     "Cắt toàn bộ vú để loại trừ ung thư",
+     "Chỉ cần chụp lại nhũ ảnh sau một tháng"
     ]
    },
    "answer": 1,
@@ -86,16 +86,16 @@
    },
    "options": {
     "en": [
-     "Wait for cortisol",
-     "Hydrocortisone and saline at once, after taking blood",
-     "Give an antiemetic and review tomorrow",
-     "Add another TB drug"
+     "Wait for cortisol before giving hydrocortisone",
+     "Take blood, then give hydrocortisone and saline",
+     "Give an antiemetic and review again tomorrow",
+     "Add another TB drug, as the disease is advancing"
     ],
     "vi": [
-     "Chờ kết quả cortisol",
-     "Lấy máu rồi tiêm hydrocortisone và truyền muối ngay",
-     "Cho thuốc chống nôn, hẹn khám ngày mai",
-     "Thêm một thuốc lao"
+     "Chờ kết quả cortisol rồi mới dùng hydrocortisone",
+     "Lấy máu, rồi tiêm hydrocortisone và truyền muối ngay",
+     "Cho thuốc chống nôn và hẹn khám lại ngày mai",
+     "Thêm một thuốc lao vì bệnh đang tiến triển"
     ]
    },
    "answer": 1,

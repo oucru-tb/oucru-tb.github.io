@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "It blocks antibiotics",
-     "Hyperinflammation with excess TNF damages infected macrophages, releasing bacteria, so the protective window is bounded at both ends",
-     "It reduces bacterial growth too much",
-     "It only matters in fish"
+     "It binds antibiotics and lowers their level in the granuloma",
+     "Excess TNF damages macrophages, which release the bacteria",
+     "It inhibits bacteria so strongly that immunity is not triggered",
+     "It is harmful only in fish and always protective in mammals"
     ],
     "vi": [
-     "Nó chặn kháng sinh",
-     "Viêm quá mức với TNF thừa làm tổn thương đại thực bào đã nhiễm và giải phóng vi khuẩn, nên cửa sổ bảo vệ bị chặn ở cả hai đầu",
-     "Nó làm giảm tăng trưởng vi khuẩn quá nhiều",
-     "Nó chỉ có ý nghĩa ở cá"
+     "Nó gắn vào kháng sinh và làm giảm nồng độ thuốc trong u hạt",
+     "TNF thừa làm tổn thương đại thực bào, giải phóng vi khuẩn",
+     "Nó ức chế vi khuẩn quá mạnh khiến miễn dịch không được kích hoạt",
+     "Nó chỉ gây hại ở cá, còn ở động vật có vú thì luôn bảo vệ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This led to the hypothesis that anti-inflammatory therapy helps some patients and may harm others. A 2026 randomised trial did not support using LTA4H genotype to withhold dexamethasone.",
-    "vi": "Từ đó có giả thuyết rằng điều trị chống viêm giúp ích cho một số người bệnh và có thể gây hại cho người khác. Một thử nghiệm ngẫu nhiên năm 2026 không ủng hộ việc dựa vào kiểu gen LTA4H để bỏ dexamethasone."
+    "en": "This led to the hypothesis that anti-inflammatory therapy helps some patients and may harm others. A 2026 randomised trial did not support using LTA4H genotype to withhold dexamethasone. The protective window is therefore bounded at both ends.",
+    "vi": "Từ đó có giả thuyết rằng điều trị chống viêm giúp ích cho một số người bệnh và có thể gây hại cho người khác. Một thử nghiệm ngẫu nhiên năm 2026 không ủng hộ việc dựa vào kiểu gen LTA4H để bỏ dexamethasone. Cửa sổ bảo vệ vì vậy bị chặn ở cả hai đầu."
    }
   },
   {
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Host genotyping is inaccurate",
-     "Averaging across bacterial genotypes can cancel opposing effects, giving a main effect near zero",
-     "Patients are too heterogeneous to study",
-     "Bacterial genotype is always the same"
+     "Host genotyping by sequencing is not accurate enough",
+     "Opposing effects can cancel out when they are averaged",
+     "Patients are too heterogeneous to be studied at all",
+     "Bacterial genotype is always the same and adds nothing"
     ],
     "vi": [
-     "Giải trình tự kiểu gene ký chủ không chính xác",
-     "Lấy trung bình trên các kiểu gene vi khuẩn có thể triệt tiêu các hiệu ứng ngược chiều, cho hiệu ứng chính gần bằng không",
-     "Người bệnh quá không đồng nhất để nghiên cứu",
-     "Kiểu gene vi khuẩn luôn giống nhau"
+     "Xác định kiểu gene ký chủ bằng giải trình tự không chính xác",
+     "Các hiệu ứng ngược chiều có thể triệt tiêu khi lấy trung bình",
+     "Người bệnh quá không đồng nhất nên không thể nghiên cứu được",
+     "Kiểu gene vi khuẩn luôn giống nhau nên không thêm thông tin"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "An interaction with opposite signs in two strain groups is invisible in the average.",
-    "vi": "Một tương tác có dấu ngược nhau ở hai nhóm chủng sẽ vô hình trong giá trị trung bình."
+    "en": "An interaction with opposite signs in two strain groups is invisible in the average. The effect differs by bacterial genotype, so the main effect can be near zero.",
+    "vi": "Một tương tác có dấu ngược nhau ở hai nhóm chủng sẽ vô hình trong giá trị trung bình. Hiệu ứng khác nhau theo kiểu gene vi khuẩn, nên hiệu ứng chính có thể gần bằng không."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "A very small p value",
-     "It came with a mechanism established in an animal model, and a plausible molecular explanation for the promoter variant",
-     "A very large cohort",
-     "It was replicated in ten countries"
+     "A very small p value, enough to rule out chance completely",
+     "A mechanism already established in an animal model",
+     "A very large cohort of tens of thousands of patients",
+     "Identical results when it was repeated in ten countries"
     ],
     "vi": [
-     "Trị số p rất nhỏ",
-     "Nó đi kèm một cơ chế đã được thiết lập trên mô hình động vật, và một lời giải thích phân tử hợp lý cho biến thể promoter",
-     "Một đoàn hệ rất lớn",
-     "Nó được lặp lại ở mười quốc gia"
+     "Trị số p rất nhỏ, đủ để loại trừ mọi khả năng ngẫu nhiên",
+     "Cơ chế đã được thiết lập từ trước trên mô hình động vật",
+     "Một đoàn hệ rất lớn gồm hàng chục nghìn người bệnh",
+     "Kết quả được lặp lại giống hệt nhau ở mười quốc gia"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A known mechanism makes an interaction more credible, but only a trial can confirm it. The 2026 randomised trial did not support withholding dexamethasone by LTA4H genotype.",
-    "vi": "Có cơ chế rõ làm một tương tác đáng tin hơn, nhưng chỉ thử nghiệm mới khẳng định được. Thử nghiệm ngẫu nhiên năm 2026 không ủng hộ việc bỏ dexamethasone dựa trên kiểu gen LTA4H."
+    "en": "A known mechanism makes an interaction more credible, but only a trial can confirm it. The 2026 randomised trial did not support withholding dexamethasone by LTA4H genotype. The promoter variant also had a plausible molecular explanation.",
+    "vi": "Có cơ chế rõ làm một tương tác đáng tin hơn, nhưng chỉ thử nghiệm mới khẳng định được. Thử nghiệm ngẫu nhiên năm 2026 không ủng hộ việc bỏ dexamethasone dựa trên kiểu gen LTA4H. Biến thể promoter cũng có một lời giải thích phân tử hợp lý."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "It is required by journals",
-     "Beijing lineage has been linked locally to relapse, unfavourable outcomes and the spread of resistance, so it is a potential confounder or effect modifier",
-     "Beijing strains grow faster in culture",
-     "It determines the drug regimen"
+     "All international journals require this information",
+     "It is linked to outcome, so it may be a confounder",
+     "Beijing strains grow faster and need separate culture",
+     "It determines the drug regimen for each TB patient"
     ],
     "vi": [
-     "Tạp chí yêu cầu",
-     "Lineage Beijing đã được nối với tái phát, kết cục không thuận lợi và lan truyền kháng thuốc tại chỗ, nên nó có thể là yếu tố gây nhiễu hoặc làm thay đổi hiệu ứng",
-     "Chủng Beijing mọc nhanh hơn trong nuôi cấy",
-     "Nó quyết định phác đồ thuốc"
+     "Các tạp chí quốc tế đều bắt buộc phải có thông tin này",
+     "Dòng này liên quan tới kết cục, nên có thể gây nhiễu",
+     "Chủng Beijing mọc nhanh hơn nên phải nuôi cấy riêng",
+     "Nó quyết định phác đồ thuốc cho từng người bệnh lao"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A variable associated with the outcome and potentially with exposure belongs in the analysis plan.",
-    "vi": "Một biến liên quan tới kết cục và có thể liên quan tới phơi nhiễm thì phải nằm trong kế hoạch phân tích."
+    "en": "A variable associated with the outcome and potentially with exposure belongs in the analysis plan. In Viet Nam, the Beijing lineage has been linked to relapse, unfavourable outcomes and the spread of resistance.",
+    "vi": "Một biến liên quan tới kết cục và có thể liên quan tới phơi nhiễm thì phải nằm trong kế hoạch phân tích. Tại Việt Nam, lineage Beijing đã được nối với tái phát, kết cục không thuận lợi và lan truyền kháng thuốc."
    }
   }
  ]

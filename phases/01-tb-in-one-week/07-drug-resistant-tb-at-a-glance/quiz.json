@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Ethambutol",
+     "Ethambutol or pyrazinamide",
      "Any fluoroquinolone",
-     "Pyrazinamide",
-     "Streptomycin"
+     "Bedaquiline or linezolid",
+     "Streptomycin or amikacin"
     ],
     "vi": [
-     "Ethambutol",
+     "Ethambutol hoặc pyrazinamide",
      "Bất kỳ fluoroquinolone nào",
-     "Pyrazinamide",
-     "Streptomycin"
+     "Bedaquiline hoặc linezolid",
+     "Streptomycin hoặc amikacin"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Plasmid transfer",
+     "Transfer of resistance plasmids",
      "Transmission of resistant strains",
-     "Vaccination",
-     "Laboratory contamination"
+     "Patients stopping their treatment",
+     "Contamination in the laboratory"
     ],
     "vi": [
-     "Chuyển plasmid",
+     "Vi khuẩn nhận plasmid kháng thuốc",
      "Lây truyền chủng kháng thuốc",
-     "Tiêm chủng",
-     "Ngoại nhiễm phòng xét nghiệm"
+     "Người bệnh tự ý bỏ điều trị",
+     "Nhiễm chéo tại phòng xét nghiệm"
     ]
    },
    "answer": 1,

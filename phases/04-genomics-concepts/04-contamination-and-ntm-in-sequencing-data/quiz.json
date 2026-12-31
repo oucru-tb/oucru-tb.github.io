@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "They simply fail to map and are discarded",
-     "They map imperfectly and generate false variants",
-     "They slow the pipeline down",
-     "They change the reference genome"
+     "They fail to map and are completely discarded",
+     "They map imperfectly and create false variants",
+     "They slow the pipeline and use up its memory",
+     "They overwrite and corrupt the reference genome"
     ],
     "vi": [
-     "Chúng đơn giản là không gióng được và bị loại",
-     "Chúng gióng một cách không hoàn hảo và sinh ra biến thể giả",
-     "Chúng làm pipeline chạy chậm",
-     "Chúng làm thay đổi bộ gen tham chiếu"
+     "Chúng không map được và bị loại bỏ hoàn toàn",
+     "Chúng map không chuẩn và sinh ra biến thể giả",
+     "Chúng làm pipeline chạy chậm và tốn bộ nhớ",
+     "Chúng ghi đè và làm hỏng bộ gen tham chiếu"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Non-tuberculous mycobacteria",
-     "Oral flora",
-     "Reagent background",
-     "Index hopping between samples on the same flow cell"
+     "Nontuberculous mycobacteria in the sputum",
+     "Oral flora mixed into the specimen",
+     "Bacterial DNA present in the reagents",
+     "Index hopping between samples on a flow cell"
     ],
     "vi": [
-     "Mycobacteria không lao",
-     "Vi hệ khoang miệng",
-     "Nền hóa chất",
-     "Index hopping giữa các mẫu trên cùng flow cell"
+     "Mycobacteria không lao có trong đờm",
+     "Vi hệ khoang miệng lẫn vào bệnh phẩm",
+     "Nền DNA vi khuẩn có sẵn trong hóa chất",
+     "Index hopping giữa các mẫu cùng flow cell"
     ]
    },
    "answer": 3,
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "Extremely rapid evolution",
-     "Contamination in that sample",
-     "A new lineage",
-     "Normal within-outbreak diversity"
+     "Contamination of the sample",
+     "Emergence of a new lineage",
+     "Normal outbreak diversity"
     ],
     "vi": [
-     "Tiến hóa cực nhanh",
+     "Chủng tiến hóa cực nhanh",
      "Mẫu đó bị nhiễm tạp",
-     "Một lineage mới",
-     "Đa dạng bình thường trong ổ dịch"
+     "Một lineage mới xuất hiện",
+     "Đa dạng bình thường của ổ dịch"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "To check the sequencer's calibration",
-     "To characterise the microbial DNA background of the reagents",
-     "To measure read length",
-     "It is required for billing"
+     "To check the optical calibration of the sequencer",
+     "To learn which microbial DNA the reagents contain",
+     "To measure the average read length in each run",
+     "To meet the payment rules of the health insurer"
     ],
     "vi": [
-     "Để kiểm tra hiệu chuẩn máy giải trình tự",
-     "Để mô tả nền DNA vi sinh vật trong hóa chất",
-     "Để đo chiều dài read",
-     "Vì quy định thanh toán yêu cầu"
+     "Để kiểm tra hiệu chuẩn quang học của máy giải trình tự",
+     "Để biết hóa chất có sẵn DNA của những vi sinh vật nào",
+     "Để đo chiều dài read trung bình của mỗi lần chạy",
+     "Để đáp ứng quy định thanh toán của bảo hiểm y tế"
     ]
    },
    "answer": 1,

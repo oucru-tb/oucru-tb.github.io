@@ -8,16 +8,16 @@
    },
    "options": {
     "en": [
-     "Yes, the film would be abnormal",
+     "Yes, the film would always be abnormal",
      "No, the pattern can take weeks to appear",
-     "Yes, if sputum is also negative",
-     "Yes, if there is no cough"
+     "Yes, provided that sputum is also negative",
+     "Yes, if there is no cough or breathlessness"
     ],
     "vi": [
-     "Rồi, nếu có bệnh thì phim phải bất thường",
-     "Chưa, hình ảnh có thể cần vài tuần mới xuất hiện",
-     "Rồi, nếu đờm cũng âm tính",
-     "Rồi, nếu không ho"
+     "Rồi, vì nếu có bệnh thì phim phải bất thường",
+     "Chưa, vì hình ảnh có thể xuất hiện muộn vài tuần",
+     "Rồi, nếu xét nghiệm đờm cũng cho kết quả âm tính",
+     "Rồi, nếu người bệnh không ho và không khó thở"
     ]
    },
    "answer": 1,
@@ -34,22 +34,22 @@
    },
    "options": {
     "en": [
-     "To lower fever",
-     "Meningitis may be present and changes duration and corticosteroid use",
-     "It replaces sputum testing",
-     "It is needed only in children"
+     "To lower the fever and relieve any headache",
+     "Coexisting meningitis would change treatment",
+     "To replace sputum testing if there is none",
+     "It is needed in children but not in adults"
     ],
     "vi": [
-     "Để hạ sốt",
-     "Lao màng não có thể đi kèm và làm thay đổi thời gian điều trị cùng việc dùng corticosteroid",
-     "Để thay cho xét nghiệm đờm",
-     "Chỉ cần ở trẻ em"
+     "Để hạ sốt và giảm đau đầu cho người bệnh",
+     "Lao màng não đi kèm sẽ làm thay đổi điều trị",
+     "Để thay cho xét nghiệm đờm khi không có đờm",
+     "Chỉ cần làm ở trẻ em, không cần ở người lớn"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Meningitis accompanies miliary TB in 10 to 30% of adults, and treatment then lasts 12 months.",
-    "vi": "Lao màng não đi kèm ở 10 đến 30% người lớn mắc lao kê, khi đó thời gian điều trị là 12 tháng."
+    "en": "Meningitis accompanies miliary TB in 10 to 30% of adults, and treatment then lasts 12 months. Both the duration and the use of corticosteroids change.",
+    "vi": "Lao màng não đi kèm ở 10 đến 30% người lớn mắc lao kê, khi đó thời gian điều trị là 12 tháng. Cả thời gian điều trị lẫn việc dùng corticosteroid đều thay đổi."
    }
   },
   {
@@ -60,15 +60,15 @@
    },
    "options": {
     "en": [
-     "Cataract",
+     "Cataract of the lens",
      "Choroidal tubercles",
-     "Myopia",
-     "Arcus senilis"
+     "Progressive myopia",
+     "Corneal arcus senilis"
     ],
     "vi": [
      "Đục thủy tinh thể",
      "Củ lao hắc mạc",
-     "Cận thị",
+     "Cận thị tiến triển",
      "Cung giác mạc tuổi già"
     ]
    },
@@ -86,16 +86,16 @@
    },
    "options": {
     "en": [
-     "Wait for blood culture",
-     "Collect sputum and urine LAM quickly, start TB treatment, keep looking for other causes",
-     "Treat and stop investigating",
-     "Wait for a tuberculin test"
+     "Wait for blood culture before deciding on treatment",
+     "Take sputum and LAM, start TB drugs, keep looking",
+     "Start TB drugs and stop looking for other causes",
+     "Wait for a tuberculin test, as this is specific"
     ],
     "vi": [
-     "Chờ kết quả cấy máu",
-     "Lấy nhanh đờm và nước tiểu làm LAM, bắt đầu thuốc lao, tiếp tục tìm nguyên nhân khác",
-     "Điều trị rồi ngừng tìm nguyên nhân",
-     "Chờ phản ứng tuberculin"
+     "Chờ kết quả cấy máu rồi mới quyết định điều trị",
+     "Lấy nhanh đờm và LAM, bắt đầu thuốc lao, tìm thêm",
+     "Điều trị lao ngay và ngừng tìm nguyên nhân khác",
+     "Chờ phản ứng tuberculin, vì xét nghiệm này đặc hiệu"
     ]
    },
    "answer": 1,

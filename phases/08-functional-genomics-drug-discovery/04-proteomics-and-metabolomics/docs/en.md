@@ -104,10 +104,10 @@ The separation is probably real in mice and unlikely to transfer: only about one
 
 ```quiz
 [
- {"q": "Animal models captured only 4.7% of human TB-associated differential metabolites. What follows?", "options": ["Animal models are useless", "A biomarker found in a mouse is unlikely to be the same molecule in a human, though the pathway may transfer", "Human studies are unnecessary", "The analysis was flawed"], "answer": 1, "explain": "Conserved disruptions appeared in amino acid, glutathione and one-carbon metabolism."},
+ {"q": "Animal models captured only 4.7% of human TB-associated differential metabolites. What follows?", "options": ["Animal models are useless and should be dropped from TB research", "A marker found in mice is unlikely to be the same in humans", "Human studies are not needed, as mouse data are much cleaner", "The analysis was flawed, as animals and humans should agree"], "answer": 1, "explain": "Conserved disruptions appeared in amino acid, glutathione and one-carbon metabolism. Even so, the pathway involved may still transfer."},
  {"q": "Despite the goal of a non-sputum test, what proportion of lipidomics studies used truly non-invasive samples?", "options": ["64.6%", "14.6%", "77.1%", "85.4%"], "answer": 1, "explain": "Blood-based matrices accounted for 64.6%, so most work still requires a blood draw."},
- {"q": "Which lipid classes were most frequently implicated?", "options": ["Mycolic acids and trehalose esters", "Glycerophospholipids and sphingolipids", "Cholesterol and its esters", "Fatty acids alone"], "answer": 1, "explain": "Glycerophospholipids appeared in 68.8% of studies and sphingolipids in 43.8%."},
- {"q": "Why can these studies not be pooled quantitatively?", "options": ["Too few studies exist", "Matrix, platform and design differ so widely that the evidence base is fragmented", "The data are not public", "Metabolomics is unreliable"], "answer": 1, "explain": "Sample handling also changes the metabolome quickly, which adds variation between studies."}
+ {"q": "Which lipid classes were most frequently implicated?", "options": ["Mycolic acids and trehalose esters", "Glycerophospholipids, sphingolipids", "Cholesterol and cholesteryl esters", "Free fatty acids and triglycerides"], "answer": 1, "explain": "Glycerophospholipids appeared in 68.8% of studies and sphingolipids in 43.8%."},
+ {"q": "Why can these studies not be pooled quantitatively?", "options": ["Too few studies have been published so far", "Samples, platforms and designs differ too widely", "The authors have not made their data public", "Metabolite measurements always give random results"], "answer": 1, "explain": "Sample handling also changes the metabolome quickly, which adds variation between studies."}
 ]
 ```
 

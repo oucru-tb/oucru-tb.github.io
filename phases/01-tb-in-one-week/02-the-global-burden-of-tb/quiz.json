@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Notifications",
+     "Notified TB cases",
      "Estimated incidence",
      "They are always equal",
-     "It depends only on HIV"
+     "It depends on HIV rates"
     ],
     "vi": [
-     "Số ca báo cáo",
-     "Tỷ suất mới mắc ước tính",
-     "Luôn bằng nhau",
-     "Chỉ phụ thuộc HIV"
+     "Số ca lao được báo cáo",
+     "Số ca mới mắc ước tính",
+     "Hai số luôn bằng nhau",
+     "Tùy tỷ lệ nhiễm HIV"
     ]
    },
    "answer": 1,

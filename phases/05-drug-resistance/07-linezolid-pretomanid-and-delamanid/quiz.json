@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "600 mg daily for 8 weeks",
-     "600 mg daily for 16 weeks then 300 mg daily for 8 weeks",
-     "600 mg daily for 39 weeks",
-     "1200 mg daily for 25 weeks"
+     "600 mg daily for 8 weeks, then no more linezolid",
+     "600 mg daily for 16 weeks, then 300 mg for 8 weeks",
+     "600 mg daily for 39 weeks, with no dose reduction",
+     "1200 mg daily for 25 weeks, with no dose reduction"
     ],
     "vi": [
-     "600 mg mỗi ngày trong 8 tuần",
-     "600 mg mỗi ngày trong 16 tuần rồi 300 mg mỗi ngày trong 8 tuần",
-     "600 mg mỗi ngày trong 39 tuần",
-     "1200 mg mỗi ngày trong 25 tuần"
+     "600 mg mỗi ngày trong 8 tuần rồi ngừng hẳn linezolid",
+     "600 mg mỗi ngày trong 16 tuần rồi 300 mg trong 8 tuần",
+     "600 mg mỗi ngày trong 39 tuần, không giảm liều",
+     "1200 mg mỗi ngày trong 25 tuần, không giảm liều"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The drug has no genetic target",
-     "Resistance can arise from loss of function in any of several genes of the F420 activation pathway",
-     "The gene is too short",
-     "Pretomanid is not a prodrug"
+     "Pretomanid has no target, so there is no gene to read",
+     "Losing any of several F420 pathway genes can cause resistance",
+     "The resistance gene is so short that sequencers often miss it",
+     "Pretomanid needs no activation, so mutations have no effect"
     ],
     "vi": [
-     "Vì thuốc không có đích tác động về di truyền",
-     "Vì kháng thuốc có thể phát sinh do mất chức năng ở bất kỳ gen nào trong nhóm gen của con đường hoạt hóa F420",
-     "Vì gen quá ngắn",
-     "Vì pretomanid không phải tiền thuốc"
+     "Pretomanid không có đích tác động nên không có gen để đọc",
+     "Kháng thuốc có thể do hỏng bất kỳ gen nào của con đường F420",
+     "Gen gây kháng quá ngắn nên máy giải trình tự hay bỏ sót",
+     "Pretomanid không cần hoạt hóa nên đột biến không có tác dụng"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The baseline figure is wrong",
-     "Resistance is largely acquired during treatment, so it is detected late",
-     "Linezolid should not be used",
-     "The two populations were tested differently"
+     "The baseline figure is wrong; the two should be equal",
+     "Resistance is mostly acquired during treatment",
+     "Linezolid should no longer be used for MDR-TB",
+     "Most patients were infected with a resistant strain"
     ],
     "vi": [
-     "Con số ban đầu là sai",
-     "Kháng thuốc chủ yếu mắc phải trong quá trình điều trị, nên bị phát hiện muộn",
-     "Không nên dùng linezolid",
-     "Hai quần thể được xét nghiệm theo cách khác nhau"
+     "Con số ban đầu là sai, vì hai tỷ lệ phải bằng nhau",
+     "Kháng thuốc chủ yếu mắc phải trong lúc điều trị",
+     "Không nên dùng linezolid cho lao đa kháng nữa",
+     "Phần lớn người bệnh đã nhiễm chủng kháng từ đầu"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Resistance to both pretomanid and delamanid",
-     "Pretomanid resistance before exposure, with delamanid still active",
-     "Resistance to linezolid",
-     "No resistance"
+     "Full cross-resistance of pretomanid and delamanid",
+     "Prior pretomanid resistance, with delamanid still active",
+     "Linezolid resistance that arose while on BPaLM",
+     "Susceptibility to all three drugs of the BPaL regimen"
     ],
     "vi": [
-     "Kháng cả pretomanid và delamanid",
-     "Kháng pretomanid trước khi tiếp xúc với thuốc, delamanid vẫn có tác dụng",
-     "Kháng linezolid",
-     "Không kháng thuốc"
+     "Kháng chéo hoàn toàn giữa pretomanid và delamanid",
+     "Kháng pretomanid từ trước, delamanid vẫn có tác dụng",
+     "Kháng linezolid xuất hiện sau khi dùng BPaLM",
+     "Nhạy với cả ba thuốc trong phác đồ BPaL"
     ]
    },
    "answer": 1,
@@ -113,22 +113,22 @@
    },
    "options": {
     "en": [
-     "Nothing further",
-     "Bedaquiline and pretomanid resistance, and whether linezolid was dose-reduced or interrupted",
-     "Only adherence",
-     "Only the chest radiograph"
+     "Nothing more, since C154R does not cause resistance",
+     "Bedaquiline and pretomanid resistance, and linezolid dosing",
+     "Only the patient's adherence to the prescribed treatment",
+     "Only a new chest radiograph to compare with the baseline"
     ],
     "vi": [
-     "Không cần kiểm tra thêm",
-     "Kháng bedaquiline và pretomanid, cùng với việc linezolid có bị giảm liều hay gián đoạn hay không",
-     "Chỉ cần kiểm tra tuân thủ điều trị",
-     "Chỉ cần chụp X-quang ngực"
+     "Không cần gì thêm, vì C154R không gây kháng linezolid",
+     "Kháng bedaquiline, pretomanid, và liều linezolid đã dùng",
+     "Chỉ cần hỏi lại việc tuân thủ điều trị của người bệnh",
+     "Chỉ cần chụp lại X-quang ngực để so với lúc ban đầu"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The same selection pressure acted on every drug in the regimen, and under-exposure is how the mutation was selected.",
-    "vi": "Cùng một áp lực chọn lọc đã tác động lên mọi thuốc trong phác đồ, và phơi nhiễm thuốc dưới mức là cách đột biến này được chọn lọc."
+    "en": "The same selection pressure acted on every drug in the regimen, and under-exposure is how the mutation was selected. Check whether linezolid was ever dose-reduced or interrupted.",
+    "vi": "Cùng một áp lực chọn lọc đã tác động lên mọi thuốc trong phác đồ, và phơi nhiễm thuốc dưới mức là cách đột biến này được chọn lọc. Cần xem linezolid có từng bị giảm liều hoặc gián đoạn hay không."
    }
   }
  ]

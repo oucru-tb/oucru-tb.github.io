@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Nearly all report chronic cough",
-     "A substantial share report no symptoms when asked",
-     "All have fever",
-     "Haemoptysis is the commonest symptom"
+     "Nearly all report a cough of more than two weeks",
+     "A substantial share report no symptoms at all",
+     "All of them have evening fever and night sweats",
+     "Haemoptysis is the most common symptom reported"
     ],
     "vi": [
-     "Gần như tất cả đều kể có ho kéo dài",
-     "Một tỷ lệ đáng kể trả lời không có triệu chứng nào khi được hỏi",
-     "Tất cả đều sốt",
-     "Ho ra máu là triệu chứng hay gặp nhất"
+     "Gần như tất cả đều kể có ho kéo dài trên hai tuần",
+     "Một tỷ lệ đáng kể trả lời không có triệu chứng",
+     "Tất cả đều có sốt về chiều và ra mồ hôi ban đêm",
+     "Ho ra máu là triệu chứng thường gặp nhất"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "TB is unlikely",
-     "Very little: chest signs are often normal even with extensive disease",
-     "The disease must be early",
-     "An alternative diagnosis is confirmed"
+     "TB is unlikely, as it always gives apical crackles",
+     "Very little, as signs are often normal in extensive TB",
+     "The disease must be early, so no radiograph is needed",
+     "Another diagnosis is confirmed, so TB can be dropped"
     ],
     "vi": [
-     "Ít khả năng là lao",
-     "Rất ít: dấu hiệu tại phổi thường bình thường ngay cả khi tổn thương rộng",
-     "Chắc chắn bệnh còn sớm",
-     "Đã khẳng định một chẩn đoán khác"
+     "Ít khả năng là lao, vì lao phổi luôn có ran ở đỉnh",
+     "Rất ít, vì khám phổi thường bình thường dù tổn thương rộng",
+     "Chắc chắn bệnh còn sớm, nên chưa cần chụp X-quang",
+     "Đã khẳng định một chẩn đoán khác, có thể ngừng tìm lao"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "They do not",
-     "They raise pre-test probability, so a negative result excludes less",
-     "They make the test less specific",
-     "They change the cartridge used"
+     "They do not matter, as a negative result is enough",
+     "They raise the pre-test probability of having TB",
+     "They make the test less specific in that patient",
+     "They determine which cartridge has to be used"
     ],
     "vi": [
-     "Chúng không quan trọng",
-     "Chúng làm tăng xác suất tiền nghiệm, nên kết quả âm tính loại trừ được ít hơn",
-     "Chúng làm test kém đặc hiệu hơn",
-     "Chúng làm đổi loại hộp test được dùng"
+     "Chúng không quan trọng, vì kết quả âm tính là đủ",
+     "Chúng làm tăng xác suất tiền nghiệm của bệnh lao",
+     "Chúng làm test kém đặc hiệu hơn ở người bệnh đó",
+     "Chúng quyết định loại hộp test cần được sử dụng"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The higher the pre-test probability, the less a negative result reassures. This is the predictive value argument applied clinically.",
-    "vi": "Xác suất tiền nghiệm càng cao thì kết quả âm tính càng ít làm yên tâm. Đây là lập luận về giá trị tiên đoán áp dụng trên lâm sàng."
+    "en": "The higher the pre-test probability, the less a negative result reassures. This is the predictive value argument applied clinically. A negative result therefore excludes less.",
+    "vi": "Xác suất tiền nghiệm càng cao thì kết quả âm tính càng ít làm yên tâm. Đây là lập luận về giá trị tiên đoán áp dụng trên lâm sàng. Vì vậy một kết quả âm tính loại trừ được ít hơn."
    }
   },
   {
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Nothing else",
-     "An HIV test and a look for extrapulmonary involvement",
-     "A full blood count only",
-     "A repeat visit in three months"
+     "Nothing else if the test is a sensitive one",
+     "An HIV test and a search for disease elsewhere",
+     "A full blood count and a sedimentation rate",
+     "A visit in three months if the cough persists"
     ],
     "vi": [
-     "Không cần gì thêm",
+     "Không cần gì thêm nếu test có độ nhạy cao",
      "Xét nghiệm HIV và tìm tổn thương ngoài phổi",
-     "Chỉ cần công thức máu",
-     "Một lần tái khám sau ba tháng"
+     "Công thức máu và tốc độ lắng hồng cầu",
+     "Một lần tái khám sau ba tháng nếu còn ho"
     ]
    },
    "answer": 1,

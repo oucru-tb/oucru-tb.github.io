@@ -11,13 +11,13 @@
     "en": [
      "M. africanum",
      "M. bovis",
-     "M. tuberculosis lineage 4",
+     "M. caprae",
      "M. microti"
     ],
     "vi": [
      "M. africanum",
      "M. bovis",
-     "M. tuberculosis dòng 4",
+     "M. caprae",
      "M. microti"
     ]
    },
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Plasmids",
+     "The number of plasmids carried",
      "Regions of difference (deletions)",
-     "Different numbers of chromosomes",
-     "Gram stain"
+     "The number of chromosomes",
+     "The Gram stain reaction"
     ],
     "vi": [
-     "Plasmid",
+     "Số plasmid mà mỗi loài mang",
      "Vùng khác biệt (mất đoạn)",
-     "Số nhiễm sắc thể khác nhau",
-     "Nhuộm Gram"
+     "Số nhiễm sắc thể mỗi loài",
+     "Kết quả nhuộm Gram"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Part of the MTBC",
+     "A member of the MTBC",
      "An environmental NTM",
-     "The BCG strain",
+     "Another name for BCG",
      "A lineage of M. tuberculosis"
     ],
     "vi": [
-     "Thuộc MTBC",
-     "NTM trong môi trường",
-     "Chủng BCG",
-     "Một dòng của M. tuberculosis"
+     "Một thành viên của MTBC",
+     "NTM có trong môi trường",
+     "Tên khác của chủng BCG",
+     "Một dòng của vi khuẩn lao"
     ]
    },
    "answer": 1,

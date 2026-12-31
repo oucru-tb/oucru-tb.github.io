@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "It uses only one animal",
-     "All mutants compete within the same animal, and the readout is abundance relative to the rest of the library",
-     "Animals are genetically identical",
-     "It is done in vitro"
+     "It uses only one animal in the whole experiment, so none exists",
+     "All mutants compete within one animal and are compared there",
+     "The animals used are identical in genetics and environment",
+     "It is done entirely in vitro and does not depend on animals"
     ],
     "vi": [
-     "Nó chỉ dùng một con vật",
-     "Mọi đột biến cạnh tranh trong cùng một con vật, và kết quả đọc ra là độ dồi dào tương đối so với phần còn lại của thư viện",
-     "Các con vật giống hệt nhau về di truyền",
-     "Nó được làm in vitro"
+     "Nó chỉ dùng một con vật cho toàn bộ thí nghiệm nên không có sai khác",
+     "Mọi đột biến cạnh tranh trong cùng một con vật và được so với nhau",
+     "Các con vật được dùng giống hệt nhau về di truyền và môi trường",
+     "Nó được làm hoàn toàn in vitro nên không phụ thuộc vào động vật"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "It invalidated all TnSeq",
-     "Gaps in insertion had been read as biological selection, so small features could be wrongly called essential",
-     "It made libraries larger",
-     "It affected only non-coding regions"
+     "It invalidated every TnSeq result published before then",
+     "Gaps without insertions could be wrongly called essential",
+     "It made it possible to build far larger mutant libraries",
+     "It affected only non-coding regions, so gene calls still held"
     ],
     "vi": [
-     "Nó làm vô hiệu mọi nghiên cứu TnSeq",
-     "Những khoảng trống không có chèn từng bị đọc thành chọn lọc sinh học, nên các đặc trưng nhỏ có thể bị gọi nhầm là thiết yếu",
-     "Nó làm thư viện lớn hơn",
-     "Nó chỉ ảnh hưởng vùng không mã hóa"
+     "Nó làm vô hiệu toàn bộ kết quả TnSeq đã công bố trước đó",
+     "Khoảng trống không có chèn có thể bị gọi nhầm là gene thiết yếu",
+     "Nó cho phép tạo thư viện đột biến lớn hơn nhiều so với trước",
+     "Nó chỉ ảnh hưởng vùng không mã hóa, nên kết quả gene vẫn đúng"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The bias produces exactly the signal essentiality analysis looks for, which is why correcting it changed calls for features with few TA sites.",
-    "vi": "Thiên lệch này tạo ra đúng loại tín hiệu mà phân tích tính thiết yếu đi tìm, nên hiệu chỉnh nó đã thay đổi kết luận với các đặc trưng có ít vị trí TA."
+    "en": "The bias produces exactly the signal essentiality analysis looks for, which is why correcting it changed calls for features with few TA sites. Small features with few TA sites are the most affected.",
+    "vi": "Thiên lệch này tạo ra đúng loại tín hiệu mà phân tích tính thiết yếu đi tìm, nên hiệu chỉnh nó đã thay đổi kết luận với các đặc trưng có ít vị trí TA. Các đặc trưng nhỏ, có ít vị trí TA, dễ bị ảnh hưởng nhất."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Both will appear essential",
-     "Both will appear dispensable, because the other compensates when one is disrupted",
-     "Only one will appear essential",
-     "TnSeq cannot read such genes"
+     "Both appear essential, because the function is indispensable",
+     "Both appear dispensable, because the other one compensates",
+     "Only one appears essential, the one that is more expressed",
+     "TnSeq cannot read such genes, as their sequences are alike"
     ],
     "vi": [
-     "Cả hai sẽ trông như thiết yếu",
-     "Cả hai sẽ trông như không cần, vì khi tắt gene này thì gene kia bù vào",
-     "Chỉ một gene trông như thiết yếu",
-     "TnSeq không đọc được loại gene này"
+     "Cả hai trông như thiết yếu, vì chức năng đó không thể thiếu",
+     "Cả hai trông như không cần, vì gene còn lại bù vào",
+     "Chỉ một gene trông như thiết yếu, là gene biểu hiện mạnh hơn",
+     "TnSeq không đọc được loại gene này vì trình tự giống nhau"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "They are easier to clone",
-     "A drug against them is less likely to disturb other bacteria, including the microbiota",
-     "They mutate less often",
-     "They are always essential"
+     "They are shorter, which makes cloning and purification easier",
+     "Drugs against them are less likely to disturb the microbiota",
+     "They mutate less often, so resistance to drugs cannot arise",
+     "They are always essential to the bacterium in all conditions"
     ],
     "vi": [
-     "Chúng dễ dòng hóa hơn",
-     "Thuốc nhắm vào chúng ít có khả năng làm xáo trộn vi khuẩn khác, kể cả hệ vi sinh",
-     "Chúng ít đột biến hơn",
-     "Chúng luôn thiết yếu"
+     "Chúng ngắn hơn nên dễ dòng hóa và dễ tinh sạch protein hơn",
+     "Thuốc nhắm vào chúng ít làm xáo trộn hệ vi sinh của người bệnh",
+     "Chúng ít đột biến hơn nên vi khuẩn không thể kháng thuốc",
+     "Chúng luôn thiết yếu cho vi khuẩn trong mọi điều kiện sống"
     ]
    },
    "answer": 1,

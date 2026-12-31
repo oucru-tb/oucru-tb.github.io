@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Because it sequences more deeply",
-     "Because it measures each cell separately, so the number of cells and the expression per cell are two different outputs",
-     "Because it uses protein markers",
-     "Because it removes neutrophils"
+     "It sequences more deeply, so more genes can be seen",
+     "It measures cell number and expression separately",
+     "It uses protein markers instead of measuring RNA",
+     "It removes all neutrophils before measurement"
     ],
     "vi": [
-     "Vì nó giải trình tự sâu hơn",
-     "Vì nó đo từng tế bào riêng, nên số lượng tế bào và biểu hiện trên mỗi tế bào là hai đầu ra khác nhau",
-     "Vì nó dùng dấu ấn protein",
-     "Vì nó loại bỏ bạch cầu trung tính"
+     "Vì nó giải trình tự sâu hơn nên thấy được nhiều gene hơn",
+     "Vì nó đo riêng số tế bào và biểu hiện ở mỗi tế bào",
+     "Vì nó dùng dấu ấn protein thay cho việc đo RNA",
+     "Vì nó loại bỏ bạch cầu trung tính trước khi đo"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Nothing, the average is representative",
-     "The average mixes controlling and permissive granulomas, hiding the very difference that explains control",
-     "Lung homogenate is more sensitive",
-     "Only latent animals should be studied"
+     "Nothing, because an average is always representative",
+     "The average hides the differences between granulomas",
+     "Whole-lung homogenate is more sensitive than one lesion",
+     "Only animals with latent infection should be studied"
     ],
     "vi": [
-     "Không hàm ý gì, giá trị trung bình là đại diện",
-     "Giá trị trung bình trộn lẫn u hạt kiểm soát được với u hạt dung túng, che đi chính khác biệt giải thích việc kiểm soát",
-     "Dịch nghiền phổi nhạy hơn",
-     "Chỉ nên nghiên cứu động vật nhiễm tiềm ẩn"
+     "Không ảnh hưởng gì, vì giá trị trung bình luôn đại diện",
+     "Giá trị trung bình che mất khác biệt giữa các u hạt",
+     "Dịch nghiền phổi nhạy hơn so với phân tích từng u hạt",
+     "Chỉ nên nghiên cứu các động vật nhiễm lao tiềm ẩn"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The test is too slow",
-     "Cells from one person are not independent, so the effective sample size is 8, not 24,000",
-     "Twelve thousand cells is too few",
-     "UMAP cannot handle that many cells"
+     "A test on 24,000 cells takes far too long to compute",
+     "Cells from one person are not independent; the true n is 8",
+     "12,000 cells per group is too few for single-cell work",
+     "UMAP cannot handle that many cells at the same time"
     ],
     "vi": [
-     "Kiểm định quá chậm",
-     "Các tế bào từ cùng một người không độc lập, nên cỡ mẫu hữu hiệu là 8 chứ không phải 24.000",
-     "Mười hai nghìn tế bào là quá ít",
-     "UMAP không xử lý được từng ấy tế bào"
+     "Kiểm định trên 24.000 tế bào mất quá nhiều thời gian tính toán",
+     "Tế bào cùng một người không độc lập, cỡ mẫu thật là 8",
+     "12.000 tế bào mỗi nhóm là quá ít cho dữ liệu đơn bào",
+     "UMAP không xử lý được nhiều tế bào như vậy cùng lúc"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It proves NK cells cause latency",
-     "A tissue finding that is visible in blood can become a measurable human marker without a lung biopsy",
-     "It means macaques and humans are identical",
-     "It replaces IGRA"
+     "It proves that NK cells are the cause of latent infection",
+     "A tissue finding can be measured in blood, with no biopsy",
+     "It shows that macaque and human immunity are identical",
+     "It allows IGRA to be replaced by counting NK cells in blood"
     ],
     "vi": [
-     "Nó chứng minh NK cell gây ra tình trạng tiềm ẩn",
-     "Một phát hiện ở mô mà nhìn thấy được trong máu có thể trở thành dấu ấn đo được ở người mà không cần sinh thiết phổi",
-     "Nghĩa là khỉ và người giống hệt nhau",
-     "Nó thay thế IGRA"
+     "Nó chứng minh tế bào NK gây ra tình trạng nhiễm tiềm ẩn",
+     "Phát hiện ở mô có thể đo được trong máu, không cần sinh thiết",
+     "Nó chứng tỏ hệ miễn dịch của khỉ và người giống hệt nhau",
+     "Nó cho phép thay IGRA bằng việc đếm tế bào NK trong máu"
     ]
    },
    "answer": 1,

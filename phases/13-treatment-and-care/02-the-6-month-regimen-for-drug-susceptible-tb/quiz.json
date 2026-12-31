@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "A brand of tablet",
-     "Two months of four drugs, then four months of two",
-     "A drug-resistant regimen",
-     "A preventive regimen"
+     "A brand of four-drug combination tablet",
+     "Two months of four drugs, four of two drugs",
+     "A six-month regimen for drug-resistant TB",
+     "Two tablets each morning, four each evening"
     ],
     "vi": [
-     "Một nhãn hiệu thuốc viên",
-     "Hai tháng bốn thuốc, rồi bốn tháng hai thuốc",
-     "Một phác đồ lao kháng thuốc",
-     "Một phác đồ dự phòng"
+     "Một nhãn hiệu viên phối hợp bốn thuốc",
+     "Hai tháng bốn thuốc, bốn tháng hai thuốc",
+     "Một phác đồ sáu tháng cho lao kháng thuốc",
+     "Hai viên buổi sáng và bốn viên buổi tối"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Sterilising activity",
-     "Protecting the other drugs if isoniazid resistance is present",
-     "Reducing nausea",
-     "Shortening treatment"
+     "Killing dormant bacilli to sterilise lesions",
+     "Protecting other drugs if isoniazid is resisted",
+     "Reducing the nausea that other drugs cause",
+     "Shortening treatment from nine to six months"
     ],
     "vi": [
-     "Hoạt tính tiệt khuẩn",
+     "Diệt vi khuẩn ngủ để tiệt khuẩn tổn thương",
      "Bảo vệ các thuốc khác nếu có kháng isoniazid",
-     "Giảm buồn nôn",
-     "Rút ngắn điều trị"
+     "Giảm buồn nôn do các thuốc khác gây ra",
+     "Rút ngắn điều trị từ chín xuống sáu tháng"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "They are cheaper to make",
-     "They prevent a patient taking some drugs but not others",
-     "They taste better",
-     "They shorten treatment"
+     "They are much cheaper than single tablets",
+     "They stop patients taking only some drugs",
+     "They taste better for people of all ages",
+     "They shorten the duration of treatment"
     ],
     "vi": [
-     "Sản xuất rẻ hơn",
-     "Chúng ngăn người bệnh uống thuốc này mà bỏ thuốc kia",
-     "Chúng dễ uống hơn",
-     "Chúng rút ngắn điều trị"
+     "Chúng rẻ hơn nhiều so với viên đơn chất",
+     "Chúng ngăn người bệnh chỉ uống một số thuốc",
+     "Chúng có vị dễ uống hơn cho mọi lứa tuổi",
+     "Chúng rút ngắn được thời gian điều trị"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "He is cured",
-     "The fast-growing population has been killed, but sterilisation is not complete",
-     "The diagnosis was wrong",
-     "Treatment can be stopped"
+     "He is cured, and no live bacilli remain",
+     "Fast growers are dead, but not all bacilli",
+     "The diagnosis was wrong, as TB improves slowly",
+     "Treatment can stop if the film also improves"
     ],
     "vi": [
-     "Anh đã khỏi bệnh",
-     "Quần thể chia nhanh đã bị diệt, nhưng tiệt khuẩn chưa xong",
-     "Chẩn đoán đã sai",
-     "Có thể ngừng điều trị"
+     "Người bệnh đã khỏi và không còn vi khuẩn sống",
+     "Vi khuẩn chia nhanh đã chết, nhưng chưa tiệt khuẩn",
+     "Chẩn đoán đã sai, vì lao không đỡ nhanh như vậy",
+     "Có thể ngừng điều trị nếu phim ngực cũng tốt lên"
     ]
    },
    "answer": 1,

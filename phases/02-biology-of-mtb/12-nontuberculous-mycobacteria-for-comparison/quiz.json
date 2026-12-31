@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "Essentially no; they come from the environment",
-     "Yes, by air like TB",
-     "Yes, by direct contact",
-     "Only in children"
+     "Yes, they spread through the air like TB",
+     "Yes, they spread through direct skin contact",
+     "Yes, but they spread only between children"
     ],
     "vi": [
-     "Về cơ bản là không; chúng đến từ môi trường",
-     "Có, qua không khí như lao",
-     "Có, qua tiếp xúc trực tiếp",
-     "Chỉ ở trẻ em"
+     "Hầu như không; chúng đến từ môi trường",
+     "Có, lây qua không khí giống như lao",
+     "Có, lây khi tiếp xúc trực tiếp với da",
+     "Có, nhưng chỉ lây giữa trẻ em với nhau"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "No; clinical, radiological and microbiological criteria must all be met",
-     "Yes, always",
-     "Yes, if the patient coughs",
-     "Only for M. avium"
+     "No; clinical, imaging and microbiological criteria are needed",
+     "Yes; NTM are never found in the sputum of healthy people",
+     "Yes, provided that the patient has coughed for over 2 weeks",
+     "No, unless the species isolated is M. avium complex"
     ],
     "vi": [
-     "Không; phải đủ cả tiêu chuẩn lâm sàng, hình ảnh và vi sinh",
-     "Có, luôn luôn",
-     "Có, nếu người bệnh có ho",
-     "Chỉ với M. avium"
+     "Không; cần đủ tiêu chuẩn lâm sàng, hình ảnh và vi sinh",
+     "Đủ, vì NTM không bao giờ có trong đờm người khỏe mạnh",
+     "Đủ, với điều kiện người bệnh có ho kéo dài trên 2 tuần",
+     "Không, trừ khi loài phân lập được là M. avium"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It carries ESAT-6 and CFP-10 homologues",
-     "IGRA detects all mycobacteria",
-     "The patient must also have TB",
-     "IGRA is not specific at all"
+     "It carries homologues of ESAT-6 and CFP-10",
+     "IGRA detects every species of mycobacteria",
+     "The patient must have TB at the same time",
+     "IGRA is positive in any type of pneumonia"
     ],
     "vi": [
-     "Nó mang gene tương đồng với ESAT-6 và CFP-10",
-     "IGRA phát hiện mọi mycobacteria",
-     "Người bệnh chắc chắn cũng mắc lao",
-     "IGRA hoàn toàn không đặc hiệu"
+     "Nó có gene tương đồng ESAT-6 và CFP-10",
+     "IGRA phát hiện mọi loài mycobacteria",
+     "Người bệnh chắc chắn mắc thêm lao",
+     "IGRA dương tính ở mọi viêm phổi"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "The scope washing process and the water supply",
-     "The patients' households",
-     "Whether they shared a ward",
-     "The culture incubator temperature"
+     "The scope washing process and water supply",
+     "The people living in the patients' homes",
+     "Whether the patients shared the same ward",
+     "The temperature of the culture incubator"
     ],
     "vi": [
      "Quy trình rửa ống soi và nguồn nước",
-     "Hộ gia đình của người bệnh",
-     "Họ có nằm chung khoa không",
-     "Nhiệt độ tủ ấm nuôi cấy"
+     "Những người sống cùng nhà với người bệnh",
+     "Các người bệnh có nằm chung khoa không",
+     "Nhiệt độ và độ ẩm của tủ ấm nuôi cấy"
     ]
    },
    "answer": 0,

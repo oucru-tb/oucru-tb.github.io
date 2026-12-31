@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The bacterium grows faster",
-     "The compartment is far less bactericidal, and drugs whose activity depends on acidity are affected too",
-     "The macrophage dies immediately",
-     "Autophagy is activated"
+     "The bacterium grows much faster than it does in broth",
+     "It kills less well, and drugs that need acidity are affected",
+     "The macrophage dies at once and releases bacteria into the tissue",
+     "Autophagy is activated and removes most of the bacteria"
     ],
     "vi": [
-     "Vi khuẩn mọc nhanh hơn",
-     "Khoang đó kém diệt khuẩn hơn hẳn, và các thuốc có hoạt tính phụ thuộc độ toan cũng bị ảnh hưởng",
-     "Đại thực bào chết ngay lập tức",
-     "Tự thực được kích hoạt"
+     "Vi khuẩn mọc nhanh hơn hẳn so với khi ở trong canh thang",
+     "Khoang kém diệt khuẩn hơn, thuốc phụ thuộc độ toan bị ảnh hưởng",
+     "Đại thực bào chết ngay lập tức và giải phóng vi khuẩn ra ngoài mô",
+     "Tự thực được kích hoạt và loại bỏ phần lớn số vi khuẩn"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "By repeating it in a second cell line",
-     "With Sirt3-deficient mice and mice lacking SIRT3 only in macrophages, which had higher bacterial burden",
-     "By mass spectrometry",
-     "By a CRISPR screen"
+     "By repeating the work in a second human macrophage line",
+     "With Sirt3-deficient mice, which had higher bacterial burden",
+     "By mass spectrometry of the SIRT3 protein in lung tissue",
+     "By a CRISPR screen across the entire genome of the host"
     ],
     "vi": [
-     "Lặp lại trên một dòng tế bào thứ hai",
-     "Bằng chuột thiếu Sirt3 và chuột chỉ thiếu SIRT3 ở đại thực bào, đều có tải lượng vi khuẩn cao hơn",
-     "Bằng khối phổ",
-     "Bằng một sàng lọc CRISPR"
+     "Lặp lại thí nghiệm trên một dòng đại thực bào người thứ hai",
+     "Dùng chuột thiếu Sirt3, vốn có tải lượng vi khuẩn cao hơn",
+     "Dùng khối phổ để đo lượng protein SIRT3 trong mô phổi",
+     "Dùng một sàng lọc CRISPR trên toàn bộ hệ gen của ký chủ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Whole-animal and cell-type-specific knockouts together establish both relevance in vivo and the responsible cell type.",
-    "vi": "Knockout toàn thân kết hợp knockout đặc hiệu loại tế bào vừa chứng minh ý nghĩa trong cơ thể sống vừa xác định loại tế bào chịu trách nhiệm."
+    "en": "Whole-animal and cell-type-specific knockouts together establish both relevance in vivo and the responsible cell type. Mice lacking SIRT3 only in macrophages gave the same result.",
+    "vi": "Knockout toàn thân kết hợp knockout đặc hiệu loại tế bào vừa chứng minh ý nghĩa trong cơ thể sống vừa xác định loại tế bào chịu trách nhiệm. Chuột chỉ thiếu SIRT3 ở đại thực bào cũng cho kết quả như vậy."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "It kills the bacterium",
-     "It exposes bacterial DNA to cytosolic sensors and triggers host responses including cell death",
-     "It prevents nutrient access",
-     "It only happens in BCG"
+     "It also pierces the bacterial membrane and kills the bacterium",
+     "It exposes bacterial DNA to the host's cytosolic sensors",
+     "It stops the bacterium from reaching nutrients in the cell",
+     "It happens only in BCG and never in strains causing disease"
     ],
     "vi": [
-     "Nó giết chết vi khuẩn",
-     "Nó phơi bày DNA vi khuẩn cho cảm biến bào tương và kích hoạt đáp ứng ký chủ, trong đó có chết tế bào",
-     "Nó chặn việc tiếp cận dưỡng chất",
-     "Nó chỉ xảy ra ở BCG"
+     "Nó làm thủng luôn màng của vi khuẩn và giết chết vi khuẩn",
+     "Nó để lộ DNA vi khuẩn cho cảm biến bào tương của ký chủ",
+     "Nó chặn vi khuẩn tiếp cận dưỡng chất trong tế bào ký chủ",
+     "Nó chỉ xảy ra ở BCG, không xảy ra ở các chủng gây bệnh"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Virulence factors usually carry costs as well as benefits, which is why their effect depends on host context.",
-    "vi": "Yếu tố độc lực thường mang cả cái giá lẫn cái lợi, nên ảnh hưởng của chúng phụ thuộc vào bối cảnh ký chủ."
+    "en": "Virulence factors usually carry costs as well as benefits, which is why their effect depends on host context. This triggers host responses, including cell death.",
+    "vi": "Yếu tố độc lực thường mang cả cái giá lẫn cái lợi, nên ảnh hưởng của chúng phụ thuộc vào bối cảnh ký chủ. Việc này kích hoạt đáp ứng của ký chủ, trong đó có chết tế bào."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Only efflux pumps",
-     "Compartment pH, lipid content and drug penetration into the phagosome, alongside efflux",
-     "The bacterium is a different species",
-     "The broth was contaminated"
+     "Only efflux pumps, the single mechanism at work inside cells",
+     "Compartment pH and lipid, drug penetration, and efflux",
+     "The bacterium in macrophages has become a different species",
+     "The broth was contaminated, so the killing was not real"
     ],
     "vi": [
-     "Chỉ bơm đẩy thuốc",
-     "pH của khoang, hàm lượng lipid và khả năng thuốc thấm vào phagosome, cùng với bơm đẩy thuốc",
-     "Vi khuẩn là loài khác",
-     "Canh thang bị nhiễm bẩn"
+     "Chỉ bơm đẩy thuốc, vì đây là cơ chế duy nhất trong tế bào",
+     "pH và lipid của khoang, mức thấm thuốc và bơm đẩy thuốc",
+     "Vi khuẩn trong đại thực bào đã chuyển thành một loài khác",
+     "Canh thang bị nhiễm bẩn nên kết quả diệt khuẩn là giả"
     ]
    },
    "answer": 1,

@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "The drugs are the same",
-     "Crohn's treatment suppresses immunity and can let TB disseminate",
-     "Both need surgery",
-     "Neither needs treatment"
+     "Both use the same drugs but for different durations",
+     "Treatment for Crohn's can let TB disseminate",
+     "Both need surgery but by two different approaches",
+     "Both resolve alone, so overtreatment must be avoided"
     ],
     "vi": [
-     "Thuốc giống nhau",
-     "Điều trị Crohn ức chế miễn dịch và có thể làm lao lan tỏa",
-     "Cả hai đều cần mổ",
-     "Cả hai đều không cần điều trị"
+     "Hai bệnh dùng cùng thuốc nhưng khác thời gian điều trị",
+     "Thuốc điều trị Crohn có thể làm lao lan tỏa",
+     "Cả hai đều cần mổ, nhưng theo hai phương pháp khác nhau",
+     "Cả hai đều tự khỏi nên cần tránh điều trị thừa"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Corticosteroids and biologics given to someone with intestinal TB can be catastrophic.",
-    "vi": "Corticosteroid và thuốc sinh học dùng cho người bị lao ruột có thể gây hậu quả thảm khốc."
+    "en": "Corticosteroids and biologics given to someone with intestinal TB can be catastrophic. This is because these drugs suppress immunity.",
+    "vi": "Corticosteroid và thuốc sinh học dùng cho người bị lao ruột có thể gây hậu quả thảm khốc. Đó là vì các thuốc này ức chế miễn dịch."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "TB is excluded",
-     "The sample was wrong",
-     "Little: sensitivity on ascitic fluid is low",
-     "Treatment can be stopped"
+     "Peritoneal TB is excluded",
+     "The sample was badly taken",
+     "Little, as sensitivity is low",
+     "TB treatment can be stopped"
     ],
     "vi": [
-     "Loại trừ lao",
-     "Mẫu bệnh phẩm sai",
-     "Rất ít: độ nhạy trên dịch báng thấp",
-     "Có thể ngừng điều trị"
+     "Đã loại trừ lao màng bụng",
+     "Mẫu bệnh phẩm lấy sai cách",
+     "Rất ít, vì độ nhạy thấp",
+     "Có thể ngừng điều trị lao"
     ]
    },
    "answer": 2,
@@ -63,14 +63,14 @@
     "en": [
      "Sterile pyuria",
      "Glycosuria",
-     "Proteinuria alone",
-     "A positive routine urine culture"
+     "Proteinuria",
+     "E. coli growth"
     ],
     "vi": [
      "Tiểu mủ vô khuẩn",
      "Đường niệu",
-     "Chỉ có protein niệu",
-     "Cấy nước tiểu thông thường dương tính"
+     "Protein niệu",
+     "Cấy ra E. coli"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Cancer is excluded",
-     "It supports TB, but cancer can also raise it",
-     "Drug resistance is excluded",
-     "No further tests are needed"
+     "Peritoneal cancer is excluded",
+     "It supports TB, but cancer is possible",
+     "Drug-resistant TB is excluded",
+     "The diagnosis is made without more tests"
     ],
     "vi": [
-     "Đã loại trừ ung thư",
-     "Ủng hộ lao, nhưng ung thư cũng có thể làm tăng",
-     "Đã loại trừ kháng thuốc",
-     "Không cần xét nghiệm thêm"
+     "Đã loại trừ ung thư màng bụng",
+     "Ủng hộ lao, nhưng chưa loại trừ ung thư",
+     "Đã loại trừ lao kháng thuốc",
+     "Đã đủ chẩn đoán, không cần làm thêm"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Treating and waiting to see",
-     "Objective endpoints agreed before starting",
-     "Using a shorter regimen",
-     "Adding corticosteroids"
+     "Treating first, then waiting to see what happens",
+     "Agreeing objective endpoints beforehand",
+     "Using a regimen shorter than usual",
+     "Adding corticosteroids from the start"
     ],
     "vi": [
-     "Cứ điều trị rồi chờ xem",
-     "Tiêu chí khách quan thống nhất trước khi bắt đầu",
-     "Dùng phác đồ ngắn hơn",
-     "Thêm corticosteroid"
+     "Cứ điều trị trước rồi chờ xem diễn biến thế nào",
+     "Thống nhất tiêu chí khách quan từ trước",
+     "Dùng phác đồ ngắn hơn bình thường",
+     "Thêm corticosteroid ngay từ đầu"
     ]
    },
    "answer": 1,

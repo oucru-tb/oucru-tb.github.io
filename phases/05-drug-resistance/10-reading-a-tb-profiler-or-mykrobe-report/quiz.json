@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The drug list",
-     "Quality control metrics",
-     "The lineage name",
-     "The patient's age"
+     "The list of resistant drugs",
+     "The quality control metrics",
+     "The lineage of the strain",
+     "The age of the patient"
     ],
     "vi": [
-     "Danh sách thuốc",
-     "Chỉ số chất lượng",
-     "Tên dòng",
-     "Tuổi người bệnh"
+     "Danh sách thuốc bị kháng",
+     "Các chỉ số chất lượng",
+     "Tên dòng của chủng",
+     "Tuổi của người bệnh"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Reported as resistant",
-     "Ignored entirely",
+     "Reported as resistant so that the regimen is changed",
+     "Ignored entirely and left out of the laboratory report",
      "Flagged and, if relevant, confirmed by phenotypic DST",
-     "Used to stop treatment"
+     "Used as grounds for stopping the related drug at once"
     ],
     "vi": [
-     "Báo cáo là kháng",
-     "Bỏ qua hoàn toàn",
-     "Ghi chú và xác nhận bằng kháng sinh đồ kiểu hình nếu cần",
-     "Dùng để ngừng điều trị"
+     "Báo cáo là kháng thuốc để người bệnh được đổi phác đồ",
+     "Bỏ qua hoàn toàn và không ghi vào báo cáo xét nghiệm",
+     "Ghi chú và khẳng định bằng kháng sinh đồ nếu cần",
+     "Dùng làm căn cứ để ngừng ngay thuốc có liên quan"
     ]
    },
    "answer": 2,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Susceptible to bedaquiline",
-     "No mutation associated with bedaquiline resistance detected; resistance is not excluded",
-     "Bedaquiline resistant",
-     "Bedaquiline cannot be tested"
+     "Susceptible to bedaquiline; the drug can be used in the regimen",
+     "No associated mutation detected; resistance is not excluded",
+     "Resistant to bedaquiline; the drug must be left out of the regimen",
+     "Bedaquiline cannot be tested at all by any sequencing method"
     ],
     "vi": [
-     "Nhạy với bedaquiline",
-     "Không phát hiện đột biến liên quan đến kháng bedaquiline; chưa loại trừ được kháng thuốc",
-     "Kháng bedaquiline",
-     "Không thể xét nghiệm bedaquiline"
+     "Chủng nhạy với bedaquiline; có thể dùng thuốc này trong phác đồ",
+     "Không thấy đột biến liên quan; chưa loại trừ được kháng bedaquiline",
+     "Chủng kháng bedaquiline; không nên dùng thuốc này trong phác đồ",
+     "Không thể xét nghiệm bedaquiline bằng phương pháp giải trình tự"
     ]
    },
    "answer": 1,

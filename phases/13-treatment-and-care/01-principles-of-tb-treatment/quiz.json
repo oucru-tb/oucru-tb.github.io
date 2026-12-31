@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Single drugs are too toxic",
-     "Resistant mutants already exist and would be selected",
-     "One drug is too expensive",
-     "Single drugs do not penetrate tissue"
+     "A single drug would need a toxic dose",
+     "Existing resistant mutants are selected",
+     "One drug costs more than four together",
+     "A single drug cannot penetrate tissue"
     ],
     "vi": [
-     "Thuốc đơn lẻ quá độc",
-     "Các đột biến kháng thuốc đã có sẵn và sẽ được chọn lọc",
-     "Một thuốc thì quá đắt",
-     "Thuốc đơn lẻ không thấm vào mô"
+     "Thuốc đơn lẻ phải dùng liều quá độc",
+     "Đột biến kháng có sẵn sẽ được chọn lọc",
+     "Dùng một thuốc đắt hơn dùng bốn thuốc",
+     "Thuốc đơn lẻ không thấm được vào mô"
     ]
    },
    "answer": 1,

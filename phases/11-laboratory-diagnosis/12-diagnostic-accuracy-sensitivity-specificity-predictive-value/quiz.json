@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The test works better in some laboratories",
-     "Xpert misses the hardest cases, so they are not counted as missed",
-     "Culture has too many false positives",
-     "Prevalence changed"
+     "The test simply works better in some of the laboratories",
+     "Xpert also misses the hard cases, so they go uncounted",
+     "Culture has too many false positives from contamination",
+     "The prevalence changed between the two comparisons"
     ],
     "vi": [
-     "Xét nghiệm tốt hơn ở một số phòng xét nghiệm",
-     "Xpert bỏ sót các ca khó nhất, nên những ca này không bị tính là bỏ sót",
-     "Nuôi cấy có quá nhiều dương tính giả",
-     "Tỷ lệ hiện mắc đã thay đổi"
+     "Xét nghiệm hoạt động tốt hơn ở một số phòng xét nghiệm",
+     "Xpert cũng bỏ sót các ca khó, nên chúng không được tính",
+     "Nuôi cấy có quá nhiều dương tính giả do nhiễm tạp",
+     "Tỷ lệ hiện mắc đã thay đổi giữa hai lần so sánh"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "TB is ruled out",
+     "TB is ruled out; look elsewhere",
      "TB is still possible; evaluate further",
-     "The child has NTM",
-     "Repeat BCG"
+     "The child has NTM; refer to a specialist",
+     "The child lacks immunity; repeat BCG"
     ],
     "vi": [
-     "Loại trừ lao",
-     "Vẫn có thể là lao; cần đánh giá thêm",
-     "Trẻ bị NTM",
-     "Tiêm lại BCG"
+     "Đã loại trừ lao; tìm bệnh khác",
+     "Vẫn có thể là lao; đánh giá thêm",
+     "Trẻ bị NTM; chuyển chuyên khoa",
+     "Trẻ chưa có miễn dịch; tiêm lại BCG"
     ]
    },
    "answer": 1,

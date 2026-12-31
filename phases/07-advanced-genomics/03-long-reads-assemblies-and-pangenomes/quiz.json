@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "They are more accurate per base",
-     "They span repeats that short reads cannot, allowing de novo assembly and direct structural variant calling",
-     "They are cheaper",
-     "They avoid the need for a catalogue"
+     "They are more accurate per base, so false variants are fewer",
+     "They span whole repeats, which short reads are unable to do",
+     "They are cheaper, so these regions can be read many times",
+     "They reveal resistance mutations without any catalogue"
     ],
     "vi": [
-     "Vì chính xác hơn trên mỗi base",
-     "Vì vượt qua được vùng lặp mà đoạn đọc ngắn không vượt được, cho phép lắp ráp từ đầu và xác định trực tiếp biến thể cấu trúc",
-     "Vì rẻ hơn",
-     "Vì không cần danh mục đột biến"
+     "Chúng chính xác hơn trên từng base, nên ít biến thể giả hơn",
+     "Chúng vượt qua trọn vùng lặp, điều đoạn đọc ngắn không làm được",
+     "Chúng rẻ hơn, nên có thể đọc các vùng này nhiều lần",
+     "Chúng tự nhận ra đột biến kháng mà không cần danh mục"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Short-read pipelines mask these regions, which is why they are invisible in a standard analysis.",
-    "vi": "Quy trình đoạn đọc ngắn che các vùng này, nên chúng vô hình trong một phân tích tiêu chuẩn."
+    "en": "Short-read pipelines mask these regions, which is why they are invisible in a standard analysis. This allows de novo assembly and direct structural variant calling.",
+    "vi": "Quy trình đoạn đọc ngắn che các vùng này, nên chúng vô hình trong một phân tích tiêu chuẩn. Nhờ vậy có thể lắp ráp từ đầu và xác định trực tiếp biến thể cấu trúc."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Real biological differences between collections",
-     "Differences in pipeline, core inclusion threshold and dataset composition",
-     "Sequencing errors",
-     "Different species being included"
+     "True biological differences between strain collections",
+     "Differences in pipeline, threshold and dataset used",
+     "Sequencing errors that accumulated in older studies",
+     "Some studies wrongly included NTM species"
     ],
     "vi": [
-     "Khác biệt sinh học thật giữa các bộ sưu tập",
-     "Khác biệt về quy trình phân tích, ngưỡng xếp vào lõi và thành phần bộ dữ liệu",
-     "Lỗi giải trình tự",
-     "Do đưa nhầm loài khác vào"
+     "Khác biệt sinh học thật giữa các bộ sưu tập chủng",
+     "Khác biệt về quy trình, ngưỡng và bộ dữ liệu được dùng",
+     "Lỗi giải trình tự tích lũy ở những nghiên cứu cũ",
+     "Một số nghiên cứu đưa nhầm loài NTM vào phân tích"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Roary fragmenting repetitive families",
-     "Panaroo's stringent error correction excluding genuine rare variants",
-     "BPGA merging PE/PPE members",
-     "All are equally harmless"
+     "Roary breaking repetitive families into fragments and overcounting",
+     "Panaroo over-correcting and removing real rare variants",
+     "BPGA merging several PE/PPE members into one gene",
+     "No bias matters, because the species is clonal"
     ],
     "vi": [
-     "Roary làm phân mảnh các họ gen lặp",
-     "Hiệu chỉnh lỗi nghiêm ngặt của Panaroo loại bỏ cả biến thể hiếm có thật",
-     "BPGA gộp nhầm các thành viên PE/PPE",
-     "Cả ba đều vô hại như nhau"
+     "Roary phân mảnh các họ gen lặp thành nhiều gen nhỏ, gây đếm thừa",
+     "Panaroo hiệu chỉnh quá mức, loại cả biến thể hiếm có thật",
+     "BPGA gộp nhầm nhiều thành viên PE/PPE thành một gen",
+     "Không có sai lệch nào đáng kể đối với loài đơn dòng"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Which journal is more reputable",
-     "The pipeline, presence threshold, strain number and lineages used",
-     "Which was published more recently",
-     "Whether the authors disagree in the discussion"
+     "Which journal has the better standing and impact factor",
+     "The pipeline, threshold, strain number and lineages",
+     "Which is newer, since newer figures are always better",
+     "Whether the authors cite each other in the discussion"
     ],
     "vi": [
-     "Tạp chí nào uy tín hơn",
-     "Quy trình phân tích, ngưỡng có mặt, số chủng và các dòng được dùng",
-     "Bài nào công bố gần đây hơn",
-     "Các tác giả có bất đồng trong phần bàn luận không"
+     "Tạp chí nào uy tín hơn và có chỉ số ảnh hưởng cao hơn",
+     "Quy trình, ngưỡng có mặt, số chủng và dòng đã dùng",
+     "Bài nào mới hơn, vì số liệu mới luôn chính xác hơn",
+     "Các tác giả có nhắc tới nhau trong phần bàn luận không"
     ]
    },
    "answer": 1,

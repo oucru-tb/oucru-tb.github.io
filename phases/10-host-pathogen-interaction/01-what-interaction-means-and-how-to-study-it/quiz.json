@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "Two molecules bind",
-     "The effect of the bacterial genotype depends on the host genotype, and vice versa",
-     "The bacterium infects the host",
-     "Both change over time"
+     "A bacterial protein binds directly to a protein of the host",
+     "The effect of the bacterial genotype depends on the host's",
+     "The bacterium can infect the host and multiply inside it",
+     "The bacterium and the host both change during infection"
     ],
     "vi": [
-     "Hai phân tử gắn vào nhau",
-     "Ảnh hưởng của kiểu gene vi khuẩn phụ thuộc vào kiểu gene ký chủ, và ngược lại",
-     "Vi khuẩn gây nhiễm cho ký chủ",
-     "Cả hai cùng thay đổi theo thời gian"
+     "Một protein vi khuẩn gắn trực tiếp vào một protein của ký chủ",
+     "Ảnh hưởng của kiểu gene vi khuẩn phụ thuộc kiểu gene ký chủ",
+     "Vi khuẩn gây nhiễm được cho ký chủ và nhân lên trong đó",
+     "Vi khuẩn và ký chủ cùng thay đổi theo thời gian nhiễm"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This requires both genotypes measured in the same population, which is why true interaction studies are rare.",
-    "vi": "Điều này đòi hỏi đo cả hai kiểu gene trên cùng một quần thể, nên nghiên cứu tương tác thật sự rất hiếm."
+    "en": "This requires both genotypes measured in the same population, which is why true interaction studies are rare. The reverse also holds: the effect of the host genotype depends on the bacterial genotype.",
+    "vi": "Điều này đòi hỏi đo cả hai kiểu gene trên cùng một quần thể, nên nghiên cứu tương tác thật sự rất hiếm. Chiều ngược lại cũng đúng: ảnh hưởng của kiểu gene ký chủ phụ thuộc kiểu gene vi khuẩn."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It appeared in a large interactome",
-     "A genetic test followed: the lpqN mutant was attenuated, and removing CBL restored its growth",
-     "It was found by mass spectrometry",
-     "It involved a secreted protein"
+     "It appeared in a large interactome of several hundred pairs",
+     "The lpqN mutant was attenuated, and removing CBL restored growth",
+     "It was found by mass spectrometry, which gives no false positives",
+     "It involved a secreted protein, which must reach the host cell"
     ],
     "vi": [
-     "Nó xuất hiện trong một interactome lớn",
-     "Có kiểm chứng di truyền đi kèm: đột biến lpqN bị giảm độc lực, và loại bỏ CBL thì nó mọc lại được",
-     "Nó được tìm ra bằng khối phổ",
-     "Nó liên quan tới một protein tiết"
+     "Nó xuất hiện trong một interactome lớn gồm hàng trăm cặp protein",
+     "Đột biến lpqN giảm độc lực, và loại bỏ CBL thì nó mọc lại được",
+     "Nó được tìm ra bằng khối phổ, kỹ thuật không cho dương tính giả",
+     "Nó liên quan tới một protein tiết, nên chắc chắn chạm tới ký chủ"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "The drug is metabolised differently",
-     "C3HeB/FeJ mice carry sst1 and form necrotic, hypoxic lesions that drugs penetrate differently",
-     "C57BL/6 mice are resistant to all drugs",
-     "The bacteria are different species"
+     "The two strains metabolise the drug in the liver differently",
+     "C3HeB/FeJ mice form necrotic lesions that drugs enter differently",
+     "C57BL/6 mice are naturally resistant to all of the TB drugs",
+     "The bacteria used to infect the two strains are different species"
     ],
     "vi": [
-     "Thuốc được chuyển hóa khác nhau",
-     "Chuột C3HeB/FeJ mang sst1 và tạo tổn thương hoại tử, thiếu oxy mà thuốc thấm vào khác hẳn",
-     "Chuột C57BL/6 kháng mọi loại thuốc",
-     "Vi khuẩn là loài khác nhau"
+     "Hai chủng chuột chuyển hóa thuốc ở gan với tốc độ khác nhau",
+     "Chuột C3HeB/FeJ tạo tổn thương hoại tử mà thuốc thấm vào khác",
+     "Chuột C57BL/6 kháng tự nhiên với tất cả các loại thuốc lao",
+     "Vi khuẩn dùng để gây nhiễm hai chủng chuột thuộc hai loài khác"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Lesion structure is part of the experiment, which is why mouse strain must be reported alongside the result.",
-    "vi": "Cấu trúc tổn thương là một phần của thí nghiệm, nên phải báo cáo dòng chuột cùng với kết quả."
+    "en": "Lesion structure is part of the experiment, which is why mouse strain must be reported alongside the result. C3HeB/FeJ mice carry sst1, so their lesions are necrotic and hypoxic.",
+    "vi": "Cấu trúc tổn thương là một phần của thí nghiệm, nên phải báo cáo dòng chuột cùng với kết quả. Chuột C3HeB/FeJ mang sst1, nên tổn thương hoại tử và thiếu oxy."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Macaque",
-     "Transparent zebrafish larva infected with M. marinum",
-     "C3HeB/FeJ mouse",
-     "Primary human macrophages"
+     "Macaque with low-dose TB, imaged by PET-CT",
+     "Zebrafish larva infected with M. marinum",
+     "C3HeB/FeJ mouse with M. tuberculosis",
+     "Primary human macrophages in culture"
     ],
     "vi": [
-     "Khỉ",
-     "Ấu trùng cá ngựa vằn trong suốt nhiễm M. marinum",
-     "Chuột C3HeB/FeJ",
-     "Đại thực bào người nguyên phát"
+     "Khỉ nhiễm lao liều thấp, chụp PET-CT",
+     "Ấu trùng cá ngựa vằn nhiễm M. marinum",
+     "Chuột C3HeB/FeJ nhiễm M. tuberculosis",
+     "Đại thực bào người nguyên phát nuôi cấy"
     ]
    },
    "answer": 1,

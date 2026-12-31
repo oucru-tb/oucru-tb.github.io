@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "It uses better tests",
-     "Close and household contacts have a pooled tuberculosis prevalence of 3.6%, far above the general population",
-     "It is cheaper per person",
-     "It needs no laboratory"
+     "It uses better tests than general screening does",
+     "TB is far more common among close contacts",
+     "The cost per person screened is always lower",
+     "No laboratory is needed to confirm the cases"
     ],
     "vi": [
-     "Vì dùng xét nghiệm tốt hơn",
-     "Vì người tiếp xúc gần và người cùng hộ có tỷ lệ hiện mắc lao gộp 3,6%, cao hơn nhiều so với dân số chung",
-     "Vì chi phí trên mỗi người thấp hơn",
-     "Vì không cần phòng xét nghiệm"
+     "Vì dùng xét nghiệm tốt hơn so với sàng lọc chung",
+     "Vì lao gặp nhiều hơn hẳn ở người tiếp xúc gần",
+     "Vì chi phí trên mỗi người được sàng lọc thấp hơn",
+     "Vì không cần phòng xét nghiệm để khẳng định ca bệnh"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "That is roughly one case for every twenty-eight contacts tested.",
-    "vi": "Tức là khoảng một ca bệnh trên mỗi hai mươi tám người tiếp xúc được xét nghiệm."
+    "en": "That is roughly one case for every twenty-eight contacts tested. Pooled prevalence among close and household contacts is 3.6%.",
+    "vi": "Tức là khoảng một ca bệnh trên mỗi hai mươi tám người tiếp xúc được xét nghiệm. Tỷ lệ hiện mắc gộp ở người tiếp xúc gần và người cùng hộ là 3,6%."
    }
   },
   {
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Children transmit more",
-     "A child was infected by an adult, usually in the household, so the investigation finds the undiagnosed source case",
-     "Children have more contacts",
-     "Tests work better in children"
+     "Children transmit more often than adults do",
+     "The source is usually an adult in the home",
+     "Children have more contacts through school",
+     "TB tests work better in young children"
     ],
     "vi": [
-     "Vì trẻ em lây nhiều hơn",
-     "Vì trẻ bị lây từ một người lớn, thường trong cùng hộ gia đình, nên việc điều tra tìm ra ca nguồn chưa được chẩn đoán",
-     "Vì trẻ em có nhiều người tiếp xúc hơn",
-     "Vì xét nghiệm hoạt động tốt hơn ở trẻ em"
+     "Vì trẻ em lây bệnh cho người khác nhiều hơn người lớn",
+     "Vì nguồn lây thường là một người lớn trong nhà",
+     "Vì trẻ em có nhiều người tiếp xúc hơn ở trường học",
+     "Vì các xét nghiệm lao hoạt động tốt hơn ở trẻ em"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Yield for active disease reaches up to 8.1%, above the 3.6% pooled prevalence among close contacts generally.",
-    "vi": "Hiệu suất phát hiện bệnh hoạt động lên tới 8,1%, cao hơn tỷ lệ hiện mắc gộp 3,6% ở người tiếp xúc gần nói chung."
+    "en": "Yield for active disease reaches up to 8.1%, above the 3.6% pooled prevalence among close contacts generally. The investigation therefore finds the undiagnosed source case.",
+    "vi": "Hiệu suất phát hiện bệnh hoạt động lên tới 8,1%, cao hơn tỷ lệ hiện mắc gộp 3,6% ở người tiếp xúc gần nói chung. Việc điều tra nhờ vậy tìm ra ca nguồn chưa được chẩn đoán."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "As pooled estimates",
-     "As upper bounds across studies, not expected values",
-     "As the only values reported",
-     "As national averages"
+     "As pooled and weighted estimates",
+     "As upper bounds, not expected values",
+     "As the only values that were reported",
+     "As the averages of each country"
     ],
     "vi": [
-     "Như các ước lượng gộp",
-     "Như giới hạn trên trên nhiều nghiên cứu, không phải giá trị kỳ vọng",
+     "Như các ước lượng gộp có trọng số",
+     "Như giới hạn trên, không phải kỳ vọng",
      "Như những giá trị duy nhất được báo cáo",
-     "Như số trung bình quốc gia"
+     "Như số trung bình của từng quốc gia"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "They were all technological",
-     "Mostly about people and process: stakeholder support, training, community engagement and patient-centred approaches, with only tool design about technology",
-     "There were no facilitators",
-     "Only funding mattered"
+     "They were all technological, such as devices",
+     "They were mostly about people and process",
+     "None of the studies found any facilitator",
+     "Only funding decided whether a tool succeeded"
     ],
     "vi": [
-     "Tất cả đều thuộc về công nghệ",
-     "Chủ yếu về con người và quy trình: sự ủng hộ của các bên liên quan, đào tạo, sự tham gia của cộng đồng và cách tiếp cận lấy người bệnh làm trung tâm, chỉ có thiết kế công cụ là về công nghệ",
-     "Không có yếu tố thuận lợi nào",
-     "Chỉ có kinh phí là quan trọng"
+     "Tất cả đều thuộc về công nghệ, như thiết bị và mạng",
+     "Chủ yếu về con người và quy trình, như đào tạo",
+     "Không nghiên cứu nào tìm thấy yếu tố thuận lợi",
+     "Chỉ có kinh phí quyết định công cụ thành công hay không"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A tool nobody was trained on, or that the community does not accept, does not work.",
-    "vi": "Một công cụ mà không ai được đào tạo, hoặc cộng đồng không chấp nhận, thì không hoạt động được."
+    "en": "A tool nobody was trained on, or that the community does not accept, does not work. They included stakeholder support, training, community engagement and patient-centred approaches; only tool design was about technology.",
+    "vi": "Một công cụ mà không ai được đào tạo, hoặc cộng đồng không chấp nhận, thì không hoạt động được. Các yếu tố gồm sự ủng hộ của các bên liên quan, đào tạo, sự tham gia của cộng đồng và cách tiếp cận lấy người bệnh làm trung tâm; chỉ có thiết kế công cụ là về công nghệ."
    }
   }
  ]

@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "IL-12 and interferon-gamma signalling",
-     "Complement activation",
-     "Antibody class switching",
-     "Neutrophil chemotaxis only"
+     "Classical complement activation",
+     "Antibody class switching in B cells",
+     "Chemotaxis of neutrophils"
     ],
     "vi": [
      "Tín hiệu IL-12 và interferon-gamma",
-     "Hoạt hóa bổ thể",
-     "Chuyển lớp kháng thể",
-     "Chỉ hóa ứng động bạch cầu đa nhân"
+     "Hoạt hóa bổ thể theo đường cổ điển",
+     "Chuyển lớp kháng thể ở tế bào B",
+     "Hóa ứng động của bạch cầu đa nhân"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Further live vaccines, in the child and untested siblings",
-     "All antibiotics",
-     "Chest radiography",
-     "Blood tests"
+     "Live vaccines, for the child and untested siblings",
+     "All antibiotics, until the genetic result is available",
+     "Chest radiographs, because X-rays worsen the disease",
+     "Blood sampling, because the child may become infected"
     ],
     "vi": [
-     "Tiêm thêm vắc-xin sống, cho chính trẻ đó và anh chị em chưa được xét nghiệm",
-     "Mọi loại kháng sinh",
-     "Chụp X-quang ngực",
-     "Xét nghiệm máu"
+     "Vắc-xin sống, cho cả trẻ và anh chị em chưa xét nghiệm",
+     "Mọi loại kháng sinh, cho tới khi có kết quả di truyền",
+     "Chụp X-quang ngực, vì tia X làm nặng thêm bệnh",
+     "Lấy máu xét nghiệm, vì trẻ có nguy cơ nhiễm trùng"
     ]
    },
    "answer": 0,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Two loci: TST1 on 11p14 and TST2 on 5p15",
-     "A single gene explaining all TB",
-     "No genetic contribution",
-     "A mutation in rpoB"
+     "Two loci, TST1 and TST2, on two chromosomes",
+     "One gene that determines every case of TB",
+     "No contribution at all from host genetics",
+     "A mutation in the rpoB gene of the bacterium"
     ],
     "vi": [
-     "Hai locus: TST1 trên 11p14 và TST2 trên 5p15",
-     "Một gene duy nhất giải thích toàn bộ bệnh lao",
-     "Không có đóng góp di truyền nào",
-     "Một đột biến ở rpoB"
+     "Hai locus, TST1 và TST2, trên hai nhiễm sắc thể",
+     "Một gene duy nhất quyết định mọi ca bệnh lao",
+     "Không có đóng góp nào của di truyền ký chủ",
+     "Một đột biến ở gene rpoB của vi khuẩn"
     ]
    },
    "answer": 0,
    "explain": {
-    "en": "TST1 controls whether a person responds at all; TST2 controls the size of the response.",
-    "vi": "TST1 quyết định một người có đáp ứng hay không; TST2 quyết định mức độ đáp ứng."
+    "en": "TST1 controls whether a person responds at all; TST2 controls the size of the response. TST1 lies on 11p14 and TST2 on 5p15.",
+    "vi": "TST1 quyết định một người có đáp ứng hay không; TST2 quyết định mức độ đáp ứng. TST1 nằm trên 11p14, TST2 nằm trên 5p15."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It does not change management",
-     "It is forbidden by WHO",
-     "The results are always negative",
-     "It interferes with treatment"
+     "The result does not change management",
+     "WHO forbids genetic testing in adults",
+     "The result is always negative in adults",
+     "The test interferes with TB drugs"
     ],
     "vi": [
-     "Nó không làm thay đổi xử trí",
-     "WHO cấm",
-     "Kết quả luôn âm tính",
-     "Nó cản trở điều trị"
+     "Kết quả không làm thay đổi xử trí",
+     "WHO cấm xét nghiệm gene ở người lớn",
+     "Kết quả ở người lớn luôn âm tính",
+     "Xét nghiệm làm chậm việc dùng thuốc lao"
     ]
    },
    "answer": 0,
@@ -114,15 +114,15 @@
    "options": {
     "en": [
      "Anergy and immunosuppression",
-     "Previous BCG vaccination",
-     "Age over 60",
-     "Smoking"
+     "BCG vaccination at birth",
+     "Age over 60 with chronic illness",
+     "Smoking and heavy drinking"
     ],
     "vi": [
      "Vô ứng (anergy) và suy giảm miễn dịch",
-     "Tiền sử tiêm BCG",
-     "Tuổi trên 60",
-     "Hút thuốc"
+     "Tiền sử tiêm BCG lúc mới sinh",
+     "Tuổi trên 60 và có bệnh mạn tính",
+     "Hút thuốc lá và uống nhiều rượu"
     ]
    },
    "answer": 0,

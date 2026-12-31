@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Whether transmission really fell",
-     "Whether the sampling fraction, time window or threshold changed",
-     "Whether the laboratory changed supplier",
-     "Whether more patients were cured"
+     "Whether transmission in the community really fell",
+     "Whether sampling, time window or threshold changed",
+     "Whether the laboratory changed its reagent supplier",
+     "Whether a larger share of patients were cured"
     ],
     "vi": [
-     "Lây truyền có thực sự giảm không",
-     "Tỷ lệ lấy mẫu, khung thời gian hay ngưỡng có thay đổi không",
-     "Phòng xét nghiệm có đổi nhà cung cấp không",
-     "Có nhiều người bệnh được chữa khỏi hơn không"
+     "Lây truyền trong cộng đồng có thực sự giảm hay không",
+     "Tỷ lệ lấy mẫu, khung thời gian hay ngưỡng có đổi không",
+     "Phòng xét nghiệm có đổi nhà cung cấp hóa chất không",
+     "Tỷ lệ người bệnh được chữa khỏi có tăng lên không"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "All patients were equally infectious",
-     "A small subset of patients caused the overwhelming majority of infections while most caused none",
-     "Air filtration prevented all transmission",
-     "Guinea pigs do not acquire TB"
+     "All patients were equally likely to infect others",
+     "A few patients caused the great majority of infections",
+     "Air filtration prevented every single transmission",
+     "Guinea pigs did not get TB despite long exposure"
     ],
     "vi": [
-     "Mọi người bệnh đều có khả năng lây nhiễm như nhau",
-     "Một nhóm nhỏ người bệnh gây ra đại đa số ca nhiễm trong khi phần lớn không gây ca nhiễm nào",
-     "Lọc không khí ngăn được mọi lây truyền",
-     "Chuột lang không mắc lao"
+     "Mọi người bệnh đều có khả năng lây nhiễm ngang nhau",
+     "Một nhóm nhỏ người bệnh gây ra đại đa số ca nhiễm",
+     "Lọc không khí ngăn được toàn bộ các ca lây truyền",
+     "Chuột lang không mắc lao dù phơi nhiễm kéo dài"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It must be a long transmission chain",
-     "It may be a single superspreading event rather than a chain, which is a different control problem",
-     "It is a sampling artefact",
-     "It proves poor treatment"
+     "It must be a long chain over many generations",
+     "It may be one superspreading event, not a chain",
+     "It is only an artefact of how samples were chosen",
+     "It proves that local treatment quality was poor"
     ],
     "vi": [
-     "Chắc chắn là một chuỗi lây truyền dài",
-     "Có thể là một sự kiện siêu lây lan duy nhất chứ không phải một chuỗi, và đây là vấn đề kiểm soát khác hẳn",
-     "Đó là sai lệch do lấy mẫu",
-     "Điều đó chứng minh điều trị kém"
+     "Chắc chắn đó là một chuỗi lây dài qua nhiều thế hệ",
+     "Có thể đó là một sự kiện siêu lây lan, không phải chuỗi",
+     "Cụm đó chỉ là sai lệch do cách chọn mẫu xét nghiệm",
+     "Cụm đó chứng minh chất lượng điều trị tại chỗ kém"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "How many cases occurred",
-     "Whether spatial proximity of cases relates to genetic similarity of their isolates",
-     "How many clusters were found",
-     "Which lineage predominates"
+     "Whether the number of cases in the area rises each year",
+     "Whether cases that live close have similar isolates",
+     "Whether the number of clusters exceeds what was expected",
+     "Whether the main lineage matches neighbouring countries"
     ],
     "vi": [
-     "Có bao nhiêu ca bệnh",
-     "Khoảng cách không gian giữa các ca bệnh có liên hệ với mức giống nhau về di truyền của các chủng hay không",
-     "Tìm được bao nhiêu cụm",
-     "Dòng nào chiếm ưu thế"
+     "Số ca bệnh trong vùng có tăng theo từng năm hay không",
+     "Ca bệnh ở gần nhau có chủng giống nhau về di truyền không",
+     "Số cụm tìm được có vượt quá con số dự kiến hay không",
+     "Dòng vi khuẩn chiếm ưu thế có giống với nước láng giềng không"
     ]
    },
    "answer": 1,

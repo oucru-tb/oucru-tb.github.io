@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "It does not; the effect is the same as in superiority trials",
-     "Loss to follow-up and misclassification blur the difference between arms, which is the direction supporting non-inferiority",
-     "It increases the margin",
-     "It raises the cure rate"
+     "It does not; the effect is as in superiority trials",
+     "Errors blur differences, so the arms look similar",
+     "Errors automatically widen the non-inferiority margin",
+     "Errors raise the cure rate in the new arm alone"
     ],
     "vi": [
-     "Không có chuyện đó; tác động giống như trong thử nghiệm chứng minh ưu thế",
-     "Mất dấu theo dõi và phân loại sai làm mờ khác biệt giữa hai nhánh, và đó là hướng ủng hộ kết luận không thua kém",
-     "Vì làm tăng biên",
-     "Vì làm tăng tỷ lệ khỏi bệnh"
+     "Không có chuyện đó; tác động giống thử nghiệm ưu thế",
+     "Sai sót làm mờ khác biệt, nên dễ kết luận không thua kém",
+     "Vì sai sót làm biên không thua kém tự động rộng ra",
+     "Vì sai sót làm tỷ lệ khỏi bệnh tăng ở nhánh mới"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "In a superiority trial the same sloppiness is conservative; here it is not.",
-    "vi": "Trong thử nghiệm chứng minh ưu thế, cùng sự cẩu thả đó lại thận trọng; ở đây thì không."
+    "en": "In a superiority trial the same sloppiness is conservative; here it is not. These errors include loss to follow-up and misclassification.",
+    "vi": "Trong thử nghiệm chứng minh ưu thế, cùng sự cẩu thả đó lại thận trọng; ở đây thì không. Các sai sót gồm mất dấu theo dõi và phân loại sai."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It is easier to diagnose",
-     "It may occur more frequently than symptomatic disease, so trials could be smaller or shorter",
-     "It removes the need for a control arm",
-     "Regulators already accept it"
+     "It is easier to diagnose than symptomatic TB",
+     "It may be more common, so trials can be smaller",
+     "It removes the need to have a control arm",
+     "Regulators have already accepted this endpoint"
     ],
     "vi": [
-     "Vì dễ chẩn đoán hơn",
-     "Vì có thể xảy ra thường xuyên hơn lao có triệu chứng, nên thử nghiệm có thể nhỏ hơn hoặc ngắn hơn",
-     "Vì không cần nhánh đối chứng nữa",
-     "Vì cơ quan quản lý đã chấp nhận"
+     "Vì dễ chẩn đoán hơn lao có triệu chứng",
+     "Vì có thể gặp nhiều hơn, thử nghiệm nhỏ hơn",
+     "Vì không cần có nhánh đối chứng nữa",
+     "Vì cơ quan quản lý đã chấp nhận tiêu chí này"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Lower statistical power",
-     "A higher case-verification burden, since more candidate cases must each be verified",
-     "Loss of blinding",
-     "Fewer participants"
+     "Lower power, because there are fewer cases",
+     "More work, because more cases need verifying",
+     "Loss of blinding, because results are known",
+     "Fewer participants, because sampling is tiring"
     ],
     "vi": [
-     "Lực thống kê thấp hơn",
-     "Khối lượng công việc xác minh ca bệnh cao hơn, vì nhiều ca nghi ngờ hơn và mỗi ca đều phải được xác minh",
-     "Mất tính mù",
-     "Ít người tham gia hơn"
+     "Lực thống kê thấp hơn, vì có ít ca bệnh hơn",
+     "Nhiều việc hơn, vì phải xác minh nhiều ca nghi ngờ",
+     "Mất tính mù, vì người tham gia biết kết quả",
+     "Ít người tham gia hơn, vì ngại lấy mẫu nhiều lần"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Most are ready for use",
-     "9 met the WHO threshold for baseline stratification, and none met it for on-treatment prediction of long-term outcome",
-     "All failed",
-     "Only culture works"
+     "Most of them are ready for use in trials",
+     "9 passed at baseline, none during treatment",
+     "All of them failed for every purpose assessed",
+     "Only culture met the threshold for both uses"
     ],
     "vi": [
-     "Phần lớn đã sẵn sàng để sử dụng",
-     "9 dấu ấn đạt ngưỡng WHO cho phân tầng ban đầu, và không dấu ấn nào đạt ngưỡng dự đoán kết cục dài hạn trong quá trình điều trị",
-     "Tất cả đều thất bại",
-     "Chỉ có nuôi cấy là dùng được"
+     "Phần lớn đã sẵn sàng để dùng trong thử nghiệm",
+     "9 đạt ngưỡng ban đầu, không dấu ấn nào đạt về sau",
+     "Tất cả đều thất bại ở mọi mục đích được đánh giá",
+     "Chỉ có nuôi cấy đạt ngưỡng ở cả hai mục đích"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The failure of on-treatment markers was attributed mainly to biases in sampling strategies.",
-    "vi": "Thất bại của các dấu ấn trong quá trình điều trị chủ yếu được quy cho sai lệch trong cách lấy mẫu."
+    "en": "The failure of on-treatment markers was attributed mainly to biases in sampling strategies. The thresholds are WHO's: baseline stratification, and on-treatment prediction of long-term outcome.",
+    "vi": "Thất bại của các dấu ấn trong quá trình điều trị chủ yếu được quy cho sai lệch trong cách lấy mẫu. Ngưỡng ở đây là của WHO: phân tầng ban đầu và dự đoán kết cục dài hạn trong quá trình điều trị."
    }
   }
  ]

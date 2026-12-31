@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The chance of one cell resisting two independent drugs is smaller than the bacterial population",
-     "Because drugs interact chemically",
-     "Because more drugs kill faster",
-     "Because it shortens treatment"
+     "A bacillus already resistant to two independent drugs is very rare",
+     "The drugs react chemically with each other to form a stronger one",
+     "Using several drugs removes the bacterium's ability to mutate at all",
+     "Combinations shorten treatment, so bacteria have no time to resist"
     ],
     "vi": [
-     "Xác suất một tế bào kháng đồng thời hai thuốc có cơ chế độc lập nhỏ hơn quy mô quần thể vi khuẩn",
-     "Vì các thuốc tương tác hóa học với nhau",
-     "Vì nhiều thuốc thì diệt nhanh hơn",
-     "Vì nó rút ngắn điều trị"
+     "Rất hiếm có vi khuẩn kháng sẵn hai thuốc độc lập cùng lúc",
+     "Các thuốc phản ứng hóa học với nhau thành một chất mạnh hơn",
+     "Dùng nhiều thuốc làm vi khuẩn mất hẳn khả năng đột biến",
+     "Phối hợp thuốc rút ngắn điều trị nên vi khuẩn không kịp kháng"
     ]
    },
    "answer": 0,
@@ -36,15 +36,15 @@
    "options": {
     "en": [
      "Never add a single drug to a failing regimen",
-     "Always treat for 12 months",
-     "Always use injectables first",
-     "Never treat without culture"
+     "Always treat every TB patient for a full 12 months",
+     "Always start with injectables before oral drugs",
+     "Never start treatment before the culture result"
     ],
     "vi": [
-     "Không bao giờ thêm một thuốc đơn lẻ vào phác đồ đang thất bại",
-     "Luôn điều trị 12 tháng",
-     "Luôn dùng thuốc tiêm trước",
-     "Không bao giờ điều trị khi chưa có nuôi cấy"
+     "Không thêm một thuốc đơn lẻ vào phác đồ đang thất bại",
+     "Luôn điều trị đủ 12 tháng cho mọi người bệnh lao",
+     "Luôn bắt đầu bằng thuốc tiêm trước thuốc uống",
+     "Không điều trị khi chưa có kết quả nuôi cấy"
     ]
    },
    "answer": 0,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Resistance to the same drug arose independently in several competing clones",
-     "A single mutation explained everything",
-     "A resistance plasmid was acquired",
-     "The strain was replaced by a new infection"
+     "Several competing clones each became resistant to the same drug",
+     "One single mutation caused resistance to every drug in use",
+     "The bacterium acquired a plasmid with several resistance genes",
+     "The original strain was replaced through a new infection"
     ],
     "vi": [
-     "Kháng cùng một thuốc xuất hiện độc lập ở nhiều clone cạnh tranh",
-     "Một đột biến duy nhất giải thích tất cả",
-     "Vi khuẩn nhận được một plasmid kháng thuốc",
-     "Chủng cũ bị thay bằng một lần nhiễm mới"
+     "Nhiều clone cạnh tranh tự kháng cùng một thuốc",
+     "Một đột biến duy nhất gây kháng tất cả các thuốc",
+     "Vi khuẩn nhận được một plasmid mang nhiều gene kháng",
+     "Chủng ban đầu bị thay thế bởi một lần nhiễm mới"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "A mixture of resistant and susceptible bacilli in one patient",
-     "Resistance to two drug classes",
-     "A false positive result",
-     "Resistance that disappears on culture"
+     "Resistant and susceptible bacilli in the same patient",
+     "Bacilli resistant to two or more drug classes at once",
+     "A false-positive resistance result on a molecular test",
+     "Resistance that disappears once the bacilli are cultured"
     ],
     "vi": [
-     "Hỗn hợp trực khuẩn kháng và nhạy cảm trong cùng một người bệnh",
-     "Kháng hai nhóm thuốc",
-     "Kết quả dương tính giả",
-     "Kháng thuốc biến mất khi nuôi cấy"
+     "Vi khuẩn kháng và nhạy cùng có ở một người bệnh",
+     "Vi khuẩn kháng đồng thời từ hai nhóm thuốc trở lên",
+     "Kết quả kháng thuốc dương tính giả trên phân tử",
+     "Kháng thuốc tự mất đi khi vi khuẩn được nuôi cấy"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Within-host diversity means one colony may not represent the population",
-     "Colonies are always contaminated",
-     "Colonies lose resistance on subculture",
-     "A single colony cannot be sequenced"
+     "One colony may not represent the whole population",
+     "A single colony is almost always contaminated",
+     "Colonies lose their resistance after being subcultured",
+     "One colony does not hold enough DNA for sequencing"
     ],
     "vi": [
-     "Đa dạng trong cùng người bệnh nghĩa là một khuẩn lạc có thể không đại diện cho cả quần thể",
-     "Khuẩn lạc luôn bị tạp nhiễm",
-     "Khuẩn lạc mất kháng thuốc khi cấy chuyền",
-     "Không thể giải trình tự một khuẩn lạc đơn lẻ"
+     "Một khuẩn lạc có thể không đại diện cho cả quần thể",
+     "Khuẩn lạc đơn lẻ gần như luôn bị tạp nhiễm",
+     "Khuẩn lạc mất tính kháng thuốc sau khi cấy chuyền",
+     "Một khuẩn lạc không đủ DNA để giải trình tự"
     ]
    },
    "answer": 0,

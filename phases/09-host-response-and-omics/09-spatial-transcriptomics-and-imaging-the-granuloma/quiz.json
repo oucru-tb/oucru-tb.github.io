@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "RNA quality",
-     "The position of each cell relative to the others and to the lesion structure",
-     "Protein expression",
-     "Bacterial load"
+     "The quality of the RNA in the tissue",
+     "The position of each cell in the lesion",
+     "The protein expression of each cell",
+     "The bacterial load of the tissue"
     ],
     "vi": [
-     "Chất lượng RNA",
-     "Vị trí của từng tế bào so với các tế bào khác và so với cấu trúc tổn thương",
-     "Biểu hiện protein",
-     "Tải lượng vi khuẩn"
+     "Chất lượng của RNA trong mẫu mô",
+     "Vị trí của tế bào trong tổn thương",
+     "Biểu hiện protein của từng tế bào",
+     "Tải lượng vi khuẩn trong mẫu mô"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Granulomas are purely protective structures",
-     "The granuloma contains active immunoregulation as well as activation, so it is not uniformly protective",
-     "IFN-gamma is irrelevant in TB",
-     "The tissue was poorly preserved"
+     "The granuloma is a purely protective host structure",
+     "The granuloma holds both suppressive and active zones",
+     "IFN-gamma plays no role at all in human tuberculosis",
+     "The tissue was badly preserved, so the signal was lost"
     ],
     "vi": [
-     "Granuloma hoàn toàn là cấu trúc bảo vệ",
-     "Granuloma chứa cả điều hòa ức chế miễn dịch lẫn hoạt hóa, nên nó không bảo vệ một cách đồng nhất",
-     "IFN-gamma không liên quan gì tới lao",
-     "Mô được bảo quản kém"
+     "U hạt hoàn toàn là cấu trúc bảo vệ của cơ thể vật chủ",
+     "U hạt có cả vùng ức chế miễn dịch lẫn vùng hoạt hóa",
+     "IFN-gamma không có vai trò gì trong bệnh lao ở người",
+     "Mô được bảo quản kém nên tín hiệu IFN-gamma bị mất"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The RNA is degraded",
-     "The spot contains several cells, so composition must be inferred by deconvolution against a reference",
-     "Visium measures protein",
-     "The spot is too small"
+     "RNA in each spot degrades when the tissue is cut",
+     "Each spot holds several cells, so the mix is inferred",
+     "Visium measures protein rather than cellular RNA",
+     "Each spot is smaller than a cell, so only part is seen"
     ],
     "vi": [
-     "RNA bị thoái biến",
-     "Chấm đó chứa vài tế bào, nên thành phần phải được suy ra bằng giải chập dựa trên bộ tham chiếu",
-     "Visium đo protein",
-     "Chấm đó quá nhỏ"
+     "Vì RNA trong mỗi chấm đã bị thoái biến khi cắt mô",
+     "Vì mỗi chấm chứa vài tế bào, phải suy ra thành phần",
+     "Vì Visium đo protein chứ không đo RNA của tế bào",
+     "Vì mỗi chấm nhỏ hơn một tế bào nên chỉ thấy một phần"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "PD-L1 can be targeted with existing cancer drugs",
-     "A molecule identified in tissue turned out to be measurable in an accessible sample, which is the route from mechanism to test",
-     "It replaces culture",
-     "It proves causation"
+     "Cancer drugs against PD-L1 can be used for TB at once",
+     "A molecule found in tissue can also be measured in blood",
+     "It replaces culture for monitoring treatment response",
+     "It proves that PD-L1 is what causes progression"
     ],
     "vi": [
-     "PD-L1 có thể nhắm đích bằng thuốc ung thư sẵn có",
-     "Một phân tử xác định trong mô hóa ra đo được trong bệnh phẩm dễ lấy, đó chính là con đường từ cơ chế tới xét nghiệm",
-     "Nó thay thế nuôi cấy",
-     "Nó chứng minh quan hệ nhân quả"
+     "Vì có thể dùng ngay thuốc ung thư nhắm PD-L1 để trị lao",
+     "Vì một phân tử tìm ra ở mô lại đo được trong máu",
+     "Vì nó thay thế nuôi cấy trong theo dõi điều trị",
+     "Vì nó chứng minh PD-L1 là nguyên nhân gây tiến triển"
     ]
    },
    "answer": 1,

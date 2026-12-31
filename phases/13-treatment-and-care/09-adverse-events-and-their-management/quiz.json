@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "All at once, as before",
-     "One at a time, with monitoring",
-     "Only rifampicin, permanently",
-     "Never; switch to a DR-TB regimen"
+     "All at once, at the same doses as before",
+     "One at a time, with liver monitoring",
+     "Only rifampicin until the course ends",
+     "Never; switch to a DR-TB regimen instead"
     ],
     "vi": [
-     "Tất cả cùng lúc như trước",
-     "Từng thuốc một, có theo dõi",
-     "Chỉ rifampicin, vĩnh viễn",
-     "Không bao giờ; chuyển sang phác đồ lao kháng thuốc"
+     "Tất cả cùng lúc, với liều như trước",
+     "Từng thuốc một, có theo dõi men gan",
+     "Chỉ dùng rifampicin cho đến hết đợt",
+     "Không dùng lại; chuyển phác đồ kháng thuốc"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "To ration new drugs",
-     "To detect, manage and report serious adverse events on new TB drugs and regimens",
-     "To replace clinical judgement",
-     "To audit adherence"
+     "To ration the supply of new TB drugs",
+     "To detect and report serious adverse events",
+     "To replace the judgement of the clinician",
+     "To check whether patients take their drugs"
     ],
     "vi": [
-     "Để phân phối hạn chế thuốc mới",
-     "Để phát hiện, xử trí và báo cáo biến cố bất lợi nghiêm trọng với thuốc và phác đồ lao mới",
-     "Để thay thế đánh giá lâm sàng",
-     "Để kiểm tra tuân thủ"
+     "Để phân phối hạn chế các thuốc lao mới",
+     "Để phát hiện và báo cáo biến cố nghiêm trọng",
+     "Để thay thế việc đánh giá của bác sĩ",
+     "Để kiểm tra người bệnh có uống thuốc không"
     ]
    },
    "answer": 1,

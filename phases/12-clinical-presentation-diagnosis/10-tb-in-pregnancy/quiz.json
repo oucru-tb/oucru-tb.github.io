@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Yes, always until after delivery",
-     "No: with abdominal shielding the fetal dose is far below any threshold of concern",
-     "Only in the first trimester",
-     "Only if she consents in writing"
+     "Yes, always until after delivery to protect the fetus",
+     "No, the fetal dose is very low with shielding",
+     "Only during the first trimester of pregnancy",
+     "It is done only if she consents in writing"
     ],
     "vi": [
-     "Có, luôn hoãn đến sau sinh",
-     "Không: với che chắn vùng bụng, liều lên thai thấp hơn rất nhiều mọi ngưỡng đáng lo",
-     "Chỉ hoãn trong ba tháng đầu",
-     "Chỉ khi có cam kết bằng văn bản"
+     "Có, luôn hoãn đến sau sinh để tránh hại cho thai",
+     "Không, vì liều tia lên thai rất thấp khi che chắn",
+     "Chỉ hoãn trong ba tháng đầu của thai kỳ",
+     "Chỉ chụp khi người bệnh ký cam kết bằng văn bản"
     ]
    },
    "answer": 1,
@@ -36,15 +36,15 @@
    "options": {
     "en": [
      "Immediately",
-     "After the first trimester",
+     "After 3 months",
      "After delivery",
-     "Only if symptoms are severe"
+     "If it is severe"
     ],
     "vi": [
      "Ngay lập tức",
-     "Sau ba tháng đầu",
-     "Sau sinh",
-     "Chỉ khi triệu chứng nặng"
+     "Sau 3 tháng đầu",
+     "Sau khi sinh",
+     "Khi bệnh nặng"
     ]
    },
    "answer": 0,
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "Yes, for the whole course",
-     "No: drug concentrations in milk are small",
-     "Only during the intensive phase",
+     "No, little drug enters milk",
+     "Only in the intensive phase",
      "Only if the baby is premature"
     ],
     "vi": [
      "Có, suốt cả đợt điều trị",
-     "Không: nồng độ thuốc trong sữa rất nhỏ",
+     "Không, thuốc qua sữa rất ít",
      "Chỉ trong giai đoạn tấn công",
-     "Chỉ khi trẻ sinh non"
+     "Chỉ khi trẻ sinh thiếu tháng"
     ]
    },
    "answer": 1,

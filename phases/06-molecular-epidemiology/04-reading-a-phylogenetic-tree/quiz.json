@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "They are closely related",
-     "Nothing by itself; tips can be rotated around any node, so only the path along branches counts",
-     "They came from the same patient",
-     "They share a resistance mutation"
+     "They are the two most closely related strains in the tree",
+     "Nothing by itself; only the path along the branches counts",
+     "They were taken from one patient at two different times",
+     "They both carry exactly the same drug resistance mutation"
     ],
     "vi": [
-     "Hai chủng có quan hệ gần",
-     "Tự nó không cho biết gì; các ngọn có thể xoay quanh bất kỳ nút nào, nên chỉ đường đi dọc theo nhánh mới có ý nghĩa",
-     "Hai chủng lấy từ cùng một người bệnh",
-     "Hai chủng cùng mang một đột biến kháng thuốc"
+     "Hai chủng có quan hệ gần nhất với nhau trên toàn bộ cây",
+     "Tự nó không nói lên gì; chỉ đường đi dọc nhánh mới có nghĩa",
+     "Hai chủng được lấy từ cùng một người bệnh ở hai thời điểm",
+     "Hai chủng cùng mang một đột biến kháng thuốc giống nhau"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Vertical position carries no information in a phylogeny.",
-    "vi": "Vị trí theo chiều dọc không mang thông tin nào trong cây phát sinh chủng loại."
+    "en": "Vertical position carries no information in a phylogeny. Tips can be rotated around any node without changing the meaning.",
+    "vi": "Vị trí theo chiều dọc không mang thông tin nào trong cây phát sinh chủng loại. Các ngọn cây có thể xoay quanh bất kỳ nút nào mà không đổi ý nghĩa."
    }
   },
   {
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "They sequence poorly",
-     "They are under strong selection, so similarity there reflects shared drug pressure rather than shared ancestry",
-     "They are too short",
-     "They are in repetitive regions"
+     "They are hard to sequence and contain many read errors",
+     "Similarity there reflects drug pressure, not ancestry",
+     "They are too short to hold any information for a tree",
+     "They lie in repeats, so reads cannot be placed uniquely"
     ],
     "vi": [
-     "Vì chúng khó giải trình tự",
-     "Vì chúng chịu chọn lọc mạnh, nên sự giống nhau ở đó phản ánh áp lực thuốc chung chứ không phải tổ tiên chung",
-     "Vì chúng quá ngắn",
-     "Vì chúng nằm ở vùng lặp"
+     "Chúng khó giải trình tự nên chứa rất nhiều lỗi đọc",
+     "Chúng giống nhau do áp lực thuốc, không do chung tổ tiên",
+     "Chúng quá ngắn nên không chứa đủ thông tin để dựng cây",
+     "Chúng nằm ở vùng lặp nên read không map được duy nhất"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The isolates below it are closely related",
-     "That particular split appeared in every resampling of the data; it says nothing about relatedness",
-     "The whole tree is correct",
-     "The tree is time-scaled"
+     "The isolates found below it differ by only a few SNPs",
+     "That grouping appeared in every resampling of the data",
+     "The whole tree is correct, including all other nodes",
+     "The tree has been scaled to real calendar time"
     ],
     "vi": [
-     "Các chủng bên dưới nút đó có quan hệ gần",
-     "Phân tách đó xuất hiện trong mọi lần lấy mẫu lại dữ liệu; điều này không nói gì về mức độ quan hệ gần gũi",
-     "Toàn bộ cây là chính xác",
-     "Cây được dựng theo thang thời gian"
+     "Các chủng nằm dưới nút đó chỉ cách nhau tối đa vài SNP",
+     "Nhóm đó xuất hiện trong mọi lần lấy mẫu lại dữ liệu",
+     "Toàn bộ cây chính xác, kể cả các nút còn lại",
+     "Cây đã được dựng theo thang thời gian thực"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Its genome is small",
-     "It does not recombine and its clock is slow and fairly regular, so the whole genome tells one story",
-     "It has many plasmids",
-     "It mutates rapidly"
+     "Its genome is small enough to be processed completely",
+     "It does not recombine, and its clock is fairly regular",
+     "It has many plasmids, which provide extra markers",
+     "It mutates very fast, so strains are easy to tell apart"
     ],
     "vi": [
-     "Vì hệ gen nhỏ",
-     "Vì vi khuẩn này không tái tổ hợp và đồng hồ phân tử chậm, khá đều, nên toàn bộ hệ gen kể cùng một câu chuyện",
-     "Vì có nhiều plasmid",
-     "Vì đột biến nhanh"
+     "Hệ gen nhỏ nên máy tính xử lý được toàn bộ dữ liệu",
+     "Không có tái tổ hợp, và đồng hồ phân tử khá đều",
+     "Có nhiều plasmid nên có thêm nhiều dấu ấn để so sánh",
+     "Đột biến rất nhanh nên các chủng dễ phân biệt với nhau"
     ]
    },
    "answer": 1,

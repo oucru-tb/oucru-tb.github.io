@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "They occur frequently",
-     "The complex does not recombine, so a change arising once on a branch stays within that branch",
-     "They are under drug selection",
-     "They are in repetitive regions"
+     "They arise so often that every strain carries many of them",
+     "Without recombination, each change stays within its branch",
+     "They are under drug selection, so they are always retained",
+     "They lie in repeat regions, which are the easiest to read"
     ],
     "vi": [
-     "Vì chúng xuất hiện thường xuyên",
-     "Vì phức hợp này không tái tổ hợp, nên một thay đổi xảy ra một lần trên một nhánh sẽ chỉ nằm trong nhánh đó",
-     "Vì chúng chịu áp lực chọn lọc của thuốc",
-     "Vì chúng nằm ở vùng lặp"
+     "Chúng xuất hiện thường xuyên nên chủng nào cũng có đủ",
+     "Không có tái tổ hợp, nên mỗi thay đổi chỉ nằm trong một nhánh",
+     "Chúng chịu áp lực chọn lọc của thuốc nên luôn được giữ lại",
+     "Chúng nằm ở vùng lặp, nơi việc đọc trình tự dễ dàng nhất"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Yes, they are identical",
-     "They correspond broadly but not one-to-one; one is a spoligotype family and the other a genomic lineage",
-     "They are unrelated terms",
-     "Beijing is a sublineage of lineage 4"
+     "Yes, they are two identical names for the very same group",
+     "Broadly, but not one-to-one; they come from different systems",
+     "No; Beijing is a resistance pattern, lineage 2 a genotype",
+     "No, because Beijing is a sublineage that belongs to lineage 4"
     ],
     "vi": [
-     "Có, hai tên hoàn toàn giống nhau",
-     "Hai tên tương ứng đại thể nhưng không một đối một; một là họ spoligotype, một là dòng theo hệ gen",
-     "Hai thuật ngữ không liên quan đến nhau",
-     "Beijing là dòng phụ của dòng 4"
+     "Có, đây là hai tên gọi hoàn toàn giống nhau của cùng một nhóm",
+     "Gần như vậy, nhưng không một đối một; hai cách phân loại khác nhau",
+     "Không, vì Beijing chỉ kiểu kháng thuốc còn dòng 2 chỉ kiểu gen",
+     "Không, vì Beijing là một dòng phụ nằm trong dòng 4"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This mismatch between historical and genomic nomenclature is still being harmonised.",
-    "vi": "Sự chưa khớp giữa danh pháp lịch sử và danh pháp hệ gen này vẫn đang được hài hòa hóa."
+    "en": "This mismatch between historical and genomic nomenclature is still being harmonised. Beijing is a spoligotype family, while lineage 2 is a genomic lineage.",
+    "vi": "Sự chưa khớp giữa danh pháp lịch sử và danh pháp hệ gen này vẫn đang được hài hòa hóa. Beijing là một họ spoligotype, còn dòng 2 là dòng xác định theo hệ gen."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The sample was too small",
-     "Lineage is confounded with geography, host population and health system",
-     "Lineage cannot be measured accurately",
-     "Outcomes were not defined"
+     "A sample from one country is always too small to conclude",
+     "Lineage is confounded by geography, host and health system",
+     "There is no method that can determine lineage accurately",
+     "TB treatment outcomes have no definition shared by countries"
     ],
     "vi": [
-     "Cỡ mẫu quá nhỏ",
-     "Dòng vi khuẩn bị nhiễu bởi yếu tố địa lý, quần thể vật chủ và hệ thống y tế",
-     "Không thể xác định dòng một cách chính xác",
-     "Kết cục chưa được định nghĩa"
+     "Cỡ mẫu của nghiên cứu ở một nước luôn quá nhỏ để kết luận",
+     "Dòng vi khuẩn bị nhiễu bởi địa lý, vật chủ và hệ thống y tế",
+     "Không có phương pháp nào xác định được dòng vi khuẩn chính xác",
+     "Kết cục điều trị lao chưa có định nghĩa thống nhất giữa các nước"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Yes, lineage 2 needs a longer regimen",
-     "No; drug susceptibility changes management, lineage is useful for comparison and surveillance",
-     "Yes, lineage 1 needs extrapulmonary screening",
-     "Only in children"
+     "Yes, lineage 2 needs a longer regimen to avoid relapse",
+     "No, management depends on drug susceptibility",
+     "Yes, lineage 1 always needs extrapulmonary screening",
+     "Yes, but this applies only to children under 5"
     ],
     "vi": [
-     "Có, dòng 2 cần phác đồ dài hơn",
-     "Không; kết quả kháng sinh đồ mới làm thay đổi xử trí, còn dòng vi khuẩn hữu ích cho việc so sánh và giám sát",
-     "Có, dòng 1 cần sàng lọc lao ngoài phổi",
-     "Chỉ ở trẻ em"
+     "Có, dòng 2 cần phác đồ dài hơn vì hay tái phát",
+     "Không, xử trí dựa vào kết quả kháng sinh đồ",
+     "Có, dòng 1 luôn cần tìm thêm lao ngoài phổi",
+     "Có, nhưng chỉ áp dụng cho trẻ em dưới 5 tuổi"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Population-level associations do not predict the course of one person's illness.",
-    "vi": "Các mối liên quan ở cấp quần thể không dự đoán được diễn tiến bệnh của một cá nhân."
+    "en": "Population-level associations do not predict the course of one person's illness. Lineage is useful for comparison and surveillance.",
+    "vi": "Các mối liên quan ở cấp quần thể không dự đoán được diễn tiến bệnh của một cá nhân. Thông tin về dòng hữu ích cho việc so sánh và giám sát."
    }
   }
  ]

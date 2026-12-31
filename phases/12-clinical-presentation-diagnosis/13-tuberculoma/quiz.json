@@ -8,14 +8,14 @@
    },
    "options": {
     "en": [
-     "No, TB always causes fever",
-     "Yes, constitutional symptoms may be absent",
+     "No, because TB always causes fever",
+     "Yes, because fever may be absent",
      "Only if the sputum smear is positive",
-     "Only in people with HIV"
+     "Only in people living with HIV"
     ],
     "vi": [
-     "Không, lao luôn gây sốt",
-     "Có, triệu chứng toàn thân có thể không có",
+     "Không, vì lao luôn gây sốt",
+     "Có, vì có thể không sốt",
      "Chỉ khi soi đờm dương tính",
      "Chỉ ở người nhiễm HIV"
     ]
@@ -34,16 +34,16 @@
    },
    "options": {
     "en": [
-     "A thin-walled cyst with a scolex",
-     "Markedly low T2 signal with disc or ring enhancement",
-     "No enhancement and normal T2",
-     "A lesion confined to the ventricles"
+     "A thin-walled cyst containing a scolex",
+     "Markedly low T2 signal, ring enhancement",
+     "Normal T2 signal without any enhancement",
+     "A lesion lying entirely in the ventricles"
     ],
     "vi": [
-     "Nang thành mỏng có đầu sán",
-     "Tín hiệu T2 giảm rõ, ngấm thuốc dạng đĩa hoặc vòng",
-     "Không ngấm thuốc và T2 bình thường",
-     "Tổn thương chỉ nằm trong não thất"
+     "Nang thành mỏng, bên trong có đầu sán",
+     "Tín hiệu T2 giảm rõ, ngấm thuốc dạng vòng",
+     "Tín hiệu T2 bình thường, không ngấm thuốc",
+     "Tổn thương nằm hoàn toàn trong não thất"
     ]
    },
    "answer": 1,
@@ -60,16 +60,16 @@
    },
    "options": {
     "en": [
-     "Stop all TB drugs",
-     "Look for resistance and other diagnoses, and continue TB drugs",
-     "Declare failure without further tests",
-     "Add one new TB drug only"
+     "Stop all TB drugs until there is a biopsy result",
+     "Check resistance and other causes; continue drugs",
+     "Declare treatment failure without any further tests",
+     "Add one new TB drug to the regimen already in use"
     ],
     "vi": [
-     "Ngừng toàn bộ thuốc lao",
-     "Tìm kháng thuốc và chẩn đoán khác, tiếp tục thuốc lao",
-     "Kết luận thất bại, không cần xét nghiệm thêm",
-     "Chỉ thêm một thuốc lao mới"
+     "Ngừng toàn bộ thuốc lao cho đến khi có sinh thiết",
+     "Tìm kháng thuốc, bệnh khác và tiếp tục thuốc lao",
+     "Kết luận thất bại điều trị, không cần xét nghiệm thêm",
+     "Chỉ thêm một thuốc lao mới vào phác đồ đang dùng"
     ]
    },
    "answer": 1,
@@ -86,16 +86,16 @@
    },
    "options": {
     "en": [
-     "Living bacilli are certainly present",
-     "It fits a scar and does not by itself require more treatment",
-     "The diagnosis was wrong",
-     "Surgery is mandatory"
+     "Living bacilli remain, so treatment must go on",
+     "It fits a scar and needs no more treatment by itself",
+     "The diagnosis was wrong, as tuberculomas vanish",
+     "Surgery is mandatory to rule out a malignant tumour"
     ],
     "vi": [
-     "Chắc chắn còn vi khuẩn sống",
-     "Phù hợp với sẹo, không tự nó đòi hỏi điều trị thêm",
-     "Chẩn đoán ban đầu sai",
-     "Bắt buộc phải mổ"
+     "Chắc chắn còn vi khuẩn sống, cần điều trị tiếp",
+     "Phù hợp với sẹo, tự nó không cần điều trị thêm",
+     "Chẩn đoán ban đầu sai, vì u lao phải biến mất",
+     "Bắt buộc phải mổ để loại trừ một khối u ác tính"
     ]
    },
    "answer": 1,

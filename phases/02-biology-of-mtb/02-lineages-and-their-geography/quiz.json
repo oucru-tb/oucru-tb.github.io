@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "A set of shared, irreversible markers such as deletions and SNPs",
-     "The country where the strain was isolated",
-     "The drug resistance profile",
-     "The colony morphology on solid media"
+     "A shared set of irreversible markers, such as deletions",
+     "The country where the strain was first isolated",
+     "The drug resistance profile of the strain in culture",
+     "The colony morphology of the strain on solid media"
     ],
     "vi": [
-     "Một tập hợp dấu ấn dùng chung, không đảo ngược, như mất đoạn và SNP",
-     "Quốc gia nơi phân lập chủng",
-     "Kiểu hình kháng thuốc",
-     "Hình thái khuẩn lạc trên môi trường đặc"
+     "Bộ dấu ấn dùng chung, không đảo ngược, như mất đoạn",
+     "Quốc gia nơi chủng được phân lập lần đầu tiên",
+     "Kiểu hình kháng thuốc của chủng trên nuôi cấy",
+     "Hình thái khuẩn lạc của chủng trên môi trường đặc"
     ]
    },
    "answer": 0,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Lineage 2 had a higher mutation rate and acquired resistance faster",
-     "Lineage 4 was more transmissible",
-     "Lineage 2 strains were always multidrug resistant",
-     "There was no measurable difference"
+     "Lineage 2 mutated and acquired resistance faster",
+     "Lineage 4 spread faster within households",
+     "All lineage 2 strains were already multidrug resistant",
+     "The two lineages showed no measurable difference"
     ],
     "vi": [
-     "Lineage 2 có tốc độ đột biến cao hơn và thu nhận kháng thuốc nhanh hơn",
-     "Lineage 4 dễ lây hơn",
-     "Chủng lineage 2 luôn đa kháng thuốc",
-     "Không có khác biệt đo được nào"
+     "Lineage 2 đột biến và kháng thuốc nhanh hơn",
+     "Lineage 4 lây truyền trong hộ gia đình nhanh hơn",
+     "Mọi chủng lineage 2 đều đã đa kháng thuốc",
+     "Hai lineage không có khác biệt nào đo được"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Because the bacterium spread with people out of Africa and expanded with population density",
-     "Because climate selects for each lineage",
-     "Because BCG programmes differ by country",
-     "Because each lineage prefers a different altitude"
+     "It left Africa with people and grew with population density",
+     "The climate of each region selected its own adapted lineage",
+     "BCG programmes in each country removed different lineages",
+     "Each lineage survives only at a certain altitude above sea level"
     ],
     "vi": [
-     "Vì vi khuẩn lan theo người ra khỏi châu Phi và bùng lên cùng mật độ dân số",
-     "Vì khí hậu chọn lọc từng lineage",
-     "Vì chương trình BCG khác nhau giữa các nước",
-     "Vì mỗi lineage ưa một độ cao khác nhau"
+     "Vi khuẩn theo người rời châu Phi và tăng theo mật độ dân số",
+     "Khí hậu từng vùng chọn lọc ra một lineage thích nghi riêng",
+     "Chương trình tiêm BCG ở mỗi nước loại bỏ những lineage khác nhau",
+     "Mỗi lineage chỉ sống được ở một độ cao nhất định so với mực nước biển"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Nothing on the lineage alone; act on the resistance prediction",
-     "Add a fluoroquinolone",
-     "Extend treatment to 12 months",
-     "Isolate the patient for the whole course"
+     "Nothing; act on the resistance prediction instead",
+     "Add a fluoroquinolone if it is lineage 2",
+     "Extend treatment to 12 months if it is lineage 2",
+     "Isolate the patient for the whole treatment course"
     ],
     "vi": [
-     "Không gì chỉ vì lineage; hãy dựa vào dự đoán kháng thuốc",
-     "Thêm một fluoroquinolone",
-     "Kéo dài điều trị lên 12 tháng",
-     "Cách ly người bệnh suốt đợt điều trị"
+     "Không gì cả; hãy dựa vào dự đoán kháng thuốc",
+     "Thêm một fluoroquinolone nếu là lineage 2",
+     "Kéo dài điều trị lên 12 tháng nếu là lineage 2",
+     "Cách ly người bệnh trong suốt đợt điều trị"
     ]
    },
    "answer": 0,

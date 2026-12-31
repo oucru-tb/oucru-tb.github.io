@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The fluid kills mycobacteria",
-     "The disease is a hypersensitivity response in the membrane, with very few organisms in the fluid",
-     "The specimen is always too small",
-     "Pleural TB is caused by NTM"
+     "Pleural fluid has enzymes that kill mycobacteria",
+     "It is a hypersensitivity reaction with few bacilli",
+     "The specimen is always too small to do both tests",
+     "Pleural TB is really caused by NTM that grow poorly"
     ],
     "vi": [
-     "Dịch giết chết mycobacteria",
-     "Bệnh là một đáp ứng quá mẫn ở màng, với rất ít vi khuẩn trong dịch",
-     "Bệnh phẩm luôn quá ít",
-     "Lao màng phổi do NTM gây ra"
+     "Dịch màng phổi chứa enzyme giết chết mycobacteria",
+     "Bệnh là phản ứng quá mẫn, trong dịch rất ít vi khuẩn",
+     "Bệnh phẩm luôn quá ít để làm được cả hai xét nghiệm",
+     "Lao màng phổi thực ra do NTM gây ra nên khó mọc"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "A second fluid aspirate",
-     "A pleural biopsy for histology and culture",
-     "Blood culture",
-     "Urine LF-LAM"
+     "A second aspirate of the pleural fluid",
+     "A pleural biopsy, including culture",
+     "Blood culture in mycobacterial medium",
+     "LF-LAM on an early-morning urine"
     ],
     "vi": [
-     "Lần chọc hút dịch thứ hai",
-     "Sinh thiết màng phổi để làm mô bệnh học và nuôi cấy",
-     "Cấy máu",
-     "LF-LAM nước tiểu"
+     "Lần chọc hút dịch màng phổi thứ hai",
+     "Sinh thiết màng phổi, kèm nuôi cấy",
+     "Cấy máu trên môi trường mycobacteria",
+     "LF-LAM nước tiểu lấy buổi sáng"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "In high-TB settings",
-     "Where empyema, rheumatoid pleuritis or lymphoma are common, and where TB prevalence is low",
-     "In young patients",
-     "When the fluid is an exudate"
+     "In high-TB settings, where positive results are common",
+     "Where TB is rare and empyema or lymphoma is common",
+     "In young patients, whose ADA level is always low",
+     "In exudates, as ADA applies only to transudates"
     ],
     "vi": [
-     "Ở vùng có nhiều lao",
-     "Ở nơi mủ màng phổi, viêm màng phổi do thấp hoặc lymphoma phổ biến, và nơi tỷ lệ lao thấp",
-     "Ở người bệnh trẻ tuổi",
-     "Khi dịch là dịch tiết"
+     "Ở vùng có nhiều lao, vì kết quả dương tính quá phổ biến",
+     "Ở nơi ít lao, nhiều mủ màng phổi hoặc lymphoma",
+     "Ở người bệnh trẻ tuổi, vì ADA luôn thấp ở nhóm này",
+     "Khi dịch là dịch tiết, vì ADA chỉ dùng cho dịch thấm"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Those conditions also raise ADA, so specificity falls, and low prevalence lowers the predictive value of a positive result.",
-    "vi": "Các bệnh đó cũng làm tăng ADA nên độ đặc hiệu giảm, và tỷ lệ mắc thấp làm giảm giá trị tiên đoán của kết quả dương tính."
+    "en": "Those conditions also raise ADA, so specificity falls, and low prevalence lowers the predictive value of a positive result. Rheumatoid pleuritis also raises ADA.",
+    "vi": "Các bệnh đó cũng làm tăng ADA nên độ đặc hiệu giảm, và tỷ lệ mắc thấp làm giảm giá trị tiên đoán của kết quả dương tính. Viêm màng phổi do thấp cũng làm tăng ADA."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "It reduced the primary composite outcome",
-     "It did not reduce the primary outcome but reduced constrictive pericarditis and hospitalisation",
-     "It increased mortality in everyone",
-     "It replaced pericardiocentesis"
+     "It reduced the primary outcome, including deaths from any cause",
+     "No change in the primary outcome, but less constriction",
+     "It increased mortality in every group of patients",
+     "It replaced drainage in people who had tamponade"
     ],
     "vi": [
-     "Nó làm giảm tiêu chí gộp chính",
-     "Nó không làm giảm tiêu chí chính nhưng làm giảm co thắt màng ngoài tim và giảm nhập viện",
-     "Nó làm tăng tử vong ở tất cả mọi người",
-     "Nó thay thế được chọc dịch màng ngoài tim"
+     "Nó làm giảm tiêu chí gộp chính, bao gồm cả tử vong do mọi nguyên nhân",
+     "Tiêu chí chính không đổi, nhưng giảm co thắt màng tim",
+     "Nó làm tăng tử vong ở tất cả các nhóm người bệnh",
+     "Nó thay thế được chọc dịch ở người bị ép tim"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This mixed result is why recommendations differ, and why the HIV-positive subgroup is discussed separately.",
-    "vi": "Kết quả hỗn hợp này là lý do các khuyến cáo khác nhau, và vì sao nhóm nhiễm HIV được bàn riêng."
+    "en": "This mixed result is why recommendations differ, and why the HIV-positive subgroup is discussed separately. Hospitalisation was also reduced.",
+    "vi": "Kết quả hỗn hợp này là lý do các khuyến cáo khác nhau, và vì sao nhóm nhiễm HIV được bàn riêng. Số lần nhập viện cũng giảm."
    }
   },
   {
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "No, there is no cough",
-     "Yes: a proportion are positive even without cough",
-     "Only if the film shows cavities",
-     "Only after biopsy"
+     "No, without a cough sputum is always negative",
+     "Yes, some people are positive even without cough",
+     "Only if the chest film shows an upper lobe cavity",
+     "Only after a pleural biopsy proves negative"
     ],
     "vi": [
-     "Không, vì không ho",
-     "Có: một tỷ lệ cho kết quả dương tính ngay cả khi không ho",
-     "Chỉ khi phim có hang",
-     "Chỉ sau khi sinh thiết"
+     "Không, vì không ho thì đờm luôn âm tính",
+     "Có, vì một số người vẫn cho kết quả dương tính",
+     "Chỉ khi phim ngực cho thấy có hang lao ở thùy trên",
+     "Chỉ sau khi sinh thiết màng phổi âm tính"
     ]
    },
    "answer": 1,
@@ -139,16 +139,16 @@
    },
    "options": {
     "en": [
-     "Wait for the culture",
+     "Wait for the fluid culture result",
      "Urgent drainage of the pericardium",
-     "A diuretic and review next week",
-     "A tuberculin test"
+     "Give a diuretic and review next week",
+     "Do a tuberculin skin test first"
     ],
     "vi": [
-     "Chờ nuôi cấy",
+     "Chờ nuôi cấy dịch rồi mới xử trí",
      "Dẫn lưu màng ngoài tim cấp cứu",
-     "Lợi tiểu và hẹn khám tuần sau",
-     "Phản ứng tuberculin"
+     "Cho lợi tiểu, hẹn khám tuần sau",
+     "Làm phản ứng tuberculin trước"
     ]
    },
    "answer": 1,

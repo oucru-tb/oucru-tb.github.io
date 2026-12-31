@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "That BCG has any effect",
-     "That the protection is due to classical T and B cell memory",
-     "That monocytes are involved",
-     "That the effect is epigenetic"
+     "That BCG gives protection beyond tuberculosis",
+     "That the protection relies on T and B cell memory",
+     "That monocytes play a part in the protection",
+     "That the effect comes from epigenetic changes"
     ],
     "vi": [
-     "Rằng BCG có bất kỳ hiệu quả nào",
-     "Rằng bảo vệ đó là do trí nhớ T cell và B cell kinh điển",
-     "Rằng bạch cầu đơn nhân có tham gia",
-     "Rằng hiệu ứng này là ngoại di truyền"
+     "Rằng BCG có tác dụng bảo vệ ngoài bệnh lao",
+     "Rằng bảo vệ đó là nhờ trí nhớ tế bào T và B",
+     "Rằng bạch cầu đơn nhân có tham gia bảo vệ",
+     "Rằng hiệu ứng này là do thay đổi ngoại di truyền"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "A larger sample size",
-     "A functional restimulation experiment showing an enhanced response to an unrelated stimulus",
-     "ATAC-seq data",
-     "A control vaccine"
+     "A larger sample with the same H3K4me3 measurement",
+     "A stronger response to an unrelated second stimulus",
+     "ATAC-seq data showing that the chromatin has opened",
+     "A group given a control vaccine instead of BCG"
     ],
     "vi": [
-     "Cỡ mẫu lớn hơn",
-     "Một thí nghiệm kích thích lại theo chức năng, cho thấy đáp ứng tăng cường với kích thích không liên quan",
-     "Dữ liệu ATAC-seq",
-     "Một vắc-xin đối chứng"
+     "Một cỡ mẫu lớn hơn với cùng phép đo H3K4me3 đó",
+     "Đáp ứng mạnh hơn khi kích thích lại bằng tác nhân khác",
+     "Dữ liệu ATAC-seq cho thấy nhiễm sắc chất đã mở ra",
+     "Một nhóm được tiêm vắc-xin đối chứng thay cho BCG"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "IFN-gamma was not measured",
-     "It points to an innate, monocyte-derived mechanism rather than the classical T cell response",
-     "IL-1beta causes yellow fever",
-     "It shows BCG is a viral vaccine"
+     "The study did not measure IFN-gamma in the volunteers",
+     "It points to an innate mechanism rather than T cells",
+     "It shows that IL-1beta is the cause of yellow fever",
+     "It shows that BCG works as a vaccine against viruses"
     ],
     "vi": [
-     "IFN-gamma không được đo",
-     "Nó chỉ về một cơ chế bẩm sinh, từ bạch cầu đơn nhân, chứ không phải đáp ứng T cell kinh điển",
-     "IL-1beta gây sốt vàng",
-     "Nó cho thấy BCG là vắc-xin chống virus"
+     "Vì nghiên cứu này không đo IFN-gamma ở người tham gia",
+     "Vì nó chỉ về cơ chế bẩm sinh, không phải tế bào T",
+     "Vì nó cho thấy IL-1beta là nguyên nhân gây sốt vàng",
+     "Vì nó chứng tỏ BCG là một vắc-xin chống virus"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It makes IGRA unnecessary",
-     "Protection may be partly innate and epigenetic, so a T cell-centred correlate cannot capture it",
-     "It proves BCG does not work",
-     "It applies only to viruses"
+     "It makes the IGRA test completely unnecessary",
+     "Part of the protection may not come from T cells",
+     "It proves that BCG does not protect against TB",
+     "It applies only to viruses and not to bacteria"
     ],
     "vi": [
-     "Nó khiến IGRA trở nên không cần thiết",
-     "Bảo vệ có thể một phần là bẩm sinh và ngoại di truyền, nên một chỉ dấu lấy T cell làm trung tâm không nắm bắt được",
-     "Nó chứng minh BCG không hiệu quả",
-     "Nó chỉ áp dụng cho virus"
+     "Vì nó làm cho xét nghiệm IGRA trở nên không cần thiết",
+     "Vì một phần bảo vệ có thể không đến từ tế bào T",
+     "Vì nó chứng minh BCG không có hiệu quả phòng lao",
+     "Vì nó chỉ áp dụng cho virus, không cho vi khuẩn"
     ]
    },
    "answer": 1,

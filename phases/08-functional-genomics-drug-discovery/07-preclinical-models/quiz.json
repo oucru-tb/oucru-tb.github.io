@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "BALB/c mice are resistant to infection",
-     "They do not develop necrotic or hypoxic granulomas, which is where those bacteria sit in a person",
-     "The dose cannot be controlled",
-     "They clear the infection on their own"
+     "BALB/c mice are naturally resistant to TB infection",
+     "They do not form necrotic, hypoxic granulomas as people do",
+     "The dose given to mice cannot be controlled precisely",
+     "They clear all of the bacteria within a few weeks"
     ],
     "vi": [
-     "Vì chuột BALB/c đề kháng với nhiễm khuẩn",
-     "Vì chúng không tạo u hạt (granuloma) hoại tử hay thiếu oxy, nơi chứa số vi khuẩn đó ở người",
-     "Vì không kiểm soát được liều",
-     "Vì chúng tự loại trừ được vi khuẩn"
+     "Chuột BALB/c đề kháng tự nhiên với vi khuẩn lao",
+     "Chúng không tạo u hạt hoại tử, thiếu oxy như ở người",
+     "Không thể kiểm soát chính xác liều thuốc cho chuột",
+     "Chúng tự loại trừ hết vi khuẩn trong vài tuần đầu"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Drug metabolism in guinea pigs",
-     "Granuloma formation and lung necrosis, in C3HeB/FeJ mice",
-     "Antibody production in rabbits",
-     "Bacterial growth rate"
+     "Drug metabolism in the liver of guinea pigs",
+     "Granuloma necrosis, in C3HeB/FeJ mice",
+     "Antibody production in BCG-vaccinated rabbits",
+     "Bacterial growth rate, in every species"
     ],
     "vi": [
-     "Chuyển hóa thuốc ở chuột lang",
-     "Sự hình thành u hạt (granuloma) và hoại tử phổi, ở chuột C3HeB/FeJ",
-     "Sản xuất kháng thể ở thỏ",
-     "Tốc độ phát triển của vi khuẩn"
+     "Chuyển hóa thuốc ở gan, trên chuột lang",
+     "Hoại tử trong u hạt, ở chuột C3HeB/FeJ",
+     "Sản xuất kháng thể, ở thỏ đã tiêm BCG",
+     "Tốc độ mọc của vi khuẩn, ở mọi loài"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "It does not affect drug choice",
-     "Over half of cured patients have it, so tissue damage must be an endpoint alongside bacterial load",
-     "It only occurs in drug-resistant disease",
-     "It is prevented by current regimens"
+     "It shows which drug belongs in the first regimen",
+     "Over half of cured patients are left with lung damage",
+     "It occurs only in resistant TB, the hardest group to treat",
+     "Current regimens already prevent it almost completely"
     ],
     "vi": [
-     "Vì nó không ảnh hưởng đến việc chọn thuốc",
-     "Vì hơn một nửa số người đã khỏi bệnh mắc tình trạng này, nên tổn thương mô phải là một tiêu chí bên cạnh tải lượng vi khuẩn",
-     "Vì chỉ xảy ra ở bệnh lao kháng thuốc",
-     "Vì phác đồ hiện nay đã phòng được"
+     "Vì nó cho biết nên chọn thuốc nào cho phác đồ đầu tiên",
+     "Vì hơn nửa số người khỏi bệnh vẫn bị tổn thương phổi",
+     "Vì nó chỉ gặp ở lao kháng thuốc, nhóm khó điều trị nhất",
+     "Vì các phác đồ hiện nay đã phòng được gần như hoàn toàn"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Standard regimens eliminate the bacterium but rarely restore lung health.",
-    "vi": "Phác đồ chuẩn loại trừ được vi khuẩn nhưng hiếm khi phục hồi được chức năng phổi."
+    "en": "Standard regimens eliminate the bacterium but rarely restore lung health. Tissue damage must therefore be an endpoint alongside bacterial load.",
+    "vi": "Phác đồ chuẩn loại trừ được vi khuẩn nhưng hiếm khi phục hồi được chức năng phổi. Vì vậy, tổn thương mô phải là một tiêu chí đánh giá bên cạnh tải lượng vi khuẩn."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Larger sample sizes",
-     "Controlled exposure, strain and dose, so disease differences can be mapped to host genomic regions",
-     "Human immune responses",
-     "Lower cost of sequencing"
+     "Sample sizes far larger than in human studies",
+     "Control over the exposure, the strain and the dose",
+     "Immune responses identical to those in humans",
+     "A lower sequencing cost for each of the samples"
     ],
     "vi": [
-     "Cỡ mẫu lớn hơn",
-     "Phơi nhiễm, chủng và liều được kiểm soát, nên khác biệt về bệnh có thể quy về các vùng hệ gen vật chủ",
-     "Đáp ứng miễn dịch của người",
-     "Chi phí giải trình tự thấp hơn"
+     "Cỡ mẫu lớn hơn nhiều so với nghiên cứu ở người",
+     "Phơi nhiễm, chủng và liều đều được kiểm soát",
+     "Đáp ứng miễn dịch giống hệt như ở người",
+     "Chi phí giải trình tự trên mỗi mẫu thấp hơn"
     ]
    },
    "answer": 1,

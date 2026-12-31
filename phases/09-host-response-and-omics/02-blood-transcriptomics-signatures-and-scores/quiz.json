@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Larger signatures are overfitted to their discovery cohort and add no information",
-     "The 25-transcript signature was wrongly computed",
-     "Transcript number does not affect cost",
-     "One gene is always enough for any disease"
+     "Larger signatures are overfitted and add no information",
+     "The 25-transcript signature was computed wrongly",
+     "The number of transcripts has no effect on test cost",
+     "One gene is always enough to diagnose any disease"
     ],
     "vi": [
-     "Chữ ký lớn hơn bị khớp quá mức với đoàn hệ khám phá và không thêm thông tin",
-     "Chữ ký 25 transcript bị tính sai",
-     "Số transcript không ảnh hưởng tới chi phí",
-     "Một gene luôn đủ cho mọi bệnh"
+     "Chữ ký lớn bị khớp quá mức và không thêm thông tin",
+     "Chữ ký 25 transcript đã bị tính sai trong phân tích gộp",
+     "Số transcript không ảnh hưởng tới chi phí xét nghiệm",
+     "Một gene luôn đủ để chẩn đoán bất kỳ bệnh nào"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The test should be used once, early",
-     "The test should be repeated at intervals in a selected high-risk group",
-     "The test is useless",
-     "Specificity should be lowered"
+     "One test is enough, as early as possible after exposure",
+     "High-risk people should be retested at regular intervals",
+     "The test should not be used to predict TB in any group",
+     "Specificity should be lowered to keep 24-month sensitivity"
     ],
     "vi": [
-     "Nên dùng xét nghiệm một lần, thật sớm",
-     "Nên xét nghiệm lặp lại theo chu kỳ trên nhóm nguy cơ cao đã chọn lọc",
-     "Xét nghiệm này vô dụng",
-     "Nên hạ độ đặc hiệu xuống"
+     "Chỉ cần xét nghiệm một lần, càng sớm sau phơi nhiễm càng tốt",
+     "Nên xét nghiệm lặp lại theo chu kỳ ở nhóm nguy cơ cao",
+     "Không nên dùng xét nghiệm này để dự báo bệnh lao",
+     "Nên hạ độ đặc hiệu để giữ độ nhạy trong 24 tháng"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "About 8 of them will develop TB and 92 will not",
+     "About 8 of them will develop TB",
      "About 92 of them will develop TB",
-     "All 100 have latent infection",
-     "The test specificity is 8%"
+     "All 100 have latent TB infection",
+     "About 8 of them have a false result"
     ],
     "vi": [
-     "Khoảng 8 người trong số đó sẽ phát bệnh lao và 92 người thì không",
-     "Khoảng 92 người trong số đó sẽ phát bệnh lao",
+     "Khoảng 8 người sẽ phát bệnh lao",
+     "Khoảng 92 người sẽ phát bệnh lao",
      "Cả 100 người đều nhiễm lao tiềm ẩn",
-     "Độ đặc hiệu của xét nghiệm là 8%"
+     "Khoảng 8 người có kết quả sai"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "BCG is not used in Viet Nam",
-     "BCG coverage is high, and a marker confounded by BCG would be unusable, as TST partly is",
-     "BCG causes TB",
-     "It means the score can replace culture"
+     "Viet Nam does not give BCG, so this factor can be ignored",
+     "BCG coverage is high, so a marker affected by it would fail",
+     "BCG causes many TB cases that must be told from real ones",
+     "The score can for this reason replace culture completely"
     ],
     "vi": [
-     "Việt Nam không dùng BCG",
-     "Độ bao phủ BCG cao, và một dấu ấn bị BCG gây nhiễu sẽ không dùng được, như TST phần nào gặp phải",
-     "BCG gây ra bệnh lao",
-     "Nghĩa là điểm số có thể thay thế nuôi cấy"
+     "Việt Nam không tiêm BCG nên không cần tính tới yếu tố này",
+     "Độ bao phủ BCG cao, nên dấu ấn bị BCG gây nhiễu sẽ khó dùng",
+     "BCG gây ra nhiều ca lao, nên cần phân biệt với lao thật",
+     "Điểm số này nhờ vậy có thể thay thế hoàn toàn nuôi cấy"
     ]
    },
    "answer": 1,

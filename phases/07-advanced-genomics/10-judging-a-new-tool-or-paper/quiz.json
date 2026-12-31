@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Reporting confidence intervals",
-     "Presenting a triage performance figure as a diagnostic claim",
-     "Using a comparator",
-     "Pre-registering a protocol"
+     "Reporting confidence intervals that are too wide",
+     "Presenting triage performance as a diagnostic claim",
+     "Comparing a new tool with the test already in use",
+     "Registering the protocol before the study starts"
     ],
     "vi": [
-     "Nêu khoảng tin cậy",
-     "Trình bày con số hiệu năng của sàng lọc phân loại như một khẳng định chẩn đoán",
-     "Dùng đối chứng",
-     "Đăng ký đề cương trước"
+     "Nêu khoảng tin cậy quá rộng cho mỗi ước tính",
+     "Trình bày kết quả phân loại như kết quả chẩn đoán",
+     "So sánh công cụ mới với xét nghiệm đang dùng",
+     "Đăng ký đề cương trước khi bắt đầu nghiên cứu"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The tool is excellent",
-     "The absence is itself the finding; a tool that outperforms nothing has demonstrated nothing",
-     "The comparator was implied",
-     "Accuracy alone is sufficient"
+     "The tool is so good that no comparison is needed",
+     "It has not been shown to beat current practice",
+     "The comparator is understood to be culture",
+     "Accuracy alone is enough to decide on adoption"
     ],
     "vi": [
-     "Công cụ rất tốt",
-     "Chính sự vắng mặt đó là kết quả cần ghi nhận; công cụ vượt trội so với không gì cả thì chưa chứng minh được gì",
-     "Đối chứng đã được ngầm hiểu",
-     "Chỉ cần độ chính xác là đủ"
+     "Công cụ tốt tới mức không cần so sánh với gì khác",
+     "Chưa chứng minh được công cụ có hơn cách hiện dùng",
+     "Đối chứng đã được ngầm hiểu là nuôi cấy vi khuẩn",
+     "Độ chính xác tự nó đã đủ để quyết định áp dụng"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The sample size is too small",
-     "The studies disagree substantially, so a point estimate quoted alone is a misleading summary",
-     "The analysis is invalid",
-     "It means the tool is poor"
+     "A high I² shows that the total sample size is far too small",
+     "The studies disagree, so one single figure can mislead",
+     "A meta-analysis with I² above 90% is not valid",
+     "A high I² shows that the tool itself performs badly"
     ],
     "vi": [
-     "Vì cỡ mẫu quá nhỏ",
-     "Vì các nghiên cứu không thống nhất đáng kể, nên nêu con số điểm một mình là bản tóm tắt gây hiểu sai",
-     "Vì phân tích không hợp lệ",
-     "Vì công cụ kém"
+     "Vì I² cao chứng tỏ cỡ mẫu chung của các nghiên cứu quá nhỏ để kết luận",
+     "Vì các nghiên cứu khác nhau nhiều, một con số dễ gây hiểu sai",
+     "Vì phân tích gộp có I² trên 90% là không hợp lệ",
+     "Vì I² cao chứng tỏ công cụ được đánh giá là kém"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "How much does it cost?",
-     "What decision would change if the claim is true?",
-     "Who published it?",
-     "How large was the sample?"
+     "How much does each test with this tool cost?",
+     "If the claim is true, what decision would change?",
+     "Who published this result, and where do they work?",
+     "How large was the sample, and from how many sites?"
     ],
     "vi": [
-     "Giá bao nhiêu?",
-     "Nếu khẳng định đó đúng thì quyết định nào sẽ thay đổi?",
-     "Ai công bố?",
-     "Cỡ mẫu bao nhiêu?"
+     "Công cụ này có giá bao nhiêu cho mỗi lần xét nghiệm?",
+     "Nếu khẳng định đó đúng, quyết định nào sẽ thay đổi?",
+     "Ai công bố kết quả này và họ làm ở cơ quan nào?",
+     "Cỡ mẫu bao nhiêu và lấy từ bao nhiêu trung tâm?"
     ]
    },
    "answer": 1,

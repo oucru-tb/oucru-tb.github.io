@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The person has TB",
-     "The person should be tested for TB",
-     "Treatment can start",
-     "No further action"
+     "The person has active TB",
+     "The person needs a TB test",
+     "Treatment can start at once",
+     "No further action is needed"
     ],
     "vi": [
-     "Người đó mắc lao",
-     "Người đó nên được xét nghiệm lao",
-     "Có thể bắt đầu điều trị",
-     "Không cần làm gì thêm"
+     "Người đó mắc lao hoạt động",
+     "Người đó cần được xét nghiệm lao",
+     "Có thể bắt đầu điều trị ngay",
+     "Không cần làm gì thêm nữa"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "People lie about symptoms",
-     "A substantial share of transmission comes from people without reported symptoms",
-     "Questionnaires are too long",
-     "Symptoms are too specific"
+     "People often lie about the symptoms that they have",
+     "Much transmission comes from people without symptoms",
+     "Questionnaires are too long for people to complete",
+     "Symptoms are so specific that few people are found"
     ],
     "vi": [
-     "Người bệnh nói dối về triệu chứng",
-     "Một phần đáng kể sự lây truyền đến từ người không khai báo triệu chứng",
-     "Bộ câu hỏi quá dài",
-     "Triệu chứng quá đặc hiệu"
+     "Người bệnh thường nói dối về triệu chứng của mình",
+     "Nhiều ca lây đến từ người không báo triệu chứng",
+     "Bộ câu hỏi quá dài nên nhiều người không trả lời hết",
+     "Triệu chứng quá đặc hiệu nên ít người được phát hiện"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "CAD replaced Xpert",
-     "Several CAD products performed comparably to human readers as a triage test",
-     "CAD was useless",
-     "CAD only worked in children"
+     "CAD could replace Xpert for confirming TB disease",
+     "Several CAD products matched human readers for triage",
+     "CAD was useless and missed more than half of cases",
+     "CAD worked only in children and failed in adults"
     ],
     "vi": [
-     "CAD thay thế được Xpert",
-     "Nhiều sản phẩm CAD hoạt động tương đương người đọc phim khi dùng phân loại",
-     "CAD vô dụng",
-     "CAD chỉ dùng được ở trẻ em"
+     "CAD thay thế được Xpert để khẳng định bệnh lao",
+     "Nhiều sản phẩm CAD phân loại tương đương người đọc",
+     "CAD vô dụng, vì bỏ sót hơn một nửa số ca bệnh",
+     "CAD chỉ dùng được ở trẻ em, không dùng cho người lớn"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "To save money only",
-     "Because predictive value collapses at low prevalence",
-     "Because screening is unethical",
-     "Because tests are unavailable"
+     "Only to save money for the programme",
+     "Predictive value is low when TB is rare",
+     "Universal screening is unethical",
+     "No test is sensitive enough to use"
     ],
     "vi": [
-     "Chỉ để tiết kiệm tiền",
-     "Vì giá trị tiên đoán sụp đổ ở tỷ lệ hiện mắc thấp",
-     "Vì sàng lọc là phi đạo đức",
-     "Vì không có xét nghiệm"
+     "Chỉ để tiết kiệm tiền cho chương trình",
+     "Vì tiên đoán dương thấp khi bệnh hiếm gặp",
+     "Vì sàng lọc toàn dân là phi đạo đức",
+     "Vì không có xét nghiệm nào đủ nhạy"
     ]
    },
    "answer": 1,

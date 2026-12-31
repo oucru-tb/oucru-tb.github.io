@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Acquired resistance",
+     "Resistance acquired on treatment",
      "Primary resistance, by definition",
-     "A laboratory error",
-     "Poor adherence"
+     "An error in the molecular test",
+     "The result of poor adherence"
     ],
     "vi": [
-     "Kháng thuốc mắc phải",
+     "Kháng thuốc mắc phải trong điều trị",
      "Kháng thuốc tiên phát, theo định nghĩa",
-     "Lỗi xét nghiệm",
-     "Tuân thủ điều trị kém"
+     "Lỗi khi làm xét nghiệm phân tử",
+     "Hậu quả của tuân thủ điều trị kém"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "As the expected prevalence anywhere",
-     "With caution: the regional figures, 63% in the Western Pacific against 6% in the Eastern Mediterranean, carry the information",
-     "As proof that Beijing is declining",
-     "It should be ignored entirely"
+     "As the prevalence to expect in any country, even without data",
+     "With caution, because regions differ so widely from each other",
+     "As evidence that the Beijing lineage is slowly declining",
+     "Not at all, because a high I² makes a meta-analysis invalid"
     ],
     "vi": [
-     "Như tỷ lệ dự kiến ở bất kỳ đâu",
-     "Một cách thận trọng: các con số theo khu vực, 63% ở Tây Thái Bình Dương so với 6% ở Đông Địa Trung Hải, mới mang thông tin",
-     "Như bằng chứng rằng Beijing đang giảm",
-     "Nên bỏ qua hoàn toàn"
+     "Dùng làm tỷ lệ dự kiến cho mọi quốc gia, kể cả nơi chưa có số liệu",
+     "Dùng thận trọng, vì tỷ lệ khác nhau rất nhiều giữa các khu vực",
+     "Dùng làm bằng chứng cho thấy dòng Beijing đang giảm dần",
+     "Không dùng, vì phân tích gộp có I² cao là không hợp lệ"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "WHO region was the primary source of heterogeneity, and publication bias was present.",
-    "vi": "Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính, và có sai lệch công bố."
+    "en": "WHO region was the primary source of heterogeneity, and publication bias was present. It was 63% in the Western Pacific but only 6% in the Eastern Mediterranean.",
+    "vi": "Khu vực theo phân chia của WHO là nguồn gây không đồng nhất chính, và có sai lệch công bố. Tỷ lệ là 63% ở Tây Thái Bình Dương nhưng chỉ 6% ở Đông Địa Trung Hải."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Beijing is becoming more common",
-     "Older estimates were biased downward by the method used, not by real change",
-     "Sequencing overcalls Beijing",
-     "The two methods measure different lineages"
+     "The Beijing lineage really is becoming more common",
+     "Older estimates were too low because of the method",
+     "Sequencing wrongly labels many other strains Beijing",
+     "The two methods measure two different lineages"
     ],
     "vi": [
-     "Beijing đang trở nên phổ biến hơn",
-     "Các ước tính cũ bị kéo xuống do phương pháp đo, không phải do thay đổi thật",
-     "Giải trình tự báo thừa dòng Beijing",
-     "Hai phương pháp đo những dòng khác nhau"
+     "Dòng Beijing thực sự đang trở nên phổ biến hơn trước",
+     "Các ước tính cũ thấp hơn thực tế do phương pháp đo",
+     "Giải trình tự gọi nhầm nhiều chủng khác thành Beijing",
+     "Hai phương pháp đo hai dòng vi khuẩn khác nhau"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Adherence support above all",
-     "Rapid universal drug susceptibility testing, infection control and contact investigation",
-     "Longer regimens",
-     "More second-line drugs in stock"
+     "Adherence support first, since resistance follows default",
+     "Rapid testing for every case, and control of transmission",
+     "Longer regimens for all patients with susceptible disease",
+     "Larger stocks of second-line drugs, and less new testing"
     ],
     "vi": [
-     "Trước hết là hỗ trợ tuân thủ",
-     "Kháng sinh đồ nhanh cho mọi ca, kiểm soát nhiễm khuẩn và điều tra người tiếp xúc",
-     "Phác đồ dài hơn",
-     "Dự trữ nhiều thuốc hàng hai hơn"
+     "Trước hết là hỗ trợ tuân thủ, vì kháng thuốc do bỏ trị",
+     "Kháng sinh đồ nhanh cho mọi ca và kiểm soát lây truyền",
+     "Kéo dài phác đồ cho mọi người bệnh lao nhạy cảm thuốc",
+     "Dự trữ thêm thuốc hàng hai và hạn chế xét nghiệm mới"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The epidemic is driven by transmission. Adherence support still matters for patients on treatment, but it will not change the trajectory.",
-    "vi": "Dịch bệnh được thúc đẩy bởi lây truyền. Hỗ trợ tuân thủ vẫn quan trọng với người đang điều trị, nhưng sẽ không làm thay đổi diễn tiến."
+    "en": "The epidemic is driven by transmission. Adherence support still matters for patients on treatment, but it will not change the trajectory. Control of transmission includes infection control and contact investigation.",
+    "vi": "Dịch bệnh được thúc đẩy bởi lây truyền. Hỗ trợ tuân thủ vẫn quan trọng với người đang điều trị, nhưng sẽ không làm thay đổi diễn tiến. Kiểm soát lây truyền gồm kiểm soát nhiễm khuẩn và điều tra người tiếp xúc."
    }
   }
  ]

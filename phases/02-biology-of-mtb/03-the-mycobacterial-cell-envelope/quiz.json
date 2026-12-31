@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The mycolate layer blocks normal Gram behaviour but holds hot carbolfuchsin",
-     "Mycobacteria have no cell wall",
-     "Gram stain kills the bacteria",
-     "Acid-fast staining is faster"
+     "The mycolate layer blocks Gram dyes but holds carbolfuchsin",
+     "Mycobacteria have no cell wall, so Gram dyes cannot bind",
+     "Gram staining bursts the bacteria before microscopy",
+     "Acid-fast staining is much faster and cheaper than Gram"
     ],
     "vi": [
-     "Lớp mycolate ngăn phản ứng Gram bình thường nhưng giữ được carbolfuchsin nóng",
-     "Vi khuẩn lao không có thành tế bào",
-     "Nhuộm Gram làm chết vi khuẩn",
-     "Nhuộm acid-fast nhanh hơn"
+     "Lớp mycolate cản nhuộm Gram nhưng giữ carbolfuchsin",
+     "Vi khuẩn lao không có thành tế bào nên không bắt màu Gram",
+     "Nhuộm Gram làm vỡ vi khuẩn trước khi soi kính",
+     "Nhuộm acid-fast nhanh và rẻ hơn nhuộm Gram nhiều"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "A very large share of genes for lipid synthesis and breakdown",
-     "Almost no regulatory genes",
-     "A very small genome of under 2 Mb",
-     "Many plasmids"
+     "A very large share of lipid metabolism genes",
+     "Almost no genes for regulating transcription",
+     "A very small genome of under 2 million base pairs",
+     "Several plasmids carrying resistance genes"
     ],
     "vi": [
-     "Tỷ lệ rất lớn gene cho tổng hợp và phân giải lipid",
-     "Gần như không có gene điều hòa",
-     "Bộ gen rất nhỏ, dưới 2 Mb",
-     "Nhiều plasmid"
+     "Tỷ lệ gene chuyển hóa lipid rất lớn",
+     "Gần như không có gene điều hòa phiên mã",
+     "Bộ gen rất nhỏ, dưới 2 triệu cặp base",
+     "Nhiều plasmid mang gene kháng thuốc"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Poor penetration plus the chromosomal beta-lactamase BlaC",
-     "The bacterium has no peptidoglycan",
-     "They are inactivated by stomach acid",
-     "They cannot be given intravenously"
+     "Poor penetration, plus the beta-lactamase BlaC",
+     "The bacterial cell wall contains no peptidoglycan",
+     "Stomach acid destroys the drugs before absorption",
+     "The drugs cannot be given by the intravenous route"
     ],
     "vi": [
-     "Thấm kém cộng với beta-lactamase BlaC trên nhiễm sắc thể",
-     "Vi khuẩn không có peptidoglycan",
-     "Chúng bị acid dạ dày phá hủy",
-     "Không thể dùng đường tĩnh mạch"
+     "Thuốc thấm kém và bị beta-lactamase BlaC phá hủy",
+     "Thành tế bào vi khuẩn không có peptidoglycan",
+     "Thuốc bị acid dạ dày phá hủy trước khi hấp thu",
+     "Thuốc không thể dùng qua đường tĩnh mạch"
     ]
    },
    "answer": 0,

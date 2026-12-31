@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "The pooled rate of 0.63 SNPs per year",
-     "The clinical-strain rate of 0.55 SNPs per year",
-     "The model-strain rate of 1.14 SNPs per year",
-     "Any of them; they do not differ"
+     "The clinical-strain rate of 0.55 per year",
+     "The model-strain rate of 1.14 per year",
+     "Any rate, because they do not differ"
     ],
     "vi": [
-     "Tốc độ gộp 0,63 SNP mỗi năm",
+     "Tốc độ gộp của mọi nghiên cứu, 0,63 SNP mỗi năm",
      "Tốc độ của chủng lâm sàng, 0,55 SNP mỗi năm",
      "Tốc độ của chủng mô hình, 1,14 SNP mỗi năm",
-     "Dùng tốc độ nào cũng được; chúng không khác nhau"
+     "Tốc độ nào cũng được, vì không khác nhau"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The pooled rate applies exactly",
-     "A single cluster may be evolving several times faster or slower, so clock-based dates carry wide uncertainty",
-     "The clock cannot be used at all",
-     "The studies were poorly done"
+     "The pooled rate applies exactly to any new cluster",
+     "Dates derived from the clock carry wide uncertainty",
+     "The molecular clock cannot be used for TB at all",
+     "The studies that were pooled were all of poor quality"
     ],
     "vi": [
-     "Tốc độ gộp áp dụng chính xác",
-     "Một cụm đơn lẻ có thể tiến hóa nhanh hoặc chậm gấp vài lần, nên mốc thời gian từ đồng hồ phân tử mang độ không chắc chắn rộng",
-     "Hoàn toàn không dùng được đồng hồ phân tử",
-     "Các nghiên cứu được làm kém"
+     "Tốc độ gộp áp dụng được chính xác cho mọi cụm mới",
+     "Mốc thời gian suy ra từ đồng hồ có độ bất định rộng",
+     "Không thể dùng đồng hồ phân tử cho vi khuẩn lao",
+     "Các nghiên cứu được gộp đều có chất lượng rất kém"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Latency stops mutation",
-     "Mutations keep accumulating during latency without any transmission, so a case reactivating after fifteen years differs by about 8 SNPs",
-     "The laboratory makes errors on old strains",
-     "Latent strains are a different lineage"
+     "Bacteria stop mutating completely during latent infection",
+     "Mutations keep accumulating through years of latency",
+     "Laboratories often misread sequences from old strains",
+     "Latent bacteria become another lineage on reactivation"
     ],
     "vi": [
-     "Vì nhiễm tiềm ẩn làm ngừng đột biến",
-     "Vì đột biến vẫn tích lũy trong giai đoạn tiềm ẩn mà không có lây truyền, nên ca tái hoạt sau mười lăm năm khác khoảng 8 SNP",
-     "Vì phòng xét nghiệm hay sai với chủng cũ",
-     "Vì chủng tiềm ẩn thuộc dòng khác"
+     "Vi khuẩn ngừng đột biến hoàn toàn trong giai đoạn tiềm ẩn",
+     "Đột biến vẫn tích lũy trong nhiều năm nhiễm lao tiềm ẩn",
+     "Phòng xét nghiệm hay đọc sai trình tự của các chủng cũ",
+     "Vi khuẩn tiềm ẩn chuyển sang một dòng khác khi tái hoạt"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The review found no significant difference in rate between transmission and reactivation (p = 0.497).",
-    "vi": "Tổng quan không tìm thấy khác biệt có ý nghĩa về tốc độ giữa lây truyền và tái hoạt (p = 0,497)."
+    "en": "The review found no significant difference in rate between transmission and reactivation (p = 0.497). A case reactivating after fifteen years may differ by about 8 SNPs.",
+    "vi": "Tổng quan không tìm thấy khác biệt có ý nghĩa về tốc độ giữa lây truyền và tái hoạt (p = 0,497). Ca tái hoạt sau mười lăm năm có thể khác chủng gốc khoảng 8 SNP."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "The start of the epidemic",
-     "The ancestor of the sampled isolates, which may be younger than the epidemic itself",
-     "The date of the first notification",
-     "Nothing useful"
+     "The moment the epidemic began in the community",
+     "The common ancestor of the sampled isolates only",
+     "The date on which the first case was notified",
+     "The year this strain first appeared in the world"
     ],
     "vi": [
-     "Thời điểm bắt đầu vụ dịch",
-     "Tổ tiên của các chủng được lấy mẫu, có thể trẻ hơn chính vụ dịch",
-     "Ngày có ca báo cáo đầu tiên",
-     "Không mô tả điều gì hữu ích"
+     "Thời điểm vụ dịch bắt đầu trong toàn bộ cộng đồng",
+     "Tổ tiên chung của riêng các chủng đã được lấy mẫu",
+     "Ngày ca bệnh đầu tiên của cụm được báo cáo",
+     "Năm chủng này xuất hiện lần đầu trên thế giới"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Sampling limits every phylodynamic inference: the tree knows only what was sequenced.",
-    "vi": "Việc lấy mẫu giới hạn mọi suy luận động học phát sinh chủng loại: cây chỉ biết những gì đã được giải trình tự."
+    "en": "Sampling limits every phylodynamic inference: the tree knows only what was sequenced. That ancestor may be younger than the epidemic itself.",
+    "vi": "Việc lấy mẫu giới hạn mọi suy luận động học phát sinh chủng loại: cây chỉ biết những gì đã được giải trình tự. Tổ tiên này có thể trẻ hơn chính vụ dịch."
    }
   }
  ]

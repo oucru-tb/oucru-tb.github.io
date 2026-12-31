@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The number of guides per gene",
-     "The selection step, which must physically separate cells by the phenotype of interest",
-     "The Cas9 variant",
-     "The sequencing depth"
+     "The number of guides designed per gene",
+     "The step that separates cells by phenotype",
+     "The Cas9 variant used to cut the genes",
+     "The sequencing depth of each sample"
     ],
     "vi": [
-     "Số guide cho mỗi gene",
-     "Bước chọn lọc, vốn phải tách tế bào về mặt vật lý theo kiểu hình quan tâm",
-     "Biến thể Cas9",
-     "Độ sâu giải trình tự"
+     "Số guide thiết kế cho mỗi gene",
+     "Bước chọn lọc tách tế bào theo kiểu hình",
+     "Biến thể Cas9 dùng để cắt gene đích",
+     "Độ sâu giải trình tự của mỗi mẫu"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "It means pyrazinamide should be withdrawn",
-     "A host gene affecting phagosome integrity also changes how well a first-line drug works, linking cell biology to treatment",
-     "VPS18 is a drug target",
-     "Pyrazinamide needs an acidic phagosome only in mice"
+     "Pyrazinamide should be withdrawn in people with VPS18 variants",
+     "A host gene also changes how well a first-line drug works",
+     "VPS18 turns out to be the direct target of pyrazinamide",
+     "Pyrazinamide needs an acidic phagosome only in the mouse"
     ],
     "vi": [
-     "Nghĩa là nên ngừng dùng pyrazinamide",
-     "Một gene ký chủ ảnh hưởng toàn vẹn phagosome cũng làm đổi mức hiệu quả của thuốc hàng một, nối sinh học tế bào với điều trị",
-     "VPS18 là một đích thuốc",
-     "Pyrazinamide chỉ cần phagosome toan ở chuột"
+     "Nên ngừng dùng pyrazinamide ở người mang biến thể VPS18",
+     "Gene ký chủ cũng làm thay đổi hiệu quả của một thuốc hàng một",
+     "VPS18 chính là đích tác dụng trực tiếp của pyrazinamide",
+     "Pyrazinamide chỉ cần phagosome toan khi thử nghiệm ở chuột"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "It suggests the environment the drug acts in is itself host-controlled, which is a route to host-directed adjuncts.",
-    "vi": "Nó gợi ý rằng môi trường nơi thuốc tác động lại do chính ký chủ kiểm soát, đó là con đường tới các thuốc hỗ trợ hướng ký chủ."
+    "en": "It suggests the environment the drug acts in is itself host-controlled, which is a route to host-directed adjuncts. VPS18 affects the integrity of the phagosome, where the drug acts.",
+    "vi": "Nó gợi ý rằng môi trường nơi thuốc tác động lại do chính ký chủ kiểm soát, đó là con đường tới các thuốc hỗ trợ hướng ký chủ. VPS18 ảnh hưởng tới sự toàn vẹn của phagosome, nơi thuốc phát huy tác dụng."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "A smaller library",
-     "Finding host genes that change what the bacterium is doing, such as switching to persistence, not just how much there is",
-     "Faster sequencing",
-     "Avoiding the need for Cas9"
+     "A smaller guide library that still covers every human gene",
+     "Finding host genes that change bacterial state, not just number",
+     "Faster sequencing, because each sample needs far fewer reads",
+     "Screening without any need for Cas9 or for guide RNAs"
     ],
     "vi": [
-     "Thư viện nhỏ hơn",
-     "Tìm ra gene ký chủ làm đổi việc vi khuẩn đang làm gì, như chuyển sang trạng thái dai dẳng, chứ không chỉ đổi số lượng",
-     "Giải trình tự nhanh hơn",
-     "Không cần dùng Cas9"
+     "Dùng thư viện guide nhỏ hơn mà vẫn bao phủ toàn bộ gene người",
+     "Tìm gene ký chủ làm đổi trạng thái vi khuẩn, không chỉ số lượng",
+     "Giải trình tự nhanh hơn vì mỗi mẫu cần ít read hơn trước",
+     "Làm sàng lọc mà không cần tới Cas9 hay RNA dẫn đường nào"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Burden and state are different phenotypes, and only a state-reporting strain can select for the second.",
-    "vi": "Tải lượng và trạng thái là hai kiểu hình khác nhau, và chỉ chủng vi khuẩn báo hiệu trạng thái mới chọn lọc được theo kiểu hình thứ hai."
+    "en": "Burden and state are different phenotypes, and only a state-reporting strain can select for the second. One example is the switch of the bacterium to persistence.",
+    "vi": "Tải lượng và trạng thái là hai kiểu hình khác nhau, và chỉ chủng vi khuẩn báo hiệu trạng thái mới chọn lọc được theo kiểu hình thứ hai. Một ví dụ là việc vi khuẩn chuyển sang trạng thái dai dẳng."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "They are not targeted by guides",
-     "Cells lacking them die regardless of infection, so their guides are depleted for reasons unrelated to the bacterium",
-     "They are not expressed in macrophages",
-     "They cause Cas9 toxicity"
+     "No guide targets them, so they always remain intact in the sample",
+     "Cells lacking them die with or without infection, losing guides",
+     "They are not expressed in macrophages, so the signal is noise",
+     "They make Cas9 toxic, so that it cuts at many off-target sites"
     ],
     "vi": [
-     "Chúng không bị guide nhắm tới",
-     "Tế bào thiếu chúng chết bất kể có nhiễm trùng hay không, nên guide của chúng giảm đi vì lý do không liên quan tới vi khuẩn",
-     "Chúng không biểu hiện trong đại thực bào",
-     "Chúng gây độc tính Cas9"
+     "Chúng không bị guide nào nhắm tới nên luôn còn nguyên trong mẫu",
+     "Tế bào thiếu chúng chết dù có nhiễm hay không, nên guide giảm",
+     "Chúng không biểu hiện trong đại thực bào nên tín hiệu là nhiễu",
+     "Chúng làm Cas9 trở nên độc và cắt nhiều vị trí ngoài đích"
     ]
    },
    "answer": 1,

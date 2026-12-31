@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The metabolome predicts random future events",
-     "Subclinical disease is already developing well before active TB manifests",
-     "Diet causes TB",
-     "The signature is a false positive"
+     "Metabolites can predict random events in the future",
+     "Subclinical disease begins long before TB is evident",
+     "The diet of these people was the cause of their TB",
+     "A signal that early has to be a false positive"
     ],
     "vi": [
-     "Metabolome dự báo được các sự kiện ngẫu nhiên trong tương lai",
-     "Bệnh dưới lâm sàng đã hình thành từ rất lâu trước khi lao hoạt động biểu hiện",
-     "Chế độ ăn gây ra lao",
-     "Chữ ký đó là dương tính giả"
+     "Chất chuyển hóa dự báo được các sự kiện ngẫu nhiên về sau",
+     "Bệnh dưới lâm sàng đã có từ lâu trước khi biểu hiện",
+     "Chế độ ăn của những người này là nguyên nhân gây lao",
+     "Chữ ký dương tính quá sớm nên phải là dương tính giả"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Fasting changes the transcriptome",
-     "Recent food intake shifts many serum metabolites, potentially more than disease does",
-     "Fasting patients have more TB",
-     "It is an ethics requirement"
+     "Fasting changes the transcriptome of blood cells",
+     "A recent meal shifts many of the metabolites",
+     "People who are fasting have a higher risk of TB",
+     "Ethics committees require participants to fast"
     ],
     "vi": [
-     "Nhịn ăn làm thay đổi transcriptome",
-     "Ăn gần đây làm dịch chuyển nhiều chất chuyển hóa huyết thanh, có thể nhiều hơn cả ảnh hưởng của bệnh",
-     "Người nhịn ăn mắc lao nhiều hơn",
-     "Đó là yêu cầu đạo đức"
+     "Nhịn ăn làm thay đổi hệ phiên mã của tế bào máu",
+     "Bữa ăn gần đây làm thay đổi nhiều chất chuyển hóa",
+     "Người đang nhịn ăn có nguy cơ mắc lao cao hơn",
+     "Hội đồng đạo đức yêu cầu người tham gia nhịn ăn"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It proves causation",
-     "Independent molecular layers agreeing is stronger evidence than either alone",
-     "It means one of them is redundant",
-     "It allows a cheaper test"
+     "It proves a causal link between the two layers",
+     "Independent layers that agree are stronger evidence",
+     "It shows that one of the two methods is redundant",
+     "It means that external validation can be skipped"
     ],
     "vi": [
-     "Nó chứng minh quan hệ nhân quả",
-     "Hai lớp phân tử độc lập đồng thuận là bằng chứng mạnh hơn từng lớp riêng lẻ",
-     "Nghĩa là một trong hai thừa",
-     "Nó cho phép làm xét nghiệm rẻ hơn"
+     "Vì nó chứng minh được quan hệ nhân quả giữa hai lớp",
+     "Vì hai lớp độc lập đồng thuận là bằng chứng mạnh hơn",
+     "Vì nó cho thấy một trong hai phương pháp là thừa",
+     "Vì nó cho phép bỏ bước thẩm định trên quần thể khác"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "The model is invalid",
-     "The model may predict well but cannot support a mechanistic claim until the compounds are identified",
-     "The features should be deleted",
-     "Unidentified features are always artefacts"
+     "The model is invalid, even if it predicts well elsewhere",
+     "The model may predict well but says nothing on mechanism",
+     "The three features should be deleted and the model retrained",
+     "Unidentified features are always artefacts of the machine"
     ],
     "vi": [
-     "Mô hình không hợp lệ",
-     "Mô hình có thể dự báo tốt nhưng không thể dùng để kết luận về cơ chế cho tới khi định danh được hợp chất",
-     "Nên xóa các đặc trưng đó đi",
-     "Đặc trưng chưa định danh luôn là giả tạo"
+     "Mô hình không hợp lệ, dù dự báo tốt trên dữ liệu ngoại",
+     "Mô hình có thể dự báo tốt nhưng chưa cho biết cơ chế",
+     "Nên xóa ba đặc trưng đó rồi huấn luyện lại mô hình",
+     "Đặc trưng chưa định danh luôn là sai sót của máy đo"
     ]
    },
    "answer": 1,

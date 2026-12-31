@@ -36,21 +36,21 @@
    "options": {
     "en": [
      "Clofazimine, cycloserine, delamanid",
-     "A later-generation fluoroquinolone, bedaquiline, linezolid",
-     "Amikacin, ethionamide, PAS",
+     "A fluoroquinolone, bedaquiline, linezolid",
+     "Amikacin, ethionamide, p-aminosalicylic acid",
      "Pyrazinamide, ethambutol, isoniazid"
     ],
     "vi": [
      "Clofazimine, cycloserine, delamanid",
-     "Fluoroquinolone thế hệ sau, bedaquiline, linezolid",
-     "Amikacin, ethionamide, PAS",
+     "Fluoroquinolone, bedaquiline, linezolid",
+     "Amikacin, ethionamide, p-aminosalicylic acid",
      "Pyrazinamide, ethambutol, isoniazid"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "All three Group A drugs should be included unless they cannot be used.",
-    "vi": "Cả ba thuốc nhóm A nên có mặt trừ khi không dùng được."
+    "en": "All three Group A drugs should be included unless they cannot be used. The fluoroquinolone here is a later-generation one.",
+    "vi": "Cả ba thuốc nhóm A nên có mặt trừ khi không dùng được. Fluoroquinolone ở đây là loại thế hệ sau."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "They are too expensive",
-     "An individual patient data meta-analysis found worse outcomes with them",
-     "They cannot be given orally",
-     "Resistance testing is impossible"
+     "They cost too much in high-burden countries",
+     "A meta-analysis found worse outcomes with them",
+     "Injections were not acceptable to any patient",
+     "Susceptibility testing for them is impossible"
     ],
     "vi": [
-     "Vì quá đắt",
-     "Vì phân tích gộp (meta-analysis) dữ liệu từng người bệnh thấy kết quả xấu hơn khi dùng chúng",
-     "Vì không uống được",
-     "Vì không làm được kháng sinh đồ"
+     "Vì quá đắt đối với các nước có nhiều lao",
+     "Vì phân tích gộp cho thấy kết cục xấu hơn",
+     "Vì phải tiêm nên người bệnh không chấp nhận",
+     "Vì không làm được kháng sinh đồ cho chúng"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Repeat DST",
-     "Add one new drug to the current regimen",
-     "Review adherence",
-     "Refer to a review committee"
+     "Repeat DST on the current isolate",
+     "Add one new drug to the regimen",
+     "Review how the drugs are being taken",
+     "Refer the case to a review committee"
     ],
     "vi": [
-     "Làm lại kháng sinh đồ",
-     "Thêm một thuốc mới vào phác đồ hiện tại",
-     "Rà lại tuân thủ",
-     "Chuyển hội đồng hội chẩn"
+     "Làm lại kháng sinh đồ trên chủng hiện tại",
+     "Thêm một thuốc mới vào phác đồ đang dùng",
+     "Rà lại việc dùng thuốc của người bệnh",
+     "Chuyển hồ sơ cho hội đồng hội chẩn"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Rifampicin and isoniazid",
-     "Cycloserine, ethionamide and p-aminosalicylic acid",
-     "Bedaquiline and linezolid",
-     "Levofloxacin and moxifloxacin"
+     "Rifampicin, isoniazid and rifapentine",
+     "Cycloserine, ethionamide and PAS",
+     "Bedaquiline, linezolid and delamanid",
+     "Levofloxacin, moxifloxacin and amikacin"
     ],
     "vi": [
-     "Rifampicin và isoniazid",
-     "Cycloserine, ethionamide và p-aminosalicylic acid",
-     "Bedaquiline và linezolid",
-     "Levofloxacin và moxifloxacin"
+     "Rifampicin, isoniazid và rifapentine",
+     "Cycloserine, ethionamide và PAS",
+     "Bedaquiline, linezolid và delamanid",
+     "Levofloxacin, moxifloxacin và amikacin"
     ]
    },
    "answer": 1,

@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "Directly observed therapy alone, in every form",
-     "Education and counselling, material and psychological support, and reminders",
-     "Hospital admission for the whole course",
-     "Fines for missed doses"
+     "Counselling, material support and reminders",
+     "Hospital admission for the whole of the course",
+     "Fines and warnings each time a dose is missed"
     ],
     "vi": [
      "Chỉ điều trị có giám sát trực tiếp, ở mọi hình thức",
-     "Giáo dục và tư vấn, hỗ trợ vật chất và tâm lý, cùng nhắc nhở",
-     "Nhập viện suốt đợt điều trị",
-     "Phạt tiền khi bỏ liều"
+     "Tư vấn, hỗ trợ vật chất và tâm lý, cùng nhắc nhở",
+     "Nhập viện suốt cả đợt điều trị cho mọi người bệnh",
+     "Phạt tiền và cảnh cáo khi người bệnh bỏ liều"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Fewer people completed observations",
-     "More people completed at least 80% of scheduled observations",
-     "No difference",
-     "It increased adverse events"
+     "Fewer people completed the scheduled observations",
+     "More people reached at least 80% of observations",
+     "There was no difference from in-person observation",
+     "Adverse events increased as they were found late"
     ],
     "vi": [
-     "Ít người hoàn thành các lần giám sát hơn",
-     "Nhiều người hoàn thành ít nhất 80% số lần giám sát theo lịch hơn",
-     "Không khác biệt",
-     "Nó làm tăng biến cố bất lợi"
+     "Ít người hoàn thành các lần giám sát theo lịch hơn",
+     "Nhiều người đạt ít nhất 80% số lần giám sát hơn",
+     "Không có khác biệt nào so với giám sát trực tiếp",
+     "Số biến cố bất lợi tăng do phát hiện muộn hơn"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The cost of second-line drugs",
-     "Household costs exceeding 20% of annual household income",
-     "Hospital bills only",
-     "The cost to the health ministry"
+     "The cost of a course of second-line drugs",
+     "Costs above 20% of yearly household income",
+     "Hospital bills above what insurance covers",
+     "The cost of each case to the health ministry"
     ],
     "vi": [
-     "Chi phí thuốc hàng hai",
-     "Chi phí hộ gia đình vượt quá 20% thu nhập hộ gia đình hằng năm",
-     "Chỉ viện phí",
-     "Chi phí của bộ y tế"
+     "Chi phí thuốc hàng hai cho một đợt điều trị",
+     "Chi phí vượt 20% thu nhập hằng năm của hộ",
+     "Viện phí vượt mức bảo hiểm y tế chi trả",
+     "Chi phí mà bộ y tế phải trả cho mỗi ca"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Label him non-adherent and restart",
-     "Ask what happened and what would make continuing possible",
-     "Report him to the authorities",
-     "Switch to a DR-TB regimen"
+     "Label him non-adherent and restart treatment",
+     "Ask why, and what would help him to continue",
+     "Report him to the authorities in the area",
+     "Switch him to a DR-TB regimen immediately"
     ],
     "vi": [
-     "Dán nhãn không tuân thủ và bắt đầu lại",
-     "Hỏi chuyện gì đã xảy ra và điều gì giúp anh tiếp tục được",
-     "Báo cáo lên cơ quan chức năng",
-     "Chuyển sang phác đồ lao kháng thuốc"
+     "Ghi là không tuân thủ và điều trị lại từ đầu",
+     "Hỏi lý do và điều gì giúp anh tiếp tục được",
+     "Báo cáo anh lên cơ quan chức năng địa phương",
+     "Chuyển ngay sang phác đồ lao kháng thuốc"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "As charity",
-     "Because household costs drive treatment interruption and poor outcomes",
-     "To reduce drug prices",
-     "To replace clinical care"
+     "As a charitable activity alongside health care",
+     "Because costs make people interrupt treatment",
+     "To bring down the market price of TB drugs",
+     "To replace some of the clinical care provided"
     ],
     "vi": [
-     "Như hoạt động từ thiện",
-     "Vì chi phí hộ gia đình gây gián đoạn điều trị và kết quả xấu",
-     "Để giảm giá thuốc",
-     "Để thay thế chăm sóc lâm sàng"
+     "Như một hoạt động từ thiện bên cạnh y tế",
+     "Vì chi phí khiến người bệnh bỏ dở điều trị",
+     "Để giảm giá thuốc lao trên thị trường",
+     "Để thay thế một phần chăm sóc lâm sàng"
     ]
    },
    "answer": 1,

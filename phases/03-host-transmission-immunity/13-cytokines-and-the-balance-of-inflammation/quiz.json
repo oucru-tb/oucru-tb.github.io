@@ -9,14 +9,14 @@
    },
    "options": {
     "en": [
-     "Anti-TNF biologics",
-     "Statins",
+     "Anti-TNF drugs",
+     "Statin drugs",
      "Proton pump inhibitors",
      "Beta-blockers"
     ],
     "vi": [
-     "Thuốc sinh học kháng TNF",
-     "Statin",
+     "Thuốc kháng TNF",
+     "Thuốc nhóm statin",
      "Thuốc ức chế bơm proton",
      "Thuốc chẹn beta"
     ]
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Only low TNF is harmful",
-     "Only high TNF is harmful",
-     "Both too little and too much worsen infection",
-     "TNF has no effect"
+     "Only too little TNF makes infection worse",
+     "Only too much TNF makes infection worse",
+     "Too little and too much both worsen infection",
+     "Changing TNF has no effect on infection"
     ],
     "vi": [
-     "Chỉ TNF thấp có hại",
-     "Chỉ TNF cao có hại",
-     "Cả quá ít và quá nhiều đều làm nhiễm nặng hơn",
-     "TNF không ảnh hưởng"
+     "Chỉ TNF quá thấp mới làm nhiễm trùng nặng hơn",
+     "Chỉ TNF quá cao mới làm nhiễm trùng nặng hơn",
+     "Quá ít hay quá nhiều đều làm nhiễm nặng hơn",
+     "Thay đổi TNF không ảnh hưởng tới nhiễm trùng"
     ]
    },
    "answer": 2,
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "Type I interferon",
-     "PGE2",
-     "IL-12",
-     "IFN-γ"
+     "Prostaglandin E2",
+     "Interleukin-12",
+     "Interferon-gamma"
     ],
     "vi": [
-     "Interferon type I",
-     "PGE2",
-     "IL-12",
-     "IFN-γ"
+     "Interferon típ I",
+     "Prostaglandin E2",
+     "Interleukin-12",
+     "Interferon-gamma"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "No myeloid cells",
+     "No myeloid cells in the necrotic centre",
      "Myeloid cells rich in PD-L1 and IDO1",
-     "Only B cells",
-     "No regulation"
+     "Only B cells and plasma cells",
+     "No immune-regulating signals"
     ],
     "vi": [
-     "Không có tế bào dòng tủy",
+     "Không có tế bào dòng tủy ở trung tâm",
      "Tế bào dòng tủy giàu PD-L1 và IDO1",
-     "Chỉ có tế bào B",
-     "Không có điều hòa"
+     "Chỉ có tế bào B và tương bào ở viền",
+     "Không có tín hiệu điều hòa miễn dịch"
     ]
    },
    "answer": 1,

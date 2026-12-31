@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Half of vaccinated people are protected",
-     "The disease rate was about half that of controls, and the wide interval means the true value is poorly pinned down",
-     "The vaccine failed",
-     "54% of participants seroconverted"
+     "Half of the people vaccinated are fully protected",
+     "Disease fell by about half, with wide uncertainty",
+     "The vaccine failed, as the lower limit is near zero",
+     "54% of the participants seroconverted after it"
     ],
     "vi": [
-     "Một nửa số người được tiêm là đã được bảo vệ",
-     "Tỷ lệ mắc bệnh bằng khoảng một nửa nhóm chứng, và khoảng rộng nghĩa là giá trị thật chưa được xác định chặt",
-     "Vắc xin thất bại",
-     "54% người tham gia chuyển đổi huyết thanh"
+     "Một nửa số người được tiêm đã được bảo vệ hoàn toàn",
+     "Tỷ lệ mắc giảm khoảng một nửa, nhưng còn rất bất định",
+     "Vắc xin thất bại, vì giới hạn dưới gần bằng không",
+     "54% người tham gia đã chuyển đổi huyết thanh"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Regulators insist on it for all vaccines",
-     "There is no correlate of protection: no measurement shows that a vaccinated person is protected",
-     "Antibody tests are too expensive",
-     "Disease appears within weeks"
+     "Regulators insist on this for every vaccine",
+     "No marker shows whether a person is protected",
+     "Antibody tests are too expensive to use widely",
+     "TB always appears within the first few weeks"
     ],
     "vi": [
      "Vì cơ quan quản lý yêu cầu như vậy với mọi vắc xin",
-     "Vì không có chỉ dấu bảo vệ (correlate of protection): không phép đo nào cho thấy một người đã tiêm là đã được bảo vệ",
-     "Vì xét nghiệm kháng thể quá đắt",
-     "Vì bệnh xuất hiện trong vài tuần"
+     "Vì chưa có chỉ dấu nào cho biết ai đã được bảo vệ",
+     "Vì xét nghiệm kháng thể quá đắt để làm diện rộng",
+     "Vì bệnh lao luôn xuất hiện trong vài tuần đầu"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This is the same gap as the biomarker problem in lesson 07-08.",
-    "vi": "Đây cũng chính là khoảng trống của vấn đề dấu ấn sinh học ở bài 07-08."
+    "en": "This is the same gap as the biomarker problem in lesson 07-08. Such a marker is called a correlate of protection.",
+    "vi": "Đây cũng chính là khoảng trống của vấn đề dấu ấn sinh học ở bài 07-08. Chỉ dấu như vậy gọi là chỉ dấu bảo vệ (correlate of protection)."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "That BCG should be withdrawn",
-     "That vaccinating adults with immunological evidence of previous infection can reduce progression to disease",
-     "That infection cannot be prevented",
-     "That mRNA platforms work best"
+     "That BCG should be withdrawn for newborns",
+     "That vaccinating infected adults can work",
+     "That vaccines cannot prevent infection",
+     "That mRNA platforms are the best for TB"
     ],
     "vi": [
-     "Rằng nên ngừng dùng BCG",
-     "Rằng tiêm vắc xin cho người lớn có bằng chứng miễn dịch của nhiễm lao trước đó có thể giảm tiến triển thành bệnh",
-     "Rằng không thể phòng được nhiễm lao",
-     "Rằng nền tảng mRNA là tốt nhất"
+     "Rằng nên ngừng dùng BCG cho trẻ sơ sinh",
+     "Rằng tiêm cho người đã nhiễm có thể ngừa bệnh",
+     "Rằng không thể phòng được nhiễm lao bằng vắc xin",
+     "Rằng nền tảng mRNA là tốt nhất cho bệnh lao"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Before this result, that was an assumption rather than a demonstrated fact.",
-    "vi": "Trước kết quả này, đó mới chỉ là một giả định chứ chưa phải sự thật đã được chứng minh."
+    "en": "Before this result, that was an assumption rather than a demonstrated fact. The adults had immunological evidence of previous infection.",
+    "vi": "Trước kết quả này, đó mới chỉ là một giả định chứ chưa phải sự thật đã được chứng minh. Người lớn trong thử nghiệm có bằng chứng miễn dịch của nhiễm lao trước đó."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "They are more efficacious per dose",
-     "Completion and hepatotoxicity constrained the longer isoniazid regimens, and 3HP has similar efficacy with better completion",
-     "They cost more",
-     "They need no monitoring"
+     "They are far more efficacious per dose",
+     "They work as well and are easier to finish",
+     "They cost more, so they are managed better",
+     "They need no monitoring for liver toxicity"
     ],
     "vi": [
-     "Vì hiệu lực trên mỗi liều cao hơn",
-     "Vì tỷ lệ hoàn thành và độc tính trên gan hạn chế các phác đồ isoniazid dài hơn, còn 3HP có hiệu lực tương tự với tỷ lệ hoàn thành tốt hơn",
-     "Vì chi phí cao hơn",
-     "Vì không cần theo dõi"
+     "Vì hiệu lực trên mỗi liều cao hơn nhiều",
+     "Vì hiệu lực tương tự mà dễ hoàn thành hơn",
+     "Vì chi phí cao hơn nên được quản lý tốt hơn",
+     "Vì không cần theo dõi độc tính trên gan"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Completion matters more than efficacy per dose when the problem is that people stop.",
-    "vi": "Tỷ lệ hoàn thành quan trọng hơn hiệu lực trên mỗi liều khi vấn đề là người bệnh bỏ dở."
+    "en": "Completion matters more than efficacy per dose when the problem is that people stop. Hepatotoxicity also constrained the longer isoniazid regimens.",
+    "vi": "Tỷ lệ hoàn thành quan trọng hơn hiệu lực trên mỗi liều khi vấn đề là người bệnh bỏ dở. Độc tính trên gan cũng hạn chế các phác đồ isoniazid dài hơn."
    }
   }
  ]

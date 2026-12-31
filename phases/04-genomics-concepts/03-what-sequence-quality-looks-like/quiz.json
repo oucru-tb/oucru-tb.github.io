@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Because pncA is not in the reference genome",
-     "Because mean depth is an average and can hide a local coverage hole",
-     "Because pncA mutations are always silent",
-     "Because 80-fold is too high"
+     "Because pncA is missing from the reference genome",
+     "Because an average can hide a local coverage hole",
+     "Because pncA mutations are always synonymous",
+     "Because 80-fold is too deep, so callers skip the gene"
     ],
     "vi": [
-     "Vì pncA không có trong bộ gen tham chiếu",
-     "Vì độ sâu trung bình là số trung bình, có thể che giấu một lỗ hổng độ phủ cục bộ",
-     "Vì đột biến pncA luôn im lặng",
-     "Vì 80 lần là quá cao"
+     "Vì gene pncA không có trong bộ gen tham chiếu",
+     "Vì số trung bình có thể che một lỗ hổng cục bộ",
+     "Vì đột biến pncA luôn là đột biến đồng nghĩa",
+     "Vì độ sâu 80 lần quá cao, công cụ bỏ qua gene này"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "The run is excellent",
+     "The run is excellent, as raw depth far exceeds need",
      "The library had few original molecules and was over-amplified",
-     "The reference genome is wrong",
-     "The sample was contaminated with human DNA"
+     "The reference genome is wrong, so many reads were removed",
+     "The sample held human DNA and must be extracted again"
     ],
     "vi": [
-     "Lần chạy rất tốt",
+     "Lần chạy rất tốt vì độ sâu thô vượt xa mức cần",
      "Thư viện có ít phân tử gốc và bị khuếch đại quá mức",
-     "Bộ gen tham chiếu bị sai",
-     "Mẫu bị nhiễm DNA người"
+     "Bộ gen tham chiếu sai nên nhiều read bị loại bỏ",
+     "Mẫu bị nhiễm DNA người và cần được chiết tách lại"
     ]
    },
    "answer": 1,
@@ -87,15 +87,15 @@
    },
    "options": {
     "en": [
-     "Duplicate rate",
-     "The fraction of reads classified as MTBC",
-     "Read length",
-     "GC content of the reference"
+     "The duplicate rate of the library",
+     "The fraction of reads classed as MTBC",
+     "The average length of the reads",
+     "The GC content of the reference"
     ],
     "vi": [
-     "Tỷ lệ trùng lặp",
+     "Tỷ lệ read trùng lặp trong thư viện",
      "Tỷ lệ read được phân loại là MTBC",
-     "Chiều dài read",
+     "Chiều dài trung bình của các read",
      "Hàm lượng GC của bộ gen tham chiếu"
     ]
    },

@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "Animal models are useless",
-     "A biomarker found in a mouse is unlikely to be the same molecule in a human, though the pathway may transfer",
-     "Human studies are unnecessary",
-     "The analysis was flawed"
+     "Animal models are useless and should be dropped from TB research",
+     "A marker found in mice is unlikely to be the same in humans",
+     "Human studies are not needed, as mouse data are much cleaner",
+     "The analysis was flawed, as animals and humans should agree"
     ],
     "vi": [
-     "Mô hình động vật vô dụng",
-     "Dấu ấn sinh học tìm ra trên chuột khó là cùng phân tử đó ở người, dù con đường chuyển hóa có thể chuyển sang được",
-     "Không cần nghiên cứu trên người",
-     "Phân tích bị sai"
+     "Mô hình động vật vô dụng và nên ngừng dùng trong nghiên cứu lao",
+     "Dấu ấn tìm ra ở chuột khó là cùng một phân tử ở người",
+     "Không cần nghiên cứu trên người, vì chuột cho kết quả sạch hơn",
+     "Phân tích bị sai, vì động vật và người phải có kết quả như nhau"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Conserved disruptions appeared in amino acid, glutathione and one-carbon metabolism.",
-    "vi": "Rối loạn bảo tồn xuất hiện ở chuyển hóa acid amin, glutathione và một carbon."
+    "en": "Conserved disruptions appeared in amino acid, glutathione and one-carbon metabolism. Even so, the pathway involved may still transfer.",
+    "vi": "Rối loạn bảo tồn xuất hiện ở chuyển hóa acid amin, glutathione và một carbon. Dù vậy, con đường chuyển hóa liên quan có thể vẫn giống nhau."
    }
   },
   {
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "Mycolic acids and trehalose esters",
-     "Glycerophospholipids and sphingolipids",
-     "Cholesterol and its esters",
-     "Fatty acids alone"
+     "Glycerophospholipids, sphingolipids",
+     "Cholesterol and cholesteryl esters",
+     "Free fatty acids and triglycerides"
     ],
     "vi": [
      "Acid mycolic và ester trehalose",
-     "Glycerophospholipid và sphingolipid",
+     "Glycerophospholipid, sphingolipid",
      "Cholesterol và các ester của nó",
-     "Chỉ riêng acid béo"
+     "Acid béo tự do và triglyceride"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Too few studies exist",
-     "Matrix, platform and design differ so widely that the evidence base is fragmented",
-     "The data are not public",
-     "Metabolomics is unreliable"
+     "Too few studies have been published so far",
+     "Samples, platforms and designs differ too widely",
+     "The authors have not made their data public",
+     "Metabolite measurements always give random results"
     ],
     "vi": [
-     "Vì quá ít nghiên cứu",
-     "Vì loại mẫu, thiết bị và thiết kế khác nhau quá nhiều nên nền bằng chứng bị phân mảnh",
-     "Vì dữ liệu không công khai",
-     "Vì hệ chuyển hóa học không đáng tin"
+     "Vì hiện mới có quá ít nghiên cứu được công bố",
+     "Vì mẫu, thiết bị và thiết kế khác nhau quá nhiều",
+     "Vì các tác giả không công khai dữ liệu của mình",
+     "Vì đo chất chuyển hóa luôn cho kết quả ngẫu nhiên"
     ]
    },
    "answer": 1,

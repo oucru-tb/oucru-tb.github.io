@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "With OR",
+     "With OR, so every extra word widens the result",
      "With AND, so every extra word narrows the result",
-     "Randomly",
-     "By relevance only"
+     "With NOT, so an extra word removes papers using it",
+     "It does not join them, it only ranks by relevance"
     ],
     "vi": [
-     "Bằng OR",
+     "Bằng OR, nên mỗi từ thêm vào đều mở rộng kết quả",
      "Bằng AND, nên mỗi từ thêm vào đều thu hẹp kết quả",
-     "Ngẫu nhiên",
-     "Chỉ theo mức liên quan"
+     "Bằng NOT, nên từ thêm vào sẽ loại bớt bài có từ đó",
+     "Không nối, chỉ xếp hạng các bài theo mức liên quan"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Type the full title",
-     "Search its DOI, or first author plus year plus journal",
-     "Browse the journal issue",
-     "Ask a colleague"
+     "Type the full title of the paper into the search box",
+     "Search its DOI, or first author, year and journal",
+     "Browse each journal issue from that year",
+     "Ask a colleague who has read the paper"
     ],
     "vi": [
-     "Gõ đầy đủ tiêu đề",
-     "Tìm theo DOI, hoặc tác giả đầu cộng năm cộng tạp chí",
-     "Lật từng số tạp chí",
-     "Hỏi đồng nghiệp"
+     "Gõ đầy đủ tiêu đề bài báo vào ô tìm kiếm",
+     "Tìm theo DOI, hoặc tác giả đầu, năm và tạp chí",
+     "Lật mục lục từng số tạp chí của năm đó",
+     "Hỏi một đồng nghiệp đã từng đọc bài báo"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "One primary study, then stop",
-     "Guideline, then systematic review, then trials, then local studies",
-     "Preprints first",
-     "Textbook only"
+     "Primary study, commentary, then textbook",
+     "Guideline, systematic review, then trials",
+     "Preprint, local study, trial, then guideline",
+     "Textbook, expert opinion, then primary study"
     ],
     "vi": [
-     "Một nghiên cứu gốc, rồi dừng",
-     "Hướng dẫn, rồi tổng quan hệ thống (systematic review), rồi thử nghiệm, rồi nghiên cứu tại chỗ",
-     "Preprint trước",
-     "Chỉ sách giáo khoa"
+     "Nghiên cứu gốc, bài bình luận, rồi tới sách giáo khoa y học",
+     "Hướng dẫn, tổng quan hệ thống (systematic review), thử nghiệm",
+     "Preprint, nghiên cứu tại chỗ, thử nghiệm, rồi mới tới hướng dẫn",
+     "Sách giáo khoa, bài bình luận của chuyên gia, rồi nghiên cứu gốc"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "A retracted paper",
+     "A paper retracted after publication",
      "A paper posted before peer review",
-     "A guideline draft",
-     "A conference abstract"
+     "A guideline draft open for comment",
+     "An abstract submitted to a conference"
     ],
     "vi": [
-     "Bài đã bị rút",
-     "Bài đăng trước khi bình duyệt",
-     "Bản thảo hướng dẫn",
-     "Tóm tắt hội nghị"
+     "Bài đã bị rút sau khi xuất bản",
+     "Bài đăng trước khi được bình duyệt",
+     "Bản thảo hướng dẫn chờ góp ý",
+     "Bản tóm tắt gửi tới hội nghị"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "free full text",
+     "systematic review[Publication Type]",
      "randomized controlled trial[Publication Type]",
-     "tuberculosis[MeSH Terms]",
-     "Lancet[Journal]"
+     "antitubercular agents[MeSH Terms]",
+     "The Lancet. Infectious diseases[Journal]"
     ],
     "vi": [
-     "free full text",
+     "systematic review[Publication Type]",
      "randomized controlled trial[Publication Type]",
-     "tuberculosis[MeSH Terms]",
-     "Lancet[Journal]"
+     "antitubercular agents[MeSH Terms]",
+     "The Lancet. Infectious diseases[Journal]"
     ]
    },
    "answer": 1,

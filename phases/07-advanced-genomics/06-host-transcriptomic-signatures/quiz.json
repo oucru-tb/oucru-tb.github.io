@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The same performance for both",
-     "Triage: 90% sensitivity and 70% specificity; diagnostic: 80% sensitivity and 98% specificity",
-     "Triage needs higher specificity",
-     "Only sensitivity matters"
+     "The two share one target: 90% sensitivity and 98% specificity",
+     "Triage: 90% sensitive, 70% specific; diagnosis: 80% and 98%",
+     "Triage: 70% sensitive, 90% specific; diagnosis: 98% and 80%",
+     "Triage: only 90% sensitivity; diagnosis: only 98% specificity"
     ],
     "vi": [
-     "Hiệu năng như nhau cho cả hai",
-     "Sàng lọc phân loại: độ nhạy 90% và độ đặc hiệu 70%; chẩn đoán: độ nhạy 80% và độ đặc hiệu 98%",
-     "Sàng lọc phân loại cần độ đặc hiệu cao hơn",
-     "Chỉ độ nhạy mới quan trọng"
+     "Hai loại xét nghiệm có cùng yêu cầu: độ nhạy 90%, độ đặc hiệu 98%",
+     "Phân loại: nhạy 90%, đặc hiệu 70%; chẩn đoán: nhạy 80%, đặc hiệu 98%",
+     "Phân loại: nhạy 70%, đặc hiệu 90%; chẩn đoán: nhạy 98%, đặc hiệu 80%",
+     "Phân loại: chỉ yêu cầu độ nhạy 90%; chẩn đoán: chỉ yêu cầu đặc hiệu 98%"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "All four leading signatures met the diagnostic benchmark",
-     "Four signatures separated TB from other conditions, but their sensitivities were well below the 80% diagnostic benchmark",
-     "The signatures performed better in HIV-positive patients",
-     "No signature distinguished TB at all"
+     "All four leading signatures met the WHO diagnostic target",
+     "Four signatures separated TB, but sensitivity was below 80%",
+     "The signatures performed well only in people with HIV",
+     "No signature could separate TB from other diseases"
     ],
     "vi": [
-     "Cả bốn chỉ dấu dẫn đầu đều đạt mốc chẩn đoán",
-     "Bốn chỉ dấu phân biệt được lao với bệnh khác, nhưng độ nhạy thấp hơn hẳn mốc chẩn đoán 80%",
-     "Các chỉ dấu tốt hơn ở người nhiễm HIV",
-     "Không chỉ dấu nào phân biệt được lao"
+     "Cả bốn chỉ dấu dẫn đầu đều đạt mốc chẩn đoán của WHO",
+     "Bốn chỉ dấu phân biệt được lao nhưng độ nhạy dưới 80%",
+     "Các chỉ dấu chỉ hoạt động tốt ở người nhiễm HIV",
+     "Không chỉ dấu nào phân biệt được lao với bệnh khác"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It works well as a standalone test",
-     "It is unlikely to function optimally alone; its value is greater within a framework combining transcriptomic, microbiological and clinical data",
-     "It should not be used at all",
-     "It is proven in multidrug-resistant TB"
+     "Used alone, it is enough for diagnosis and monitoring",
+     "It is more useful with microbiological and clinical data",
+     "It should not be used at all, not even for research purposes",
+     "It is clearly proven in multidrug-resistant TB"
     ],
     "vi": [
-     "Dùng đơn độc vẫn tốt",
-     "Khó phát huy tốt nhất nếu dùng đơn độc; giá trị cao hơn khi đặt trong khung kết hợp dữ liệu phiên mã, vi sinh và lâm sàng",
-     "Hoàn toàn không nên dùng",
-     "Đã được chứng minh ở lao đa kháng"
+     "Dùng đơn độc là đủ cho cả chẩn đoán lẫn theo dõi",
+     "Có giá trị hơn khi kết hợp với dữ liệu vi sinh, lâm sàng",
+     "Không nên dùng trong bất kỳ hoàn cảnh nào, kể cả nghiên cứu",
+     "Đã được chứng minh rõ ràng ở người lao đa kháng"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Blood volume changes",
-     "Altered immune responses in pregnancy and the postpartum period change the transcriptional baseline",
-     "The assay cannot be run",
-     "Pregnant women rarely have TB"
+     "Larger blood volume dilutes RNA until it cannot be measured",
+     "Immune changes in pregnancy shift the transcriptional baseline",
+     "Blood may not be drawn from pregnant women for this assay",
+     "Pregnant women rarely develop TB, so testing is not needed"
     ],
     "vi": [
-     "Vì thể tích máu thay đổi",
-     "Vì đáp ứng miễn dịch thay đổi trong thai kỳ và sau sinh làm thay đổi nền phiên mã",
-     "Vì không chạy được xét nghiệm",
-     "Vì phụ nữ mang thai hiếm khi mắc lao"
+     "Vì thể tích máu tăng làm loãng RNA tới mức không đo được",
+     "Vì thay đổi miễn dịch trong thai kỳ làm đổi nền phiên mã",
+     "Vì không được phép lấy máu xét nghiệm ở phụ nữ mang thai",
+     "Vì phụ nữ mang thai hiếm khi mắc lao nên không cần xét nghiệm"
     ]
    },
    "answer": 1,

@@ -8,16 +8,16 @@
    },
    "options": {
     "en": [
-     "Ocular TB",
-     "TB infection, not that the eye disease is TB",
-     "Active pulmonary TB",
-     "Syphilis is excluded"
+     "The patient has ocular TB",
+     "TB infection, not ocular TB",
+     "Active pulmonary TB is present",
+     "Syphilis has been excluded"
     ],
     "vi": [
-     "Lao mắt",
-     "Có nhiễm lao, không chứng minh bệnh ở mắt là do lao",
-     "Lao phổi đang hoạt động",
-     "Đã loại trừ giang mai"
+     "Người bệnh mắc lao mắt",
+     "Có nhiễm lao, chưa chắc lao mắt",
+     "Người bệnh có lao phổi hoạt động",
+     "Đã loại trừ được giang mai"
     ]
    },
    "answer": 1,
@@ -60,16 +60,16 @@
    },
    "options": {
     "en": [
-     "It does not reach the lungs",
-     "Optic nerve toxicity is hard to detect when vision is already reduced",
-     "It raises eye pressure in everyone",
-     "It cannot be taken with food"
+     "It does not reach the lungs, so more drugs are needed",
+     "Optic toxicity is hard to spot when vision is poor",
+     "It raises eye pressure in everyone who takes it",
+     "It cannot be taken with food, so adherence is poor"
     ],
     "vi": [
-     "Thuốc không tới phổi",
-     "Khó phát hiện độc tính thần kinh thị giác khi thị lực đã giảm",
-     "Thuốc làm tăng nhãn áp ở mọi người",
-     "Không uống cùng thức ăn được"
+     "Thuốc không thấm vào phổi nên phải phối hợp thêm",
+     "Khó phát hiện độc tính thị giác khi mắt đã kém",
+     "Thuốc làm tăng nhãn áp ở mọi người sử dụng",
+     "Thuốc không uống cùng thức ăn được nên khó tuân thủ"
     ]
    },
    "answer": 1,
@@ -86,16 +86,16 @@
    },
    "options": {
     "en": [
-     "Corticosteroids alone",
-     "TB drugs plus high-dose corticosteroids",
-     "Anti-TNF drug alone",
-     "Observation"
+     "High-dose corticosteroids alone",
+     "TB drugs with high-dose corticosteroids",
+     "Anti-TNF treatment given on its own",
+     "Observation without treatment for now"
     ],
     "vi": [
-     "Corticosteroid đơn độc",
+     "Corticosteroid liều cao đơn độc",
      "Thuốc lao kèm corticosteroid liều cao",
      "Thuốc kháng yếu tố hoại tử u đơn độc",
-     "Chỉ theo dõi"
+     "Theo dõi, chưa cần điều trị ngay"
     ]
    },
    "answer": 1,

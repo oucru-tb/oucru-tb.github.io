@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Genetically resistant mutants",
-     "Slow-growing bacteria without resistance mutations",
-     "Dead bacteria",
-     "NTM"
+     "Bacteria with heritable resistance mutations",
+     "Slow-growing bacteria with no resistance mutation",
+     "Dead bacteria whose DNA remains in the sputum",
+     "NTM living in the lung alongside TB bacteria"
     ],
     "vi": [
-     "Chủng đột biến kháng di truyền",
-     "Vi khuẩn chậm phát triển không có đột biến kháng",
-     "Vi khuẩn chết",
-     "NTM"
+     "Vi khuẩn mang đột biến kháng thuốc di truyền được",
+     "Vi khuẩn chậm phát triển, không có đột biến kháng",
+     "Vi khuẩn đã chết nhưng còn ADN trong đờm",
+     "NTM cùng tồn tại với vi khuẩn lao ở phổi"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Isoniazid acts directly on the macrophage",
-     "The katG strain cannot enter macrophages",
-     "Autophagy starts only once the bacterium has activated the drug",
-     "Autophagy causes resistance"
+     "Isoniazid acts directly on macrophage receptors",
+     "The katG mutant strain cannot enter macrophages at all",
+     "Autophagy starts only once bacteria activate the drug",
+     "Autophagy is what makes the bacteria isoniazid resistant"
     ],
     "vi": [
-     "Isoniazid tác động trực tiếp lên đại thực bào",
-     "Chủng katG không vào được đại thực bào",
+     "Isoniazid tác động trực tiếp lên thụ thể của đại thực bào",
+     "Chủng đột biến katG không vào được bên trong đại thực bào",
      "Tự thực bào chỉ khởi động khi vi khuẩn đã hoạt hóa thuốc",
-     "Tự thực bào gây kháng thuốc"
+     "Tự thực bào là nguyên nhân làm vi khuẩn kháng isoniazid"
     ]
    },
    "answer": 2,

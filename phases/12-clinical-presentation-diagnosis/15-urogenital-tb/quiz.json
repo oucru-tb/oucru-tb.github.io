@@ -8,16 +8,16 @@
    },
    "options": {
     "en": [
-     "Another broad-spectrum antibiotic",
-     "Mycobacterial culture and Xpert on several morning samples",
-     "Nothing, the sample is contaminated",
-     "Urine LAM in everyone"
+     "A broad-spectrum antibiotic for two weeks",
+     "TB culture and Xpert on several morning samples",
+     "Nothing, as the sample is only contaminated",
+     "Urine LAM, whether or not the patient has HIV"
     ],
     "vi": [
-     "Thêm một kháng sinh phổ rộng",
-     "Nuôi cấy mycobacteria và Xpert trên nhiều mẫu buổi sáng",
-     "Không cần, mẫu bị nhiễm bẩn",
-     "LAM nước tiểu cho mọi người"
+     "Thêm một kháng sinh phổ rộng trong hai tuần",
+     "Cấy tìm lao và Xpert trên nhiều mẫu buổi sáng",
+     "Không cần gì, vì mẫu chỉ bị nhiễm bẩn",
+     "LAM nước tiểu, bất kể người bệnh có HIV không"
     ]
    },
    "answer": 1,
@@ -34,16 +34,16 @@
    },
    "options": {
     "en": [
-     "To measure drug levels",
-     "Healing can tighten a stricture and silently damage the kidney",
-     "To replace urine culture",
-     "It is needed only if there is pain"
+     "To measure drug levels in urine indirectly",
+     "Scarring can tighten and silently harm the kidney",
+     "To replace urine culture in treatment monitoring",
+     "It is needed only if there is flank pain or fever"
     ],
     "vi": [
-     "Để đo nồng độ thuốc",
-     "Lành sẹo có thể làm hẹp nặng thêm và hỏng thận mà không đau",
-     "Để thay cho cấy nước tiểu",
-     "Chỉ cần khi có đau"
+     "Để đo gián tiếp nồng độ thuốc trong nước tiểu",
+     "Vì sẹo có thể gây hẹp thêm và âm thầm hỏng thận",
+     "Để thay cho cấy nước tiểu trong theo dõi điều trị",
+     "Chỉ cần khi người bệnh đau hông lưng hoặc sốt"
     ]
    },
    "answer": 1,
@@ -60,10 +60,10 @@
    },
    "options": {
     "en": [
-     "Cervix",
-     "Fallopian tubes",
-     "Vagina",
-     "Vulva"
+     "The cervix",
+     "The tubes",
+     "The vagina",
+     "The vulva"
     ],
     "vi": [
      "Cổ tử cung",
@@ -87,15 +87,15 @@
    "options": {
     "en": [
      "9 months doubled the pregnancy rate",
-     "Similar response, relapse and pregnancy",
-     "6 months failed in most women",
-     "Neither regimen worked"
+     "Response, relapse and pregnancy were similar",
+     "6 months failed in most of the women",
+     "Neither of the two regimens was effective"
     ],
     "vi": [
      "9 tháng làm tăng gấp đôi tỷ lệ có thai",
-     "Đáp ứng, tái phát và có thai tương tự nhau",
+     "Đáp ứng, tái phát và có thai tương tự",
      "6 tháng thất bại ở phần lớn phụ nữ",
-     "Cả hai đều không có hiệu quả"
+     "Cả hai phác đồ đều không có hiệu quả"
     ]
    },
    "answer": 1,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Nothing, the conclusions still stand",
-     "The conclusions cannot be checked and the data cannot be reused",
-     "Only the ability to cite it",
-     "The sequencing was wasted money"
+     "Nothing, because the paper's conclusions still stand",
+     "Nobody can check the conclusions or reuse the data",
+     "Only the ability to cite the paper somewhere else",
+     "The original bacterial isolates are lost as well"
     ],
     "vi": [
-     "Không mất gì, kết luận vẫn giữ nguyên giá trị",
-     "Kết luận không kiểm chứng được và dữ liệu không dùng lại được",
-     "Chỉ mất khả năng trích dẫn bài báo",
-     "Toàn bộ chi phí giải trình tự bị lãng phí"
+     "Không mất gì, vì kết luận trong bài vẫn giữ nguyên",
+     "Không ai kiểm chứng hay dùng lại được dữ liệu",
+     "Chỉ mất khả năng trích dẫn bài báo ở nơi khác",
+     "Các chủng vi khuẩn gốc cũng coi như đã mất"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Reads take less space",
-     "Reads can be re-analysed when the pipeline or catalogue changes",
-     "Journals require it",
-     "Variant calls are harder to read"
+     "Raw reads take up much less storage space",
+     "Raw reads can be re-analysed in the future",
+     "Raw reads need no quality checks before use",
+     "Variant lists are not allowed to be published"
     ],
     "vi": [
-     "Dữ liệu đọc chiếm ít dung lượng hơn",
-     "Dữ liệu đọc có thể phân tích lại khi quy trình phân tích hoặc danh mục đột biến thay đổi",
-     "Tạp chí yêu cầu như vậy",
-     "Danh sách biến thể khó đọc hơn"
+     "Dữ liệu đọc thô chiếm ít dung lượng lưu trữ hơn",
+     "Dữ liệu đọc thô có thể phân tích lại về sau",
+     "Dữ liệu đọc thô không cần kiểm tra chất lượng",
+     "Danh sách biến thể không được phép công bố"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A VCF is the output of one pipeline version against one catalogue edition. Reads can be re-run against a later edition; a VCF is frozen.",
-    "vi": "Tệp VCF là sản phẩm của một phiên bản quy trình phân tích với một phiên bản danh mục đột biến. Dữ liệu đọc có thể chạy lại với phiên bản sau; tệp VCF thì cố định."
+    "en": "A VCF is the output of one pipeline version against one catalogue edition. Reads can be re-run against a later edition; a VCF is frozen. This lets results be updated when the pipeline or the catalogue changes.",
+    "vi": "Tệp VCF là sản phẩm của một phiên bản quy trình phân tích với một phiên bản danh mục đột biến. Dữ liệu đọc có thể chạy lại với phiên bản sau; tệp VCF thì cố định. Nhờ vậy có thể cập nhật kết quả khi pipeline hoặc danh mục đột biến thay đổi."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is not a concern",
-     "A rare resistance pattern plus a precise location and date can identify one patient",
-     "The reads can be linked to human DNA",
-     "Archives publish patient names"
+     "It is not a concern, since bacteria hold no human data",
+     "A rare pattern plus place and date can identify a person",
+     "The patient's own DNA can be inferred from the bacterium",
+     "Public archives always publish the names of the patients"
     ],
     "vi": [
-     "Đây không phải mối lo",
-     "Một kiểu kháng thuốc hiếm gặp, kèm địa điểm cụ thể và mốc thời gian, có thể chỉ đích danh một người bệnh",
-     "Dữ liệu đọc có thể nối với ADN người",
-     "Các kho dữ liệu công bố tên người bệnh"
+     "Không cần lo, vì vi khuẩn không có thông tin của người",
+     "Kiểu kháng hiếm kèm nơi và ngày có thể chỉ ra một người",
+     "Từ trình tự vi khuẩn có thể suy ra ADN của người bệnh",
+     "Các kho dữ liệu luôn công bố kèm họ tên người bệnh"
     ]
    },
    "answer": 1,
@@ -89,14 +89,14 @@
     "en": [
      "The project accession (PRJEB/PRJNA)",
      "The run accession (ERR/SRR)",
-     "The experiment accession",
-     "None, a repository name is enough"
+     "The experiment accession (ERX/SRX)",
+     "The name of the repository"
     ],
     "vi": [
      "Mã dự án (PRJEB/PRJNA)",
      "Mã lần chạy (ERR/SRR)",
-     "Mã thí nghiệm",
-     "Không cần, chỉ ghi tên kho dữ liệu là đủ"
+     "Mã thí nghiệm (ERX/SRX)",
+     "Tên kho dữ liệu là đủ"
     ]
    },
    "answer": 1,

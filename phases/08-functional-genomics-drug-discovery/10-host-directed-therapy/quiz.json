@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The drug resistance pattern",
-     "Whether the problem is excessive inflammation causing tissue damage or insufficient immunity with poor clearance",
-     "The patient's age",
-     "The duration of treatment"
+     "The drug resistance pattern of the infecting strain",
+     "Whether inflammation is excessive or immunity too weak",
+     "The age and weight of the patient at the start",
+     "How long the patient has already been on TB drugs"
     ],
     "vi": [
-     "Kiểu kháng thuốc",
-     "Vấn đề là viêm quá mức gây tổn thương mô hay miễn dịch không đủ với khả năng loại trừ vi khuẩn kém",
-     "Tuổi của người bệnh",
-     "Thời gian điều trị"
+     "Kiểu kháng thuốc của chủng vi khuẩn gây bệnh",
+     "Vấn đề là viêm quá mức hay miễn dịch không đủ",
+     "Tuổi và cân nặng của người bệnh khi bắt đầu",
+     "Thời gian người bệnh đã điều trị thuốc lao"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "It is too expensive",
-     "It can trigger reactivation, through TNF-alpha dysregulation, matrix metalloproteinase activation and granuloma disintegration",
-     "It has no effect at all",
-     "It only works in cancer patients"
+     "It is too expensive for high-burden countries",
+     "It can break up granulomas and reactivate TB",
+     "It has no effect at all on immunity against TB",
+     "It works only in people who also have cancer"
     ],
     "vi": [
-     "Vì quá đắt",
-     "Vì có thể gây tái hoạt động bệnh, qua rối loạn điều hòa TNF-alpha, hoạt hóa matrix metalloproteinase và làm tan rã u hạt (granuloma)",
-     "Vì hoàn toàn không có tác dụng",
-     "Vì chỉ có tác dụng ở người bệnh ung thư"
+     "Vì thuốc quá đắt đối với các nước có gánh nặng cao",
+     "Vì có thể làm tan rã u hạt và khiến lao tái hoạt",
+     "Vì thuốc không có tác dụng gì lên miễn dịch chống lao",
+     "Vì thuốc chỉ có tác dụng ở người đang mắc ung thư"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Genotype reliably identifies who benefits",
-     "Omitting dexamethasone in the presumptively low-inflammation CC and CT genotypes was not beneficial",
-     "All genotypes should avoid steroids",
-     "Genotype was never tested"
+     "Genotype reliably shows who will benefit from the drug",
+     "Omitting dexamethasone in CC and CT brought no benefit",
+     "Patients of every genotype should avoid steroids",
+     "The LTA4H genotype has never been tested in a trial"
     ],
     "vi": [
-     "Kiểu gen xác định đáng tin cậy ai được lợi",
-     "Bỏ dexamethasone ở các kiểu gen CC và CT, vốn được cho là đáp ứng viêm thấp, không mang lại lợi ích",
-     "Mọi kiểu gen đều nên tránh corticosteroid",
-     "Kiểu gen chưa bao giờ được thử nghiệm"
+     "Kiểu gen xác định đáng tin cậy ai được lợi từ thuốc",
+     "Bỏ dexamethasone ở kiểu gen CC và CT không mang lại lợi ích",
+     "Người bệnh ở mọi kiểu gen đều nên tránh corticosteroid",
+     "Kiểu gen LTA4H chưa bao giờ được thử nghiệm ở người"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Metformin",
-     "Addressing undernutrition, the largest population-attributable risk factor, exceeding HIV and diabetes in most high-burden settings",
-     "Checkpoint blockade",
+     "Metformin for people with TB",
+     "Addressing undernutrition",
+     "Immune checkpoint blockade",
      "Vitamin D supplementation"
     ],
     "vi": [
-     "Metformin",
-     "Giải quyết suy dinh dưỡng, yếu tố nguy cơ quy thuộc quần thể lớn nhất, vượt cả HIV và đái tháo đường ở hầu hết các nơi có gánh nặng bệnh cao",
+     "Dùng metformin cho người bệnh lao",
+     "Giải quyết tình trạng suy dinh dưỡng",
      "Ức chế điểm kiểm soát miễn dịch",
-     "Bổ sung vitamin D"
+     "Bổ sung vitamin D cho cộng đồng"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "It has received far less attention than pharmacological host-directed therapy.",
-    "vi": "Vấn đề này được quan tâm ít hơn nhiều so với điều trị hướng vật chủ (host-directed therapy) bằng thuốc."
+    "en": "It has received far less attention than pharmacological host-directed therapy. It is the largest population-attributable risk factor, exceeding HIV and diabetes in most high-burden settings.",
+    "vi": "Vấn đề này được quan tâm ít hơn nhiều so với điều trị hướng vật chủ (host-directed therapy) bằng thuốc. Đây là yếu tố nguy cơ quy thuộc quần thể lớn nhất, vượt cả HIV và đái tháo đường ở hầu hết nơi có gánh nặng cao."
    }
   }
  ]

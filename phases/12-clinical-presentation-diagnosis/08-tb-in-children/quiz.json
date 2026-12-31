@@ -10,14 +10,14 @@
    "options": {
     "en": [
      "Children aged 5 to 10",
-     "Infants and children under 2",
+     "Children under 2",
      "Adults aged 40 to 50",
      "Adolescents"
     ],
     "vi": [
-     "Trẻ 5 đến 10 tuổi",
-     "Trẻ nhũ nhi và trẻ dưới 2 tuổi",
-     "Người lớn 40 đến 50 tuổi",
+     "Trẻ từ 5 đến 10 tuổi",
+     "Trẻ nhỏ dưới 2 tuổi",
+     "Người 40 đến 50 tuổi",
      "Trẻ vị thành niên"
     ]
    },
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Four months was worse than six",
-     "Four months was non-inferior to six for non-severe disease",
-     "Two months was enough",
-     "Treatment should be twelve months for all"
+     "Four months was worse than six in every form of TB",
+     "Four months was non-inferior in non-severe disease",
+     "Two months was enough if the child responded well",
+     "All children should be treated for twelve months"
     ],
     "vi": [
-     "Bốn tháng kém hơn sáu tháng",
-     "Bốn tháng không thua kém sáu tháng với thể không nặng",
-     "Hai tháng là đủ",
-     "Mọi trẻ nên điều trị mười hai tháng"
+     "Bốn tháng kém hơn sáu tháng ở mọi thể lao trẻ em",
+     "Bốn tháng không thua kém sáu tháng ở thể không nặng",
+     "Hai tháng là đủ nếu trẻ đáp ứng tốt trên lâm sàng",
+     "Mọi trẻ nên được điều trị ít nhất mười hai tháng"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Blood culture",
+     "Blood for culture",
      "Stool for Xpert",
-     "Pleural biopsy",
-     "Bronchoalveolar lavage"
+     "Pleural tissue",
+     "Bronchial lavage"
     ],
     "vi": [
-     "Cấy máu",
+     "Máu để nuôi cấy",
      "Phân để làm Xpert",
-     "Sinh thiết màng phổi",
-     "Dịch rửa phế quản phế nang"
+     "Mảnh màng phổi",
+     "Dịch rửa phế quản"
     ]
    },
    "answer": 1,

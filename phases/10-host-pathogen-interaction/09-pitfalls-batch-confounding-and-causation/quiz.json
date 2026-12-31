@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Bacteria are unpredictable",
-     "Almost every downstream measurement scales with how many bacteria entered the cells",
-     "Cells are fragile",
-     "Media composition varies"
+     "Bacteria are unpredictable and every infection run differs",
+     "Most readouts scale with how many bacteria entered the cells",
+     "Cells are fragile and often die before anything is measured",
+     "The composition of culture media varies between the batches"
     ],
     "vi": [
-     "Vi khuẩn khó đoán",
-     "Gần như mọi phép đo về sau đều tỷ lệ với số vi khuẩn đã vào được tế bào",
-     "Tế bào dễ hỏng",
-     "Thành phần môi trường thay đổi"
+     "Vi khuẩn khó đoán và mỗi lần nhiễm lại cho kết quả khác nhau",
+     "Hầu hết phép đo đều tỷ lệ với số vi khuẩn đã vào tế bào",
+     "Tế bào dễ hỏng nên thường chết trước khi kịp đo kết quả",
+     "Thành phần môi trường nuôi cấy thay đổi giữa các lô hóa chất"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "An untreated control",
-     "Rescue by restoring the gene, which excludes off-target effects",
-     "A second replicate",
-     "A dose-response curve"
+     "An untreated control, for comparison with the treated group",
+     "Rescue by restoring the gene, to exclude off-target effects",
+     "A second biological replicate, to estimate the variability",
+     "A dose-response curve, to find the best infecting dose"
     ],
     "vi": [
-     "Một đối chứng không can thiệp",
-     "Bổ trợ gene để khôi phục, loại trừ tác dụng ngoài đích",
-     "Một lần lặp thứ hai",
-     "Một đường cong liều đáp ứng"
+     "Một đối chứng không can thiệp, để so sánh với nhóm can thiệp",
+     "Bổ trợ gene để khôi phục, nhằm loại trừ tác dụng ngoài đích",
+     "Một lần lặp sinh học thứ hai, để ước tính độ dao động",
+     "Một đường cong liều đáp ứng, để tìm liều gây nhiễm tối ưu"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Plasma proteins are unstable",
-     "It may be a consequence of established disease; only pre-diagnosis samples separate cause from consequence",
-     "The assay is imprecise",
-     "Proteins are not causal molecules"
+     "Plasma proteins are unstable, so results do not repeat",
+     "It may be a consequence of the disease and not its cause",
+     "The assay is imprecise, so the increase may be just noise",
+     "Proteins cannot be molecules that have a causal effect"
     ],
     "vi": [
-     "Protein huyết tương không ổn định",
-     "Nó có thể là hậu quả của bệnh đã hình thành; chỉ mẫu trước chẩn đoán mới tách được nguyên nhân khỏi hậu quả",
-     "Xét nghiệm thiếu chính xác",
-     "Protein không phải phân tử gây tác động nhân quả"
+     "Protein huyết tương không ổn định nên kết quả không lặp lại",
+     "Nó có thể là hậu quả của bệnh đã có, không phải nguyên nhân",
+     "Xét nghiệm thiếu chính xác nên mức tăng có thể là do nhiễu",
+     "Protein không thể là phân tử gây tác động nhân quả được"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This is why prospective cohorts with stored pre-diagnosis samples, such as GC6-74, are so valuable.",
-    "vi": "Đó là lý do các đoàn hệ tiến cứu có lưu mẫu trước chẩn đoán, như GC6-74, có giá trị đến vậy."
+    "en": "This is why prospective cohorts with stored pre-diagnosis samples, such as GC6-74, are so valuable. Only samples taken before diagnosis separate cause from consequence.",
+    "vi": "Đó là lý do các đoàn hệ tiến cứu có lưu mẫu trước chẩn đoán, như GC6-74, có giá trị đến vậy. Chỉ mẫu lấy trước chẩn đoán mới tách được nguyên nhân khỏi hậu quả."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Dose-response",
-     "Survivor bias: the cells that died are absent from the data, so the measured population is not the population you treated",
-     "Reverse causation",
-     "Batch effect"
+     "Dose-response: a higher dose leaves fewer infected cells",
+     "Survivor bias: cells that died are absent from the data",
+     "Reverse causation: low infection makes the treatment work",
+     "Batch effect: the cells were measured on different days"
     ],
     "vi": [
-     "Quan hệ liều đáp ứng",
-     "Thiên lệch người sống sót: tế bào đã chết không có trong dữ liệu, nên quần thể được đo không phải quần thể bạn đã can thiệp",
-     "Nhân quả ngược",
-     "Hiệu ứng lô"
+     "Quan hệ liều đáp ứng: liều cao hơn thì tế bào nhiễm ít hơn",
+     "Thiên lệch người sống sót: tế bào chết không có trong dữ liệu",
+     "Nhân quả ngược: mức nhiễm thấp làm điều trị có hiệu quả",
+     "Hiệu ứng lô: các tế bào được đo ở những ngày khác nhau"
     ]
    },
    "answer": 1,

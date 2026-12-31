@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Research and teaching",
-     "Genotypic drug susceptibility testing and assessment of local transmission",
-     "Vaccine development and diagnosis",
-     "Outbreak reporting only"
+     "Basic research and the teaching of medical students",
+     "Predicting resistance and assessing local transmission",
+     "Developing vaccines and finding diagnostic markers",
+     "Reporting outbreaks and reimbursing laboratory costs"
     ],
     "vi": [
-     "Nghiên cứu và giảng dạy",
-     "Kháng sinh đồ theo kiểu gen và đánh giá lây truyền tại chỗ",
-     "Phát triển vắc xin và chẩn đoán",
-     "Chỉ để báo cáo vụ dịch"
+     "Nghiên cứu cơ bản và giảng dạy cho sinh viên y khoa",
+     "Dự đoán kháng thuốc và đánh giá lây truyền tại chỗ",
+     "Phát triển vắc xin và tìm dấu ấn chẩn đoán mới",
+     "Báo cáo vụ dịch và thanh toán chi phí xét nghiệm"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Turnaround time measurement",
-     "Established outcome metrics for public health impact, such as previously unrecognised contacts identified",
-     "Sequencing quality control",
-     "Multidisciplinary meetings"
+     "Data on the time from receiving a sample to the report",
+     "Measures of public health impact, such as new contacts found",
+     "Quality control procedures for the sequencing step itself",
+     "Records of the multidisciplinary meetings on each cluster"
     ],
     "vi": [
-     "Đo thời gian trả kết quả",
-     "Các chỉ số đầu ra đã xác lập về tác động y tế công cộng, như số người tiếp xúc trước đó chưa được nhận diện",
-     "Kiểm soát chất lượng giải trình tự",
-     "Các cuộc họp đa chuyên ngành"
+     "Số liệu về thời gian từ lúc nhận mẫu tới khi trả kết quả",
+     "Chỉ số về tác động y tế công cộng, như số tiếp xúc mới tìm ra",
+     "Quy trình kiểm soát chất lượng của bước giải trình tự",
+     "Biên bản các cuộc họp đa chuyên ngành về từng cụm ca bệnh"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Sequencing quality is too low",
-     "There is no reporting pathway that reaches a clinician or a cluster response team in time to act",
-     "Too few isolates are sequenced",
-     "The mutation catalogue is outdated"
+     "Sequencing quality is too low to be used for patients",
+     "Results do not reach those who must act in time",
+     "Too few isolates are sequenced to support a report",
+     "The laboratory's mutation catalogue is out of date"
     ],
     "vi": [
-     "Chất lượng giải trình tự quá thấp",
-     "Không có đường báo cáo đến được bác sĩ hay nhóm ứng phó cụm kịp thời để hành động",
-     "Giải trình tự quá ít chủng",
-     "Danh mục đột biến đã lỗi thời"
+     "Chất lượng giải trình tự quá thấp để dùng cho người bệnh",
+     "Kết quả không đến tay người cần hành động kịp thời",
+     "Số chủng được giải trình tự quá ít để lập báo cáo",
+     "Danh mục đột biến phòng xét nghiệm dùng đã lỗi thời"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Sequencing does not work there",
-     "Cluster membership is a weaker signal where incidence is high, so the transmission use is harder, while the drug-resistance use remains immediate",
-     "Resistance is rarer there",
-     "Data sharing is not possible"
+     "Sequencers do not run reliably in a hot and humid climate",
+     "Transmission signals are weaker; resistance use still holds",
+     "Resistance is rarer there, so sequencing has less to offer",
+     "The law in these countries forbids sharing bacterial data"
     ],
     "vi": [
-     "Vì giải trình tự không chạy được ở đó",
-     "Vì việc thuộc cùng một cụm là tín hiệu yếu hơn ở nơi tỷ lệ mắc cao, nên công dụng về lây truyền khó khai thác hơn, trong khi công dụng về kháng thuốc vẫn trực tiếp",
-     "Vì kháng thuốc hiếm hơn ở đó",
-     "Vì không thể chia sẻ dữ liệu"
+     "Máy giải trình tự không hoạt động ổn định ở khí hậu nóng ẩm",
+     "Tín hiệu lây truyền yếu hơn, còn lợi ích về kháng thuốc vẫn rõ",
+     "Kháng thuốc hiếm gặp hơn, nên giải trình tự ít có ích hơn",
+     "Luật ở các nước này không cho chia sẻ dữ liệu vi khuẩn"
     ]
    },
    "answer": 1,

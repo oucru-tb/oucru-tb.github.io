@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "No, which is why vaccine trials need clinical endpoints",
-     "Yes, the IGRA result",
-     "Yes, the IFN-gamma level",
-     "Yes, the tuberculin skin test size"
+     "No, so vaccine trials must count cases of disease",
+     "Yes, conversion of the IGRA result to positive",
+     "Yes, a high IFN-gamma concentration in the blood",
+     "Yes, the size of the tuberculin skin reaction"
     ],
     "vi": [
-     "Không, vì vậy thử nghiệm vắc-xin phải dùng tiêu chí lâm sàng",
-     "Có, kết quả IGRA",
-     "Có, nồng độ IFN-gamma",
-     "Có, kích thước phản ứng tuberculin"
+     "Chưa, nên thử nghiệm vắc-xin phải đếm ca bệnh",
+     "Có, là kết quả IGRA chuyển sang dương tính",
+     "Có, là nồng độ IFN-gamma cao trong máu",
+     "Có, là kích thước của phản ứng tuberculin"
     ]
    },
    "answer": 0,
@@ -61,15 +61,15 @@
    },
    "options": {
     "en": [
-     "A correlate of risk predicting progression to disease",
-     "A correlate of protection",
-     "A diagnostic test for drug resistance",
+     "A marker of the risk of progression to disease",
+     "A correlate of protection after vaccination",
+     "A diagnostic test for drug-resistant TB",
      "A measure of vaccine immunogenicity"
     ],
     "vi": [
-     "Chỉ dấu tương quan với nguy cơ, dự báo tiến triển thành bệnh",
-     "Chỉ dấu tương quan với bảo vệ",
-     "Xét nghiệm chẩn đoán kháng thuốc",
+     "Chỉ dấu nguy cơ tiến triển thành bệnh lao",
+     "Chỉ dấu tương quan với bảo vệ sau vắc-xin",
+     "Xét nghiệm chẩn đoán lao kháng thuốc",
      "Thước đo tính sinh miễn dịch của vắc-xin"
     ]
    },
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Immunogenicity is not efficacy",
-     "That IFN-gamma is irrelevant to TB control",
-     "That BCG should be abandoned",
-     "That vaccines cannot work in infants"
+     "Immunogenicity is not the same as efficacy",
+     "IFN-gamma has no role in the control of TB",
+     "BCG vaccination of newborns should be stopped",
+     "TB vaccines can never work in infants"
     ],
     "vi": [
-     "Tính sinh miễn dịch không phải hiệu lực",
-     "Rằng IFN-gamma không liên quan gì tới kiểm soát lao",
-     "Rằng nên bỏ BCG",
-     "Rằng vắc-xin không thể có tác dụng ở trẻ nhũ nhi"
+     "Tạo được miễn dịch chưa chắc đã có hiệu lực",
+     "IFN-gamma không liên quan tới kiểm soát lao",
+     "Nên ngừng tiêm BCG cho trẻ sơ sinh",
+     "Vắc-xin lao không thể có tác dụng ở trẻ nhỏ"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "It can target preventive treatment to those likely to progress",
-     "It licenses vaccines",
-     "It proves a vaccine works",
-     "It replaces culture"
+     "It shows who most needs preventive treatment",
+     "It is enough for regulators to license a vaccine",
+     "It proves directly that a vaccine works",
+     "It can replace culture in the diagnosis of TB"
     ],
     "vi": [
-     "Nó giúp nhắm điều trị dự phòng vào những người nhiều khả năng tiến triển",
-     "Nó dùng để cấp phép vắc-xin",
-     "Nó chứng minh một vắc-xin có hiệu quả",
-     "Nó thay thế nuôi cấy"
+     "Giúp chọn người cần điều trị dự phòng nhất",
+     "Đủ để cơ quan quản lý cấp phép cho vắc-xin",
+     "Chứng minh trực tiếp một vắc-xin có hiệu lực",
+     "Thay thế được nuôi cấy trong chẩn đoán lao"
     ]
    },
    "answer": 0,

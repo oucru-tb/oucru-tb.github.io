@@ -9,15 +9,15 @@
    },
    "options": {
     "en": [
-     "The patient has active TB",
-     "The isolate belongs to M. tuberculosis complex, including BCG",
-     "The isolate is drug-susceptible",
-     "The isolate is M. tuberculosis specifically, not M. bovis"
+     "The patient has active TB and needs treatment at once",
+     "The isolate is in the M. tuberculosis complex, maybe BCG",
+     "The isolate is susceptible to all the first-line drugs",
+     "The isolate is M. tuberculosis itself and not M. bovis"
     ],
     "vi": [
-     "Người bệnh mắc lao hoạt động",
-     "Chủng thuộc M. tuberculosis complex, kể cả BCG",
-     "Chủng nhạy cảm với thuốc",
+     "Người bệnh đang mắc lao hoạt động và cần điều trị ngay",
+     "Chủng thuộc M. tuberculosis complex, có thể là BCG",
+     "Chủng nhạy cảm với tất cả các thuốc lao hàng một",
      "Chủng đúng là M. tuberculosis, không phải M. bovis"
     ]
    },
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Heavy TB infection",
+     "Heavy TB infection with many bacilli",
      "A rapidly growing NTM, not MTBC",
-     "Contamination with yeast",
-     "A hypervirulent TB strain"
+     "Contamination of the medium with yeast",
+     "A TB strain of very high virulence"
     ],
     "vi": [
-     "Nhiễm lao nặng",
+     "Nhiễm lao nặng, nhiều vi khuẩn",
      "Một NTM mọc nhanh, không phải MTBC",
-     "Nhiễm nấm men",
-     "Một chủng lao độc lực cao"
+     "Môi trường bị nhiễm nấm men",
+     "Một chủng lao có độc lực rất cao"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is more transmissible",
+     "It spreads much more easily between people",
      "It is intrinsically resistant to pyrazinamide",
-     "It is always extrapulmonary",
+     "It always causes extrapulmonary disease",
      "It does not respond to rifampicin"
     ],
     "vi": [
-     "Nó lây mạnh hơn",
+     "Nó lây từ người sang người mạnh hơn",
      "Nó kháng pyrazinamide tự nhiên",
-     "Nó luôn là lao ngoài phổi",
-     "Nó không đáp ứng rifampicin"
+     "Nó luôn gây lao ngoài phổi",
+     "Nó không đáp ứng với rifampicin"
     ]
    },
    "answer": 1,
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Report NTM",
-     "Confirm with a molecular MTBC test, since mpt64 mutations cause false negatives",
-     "Repeat the culture only",
-     "Treat as NTM empirically"
+     "Report NTM, as a negative MPT64 excludes MTBC",
+     "Confirm by molecular test, as it may be falsely negative",
+     "Repeat the culture only, and wait for its MPT64 result",
+     "Treat as NTM empirically, then reassess the patient"
     ],
     "vi": [
-     "Báo cáo là NTM",
-     "Khẳng định bằng test phân tử MTBC, vì đột biến mpt64 gây âm tính giả",
-     "Chỉ cấy lại",
-     "Điều trị như NTM theo kinh nghiệm"
+     "Báo cáo là NTM, vì MPT64 âm tính loại trừ MTBC",
+     "Khẳng định bằng test phân tử, vì có thể âm tính giả",
+     "Chỉ cấy lại và chờ kết quả MPT64 của lần sau",
+     "Điều trị như NTM theo kinh nghiệm rồi đánh giá lại"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "False-negative MPT64 from mpt64 mutations or deletions is a recognised pitfall.",
-    "vi": "âm tính giả MPT64 do đột biến hoặc mất đoạn mpt64 là một cạm bẫy đã được ghi nhận."
+    "en": "False-negative MPT64 from mpt64 mutations or deletions is a recognised pitfall. The false negative comes from mutations in mpt64.",
+    "vi": "âm tính giả MPT64 do đột biến hoặc mất đoạn mpt64 là một cạm bẫy đã được ghi nhận. Âm tính giả là do đột biến mpt64."
    }
   },
   {
@@ -113,22 +113,22 @@
    },
    "options": {
     "en": [
-     "Start NTM treatment",
-     "Do not treat on this alone; NTM disease needs clinical, radiological and microbiological criteria",
-     "Start TB treatment",
-     "Report as TB"
+     "Start NTM treatment now, as M. avium is always a pathogen",
+     "Do not treat yet, as the criteria for NTM disease are not met",
+     "Start TB treatment while waiting for repeat identification",
+     "Report as TB, as all mycobacteria have to be notified"
     ],
     "vi": [
-     "Bắt đầu điều trị NTM",
-     "Không điều trị chỉ dựa vào đó; bệnh do NTM cần đủ tiêu chuẩn lâm sàng, hình ảnh và vi sinh",
-     "Bắt đầu điều trị lao",
-     "Báo cáo là lao"
+     "Bắt đầu điều trị NTM ngay, vì M. avium luôn gây bệnh",
+     "Chưa điều trị, vì chưa đủ tiêu chuẩn chẩn đoán bệnh NTM",
+     "Bắt đầu điều trị lao trong khi chờ kết quả định danh lại",
+     "Báo cáo là lao, vì mọi mycobacteria đều phải thông báo"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "NTM are environmental organisms. One isolate without compatible illness is usually colonisation or contamination.",
-    "vi": "NTM là vi khuẩn môi trường. Một chủng phân lập không kèm bệnh cảnh phù hợp thường là cư trú hoặc nhiễm bẩn."
+    "en": "NTM are environmental organisms. One isolate without compatible illness is usually colonisation or contamination. The criteria are clinical, radiological and microbiological.",
+    "vi": "NTM là vi khuẩn môi trường. Một chủng phân lập không kèm bệnh cảnh phù hợp thường là cư trú hoặc nhiễm bẩn. Tiêu chuẩn gồm lâm sàng, hình ảnh và vi sinh."
    }
   }
  ]

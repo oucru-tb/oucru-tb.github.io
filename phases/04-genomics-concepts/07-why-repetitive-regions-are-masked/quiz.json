@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "They have no function",
-     "They are repetitive and GC-rich, so short reads cannot be placed uniquely",
-     "They are not present in all strains",
-     "They are too short"
+     "They have no function, so there is no need to analyse them",
+     "They are repetitive, so short reads cannot be placed uniquely",
+     "They exist only in lineage 4, so strains cannot be compared",
+     "They are too short compared with the length of a short read"
     ],
     "vi": [
-     "Chúng không có chức năng",
-     "Chúng lặp nhiều và giàu GC, nên short read không đặt được vào một vị trí duy nhất",
-     "Chúng không có ở mọi chủng",
-     "Chúng quá ngắn"
+     "Chúng không có chức năng nên không cần phân tích",
+     "Chúng lặp nhiều nên short read không map được duy nhất",
+     "Chúng chỉ có ở lineage 4 nên không so sánh được",
+     "Chúng quá ngắn so với chiều dài của một short read"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Whether the isolates were mixed up",
-     "Whether the masked-region lists and mapping-quality thresholds match",
-     "Whether the patients were related",
-     "Whether the lineages differ"
+     "Whether the two isolates were swapped during shipping",
+     "Whether masked regions and mapping thresholds match",
+     "Whether the two patients are related to each other",
+     "Whether the two isolates belong to different lineages"
     ],
     "vi": [
-     "Hai chủng có bị tráo không",
-     "Danh sách vùng che và ngưỡng chất lượng gióng có khớp nhau không",
-     "Hai người bệnh có quan hệ gì không",
-     "Lineage có khác nhau không"
+     "Hai chủng có bị tráo nhãn khi gửi mẫu hay không",
+     "Vùng che và ngưỡng chất lượng map có giống nhau không",
+     "Hai người bệnh có quan hệ họ hàng với nhau không",
+     "Hai chủng có thuộc hai lineage khác nhau hay không"
     ]
    },
    "answer": 1,
@@ -88,15 +88,15 @@
    "options": {
     "en": [
      "Mask as much as possible",
-     "Mask minimally",
-     "Mask only PE/PPE",
-     "Masking does not matter for discovery"
+     "Mask as little as possible",
+     "Mask only the PE/PPE genes",
+     "Mask all resistance genes"
     ],
     "vi": [
      "Che càng nhiều càng tốt",
-     "Che tối thiểu",
-     "Chỉ che PE/PPE",
-     "Che vùng không quan trọng với nghiên cứu khám phá"
+     "Che ở mức tối thiểu",
+     "Chỉ che các gene PE/PPE",
+     "Che mọi gene kháng thuốc"
     ]
    },
    "answer": 1,

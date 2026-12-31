@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "The regimens do not work",
-     "Recent phase 3 trials were more explanatory, making results hard to interpret for a real-world context",
-     "WHO does not review new drugs",
-     "The drugs are unavailable"
+     "The new regimens do not work in the real world",
+     "Trial results are hard to apply in practice",
+     "WHO does not review new TB drugs each year",
+     "The drugs are unavailable where TB is common"
     ],
     "vi": [
-     "Vì các phác đồ không có hiệu quả",
-     "Vì các thử nghiệm giai đoạn 3 gần đây nghiêng về kiểu giải thích, khiến kết quả khó diễn giải cho bối cảnh thực tế",
-     "Vì WHO không xem xét thuốc mới",
-     "Vì không có sẵn thuốc"
+     "Vì các phác đồ mới không có hiệu quả ngoài thực tế",
+     "Vì kết quả thử nghiệm khó áp vào bối cảnh thực tế",
+     "Vì WHO không xem xét các thuốc lao mới hằng năm",
+     "Vì thuốc mới không có sẵn ở các nước có nhiều lao"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "This produced a disconnect between trial results and programme implementation.",
-    "vi": "Điều này tạo ra khoảng cách giữa kết quả thử nghiệm và cách chương trình triển khai."
+    "en": "This produced a disconnect between trial results and programme implementation. Recent phase 3 trials were more explanatory in design.",
+    "vi": "Điều này tạo ra khoảng cách giữa kết quả thử nghiệm và cách chương trình triển khai. Các thử nghiệm giai đoạn 3 gần đây nghiêng về kiểu giải thích."
    }
   },
   {
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "None; pragmatism removes requirements",
-     "Appropriate standards for participant safety, laboratory quality and data reliability must be kept",
-     "It must use narrow eligibility",
-     "It must avoid cluster randomisation"
+     "None, as pragmatism removes the requirements",
+     "Standards for safety and data must be kept",
+     "Eligibility must be narrow for uniform data",
+     "Cluster randomisation must always be avoided"
     ],
     "vi": [
-     "Không có; tính thực dụng loại bỏ các yêu cầu",
-     "Vẫn phải giữ các chuẩn phù hợp về an toàn cho người tham gia, chất lượng xét nghiệm và độ tin cậy của số liệu",
-     "Phải dùng tiêu chuẩn chọn hẹp",
-     "Phải tránh phân nhóm theo cụm"
+     "Không có, vì tính thực dụng loại bỏ mọi yêu cầu",
+     "Vẫn phải giữ chuẩn về an toàn và chất lượng số liệu",
+     "Phải dùng tiêu chuẩn chọn hẹp để số liệu đồng nhất",
+     "Phải tránh phân nhóm theo cụm trong mọi trường hợp"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "A trial with unreliable laboratory results answers neither question.",
-    "vi": "Một thử nghiệm có kết quả xét nghiệm không đáng tin cậy thì không trả lời được câu hỏi nào."
+    "en": "A trial with unreliable laboratory results answers neither question. Laboratory quality must also be maintained.",
+    "vi": "Một thử nghiệm có kết quả xét nghiệm không đáng tin cậy thì không trả lời được câu hỏi nào. Chất lượng xét nghiệm cũng phải được bảo đảm."
    }
   },
   {
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Always, as it is simpler",
-     "When the intervention changes how a facility or community works and contamination between arms would otherwise be unavoidable",
-     "Only for drug regimens",
-     "When the sample is small"
+     "Always, as it is simpler and needs fewer people",
+     "When it acts on a whole facility or community",
+     "Only when drug regimens are being compared",
+     "When the sample is small and cannot be enlarged"
     ],
     "vi": [
-     "Luôn luôn, vì đơn giản hơn",
-     "Khi can thiệp thay đổi cách một cơ sở hoặc cộng đồng vận hành và không tránh được ảnh hưởng lẫn nhau giữa các nhánh",
-     "Chỉ với phác đồ thuốc",
-     "Khi cỡ mẫu nhỏ"
+     "Luôn luôn, vì đơn giản và cần ít người tham gia hơn",
+     "Khi can thiệp tác động lên cả cơ sở hay cộng đồng",
+     "Chỉ khi so sánh các phác đồ thuốc với nhau",
+     "Khi cỡ mẫu nhỏ và không tuyển thêm được người"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The community-wide active case finding trial of lesson 14-04 is a cluster design for this reason.",
-    "vi": "Thử nghiệm phát hiện ca bệnh chủ động toàn cộng đồng ở bài 14-04 dùng thiết kế theo cụm chính vì lý do này."
+    "en": "The community-wide active case finding trial of lesson 14-04 is a cluster design for this reason. Contamination between arms would otherwise be unavoidable.",
+    "vi": "Thử nghiệm phát hiện ca bệnh chủ động toàn cộng đồng ở bài 14-04 dùng thiết kế theo cụm chính vì lý do này. Khi đó khó tránh được ảnh hưởng lẫn nhau giữa các nhánh."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Doctors prefer long regimens",
-     "There is no effective way to stratify patients, so everyone receives a duration set for the hardest to treat",
-     "Drugs are cheap",
-     "Guidelines require it for safety"
+     "Doctors prefer long regimens to be on the safe side",
+     "Without stratification, the hardest cases set the length",
+     "Drugs are cheap, so longer treatment costs little",
+     "Most patients have very severe disease when they present"
     ],
     "vi": [
-     "Vì bác sĩ thích phác đồ dài",
-     "Vì chưa có cách phân tầng người bệnh hiệu quả, nên mọi người đều nhận thời gian điều trị đặt theo nhóm khó điều trị nhất",
-     "Vì thuốc rẻ",
-     "Vì hướng dẫn yêu cầu như vậy để bảo đảm an toàn"
+     "Vì bác sĩ thích dùng phác đồ dài cho chắc chắn",
+     "Vì chưa phân tầng được, nên áp dụng theo ca khó nhất",
+     "Vì thuốc rẻ nên kéo dài thêm không tốn kém gì",
+     "Vì phần lớn người bệnh có bệnh rất nặng khi đến khám"
     ]
    },
    "answer": 1,

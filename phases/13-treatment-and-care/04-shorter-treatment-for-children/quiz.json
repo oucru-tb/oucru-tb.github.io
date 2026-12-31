@@ -9,22 +9,22 @@
    },
    "options": {
     "en": [
-     "A child with smear-negative hilar lymphadenopathy, well nourished",
-     "A child with a cavitary right upper lobe lesion",
-     "A child with TB meningitis",
-     "A child with miliary TB"
+     "A child with smear-negative hilar nodes",
+     "A child with an upper lobe cavity",
+     "A child with early TB meningitis",
+     "A child with miliary TB who eats well"
     ],
     "vi": [
-     "Trẻ có hạch rốn phổi, AFB âm tính, dinh dưỡng tốt",
-     "Trẻ có tổn thương hang thùy trên phải",
-     "Trẻ bị Lao màng não",
-     "Trẻ bị lao kê"
+     "Trẻ có hạch rốn phổi, AFB âm tính",
+     "Trẻ có tổn thương hang ở thùy trên",
+     "Trẻ bị lao màng não giai đoạn sớm",
+     "Trẻ bị lao kê nhưng còn ăn uống tốt"
     ]
    },
    "answer": 0,
    "explain": {
-    "en": "Non-severe means limited, non-cavitary, smear-negative disease without severe malnutrition.",
-    "vi": "Không nặng nghĩa là tổn thương giới hạn, không hang, AFB âm tính, không suy dinh dưỡng nặng."
+    "en": "Non-severe means limited, non-cavitary, smear-negative disease without severe malnutrition. The child must also be well nourished.",
+    "vi": "Không nặng nghĩa là tổn thương giới hạn, không hang, AFB âm tính, không suy dinh dưỡng nặng. Trẻ cũng phải có dinh dưỡng tốt."
    }
   },
   {
@@ -62,15 +62,15 @@
    "options": {
     "en": [
      "Children metabolise TB drugs faster than adults",
-     "Treatment duration should follow bacterial burden, not the diagnostic label",
-     "Four months is enough for all forms of TB",
-     "Paediatric formulations improve efficacy"
+     "Duration should follow the bacterial burden",
+     "Four months is enough for every form of TB",
+     "Paediatric formulations make drugs work better"
     ],
     "vi": [
      "Trẻ em chuyển hóa thuốc lao nhanh hơn người lớn",
-     "Thời gian điều trị nên theo tải lượng vi khuẩn, chứ không theo nhãn chẩn đoán",
-     "Bốn tháng là đủ cho mọi thể lao",
-     "Dạng bào chế cho trẻ làm tăng hiệu lực"
+     "Thời gian điều trị nên theo tải lượng vi khuẩn",
+     "Bốn tháng là đủ cho mọi thể lao ở mọi lứa tuổi",
+     "Dạng bào chế cho trẻ làm tăng hiệu lực của thuốc"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Children's samples are always contaminated",
-     "Respiratory samples are hard to obtain and the bacillary load is low",
-     "Xpert does not work in children",
-     "Culture is not recommended under 16"
+     "Samples from children are always contaminated",
+     "Samples are hard to get and hold few bacilli",
+     "Xpert does not work in children under 16",
+     "Culture is not recommended for children"
     ],
     "vi": [
-     "Bệnh phẩm của trẻ luôn bị tạp nhiễm",
-     "Bệnh phẩm hô hấp khó lấy và tải lượng vi khuẩn thấp",
-     "Xpert không dùng được cho trẻ",
-     "Không khuyến cáo nuôi cấy dưới 16 tuổi"
+     "Bệnh phẩm của trẻ luôn bị nhiễm vi khuẩn tạp",
+     "Khó lấy bệnh phẩm và có rất ít vi khuẩn",
+     "Xpert không dùng được cho trẻ dưới 16 tuổi",
+     "Nuôi cấy không được khuyến cáo ở trẻ em"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "The child's weight band only",
-     "The source case's drug susceptibility result",
-     "The child's IGRA",
-     "Nothing further is needed"
+     "The child's weight band and height",
+     "The source case's susceptibility result",
+     "The child's IGRA or tuberculin result",
+     "The record of BCG vaccination at birth"
     ],
     "vi": [
-     "Chỉ dải cân nặng của trẻ",
+     "Dải cân nặng và chiều cao của trẻ",
      "Kết quả kháng sinh đồ của nguồn lây",
-     "IGRA của trẻ",
-     "Không cần gì thêm"
+     "Kết quả IGRA hoặc tuberculin của trẻ",
+     "Tiền sử tiêm BCG lúc mới sinh"
     ]
    },
    "answer": 1,

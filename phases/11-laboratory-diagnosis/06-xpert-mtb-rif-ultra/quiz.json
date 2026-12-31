@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Rifampicin resistant",
+     "MTB detected, rifampicin resistant",
      "MTB detected at the lowest level",
-     "Test failure",
-     "NTM detected"
+     "Test failure, to be repeated",
+     "NTM detected at a very low level"
     ],
     "vi": [
-     "Kháng rifampicin",
+     "Phát hiện MTB, kháng rifampicin",
      "Phát hiện MTB ở mức thấp nhất",
-     "Xét nghiệm hỏng",
-     "Phát hiện NTM"
+     "Xét nghiệm hỏng, cần làm lại",
+     "Phát hiện NTM ở mức rất thấp"
     ]
    },
    "answer": 1,
@@ -61,15 +61,15 @@
    },
    "options": {
     "en": [
-     "It is too slow",
-     "It detects DNA from dead bacilli as well as living ones",
-     "It only works on children",
-     "It cannot detect rifampicin resistance"
+     "It is too slow compared with smear and culture",
+     "It also detects DNA from bacilli that are dead",
+     "It has been validated only for use in children",
+     "It is unable to detect rifampicin resistance"
     ],
     "vi": [
-     "Xét nghiệm quá chậm",
-     "Xét nghiệm phát hiện ADN của cả vi khuẩn sống và vi khuẩn đã chết",
-     "Xét nghiệm chỉ dùng cho trẻ em",
+     "Xét nghiệm quá chậm so với soi đờm và nuôi cấy",
+     "Xét nghiệm phát hiện cả ADN của vi khuẩn chết",
+     "Xét nghiệm chỉ được thẩm định để dùng cho trẻ em",
      "Xét nghiệm không phát hiện được kháng rifampicin"
     ]
    },
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Ignored",
+     "Ignored, as the child may have had TB before",
      "Treated as bacteriologically confirmed TB",
-     "Repeated three times before any action",
-     "Reported as NTM"
+     "Repeated three times before any action is taken",
+     "Reported as NTM and referred to a chest clinic"
     ],
     "vi": [
-     "Bỏ qua",
+     "Bỏ qua, vì trẻ có thể đã từng mắc lao",
      "Xử trí như lao có bằng chứng vi khuẩn học",
-     "Làm lại ba lần trước khi hành động",
-     "Báo cáo là NTM"
+     "Làm lại ba lần trước khi có hành động nào",
+     "Báo cáo là NTM và chuyển chuyên khoa hô hấp"
     ]
    },
    "answer": 1,

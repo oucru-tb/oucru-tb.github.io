@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "For routine resistance reporting",
-     "As diagnostic rescue when first-line tests are negative, discordant or low-yield, or when mixed infection is suspected",
-     "For cluster analysis",
-     "For confirming rifampicin resistance"
+     "When routine resistance results are needed for every case",
+     "When first tests are negative or discordant, or infection is mixed",
+     "When strains from a local transmission cluster must be compared",
+     "When rifampicin resistance on Xpert has to be confirmed again"
     ],
     "vi": [
-     "Để trả kết quả kháng thuốc thường quy",
-     "Để gỡ bí chẩn đoán khi xét nghiệm hàng đầu âm tính, bất đồng, hiệu suất thấp, hoặc khi nghi đồng nhiễm",
-     "Để phân tích cụm",
-     "Để khẳng định kháng rifampicin"
+     "Khi cần trả kết quả kháng thuốc thường quy cho mọi ca",
+     "Khi xét nghiệm hàng đầu âm tính, bất đồng hoặc nghi đồng nhiễm",
+     "Khi cần so sánh các chủng trong một cụm lây truyền tại chỗ",
+     "Khi cần khẳng định kháng rifampicin sau một kết quả Xpert"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "A negative result excludes TB",
-     "A negative result does not exclude TB in a patient with a convincing clinical picture",
-     "The test should not be used",
-     "Specificity is the problem"
+     "A negative result is enough to rule out TB and stop other tests",
+     "A negative result does not exclude TB if suspicion is high",
+     "The test should be avoided, as positive results are often wrong",
+     "Specificity is low, so the positive threshold must be raised"
     ],
     "vi": [
-     "Kết quả âm tính loại trừ được lao",
-     "Kết quả âm tính không loại trừ được lao ở người bệnh có bệnh cảnh lâm sàng thuyết phục",
-     "Không nên dùng xét nghiệm này",
-     "Vấn đề nằm ở độ đặc hiệu"
+     "Kết quả âm tính đủ để loại trừ lao và ngừng mọi xét nghiệm khác",
+     "Kết quả âm tính không loại trừ được lao khi lâm sàng nghi ngờ",
+     "Không nên dùng xét nghiệm này, vì kết quả dương thường sai",
+     "Xét nghiệm có độ đặc hiệu thấp, nên cần nâng ngưỡng dương tính"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Read length",
-     "Human DNA background swamping the mycobacterial signal",
-     "Cost of the flow cell",
-     "Lack of a mutation catalogue"
+     "Reads too short to identify a species",
+     "Human DNA swamping the TB signal",
+     "The high price of each flow cell",
+     "The lack of any mutation catalogue"
     ],
     "vi": [
-     "Chiều dài đoạn đọc",
-     "Nền DNA người lấn át tín hiệu của vi khuẩn lao",
-     "Giá ô chạy",
-     "Thiếu danh mục đột biến"
+     "Đoạn đọc quá ngắn để nhận ra loài",
+     "DNA người lấn át tín hiệu vi khuẩn",
+     "Giá ô chạy cao hơn máy đọc ngắn",
+     "Chưa có danh mục đột biến kháng thuốc"
     ]
    },
    "answer": 1,

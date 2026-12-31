@@ -34,7 +34,7 @@ Chuyên gia tin sinh học, nhà vi sinh và bác sĩ lâm sàng bắt đầu t�
 Hãy thử từng thành phần tương tác dưới đây. Chúng xuất hiện xuyên suốt kho tài liệu.
 
 ```quiz
-[{"q": "Đây là một câu hỏi trắc nghiệm. Mỗi bài có những phiên bản ngôn ngữ nào?", "options": ["Chỉ tiếng Anh", "Tiếng Anh và tiếng Việt", "Chỉ tiếng Việt"], "answer": 1, "explain": "Chuyển ngôn ngữ bằng nút EN / VI ở góc trên bên phải."}]
+[{"q": "Đây là một câu hỏi trắc nghiệm. Mỗi bài có những phiên bản ngôn ngữ nào?", "options": ["Bản tiếng Anh là chính", "Tiếng Anh và tiếng Việt", "Chỉ có bản tiếng Việt"], "answer": 1, "explain": "Chuyển ngôn ngữ bằng nút EN / VI ở góc trên bên phải."}]
 ```
 
 ```order

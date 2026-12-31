@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "How well the read matches at its chosen position",
-     "Confidence that the chosen position is the right one",
-     "The read's raw sequencing quality",
-     "The depth of coverage"
+     "How well the read matches at its position",
+     "Confidence that the chosen position is right",
+     "The raw sequencing quality of each base",
+     "The number of reads covering the position"
     ],
     "vi": [
-     "Read khớp tốt đến đâu tại vị trí đã chọn",
-     "Mức tin cậy rằng vị trí đã chọn là vị trí đúng",
-     "Chất lượng giải trình tự thô của read",
-     "Độ sâu bao phủ"
+     "Mức độ khớp của read tại vị trí đã chọn",
+     "Mức tin cậy rằng vị trí đã chọn là đúng",
+     "Chất lượng giải trình tự thô của từng base",
+     "Số read bao phủ lên vị trí đã chọn"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "Assembly is impossible for bacteria",
-     "Mapping gives every sample the same coordinates, so catalogues and SNP distances work",
-     "Assembly needs long reads only",
-     "Mapping is more accurate in repeats"
+     "Bacterial genomes are too complex to be assembled",
+     "Mapping gives all samples one shared coordinate system",
+     "Assembly works only if the laboratory has long reads",
+     "Mapping reads repeat regions far better than assembly"
     ],
     "vi": [
-     "Không thể lắp ráp bộ gen vi khuẩn",
-     "Mapping cho mọi mẫu cùng hệ tọa độ, nên danh mục đột biến và Khoảng cách SNP (SNP distance) mới dùng được",
-     "Assembly chỉ cần long read",
-     "Mapping chính xác hơn ở vùng lặp"
+     "Bộ gen vi khuẩn quá phức tạp nên không thể lắp ráp được",
+     "Mapping cho mọi mẫu chung một hệ tọa độ để so sánh",
+     "Assembly chỉ làm được khi phòng xét nghiệm có long read",
+     "Mapping đọc các vùng lặp chính xác hơn hẳn assembly"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Shared coordinates are the decisive advantage: position 761,155 means the same thing in every sample, which is what makes a shared mutation catalogue possible.",
-    "vi": "Hệ tọa độ dùng chung là ưu thế quyết định: vị trí 761.155 mang cùng ý nghĩa ở mọi mẫu, và đó là điều làm cho danh mục đột biến dùng chung trở nên khả thi."
+    "en": "Shared coordinates are the decisive advantage: position 761,155 means the same thing in every sample, which is what makes a shared mutation catalogue possible. Shared coordinates are what make mutation catalogues and SNP distances usable.",
+    "vi": "Hệ tọa độ dùng chung là ưu thế quyết định: vị trí 761.155 mang cùng ý nghĩa ở mọi mẫu, và đó là điều làm cho danh mục đột biến dùng chung trở nên khả thi. Nhờ có chung tọa độ, danh mục đột biến và khoảng cách SNP mới dùng được."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The reference genome is wrong",
-     "Variant-carrying reads align less well, so variants are slightly under-called",
-     "The reference is too long",
-     "Lineage 4 is over-represented in databases"
+     "The reference contains errors, so all coordinates shift",
+     "Variant reads map less well, so variants are under-called",
+     "The reference is too long, so reads map in many places",
+     "Lineage 4 makes up too many of the samples in databases"
     ],
     "vi": [
-     "Bộ gen tham chiếu bị sai",
-     "Read mang biến thể gióng kém hơn, nên biến thể bị gọi thiếu một chút",
-     "Bộ gen tham chiếu quá dài",
-     "Lineage 4 chiếm quá nhiều trong cơ sở dữ liệu"
+     "Bộ gen tham chiếu chứa lỗi nên mọi tọa độ đều bị lệch",
+     "Read mang biến thể khó map hơn nên biến thể bị gọi thiếu",
+     "Bộ gen tham chiếu quá dài nên read map vào nhiều chỗ",
+     "Lineage 4 chiếm quá nhiều mẫu trong cơ sở dữ liệu"
     ]
    },
    "answer": 1,
@@ -88,15 +88,15 @@
    "options": {
     "en": [
      "Recall 85.8% to 70.2%, precision 99.1% to 99.6%",
-     "Recall rose and precision fell",
-     "Both rose",
-     "Neither changed"
+     "Recall 70.2% to 85.8%, precision 99.6% to 99.1%",
+     "Recall 70.2% to 85.8%, precision 99.1% to 99.6%",
+     "Recall stayed at 85.8% and precision at 99.1%"
     ],
     "vi": [
      "Độ nhạy từ 85,8% xuống 70,2%, độ chính xác từ 99,1% lên 99,6%",
-     "Độ nhạy tăng và độ chính xác giảm",
-     "Cả hai cùng tăng",
-     "Không thay đổi gì"
+     "Độ nhạy từ 70,2% lên 85,8%, độ chính xác từ 99,6% xuống 99,1%",
+     "Độ nhạy từ 70,2% lên 85,8%, độ chính xác từ 99,1% lên 99,6%",
+     "Độ nhạy giữ ở mức 85,8% và độ chính xác giữ ở mức 99,1%"
     ]
    },
    "answer": 0,

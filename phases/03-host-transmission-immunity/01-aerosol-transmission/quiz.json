@@ -35,15 +35,15 @@
    },
    "options": {
     "en": [
-     "Sharing a bedroom",
-     "Sharing dishes",
-     "Talking face to face in a closed room",
+     "Sharing a bedroom with a patient",
+     "Sharing dishes with a patient",
+     "Talking at length in a closed room",
      "Sitting in a crowded waiting room"
     ],
     "vi": [
-     "Ngủ chung phòng",
-     "Dùng chung bát đĩa",
-     "Nói chuyện trực tiếp trong phòng kín",
+     "Ngủ chung phòng với người bệnh",
+     "Dùng chung bát đĩa với người bệnh",
+     "Nói chuyện lâu trong phòng kín",
      "Ngồi trong phòng chờ đông người"
     ]
    },
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Surgical mask",
-     "N95/FFP2 respirator plus ventilation",
-     "Gloves",
-     "Hand washing only"
+     "Surgical mask and an open window",
+     "N95/FFP2 respirator and ventilation",
+     "Disposable gloves and a gown",
+     "Hand washing and surface cleaning"
     ],
     "vi": [
-     "Khẩu trang y tế",
-     "Khẩu trang N95/FFP2 cộng thông khí",
-     "Găng tay",
-     "Chỉ rửa tay"
+     "Khẩu trang y tế và mở cửa sổ",
+     "Khẩu trang N95/FFP2 và thông khí",
+     "Găng tay và áo choàng dùng một lần",
+     "Rửa tay và sát khuẩn bề mặt"
     ]
    },
    "answer": 1,

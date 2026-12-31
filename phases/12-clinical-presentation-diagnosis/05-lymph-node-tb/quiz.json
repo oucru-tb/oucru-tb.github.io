@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Histology only",
-     "Microbiology only",
-     "Split between microbiology and histology",
+     "Histology only, in formalin",
+     "Microbiology only, in saline",
+     "Both microbiology and histology",
      "Neither; treat empirically"
     ],
     "vi": [
-     "Chỉ giải phẫu bệnh",
-     "Chỉ vi sinh",
-     "Chia cho cả vi sinh và giải phẫu bệnh",
-     "Không gửi đâu cả; điều trị theo kinh nghiệm"
+     "Chỉ giải phẫu bệnh, trong formalin",
+     "Chỉ vi sinh, trong nước muối sinh lý",
+     "Chia cho vi sinh và giải phẫu bệnh",
+     "Không gửi; điều trị theo kinh nghiệm"
     ]
    },
    "answer": 2,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "They are present in almost everyone",
+     "Almost everyone has fever and weight loss",
      "Fewer than half have fever or weight loss",
-     "They rule out TB if absent",
-     "They only occur with HIV"
+     "If they are absent, TB is ruled out",
+     "They occur only in people with HIV"
     ],
     "vi": [
-     "Hầu như ai cũng có",
+     "Hầu như ai cũng có sốt và sụt cân",
      "Chưa tới một nửa có sốt hay sụt cân",
-     "Không có chúng thì loại trừ lao",
-     "Chỉ xuất hiện khi có HIV"
+     "Nếu không có thì loại trừ được lao",
+     "Chỉ xuất hiện ở người nhiễm HIV"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It dissolves",
-     "It can no longer be cultured, so there is no susceptibility result",
-     "Granulomas disappear",
-     "It becomes infectious"
+     "The tissue dissolves and cannot be cut",
+     "Culture and susceptibility tests are impossible",
+     "Granulomas disappear, so histology is useless",
+     "The sample becomes more infectious to staff"
     ],
     "vi": [
-     "Mẫu bị tan",
-     "Không còn nuôi cấy được nên không có kháng sinh đồ",
-     "U hạt biến mất",
-     "Mẫu dễ lây hơn"
+     "Mẫu bị tan nên không cắt được tiêu bản",
+     "Không còn nuôi cấy và làm kháng sinh đồ được",
+     "U hạt biến mất nên không đọc được mô bệnh học",
+     "Mẫu dễ lây hơn cho nhân viên phòng xét nghiệm"
     ]
    },
    "answer": 1,

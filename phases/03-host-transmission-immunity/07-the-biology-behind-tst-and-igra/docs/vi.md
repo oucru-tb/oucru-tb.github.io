@@ -104,7 +104,7 @@ Kết luận của nhóm tác giả rõ ràng: ở người cao tuổi, giá tr�
 ```quiz
 [
  {"q": "IGRA dùng kháng nguyên nào?", "options": ["PPD", "ESAT-6 và CFP-10", "Lipoarabinomannan", "Acid mycolic"], "answer": 1, "explain": "ESAT-6 và CFP-10 được mã hóa ở vùng RD1."},
- {"q": "IGRA âm tính ở người ho, sốt và có hang trên X-quang nghĩa là…", "options": ["Loại trừ lao", "Vẫn có khả năng cao là lao; xét nghiệm đờm", "Người bệnh bị NTM", "BCG đã có tác dụng"], "answer": 1, "explain": "IGRA không phải xét nghiệm chẩn đoán lao hoạt động."}
+ {"q": "IGRA âm tính ở người ho, sốt và có hang trên X-quang nghĩa là…", "options": ["Đã loại trừ được bệnh lao", "Vẫn nghi lao; cần xét nghiệm đờm", "Người bệnh mắc NTM chứ không phải lao", "BCG đã bảo vệ được người bệnh"], "answer": 1, "explain": "IGRA không phải xét nghiệm chẩn đoán lao hoạt động."}
 ]
 ```
 

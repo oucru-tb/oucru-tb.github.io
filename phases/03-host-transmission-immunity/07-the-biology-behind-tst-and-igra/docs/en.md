@@ -104,7 +104,7 @@ The authors' conclusion is clear: in elderly people, quantitative IGRA values al
 ```quiz
 [
  {"q": "Which antigens does an IGRA use?", "options": ["PPD", "ESAT-6 and CFP-10", "Lipoarabinomannan", "Mycolic acids"], "answer": 1, "explain": "ESAT-6 and CFP-10 are encoded in RD1."},
- {"q": "A negative IGRA in a patient with cough, fever and a cavity on X-ray means…", "options": ["TB is excluded", "TB is still likely; test sputum", "The patient has NTM", "BCG has worked"], "answer": 1, "explain": "IGRA is not a diagnostic test for active TB."}
+ {"q": "A negative IGRA in a patient with cough, fever and a cavity on X-ray means…", "options": ["TB has been ruled out", "TB is still likely; test sputum", "The patient has NTM, not TB", "BCG has protected the patient"], "answer": 1, "explain": "IGRA is not a diagnostic test for active TB."}
 ]
 ```
 

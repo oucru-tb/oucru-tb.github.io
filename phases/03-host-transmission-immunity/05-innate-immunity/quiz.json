@@ -10,15 +10,15 @@
    "options": {
     "en": [
      "Alveolar macrophage",
-     "B cell",
-     "Eosinophil",
-     "Platelet"
+     "B lymphocyte",
+     "Blood eosinophil",
+     "Circulating platelet"
     ],
     "vi": [
      "Đại thực bào phế nang",
-     "Tế bào B",
+     "Tế bào lympho B",
      "Bạch cầu ái toan",
-     "Tiểu cầu"
+     "Tiểu cầu trong máu"
     ]
    },
    "answer": 0,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Form spores",
-     "Damage the phagosome membrane and reach the cytosol",
-     "Resist isoniazid",
-     "Grow faster in culture"
+     "Form spores that survive in the phagosome",
+     "Damage the phagosome and reach the cytosol",
+     "Break down isoniazid before it reaches its target",
+     "Grow faster in standard culture media"
     ],
     "vi": [
-     "Tạo bào tử",
-     "Làm tổn thương màng phagosome và vào bào tương",
-     "Kháng isoniazid",
-     "Mọc nhanh hơn trong môi trường cấy"
+     "Tạo bào tử để sống sót ngoài phagosome",
+     "Làm hỏng màng phagosome để vào bào tương",
+     "Phân hủy isoniazid trước khi thuốc tới đích",
+     "Mọc nhanh hơn trong môi trường nuôi cấy"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "No antigen is made",
-     "Infected dendritic cells move slowly to the lymph node",
-     "T cells cannot see mycobacteria",
-     "BCG blocks it"
+     "The bacilli make no antigen for the first few weeks",
+     "Infected dendritic cells reach the node slowly",
+     "T cells cannot recognise the antigens of mycobacteria",
+     "BCG given in infancy has used up the T cells"
     ],
     "vi": [
-     "Không có kháng nguyên",
-     "Tế bào đuôi gai bị nhiễm di chuyển chậm đến hạch",
-     "Tế bào T không nhận biết vi khuẩn lao",
-     "BCG ngăn chặn"
+     "Vi khuẩn không tạo ra kháng nguyên trong những tuần đầu",
+     "Tế bào đuôi gai mang vi khuẩn đến hạch chậm",
+     "Tế bào T không nhận biết được kháng nguyên của vi khuẩn lao",
+     "BCG tiêm lúc nhỏ đã dùng hết các tế bào T sẵn có"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "More is always better",
-     "Less is always better",
-     "Balance matters: too little or too much both harm",
-     "It plays no role"
+     "More is always better, because it kills bacteria",
+     "Less is always better, because it destroys lung",
+     "Balance matters: too little or too much harms",
+     "It plays no part in the outcome of TB"
     ],
     "vi": [
-     "Càng nhiều càng tốt",
-     "Càng ít càng tốt",
-     "Cân bằng là quan trọng: quá ít hay quá nhiều đều có hại",
-     "Không có vai trò"
+     "Càng nhiều càng tốt, vì viêm giết vi khuẩn",
+     "Càng ít càng tốt, vì viêm phá hủy phổi",
+     "Cần cân bằng: quá ít hay quá nhiều đều hại",
+     "Viêm không có vai trò gì trong bệnh lao"
     ]
    },
    "answer": 2,

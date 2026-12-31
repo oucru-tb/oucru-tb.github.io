@@ -149,7 +149,7 @@ Nhìn vào bảng, Ultra tốt hơn. Nhưng bảng chỉ đúng khi cả 1.000 n
 ```quiz
 [
  {"q": "Xét nghiệm độ nhạy 90%, độ đặc hiệu 98% được dùng ở nơi tỷ lệ hiện mắc 1%. PPV khoảng bao nhiêu?", "options": ["Khoảng 98%", "Khoảng 90%", "Khoảng 30%", "Khoảng 1%"], "answer": 2, "explain": "Trên 10.000 người: 90 dương tính thật và khoảng 198 dương tính giả, nên PPV ≈ 90/288 ≈ 31%."},
- {"q": "Chỉ số nào ít bị ảnh hưởng bởi tỷ lệ hiện mắc nhất?", "options": ["PPV", "NPV", "Độ đặc hiệu", "Số dương tính giả"], "answer": 2, "explain": "Độ đặc hiệu là đặc tính của xét nghiệm ở người không có bệnh."}
+ {"q": "Chỉ số nào ít bị ảnh hưởng bởi tỷ lệ hiện mắc nhất?", "options": ["Giá trị tiên đoán dương", "Giá trị tiên đoán âm", "Độ đặc hiệu", "Số dương tính giả"], "answer": 2, "explain": "Độ đặc hiệu là đặc tính của xét nghiệm ở người không có bệnh."}
 ]
 ```
 

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Worsening of known TB as immunity recovers on antiretroviral therapy",
-     "A new drug-resistant infection",
-     "An allergic reaction to rifampicin",
-     "Failure of antiretroviral therapy"
+     "Known TB worsens as immunity recovers on ART",
+     "The patient acquires a second, drug-resistant strain",
+     "The patient has an allergic reaction to rifampicin",
+     "Resistant HIV makes ART fail and the CD4 count drop"
     ],
     "vi": [
-     "Lao đã biết xấu đi khi miễn dịch hồi phục nhờ điều trị kháng virus",
-     "Một nhiễm trùng kháng thuốc mới",
-     "Phản ứng dị ứng với rifampicin",
-     "Thất bại của điều trị kháng virus"
+     "Lao đã biết nặng lên khi miễn dịch hồi phục nhờ ART",
+     "Người bệnh nhiễm thêm một chủng lao kháng thuốc",
+     "Người bệnh bị phản ứng dị ứng với rifampicin",
+     "HIV kháng thuốc làm ART thất bại và CD4 giảm"
     ]
    },
    "answer": 0,
@@ -36,15 +36,15 @@
    "options": {
     "en": [
      "About 16 to 18%",
-     "About 1%",
-     "About 50%",
-     "Over 80%"
+     "About 1 to 2%",
+     "About 40 to 50%",
+     "About 80 to 90%"
     ],
     "vi": [
      "Khoảng 16 đến 18%",
-     "Khoảng 1%",
-     "Khoảng 50%",
-     "Trên 80%"
+     "Khoảng 1 đến 2%",
+     "Khoảng 40 đến 50%",
+     "Khoảng 80 đến 90%"
     ]
    },
    "answer": 0,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "A very low CD4 count when ART starts",
-     "Older age",
-     "Female sex",
-     "Smoking"
+     "Very low CD4 at ART start",
+     "Older age at TB diagnosis",
+     "Female sex and pregnancy",
+     "Many years of smoking"
     ],
     "vi": [
-     "CD4 rất thấp khi bắt đầu ART",
-     "Tuổi cao",
-     "Giới nữ",
-     "Hút thuốc"
+     "CD4 rất thấp lúc bắt đầu ART",
+     "Tuổi cao khi được chẩn đoán lao",
+     "Giới nữ và đang mang thai",
+     "Hút thuốc lá trong nhiều năm"
     ]
    },
    "answer": 0,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Inflammation in a closed space can raise intracranial pressure and cause harm",
-     "Rifampicin interacts with all ART drugs",
-     "The patient cannot swallow",
-     "ART does not work in the CNS"
+     "Inflammation in a closed space can raise intracranial pressure",
+     "Rifampicin cancels the effect of every antiretroviral drug",
+     "Patients in a coma cannot swallow antiretroviral tablets",
+     "Antiretroviral drugs do not enter the central nervous system"
     ],
     "vi": [
-     "Viêm trong một khoang kín có thể làm tăng áp lực nội sọ và gây hại",
-     "Rifampicin tương tác với mọi thuốc ART",
-     "Người bệnh không nuốt được",
-     "ART không có tác dụng ở thần kinh trung ương"
+     "Viêm trong khoang kín có thể làm tăng áp lực nội sọ",
+     "Rifampicin làm mất tác dụng của mọi thuốc kháng HIV",
+     "Người bệnh hôn mê không thể uống được thuốc kháng HIV",
+     "Thuốc kháng HIV không vào được hệ thần kinh trung ương"
     ]
    },
    "answer": 0,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "Treatment failure with resistance, another infection and drug reactions",
-     "Nothing, IRIS is the default",
-     "Only malaria",
-     "Only poor nutrition"
+     "Drug-resistant failure, another infection, drug reactions",
+     "Nothing, because IRIS is the default diagnosis here",
+     "Only malaria, which takes a single blood test to exclude",
+     "Only poor nutrition and vitamin deficiency"
     ],
     "vi": [
-     "Thất bại điều trị kèm kháng thuốc, nhiễm trùng khác và phản ứng thuốc",
-     "Không cần gì, IRIS là chẩn đoán mặc định",
-     "Chỉ cần loại trừ sốt rét",
-     "Chỉ cần loại trừ suy dinh dưỡng"
+     "Thất bại do kháng thuốc, nhiễm trùng khác, phản ứng thuốc",
+     "Không cần loại trừ gì, vì IRIS là chẩn đoán mặc định",
+     "Chỉ cần loại trừ sốt rét bằng một lần xét nghiệm máu",
+     "Chỉ cần loại trừ suy dinh dưỡng và thiếu vitamin"
     ]
    },
    "answer": 0,

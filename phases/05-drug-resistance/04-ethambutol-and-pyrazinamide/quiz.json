@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "pncA is longer than rpoB",
-     "Resistance mutations are scattered across the whole of pncA rather than concentrated in one short region",
-     "pncA is on a plasmid",
-     "Pyrazinamide has no genetic resistance mechanism"
+     "pncA is longer than rpoB, so it is hard to sequence fully",
+     "Resistance mutations are scattered all over pncA",
+     "pncA is carried on a plasmid, so it is often lost",
+     "Pyrazinamide resistance has no genetic basis at all"
     ],
     "vi": [
-     "Gen pncA dài hơn rpoB",
-     "Đột biến kháng thuốc nằm rải rác khắp gen pncA thay vì tập trung trong một vùng ngắn",
-     "Gen pncA nằm trên plasmid",
-     "Pyrazinamide không có cơ chế kháng thuốc về di truyền"
+     "Gen pncA dài hơn rpoB nên khó giải trình tự đầy đủ",
+     "Đột biến kháng nằm rải rác khắp gen pncA",
+     "Gen pncA nằm trên plasmid nên hay bị mất đi",
+     "Kháng pyrazinamide không có cơ sở di truyền"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Worse overall outcome and faster conversion",
-     "No significant difference in overall outcome, but roughly halved rates of culture conversion",
-     "Better outcome",
-     "No effect on either"
+     "Overall outcome was worse, and culture conversion was faster",
+     "Overall outcome was similar, but culture conversion was slower",
+     "Overall outcome was better, and culture conversion was faster",
+     "Neither overall outcome nor culture conversion was affected"
     ],
     "vi": [
-     "Kết cục chung xấu hơn và chuyển âm nhanh hơn",
-     "Không khác biệt có ý nghĩa về kết cục chung, nhưng tốc độ chuyển âm nuôi cấy giảm khoảng một nửa",
-     "Kết cục tốt hơn",
-     "Không ảnh hưởng đến cả hai"
+     "Kết cục chung xấu hơn, còn nuôi cấy chuyển âm nhanh hơn",
+     "Kết cục chung không khác, nhưng nuôi cấy chuyển âm chậm hơn",
+     "Kết cục chung tốt hơn và nuôi cấy cũng chuyển âm nhanh hơn",
+     "Không ảnh hưởng tới kết cục chung lẫn tốc độ chuyển âm"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "The drug is unstable",
-     "embB306 substitutions raise the minimum inhibitory concentration to around the critical concentration, so results sit at the boundary",
-     "Ethambutol has no genetic target",
-     "Media differ in pH"
+     "The drug is unstable, so its level in the medium falls",
+     "embB306 mutations bring the MIC close to the breakpoint",
+     "Ethambutol has no target, so it cannot be measured",
+     "Each laboratory uses media with a different pH value"
     ],
     "vi": [
-     "Thuốc không bền",
-     "Thay thế tại embB306 nâng nồng độ ức chế tối thiểu (minimum inhibitory concentration) lên quanh nồng độ tới hạn (critical concentration), nên kết quả nằm ở ranh giới",
-     "Ethambutol không có đích tác động về di truyền",
-     "Môi trường nuôi cấy khác nhau về pH"
+     "Thuốc không bền nên nồng độ trong môi trường giảm dần",
+     "Đột biến embB306 đưa MIC lên sát nồng độ tới hạn",
+     "Ethambutol không có đích tác động nên không đo được",
+     "Mỗi phòng xét nghiệm dùng môi trường có pH khác nhau"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Increases its production",
-     "Binds it and triggers its degradation",
-     "Exports it from the cell",
-     "Has no effect on it"
+     "It makes the bacterium produce more PanD",
+     "It binds PanD and triggers its degradation",
+     "It moves PanD out of the bacterial cell",
+     "It has no effect at all on the PanD enzyme"
     ],
     "vi": [
-     "Làm tăng sản xuất enzyme",
-     "Gắn vào enzyme và khiến enzyme bị phân hủy",
-     "Đưa enzyme ra khỏi tế bào",
-     "Không ảnh hưởng"
+     "Làm vi khuẩn sản xuất nhiều PanD hơn",
+     "Gắn vào PanD và làm enzyme bị phân hủy",
+     "Đưa PanD ra khỏi tế bào vi khuẩn",
+     "Không ảnh hưởng gì tới enzyme PanD"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "It is given at high dose",
-     "Its active form works in acidic conditions on slowly metabolising bacilli that other drugs reach poorly",
-     "It blocks rifampicin efflux",
-     "It kills faster than isoniazid"
+     "It is given at a high dose, so it kills every bacillus",
+     "It acts on slowly metabolising bacilli in acidic conditions",
+     "It blocks efflux, so rifampicin levels in the cell increase",
+     "It kills dividing bacilli even faster than isoniazid does"
     ],
     "vi": [
-     "Vì được dùng liều cao",
-     "Vì dạng hoạt động của nó tác động trong điều kiện acid lên trực khuẩn chuyển hóa chậm mà các thuốc khác khó tiếp cận",
-     "Vì chặn bơm đẩy rifampicin",
-     "Vì diệt khuẩn nhanh hơn isoniazid"
+     "Nó được dùng với liều cao nên diệt được mọi trực khuẩn",
+     "Nó tác động lên trực khuẩn chuyển hóa chậm ở môi trường acid",
+     "Nó chặn bơm đẩy nên nồng độ rifampicin trong tế bào tăng",
+     "Nó diệt trực khuẩn đang nhân lên nhanh hơn cả isoniazid"
     ]
    },
    "answer": 1,
@@ -140,15 +140,15 @@
    "options": {
     "en": [
      "Not enough to conclude ethambutol resistance",
-     "Certain high-level ethambutol resistance",
-     "Certain pyrazinamide resistance",
-     "The sample is contaminated"
+     "Enough to conclude high-level ethambutol resistance",
+     "Enough to conclude pyrazinamide resistance",
+     "Proof of contamination, so the test must be repeated"
     ],
     "vi": [
      "Chưa đủ cơ sở để kết luận kháng ethambutol",
-     "Chắc chắn kháng ethambutol mức cao",
-     "Chắc chắn kháng pyrazinamide",
-     "Mẫu bị nhiễm tạp"
+     "Đủ để kết luận kháng ethambutol mức cao",
+     "Đủ để kết luận kháng pyrazinamide",
+     "Chứng tỏ mẫu đã nhiễm tạp, cần làm lại"
     ]
    },
    "answer": 0,

@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "They disagree completely",
-     "They agree: DprE1, MmpL3, ATP synthase and the cytochrome bc1 complex all appear in compounds in development",
-     "The pipeline uses only old targets",
-     "No compound in development has a known target"
+     "They disagree, as the pipeline drugs all hit other targets",
+     "They agree, as DprE1, MmpL3 and ATP synthase all appear",
+     "The pipeline covers only the targets of first-line drugs",
+     "No compound in development has a known target so far"
     ],
     "vi": [
-     "Hoàn toàn không khớp nhau",
-     "Khớp nhau: DprE1, MmpL3, ATP synthase và phức hợp cytochrome bc1 đều có mặt trong các hợp chất đang phát triển",
-     "Danh mục thuốc chỉ dùng các đích cũ",
-     "Không hợp chất nào đang phát triển có đích đã biết"
+     "Không khớp, vì các thuốc đang phát triển đều nhắm đích khác",
+     "Khớp nhau, vì DprE1, MmpL3 và ATP synthase đều có mặt",
+     "Danh mục thuốc hiện chỉ gồm các đích của thuốc hàng một",
+     "Chưa hợp chất nào đang phát triển có đích tác dụng đã biết"
     ]
    },
    "answer": 1,
@@ -36,15 +36,15 @@
    "options": {
     "en": [
      "It has a different target",
-     "For better pharmacokinetics than BTZ-043",
-     "It is cheaper to make",
-     "BTZ-043 was withdrawn"
+     "It has better pharmacokinetics",
+     "It is much cheaper to make",
+     "BTZ-043 had been withdrawn"
     ],
     "vi": [
-     "Vì có đích tác dụng khác",
-     "Vì có dược động học tốt hơn BTZ-043",
-     "Vì rẻ hơn để sản xuất",
-     "Vì BTZ-043 đã bị rút khỏi nghiên cứu"
+     "Vì có đích khác với BTZ-043",
+     "Vì có dược động học tốt hơn",
+     "Vì chi phí sản xuất rẻ hơn",
+     "Vì BTZ-043 đã bị rút lại"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Drugs are always effective",
-     "Substantial mortality occurs before treatment starts, from delayed diagnosis and loss to follow-up",
-     "Mortality is caused only by resistance",
-     "All deaths occur after cure"
+     "All existing drugs already work as well as possible",
+     "Many people die before treatment has even started",
+     "TB deaths occur only in people with resistant disease",
+     "Most of the deaths occur many years after cure"
     ],
     "vi": [
-     "Vì thuốc luôn có hiệu lực",
-     "Vì một phần đáng kể tử vong xảy ra trước khi bắt đầu điều trị, do chẩn đoán muộn và mất dấu trước điều trị",
-     "Vì tử vong chỉ do kháng thuốc",
-     "Vì mọi ca tử vong xảy ra sau khi khỏi bệnh"
+     "Vì mọi thuốc hiện có đều đã đạt hiệu lực tối đa",
+     "Vì nhiều người tử vong trước khi bắt đầu điều trị",
+     "Vì tử vong do lao chỉ xảy ra ở người bị kháng thuốc",
+     "Vì hầu hết tử vong xảy ra nhiều năm sau khi khỏi"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Diagnosis and linkage to care are a separate problem from drug development.",
-    "vi": "Chẩn đoán và kết nối với điều trị là vấn đề riêng, tách khỏi việc phát triển thuốc."
+    "en": "Diagnosis and linkage to care are a separate problem from drug development. The causes are delayed diagnosis and loss to follow-up before treatment.",
+    "vi": "Chẩn đoán và kết nối với điều trị là vấn đề riêng, tách khỏi việc phát triển thuốc. Nguyên nhân là chẩn đoán muộn và mất dấu trước điều trị."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "That a compound should be judged alone",
-     "That its value depends on its partner drugs, since its further development depends on them",
-     "That MmpL3 is not a valid target",
-     "That phase 2 means approval"
+     "That a compound should always be judged on its own",
+     "That its value depends on the drugs it is given with",
+     "That MmpL3 is not a valid target for TB drugs",
+     "That reaching phase 2 amounts to being approved"
     ],
     "vi": [
-     "Rằng nên đánh giá một hợp chất một cách độc lập",
-     "Rằng giá trị của nó phụ thuộc vào thuốc phối hợp, vì việc phát triển tiếp phụ thuộc vào điều đó",
-     "Rằng MmpL3 không phải đích hợp lệ",
-     "Rằng giai đoạn 2 nghĩa là đã được phê duyệt"
+     "Rằng nên đánh giá một hợp chất riêng lẻ, không phối hợp",
+     "Rằng giá trị của nó phụ thuộc vào các thuốc phối hợp",
+     "Rằng MmpL3 không phải là đích tác dụng hợp lệ",
+     "Rằng vào được giai đoạn 2 nghĩa là đã được phê duyệt"
     ]
    },
    "answer": 1,

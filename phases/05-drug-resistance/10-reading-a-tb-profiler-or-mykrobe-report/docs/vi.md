@@ -136,7 +136,7 @@ Báo cáo ví dụ (giả định):
 ```quiz
 [
  {"q": "Nhiều đoạn đọc không gióng vào MTBC. Nguyên nhân có thể là gì?", "options": ["Kháng thuốc mức cao", "Ngoại nhiễm hoặc NTM", "Dòng 4", "Độ phủ quá cao"], "answer": 1, "explain": "Đoạn đọc không gióng được thường đến từ vi sinh vật ngoại nhiễm, ADN người hoặc NTM."},
- {"q": "Một mẫu được xác định có hai dòng khác nhau. Điều này gợi ý…", "options": ["Một dòng mới", "Đồng nhiễm hoặc ngoại nhiễm", "Kháng thuốc", "Không có gì quan trọng"], "answer": 1, "explain": "Một người có thể mang hai chủng, hoặc đã xảy ra ngoại nhiễm chéo trong phòng xét nghiệm."}
+ {"q": "Một mẫu được xác định có hai dòng khác nhau. Điều này gợi ý…", "options": ["Một dòng mới của vi khuẩn lao", "Đồng nhiễm hoặc nhiễm tạp mẫu", "Chủng kháng nhiều loại thuốc", "Tái tổ hợp giữa hai dòng"], "answer": 1, "explain": "Một người có thể mang hai chủng, hoặc đã xảy ra ngoại nhiễm chéo trong phòng xét nghiệm."}
 ]
 ```
 

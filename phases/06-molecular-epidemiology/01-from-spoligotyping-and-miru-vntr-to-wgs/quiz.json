@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Copy number of IS6110",
-     "Presence or absence of 43 spacers in the direct repeat locus",
-     "Repeat counts at 24 loci",
-     "Whole-genome SNPs"
+     "The number of IS6110 copies in the genome",
+     "The presence of 43 spacers in the direct repeat",
+     "The repeat counts at 24 loci across the genome",
+     "The number of SNPs between two whole genomes"
     ],
     "vi": [
-     "Số bản sao của IS6110",
-     "Sự có mặt hay vắng mặt của 43 đoạn đệm trong vùng lặp trực tiếp",
-     "Số đoạn lặp tại 24 locus",
-     "SNP trên toàn bộ hệ gen"
+     "Số bản sao của IS6110 trong toàn bộ bộ gen",
+     "Sự có mặt của 43 đoạn đệm trong vùng lặp trực tiếp",
+     "Số lần lặp tại 24 locus nằm rải rác trong bộ gen",
+     "Số SNP khác biệt giữa hai chủng trên toàn bộ hệ gen"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "This proves an outbreak",
-     "It is consistent with an outbreak but convergence means it is not proof",
-     "The strains are definitely unrelated",
-     "The typing failed"
+     "An outbreak is proven, since 24-locus patterns are unique",
+     "It fits an outbreak, but convergence means it is not proof",
+     "The strains are unrelated, as shared patterns arise by chance",
+     "Typing failed, since each patient must have a different pattern"
     ],
     "vi": [
-     "Điều này chứng minh có một ổ dịch",
-     "Kết quả phù hợp với một ổ dịch nhưng hiện tượng hội tụ khiến nó không phải bằng chứng",
-     "Các chủng chắc chắn không liên quan",
-     "Việc định type đã thất bại"
+     "Đã chứng minh có ổ dịch, vì kiểu 24 locus luôn là duy nhất",
+     "Phù hợp với ổ dịch, nhưng có thể do hội tụ nên chưa chứng minh",
+     "Các chủng chắc chắn không liên quan, vì trùng kiểu là ngẫu nhiên",
+     "Việc định type đã thất bại, vì mỗi người bệnh phải có một kiểu riêng"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It is too sensitive",
-     "It needs much DNA from pure culture, takes weeks, and the patterns are hard to compare between laboratories",
-     "It cannot distinguish lineages",
-     "It requires sequencing"
+     "It is too sensitive, so every strain looks different",
+     "It needs much DNA, takes weeks and is hard to compare",
+     "It works only for drug-resistant strains in culture",
+     "It requires whole-genome sequencing to be done first"
     ],
     "vi": [
-     "Vì quá nhạy",
-     "Vì cần nhiều ADN từ mẫu nuôi cấy thuần, mất nhiều tuần, và kiểu vạch khó so sánh giữa các phòng xét nghiệm",
-     "Vì không phân biệt được các dòng",
-     "Vì đòi hỏi phải giải trình tự"
+     "Nó quá nhạy nên mọi chủng đều cho kiểu vạch khác nhau",
+     "Nó cần nhiều ADN, mất nhiều tuần và khó so sánh",
+     "Nó chỉ dùng được cho chủng kháng thuốc đã nuôi cấy",
+     "Nó đòi hỏi phải giải trình tự toàn bộ hệ gen trước"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "They are genomic lineage names",
-     "They come from spoligotype databases and remain in use even where genomic classification differs",
-     "They describe drug resistance patterns",
-     "They are WHO designations"
+     "They are the official names of the genomic lineages",
+     "They come from spoligotype databases and are still in use",
+     "They describe the resistance pattern typical of each strain",
+     "They are WHO names that every report is required to use"
     ],
     "vi": [
-     "Vì đó là tên các dòng theo hệ gen",
-     "Vì chúng đến từ cơ sở dữ liệu spoligotype và vẫn được dùng kể cả khi cách phân loại theo hệ gen khác đi",
-     "Vì chúng mô tả kiểu kháng thuốc",
-     "Vì đó là tên gọi do WHO quy định"
+     "Đó là tên chính thức của các dòng theo phân loại hệ gen",
+     "Chúng có từ cơ sở dữ liệu spoligotype và vẫn quen dùng",
+     "Chúng mô tả kiểu kháng thuốc đặc trưng của mỗi chủng",
+     "Đó là tên do WHO quy định dùng trong mọi báo cáo"
     ]
    },
    "answer": 1,

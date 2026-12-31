@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "One laboratory contaminated the sample",
-     "They used different pipeline versions, masking schemes or catalogue editions",
-     "One sequenced at lower depth",
-     "The strain changed between tests"
+     "One laboratory contaminated the sample during extraction",
+     "They used different pipeline or catalogue versions",
+     "One of them used a sequencer with much shorter reads",
+     "The strain mutated in between the two laboratory tests"
     ],
     "vi": [
-     "Một phòng xét nghiệm làm nhiễm mẫu",
-     "Hai bên dùng phiên bản quy trình phân tích, sơ đồ che vùng lặp hoặc phiên bản danh mục đột biến khác nhau",
-     "Một bên giải trình tự ở độ sâu thấp hơn",
-     "Chủng vi khuẩn đã thay đổi giữa hai lần xét nghiệm"
+     "Một phòng xét nghiệm đã làm nhiễm tạp mẫu khi chiết tách",
+     "Hai bên dùng phiên bản pipeline hoặc danh mục khác nhau",
+     "Một bên dùng máy có chiều dài read ngắn hơn nhiều",
+     "Chủng vi khuẩn đã đột biến giữa hai lần xét nghiệm"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Identical performance",
-     "Lower specificity than published, so more false resistance calls relative to true ones",
-     "Higher sensitivity",
-     "The tool will not run"
+     "Identical performance, as the tool has not changed",
+     "Lower specificity, with more false resistance calls",
+     "Higher sensitivity, because fewer strains are resistant",
+     "The tool will not run on drug-susceptible strains"
     ],
     "vi": [
-     "Hiệu năng y hệt",
-     "Độ đặc hiệu thấp hơn số công bố, nên tỷ lệ kết quả kháng giả so với kháng thật sẽ cao hơn",
-     "Độ nhạy cao hơn",
-     "Công cụ sẽ không chạy được"
+     "Hiệu năng y hệt, vì công cụ và danh mục không đổi",
+     "Độ đặc hiệu thấp hơn, nhiều kết quả kháng giả hơn",
+     "Độ nhạy cao hơn, vì ít chủng kháng thuốc hơn",
+     "Công cụ không chạy được với các chủng nhạy cảm"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Re-sequence them",
-     "Re-analyse the stored reads against the new edition",
-     "Nothing, old results stand",
-     "Discard the old results"
+     "Culture and sequence all of the isolates again",
+     "Re-analyse the stored reads with the new edition",
+     "Leave them, because old results never change",
+     "Discard the old results and report them as untested"
     ],
     "vi": [
-     "Giải trình tự lại các chủng đó",
-     "Phân tích lại dữ liệu đọc đã lưu với phiên bản danh mục mới",
-     "Không làm gì, kết quả cũ vẫn giữ nguyên giá trị",
-     "Hủy bỏ các kết quả cũ"
+     "Nuôi cấy và giải trình tự lại toàn bộ các chủng",
+     "Phân tích lại các read đã lưu với danh mục mới",
+     "Giữ nguyên, vì kết quả cũ không bao giờ thay đổi",
+     "Hủy các kết quả cũ và báo là chưa xét nghiệm"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Lack of sequencing equipment",
-     "Adoption of sequencing without formal integration into national surveillance",
-     "Absence of trained laboratory staff",
-     "Shortage of reference genomes"
+     "Most laboratories had no access to sequencing equipment",
+     "Sequencing was not integrated into national surveillance",
+     "Laboratory staff had not been trained to do the work",
+     "There were no reference genomes for the local strains"
     ],
     "vi": [
-     "Thiếu thiết bị giải trình tự",
-     "Đã tiếp nhận công nghệ giải trình tự nhưng chưa tích hợp chính thức vào hệ thống giám sát quốc gia",
-     "Thiếu nhân lực phòng xét nghiệm được đào tạo",
-     "Thiếu hệ gen tham chiếu"
+     "Thiếu máy giải trình tự ở phần lớn các phòng xét nghiệm",
+     "Giải trình tự chưa được đưa vào hệ thống giám sát quốc gia",
+     "Thiếu nhân lực phòng xét nghiệm được đào tạo bài bản",
+     "Thiếu bộ gen tham chiếu cho các chủng lưu hành tại chỗ"
     ]
    },
    "answer": 1,

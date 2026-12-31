@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Any change to a molecule improves it",
-     "Structurally distinct compounds can keep activity for the same target if they preserve the key ligand-target interactions",
-     "Larger molecules bind better",
-     "Changing the backbone always reduces toxicity"
+     "Any change made to a molecule increases its activity",
+     "A new scaffold stays active if key target contacts are kept",
+     "The larger a molecule is, the more tightly it will bind",
+     "Changing the backbone always makes a drug less toxic"
     ],
     "vi": [
-     "Mọi thay đổi với một phân tử đều làm nó tốt hơn",
-     "Các hợp chất khác nhau về cấu trúc vẫn giữ được hoạt tính với cùng một đích nếu bảo tồn các tương tác chính giữa phối tử và đích",
-     "Phân tử càng lớn càng gắn tốt",
-     "Thay bộ khung luôn làm giảm độc tính"
+     "Mọi thay đổi trên một phân tử đều làm nó có hoạt tính mạnh hơn",
+     "Khung mới vẫn có hoạt tính nếu giữ các tương tác chính với đích",
+     "Phân tử càng lớn thì càng gắn chặt và chọn lọc hơn với đích",
+     "Thay bộ khung luôn làm giảm độc tính mà không đổi hoạt tính"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Topology overhaul, because it changes the most",
-     "Heterocyclic replacement, because it retains the spatial arrangement of the original",
-     "Peptidomimetics, because peptides bind well",
-     "All are equally successful"
+     "Topology overhaul, as the new molecule differs most",
+     "Heterocyclic replacement, as the 3D shape is retained",
+     "Peptidomimetics, as peptides always bind targets well",
+     "All are equal, as only the target affects activity"
     ],
     "vi": [
-     "Thay đổi toàn diện về topo, vì thay đổi nhiều nhất",
-     "Thay thế dị vòng, vì giữ nguyên cách sắp xếp trong không gian của phân tử gốc",
-     "Chất mô phỏng peptide, vì peptide gắn tốt",
-     "Các mức thành công như nhau"
+     "Thay đổi toàn diện topo, vì tạo ra phân tử khác hẳn",
+     "Thay thế dị vòng, vì giữ nguyên sắp xếp trong không gian",
+     "Chất mô phỏng peptide, vì peptide luôn gắn tốt với đích",
+     "Các mức đều như nhau, vì hoạt tính chỉ phụ thuộc vào đích"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It binds a different target",
-     "Resistance is a property of the specific compound-target interaction, so different contacts may be unaffected by the mutation",
-     "It is given at a higher dose",
-     "It is not metabolised"
+     "It binds a target quite different from the original",
+     "It contacts the target at points left unmutated",
+     "It is given at a much higher dose than the original",
+     "The patient's body cannot metabolise the new scaffold"
     ],
     "vi": [
-     "Vì gắn vào một đích khác",
-     "Vì kháng thuốc là đặc tính của chính mối tương tác cụ thể giữa hợp chất và đích, nên các điểm tiếp xúc khác có thể không bị đột biến ảnh hưởng",
-     "Vì được dùng liều cao hơn",
-     "Vì không bị chuyển hóa"
+     "Vì nó gắn vào một đích hoàn toàn khác với chất gốc",
+     "Vì nó tiếp xúc với đích ở những điểm không bị đột biến",
+     "Vì nó được dùng với liều cao hơn nhiều so với chất gốc",
+     "Vì cơ thể người bệnh không chuyển hóa được khung mới"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Failure to enter the host cell",
-     "Inactivation inside the cell",
-     "The target is not essential under intracellular conditions",
-     "Poor solubility"
+     "The compound cannot enter the host cell",
+     "The compound is inactivated inside the cell",
+     "The target is not essential inside the cell",
+     "The compound dissolves poorly in water"
     ],
     "vi": [
-     "Không vào được tế bào vật chủ",
-     "Bị bất hoạt bên trong tế bào",
-     "Đích tác dụng không thiết yếu trong điều kiện nội bào",
-     "Độ tan kém"
+     "Hợp chất không vào được tế bào vật chủ",
+     "Hợp chất bị bất hoạt bên trong tế bào",
+     "Đích không thiết yếu khi ở trong tế bào",
+     "Hợp chất có độ tan kém trong nước"
     ]
    },
    "answer": 2,

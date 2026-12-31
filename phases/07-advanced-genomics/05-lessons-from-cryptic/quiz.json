@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "It is faster",
-     "It lets a variant be associated with a small shift in concentration, not only with crossing a threshold",
-     "It avoids the need for sequencing",
-     "It is required by WHO"
+     "Measuring MICs is faster than calling resistance",
+     "It shows small shifts that do not cross the threshold",
+     "With MICs, the isolates no longer need sequencing",
+     "WHO requires every study to report MICs in this way"
     ],
     "vi": [
-     "Vì nhanh hơn",
-     "Vì cho phép gắn một biến thể với mức dịch chuyển nhỏ của nồng độ, không chỉ với việc vượt ngưỡng",
-     "Vì không cần giải trình tự nữa",
-     "Vì WHO bắt buộc"
+     "Vì đo MIC nhanh hơn so với việc xếp loại kháng hay nhạy",
+     "Vì cho thấy cả những thay đổi nhỏ chưa vượt ngưỡng",
+     "Vì có MIC thì không cần giải trình tự các chủng nữa",
+     "Vì WHO bắt buộc mọi nghiên cứu phải báo cáo MIC"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Cleaner data with no loss",
-     "Removal of variants common in mmpR5, which are exactly the ones that may explain emerging bedaquiline resistance",
-     "Higher sensitivity",
-     "No effect on results"
+     "Cleaner data, without losing any important information",
+     "Loss of mmpR5 variants relevant to bedaquiline",
+     "Higher sensitivity of the catalogue for every drug",
+     "No effect, because mixed populations are very rare"
     ],
     "vi": [
-     "Dữ liệu sạch hơn mà không mất gì",
-     "Loại đi các biến thể phổ biến ở mmpR5, mà đó đúng là những biến thể có thể giải thích kháng bedaquiline mới nổi",
-     "Độ nhạy cao hơn",
-     "Không ảnh hưởng gì đến kết quả"
+     "Dữ liệu sạch hơn mà không mất thông tin nào quan trọng",
+     "Mất các biến thể mmpR5 liên quan tới kháng bedaquiline",
+     "Độ nhạy của danh mục tăng lên đối với mọi thuốc",
+     "Không ảnh hưởng, vì quần thể hỗn hợp rất hiếm gặp"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Both positive and negative results can be acted on equally",
-     "A predicted-susceptible result is trustworthy; a predicted-resistant result in a low-prevalence setting needs confirmation",
-     "They replace phenotypic testing entirely",
-     "They should not be used clinically"
+     "Positive and negative results can both be acted on",
+     "Trust a susceptible result; confirm a resistant one if rare",
+     "They can fully replace phenotypic susceptibility testing",
+     "Trust only a resistant result; repeat every susceptible one"
     ],
     "vi": [
-     "Cả kết quả dương và âm đều dùng để quyết định như nhau",
-     "Kết quả dự đoán còn nhạy cảm thì đáng tin; kết quả dự đoán kháng ở nơi tỷ lệ kháng thấp thì cần khẳng định",
-     "Chúng thay thế hoàn toàn kháng sinh đồ kiểu hình",
-     "Không nên dùng trên lâm sàng"
+     "Có thể hành động theo kết quả dương và âm như nhau",
+     "Tin được kết quả nhạy; kết quả kháng có khi cần khẳng định",
+     "Chúng thay thế hoàn toàn được kháng sinh đồ kiểu hình",
+     "Chỉ tin được kết quả kháng; kết quả nhạy luôn cần làm lại"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It means delamanid is useless",
-     "When resistance is rare, even 15,000 isolates yield too few resistant ones to learn a reliable rule from",
-     "It means the assay failed",
-     "It means resistance is impossible"
+     "Delamanid no longer works against most of the isolates",
+     "There are too few resistant isolates to learn a rule from",
+     "Such a low figure shows that the assay must have failed",
+     "It shows that delamanid resistance is not possible"
     ],
     "vi": [
-     "Nghĩa là delamanid vô dụng",
-     "Khi kháng thuốc hiếm, ngay cả 15.000 chủng cũng cho quá ít chủng kháng để học ra một quy tắc đáng tin",
-     "Nghĩa là xét nghiệm thất bại",
-     "Nghĩa là không thể có kháng thuốc"
+     "Vì delamanid không còn tác dụng với phần lớn các chủng",
+     "Vì có quá ít chủng kháng để học ra quy tắc đáng tin",
+     "Vì tỷ lệ thấp như vậy chứng tỏ xét nghiệm đã thất bại",
+     "Vì điều đó chứng tỏ không thể có kháng delamanid"
     ]
    },
    "answer": 1,

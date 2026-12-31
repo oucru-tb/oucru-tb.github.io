@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Protein is more abundant than RNA",
-     "Protein can be read by a lateral flow strip at the point of care, while a transcriptome cannot",
-     "Protein is more specific by nature",
-     "RNA cannot be measured in plasma"
+     "Protein is always far more abundant than RNA in blood",
+     "Protein can be read with a rapid strip at the bedside",
+     "By its nature, protein is more specific for TB than RNA",
+     "There is no way to measure RNA in a patient's blood"
     ],
     "vi": [
-     "Protein dồi dào hơn RNA",
-     "Protein đọc được bằng que thử sắc ký ngay tại chỗ, còn transcriptome thì không",
-     "Bản chất protein đặc hiệu hơn",
-     "Không đo được RNA trong huyết tương"
+     "Trong máu, protein luôn dồi dào hơn RNA rất nhiều",
+     "Protein đọc được bằng que thử nhanh ngay tại chỗ",
+     "Về bản chất, protein đặc hiệu cho lao hơn RNA",
+     "Không có cách nào đo RNA từ mẫu máu của người bệnh"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "IP-10 is absent in these patients",
-     "IP-10 may be present below the method's detection limit, since plasma spans ten orders of magnitude",
-     "The patients did not have TB",
-     "The sample was degraded"
+     "The TB patients in this study do not produce any IP-10",
+     "IP-10 may be present, but below the detection limit",
+     "The patients did not have TB, which always raises IP-10",
+     "The plasma was degraded and has to be collected again"
     ],
     "vi": [
-     "IP-10 không có ở những người bệnh này",
-     "IP-10 có thể hiện diện dưới ngưỡng phát hiện của phương pháp, vì huyết tương trải mười bậc độ lớn",
-     "Những người bệnh này không mắc lao",
-     "Mẫu đã bị thoái biến"
+     "Người bệnh lao trong nghiên cứu này không sản xuất IP-10",
+     "IP-10 có thể có, nhưng dưới ngưỡng phát hiện",
+     "Người bệnh không mắc lao, vì lao luôn làm tăng IP-10",
+     "Mẫu huyết tương đã thoái biến và phải được lấy lại"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Whether it used mass spectrometry",
-     "How it compares with CRP alone, which is cheap and already WHO-recommended at 5 mg/L in this group",
-     "Whether the proteins are human",
-     "Whether the samples were frozen"
+     "Whether it was measured by mass spectrometry",
+     "Whether it beats CRP alone, which is cheap",
+     "Whether all 8 of the proteins are human ones",
+     "Whether the samples were frozen before use"
     ],
     "vi": [
-     "Nó có dùng khối phổ không",
-     "Nó so với CRP đơn độc ra sao, vốn rẻ và đã được WHO khuyến cáo ở ngưỡng 5 mg/L trong nhóm này",
-     "Các protein đó có phải của người không",
-     "Mẫu có được đông lạnh không"
+     "Nó có được đo bằng khối phổ hay không",
+     "Nó có hơn CRP đơn độc, vốn rẻ, hay không",
+     "Cả 8 protein đó có phải của người không",
+     "Mẫu có được đông lạnh trước khi đo không"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "The relevant comparison is against the available alternative, not against nothing.",
-    "vi": "So sánh có ý nghĩa là so với lựa chọn sẵn có, chứ không phải so với không có gì."
+    "en": "The relevant comparison is against the available alternative, not against nothing. WHO already recommends CRP at a cut-off of 5 mg/L in this group.",
+    "vi": "So sánh có ý nghĩa là so với lựa chọn sẵn có, chứ không phải so với không có gì. WHO đã khuyến cáo dùng CRP ở ngưỡng 5 mg/L trong nhóm này."
    }
   },
   {
@@ -87,22 +87,22 @@
    },
    "options": {
     "en": [
-     "Sequencing errors",
-     "Translation is regulated, proteins have different half-lives, and plasma proteins may come from tissues not sampled for RNA",
-     "Plasma has no RNA",
-     "Antibodies are imperfect"
+     "Sequencers misread most of the transcripts found in blood",
+     "Translation is regulated, and protein half-lives differ",
+     "Plasma has no RNA, so the two cannot be compared",
+     "The antibodies used always bind to other proteins instead"
     ],
     "vi": [
-     "Lỗi giải trình tự",
-     "Dịch mã được điều hòa, protein có thời gian bán hủy khác nhau, và protein huyết tương có thể đến từ mô không được lấy mẫu RNA",
-     "Huyết tương không có RNA",
-     "Kháng thể không hoàn hảo"
+     "Máy giải trình tự đọc sai phần lớn các transcript trong máu",
+     "Dịch mã được điều hòa và mỗi protein có thời gian bán hủy riêng",
+     "Huyết tương không có RNA nên hai phép đo không so sánh được",
+     "Kháng thể dùng để đo protein luôn gắn nhầm vào các protein khác"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "These are biological reasons, which is why a protein test cannot simply be derived from a transcript signature.",
-    "vi": "Đây là các lý do sinh học, nên không thể chỉ suy ra xét nghiệm protein từ một chữ ký transcript."
+    "en": "These are biological reasons, which is why a protein test cannot simply be derived from a transcript signature. Plasma proteins may also come from tissues that were not sampled for RNA.",
+    "vi": "Đây là các lý do sinh học, nên không thể chỉ suy ra xét nghiệm protein từ một chữ ký transcript. Ngoài ra, protein huyết tương có thể đến từ những mô không được lấy mẫu RNA."
    }
   }
  ]

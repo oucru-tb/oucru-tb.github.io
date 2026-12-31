@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Reverses the resistance mutation",
-     "Restores the function damaged by the resistance mutation while leaving resistance intact",
-     "Causes resistance to a second drug",
-     "Repairs the DNA"
+     "Reverses the resistance mutation and restores susceptibility",
+     "Restores the damaged function while keeping resistance",
+     "Causes resistance to a second drug from the same class",
+     "Repairs DNA damaged by the drug so the bacterium survives"
     ],
     "vi": [
-     "Đảo ngược đột biến kháng thuốc",
-     "Khôi phục chức năng bị đột biến kháng thuốc làm hỏng trong khi vẫn giữ tính kháng thuốc",
-     "Gây kháng thêm một thuốc thứ hai",
-     "Sửa chữa ADN"
+     "Đảo ngược đột biến kháng thuốc, làm chủng trở lại nhạy",
+     "Bù lại chức năng bị hỏng mà vẫn giữ tính kháng thuốc",
+     "Gây kháng thêm một thuốc thứ hai cùng nhóm với thuốc cũ",
+     "Sửa chữa ADN bị thuốc làm hỏng để vi khuẩn sống sót"
     ]
    },
    "answer": 1,
@@ -35,22 +35,22 @@
    },
    "options": {
     "en": [
-     "It makes the bacteria resistant to more drugs",
-     "It removes the fitness disadvantage, so resistant strains transmit as well as susceptible ones",
-     "It makes the disease milder",
-     "It shortens the incubation period"
+     "It makes the bacteria resistant to more drugs at once",
+     "It lets resistant strains spread as well as susceptible ones",
+     "It makes the disease milder, so patients do not seek care",
+     "It shortens the time between infection and disease"
     ],
     "vi": [
-     "Vì làm vi khuẩn kháng thêm nhiều thuốc",
-     "Vì loại bỏ bất lợi về khả năng sinh tồn, nên chủng kháng thuốc lây truyền tốt như chủng nhạy thuốc",
-     "Vì làm bệnh nhẹ hơn",
-     "Vì rút ngắn thời gian ủ bệnh"
+     "Vì làm vi khuẩn kháng thêm nhiều thuốc khác cùng lúc",
+     "Vì giúp chủng kháng lây truyền tốt như chủng nhạy",
+     "Vì làm bệnh nhẹ hơn nên người bệnh không đi khám",
+     "Vì rút ngắn thời gian từ lúc nhiễm tới lúc phát bệnh"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Primary resistance then dominates: most patients are infected with a resistant strain rather than generating one.",
-    "vi": "Khi đó kháng thuốc tiên phát chiếm ưu thế: phần lớn người bệnh nhiễm sẵn chủng kháng thuốc chứ không tự tạo ra nó."
+    "en": "Primary resistance then dominates: most patients are infected with a resistant strain rather than generating one. Compensation removes the fitness disadvantage of the resistant strain.",
+    "vi": "Khi đó kháng thuốc tiên phát chiếm ưu thế: phần lớn người bệnh nhiễm sẵn chủng kháng thuốc chứ không tự tạo ra nó. Đột biến bù trừ xóa bỏ bất lợi về khả năng sinh tồn của chủng kháng."
    }
   },
   {
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Poor adherence caused the resistance",
-     "This is primary resistance in a fit, transmissible strain, so contact investigation is a priority",
-     "The result is a laboratory error",
-     "The regimen should include rifampicin"
+     "Poor adherence caused the resistance; supervise treatment closely",
+     "This is primary resistance; contact investigation is a priority",
+     "The result is a laboratory error; take a new sample and repeat",
+     "The rpoC mutation restores susceptibility; keep using rifampicin"
     ],
     "vi": [
-     "Tuân thủ điều trị kém đã gây ra kháng thuốc",
-     "Đây là kháng thuốc tiên phát ở một chủng có khả năng sinh tồn tốt và lây truyền được, nên điều tra người tiếp xúc là ưu tiên",
-     "Kết quả là lỗi xét nghiệm",
-     "Phác đồ nên có rifampicin"
+     "Tuân thủ điều trị kém gây ra kháng thuốc; cần giám sát uống thuốc",
+     "Đây là kháng thuốc tiên phát; cần ưu tiên điều tra tiếp xúc",
+     "Kết quả là lỗi xét nghiệm; cần lấy mẫu mới và làm lại",
+     "Đột biến rpoC khôi phục tính nhạy; vẫn dùng được rifampicin"
     ]
    },
    "answer": 1,
@@ -113,22 +113,22 @@
    },
    "options": {
     "en": [
-     "Compensatory mutations are too rare",
-     "The effect of the second mutation depends on the first, which is epistasis",
-     "They occur outside coding regions",
-     "They are not detected by sequencing"
+     "Compensatory mutations are too rare to give enough data",
+     "Its effect depends on the mutation that came before",
+     "Compensatory mutations always lie outside coding regions",
+     "Sequencing cannot detect this type of mutation at all"
     ],
     "vi": [
-     "Vì đột biến bù trừ quá hiếm",
-     "Vì tác dụng của đột biến thứ hai phụ thuộc vào đột biến thứ nhất, tức là tương tác gen",
-     "Vì chúng nằm ngoài vùng mã hóa",
-     "Vì giải trình tự không phát hiện được chúng"
+     "Vì đột biến bù trừ quá hiếm nên không đủ số liệu",
+     "Vì tác dụng của nó phụ thuộc vào đột biến đi trước",
+     "Vì đột biến bù trừ luôn nằm ngoài vùng mã hóa",
+     "Vì giải trình tự không phát hiện được loại này"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "An rpoC substitution alone means little; alongside rpoB S450L it means a fit, transmissible resistant strain.",
-    "vi": "Một thay thế ở rpoC đứng riêng thì ít ý nghĩa; đi cùng rpoB S450L thì có nghĩa là một chủng kháng thuốc có khả năng sinh tồn tốt và lây truyền được."
+    "en": "An rpoC substitution alone means little; alongside rpoB S450L it means a fit, transmissible resistant strain. This is called epistasis.",
+    "vi": "Một thay thế ở rpoC đứng riêng thì ít ý nghĩa; đi cùng rpoB S450L thì có nghĩa là một chủng kháng thuốc có khả năng sinh tồn tốt và lây truyền được. Hiện tượng này gọi là tương tác gen (epistasis)."
    }
   },
   {
@@ -139,16 +139,16 @@
    },
    "options": {
     "en": [
-     "The cost of a resistance mutation depends on genetic background and compensatory mutations",
-     "Lineage 4 cannot become resistant",
-     "Lineage 2 carries no resistance mutations",
-     "S450L occurs only in lineage 4"
+     "The cost of resistance depends on genetic background",
+     "Lineage 4 can never become multidrug resistant in nature",
+     "Lineage 2 becomes resistant without any resistance mutation",
+     "The S450L mutation occurs only in strains of lineage 4"
     ],
     "vi": [
-     "Cái giá của đột biến kháng thuốc phụ thuộc vào nền di truyền và đột biến bù trừ",
-     "Dòng 4 không thể kháng thuốc",
-     "Dòng 2 không mang đột biến kháng thuốc",
-     "S450L chỉ có ở dòng 4"
+     "Cái giá của kháng thuốc phụ thuộc nền di truyền của chủng",
+     "Dòng 4 không thể trở thành đa kháng thuốc trong tự nhiên",
+     "Dòng 2 kháng thuốc mà không cần có đột biến kháng nào",
+     "Đột biến S450L chỉ xuất hiện ở các chủng thuộc dòng 4"
     ]
    },
    "answer": 0,

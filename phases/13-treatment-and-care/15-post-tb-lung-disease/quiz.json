@@ -9,15 +9,15 @@
    },
    "options": {
     "en": [
-     "Mortality returns to normal immediately after cure",
-     "All-cause mortality stays elevated for years after treatment",
-     "Only people with HIV are affected",
-     "Lung function always recovers fully"
+     "Mortality returns to normal right after cure",
+     "Mortality stays elevated for years afterwards",
+     "Only people with HIV have higher mortality",
+     "Lung function always makes a full recovery"
     ],
     "vi": [
      "Tử vong trở lại bình thường ngay sau khi khỏi",
-     "Tử vong do mọi nguyên nhân vẫn cao hơn trong nhiều năm sau điều trị",
-     "Chỉ người có HIV bị ảnh hưởng",
+     "Tử vong vẫn cao hơn trong nhiều năm sau đó",
+     "Chỉ người nhiễm HIV mới có tử vong cao hơn",
      "Chức năng phổi luôn hồi phục hoàn toàn"
     ]
    },
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "Relapsed TB",
-     "Aspergilloma in a post-TB cavity",
-     "Lung cancer",
-     "Pulmonary embolism"
+     "Relapsed TB in the old cavity",
+     "Aspergilloma in the cavity",
+     "Lung cancer arising in a scar",
+     "Embolism of a pulmonary artery"
     ],
     "vi": [
-     "Lao tái phát",
-     "Aspergilloma trong hang sau lao",
-     "Ung thư phổi",
-     "Thuyên tắc phổi"
+     "Lao tái phát ở hang cũ",
+     "U nấm Aspergillus trong hang",
+     "Ung thư phổi trên nền sẹo",
+     "Thuyên tắc động mạch phổi"
     ]
    },
    "answer": 1,
@@ -61,22 +61,22 @@
    },
    "options": {
     "en": [
-     "Only obstruction",
-     "Obstruction, restriction, bronchiectasis, cavitary residua and pulmonary hypertension",
-     "Only restriction",
-     "None; the lung always heals"
+     "Only obstruction, much like that seen in smokers",
+     "Several: obstruction, restriction, bronchiectasis",
+     "Only restriction caused by fibrosis at the apices",
+     "None, because the lung always heals with treatment"
     ],
     "vi": [
-     "Chỉ tắc nghẽn",
-     "Tắc nghẽn, hạn chế, giãn phế quản, hang tồn dư và tăng áp phổi",
-     "Chỉ hạn chế",
-     "Không có; phổi luôn lành lại"
+     "Chỉ có rối loạn tắc nghẽn, giống như ở người hút thuốc lá",
+     "Nhiều kiểu: tắc nghẽn, hạn chế, giãn phế quản, hang",
+     "Chỉ có rối loạn hạn chế do xơ hóa vùng đỉnh phổi",
+     "Không có kiểu nào, vì phổi luôn lành lại sau điều trị"
     ]
    },
    "answer": 1,
    "explain": {
-    "en": "Post-TB lung disease is several conditions, not one.",
-    "vi": "Bệnh phổi sau lao gồm nhiều tình trạng, không phải một."
+    "en": "Post-TB lung disease is several conditions, not one. Residual cavities and pulmonary hypertension can also occur.",
+    "vi": "Bệnh phổi sau lao gồm nhiều tình trạng, không phải một. Hang tồn dư và tăng áp phổi cũng có thể gặp."
    }
   },
   {
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Nothing; the file is closed",
-     "Symptoms, exercise tolerance, oxygen saturation and spirometry where available",
-     "Only a chest X-ray",
-     "Only sputum culture"
+     "Nothing at all, as the file is closed",
+     "Symptoms, exercise, oxygen and spirometry",
+     "A chest X-ray alone, to compare with the first",
+     "A sputum culture alone, to confirm cure"
     ],
     "vi": [
-     "Không gì cả; hồ sơ đã đóng",
-     "Triệu chứng, khả năng gắng sức, độ bão hòa oxy và hô hấp ký nơi có điều kiện",
-     "Chỉ X-quang ngực",
-     "Chỉ nuôi cấy đờm"
+     "Không gì cả, vì hồ sơ điều trị đã đóng",
+     "Triệu chứng, gắng sức, oxy và hô hấp ký",
+     "Chỉ X-quang ngực để so với phim ban đầu",
+     "Chỉ nuôi cấy đờm để xác nhận đã khỏi"
     ]
    },
    "answer": 1,
@@ -113,16 +113,16 @@
    },
    "options": {
     "en": [
-     "It is rare",
-     "Treatment success is the only outcome measured",
-     "It cannot be diagnosed",
-     "It only occurs in trials"
+     "It is very rare in people who are cured of TB",
+     "Programmes measure only treatment success",
+     "There is no way of diagnosing it so far",
+     "It is seen only in clinical trials"
     ],
     "vi": [
-     "Vì hiếm gặp",
-     "Vì chỉ đo kết quả 'điều trị thành công'",
-     "Vì không chẩn đoán được",
-     "Vì chỉ xảy ra trong thử nghiệm"
+     "Vì rất hiếm gặp ở những người đã khỏi bệnh lao",
+     "Vì chương trình chỉ đo điều trị thành công",
+     "Vì chưa có cách nào để chẩn đoán",
+     "Vì chỉ gặp trong các thử nghiệm"
     ]
    },
    "answer": 1,

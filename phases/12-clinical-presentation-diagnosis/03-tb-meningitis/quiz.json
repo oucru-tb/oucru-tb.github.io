@@ -9,15 +9,15 @@
    },
    "options": {
     "en": [
-     "The CSF protein level",
-     "The disease stage when treatment starts",
-     "The patient's age",
-     "The CSF white cell count"
+     "The protein level in the CSF",
+     "Disease stage at start of treatment",
+     "The age and sex of the patient",
+     "The white cell count in the CSF"
     ],
     "vi": [
-     "Nồng độ protein dịch não tủy",
+     "Nồng độ protein trong dịch não tủy",
      "Giai đoạn bệnh khi bắt đầu điều trị",
-     "Tuổi người bệnh",
+     "Tuổi và giới tính của người bệnh",
      "Số lượng bạch cầu dịch não tủy"
     ]
    },
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "TB meningitis is excluded",
-     "TB meningitis is not excluded; continue treatment and send culture",
-     "The sample was inadequate",
-     "The patient has viral meningitis"
+     "TB meningitis is excluded; stop TB drugs",
+     "It is not excluded; continue treatment and culture",
+     "The sample was inadequate; wait for a new one",
+     "It is viral meningitis; observation is enough"
     ],
     "vi": [
-     "Đã loại trừ Lao màng não",
-     "Chưa loại trừ Lao màng não; hãy tiếp tục điều trị và gửi nuôi cấy",
-     "Mẫu không đạt",
-     "Người bệnh bị viêm màng não do virus"
+     "Đã loại trừ lao màng não; ngừng thuốc lao",
+     "Chưa loại trừ; tiếp tục điều trị và nuôi cấy",
+     "Mẫu không đạt; chờ chọc dò lại rồi mới điều trị",
+     "Viêm màng não do virus; chỉ cần theo dõi"
     ]
    },
    "answer": 1,
@@ -140,15 +140,15 @@
    "options": {
     "en": [
      "Within the first hour of treatment",
-     "After about 20 to 60 days of treatment",
-     "Only after treatment ends",
-     "Only in children"
+     "After about 20 to 60 days on treatment",
+     "Only after treatment has been completed",
+     "At any time, but only in young children"
     ],
     "vi": [
-     "Ngay giờ đầu điều trị",
+     "Ngay trong giờ đầu điều trị",
      "Sau khoảng 20 đến 60 ngày điều trị",
-     "Chỉ sau khi kết thúc điều trị",
-     "Chỉ ở trẻ em"
+     "Chỉ sau khi đã kết thúc điều trị",
+     "Bất kỳ lúc nào, nhưng chỉ ở trẻ em"
     ]
    },
    "answer": 1,

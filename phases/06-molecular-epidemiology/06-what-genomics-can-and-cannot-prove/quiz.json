@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "Patient A infected patient B",
-     "The isolates are indistinguishable, consistent with a link, but direction, timing and intermediates remain open",
-     "The infections are unrelated",
-     "Both patients relapsed"
+     "Patient A infected patient B at some recent point in time",
+     "A link is possible, but direction and timing are unknown",
+     "They are unrelated, since linked strains differ by some SNPs",
+     "Both patients relapsed from an earlier episode of disease"
     ],
     "vi": [
-     "Người bệnh A đã lây cho người bệnh B",
-     "Hai chủng không phân biệt được với nhau, phù hợp với một mối liên hệ, nhưng chiều lây truyền, thời điểm và trung gian đều chưa rõ",
-     "Hai ca nhiễm không liên quan",
-     "Cả hai người bệnh đều tái phát"
+     "Người bệnh A đã lây cho người bệnh B trong thời gian gần đây",
+     "Có thể có liên hệ, nhưng chưa rõ chiều lây và thời điểm",
+     "Hai ca không liên quan, vì chủng liên quan phải khác vài SNP",
+     "Cả hai người bệnh đều tái phát từ một đợt lao trước đây"
     ]
    },
    "answer": 1,
@@ -35,15 +35,15 @@
    },
    "options": {
     "en": [
-     "Proving who infected whom",
-     "Excluding transmission between distant isolates",
-     "Dating the infection",
-     "Replacing contact tracing"
+     "Proving who infected whom in a cluster",
+     "Excluding links between distant isolates",
+     "Finding the exact date of infection",
+     "Replacing the tracing of contacts"
     ],
     "vi": [
-     "Chứng minh ai lây cho ai",
-     "Loại trừ lây truyền giữa các chủng cách xa nhau",
-     "Xác định thời điểm nhiễm",
+     "Chứng minh ai đã lây cho ai trong một cụm",
+     "Loại trừ lây truyền giữa các chủng cách xa",
+     "Xác định chính xác ngày người bệnh bị nhiễm",
      "Thay thế việc điều tra người tiếp xúc"
     ]
    },
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "Reinfection is rare",
-     "Short follow-up systematically underestimates reinfection",
-     "Relapse is more common than thought",
-     "The studies were poorly done"
+     "Reinfection is rare everywhere, whatever the burden",
+     "Short follow-up underestimates how common reinfection is",
+     "Relapse rises with time, whereas reinfection falls",
+     "Studies with short follow-up misclassified all outcomes"
     ],
     "vi": [
-     "Tái nhiễm hiếm gặp",
-     "Theo dõi ngắn làm ước tính thấp tái nhiễm một cách có hệ thống",
-     "Tái phát phổ biến hơn người ta nghĩ",
-     "Các nghiên cứu được thực hiện kém"
+     "Tái nhiễm hiếm gặp ở mọi nơi, bất kể gánh nặng bệnh",
+     "Theo dõi ngắn làm ước tính thấp tỷ lệ tái nhiễm",
+     "Tái phát tăng dần theo thời gian, còn tái nhiễm giảm",
+     "Các nghiên cứu theo dõi ngắn đã phân loại sai kết cục"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "All household contacts were infected at home",
-     "Roughly four in ten were infected in the community, so the household assumption misclassifies some outcomes",
-     "Household transmission does not occur",
-     "The sequencing was unreliable"
+     "All the household contacts were infected at home",
+     "About four in ten were probably infected elsewhere",
+     "Household transmission hardly ever takes place",
+     "Sequencing was unreliable, as it should show 100%"
     ],
     "vi": [
-     "Mọi người tiếp xúc trong hộ đều nhiễm tại nhà",
-     "Khoảng bốn trong mười người nhiễm từ cộng đồng, nên giả định về hộ gia đình phân loại sai một số kết cục",
-     "Lây truyền trong hộ gia đình không xảy ra",
-     "Việc giải trình tự không đáng tin cậy"
+     "Tất cả người tiếp xúc trong hộ đều đã bị nhiễm tại nhà",
+     "Khoảng bốn trong mười người có thể nhiễm từ cộng đồng",
+     "Lây truyền trong hộ gia đình gần như không xảy ra",
+     "Giải trình tự không đáng tin, vì kết quả phải là 100%"
     ]
    },
    "answer": 1,

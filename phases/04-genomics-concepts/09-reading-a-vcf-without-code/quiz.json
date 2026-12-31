@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "The strain is nearly identical to H37Rv",
-     "The run failed or filtering was too strict",
-     "The strain is drug susceptible",
-     "The file is a different format"
+     "The strain is almost identical to H37Rv",
+     "The run failed or filters were too strict",
+     "The strain is susceptible to all TB drugs",
+     "The file lists only resistance genes"
     ],
     "vi": [
      "Chủng này gần giống hệt H37Rv",
-     "Lần chạy thất bại hoặc lọc quá chặt",
-     "Chủng này nhạy cảm thuốc",
-     "Tệp này thuộc định dạng khác"
+     "Lần chạy hỏng hoặc lọc quá chặt",
+     "Chủng này nhạy với mọi thuốc lao",
+     "Tệp chỉ liệt kê các gene kháng thuốc"
     ]
    },
    "answer": 1,
@@ -35,16 +35,16 @@
    },
    "options": {
     "en": [
-     "A sequencing error",
-     "About a third of the bacterial population carries the mutation",
-     "The call failed quality control",
-     "The sample is contaminated with NTM"
+     "A sequencing error repeated in about a third of the reads",
+     "About a third of the bacterial population has the mutation",
+     "The variant failed quality control and should be removed",
+     "About a third of the sample is NTM DNA from the culture"
     ],
     "vi": [
-     "Lỗi giải trình tự",
+     "Lỗi giải trình tự lặp lại ở khoảng một phần ba số read",
      "Khoảng một phần ba quần thể vi khuẩn mang đột biến này",
-     "Kết quả gọi biến thể không đạt kiểm soát chất lượng",
-     "Mẫu bị tạp nhiễm vi khuẩn lao không điển hình (nontuberculous mycobacteria)"
+     "Biến thể không đạt kiểm soát chất lượng và cần loại bỏ",
+     "Khoảng một phần ba mẫu là DNA của NTM lẫn vào khi cấy"
     ]
    },
    "answer": 1,
@@ -61,16 +61,16 @@
    },
    "options": {
     "en": [
-     "It sets the file version",
-     "Catalogue positions assume H37Rv, so a different reference silently shifts every coordinate",
-     "It names the sequencing platform",
-     "It controls which filters are applied"
+     "It sets the version of the VCF file format",
+     "A reference other than H37Rv shifts every position",
+     "It names the sequencing machine that was used",
+     "It controls which filters are applied to the file"
     ],
     "vi": [
-     "Nó xác định phiên bản tệp",
-     "Các vị trí trong danh mục đột biến đều dựa trên H37Rv, nên một hệ gen tham chiếu khác sẽ làm lệch toàn bộ tọa độ một cách âm thầm",
-     "Nó cho biết nền tảng giải trình tự",
-     "Nó quyết định các bộ lọc được áp dụng"
+     "Nó xác định phiên bản của định dạng tệp VCF",
+     "Tham chiếu khác H37Rv sẽ làm lệch mọi tọa độ",
+     "Nó cho biết mẫu được chạy trên máy nào",
+     "Nó quyết định các bộ lọc được áp dụng cho tệp"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "It matches the reference",
-     "Either it matches the reference or there was no coverage there",
-     "It is masked",
-     "The variant was filtered out"
+     "The position certainly matches the reference",
+     "It matches the reference or has no coverage",
+     "The position has been deleted in this strain",
+     "There was a variant, but it was filtered out"
     ],
     "vi": [
-     "Vị trí đó giống hệ gen tham chiếu",
-     "Hoặc vị trí đó giống hệ gen tham chiếu, hoặc không có đoạn đọc nào bao phủ",
-     "Vị trí đó bị che",
-     "Biến thể tại đó đã bị lọc bỏ"
+     "Vị trí đó chắc chắn giống bộ gen tham chiếu",
+     "Giống tham chiếu, hoặc không có read nào phủ",
+     "Vị trí đó đã bị mất đoạn ở chủng này",
+     "Có biến thể ở đó nhưng đã bị lọc bỏ"
     ]
    },
    "answer": 1,

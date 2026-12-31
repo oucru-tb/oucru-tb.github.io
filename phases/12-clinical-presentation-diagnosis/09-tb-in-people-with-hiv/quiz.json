@@ -9,16 +9,16 @@
    },
    "options": {
     "en": [
-     "TB is excluded",
-     "Very little: a normal film is common in advanced HIV with TB",
-     "The fever is viral",
-     "Only extrapulmonary TB is possible"
+     "TB is excluded, as the film is normal",
+     "Very little, as films are often normal here",
+     "The fever is viral, so TB tests can wait",
+     "Only extrapulmonary TB remains possible"
     ],
     "vi": [
-     "Loại trừ lao",
-     "Rất ít: phim bình thường là chuyện thường gặp ở HIV tiến triển có lao",
-     "Sốt là do virus",
-     "Chỉ có thể là lao ngoài phổi"
+     "Đã loại trừ lao, vì phim ngực bình thường",
+     "Rất ít, vì phim thường bình thường ở nhóm này",
+     "Sốt là do virus, nên chưa cần xét nghiệm lao",
+     "Chỉ còn khả năng lao ngoài phổi đơn thuần"
     ]
    },
    "answer": 1,
@@ -87,16 +87,16 @@
    },
    "options": {
     "en": [
-     "Everyone with a cough",
-     "Seriously ill people with HIV and those with low CD4 counts",
-     "Children only",
-     "People with drug resistance"
+     "Everyone with a cough of over two weeks",
+     "People with HIV who are ill or have low CD4",
+     "Children who cannot produce any sputum",
+     "People suspected of rifampicin resistance"
     ],
     "vi": [
-     "Mọi người có ho",
-     "Người nhiễm HIV đang bệnh nặng và người có CD4 thấp",
-     "Chỉ trẻ em",
-     "Người kháng thuốc"
+     "Mọi người có ho trên hai tuần",
+     "Người nhiễm HIV bệnh nặng hoặc CD4 thấp",
+     "Trẻ em không lấy được mẫu đờm",
+     "Người nghi mắc lao kháng rifampicin"
     ]
    },
    "answer": 1,
