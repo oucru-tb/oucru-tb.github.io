@@ -41,6 +41,8 @@ jobs:
           git pull --rebase
           git push
       - run: python scripts/build_site.py
+      # Ghi mã phiên bản để trình duyệt tự lấy bản mới, không cần Ctrl+F5.
+      - run: python scripts/stamp_version.py
       - uses: actions/configure-pages@v5
         with:
           enablement: true

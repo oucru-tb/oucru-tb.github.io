@@ -531,3 +531,9 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .review-note.ok { border-color: var(--ok); background: var(--tint); }
 .review-report { color: var(--ink-mute); }
 @media print { .review-report { display: none; } }
+
+/* Thông báo có bản mới (update.js) */
+.update-bar { position: fixed; left: 18px; bottom: 18px; z-index: 48; display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 36px); background: var(--card); color: var(--ink); border: 1px solid var(--rule); border-radius: 12px; box-shadow: var(--shadow-lg); padding: 10px 12px 10px 16px; font: 500 14px var(--font-body); }
+.update-bar button { font: 600 14px var(--font-body); background: var(--blueprint); color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; cursor: pointer; }
+[data-theme="dark"] .update-bar button { color: #0f1a20; }
+@media (max-width: 640px) { .update-bar { bottom: 78px; } }
