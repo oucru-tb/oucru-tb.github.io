@@ -33,3 +33,11 @@
 .pp-mark input, .pp-mark textarea { width: 100%; padding: 9px 12px; border: 1px solid var(--rule); border-radius: 10px; background: var(--bg); color: inherit; font: 400 1rem var(--font-mono); }
 .pp-mark textarea { margin-top: 12px; resize: vertical; font-size: .9rem; }
 .pp-mark p { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.pp-sort { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .95rem; color: var(--ink-soft); }
+.pp-tools .pp-sort select { flex: 0 1 auto; }
+.pp-fields { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.pp-fields button { font: inherit; font-size: .9rem; padding: 5px 12px; border: 1px solid var(--rule); border-radius: 999px; background: var(--card); color: var(--ink-soft); cursor: pointer; }
+.pp-fields button:hover { background: var(--bg-surface-hover); }
+.pp-fields button span { color: var(--ink-mute); font-size: .82rem; }
+.pp-fields button[aria-pressed="true"] { background: var(--tint-strong); border-color: var(--blueprint); color: var(--blueprint); font-weight: 600; }
+.pp-foot + .pp-foot { margin-top: -20px; }

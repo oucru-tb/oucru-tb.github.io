@@ -66,24 +66,28 @@ def issns(s):
 
 
 def load_journals():
-    """ISSN -> điểm SJR (None nếu tạp chí được thêm tay)."""
+    """ISSN -> (điểm SJR, trích dẫn trung bình mỗi bài trong 2 năm). Không có số thì là None."""
     out = {}
     for line in (ROOT / "papers" / "q1.tsv").read_text(encoding="utf-8").splitlines():
         if line and not line.startswith("#"):
-            ids, sjr, _ = line.split("\t")
+            ids, sjr, cites, _ = line.split("\t")
             for i in issns(ids):
-                out[i] = float(sjr)
+                out[i] = (float(sjr), float(cites))
     for n, line in enumerate((ROOT / "papers" / "journals.txt").read_text(encoding="utf-8-sig").splitlines(), 1):
         line = line.strip()
         if not line or line.startswith("#"):
             continue
         p = [x.strip() for x in line.split("|")]
-        ids = issns(p[1]) if len(p) == 3 else []
+        ids = issns(p[1]) if len(p) >= 3 else []
         if p[0] not in ("+", "-") or not ids:
-            sys.exit(f"papers/journals.txt, dòng {n}: cần dạng  + | ISSN | tên tạp chí")
+            sys.exit(f"papers/journals.txt, dòng {n}: cần dạng  + | ISSN | tên tạp chí | điểm SJR | trích dẫn/bài 2 năm")
+        try:
+            score = tuple(float(x.replace(",", ".")) if x else None for x in (p[3:5] + ["", ""])[:2])
+        except ValueError:
+            sys.exit(f"papers/journals.txt, dòng {n}: hai phần cuối phải là số hoặc để trống")
         for i in ids:
             if p[0] == "+":
-                out.setdefault(i, None)
+                out.setdefault(i, score)
             else:
                 out.pop(i, None)
     return out
@@ -119,6 +123,34 @@ def kind(title, types):
     if "Case Reports" in types or "case report" in t:
         return "case"
     return "study"
+
+
+# Chuyên ngành của bài, xét theo nội dung chứ không theo tạp chí. Mỗi từ khóa tính một
+# lần ở mỗi nơi: tên bài 3 điểm, từ khóa và chủ đề MeSH 2 điểm, tóm tắt 1 điểm. Kháng
+# thuốc và hệ gen có ít từ khóa hơn các ngành khác nên tên bài được tính 6 điểm.
+FIELDS = {k: re.compile(v, re.I) for k, v in {
+    "public": r"epidemiolog|incidence|prevalence|public health|surveillance|care cascade|health system|cost|econom|household|contact (?:tracing|investigation)|transmission|active case|case[- ]finding|screening|migrant|immigra|prison|detention|incarcerat|burden|polic(?:y|ies)|equity|stigma|modell?ing study|mathematical model|communit|programm?atic|national|elimination|social|qualitative|implementation|notification|disparit|epidemic|tuberculosis control|missing",
+    "clinical": r"treatment outcome|mortality|cohort|patients|clinical (?:trial|outcome|feature|manifest)|randomi[sz]ed|regimen|adverse event|tolerab|mening|pleur|spinal|spondyl|pericard|lymphaden|paediatric|pediatric|children|pregnan|diabet|HIV|post-tuberculosis|lung function|surg|sequelae|relapse|cure|preventive (?:therapy|treatment)|case report",
+    "diagnosis": r"diagnos|Xpert|GeneXpert|sensitivity and specificity|\bassay|\btests?\b|\btesting|\bLAM\b|biomarker|signature|swab|sputum|smear|chest (?:x-?ray|radiograph)|computer-aided|IGRA|interferon[- ](?:γ|gamma)[- ]release|skin test|triage|point-of-care|detection|accuracy|imaging|PET",
+    "drug": r"drug (?:discovery|development|target|candidate|design)|inhibitors?\b|pharmacokinetic|pharmacodynamic|\bPK\b|\bMIC\b|minimum inhibitory|compound|derivative|synthes|antitubercular agent|antimycobacterial activity|structure-activity|dos(?:e|ing)|exposure|nanoparticle|prodrug|toxicity|bactericidal|potent|host-directed",
+    "resistance": r"resistan|\bMDR|\bXDR|\bRR-TB|susceptib|heteroresist|efflux|toleran",
+    "micro": r"mycobacteria(?:l|\b)|virulence|cell (?:wall|envelope)|mycolic|persist(?:er|ence)|growth|biofilm|metaboli|\bstrains?\b|lineage|bacterial|intracellular survival|dormancy|hypoxi|stress response|secretion|ESX|culture|pathogenesis|lipid",
+    "molecular": r"protein|gene expression|transcription|\bRNA|structur(?:e|al)|cryo-?EM|crystal|enzyme|kinase|mechanism|domain|regulat|molecular|signal(?:l)?ing|binding|CRISPR|mutant|phosphorylation|epigenet|ribosom|proteasom|post-translation",
+    "genomics": r"genom|sequencing|phylogen|\bWGS\b|\bSNPs?\b|bioinformat|transcriptom|proteom|metabolom|single-cell|machine learning|deep learning|variant|GWAS|genome-wide|multi-?omic|pangenom|artificial intelligence",
+    "immunology": r"immun|T[- ]cell|macrophage|cytokine|granuloma|vaccin|\bBCG\b|antibod|interferon|neutrophil|inflamm|host response|antigen|\bMHC|dendritic|autophag|IL-\d|innate",
+}.items()}
+
+
+def fields(title, abstract, tags):
+    """Một hoặc hai chuyên ngành nổi bật nhất. Rỗng nếu không đủ căn cứ."""
+    score = {}
+    tags = " ; ".join(tags)
+    for k, rx in FIELDS.items():
+        hits = [{m.lower() for m in rx.findall(x)} for x in (title, tags, abstract)]
+        score[k] = (6 if k in ("resistance", "genomics") else 3) * min(len(hits[0]), 3) + 2 * min(len(hits[1]), 3) + min(len(hits[2]), 6)
+    top = sorted(score, key=score.get, reverse=True)[:2]
+    best = score[top[0]]
+    return [k for k in top if score[k] >= 3 and score[k] >= 0.65 * best]
 
 
 def entrez_date(art):
@@ -169,9 +201,10 @@ def fetch():
                 first = (text(p.find("LastName")) + " " + text(p.find("Initials"))).strip() or text(p.find("CollectiveName"))
             doi = next((text(x) for x in art.findall("./PubmedData/ArticleIdList/ArticleId") if x.get("IdType") == "doi"), "")
             pmc = next((text(x) for x in art.findall("./PubmedData/ArticleIdList/ArticleId") if x.get("IdType") == "pmc"), "")
-            sjr, source = keep[pid]
-            items.append({"id": pid, "t": title.rstrip("."), "j": source, "s": sjr, "d": entrez_date(art),
-                          "a": first, "n": len(people), "k": kind(title, types), "doi": doi, "pmc": pmc})
+            (sjr, cites), source = keep[pid]
+            items.append({"id": pid, "t": title.rstrip("."), "j": source, "s": sjr, "c": cites, "d": entrez_date(art),
+                          "a": first, "n": len(people), "k": kind(title, types),
+                          "f": fields(title, abstract, keywords + majors), "doi": doi, "pmc": pmc})
     if not items:
         raise RuntimeError("không còn bài nào sau khi lọc")
     print(f"PubMed: {len(ids)} bài về lao trong {DAYS} ngày, {len(keep)} bài ở tạp chí được chọn, giữ {len(items)} bài")
