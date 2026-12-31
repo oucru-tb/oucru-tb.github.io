@@ -537,3 +537,14 @@ th, td { font-size: 14px; padding: 10px 12px; }
 .update-bar button { font: 600 14px var(--font-body); background: var(--blueprint); color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; cursor: pointer; }
 [data-theme="dark"] .update-bar button { color: #0f1a20; }
 @media (max-width: 640px) { .update-bar { bottom: 78px; } }
+/* ---------- mixed review ---------- */
+.rv { max-width: 820px; }
+.rv .rv-focus:focus { outline: none; }
+.rv-stats { display: flex; flex-wrap: wrap; gap: 12px 40px; margin: 0 0 28px; }
+.rv-stats > div { display: flex; flex-direction: column; }
+.rv-stats .score { font-size: 32px; }
+.rv-start { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 0 0 28px; }
+.rv-start label { font-weight: 600; }
+.rv-start select { font: 16px var(--font-body); padding: 10px 12px; border: 1.5px solid var(--rule); background: var(--bg); color: var(--ink); max-width: 100%; }
+.rv-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 20px; }
+.rv-note { font-size: 14px; }

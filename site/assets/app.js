@@ -12,7 +12,7 @@
 
   var T = {
     en: {
-      nav: [['#/', 'Home'], ['#/phases', 'Curriculum'], ['#/tracks', 'Tracks'], ['#/glossary', 'Glossary'], ['#/cheatsheets', 'Cheatsheets']],
+      nav: [['#/', 'Home'], ['#/phases', 'Curriculum'], ['#/tracks', 'Tracks'], ['#/glossary', 'Glossary'], ['#/review', 'Review']],
       heroA: 'Tuberculosis', heroB: 'from scratch',
       lead: 'A free, bilingual knowledge library on TB for clinicians, microbiologists, cell biologists, immunologists and bioinformaticians. Start with the bacterium, see how the body fights it, follow it through the lab and the clinic, and finish with the population.',
       start: 'Start reading', choose: 'Choose a track',
@@ -41,10 +41,19 @@
       minutes: 'min', type: { learn: 'Learn', bench: 'Bench', genome: 'Genome', 'case': 'Case' },
       footer: 'OUCRU TB Knowledge Library · text CC BY 4.0 · structure inspired by AI Engineering from Scratch',
       progress: 'Your progress',
+      rv: {
+        title: 'Mixed review', lead: 'Each test draws 10 questions at random from the readings. You see the answer and the explanation straight after each choice.',
+        scope: 'Questions from', all: 'All readings', pool: 'questions available', start: 'Start a test', again: 'New test', quit: 'Leave the test',
+        avg: 'Average score', tests: 'Tests taken', last: 'Latest score', none: 'No scores yet. Finish a test to save your first score.',
+        hist: 'Recent tests', when: 'Date', what: 'Questions from', clear: 'Clear scores', sure: 'Clear every saved score on this device?',
+        local: 'Scores are saved only in this browser, on this device. Clearing browser data also clears them.', unsaved: 'This browser does not allow saving, so scores will be lost when you close the page.',
+        ques: 'Question', right: 'Correct', wrong: 'Not correct', from: 'From reading', next: 'Next question', finish: 'See the result',
+        result: 'Your result', wrongs: 'Readings to look at again', perfect: 'All 10 answers were correct.'
+      },
       empty: 'Nothing here yet.'
     },
     vi: {
-      nav: [['#/', 'Trang chủ'], ['#/phases', 'Chương trình'], ['#/tracks', 'Lộ trình'], ['#/glossary', 'Thuật ngữ'], ['#/cheatsheets', 'Tóm tắt']],
+      nav: [['#/', 'Trang chủ'], ['#/phases', 'Chương trình'], ['#/tracks', 'Lộ trình'], ['#/glossary', 'Thuật ngữ'], ['#/review', 'Ôn tập']],
       heroA: 'Bệnh lao', heroB: 'từ cơ bản',
       lead: 'Kho tổng hợp tài liệu kiến thức song ngữ miễn phí về bệnh lao cho bác sĩ lâm sàng, nhà vi sinh, nhà sinh học tế bào, nhà miễn dịch học và chuyên gia tin sinh học. Bắt đầu từ vi khuẩn, xem cơ thể chống lại nó thế nào, theo nó qua phòng xét nghiệm và lâm sàng, và kết thúc ở cộng đồng.',
       start: 'Bắt đầu đọc', choose: 'Chọn lộ trình',
@@ -73,6 +82,15 @@
       minutes: 'phút', type: { learn: 'Kiến thức', bench: 'Xét nghiệm', genome: 'Hệ gen', 'case': 'Tình huống' },
       footer: 'Kho tài liệu bệnh lao OUCRU · nội dung CC BY 4.0 · cấu trúc lấy cảm hứng từ AI Engineering from Scratch',
       progress: 'Tiến độ của bạn',
+      rv: {
+        title: 'Ôn tập tổng hợp', lead: 'Mỗi lần kiểm tra gồm 10 câu hỏi lấy ngẫu nhiên từ các bài đọc. Đáp án và phần giải thích hiện ngay sau khi chọn.',
+        scope: 'Phạm vi câu hỏi', all: 'Tất cả bài đọc', pool: 'câu hỏi trong phạm vi này', start: 'Bắt đầu kiểm tra', again: 'Làm bài mới', quit: 'Thoát bài kiểm tra',
+        avg: 'Điểm trung bình', tests: 'Số lần kiểm tra', last: 'Điểm lần gần nhất', none: 'Chưa có điểm. Hoàn thành một lần kiểm tra để lưu điểm đầu tiên.',
+        hist: 'Các lần kiểm tra gần đây', when: 'Thời gian', what: 'Phạm vi', clear: 'Xóa điểm đã lưu', sure: 'Xóa toàn bộ điểm đã lưu trên thiết bị này?',
+        local: 'Điểm chỉ được lưu trong trình duyệt này, trên thiết bị này. Xóa dữ liệu trình duyệt sẽ làm mất điểm.', unsaved: 'Trình duyệt này không cho phép lưu dữ liệu, nên điểm sẽ mất khi đóng trang.',
+        ques: 'Câu', right: 'Đúng', wrong: 'Chưa đúng', from: 'Trích từ bài', next: 'Câu tiếp theo', finish: 'Xem kết quả',
+        result: 'Kết quả', wrongs: 'Các bài nên đọc lại', perfect: 'Cả 10 câu đều đúng.'
+      },
       empty: 'Chưa có nội dung.'
     }
   };
@@ -622,11 +640,98 @@
     main.innerHTML = h + '</div>'; setTitle(title); mountWidgets(main);
   }
 
-  function pageCheats() {
-    var items = [['regimens', lang === 'vi' ? 'Phác đồ điều trị' : 'Treatment regimens'], ['resistance', lang === 'vi' ? 'Đột biến kháng thuốc' : 'Resistance mutations'], ['diagnostics', lang === 'vi' ? 'Thuật toán chẩn đoán' : 'Diagnostic algorithm'], ['vietnam', lang === 'vi' ? 'Hướng dẫn quốc gia Việt Nam' : 'Viet Nam national guideline']];
-    var h = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(t('cheats')) + '</div><h1>' + esc(t('cheats')) + '</h1></div><div class="grid cols-3">' +
-      items.map(function (x) { return '<a class="card" href="#/cheatsheet/' + x[0] + '"><p class="eyebrow">' + esc(t('cheats')) + '</p><h3 style="margin:0">' + esc(x[1]) + '</h3></a>'; }).join('') + '</div>';
-    main.innerHTML = h; setTitle(t('cheats'));
+  /* ---------- mixed review: 10 random questions, scores kept in this browser ---------- */
+  var RV_KEY = 'tb-review-v1', RV_N = 10, rvTest = null, rvMem = [], rvScope = 'all';
+  function rvLoad() {
+    var v = store.get(RV_KEY, null);
+    return (Array.isArray(v) ? v : rvMem).filter(function (x) { return x && typeof x.s === 'number' && typeof x.t === 'number'; });
+  }
+  function rvSave(list) { rvMem = list; store.set(RV_KEY, list); }
+  function rvCanSave() { try { localStorage.setItem('tb-probe', '1'); localStorage.removeItem('tb-probe'); return true; } catch (e) { return false; } }
+  function shuffled(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; }
+    return a;
+  }
+  function rvPool(scope) {
+    var ls = D.paths[scope] ? trackLessons(D.paths[scope]) : lessonsFlat, out = [];
+    ls.forEach(function (l) { (l.quiz || []).forEach(function (q) { out.push({ l: l, q: q }); }); });
+    return out;
+  }
+  function rvName(k) { return D.paths[k] ? L(D.paths[k].title) : t('rv').all; }
+  function rvNum(n) { var s = String(Math.round(n * 10) / 10); return lang === 'vi' ? s.replace('.', ',') : s; }
+  function rvStats() {
+    var R = t('rv'), h = rvLoad(), n = h.length;
+    if (!n) return '<p class="muted">' + esc(R.none) + '</p>';
+    var avg = h.reduce(function (a, x) { return a + x.s; }, 0) / n;
+    return '<div class="rv-stats">' + [[R.avg, rvNum(avg) + '/' + RV_N], [R.tests, n], [R.last, h[n - 1].s + '/' + RV_N]].map(function (x) {
+      return '<div><span class="score">' + x[1] + '</span><span>' + esc(x[0]) + '</span></div>';
+    }).join('') + '</div>';
+  }
+  function rvStart() {
+    rvTest = { scope: rvScope, i: 0, right: 0, pick: null, items: shuffled(rvPool(rvScope)).slice(0, RV_N).map(function (x) {
+      // The source files put most right answers second, so the options are shuffled too.
+      return { l: x.l, q: x.q, order: shuffled((x.q.options.en || x.q.options.vi).map(function (_, i) { return i; })) };
+    }) };
+    pageReview(); rvTop();
+  }
+  function rvTop() { window.scrollTo(0, 0); var f = $('.rv-focus', main); if (f) f.focus({ preventScroll: true }); }
+
+  function pageReview() {
+    var R = t('rv'), T1 = rvTest;
+    var head = '<div class="page-head"><div class="crumbs"><a href="#/">TB</a> / ' + esc(R.title) + '</div><h1>' + esc(R.title) + '</h1>' + (T1 ? '' : '<p>' + esc(R.lead) + '</p>') + '</div>';
+    setTitle(R.title);
+    if (T1 && T1.i < T1.items.length) return rvQuestion(head);
+    if (T1) return rvResult(head);
+
+    var h = rvLoad();
+    main.innerHTML = head + '<div class="rv">' + rvStats() +
+      '<div class="rv-start"><label for="rv-scope">' + esc(R.scope) + '</label><select id="rv-scope"><option value="all">' + esc(R.all) + '</option>' +
+      trackKeysSorted().map(function (k) { return '<option value="' + k + '">' + esc(rvName(k)) + '</option>'; }).join('') +
+      '</select><span class="muted rv-pool"></span><button class="btn primary rv-go" type="button">' + esc(R.start) + '</button></div>' +
+      (h.length ? '<h3>' + esc(R.hist) + '</h3><div class="table-wrap"><table><thead><tr><th>' + esc(R.when) + '</th><th>' + esc(R.what) + '</th><th>' + esc(t('score')) + '</th></tr></thead><tbody>' +
+        h.slice(-10).reverse().map(function (x) {
+          return '<tr><td>' + esc(new Date(x.t).toLocaleString(lang === 'vi' ? 'vi-VN' : 'en-GB', { dateStyle: 'short', timeStyle: 'short' })) + '</td><td>' + esc(rvName(x.k)) + '</td><td>' + x.s + '/' + RV_N + '</td></tr>';
+        }).join('') + '</tbody></table></div><p><button class="btn small rv-clear" type="button">' + esc(R.clear) + '</button></p>' : '') +
+      '<p class="muted rv-note">' + esc(rvCanSave() ? R.local : R.unsaved) + '</p></div>';
+    var sel1 = $('#rv-scope'), pool = function () { $('.rv-pool', main).textContent = rvPool(rvScope).length + ' ' + R.pool; };
+    sel1.value = rvScope; pool();
+    sel1.onchange = function () { rvScope = sel1.value; pool(); };
+    $('.rv-go', main).onclick = rvStart;
+    var c = $('.rv-clear', main);
+    if (c) c.onclick = function () { if (confirm(R.sure)) { rvSave([]); pageReview(); } };
+  }
+
+  function rvQuestion(head) {
+    var R = t('rv'), T1 = rvTest, it = T1.items[T1.i], q = it.q, opts = L(q.options), answered = T1.pick !== null, ok = T1.pick === q.answer;
+    main.innerHTML = head + '<div class="rv"><div class="ix"><div class="ix-head"><span>' + esc(R.ques) + ' ' + (T1.i + 1) + '/' + T1.items.length + '</span><span class="score-live mono">' + esc(t('score')) + ' ' + T1.right + '</span></div><div class="ix-body"><div class="q">' +
+      '<div class="q-text rv-focus" tabindex="-1">' + esc(L(q.q)) + '</div><div class="opts">' + it.order.map(function (o, i) {
+        return '<button type="button" class="opt' + (answered && o === q.answer ? ' right' : answered && o === T1.pick ? ' wrong' : '') + '" data-o="' + o + '"' + (answered ? ' disabled' : '') + '><span class="k">' + 'ABCDEFG'[i] + '</span><span>' + esc(opts[o]) + '</span></button>';
+      }).join('') + '</div>' +
+      (answered ? '<div class="explain" role="status"><p><strong>' + esc(ok ? R.right : R.wrong) + '.</strong></p>' + (q.explain ? md(L(q.explain)) : '') + '<p class="muted">' + esc(R.from) + ' <a href="#/lesson/' + it.l.id + '">' + it.l.id + ' ' + esc(L(it.l.title)) + '</a></p></div>' : '') +
+      '</div><div class="rv-foot"><button class="btn small rv-quit" type="button">' + esc(R.quit) + '</button>' + (answered ? '<button class="btn small primary rv-next" type="button">' + esc(T1.i + 1 < T1.items.length ? R.next : R.finish) + '</button>' : '') + '</div></div></div></div>';
+    $$('.opt', main).forEach(function (b) {
+      b.onclick = function () {
+        T1.pick = +b.dataset.o; it.ok = T1.pick === q.answer; if (it.ok) T1.right++;
+        pageReview(); $('.rv-next', main).focus({ preventScroll: true });
+      };
+    });
+    $('.rv-quit', main).onclick = function () { rvTest = null; pageReview(); window.scrollTo(0, 0); };
+    if (answered) $('.rv-next', main).onclick = function () {
+      T1.i++; T1.pick = null;
+      if (T1.i === T1.items.length) rvSave(rvLoad().concat([{ t: Date.now(), s: T1.right, k: T1.scope }]));
+      pageReview(); rvTop();
+    };
+  }
+
+  function rvResult(head) {
+    var R = t('rv'), T1 = rvTest, seen = {};
+    var miss = T1.items.filter(function (x) { if (x.ok || seen[x.l.id]) return false; seen[x.l.id] = 1; return true; });
+    main.innerHTML = head + '<div class="rv"><h2 class="rv-focus" tabindex="-1">' + esc(R.result) + ': ' + T1.right + '/' + T1.items.length + '</h2>' + rvStats() +
+      (miss.length ? '<h3>' + esc(R.wrongs) + '</h3><ul>' + miss.map(function (x) { return '<li><a href="#/lesson/' + x.l.id + '">' + x.l.id + ' ' + esc(L(x.l.title)) + '</a></li>'; }).join('') + '</ul>' : '<p>' + esc(R.perfect) + '</p>') +
+      '<div class="rv-foot"><button class="btn small rv-quit" type="button">' + esc(R.hist) + '</button><button class="btn small primary rv-go" type="button">' + esc(R.again) + '</button></div></div>';
+    $('.rv-quit', main).onclick = function () { rvTest = null; pageReview(); window.scrollTo(0, 0); };
+    $('.rv-go', main).onclick = rvStart;
   }
 
   /* ---------- search ---------- */
@@ -954,7 +1059,7 @@
   function chrome() {
     document.documentElement.lang = lang;
     var hash = location.hash || '#/';
-    $('#nav').innerHTML = t('nav').map(function (n) { var active = n[0] === '#/' ? hash === '#/' || hash === '#' : hash.indexOf(n[0]) === 0 || (n[0] === '#/phases' && /#\/(phase|lesson)\//.test(hash)) || (n[0] === '#/tracks' && hash.indexOf('#/track/') === 0) || (n[0] === '#/cheatsheets' && hash.indexOf('#/cheatsheet/') === 0); return '<a href="' + n[0] + '"' + (active ? ' class="active"' : '') + '>' + esc(n[1]) + '</a>'; }).join('');
+    $('#nav').innerHTML = t('nav').map(function (n) { var active = n[0] === '#/' ? hash === '#/' || hash === '#' : hash.indexOf(n[0]) === 0 || (n[0] === '#/phases' && /#\/(phase|lesson)\//.test(hash)) || (n[0] === '#/tracks' && hash.indexOf('#/track/') === 0); return '<a href="' + n[0] + '"' + (active ? ' class="active"' : '') + '>' + esc(n[1]) + '</a>'; }).join('');
     $$('.lang-switch button').forEach(function (b) { b.classList.toggle('on', b.dataset.lang === lang); });
     var m = Object.keys(done).length;
     $('#footer').innerHTML = '<span>' + esc(t('footer')) + '</span><span>' + esc(t('progress')) + ': ' + m + '/' + lessonsFlat.length + '</span>';
@@ -975,7 +1080,8 @@
     else if (seg[0] === 'tracks') pageTracks();
     else if (seg[0] === 'track') pageTrack(seg[1]);
     else if (seg[0] === 'glossary') pageDoc(['glossary', 'myths'], t('glossary'));
-    else if (seg[0] === 'cheatsheets') pageCheats();
+    else if (seg[0] === 'review') pageReview();
+    else if (seg[0] === 'cheatsheets') location.replace('#/review');
     else if (seg[0] === 'cheatsheet') pageDoc([seg[1]], t('cheats'), t('cheats'));
     else if (seg[0] === 'about') pageDoc(['about'], 'About');
     else pageHome();
