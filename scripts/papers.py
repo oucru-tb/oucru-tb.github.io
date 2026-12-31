@@ -1,0 +1,257 @@
+#!/usr/bin/env python3
+"""Bài báo mới về lao trên PubMed: tìm, lưu trữ và đưa lên trang web.
+
+    python scripts/papers.py           # tìm bài mới trên PubMed, thêm vào papers/archive.jsonl
+    python scripts/build_site.py       # tạo site/assets/papers-data.js từ kho lưu trữ
+
+papers/archive.jsonl giữ mọi bài đã tìm thấy, mỗi dòng một bài, không xóa bài cũ.
+Mỗi lần chạy, tệp này xem lại các bài vào PubMed trong 90 ngày gần nhất, nên một
+tuần bị lỡ sẽ tự được bù. Trang web hiện bài của 14 ngày gần nhất ở mục "Mới",
+còn lại ở mục "Lưu trữ".
+
+Chỉ nhận bài thỏa cả ba điều kiện:
+1. Đăng ở tạp chí trong papers/q1.tsv, cộng hoặc trừ papers/journals.txt.
+2. Bệnh lao là chủ đề chính (xem hàm about_tb).
+3. Không phải thư, xã luận, bình luận, đính chính hay bài đã bị rút.
+
+papers/merged.txt ghi những bài đã gộp vào nội dung khóa học. Tệp này do người phụ
+trách sửa, chương trình chỉ đọc. Chỉ dùng thư viện chuẩn của Python.
+"""
+import datetime
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ARCHIVE = ROOT / "papers" / "archive.jsonl"
+UPDATED = ROOT / "papers" / "updated.txt"
+OUT = ROOT / "site" / "assets" / "papers-data.js"
+API = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+DAYS = 90      # số ngày xem lại trên PubMed mỗi lần chạy
+RECENT = 14    # số ngày một bài nằm ở mục "Mới" trước khi sang "Lưu trữ"
+SJR_YEAR = 2025
+
+QUERY = ('tuberculosis[tiab] OR tuberculous[tiab] OR antitubercular[tiab] OR TB[ti] '
+         'OR tuberculosis[mh] OR "Mycobacterium tuberculosis"[mh]')
+# "TB" phải viết hoa để không nhầm với terbi (Tb-161), và không tính peptide TB-500.
+TB_WORD = re.compile(r"(?i:tubercul)|\bTB\b(?!-\d)|\bMtb\b")
+TB_DRUG = re.compile(r"bedaquiline|pretomanid|delamanid|BPaL|\bBCG\b", re.I)
+SKIP_TYPES = {"Published Erratum", "Comment", "Letter", "Editorial", "News", "Biography", "Preprint",
+              "Retracted Publication", "Retraction of Publication", "Retraction Notice", "Expression of Concern",
+              "Newspaper Article", "Interview", "Portrait", "Personal Narrative"}
+SKIP_TITLE = re.compile(r"^\W*(correction|corrigendum|erratum|retraction|retracted|expression of concern|reply\b|response to|comment on|authors?['’]? (reply|response))", re.I)
+
+
+def call(name, params):
+    """POST tới PubMed, thử lại khi máy chủ bận. Chậm hơn mức 3 lần mỗi giây mà NCBI cho phép."""
+    body = urllib.parse.urlencode(dict(params, db="pubmed", tool="tb-library")).encode()
+    for attempt in range(6):
+        time.sleep(0.5 if not attempt else 5 * 2 ** (attempt - 1))
+        try:
+            with urllib.request.urlopen(API + name, body, timeout=90) as r:
+                return r.read()
+        except OSError as e:  # gồm cả HTTPError, URLError và hết thời gian chờ
+            err = e
+            print(f"PubMed: {e}, thử lại", file=sys.stderr)
+    raise RuntimeError(f"PubMed không trả lời: {err}")
+
+
+def issns(s):
+    return [x.replace("-", "").upper() for x in re.findall(r"\d{4}-?\d{3}[\dXx]", s)]
+
+
+def load_journals():
+    """ISSN -> điểm SJR (None nếu tạp chí được thêm tay)."""
+    out = {}
+    for line in (ROOT / "papers" / "q1.tsv").read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            ids, sjr, _ = line.split("\t")
+            for i in issns(ids):
+                out[i] = float(sjr)
+    for n, line in enumerate((ROOT / "papers" / "journals.txt").read_text(encoding="utf-8-sig").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        p = [x.strip() for x in line.split("|")]
+        ids = issns(p[1]) if len(p) == 3 else []
+        if p[0] not in ("+", "-") or not ids:
+            sys.exit(f"papers/journals.txt, dòng {n}: cần dạng  + | ISSN | tên tạp chí")
+        for i in ids:
+            if p[0] == "+":
+                out.setdefault(i, None)
+            else:
+                out.pop(i, None)
+    return out
+
+
+def text(el):
+    return re.sub(r"\s+", " ", "".join(el.itertext())).strip() if el is not None else ""
+
+
+def about_tb(title, abstract, keywords, majors):
+    """Lao là chủ đề chính: có trong tên bài, hoặc được nhắc đủ nhiều trong tóm tắt."""
+    if TB_WORD.search(title):
+        return True
+    n = len(TB_WORD.findall(abstract))
+    if TB_DRUG.search(title) or any(TB_WORD.search(k) for k in keywords + majors):
+        return n >= 2
+    return n >= 4
+
+
+def kind(title, types):
+    """Loại nghiên cứu. PubMed gắn nhãn chậm vài tuần, nên dựa thêm vào tên bài."""
+    t = title.lower()
+    if "Practice Guideline" in types or "Guideline" in types or re.search(r"\bguidelines?\b.*(20\d\d|statement)|clinical practice guideline", t):
+        return "guideline"
+    if types & {"Meta-Analysis", "Systematic Review", "Network Meta-Analysis"} or re.search(r"meta-analys|systematic review", t):
+        return "synthesis"
+    if "protocol" in t or "Clinical Trial Protocol" in types:
+        return "protocol"
+    if any("Clinical Trial" in x or x == "Randomized Controlled Trial" for x in types) or re.search(r"randomi[sz]ed|phase [1-4i]+[ab]?\b.*trial", t):
+        return "trial"
+    if "Review" in types or re.search(r"\breview\b", t):
+        return "review"
+    if "Case Reports" in types or "case report" in t:
+        return "case"
+    return "study"
+
+
+def entrez_date(art):
+    for d in art.findall("./PubmedData/History/PubMedPubDate"):
+        if d.get("PubStatus") == "entrez":
+            return "%04d-%02d-%02d" % tuple(int(d.findtext(k)) for k in ("Year", "Month", "Day"))
+    return ""
+
+
+def fetch():
+    journals = load_journals()
+    found = json.loads(call("esearch.fcgi", {"term": QUERY, "datetype": "edat", "reldate": DAYS,
+                                             "retmode": "json", "retmax": 9999}))["esearchresult"]
+    ids = found["idlist"]
+    if not ids or len(ids) < int(found["count"]):
+        raise RuntimeError(f"PubMed trả về {len(ids)} trên {found['count']} bài")
+
+    keep = {}
+    for i in range(0, len(ids), 300):
+        res = json.loads(call("esummary.fcgi", {"id": ",".join(ids[i:i + 300]), "retmode": "json"}))["result"]
+        for pid in res["uids"]:
+            for x in issns(res[pid].get("issn", "") + " " + res[pid].get("essn", "")):
+                if x in journals:
+                    keep[pid] = (journals[x], res[pid]["source"])
+                    break
+
+    items, wanted = [], list(keep)
+    for i in range(0, len(wanted), 200):
+        root = ET.fromstring(call("efetch.fcgi", {"id": ",".join(wanted[i:i + 200]), "retmode": "xml"}))
+        for art in root.findall("PubmedArticle"):
+            pid = art.findtext("./MedlineCitation/PMID")
+            a = art.find("./MedlineCitation/Article")
+            title = text(a.find("ArticleTitle")) or text(a.find("VernacularTitle"))
+            types = {text(x) for x in a.findall("./PublicationTypeList/PublicationType")}
+            if types & SKIP_TYPES or SKIP_TITLE.search(title):
+                continue
+            abstract = " ".join(text(x) for x in a.findall("./Abstract/AbstractText"))
+            keywords = [text(x) for x in art.findall("./MedlineCitation/KeywordList/Keyword")]
+            majors = [text(d) for m in art.findall("./MedlineCitation/MeshHeadingList/MeshHeading")
+                      for d in [m.find("DescriptorName")]
+                      if any(x.get("MajorTopicYN") == "Y" for x in m)]
+            if not about_tb(title, abstract, keywords, majors):
+                continue
+            people = a.findall("./AuthorList/Author")
+            first = ""
+            if people:
+                p = people[0]
+                first = (text(p.find("LastName")) + " " + text(p.find("Initials"))).strip() or text(p.find("CollectiveName"))
+            doi = next((text(x) for x in art.findall("./PubmedData/ArticleIdList/ArticleId") if x.get("IdType") == "doi"), "")
+            pmc = next((text(x) for x in art.findall("./PubmedData/ArticleIdList/ArticleId") if x.get("IdType") == "pmc"), "")
+            sjr, source = keep[pid]
+            items.append({"id": pid, "t": title.rstrip("."), "j": source, "s": sjr, "d": entrez_date(art),
+                          "a": first, "n": len(people), "k": kind(title, types), "doi": doi, "pmc": pmc})
+    if not items:
+        raise RuntimeError("không còn bài nào sau khi lọc")
+    print(f"PubMed: {len(ids)} bài về lao trong {DAYS} ngày, {len(keep)} bài ở tạp chí được chọn, giữ {len(items)} bài")
+    return items
+
+
+def load_archive():
+    if not ARCHIVE.exists():
+        return {}
+    rows = [json.loads(x) for x in ARCHIVE.read_text(encoding="utf-8").splitlines() if x.strip()]
+    return {x["id"]: x for x in rows}
+
+
+def mark_retracted(papers):
+    """Bài trong kho có thể bị rút sau khi đăng. Giữ lại nhưng gắn cờ để trang web cảnh báo."""
+    ids = list(papers)
+    for i in range(0, len(ids), 300):
+        res = json.loads(call("esummary.fcgi", {"id": ",".join(ids[i:i + 300]), "retmode": "json"}))["result"]
+        for pid in ids[i:i + 300]:
+            if "Retracted Publication" in res.get(pid, {}).get("pubtype", []):
+                papers[pid]["x"] = 1
+
+
+def update():
+    papers = load_archive()
+    before = len(papers)
+    for x in fetch():
+        # Giữ ngày đã ghi lần đầu để một bài không quay lại mục "Mới".
+        x["d"] = papers.get(x["id"], x)["d"]
+        papers[x["id"]] = x
+    mark_retracted(papers)
+    rows = sorted(papers.values(), key=lambda x: (x["d"], int(x["id"])))
+    ARCHIVE.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in rows), encoding="utf-8", newline="\n")
+    UPDATED.write_text(datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") + "\n", encoding="utf-8", newline="\n")
+    print(f"Thêm {len(papers) - before} bài, kho lưu trữ có {len(papers)} bài")
+
+
+def read_merged(papers, lessons, problems):
+    out = {}
+    path = ROOT / "papers" / "merged.txt"
+    for n, line in enumerate((path.read_text(encoding="utf-8-sig") if path.exists() else "").splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        where = f"papers/merged.txt, dòng {n}"
+        p = [x.strip() for x in line.split("|")]
+        if len(p) != 3 or not all(p):
+            problems.append(f"{where}: cần đủ 3 phần, cách nhau bằng dấu | (PMID | mã bài đọc hoặc - | ngày gộp)")
+            continue
+        pid, ids = p[0], [] if p[1] == "-" else [x.strip() for x in p[1].split(",") if x.strip()]
+        try:
+            date = datetime.datetime.strptime(p[2], "%d/%m/%Y").date().isoformat()
+        except ValueError:
+            problems.append(f"{where}: ngày '{p[2]}' chưa đúng, hãy viết như 31/12/2026")
+            continue
+        wrong = [x for x in ids if x not in lessons]
+        if pid not in papers:
+            problems.append(f"{where}: kho lưu trữ không có bài PMID {pid}")
+        elif wrong:
+            problems.append(f"{where}: không có bài đọc '{', '.join(wrong)}'")
+        elif pid in out:
+            problems.append(f"{where}: bài {pid} đã có ở một dòng khác")
+        else:
+            out[pid] = {"l": ids, "d": date}
+    return out
+
+
+def build(lessons, problems):
+    """Trả về nội dung papers-data.js. build_site.py gọi hàm này."""
+    papers = load_archive()
+    merged = read_merged(papers, lessons, problems)
+    items = sorted(papers.values(), key=lambda x: (x["d"], x["s"] or 0), reverse=True)
+    items = [dict(x, m=merged[x["id"]]) if x["id"] in merged else x for x in items]
+    data = {"updated": UPDATED.read_text(encoding="utf-8").strip() if UPDATED.exists() else "",
+            "recent": RECENT, "sjr_year": SJR_YEAR, "items": items}
+    return "window.TB_PAPERS=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";\n"
+
+
+if __name__ == "__main__":
+    try:
+        update()
+    except (RuntimeError, ValueError, KeyError, ET.ParseError) as e:
+        sys.exit(f"Không lấy được bài mới, kho lưu trữ giữ nguyên: {e}")

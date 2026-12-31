@@ -1,0 +1,13 @@
+# BÀI BÁO ĐÃ GỘP VÀO NỘI DUNG KHÓA HỌC / PAPERS MERGED INTO THE READINGS
+#
+# Mỗi dòng là một bài báo:   PMID | mã bài đọc | ngày gộp
+#
+# Ví dụ (dòng bắt đầu bằng dấu # không có tác dụng):
+#   43258926 | 05-03 | 31/12/2026
+#   43258926 | 05-03, 12-01 | 31/12/2026     (gộp vào nhiều bài đọc)
+#   43258926 | - | 31/12/2026                (không ghi bài đọc nào)
+#
+# Bỏ đánh dấu: xóa dòng đó. Trang web hiện nhãn "Đã gộp" cạnh bài báo sau vài phút.
+# Có thể chọn bài và tạo sẵn các dòng này tại https://oucru-tb.github.io/#/papers/mark
+# Viết sai mẫu thì trang web giữ nguyên bản cũ, và GitHub báo dòng cần sửa ở mục Actions.
+

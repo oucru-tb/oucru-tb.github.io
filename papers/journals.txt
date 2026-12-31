@@ -1,0 +1,24 @@
+# Tạp chí được thêm hoặc bớt so với danh sách chung (papers/q1.tsv).
+#
+# Danh sách chung: tạp chí Q1 theo SJR 2025, điểm SJR từ 1,5 trở lên, trừ MDPI và Frontiers.
+# Mỗi dòng: dấu + (thêm) hoặc - (bớt) | ISSN, cách nhau bằng dấu phẩy | tên tạp chí
+# Dòng bắt đầu bằng # là ghi chú. Sửa rồi push; danh sách mới có tác dụng từ lần quét kế tiếp.
+
+# Tạp chí Q1 chuyên về nhiễm khuẩn, kháng sinh và hô hấp, hay đăng bài về lao, có điểm SJR dưới 1,5.
++ | 0066-4804, 1098-6596 | Antimicrobial Agents and Chemotherapy
++ | 0305-7453, 1460-2091 | Journal of Antimicrobial Chemotherapy
++ | 0924-8579, 1872-7913 | International Journal of Antimicrobial Agents
++ | 1201-9712, 1878-3511 | International Journal of Infectious Diseases
++ | 2328-8957 | Open Forum Infectious Diseases
++ | 2373-8227 | ACS Infectious Diseases
++ | 1935-2727, 1935-2735 | PLoS Neglected Tropical Diseases
++ | 0019-9567, 1098-5522 | Infection and Immunity
++ | 0021-9193, 1098-5530 | Journal of Bacteriology
++ | 2312-0541 | ERJ Open Research
++ | 0269-9370, 1473-5571 | AIDS
++ | 0891-3668, 1532-0987 | Pediatric Infectious Disease Journal
+
+# Hai tạp chí chuyên về lao dưới đây xếp Q2 theo SJR 2025 nên chưa được nhận.
+# Bỏ dấu # ở đầu dòng nếu muốn nhận.
+# + | 1027-3719, 1815-7920 | International Journal of Tuberculosis and Lung Disease
+# + | 1472-9792, 1873-281X | Tuberculosis (Edinburgh)

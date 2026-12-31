@@ -8,6 +8,7 @@ from pathlib import Path
 
 import ask_files
 import ask_graph
+import papers
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -236,12 +237,14 @@ def main():
                 l["status"] = {"en": "planned", "vi": "planned"}
                 l["md"] = {"en": "", "vi": ""}
                 l["quiz"] = []
+    papers_js = papers.build({l["id"] for l in lessons_all}, problems)
     if problems:
         for line in problems:
             print("ERROR " + line, file=sys.stderr)
         raise SystemExit("%d problem(s) found; data.js not written" % len(problems))
     out = SITE / "assets" / "data.js"
     out.write_text("window.TB_DATA=" + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
+    papers.OUT.write_text(papers_js, encoding="utf-8", newline="\n")
     # Plain text for the question box. A reading missing in one language uses the other.
     asks = []
     for ph in phases:

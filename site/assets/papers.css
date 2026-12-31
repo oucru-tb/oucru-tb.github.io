@@ -1,0 +1,35 @@
+/* Bài báo mới về lao (assets/papers.js) */
+.pp-badge { display: inline-block; min-width: 20px; margin-left: 6px; padding: 0 6px; border-radius: 999px; background: #b8481a; color: #fff; font: 700 12px/20px var(--font-body); text-align: center; }
+.pp-home { margin: 28px 0 0; padding: 18px 22px; border: 1px solid var(--rule-soft); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
+.pp-home-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; }
+.pp-home h2 { margin: 0; font-size: 1.15rem; }
+.pp-home ul { list-style: none; margin: 10px 0 0; padding: 0; }
+.pp-home li { padding: 7px 0; font-size: .95rem; line-height: 1.5; overflow-wrap: anywhere; }
+.pp-home small { display: block; color: var(--ink-mute); font-size: .84rem; }
+.pp-tools { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 6px; }
+.pp-tools input, .pp-tools select { font: inherit; font-size: 1rem; padding: 9px 12px; border: 1px solid var(--rule); border-radius: 10px; background: var(--card); color: inherit; min-width: 0; }
+.pp-tools input { flex: 1 1 260px; }
+.pp-tools select { flex: 0 1 260px; }
+.pp-count { margin: 6px 0 0; font-size: .92rem; color: var(--ink-mute); }
+.pp-week { margin: 28px 0 0; font-size: 1.1rem; }
+.pp-week span { font-weight: 400; font-size: .92rem; color: var(--ink-mute); }
+.pp-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.pp-list li { padding: 13px 0; border-top: 1px solid var(--rule-soft); overflow-wrap: anywhere; }
+.pp-list a.pp-t { font-weight: 600; font-size: 1rem; line-height: 1.5; text-decoration: none; }
+.pp-list a.pp-t:hover { text-decoration: underline; }
+.pp-meta { margin: 4px 0 0; font-size: .9rem; color: var(--ink-soft); }
+.pp-meta .chip { margin-right: 6px; }
+.pp-new { display: inline-block; margin-right: 7px; padding: 0 8px; border-radius: 999px; background: #b8481a; color: #fff; font-size: .76rem; font-weight: 700; line-height: 20px; }
+.pp-foot { margin: 26px 0 36px; font-size: .92rem; color: var(--ink-mute); }
+.pp-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 0; }
+.pp-tabs a { padding: 7px 14px; border: 1px solid var(--rule); border-radius: 999px; font-size: .95rem; color: var(--ink-soft); text-decoration: none; background: var(--card); }
+.pp-tabs a:hover { background: var(--bg-surface-hover); }
+.pp-tabs a.on { background: var(--tint-strong); border-color: var(--blueprint); color: var(--blueprint); font-weight: 600; }
+.pp-bad { border-color: var(--bad) !important; color: var(--bad); background: var(--bad-tint) !important; }
+.pp-pick { display: inline-flex; align-items: center; gap: 6px; margin-right: 10px; font-size: .92rem; color: var(--ink-soft); cursor: pointer; }
+.pp-pick input { width: 18px; height: 18px; accent-color: var(--blueprint); }
+.pp-mark { margin: 18px 0 0; padding: 16px 18px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); }
+.pp-mark label { display: flex; flex-direction: column; gap: 5px; max-width: 420px; font-weight: 600; font-size: .95rem; }
+.pp-mark input, .pp-mark textarea { width: 100%; padding: 9px 12px; border: 1px solid var(--rule); border-radius: 10px; background: var(--bg); color: inherit; font: 400 1rem var(--font-mono); }
+.pp-mark textarea { margin-top: 12px; resize: vertical; font-size: .9rem; }
+.pp-mark p { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }

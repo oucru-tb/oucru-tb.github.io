@@ -1,0 +1,2389 @@
+# Tạp chí Q1 theo SJR 2025 (SCImago Journal Rank), điểm SJR từ 1,5 trở lên, trừ MDPI và Frontiers.
+# Nguồn: https://www.scimagojr.com, lấy qua bản sao https://github.com/ikashnitsky/sjrdata.
+# Tệp này được tạo tự động, không sửa tay. Muốn thêm hoặc bớt tạp chí, sửa papers/journals.txt.
+# ISSN<TAB>SJR<TAB>Tên tạp chí
+15424863,00079235	104.065	Ca-A Cancer Journal for Clinicians
+14710072,14710080	35.568	Nature Reviews Molecular Cell Biology
+00335533,15314650	33.069	Quarterly Journal of Economics
+14741784,14741776	32.577	Nature Reviews Drug Discovery
+17594782,17594774	28.076	Nature Reviews Clinical Oncology
+10575987,15458601	27.974	MMWR Recommendations and Reports
+15356108,18783686	26.632	Cancer Cell
+00928674,10974172	24.592	Cell
+00346527,1467937X	23.622	Review of Economic Studies
+19447981,00028282	23.489	American Economic Review
+15461696,10870156	23.109	Nature Biotechnology
+1474175X,14741768	22.814	Nature Reviews Cancer
+00221082,15406261	22.27	Journal of Finance
+15698041,09237534	21.715	Annals of Oncology
+20588437	20.801	Nature Reviews Materials
+20515545,17238617	20.787	World Psychiatry
+20587546	20.769	Nature Energy
+14710056,14710064	20.403	Nature Reviews Genetics
+00129682,14680262	19.935	Econometrica
+14764687,00280836	19.713	Nature
+0304405X	18.748	Journal of Financial Economics
+17401534,17401526	18.406	Nature Reviews Microbiology
+00284793,15334406	18.397	New England Journal of Medicine
+19411383,19411391	17.768	Annual Review of Economics
+20593635,20959907	17.74	Signal Transduction and Targeted Therapy
+14741741,14741733	17.646	Nature Reviews Immunology
+1546170X,10788956	17.496	Nature Medicine
+14657368,08939454	17.406	Review of Financial Studies
+2662138X	17.081	Nature Reviews Earth and Environment
+15206890,00092665	16.918	Chemical Reviews
+00220515	16.872	Journal of Economic Literature
+23270608	16.778	Annual Review of Organizational Psychology and Organizational Behavior
+10974180,10747613	16.481	Immunity
+25201158	16.266	Nature Catalysis
+00223808,1537534X	16.25	Journal of Political Economy
+15504131,19327420	15.978	Cell Metabolism
+15487091,15487105	15.624	Nature Methods
+2056676X	15.606	Nature Reviews Disease Primers
+19449208,87551209	15.383	Reviews of Geophysics
+10614036,15461718	15.377	Nature Genetics
+1553877X	14.838	IEEE Communications Surveys and Tutorials
+01406736,1474547X	14.821	The Lancet
+15458636,15460738	14.728	MMWR Surveillance Summaries
+26628449	14.459	Nature Reviews Methods Primers
+19416520,19416067	14.367	Academy of Management Annals
+15527425,10944281	14.268	Organizational Research Methods
+14338351,23673613	14.227	Living Reviews in Relativity
+23973358	13.684	Nature Reviews Chemistry
+14764660,14761122	13.131	Nature Materials
+24681253	13.113	The Lancet Gastroenterology and Hepatology
+16000641,01688278	13.097	Journal of Hepatology
+17483387,17483395	13.056	Nature Nanotechnology
+00346861,15390756	13.041	Reviews of Modern Physics
+00664308,15452085	12.936	Annual Review of Psychology
+25424351	12.922	Joule
+19457707,19457715	12.637	American Economic Journal: Macroeconomics
+17494885,17494893	12.491	Nature Photonics
+26621347	12.443	Nature Cancer
+14744465,14744422	12.439	The Lancet Neurology
+25201131	12.43	Nature Electronics
+21571716,21571724	12.369	Kidney International Supplements
+15477185,00222429	12.226	Journal of Marketing
+19345909,18759777	12.003	Cell Stem Cell
+17568722	11.824	Journal of Hematology and Oncology
+20972431,26671417	11.618	eScience
+22138595,22138587	11.61	The Lancet Diabetes and Endocrinology
+15221210,00319333	11.493	Physiological Reviews
+03060012,14604744	11.348	Chemical Society Reviews
+17595010,17595002	11.209	Nature Reviews Cardiology
+15292908,15292916	11.131	Nature Immunology
+00935301,15375277	11.045	Journal of Consumer Research
+10976256,15461726	11.041	Nature Neuroscience
+10959203,00368075	10.948	Science
+00014273	10.781	Academy of Management Journal
+1759507X,17595061	10.732	Nature Reviews Nephrology
+10974164,10972765	10.67	Molecular Cell
+14710048,1471003X	10.282	Nature Reviews Neuroscience
+10970266,01432095	10.154	Strategic Management Journal
+19475454,19475462	10.044	Annual Review of Condensed Matter Physics
+03637425	9.996	Academy of Management Review
+19457189,0163769X	9.991	Endocrine Reviews
+17595045,17595053	9.982	Nature Reviews Gastroenterology and Hepatology
+15452123,15435008	9.949	Annual Review of Plant Biology
+14764598	9.908	Molecular Cancer
+19346069,19313128	9.892	Cell Host and Microbe
+1573692X,15723097	9.87	Review of Finance
+1475679X,00218456	9.774	Journal of Accounting Research
+25225812	9.602	Nature Metabolism
+00018392,19303815	9.595	Administrative Science Quarterly
+25225820	9.588	Nature Reviews Physics
+26628465	9.5	Nature Aging
+14702045,14745488	9.432	The Lancet Oncology
+19457790,19457782	9.427	American Economic Journal: Applied Economics
+09354956,14320754	9.3	Astronomy and Astrophysics Review
+17545692,17545706	9.244	Energy and Environmental Science
+27316092	9.178	Nature Reviews Bioengineering
+0003486X,19398980	9.137	Annals of Mathematics
+2770596X,27705986	9.121	iMeta
+17595037,17595029	9.087	Nature Reviews Endocrinology
+14764679,14657392	9.085	Nature Cell Biology
+2157846X	8.997	Nature Biomedical Engineering
+00015962,18712509	8.954	Acta Mathematica
+16144961,23673648	8.871	Living Reviews in Solar Physics
+00346535,15309142	8.83	Review of Economics and Statistics
+14683288,00175749	8.772	Gut
+01654101	8.748	Journal of Accounting and Economics
+18737560,03022838	8.715	European Urology
+10974199,08966273	8.564	Neuron
+24709468	8.56	Science Immunology
+00332909,19391455	8.496	Psychological Bulletin
+23116706,21505551	8.402	Nano-Micro Letters
+01492195,1545861X	8.38	Morbidity and Mortality Weekly Report
+18732208,00796425	8.365	Progress in Materials Science
+07322399,1526548X	8.324	Marketing Science
+00097322,15244539	8.311	Circulation
+15583597,07351097	8.275	Journal of the American College of Cardiology
+09359648,15214095	8.266	Advanced Materials
+01492063,15571211	8.251	Journal of Management
+24682667	8.25	The Lancet Public Health
+19411367,19411375	8.229	Annual Review of Financial Economics
+08953309,19447965	8.181	Journal of Economic Perspectives
+03051048,13624962	8.111	Nucleic Acids Research
+25208136,25208489	8.084	Electrochemical Energy Reviews
+22150374,22150366	8.07	The Lancet Psychiatry
+19438206	8.026	Advances in Optics and Photonics
+03601285	8.013	Progress in Energy and Combustion Science
+25233548	7.986	Cancer Communications
+17586798,1758678X	7.978	Nature Climate Change
+23659440	7.947	International Journal of Educational Technology in Higher Education
+15265455,10477039	7.929	Organization Science
+23989629	7.896	Nature Sustainability
+17554330,17554349	7.801	Nature Chemistry
+19457731,1945774X	7.737	American Economic Journal: Economic Policy
+10886834,08940347	7.702	Journal of the American Mathematical Society
+16742052,17529867	7.692	Molecular Plant
+16146832,16146840	7.677	Advanced Energy Materials
+22132619,22132600	7.652	The Lancet Respiratory Medicine
+15561380,15560864	7.497	Journal of Thoracic Oncology
+20585276	7.44	Nature Microbiology
+26628643,20971710	7.423	eLight
+17502799,17542189	7.403	Nature Protocols
+23742445,23742437	7.399	JAMA Oncology
+21598274,21598290	7.389	Cancer Discovery
+00222437,15477193	7.363	Journal of Marketing Research
+00034967,14682060	7.286	Annals of the Rheumatic Diseases
+15424774,15424766	7.259	Journal of the European Economic Association
+18663516,18663508	7.199	Earth System Science Data
+19355548,01495992	7.161	Diabetes Care
+2666920X	7.083	Computers and Education: Artificial Intelligence
+17594766,17594758	7.083	Nature Reviews Neurology
+02709139,15273350	7.063	Hepatology
+19466234,19466242	7.026	Science Translational Medicine
+20420226,16727681	7.021	Cellular and Molecular Immunology
+19410611,19411405	6.925	Annual Review of Marine Science
+25225839	6.902	Nature Machine Intelligence
+23523026,24519960	6.899	The Lancet Haematology
+17487838,10010602	6.865	Cell Research
+23808942,23808950	6.859	MMWR supplements
+21645760,21645744	6.838	Critical Finance Review
+09628924,18793088	6.813	Trends in Cell Biology
+0734306X,15375307	6.774	Journal of Labor Economics
+17594790,17594804	6.768	Nature Reviews Rheumatology
+27310574	6.763	Nature Reviews Psychology
+1545326X,00664219	6.762	Annual Review of Medicine
+15459993,15459985	6.761	Nature Structural and Molecular Biology
+15280012,00165085	6.688	Gastroenterology
+15672409,15672395	6.641	Foundations and Trends in Finance
+08938512,10986618	6.584	Clinical Microbiology Reviews
+17452473,17452481	6.581	Nature Physics
+03044076,18726895	6.575	Journal of Econometrics
+00925853,15405907	6.539	American Journal of Political Science
+2666979X	6.518	Cell Genomics
+24519308,24519294	6.508	Chem
+15580008,07338716	6.496	IEEE Journal on Selected Areas in Communications
+21603308	6.494	Physical Review X
+15602745,18789129	6.487	Fungal Diversity
+1936878X,18767591	6.43	JACC: Cardiovascular Imaging
+00251909,15265501	6.428	Management Science
+00920703,15527824	6.426	Journal of the Academy of Marketing Science
+15326985,00461520	6.305	Educational Psychologist
+10888683,15327957	6.292	Personality and Social Psychology Review
+03043932	6.262	Journal of Monetary Economics
+17501326	6.262	Molecular Neurodegeneration
+00796700	6.25	Progress in Polymer Science
+00088846	6.233	Cement and Concrete Research
+25897500	6.221	The Lancet Digital Health
+27911748	6.191	Photonics Insights
+27310582	6.18	Nature Synthesis
+26659913	6.167	The Lancet Rheumatology
+17520908,17520894	6.141	Nature Geoscience
+10489843	6.124	Leadership Quarterly
+13684221,1368423X	6.123	Econometrics Journal
+25152459,25152467	6.094	Advances in Methods and Practices in Psychological Science
+15488004,0022166X	6.085	Journal of Human Resources
+15524469,15524450	6.032	Nature Chemical Biology
+23806583,23806591	6.028	JAMA Cardiology
+26621355	5.996	Nature Food
+15401413,15401405	5.992	JNCCN Journal of the National Comprehensive Cancer Network
+14602369,13554786	5.991	Human Reproduction Update
+03600300,15577341	5.985	ACM Computing Surveys
+13876473	5.925	New Astronomy Reviews
+19358245,19358237	5.923	Foundations and Trends in Machine Learning
+15280020,00064971	5.912	Blood
+2572116X,2214109X	5.911	The Lancet Global Health
+02684012	5.899	International Journal of Information Management
+20549369,20957467	5.898	Military Medical Research
+24709476	5.883	Science Robotics
+15383598,00987484	5.843	JAMA
+00221007,15409538	5.83	Journal of Experimental Medicine
+1474760X,14747596	5.792	Genome Biology
+23808195	5.783	ACS Energy Letters
+08839026	5.778	Journal of Business Venturing
+27316084	5.735	Nature Water
+15265536,10477047	5.679	Information Systems Research
+10422587,15406520	5.67	Entrepreneurship Theory and Practice
+21680949,21680930	5.646	Cambridge Journal of Mathematics
+15577368,07300301	5.633	ACM Transactions on Graphics
+19414927,19414935	5.608	National Center for Health Statistics Data Brief
+21686157,21686149	5.599	JAMA Neurology
+15582256,00189219	5.561	Proceedings of the IEEE
+15737136,13806653	5.56	Review of Accounting Studies
+00852538,15231755	5.559	Kidney International
+14744457,14733099	5.549	The Lancet Infectious Diseases
+21600031,15291006	5.539	Psychological Science in the Public Interest
+10946705,15527379	5.517	Journal of Service Research
+14337851,15213773	5.495	Angewandte Chemie - International Edition
+15345807,18781551	5.494	Developmental Cell
+15205126,00027863	5.491	Journal of the American Chemical Society
+24058033,24058025	5.488	Trends in Cancer
+19391854,00219010	5.473	Journal of Applied Psychology
+00014842,15204898	5.472	Accounts of Chemical Research
+15375943,00030554	5.433	American Political Science Review
+26667568	5.433	The Lancet Healthy Longevity
+1073449X,15354970	5.423	American Journal of Respiratory and Critical Care Medicine
+00315826,17446570	5.41	Personnel Psychology
+00097330,15244571	5.371	Circulation Research
+01466410	5.361	Progress in Particle and Nuclear Physics
+21686238,2168622X	5.335	JAMA Psychiatry
+18731317,02726963	5.334	Journal of Operations Management
+14740508,09624929	5.33	Acta Numerica
+15229645,0195668X	5.326	European Heart Journal
+03701573	5.32	Physics Reports
+15327663,10577408	5.284	Journal of Consumer Psychology
+13687646,15322084	5.279	Drug Resistance Updates
+15228517,15235866	5.249	Neuro-Oncology
+26913399	5.222	PRX Quantum
+00209910,14321297	5.202	Inventiones Mathematicae
+26665247	5.192	The Lancet Microbe
+13509047,14765403	5.182	Cell Death and Differentiation
+14680297,00130133	5.181	Economic Journal
+13509462,18731635	5.181	Progress in Retinal and Eye Research
+00222380,14676486	5.178	Journal of Management Studies
+25673165	5.171	InfoMat
+12263613,20926413	5.123	Experimental and Molecular Medicine
+2055026X,20550278	5.106	Nature Plants
+09031936,13993003	5.076	European Respiratory Journal
+20968663,26670054	5.049	Journal of the National Cancer Center
+00346543,19351046	5.04	Review of Educational Research
+16163028,1616301X	5.022	Advanced Functional Materials
+1558173X,00189200	5.013	IEEE Journal of Solid-State Circuits
+08906955	5.005	International Journal of Machine Tools and Manufacture
+18737811,02727358	5.002	Clinical Psychology Review
+20777019,20777000	4.995	Mycosphere
+20479158	4.992	Translational Neurodegeneration
+23301279,23785144	4.988	National Toxicology Program Monograph
+21686114,21686106	4.984	JAMA Internal Medicine
+1756994X	4.971	Genome Medicine
+15210081,00316997	4.967	Pharmacological Reviews
+13889842,18790844	4.965	European Journal of Heart Failure
+01660616	4.962	Studies in Mycology
+25902393,25902385	4.959	Matter
+24054720,24054712	4.954	Cell Systems
+17485908	4.951	Implementation Science
+20477538,20955545	4.946	Light: Science and Applications
+22872728,2287285X	4.937	Clinical and Molecular Hepatology
+26663791	4.932	Cell Reports Medicine
+09066713,16000757	4.915	Periodontology 2000
+10963650,1044579X	4.91	Seminars in Cancer Biology
+13697021,18734103	4.909	Materials Today
+28348966	4.908	Responsive Materials
+25897780	4.906	EnergyChem
+20411723	4.904	Nature Communications
+23973374	4.896	Nature Human Behaviour
+10534822	4.892	Human Resource Management Review
+20565968	4.879	Cell Discovery
+2767441X,27674401	4.859	Interdisciplinary Materials
+17456916,17456924	4.859	Perspectives on Psychological Science
+26317877	4.852	Organization Theory
+03063674,14730480	4.847	British Journal of Sports Medicine
+24058297	4.845	Energy Storage Materials
+17590876,17590884	4.842	Wiley Interdisciplinary Reviews: Computational Molecular Science
+18730353,00221996	4.841	Journal of International Economics
+1040726X,1573336X	4.84	Educational Psychology Review
+01628828,19393539	4.829	IEEE Transactions on Pattern Analysis and Machine Intelligence
+20954700,20956231	4.815	Bone Research
+00219738,15588238	4.809	Journal of Clinical Investigation
+29499526	4.787	New Crops
+18732194,01637827	4.786	Progress in Lipid Research
+1082989X,19391463	4.769	Psychological Methods
+27310590	4.767	Nature Cardiovascular Research
+09589465	4.762	Cement and Concrete Composites
+23523018	4.757	The Lancet HIV
+10780432,15573265	4.751	Clinical Cancer Research
+14602156,00068950	4.746	Brain
+01695347,18728383	4.728	Trends in Ecology and Evolution
+27662098,27668509	4.726	Exploration
+16748018,1674800X	4.717	Protein and Cell
+2397334X	4.671	Nature Ecology and Evolution
+15265498,15234614	4.661	Manufacturing and Service Operations Management
+15277755,0732183X	4.648	Journal of Clinical Oncology
+26433230,26433249	4.623	Blood Cancer Discovery
+17562171,07416261	4.617	RAND Journal of Economics
+26386100	4.61	Radiology: Artificial Intelligence
+1469185X,14647931	4.609	Biological Reviews
+14765578,13594184	4.602	Molecular Psychiatry
+00904848,1099050X	4.598	Human Resource Management
+17597323,17597331	4.595	Quantitative Economics
+13652486,13541013	4.581	Global Change Biology
+25425196	4.577	The Lancet Planetary Health
+00224359	4.565	Journal of Retailing
+16181913,00738301	4.565	Publications Mathematiques de l'Institut des Hautes Etudes Scientifiques
+01686445,15746976	4.555	FEMS Microbiology Reviews
+10432760,18793061	4.543	Trends in Endocrinology and Metabolism
+23752548	4.534	Science Advances
+15525279,15525260	4.53	Alzheimer's and Dementia
+15580687,15361284	4.523	IEEE Wireless Communications
+15477398,00127094	4.507	Duke Mathematical Journal
+15548635,15548627	4.505	Autophagy
+26667762	4.499	The Lancet Regional Health - Europe
+02615177,18793193	4.496	Tourism Management
+2772834X	4.495	Advanced Powder Materials
+26379368	4.473	Carbon Energy
+00487333	4.471	Research Policy
+00472506,14786990	4.454	Journal of International Business Studies
+00072303,15334465	4.451	Brookings Papers on Economic Activity
+14752840	4.447	Cardiovascular Diabetology
+18733735,01656147	4.447	Trends in Pharmacological Sciences
+00108545	4.445	Coordination Chemistry Reviews
+03601315	4.434	Computers and Education
+18733883,09263373	4.415	Applied Catalysis B: Environmental
+02614189,14602075	4.413	EMBO Journal
+00221090,17566916	4.404	Journal of Financial and Quantitative Analysis
+00014826,15587967	4.403	Accounting Review
+17553245,00086363	4.399	Cardiovascular Research
+14714906,14714981	4.398	Trends in Immunology
+00338419,15271315	4.388	Radiology
+01662236,1878108X	4.377	Trends in Neurosciences
+10471987,14764989	4.368	Political Analysis
+25775421	4.365	Advanced Photonics
+23524642	4.365	The Lancet Child and Adolescent Health
+19493061,19493053	4.363	IEEE Transactions on Smart Grid
+1741315X,14761270	4.36	Strategic Organization
+17413044,01708406	4.358	Organization Studies
+1879307X,13646613	4.351	Trends in Cognitive Sciences
+00085472,15387445	4.347	Cancer Research
+27693325,27693333	4.341	Carbon Neutralization
+26666359,26666340	4.341	Med
+26673452	4.336	Internet of Things and Cyber-Physical Systems
+16103653,16103661	4.331	Environmental Chemistry Letters
+00260495,15328600	4.328	Metabolism: Clinical and Experimental
+19493029,19493037	4.318	IEEE Transactions on Sustainable Energy
+20445385	4.307	Blood Cancer Journal
+22136657	4.293	Analytic Methods in Accident Research
+1747938X	4.291	Educational Research Review
+15681637,18729649	4.289	Ageing Research Reviews
+00344257	4.266	Remote Sensing of Environment
+19457669,19457685	4.257	American Economic Journal: Microeconomics
+26628457	4.252	Nature Computational Science
+00380717	4.24	Soil Biology and Biochemistry
+21967091	4.239	Smart Learning Environments
+17444292	4.229	Molecular Systems Biology
+08858950,15580679	4.217	IEEE Transactions on Power Systems
+23986352	4.215	npj Digital Medicine
+07496419	4.21	International Journal of Plasticity
+15376605,00029297	4.204	American Journal of Human Genetics
+15577805,00913367	4.201	Journal of Advertising
+18726305,15662535	4.197	Information Fusion
+00016322,14320533	4.191	Acta Neuropathologica
+0927796X	4.184	Materials Science and Engineering R: Reports
+00103640,10970312	4.182	Communications on Pure and Applied Mathematics
+25895370	4.171	eClinicalMedicine
+23973366	4.169	Nature Astronomy
+15314804,01622889	4.166	International Security
+20492618	4.166	Microbiome
+00187267,1741282X	4.141	Human Relations
+25903330,25903322	4.141	One Earth
+03760421	4.127	Progress in Aerospace Sciences
+21623619	4.126	Experimental Hematology and Oncology
+17443210,09588221	4.12	Computer Assisted Language Learning
+20511426	4.114	Journal for ImmunoTherapy of Cancer
+19490984,19490976	4.109	Gut Microbes
+25247921,2524793X	4.106	Advanced Fiber Materials
+1936086X,19360851	4.102	ACS Nano
+26317990,26318644	4.098	International Journal of Extreme Manufacturing
+1532298X,10404651	4.088	Plant Cell
+14608545,14682370	4.083	International Journal of Management Reviews
+0002953X,15357228	4.082	American Journal of Psychiatry
+14321238,03424642	4.066	Intensive Care Medicine
+24732397,21686831	4.065	IEEE Geoscience and Remote Sensing Magazine
+01121642,11792035	4.065	Sports Medicine
+23265191,23265205	4.061	Arthritis and Rheumatology
+02767783,21629730	4.061	MIS Quarterly: Management Information Systems
+22132317	4.059	Redox Biology
+2452199X	4.047	Bioactive Materials
+13624326,09680004	4.039	Trends in Biochemical Sciences
+22131787,22131779	4.036	JACC: Heart Failure
+09638687	4.03	Journal of Strategic Information Systems
+27910091,27908119	4.016	Nano Research Energy
+0169409X,18728294	4.015	Advanced Drug Delivery Reviews
+10991379,08943796	3.999	Journal of Organizational Behavior
+13640321,18790690	3.995	Renewable and Sustainable Energy Reviews
+13616633,00344885	3.983	Reports on Progress in Physics
+27665526	3.979	NEJM Evidence
+28359380,28359399	3.975	EcoEnergy
+23670983,23672617	3.964	Protection and Control of Modern Power Systems
+02782715,15445208	3.959	Health Affairs
+26621991	3.949	PhotoniX
+01052896,1600065X	3.945	Immunological Reviews
+19430264	3.932	Cold Spring Harbor Perspectives in Biology
+00189286,15582523	3.929	IEEE Transactions on Automatic Control
+09696989	3.913	Journal of Retailing and Consumer Services
+26667924	3.888	Advances in Applied Energy
+15494713,01616420	3.884	Ophthalmology
+20418213,20418205	3.878	Astrophysical Journal Letters
+0012186X,14320428	3.858	Diabetologia
+01054538,13989995	3.851	Allergy: European Journal of Allergy and Clinical Immunology
+15427714,15423565	3.843	Clinical Gastroenterology and Hepatology
+1879016X,01637258	3.837	Pharmacology and Therapeutics
+26660873	3.836	JACC: CardioOncology
+00071013,14678535	3.83	British Journal of Educational Technology
+15476537,10643389	3.829	Critical Reviews in Environmental Science and Technology
+15322955,10870792	3.827	Sleep Medicine Reviews
+19324391,1932443X	3.821	Strategic Entrepreneurship Journal
+00664170,15454487	3.817	Annual Review of Entomology
+15250024,15250016	3.814	Molecular Therapy
+22111247,26391856	3.812	Cell Reports
+2167082X,21670811	3.807	Digital Journalism
+10976825,00916749	3.806	Journal of Allergy and Clinical Immunology
+23299266,23299274	3.805	IEEE/CAA Journal of Automatica Sinica
+21686211,21686203	3.799	JAMA Pediatrics
+15523829,00104140	3.796	Comparative Political Studies
+15672190,15672328	3.791	Foundations and Trends in Communications and Information Theory
+01621459,1537274X	3.79	Journal of the American Statistical Association
+20505086	3.787	Forum of Mathematics, Pi
+14602105,00278874	3.786	Journal of the National Cancer Institute
+00129593,18732151	3.779	Annales Scientifiques de l'Ecole Normale Superieure
+01689525,13624555	3.777	Trends in Genetics
+00129615,15577015	3.776	Ecological Monographs
+0013936X,15205851	3.776	Environmental Science and Technology
+22112855	3.775	Nano Energy
+10985557,10922172	3.769	Microbiology and Molecular Biology Reviews
+00223514,19391315	3.767	Journal of Personality and Social Psychology
+26666758	3.764	Innovation
+17575818	3.759	Journal of Service Management
+0030364X,15265463	3.759	Operations Research
+03057372,15321967	3.745	Cancer Treatment Reviews
+23523964	3.742	eBioMedicine
+25903462	3.739	Plant Communications
+13640380,14653060	3.738	Geometry and Topology
+20469136,20469128	3.738	Review of Corporate Finance Studies
+01678116	3.734	International Journal of Research in Marketing
+25895559	3.734	JHEP Reports
+14679868,13697412	3.734	Journal of the Royal Statistical Society. Series B: Statistical Methodology
+17569966,03929078	3.731	Journal of Experimental and Clinical Cancer Research
+21682275,21682267	3.724	IEEE Transactions on Cybernetics
+15590097,10463976	3.715	Endocrine Pathology
+22132961,20952546	3.715	Journal of Sport and Health Science
+00431354,18792448	3.701	Water Research
+21688966,00905364	3.697	Annals of Statistics
+09242716	3.694	ISPRS Journal of Photogrammetry and Remote Sensing
+15495469,10889051	3.688	Genome Research
+13675788	3.687	Annual Reviews in Control
+14359855,14359863	3.687	Journal of the European Mathematical Society
+08239150,19113846	3.686	Contemporary Accounting Research
+17422094	3.685	Journal of Neuroinflammation
+15361276,15582248	3.684	IEEE Transactions on Wireless Communications
+1471499X,14714914	3.681	Trends in Molecular Medicine
+10990836,09644733	3.678	Business Strategy and the Environment
+15487660	3.677	Journal of Statistical Software
+08876924,14765551	3.675	Leukemia
+27517438,27517446	3.672	BMEMat
+21986061	3.67	Current Climate Change Reports
+26436728	3.664	Accounts of Materials Research
+20425805	3.664	Global Strategy Journal
+17437202,17437199	3.664	Health Psychology Review
+23270578,2327056X	3.654	Annual Review of Virology
+07426046,15206793	3.642	Psychology and Marketing
+20013078	3.639	Journal of Extracellular Vesicles
+02692821,15737462	3.638	Artificial Intelligence Review
+27540413	3.636	BMJ Medicine
+15232409,1745493X	3.632	Journal of Supply Chain Management
+25743414	3.626	Annual Review of Biomedical Data Science
+10445323,10963618	3.617	Seminars in Immunology
+2397768X	3.616	npj Precision Oncology
+10591478,19375956	3.612	Production and Operations Management
+00063223,18732402	3.611	Biological Psychiatry
+00018686	3.602	Advances in Colloid and Interface Science
+10217770,14230127	3.601	Journal of Biomedical Science
+00472727	3.601	Journal of Public Economics
+27729850	3.598	Eco-Environment and Health
+18767605,19368798	3.588	JACC: Cardiovascular Interventions
+00071234,14692112	3.576	British Journal of Political Science
+0740624X	3.575	Government Information Quarterly
+15491277,15491676	3.573	PLOS Medicine
+16000617,09059180	3.57	European Respiratory Review
+15405885,07376782	3.57	Journal of Product Innovation Management
+16729072,17447909	3.566	Journal of Integrative Plant Biology
+00438871,10863338	3.565	World Politics
+23332077,23332050	3.56	Strategy Science
+23744677	3.554	npj Breast Cancer
+21686262,21686254	3.548	JAMA Surgery
+15589080	3.547	Academy of Management Perspectives
+10991255,08837252	3.547	Journal of Applied Econometrics
+00664286,15452107	3.544	Annual Review of Phytopathology
+21555435	3.541	ACS Catalysis
+21905991,21906009	3.534	Journal of Cachexia, Sarcopenia and Muscle
+1750984X,17509858	3.533	International Review of Sport and Exercise Psychology
+09506608,17432804	3.527	International Materials Reviews
+07350015,15372707	3.508	Journal of Business and Economic Statistics
+25743805	3.507	JAMA Network Open
+20493169,16742818	3.506	International Journal of Oral Science
+00126667,11791950	3.5	Drugs
+01482963	3.498	Journal of Business Research
+20970382	3.494	Opto-Electronic Science
+03618609,10968652	3.493	American Journal of Hematology
+14682508,00223816	3.492	Journal of Politics
+23268298,2326831X	3.491	Annual Review of Statistics and Its Application
+23973722	3.491	npj Climate and Atmospheric Science
+01664972	3.491	Technovation
+23266066,23266074	3.48	Cancer Immunology Research
+00401625	3.479	Technological Forecasting and Social Change
+1755053X,00463892	3.477	Financial Management
+15722759,15722740	3.472	Foundations and Trends in Computer Graphics and Vision
+27728307	3.472	Superconductivity
+23974621	3.471	npj Flexible Electronics
+00491241,15528294	3.471	Sociological Methods and Research
+21992576,25245317	3.464	Annals of PDE
+11791888,11750561	3.462	American Journal of Clinical Dermatology
+26927640	3.459	Energy Material Advances
+20597029	3.455	ESMO Open
+01409883,18736181	3.448	Energy Economics
+10995129,15322092	3.446	Europace
+22113843,22113835	3.439	Acta Pharmaceutica Sinica B
+27319008,20973330	3.434	Visual Intelligence
+2352250X	3.432	Current Opinion in Psychology
+03044130,14756765	3.432	European Journal of Political Research
+13618415,13618423	3.43	Medical Image Analysis
+24519448,24519456	3.427	Cell Chemical Biology
+00982997,18729452	3.427	Molecular Aspects of Medicine
+25735144	3.426	Annual Review of Control, Robotics, and Autonomous Systems
+26629291,26621363	3.423	Satellite Navigation
+15333450,10466673	3.421	Journal of the American Society of Nephrology
+21681007	3.416	Academy of Management Discoveries
+17517362,17517370	3.415	ISME Journal
+18632297,18632300	3.412	Seminars in Immunopathology
+00128252	3.405	Earth-Science Reviews
+14643510,00063444	3.4	Biometrika
+2050084X	3.395	eLife
+00333190,14230348	3.391	Psychotherapy and Psychosomatics
+26664984	3.389	Environmental Science and Ecotechnology
+15740137	3.386	Computer Science Review
+1461023X,14610248	3.382	Ecology Letters
+14677644,14677652	3.382	Plant Biotechnology Journal
+17577799,17577780	3.382	Wiley Interdisciplinary Reviews: Climate Change
+03043878	3.381	Journal of Development Economics
+27731537,20972512	3.375	Green Energy and Intelligent Transportation
+18784380,0966842X	3.364	Trends in Microbiology
+00051098	3.36	Automatica
+23993529	3.354	Human Reproduction Open
+10909516	3.353	Journal of World Business
+13501917,13652575	3.351	Information Systems Journal
+23246200	3.349	EcoSal Plus
+1076836X,10635157	3.343	Systematic Biology
+22351795,16645553	3.334	Liver Cancer
+07365845	3.333	Robotics and Computer-Integrated Manufacturing
+26536226	3.327	International Journal of Network Dynamics and Intelligence
+13601385,18784372	3.324	Trends in Plant Science
+14208970,1016443X	3.322	Geometric and Functional Analysis
+21967822	3.316	International Journal of STEM Education
+20964579	3.315	Opto-Electronic Advances
+00333352,15406210	3.305	Public Administration Review
+26671093,26671107	3.304	Chem Catalysis
+02786125	3.304	Journal of Manufacturing Systems
+20507771	3.303	Biomarker Research
+15495477,08909369	3.302	Genes and Development
+14779803,10531858	3.301	Journal of Public Administration Research and Theory
+19408412,03057267	3.3	Studies in Science Education
+18790305,13596101	3.297	Cytokine and Growth Factor Reviews
+0194911X,15244563	3.295	Hypertension
+15557561,19336837	3.295	Theoretical Economics
+00659266,19476221	3.294	Memoirs of the American Mathematical Society
+20414889	3.291	Cell Death and Disease
+19368631,19368623	3.291	Journal of Hospitality Marketing and Management
+25750348,25750356	3.29	Energy and Environmental Materials
+21983844	3.288	Advanced Science
+10800549,15590267	3.286	Clinical Reviews in Allergy and Immunology
+09593780,18729495	3.283	Global Environmental Change
+10916490,00278424	3.283	Proceedings of the National Academy of Sciences of the United States of America
+14770288,03091325	3.279	Progress in Human Geography
+00031224,19398271	3.277	American Sociological Review
+17574676,17574684	3.277	EMBO Molecular Medicine
+23638354,23638346	3.275	Adolescent Research Review
+15408140,00219525	3.273	Journal of Cell Biology
+15384365,00670049	3.269	Astrophysical Journal, Supplement Series
+25901168	3.267	eTransportation
+21624968	3.265	Current Obesity Reports
+01986325,10981128	3.265	Medicinal Research Reviews
+19410468,15523098	3.257	IEEE Transactions on Robotics
+15318249,03645134	3.247	Annals of Neurology
+18176127,18176119	3.244	Health systems in transition
+15586898,15586901	3.24	Journal of Mixed Methods Research
+0960085X,14769344	3.238	European Journal of Information Systems
+18739946,18764479	3.225	Journal of Crohn's and Colitis
+01677659,15737233	3.223	Cancer and Metastasis Reviews
+20407122	3.223	Journal of Research in Interactive Marketing
+19391471,0033295X	3.222	Psychological Review
+15604292,15604306	3.207	International Journal of Artificial Intelligence in Education
+00039527,14320673	3.199	Archive for Rational Mechanics and Analysis
+02681072,1468005X	3.193	New Technology, Work and Employment
+14698137,0028646X	3.185	New Phytologist
+17593948,02650487	3.182	International Journal of Advertising
+22139567	3.181	Journal of Magnesium and Alloys
+19357516	3.177	Statistics Surveys
+08908567,15275418	3.176	Journal of the American Academy of Child and Adolescent Psychiatry
+26624435	3.168	Communications Earth and Environment
+00036900,10888535	3.158	Applied Mechanics Reviews
+28369440,28368282	3.156	Electromagnetic Science
+1557928X,07421222	3.154	Journal of Management Information Systems
+15328007,10705511	3.154	Structural Equation Modeling
+2162237X,21622388	3.153	IEEE Transactions on Neural Networks and Learning Systems
+07495978,10959920	3.152	Organizational Behavior and Human Decision Processes
+20954956	3.151	Journal of Energy Chemistry
+18790356,13695266	3.15	Current Opinion in Plant Biology
+20901224,20901232	3.148	Journal of Advanced Research
+10966099,10942025	3.148	Review of Economic Dynamics
+21571422	3.146	Cold Spring Harbor Perspectives in Medicine
+17592879,17592887	3.143	Research Synthesis Methods
+00130095,19448287	3.142	Economic Geography
+10455736,10863214	3.142	Journal of Democracy
+15730697,01674544	3.138	Journal of Business Ethics
+15526763,00472875	3.127	Journal of Travel Research
+27316068	3.126	npj Aging
+10949968,15206653	3.125	Journal of Interactive Marketing
+10636706,19410034	3.121	IEEE Transactions on Fuzzy Systems
+23284277	3.116	Earth's Future
+09596119	3.116	International Journal of Contemporary Hospitality Management
+25086235,25087576	3.116	Journal of Obesity and Metabolic Syndrome
+00219630,14697610	3.115	Journal of Child Psychology and Psychiatry and Allied Disciplines
+24739529,24739537	3.11	Blood Advances
+29499291	3.105	Biogeotechnics
+0066426X,15451593	3.104	Annual Review of Physical Chemistry
+09205691,15731405	3.103	International Journal of Computer Vision
+03613682	3.098	Accounting, Organizations and Society
+15236838,02726386	3.098	American Journal of Kidney Diseases
+19353456,19330219	3.089	Mucosal Immunology
+10959084,00018791	3.075	Journal of Vocational Behavior
+14492288	3.073	International Journal of Biological Sciences
+07475632	3.072	Computers in Human Behavior
+21658110,21658102	3.068	Annual Review of Animal Biosciences
+03043835,18727980	3.066	Cancer Letters
+18737528,01497634	3.06	Neuroscience and Biobehavioral Reviews
+18736750,01604120	3.058	Environment International
+21565376,21618313	3.056	Advances in Nutrition
+19324553,19410484	3.055	IEEE Journal on Selected Topics in Signal Processing
+18722067	3.053	Chinese Journal of Catalysis
+20952686	3.052	International Journal of Mining Science and Technology
+1774024X,19696213	3.048	EuroIntervention
+1089778X	3.045	IEEE Transactions on Evolutionary Computation
+15315088,00208183	3.041	International Organization
+1469896X,09618368	3.041	Protein Science
+09242244	3.041	Trends in Food Science and Technology
+25247867	3.031	Biochar
+09546820,13652796	3.031	Journal of Internal Medicine
+1467789X,14677881	3.028	Obesity Reviews
+10414347,15582191	3.025	IEEE Transactions on Knowledge and Data Engineering
+17488583,09545395	3.013	Human Resource Management Journal
+27668541,26924560	3.01	Aggregate
+16006135,16006143	3.01	American Journal of Transplantation
+09527915,18790372	3.01	Current Opinion in Immunology
+25889311	3.01	European Urology Oncology
+02692813,13652036	3.006	Alimentary Pharmacology and Therapeutics
+00209996,15360210	3.006	Investigative Radiology
+19413084,19413149	3.005	Circulation: Arrhythmia and Electrophysiology
+1466609X,13648535	3.002	Critical Care
+15409295,15409309	2.999	Frontiers in Ecology and the Environment
+23342536	2.995	Optica
+26628651	2.99	Molecular Biomedicine
+0893133X,1740634X	2.988	Neuropsychopharmacology
+18855857	2.986	Revista Espanola de Cardiologia (English edition)
+15513203,19410050	2.983	IEEE Transactions on Industrial Informatics
+17586593,01443577	2.983	International Journal of Operations and Production Management
+19410042,10577149	2.982	IEEE Transactions on Image Processing
+22106715,22106707	2.982	Sustainable Cities and Society
+0022040X,1945743X	2.978	Journal of Differential Geometry
+19417632,19417640	2.977	Circulation: Cardiovascular Interventions
+14678721,09637214	2.975	Current Directions in Psychological Science
+00906778,15580857	2.973	IEEE Transactions on Communications
+10752935	2.972	Assessing Writing
+18735525,10967516	2.97	Internet and Higher Education
+10960449,00950696	2.968	Journal of Environmental Economics and Management
+20960662,20960433	2.965	Computational Visual Media
+0268005X	2.96	Food Hydrocolloids
+2444569X,25307614	2.96	Journal of Innovation and Knowledge
+01959255	2.958	Environmental Impact Assessment Review
+10959068,00941190	2.957	Journal of Urban Economics
+1879033X,0959440X	2.955	Current Opinion in Structural Biology
+22336087,22336079	2.955	Diabetes and Metabolism Journal
+01909320,15736687	2.955	Political Behavior
+01692046	2.952	Landscape and Urban Planning
+20573960	2.943	npj Computational Materials
+08866236,19449224	2.941	Global Biogeochemical Cycles
+2352345X	2.936	Cellular and Molecular Gastroenterology and Hepatology
+19432631,00166731	2.934	Genetics
+1468330X,00223050	2.931	Journal of Neurology, Neurosurgery and Psychiatry
+26882663	2.93	MedComm
+15581896,01636804	2.924	IEEE Communications Magazine
+15375927,15410986	2.923	Perspectives on Politics
+20459920,20459939	2.921	Review of Asset Pricing Studies
+22128778	2.918	Molecular Metabolism
+09265805	2.917	Automation in Construction
+00137952	2.913	Engineering Geology
+10436618,10961186	2.909	Pharmacological Research
+10584609,10917675	2.907	Political Communication
+21694796,21683492	2.906	Alcohol Research: Current Reviews
+27668525,2688819X	2.906	SmartMat
+00029378,10976868	2.904	American Journal of Obstetrics and Gynecology
+26665573	2.903	Computers and Education Open
+1478811X	2.898	Cell Communication and Signaling
+18790445,09609822	2.897	Current Biology
+21904979,21904987	2.896	Earth System Dynamics
+15248380,15528324	2.896	Trauma, Violence, and Abuse
+09255273	2.892	International Journal of Production Economics
+03008428,14351803	2.891	Basic Research in Cardiology
+15376591,10584838	2.891	Clinical Infectious Diseases
+16891392,14258153	2.885	Cellular and Molecular Biology Letters
+02664658,14680327	2.885	Economic Policy
+10795642,15244636	2.884	Arteriosclerosis, Thrombosis, and Vascular Biology
+18792561,0304419X	2.882	Biochimica et Biophysica Acta - Reviews on Cancer
+14749726,14749718	2.881	Aging Cell
+0010437X,15705846	2.88	Compositio Mathematica
+09594388,18736882	2.871	Current Opinion in Neurobiology
+23798858	2.868	IEEE Transactions on Intelligent Vehicles
+18729118,03062619	2.864	Applied Energy
+22278508,22264108	2.861	Journal of Advanced Ceramics
+17417015	2.86	BMC Medicine
+19401612,19401620	2.858	International Journal of Press/Politics
+15244628,00392499	2.857	Stroke
+01429612,18785905	2.853	Biomaterials
+17416248,08944865	2.853	Family Business Review
+00198501	2.851	Industrial Marketing Management
+19410107,08858993	2.85	IEEE Transactions on Power Electronics
+2168894X,00911798	2.849	Annals of Probability
+30053064,30053315	2.849	Energy Materials and Devices
+17535131,17535123	2.849	Reviews in Aquaculture
+09550674,18790410	2.846	Current Opinion in Cell Biology
+10957235,00220531	2.842	Journal of Economic Theory
+07308884,15528464	2.84	Work and Occupations
+20413866,20413874	2.838	Organizational Psychology Review
+18790836,09518320	2.838	Reliability Engineering and System Safety
+23738057	2.837	npj Parkinson's Disease
+10806377,00029327	2.836	American Journal of Mathematics
+15393704,00034819	2.836	Annals of Internal Medicine
+10960031,07483007	2.836	Cladistics
+15732827,10964037	2.834	Clinical Child and Family Psychology Review
+15732606,13899155	2.834	Reviews in Endocrine and Metabolic Disorders
+27559734	2.833	BMJ Mental Health
+26890186	2.833	JAMA Health Forum
+00076503,15524205	2.832	Business and Society
+27729702	2.829	Energy Reviews
+2667193X	2.828	The Lancet Regional Health - Americas
+23793708	2.827	JCI Insight
+13596454	2.825	Acta Materialia
+10050302	2.825	Journal of Materials Science and Technology
+15579948,02780046	2.82	IEEE Transactions on Industrial Electronics
+26900998,26901005	2.819	Probability and Mathematical Physics
+10463283,1479277X	2.818	European Review of Social Psychology
+10634584,15229653	2.818	Osteoarthritis and Cartilage
+00246301,18731872	2.815	Long Range Planning
+0013189X,1935102X	2.811	Educational Researcher
+15607917,1025496X	2.81	Eurosurveillance
+21682216,21682232	2.806	IEEE Transactions on Systems, Man, and Cybernetics: Systems
+15321827,00070920	2.803	British Journal of Cancer
+18790364,13695274	2.802	Current Opinion in Microbiology
+20955138,2053714X	2.8	National Science Review
+19411359,19411340	2.799	Annual Review of Resource Economics
+00440094	2.799	Yale Law Journal
+02602938,1469297X	2.796	Assessment and Evaluation in Higher Education
+14682885,10503293	2.794	Communication Theory
+27727661	2.794	Research Methods in Applied Linguistics
+10797114,00319007	2.79	Physical Review Letters
+01441647,14645327	2.79	Transport Reviews
+0160791X	2.788	Technology in Society
+21525250	2.784	Aging and Disease
+18731430,02941449	2.783	Annales de l'Institut Henri Poincare (C) Analyse Non Lineaire
+20011326	2.781	Clinical and Translational Medicine
+1745526X,00336882	2.781	RELC Journal
+29482119	2.78	npj Spintronics
+26666065	2.77	The Lancet Regional Health - Western Pacific
+26618001	2.762	npj Urban Sustainability
+02678373,14645335	2.762	Work and Stress
+18731899,07349750	2.761	Biotechnology Advances
+29501555	2.756	Green Carbon
+14682354,00206598	2.751	International Economic Review
+21628564,00081256	2.746	California Management Review
+15529924,00916765	2.746	Environmental Health Perspectives
+00076813	2.744	Business Horizons
+03066150,17439361	2.738	Journal of Peasant Studies
+16720229,22103244	2.735	Genomics, Proteomics and Bioinformatics
+20555008	2.732	npj Biofilms and Microbiomes
+26941589,20970064	2.727	Journal of Remote Sensing (United States)
+15355667,01615505	2.726	Journal of Nuclear Medicine
+18731740,00330620	2.726	Progress in Cardiovascular Diseases
+00217824	2.725	Journal des Mathematiques Pures et Appliquees
+13590286	2.723	Current Opinion in Solid State and Materials Science
+14614448,14617315	2.723	New Media and Society
+14679299,00333298	2.723	Public Administration
+1537260X	2.715	Academy of Management Learning and Education
+15737209,09696970	2.713	Angiogenesis
+27512614,27512606	2.712	Electron
+14693178,1469221X	2.711	EMBO Reports
+10963634,10849521	2.707	Seminars in Cell and Developmental Biology
+09291199	2.706	Journal of Corporate Finance
+22876391,22876405	2.705	Journal of Stroke
+27316076	2.705	Nature Mental Health
+15414337	2.702	Comprehensive Reviews in Food Science and Food Safety
+20566387	2.697	npj Quantum Information
+27314243	2.696	NPJ Biodiversity
+10453172,14678551	2.694	British Journal of Management
+09598049,18790852	2.692	European Journal of Cancer
+10836101	2.692	Journal of Computer-Mediated Communication
+16714083,17457254	2.691	Acta Pharmacologica Sinica
+10902139,08891591	2.689	Brain, Behavior, and Immunity
+00070912,14716771	2.687	British Journal of Anaesthesia
+10983600,15300366	2.687	Genetics in Medicine
+23747951,23747943	2.684	ACS Central Science
+27695441	2.683	Soft Science
+24680257,20962797	2.681	Green Energy and Environment
+20964803,18763804	2.681	Petroleum Exploration and Development
+21541272,21541264	2.68	Transcription
+19475438,19475446	2.674	Annual Review of Chemical and Biomolecular Engineering
+15689972,18730183	2.669	Autoimmunity Reviews
+20587716	2.668	Cell Death Discovery
+21965412	2.663	Current Environmental Health Reports
+15209156,15578593	2.663	Diabetes Technology and Therapeutics
+1198743X,14690691	2.658	Clinical Microbiology and Infection
+26624966	2.658	Microplastics and Nanoplastics
+15323080,09609776	2.654	Breast
+16136829,16136810	2.653	Small
+00754102,14355345	2.652	Journal fur die Reine und Angewandte Mathematik
+15580644,01962892	2.649	IEEE Transactions on Geoscience and Remote Sensing
+14668238,1466822X	2.648	Global Ecology and Biogeography
+15252019	2.648	Journal of Interactive Advertising
+23288930	2.645	Environmental Science and Technology Letters
+26666510	2.643	AI Open
+19392176,00220663	2.643	Journal of Educational Psychology
+01402382,17439655	2.643	West European Politics
+25673173	2.64	EcoMat
+13598546	2.638	Supply Chain Management
+15691705,15729826	2.637	Reviews in Environmental Science and Biotechnology
+22148604	2.635	Additive Manufacturing
+19312466,19312458	2.633	Communication Methods and Measures
+15300285,08933952	2.632	Modern Pathology
+00131644,15523888	2.63	Educational and Psychological Measurement
+18789080,00315850	2.63	Persoonia: Molecular Phylogeny and Evolution of Fungi
+18790658,09213449	2.629	Resources, Conservation and Recycling
+11738804,1179190X	2.628	BioDrugs
+15561607,15561615	2.627	International Journal of Computer-Supported Collaborative Learning
+00913022,10956808	2.626	Frontiers in Neuroendocrinology
+08853185,15318257	2.625	Movement Disorders
+09583440,14740109	2.623	ReCALL
+1600051X,03036979	2.621	Journal of Clinical Periodontology
+18733336,03043894	2.621	Journal of Hazardous Materials
+26669358	2.619	Materials Reports: Energy
+15730913,0921898X	2.618	Small Business Economics
+00121797,1939327X	2.613	Diabetes
+1935861X,18764754	2.609	Brain Stimulation
+15580016,15249050	2.608	IEEE Transactions on Intelligent Transportation Systems
+20965745	2.607	CCS Chemistry
+15371719,07374038	2.607	Molecular Biology and Evolution
+2041210X	2.606	Methods in Ecology and Evolution
+1948206X,21575045	2.601	Analysis and PDE
+01968904	2.6	Energy Conversion and Management
+20474881,20474873	2.6	European Journal of Preventive Cardiology
+19373333,19411189	2.6	IEEE Reviews in Biomedical Engineering
+15306992,15306984	2.594	Nano Letters
+13598368	2.592	Composites Part B: Engineering
+17594812,17594820	2.589	Nature Reviews Urology
+00796727	2.589	Progress in Quantum Electronics
+18636683,18636691	2.587	Review of Managerial Science
+08908044,1558156X	2.58	IEEE Network
+15583457,15369323	2.577	Journal of the Association for Information Systems
+15344827,15390829	2.576	Current Diabetes Reports
+20498470,20498489	2.574	Political Science Research and Methods
+20959273,20959281	2.573	Science Bulletin
+08902070,10990984	2.57	European Journal of Personality
+28326237,28326245	2.569	Interdisciplinary Medicine
+21581592,07353766	2.569	Journal of Business Logistics
+23327782	2.567	IEEE Transactions on Transportation Electrification
+10937404,15216950	2.567	Journal of Toxicology and Environmental Health - Part B: Critical Reviews
+23781823,23781815	2.566	Journal of the Association for Consumer Research
+1873491X,00207489	2.563	International Journal of Nursing Studies
+1573353X,08893268	2.563	Journal of Business and Psychology
+14680068,00294624	2.563	Nous
+25220128,25220136	2.557	Advanced Composites and Hybrid Materials
+19424795,19424787	2.556	Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery
+19491042,19491034	2.554	Nucleus
+10409238,15497798	2.553	Critical Reviews in Biochemistry and Molecular Biology
+15729419,13873326	2.549	Information Systems Frontiers
+02532697	2.545	Shiyou Xuebao/Acta Petrolei Sinica
+15523993,10596011	2.543	Group and Organization Management
+25890417,16747755	2.542	Journal of Rock Mechanics and Geotechnical Engineering
+19319401	2.54	Applied Physics Reviews
+14719045,14719037	2.54	Public Management Review
+13652591,01432885	2.539	International Endodontic Journal
+20971087,26927632	2.535	Cyborg and Bionic Systems
+18734995,01683659	2.535	Journal of Controlled Release
+27731677,27731685	2.534	Circular Economy
+15928721,03906078	2.534	Haematologica
+09594752	2.533	Learning and Instruction
+20970498,27730077	2.532	Journal of Road Engineering
+13674811,13674803	2.527	Bioinformatics
+15449173,15457885	2.525	PLOS Biology
+23746149	2.522	Advances in Physics: X
+03932990,15737284	2.522	European Journal of Epidemiology
+24055018,2405500X	2.521	JACC: Clinical Electrophysiology
+19411413,19411421	2.519	Annual Review of Food Science and Technology
+26672375	2.518	Cell Reports Methods
+26669110	2.518	Journal of Hazardous Materials Letters
+14773155	2.517	Journal of Nanobiotechnology
+15281140,00034932	2.516	Annals of Surgery
+03014215	2.516	Energy Policy
+14765381,00071188	2.515	British Journal of Pharmacology
+27728927	2.515	Cell Insight
+01446657,20448260	2.511	British Journal of Clinical Psychology
+02724944,15229610	2.508	Journal of Environmental Psychology
+09692290,14664526	2.508	Review of International Political Economy
+08954356,18785921	2.507	Journal of Clinical Epidemiology
+02722631,14701545	2.507	Studies in Second Language Acquisition
+20491948	2.504	Wiley Interdisciplinary Reviews: Water
+02780062,1558254X	2.501	IEEE Transactions on Medical Imaging
+15729672,00386308	2.501	Space Science Reviews
+2576604X	2.5	AGU Advances
+25897217	2.496	Artificial Intelligence in Agriculture
+02614448,14753049	2.494	Language Teaching
+19417705,19417713	2.493	Circulation: Cardiovascular Quality and Outcomes
+19493045	2.492	IEEE Transactions on Affective Computing
+15737802,08927537	2.492	Journal of World Prehistory
+00046280,15383873	2.492	Publications of the Astronomical Society of the Pacific
+1555905X,15559041	2.491	Clinical Journal of the American Society of Nephrology
+14363291,14363305	2.489	Gastric Cancer
+2517729X,20965923	2.487	General Psychiatry
+23335963,23335955	2.486	Journal of the Association of Environmental and Resource Economists
+2452302X	2.483	JACC: Basic to Translational Science
+14676419,09500804	2.483	Journal of Economic Surveys
+23693762	2.482	JMIR Medical Education
+17589193	2.479	Alzheimer's Research and Therapy
+2949723X	2.479	Biomedical Technology
+14683296,00406376	2.479	Thorax
+14765594,09509232	2.474	Oncogene
+0887378X,14680009	2.473	Milbank Quarterly
+18791646,01676296	2.471	Journal of Health Economics
+26664127	2.47	Sustainable Operations and Computers
+26942518	2.467	ACS Environmental Au
+20515960	2.466	Acta Neuropathologica Communications
+27550958	2.465	Cambridge Prisms: Extinction
+29767296,27660125	2.465	eGastroenterology
+01913085	2.465	Research in Organizational Behavior
+26626810,20527276	2.464	Horticulture Research
+18911803	2.46	Campbell Systematic Reviews
+01677799,18793096	2.46	Trends in Biotechnology
+15414140,07356331	2.457	Journal of Educational Computing Research
+27309401	2.457	Molecular Horticulture
+07352751,14679558	2.457	Sociological Theory
+18638880,18638899	2.455	Laser and Photonics Reviews
+22115684	2.454	Diagnostic and Interventional Imaging
+0346251X	2.45	System
+15566072,15566080	2.449	IEEE Vehicular Technology Magazine
+17506824,17506816	2.445	Review of Environmental Economics and Policy
+18778585	2.444	Journal of Family Business Strategy
+20966482,25899651	2.441	Nano Materials Science
+20458118	2.439	Fluids and Barriers of the CNS
+2162402X,21624011	2.438	OncoImmunology
+01607383	2.435	Annals of Tourism Research
+14664437,02683962	2.434	Journal of Information Technology
+2041417X,20414161	2.433	IMF Economic Review
+22146326,22146296	2.432	Energy Research and Social Science
+03050483	2.428	Omega (United Kingdom)
+0008543X,10970142	2.427	Cancer
+20516347,20516355	2.427	Materials Horizons
+13558382,14699001	2.427	RNA
+21583188	2.425	Translational Psychiatry
+00220477,13652745	2.424	Journal of Ecology
+2471254X	2.423	Hepatology Communications
+15234681,08840431	2.423	Journal of Bone and Mineral Research
+15720241,00029270	2.422	American Journal of Gastroenterology
+25220098	2.422	Astrodynamics
+15321983,02615614	2.42	Clinical Nutrition
+1539297X,00141704	2.418	Ethics
+18861784,11343060	2.415	Archives of Computational Methods in Engineering
+00246115,1460244X	2.413	Proceedings of the London Mathematical Society
+23131691,22142584	2.412	Algebraic Geometry
+19413297,19413289	2.412	Circulation: Heart Failure
+22141588	2.41	Trends in Environmental Analytical Chemistry
+2591801X	2.409	Journal of Applied Learning and Teaching
+14795876	2.407	Journal of Translational Medicine
+18735118,03010082	2.405	Progress in Neurobiology
+23327812	2.4	Neurology: Neuroimmunology and NeuroInflammation
+13600443,09652140	2.399	Addiction
+15361233,15580660	2.397	IEEE Transactions on Mobile Computing
+0968090X	2.396	Transportation Research Part C: Emerging Technologies
+15321681,0268960X	2.395	Blood Reviews
+17459125,00111384	2.392	Criminology
+15357163,15388514	2.392	Molecular Cancer Therapeutics
+19337213,18787479	2.384	Neurotherapeutics
+23977132	2.384	npj 2D Materials and Applications
+21686068,21686084	2.383	JAMA Dermatology
+15543528,1554351X	2.382	Behavior Research Methods
+22119124	2.382	Global Food Security
+26913704	2.382	JACS Au
+17587484,13673270	2.382	Journal of Knowledge Management
+09669582,17477646	2.381	Journal of Sustainable Tourism
+2211467X	2.38	Energy Strategy Reviews
+14320835,09442669	2.373	Calculus of Variations and Partial Differential Equations
+03772217	2.373	European Journal of Operational Research
+10575219	2.373	International Review of Financial Analysis
+15265447,00411655	2.371	Transportation Science
+02732297,10902406	2.367	Developmental Review
+14643685,03005771	2.365	International Journal of Epidemiology
+08941491,10981136	2.364	GLIA
+14784092	2.361	Journal of Purchasing and Supply Management
+23327731	2.359	IEEE Transactions on Cognitive Communications and Networking
+23525509	2.359	Sustainable Production and Consumption
+19391307,10768998	2.356	Journal of Occupational Health Psychology
+29497531	2.355	Innovation and Green Development
+0269994X,14640597	2.354	Applied Psychology
+00472778,1540627X	2.351	Journal of Small Business Management
+27527948	2.349	BMJ Oncology
+15359476,15359484	2.349	Molecular and Cellular Proteomics
+15351645,15233812	2.348	Current Psychiatry Reports
+26984016	2.345	Weather and Climate Dynamics
+08883270,10961216	2.342	Mechanical Systems and Signal Processing
+27525724	2.341	Materials Futures
+17577012,17577004	2.338	Wiley Interdisciplinary Reviews: RNA
+09269959,14683083	2.337	Journal of the European Academy of Dermatology and Venereology
+18670202,23637005	2.336	Business and Information Systems Engineering
+15573117,10532498	2.336	Journal of Heart and Lung Transplantation
+0924977X,18737862	2.334	European Neuropsychopharmacology
+13665545	2.332	Transportation Research Part E: Logistics and Transportation Review
+10957200,00361445	2.331	SIAM Review
+25901524	2.33	Journal of Structural Biology: X
+0959437X,18790380	2.327	Current Opinion in Genetics and Development
+00396257,18793304	2.326	Survey of Ophthalmology
+19383207,00029165	2.324	American Journal of Clinical Nutrition
+00457825	2.323	Computer Methods in Applied Mechanics and Engineering
+10548408,15407306	2.321	Journal of Travel and Tourism Marketing
+15587991,02780380	2.32	Auditing
+10603743	2.319	Journal of Second Language Writing
+02784319	2.316	International Journal of Hospitality Management
+21986592	2.315	Current Pollution Reports
+03629805,19399162	2.314	Legislative Studies Quarterly
+0012821X	2.31	Earth and Planetary Science Letters
+09567976,14679280	2.309	Psychological Science
+27316696	2.308	Carbon Research
+00936502,15523810	2.304	Communication Research
+22120947	2.304	Weather and Climate Extremes
+10959157,08968411	2.3	Journal of Autoimmunity
+2949754X	2.3	Materials Today Catalysis
+15527417,10860266	2.299	Organization and Environment
+17424933	2.298	Immunity and Ageing
+00223433,14603578	2.298	Journal of Peace Research
+08858969,15580059	2.297	IEEE Transactions on Energy Conversion
+16747305,18691889	2.297	Science China Life Sciences
+09607692,14690705	2.297	Ultrasound in Obstetrics and Gynecology
+15253244,00063568	2.295	BioScience
+16000587,09067590	2.295	Ecography
+15526542,10564926	2.292	Journal of Management Inquiry
+03635465,15523365	2.29	American Journal of Sports Medicine
+26895269,26895277	2.285	International Journal of Transgender Health
+23974648	2.285	npj Quantum Materials
+14765586,15228002	2.284	Neoplasia (United States)
+00070963,13652133	2.283	British Journal of Dermatology
+20590105	2.282	npj Vaccines
+17598451,16605373	2.279	Tourism Review
+10694730,21689830	2.278	Journal of Engineering Education
+29501628	2.278	Meta-Radiology
+19940416,19940424	2.277	Cryosphere
+10960473,10429573	2.275	Journal of Financial Intermediation
+16807324,16807316	2.274	Atmospheric Chemistry and Physics
+20577559,20577540	2.273	Cardiac Failure Review
+14631326,14628902	2.273	Diabetes, Obesity and Metabolism
+20567944	2.273	npj Genomic Medicine
+18691870,16747291	2.273	Science China Chemistry
+17512409,17512395	2.273	Social Issues and Policy Review
+09638180,14684497	2.272	European Accounting Review
+01692070	2.272	International Journal of Forecasting
+10902082,00018708	2.27	Advances in Mathematics
+1755263X	2.27	Conservation Letters
+22221751	2.269	Emerging Microbes and Infections
+22745807,24260266	2.269	Journal of Prevention of Alzheimer's Disease
+18395260,14476770	2.267	Journal of Hospitality and Tourism Management
+03090566	2.266	European Journal of Marketing
+27719316	2.266	Precision Chemistry
+14774054,14675463	2.264	Briefings in Bioinformatics
+21677034,21677026	2.264	Clinical Psychological Science
+13652044,00032409	2.262	Anaesthesia
+13675931,18790402	2.261	Current Opinion in Chemical Biology
+1878044X,17480132	2.26	Nano Today
+13858947	2.259	Chemical Engineering Journal
+15540774,03610128	2.258	Economic Geology
+17438977	2.258	Particle and Fibre Toxicology
+00318108,15581470	2.251	Philosophical Review
+26666367,26666375	2.251	Transplantation and Cellular Therapy
+25154478,2515446X	2.245	BMJ Evidence-Based Medicine
+15497852,10408398	2.243	Critical Reviews in Food Science and Nutrition
+00255831,14321807	2.243	Mathematische Annalen
+13608185,1573675X	2.242	Apoptosis
+21532974,23327383	2.242	Journal of Digital Learning in Teacher Education
+2753801X	2.241	EES Catalysis
+20960042	2.24	CSEE Journal of Power and Energy Systems
+10494820,17445191	2.24	Interactive Learning Environments
+0010938X	2.239	Corrosion Science
+10563911,15347486	2.234	Journal of Algebraic Geometry
+23323493,23323507	2.232	American Journal of Health Economics
+20581742,20585225	2.232	European Heart Journal - Quality of Care and Clinical Outcomes
+14602350,02681161	2.231	Human Reproduction
+1420682X,14209071	2.23	Cellular and Molecular Life Sciences
+00398322,15457249	2.23	TESOL Quarterly
+27724166	2.229	Journal of Hazardous Materials Advances
+20835205,20841965	2.229	Studies in Second Language Learning and Teaching
+18773435	2.228	Current Opinion in Environmental Sustainability
+22120416	2.225	Ecosystem Services
+23744650,23744642	2.223	Annual Review of Vision Science
+17438764,13523260	2.222	Contemporary Security Policy
+18809693,18808190	2.222	Inflammation and Regeneration
+00320889,15322548	2.221	Plant Physiology
+23213868,23213876	2.22	Burns and Trauma
+03787206	2.22	Information and Management
+14664429,13501763	2.219	Journal of European Public Policy
+14783223,14783231	2.218	Liver International
+18796265,18796257	2.217	Current Opinion in Virology
+14602385,09310509	2.217	Nephrology Dialysis Transplantation
+28338278	2.216	Environment and Health
+00426601	2.216	Virginia Law Review
+15582205,10518215	2.215	IEEE Transactions on Circuits and Systems for Video Technology
+00207543,1366588X	2.215	International Journal of Production Research
+17508606,17508592	2.214	Child Development Perspectives
+25425048	2.209	Advanced Industrial and Engineering Polymer Research
+10188827,1435165X	2.209	European Child and Adolescent Psychiatry
+21965404	2.208	Nano Convergence
+1559744X,15597431	2.208	Review of International Organizations
+01426001,1477450X	2.207	Applied Linguistics
+10662243	2.207	Internet Research
+13895567	2.206	Journal of Photochemistry and Photobiology C: Photochemistry Reviews
+00264598,14321866	2.206	Mineralium Deposita
+10884963,00483915	2.204	Philosophy and Public Affairs
+14698722,09500170	2.204	Work, Employment and Society
+15281167,00139580	2.203	Epilepsia
+21686173,21686165	2.202	JAMA Ophthalmology
+21986436	2.2	Current Forestry Reports
+07365853	2.2	Telematics and Informatics
+18180876,2221285X	2.196	Asian Journal of Pharmaceutical Sciences
+13506129,17442818	2.194	Amyloid
+15374424,15374416	2.194	Journal of Clinical Child and Adolescent Psychology
+00029602,15375390	2.193	American Journal of Sociology
+15566021,15566013	2.193	IEEE Transactions on Information Forensics and Security
+15736660,10407308	2.193	Neuropsychology Review
+21922640,21922659	2.192	Advanced Healthcare Materials
+1475357X,14753588	2.192	Child and Adolescent Mental Health
+00225347,15273792	2.192	Journal of Urology
+14698978,00332917	2.192	Psychological Medicine
+0033362X,15375331	2.191	Public Opinion Quarterly
+0004637X,15384357	2.188	Astrophysical Journal
+02650568,14604752	2.187	Natural Product Reports
+00086223	2.185	Carbon
+26395274,20965168	2.184	Research
+00219150,18791484	2.182	Atherosclerosis
+01634453,15322742	2.18	Journal of Infection
+25895974	2.18	Trends in Chemistry
+27313948,27888614	2.179	Carbon Neutrality
+19485514,19485506	2.179	Social Psychological and Personality Science
+00057967,1873622X	2.178	Behaviour Research and Therapy
+1872826X,15698432	2.177	International Journal of Applied Earth Observation and Geoinformation
+23669608	2.177	Small Methods
+15200442,08948755	2.176	Journal of Climate
+21965420,21965625	2.175	Journal of Modern Power Systems and Clean Energy
+01989715	2.174	Computers, Environment and Urban Systems
+03603016,1879355X	2.173	International Journal of Radiation Oncology Biology Physics
+01663615	2.172	Computers in Industry
+00167037,0046564X	2.172	Geochimica et Cosmochimica Acta
+0017257X,14777053	2.172	Government and Opposition
+19450818,15391523	2.172	Journal of Research on Technology in Education
+2948216X	2.171	NPJ Nanophotonics
+00917613,19432682	2.168	Geology
+00314005,10984275	2.168	Pediatrics
+16197089,16197070	2.167	European Journal of Nuclear Medicine and Molecular Imaging
+16738527,18735533	2.166	Journal of Genetics and Genomics
+01681699	2.165	Computers and Electronics in Agriculture
+07439156,15477207	2.165	Journal of Public Policy and Marketing
+11791934,11727047	2.161	CNS Drugs
+29501601	2.16	Nexus
+01407791,13653040	2.16	Plant, Cell and Environment
+1095953X,09699961	2.159	Neurobiology of Disease
+15226417,15343111	2.158	Current Hypertension Reports
+20448325,09631798	2.156	Journal of Occupational and Organizational Psychology
+14678667,10939687	2.155	Computer-Aided Civil and Infrastructure Engineering
+22104232,22104224	2.155	Environmental Innovation and Societal Transitions
+0021972X,19457197	2.155	Journal of Clinical Endocrinology and Metabolism
+13652729,02664909	2.155	Journal of Computer Assisted Learning
+19422466	2.154	Journal of Advances in Modeling Earth Systems
+20597037	2.153	npj Clean Water
+00020729,14682834	2.152	Age and Ageing
+00028312,19351011	2.151	American Educational Research Journal
+23699698	2.151	Journal of Bioresources and Bioproducts
+00222836,10898638	2.151	Journal of Molecular Biology
+26884062	2.151	Small Structures
+2452414X	2.148	Journal of Industrial Information Integration
+15353958,15353966	2.147	Corporate Social Responsibility and Environmental Management
+00313203	2.147	Pattern Recognition
+15737756,10590161	2.146	Journal of Archaeological Research
+18726259,00167061	2.145	Geoderma
+27692159,27314375	2.144	Droplet
+23274662	2.144	IEEE Internet of Things Journal
+09695931	2.144	International Business Review
+2307387X	2.144	Transactions of the Association for Computational Linguistics
+14228890,10196781	2.143	Electronic Markets
+27730417	2.143	Extracellular Vesicle
+20597908	2.14	BMJ Global Health
+1365313X,09607412	2.14	Plant Journal
+25724568	2.139	Annual Review of Criminology
+1521690X,15321908	2.139	Best Practice and Research: Clinical Endocrinology and Metabolism
+10610421	2.139	Journal of Product and Brand Management
+2730664X	2.138	Communications Medicine
+26624443	2.136	Communications Materials
+15489213,15489221	2.136	Physiology
+1991959X,19919603	2.134	Geoscientific Model Development
+0037976X,15405834	2.134	Monographs of the Society for Research in Child Development
+17538416,17538424	2.133	Journal of Topology
+10421726,18671233	2.132	Journal of Computing in Higher Education
+15737608,13602357	2.131	Education and Information Technologies
+21686785,21686777	2.131	IEEE Journal of Emerging and Selected Topics in Power Electronics
+29497043	2.131	Science in One Health
+0003066X,1935990X	2.13	American Psychologist
+26899620,28314093	2.13	Light: Advanced Manufacturing
+15732908,15684539	2.128	Fuzzy Optimization and Decision Making
+10969896,00223417	2.127	Journal of Pathology
+18726623,03043959	2.127	Pain
+21976554,01795953	2.125	Reviews of Environmental Contamination and Toxicology
+15455955,15583783	2.122	IEEE Transactions on Automation Science and Engineering
+00361429,10957170	2.12	SIAM Journal on Numerical Analysis
+17474930,17474949	2.115	International Journal of Stroke
+17586550,09574093	2.113	International Journal of Logistics Management
+03605302,15324133	2.112	Communications in Partial Differential Equations
+14364646,00255610	2.111	Mathematical Programming
+07498063,15263231	2.11	Arthroscopy - Journal of Arthroscopic and Related Surgery
+17401445,18736807	2.11	Body Image
+01623737,19351062	2.11	Educational Evaluation and Policy Analysis
+11763647,14364522	2.109	Educational Technology and Society
+25901826	2.109	Environmental Chemistry and Ecotoxicology
+14394456,14388871	2.109	Journal of Medical Internet Research
+20506406,20506414	2.109	United European Gastroenterology Journal
+08915849,18734596	2.105	Free Radical Biology and Medicine
+00207403	2.101	International Journal of Mechanical Sciences
+10452354,10959955	2.1	Critical Perspectives on Accounting
+1470160X	2.099	Ecological Indicators
+09500618	2.097	Construction and Building Materials
+14682346,00205850	2.097	International Affairs
+10535888,15580792	2.096	IEEE Signal Processing Magazine
+24686530	2.096	Ophthalmology Retina
+15404781,00267902	2.095	Modern Language Journal
+20962754,24679674	2.095	Underground Space (new)
+01678809	2.094	Agriculture, Ecosystems and Environment
+10834435,1941014X	2.094	IEEE/ASME Transactions on Mechatronics
+09447113,1618095X	2.092	Phytomedicine
+14708736,01435221	2.091	Clinical Science
+23687959	2.091	JMIR Mental Health
+10627995,1099159X	2.091	Progress in Photovoltaics: Research and Applications
+00796565,18733301	2.09	Progress in Nuclear Magnetic Resonance Spectroscopy
+23782242	2.089	Limnology and Oceanography Letters
+20563051	2.088	Social Media and Society
+14678276,00029092	2.087	American Journal of Agricultural Economics
+14648849,17413001	2.087	Journalism
+01461672,15527433	2.086	Personality and Social Psychology Bulletin
+08834237,21688745	2.085	Statistical Science
+24734284	2.082	JCO Precision Oncology
+21579024	2.081	Oncogenesis
+14697874,17412625	2.08	Active Learning in Higher Education
+02613794	2.08	Electoral Studies
+15565653,00150282	2.08	Fertility and Sterility
+00219916,14602466	2.08	Journal of Communication
+01679236	2.079	Decision Support Systems
+29499283	2.077	hLife
+0022006X,19392117	2.077	Journal of Consulting and Clinical Psychology
+2731426X	2.077	NPJ Ocean Sustainability
+23255870	2.076	IEEE Transactions on Control of Network Systems
+18790887,01678140	2.076	Radiotherapy and Oncology
+27306151	2.075	ISME Communications
+27906760,27907384	2.075	Nano TransMed
+07533322,19506007	2.074	Biomedicine and Pharmacotherapy
+27722724,27094723	2.073	Chip
+05867614,17451701	2.071	Schizophrenia Bulletin
+01912615	2.07	Transportation Research Part B: Methodological
+16749871	2.069	Geoscience Frontiers
+10761551,15283658	2.069	Molecular Medicine
+16643607,16643615	2.068	Bulletin of Mathematical Sciences
+20453701	2.068	Cell and Bioscience
+0017811X	2.068	Harvard Law Review
+21622531	2.068	Molecular Therapy Nucleic Acids
+2521327X	2.068	Quantum
+26394979	2.067	ACS Materials Letters
+21690375,15361365	2.066	Advanced Nonlinear Studies
+26669986	2.066	Device
+26663899	2.066	Patterns
+21576912,21576904	2.065	ACM Transactions on Intelligent Systems and Technology
+19420870,19420862	2.065	mAbs
+26672413	2.064	Cognitive Robotics
+20472412,20472404	2.064	European Heart Journal Cardiovascular Imaging
+18731457,15710645	2.064	Physics of Life Reviews
+20404603	2.061	Comprehensive Physiology
+18736785,03605442	2.06	Energy
+00181560,1573174X	2.059	Higher Education
+10501738,18732615	2.059	Trends in Cardiovascular Medicine
+09585192,14664399	2.058	International Journal of Human Resource Management
+01788051,14322064	2.058	Probability Theory and Related Fields
+01659936,18793142	2.057	TrAC - Trends in Analytical Chemistry
+25175599	2.055	Advances in Combinatorics
+25102044	2.055	Computing and Software for Big Science
+26669161	2.055	Resources, Environment and Sustainability
+17517656,00168505	2.054	Geotechnique
+15387836,15387933	2.054	Journal of Thrombosis and Haemostasis
+09644563,14683318	2.054	Tobacco Control
+00046361,14320746	2.052	Astronomy and Astrophysics
+00189545,19399359	2.052	IEEE Transactions on Vehicular Technology
+30065429	2.051	Babylonian Journal of Machine Learning
+20457979,20457960	2.051	Epidemiology and Psychiatric Sciences
+29497361	2.051	Green Technologies and Sustainability
+20625871,20635303	2.051	Journal of Behavioral Addictions
+00221694	2.051	Journal of Hydrology
+13621688,14770954	2.05	Language Teaching Research
+03014207	2.05	Resources Policy
+19450877,19379145	2.05	Science Signaling
+14795868	2.049	International Journal of Behavioral Nutrition and Physical Activity
+13651609	2.048	International Journal of Rock Mechanics and Mining Sciences
+00361410,10957154	2.048	SIAM Journal on Mathematical Analysis
+01681923	2.047	Agricultural and Forest Meteorology
+00123692,19313543	2.047	Chest
+15583724,15583716	2.047	Polymer Reviews
+20472382	2.045	Environmental Evidence
+00283878,1526632X	2.045	Neurology
+00489697,18791026	2.043	Science of the Total Environment
+09692126,18784186	2.043	Structure
+12086053,11818700	2.042	Environmental Reviews
+1742464X,17424658	2.042	FEBS Journal
+17439507,02642069	2.041	Service Industries Journal
+08867798	2.041	Tunnelling and Underground Space Technology
+10731911,15523489	2.04	Assessment
+23528478,23528486	2.04	Journal of Materiomics
+26665468	2.038	Energy and AI
+15737020,13814338	2.038	Journal of Economic Growth
+22136711	2.038	Stem Cell Reports
+27681696	2.037	Battery Energy
+26898381	2.037	JBI Evidence Synthesis
+16000447,0001690X	2.035	Acta Psychiatrica Scandinavica
+10275606,16077938	2.035	Hydrology and Earth System Sciences
+15251314,02634929	2.035	Journal of Metamorphic Geology
+10806040,10806059	2.034	Emerging Infectious Diseases
+00071250,14721465	2.033	British Journal of Psychiatry
+03000729,19968604	2.032	Rhinology
+13619209	2.032	Transportation Research Part D: Transport and Environment
+20967438,26666839	2.031	Geography and Sustainability
+15207552,15207560	2.03	Diabetes/Metabolism Research and Reviews
+20479980	2.03	Journal of the American Heart Association
+1359432X,14640643	2.029	European Journal of Work and Organizational Psychology
+0271678X,15597016	2.029	Journal of Cerebral Blood Flow and Metabolism
+10000747	2.027	Shiyou Kantan Yu Kaifa/Petroleum Exploration and Development
+0305750X,18735991	2.027	World Development
+20539517	2.026	Big Data and Society
+18611125,18611133	2.025	Acta Geotechnica
+09537287,13665871	2.025	Production Planning and Control
+13657852,14765608	2.025	Prostate Cancer and Prostatic Diseases
+02697491,18736424	2.022	Environmental Pollution
+02783649,17413176	2.022	International Journal of Robotics Research
+14740346	2.021	Advanced Engineering Informatics
+1479683X,08044643	2.02	European Journal of Endocrinology
+09596526,18791786	2.019	Journal of Cleaner Production
+26328674	2.019	NAR Cancer
+2450131X,22244018	2.018	Journal of Translational Internal Medicine
+00142921	2.017	European Economic Review
+00273171,15327906	2.017	Multivariate Behavioral Research
+10960902,00958956	2.016	Journal of Combinatorial Theory. Series B
+20522630,20522649	2.016	Journal of Experimental Political Science
+09600035	2.015	International Journal of Physical Distribution and Logistics Management
+21989761,21991170	2.015	Sports Medicine - Open
+20556837,20556845	2.014	European Heart Journal - Cardiovascular Pharmacotherapy
+14320789,01782762	2.013	Biology and Fertility of Soils
+08929912,15737047	2.013	Journal of Technology Transfer
+18791344,01448617	2.012	Carbohydrate Polymers
+16108167,16188667	2.012	Urban Forestry and Urban Greening
+20416520,20416539	2.011	Chemical Science
+16000501,09057161	2.011	Clinical Oral Implants Research
+03069192	2.011	Food Policy
+01671987	2.008	Soil and Tillage Research
+20557434	2.007	Microsystems and Nanoengineering
+17730155,17740746	2.004	Agronomy for Sustainable Development
+15231739,08888892	2.004	Conservation Biology
+25731599,25731602	2.003	CRISPR Journal
+10960783,00221236	2.003	Journal of Functional Analysis
+21612129,21507511	2.002	mBio
+25729241	2.001	HemaSphere
+21663831	2.0	Materials Research Letters
+15384616,00222879	1.999	Journal of Money, Credit and Banking
+09422056,14337347	1.998	Knee Surgery, Sports Traumatology, Arthroscopy
+18792057,00014575	1.997	Accident Analysis and Prevention
+15337928,15324435	1.997	Journal of Machine Learning Research
+01650327,15732517	1.996	Journal of Affective Disorders
+23993642	1.994	Communications Biology
+15284042,15346293	1.994	Current Neurology and Neuroscience Reports
+09648410,14678683	1.992	Corporate Governance: An International Review
+18789293,18789307	1.991	Developmental Cognitive Neuroscience
+19322054,19322062	1.991	Global Business and Organizational Excellence
+2773126X	1.99	Crop and Environment
+03075079,1470174X	1.99	Studies in Higher Education
+15209210,19410077	1.989	IEEE Transactions on Multimedia
+00323217,14679248	1.989	Political Studies
+09598146,17561833	1.988	BMJ
+27547205	1.988	Cambridge Prisms: Coastal Futures
+23984910,23984929	1.988	Perspectives on Public Management and Governance
+19370652	1.987	Algebra and Number Theory
+0860021X,20831862	1.987	Biology of Sport
+19360533,19360541	1.987	Hepatology International
+29598737	1.987	Innovation Materials
+09607722,13652184	1.985	Cell Proliferation
+26881527,26881535	1.985	JCO Oncology Practice
+20596553	1.985	Neuronal Signaling
+15646971,02573032	1.985	World Bank Research Observer
+09608524,18732976	1.983	Bioresource Technology
+18790429,09581669	1.983	Current Opinion in Biotechnology
+19980124,19980000	1.98	Nano Research
+07493797,18732607	1.979	American Journal of Preventive Medicine
+26929368	1.979	WIREs Mechanisms of Disease
+10006818	1.979	Wuli Huaxue Xuebao/ Acta Physico - Chimica Sinica
+10408428,18790461	1.977	Critical Reviews in Oncology/Hematology
+10919856,15265528	1.974	INFORMS Journal on Computing
+11292377,11292369	1.974	Journal of Headache and Pain
+20598696,20598688	1.974	Stroke and Vascular Neurology
+15200477,00030007	1.972	Bulletin of the American Meteorological Society
+02698463,13652435	1.972	Functional Ecology
+14693062,17527457	1.971	Climate Policy
+27724247	1.97	Communications in Transportation Research
+28345495	1.97	Seed Biology
+17413109,14687941	1.968	Qualitative Research
+20971982,27725588	1.967	Chinese Medical Journal Pulmonary and Critical Care Medicine
+10981004,10597794	1.967	Human Mutation
+00046256,15383881	1.966	Astronomical Journal
+22042296	1.966	Economic Analysis and Policy
+13505084,14617323	1.966	Organization
+21961115	1.964	Journal of Big Data
+19420080,19419651	1.963	Circulation: Cardiovascular Imaging
+08854122,15526593	1.963	Journal of Planning Literature
+20445423,20445415	1.962	BMJ Quality and Safety
+19311516,15283542	1.961	Emotion
+29497981	1.96	Agriculture Communications
+1549490X,10837159	1.96	Oncologist
+17449499,17449480	1.957	Accounting in Europe
+0266352X,18737633	1.957	Computers and Geotechnics
+01634437,14603675	1.957	Media, Culture and Society
+09593845	1.956	Information Technology and People
+00029262,14766256	1.955	American Journal of Epidemiology
+10156305,17503639	1.955	Brain Pathology
+03784266	1.954	Journal of Banking and Finance
+10963480,15577554	1.953	Journal of Hospitality and Tourism Research
+27723682	1.953	The Lancet Regional Health - Southeast Asia
+15346242,15233804	1.952	Current Atherosclerosis Reports
+1552759X,0734371X	1.952	Review of Public Personnel Administration
+14716372,00220507	1.951	Journal of Economic History
+14401592,13238930	1.95	Allergology International
+21105820	1.95	Annals of Intensive Care
+29598753	1.95	Innovation Geoscience
+21593345,21593337	1.95	Nucleic Acid Therapeutics
+00948276,19448007	1.949	Geophysical Research Letters
+14682702,14682710	1.949	Journal of Economic Geography
+20507496,20507488	1.949	Journal of Materials Chemistry A
+15498328	1.947	IEEE Transactions on Circuits and Systems I: Regular Papers
+1461670X,14699699	1.945	Journalism Studies
+2214031X	1.944	Journal of Orthopaedic Translation
+20594798	1.943	Global Sustainability
+15216942,15321770	1.941	Best Practice and Research: Clinical Rheumatology
+14429071,14426404	1.941	Clinical and Experimental Ophthalmology
+29499194	1.941	Soil and Environmental Health
+27723976	1.939	Cleaner Materials
+09574174	1.939	Expert Systems with Applications
+10982736,00224308	1.939	Journal of Research in Science Teaching
+17576512	1.939	Stem Cell Research and Therapy
+19395086,19395078	1.939	Wiley Interdisciplinary Reviews: Cognitive Science
+00963445,19392222	1.938	Journal of Experimental Psychology: General
+0162895X,14679221	1.938	Political Psychology
+14617005,13623613	1.935	Autism
+18332595	1.935	International Journal for Educational Integrity
+17489326	1.933	Environmental Research Letters
+10468188,15582868	1.932	ACM Transactions on Information Systems
+10780998,15364844	1.932	Inflammatory Bowel Diseases
+02191032,10168478	1.932	Molecules and Cells
+15537374,15537366	1.932	PLOS Pathogens
+18731570,03009572	1.932	Resuscitation
+26666677	1.931	American Journal of Preventive Cardiology
+16094069	1.931	International Journal of Qualitative Methods
+26944006	1.931	Seismic Record
+00264423,14602113	1.93	Mind
+13540688,14603683	1.93	Party Politics
+01695002,18728332	1.928	Lung Cancer
+00333123,18600980	1.928	Psychometrika
+18785832,13596446	1.927	Drug Discovery Today
+16153383,16153375	1.926	Foundations of Computational Mathematics
+14602431,00220957	1.926	Journal of Experimental Botany
+02539985	1.926	Oil and Gas Geology
+26336960	1.926	Oxford Open Immunology
+10959572,10538119	1.925	NeuroImage
+10221824,14209020	1.925	Selecta Mathematica, New Series
+2191950X,21919496	1.924	Advances in Nonlinear Analysis
+14678624,00093920	1.924	Child Development
+15582221,0018926X	1.924	IEEE Transactions on Antennas and Propagation
+27133745	1.924	Journal of Creativity
+19492723,19492715	1.924	Personality Disorders: Theory, Research, and Treatment
+23528737	1.923	Alzheimer's and Dementia: Translational Research and Clinical Interventions
+10958630,03014797	1.923	Journal of Environmental Management
+17582652	1.923	Journal of the International AIDS Society
+14320738,03405761	1.922	Archives of Toxicology
+18737323,01410296	1.922	Engineering Structures
+27728102	1.922	Smart Materials in Manufacturing
+00903493,15300293	1.921	Critical Care Medicine
+20573995	1.92	npj Regenerative Medicine
+27726568	1.917	Carbon Capture Science and Technology
+15442241,15441873	1.911	Current Osteoporosis Reports
+20520492	1.911	Journal of Intensive Care
+14643537,00070882	1.909	British Journal for the Philosophy of Science
+15691993,18735010	1.908	Journal of Cystic Fibrosis
+1465542X,14655411	1.907	Breast Cancer Research
+26672669	1.907	Corrosion Communications
+0013161X,15523519	1.907	Educational Administration Quarterly
+20524463	1.907	Scientific Data
+03601323	1.906	Building and Environment
+09218009	1.906	Ecological Economics
+23526734	1.905	Journal of Business Venturing Insights
+15579077,10507256	1.905	Thyroid
+16547209,00447447	1.904	Ambio
+14401843,13237799	1.904	Respirology
+24056650,24056642	1.901	Emerging Contaminants
+00207136,10970215	1.901	International Journal of Cancer
+00389765	1.901	Stanford Law Review
+21624135,0079032X	1.9	Bulletin of the Peabody Museum of Natural History
+09644016,17438934	1.9	Environmental Politics
+00102180,15562921	1.899	Combustion and Flame
+20958099	1.899	Engineering
+29498813	1.898	DeCarbon
+27723747	1.897	JACC: Asia
+10719164,15328414	1.897	Journal of Cardiac Failure
+18726216,00476374	1.897	Mechanisms of Ageing and Development
+26660172	1.897	Science of Remote Sensing
+00221031,10960465	1.896	Journal of Experimental Social Psychology
+10976795,08947317	1.896	Journal of the American Society of Echocardiography
+20956339,2589059X	1.895	International Soil and Water Conservation Research
+21622345,21622337	1.894	IEEE Wireless Communications Letters
+14706423,14706431	1.894	International Journal of Consumer Studies
+2731538X,27315398	1.894	Machine Intelligence Research
+19391382	1.893	IEEE Transactions on Learning Technologies
+15528766,00220027	1.893	Journal of Conflict Resolution
+15736601,00472891	1.893	Journal of Youth and Adolescence
+01973975	1.892	Habitat International
+26621738,20966326	1.89	aBIOTECH
+09601481,18790682	1.889	Renewable Energy
+20953941	1.888	Cancer Biology and Medicine
+22915222	1.888	JMIR mHealth and uHealth
+15728145,09565515	1.888	Journal of Intelligent Manufacturing
+10010521,18677185	1.887	Rare Metals
+25901990	1.887	SciPost Physics Lecture Notes
+23969881,23969873	1.886	European Stroke Journal
+18672949,18672957	1.886	Mathematical Programming Computation
+23300000	1.886	Transactions of the American Mathematical Society Series B
+25900064	1.885	Materials Today Bio
+00296643,17534887	1.885	Nutrition Reviews
+17427061,18787568	1.884	Acta Biomaterialia
+27724271	1.884	Energy Nexus
+19315244,18781810	1.884	Translational Research
+25900188	1.883	Immuno-Oncology and Technology
+13600591,00343404	1.883	Regional Studies
+24686069	1.88	Materials Today Energy
+17501237,17501229	1.879	Innovation in Language Learning and Teaching
+08835403,15328406	1.878	Journal of Arthroplasty
+19375913,15420124	1.878	Ocular Surface
+10983058,19434294	1.876	Information Technology and Tourism
+1559064X,15590631	1.876	Journal of Exposure Science and Environmental Epidemiology
+23274697	1.875	IEEE Transactions on Network Science and Engineering
+21981639,21981620	1.875	Management Review Quarterly
+20597983	1.872	Acta Crystallographica Section D: Structural Biology
+09445013,16180623	1.872	Microbiological Research
+1527974X,10675027	1.87	Journal of the American Medical Informatics Association
+15579670,00189480	1.867	IEEE Transactions on Microwave Theory and Techniques
+00221465,21506000	1.867	Journal of Health and Social Behavior
+21568731,21568693	1.867	Society and Mental Health
+22119736	1.867	Tourism Management Perspectives
+14786729,0193936X	1.866	Epidemiologic Reviews
+29499119	1.866	Farming System
+15582183,10459219	1.866	IEEE Transactions on Parallel and Distributed Systems
+18737072,03088146	1.865	Food Chemistry
+10441549,15354989	1.863	American Journal of Respiratory Cell and Molecular Biology
+00221899,15376613	1.863	Journal of Infectious Diseases
+0361476X,10902384	1.86	Contemporary Educational Psychology
+1755098X,17550998	1.86	Molecular Ecology Resources
+09441174,14355922	1.859	Journal of Gastroenterology
+22144048	1.859	Journal of High Energy Astrophysics
+15537390,15537404	1.857	PLOS Genetics
+15326535,00099236	1.856	Clinical Pharmacology and Therapeutics
+18726852,03784290	1.852	Field Crops Research
+13652966,00358711	1.852	Monthly Notices of the Royal Astronomical Society
+18735347,02779536	1.851	Social Science and Medicine
+20499957,20955162	1.85	Infectious Diseases of Poverty
+00029394,18791891	1.848	American Journal of Ophthalmology
+13510347,1743890X	1.848	Democratization
+17598486,17598478	1.847	Journal of NeuroInterventional Surgery
+1743923X,17439248	1.847	Politics and Gender
+00220345,15440591	1.846	Journal of Dental Research
+18735371,03064573	1.845	Information Processing and Management
+15561631,15561623	1.845	Metacognition and Learning
+22872892,22882561	1.844	Journal of Lipid and Atherosclerosis
+09658564	1.843	Transportation Research Part A: Policy and Practice
+24056383,24056545	1.842	Animal Nutrition
+0010440X,15328384	1.842	Comprehensive Psychiatry
+10967176,10967184	1.842	Metabolic Engineering
+25425293	1.841	Materials Today Physics
+19763786,02536269	1.84	Archives of Pharmacal Research
+25748300	1.84	Circulation: Genomic and Precision Medicine
+02632373	1.84	European Management Journal
+08912432,15523977	1.839	Gender and Society
+14679310,00336807	1.839	R and D Management
+18619533,02561530	1.838	Advances in Atmospheric Sciences
+00197939,2162271X	1.838	ILR Review
+15691802,0945053X	1.838	Matrix Biology
+24733938,24734446	1.838	Science and Medicine in Football
+25739581,2573959X	1.837	Autism in Adulthood
+08912017,15309312	1.837	Computational Linguistics
+10421629,15566501	1.836	Educational Technology Research and Development
+10960953,00139351	1.836	Environmental Research
+09240136,18734774	1.836	Journal of Materials Processing Technology
+02706474,15292401	1.836	Journal of Neuroscience
+23279125	1.836	Photonics Research
+1052150X,21533326	1.834	Business Ethics Quarterly
+18734235,09565663	1.833	Biosensors and Bioelectronics
+15550265,15550273	1.833	International Journal of Sports Physiology and Performance
+15497828,1040841X	1.831	Critical Reviews in Microbiology
+13653113,03076970	1.831	Systematic Entomology
+26661233	1.83	Energy and Built Environment
+09215093	1.83	Materials Science and Engineering: A
+18667910,18667929	1.828	Food Engineering Reviews
+25092715,25092723	1.827	GeroScience
+18780229,17550084	1.827	Renewable Energy Focus
+25899147	1.826	Water Research X
+00224871,15527816	1.825	Journal of Teacher Education
+23339683,23339691	1.824	Annual Review of Linguistics
+29482828	1.824	NPJ Metabolic Health and Disease
+21665435,15451151	1.824	Preventing Chronic Disease
+15205703,01614940	1.823	Catalysis Reviews - Science and Engineering
+15730476,08955646	1.823	Journal of Risk and Uncertainty
+15221563,03636143	1.822	American Journal of Physiology - Cell Physiology
+17459133,15386473	1.821	Criminology and Public Policy
+2270518X,24297100	1.821	Journal de l'Ecole Polytechnique - Mathematiques
+17413737,00222445	1.821	Journal of Marriage and Family
+15271323,02715333	1.821	Radiographics
+17432928,13510002	1.821	Redox Report
+15230864,15577716	1.82	Antioxidants and Redox Signaling
+14708752,03005127	1.818	Biochemical Society Transactions
+20441398,20441401	1.818	China Finance Review International
+14703297,14703300	1.818	Innovations in Education and Teaching International
+08876185,18737897	1.818	Journal of Anxiety Disorders
+00225223,1097685X	1.817	Journal of Thoracic and Cardiovascular Surgery
+23304022	1.816	ACS Photonics
+00102571,14208946	1.816	Commentarii Mathematici Helvetici
+01665162	1.815	International Journal of Coal Geology
+27314251	1.814	npj Mental Health Research
+12623636,18781780	1.813	Diabetes and Metabolism
+02796015,2372966X	1.813	School Psychology Review
+11792000,11771062	1.812	Molecular Diagnosis and Therapy
+14639262,14639270	1.811	Green Chemistry
+15707156,1573711X	1.811	Quantitative Marketing and Economics
+00908258,10956859	1.81	Gynecologic Oncology
+14699923,13563467	1.809	New Political Economy
+00420980,1360063X	1.809	Urban Studies
+20426410	1.808	Biology of Sex Differences
+17521386,17521378	1.808	Cambridge Journal of Regions, Economy and Society
+14672960,14672979	1.808	Fish and Fisheries
+15481603	1.808	GIScience and Remote Sensing
+20408021,2040803X	1.808	Sustainability Accounting, Management and Policy Journal
+11707690,11792027	1.807	PharmacoEconomics
+14320851,03407004	1.805	Cancer Immunology, Immunotherapy
+14685965,00219886	1.804	Journal of Common Market Studies
+00223506,14676494	1.804	Journal of Personality
+26344416	1.804	Psychoradiology
+1564698X,02586770	1.804	World Bank Economic Review
+21699356,21699313	1.803	Journal of Geophysical Research: Solid Earth
+07232632,1434453X	1.803	Rock Mechanics and Rock Engineering
+18827616,22136851	1.802	Japanese Dental Science Review
+02719142,15732592	1.802	Journal of Clinical Immunology
+1600079X,07423098	1.802	Journal of Pineal Research
+14682079,00071161	1.8	British Journal of Ophthalmology
+10991719,09680802	1.799	Sustainable Development
+27525295	1.798	Environmental Research: Climate
+20565933	1.798	RMD Open
+17411440,17411432	1.797	Educational Management Administration and Leadership
+19958218,16737067	1.797	Neuroscience Bulletin
+15205002,08974756	1.796	Chemistry of Materials
+2352152X	1.795	Journal of Energy Storage
+19381344,01906011	1.794	Journal of Orthopaedic and Sports Physical Therapy
+14684462,1369118X	1.793	Information Communication and Society
+24054283	1.793	Reviews in Physics
+15540634,15540626	1.792	Quarterly Journal of Political Science
+21987823,20958293	1.791	International Journal of Coal Science and Technology
+14728117	1.791	International Journal of Management Education
+14700328,14710528	1.79	BJOG: An International Journal of Obstetrics and Gynaecology
+19410476,1053587X	1.79	IEEE Transactions on Signal Processing
+02182025,17936314	1.79	Mathematical Models and Methods in Applied Sciences
+29503299	1.79	Molecular Therapy Oncology
+25758314	1.79	People and Nature
+24680249	1.789	Kidney International Reports
+27673170	1.789	PLOS Digital Health
+21695172,21695180	1.789	Soft Robotics
+14493098,14495554	1.788	Australasian Journal of Educational Technology
+20402392	1.788	Molecular Autism
+18687083,18687075	1.787	Clinical Epigenetics
+17579880,17579899	1.785	Journal of Hospitality and Tourism Technology
+10976744,00028703	1.784	American Heart Journal
+26663864	1.784	Cell Reports Physical Science
+26670968	1.784	International Journal of Information Management Data Insights
+14736578,09517367	1.783	Current Opinion in Psychiatry
+09521976	1.782	Engineering Applications of Artificial Intelligence
+14798417,14798409	1.782	Journal of Financial Econometrics
+02662426,17412870	1.781	International Small Business Journal: Researching Entrepreneurship
+15497801,07388551	1.779	Critical Reviews in Biotechnology
+0742051X	1.779	Teaching and Teacher Education
+02637863	1.778	International Journal of Project Management
+16125118,1612510X	1.778	Landslides
+00029947,10886850	1.778	Transactions of the American Mathematical Society
+19447973,00431397	1.778	Water Resources Research
+24522236	1.777	Current Opinion in Green and Sustainable Chemistry
+02650215,13652346	1.777	European Journal of Anaesthesiology
+14603713,13540661	1.776	European Journal of International Relations
+23524820,23523042	1.776	Genes and Diseases
+2578532X	1.775	Cancer Drug Resistance
+23528729	1.774	Alzheimer's and Dementia: Diagnosis, Assessment and Disease Monitoring
+26669528,20969147	1.774	Green Chemical Engineering
+27679764	1.773	Cancer Research Communications
+14682850,09695893	1.773	Clinical Psychology: Science and Practice
+22132198,22132201	1.773	Journal of Allergy and Clinical Immunology: In Practice
+00220396,10902732	1.773	Journal of Differential Equations
+02642751	1.772	Cities
+00703370,15337790	1.772	Demography
+18734758,09553959	1.771	International Journal of Drug Policy
+25866583,25866591	1.771	Neurospine
+27724859	1.77	BenchCouncil Transactions on Benchmarks, Standards and Evaluations
+15749541	1.77	Ecological Informatics
+19324545,19409990	1.77	IEEE Transactions on Biomedical Circuits and Systems
+00222828,10958584	1.77	Journal of Molecular and Cellular Cardiology
+15299430,18781632	1.77	Spine Journal
+1476069X	1.769	Environmental Health: A Global Access Science Source
+09249338,17783585	1.769	European Psychiatry
+14680432,09686673	1.769	Gender, Work and Organization
+10529276,10991654	1.769	Reviews in Medical Virology
+19399170,00129658	1.767	Ecology
+21508097	1.767	Proceedings of the VLDB Endowment
+26321297	1.766	Brain Communications
+15476561,10408436	1.766	Critical Reviews in Solid State and Materials Sciences
+00225096	1.766	Journal of the Mechanics and Physics of Solids
+29562384	1.765	Decision Making Advances
+00218901,13652664	1.765	Journal of Applied Ecology
+09544224,14752700	1.765	Nutrition Research Reviews
+19307381,1930739X	1.765	Obesity
+21543984,08295735	1.762	Canadian Journal of School Psychology
+26669145	1.762	Ophthalmology Science
+26662477	1.761	Human Genetics and Genomics Advances
+17439760,17439779	1.761	Journal of Positive Psychology
+09601627,14679965	1.761	Mathematical Finance
+23735082,23735090	1.76	Learning: Research and Practice
+17453925,17453933	1.76	Monthly Notices of the Royal Astronomical Society: Letters
+30343836	1.76	Russian Musicology
+03418162	1.759	Catena
+02661144	1.759	Geotextiles and Geomembranes
+26441349	1.759	IEEE Open Journal of the Solid-State Circuits Society
+15417786,15573125	1.759	Molecular Cancer Research
+18844057,18844049	1.759	NPG Asia Materials
+17237785,21961042	1.759	Progress in Orthodontics
+24519030,24519022	1.758	Biological Psychiatry: Cognitive Neuroscience and Neuroimaging
+15455971,19410018	1.758	IEEE Transactions on Dependable and Secure Computing
+26336693	1.758	MicroLife
+29497205	1.757	Green Energy and Resources
+14756773,00179124	1.757	Health Services Research
+14601060	1.755	European Journal of Innovation Management
+14679922,00238333	1.754	Language Learning
+27551733	1.754	Life Medicine
+09507051	1.753	Knowledge-Based Systems
+03603989,14682958	1.751	Human Communication Research
+14620324,14620332	1.751	Rheumatology
+22106502	1.751	Swarm and Evolutionary Computation
+14752867	1.75	Cancer Cell International
+15322165,10785884	1.75	European Journal of Vascular and Endovascular Surgery
+13662716,14698390	1.75	Industry and Innovation
+14765500,09291903	1.749	Cancer Gene Therapy
+23290501	1.749	Molecular Therapy Methods and Clinical Development
+00070998,20448279	1.747	British Journal of Educational Psychology
+14670895	1.747	International Journal of Accounting Information Systems
+10960821,0749596X	1.747	Journal of Memory and Language
+11951982,17088305	1.747	Journal of Travel Medicine
+22142894	1.746	Food Packaging and Shelf Life
+17497922	1.744	World Journal of Emergency Surgery
+17557739,17557747	1.743	European Political Science Review
+10696679,19447175	1.743	Journal of Marketing Theory and Practice
+14723409,0308518X	1.742	Environment and Planning A
+17555949,17555930	1.741	CNS Neuroscience and Therapeutics
+25246372	1.741	Environmental Microbiome
+10881980,15309290	1.741	Journal of Industrial Ecology
+02768739,15206688	1.741	Journal of Policy Analysis and Management
+16749782,20491891	1.74	Journal of Animal Science and Biotechnology
+10590145,15731839	1.74	Journal of Science Education and Technology
+00335835,14698994	1.74	Quarterly Reviews of Biophysics
+20563744	1.738	Evolution Letters
+21979995,21979987	1.738	Journal of Computers in Education
+15747891,18780261	1.738	Molecular Oncology
+15200469,00224928	1.737	Journal of the Atmospheric Sciences
+18732283,03783774	1.736	Agricultural Water Management
+18358535,13249347	1.736	China Journal
+0937941X,14332965	1.736	Osteoporosis International
+00711365,17441358	1.735	Essays in Biochemistry
+15495787	1.735	Probability Surveys
+2836967X	1.734	Chem and Bio Engineering
+09275371	1.734	Labour Economics
+17479991	1.734	Philosophy Compass
+02638231	1.734	Thin-Walled Structures
+18149332,18149324	1.733	Climate of the Past
+24732400	1.733	IEEE Transactions on Green Communications and Networking
+23793694	1.732	ACS Sensors
+10955623,00100285	1.732	Cognitive Psychology
+00144029,21635560	1.732	Exceptional Children
+17417007	1.731	BMC Biology
+07430167	1.731	Journal of Rural Studies
+25890379,20957564	1.73	Journal of Traffic and Transportation Engineering (English Edition)
+24054569	1.729	European Urology Focus
+15982629,20926685	1.729	Immune Network
+10976809,07415214	1.728	Journal of Vascular Surgery
+14717727	1.726	Information and Organization
+15477215,1069031X	1.726	Journal of International Marketing
+00222623,15204804	1.726	Journal of Medicinal Chemistry
+14791803,1350231X	1.725	Journal of Brand Management
+2212571X	1.725	Journal of Destination Marketing and Management
+09628436,14712970	1.725	Philosophical Transactions of the Royal Society B: Biological Sciences
+02663538	1.724	Composites Science and Technology
+09387994,14321084	1.724	European Radiology
+27728234	1.723	Advanced Membranes
+19328346,19328354	1.723	Foundations and Trends in Signal Processing
+2644125X	1.723	IEEE Open Journal of the Communications Society
+03057410,14682648	1.722	China Quarterly
+26374943	1.722	Environmental DNA
+0022202X,15231747	1.722	Journal of Investigative Dermatology
+15308561,00099147	1.721	Clinical Chemistry
+18736416,14629011	1.72	Environmental Science and Policy
+19374208,08858977	1.72	IEEE Transactions on Power Delivery
+25155091	1.72	JNCI Cancer Spectrum
+26923688	1.719	Communications of the American Mathematical Society
+18764789,19332874	1.719	Journal of Clinical Lipidology
+02652323	1.718	International Journal of Bank Marketing
+2772963X	1.717	JACC: Advances
+2667095X	1.716	Renewable and Sustainable Energy Transition
+14643642,02724979	1.715	IMA Journal of Numerical Analysis
+14701294,13562517	1.715	Teaching in Higher Education
+18711871	1.715	Thinking Skills and Creativity
+22120955	1.714	Urban Climate
+21951071	1.713	Advanced Optical Materials
+2096112X	1.713	Biomaterials Translational
+27310450	1.712	Stress Biology
+00028614,15325415	1.711	Journal of the American Geriatrics Society
+1477030X,02692163	1.711	Palliative Medicine
+00420859,15528340	1.711	Urban Education
+26436515	1.71	Plant Phenomics
+14401819,13231316	1.709	Psychiatry and Clinical Neurosciences
+14650045,15573028	1.708	Geopolitics
+1876861X,19345925	1.708	Journal of Cardiovascular Computed Tomography
+15251497,08848734	1.708	Journal of General Internal Medicine
+26663643	1.708	JTO Clinical and Research Reports
+1060586X	1.707	Post-Soviet Affairs
+26942461	1.706	ACS Materials Au
+23808977,23808985	1.706	Annals of the International Communication Association
+10636536,15580865	1.706	IEEE Transactions on Control Systems Technology
+01675729,1879274X	1.706	Surface Science Reports
+00202754,14755661	1.706	Transactions of the Institute of British Geographers
+26378051,26911957	1.705	ACM Transactions on Computing for Healthcare
+10958347,08908389	1.705	British Accounting Review
+02683369,14765365	1.704	Bone Marrow Transplantation
+10958592,10848045	1.704	Journal of Network and Computer Applications
+23527102	1.703	Journal of Building Engineering
+00063207	1.7	Biological Conservation
+26884046	1.7	Small Science
+1536867X,15368734	1.699	Stata Journal
+18686303,18686311	1.698	Applied Linguistics Review
+01944363	1.697	Journal of the American Planning Association
+21613311	1.696	Current Nutrition Reports
+09545794,14692198	1.695	Development and Psychopathology
+26661659	1.695	Developments in the Built Environment
+15338533,00377791	1.695	Social Problems
+00218251	1.694	Journal for Research in Mathematics Education
+23260254	1.693	Eye and Vision
+27725669	1.693	Journal of Future Foods
+26666790	1.693	Tumour Virus Research
+17448603	1.692	Globalization and Health
+21558264,21558256	1.691	Journal of Nursing Regulation
+21928614,21928606	1.691	Nanophotonics
+13504177,18732828	1.691	Ultrasonics Sonochemistry
+01688227,18728227	1.69	Diabetes Research and Clinical Practice
+27726835,20973047	1.69	Energy Storage and Saving
+09638008,14680416	1.69	Financial Markets, Institutions and Instruments
+19361335,19361327	1.689	Annual Review of Analytical Chemistry
+17264189,17264170	1.689	Biogeosciences
+14602415,00223530	1.689	Journal of Petrology
+14617307,13505076	1.689	Management Learning
+26942496	1.688	ACS Nanoscience Au
+20955421,22145141	1.688	Crop Journal
+00222593,14686244	1.688	Journal of Medical Genetics
+00224405,18733506	1.688	Journal of School Psychology
+09666923	1.688	Journal of Transport Geography
+18732968,00062952	1.687	Biochemical Pharmacology
+17452767,17452759	1.687	Virtual and Physical Prototyping
+27726622	1.686	Decision Analytics Journal
+14623994	1.686	Expert Reviews in Molecular Medicine
+02648377	1.686	Land Use Policy
+00939994,19399367	1.685	IEEE Transactions on Industry Applications
+14617285,02698811	1.683	Journal of Psychopharmacology
+15577813,08853134	1.682	Journal of Personal Selling and Sales Management
+22340726,22342451	1.682	Knee Surgery and Related Research
+25901745	1.681	Energy Conversion and Management: X
+13524585,14770970	1.68	Multiple Sclerosis Journal
+27730328	1.679	Sustainable Technology and Entrepreneurship
+00130427,14680335	1.678	Economica
+19395582,10510761	1.677	Ecological Applications
+15730956,01693298	1.677	Surveys in Geophysics
+25889125	1.677	Water-Energy Nexus
+0361803X,15463141	1.676	American Journal of Roentgenology
+14774526,09510893	1.676	ELT Journal
+22147918,2214790X	1.676	Extractive Industries and Society
+2410339X,24103403	1.676	Geochemical Perspectives Letters
+29765390	1.675	Health Affairs Scholar
+15326500,10582746	1.675	Journal of Shoulder and Elbow Surgery
+29482801	1.673	Advanced Biotechnology
+24727245	1.673	JBJS Open Access
+15446131,15446123	1.672	Finance Research Letters
+1532429X,10976647	1.672	Journal of Cardiovascular Magnetic Resonance
+22888128,23835001	1.672	Journal of Liver Cancer
+23795077	1.671	mSystems
+03059006	1.671	Progress in Planning
+10526234,10957189	1.671	SIAM Journal on Optimization
+01618105,15509109	1.671	Sleep
+1469493X	1.67	Cochrane Database of Systematic Reviews
+17461545,09662839	1.669	European Security
+14705931,1741301X	1.669	Marketing Theory
+15397262,00222275	1.668	Journal of Lipid Research
+19425546,00256196	1.668	Mayo Clinic Proceedings
+13652559,03090167	1.667	Histopathology
+14791838,14720817	1.667	Journal of Consumer Behaviour
+10754253	1.667	Journal of International Management
+16747313,18691897	1.667	Science China Earth Sciences
+00142980,15214141	1.666	European Journal of Immunology
+09639969,18737145	1.666	Food Research International
+01421123	1.666	International Journal of Fatigue
+10957227,01475967	1.666	Journal of Comparative Economics
+15327833,10986065	1.666	Mathematical Thinking and Learning
+20488505,20488513	1.665	Clinical Kidney Journal
+17410398	1.665	Journal of Enterprise Information Management
+27732304	1.665	Rock Mechanics Bulletin
+26929384	1.664	JCPP Advances
+11791349	1.663	Clinical Epidemiology
+0734743X	1.662	International Journal of Impact Engineering
+17562589,17562570	1.662	Journal of Family Theory and Review
+20557124	1.661	Biomaterials Research
+25425641,03666999	1.661	Chinese Medical Journal
+25112708	1.661	Journal of Health Monitoring
+01651781,18727123	1.661	Psychiatry Research
+18648266,18648258	1.66	Advances in Calculus of Variations
+20494408,20494394	1.66	Bone and Joint Journal
+02638223	1.66	Composite Structures
+21938229,21936382	1.66	Infectious Diseases and Therapy
+09333657,18732860	1.659	Artificial Intelligence in Medicine
+03603199	1.659	International Journal of Hydrogen Energy
+15736822,07422091	1.658	Cell Biology and Toxicology
+09536205,18790828	1.657	European Journal of Internal Medicine
+18733123,03767388	1.655	Journal of Membrane Science
+25161571,20965303	1.655	Precision Clinical Medicine
+15737322,13824147	1.654	Heart Failure Reviews
+03783839	1.653	Coastal Engineering
+2471285X	1.653	IEEE Transactions on Emerging Topics in Computational Intelligence
+15635244,08830185	1.652	International Reviews of Immunology
+15265161,15360075	1.651	American Journal of Bioethics
+14611457,14695111	1.651	International Journal of Neuropsychopharmacology
+15281175,00033022	1.65	Anesthesiology
+10408363,1549781X	1.65	Critical Reviews in Clinical Laboratory Sciences
+21512426,10155759	1.65	European Journal of Psychological Assessment
+00456535,18791298	1.648	Chemosphere
+19369743,19369735	1.648	Operations Management Research
+00189251,15579603	1.647	IEEE Transactions on Aerospace and Electronic Systems
+20524897	1.646	BMJ Open Diabetes Research and Care
+22147993	1.646	Current Opinion in Food Science
+15263800	1.646	Global Environmental Politics
+23289503	1.645	Annals of Clinical and Translational Neurology
+19393792,19393806	1.643	Autism Research
+14677687,1363755X	1.643	Developmental Science
+15475271,15563871	1.643	Heart Rhythm
+14682478,00208833	1.643	International Studies Quarterly
+00219258,1083351X	1.643	Journal of Biological Chemistry
+19420994,19420900	1.643	Oxidative Medicine and Cellular Longevity
+23993669	1.642	Communications Chemistry
+18756190,1570159X	1.642	Current Neuropharmacology
+15730816,00131954	1.642	Educational Studies in Mathematics
+10957103,00219797	1.642	Journal of Colloid and Interface Science
+10991573,0951418X	1.642	Phytotherapy Research
+20420196,20420188	1.642	Therapeutic Advances in Endocrinology and Metabolism
+10505164	1.641	Annals of Applied Probability
+23993650	1.641	Communications Physics
+1098660X,00951137	1.641	Journal of Clinical Microbiology
+2214367X	1.641	Travel Behaviour and Society
+03405354,14321459	1.64	Journal of Neurology
+09541314,1467646X	1.639	Journal of International Financial Management and Accounting
+00119164	1.635	Desalination
+20505094	1.635	Forum of Mathematics, Sigma
+15320979,01475185	1.632	American Journal of Surgical Pathology
+17502640,17502659	1.632	Influenza and other Respiratory Viruses
+2769755X,27697541	1.632	Journal of Psychopathology and Clinical Science
+18733425,10416080	1.632	Learning and Individual Differences
+21505594,21505608	1.632	Virulence
+15216934,15321932	1.631	Best Practice and Research: Clinical Obstetrics and Gynaecology
+20585241,23967544	1.63	EFORT Open Reviews
+17568935	1.63	Epigenetics and Chromatin
+26344068	1.63	Oxford Open Climate Change
+10064982,19958196	1.63	Transactions of Tianjin University
+24712825	1.629	IEEE Communications Standards Magazine
+26671743	1.628	Biological Psychiatry Global Open Science
+22113398	1.628	Current Opinion in Chemical Engineering
+15346277,15272729	1.626	Current Treatment Options in Oncology
+29579821,29579503	1.626	Polyoxometalates
+10983015,15244733	1.626	Value in Health
+2662205X,26622041	1.625	Affective Science
+10445005,10961224	1.625	Management Accounting Research
+21682208,21682194	1.624	IEEE Journal of Biomedical and Health Informatics
+14686783,1471406X	1.624	Progress in Reaction Kinetics and Mechanism
+17532000	1.623	Child and Adolescent Psychiatry and Mental Health
+02664666,14694360	1.623	Econometric Theory
+10969845,00988847	1.622	Earthquake Engineering and Structural Dynamics
+03787788	1.622	Energy and Buildings
+1791244X,11073756	1.622	International Journal of Molecular Medicine
+00926566,10957251	1.622	Journal of Research in Personality
+26927659	1.622	Space: Science and Technology (United States)
+19359748,1935973X	1.621	Current Reviews in Musculoskeletal Medicine
+10976779,00165107	1.621	Gastrointestinal Endoscopy
+26670917	1.621	Journal of Urban Mobility
+00297844,1873233X	1.621	Obstetrics and Gynecology
+15219488,14682486	1.62	International Studies Review
+20445040	1.62	Skeletal Muscle
+15736938,13864157	1.619	Experimental Economics
+10957197,10648275	1.618	SIAM Journal on Scientific Computing
+14710366,14710358	1.617	Journal of Agrarian Change
+17284457,00987921	1.616	Population and Development Review
+21621934,21621918	1.615	Advances in Wound Care
+19448252,19448244	1.614	ACS Applied Materials and Interfaces
+00107999,14320967	1.614	Contributions to Mineralogy and Petrology
+25157647	1.611	JPhys Photonics
+20444052	1.61	Nutrition and Diabetes
+21620989	1.609	Asia-Pacific Journal of Ophthalmology
+15297322,15346315	1.609	Current Allergy and Asthma Reports
+22547339	1.609	Journal of New Approaches in Educational Research
+15265471,0364765X	1.609	Mathematics of Operations Research
+23968370	1.609	npj Science of Food
+1465993X,14659921	1.609	Respiratory Research
+14699044,02602105	1.609	Review of International Studies
+17500680	1.607	Carbon Balance and Management
+24682330	1.607	Cell Surface
+14645114,08985626	1.607	Entrepreneurship and Regional Development
+1938274X,10659129	1.607	Political Research Quarterly
+0308521X,18732267	1.606	Agricultural Systems
+18737838,00100277	1.606	Cognition
+14338491,09401334	1.606	European Archives of Psychiatry and Clinical Neuroscience
+2151464X,21514658	1.605	Arthritis Care and Research
+02667215,14682672	1.604	European Sociological Review
+17415659,17588510	1.604	Interactive Technology and Smart Education
+15485757,15361225	1.603	IEEE Antennas and Wireless Propagation Letters
+00246107,14697750	1.602	Journal of the London Mathematical Society
+00318205,19331592	1.602	Philosophy and Phenomenological Research
+13669516,14724642	1.601	Diversity and Distributions
+27724425	1.601	Healthcare Analytics
+29481104	1.601	Horticulture Advances
+10897798,15582558	1.601	IEEE Communications Letters
+15731618,13852256	1.601	Precision Agriculture
+00380407,19398573	1.601	Sociology of Education
+14779129,09501991	1.6	Development (Cambridge)
+20488734,20488726	1.6	European Heart Journal: Acute Cardiovascular Care
+25901575	1.6	Food Chemistry: X
+1043951X	1.599	China Economic Review
+15513963,15513955	1.599	Foundations and Trends in Human-Computer Interaction
+20908024,20900252	1.599	International Journal of Alzheimer's Disease
+01674048	1.598	Computers and Security
+1342937X	1.598	Gondwana Research
+03787753	1.598	Journal of Power Sources
+10699384,15315320	1.598	Psychonomic Bulletin and Review
+03553140,1795990X	1.598	Scandinavian Journal of Work, Environment and Health
+01436228	1.597	Applied Geography
+21904707,21904715	1.597	Environmental Sciences Europe
+19391374	1.597	IEEE Transactions on Services Computing
+15346080,00411337	1.597	Transplantation
+29503051	1.596	Environmental Pollution and Management
+17519004	1.596	Social and Personality Psychology Compass
+27893111,2789312X	1.596	Sustainable Structures
+15346269,15233790	1.595	Current Oncology Reports
+21938210,21909172	1.595	Dermatology and Therapy
+16129067,16129059	1.595	Esophagus
+10184813,14765438	1.595	European Journal of Human Genetics
+00902616	1.594	Organizational Dynamics
+14643758,13693034	1.593	Journal of International Economic Law
+15375285,00222186	1.592	Journal of Law and Economics
+00340553	1.592	Reading Research Quarterly
+16749278,25241761	1.591	Advances in Climate Change Research
+23256621,23296933	1.591	Annals of the American Thoracic Society
+14786354,14786362	1.591	Arthritis Research and Therapy
+0956053X,18792456	1.591	Waste Management
+15577392,1049331X	1.59	ACM Transactions on Software Engineering and Methodology
+23772999	1.59	Journal of Global Economic Analysis
+2770100X,20971699	1.59	mLife
+15687767,1572980X	1.59	Phytochemistry Reviews
+27729184	1.589	Cyber Security and Applications
+25148486,25148494	1.589	Environment and Planning E: Nature and Space
+23773766	1.589	IEEE Robotics and Automation Letters
+15723089	1.589	Journal of Financial Stability
+03608352	1.588	Computers and Industrial Engineering
+20951779	1.588	Journal of Pharmaceutical Analysis
+00796816	1.588	Progress in Surface Science
+21576564,21576580	1.588	Stem Cells Translational Medicine
+02724340,15736830	1.587	Cellular and Molecular Neurobiology
+26661683,26661691	1.587	European Urology Open Science
+24699896	1.586	Physical Review Physics Education Research
+00320781,14719053	1.586	Plant and Cell Physiology
+15327965,1047840X	1.586	Psychological Inquiry
+00472484,10958606	1.585	Journal of Human Evolution
+03050548,1873765X	1.584	Computers and Operations Research
+15731812,13892843	1.584	Journal of Educational Change
+27729494	1.584	Materials Today Electronics
+13882139,13835742	1.584	Mutation Research - Reviews in Mutation Research
+26673789	1.584	Resources, Conservation and Recycling Advances
+14339285,09337954	1.584	Social Psychiatry and Psychiatric Epidemiology
+14603659,03063127	1.584	Social Studies of Science
+03406245,2567689X	1.584	Thrombosis and Haemostasis
+14708728,02646021	1.583	Biochemical Journal
+00101958	1.582	Columbia Law Review
+26673681	1.582	Obesity Pillars
+18639704,18639690	1.582	ZDM - International Journal on Mathematics Education
+17481716,17481708	1.581	Acta Physiologica
+09521895,14680491	1.581	Governance
+00192805,13652567	1.581	Immunology
+15566048,1556603X	1.58	IEEE Computational Intelligence Magazine
+14796805,00220795	1.579	Journal of Endocrinology
+00368326,1098237X	1.579	Science Education
+17439892,17439884	1.578	Learning, Media and Technology
+21962804	1.577	International Journal of Food Contamination
+2194041X,21940401	1.577	Stochastics and Partial Differential Equations: Analysis and Computations
+00057894,18781888	1.576	Behavior Therapy
+20575858	1.575	Microbial Genomics
+26672405	1.575	Supramolecular Materials
+09513574	1.574	Accounting, Auditing and Accountability Journal
+27911519	1.574	Advanced Photonics Nexus
+0094114X	1.574	Mechanism and Machine Theory
+20563485	1.574	Remote Sensing in Ecology and Conservation
+20970331,27658791	1.573	Ultrafast Science
+26900645	1.572	ACS ES and T Engineering
+15316963,10408711	1.572	Current Opinion in Rheumatology
+03070565,14765497	1.572	International Journal of Obesity
+01446665,20448309	1.571	British Journal of Social Psychology
+17505836	1.571	International Journal of Greenhouse Gas Control
+17512786,17512794	1.57	Journalism Practice
+20571577	1.57	Virus Evolution
+15483568,15483576	1.569	Current HIV/AIDS Reports
+19393520,00985589	1.568	IEEE Transactions on Software Engineering
+00283908,18737064	1.568	Neuropharmacology
+1532799X,10888438	1.568	Scientific Studies of Reading
+14413523	1.568	Sport Management Review
+25893025,22256032	1.568	Tropical Cyclone Research and Review
+29497280	1.567	Journal of Climate Finance
+1741038X	1.566	Journal of Manufacturing Technology Management
+10503307,14684381	1.566	Psychotherapy Research
+19395116,19390041	1.565	Wiley Interdisciplinary Reviews: Nanomedicine and Nanobiotechnology
+02460203	1.564	Annales de l'institut Henri Poincare (B) Probability and Statistics
+00104655	1.564	Computer Physics Communications
+13835866,18733794	1.564	Separation and Purification Technology
+25161083	1.563	Progress in Energy
+03406717,14321203	1.562	Human Genetics
+22113436,22113428	1.561	Cellular Oncology
+2169897X,21698996	1.561	Journal of Geophysical Research: Atmospheres
+10943501	1.561	Language Learning and Technology
+22120963	1.559	Climate Risk Management
+1468201X,13556037	1.559	Heart
+1533628X	1.559	Philosophers Imprint
+26665239	1.558	Applied Surface Science Advances
+26666030	1.558	International Journal of Intelligent Networks
+29498554	1.558	Journal of Automation and Intelligence
+00380385,14698684	1.558	Sociology
+15200434,08828156	1.558	Weather and Forecasting
+01095641,18790097	1.557	Dental Materials
+25426605	1.557	Internet of Things (The Netherlands)
+22135979	1.557	Photoacoustics
+09626298	1.557	Political Geography
+13594311	1.556	Applied Thermal Engineering
+14681331,13515101	1.556	European Journal of Neurology
+1309517X	1.555	Contemporary Educational Technology
+2168619X,21686181	1.555	JAMA Otolaryngology - Head and Neck Surgery
+18624065,18624057	1.554	Sustainability Science
+29598761	1.553	Innovation Life
+19435606,10900241	1.553	Journal of Geotechnical and Geoenvironmental Engineering - ASCE
+26931257	1.552	BioDesign Research
+17585341,00169013	1.552	Gerontologist
+1420908X,10233830	1.552	Inflammation Research
+10902716,00219991	1.552	Journal of Computational Physics
+15561852,09636412	1.552	Security Studies
+14765411,13670484	1.551	Contact Lens and Anterior Eye
+23970642	1.551	Global Health Research and Policy
+14759276	1.55	International Journal for Equity in Health
+25889133	1.549	Carbon Resources Conversion
+17521505	1.549	Conflict and Health
+02099683,14396912	1.548	Combinatorica
+02787407,19449194	1.548	Tectonics
+03064603,18736327	1.547	Addictive Behaviors
+15640604,00429686	1.547	Bulletin of the World Health Organization
+22145095	1.547	Case Studies in Construction Materials
+26441314	1.547	IEEE Open Journal of Power Electronics
+25220691,25220705	1.547	Journal of International Business Policy
+22105433,22105441	1.547	Philosophy and Technology
+25247948	1.546	Arthroplasty
+20438206,20438214	1.546	Dialogues in Human Geography
+23531827,20831277	1.546	Oeconomia Copernicana
+15321991,01434160	1.545	Cell Calcium
+18785077,18785085	1.545	EPMA Journal
+2636154X,26361558	1.545	International Journal of Heart Failure
+03005712	1.545	Journal of Dentistry
+18269850,0393697X	1.545	La Rivista del Nuovo Cimento
+08937648,15591182	1.545	Molecular Neurobiology
+08936080,18792782	1.545	Neural Networks
+27673200	1.545	PLOS Climate
+14796821,13510088	1.544	Endocrine-Related Cancer
+22129820	1.544	Journal of CO2 Utilization
+20502974	1.544	Journal of Eating Disorders
+13864181	1.544	Journal of Financial Markets
+21993971,2199398X	1.544	SOIL
+01674730	1.544	Structural Safety
+19316690,19360975	1.543	Bayesian Analysis
+20959885,24680141	1.543	Horticultural Plant Journal
+1098108X,02763478	1.543	International Journal of Eating Disorders
+26673932	1.543	ISPRS Open Journal of Photogrammetry and Remote Sensing
+26659085	1.542	Computational Communication Research
+10242589,19967284	1.542	Transfer
+15577317,00010782	1.54	Communications of the ACM
+17524040,17524032	1.54	Environmental Communication
+00167606,19432674	1.539	Bulletin of the Geological Society of America
+19397089,15480518	1.539	Journal of Leadership and Organizational Studies
+00071323,13652168	1.538	British Journal of Surgery
+26343916	1.538	European Heart Journal - Digital Health
+01682563,1573515X	1.537	Biogeochemistry
+00071420,14718391	1.537	British Medical Bulletin
+29497906	1.536	Cell Reports Sustainability
+08876045	1.536	Journal of Services Marketing
+17485983,17485991	1.536	Regulation and Governance
+00937754,15328708	1.536	Seminars in Oncology
+23327790	1.535	IEEE Transactions on Big Data
+09483349,16147502	1.535	International Journal of Life Cycle Assessment
+21699100,21699097	1.535	Journal of Geophysical Research: Planets
+1877718X,18777171	1.535	Journal of Parkinson's Disease
+27685608	1.535	PRX Energy
+13652869,09621105	1.534	Journal of Sleep Research
+26942488	1.533	ACS Engineering Au
+2666352X	1.532	Applications in Energy and Combustion Science
+23778253,23778261	1.532	RSF
+14320894,09307575	1.531	Climate Dynamics
+19894007,18891861	1.531	European Journal of Psychology Applied to Legal Context
+15344320,15580210	1.531	IEEE Transactions on Neural Systems and Rehabilitation Engineering
+01606689,15552101	1.53	Journal of Clinical Psychiatry
+22079963,2208598X	1.529	Advances in Geo-Energy Research
+2524485X,25244868	1.529	Postdigital Science and Education
+07378831	1.528	Library Hi Tech
+24685844	1.527	Current Opinion in Environmental Science and Health
+14617188,13684302	1.527	Group Processes and Intergroup Relations
+14784491	1.527	Human Resources for Health
+00189456,15579662	1.527	IEEE Transactions on Instrumentation and Measurement
+1054139X,18791972	1.527	Journal of Adolescent Health
+00243590,19395590	1.527	Limnology and Oceanography
+23522895	1.527	Neurobiology of Stress
+16000838,09057188	1.525	Scandinavian Journal of Medicine and Science in Sports
+15497836,07352689	1.524	Critical Reviews in Plant Sciences
+00298018	1.524	Ocean Engineering
+19398425,19398433	1.524	Rice
+03768716,18790046	1.523	Drug and Alcohol Dependence
+00048674,14401614	1.522	Australian and New Zealand Journal of Psychiatry
+14714973,14714892	1.521	Current Opinion in Pharmacology
+26672952	1.521	High-Confidence Computing
+00198676,1468232X	1.521	Industrial Relations
+20417314	1.521	Journal of Tissue Engineering
+19442866	1.521	Policy and Internet
+09603166,15735184	1.521	Reviews in Fish Biology and Fisheries
+15321096,10448004	1.52	Human Resource Development Quarterly
+18781861,14402440	1.52	Journal of Science and Medicine in Sport
+15200493,00270644	1.519	Monthly Weather Review
+03085961	1.519	Telecommunications Policy
+22145745,22145753	1.518	Current Opinion in Insect Science
+26319268	1.518	NAR Genomics and Bioinformatics
+10000976	1.518	Natural Gas Industry
+26323338	1.518	Planetary Science Journal
+13995618,13985647	1.517	Bipolar Disorders
+1359835X	1.517	Composites Part A: Applied Science and Manufacturing
+25893823,25893831	1.517	Fungal Systematics and Evolution
+19476027,19476019	1.517	Genes and Cancer
+10508406,15327809	1.517	Journal of the Learning Sciences
+13652923,03080110	1.517	Medical Education
+2667064X	1.517	Plant Stress
+22437908,01195646	1.516	Asia-Pacific Education Researcher
+15457214,10647481	1.515	American Journal of Geriatric Psychiatry
+17585082,17585090	1.515	Biofabrication
+24711403	1.515	GeoHealth
+14119544,24778036	1.515	Ijtihad: Jurnal Wacana Hukum Islam dan Kemanusiaan
+03603997,15732576	1.515	Inflammation
+29582652,29583861	1.515	Journal of Intelligent Construction
+1477870X,00359009	1.515	Quarterly Journal of the Royal Meteorological Society
+10001026	1.514	Dianli Xitong Zidonghua/Automation of Electric Power Systems
+15383008,00916331	1.514	Exercise and Sport Sciences Reviews
+01476513,10902414	1.513	Ecotoxicology and Environmental Safety
+14777517	1.513	Harm Reduction Journal
+15584127,00983063	1.513	IEEE Transactions on Consumer Electronics
+19428537,00419907	1.513	University of Pennsylvania Law Review
+19585969,12948322	1.512	Dialogues in Clinical Neuroscience
+03051846,13652990	1.512	Neuropathology and Applied Neurobiology
+00483486	1.512	Personnel Review
+22122761,2212277X	1.512	Perspectives on Medical Education
+2093596X,20935978	1.511	Endocrinology and Metabolism
+87559129,15256103	1.511	Food Reviews International
+15475646,15475654	1.511	Journal of Neurosurgery: Spine
+02515350,14230208	1.511	Neuroepidemiology
+16624025,16624033	1.511	Obesity Facts
+14777827	1.511	Reproductive Biology and Endocrinology
+15577449,10872914	1.51	AIDS Patient Care and STDs
+13691481,1467856X	1.51	British Journal of Politics and International Relations
+01434632	1.51	Journal of Multilingual and Multicultural Development
+13497006,13479032	1.509	Cancer Science
+10018417	1.509	Chinese Chemical Letters
+13881957,15728439	1.509	Ethics and Information Technology
+02755319	1.509	Research in International Business and Finance
+10892680,19391552	1.509	Review of General Psychology
+1939134X,10403590	1.508	Psychological Assessment
+16139372,16139380	1.507	European Journal of Ageing
+00200255	1.507	Information Sciences
+13652826,09538194	1.507	Journal of Neuroendocrinology
+22131582	1.507	NeuroImage: Clinical
+2730583X,27305848	1.507	Phenomics
+25785885,25785893	1.507	Pure and Applied Analysis
+15346307,15233774	1.506	Current Rheumatology Reports
+15309134,10586407	1.506	Journal of Economics and Management Strategy
+02641275,18734197	1.506	Materials and Design
+15597075,87563894	1.506	TechTrends
+01931849,15221555	1.505	American Journal of Physiology - Endocrinology and Metabolism
+02651335	1.505	International Marketing Review
+12296929,20058330	1.505	Korean Journal of Radiology
+13596462	1.505	Scripta Materialia
+09515666,14355655	1.504	AI and Society
+23992875	1.504	Europe and the World
+27324303	1.504	Immunotherapy Advances
+15558584,15476286	1.504	RNA Biology
+23528273	1.504	SSM - Population Health
+18764517,18764525	1.503	Food Security
+07036337,14772280	1.503	Journal of European Integration
+10795014,17585368	1.503	Journals of Gerontology - Series B Psychological Sciences and Social Sciences
+15737527,09295593	1.502	Autonomous Robots
+09697128,14765462	1.502	Gene Therapy
+14747480,14753030	1.502	Journal of the Institute of Mathematics of Jussieu
+27696448	1.502	MedComm - Oncology
+27702995	1.502	Microstructures
+18784216,02785846	1.502	Progress in Neuro-Psychopharmacology and Biological Psychiatry
+25424653	1.502	SciPost Physics
+19339747	1.501	Fire Ecology
+10659471,10970193	1.501	Human Brain Mapping
+15737764,10725369	1.501	Journal of Archaeological Method and Theory
+27499642	1.501	Medical Review
+1552731X,00224278	1.5	Journal of Research in Crime and Delinquency
+14679531,00811750	1.5	Sociological Methodology

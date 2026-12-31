@@ -8,3 +8,4 @@ node_modules/
 .wrangler/
 .dev.vars
 chatbot/eval/ket-qua.json
+site/assets/papers-data.js
